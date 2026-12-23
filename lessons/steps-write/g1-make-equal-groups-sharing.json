@@ -83,7 +83,7 @@
   "goal": "We find: 15 counters shared onto 3 plates.",
   "steps": [
    "There are 15 counters and 3 plates.",
-   "Deal 1 to each plate, round and round.",
+   "Deal 1 to each plate, around and around.",
    "Stop when none are left. Count 1 plate: 5.",
    "So there are 5 in each group. 15 ÷ 3 = 5."
   ],
@@ -146,7 +146,7 @@
   "goal": "We find: how many dates each friend gets. Ali shares 12 dates between 3 friends.",
   "steps": [
    "Ali has 12 dates and 3 friends.",
-   "Shares equally: deal 1 to each friend, round and round.",
+   "Shares equally: deal 1 to each friend, around and around.",
    "Stop when none are left. Count 1 friend: 4.",
    "So 12 ÷ 3 = 4. Each friend gets 4 dates."
   ],
@@ -162,7 +162,7 @@
   "goal": "We find: 10 shared into 2 equal groups.",
   "steps": [
    "There are 10 and 2 groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Count 1 group: 5.",
    "So 10 ÷ 2 = 5."
   ],
@@ -208,7 +208,7 @@
   "goal": "We find: how many pencils in each pot. 15 pencils are shared into 5 pots.",
   "steps": [
    "There are 15 pencils and 5 pots.",
-   "Shared: deal 1 to each pot, round and round.",
+   "Shared: deal 1 to each pot, around and around.",
    "Stop when none are left. Count 1 pot: 3.",
    "So 15 ÷ 5 = 3. There are 3 pencils in each pot."
   ],

@@ -21,7 +21,7 @@
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
   "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
@@ -460,5 +460,48 @@
     ["So are the 2 bars the same? Circle True or False.", [{"k": "frac", "items": [[5, 5, "5/5 − 1/5", "o"], [4, 5, "4/5", "g"]], "x": [0, 1]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the missing part of 10/12.",
+  "steps": [
+   "The whole is 10/12. One part is 3/12.",
+   "All the pieces are twelfths, the same size.",
+   "Take 3 twelfths from 10 twelfths.",
+   "So 10/12 − 3/12 = 7/12. Write 7/12."
+  ],
+  "why": "The pieces stay the same size. Only the number of pieces changes.",
+  "say": [
+   "10 twelfths take away 3 twelfths.",
+   "7 twelfths are left.",
+   "The bottom number stays 12."
+  ],
+  "answer": "The missing part is 7/12.",
+  "pic": {"fp": "rmpc3", "make": [["Fold a strip into 12 equal parts. Color 10 parts.", {"k": "frac", "items": [[10, 12, "10/12", "o"]]}], ["Make another strip with 3 parts colored. This is one part of the 10.", {"k": "frac", "items": [[10, 12, "10/12", "o"], [3, 12, "3/12", "g"]]}], ["Put the 3 green parts on top of the 10 orange parts. How many orange parts can you see?", {"k": "frac", "items": [[10, 12, "10/12", "o"], [3, 12, "3/12", "g"]]}]], "see": [["The whole is 10/12. One part is 3/12. The other part is empty.", {"k": "own", "marks": [["ring", 137, 124, 100, 100]]}], ["Draw a bar for 1 whole. Color the 10/12. How big is each piece?", [{"k": "own", "crop": [14, 0, 226, 230], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "10/12"]]}]}]], ["Each piece is 1/12. Color 3 pieces green for the part 3/12.", [{"k": "own", "marks": [["ring", 18, 124, 100, 100]], "crop": [14, 0, 226, 230], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/12", "g"], [1, "1/12", "g"], [1, "1/12", "g"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "1/12", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 9, "10/12"]]}]}]], ["The other orange pieces are the other part.", [{"k": "own", "marks": [["ring", 137, 124, 100, 100]], "crop": [14, 0, 226, 230], "h": 170}, {"k": "bar", "rows": [{"parts": [[3, "3/12", "g"], [7, "?", "o"], [1, "", "w"], [1, "", "w"]], "under": [[0, 1, "10/12"]]}]}]], ["So take 3 twelfths from 10 twelfths. Write the fraction in both places.", {"k": "own", "marks": [["t", 186.5, 174, "?", "r", 34], ["t", 224, 262, "?", "r", 26], ["t", 224, 303, "?", "r", 26]]}]]},
+  "fill": [
+   "7/12",
+   "7",
+   "12"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: the missing top number.",
+  "steps": [
+   "Something take away 3/9 leaves 5/9.",
+   "Put the 2 parts back together.",
+   "5 ninths and 3 ninths. The pieces stay ninths.",
+   "So 5/9 + 3/9 = 8/9. Write 8: 8/9 − 3/9 = 5/9."
+  ],
+  "why": "Adding undoes taking away.",
+  "say": [
+   "5 ninths are left.",
+   "Put 3 ninths back.",
+   "5 + 3 = 8. Write 8."
+  ],
+  "answer": "The missing top number is 8: 8/9 − 3/9 = 5/9.",
+  "pic": {"fp": "106hqwr", "make": [["5/9 is left at the end. Fold a strip into 9 parts. Color 5.", {"k": "frac", "items": [[5, 9, "5/9", "o"]]}], ["3/9 was taken away. Color 3 parts on another strip.", {"k": "frac", "items": [[5, 9, "5/9 left", "o"], [3, 9, "3/9 taken", "g"]]}], ["Cut out the colored parts. Put them back together. How many ninths?", {"k": "frac", "items": [[5, 9, "5/9 left", "o"], [3, 9, "3/9 taken", "g"]]}]], "see": [["Something take away 3/9 leaves 5/9. The top number is missing.", {"k": "own", "marks": [["ring", 8, 2, 46, 40]], "crop": [-2, -6, 254, 100]}], ["Draw a bar for the start. 3/9 is taken away.", [{"k": "own", "marks": [["ring", 97, -2, 56, 90]], "crop": [-2, -8, 254, 104], "h": 130}, {"k": "bar", "rows": [{"top": "? ninths", "parts": [[5, "", "w"], [3, "3/9 taken", "g"]]}]}]], ["The other part is what is left: 5/9.", [{"k": "own", "marks": [["ring", 189, -2, 56, 90]], "crop": [-2, -8, 254, 104], "h": 130}, {"k": "bar", "rows": [{"top": "? ninths", "parts": [[5, "5/9 left", "o"], [3, "3/9 taken", "g"]]}]}]], ["So put the 2 parts together again. Write the top number.", [{"k": "own", "marks": [["t", 31, 22.5, "?", "r", 26]], "h": 130}, {"k": "bar", "rows": [{"top": "? ninths", "parts": [[5, "5/9 left", "o"], [3, "3/9 taken", "g"]]}]}]]]},
+  "fill": [
+   "8",
+   "8"
+  ]
  }
 }

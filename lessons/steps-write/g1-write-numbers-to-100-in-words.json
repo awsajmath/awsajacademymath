@@ -528,5 +528,45 @@
    ]
   },
   "fill": ["70", "70"]
+ },
+ "youdo-9": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Each full row is 10 cubes. Count the full rows in 10s.",
+   "4 rows is 40.",
+   "Count on the cubes in the last row from 40.",
+   "So there are 47 cubes: 4 rows of 10 and 7."
+  ],
+  "why": "4 tens is 40. 7 more ones make 47.",
+  "say": [
+   "Count the full rows in 10s.",
+   "Count on the last row.",
+   "There are 47 cubes."
+  ],
+  "answer": "There are 47 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "1601idc", "make": [["Put out cubes, the same as the picture.", {"k": "own"}], ["Take 1 full row. 10 cubes make 1 rod.", [{"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"]], "crop": [-4, -4, 424, 206], "h": 210}, {"k": "gk", "p": [["row", ["b10", 0, 0, 10, {"lab": "10 cubes"}], ["t", "="], ["b10", 0, 1, 0, {"lab": "1 rod"}]]]}]], ["Make 1 rod from each full row. How many rods?", [{"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"], ["path", "M1 39H351V75H1Z", "o"], ["path", "M1 77H351V113H1Z", "o"], ["path", "M1 115H351V151H1Z", "o"]], "crop": [-4, -4, 424, 206], "h": 210}, {"k": "gk", "p": [["t", "? rods", "n", 30]]}]], ["There are 4 rods. Count in tens. What do they make?", [{"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"], ["path", "M1 39H351V75H1Z", "o"], ["path", "M1 77H351V113H1Z", "o"], ["path", "M1 115H351V151H1Z", "o"]], "crop": [-4, -4, 424, 206], "h": 210}, {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "4 rods"}]]}]], ["The rods make 40. Count on the single cubes.", [{"k": "own", "marks": [["path", "M1 153H248V189H1Z", "o"]], "crop": [-4, -4, 424, 206], "h": 210}, {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40"}], ["trk", ["40", "41", "42", "", "", "", "", "?"], {"per": 8}]]}]]], "see": [["Look at the cubes. A full row has 10.", {"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"]], "crop": [-4, -4, 424, 206]}], ["Count the full rows in tens. What do they make?", {"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"], ["path", "M1 39H351V75H1Z", "o"], ["path", "M1 77H351V113H1Z", "o"], ["path", "M1 115H351V151H1Z", "o"], ["t", 386, 19, "10", "b", 24], ["t", 386, 57, "20", "b", 24], ["t", 386, 95, "30", "b", 24], ["t", 386, 133, "?", "o", 24]], "crop": [-4, -4, 424, 206]}], ["The 4 full rows make 40.", {"k": "own", "marks": [["path", "M1 1H351V37H1Z", "o"], ["path", "M1 39H351V75H1Z", "o"], ["path", "M1 77H351V113H1Z", "o"], ["path", "M1 115H351V151H1Z", "o"], ["t", 386, 19, "10", "b", 24], ["t", 386, 57, "20", "b", 24], ["t", 386, 95, "30", "b", 24], ["t", 386, 133, "40", "b", 24]], "crop": [-4, -4, 424, 206]}], ["Now the last row. Count on from 40.", [{"k": "own", "marks": [["path", "M1 153H248V189H1Z", "o"], ["t", 386, 19, "10", "b", 24], ["t", 386, 57, "20", "b", 24], ["t", 386, 95, "30", "b", 24], ["t", 386, 133, "40", "b", 24]], "crop": [-4, -4, 424, 206]}, {"k": "gk", "p": [["trk", ["40", "41", "42", "", "", "", "", ""], {"per": 8}]]}]], ["So write the last number you say.", [{"k": "own", "marks": [["path", "M1 153H248V189H1Z", "o"], ["t", 386, 19, "10", "b", 24], ["t", 386, 57, "20", "b", 24], ["t", 386, 95, "30", "b", 24], ["t", 386, 133, "40", "b", 24], ["t", 386, 171, "?", "o", 26]], "crop": [-4, -4, 424, 206]}, {"k": "eq", "rows": ["? cubes"]}]]]},
+  "fill": [
+   "47",
+   "47"
+  ]
+ },
+ "youdo-10": {
+  "goal": "We decide: is the number after forty-nine forty-ten?",
+  "steps": [
+   "Count on 1 from 49. The next number is 50.",
+   "9 ones and 1 more make 1 new ten.",
+   "Now there are 5 tens and 0 ones.",
+   "So circle False. The number is fifty."
+  ],
+  "why": "10 ones make 1 ten. There is no number called forty-ten.",
+  "say": [
+   "9 ones and 1 more.",
+   "That makes a new ten.",
+   "The number is fifty."
+  ],
+  "answer": "False. The number is fifty.",
+  "ask": "Hamad says: “The number after forty-nine is forty-ten.” {True|*False} // The number is [fifty].",
+  "pic": {"fp": "107hnd0", "first": true, "make": [["Build 49: 4 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 4, 9, {"lab": "49"}]]}], ["Add 1 more cube. How many cubes now?", {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}]]}], ["Exchange 10 cubes for 1 rod. How many rods now?", {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 1, 0], "lab": "? tens"}]]}]], "see": [["Find 49 on the chart.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r"}}]]}], ["Go to the next number. Which number is it?", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}]]}], ["Read it in words. Say the tens names.", {"k": "gk", "p": [["trk", ["ten", "twenty", "thirty"], {}], ["trk", ["forty", "?"], {}]]}], ["So circle True or False. Write the number in words.", {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "?"}}], ["opt", ["True", "False"], {}]]}]], "write": [{"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}]]}, {"k": "gk", "p": [["b10", 0, 4, 9, {"a": [0, 0, 1]}], ["eq", "9 ones + 1 = 10 ones = 1 ten", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {}], ["pv", ["Tens", "Ones"], [["5", "0"]], {}]]}, {"k": "gk", "p": [["hs", 31, 60, {"m": {"49": "r", "50": "b"}}], ["eq", "50 = {b:fifty}", 36]]}]}
  }
 }

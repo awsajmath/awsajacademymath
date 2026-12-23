@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A geared demo clock, pupil clocks, a 1 to 12 number line.",
+   "example": "A geared demo clock, student clocks, a 1 to 12 number line.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -175,6 +175,6 @@
    "name": "Timer"
   }
  ],
- "support_line": "A geared demo clock, pupil clocks, a 1 to 12 number line.",
+ "support_line": "A geared demo clock, student clocks, a 1 to 12 number line.",
  "problems_scanned": 34
 }

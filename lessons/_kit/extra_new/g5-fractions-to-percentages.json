@@ -1,0 +1,34 @@
+{
+ "id": "G5_Fractions_to_percentages",
+ "module": "g5_fractions_to_percentages",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False for each one.\", wide=True,\n             work=tf_rows(f\"{sf(9, 10)} = 9%\", f\"{sf(1, 5)} = 20%\", f\"{sf(3, 20)} = 15%\"), a=\"False (90%). True. True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we check 3 sentences.</p><h4>Teaching point</h4><p>9 tenths = 90%, not 9%; 1 fifth = 20 hundredths = 20%; 3 twentieths = 15 hundredths = 15%.</p><h4>How to do it</h4><ol><li>Make each fraction out of 100.</li><li>Compare.</li><li>Circle True or False.</li></ol><h4>ELL access</h4><p>Students say: “I make each fraction / *out of 100*. | 9 tenths = 9%: [false]. / 1 fifth = 20%: [true]. / 3 twentieths = 15%: [true].” Teach True = right, False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: do 1 fifth = 20% only. Then 9 tenths: show 9 columns of 10.</p><h4>Watch for</h4><p>Calling line 1 true. Response: “9 tenths is 90 hundredths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 90}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 20}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 15}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade 9 tenths, 1 fifth and 3 twentieths on 3 hundred squares.</li><li>Count: 90, 20, 15 squares.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 90}]\"></div><h5>Visual</h5><ol><li>Write each with × arrows to 100.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“Make it out of 100, then compare.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 20}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 90}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 1}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is each one true or false?",
+    "steps": [
+     "9/10 = 90/100 = 90%, not 9%. False.",
+     "1/5 = 20/100 = 20%. True.",
+     "3/20 = 15/100 = 15%. True.",
+     "So circle False, True, True."
+    ],
+    "why": "Make each fraction hundredths, then read the percent.",
+    "say": [
+     "Make the denominator 100.",
+     "Then read the percent."
+    ],
+    "answer": "9/10 = 9% is false (90%); 1/5 = 20% is true; 3/20 = 15% is true."
+   },
+   "g3": {
+    "say": "Make each fraction out of 100 first.",
+    "ask": "What percent is 9 tenths? 1 fifth? 3 twentieths?",
+    "right": "False (90%). True. True.",
+    "mistake": "Circles True for 9/10 = 9%: reads the 9 and does not change tenths to hundredths."
+   },
+   "materials": "3 hundred squares"
+  }
+ ]
+}

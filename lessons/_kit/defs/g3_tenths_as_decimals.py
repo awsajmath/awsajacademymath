@@ -223,7 +223,7 @@ done(L, warm=[
       "Circling 4 ninths because 9 is bigger. Response: “More parts means smaller parts.”", [FB(7, 4), FB(9, 4)],
       S(["Fold one strip into 7 parts and one into 9. Shade 4 of each.", "Lay them side by side."], ["Draw 2 bars the same length: 7 parts and 9 parts.", "Shade 4 of each. Which is longer?"], "“Sevenths are bigger than ninths.”", [FB(7, 4), FB(9, 4)])),
     W("In this box we find the minutes in half an hour.", ["1 hour is 60 minutes.", "Half of 60 is 30.", "30 minutes."],
-      "Half an hour: the minute hand goes halfway round.", "Frame: “Half an hour is ___ minutes.”", "Move the minute hand of a real clock from 12 to 6.",
+      "Half an hour: the minute hand goes halfway around.", "Frame: “Half an hour is ___ minutes.”", "Move the minute hand of a real clock from 12 to 6.",
       "Writing 50 or 12. Response: “Count in 5s from 12 to 6.”", [CLK("3:00", "3:30")],
       S(["Move the minute hand from 12 to 6, counting in 5s: 30."], ["Draw a clock. Shade half of it.", "Count in 5s on the shaded half: 30."], "“Half an hour is 30 minutes.”", [CLK("3:00", "3:30")])),
 ], sup={

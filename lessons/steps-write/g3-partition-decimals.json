@@ -338,16 +338,17 @@
  "warm-2": {
   "goal": "We find: 347 rounded to the nearest 10.",
   "steps": [
-   "347 is between 340 and 350.",
-   "Mark halfway: 345.",
-   "347 is after halfway.",
-   "347 is nearer 350 than 340.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 347 rounds to 350."
   ],
   "why": "347 is after halfway, 345, so it is nearer 350.",
   "say": [
-   "347 is between 340 and 350.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "347 rounds to 350."
   ],
   "answer": "347 rounds to 350."
@@ -430,5 +431,22 @@
    ]
   },
   "fill": ["0"]
+ },
+ "youdo-8": {
+  "goal": "We find: 7.26 split into 3 parts.",
+  "steps": [
+   "Write 7.26 in a place value chart.",
+   "The 7 is in the ones: write just the digit.",
+   "The 2 is in the tenths: write 0, the point, then the digit.",
+   "The 6 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "So 7.26 = 7 + 0.2 + 0.06."
+  ],
+  "why": "Each digit is worth that many of its column: 7.26 = 7 + 0.2 + 0.06.",
+  "say": [
+   "Find each digit's column.",
+   "Write each value.",
+   "7.26 = 7 + 0.2 + 0.06."
+  ],
+  "answer": "7.26 = 7 + 0.2 + 0.06."
  }
 }

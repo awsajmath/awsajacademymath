@@ -2,14 +2,14 @@
  "slug": "g2-divide-by-4",
  "lines": {
   "4c97fb5b54": "Smaller: 2 groups of 5 first (10). Then 6 groups of 5.",
-  "30c090dd2f": "Smaller: share 4 into 2 groups first (2). Then 10.",
+  "5c631570e1": "Smaller: share 4 into 2 groups first (2). Then 10.",
   "185c9fd573": "Smaller: half of 6 first (3 and 3). Then half of 16.",
   "fdc7eb9b3d": "Give the first step: 72 − 20 = 52 is written. Student takes away 8 in 2 parts.",
   "d7e9d1d202": "Smaller: 2 groups of 4 first (8). Then 5 groups of 4.",
   "a7c1055a2b": "Pattern first: count in 2s to 8, then in 4s: 4, 8, 12.",
   "80d60eb636": "Smaller: half of 4 first (2). Then half of 12.",
   "48cb82d674": "Act it out: 4 students share 12 counters, 1 at a time. Then make groups of 4.",
-  "cd78d3718b": "Smaller: share 8 cakes onto 4 plates first (2). Then 12.",
+  "babbd60351": "Smaller: share 8 cakes onto 4 plates first (2). Then 12.",
   "6b5ff4f021": "Smaller: 8 in groups of 4 first (2 groups). Then 16.",
   "e28c9d062c": "Give the fact: 8 × 4 = 32 is written. Student says 32 ÷ 4.",
   "dc9013179a": "Smaller: share 12 into 4 bags first (3). Then 24.",
@@ -25,6 +25,7 @@
   "dbb4ba5635": "Choice of 2: show only a) 4 and b) 7. Count in 4s to 28.",
   "7b6beb2201": "Prerequisite first: 4 ÷ 4 = 1, so 4 tens ÷ 4 = 1 ten. Then 40 ÷ 4.",
   "ae110dfe8e": "Give the first step: 20 + 12 = 32 is written. Student shares 32 into 4 rows.",
-  "a16e0859b1": "Give the first step: 32 ÷ 2 = 16 is written. Student halves 16."
+  "a16e0859b1": "Give the first step: 32 ÷ 2 = 16 is written. Student halves 16.",
+  "05631023be": "Prerequisite first: 12 makes 3 groups of 4. Then try 14: what is left?"
  }
 }

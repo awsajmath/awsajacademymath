@@ -391,5 +391,23 @@
   "answer": "9 + 7 is the same as 10 + 6.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
   "keep": [{"k": "gk", "p": [["tf", 9, 1], ["eq", "9 + 1 = 10", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "?"]], ["tf", 9, 1]]}, {"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 16, "+ ?"]]}, [{"k": "line", "lo": 8, "hi": 17, "step": 1, "lab": 1, "ring": [9], "jumps": [[9, 10, "+1"], [10, 16, "+6"]]}, {"k": "gk", "p": [["eq", "9 + 7 = 10 + {b:6}", 38]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: true or false, for each one.",
+  "steps": [
+   "Check 7 + 8. 7 needs 3. 8 is 3 and 5.",
+   "7 + 8 = 10 + 5. It is not 10 + 6.",
+   "Check 8 + 4. 8 needs 2. 4 is 2 and 2.",
+   "8 + 4 = 10 + 2. It is the same.",
+   "So 7 + 8 = 10 + 6 is false. 8 + 4 = 10 + 2 is true."
+  ],
+  "why": "7 + 8 is 10 + 5, not 10 + 6. 8 + 4 is 10 + 2.",
+  "say": [
+   "7 + 8 = 10 + 5. False.",
+   "8 + 4 = 10 + 2. True."
+  ],
+  "answer": "The first is false. The second is true.",
+  "pic": {"fp": "x6fu8p", "first": true, "write": [{"k": "gk", "p": [["tf", 7, 8], ["pw", "8", ["3", "5"]]]}, {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + {b:5}", 36]]}, {"k": "gk", "p": [["tf", 8, 4], ["pw", "4", ["2", "2"]]]}, {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + {b:2}", 36]]}, {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", ["False", "now"]]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", [["True", "now"], "False"]], {"gap": 26}]]}], "see": [["Read the 2 sentences.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}], ["Draw 7 and 8. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Draw 8 and 4. Fill the first frame. 10 and how many?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}], ["So circle True or False for each one.", {"k": "gk", "p": [["row", ["eq", "7 + 8 = 10 + 6", 36], ["opt", ["True", "False"]], {"gap": 26}], ["row", ["eq", "8 + 4 = 10 + 2", 36], ["opt", ["True", "False"]], {"gap": 26}]]}]], "make": [["Put 7 red and 8 blue counters on 2 ten frames.", {"k": "gk", "p": [["row", ["tf", 7, 0], ["tf", 0, 8], {"gap": 24}]]}], ["Move 3 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 7, 8], ["eq", "7 + 8 = 10 + [?]", 36]]}], ["Now put 8 red and 4 blue counters.", {"k": "gk", "p": [["row", ["tf", 8, 0], ["tf", 0, 4], {"gap": 24}]]}], ["Move 2 blue to fill the first frame. How many blue are left?", {"k": "gk", "p": [["tf", 8, 4], ["eq", "8 + 4 = 10 + [?]", 36]]}]]},
+  "ask": "Circle True or False. // 7 + 8 = 10 + 6 {True|*False} // 8 + 4 = 10 + 2 {*True|False}"
  }
 }

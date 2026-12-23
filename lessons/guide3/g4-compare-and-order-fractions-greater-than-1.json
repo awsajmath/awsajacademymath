@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Same numerators, so look at the size of each part.",
-   "ask": "Which is bigger, 1/5 or 1/8?",
+   "ask": "Which is bigger, 1/4 or 1/6?",
    "look_for": {
-    "right": "No. Fifths are bigger than eighths, so 12/5 > 12/8 .",
-    "mistake": "Says yes: sees 12 on top of both and thinks they are equal."
+    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
    }
   },
   {

@@ -25,6 +25,8 @@
   "9b8c58053c": "Smaller: 2 groups of 8 first (16), then 4 groups.",
   "369d8d7d6f": "Smaller: 2 rows of 4 first (8), then 8 rows of 4.",
   "5173020213": "Choice of 2: show only 36 and 48. Count in 8s to see which one you say.",
-  "3636ee4e7b": "Fewer: do only the big boats first, 5 × 8 = 40. Then the small boats."
+  "3636ee4e7b": "Fewer: do only the big boats first, 5 × 8 = 40. Then the small boats.",
+  "621e9a503c": "Smaller: 2 tables of 8 first (16), then 9 tables.",
+  "9060a42f06": "Prerequisite first: count in 4s to 40, then in 8s to 40. Ask, is 40 in both?"
  }
 }

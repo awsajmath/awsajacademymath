@@ -119,7 +119,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: day, hour, midnight.
 
 attach(L, {
     "prereq": [
-        N("In this problem we say the days in a week.", "Monday to Sunday is 7 days: 1 week.", ["Say the days.", "Count them.", "Write 7."],
+        N("In this problem we say the days in a week.", "Sunday to Saturday is 7 days: 1 week.", ["Say the days.", "Count them.", "Write 7."],
           "Frame: “1 week = 7 days.”", "Give 7 day cards.", "Writing 5 (school days). Response: “Count Saturday and Sunday too.”"),
         N("In this problem we count the hours on a clock.", "A clock face shows 12 hours, from 1 to 12.", ["Picture a clock.", "Count 1 to 12.", "Circle 12."],
           "Frame: “A clock has 12 numbers.”", "Give a real clock.", "Writing 24. Response: “Count the big numbers.”", tools=[CK("12:00")]),
@@ -255,7 +255,7 @@ L["warm4_guides"] = [
                    [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}, {"k": "array", "rows": 4, "cols": 5}])),
     _gd(intro="Box 2: we tell the time.", steps=["The short hand is past 4: 4 o’clock hour.", "The long hand is on 5: count in 5s, 25.", "Write 4:25."],
         point="The minute hand moves 5 minutes from one number to the next, so we count in 5s.", ell="Frame: “It is ___:___.”",
-        tier2="Count in 5s round a real clock.", watch="Writing 5:25 (reads the next hour). Response: “Has the hour hand reached 5?”",
+        tier2="Count in 5s around a real clock.", watch="Writing 5:25 (reads the next hour). Response: “Has the hour hand reached 5?”",
         tools=[CK("4:25")],
         support=_S(["Set a geared clock to 4:00.", "Turn the minute hand to 5, counting 5, 10 ... 25."], ["Draw a clock.", "Write 5, 10, 15, 20, 25 by the numbers 1 to 5."],
                    "“The minute hand: count in 5s.”", [CK("4:25")])),

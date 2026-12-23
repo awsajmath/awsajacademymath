@@ -13,7 +13,7 @@
   "c73667ef6f": "Smaller: partition 13 first: 10 and 3. Then 47.",
   "a3162ab319": "Smaller: parts 10 and 1 first: 11. Then 30 and 1.",
   "0c9f3cfbf0": "Give the first step: 20 is written. Student counts the 6 cubes.",
-  "254e972891": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
+  "254e972891": "Smaller first: show 1 ten and 2 ones. Then 1 ten and 6 ones.",
   "b345ceebda": "Give the first step: 30 is written in the tens part. Student finds the ones part.",
   "6823a47b9a": "Prerequisite first: count 3 rods: 10, 20, 30. Then check Talal's 3 and 2.",
   "3e13c113b9": "Prerequisite first: count 5 rods: 10, 20, 30, 40, 50. Ask, how many ones? Then write 0.",
@@ -26,6 +26,7 @@
   "625457da2a": "Prerequisite first: count 3 rods: 10, 20, 30. Then choose the parts of 36.",
   "ea2278d248": "Prerequisite first: count 2 rods: 10, 20. Then ask, who is right?",
   "94396242ff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "e3dcf53b1d": "Smaller: draw 14 first: 1 rod and 4 cubes. Then 26."
+  "e3dcf53b1d": "Smaller: draw 14 first: 1 rod and 4 cubes. Then 26.",
+  "a78864b2ba": "Prerequisite first: count 4 rods: 10, 20, 30, 40. Ask, how many ones? Then write 0."
  }
 }

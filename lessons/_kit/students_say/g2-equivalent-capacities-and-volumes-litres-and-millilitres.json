@@ -26,6 +26,8 @@
   "64a8a8d5d0": "I count on / to 1 L: *1,000 mL*. | 450 + [550] = 1,000. / I need [550] mL more.",
   "ac6fc8272a": "1 L is *1,000 mL*. | [250 + 750] = 1,000. / [800 + 200] = 1,000. / So [a], [c] and [d].",
   "944f27e475": "1 L is 1,000 mL. / 1 fourth is / 4 *equal parts*. | 1,000 ÷ 4 = [250]. / It is [True].",
-  "a882e08f2a": "1 L is / the *whole*: 1,000 mL. | 750 mL + [250] mL / = 1 L."
+  "a882e08f2a": "1 L is / the *whole*: 1,000 mL. | 750 mL + [250] mL / = 1 L.",
+  "9d980c4b64": "1 L is *1,000 mL*. | 400 + 600 = [1,000]. / 650 + 350 = [1,000]. / I circle [b] and [d].",
+  "a0d81fa5d4": "1 L is *1,000 mL*. / 200 mL is only a cup. | 1 L = [1,000] mL. / It is [False]."
  }
 }

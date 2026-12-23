@@ -1,0 +1,36 @@
+{
+ "id": "G3_Round_to_the_nearest_whole_number",
+ "module": "g3_round_to_the_nearest_whole_number",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Round 34.7 to the nearest whole number. Circle it.\", work=mc([\"34\", \"34.9\", \"35\"]), a=\"c) 35\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [34, 34.5, 35], &quot;marks&quot;: [34.7]}]\"></div><h4>Introduce</h4><p>In this problem we choose the answer.</p><h4>Teaching point</h4><p>34.7 is between 34 and 35, after halfway: 35. 34.9 is not a whole number.</p><h4>How to do it</h4><ol><li>Find 34 and 35.</li><li>7 tenths: round up.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “34.7 is between / 34 and 35. / It is *after halfway*. | 34.7 rounds to [35]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 34 or 35 (cross out 34.9: not a whole number). Count the tenths to each end.</p><h4>Watch for</h4><p>Circling 34.9. Response: “A whole number has no tenths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [34, 34.5, 35], &quot;marks&quot;: [34.7]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 34.7 on your desk number line, 34 to 35.</li><li>Check if it is before or past halfway, 34.5.</li><li>Slide it to the nearer whole number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [34, 34.5, 35], &quot;marks&quot;: [34.7]}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 34 to 35.</li><li>Mark 34.5.</li><li>Mark 34.7.</li><li>Circle the closer whole number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [34, 34.5, 35], &quot;marks&quot;: [34.7]}]\"></div><h5>Teacher words</h5><p>“Find the 2 whole numbers. Which is nearer?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: [34, 34.5, 35], &quot;marks&quot;: [34.7]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 34.7, &quot;from&quot;: 34, &quot;to&quot;: 35, &quot;showHalf&quot;: true, &quot;round&quot;: &quot;1&quot;}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 0.1, &quot;from&quot;: 34}]\"></div>",
+   "steps": {
+    "goal": "We find: 34.7 rounded to the nearest whole number.",
+    "steps": [
+     "34.7 is between 34 and 35.",
+     "Mark halfway: 34.5.",
+     "34.7 is after halfway.",
+     "34.7 is nearer 35 than 34.",
+     "So 34.7 rounds to 35. Circle c) 35."
+    ],
+    "why": "34.7 is after halfway, 34.5, so it is nearer 35.",
+    "say": [
+     "34.7 is between 34 and 35.",
+     "It is after halfway.",
+     "34.7 rounds to 35."
+    ],
+    "answer": "34.7 rounds to 35. Circle c) 35."
+   },
+   "g3": {
+    "say": "In this problem we choose the answer.",
+    "ask": "Which is nearer?",
+    "right": "c) 35",
+    "mistake": "Circles 34.9."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

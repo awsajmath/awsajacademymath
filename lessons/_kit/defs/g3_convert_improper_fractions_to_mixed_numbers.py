@@ -1,7 +1,7 @@
 """G3 · Convert improper fractions to mixed numbers.
 Sources: WRM Y4 Spring Block 3 (Fractions) Step 8 teaching slides, worksheet, TA pre-teach and TA worksheet,
 true or false, answers, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn as svg: fraction
-counters grouped into wholes (a ring round each full group), bars (one bar for each whole), a number line in fourths,
+counters grouped into wholes (a ring around each full group), bars (one bar for each whole), a number line in fourths,
 division with a remainder, and stacked-fraction sentences with write-in boxes (FR toolkit in
 defs/g3_add_fractions_and_mixed_numbers.py). Built new by year batch yb30 in the new design. The G4 lesson with the
 same title (WRM Y5) has its own numbers; this one follows WRM Y4."""

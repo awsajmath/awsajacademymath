@@ -57,7 +57,7 @@
   },
   {
    "n": 7,
-   "say": "Find how many lots make 100%, then multiply.",
+   "say": "Find how many groups make 100%, then multiply.",
    "ask": "If 25% is 20, what is the whole?",
    "look_for": {
     "right": "80",

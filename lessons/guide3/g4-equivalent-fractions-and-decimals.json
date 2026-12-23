@@ -186,8 +186,8 @@
    "say": "Change each fraction to hundredths first.",
    "ask": "Which decimal matches each fraction?",
    "look_for": {
-    "right": "1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2",
-    "mistake": "Matches 1/5 with 0.5: copies the denominator."
+    "right": "3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3",
+    "mistake": "Matches 3/5 with 0.3: copies the numerator."
    }
   },
   {

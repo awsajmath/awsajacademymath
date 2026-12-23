@@ -157,7 +157,7 @@
   "steps": [
    "We know: 6 children. 2 equal teams.",
    "We share into 2 teams.",
-   "Deal 1 to each team, round and round.",
+   "Deal 1 to each team, around and around.",
    "Stop at 6. Count 1 team: 3.",
    "So there are 3 in each team. 6 ÷ 2 = 3."
   ],
@@ -242,7 +242,7 @@
   "goal": "We find: how many on each plate when we share 10 onto 2 plates.",
   "steps": [
    "Draw 2 plates.",
-   "Deal 1 dot to each plate, round and round.",
+   "Deal 1 dot to each plate, around and around.",
    "Stop when you have drawn 10 dots.",
    "Count 1 plate: 5.",
    "So there are 5 on each plate. 10 ÷ 2 = 5."
@@ -387,5 +387,23 @@
    "It is sharing."
   ],
   "answer": "There are 5 in each group. It is sharing."
+ },
+ "youdo-8": {
+  "goal": "We find: 2 × 10 = ? and 20 ÷ 2 = ?",
+  "steps": [
+   "Count the rows: 2.",
+   "Count 1 row: 10.",
+   "Count in 10s, 2 times: 10, 20.",
+   "20 in 2 rows is 10 in each row.",
+   "So 2 × 10 = 20 and 20 ÷ 2 = 10."
+  ],
+  "why": "2 rows of 10 make 20, so 20 in 2 rows is 10 each.",
+  "say": [
+   "2 rows of 10.",
+   "Count in 10s: 10, 20.",
+   "2 × 10 = 20.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "answer": "2 × 10 = 20 and 20 ÷ 2 = 10."
  }
 }

@@ -28,6 +28,9 @@
   "bd56ac958b": "200 shared into 10 intervals. / Each *interval* is [20]. | Each interval is [20]. / [20], [40], [60].",
   "895e16d1df": "I count the *intervals*. / 1,000 in 20 intervals. | Each interval is [50]. / Eman is [not right].",
   "f0e95da022": "Each *interval* is 50. / 100 less is 2 intervals back. | 450 − 100 = [350]. / B = [350].",
-  "b82ad978b4": "210 to 220 is 10. / Each *interval* is 1. | 211, 212, 213, [214]."
+  "b82ad978b4": "210 to 220 is 10. / Each *interval* is 1. | 211, 212, 213, [214].",
+  "1edc77e777": "Each *interval* is 100. | 700 is [7] intervals from 0. / It is the [7th] mark.",
+  "5f57dcb868": "300 to 700 is *4 intervals*. / Halfway is 2 intervals. | 300, 400, [500]. / [500] is halfway.",
+  "8335ff89d0": "360 to 370 is 10. / Each *interval* is 1. | 361, 362, 363, 364, 365, 366, [367]."
  }
 }

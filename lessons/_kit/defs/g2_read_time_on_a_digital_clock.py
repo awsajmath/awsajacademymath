@@ -122,7 +122,7 @@ attach(L, {
         N("In this problem we read quarter past.", "The minute hand on 3 is quarter past.", ["Minute hand on 3.", "Hour: 9.", "Circle quarter past 9."],
           "Frame: “It is quarter past 9.”", "Use a teaching clock.", "Circling quarter to. Response: “Which side is the minute hand on?”", tools=[CL("9:15", False)]),
         N("In this problem we recall a fact.", "60 minutes in 1 hour.", ["Write 60."], "Frame: “1 hour is 60 minutes.”",
-          "Count around a clock in 5s.", "Writing 100. Response: “Count in 5s round the clock.”", tools=[CL("12:00", False)]),
+          "Count around a clock in 5s.", "Writing 100. Response: “Count in 5s around the clock.”", tools=[CL("12:00", False)]),
         N("In this problem we subtract from 60.", "60 − 5 = 55: we use this for “to” times.", ["Start at 60.", "Count back 5.", "Write 55."],
           "Frame: “60 take away 5 is 55.”", "Use a number line to 60.", "Writing 65. Response: “Count back.”", tools=[{"k": "numberline", "from": 50, "to": 60}]),
     ],
@@ -195,7 +195,7 @@ def _dig(t):
 def _draw(t):
     h, m = t.split(":")
     mm = int(m)
-    return S([f"Read {t}: {mm} minutes past {h}.", f"Count in 5s round a toy clock to {mm}: the long hand points to {mm // 5}.",
+    return S([f"Read {t}: {mm} minutes past {h}.", f"Count in 5s around a toy clock to {mm}: the long hand points to {mm // 5}.",
               f"Put the short hand just past {h}, a bit more than half way to the next number." if mm > 30 else f"Put the short hand just past {h}."],
              [f"Draw the long hand to {mm // 5}. Draw a short hand between {h} and {int(h) % 12 + 1}."], "“Long hand: minutes. Short hand: hours.”",
              [CLK(t, digital=True, hands=True)])
@@ -235,7 +235,7 @@ warm(L, [
        "Each number on the clock is 5 more minutes.", "Frame: “It is ___ minutes past 4.”", "Point to each number as you count in 5s.",
        "Writing 4 (the number it points to). Response: “Count the minutes in 5s.”", [CLK("4:20", digital=False, hands=True)],
        S(["Move the long hand of a toy clock from 12 to 4.", "Count in 5s as it moves: 20."], ["Draw a clock. Write 5, 10, 15, 20 by the numbers 1 to 4."],
-         "“Count in 5s round the clock.”", [CLK("4:20", digital=False, hands=True), NL(0, 60, 5, marks=[20])])),
+         "“Count in 5s around the clock.”", [CLK("4:20", digital=False, hands=True), NL(0, 60, 5, marks=[20])])),
     Wn("In this box we find the bond to 60.", ["Start at 45.", "Count on in 5s to 60: 50, 55, 60.", "That is 15."],
        "Count on from 45 to 60 to find the missing part.", "Frame: “45 and ___ make 60.”", "Use a number line from 40 to 60.",
        "Writing 25. Response: “Count on to 60, not 70.”", [NL(40, 60, 5, jumps=[[45, 60, "+15"]]), PW(60, [45, "?"], answer=15)],

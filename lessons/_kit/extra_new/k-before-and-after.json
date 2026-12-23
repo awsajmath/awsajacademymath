@@ -1,0 +1,360 @@
+{
+ "id": "K_Before_and_after",
+ "module": "k_before_and_after",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Circle the word.\", svg=rc([\"bed\", \"school\"]), wide=True,\n             work='<p class=\"frame\">I go to bed ' + pick(\"before\", \"after\") + ' school.</p>', a=\"after\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 2&quot;}]\"></div><h4>Introduce</h4><p>In this problem we choose before or after.</p><h4>Teaching point</h4><p>We go to school in the day. Then we go to bed at night: after.</p><h4>How to do it</h4><ol><li>Which happens later?</li><li>Circle after.</li></ol><h4>ELL access</h4><p>Students say: “I go to school, / *then* I go to bed. | I go to bed / [after] school.”</p><h4>Tier 2-3 access</h4><p>Act it out: sit at school, then lie down. Ask, is bed before or after school?</p><h4>Watch for</h4><p>Circling before. Response: “Which is later?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 2&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 2 picture cards: go to school and go to bed.</li><li>Act out your day.</li><li>Put the cards in the order you did them, left to right.</li><li>Read the sentence with before, then with after.</li></ol><h5>Visual</h5><ol><li>Point to bed. It has the moon. Point to school. It has the sun.</li><li>Ask: which do you do first?</li><li>Circle the word that makes the sentence true.</li></ol><h5>Teacher words</h5><p>“I go to school earlier, so it is before. I go to bed later, so it is after.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sequencecards&quot;, &quot;cards&quot;: [&quot;school&quot;, &quot;bed&quot;], &quot;order&quot;: [0, 1], &quot;slots&quot;: [&quot;First&quot;, &quot;Then&quot;], &quot;mode&quot;: &quot;order&quot;}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 2&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2}]\" data-meta=\"{&quot;sequencecards&quot;: {&quot;name&quot;: &quot;Sequence cards (first, then, finally)&quot;, &quot;why&quot;: &quot;Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the before card or the after card.&quot;, &quot;choices&quot;: [&quot;before&quot;, &quot;after&quot;], &quot;answer&quot;: &quot;after&quot;, &quot;correct_when&quot;: &quot;Shows after: after&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 2, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 2&quot;}, &quot;pics&quot;: {&quot;before&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;22\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;14\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;line x1=\\&quot;42\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;66\\&quot; y2=\\&quot;50\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;66,50 54,57 54,43\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;82\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;12\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;after&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;18\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;12\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;58\\&quot; y2=\\&quot;50\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;58,50 46,57 46,43\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;78\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;14\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: do we go to bed before or after school?",
+    "steps": [
+     "Think about one day.",
+     "First we go to school.",
+     "Then, at night, we go to bed.",
+     "So I go to bed after school. Circle after."
+    ],
+    "why": "After means it happens later.",
+    "say": [
+     "First I go to school.",
+     "Then I go to bed.",
+     "I go to bed after school."
+    ],
+    "answer": "I go to bed after school.",
+    "pic": {
+     "make": [
+      [
+       "Act out this card: go to bed.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         180,
+         192
+        ]
+       }
+      ],
+      [
+       "Act out this card: go to school.",
+       {
+        "k": "own",
+        "crop": [
+         192,
+         0,
+         180,
+         192
+        ]
+       }
+      ],
+      [
+       "Think of one day. Put the cards in order. Which is first?",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "first ?",
+            "next ?"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Point to each card. Say its name.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2,2 h174 v189 h-174 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M194,2 h174 v189 h-174 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Read the day line: before school, school, after school.",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M194,2 h174 v189 h-174 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "before",
+            "school",
+            "after"
+           ],
+           {
+            "now": 1
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Think of one day. Which is first: school or bed?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M2,2 h174 v189 h-174 Z",
+           "b"
+          ],
+          [
+           "path",
+           "M194,2 h174 v189 h-174 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "first ?",
+            "next ?"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the word: before or after.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "I go to bed ? school.",
+           "k",
+           30
+          ],
+          [
+           "opt",
+           [
+            "before",
+            "after"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1e5pj5x"
+    },
+    "fill": [
+     "after"
+    ]
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "Do you go to bed before or after school?",
+    "right": "after",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "2 picture cards"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"When do we wake up? Circle the word.\", svg=rc([\"wake\"], s=160), work=DAY, a=\"morning\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 3, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 3&quot;}]\"></div><h4>Introduce</h4><p>In this problem we choose the time of day.</p><h4>Teaching point</h4><p>The sun comes up: we wake up in the morning.</p><h4>How to do it</h4><ol><li>Look at the sky.</li><li>Circle morning.</li></ol><h4>ELL access</h4><p>Students say: “The sun comes up / in the *morning*. | I wake up / in the [morning].” Say: morning, afternoon, evening. Students echo.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show a sun sky and a dark sky. Ask, when do we wake up?</p><h4>Watch for</h4><p>Circling evening. Response: “Is the sky dark?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 3, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 3&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out a sun card for morning.</li><li>Put out a half sun card for afternoon.</li><li>Put out a moon card for evening.</li><li>Point to the card that matches waking up.</li></ol><h5>Visual</h5><ol><li>Point to the sun in the picture.</li><li>Look at the color of the sky.</li><li>Circle the time of day that matches.</li></ol><h5>Teacher words</h5><p>“We wake up in the morning. It is the first part of the day.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sequencecards&quot;, &quot;cards&quot;: [&quot;wake up&quot;, &quot;school&quot;, &quot;bed&quot;], &quot;mode&quot;: &quot;sort&quot;, &quot;groups&quot;: [&quot;morning&quot;, &quot;afternoon&quot;, &quot;evening&quot;]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 3, &quot;order&quot;: &quot;shuffle&quot;, &quot;label&quot;: &quot;Order cards 1 to 3&quot;}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;6:00&quot;, &quot;task&quot;: {&quot;t&quot;: &quot;day&quot;, &quot;when&quot;: &quot;day&quot;, &quot;p&quot;: [&quot;wake up&quot;], &quot;pick&quot;: [0], &quot;say&quot;: &quot;The sun comes up. We wake up in the [a:morning].&quot;, &quot;echo&quot;: &quot;Wake up: in the *morning*.&quot;, &quot;word&quot;: &quot;morning&quot;, &quot;part&quot;: &quot;morning&quot;, &quot;h&quot;: &quot;Wake up:&quot;, &quot;why&quot;: &quot;The morning is the first part of the day.&quot;}}]\" data-meta=\"{&quot;sequencecards&quot;: {&quot;name&quot;: &quot;Sequence cards (first, then, finally)&quot;, &quot;why&quot;: &quot;Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the morning card or the evening card.&quot;, &quot;choices&quot;: [&quot;morning&quot;, &quot;evening&quot;], &quot;answer&quot;: &quot;morning&quot;, &quot;correct_when&quot;: &quot;Shows morning: morning&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;6:00&quot;}, &quot;pics&quot;: {&quot;morning&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;46\\&quot; r=\\&quot;15\\&quot; fill=\\&quot;#fff\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;72\\&quot; y1=\\&quot;46\\&quot; x2=\\&quot;80\\&quot; y2=\\&quot;46\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;66\\&quot; y1=\\&quot;62\\&quot; x2=\\&quot;71\\&quot; y2=\\&quot;67\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;68\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;76\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;62\\&quot; x2=\\&quot;29\\&quot; y2=\\&quot;67\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;28\\&quot; y1=\\&quot;46\\&quot; x2=\\&quot;20\\&quot; y2=\\&quot;46\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;30\\&quot; x2=\\&quot;29\\&quot; y2=\\&quot;25\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;24\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;16\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;66\\&quot; y1=\\&quot;30\\&quot; x2=\\&quot;71\\&quot; y2=\\&quot;25\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;8\\&quot; y1=\\&quot;78\\&quot; x2=\\&quot;92\\&quot; y2=\\&quot;78\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;evening&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;70\\&quot; r=\\&quot;15\\&quot; fill=\\&quot;#888\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;72\\&quot; y1=\\&quot;70\\&quot; x2=\\&quot;80\\&quot; y2=\\&quot;70\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;28\\&quot; y1=\\&quot;70\\&quot; x2=\\&quot;20\\&quot; y2=\\&quot;70\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;34\\&quot; y1=\\&quot;54\\&quot; x2=\\&quot;29\\&quot; y2=\\&quot;49\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;48\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;40\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;66\\&quot; y1=\\&quot;54\\&quot; x2=\\&quot;71\\&quot; y2=\\&quot;49\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;8\\&quot; y1=\\&quot;78\\&quot; x2=\\&quot;92\\&quot; y2=\\&quot;78\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: when we wake up.",
+    "steps": [
+     "Look at the picture. The sky is light.",
+     "We see the sun. A new day starts.",
+     "In the evening the sky gets dark.",
+     "So we wake up in the morning. Circle morning."
+    ],
+    "why": "The morning is the first part of the day.",
+    "say": [
+     "The sky is light.",
+     "I see the sun.",
+     "I wake up in the morning."
+    ],
+    "answer": "We wake up in the morning.",
+    "pic": {
+     "make": [
+      [
+       "Act out: wake up.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "What do you see in the sky then?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          112,
+          8,
+          46,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the picture by one of these words.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "morning",
+            "afternoon",
+            "evening"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Point to the picture. Say its name.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the sky. Is it light or dark?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          112,
+          8,
+          46,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Read the 3 words. When does the day start?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           112,
+           8,
+           46,
+           42
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tbl",
+           [
+            [
+             "morning",
+             "The sun comes up."
+            ],
+            [
+             "afternoon",
+             "The sun is high."
+            ],
+            [
+             "evening",
+             "The sky gets dark."
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the word for wake up.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "morning",
+            "afternoon",
+            "evening"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "l1xox4"
+    }
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "Is it morning, afternoon or evening?",
+    "right": "morning",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "3 picture cards"
+  }
+ ]
+}

@@ -425,5 +425,21 @@
   ],
   "answer": "4 × 30 = 120.",
   "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["t", "3 tens", "n", 28]]}, {"k": "gk", "p": [["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["b10", 0, 3, 0], ["eq", "4 × 3 tens = ? tens", 34]]}, [{"k": "pv", "cols": "H T O", "rows": [["4 × 3", "12"], ["4 × 30", "120"]], "move": [0, 1]}, {"k": "eq", "rows": ["4 × 30 = 120"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: 84 ÷ 6 = ?",
+  "steps": [
+   "Write 6 on the side and 84 inside.",
+   "Tens of 6: count in 60s: 60. Take 60 away. 24 is left.",
+   "Count in 6s to 24: 6, 12, 18, 24. Nothing is left.",
+   "So 10 + 4 = 14. 84 ÷ 6 = 14."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "84 ÷ 6 = 14."
+  ],
+  "answer": "84 ÷ 6 = 14."
  }
 }

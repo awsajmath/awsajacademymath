@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Draw the bar and decide if the whole or a part is missing.",
-   "ask": "What is Dana's number?",
+   "ask": "What is Ali's number?",
    "look_for": {
-    "right": "2,420",
-    "mistake": "Writes 0: subtracts 1,210 − 1,210."
+    "right": "3,580",
+    "mistake": "Writes 720: subtracts 2,150 − 1,430."
    }
   },
   {

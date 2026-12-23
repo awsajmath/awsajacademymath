@@ -1,0 +1,1173 @@
+{
+ "id": "K_Compare_mass",
+ "module": "k_compare_mass",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"The melon is heavier than the toy car. Draw cubes for the melon.\",\n             svg=labeled([cube_scale(\"car\", 5, s=80, W_=300), cube_scale(\"melon\", None, s=80, W_=300)], gap=30), a=\"6 or more cubes (more than 5)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;car&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we draw cubes for the melon.</p><h4>Teaching point</h4><p>Heavier than 5 cubes means more than 5: 6, 7, 8 ... all work.</p><h4>How to do it</h4><ol><li>The toy car is 5 cubes.</li><li>The melon is heavier.</li><li>Draw more than 5 cubes.</li></ol><h4>ELL access</h4><p>Students say: “*Heavier* than 5 / means more than 5. | For example, / I draw [6] cubes.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 4 cubes or 6 cubes? Which is more than 5? Then draw.</p><h4>Watch for</h4><p>Drawing 5 or fewer. Response: “Heavier needs more cubes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;car&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;]}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;car&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;melon&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the car tower: 5 cubes.</li><li>Build a melon tower that is taller.</li><li>Count the cubes in the melon tower.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Point to the 5 cubes for the car on the slide.</li><li>Draw a taller tower for the melon.</li><li>Count your cubes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 5}]\"></div><h5>Teacher words</h5><p>“Heavier means more cubes. 6, 7 or 8 all work.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Cubes&quot;], &quot;rows&quot;: [&quot;car&quot;, &quot;melon&quot;], &quot;data&quot;: [[5], [&quot;?&quot;]], &quot;corner&quot;: &quot;Thing&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Thing&quot;, &quot;Cubes&quot;], &quot;rows&quot;: [[&quot;car&quot;, &quot;5&quot;], [&quot;melon&quot;, &quot;6 or more@2&quot;]], &quot;hl&quot;: [0, 1, 1], &quot;say&quot;: [&quot;The car weighs {5 cubes}.&quot;, &quot;The melon is |heavier|. Heavier means more cubes.&quot;, &quot;Draw [6 or more] cubes for the melon. // 6 is 1 more than 5. // The melon is *heavier* than the car.&quot;], &quot;eq&quot;: [&quot;Cubes for the melon:&quot;, &quot;6 or more&quot;]}}, {&quot;k&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;], &quot;right&quot;: [], &quot;task&quot;: {&quot;t&quot;: &quot;cubes&quot;, &quot;p&quot;: [[&quot;car&quot;, 5], [&quot;melon&quot;, 0]], &quot;ask&quot;: &quot;one way&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put cubes for the melon.&quot;, &quot;correct_when&quot;: &quot;Builds it: 6 or more cubes (more than 5)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;car&quot;], &quot;right&quot;: [&quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;, &quot;cube&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many cubes to draw for the melon.",
+    "steps": [
+     "The car is 5 cubes.",
+     "The melon is heavier than the car.",
+     "Heavier than 5 cubes means more than 5 cubes.",
+     "So draw 6 cubes (or more) for the melon."
+    ],
+    "why": "Heavier than 5 means more than 5: 6, 7, 8 ... all work.",
+    "say": [
+     "Heavier than 5 means more than 5.",
+     "Draw more than 5 cubes."
+    ],
+    "answer": "Draw 6 or more cubes for the melon.",
+    "note": "Answers vary: any number of cubes more than 5. The car's 5 cubes are only in the picture.",
+    "pic": {
+     "make": [
+      [
+       "Build the car's tower. Use 5 cubes.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         310,
+         296
+        ]
+       }
+      ],
+      [
+       "Build a tower of 5 for the melon too.",
+       {
+        "k": "own",
+        "crop": [
+         90,
+         20,
+         480,
+         314
+        ],
+        "marks": [
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          197,
+          250,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,250 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          210,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,210 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          170,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,170 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          130,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,130 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          90,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,90 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          250,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,250 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          210,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,210 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          170,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,170 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          130,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,130 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          90,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,90 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "t",
+          217,
+          316,
+          "car",
+          "k",
+          34
+         ],
+         [
+          "t",
+          437,
+          316,
+          "melon",
+          "k",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "The melon is heavier. What do you change?",
+       {
+        "k": "own",
+        "crop": [
+         90,
+         20,
+         480,
+         314
+        ],
+        "marks": [
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1040,
+          750,
+          "w"
+         ],
+         [
+          "fill",
+          197,
+          250,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,250 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          210,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,210 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          170,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,170 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          130,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,130 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          197,
+          90,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M197,90 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          250,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,250 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          210,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,210 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          170,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,170 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          130,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,130 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "fill",
+          417,
+          90,
+          40,
+          40,
+          "r"
+         ],
+         [
+          "path",
+          "M417,90 h40 v40 h-40 Z",
+          "k"
+         ],
+         [
+          "t",
+          217,
+          316,
+          "car",
+          "k",
+          34
+         ],
+         [
+          "t",
+          437,
+          316,
+          "melon",
+          "k",
+          34
+         ],
+         [
+          "t",
+          437,
+          66,
+          "?",
+          "b",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Count the car's cubes.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -24,
+         638,
+         320
+        ],
+        "marks": [
+         [
+          "t",
+          226,
+          171,
+          "1",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          137,
+          "2",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          103,
+          "3",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          69,
+          "4",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          35,
+          "5",
+          "w",
+          23
+         ]
+        ]
+       }
+      ],
+      [
+       "Now look at the melon. The melon is heavier.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -24,
+         638,
+         320
+        ],
+        "marks": [
+         [
+          "t",
+          226,
+          171,
+          "1",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          137,
+          "2",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          103,
+          "3",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          69,
+          "4",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          35,
+          "5",
+          "w",
+          23
+         ],
+         [
+          "path",
+          "M368,114 h76 v72 h-76 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 5 cubes. Now it is the same as the car.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -24,
+         638,
+         320
+        ],
+        "marks": [
+         [
+          "t",
+          226,
+          171,
+          "1",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          137,
+          "2",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          103,
+          "3",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          69,
+          "4",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          35,
+          "5",
+          "w",
+          23
+         ],
+         [
+          "path",
+          "M539,154 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          171,
+          "1",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,120 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          137,
+          "2",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,86 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          103,
+          "3",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,52 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          69,
+          "4",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,18 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          35,
+          "5",
+          "k",
+          23
+         ]
+        ]
+       }
+      ],
+      [
+       "Heavier means more cubes. Is 5 enough?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -24,
+         638,
+         320
+        ],
+        "marks": [
+         [
+          "t",
+          226,
+          171,
+          "1",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          137,
+          "2",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          103,
+          "3",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          69,
+          "4",
+          "w",
+          23
+         ],
+         [
+          "t",
+          226,
+          35,
+          "5",
+          "w",
+          23
+         ],
+         [
+          "path",
+          "M539,154 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          171,
+          "1",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,120 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          137,
+          "2",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,86 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          103,
+          "3",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,52 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          69,
+          "4",
+          "k",
+          23
+         ],
+         [
+          "path",
+          "M539,18 h34 v34 h-34 Z",
+          "k"
+         ],
+         [
+          "t",
+          556,
+          35,
+          "5",
+          "k",
+          23
+         ],
+         [
+          "t",
+          556,
+          -3,
+          "?",
+          "b",
+          23
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw more cubes than the car has.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -24,
+         638,
+         320
+        ],
+        "marks": [
+         [
+          "t",
+          556,
+          166,
+          "?",
+          "b",
+          29
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -24,
+        638,
+        320
+       ],
+       "marks": [
+        [
+         "t",
+         226,
+         171,
+         "1",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         137,
+         "2",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         103,
+         "3",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         69,
+         "4",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         35,
+         "5",
+         "w",
+         23
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -24,
+        638,
+        320
+       ],
+       "marks": [
+        [
+         "t",
+         226,
+         171,
+         "1",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         137,
+         "2",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         103,
+         "3",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         69,
+         "4",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         35,
+         "5",
+         "w",
+         23
+        ],
+        [
+         "path",
+         "M368,114 h76 v72 h-76 Z",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -24,
+        638,
+        320
+       ],
+       "marks": [
+        [
+         "t",
+         226,
+         171,
+         "1",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         137,
+         "2",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         103,
+         "3",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         69,
+         "4",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         35,
+         "5",
+         "w",
+         23
+        ],
+        [
+         "path",
+         "M539,154 h34 v34 h-34 Z",
+         "k"
+        ],
+        [
+         "t",
+         556,
+         171,
+         "1",
+         "k",
+         23
+        ],
+        [
+         "path",
+         "M539,120 h34 v34 h-34 Z",
+         "k"
+        ],
+        [
+         "t",
+         556,
+         137,
+         "2",
+         "k",
+         23
+        ],
+        [
+         "path",
+         "M539,86 h34 v34 h-34 Z",
+         "k"
+        ],
+        [
+         "t",
+         556,
+         103,
+         "3",
+         "k",
+         23
+        ],
+        [
+         "path",
+         "M539,52 h34 v34 h-34 Z",
+         "k"
+        ],
+        [
+         "t",
+         556,
+         69,
+         "4",
+         "k",
+         23
+        ],
+        [
+         "path",
+         "M539,18 h34 v34 h-34 Z",
+         "k"
+        ],
+        [
+         "t",
+         556,
+         35,
+         "5",
+         "k",
+         23
+        ],
+        [
+         "t",
+         556,
+         -3,
+         "?",
+         "b",
+         23
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -24,
+        638,
+        320
+       ],
+       "marks": [
+        [
+         "t",
+         226,
+         171,
+         "1",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         137,
+         "2",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         103,
+         "3",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         69,
+         "4",
+         "w",
+         23
+        ],
+        [
+         "t",
+         226,
+         35,
+         "5",
+         "w",
+         23
+        ],
+        [
+         "path",
+         "M539,154 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         171,
+         "1",
+         "b",
+         23
+        ],
+        [
+         "path",
+         "M539,120 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         137,
+         "2",
+         "b",
+         23
+        ],
+        [
+         "path",
+         "M539,86 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         103,
+         "3",
+         "b",
+         23
+        ],
+        [
+         "path",
+         "M539,52 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         69,
+         "4",
+         "b",
+         23
+        ],
+        [
+         "path",
+         "M539,18 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         35,
+         "5",
+         "b",
+         23
+        ],
+        [
+         "path",
+         "M539,-16 h34 v34 h-34 Z",
+         "b"
+        ],
+        [
+         "t",
+         556,
+         1,
+         "6",
+         "b",
+         23
+        ]
+       ]
+      }
+     ],
+     "fp": "43zu3o"
+    }
+   },
+   "g3": {
+    "say": "Let's draw cubes for the melon.",
+    "ask": "How many cubes can the melon have?",
+    "right": "6 or more cubes (more than 5)",
+    "mistake": "Draws 5 or fewer: forgets heavier means more cubes."
+   },
+   "materials": "11 linking cubes"
+  }
+ ]
+}

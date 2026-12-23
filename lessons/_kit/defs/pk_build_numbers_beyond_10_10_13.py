@@ -112,7 +112,7 @@ L["guide"] = gdict(
 )
 L["warm_guide"] = warm_guide("Read each box aloud. Help: say the colors in order; stand two real cube towers side by side.")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: ten, and, in all.", point="11, 12 and 13 are 10 and some more.",
-                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), in all (sweep both hands round both).",
+                       ell="Pre-teach: ten (show 10 fingers), and (push two groups together), in all (sweep both hands around both).",
                        student="“___ has 10 and ___.” Rehearse: choral, partner, on your own.",
                        tier2="Use a real egg box: fill it, then add 1 pom-pom at a time.")
 attach(L,

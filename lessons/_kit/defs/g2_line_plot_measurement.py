@@ -254,7 +254,7 @@ sup(L, {
               S(["Put a cube for each X on a floor line.", "Count the cubes on 7: 3. On 5: 1.", "Line up the 2 stacks: 2 more on 7."],
                 ["Count the Xs above 7 and above 5.", "3 − 1 = 2."], "“How many more: find the difference.”", [LPLOT(4, 8, [5, 6, 7, 7, 7, 8])]),
               S(["Put a cube for each X on a floor line from 3 to 8.", "Cover 5 and the numbers before it.", "Count the cubes you can see: 4."],
-                ["Draw a box round the Xs after 5. Count them: 6, 7, 7, 8."], "“Longer than 5: only the numbers after 5.”", [LPLOT(3, 8, [4, 5, 5, 6, 7, 7, 8])])],
+                ["Draw a box around the Xs after 5. Count them: 6, 7, 7, 8."], "“Longer than 5: only the numbers after 5.”", [LPLOT(3, 8, [4, 5, 5, 6, 7, 7, 8])])],
     "exit": [_draw(2, 6, [3, 5, 4, 5, 5], "brushes"), _count(5, 9, [6, 7, 7, 8], 7, "spoons")],
 })
 

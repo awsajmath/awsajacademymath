@@ -1,0 +1,853 @@
+{
+ "id": "G1_Count_in_2s_5s_and_10s",
+ "module": "g1_count_in_2s_5s_and_10s",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Color the numbers you say when you count in 2s.\", svg=hsq(30, write=True), a=\"2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30\",\n notes=\"Count in 2s together and color each one. ASK: 'What pattern do you see?' (five columns: the numbers end in 2, 4, 6, 8, 0).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 2, &quot;window&quot;: [1, 30]}]\"></div><h4>Introduce</h4><p>In this problem we color the 2s on a chart to 30.</p><h4>Teaching point</h4><p>See the 2s pattern on a hundred square.</p><h4>How to do it</h4><ol><li>Count in 2s.</li><li>The 2s end in 2, 4, 6, 8 or 0.</li><li>2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30.</li></ol><h4>Teacher words</h4><p>“Color as we count in 2s.”</p><h4>Students say</h4><p>“Count in 2s. The 2s end in 2, 4, 6, 8 or 0. 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30.”</p><h4>ELL access</h4><p>Students say: “Count in *2s*. / The 2s end / in 2, 4, 6, 8 or 0. | [2], [4], [6], [8], [10], / [12], [14], [16], [18], [20], / [22], [24], [26], [28], [30].”</p><h4>Tier 2-3 access</h4><p>Fewer: color the 2s in the first row only (2, 4, 6, 8, 10). Ask, what do the 2s end in?</p><h4>Watch for</h4><p>Coloring every number to 2. Response: “Only the numbers we say in 2s.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 2s with pairs of cubes. Hold up a pair for each 2: 2, 4, 6.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 2, &quot;window&quot;: [1, 30]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 2 on a 100 square.</li><li>Move it 2 squares each time.</li><li>Leave a counter on each 2s number. Stop at 30.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30]}]\"></div><h5>Visual</h5><ol><li>Count 2 squares on the chart.</li><li>Color the number you land on.</li><li>Count 2 more and color again.</li><li>Keep going to the end of the chart.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30]}]\"></div><h5>Teacher words</h5><p>“The 2s make 5 columns.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 2, &quot;window&quot;: [1, 30]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 2, &quot;from&quot;: 0}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use a counter on the number line to show the numbers you say when you count in 2s.&quot;, &quot;correct_when&quot;: &quot;Builds it: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the numbers we say when we count in 2s.",
+    "steps": [
+     "Start at 2. Count 2 more each time.",
+     "Color where you stop: 2, 4, 6, 8, 10.",
+     "Look at the colored numbers. They end in 2, 4, 6, 8 or 0.",
+     "So we color 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28 and 30."
+    ],
+    "why": "Every number in the 2s count ends in 2, 4, 6, 8 or 0.",
+    "say": [
+     "Count in 2s.",
+     "2, 4, 6, 8, 10,",
+     "12, 14, 16, 18, 20,",
+     "22, 24, 26, 28, 30."
+    ],
+    "answer": "We color 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28 and 30.",
+    "pic": {
+     "make": [
+      [
+       "Put a counter on 2 on the hundred square.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M39 19A14 14 0 1 0 67 19A14 14 0 1 0 39 19Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 2 more squares. Put a counter on 4.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M39 19A14 14 0 1 0 67 19A14 14 0 1 0 39 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M107 19A14 14 0 1 0 135 19A14 14 0 1 0 107 19Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 2 more squares each time. Put a counter where you stop.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M39 19A14 14 0 1 0 67 19A14 14 0 1 0 39 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M107 19A14 14 0 1 0 135 19A14 14 0 1 0 107 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z",
+          "r"
+         ],
+         [
+          "path",
+          "M243 19A14 14 0 1 0 271 19A14 14 0 1 0 243 19Z",
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the numbers. They go from 1 to 30.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count 2 squares: 1, 2. Color 2.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          36,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          53,
+          19,
+          "2",
+          "n",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 2 more squares: 3, 4. Color 4.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          36,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          53,
+          19,
+          "2",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          104,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          121,
+          19,
+          "4",
+          "n",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Count 2 more. Color 6. Then color 8 and 10.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          36,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          53,
+          19,
+          "2",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          104,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          121,
+          19,
+          "4",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          172,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          189,
+          19,
+          "6",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          240,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          257,
+          19,
+          "8",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          308,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          325,
+          19,
+          "10",
+          "n",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So keep counting in 2s to 30. Color each number you say.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          36,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          53,
+          19,
+          "2",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          104,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          121,
+          19,
+          "4",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          172,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          189,
+          19,
+          "6",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          240,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          257,
+          19,
+          "8",
+          "n",
+          30
+         ],
+         [
+          "fill",
+          308,
+          2,
+          34,
+          34,
+          "y"
+         ],
+         [
+          "t",
+          325,
+          19,
+          "10",
+          "n",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "w": [
+      2,
+      3,
+      3,
+      4
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         36,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         19,
+         "2",
+         "n",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         36,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         19,
+         "2",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         104,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         121,
+         19,
+         "4",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         172,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         189,
+         19,
+         "6",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         240,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         257,
+         19,
+         "8",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         308,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         325,
+         19,
+         "10",
+         "n",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         36,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         19,
+         "2",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         104,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         121,
+         19,
+         "4",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         172,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         189,
+         19,
+         "6",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         240,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         257,
+         19,
+         "8",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         308,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         325,
+         19,
+         "10",
+         "n",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         36,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         19,
+         "2",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         104,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         121,
+         19,
+         "4",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         172,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         189,
+         19,
+         "6",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         240,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         257,
+         19,
+         "8",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         308,
+         2,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         325,
+         19,
+         "10",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         36,
+         36,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         53,
+         "12",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         104,
+         36,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         121,
+         53,
+         "14",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         172,
+         36,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         189,
+         53,
+         "16",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         240,
+         36,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         257,
+         53,
+         "18",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         308,
+         36,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         325,
+         53,
+         "20",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         36,
+         70,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         53,
+         87,
+         "22",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         104,
+         70,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         121,
+         87,
+         "24",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         172,
+         70,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         189,
+         87,
+         "26",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         240,
+         70,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         257,
+         87,
+         "28",
+         "n",
+         30
+        ],
+        [
+         "fill",
+         308,
+         70,
+         34,
+         34,
+         "y"
+        ],
+        [
+         "t",
+         325,
+         87,
+         "30",
+         "n",
+         30
+        ]
+       ]
+      }
+     ],
+     "fp": "19svgmg"
+    }
+   },
+   "g3": {
+    "say": "Color the numbers as we count in 2s.",
+    "ask": "What comes after 12 in 2s?",
+    "right": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30",
+    "mistake": "Colors 13, counting in 1s."
+   },
+   "materials": "15 counters, 1 hundred square"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Count back in 2s.\", work=f'<div class=\"vis\">{trk([28, 26, None, None, None, None, None, None, 12], cell=54, h=52, fs=23)}</div>', a=\"24, 22, 20, 18, 16, 14\",\n notes=\"SAY: 'Counting back, the numbers get smaller. Take away 2 each time.' Choral count back. Watch for 25: 'Is 25 in the 2s pattern?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 30, &quot;step&quot;: 1, &quot;marks&quot;: [28], &quot;jumps&quot;: [[28, 26, &quot;\\u22122&quot;], [26, 24, &quot;\\u22122&quot;], [24, 22, &quot;\\u22122&quot;], [22, 20, &quot;\\u22122&quot;], [20, 18, &quot;\\u22122&quot;], [18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we count back in 2s from 28.</p><h4>Teaching point</h4><p>Count back in 2s.</p><h4>Teacher words</h4><p>“Take away 2 each time.”</p><h4>Students say</h4><p>“Count back in 2s: take away 2 each time. 28, 26, 24, 22, 20, 18, 16, 14, 12.”</p><h4>ELL access</h4><p>Students say: “Count *back* in 2s: / take away 2 each time. | 28, 26, [24], [22], [20], / [18], [16], [14], 12.”</p><h4>Tier 2-3 access</h4><p>Smaller: count back in 2s from 8 first: 8, 6, 4, 2. Then from 28.</p><h4>Watch for</h4><p>Writing 25. Response: “Is 25 in the 2s pattern?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count back in 1s on a number track, then jump back in the same jumps.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 30, &quot;step&quot;: 1, &quot;marks&quot;: [28], &quot;jumps&quot;: [[28, 26, &quot;\\u22122&quot;], [26, 24, &quot;\\u22122&quot;], [24, 22, &quot;\\u22122&quot;], [22, 20, &quot;\\u22122&quot;], [20, 18, &quot;\\u22122&quot;], [18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 14 pairs of cubes. That is 28.</li><li>Take away 1 pair each time.</li><li>Say how many are left. Stop at 12.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]}]\"></div><h5>Visual</h5><ol><li>Draw a number line 10 to 30.</li><li>Draw jumps of 2 going back from 28.</li><li>Write each number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 10, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [12, 26, 28], &quot;marks&quot;: [{&quot;at&quot;: 24, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 22, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 20, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 18, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 14, &quot;show&quot;: &quot;?&quot;}], &quot;to&quot;: 30}]\"></div><h5>Teacher words</h5><p>“Take away 2 each time. The numbers get smaller.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 30, &quot;step&quot;: 1, &quot;marks&quot;: [28], &quot;jumps&quot;: [[28, 26, &quot;\\u22122&quot;], [26, 24, &quot;\\u22122&quot;], [24, 22, &quot;\\u22122&quot;], [22, 20, &quot;\\u22122&quot;], [20, 18, &quot;\\u22122&quot;], [18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;]]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 30, &quot;marker&quot;: 28}, {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [28], &quot;hide&quot;: [24, 22, 20, 18, 16, 14], &quot;window&quot;: [11, 30]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [13, 14, 15], &quot;answer&quot;: 14, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [11, 12, 13], &quot;answer&quot;: 12, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 5th missing number.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 6th missing number.&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 24, 22, 20, 18, 16, 14 (or holds up the cards): 24, 22, 20, 18, 16, 14&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 30, &quot;step&quot;: 1, &quot;marks&quot;: [28], &quot;jumps&quot;: [[28, 26, &quot;\\u22122&quot;], [26, 24, &quot;\\u22122&quot;], [24, 22, &quot;\\u22122&quot;], [22, 20, &quot;\\u22122&quot;], [20, 18, &quot;\\u22122&quot;], [18, 16, &quot;\\u22122&quot;], [16, 14, &quot;\\u22122&quot;], [14, 12, &quot;\\u22122&quot;]]}, &quot;choices&quot;: [23, 24, 25], &quot;answer&quot;: 24, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Count back in 2s: 28, 26, ?, ... 12",
+    "steps": [
+     "Start at 28, then 26. Each jump is −2.",
+     "26 − 2 = 24. 24 − 2 = 22.",
+     "Keep jumping −2: 20, 18, 16, 14.",
+     "Check: 14 − 2 = 12.",
+     "So the missing numbers are 24, 22, 20, 18, 16 and 14."
+    ],
+    "why": "Each number is 2 less. 14 take away 2 is 12.",
+    "say": [
+     "Count back in 2s.",
+     "Take away 2 each time.",
+     "28, 26, 24, 22, 20,",
+     "18, 16, 14, 12."
+    ],
+    "answer": "The missing numbers are 24, 22, 20, 18, 16 and 14."
+   },
+   "g3": {
+    "say": "Take away 2 each time.",
+    "ask": "What is 2 less than 26?",
+    "right": "24, 22, 20, 18, 16, 14",
+    "mistake": "Writes 28 after 26: counts up, not back."
+   },
+   "materials": "28 linking cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Count in 5s.\", work=f'<div class=\"vis\">{trk([35, 40, None, None, None, None, None, None, 75], cell=54, h=52, fs=23)}</div>', a=\"45, 50, 55, 60, 65, 70\",\n notes=\"Partners take turns saying the next number. ASK: 'What do you notice about the ones digits?' (5, 0, 5, 0).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 75, &quot;step&quot;: 5, &quot;marks&quot;: [35], &quot;jumps&quot;: [[35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;], [60, 65, &quot;+5&quot;], [65, 70, &quot;+5&quot;], [70, 75, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 5, &quot;window&quot;: [31, 80]}]\"></div><h4>Introduce</h4><p>In this problem we count in 5s from 35 to 75.</p><h4>Teaching point</h4><p>Count in 5s to 75.</p><h4>Teacher words</h4><p>“The ones go 5, 0, 5, 0.”</p><h4>Students say</h4><p>“Count in 5s: add 5 each time. 35, 40, 45, 50, 55, 60, 65, 70, 75.”</p><h4>ELL access</h4><p>Students say: “Count in *5s*: / add 5 each time. | 35, 40, [45], [50], [55], / [60], [65], [70], 75.” Hold up a hand for each 5.</p><h4>Tier 2-3 access</h4><p>Fewer: fill 45, 50, 55 only. Then keep going to 70.</p><h4>Watch for</h4><p>Writing 51. Response: “Add 5 to 50? Check the ones: 5 or 0.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 5s with hands. Hold up a hand for each 5: 5, 10, 15.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 75, &quot;step&quot;: 5, &quot;marks&quot;: [35], &quot;jumps&quot;: [[35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;], [60, 65, &quot;+5&quot;], [65, 70, &quot;+5&quot;], [70, 75, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 5, &quot;window&quot;: [31, 80]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 35 on a 100 square.</li><li>Jump it 5 squares each time.</li><li>Stop at 75.</li><li>Say each number it lands on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;hide&quot;: [45, 50, 55, 60, 65, 70], &quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [31, 80]}]\"></div><h5>Visual</h5><ol><li>Draw jumps of 5 on a number line.</li><li>Write the numbers on top.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 35, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [35, 40, 75], &quot;marks&quot;: [{&quot;at&quot;: 45, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 50, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 55, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 65, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 70, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 5, &quot;to&quot;: 75}]\"></div><h5>Teacher words</h5><p>“The ones digits go 5, 0, 5, 0.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 75, &quot;step&quot;: 5, &quot;marks&quot;: [35], &quot;jumps&quot;: [[35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;], [60, 65, &quot;+5&quot;], [65, 70, &quot;+5&quot;], [70, 75, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 5, &quot;window&quot;: [31, 80]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;from&quot;: 30}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [19, 20, 21], &quot;answer&quot;: 20, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [24, 25, 26], &quot;answer&quot;: 25, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 4th missing number.&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 5th missing number.&quot;, &quot;choices&quot;: [34, 35, 36], &quot;answer&quot;: 35, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 6th missing number.&quot;, &quot;choices&quot;: [39, 40, 41], &quot;answer&quot;: 40, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 45, 50, 55, 60, 65, 70 (or holds up the cards): 45, 50, 55, 60, 65, 70&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 75, &quot;step&quot;: 5, &quot;marks&quot;: [35], &quot;jumps&quot;: [[35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;], [50, 55, &quot;+5&quot;], [55, 60, &quot;+5&quot;], [60, 65, &quot;+5&quot;], [65, 70, &quot;+5&quot;], [70, 75, &quot;+5&quot;]]}, &quot;choices&quot;: [44, 45, 46], &quot;answer&quot;: 45, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Count in 5s: 35, 40, ?, ... 75",
+    "steps": [
+     "Start at 35, then 40. Each jump is +5.",
+     "40 + 5 = 45. 45 + 5 = 50.",
+     "Keep jumping +5: 55, 60, 65, 70.",
+     "Check: 70 + 5 = 75.",
+     "So the missing numbers are 45, 50, 55, 60, 65 and 70."
+    ],
+    "why": "The ones go 5, 0, 5, 0. 70 and 5 more is 75.",
+    "say": [
+     "Count in 5s: add 5 each time.",
+     "35, 40, 45, 50, 55,",
+     "60, 65, 70, 75."
+    ],
+    "answer": "The missing numbers are 45, 50, 55, 60, 65 and 70."
+   },
+   "g3": {
+    "say": "The ones go 5, 0, 5, 0.",
+    "ask": "What comes after 40 in 5s?",
+    "right": "45, 50, 55, 60, 65, 70",
+    "mistake": "Writes 50 after 40, counting in 10s."
+   },
+   "materials": "1 counter, 1 hundred square"
+  }
+ ]
+}

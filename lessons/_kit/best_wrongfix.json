@@ -25503,7 +25503,7 @@
     }
    ],
    "why": [
-    "fractionlines/fractionstrips: thirds and quarters (1 third + 1 quarter), not halves"
+    "fractionlines/fractionstrips: thirds and quarters (1 third + 1 fourth), not halves"
    ],
    "by": "wrongfix"
   }

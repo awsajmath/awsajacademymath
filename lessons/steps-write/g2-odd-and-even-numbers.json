@@ -433,5 +433,24 @@
     ["So does every dot have a partner? Circle Yes or No. Circle odd or even.", [{"k": "grp", "n": 6, "each": 2, "left": 1, "names": ["1", "2", "3", "4", "5", "6"]}, {"k": "cards", "items": ["Yes", "No", "odd", "even"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 18 odd or even? Then we find a doubles fact.",
+  "steps": [
+   "Draw 18 dots in pairs: 2 in each column.",
+   "Draw a loop around each pair.",
+   "No dot is left over.",
+   "The top row has 9. The bottom row has 9.",
+   "So 18 is even. 18 = 9 + 9."
+  ],
+  "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+  "say": [
+   "No dot is left over.",
+   "18 is even.",
+   "18 = 9 + 9."
+  ],
+  "answer": "18 is even. 18 = 9 + 9.",
+  "ask": "Is 18 odd or even? How do you know? 18 is {odd|*even} // Then write 18 as 2 equal parts. 18 = [9] + [9]",
+  "pic": {"fp": "1jd1b17", "first": true, "make": [["Take 18 cubes. Put them in pairs: 2 in each column.", {"k": "arr", "r": 2, "c": 9, "as": "cube"}], ["Look for a cube with no partner. Is a cube left over?", {"k": "arr", "r": 2, "c": 9, "as": "cube"}]], "see": [["Look at the 18 cubes. The end is flat.", {"k": "own"}], ["Draw 18 dots in pairs. Put 2 dots in each column.", {"k": "arr", "r": 2, "c": 9}], ["Draw a loop around each pair. Is a dot left over?", {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}], ["Look at the top row and the bottom row. How many dots are in each row?", {"k": "arr", "r": 2, "c": 9, "rcuts": [1]}], ["So circle odd or even. Write 18 as 2 equal parts.", [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "gk", "p": [["opt", ["odd", "even"], {"per": 2}], ["eq", "18 = [?] + [?]", 38]]}]]], "write": [{"k": "arr", "r": 2, "c": 9}, {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "eq", "rows": ["9 in each row"]}], [{"k": "arr", "r": 2, "c": 9, "rcuts": [1]}, {"k": "gk", "p": [["opt", ["odd", ["even", "now"]], {"per": 2}], ["eq", "18 = {b:9} + {b:9}", 38]]}]]}
  }
 }

@@ -1,0 +1,721 @@
+{
+ "id": "G2_Add_two_numbers_no_exchange",
+ "module": "g2_add_two_numbers_no_exchange",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Find the missing digits.\", svg=cm(\"?62\", \"23?\", ans=\"7?6\"), work=\"\",\n a=\"Ones: 2 + 4 = 6 · Tens: 6 + 3 = 9 · Hundreds: 5 + 2 = 7 · 562 + 234 = 796\",\n notes=\"One column at a time, ones first. ASK: '2 + what makes 6?' (4). '6 + 3 tens?' (9). '? + 2 = 7 hundreds?' (5).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 562, &quot;b&quot;: 234}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the missing digits.</p><h4>Teaching point</h4><p>Each column is its own small addition, so we can work back one column at a time.</p><h4>How to do it</h4><ol><li>Ones: 2 + ? = 6, so 4.</li><li>Tens: 6 + 3 = 9.</li><li>Hundreds: ? + 2 = 7, so 5.</li></ol><h4>Teacher words</h4><p>“2 + what makes 6?”</p><h4>Students say</h4><p>“Each column is its own addition. 2 + 4 = 6. 5 + 2 = 7. 562 + 234 = 796.”</p><h4>ELL access</h4><p>Students say: “Each *column* / is its own addition. | 2 + [4] = 6. / [5] + [2] = 7. / 562 + 234 = [796].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 2 + 4 = 6 is written. Student finds the hundreds digit: ? + 2 = 7.</p><h4>Watch for</h4><p>Writing 8 in the ones (2 + 6). Response: “The total is 6. What do we add to 2?”</p><h4>If stuck</h4><p>Start with the tens: 6 + 3 is easy to find.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 562, &quot;b&quot;: 234, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [5, &quot;?&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count the cubes you add to 2 cubes to make 6.</li><li>Count 6 rods and 3 rods together.</li><li>Count the flats you add to 2 flats to make 7.</li></ol><h5>Visual</h5><ol><li>Point to the column on the slide.</li><li>Fill the ones first.</li><li>Then fill the tens and the hundreds.</li></ol><h5>Teacher words</h5><p>“What do I add to 2 to make 6?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 562, &quot;b&quot;: 234, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 562, &quot;b&quot;: 234}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 562}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the missing digits in ?62 + 23? = 7?6.&quot;, &quot;frame&quot;: &quot;The missing digits are ___, ___ and ___.&quot;, &quot;correct_when&quot;: &quot;Says them (or holds up the digit cards): Ones: 2 + 4 = 6 \\u00b7 Tens: 6 + 3 = 9 \\u00b7 Hundreds: 5 + 2 = 7 \\u00b7 562 + 234 = 796&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 562, &quot;b&quot;: 234, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing digits.",
+    "steps": [
+     "Ones: 2 + 4 = 6.",
+     "Tens: 6 + 3 = 9.",
+     "Hundreds: 5 + 2 = 7.",
+     "So the missing digits are 5, 4 and 9. 562 + 234 = 796."
+    ],
+    "why": "Each column is its own small addition.",
+    "say": [
+     "Work on one column at a time.",
+     "2 and 4 make 6.",
+     "562 + 234 = 796."
+    ],
+    "answer": "The missing digits are 5, 4 and 9. 562 + 234 = 796.",
+    "pic": {
+     "fp": "39wv4m",
+     "make": [
+      [
+       "Ones: take 2 cubes. Add cubes until you have 6. Count what you add.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           0,
+           2
+          ],
+          [
+           "t",
+           "+  ?  =",
+           "n",
+           30
+          ],
+          [
+           "b10",
+           0,
+           0,
+           6
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Tens: take 6 rods and 3 rods. Push them together. Count them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           30
+          ],
+          [
+           "b10",
+           0,
+           3,
+           0
+          ],
+          [
+           "t",
+           "=  ?",
+           "n",
+           30
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Hundreds: take 2 flats. Add flats until you have 7. Count what you add.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          2,
+          0,
+          0
+         ],
+         [
+          "t",
+          "+  ?  =",
+          "n",
+          38
+         ],
+         [
+          "b10",
+          7,
+          0,
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones: 2 + ? = 6.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M148,33 H202 V195 H148 Z",
+           "r"
+          ],
+          [
+           "t",
+           175,
+           114,
+           "?",
+           "r",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "6",
+           "parts": [
+            [
+             2,
+             "2",
+             "o"
+            ],
+            [
+             4,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the tens: 6 + 3 = ?. Add 2 parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M94,33 H148 V195 H94 Z",
+           "r"
+          ],
+          [
+           "t",
+           175,
+           114,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           121,
+           168,
+           "?",
+           "r",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "?",
+           "parts": [
+            [
+             6,
+             "6",
+             "o"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the hundreds: ? + 2 = 7.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M40,33 H94 V195 H40 Z",
+           "r"
+          ],
+          [
+           "t",
+           67,
+           60,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           175,
+           114,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           121,
+           168,
+           "?",
+           "r",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "7",
+           "parts": [
+            [
+             2,
+             "2",
+             "o"
+            ],
+            [
+             5,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the 3 missing digits. Then add again to check.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          67,
+          60,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          175,
+          114,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          121,
+          168,
+          "?",
+          "r",
+          28
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "5",
+     "4",
+     "9"
+    ]
+   },
+   "g3": {
+    "say": "Add each column to find the missing digits.",
+    "ask": "What are the missing digits?",
+    "right": "Ones: 2 + 4 = 6 · Tens: 6 + 3 = 9 · Hundreds: 5 + 2 = 7 · 562 + 234 = 796",
+    "mistake": "Writing 8 in the ones: adding 2 + 6."
+   },
+   "materials": "7 base 10 flats, 9 base 10 rods, 6 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Complete the addition pyramid. Add 2 bricks to find the brick above.\", svg=pyr([213, 132, 421]), work=\"\",\n a=\"213 + 132 = 345 · 132 + 421 = 553 · 345 + 553 = 898\",\n notes=\"Point to 213 and 132: 'Add these to find the brick above.' Work it out in columns on a whiteboard. Then 132 + 421. Then the top.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 213, &quot;b&quot;: 132}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 132, &quot;b&quot;: 421}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 345, &quot;b&quot;: 553}]\"></div><h4>Introduce</h4><p>In this problem we fill in an addition pyramid.</p><h4>Teaching point</h4><p>Each brick is the total of the 2 bricks under it.</p><h4>How to do it</h4><ol><li>Add 213 + 132 = 345.</li><li>Add 132 + 421 = 553.</li><li>Add 345 + 553 = 898.</li></ol><h4>Teacher words</h4><p>“Which 2 bricks hold this one up?”</p><h4>Students say</h4><p>“Each brick is the total of the 2 bricks under it. 213 + 132 = 345. 132 + 421 = 553. 345 + 553 = 898.”</p><h4>ELL access</h4><p>Students say: “Each brick is the *total* / of the 2 bricks under it. | 213 + 132 = [345]. / 132 + 421 = [553]. / [345] + [553] = [898].”</p><h4>Tier 2-3 access</h4><p>Partly done: 213 + 132 = 345 is filled in. Student does 132 + 421.</p><h4>Watch for</h4><p>Adding 213 + 421. Response: “Only the 2 bricks right under it.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 213, &quot;b&quot;: 132, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 345, &quot;b&quot;: 553, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 213 and 132 with flats, rods and cubes.</li><li>Count all the blocks.</li><li>Do the same for 132 and 421.</li><li>Do the same for your 2 totals.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 213, &quot;b&quot;: 132, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the pyramid on the slide.</li><li>Point to 213 and 132.</li><li>Write their total in the brick above.</li><li>Do the same for each pair of bricks.</li></ol><h5>Teacher words</h5><p>“2 bricks below make the brick above.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;a&quot;: 213, &quot;b&quot;: 132, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 213, &quot;b&quot;: 132}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 213}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [897, 898, 899], &quot;answer&quot;: 898, &quot;correct_when&quot;: &quot;Shows 898 after the steps: 213 + 132 = 345 \\u00b7 132 + 421 = 553 \\u00b7 345 + 553 = 898&quot;, &quot;tool&quot;: {&quot;a&quot;: 213, &quot;b&quot;: 132, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the 3 missing bricks.",
+    "steps": [
+     "Left brick: 213 + 132 = 345.",
+     "Right brick: 132 + 421 = 553.",
+     "The top brick is the total of these 2 bricks.",
+     "So 345 + 553 = 898. The top brick is 898."
+    ],
+    "why": "Each brick is the total of the 2 bricks under it.",
+    "say": [
+     "Add 2 bricks.",
+     "Write the total above.",
+     "The top brick is 898."
+    ],
+    "answer": "The missing bricks are 345, 553 and 898.",
+    "pic": {
+     "fp": "pg84wu",
+     "first": true,
+     "make": [
+      [
+       "Build 213 with counters. Build 132 under it. Count each column.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 1,
+          "O": 3
+         },
+         {
+          "H": 1,
+          "T": 3,
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Now build 132 and 421. Count each column.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 1,
+          "T": 3,
+          "O": 2
+         },
+         {
+          "H": 4,
+          "T": 2,
+          "O": 1
+         }
+        ]
+       }
+      ],
+      [
+       "Write your 2 totals in the middle bricks. Add them for the top brick.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           114,
+           109,
+           "?",
+           "r",
+           32
+          ],
+          [
+           "t",
+           224,
+           109,
+           "?",
+           "r",
+           32
+          ],
+          [
+           "t",
+           169,
+           39,
+           "?",
+           "r",
+           32
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? + ? = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at 213 and 132. The brick above them is their total.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,144 H224 V214 H4 Z",
+          "r"
+         ],
+         [
+          "arrow",
+          114,
+          142,
+          114,
+          126,
+          "r"
+         ],
+         [
+          "t",
+          114,
+          109,
+          "?",
+          "r",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 213 + 132 in columns: ones, tens, hundreds.",
+       [
+        {
+         "k": "own",
+         "h": 160,
+         "marks": [
+          [
+           "path",
+           "M4,144 H224 V214 H4 Z",
+           "r"
+          ],
+          [
+           "arrow",
+           114,
+           142,
+           114,
+           126,
+           "r"
+          ],
+          [
+           "t",
+           114,
+           109,
+           "?",
+           "r",
+           32
+          ]
+         ]
+        },
+        {
+         "k": "col",
+         "op": "+",
+         "rows": [
+          "213",
+          "132"
+         ],
+         "ans": "?",
+         "heads": true
+        }
+       ]
+      ],
+      [
+       "Look at 132 and 421. Add them for the next brick.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M114,144 H334 V214 H114 Z",
+           "r"
+          ],
+          [
+           "arrow",
+           224,
+           142,
+           224,
+           126,
+           "r"
+          ],
+          [
+           "t",
+           114,
+           109,
+           "?",
+           "r",
+           32
+          ],
+          [
+           "t",
+           224,
+           109,
+           "?",
+           "r",
+           32
+          ]
+         ],
+         "h": 160
+        },
+        {
+         "k": "col",
+         "op": "+",
+         "rows": [
+          "132",
+          "421"
+         ],
+         "ans": "?",
+         "heads": true
+        }
+       ]
+      ],
+      [
+       "So add the 2 middle bricks. Write their total in the top brick.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M59,74 H279 V144 H59 Z",
+          "r"
+         ],
+         [
+          "t",
+          114,
+          109,
+          "?",
+          "r",
+          32
+         ],
+         [
+          "t",
+          224,
+          109,
+          "?",
+          "r",
+          32
+         ],
+         [
+          "t",
+          169,
+          39,
+          "?",
+          "r",
+          32
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4,144 H224 V214 H4 Z",
+         "r"
+        ],
+        [
+         "arrow",
+         114,
+         142,
+         114,
+         126,
+         "r"
+        ],
+        [
+         "t",
+         114,
+         109,
+         "345",
+         "b",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M114,144 H334 V214 H114 Z",
+         "r"
+        ],
+        [
+         "arrow",
+         224,
+         142,
+         224,
+         126,
+         "r"
+        ],
+        [
+         "t",
+         114,
+         109,
+         "345",
+         "b",
+         32
+        ],
+        [
+         "t",
+         224,
+         109,
+         "553",
+         "b",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M59,74 H279 V144 H59 Z",
+         "r"
+        ],
+        [
+         "t",
+         114,
+         109,
+         "345",
+         "b",
+         32
+        ],
+        [
+         "t",
+         224,
+         109,
+         "553",
+         "b",
+         32
+        ],
+        [
+         "t",
+         169,
+         39,
+         "?",
+         "b",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         114,
+         109,
+         "345",
+         "b",
+         32
+        ],
+        [
+         "t",
+         224,
+         109,
+         "553",
+         "b",
+         32
+        ],
+        [
+         "t",
+         169,
+         39,
+         "898",
+         "b",
+         32
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Complete the addition pyramid. Add 2 bricks to find the brick above."
+   },
+   "g3": {
+    "say": "Add 2 bricks side by side to find the brick above.",
+    "ask": "What is the top brick?",
+    "right": "213 + 132 = 345 · 132 + 421 = 553 · 345 + 553 = 898",
+    "mistake": "Writes 634: adds 213 + 421, not 2 bricks side by side."
+   },
+   "materials": "8 base 10 flats, 9 base 10 rods, 8 base 10 unit cubes"
+  }
+ ]
+}

@@ -4,7 +4,7 @@ teaching guide (Curriculum Hub). Ratio compares two amounts by multiplying, not 
 there are ___.” Say it both ways; ring the objects into equal "for every" groups; simplify by dividing both amounts by
 a common factor; a double number line shows the ratio staying the same. No ratio symbol (:) yet (next step).
 Test formats: circle 1 answer (a, b, c, d), True / False, "Explain". Pictures are our own: counters and shapes in
-rows, red rings round each group, double number lines. Year build yb63."""
+rows, red rings around each group, double number lines. Year build yb63."""
 from defs._yb63 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, TF, wq, Wm, calc, mc, tf_rows,
                         finish, groups, crow, mixed, dnl2, RED, BLU, YEL, GRN, ORANGE, PURP)
 
@@ -204,7 +204,7 @@ def _fe(a, an, b, bn, ga=None):
     g = ga or 1
     return _S([f"Put {a * g} {an} counters and {b * g} {bn} counters on the table.", f"Make cups with {a} {an} and {b} {bn} in each. Keep going until none are left.",
                f"Every cup is the same: for every {a} {an}, there {'is' if b == 1 else 'are'} {b} {bn}."],
-              [f"Draw rings round each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
+              [f"Draw rings around each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
               [EQG(g, a + b), CNT(g * (a + b))])
 
 

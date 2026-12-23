@@ -28,6 +28,9 @@
   "589ad28bfa": "Count *back* in 5s: / take away 5 each time. | 55, 50, [45], / [40], 35, [30].",
   "c5455d1b40": "2s go 2, 4, 6, 8. / The 5s end / in *5 or 0*. | [9] does not belong. / [26] does not belong.",
   "e27ae7b033": "10 more or 10 less: / the *ones stay* 7. | [47], [57], [67]. / [27], [17], [7].",
-  "0f8e24371f": "Counting in 5s from 0, / every number ends / in *5 or 0*. | 32 ends in 2. / I circle [No]."
+  "0f8e24371f": "Counting in 5s from 0, / every number ends / in *5 or 0*. | 32 ends in 2. / I circle [No].",
+  "6e0a021597": "Count in *2s*. / The 2s end / in 2, 4, 6, 8 or 0. | [2], [4], [6], [8], [10], / [12], [14], [16], [18], [20], / [22], [24], [26], [28], [30].",
+  "9a32b3d7d1": "Count *back* in 2s: / take away 2 each time. | 28, 26, [24], [22], [20], / [18], [16], [14], 12.",
+  "2c916a2354": "Count in *5s*: / add 5 each time. | 35, 40, [45], [50], [55], / [60], [65], [70], 75."
  }
 }

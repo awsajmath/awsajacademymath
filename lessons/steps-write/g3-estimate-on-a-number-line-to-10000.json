@@ -483,5 +483,43 @@
    ]
   },
   "fill": ["4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the end point of the number line.",
+  "steps": [
+   "The line starts at 0.",
+   "3,500 is the midpoint.",
+   "The end is double the midpoint.",
+   "So the end point is 3,500 + 3,500 = 7,000."
+  ],
+  "why": "The midpoint is halfway, so the end is twice as far from 0.",
+  "say": [
+   "The midpoint is halfway.",
+   "The end is double."
+  ],
+  "answer": "The end point is 3,500 + 3,500 = 7,000.",
+  "pic": {"fp": "7caolp", "make": [["Take a paper strip from 0 to the end point. Fold it in half. The fold is at 3,500.", {"k": "bar", "rows": [{"parts": [[3500, "", "o"], [3500, "", "w"]], "under": [[0, 0, "0 to 3,500"]]}]}], ["Open the strip. The 2 parts are the same length. What is the length of the second part?", {"k": "bar", "rows": [{"parts": [[3500, "3,500", "o"], [3500, "?", "g"]]}]}], ["Each part is 3,500. How long is the whole strip?", {"k": "bar", "rows": [{"parts": [[3500, "3,500", "o"], [3500, "3,500", "g"]], "top": "?"}]}]], "see": [["Look at the line. It starts at 0. 3,500 is in the middle.", {"k": "own", "marks": [["ring", 28, 43, 24, 28], ["ring", 156, 43, 68, 28]]}], ["The first half goes from 0 to 3,500. It is 3,500 long.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,500", "o", 20]], "crop": [0, -44, 380, 124]}], ["The second half has the same length. It is 3,500 too.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,500", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,500", "g", 20]], "crop": [0, -44, 380, 124]}], ["So add the 2 halves. Write the end point.", {"k": "own", "marks": [["path", "M40,12 Q115,-44 190,12", "o"], ["t", 115, -28, "3,500", "o", 20], ["path", "M190,12 Q265,-44 340,12", "g"], ["t", 265, -28, "3,500", "g", 20], ["ring", 312, 42, 56, 30], ["t", 340, 57, "?", "r", 20]], "crop": [0, -44, 380, 124]}]]},
+  "fill": [
+   "7,000"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: which number each arrow shows.",
+  "steps": [
+   "The midpoint is 5,000.",
+   "9,800 is nearly 10,000: C.",
+   "1,100 is the smallest: A.",
+   "3,200 is left of the midpoint, after A: B.",
+   "So A = 1,100, B = 3,200, C = 9,800."
+  ],
+  "why": "We use the midpoint and the ends to place each number.",
+  "say": [
+   "Use the midpoint.",
+   "9,800 is nearly 10,000.",
+   "Match each arrow."
+  ],
+  "answer": "A = 1,100, B = 3,200, C = 9,800.",
+  "pic": {"fp": "bguo1t", "first": true, "make": [["Make a floor line from 0 to 10,000. Put a note on the midpoint, 5,000.", {"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}], ["Take the 3 number cards. Which numbers are less than 5,000? Which is more?", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 5000, 10000], "ring": [5000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]], ["Each mark is 1,000. Find the 2 marks around 3,200. Then do 1,100 and 9,800.", [{"k": "line", "lo": 0, "hi": 10000, "step": 1000, "lab": [0, 1000, 2000, 3000, 4000, 9000, 10000]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "see": [["Look at the 3 arrows. The middle of the line is 5,000.", {"k": "own", "marks": [["ring", 326, 93, 68, 28]]}], ["Start with 9,800. It is only 200 less than 10,000. Which arrow is close to 10,000?", [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}]], ["Look at 1,100 and 3,200. Both are less than 5,000. Which one is nearer to 0?", [{"k": "own", "marks": [["ring", 22, 93, 36, 28], ["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["Halfway from 0 to 5,000 is 2,500. Which number is after 2,500?", [{"k": "own", "marks": [["line", 200, 64, 200, 88, "r"], ["t", 200, 106, "2,500", "r", 20]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0, 2]}]], ["So write the number for A, for B and for C.", [{"k": "own"}, {"k": "cards", "items": ["3,200", "9,800", "1,100"]}]]], "write": [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, [{"k": "own", "marks": [["ring", 641, 93, 78, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [1]}], [{"k": "own", "marks": [["ring", 22, 93, 36, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [2]}], [{"k": "own", "marks": [["ring", 326, 93, 68, 28]]}, {"k": "cards", "items": ["3,200", "9,800", "1,100"], "now": [0]}], [{"k": "own"}, {"k": "cards", "items": [["1,100", "A"], ["3,200", "B"], ["9,800", "C"]]}]]},
+  "ask": "Match the numbers to the arrows A, B and C: 3,200, 9,800 and 1,100. // A = [1,100] , B = [3,200] , C = [9,800]"
  }
 }

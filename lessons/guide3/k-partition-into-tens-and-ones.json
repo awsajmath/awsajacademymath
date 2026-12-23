@@ -24,6 +24,6 @@
   {"n": 22, "say": "Let's circle the parts of 36.", "ask": "Which are the parts of 36?", "look_for": {"right": "b) 30 and 6", "mistake": "Circles a: forgets 3 tens is 30."}},
   {"n": 23, "say": "Noor and Rami partition 28.", "ask": "Who is right?", "look_for": {"right": "b) Rami", "mistake": "Circles a) Noor: forgets 2 tens is 20."}},
   {"n": 24, "say": "The parts are 4 and 30.", "ask": "What is the whole?", "look_for": {"right": "34", "mistake": "Writes 43: writes the parts in the order shown."}},
-  {"n": 25, "say": "Let's partition 50.", "ask": "What are the tens and ones in 50?", "look_for": {"right": "50 and 0", "mistake": "Leaves the ones part empty."}},
+  {"n": 25, "say": "Let's partition 40.", "ask": "What are the tens and ones in 40?", "look_for": {"right": "40 and 0", "mistake": "Leaves the ones part empty."}},
   {"n": 26, "say": "Let's draw 26 and write the parts.", "ask": "What are the parts?", "look_for": {"right": "2 rods and 6 cubes; 20 and 6", "mistake": "Draws 26 cubes: does not use ten rods."}}
  ]}

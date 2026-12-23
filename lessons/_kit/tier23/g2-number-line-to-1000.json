@@ -28,6 +28,9 @@
   "bd56ac958b": "Prerequisite first: count in 20s to 100 together. Then fill the line.",
   "895e16d1df": "Prerequisite first: count in 50s to 200. Ask, how many intervals in 1,000?",
   "f0e95da022": "Prerequisite first: 450 − 50 = 400. Then one more interval back.",
-  "b82ad978b4": "Smaller: count 211, 212 together first. Then count on to the arrow."
+  "b82ad978b4": "Smaller: count 211, 212 together first. Then count on to the arrow.",
+  "1edc77e777": "Smaller: draw the arrow at 200 first (2 jumps). Then count on to 700.",
+  "5f57dcb868": "Prerequisite first: halfway between 3 and 7 is 5. Then 300 and 700.",
+  "8335ff89d0": "Smaller: count 361, 362 together first. Then count on to the arrow."
  }
 }

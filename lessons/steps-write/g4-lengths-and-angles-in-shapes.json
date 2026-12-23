@@ -174,32 +174,21 @@
  "warm-3": {
   "goal": "We find: 4,682 to the nearest 100.",
   "steps": [
-   "4,682 is between 4,600 and 4,700.",
-   "Halfway is 4,650.",
-   "4,682 is past halfway.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,682 to the nearest 100 is 4,700."
   ],
   "why": "We round to the hundred that is closer on the number line.",
   "say": [
-   "Find the 2 hundreds.",
-   "Find halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "Pick the closer hundred."
   ],
   "answer": "4,682 to the nearest 100 is 4,700.",
-  "pic": {
-   "fp": "1cl5lfp",
-   "see": [
-    ["4,682 is between 4,600 and 4,700. Mark it on the number line.", {"k": "line", "lo": 4600, "hi": 4700, "step": 10, "lab": "ends", "pts": [[4682, "4,682"]]}],
-    ["Halfway is 4,650. Look: which side of halfway is 4,682?", {"+": 1, "lab": [4600, 4650, 4700], "half": 4650}],
-    ["So write the hundred that is closer to 4,682.", {"+": 1}]
-   ],
-   "w": [
-    0,
-    1,
-    1,
-    2
-   ]
-  }
+  "pic": {"fp": "1cl5lfp", "see": [["4,682 is between 4,600 and 4,700. Mark it on the number line.", {"k": "line", "lo": 4600, "hi": 4700, "step": 10, "lab": "ends", "pts": [[4682, "4,682"]]}], ["Halfway is 4,650. Look: which side of halfway is 4,682?", {"+": 1, "lab": [4600, 4650, 4700], "half": 4650}], ["So write the hundred that is closer to 4,682.", {"+": 1}]], "w": [0, 1, 1, 2], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": "end"}]}
  },
  "ido-0": {
   "goal": "We find: angle a.",
@@ -534,7 +523,7 @@
  "youdo-6": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Perimeter is the length round the outside.",
+   "Perimeter is the length around the outside.",
    "The dashed line is inside. Do not count it.",
    "The outside has 5 sides. Each side is 6 cm.",
    "So 5 × 6 = 30. The perimeter is 30 cm."
@@ -570,7 +559,7 @@
    "The middle line is inside. Do not count it.",
    "So 10 + 5 + 10 + 5 = 30. The perimeter is 30 cm."
   ],
-  "why": "Perimeter is the length round the outside. Inside lines do not count.",
+  "why": "Perimeter is the length around the outside. Inside lines do not count.",
   "say": [
    "Trace the outside.",
    "The long side is 10.",

@@ -1,7 +1,7 @@
 """G1 · Add two 2-digit numbers (across a 10).
 Sources: WRM Y2 Autumn Block 2 Step 16 teaching slides, worksheet, TA pre-teach and TA worksheet, answers, true or false,
 and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: base 10 in a Tens / Ones chart,
-with a dashed ring round the 10 ones that are exchanged for 1 ten."""
+with a dashed ring around the 10 ones that are exchanged for 1 ten."""
 import svg
 from lessons import BOX, SBOX, lines, yes_no, choices, _gd, coins_svg
 from defs._g1_add_sub import to_chart, place, ns, eq, fit, yn_line

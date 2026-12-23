@@ -102,7 +102,7 @@ def pvs(h, t, o, kind="c", add=(0, 0, 0), cross=(0, 0, 0), heads=True, r=15):
     n0 = (h, t, o)
     tot = [n0[c] + add[c] for c in range(3)]
     hh = 34 if heads else 0
-    # the added pieces start on a new row, so the dashed ring holds only them (audit G2: a ring round a part-row took in
+    # the added pieces start on a new row, so the dashed ring holds only them (audit G2: a ring around a part-row took in
     # pieces of the start number: 8 of 13 tens ringed for 380 + 50, 4 hundreds for 351 + 300)
     st = [(-(-n0[c] // per[c]) * per[c] if add[c] else n0[c]) for c in range(3)]
     slots = [st[c] + add[c] for c in range(3)]

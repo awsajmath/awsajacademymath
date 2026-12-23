@@ -1,0 +1,1532 @@
+{
+ "id": "G1_Use_arrays",
+ "module": "g1_use_arrays",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Draw an array to show 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.\", svg=blankbox(300, 160), work=eq(\"{S} × 2 = 14\"),\n a=\"7 rows of 2 (or 2 rows of 7). 7 × 2 = 14.\",\n notes=\"ASK: 'How many 2s are added?' (7.) 'So draw 7 rows of 2.' Count in 2s to check: 2, 4, 6, 8, 10, 12, 14. Assessments ask it this way.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 8}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 2, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 14}]\"></div><h4>Introduce</h4><p>In this problem we draw an array for 2 + 2 + 2 + 2 + 2 + 2 + 2. Assessments ask it this way.</p><h4>Teaching point</h4><p>Each 2 in the addition is one row of 2.</p><h4>How to do it</h4><ol><li>Count the 2s: 7.</li><li>Draw 7 rows of 2.</li><li>Count: 14.</li><li>7 × 2 = 14.</li></ol><h4>Teacher words</h4><p>“How many 2s are added?”</p><h4>Students say</h4><p>“Each 2 is one row of 2. I draw 7 rows of 2. 7 × 2 = 14.”</p><h4>ELL access</h4><p>Students say: “Each 2 / is one *row* of 2. | I draw [7] rows of 2. / [7] × 2 = [14].” Point to each 2 and draw one row for it.</p><h4>Tier 2-3 access</h4><p>Smaller: 2 + 2 is 2 rows of 2 first. Then 7 rows.</p><h4>Watch for</h4><p>Drawing 2 rows of 2. Response: “Count the 2s in the addition.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 14, &quot;rows&quot;: 2}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 2, &quot;total&quot;: 14}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 1 row of 2 counters for each 2 in the addition.</li><li>Loop each row.</li><li>Count the rows.</li></ol><h5>Visual</h5><ol><li>Draw 1 row of 2 dots for each 2 on grid paper.</li><li>Circle each row.</li><li>Count the rows.</li></ol><h5>Teacher words</h5><p>“Each 2 in the addition is 1 row of 2. 7 rows: 7 × 2 = 14.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters in rows to show 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.&quot;, &quot;correct_when&quot;: &quot;Builds it: 7 rows of 2 (or 2 rows of 7). 7 \\u00d7 2 = 14.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: an array for 2 + 2 + 2 + 2 + 2 + 2 + 2 = 14.",
+    "steps": [
+     "Each 2 is one row of 2 dots.",
+     "Draw a row for each 2 in the addition.",
+     "Count the rows.",
+     "So the array is 7 rows of 2. 7 × 2 = 14."
+    ],
+    "why": "Each 2 is one row. 7 rows of 2 make 14.",
+    "say": [
+     "Each 2 is one row.",
+     "There are 7 rows of 2.",
+     "7 × 2 = 14."
+    ],
+    "answer": "The array is 7 rows of 2. 7 × 2 = 14.",
+    "pic": {
+     "fp": "6c5ci9",
+     "make": [
+      [
+       "Read the addition. Take a pile of counters.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             14,
+             "r"
+            ]
+           ],
+           {
+            "per": 8
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the first 2. Put down 1 row of 2.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 2
+        }
+       ]
+      ],
+      [
+       "Look at the next 2. Put 1 more row under it.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + [2] + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 2
+        }
+       ]
+      ],
+      [
+       "Make a row for each 2. How many rows?",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14",
+          "? × 2 = 14"
+         ]
+        },
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 2
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the addition. Look at the empty box.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "own",
+         "h": 210
+        }
+       ]
+      ],
+      [
+       "The first 2 is 1 row. Draw 2 dots.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           135,
+           20,
+           "b"
+          ],
+          [
+           "dot",
+           171,
+           20,
+           "b"
+          ]
+         ],
+         "h": 210
+        }
+       ]
+      ],
+      [
+       "The next 2 is a new row. Draw it under.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + [2] + 2 + 2 + 2 + 2 + 2 = 14"
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           135,
+           20,
+           "b"
+          ],
+          [
+           "dot",
+           171,
+           20,
+           "b"
+          ],
+          [
+           "dot",
+           135,
+           40,
+           "b"
+          ],
+          [
+           "dot",
+           171,
+           40,
+           "b"
+          ]
+         ],
+         "h": 210
+        }
+       ]
+      ],
+      [
+       "So draw a row for each 2 left. Count the rows.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 2 + [2] + [2] + [2] + [2] + [2] = 14",
+          "? × 2 = 14"
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           135,
+           20,
+           "b"
+          ],
+          [
+           "dot",
+           171,
+           20,
+           "b"
+          ],
+          [
+           "dot",
+           135,
+           40,
+           "b"
+          ],
+          [
+           "dot",
+           171,
+           40,
+           "b"
+          ]
+         ],
+         "h": 210
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "[2] + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          135,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          20,
+          "b"
+         ]
+        ],
+        "h": 210
+       }
+      ],
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14"
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          135,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          140,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          140,
+          "b"
+         ]
+        ],
+        "h": 210
+       }
+      ],
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14",
+         "? × 2 = 14"
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          135,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          140,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          140,
+          "b"
+         ]
+        ],
+        "h": 210
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "2 + 2 + 2 + 2 + 2 + 2 + 2 = 14",
+          30
+         ],
+         [
+          "eq",
+          "{b:7} × 2 = 14",
+          30
+         ]
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          135,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          20,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          40,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          60,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          80,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          100,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          120,
+          "b"
+         ],
+         [
+          "dot",
+          135,
+          140,
+          "b"
+         ],
+         [
+          "dot",
+          171,
+          140,
+          "b"
+         ],
+         [
+          "t",
+          91,
+          20,
+          "1",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          40,
+          "2",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          60,
+          "3",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          80,
+          "4",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          100,
+          "5",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          120,
+          "6",
+          "r",
+          18
+         ],
+         [
+          "t",
+          91,
+          140,
+          "7",
+          "r",
+          18
+         ]
+        ],
+        "h": 210
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Draw one row for each 2.",
+    "ask": "How many 2s are there?",
+    "right": "7 rows of 2. 7 × 2 = 14.",
+    "mistake": "Draws 2 rows of 2, counting only 2 twos."
+   },
+   "materials": "14 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Draw an array to show 6 × 4.\", svg=blankbox(300, 160), work=eq(\"6 × 4 = {B}\"), a=\"6 rows of 4 (or 4 rows of 6). 24.\",\n notes=\"SAY: '6 × 4: 6 rows of 4.' Draw row by row. Count in 4s or add 6 + 6 + 6 + 6 for the columns: 24.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 4, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}]\"></div><h4>Introduce</h4><p>In this problem we draw an array for 6 × 4.</p><h4>Teaching point</h4><p>A multiplication tells you the array: 6 rows of 4.</p><h4>How to do it</h4><ol><li>6 × 4: 6 rows of 4.</li><li>Draw 6 rows of 4 dots.</li><li>Count in 4s: 24.</li></ol><h4>Teacher words</h4><p>“6 × 4 is 6 rows of 4.”</p><h4>Students say</h4><p>“6 × 4 is 6 rows of 4. I draw 6 rows of 4. 6 × 4 = 24.”</p><h4>ELL access</h4><p>Students say: “6 × 4 is / 6 *rows* of 4. | I draw [6] rows of 4. / 6 × 4 = [24].”</p><h4>Tier 2-3 access</h4><p>Smaller: draw 2 rows of 4 first, 2 × 4 = 8. Then 6 rows.</p><h4>Watch for</h4><p>Drawing 6 dots and 4 dots. Response: “6 rows, 4 in each.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 24, &quot;rows&quot;: 4}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 4, &quot;total&quot;: 24}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 6 rows of 4 counters.</li><li>Loop each row: 6 rows, 4 in each.</li><li>Add the rows.</li></ol><h5>Visual</h5><ol><li>Draw 6 rows of 4 dots on grid paper.</li><li>Circle each row.</li><li>Count in 4s.</li></ol><h5>Teacher words</h5><p>“6 rows of 4. 6 × 4 = 24.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters in rows to show 6 \\u00d7 4.&quot;, &quot;correct_when&quot;: &quot;Builds it: 6 rows of 4 (or 4 rows of 6). 24.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: an array for 6 × 4, and the answer.",
+    "steps": [
+     "6 × 4 means 6 rows of 4. Draw 1 row of 4.",
+     "Draw 6 rows of 4 dots.",
+     "Count in 4s, row by row: 4, 8, 12, 16, 20. 1 more 4.",
+     "So the array is 6 rows of 4. 6 × 4 = 24."
+    ],
+    "why": "6 rows of 4 make 24.",
+    "say": [
+     "6 rows of 4.",
+     "Draw 6 rows of 4.",
+     "Count in 4s to 24.",
+     "6 × 4 = 24."
+    ],
+    "answer": "The array is 6 rows of 4. 6 × 4 = 24.",
+    "ask": "Draw an array to show 6 × 4. // 6 × 4 = [24]",
+    "pic": {
+     "fp": "1w4pjbq",
+     "first": true,
+     "make": [
+      [
+       "Put 4 counters in a row. This is 1 group of 4.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          1,
+          4,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 3 rows of 4. Keep going.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          3,
+          4,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Stop at 6 rows. How many counters?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "arr",
+          6,
+          4,
+          {}
+         ],
+         [
+          "eq",
+          "6 × 4 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "6 × 4 means 6 rows of 4. Look at the empty box.",
+       {
+        "k": "own",
+        "h": 300
+       }
+      ],
+      [
+       "Draw the first row: 4 dots.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "paint",
+          "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw the next rows. Keep them straight.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "paint",
+          "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw 6 rows of 4. Count in 4s and write the total.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "paint",
+          "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "h": 300,
+       "marks": [
+        [
+         "paint",
+         "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 300,
+       "marks": [
+        [
+         "paint",
+         "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "h": 300,
+       "marks": [
+        [
+         "paint",
+         "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "paint",
+         "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+         "b",
+         1
+        ],
+        [
+         "t",
+         250,
+         18,
+         "4",
+         "n",
+         26
+        ],
+        [
+         "t",
+         250,
+         44,
+         "8",
+         "n",
+         26
+        ],
+        [
+         "t",
+         250,
+         70,
+         "12",
+         "n",
+         26
+        ],
+        [
+         "t",
+         250,
+         96,
+         "16",
+         "n",
+         26
+        ],
+        [
+         "t",
+         250,
+         122,
+         "20",
+         "n",
+         26
+        ],
+        [
+         "t",
+         250,
+         148,
+         "?",
+         "n",
+         26
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 240,
+        "marks": [
+         [
+          "paint",
+          "M61 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 18a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 70a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 96a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 122a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M61 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M101 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M141 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ],
+         [
+          "paint",
+          "M181 148a9 9 0 1 0 18 0a9 9 0 1 0 -18 0",
+          "b",
+          1
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "6 × 4 = 24"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Draw 6 rows with 4 in each row.",
+    "ask": "What is 6 × 4?",
+    "right": "6 rows of 4. 24.",
+    "mistake": "Draws 6 rows of 6, using the 6 twice."
+   },
+   "materials": "24 counters"
+  }
+ ]
+}

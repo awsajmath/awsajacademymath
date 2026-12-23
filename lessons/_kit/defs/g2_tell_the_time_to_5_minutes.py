@@ -103,7 +103,7 @@ L["guide"] = guide(
     words=["“Each number on the clock is 5 minutes.”", "“The minute hand points to ___. What is ___ × 5?”",
            "“Are we counting past the hour or to the next hour?”", "“We say quarter past and half past, not 15 or 30 past.”"],
     routine="Point to the minute hand, multiply by 5 (or count in 5s), choose past or to, check the hour hand, say the time.",
-    route=["Show the 12 equal parts: 60 ÷ 12 = 5.", "Point to a number: × 5 for the minutes.", "Count in 5s round the clock.",
+    route=["Show the 12 equal parts: 60 ÷ 12 = 5.", "Point to a number: × 5 for the minutes.", "Count in 5s around the clock.",
            "Split the face: past on the right, to on the left.", "Read 25 minutes to 5. Then draw hands for a digital time."],
     ido_watch=["<b>Says “2 minutes past”:</b> “Each number is 5 minutes. 2 × 5 = 10.”",
                "<b>Says “35 minutes to 5”:</b> “Left side: count to the 12, not from it.”"],
@@ -129,7 +129,7 @@ attach(L, {
     "prereq": [
         N("In this problem we remember the minutes in 1 hour.", "60 minutes make 1 hour: the minute hand goes all the way around once.",
           ["Turn the minute hand once around.", "Count in 5s: 60.", "1 hour = 60 minutes."], "Frame: “1 hour is 60 minutes.”",
-          "Count in 5s round a real clock.", "Writing 100. Response: “Time is not in 100s. Count around the clock.”", tools=[T(3, 0)]),
+          "Count in 5s around a real clock.", "Writing 100. Response: “Time is not in 100s. Count around the clock.”", tools=[T(3, 0)]),
         N("In this problem we use the 5 times-table.", "7 × 5 = 35: 7 jumps of 5.", ["Count in 5s 7 times.", "5, 10, 15, 20, 25, 30, 35."],
           "Frame: “7 fives are 35.”", "Use fingers for the 7 jumps.", "Writing 12 (adds). Response: “7 groups of 5.”",
           tools=[{"k": "numbertrack", "from": 0, "to": 40}]),

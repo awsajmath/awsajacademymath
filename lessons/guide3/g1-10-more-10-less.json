@@ -23,7 +23,7 @@
   {"n": 21, "say": "Each box is 10 more than the box above.", "ask": "What is 10 more than 16?", "look_for": {"right": "26 · 46 · the ones digit is always 6", "mistake": "Writes 17, counting on by 1."}},
   {"n": 22, "say": "Let's look at the tens and ones in 36.", "ask": "What is 10 more than 36?", "look_for": {"right": "No. 40 is only 4 more. 10 more than 36 is 46.", "mistake": "Agrees with Talal and jumps to the next ten, 40."}},
   {"n": 23, "say": "Think about what happens to the ones digit.", "ask": "What is 10 more than 52?", "look_for": {"right": "True. Only the tens change, by 1.", "mistake": "Says False, thinking the ones must change too."}},
-  {"n": 24, "say": "Each price goes down by 10 dirhams.", "ask": "What is 10 less than 15?", "look_for": {"right": "5 dh · 12 dh · 25 dh · 76 dh", "mistake": "Writes 14 dh, taking away 1, not 10."}},
-  {"n": 25, "say": "For the last two, think backward.", "ask": "10 more than what number is 43?", "look_for": {"right": "33 · 13 · 33 · 83", "mistake": "Writes 53 for the third one, adding 10 instead of taking it away."}},
+  {"n": 24, "say": "Each price goes down by 10 dirhams.", "ask": "What is 10 less than 18?", "look_for": {"right": "8 dh · 14 dh · 31 dh · 63 dh", "mistake": "Writes 17 dh, taking away 1, not 10."}},
+  {"n": 25, "say": "For the last two, think backward.", "ask": "10 more than what number is 28?", "look_for": {"right": "64 · 44 · 18 · 71", "mistake": "Writes 38 for the third one, adding 10 instead of taking it away."}},
   {"n": 26, "say": "Find the middle number first, then 10 less and 10 more.", "ask": "What is 10 less than 90?", "look_for": {"right": "38, 48, 58 · 70, 80, 90", "mistake": "Writes 89 for 10 less than 90."}}
  ]}

@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Use the ratio table on your own.",
-   "ask": "What did we do to 2 to get 8?",
+   "ask": "What did we do to 3 to get 15?",
    "look_for": {
-    "right": "12 cups of rice (× 4)",
-    "mistake": "Adds 6 to 3: writes 9."
+    "right": "20 cups of oats (× 5)",
+    "mistake": "Adds 12 to 4: writes 16."
    }
   },
   {

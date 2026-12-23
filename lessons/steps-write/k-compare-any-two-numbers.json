@@ -396,5 +396,21 @@
    "8 is greater than 3."
   ],
   "answer": "8 > 3."
+ },
+ "youdo-8": {
+  "goal": "We decide: which one is true?",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 2 and 7.",
+   "2 is less than 7.",
+   "So 29 < 73 is true. Circle it."
+  ],
+  "why": "The first different column decides: 2 tens is less than 7 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "29 is less than 73."
+  ],
+  "answer": "29 < 73 is true."
  }
 }

@@ -192,20 +192,20 @@
   },
   {
    "n": 22,
-   "say": "6 cups of juice is 3 groups of 2.",
-   "ask": "How many cups of water?",
+   "say": "18 cups of milk is 6 groups of 3.",
+   "ask": "How many cups of flour?",
    "look_for": {
-    "right": "15",
-    "mistake": "Writing 9 by adding 4."
+    "right": "24",
+    "mistake": "Writing 19 by adding 1."
    }
   },
   {
    "n": 23,
    "say": "Multiply both numbers by the same amount.",
-   "ask": "Which ratio is the same as 2 : 3?",
+   "ask": "Which ratio is the same as 3 : 4?",
    "look_for": {
-    "right": "b) 4 : 6",
-    "mistake": "Choosing 4 : 5 by adding 2."
+    "right": "d) 6 : 8",
+    "mistake": "Choosing 5 : 6 by adding 2."
    }
   },
   {

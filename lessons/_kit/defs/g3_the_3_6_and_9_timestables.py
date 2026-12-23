@@ -1,6 +1,6 @@
 """Grade 3 · The 3, 6 and 9 times-tables (G3 W03).
 Sources: WRM Y4 Autumn Block 4 (Multiplication and division A) Step 6 and its Guide D teaching guide (Curriculum Hub).
-The 6s are double the 3s and the 9s are treble (3 times) the 3s: 4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36. Stacked number
+The 6s are double the 3s and the 9s are triple (3 times) the 3s: 4 × 3 = 12, 4 × 6 = 24, 4 × 9 = 36. Stacked number
 tracks show it; an array split 9 × 4 = 6 × 4 + 3 × 4. Every multiple of 6 or 9 is also a multiple of 3, not the reverse.
 Divide with the related table: 48 ÷ 6 = 8 because 8 × 6 = 48. Patterns in the tables (3.OA.D.9).
 Test formats practised: "circle all", 4-option multiple choice, True / False, a 2-step word problem with its own working
@@ -35,15 +35,15 @@ L = dict(
              slide="Is 18 a multiple of 3?"),
     ],
     intro=dict(
-        vocab=[("multiple", "a number in a times-table: 6, 12, 18"), ("double", "2 times as many"), ("treble", "3 times as many")],
+        vocab=[("multiple", "a number in a times-table: 6, 12, 18"), ("double", "2 times as many"), ("triple", "3 times as many")],
         svg=stracks([("3s", [3, 6, 9, 12, 15]), ("6s", [6, 12, 18, 24, 30]), ("9s", [9, 18, 27, 36, 45])]),
-        rule="The 6s are double the 3s. The 9s are treble the 3s.",
-        stem="Double ___ × 3 = ___ × 6. Treble ___ × 3 = ___ × 9.",
+        rule="The 6s are double the 3s. The 9s are triple the 3s.",
+        stem="Double ___ × 3 = ___ × 6. Triple ___ × 3 = ___ × 9.",
     ),
     ido=[
         dict(wide=True, prompt="Use the tracks. Find the facts for 4.", svg=stracks([("3s", [3, 6, 9, 12]), ("6s", [6, 12, 18, 24]), ("9s", [9, 18, 27, 36])], cell=80, h=60, fs=30),
              work=fr(SP.join(["4 × 3 = {B}", "4 × 6 = {B}", "4 × 9 = {B}"])), a="12; 24; 36",
-             notes="Read down the 4th column. 12, double is 24, treble is 36. 6 is 2 threes and 9 is 3 threes."),
+             notes="Read down the 4th column. 12, double is 24, triple is 36. 6 is 2 threes and 9 is 3 threes."),
         dict(wide=True, prompt="Split the array. 9 = 6 + 3.", work=vis(sarr(4, 6, 3, r=14, gap=8)) + frs("6 × 4 = {B}", "3 × 4 = {B}", "9 × 4 = {B}"),
              a="24; 12; 36", notes="4 rows of 9. The red part is 4 rows of 6: 24. The blue part is 4 rows of 3: 12. Together 36."),
     ],
@@ -72,39 +72,39 @@ L = dict(
         dict(prompt="Divide.", work=frs("18 ÷ 6 = {B}", "72 ÷ 9 = {B}"), a="3; 8", calc=False),
     ],
 )
-L["student_intro"] = "In this lesson we will link the 3, 6 and 9 times-tables. We double and treble the 3s."
+L["student_intro"] = "In this lesson we will link the 3, 6 and 9 times-tables. We double and triple the 3s."
 
 L["guide_src"] = "Guide D · WRM Y4 · Autumn · Block 4 · Step 6 · The 3, 6 and 9 times-tables"
 L["guide_url"] = "https://drive.google.com/file/d/1HpZn7yBpwHUChrQ_vUAdo9MrrlRAxvrB/view"
 L["guide"] = guide(
-    one="The 6s are double the 3s and the 9s are treble the 3s, so we derive 6 and 9 facts from the 3s: “Double ___ × 3 = ___ × 6.” “___ is a multiple of 3 and of 6.”",
+    one="The 6s are double the 3s and the 9s are triple the 3s, so we derive 6 and 9 facts from the 3s: “Double ___ × 3 = ___ × 6.” “___ is a multiple of 3 and of 6.”",
     dnm="double (not halve) the 3s fact for the 6s; every multiple of 6 or 9 is a multiple of 3, not the reverse.",
     model="Stacked number tracks (3s over 6s over 9s); an array split 9 × 4 = 6 × 4 + 3 × 4.",
     avoid="Teaching each table on its own; column methods.",
     strands=["multiply by 10 (fluency)", "subtract (last week)", "money (last term)", "add (last month)"],
     checks=["5 × 3 = 15.", "Double 12 = 24.", "18 is a multiple of 3."],
     gate="if the 3 times-table is not fluent, stay there: recite the 3s and write the multiples first.",
-    vocab=[("multiple", "a number in a times-table"), ("double", "2 times as many"), ("treble", "3 times as many")],
-    words=["“What is the 3s fact? Double it. Treble it.”", "“Is ___ a multiple of 3? Of 6? Of 9?”", "“How can the × fact help you divide?”"],
-    routine="Find the 3s fact, double it for 6, treble it for 9, say the division fact.",
-    route=["Recall the 3s.", "Track below: double gives the 6s.", "Track again: treble gives the 9s.", "Say the stem.",
+    vocab=[("multiple", "a number in a times-table"), ("double", "2 times as many"), ("triple", "3 times as many")],
+    words=["“What is the 3s fact? Double it. Triple it.”", "“Is ___ a multiple of 3? Of 6? Of 9?”", "“How can the × fact help you divide?”"],
+    routine="Find the 3s fact, double it for 6, triple it for 9, say the division fact.",
+    route=["Recall the 3s.", "Track below: double gives the 6s.", "Track again: triple gives the 9s.", "Say the stem.",
            "Array: 9 × 4 = 6 × 4 + 3 × 4.", "Turn × facts into ÷ facts.", "Then sort and reason about multiples."],
     ido_watch=["<b>Halves for the 6s:</b> “6 is more than 3. Is the answer bigger or smaller?”", "<b>Adds 6 + 3 (not the products):</b> “Find each part of the array.”"],
-    talk="Partner A says a 3s fact. Partner B doubles it for 6. Partner A trebles it for 9.",
+    talk="Partner A says a 3s fact. Partner B doubles it for 6. Partner A triples it for 9.",
     wedo_watch=["<b>Circles 15 or 27:</b> “Count in 6s: 6, 12, 18, 24, 30.”", "<b>Says True:</b> “Is 9 in the 6s?”"],
     stuck="Give stacked tracks and a multiplication chart. Build the 3s fact with counters and copy it.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts and counters on the tables.",
-    skip="Protect: double and treble the 3s (★) and division facts. Leave the word problem and Explain until secure.",
-    exits=["54 and 81. Shows: doubles and trebles 9 × 3.", "3 and 8. Shows: divides with the related table."],
+    skip="Protect: double and triple the 3s (★) and division facts. Leave the word problem and Explain until secure.",
+    exits=["54 and 81. Shows: doubles and triples 9 × 3.", "3 and 8. Shows: divides with the related table."],
     show="Show 4 × 6 = 12. “What mistake is here? How do you know?”",
-    stems="“Double ___ × 3 = ___ × 6.” “Treble ___ × 3 = ___ × 9.” “___ ÷ 6 = ___ because ___ × 6 = ___.”",
+    stems="“Double ___ × 3 = ___ × 6.” “Triple ___ × 3 = ___ × 9.” “___ ÷ 6 = ___ because ___ × 6 = ___.”",
     support="Counters, stacked number tracks, a multiplication chart, a hundred square.",
 )
 finish_warm(L, WARM4, "Multiplication chart for box 1, base 10 for boxes 2 and 4, play money for box 3.")
-L["learn_guide"] = gd(intro="In this part we learn 3 words: multiple, double and treble.",
-                      point="6 is 2 threes, so 4 sixes is double 4 threes. 9 is 3 threes, so 4 nines is treble 4 threes.",
-                      ell="Show 2 hands for double, 3 fingers for treble. Students echo the stem.",
-                      student="“4 × 3 = 12. Double is 24, so 4 × 6 = 24. Treble is 36, so 4 × 9 = 36.”",
+L["learn_guide"] = gd(intro="In this part we learn 3 words: multiple, double and triple.",
+                      point="6 is 2 threes, so 4 sixes is double 4 threes. 9 is 3 threes, so 4 nines is triple 4 threes.",
+                      ell="Show 2 hands for double, 3 fingers for triple. Students echo the stem.",
+                      student="“4 × 3 = 12. Double is 24, so 4 × 6 = 24. Triple is 36, so 4 × 9 = 36.”",
                       tier2="Build 4 groups of 3 counters; copy them once (6s), then twice (9s).",
                       watch="Students who halve. Response: “The 6s are bigger than the 3s.”")
 
@@ -118,14 +118,14 @@ _NOTES = {
           "Saying no. Response: “Count in 3s.”", tools=[HUND_T(3)]),
     ],
     "ido": [
-        N("In this problem we read stacked tracks.", "Each 6s box is double the 3s box above; each 9s box is treble.", ["4 × 3 = 12.", "Double: 24.", "Treble: 36."],
-          "Frame: “Double 12 is 24. Treble 12 is 36.”", "Counters: copy the 3s.", "Writing 4 × 6 = 6. Response: “Double the answer, not the 4.”",
+        N("In this problem we read stacked tracks.", "Each 6s box is double the 3s box above; each 9s box is triple.", ["4 × 3 = 12.", "Double: 24.", "Triple: 36."],
+          "Frame: “Double 12 is 24. Triple 12 is 36.”", "Counters: copy the 3s.", "Writing 4 × 6 = 6. Response: “Double the answer, not the 4.”",
           say="“What do you notice down each column?”", tools=[MC_T(6)]),
         N("In this problem we split an array.", "9 columns = 6 + 3, so 9 × 4 = 6 × 4 + 3 × 4 = 24 + 12 = 36.", ["Red: 24.", "Blue: 12.", "Add: 36."],
           "Frame: “9 × 4 = 6 × 4 + 3 × 4.”", "Counters, a ruler to split.", "Adding 6 + 3. Response: “Find each part's total.”", tools=[ARR_T(4, 9)]),
     ],
     "wedo": [
-        N("In this problem we complete a table.", "15, double 30, treble 45.", ["Double 15.", "Treble 15."], "Partners: double, treble.", "Counters.",
+        N("In this problem we complete a table.", "15, double 30, triple 45.", ["Double 15.", "Triple 15."], "Partners: double, triple.", "Counters.",
           "Writing 45 for × 6. Response: “Double is 2 times.”", tools=[MC_T(9)]),
         N("In this problem we divide.", "8 × 6 = 48, so 48 ÷ 6 = 8.", ["8 × 3 = 24, double 48.", "48 ÷ 6 = 8."], "Frame: “48 ÷ 6 = 8 because 8 × 6 = 48.”",
           "Chart.", "Writing 6. Response: “How many 6s make 48?”", tools=[MC_T(6)]),
@@ -135,18 +135,18 @@ _NOTES = {
           "Stacked tracks.", "Saying True. Response: “Is 9 in the 6s?”", tools=[HUND_T(3)]),
     ],
     "youdo": [
-        N("In this problem we double and treble.", "12; 18.", ["Double 6.", "Treble 6."], "Frame: “Double 6 is 12.”", "Counters.", "Writing 3. Response: “Double, not halve.”",
-          tell="“Double, then treble.”", tools=[MC_T(6)]),
-        N("In this problem we multiply.", "7 × 3 = 21, double 42. 3 × 3 = 9, treble 27.", ["3s fact.", "Double or treble."], "Frame: “___ × 6 = ___.”", "Chart.",
+        N("In this problem we double and triple.", "12; 18.", ["Double 6.", "Triple 6."], "Frame: “Double 6 is 12.”", "Counters.", "Writing 3. Response: “Double, not halve.”",
+          tell="“Double, then triple.”", tools=[MC_T(6)]),
+        N("In this problem we multiply.", "7 × 3 = 21, double 42. 3 × 3 = 9, triple 27.", ["3s fact.", "Double or triple."], "Frame: “___ × 6 = ___.”", "Chart.",
           "Writing 21. Response: “Double it.”", tell="“Start with the 3s.”", tools=[MC_T(6)]),
-        N("In this problem we complete a table.", "30, 60, 90.", ["Double 30.", "Treble 30."], "Frame: “Treble 30 is 90.”", "Tens rods.", "Writing 70. Response: “3 groups of 30.”",
-          tell="“Double, then treble.”", tools=[MC_T(9)]),
+        N("In this problem we complete a table.", "30, 60, 90.", ["Double 30.", "Triple 30."], "Frame: “Triple 30 is 90.”", "Tens rods.", "Writing 70. Response: “3 groups of 30.”",
+          tell="“Double, then triple.”", tools=[MC_T(9)]),
         N("In this problem we divide.", "6 × 6 = 36, so 36 ÷ 6 = 6. 7 × 9 = 63, so 63 ÷ 9 = 7.", ["Think the × fact.", "How many 6s make 36? How many 9s make 63?"], "Frame: “___ ÷ 6 = ___.”", "Chart.", "Writing 7 for 36 ÷ 6. Response: “7 × 6 is 42.”",
           tell="“Use the × fact.”", tools=[MC_T(6)]),
         N("In this problem we choose a double.", "6 × 6 is double 6 × 3.", ["Keep 6.", "Double 3: 6."], "Frame: “6 × 6 is double 6 × 3.”", "Arrays.",
           "Circling 12 × 6. Response: “Double only 1 number.”", tell="“Double 1 number.”", tools=[ARR_T(6, 6)]),
         N("In this problem we check facts.", "36 True; 4 × 9 = 36 False; 27 True.", ["Check each."], "Frame: “This is false because ___.”", "Chart.",
-          "Circling True for 32. Response: “Treble 12.”", tell="“Check each line.”", tools=[MC_T(9)]),
+          "Circling True for 32. Response: “Triple 12.”", tell="“Check each line.”", tools=[MC_T(9)]),
         N("In this problem we solve a 2-step problem.", "7 × 6 = 42; 42 − 12 = 30 left.", ["Multiply.", "Subtract."], "Pre-teach “boxes of”, “gives away”.",
           "Bar model: 7 parts of 6.", "Stopping at 42. Response: “She gave some away.”", tell="“2 steps.”", reveals="× 6 in context. Skip if overloaded.",
           tools=[EQG_T(7, 6)]),
@@ -155,8 +155,8 @@ _NOTES = {
           reveals="Explains the double link. Skip if overloaded.", tools=[MC_T(6)]),
     ],
     "exit": [
-        N("In this problem we double and treble 27.", "6 is 2 threes, so 9 × 6 is double 27 = 54. 9 is 3 threes, so 9 × 9 is treble 27 = 81.",
-          ["Start with 9 × 3 = 27.", "Double 27: 54.", "Treble 27: 81."], "Read aloud.", "Read aloud; no prompting.", "Writing 30 or 36 (adds 3 or 9). Note it.",
+        N("In this problem we double and triple 27.", "6 is 2 threes, so 9 × 6 is double 27 = 54. 9 is 3 threes, so 9 × 9 is triple 27 = 81.",
+          ["Start with 9 × 3 = 27.", "Double 27: 54.", "Triple 27: 81."], "Read aloud.", "Read aloud; no prompting.", "Writing 30 or 36 (adds 3 or 9). Note it.",
           reveals="Derives 6s and 9s from 3s.", tools=[MC_T(6), MC_T(9)]),
         N("In this problem we divide.", "÷ undoes ×: 3 × 6 = 18, so 18 ÷ 6 = 3. 8 × 9 = 72, so 72 ÷ 9 = 8.", ["Think the × fact.", "How many 6s make 18? How many 9s make 72?", "Write 3 and 8."],
           "Read aloud.", "Read aloud.", "Writing 12 (18 − 6). Note it.", reveals="Division with the related table.", tools=[MC_T(6), MC_T(9)]),
@@ -166,7 +166,7 @@ _NOTES = {
 # Visual / concrete support card for every problem (27 Nov), in the order of the lists above.
 _DT = lambda n, ideas: S([f"Make {n} groups of 3 counters: {n * 3}.", f"Make the same again beside it: {n} groups of 6 = {n * 6}.", f"Make it a third time: {n} groups of 9 = {n * 9}."],
                          ["Draw the 3s, 6s and 9s tracks.", f"Find column {n}.", f"Read down: {n * 3}, {n * 6}, {n * 9}."],
-                         f"“6 is 2 threes and 9 is 3 threes. So {n} × 6 is double {n} × 3 and {n} × 9 is treble.”", ideas, [EQG_T(n, 3), MC_T(6)])
+                         f"“6 is 2 threes and 9 is 3 threes. So {n} × 6 is double {n} × 3 and {n} × 9 is triple.”", ideas, [EQG_T(n, 3), MC_T(6)])
 _DV = lambda t, d, ideas: S([f"Take {t} counters.", f"Make groups of {d}.", f"Count the groups: {t // d}."],
                             [f"Use the multiplication chart: go down the {d}s column to {t}.", f"Read the row: {t // d}."],
                             f"“÷ undoes ×. {t // d} × {d} = {t}, so {t} ÷ {d} = {t // d}.”", ideas, [MC_T(d), EQG_T(t // d, d)])
@@ -193,14 +193,14 @@ _SUP = {
     ],
     "youdo": [
         _DT(2, "Start from 2 × 3 = 6."),
-        S(["Make 7 groups of 3: 21. Double: 42.", "Make 3 groups of 3: 9. Treble: 27."], ["Use the 3s, 6s and 9s tracks.", "Find each column."], "“Start with the 3s, then double or treble.”",
+        S(["Make 7 groups of 3: 21. Double: 42.", "Make 3 groups of 3: 9. Triple: 27."], ["Use the 3s, 6s and 9s tracks.", "Find each column."], "“Start with the 3s, then double or triple.”",
           "Do 7 × 3 first.", [MC_T(6), MC_T(9)]),
         _DT(10, "10 × 3 = 30: count in tens."),
         _DV(36, 6, "Then do 63 ÷ 9 the same way: 7."),
         S(["Make an array of 6 rows of 3.", "Make it again beside it: 6 rows of 6."], ["Draw 6 × 3 and 6 × 6 arrays side by side."], "“Double 1 number: 6 × 3 doubled is 6 × 6.”",
           "Cross out the choices that change both numbers.", [ARR_T(6, 3), ARR_T(6, 6)]),
         S(["Build each fact with counters.", "Count: 36, 36 (not 32), 27 = 3 × 9."], ["Use the multiplication chart for each line."], "“Check each line with a fact you know.”",
-          "4 × 9 is treble 4 × 3 = 12: 36.", [MC_T(9)]),
+          "4 × 9 is triple 4 × 3 = 12: 36.", [MC_T(9)]),
         S(["Make 7 cups of 6 counters: 42.", "Take away 12.", "Count: 30."], ["Draw a bar with 7 parts of 6: 42.", "Cross out 12. Write 30."], "“2 steps: multiply, then subtract.”",
           "Do step 1 and check it before step 2.", [EQG_T(7, 6), {"k": "barmodel", "mode": "partwhole", "whole": 42, "parts": [12, "?"], "answer": 30}]),
         S(["Make 8 groups of 3: 24.", "Make 8 more groups of 3 beside it: 48.", "That is 8 groups of 6."], ["Draw 8 rows of 3 dots.", "Draw the same again beside them."],

@@ -1,0 +1,269 @@
+{
+ "id": "G4_Compare_volume",
+ "module": "g4_compare_volume",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Circle the shape with the greatest volume.\", svg=raw_row([sh((0, 0, 0, 3, 1, 1), (1, 0, 1, 2, 1, 3)), sh((0, 0, 0, 3, 1, 2), (2, 0, 2, 3, 1, 3)), sh((0, 0, 0, 4, 1, 1), (0, 0, 1, 3, 1, 2), (0, 0, 2, 1, 1, 3))], gap=60, fs=40), work=mc([\"A\", \"B\", \"C\"]),\n a=\"c) C (8 cm³; A is 5 cm³, B is 7 cm³)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 7, &quot;b&quot;: 8}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 7, 8], &quot;work&quot;: {&quot;do&quot;: &quot;solids&quot;, &quot;solids&quot;: {&quot;A&quot;: [[1, 3, 1]], &quot;B&quot;: [[2, 2, 3]], &quot;C&quot;: [[3, 2, 2, 1]]}, &quot;ask&quot;: &quot;most&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Shape&quot;, &quot;cols&quot;: [&quot;Bottom&quot;, &quot;Middle&quot;, &quot;Top&quot;, &quot;Volume&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;], &quot;data&quot;: [[3, 1, 1, &quot;5 cm\\u00b3&quot;], [3, 3, 1, &quot;7 cm\\u00b3&quot;], [4, 3, 1, &quot;8 cm\\u00b3&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;Bottom&quot;, &quot;Middle&quot;, &quot;Top&quot;, &quot;Volume&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;3@1&quot;, &quot;1@1&quot;, &quot;1@1&quot;, &quot;5 cm\\u00b3@1&quot;], [&quot;B&quot;, &quot;3@2&quot;, &quot;3@2&quot;, &quot;1@2&quot;, &quot;7 cm\\u00b3@2&quot;], [&quot;C&quot;, &quot;4@3&quot;, &quot;3@3&quot;, &quot;1@3&quot;, &quot;8 cm\\u00b3@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 2], &quot;say&quot;: [&quot;Count each shape {layer by layer}. 1 cube is 1 cm\\u00b3.&quot;, &quot;A: |3 + 1 + 1 = 5|.&quot;, &quot;B: ~3 + 3 + 1 = 7~.&quot;, &quot;C: 4 + 3 + 1 = 8. The most is 8. Circle [C]. // More cubes means more volume. // *C* has the greatest volume.&quot;], &quot;eq&quot;: [&quot;Greatest:&quot;, &quot;c) C&quot;], &quot;ans&quot;: &quot;C&quot;}}]\"></div><h4>Introduce</h4><p>In this problem we find the greatest.</p><h4>Teaching point</h4><p>A is 5 cm³, B is 7 cm³, C is 8 cm³. 8 is the greatest, so C.</p><h4>How to do it</h4><ol><li>Count each shape.</li><li>Write the 3 volumes.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “More cubes of the same size / means a *greater volume*. | A is [5], B is [7], / C is [8] cm³. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Fewer: compare B and C only. Write each volume under its shape.</p><h4>Watch for</h4><p>Circling B. Response: “Count again: 7 or 8?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build A (5 cubes), B (7 cubes), C (8 cubes).</li><li>Line up the 3 piles of cubes.</li></ol><h5>Visual</h5><ol><li>Write the volume under each shape.</li></ol><h5>Teacher words</h5><p>“The biggest pile has the greatest volume.”</p></details>",
+   "steps": {
+    "goal": "We decide: which shape has the greatest volume?",
+    "steps": [
+     "Count the cubes in A: 5 cm³.",
+     "Count the cubes in B: 7 cm³.",
+     "Count the cubes in C: 8 cm³.",
+     "8 is the greatest.",
+     "So circle c) C. It has the greatest volume."
+    ],
+    "why": "More cubes of the same size means a greater volume.",
+    "say": [
+     "More cubes of the same size",
+     "means a greater volume."
+    ],
+    "answer": "C has the greatest volume: 8 cm³.",
+    "note": "The numbers are only in the picture; they are taken from the guide and key."
+   },
+   "g3": {
+    "say": "Count the cubes in each shape.",
+    "ask": "Which shape has the greatest volume?",
+    "right": "c) C (8 cm³; A is 5 cm³, B is 7 cm³)",
+    "mistake": "Picks b) B: misses 2 cubes in C and counts 6."
+   },
+   "materials": "20 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Noor has 12 big cubes. Hamad has 16 small cubes. Noor says: “Hamad's shape has the greater volume.” Circle True or False. Explain.\",\n svg=PAIR(cuboid(3, 2, 2, s=56), cuboid(4, 2, 2, s=24)), work=TF + fr(\"because\") + wlines(1),\n a=\"False. The cubes are not the same size, so we cannot compare by counting. Noor's cubes are bigger.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 2, &quot;h&quot;: 2}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 2, &quot;h&quot;: 2}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Cubes&quot;, &quot;Cube size&quot;], &quot;rows&quot;: [&quot;A: Noor&quot;, &quot;B: Hamad&quot;, &quot;Same size?&quot;], &quot;data&quot;: [[&quot;12&quot;, &quot;big&quot;], [&quot;16&quot;, &quot;small&quot;], [&quot;&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Shape&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;Cubes&quot;, &quot;Cube size&quot;], &quot;rows&quot;: [[&quot;A: Noor&quot;, &quot;12&quot;, &quot;big&quot;], [&quot;B: Hamad&quot;, &quot;16&quot;, &quot;small@1&quot;], [&quot;Same size?&quot;, &quot;&quot;, &quot;No@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Noor has {12} big cubes.&quot;, &quot;Hamad has |16| small cubes. 16 is more than 12.&quot;, &quot;But the cubes are not the same size. We cannot compare by counting. [False]. // Counting works only with cubes of the same size. // Same size first, *then count*.&quot;], &quot;eq&quot;: [&quot;16 cubes is greater:&quot;, &quot;False&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we check Noor.</p><h4>Teaching point</h4><p>Noor's cubes are bigger than Hamad's. Counting only works when the cubes are the same size.</p><h4>How to do it</h4><ol><li>Look at the cube sizes.</li><li>Not the same size.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “I count only when / the cubes are the *same size*. | Noor's cubes are [bigger]. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: hold up 1 big cube and 1 small cube. Ask, are they the same size?</p><h4>Watch for</h4><p>Circling True (16 > 12). Response: “Are the cubes the same size?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 2, &quot;h&quot;: 2}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 2, &quot;h&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 1 big cube next to 1 small cube.</li><li>Put small cubes inside a big cube: several fit.</li><li>So we cannot compare by counting different cubes.</li></ol><h5>Visual</h5><ol><li>Draw a big cube and a small cube side by side.</li></ol><h5>Teacher words</h5><p>“Counting works only when the cubes are the same size.”</p></details>",
+   "steps": {
+    "goal": "We decide: is Noor right that Hamad's shape has the greater volume?",
+    "steps": [
+     "Noor has 12 big cubes. Hamad has 16 small cubes.",
+     "The cubes are not the same size.",
+     "We can only compare by counting with cubes of the same size.",
+     "So circle False. The cubes are not the same size."
+    ],
+    "why": "Counting cubes only works when the cubes are the same size. Noor's cubes are bigger.",
+    "say": [
+     "I count only when",
+     "the cubes are the same size."
+    ],
+    "answer": "False, because the cubes are not the same size. Noor's cubes are bigger.",
+    "pic": {
+     "make": [
+      [
+       "Take 1 big cube and 1 small cube. Put them side by side. Are they the same size?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -5,
+          -5,
+          490,
+          262,
+          "w"
+         ],
+         [
+          "path",
+          "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0",
+          "b"
+         ],
+         [
+          "path",
+          "M255.0,190 L255.0,143 L278.5,123.3 M255,190.0 L302,190.0 L325.5,170.3 M255.0,143.0 L302.0,143.0 L302.0,190.0 M302.0,190 L302.0,143 L325.5,123.3 M255,143.0 L302,143.0 L325.5,123.3 M278.5,123.3 L325.5,123.3 L325.5,170.3",
+          "g"
+         ],
+         [
+          "t",
+          76,
+          220,
+          "1 big cube",
+          "n",
+          20
+         ],
+         [
+          "t",
+          290,
+          220,
+          "1 small cube",
+          "n",
+          20
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 8 small cubes together to make 1 block. Put it beside the big cube.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -5,
+          -5,
+          490,
+          262,
+          "w"
+         ],
+         [
+          "path",
+          "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0",
+          "b"
+         ],
+         [
+          "path",
+          "M225.0,190 L225.0,96 L272.0,56.5 M225,190.0 L319,190.0 L366.0,150.5 M225.0,96.0 L319.0,96.0 L319.0,190.0 M272.0,190 L272.0,96 L319.0,56.5 M225,143.0 L319,143.0 L366.0,103.5 M248.5,76.3 L342.5,76.3 L342.5,170.3 M319.0,190 L319.0,96 L366.0,56.5 M225,96.0 L319,96.0 L366.0,56.5 M272.0,56.5 L366.0,56.5 L366.0,150.5",
+          "g"
+         ],
+         [
+          "t",
+          76,
+          220,
+          "1 big cube",
+          "n",
+          20
+         ],
+         [
+          "t",
+          272,
+          220,
+          "8 small cubes",
+          "n",
+          20
+         ]
+        ]
+       }
+      ],
+      [
+       "Does 1 big cube take the same space as 1 small cube? Can we count them as the same?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -5,
+          -5,
+          490,
+          262,
+          "w"
+         ],
+         [
+          "path",
+          "M20.0,190 L20.0,78 L76.0,31.0 M20,190.0 L132,190.0 L188.0,143.0 M20.0,78.0 L132.0,78.0 L132.0,190.0 M132.0,190 L132.0,78 L188.0,31.0 M20,78.0 L132,78.0 L188.0,31.0 M76.0,31.0 L188.0,31.0 L188.0,143.0",
+          "b"
+         ],
+         [
+          "path",
+          "M255.0,190 L255.0,143 L278.5,123.3 M255,190.0 L302,190.0 L325.5,170.3 M255.0,143.0 L302.0,143.0 L302.0,190.0 M302.0,190 L302.0,143 L325.5,123.3 M255,143.0 L302,143.0 L325.5,123.3 M278.5,123.3 L325.5,123.3 L325.5,170.3",
+          "g"
+         ],
+         [
+          "t",
+          76,
+          220,
+          "1 big cube",
+          "n",
+          20
+         ],
+         [
+          "t",
+          290,
+          220,
+          "1 small cube",
+          "n",
+          20
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A is Noor's shape: 12 big cubes. B is Hamad's shape: 16 small cubes.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Look at 1 cube in A and 1 cube in B. Compare the size.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M14,117 H70 V173 H14 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M337,151 H361 V175 H337 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Noor compares 12 and 16. Counting works only when all the cubes are the same size.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shape",
+          "how many",
+          "cube size"
+         ],
+         "rows": [
+          [
+           "A (Noor)",
+           "12",
+           "big"
+          ],
+          [
+           "B (Hamad)",
+           "16",
+           "small"
+          ]
+         ],
+         "hc": [
+          2
+         ]
+        }
+       ]
+      ],
+      [
+       "So can we use 12 and 16 to compare? Circle True or False. Write why.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "2grthu"
+    }
+   },
+   "g3": {
+    "say": "We can compare by counting only when the cubes are the same size.",
+    "ask": "Is Noor right?",
+    "right": "False. The cubes are not the same size, so we cannot compare by counting. Noor's cubes are bigger.",
+    "mistake": "Agrees with Noor: thinks 16 cubes is always more than 12."
+   }
+  }
+ ]
+}

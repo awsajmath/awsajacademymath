@@ -431,16 +431,17 @@
  "warm-3": {
   "goal": "We find: 46 rounded to the nearest 10.",
   "steps": [
-   "46 is between 40 and 50.",
-   "Mark halfway: 45.",
-   "46 is after halfway.",
-   "46 is nearer 50 than 40.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 46 rounds to 50."
   ],
   "why": "46 is after halfway, 45, so it is nearer 50.",
   "say": [
-   "46 is between 40 and 50.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "46 rounds to 50."
   ],
   "answer": "46 rounds to 50."
@@ -469,5 +470,39 @@
    ]
   },
   "fill": ["50,000"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 100 less than 5,038 equal to 5,938?",
+  "steps": [
+   "Hundreds: 0. We cannot take 1 hundred.",
+   "Exchange 1 thousand for 10 hundreds.",
+   "Take 1 hundred: 9 hundreds are left. 4 thousands are left.",
+   "Khalid did not exchange the thousand.",
+   "So circle False. 100 less than 5,038 is 4,938."
+  ],
+  "why": "With 0 hundreds we exchange 1 thousand, so the thousands go down to 4.",
+  "say": [
+   "0 hundreds.",
+   "I exchange 1 thousand.",
+   "100 less is 4,938."
+  ],
+  "answer": "False. 100 less than 5,038 is 4,938."
+ },
+ "youdo-9": {
+  "goal": "We find: 1,000 more than 69,300. Circle it.",
+  "steps": [
+   "Thousands: 9 + 1 = 10 thousands.",
+   "Exchange 10 thousands for 1 ten thousand.",
+   "Now 7 ten thousands, 0 thousands, 3 hundreds.",
+   "Look at a) 69,400, b) 79,300, c) 70,300.",
+   "So circle c) 70,300."
+  ],
+  "why": "10 thousands make 1 ten thousand, so the ten thousands and thousands both change.",
+  "say": [
+   "10 thousands make 1 ten thousand.",
+   "I exchange.",
+   "1,000 more is 70,300."
+  ],
+  "answer": "1,000 more than 69,300 is 70,300. Circle c."
  }
 }

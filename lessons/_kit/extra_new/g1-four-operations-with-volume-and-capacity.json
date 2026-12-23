@@ -1,0 +1,558 @@
+{
+ "id": "G1_Four_operations_with_volume_and_capacity",
+ "module": "g1_four_operations_with_volume_and_capacity",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Rashid has 60&nbsp;mL of water. He adds 18&nbsp;mL of juice. He drinks 40&nbsp;mL. How much is left?\",\n work=frs(\"60 + 18 = {B} mL\", \"{B} − 40 = {B} mL\"), a=\"78 mL; 78 − 40 = 38 mL\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 78, &quot;parts&quot;: [40, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 78, &quot;parts&quot;: [40, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 90, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[78, 38, &quot;\\u221240&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 78, &quot;b&quot;: 40, &quot;op&quot;: &quot;-&quot;}]\"></div><h4>Introduce</h4><p>In this problem we do 2 steps.</p><h4>Teaching point</h4><p>First he adds: 60 + 18 = 78 mL. Then he drinks: 78 − 40 = 38 mL. A bar model shows both steps.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 60, 18 and 40.</li><li>Draw a Put together bar.</li><li>Step 1: 60 + 18 = 78.</li><li>Draw a Take away bar.</li><li>Step 2: 78 − 40 = 38.</li><li>Why? Point to 78 in both bars.</li></ol><h4>ELL access</h4><p>Students say: “*First* add. / *Then* take away. | 60 + 18 = [78] mL. / [78] − 40 = [38] mL.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 60 + 18 = 78 is written. Student does 78 − 40.</p><h4>Watch for</h4><p>Stopping at 78. Response: “Then what happens? He drinks 40 mL.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 78, &quot;parts&quot;: [60, 18], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 78, &quot;parts&quot;: [40, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour 60 mL and 18 mL into one jug.</li><li>Read the jug.</li><li>Pour 40 mL out.</li><li>Read what is left.</li></ol><h5>Visual</h5><ol><li>Draw a bar with parts 60 and 18.</li><li>Find the whole.</li><li>Under it draw a bar of the same whole: 40 and the part left.</li><li>Find the part left.</li></ol><h5>Teacher words</h5><p>“First put together. Then take away.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;70 + 15 = ___ mL.&quot;, &quot;choices&quot;: [84, 85, 86], &quot;answer&quot;: 85, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;___ \\u2212 50 = ... mL.&quot;, &quot;choices&quot;: [84, 85, 86], &quot;answer&quot;: 85, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;85 \\u2212 50 = ___ mL.&quot;, &quot;choices&quot;: [34, 35, 36], &quot;answer&quot;: 35, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 78, 78, 40 and 38 (or holds up the cards): 78 mL; 78 \\u2212 40 = 38 mL&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 78, &quot;parts&quot;: [40, &quot;?&quot;], &quot;unit&quot;: &quot;mL&quot;}, &quot;choices&quot;: [77, 78, 79], &quot;answer&quot;: 78, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much water Rashid has left.",
+    "steps": [
+     "Draw a bar model. First put 60 mL and 18 mL together.",
+     "60 + 18 = 78 mL.",
+     "Then take away 40 mL from the total: 78 − 40.",
+     "So 38 mL is left."
+    ],
+    "why": "He adds, so we add first; he drinks, so then we take away.",
+    "say": [
+     "First add.",
+     "60 + 18 = 78 mL.",
+     "Then take away.",
+     "78 − 40 = 38 mL."
+    ],
+    "answer": "60 + 18 = 78 mL; 78 − 40 = 38 mL. 38 mL is left.",
+    "keep": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60 mL",
+          "r"
+         ],
+         [
+          18,
+          "18 mL",
+          "b"
+         ]
+        ]
+       }
+      ]
+     },
+     0,
+     1,
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60 mL",
+          "r"
+         ],
+         [
+          18,
+          "18 mL",
+          "b"
+         ]
+        ],
+        "top": "78 mL"
+       },
+       {
+        "parts": [
+         [
+          40,
+          "40 mL",
+          "g",
+          "x"
+         ],
+         [
+          38,
+          "38 mL",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "seePics": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60 mL",
+          "r"
+         ],
+         [
+          18,
+          "18 mL",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          60,
+          "60 mL",
+          "r"
+         ],
+         [
+          18,
+          "18 mL",
+          "b"
+         ]
+        ],
+        "top": "78 mL"
+       },
+       {
+        "parts": [
+         [
+          40,
+          "40 mL",
+          "g",
+          "x"
+         ],
+         [
+          38,
+          "?",
+          "y",
+          "d"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "78 mL − 40 mL = ? mL"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Do one step at a time.",
+    "ask": "What is 60 + 18?",
+    "right": "78 mL; 78 − 40 = 38 mL",
+    "mistake": "Stops at 78 mL and forgets he drinks 40 mL."
+   },
+   "materials": "1 measuring jug per group"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"50&nbsp;mL of juice is shared equally into 2 cups. How much is in each cup? Circle it.\",\n work=mc([\"100 mL\", \"25 mL\", \"48 mL\"]), a=\"b) 25 mL (50 ÷ 2)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;total&quot;: 50}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 50, &quot;color&quot;: &quot;yellow&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;groups&quot;: 2, &quot;each&quot;: &quot;?&quot;, &quot;total&quot;: 50}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 50, &quot;color&quot;: &quot;yellow&quot;}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 50, &quot;groups&quot;: 2, &quot;mode&quot;: &quot;share&quot;, &quot;answer&quot;: 25}]\"></div><h4>Introduce</h4><p>In this problem we share equally.</p><h4>Teaching point</h4><p>Share 50 mL into 2 equal parts: 25 mL each. 25 + 25 = 50 checks it.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 50 and 2.</li><li>Draw an Equal groups bar.</li><li>Write 50 ÷ 2 = ?</li><li>Solve: 50 ÷ 2 = 25.</li><li>Check: 25 × 2 = 50.</li><li>Why? Point to one group.</li></ol><div class=\"wpbar\"><svg viewBox=\"0 0 300 84\" width=\"300\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"8\" width=\"288\" height=\"30\" fill=\"#fff1c9\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"150.0\" y=\"28.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#111\">30</text><rect x=\"6.0\" y=\"46\" width=\"144.0\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"78.0\" y=\"66.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#c0392b\">?</text><rect x=\"150.0\" y=\"46\" width=\"144.0\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"222.0\" y=\"66.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#c0392b\">?</text></svg></div><h4>ELL access</h4><p>Students say: “*Share equally* / means divide. | 50 ÷ 2 = [25]. / I circle [25] mL.”</p><h4>Tier 2-3 access</h4><p>Smaller: share 10 mL into 2 cups first (5 each). Then 50 mL.</p><h4>Watch for</h4><p>Circling 100 mL (doubling). Response: “Each cup gets less than the whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 25, &quot;total&quot;: 50}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 50, &quot;parts&quot;: [25, 25], &quot;unit&quot;: &quot;mL&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour 50 mL of water into 2 cups, a little at a time, until they match.</li><li>Read each cup.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 50 in 2 equal parts.</li><li>Write the same number in each part to make 50.</li></ol><h5>Teacher words</h5><p>“Share equally: each cup gets the same. Each part is less than the whole.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right one.&quot;, &quot;choices&quot;: [&quot;100 mL&quot;, &quot;25 mL&quot;, &quot;48 mL&quot;], &quot;answer&quot;: &quot;25 mL&quot;, &quot;correct_when&quot;: &quot;Points to or taps 25 mL: b) 25 mL (50 \\u00f7 2)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 50, &quot;color&quot;: &quot;yellow&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much juice is in each cup.",
+    "steps": [
+     "Share 50 mL of juice equally into 2 cups.",
+     "50 is 5 tens. Give each cup 2 tens.",
+     "1 ten is left. Exchange it for 10 ones. Give each cup 5 ones.",
+     "So each cup has 25 mL. Circle b) 25 mL."
+    ],
+    "why": "2 equal parts of 25 make 50: 25 + 25 = 50.",
+    "say": [
+     "Share 50 into 2 cups.",
+     "20 and 5 in each.",
+     "50 ÷ 2 = 25."
+    ],
+    "answer": "Each cup has b) 25 mL.",
+    "ask": "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it. // {a) 100 mL|*b) 25 mL|c) 48 mL}",
+    "pic": {
+     "fp": "rn8q8x",
+     "first": true,
+     "make": [
+      [
+       "Build 50 with 5 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "lab": "50"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Share the tens into 2 cups. 1 ten is left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           2,
+           0,
+           {
+            "lab": "cup 1"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           0,
+           {
+            "lab": "cup 2"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "left"
+           }
+          ],
+          {
+           "gap": 80
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange the last ten for 10 ones. Share them too.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           2,
+           0,
+           {
+            "lab": "cup 1"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           0,
+           {
+            "lab": "cup 2"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           10,
+           {
+            "lab": "10 ones"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 50 mL.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              50,
+              "50 mL",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut it into 2 equal parts. Each part is 1 cup.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              25,
+              "?",
+              "b"
+             ],
+             [
+              25,
+              "?",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "50 mL"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "50 is 5 tens. How many tens for each cup? Is any left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              25,
+              "?",
+              "b"
+             ],
+             [
+              25,
+              "?",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "50 mL"
+          }
+         ],
+         [
+          "b10",
+          0,
+          5,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "So how much is in each cup? Circle a, b or c.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "",
+            [
+             [
+              25,
+              "?",
+              "b"
+             ],
+             [
+              25,
+              "?",
+              "b"
+             ]
+            ]
+           ]
+          ],
+          {
+           "top": "50 mL"
+          }
+         ],
+         [
+          "opt",
+          [
+           "a) 100 mL",
+           "b) 25 mL",
+           "c) 48 mL"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             25,
+             "?",
+             "b"
+            ],
+            [
+             25,
+             "?",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "50 mL"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "lab": "cup 1"
+          }
+         ],
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "lab": "cup 2"
+          }
+         ],
+         [
+          "b10",
+          0,
+          1,
+          0,
+          {
+           "lab": "left"
+          }
+         ],
+         {
+          "gap": 80
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          2,
+          5,
+          {
+           "lab": "cup 1"
+          }
+         ],
+         [
+          "b10",
+          0,
+          2,
+          5,
+          {
+           "lab": "cup 2"
+          }
+         ],
+         {
+          "gap": 90
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "",
+           [
+            [
+             25,
+             "25 mL",
+             "b"
+            ],
+            [
+             25,
+             "25 mL",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "top": "50 mL"
+         }
+        ],
+        [
+         "opt",
+         [
+          "a) 100 mL",
+          "b) 25 mL",
+          "c) 48 mL"
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Share equally means divide.",
+    "ask": "What is 50 ÷ 2?",
+    "right": "b) 25 mL (50 ÷ 2)",
+    "mistake": "Circles 100 mL, doubling."
+   },
+   "materials": "2 cups, 1 measuring jug per group"
+  }
+ ]
+}

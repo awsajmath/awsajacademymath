@@ -1,0 +1,825 @@
+{
+ "id": "K_Addition_problems",
+ "module": "k_addition_problems",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(wide=True, prompt=\"Dana needs 8 shells. Dana has 3, then gets 2. How many more?\",\n             svg=nline(start=3, jumps=[(2, RED)], circles=(3, 8)),\n             work=f'<p class=\"frame\">3 + 2 = {SBOX}</p><p class=\"frame\">5 + {SBOX} = 8</p>', a=\"3 + 2 = 5. 5 + 3 = 8. Dana needs 3 more shells\",\n             notes=\"FIRST: 3 + 2 = 5 (the red jumps). ASK: 'Dana needs 8. Dana has 5. How many more jumps to 8?' \"\n                   \"Students draw the jumps: 6, 7, 8. 3 more. Write 5 + 3 = 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[3, 5, &quot;+ 2&quot;], [5, 8, &quot;?&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find how many more Dana needs.</p><h4>Teaching point</h4><p>How many more: add on to reach the number needed.</p><h4>How to do it</h4><ol><li>3 + 2 = 5.</li><li>Start at 5.</li><li>Jump to 8.</li><li>Count the jumps.</li></ol><h4>Teacher words</h4><p>“Dana has 5. Dana needs 8. How many more jumps?”</p><h4>Students say</h4><p>“How many more to make 8? 5 and 3 make 8. Dana needs 3 more.”</p><h4>ELL access</h4><p>Students say: “How many *more* / to make 8? | 5 and [3] / make 8. / Dana needs [3] more.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3 + 2 = 5 is written. Student counts on from 5 to 8.</p><h4>Watch for</h4><p>Answering 8 (the target) or 5 (what Dana has). Say: “How many jumps from 5 to 8?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [3, 8], &quot;jumps&quot;: [[3, 5, &quot;+ 2&quot;], [5, 8, &quot;?&quot;]]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 8, &quot;layout&quot;: &quot;frame&quot;, &quot;parts&quot;: [5, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 3 cubes.</li><li>Add 2 more cubes.</li><li>Add cubes until there are 8.</li><li>Count the cubes you added last.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Point to the circled 3 and the circled 8.</li><li>Follow the 2 red jumps.</li><li>Jump a finger on to 8.</li><li>Count the new jumps.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [3, 8], &quot;jumps&quot;: [[3, 4, &quot;&quot;], [4, 5, &quot;&quot;]]}]\"></div><h5>Teacher words</h5><p>“Dana has 5. Dana needs 8. 3 more jumps: 3 more shells.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[3, 5, &quot;+ 2&quot;], [5, 8, &quot;?&quot;]]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 3 + 2 = 5. 5 + 3 = 8. Dana needs 3 more shells&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[3, 5, &quot;+ 2&quot;], [5, 8, &quot;?&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many more shells Dana needs.",
+    "steps": [
+     "Dana has 3, then gets 2: 3 + 2 = 5.",
+     "Dana needs 8.",
+     "Start at 5. Jump to 8. Count the jumps.",
+     "So Dana needs 3 more shells."
+    ],
+    "why": "How many more means add on until you reach 8.",
+    "say": [
+     "3 add 2 is 5.",
+     "Start at 5. Jump to 8."
+    ],
+    "answer": "Dana needs 3 more shells. 5 + 3 = 8.",
+    "pic": {
+     "fp": "1g51o9o",
+     "make": [
+      [
+       "Put 3 red counters for Dana's shells.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 2 more. How many now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ],
+            [
+             2,
+             "b"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "eq",
+           "[?]",
+           36
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now there are 5.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ],
+            [
+             2,
+             "b"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "eq",
+           "[5]",
+           36
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Dana needs 8. Add 1 at a time. Stop at 8.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            2,
+            "b"
+           ],
+           [
+            1,
+            "g"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "6, ..."
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count only the green counters. How many did you add?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ],
+            [
+             2,
+             "b"
+            ],
+            [
+             1,
+             "g"
+            ]
+           ],
+           {
+            "per": 11,
+            "lab": "6, ..."
+           }
+          ],
+          [
+           "eq",
+           "[?]",
+           36
+          ]
+         ],
+         [
+          "eq",
+          "5 + [?] = 8",
+          44
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to 3 and 8 on the line.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ]
+       }
+      ],
+      [
+       "Point to 3. This is the start.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ],
+        "marks": [
+         [
+          "dot",
+          160,
+          80,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 2. Where do you land?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ],
+        "marks": [
+         [
+          "dot",
+          160,
+          80,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "You land on 5.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ],
+        "marks": [
+         [
+          "dot",
+          252,
+          80,
+          "b"
+         ],
+         [
+          "ring",
+          232,
+          92,
+          40,
+          41
+         ]
+        ]
+       }
+      ],
+      [
+       "Look from 5 to 8. How many more jumps?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ],
+        "marks": [
+         [
+          "ring",
+          232,
+          92,
+          40,
+          41
+         ],
+         [
+          "path",
+          "M255,60 V50 H387 V60",
+          "b"
+         ],
+         [
+          "t",
+          321,
+          24,
+          "?",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many more in the box.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -12,
+          504,
+          156
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "5 + [?] = 8",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -12,
+        504,
+        156
+       ],
+       "marks": [
+        [
+         "dot",
+         252,
+         80,
+         "b"
+        ],
+        [
+         "ring",
+         232,
+         92,
+         40,
+         41
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -12,
+        504,
+        156
+       ],
+       "marks": [
+        [
+         "ring",
+         232,
+         92,
+         40,
+         41
+        ],
+        [
+         "ring",
+         370,
+         92,
+         40,
+         41
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -12,
+        504,
+        156
+       ],
+       "marks": [
+        [
+         "ring",
+         232,
+         92,
+         40,
+         41
+        ],
+        [
+         "path",
+         "M255,60 V50 H387 V60",
+         "b"
+        ],
+        [
+         "t",
+         321,
+         24,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -12,
+         504,
+         156
+        ],
+        "marks": [
+         [
+          "path",
+          "M255,66 Q275,22 295,66 M283,57 L295,66 L296,51",
+          "b"
+         ],
+         [
+          "path",
+          "M301,66 Q321,22 341,66 M329,57 L341,66 L342,51",
+          "b"
+         ],
+         [
+          "path",
+          "M347,66 Q367,22 387,66 M375,57 L387,66 L388,51",
+          "b"
+         ],
+         [
+          "t",
+          275,
+          26,
+          "1",
+          "b",
+          24
+         ],
+         [
+          "t",
+          321,
+          26,
+          "2",
+          "b",
+          24
+         ],
+         [
+          "t",
+          367,
+          26,
+          "3",
+          "b",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "5 + {b:3} = 8",
+          44
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Dana needs 8 shells. Dana has 3, then gets 2. How many more? // 3 + 2 = [5] // 5 + [3] = 8"
+   },
+   "g3": {
+    "say": "Let's find how many more Dana needs.",
+    "ask": "How many more?",
+    "right": "3 + 2 = 5. 5 + 3 = 8. Dana needs 3 more shells",
+    "mistake": "Answers 8 (the target) or 5 (what Dana has)."
+   },
+   "materials": "8 linking cubes"
+  },
+  {
+   "for": "wedo-1",
+   "k": 5,
+   "item": "dict(wide=True, prompt=\"Ali has 4 red cars and 1 yellow car. Sara has 5 blue cars. How many in total?\",\n             svg=labels_only(tf3(4, 1, 5, cell=40)),\n             work=f'<p class=\"frame\">4 + 1 = {SBOX}</p><p class=\"frame\">{SBOX} + 5 = {SBOX}</p>', a=\"4 + 1 = 5. Then 5 + 5 = 10. 10 cars\",\n             notes=\"2 STEPS. ASK: 'How many does Ali have?' 4 + 1 = 5. 'Now add Sara's cars.' 5 + 5 = 10. \"\n                   \"Point to the red, yellow and blue counters. If a student stops at 5: 'That was one part. Now add the next part.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we add in 2 steps.</p><h4>Teaching point</h4><p>Two steps: add 2 parts, then add the next part.</p><h4>How to do it</h4><ol><li>Ali's cars: 4 + 1 = 5.</li><li>Add Sara's: 5 + 5 = 10.</li></ol><h4>Teacher words</h4><p>“How many does Ali have? Now add Sara's cars.”</p><h4>Students say</h4><p>“I add 2 parts, then the next part. 4 + 1 = 5. 5 + 5 = 10. 10 cars.”</p><h4>ELL access</h4><p>Students say: “I add *2 parts*, / then the next part. | 4 + 1 = [5]. / [5] + 5 = [10]. / [10] cars.” Point and name each color: red, yellow, blue. Students repeat.</p><h4>Tier 2-3 access</h4><p>Fewer: do step 1 only (4 + 1 = 5). Then give 5 + 5.</p><h4>Watch for</h4><p>Stops at the first sum (5). Say: “That was one part. Now add the next part.”</p><h4>If stuck</h4><p>Do the first step on its own first, then come back.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [5, 5], &quot;whole&quot;: &quot;?&quot;, &quot;answer&quot;: 10, &quot;unit&quot;: &quot;cars&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 4 red counters and 1 yellow counter for Ali.</li><li>Count Ali's counters.</li><li>Add 5 blue counters for Sara.</li><li>Count on from Ali's number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;count&quot;: 4, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Look at Ali's counters and Sara's counters on the ten frame.</li><li>Count Ali's counters first.</li><li>Count on Sara's 5.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;ball&quot;, &quot;color&quot;: &quot;red&quot;, &quot;n&quot;: 4}, {&quot;kind&quot;: &quot;ball&quot;, &quot;color&quot;: &quot;yellow&quot;, &quot;n&quot;: 1}, {&quot;kind&quot;: &quot;ball&quot;, &quot;color&quot;: &quot;blue&quot;, &quot;n&quot;: 5}]}]\"></div><h5>Teacher words</h5><p>“First find Ali's cars: 5. Then add Sara's: 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 10, &quot;layout&quot;: &quot;frame&quot;}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;correct_when&quot;: &quot;Shows 10 (fingers or the 10 card): 4 + 1 = 5. Then 5 + 5 = 10. 10 cars&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many cars in total.",
+    "steps": [
+     "Ali has 4 red and 1 yellow: 4 + 1 = 5.",
+     "Sara has 5 blue.",
+     "Start at 5. Count on 5.",
+     "So 5 + 5 = 10. There are 10 cars in total."
+    ],
+    "why": "First we add Ali's 2 parts. Then we add Sara's part.",
+    "say": [
+     "4 add 1 is 5.",
+     "5 add 5 is 10.",
+     "10 cars in total."
+    ],
+    "answer": "4 + 1 = 5. Then 5 + 5 = 10. There are 10 cars.",
+    "pic": {
+     "fp": "lejamg",
+     "make": [
+      [
+       "Put 4 red counters and 1 yellow counter for Ali.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 5 blue counters for Sara.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            5,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count Ali's counters. Then count on Sara's.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            4,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ],
+           [
+            5,
+            "b"
+           ]
+          ],
+          {
+           "lab": "?",
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to each color.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         216,
+         96
+        ]
+       }
+      ],
+      [
+       "Look at the top row. Count Ali's cars.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         216,
+         96
+        ],
+        "marks": [
+         [
+          "path",
+          "M4,4 H204 V44 H4 Z",
+          "b"
+         ],
+         [
+          "t",
+          24,
+          24,
+          "1",
+          "w",
+          24
+         ],
+         [
+          "t",
+          64,
+          24,
+          "2",
+          "w",
+          24
+         ],
+         [
+          "t",
+          104,
+          24,
+          "3",
+          "w",
+          24
+         ],
+         [
+          "t",
+          144,
+          24,
+          "4",
+          "w",
+          24
+         ],
+         [
+          "t",
+          184,
+          24,
+          "5",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the blue row. Count Sara's cars.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         216,
+         96
+        ],
+        "marks": [
+         [
+          "path",
+          "M4,44 H204 V84 H4 Z",
+          "b"
+         ],
+         [
+          "t",
+          24,
+          64,
+          "1",
+          "w",
+          24
+         ],
+         [
+          "t",
+          64,
+          64,
+          "2",
+          "w",
+          24
+         ],
+         [
+          "t",
+          104,
+          64,
+          "3",
+          "w",
+          24
+         ],
+         [
+          "t",
+          144,
+          64,
+          "4",
+          "w",
+          24
+         ],
+         [
+          "t",
+          184,
+          64,
+          "5",
+          "w",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at Ali's 5. Count on 5.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         216,
+         96
+        ],
+        "marks": [
+         [
+          "t",
+          184,
+          24,
+          "5",
+          "k",
+          24
+         ],
+         [
+          "t",
+          24,
+          64,
+          "6",
+          "w",
+          24
+         ],
+         [
+          "t",
+          64,
+          64,
+          "7",
+          "w",
+          24
+         ],
+         [
+          "t",
+          104,
+          64,
+          "8",
+          "w",
+          24
+         ],
+         [
+          "t",
+          144,
+          64,
+          "9",
+          "w",
+          24
+         ],
+         [
+          "t",
+          184,
+          64,
+          "?",
+          "w",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the 2 number sentences.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          216,
+          96
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "4 + 1 = [?]",
+           44
+          ],
+          [
+           "eq",
+           "[?] + 5 = [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's add in 2 steps.",
+    "ask": "How many in total?",
+    "right": "4 + 1 = 5. Then 5 + 5 = 10. 10 cars",
+    "mistake": "Stops at the first sum (5)."
+   },
+   "materials": "10 counters"
+  }
+ ]
+}

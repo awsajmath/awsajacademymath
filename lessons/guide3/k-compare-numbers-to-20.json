@@ -26,5 +26,5 @@
   {"n": 24, "say": "Let's find the greatest number.", "ask": "Which number is the greatest?", "look_for": {"right": "twenty (20)", "mistake": "Circles fifteen (longest word)."}},
   {"n": 25, "say": "Let's write numbers that make it true.", "ask": "What number is less than 17?", "look_for": {"right": "Less than 17, like 15. Less than 13, like 10.", "mistake": "Writes 18: thinks the blank must be the bigger number."}},
   {"n": 26, "say": "Let's check Nasser's idea about 8 and 14.", "ask": "Is Nasser right?", "look_for": {"right": "No. 14 is greater than 8.", "mistake": "Says yes: compares 8 and 4, not 8 and 14."}},
-  {"n": 27, "say": "Let's find a number between 12 and 17.", "ask": "How many candies are in jar B?", "look_for": {"right": "13, 14, 15 or 16 (any one)", "mistake": "Writes 17: misses that B has fewer than C."}}
+  {"n": 27, "say": "Let's find a number between 13 and 18.", "ask": "How many candies are in jar B?", "look_for": {"right": "14, 15, 16 or 17 (any one)", "mistake": "Writes 18: misses that B has fewer than C."}}
  ]}

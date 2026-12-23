@@ -463,5 +463,43 @@
    ]
   },
   "fill": ["30", "30", "30"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many shells Khalid has now.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 65 and 23.",
+   "Draw a Take away bar. The whole is 65. 23 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 65 − 23.",
+   "Take away the ones. Then take away the tens.",
+   "So 65 − 23 = 42. Khalid has 42 shells now."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 23 + 42 = 65.",
+  "say": [
+   "A part is missing.",
+   "65 − 23 = 42.",
+   "Khalid has 42 shells now."
+  ],
+  "answer": "65 − 23 = 42. Khalid has 42 shells.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [42, "42", "g"]], "top": "65"}]}, {"k": "eq", "rows": ["65 − 23 = 42"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Khalid has now.", "k", 26]}, {"k": "story", "nums": ["65", "23"], "q": "Find how many shells Khalid has now."}, {"k": "bar", "rows": [{"parts": [[23, "23", "r"], [42, "?", "o", "d"]], "top": "65"}]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [42, "?", "o", "d"]], "top": "65"}]}, {"k": "eq", "rows": ["65 − 23 = ?"]}], {"k": "col", "op": "−", "rows": ["65", "23"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[23, "23", "r"], [42, "?", "o", "d"]], "top": "65"}]}, {"k": "eq", "rows": ["65 − 23 = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: the missing part, 86 − 35 = ?",
+  "steps": [
+   "86 is the whole. 35 is a part. Subtract.",
+   "Write 86 and 35 in a place value chart, ones under ones.",
+   "Ones: 6 − 5 = 1.",
+   "Tens: 8 − 3 = 5. That is 50.",
+   "So 86 − 35 = 51."
+  ],
+  "why": "We take ones from ones and tens from tens, so each place is right.",
+  "say": [
+   "A part is missing.",
+   "6 − 5 = 1.",
+   "8 − 3 = 5 tens.",
+   "86 − 35 = 51."
+  ],
+  "answer": "86 − 35 = 51."
  }
 }

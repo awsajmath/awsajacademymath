@@ -1,5 +1,5 @@
 """Helpers for the yb42 G5 W19 lessons (decimal and fraction equivalents, fractions as division, use scale factors).
-Not a lesson (leading underscore). Big, plain pictures: short division (bus stop) on squared paper with decimal
+Not a lesson (leading underscore). Big, plain pictures: short division on squared paper with decimal
 points and exchanged digits, pizzas (circles) shared into equal slices, shapes on squared paper with room to draw an
 enlargement, ratio tables (original × scale factor = new), labeled rectangles in cm.
 Every picture uses svg._svg; fractions in pictures are drawn stacked (defs._yb37.sfrac), never a/b."""
@@ -15,7 +15,7 @@ SHAPE2 = "#ffd98a"
 
 # ---------------------------------------------------------------- short division
 def sdiv(divisor, dividend, quot=None, ex=None, cell=54, fs=34, boxes=False):
-    """short division (bus stop) on squared paper. dividend: a string like "3.00" (the point gets no cell of its own:
+    """short division on squared paper. dividend: a string like "3.00" (the point gets no cell of its own:
     it sits on the line between two digits). quot: the answer string written above, aligned digit for digit
     (same length as dividend, may have spaces); None = empty. ex: {digit index: "2"} small exchanged digit in front
     of that dividend digit. boxes: empty answer boxes over every digit."""

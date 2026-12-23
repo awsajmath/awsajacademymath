@@ -564,5 +564,23 @@
     [{"k": "own", "marks": [], "crop": [-4, -4, 442, 112]}, {"k": "gk", "p": [["eq", "4 ÷ 4 = {b:1}", 38], ["eq", "Each plate: {b:1}", 38]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We decide: which number do the packs show?",
+  "steps": [
+   "2 packs of 10: 2 tens.",
+   "There are no loose pencils: 0 ones.",
+   "Write 2 for the tens, then 0 for the ones.",
+   "So circle b) 20."
+  ],
+  "why": "2 tens and 0 ones is 20. The 0 keeps the 2 in the tens place.",
+  "say": [
+   "2 packs: 2 tens.",
+   "No loose pencils: 0 ones.",
+   "Circle 20."
+  ],
+  "answer": "Circle b) 20.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "1d0zvfu", "make": [["Take 1 ten rod for each pack.", {"k": "gk", "p": [["b10", 0, 2, 0]]}], ["Count in tens: 10 ... What comes next?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "?"}], {"gap": 50}]]}], ["Look for single cubes. How many ones?", {"k": "gk", "p": [["b10", 0, 2, 0], ["pv", ["Tens", "Ones"], [["2", "?"]]]]}]], "see": [["Look at the packs. Each pack is 1 ten.", {"k": "own", "h": 220}], ["Count the packs. How many tens?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", ""]]]]}]], ["There are 2 tens. Write 2 under Tens.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", ""]]]]}]], ["Look for loose pencils. How many ones?", [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]]]}]], ["So write the ones. Then circle the number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "?"]]], ["opt", ["a) 200", "b) 20", "c) 2"]]]}]]], "first": true, "write": [[{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", ""]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]]]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["2", "0"]]], ["opt", ["a) 200", ["b) 20", "now"], "c) 2"]]]}]]}
  }
 }

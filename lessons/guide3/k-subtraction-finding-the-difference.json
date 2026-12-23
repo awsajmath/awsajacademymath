@@ -22,6 +22,6 @@
   {"n": 20, "say": "Tariq has 12 crayons and Majid has 15.", "ask": "What is the difference between 15 and 12?", "look_for": {"right": "3", "mistake": "Writes 27: adds 12 and 15."}},
   {"n": 21, "say": "Hamad has 4 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "8. 12 − 4 = 8.", "mistake": "Writes 16: adds 4 because it says more."}},
   {"n": 22, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 8 − 3 = 5.", "mistake": "Circles False: adds 8 and 3 and gets 11."}},
-  {"n": 23, "say": "Hamad has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
+  {"n": 23, "say": "Aisha has 3 more than Yousef.", "ask": "How many balls does Yousef have?", "look_for": {"right": "6. 9 − 3 = 6.", "mistake": "Writes 12: adds 3 because it says more."}},
   {"n": 24, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "False. The difference is 4.", "mistake": "Circles True: adds 6 and 10."}}
  ]}

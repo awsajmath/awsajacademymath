@@ -407,16 +407,17 @@
  "warm-2": {
   "goal": "We find: 460 rounded to the nearest 100.",
   "steps": [
-   "460 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "460 is after halfway.",
-   "460 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 460 rounds to 500."
   ],
   "why": "460 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "460 is between 400 and 500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "460 rounds to 500."
   ],
   "answer": "460 rounds to 500."
@@ -437,5 +438,37 @@
    "5/8 is greater than 3/8."
   ],
   "answer": "5/8 (circle 5/8)."
+ },
+ "youdo-8": {
+  "goal": "We decide: where 4,000 and 9,000 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 10,000.",
+   "10,000 ÷ 10 = 1,000. Each interval is 1,000.",
+   "Count on in 1,000s from 0 to 4,000: 4 intervals.",
+   "Count on in 1,000s from 0 to 9,000: 9 intervals.",
+   "So draw arrows on the 4th and 9th marks after 0."
+  ],
+  "why": "Each interval is 1,000, so 4,000 is 4 intervals after 0.",
+  "say": [
+   "Each interval is 1,000.",
+   "Count on from 0.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw arrows on the 4th and 9th marks after 0."
+ },
+ "youdo-9": {
+  "goal": "We find: the midpoint of 7,000 and 8,000.",
+  "steps": [
+   "The difference is 8,000 − 7,000 = 1,000.",
+   "Half of 1,000 is 1,000 ÷ 2 = 500.",
+   "So the midpoint is 7,000 + 500 = 7,500."
+  ],
+  "why": "The midpoint is half the difference past the start.",
+  "say": [
+   "The midpoint is halfway.",
+   "Half of 1,000 is 500."
+  ],
+  "answer": "The midpoint is 7,000 + 500 = 7,500.",
+  "ask": "What is the midpoint of 7,000 and 8,000? // 1,000 ÷ 2 = [500] , The midpoint is [7,500]"
  }
 }

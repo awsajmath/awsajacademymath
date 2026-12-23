@@ -140,9 +140,9 @@ for p, g in zip(L["ido"], [
         watch="Saying “next to”. Response: “There is a cone on this side and on this side. Teddy is in the middle: between.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(point="In means inside: the box is all round teddy.", say="“Where is teddy? Is teddy inside? How do you know?”", student="“Teddy is in the box.”",
+    _gd(point="In means inside: the box is all around teddy.", say="“Where is teddy? Is teddy inside? How do you know?”", student="“Teddy is in the box.”",
         ell="Cupped hands for in.", tier2="The child puts a real teddy in a real box.",
-        watch="Saying “Teddy is box.” Response: “The box is all round teddy. Teddy is in the box. Say it with me.”"),
+        watch="Saying “Teddy is box.” Response: “The box is all around teddy. Teddy is in the box. Say it with me.”"),
     _gd(point="Behind means at the back, so we may only see part of it: we see teddy's head over the bush.", say="“We can only see teddy's head. Why? Where is teddy?”", student="“Teddy is behind the bush.”",
         ell="Stand behind a chair and say “behind”.", tier2="Play the hide game with a real teddy behind a chair.",
         watch="Saying “in the bush”. Response: “Is teddy inside the bush? Teddy is at the back. Behind.”"),
@@ -234,7 +234,7 @@ _add26s(L, {
     "wedo": [
         ("In this problem teddy is in the box.", ["Point to the box.", "Is teddy inside?", "Say: “Teddy is in the box.”"],
          [POS()], _S(["Put a real teddy inside a real box.", "Cup your hands: in."], ["Trace the box around teddy with a finger."],
-                     "“The box is all round teddy: in.”", [POS()])),
+                     "“The box is all around teddy: in.”", [POS()])),
         ("In this problem we find teddy behind the bush.", ["Look: we see only teddy's head.", "Teddy is at the back.", "Say: “Teddy is behind the bush.”"],
          [POS()], _S(["Hide a real teddy behind a chair.", "Find it. Say: “Teddy is behind the chair.”"], ["Point to the bush, then to teddy's head.", "Teddy is at the back, part hidden."],
                      "“Behind means at the back. We see only part of it.”", [POS()])),

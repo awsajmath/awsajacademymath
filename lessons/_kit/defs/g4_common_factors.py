@@ -163,7 +163,7 @@ for p, g in zip(L["wedo"], [
         watch="Choosing 5. Response: “Does 28 ÷ 5 have a remainder?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
-    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 7.",
+    _gd(point="A common factor must divide both numbers, so it is in both lists: 1 and 3.",
         steps="1. Factors of 6: 1, 2, 3, 6. 2. Factors of 15: 1, 3, 5, 15. 3. Ring 1 and 3.",
         tell="“Ring numbers in both lists.”", ell="Frame: “___ is a common factor of 6 and 15.”",
         tier2="Factor bug template.", watch="Ringing 5. Response: “Is 5 a factor of 6?”"),
@@ -281,7 +281,7 @@ def _cf(a, b, common, extra=None):
     """support card for a common-factor problem with numbers a and b."""
     return _S([f"Take {a} counters. Make every array you can (1 row, 2 rows, 3 rows ...). Each row count that works is a factor.",
                f"Do the same with {b} counters.", f"Put a cube on each number that worked for both: {common}."],
-              [f"Draw 2 lists in 2 colors: factors of {a}, factors of {b}.", "Draw a ring round each number in both lists."],
+              [f"Draw 2 lists in 2 colors: factors of {a}, factors of {b}.", "Draw a ring around each number in both lists."],
               f"“A common factor makes equal rows for {a} AND for {b}.”", [AR(1, a), MC(b if b <= 12 else a if a <= 12 else 12)], extra)
 
 

@@ -1,0 +1,455 @@
+{
+ "id": "G2_Estimate_answers",
+ "module": "g2_estimate_answers",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Class 3A has 22 children. Class 3B has 21 children. A bus has 40 seats. Can both classes go on the bus?\", work=eq(\"Estimate: {S} + {S} = {S}\") + eqn(\"Exact: 22 + 21 = {B}\") + frame(pick(\"Yes\", \"No\")),\n a=\"20 + 20 = 40, too close to tell · Exact: 43 · No, 43 is more than 40\",\n notes=\"SAY: 'About 20 + 20 = 40. So it fits?' Pause. 'The estimate is very close to 40. Work it out exactly.' 22 + 21 = 43. 'No: 3 children have no seat.' ASK: 'When is an estimate not enough?' (when it is close to the limit).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 22, &quot;b&quot;: 21}]\"></div><h4>Introduce</h4><p>In this problem 2 classes want to go on 1 bus.</p><h4>Teaching point</h4><p>When an estimate is not enough.</p><h4>How to do it</h4><ol><li>Estimate: 20 + 20 = 40.</li><li>Too close to 40 to tell.</li><li>Exact: 22 + 21 = 43.</li><li>43 is more than 40: No.</li></ol><h4>Teacher words</h4><p>“About 40. The bus has 40 seats. Too close to tell!”</p><h4>Students say</h4><p>“40 is too close to tell. I work it out exactly. 20 + 20 = 40. 22 + 21 = 43. 43 is more than 40: No.”</p><h4>ELL access</h4><p>Students say: “40 is *too close* to tell. / I work it out exactly. | 20 + 20 = [40]. / 22 + 21 = [43]. / 43 is more than 40: [No].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 22 + 21 = 43 is written. Ask, is 43 more than 40?</p><h4>Watch for</h4><p>“Yes” from the estimate. Response: “The estimate is right at 40. Work it out exactly.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;children&quot;, &quot;value&quot;: 43}, {&quot;label&quot;: &quot;seats&quot;, &quot;value&quot;: 40}], &quot;diff&quot;: &quot;?&quot;, &quot;answer&quot;: 3}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 22, &quot;b&quot;: 21}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 22 and 21 with ten rods and cubes.</li><li>Put 4 ten rods next to them: 40.</li><li>Count all the rods and cubes in 22 and 21.</li><li>Compare it with 40.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 22, &quot;b&quot;: 21, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Round 22 and 21 to the closest ten.</li><li>Draw a bar with parts 22 and 21.</li><li>Find the total of the 2 parts.</li><li>Compare the total with 40.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [22, 21], &quot;whole&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“The estimate is 40, right at the limit. Work it out exactly.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;step&quot;: 10, &quot;labels&quot;: [20, 22, 42, 43, 50], &quot;jumps&quot;: [[22, 42, &quot;+20&quot;], [42, 43, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 22, &quot;b&quot;: 21}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 22}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 22 + 21 with your number cards.&quot;, &quot;choices&quot;: [42, 43, 44], &quot;answer&quot;: 43, &quot;correct_when&quot;: &quot;Shows 43 (the number cards): 20 + 20 = 40, too close to tell \\u00b7 Exact: 43 \\u00b7 No, 43 is more than 40&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 50, &quot;step&quot;: 10, &quot;labels&quot;: [20, 22, 42, 43, 50], &quot;jumps&quot;: [[22, 42, &quot;+20&quot;], [42, 43, &quot;+1&quot;]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: can 22 and 21 children go on a bus with 40 seats?",
+    "steps": [
+     "Estimate: 22 is close to 20 and 21 is close to 20. 20 + 20 = 40.",
+     "40 is too close to tell. Work it out exactly.",
+     "Exact: 22 + 21 = 43.",
+     "43 is more than 40.",
+     "So circle No. Both classes cannot go."
+    ],
+    "why": "There are 43 children but only 40 seats.",
+    "say": [
+     "Exactly 43 children.",
+     "43 is more than 40."
+    ],
+    "answer": "No. 43 is more than 40.",
+    "mid": {
+     "1": [
+      "40"
+     ],
+     "3": [
+      "43"
+     ]
+    },
+    "ask": "Class 3A has 22 children. Class 3B has 21 children. A bus has 40 seats. Can both classes go on the bus? {Yes|*No} // Estimate: [20] + [20] = [40]. Exact: 22 + 21 = [43]",
+    "pic": {
+     "fp": "pj3s06",
+     "first": true,
+     "make": [
+      [
+       "Build 22 and 21 with rods and cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           2,
+           2,
+           {
+            "lab": "3A: 22"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           1,
+           {
+            "lab": "3B: 21"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 4 rods below them for the 40 seats.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           2,
+           2,
+           {
+            "lab": "3A: 22"
+           }
+          ],
+          [
+           "b10",
+           0,
+           2,
+           1,
+           {
+            "lab": "3B: 21"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "b10",
+          0,
+          4,
+          0,
+          {
+           "lab": "40 seats"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the children together. Match them with the seats. Does each child have a seat?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          4,
+          3,
+          {
+           "lab": "? children"
+          }
+         ],
+         [
+          "b10",
+          0,
+          4,
+          0,
+          {
+           "lab": "40 seats"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "22 is close to 20. 21 is close to 20. 20 + 20 = ?",
+       [
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 30,
+         "step": 1,
+         "lab": 10,
+         "pts": [
+          [
+           22,
+           "22"
+          ],
+          [
+           21,
+           "21"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "20 + 20 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "20 + 20 = 40. The bus has 40 seats. That is too close to tell.",
+       [
+        {
+         "k": "line",
+         "lo": 10,
+         "hi": 30,
+         "step": 1,
+         "lab": 10,
+         "pts": [
+          [
+           22,
+           "22"
+          ],
+          [
+           21,
+           "21"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "20 + 20 = 40"
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw a bar for the children and a bar for the seats. 22 + 21 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "children",
+          "parts": [
+           [
+            22,
+            "22",
+            "r"
+           ],
+           [
+            21,
+            "21",
+            "b"
+           ]
+          ],
+          "top": "?"
+         },
+         {
+          "lab": "seats",
+          "parts": [
+           [
+            40,
+            "40",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So find the exact total. Compare it with 40. Circle Yes or No.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "children",
+           "parts": [
+            [
+             22,
+             "22",
+             "r"
+            ],
+            [
+             21,
+             "21",
+             "b"
+            ]
+           ],
+           "top": "?"
+          },
+          {
+           "lab": "seats",
+           "parts": [
+            [
+             40,
+             "40",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 30,
+        "step": 1,
+        "lab": 10,
+        "pts": [
+         [
+          22,
+          "22"
+         ],
+         [
+          21,
+          "21"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "20 + 20 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 30,
+        "step": 1,
+        "lab": 10,
+        "pts": [
+         [
+          22,
+          "22"
+         ],
+         [
+          21,
+          "21"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "20 + 20 = 40",
+         "40 seats"
+        ]
+       }
+      ],
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "children",
+         "parts": [
+          [
+           22,
+           "22",
+           "r"
+          ],
+          [
+           21,
+           "21",
+           "b"
+          ]
+         ],
+         "top": "?"
+        },
+        {
+         "lab": "seats",
+         "parts": [
+          [
+           40,
+           "40",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "children",
+         "parts": [
+          [
+           22,
+           "22",
+           "r"
+          ],
+          [
+           21,
+           "21",
+           "b"
+          ]
+         ],
+         "top": "43"
+        },
+        {
+         "lab": "seats",
+         "parts": [
+          [
+           40,
+           "40",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "children",
+          "parts": [
+           [
+            22,
+            "22",
+            "r"
+           ],
+           [
+            21,
+            "21",
+            "b"
+           ]
+          ],
+          "top": "43"
+         },
+         {
+          "lab": "seats",
+          "parts": [
+           [
+            40,
+            "40",
+            "g"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Estimate first, then work out the exact answer.",
+    "ask": "Can both classes go on the bus?",
+    "right": "20 + 20 = 40, too close to tell · Exact: 43 · No, 43 is more than 40",
+    "mistake": "Saying yes from the estimate."
+   },
+   "materials": "8 base 10 rods, 3 base 10 unit cubes"
+  }
+ ]
+}

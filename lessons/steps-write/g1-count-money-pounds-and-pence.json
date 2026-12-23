@@ -436,5 +436,23 @@
     2
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is QR 10 and 25 dh the same as 35 dh?",
+  "steps": [
+   "QR 10 is a note: 10 riyals.",
+   "25 dh is a coin: 25 dirhams.",
+   "Riyals and dirhams are not the same unit.",
+   "So circle False. It is QR 10 and 25 dh."
+  ],
+  "why": "A riyal is 100 dirhams, so QR 10 is much more than 10 dh.",
+  "say": [
+   "QR 10 is riyals.",
+   "25 dh is dirhams.",
+   "It is false."
+  ],
+  "answer": "False. Riyals and dirhams are not the same. It is QR 10 and 25 dh.",
+  "pic": {"fp": "hyqw4y", "make": [["Take a QR 10 note and a 25 dh coin.", {"k": "gk", "p": [["row", ["mon", ["n10"]], ["mon", ["c25"]], {"gap": 60}]]}], ["Put riyals on one side. Put dirhams on the other side.", {"k": "gk", "p": [["row", ["mon", ["n10"], {"lab": "riyals"}], ["mon", ["c25"], {"lab": "dirhams"}], {"gap": 60}]]}], ["Take 4 coins of 25 dh. They make just QR 1.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"]], ["mon", ["n1"]]]}]], "see": [["Point to the note. Point to the coin.", {"k": "own"}], ["The note is 10 riyals. The coin is 25 dirhams.", {"k": "own", "marks": [["t", 79, 122, "riyals", "r", 20], ["t", 221, 122, "dirhams", "b", 20]], "crop": [0, 0, 276, 138]}], ["1 riyal is 100 dirhams. Is QR 10 more than 35 dh?", [{"k": "own", "marks": [["path", "M1 12H157V98H1Z", "b"]], "h": 150}, {"k": "eq", "rows": ["QR 1 = 100 dh", "QR 10 = ? dh"]}]], ["So is it 35 dh? Circle True or False. Say why.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["True", "False"]}]]]},
+  "ask": "Noor says: “QR 10 and 25 dh is 35 dh.” True or false? Explain. {True|*False} // I know because [riyals and dirhams are not the same]."
  }
 }

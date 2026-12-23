@@ -426,5 +426,44 @@
    ]
   },
   "box": ["7", "3", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many candies are left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9, 2 and 4.",
+   "Draw a Take away bar. The whole is 9. 2 and 4 go away. The part that is left is the ? box.",
+   "Step 1: add the 2 parts that go away: 2 + 4 = 6.",
+   "Step 2: take 6 from 9.",
+   "So 9 − 6 = 3. 3 candies are left."
+  ],
+  "why": "The parts that go away make one part. We take it from the whole.",
+  "say": [
+   "Step 1: 2 + 4 = 6.",
+   "Step 2: 9 − 6 = 3.",
+   "3 candies are left."
+  ],
+  "answer": "9 − 6 = 3. 3 candies are left.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"parts": [[6, "6", "y"], [3, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 4 = 6"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "y"], [3, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 6 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "y"], [3, "3", "g"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 6 = 3"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many candies are left.", "k", 26]}, {"k": "story", "nums": ["9", "2", "4"], "q": "Find how many candies are left."}, {"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"], [3, "?", "o", "d"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"], [3, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "Step 1", "y"], [3, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − _ = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "r"], [4, "4", "b"], [3, "?", "o", "d"]], "top": "9"}]}, {"k": "eq", "rows": ["2 + 4 = ?", "9 − _ = ?"]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: how many children are left on the bus.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 6.",
+   "Draw a Take away bar. The whole is 10. 6 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 6.",
+   "So 10 − 6 = 4. 4 children are left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 6 + 4 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 6 = 4.",
+   "4 children are left."
+  ],
+  "answer": "10 − 6 = 4. 4 children are left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [4, "4", "g"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 6 = 4"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many children are left on the bus.", "k", 26]}, {"k": "story", "nums": ["10", "6"], "q": "Find how many children are left on the bus."}, {"k": "bar", "rows": [{"parts": [[6, "6", "r"], [4, "?", "o", "d"]], "top": "10"}]}, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [4, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [4, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 6 = ?"]}]]
  }
 }

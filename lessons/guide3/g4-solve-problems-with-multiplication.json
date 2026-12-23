@@ -102,7 +102,7 @@
   },
   {
    "n": 12,
-   "say": "101 is 1 more than 100, so we add 1 lot.",
+   "say": "101 is 1 more than 100, so we add 1 group.",
    "ask": "What is 43 × 101?",
    "look_for": {
     "right": "4,343",
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Multiply by 3 first, then multiply that answer by 4.",
-   "ask": "What is 121 × 3, and then × 4?",
+   "say": "Multiply by 3 first, then multiply that answer by 5.",
+   "ask": "What is 132 × 3, and then × 5?",
    "look_for": {
-    "right": "121 × 3 = 363, 363 × 4 = 1,452",
-    "mistake": "Writes 847: finds 121 × 3 and 121 × 4, then adds them."
+    "right": "132 × 3 = 396, 396 × 5 = 1,980",
+    "mistake": "Writes 1,056: finds 132 × 3 and 132 × 5, then adds them."
    }
   },
   {
@@ -186,8 +186,8 @@
    "say": "Find each group's total first, then add the 2 totals.",
    "ask": "How much do they raise altogether?",
    "look_for": {
-    "right": "12 × 85 = 1,020. 8 × 40 = 320. 1,020 + 320 = QR 1,340.",
-    "mistake": "Writes QR 1,020: forgets to add the QR 320 from the 8 children."
+    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
+    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
    }
   },
   {

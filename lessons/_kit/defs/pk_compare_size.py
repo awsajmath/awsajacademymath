@@ -218,14 +218,14 @@ SIDE = "Put them side by side."
 _add26(L, {
     "prereq": [
         ([OBJ(("ball", "red", "b"), ("ball", "red", "b"))],
-         _S(["Hold 2 balls that match.", "Check: same size, same color, same shape."], ["Draw round one ball.", "Put the other ball in the drawing: it fits."],
+         _S(["Hold 2 balls that match.", "Check: same size, same color, same shape."], ["Draw around one ball.", "Put the other ball in the drawing: it fits."],
             "“Same size, same color, same shape: the same.”", [OBJ(("ball", "red", "b"), ("ball", "red", "b"))])),
         ([OBJ(("ball", "red", "s"), ("ball", "red", "b"))],
-         _S(["Hold a small ball and a big ball.", SIDE, "Touch the one that takes more space."], ["Draw round both balls.", "Point to the bigger drawing."],
+         _S(["Hold a small ball and a big ball.", SIDE, "Touch the one that takes more space."], ["Draw around both balls.", "Point to the bigger drawing."],
             "“The big ball takes up more space.”", [OBJ(("ball", "red", "s"), ("ball", "red", "b"))])),
     ],
     "ido": [
-        (None, _S(["Stand a small and a big teddy " + "side by side.", "Hold your arms wide for big, hands close for small."], ["Draw round both teddies.", "Point to the bigger drawing."],
+        (None, _S(["Stand a small and a big teddy " + "side by side.", "Hold your arms wide for big, hands close for small."], ["Draw around both teddies.", "Point to the bigger drawing."],
                   "“This bear is small. This bear is big.”", _tl("ido", 0))),
         (None, _S(["Put a big and a small plate in front of the bears.", "Put the big plate next to the big bear: it fits."], ["Draw a line from the big bear to the big plate.", "Draw a line from the small bear to the small plate."],
                   "“Big with big. The big bear needs the big plate.”", _tl("ido", 1))),
@@ -233,7 +233,7 @@ _add26(L, {
     "wedo": [
         (None, _S(["Put a big and a small cup in front of the bears.", "Give the small cup to the small bear."], ["Draw a line from the small bear to the small cup."],
                   "“Small with small. The small bear needs the small cup.”", _tl("wedo", 0))),
-        (None, _S(["Lay 2 spoons " + "side by side.", "Find the one that takes more space. Give it to the big bear."], ["Draw round both spoons.", "Circle the bigger drawing."],
+        (None, _S(["Lay 2 spoons " + "side by side.", "Find the one that takes more space. Give it to the big bear."], ["Draw around both spoons.", "Circle the bigger drawing."],
                   "“The big spoon is bigger than the small spoon.”", _tl("wedo", 1))),
         (None, _S(["Build towers of 6 and 3 cubes.", "Stand them on the table. Look at the tops."], ["Draw both towers.", "Count the cubes: 6 and 3."],
                   "“6 cubes reaches higher. The red tower is taller.”", _tl("wedo", 2))),
@@ -241,8 +241,8 @@ _add26(L, {
                   "“Same start. The red ribbon goes further: longer.”", _tl("wedo", 3))),
     ],
     "youdo": [
-        (None, _S(["Hold a small ball and a big ball.", SIDE], ["Draw round both balls.", "Circle the bigger drawing."], "“The big ball takes up more space.”", _tl("youdo", 0))),
-        (None, _S(["Stand a big and a small toy animal " + "side by side.", "Touch the one that takes less space."], ["Draw round both.", "Circle the smaller drawing."],
+        (None, _S(["Hold a small ball and a big ball.", SIDE], ["Draw around both balls.", "Circle the bigger drawing."], "“The big ball takes up more space.”", _tl("youdo", 0))),
+        (None, _S(["Stand a big and a small toy animal " + "side by side.", "Touch the one that takes less space."], ["Draw around both.", "Circle the smaller drawing."],
                   "“The small camel takes up less space.”", _tl("youdo", 1))),
         (None, _S(["Give a big and a small teddy a cup each.", "Big cup to the big bear, small cup to the small bear."], ["Draw a line big to big.", "Draw a line small to small."],
                   "“Big with big. Small with small.”", _tl("youdo", 2))),
@@ -250,7 +250,7 @@ _add26(L, {
                   "“6 cubes reaches highest. The yellow tower is tall.”", _tl("youdo", 3))),
     ],
     "exit": [
-        (None, _S(["Give the child a big and a small apple.", SIDE, "Point to the bigger, then the smaller."], ["Draw round both apples.", "Point to the bigger drawing."],
+        (None, _S(["Give the child a big and a small apple.", SIDE, "Point to the bigger, then the smaller."], ["Draw around both apples.", "Point to the bigger drawing."],
                   "“The big apple is bigger than the small apple.”", _tl("exit", 0))),
     ],
 })
@@ -274,7 +274,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we find the odd one out.", steps=["Say each picture: apple, apple, car, apple.", "Find the one that is not like the others.", "Circle the car."],
           point="The odd one out does not belong: 3 are apples, 1 is a car.", ell="Frame: “The car is the odd one out.”", tier2="Sort real apples and a toy car.",
           watch="Circling an apple. Response: “Are the others apples? Which one is not?”", tools=[OBJ(("apple", "red", "b"), ("apple", "red", "b"), ("car", "blue", "b"), ("apple", "red", "b"))],
-          support=_S(["Put 3 apples and 1 toy car on a tray.", "Sort: apples in a hoop. The car is left out."], ["Draw a ring round the apples.", "The one outside is the odd one out."],
+          support=_S(["Put 3 apples and 1 toy car on a tray.", "Sort: apples in a hoop. The car is left out."], ["Draw a ring around the apples.", "The one outside is the odd one out."],
                      "“3 apples and a car. The car does not belong.”", [OBJ(("apple", "red", "b"), ("apple", "red", "b"), ("car", "blue", "b"), ("apple", "red", "b"))])),
 ]
 

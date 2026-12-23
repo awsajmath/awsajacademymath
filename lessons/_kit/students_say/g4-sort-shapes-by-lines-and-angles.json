@@ -25,6 +25,7 @@
   "e18ad5c67a": "Check the *sides*. / Then check the *corners*. | [B] has 1 parallel pair / and 2 right angles.",
   "82a723c319": "*Perpendicular* sides / meet at a right angle. | [A] and [C] / have perpendicular sides.",
   "8fa794f804": "Start with 1 side. / Draw 2 *right angles*. / Then join the ends. | 1 pair of [parallel] sides. / 2 [right] angles.",
-  "bc2d033449": "A *right triangle* / has 1 right angle. | [C] is a right triangle."
+  "bc2d033449": "A *right triangle* / has 1 right angle. | [C] is a right triangle.",
+  "aba95e927d": "Lines that *meet* / are not parallel. / All 3 sides meet. | [False]. A right triangle has / no parallel sides."
  }
 }

@@ -558,16 +558,17 @@
  "warm-1": {
   "goal": "We find: 638 rounded to the nearest 10.",
   "steps": [
-   "638 is between 630 and 640.",
-   "Mark halfway: 635.",
-   "638 is after halfway.",
-   "638 is nearer 640 than 630.",
+   "Circle the tens digit: 3.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "3 tens and 1 more is how many? || 4 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 638 rounds to 640."
   ],
   "why": "638 is after halfway, 635, so it is nearer 640.",
   "say": [
-   "638 is between 630 and 640.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "638 rounds to 640."
   ],
   "answer": "638 rounds to 640."
@@ -590,5 +591,24 @@
    "347 + 586 = 933."
   ],
   "answer": "347 + 586 = 933."
+ },
+ "youdo-8": {
+  "goal": "We find: when Bus A and Bus B next leave together.",
+  "steps": [
+   "Together means a common multiple of 15 and 20.",
+   "Bus B: 9:00, 9:20, 9:40, 10:00.",
+   "Bus A: 9:00, 9:15, 9:30, 9:45, 10:00.",
+   "60 minutes is the first time in both lists.",
+   "So they next leave together at 10:00."
+  ],
+  "why": "60 is the first common multiple of 15 and 20.",
+  "say": [
+   "Together means a common multiple.",
+   "60 is the first.",
+   "They leave together at 10:00."
+  ],
+  "answer": "At 10:00.",
+  "pic": {"fp": "3jhg7o", "make": [["Set 2 clocks to 9:00. One is for Bus A, one is for Bus B.", {"k": "clock", "times": ["9:00", "9:00"], "names": ["Bus A", "Bus B"]}], ["Bus A: move the big hand 15 minutes. Bus B: move it 20 minutes.", {"+": 1, "times": ["9:15", "9:20"]}], ["Bus A is behind. Move it 15 minutes more. The times are not the same yet.", {"+": 1, "times": ["9:30", "9:20"]}], ["Keep moving the clock that is behind. Stop when both clocks show the same time.", {"+": 1, "names": ["Bus A: 15 more", "Bus B: 20 more"]}]], "see": [["Read the story two times. Circle 15 minutes, 20 minutes and 9:00.", {"k": "story", "nums": ["15 minutes", "20 minutes", "9:00"], "q": "When do they next leave together?"}], ["Draw a time line from 9:00. Bus A leaves every 15 minutes. Jump in 15s above the line.", {"k": "line", "lo": 540, "hi": 620, "step": 5, "fmt": "t", "lab": [540, 560, 570, 580, 620], "jumps": [[540, 555, "15"], [555, 570, "15"], [570, 585, "15"], [585, 600, "15"], [600, 615, "15"]]}], ["Bus B leaves every 20 minutes. Jump in 20s under the line.", {"+": 1, "jumps": [[540, 555, "15"], [555, 570, "15"], [570, 585, "15"], [585, 600, "15"], [600, 615, "15"], [540, 560, "20", "b"], [560, 580, "20", "b"], [580, 600, "20", "b"], [600, 620, "20", "b"]]}], ["So write the first time after 9:00 where both jumps land.", {"+": 1, "ask": [600]}]], "write": [{"k": "story", "nums": ["15 minutes", "20 minutes", "9:00"], "q": "When do they next leave together?"}, {"k": "line", "lo": 540, "hi": 620, "step": 5, "fmt": "t", "lab": [540, 560, 580, 600], "jumps": [[540, 560, "20", "b"], [560, 580, "20", "b"], [580, 600, "20", "b"]]}, {"k": "line", "lo": 540, "hi": 620, "step": 5, "fmt": "t", "lab": [540, 555, 570, 585, 600], "jumps": [[540, 555, "15"], [555, 570, "15"], [570, 585, "15"], [585, 600, "15"]]}, {"k": "line", "lo": 540, "hi": 620, "step": 5, "fmt": "t", "lab": [540, 570, 600], "jumps": [[540, 555, "15"], [555, 570, "15"], [570, 585, "15"], [585, 600, "15"], [540, 560, "20", "b"], [560, 580, "20", "b"], [580, 600, "20", "b"]]}, {"k": "line", "lo": 540, "hi": 620, "step": 5, "fmt": "t", "lab": [540, 570, 600], "jumps": [[540, 555, "15"], [555, 570, "15"], [570, 585, "15"], [585, 600, "15"], [540, 560, "20", "b"], [560, 580, "20", "b"], [580, 600, "20", "b"]], "ring": [600]}]},
+  "ask": "Bus A leaves school every 15 minutes. Bus B leaves every 20 minutes. Both leave at 9:00. // When do they next leave together? Together at [10:00] // Bus A: 9:00, 9:15, [9:30], [9:45], [10:00] Bus B: 9:00, 9:20, [9:40], [10:00]"
  }
 }

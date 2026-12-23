@@ -1,0 +1,833 @@
+{
+ "id": "G4_Number_line_to_1000000",
+ "module": "g4_number_line_to_1000000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Estimate the number at the arrow.\", svg=nl(60000, 70000, 2, labels=\"all\", arrows=(64500,)), work=fr(f\"The arrow is about {wb(7)}.\"),\n a=\"about 64,500\", notes=\"The arrow is between 60,000 and 70,000. The midpoint is 65,000. The arrow is a little to the left of it: about 64,500.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we estimate.</p><h4>Teaching point</h4><p>Between 60,000 and 70,000 the midpoint is 65,000. The arrow is a little to the left of it: about 64,500.</p><h4>How to do it</h4><ol><li>Find the 2 marks: 60,000 and 70,000.</li><li>Midpoint: 65,000.</li><li>Left or right? A little to the left.</li><li>About 64,500.</li></ol><h4>Teacher words</h4><p>“Where is the midpoint? Is the arrow near it?”</p><h4>ELL access</h4><p>Students say: “The *midpoint* of 60,000 / and 70,000 is [65,000]. | The arrow is a little less: / about [64,500].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is the arrow near 60,000 or near 65,000? Find the midpoint first.</p><h4>Watch for</h4><p>Writing 60,000. Response: “Is it on the mark, or between?”</p><h4>If stuck</h4><p>Reteach the prerequisite: halve a number. Half of 10 is 5; half of 100,000 is 50,000. Fold a paper strip.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [64500]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper strip from 60,000 to 70,000 in half: the fold is 65,000.</li><li>Put the arrow's counter on the strip: a little to the left of the fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [64500]}]\"></div><h5>Visual</h5><ol><li>Draw the line, mark the midpoint 65,000.</li><li>The arrow is a little to the left of it: about 64,500.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [64500]}]\"></div><h5>Teacher words</h5><p>“The midpoint helps us estimate.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 64500, &quot;half&quot;: true, &quot;ticks&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 64500}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: about what number the arrow points to.",
+    "steps": [
+     "The arrow is between 60,000 and 70,000.",
+     "Halfway is 65,000.",
+     "The arrow is a little less than 65,000.",
+     "So the arrow is about 64,500."
+    ],
+    "why": "The arrow is just before 65,000, so the number is a little less than 65,000.",
+    "say": [
+     "It is between 60,000 and 65,000.",
+     "It is a little less than 65,000.",
+     "It is about 64,500."
+    ],
+    "answer": "The arrow is about 64,500.",
+    "note": "The arrow in the picture is at 64,500."
+   },
+   "g3": {
+    "say": "Find the midpoint. Is the arrow to the left or the right of it?",
+    "ask": "About what number is at the arrow?",
+    "right": "about 64,500",
+    "mistake": "Writes 60,000: reads the mark, not the space."
+   },
+   "materials": "1 paper strip, 1 counter"
+  },
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"Circle the midpoint of 800,000 and 900,000.\", work=mc([\"805,000\", \"800,500\", \"850,000\"]), a=\"c) 850,000\",\n notes=\"The difference is 100,000. Half of 100,000 is 50,000. 800,000 + 50,000 = 850,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find a midpoint.</p><h4>Teaching point</h4><p>Half of the difference 100,000 is 50,000: 850,000.</p><h4>How to do it</h4><ol><li>Difference: 100,000.</li><li>Half: 50,000.</li><li>800,000 + 50,000.</li><li>Circle c).</li></ol><h4>Teacher words</h4><p>“What is half of the difference?”</p><h4>ELL access</h4><p>Students say: “The *midpoint* is halfway. / Half of 100,000 is 50,000. | 800,000 + 50,000 = [850,000]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Smaller: the midpoint of 0 and 100 first (50). Then of 800,000 and 900,000.</p><h4>Watch for</h4><p>Circling 800,500. Response: “Half of 100,000?”</p><h4>If stuck</h4><p>Reteach the prerequisite: halve a number. Half of 10 is 5; half of 100,000 is 50,000. Fold a paper strip.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [850000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold an 800,000 to 900,000 strip in half.</li><li>The fold is 50,000 from each end: 850,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [850000]}]\"></div><h5>Visual</h5><ol><li>Draw the line; halve the difference 100,000: 50,000.</li><li>800,000 + 50,000 = 850,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [850000]}]\"></div><h5>Teacher words</h5><p>“Halfway: half of the difference, added to the start.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 800000, &quot;to&quot;: 900000, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 850000, &quot;half&quot;: true, &quot;ticks&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 850000}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the midpoint of 800,000 and 900,000.",
+    "steps": [
+     "The difference is 900,000 − 800,000 = 100,000.",
+     "Half of 100,000 is 50,000.",
+     "The midpoint is 50,000 past the start.",
+     "So 800,000 + 50,000 = 850,000. Circle c) 850,000."
+    ],
+    "why": "The midpoint is half the difference past the start.",
+    "say": [
+     "The midpoint is halfway.",
+     "Half of 100,000 is 50,000."
+    ],
+    "answer": "Circle c) 850,000.",
+    "pic": {
+     "make": [
+      [
+       "Make a floor number line. Put 800,000 at the start and 900,000 at the end.",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends"
+       }
+      ],
+      [
+       "Stand at the 2 ends with a partner. Walk to each other, 1 mark at a time.",
+       {
+        "+": 1,
+        "jumps": [
+         [
+          800000,
+          810000
+         ],
+         [
+          900000,
+          890000
+         ]
+        ]
+       }
+      ],
+      [
+       "Stop where you meet. It is 5 marks from each end. That is the midpoint.",
+       {
+        "+": 1,
+        "jumps": [],
+        "half": 850000,
+        "ask": [
+         850000
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw the line. The whole gap is 900,000 − 800,000 = 100,000.",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends",
+        "jumps": [
+         [
+          800000,
+          900000,
+          "100,000"
+         ]
+        ]
+       }
+      ],
+      [
+       "The midpoint cuts the gap in half. Each half is 50,000.",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends",
+        "jumps": [
+         [
+          800000,
+          850000,
+          "50,000"
+         ],
+         [
+          850000,
+          900000,
+          "50,000"
+         ]
+        ],
+        "half": 850000,
+        "ask": [
+         850000
+        ]
+       }
+      ],
+      [
+       "Put a) 805,000 on the line. Is it in the middle?",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends",
+        "half": 850000,
+        "ask": [
+         850000
+        ],
+        "pts": [
+         [
+          805000,
+          "a",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put b) 800,500 on the line. Is it in the middle?",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends",
+        "half": 850000,
+        "ask": [
+         850000
+        ],
+        "pts": [
+         [
+          800500,
+          "b",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "So add 50,000 to 800,000. Circle the midpoint.",
+       {
+        "k": "line",
+        "lo": 800000,
+        "hi": 900000,
+        "step": 10000,
+        "lab": "ends",
+        "jumps": [
+         [
+          800000,
+          850000,
+          "50,000"
+         ]
+        ],
+        "half": 850000,
+        "ask": [
+         850000
+        ]
+       }
+      ]
+     ],
+     "fp": "v2f700"
+    }
+   },
+   "g3": {
+    "say": "Find the difference between the numbers, then halve it.",
+    "ask": "What is the midpoint of 800,000 and 900,000?",
+    "right": "c) 850,000",
+    "mistake": "Circles 800,500: halves the wrong place."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(wide=True, prompt=\"Yousef says: “The arrow points to 240,000.” Circle True or False. Explain.\", svg=nl(0, 300000, 6, labels=\"ends\", arrows=(200000,)),\n work=TF + fr('The arrow points to <span class=\"box\" data-an=\"200,000\"></span>.'), a=\"False. 300,000 ÷ 6 = 50,000. The arrow is at 200,000.\",\n notes=\"Yousef counted 5 marks between the ends. There are 6 spaces. Each is 50,000; 4 spaces is 200,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;step&quot;: 50000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef.</p><h4>Teaching point</h4><p>Yousef counted 5 marks between the ends. There are 6 spaces: 50,000 each, so 200,000.</p><h4>How to do it</h4><ol><li>Count the spaces: 6.</li><li>300,000 ÷ 6 = 50,000.</li><li>4 spaces: 200,000.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Is Yousef right? Count the spaces with your finger.”</p><h4>ELL access</h4><p>Students say: “I count the *spaces*: 6. / 300,000 ÷ 6 = [50,000]. | The arrow points to [200,000]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the spaces (6), not the marks. Then 300,000 ÷ 6 = 50,000.</p><h4>Watch for</h4><p>Agreeing with Yousef. Response: “Count the spaces, not the marks.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count the spaces, not the marks. Use a 0 to 100 line in 10s: 10 spaces, 11 marks.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;step&quot;: 50000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a string or a strip of paper for the line from 0 to 300,000.</li><li>Fold it into 6 equal parts and put a counter on each space.</li><li>300,000 shared into 6 equal parts: each part is 50,000. Count up to the arrow: 200,000. Yousef said 240,000: Yousef used 5 parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;step&quot;: 50000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200000]}]\"></div><h5>Visual</h5><ol><li>Draw the line. Shade 1 space and write 50,000 inside.</li><li>Write the value under every mark: 50,000, 100,000, 150,000, 200,000...</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;step&quot;: 50000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200000]}]\"></div><h5>Teacher words</h5><p>“Count the spaces, not the marks. The whole difference is shared equally between the spaces.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;step&quot;: 50000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 300000, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 200000, &quot;half&quot;: true, &quot;ticks&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 200000}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: does the arrow point to 240,000?",
+    "steps": [
+     "The line goes from 0 to 300,000.",
+     "Count the intervals: 6.",
+     "300,000 ÷ 6 = 50,000. Each interval is 50,000.",
+     "The arrow is 4 intervals after 0.",
+     "So circle False. The arrow points to 200,000."
+    ],
+    "why": "Yousef counted 5 marks, but there are 6 intervals.",
+    "say": [
+     "Count the intervals: 6.",
+     "Each is 50,000.",
+     "Circle False."
+    ],
+    "answer": "Circle False. The arrow points to 200,000.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip. It is the line from 0 to 300,000.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300,000",
+          "parts": [
+           [
+            6,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold it into 6 equal parts, like the 6 spaces on the line. 300,000 ÷ 6 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300,000",
+          "parts": [
+           [
+            1,
+            "?",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Each part is 50,000. Write it on part 1.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "300,000",
+          "parts": [
+           [
+            1,
+            "50,000",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The arrow is at the end of part 4. Count in 50,000s to the end of part 4.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "300,000",
+           "parts": [
+            [
+             1,
+             "50,000",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It goes from 0 to 300,000. Find the red arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          423.3,
+          24,
+          41,
+          82
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the spaces, not the marks. How many equal spaces are there?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          68.7,
+          78,
+          93.8,
+          16,
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 6 equal spaces. 300,000 ÷ 6 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          115.6,
+          58,
+          "1",
+          "o",
+          26
+         ],
+         [
+          "t",
+          209.4,
+          58,
+          "2",
+          "o",
+          26
+         ],
+         [
+          "t",
+          303.1,
+          58,
+          "3",
+          "o",
+          26
+         ],
+         [
+          "t",
+          396.9,
+          58,
+          "4",
+          "o",
+          26
+         ],
+         [
+          "t",
+          490.7,
+          58,
+          "5",
+          "o",
+          26
+         ],
+         [
+          "t",
+          584.4,
+          58,
+          "6",
+          "o",
+          26
+         ],
+         [
+          "t",
+          162.5,
+          130,
+          "?",
+          "r",
+          19
+         ]
+        ]
+       }
+      ],
+      [
+       "Each space is 50,000. Write it under the first mark. What comes next?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          162.5,
+          130,
+          "50,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          256.2,
+          130,
+          "?",
+          "r",
+          19
+         ]
+        ]
+       }
+      ],
+      [
+       "Next are 100,000 and 150,000. Jump one more space to the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          162.5,
+          130,
+          "50,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          256.2,
+          130,
+          "100,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          350.0,
+          130,
+          "150,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          443.8,
+          130,
+          "?",
+          "r",
+          19
+         ]
+        ]
+       }
+      ],
+      [
+       "So find the number at the arrow. Is it 240,000? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           162.5,
+           130,
+           "50,000",
+           "r",
+           19
+          ],
+          [
+           "t",
+           256.2,
+           130,
+           "100,000",
+           "r",
+           19
+          ],
+          [
+           "t",
+           350.0,
+           130,
+           "150,000",
+           "r",
+           19
+          ],
+          [
+           "t",
+           443.8,
+           130,
+           "?",
+           "r",
+           19
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         423.3,
+         24,
+         41,
+         82
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         115.6,
+         58,
+         "1",
+         "o",
+         26
+        ],
+        [
+         "t",
+         209.4,
+         58,
+         "2",
+         "o",
+         26
+        ],
+        [
+         "t",
+         303.1,
+         58,
+         "3",
+         "o",
+         26
+        ],
+        [
+         "t",
+         396.9,
+         58,
+         "4",
+         "o",
+         26
+        ],
+        [
+         "t",
+         490.7,
+         58,
+         "5",
+         "o",
+         26
+        ],
+        [
+         "t",
+         584.4,
+         58,
+         "6",
+         "o",
+         26
+        ],
+        [
+         "t",
+         162.5,
+         130,
+         "?",
+         "r",
+         19
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         115.6,
+         58,
+         "1",
+         "o",
+         26
+        ],
+        [
+         "t",
+         209.4,
+         58,
+         "2",
+         "o",
+         26
+        ],
+        [
+         "t",
+         303.1,
+         58,
+         "3",
+         "o",
+         26
+        ],
+        [
+         "t",
+         396.9,
+         58,
+         "4",
+         "o",
+         26
+        ],
+        [
+         "t",
+         490.7,
+         58,
+         "5",
+         "o",
+         26
+        ],
+        [
+         "t",
+         584.4,
+         58,
+         "6",
+         "o",
+         26
+        ],
+        [
+         "t",
+         162.5,
+         130,
+         "?",
+         "r",
+         19
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         162.5,
+         130,
+         "50,000",
+         "r",
+         19
+        ],
+        [
+         "t",
+         256.2,
+         130,
+         "100,000",
+         "r",
+         19
+        ],
+        [
+         "t",
+         350.0,
+         130,
+         "150,000",
+         "r",
+         19
+        ],
+        [
+         "t",
+         443.8,
+         130,
+         "?",
+         "r",
+         19
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          162.5,
+          130,
+          "50,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          256.2,
+          130,
+          "100,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          350.0,
+          130,
+          "150,000",
+          "r",
+          19
+         ],
+         [
+          "t",
+          443.8,
+          130,
+          "200,000",
+          "b",
+          22
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "True",
+         "False"
+        ]
+       }
+      ]
+     ],
+     "fp": "l6nkx3"
+    }
+   },
+   "g3": {
+    "say": "Count the spaces with your finger.",
+    "ask": "Is Yousef right?",
+    "right": "False. 300,000 ÷ 6 = 50,000. The arrow is at 200,000.",
+    "mistake": "Agrees with Yousef: counts the marks."
+   },
+   "materials": "1 piece of string, 6 counters"
+  }
+ ]
+}

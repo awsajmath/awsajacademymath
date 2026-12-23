@@ -1,0 +1,37 @@
+{
+ "id": "G2_The_3_times_table",
+ "module": "g2_the_3_times_table",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Complete.\", work=frame(f'{BOX} × 3 = 21') + frame(f'24 ÷ 3 = {BOX}') + frame(f'3 × {BOX} = 36'), a=\"7 · 8 · 12\", notes=\"Cold call: 'How many 3s make 21? Count in 3s on your fingers.' For 24 ÷ 3: 'How many groups of 3 in 24?' (8). SAY: 'Use the × fact to find the ÷ fact.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 36, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the missing numbers with groups of 3.</p><h4>Teaching point</h4><p>× and ÷ are inverse: 7 groups of 3 make 21, so 21 ÷ 3 = 7; use the × fact to find the missing number.</p><h4>How to do it</h4><ol><li>___ × 3 = 21: count in 3s to 21.</li><li>Count the groups: 7.</li><li>24 ÷ 3: how many groups of 3 in 24? 8.</li><li>3 × ___ = 36: 12 groups of 3.</li></ol><h4>Teacher words</h4><p>“How many 3s make 21?”</p><h4>ELL access</h4><p>Students say: “Divide *undoes* multiply. / I count in 3s. | [7] × 3 = 21. / 24 ÷ 3 = [8]. / 3 × [12] = 36.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 24 ÷ 3 only. Ask, how many 3s make 24?</p><h4>Watch for</h4><p>Answering 18 for ___ × 3 = 21. Response: “How many 3s make 21? Count them.”</p><h4>If stuck</h4><p>Count in 3s on fingers to 21 and count the fingers.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 36, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count in 3s to 21 on your fingers.</li><li>Put 24 counters into groups of 3.</li><li>Count in 3s to 36 on your fingers.</li><li>Count the fingers or groups each time.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 24, &quot;each&quot;: 3, &quot;mode&quot;: &quot;group&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 0 to 36 in 3s.</li><li>Count the jumps to 21.</li><li>Count the jumps to 24.</li><li>Count the jumps to 36.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 36, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Count in 3s to find the missing number.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 3}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 36, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ and ... and ....&quot;, &quot;choices&quot;: [8, 9, 10], &quot;answer&quot;: 9, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;9 and ___ and ....&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;9 and 6 and ___.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says them (or holds up the number cards): 7 \\u00b7 8 \\u00b7 12&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: ? × 3 = 21, 24 ÷ 3 = ?, 3 × ? = 36",
+    "steps": [
+     "Count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+     "That is 7 jumps. 7 × 3 = 21.",
+     "24 ÷ 3: count 1 more 3 to 24. That is 8 jumps of 3.",
+     "Keep counting: 27, 30, 33, 36. That is 12 jumps. 3 × 12 = 36.",
+     "So 7 × 3 = 21, 24 ÷ 3 = 8, 3 × 12 = 36."
+    ],
+    "why": "7 × 3 = 21, 8 × 3 = 24, and 12 × 3 = 36.",
+    "say": [
+     "Count in 3s.",
+     "7 × 3 = 21.",
+     "24 ÷ 3 = 8.",
+     "3 × 12 = 36."
+    ],
+    "answer": "7 × 3 = 21, 24 ÷ 3 = 8, and 3 × 12 = 36."
+   },
+   "g3": {
+    "say": "Count how many 3s make each number.",
+    "ask": "What number times 3 makes 21?",
+    "right": "7 · 8 · 12",
+    "mistake": "Writes 18: takes 3 from 21 instead of counting the 3s."
+   },
+   "materials": "24 counters"
+  }
+ ]
+}

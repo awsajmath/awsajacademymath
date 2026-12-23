@@ -310,9 +310,9 @@ L["warm4_guides"] = [
                       tools=[{"k": "numberline", "from": 60000, "to": 70000, "step": 1000, "labels": [60000, 65000, 70000], "marks": [67450]}])),
     _gd0(intro="In this box we change hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "Write 120."],
          point="Every hour is 60 minutes, so 2 hours is 2 lots of 60.",
-         ell="Frame: “2 hours = ___ minutes.”", tier2="Clock: move the minute hand round 2 times.",
+         ell="Frame: “2 hours = ___ minutes.”", tier2="Clock: move the minute hand around 2 times.",
          watch="Writing 100 or 200. Response: “An hour is 60 minutes, not 100.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}],
-         support=dict(concrete=["Set a clock to 1:00.", "Turn the minute hand all the way round 2 times: 60, 120.", "It is 3:00: 120 minutes later."],
+         support=dict(concrete=["Set a clock to 1:00.", "Turn the minute hand all the way around 2 times: 60, 120.", "It is 3:00: 120 minutes later."],
                       visual=["Draw a time line 1:00 to 3:00.", "Draw 2 jumps of 60 minutes.", "60 + 60 = 120."],
                       say="“1 hour is 60 minutes. 2 hours is 120 minutes.”", tools=[{"k": "clock", "time": "1:00", "to": "3:00"}])),
 ]

@@ -18,7 +18,7 @@
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So there are 60 minutes in 1 hour."
   ],
   "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
@@ -45,10 +45,10 @@
   ],
   "answer": "12 + 12 = 24 hours.",
   "pic": {
-   "fp": "1p7ewwf",
+   "fp": "1leyldu",
    "make": [
     ["Put the hour hand of a toy clock on 12.", {"k": "gk", "p": [["clk", 12, 0, {}]]}],
-    ["Turn the hour hand round 1 time. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9], "lab": "1 turn: ? hours"}]]}],
+    ["Turn the hour hand around 1 time. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9], "lab": "1 turn: ? hours"}]]}],
     ["1 turn is 12 hours. Write it.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 59.9], "lab": "1 turn: 12 hours"}]]}],
     ["Turn it around again. How many hours is 2 turns?", {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 59.9], "lab": "12 hours"}], ["clk", 12, 0, {"a": [0, 59.9], "lab": "12 hours"}], {"gap": 50}], ["eq", "{b:12} + {b:12} = [?]", 34]]}]
    ],
@@ -70,7 +70,7 @@
    "12 noon is not 8 o’clock. No.",
    "So circle 8 in the morning and 8 at night."
   ],
-  "why": "The hour hand goes round 2 times a day, so 8 o’clock comes 2 times.",
+  "why": "The hour hand goes around 2 times a day, so 8 o’clock comes 2 times.",
   "say": [
    "8 o’clock comes 2 times a day.",
    "8 in the morning.",
@@ -82,7 +82,7 @@
    "make": [
     ["Set a toy clock to 8 o’clock.", {"k": "gk", "p": [["clk", 8, 0, {}]]}],
     ["Act out 8 in the morning. We go to school.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "☀️", "morning"], {"gap": 40}]]}],
-    ["Turn the hour hand round 1 time. Where does it stop?", {"k": "gk", "p": [["clk", 8, 0, {"a": [40, 99.9]}]]}],
+    ["Turn the hour hand around 1 time. Where does it stop?", {"k": "gk", "p": [["clk", 8, 0, {"a": [40, 99.9]}]]}],
     ["It stops at 8 again. Act out 8 at night.", {"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["em", "🌙", "night"], {"gap": 40}]]}]
    ],
    "see": [
@@ -216,13 +216,13 @@
  "youdo-0": {
   "goal": "We find: how many hours are in 1 day.",
   "steps": [
-   "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours. Add 12 + 12.",
+   "The hour hand goes around 2 times in 1 day.",
+   "Each time around is 12 hours. Add 12 + 12.",
    "So there are 24 hours in 1 day."
   ],
   "why": "The hour hand goes around once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
   "say": [
-   "The hour hand goes round 2 times.",
+   "The hour hand goes around 2 times.",
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
@@ -283,13 +283,13 @@
  "exit-0": {
   "goal": "We find: how many hours are in 1 day.",
   "steps": [
-   "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours. Add 12 + 12.",
+   "The hour hand goes around 2 times in 1 day.",
+   "Each time around is 12 hours. Add 12 + 12.",
    "So 12 + 12 = 24. There are 24 hours in 1 day."
   ],
   "why": "The hour hand goes around once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
   "say": [
-   "The hour hand goes round 2 times.",
+   "The hour hand goes around 2 times.",
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
@@ -394,17 +394,17 @@
   "goal": "We find: why there are 24 hours in a day.",
   "steps": [
    "The hour hand goes around once in 12 hours.",
-   "In 1 day it goes round 2 times.",
+   "In 1 day it goes around 2 times.",
    "Add the 2 turns: 12 + 12 = 24.",
-   "So the hour hand goes round 2 times. 12 + 12 = 24."
+   "So the hour hand goes around 2 times. 12 + 12 = 24."
   ],
   "why": "2 turns of 12 hours make 24 hours.",
   "say": [
-   "The hour hand goes round 2 times.",
+   "The hour hand goes around 2 times.",
    "12 + 12 = 24.",
    "A day is 24 hours."
   ],
-  "answer": "The hour hand goes round 2 times. 12 + 12 = 24.",
+  "answer": "The hour hand goes around 2 times. 12 + 12 = 24.",
   "keep": [0, 2, 3, {"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60], "lab": "1st turn", "r": 62}], ["clk", 12, 0, {"a": [0, 60], "lab": "2nd turn", "r": 62}]], ["bar", [["", [[12, "12", "r"], [12, "12", "b"]]]], {"top": "24 hours"}], ["eq", "12 + 12 = {b:24}", 34]]}]
  },
  "pre-0": {
@@ -495,5 +495,22 @@
    ]
   },
   "fill": ["60"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is midnight to midnight 12 hours?",
+  "steps": [
+   "Midnight to noon: the hour hand turns once. 12 hours.",
+   "Noon to midnight: it turns again. 12 + 12 = 24.",
+   "24 hours is not 12 hours.",
+   "So circle False. Midnight to midnight is 24 hours."
+  ],
+  "why": "12 hours is only 1 turn. Midnight to midnight is 2 turns: 1 day, 24 hours.",
+  "say": [
+   "Midnight to midnight is 2 turns.",
+   "12 + 12 = 24 hours."
+  ],
+  "answer": "False. Midnight to midnight is 24 hours.",
+  "ask": "Noor says: “From midnight to the next midnight is 12 hours.” Circle True or False. {True|*False} // [24] hours",
+  "pic": {"fp": "2lzvaf", "first": true, "make": [["Set a clock to 12. It is midnight.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight", "r": 80}]]}], ["Turn the hour hand 1 time around. Now it is noon. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}]]}], ["Turn it 1 more time. Now it is midnight again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}]], "see": [["Draw a clock. Midnight to noon is 1 turn.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}]]}], ["Draw 1 more clock. Noon to midnight is 1 more turn.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "noon to midnight", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}], ["Write 12 hours under each clock. Add them.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = [?]", 38]]}], ["So is it 12 hours? Circle True or False. Write the hours.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "[?] hours", 44], ["opt", ["True", "False"], {"z": 40}]]}]], "write": [{"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon: 12 hours", "r": 80, "a": [0, 59.5]}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["1 turn", [[12, "12 hours", "b"]]], ["midnight to midnight", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]], {"top": "midnight to midnight"}], ["eq", "{b:24} hours", 40], ["opt", ["True", "False"]]]}]}
  }
 }

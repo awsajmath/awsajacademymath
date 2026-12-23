@@ -31,6 +31,10 @@
   "15bdaa0cfc": "Some numbers are / in *both* counts. | [6], [12] and [18] / are in both.",
   "2957a451f7": "Each jump is *3*. / Count in 3s: / add 3 each time. | 0, 3, 6, / [9], [12], [15].",
   "29cd8fcff3": "Count in *3s*: / add 3 each time. | 30, 33, 36, / [39], [42], [45].",
-  "5a49a93406": "Count in *3s*: / 3, 6, 9, 12. | 9 is [said]: [Yes]. / 11 is [not said]: [No]."
+  "5a49a93406": "Count in *3s*: / 3, 6, 9, 12. | 9 is [said]: [Yes]. / 11 is [not said]: [No].",
+  "c7ae8cbf26": "Count in *3s*: / add 3 each time. | 12, 15, [18], [21], [24], / [27], [30], [33], 36.",
+  "e6ba06e2e6": "Each step must be *+3*. | 40 + 3 = [43]. / So [42] is wrong.",
+  "45645dfd32": "Count in *3s*. / Each 3s number / is colored. | 21, 24, [27]. / Yousef misses [27].",
+  "fc57b4f7a4": "Count *back* in 3s: / take away 3 each time. | 51, 48, [45], [42], [39], / [36], [33], [30], 27."
  }
 }

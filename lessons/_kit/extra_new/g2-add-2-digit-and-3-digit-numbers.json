@@ -1,0 +1,833 @@
+{
+ "id": "G2_Add_2digit_and_3digit_numbers",
+ "module": "g2_add_2digit_and_3digit_numbers",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"A library has 275 books. It gets 35 more. How many books does it have now?\", svg=colm(\"275\", \"35\"),\n work=eqn(\"275 + 35 = {B}\"), a=\"5 + 5 = 10 · 7 + 3 + 1 = 11 · 2 + 1 = 3 · 310 books\",\n notes=\"Choral: 'Ones: 5 + 5 = 10. Write 0, exchange.' 'Tens: 7 + 3 + 1 = 11. Write 1, exchange.' 'Hundreds: 2 + 1 = 3.' 310. ASK: 'Why are there two small 1s?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35}]\"></div><h4>Introduce</h4><p>In this problem a library gets more books.</p><h4>Teaching point</h4><p>A word problem with two exchanges.</p><h4>Teacher words</h4><p>“Put together: add. Line up 35 under the tens and ones.”</p><h4>Students say</h4><p>“5 + 5 = 10: I exchange. 7 + 3 + 1 = 11: I exchange again. 275 + 35 = 310. The library has 310 books.”</p><h4>ELL access</h4><p>Students say: “5 + 5 = 10: I *exchange*. / 7 + 3 + 1 = 11: / I exchange again. | 275 + 35 = [310]. / The library has [310] books.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 5 + 5 = 10 and 7 + 3 = 10. Then 275 + 35.</p><h4>Watch for</h4><p>300 (forgets the 1 ten left). Response: “11 tens: write 1, exchange 1.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 275}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 275 with 35 under it.</li><li>Push the cubes together.</li><li>Exchange 10 cubes for 1 rod.</li><li>Do the same with the rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 275 with 35 under it: squares, lines and dots.</li><li>Circle 10 dots.</li><li>Draw 1 more line for them.</li><li>Do the same with the lines.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Teacher words</h5><p>“35 has no hundreds. Its digits go under the tens and ones, because that is their value.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 275}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 275 + 35 with your number cards.&quot;, &quot;choices&quot;: [300, 310, 320], &quot;answer&quot;: 310, &quot;correct_when&quot;: &quot;Shows 310 (number cards, arrow cards or base ten): 5 + 5 = 10 \\u00b7 7 + 3 + 1 = 11 \\u00b7 2 + 1 = 3 \\u00b7 310 books&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 275, &quot;b&quot;: 35, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many books the library has now.",
+    "steps": [
+     "Read the story two times.",
+     "Circle 275 and 35.",
+     "Draw a Put together bar. The parts are 275 and 35. The whole is the ? box.",
+     "Add the parts: 275 + 35.",
+     "Write 275 + 35 in columns. Start with the ones. Exchange when you need to.",
+     "So 275 + 35 = 310. The library has 310 books now."
+    ],
+    "why": "The whole is missing. We add the parts. Check: 310 − 35 = 275.",
+    "say": [
+     "The whole is missing.",
+     "275 + 35 = 310.",
+     "The library has 310 books now."
+    ],
+    "answer": "275 + 35 = 310. The library has 310 books.",
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many books the library has now.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "275",
+       "35"
+      ],
+      "q": "Find how many books the library has now."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          275,
+          "275",
+          "r"
+         ],
+         [
+          35,
+          "35",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           275,
+           "275",
+           "r"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "275 + 35 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "275",
+       "35"
+      ],
+      "ans": "?",
+      "heads": true,
+      "hi": [
+       0
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           275,
+           "275",
+           "r"
+          ],
+          [
+           35,
+           "35",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "275 + 35 = ?"
+       ]
+      }
+     ]
+    ],
+    "pic": {
+     "fp": "x",
+     "make": [
+      [
+       "Build 275 and 35.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           2,
+           7,
+           5,
+           {
+            "lab": "275"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           5,
+           {
+            "lab": "35"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Push the cubes together: 5 + 5 = 10. Exchange 10 cubes for 1 rod.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           2,
+           7,
+           0,
+           {
+            "lab": "270"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           0,
+           {
+            "lab": "30"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "10 cubes = 1 rod"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now 11 rods. Exchange 10 rods for 1 flat. Count: 3 flats and 1 rod.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          1,
+          0,
+          {
+           "lab": "310"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The library has 275 books. It gets 35 more.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "parts": [
+           [
+            275,
+            "275",
+            "g"
+           ],
+           [
+            90,
+            "35",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The whole is missing. Add the parts: 275 + 35.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "275 + 35 = ?",
+          "parts": [
+           [
+            275,
+            "275",
+            "g"
+           ],
+           [
+            90,
+            "35",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "275 + 35 = 310. The whole is 310 books.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "310",
+          "parts": [
+           [
+            275,
+            "275",
+            "g"
+           ],
+           [
+            90,
+            "35",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "5 + 5 = 10 ones, so we exchange.",
+    "ask": "How many books does the library have now?",
+    "right": "5 + 5 = 10 · 7 + 3 + 1 = 11 · 2 + 1 = 3 · 310 books",
+    "mistake": "Writing 300: forgetting the exchanged ten."
+   },
+   "materials": "1 place value chart, 3 base 10 flats, 11 base 10 rods, 10 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Work out 346 + 48 on the number line. Add the tens, then the ones.\",\n svg=enl([0, 64, 100], jumps=[(0, 64, \"+40\"), (64, 100, \"+8\")], lab={0: \"346\"}, boxes=(64, 100)),\n work=eqn(\"346 + 48 = {B}\"), a=\"346 + 40 = 386 · 386 + 8 = 394\",\n notes=\"SAY: '48 is 40 and 8.' Jump 40: 386. Jump 8: 394. ASK: 'Did we cross a ten?' (yes: 386 to 394 passes 390). Check with the column method: 6 + 8 = 14, exchange.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 340, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;labels&quot;: [340, 400], &quot;jumps&quot;: [[346, 386, &quot;+40&quot;], [386, 394, &quot;+8&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we add on a number line.</p><h4>Teaching point</h4><p>Check on a number line: add the tens, then the ones.</p><h4>Teacher words</h4><p>“48 is 40 and 8.”</p><h4>Students say</h4><p>“I add the tens, then the ones. 48 is 40 and 8. 346 + 40 = 386. 386 + 8 = 394.”</p><h4>ELL access</h4><p>Students say: “I add the *tens*, / then the ones. / 48 is 40 and 8. | 346 + 40 = [386]. / [386] + 8 = [394].”</p><h4>Tier 2-3 access</h4><p>Give the split: 48 is 40 and 8 is written. Student jumps + 40, then + 8.</p><h4>Watch for</h4><p>Jumping +4 to 350. Response: “The 4 in 48 has a value of 40.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 340, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;marks&quot;: [346, 386, 394], &quot;jumps&quot;: [[346, 386, &quot;+40&quot;], [386, 394, &quot;+8&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 346: 3 flats, 4 rods, 6 cubes.</li><li>Add 4 rods one at a time, counting on in 10s.</li><li>Add 8 cubes one at a time.</li><li>Read the number you made.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 346, &quot;b&quot;: 48, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 346 on the line.</li><li>Count on in 10s along the +40 jump.</li><li>Count on in 1s along the +8 jump.</li><li>Write the number in each box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 346, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [346], &quot;marks&quot;: [{&quot;at&quot;: 386, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 386}, {&quot;at&quot;: 394, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 394}], &quot;step&quot;: 10, &quot;to&quot;: 406}]\"></div><h5>Teacher words</h5><p>“48 is 40 and 8. Add the tens, then the ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 340, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;labels&quot;: [340, 400], &quot;jumps&quot;: [[346, 386, &quot;+40&quot;], [386, 394, &quot;+8&quot;]]}, {&quot;a&quot;: 346, &quot;b&quot;: 48, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 346}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the answer.&quot;, &quot;choices&quot;: [393, 394, 395], &quot;answer&quot;: 394, &quot;correct_when&quot;: &quot;Points to or taps 394: 346 + 40 = 386 \\u00b7 386 + 8 = 394&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 340, &quot;to&quot;: 400, &quot;step&quot;: 10, &quot;labels&quot;: [340, 400], &quot;jumps&quot;: [[346, 386, &quot;+40&quot;], [386, 394, &quot;+8&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 346 + 48 = .",
+    "steps": [
+     "48 is 40 and 8.",
+     "Start at 346. Jump on the tens: 346 + 40 = 386.",
+     "So jump on the ones: 386 + 8 = 394."
+    ],
+    "why": "48 is 4 tens and 8 ones, so we add the tens, then the ones.",
+    "say": [
+     "48 is 40 and 8.",
+     "346 + 40 = 386.",
+     "386 + 8 = 394."
+    ],
+    "answer": "346 + 40 = 386. 386 + 8 = 394. So 346 + 48 = 394."
+   },
+   "g3": {
+    "say": "Add the tens first, then the ones.",
+    "ask": "What is 346 + 48?",
+    "right": "346 + 40 = 386 · 386 + 8 = 394",
+    "mistake": "Jumping +4 instead of +40."
+   },
+   "materials": "3 base 10 flats, 9 base 10 rods, 14 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Work out 583 + 57. How many exchanges do you make?\", svg=colm(\"583\", \"57\"),\n work=eqn(\"583 + 57 = <span class=\\\"box\\\" data-an=\\\"640\\\"></span>\") + eqn(\"Exchanges: <span class=\\\"box\\\" data-an=\\\"2\\\"></span>\"), a=\"3 + 7 = 10: write 0, exchange · 8 + 5 + 1 = 14: write 4, exchange · 5 + 1 = 6 · 640 (2 exchanges)\",\n notes=\"ASK: 'Ones: 3 + 7?' (10: write 0, exchange). 'Tens: 8 + 5 + 1?' (14: write 4, exchange a hundred). 'Hundreds: 5 + 1 = 6.' 640. Watch: 0 ones must be written.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57}]\"></div><h4>Introduce</h4><p>In this problem we count the exchanges.</p><h4>Teaching point</h4><p>Two exchanges.</p><h4>How to do it</h4><ol><li>3 + 7 = 10: I exchange.</li><li>8 + 5 + 1 = 14: I exchange again.</li><li>583 + 57 = 640.</li><li>I made 2 exchanges.</li></ol><h4>Teacher words</h4><p>“10 ones: write 0, exchange. 14 tens: write 4, exchange.”</p><h4>Students say</h4><p>“3 + 7 = 10: I exchange. 8 + 5 + 1 = 14: I exchange again. 583 + 57 = 640. I made 2 exchanges.”</p><h4>ELL access</h4><p>Students say: “3 + 7 = 10: I *exchange*. / 8 + 5 + 1 = 14: / I exchange again. | 583 + 57 = [640]. / I made [2] exchanges.”</p><h4>Tier 2-3 access</h4><p>Fewer: do the ones column only: 3 + 7 = 10, exchange. Then the tens.</p><h4>Watch for</h4><p>64 (no 0 ones). Response: “0 ones is a digit. Write it.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 583}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 583 with 57 under it.</li><li>Push each column together, ones first.</li><li>Exchange whenever a column has 10 or more.</li><li>Count the exchanges you made.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 583 with 57 under it: squares, lines and dots.</li><li>Circle each group of 10 in a column.</li><li>Draw 1 more in the next column for each circle.</li><li>Count the circles.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Teacher words</h5><p>“57 has no hundreds. Its digits go under the tens and ones, because that is their value.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 583}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 583 + 57 with your number cards.&quot;, &quot;choices&quot;: [630, 640, 650], &quot;answer&quot;: 640, &quot;correct_when&quot;: &quot;Shows 640 (number cards, arrow cards or base ten): 3 + 7 = 10: write 0, exchange \\u00b7 8 + 5 + 1 = 14: write 4, exchange \\u00b7 5 + 1 = 6 \\u00b7 640 (2 ...&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 583, &quot;b&quot;: 57, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 583 + 57, and how many exchanges.",
+    "steps": [
+     "Ones: 3 + 7 = 10.",
+     "Write 0. Exchange 10 ones for 1 ten.",
+     "Tens: 8 + 5 + 1 = 14.",
+     "Write 4. Exchange 10 tens for 1 hundred.",
+     "Hundreds: 5 + 1 = 6.",
+     "So 583 + 57 = 640. There are 2 exchanges."
+    ],
+    "why": "We exchange each time a column has 10 or more.",
+    "say": [
+     "10 ones make 1 ten.",
+     "10 tens make 1 hundred.",
+     "I exchanged 2 times."
+    ],
+    "answer": "583 + 57 = 640. There are 2 exchanges.",
+    "pic": {
+     "fp": "livqil",
+     "first": true,
+     "make": [
+      [
+       "Build 583 with counters. Build 57 under it.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 5,
+          "T": 8,
+          "O": 3
+         },
+         {
+          "T": 5,
+          "O": 7
+         }
+        ]
+       }
+      ],
+      [
+       "Push the counters together. Look at the ones: 3 + 7 = ?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 5,
+           "T": 13,
+           "O": 10
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 7 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "3 + 7 = 10. Exchange 10 ones for 1 ten.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 5,
+           "T": 13,
+           "O": 10
+          }
+         ],
+         "gone": {
+          "O": 10
+         }
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 + 7 = 10"
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the new ten with the other tens. Are there 10 tens or more?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 5,
+          "T": 14
+         }
+        ],
+        "add": {
+         "T": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the columns. Start with the ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          150,
+          35,
+          50,
+          104
+         ]
+        ]
+       }
+      ],
+      [
+       "Ones: 3 + 7 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          150,
+          35,
+          50,
+          104
+         ],
+         [
+          "t",
+          175,
+          168,
+          "?",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "3 + 7 = 10. Write 0. Exchange 10 ones for 1 ten.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          175,
+          168,
+          "0",
+          "b",
+          26
+         ],
+         [
+          "t",
+          121,
+          208,
+          "1",
+          "r",
+          20
+         ],
+         [
+          "ring",
+          150,
+          35,
+          50,
+          104
+         ]
+        ]
+       }
+      ],
+      [
+       "Tens: add 8, 5 and the new 1. Do they make 10 or more?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          96,
+          35,
+          50,
+          104
+         ],
+         [
+          "ring",
+          108,
+          195,
+          26,
+          26
+         ],
+         [
+          "t",
+          175,
+          168,
+          "0",
+          "b",
+          26
+         ],
+         [
+          "t",
+          121,
+          208,
+          "1",
+          "r",
+          20
+         ]
+        ]
+       }
+      ],
+      [
+       "So finish the tens and the hundreds. Write how many times you exchanged.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          175,
+          168,
+          "0",
+          "b",
+          26
+         ],
+         [
+          "t",
+          121,
+          208,
+          "1",
+          "r",
+          20
+         ],
+         [
+          "t",
+          121,
+          168,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          67,
+          168,
+          "?",
+          "r",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         150,
+         35,
+         50,
+         104
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "0",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         150,
+         35,
+         50,
+         104
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "0",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         96,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         108,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "0",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         96,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         108,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "0",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         67,
+         168,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         42,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         54,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "0",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         67,
+         168,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Work out 583 + 57. How many exchanges do you make? // 583 + 57 = [640]   Exchanges: [2]"
+   },
+   "g3": {
+    "say": "Add the ones, then the tens, and count the exchanges.",
+    "ask": "What is 583 + 57?",
+    "right": "640 (2 exchanges)",
+    "mistake": "Writing 64 with no 0 ones."
+   },
+   "materials": "1 place value chart, 6 base 10 flats, 14 base 10 rods, 10 base 10 unit cubes"
+  }
+ ]
+}

@@ -24,6 +24,7 @@
   "90936ba845": "Objects have *3D shapes*. | A dice is a [cube]. / A hat is a [cone]. / A ball is a [sphere].",
   "f6e65a6590": "A cube has / *only* square faces. | Some faces are [long]. / It is a [cuboid]. / Rania is [not right].",
   "f535ae4501": "A *curved surface* rolls. / A [cylinder] has / 2 flat faces. | [B] rolls / and has 2 flat faces. / It is [a cylinder].",
-  "9d1281fcc7": "Not all faces / are squares: [cuboid]. | It is a [cuboid]."
+  "9d1281fcc7": "Not all faces / are squares: [cuboid]. | It is a [cuboid].",
+  "205ba0c52d": "Can I hold it? / Then it is *solid*. | [B] and [C] are flat: blue. / [A] and [D] are solid: red."
  }
 }

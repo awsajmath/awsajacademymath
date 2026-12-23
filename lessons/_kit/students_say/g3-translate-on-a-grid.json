@@ -25,6 +25,7 @@
   "65a1c61409": "Left: the *first* number / gets less. | 5 − 2 = [3]. / It is [(3, 1)]. / I circle [b].",
   "5f15a30030": "*Every vertex* moves / 3 right and 1 down. / Same shape, same size. | The new vertices are / [(4, 2)], [(6, 2)], / [(6, 4)], [(4, 4)].",
   "41b162763c": "I count *across* first, / then *down*. | A moved [4] squares left / and [4] squares down.",
-  "f1b502b1a1": "*Add 3* to each first number. / *Add 2* to each second number. | The new vertices are / [(4, 4)], [(6, 4)], / [(6, 6)], [(4, 6)]."
+  "f1b502b1a1": "*Add 3* to each first number. / *Add 2* to each second number. | The new vertices are / [(4, 4)], [(6, 4)], / [(6, 6)], [(4, 6)].",
+  "8e2fa253fc": "In a *translation*, / every vertex moves the same. / Same shape, same size. | The shape got wider. / It is [false]."
  }
 }

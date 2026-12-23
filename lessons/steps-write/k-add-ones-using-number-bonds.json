@@ -406,5 +406,47 @@
    "3 + 15 = 18."
   ],
   "answer": "The missing number is 15."
+ },
+ "youdo-8": {
+  "goal": "We find: 12 + 5 and 15 + 2.",
+  "steps": [
+   "We know 2 + 5 = 7.",
+   "Add a ten: 12 + 5 = 17.",
+   "Add a ten: 15 + 2 = 17.",
+   "So 12 + 5 = 17 and 15 + 2 = 17."
+  ],
+  "why": "Both have 1 ten and the ones 2 and 5, so both make 17.",
+  "say": [
+   "1 bond gives 2 facts.",
+   "Both make 17."
+  ],
+  "answer": "12 + 5 = 17 and 15 + 2 = 17.",
+  "pic": {"fp": "3i2l2b", "first": true, "make": [["Put 1 ten rod and 2 cubes. This is 12.", {"k": "gk", "p": [["b10", 0, 1, 2, {"lab": "12"}]]}], ["Put 5 more cubes. How many in all?", {"k": "gk", "p": [["b10", 0, 1, 2, {"a": [0, 0, 5]}], ["eq", "12 + 5 = [?]", 40]]}], ["Start again. Put 1 ten rod and 5 cubes. This is 15.", {"k": "gk", "p": [["b10", 0, 1, 5, {"lab": "15"}]]}], ["Put 2 more cubes. How many in all?", {"k": "gk", "p": [["b10", 0, 1, 5, {"a": [0, 0, 2]}], ["eq", "15 + 2 = [?]", 40]]}]], "see": [["Look at 2 red and 5 blue. We know 2 + 5 = 7.", {"k": "gk", "p": [["cu", [[2, "r"], [5, "b"]]], ["eq", "{r:2} + {b:5} = 7", 44]]}], ["Put a ten with the 2. It is 12. Then add 5.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["cu", [[2, "r"], [5, "b"]]], {"gap": 30}], ["eq", "{r:12} + {b:5} = [?]", 44]]}], ["Put a ten with the 5. It is 15. Then add 2.", {"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["cu", [[5, "b"], [2, "r"]]], {"gap": 30}], ["eq", "{b:15} + {r:2} = [?]", 44]]}], ["So write the 2 totals.", {"k": "gk", "p": [["eq", "12 + 5 = [?]", 44], ["eq", "15 + 2 = [?]", 44]]}]], "write": [{"k": "gk", "p": [["cu", [[2, "r"], [5, "b"]]], ["eq", "{r:2} + {b:5} = 7", 44]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["cu", [[2, "r"], [5, "b"]]], {"gap": 30}], ["eq", "{r:12} + {b:5} = [?]", 44]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0], ["cu", [[5, "b"], [2, "r"]]], {"gap": 30}], ["eq", "{b:15} + {r:2} = [?]", 44]]}, {"k": "gk", "p": [["eq", "12 + 5 = [?]", 44], ["eq", "15 + 2 = [?]", 44]]}]},
+  "fill": [
+   "17",
+   "17"
+  ],
+  "ask": "I know 2 + 5 = 7. Complete. // 12 + 5 = [17] // 15 + 2 = [17]",
+  "mid": {"2": ["17"], "3": ["17"]}
+ },
+ "youdo-9": {
+  "goal": "We find: all the additions that make 18.",
+  "steps": [
+   "11 + 7 has 1 ten and 8 ones. It is 18. Yes.",
+   "10 + 8 has 1 ten and 8 ones. It is 18. Yes.",
+   "11 + 8 has 1 ten and 9 ones. It is 19. No.",
+   "14 + 4 has 1 ten and 8 ones. It is 18. Yes.",
+   "So circle 11 + 7, 10 + 8 and 14 + 4."
+  ],
+  "why": "Their ones make 8 and the ten stays, so they make 18. 11 + 8 makes 19.",
+  "say": [
+   "The ones must make 8.",
+   "11 + 7 makes 18.",
+   "10 + 8 makes 18.",
+   "14 + 4 makes 18."
+  ],
+  "answer": "11 + 7, 10 + 8 and 14 + 4 make 18.",
+  "pic": {"fp": "1ytsoh4", "first": true, "make": [["Build 18: 1 ten and 8 ones.", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 8], {"gap": 26}], ["t", "18", "k", 28]]}], ["Now build 11 + 7. Is it 1 ten and 8 ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 7], {"gap": 26}], ["eq", "11 + 7", 40]]}], ["Build 10 + 8. How many ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 0, 8, {"f": 1}], {"gap": 26}], ["eq", "10 + 8", 40]]}], ["Build 11 + 8 and 14 + 4 too. How many ones?", {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 8], {"gap": 26}], ["t", "11 + 8", "k", 28], ["row", ["tf", 10], ["tf", 4, 4], {"gap": 26}], ["t", "14 + 4", "k", 28]]}]], "see": [["Each addition has 1 ten. We look at the ones.", {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}], ["Look at the ones in 11 + 7 and 10 + 8. Count them.", {"k": "gk", "p": [["col", ["row", ["t", "11 + 7", "k", 28], ["cu", [[1, "r"], [7, "b"]]], {"gap": 30}], ["row", ["t", "10 + 8", "k", 28], ["cu", [[8, "b"]]], {"gap": 30}]]]}], ["Look at the ones in 11 + 8 and 14 + 4. Count them.", {"k": "gk", "p": [["col", ["row", ["t", "11 + 7", "k", 28], ["cu", [[1, "r"], [7, "b"]]], {"gap": 30}], ["row", ["t", "10 + 8", "k", 28], ["cu", [[8, "b"]]], {"gap": 30}], ["row", ["t", "11 + 8", "k", 28], ["cu", [[1, "r"], [8, "b"]]], {"gap": 30}], ["row", ["t", "14 + 4", "k", 28], ["cu", [[4, "r"], [4, "b"]]], {"gap": 30}]]]}], ["So circle each addition with 8 ones.", {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}]], "write": [{"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 7], {"gap": 26}], ["eq", "11 + 7 = 18", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 0, 8, {"f": 1}], {"gap": 26}], ["eq", "10 + 8 = 18", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 1, 8], {"gap": 26}], ["eq", "11 + 8 = 19", 40]]}, {"k": "gk", "p": [["row", ["tf", 10], ["tf", 4, 4], {"gap": 26}], ["eq", "14 + 4 = 18", 40]]}, {"k": "gk", "p": [["opt", ["11 + 7", "10 + 8", "11 + 8", "14 + 4"], {"per": 4}]]}]},
+  "ask": "Circle all the additions that make 18. // {*11 + 7|*10 + 8|11 + 8|*14 + 4}"
  }
 }

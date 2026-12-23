@@ -406,5 +406,22 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-6": {
+  "goal": "We find: how many there are now.",
+  "steps": [
+   "Draw 10 dots.",
+   "Cross out 7 dots.",
+   "Count the dots that are not crossed out.",
+   "So 10 − 7 = 3. Now there are 3."
+  ],
+  "why": "The crossed out dots are taken away. We count only the dots that stay.",
+  "say": [
+   "Start with 10.",
+   "Cross out 7.",
+   "Now there are 3."
+  ],
+  "answer": "Now there are 3. (First there were 10. Then 7 were taken away.)",
+  "pic": {"fp": "3vgkg", "first": true, "write": [{"k": "gk", "p": [["tf", 10, 0]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}, {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = {b:3}", 40]]}], "see": [["Look at the 10 counters.", {"k": "own"}], ["7 have a cross. They are taken away.", {"k": "own", "marks": [["path", "M160,4 H264 V108 H4 V56 H160 Z", "y"]]}], ["Count the counters with no cross.", {"k": "own", "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}], ["So write how many there are now.", [{"k": "own", "h": 230, "marks": [["path", "M4,4 H160 V56 H4 Z", "b"]]}, {"k": "gk", "p": [["eq", "Now there are [?].", 36]]}]]], "make": [["Put 10 red counters on the ten frame.", {"k": "gk", "p": [["tf", 10, 0]]}], ["7 are taken away. Cross out 7.", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}]]}], ["Count the counters left. How many?", {"k": "gk", "p": [["tf", 10, 0, {"x": 7}], ["eq", "10 − 7 = [?]", 40]]}]]}
  }
 }

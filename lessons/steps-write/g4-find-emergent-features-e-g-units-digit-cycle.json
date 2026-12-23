@@ -47,16 +47,17 @@
  "warm-2": {
   "goal": "We find: 3,749 rounded to the nearest 10.",
   "steps": [
-   "3,749 is between 3,740 and 3,750.",
-   "Mark halfway: 3,745.",
-   "3,749 is after halfway.",
-   "3,749 is nearer 3,750 than 3,740.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 9. The neighbor decides.",
+   "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 3,749 rounds to 3,750."
   ],
   "why": "3,749 is after halfway, 3,745, so it is nearer 3,750.",
   "say": [
-   "3,749 is between 3,740 and 3,750.",
-   "It is after halfway.",
+   "9 is 5 or more.",
+   "Up the score.",
    "3,749 rounds to 3,750."
   ],
   "answer": "3,749 rounds to 3,750."

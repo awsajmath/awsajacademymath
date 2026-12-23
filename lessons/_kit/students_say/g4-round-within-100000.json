@@ -24,6 +24,8 @@
   "4643115547": "[35,000] is *halfway*. / Halfway rounds up / to the next multiple. | [35,000] rounds to 40,000. / I circle [b].",
   "87456039df": "Nearest 10,000: / I check the *thousands*. / [4] is less than 5. | The thousands digit is [4]. / 24,555 rounds to [20,000].",
   "55d1f61911": "[85,000] is *halfway*: / it rounds up. / 95,000 rounds up to 100,000. | The least is [85,000]. / The greatest is [94,999].",
-  "4448cf5c63": "Nearest 100: check the *tens*. / Nearest 1,000: check the *hundreds*. | Nearest 100: [38,500]. / Nearest 1,000: [38,000]."
+  "4448cf5c63": "Nearest 100: check the *tens*. / Nearest 1,000: check the *hundreds*. | Nearest 100: [38,500]. / Nearest 1,000: [38,000].",
+  "8d36a211d2": "Nearest 10,000: / I check the *thousands*. / 2 is less than 5. | 62,777 rounds to [60,000]. / It is [false].",
+  "9cab1264be": "55,000 up to 64,999 / round to *60,000*. / 65,000 rounds up. | I circle [62,300] / and [55,000]."
  }
 }

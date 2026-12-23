@@ -168,8 +168,8 @@
    "say": "Check every bar to see if half is shaded.",
    "ask": "Which bars show 50%?",
    "look_for": {
-    "right": "d) the top and bottom bars",
-    "mistake": "Circles only the top bar: does not see that 1 of 2 parts is also half."
+    "right": "c) the middle and bottom bars",
+    "mistake": "Circles only the middle bar: does not see that 3 of 6 parts is also half."
    }
   },
   {

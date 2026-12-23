@@ -578,5 +578,23 @@
   ],
   "answer": "No. 18 + 82 = 100.",
   "keep": [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "__0", "hi": [0], "carry": {"1": "1"}, "heads": true}, {"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [1], "carry": {"1": "1"}, "heads": true}, [{"k": "col", "op": "+", "rows": ["18", "92"], "ans": "110", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "eq", "rows": ["110 is 10 more than 100"]}], [{"k": "col", "op": "+", "rows": ["18", "82"], "ans": "100", "hi": [], "carry": {"1": "1"}, "heads": true}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many more dirhams Aisha needs to have 100.",
+  "steps": [
+   "Count the coins: 25 + 25 + 5 + 1 + 1 = 57.",
+   "57 + 3 = 60.",
+   "60 + 40 = 100.",
+   "So 3 + 40 = 43. Aisha needs 43 dirhams more."
+  ],
+  "why": "57 dirhams and the missing dirhams make 100 dirhams, which is 1 riyal.",
+  "say": [
+   "Aisha has 57 dirhams.",
+   "57 and 3 make 60.",
+   "Aisha needs 43 dirhams more."
+  ],
+  "answer": "Aisha has 57 dirhams. Aisha needs 43 dirhams more.",
+  "pic": {"fp": "zq6at1", "first": true, "make": [["Take the same coins as Aisha. Count them: 25, 50, 55, 56, 57.", {"k": "gk", "p": [["mon", ["c25", "c25", "c5", "c1", "c1"], {"lab": "57 dh"}]]}], ["Add coins to get to 60 dh. Three 1s make 3 dh.", {"k": "gk", "p": [["mon", ["c25", "c25", "c5", "c1", "c1"], {"lab": "57 dh"}], ["mon", ["c1", "c1", "c1"], {"lab": "3 dh more"}]]}], ["Now you have 60 dh. Add 10 dh coins until you have 100 dh. How much did you add in all?", {"k": "gk", "p": [["mon", ["c25", "c25", "c5", "c1", "c1"], {"lab": "57 dh"}], ["mon", ["c1", "c1", "c1", "c10"], {"q": 1, "lab": "? dh more"}]]}]], "see": [["Look at Aisha's coins. Read the number on each coin.", {"k": "own"}], ["Count on, coin by coin. Aisha has 57 dirhams.", {"k": "own", "marks": [["t", 36, 84, "25", "b", 20], ["t", 110, 84, "50", "b", 20], ["t", 181, 84, "55", "b", 20], ["t", 247, 84, "56", "b", 20], ["t", 311, 84, "57", "b", 20]], "crop": [0, 0, 342, 102]}], ["Start at 57. Jump 3 to the next ten, 60.", [{"k": "own", "h": 100}, {"k": "open", "stops": ["57", "60", "100"], "at": [0, 9, 43], "jumps": [[0, 1, "+3"]]}]], ["Jump from 60 to 100. This is 4 tens, 40 dirhams.", [{"k": "own", "h": 100}, {"k": "open", "stops": ["57", "60", "100"], "at": [0, 9, 43], "jumps": [[0, 1, "+3"], [1, 2, "+40"]]}]], ["So add the 2 jumps. Write how much more Aisha needs.", [{"k": "own", "h": 100}, {"k": "eq", "rows": ["3 + 40 = ?", "57 + ? = 100"]}]]], "write": [{"k": "own", "marks": [["t", 36, 84, "25", "b", 20], ["t", 110, 84, "50", "b", 20], ["t", 181, 84, "55", "b", 20], ["t", 247, 84, "56", "b", 20], ["t", 311, 84, "57", "b", 20]], "crop": [0, 0, 342, 102]}, [{"k": "own", "h": 100}, {"k": "open", "stops": ["57", "60", "100"], "at": [0, 9, 43], "jumps": [[0, 1, "+3"]]}], [{"k": "own", "h": 100}, {"k": "open", "stops": ["57", "60", "100"], "at": [0, 9, 43], "jumps": [[0, 1, "+3"], [1, 2, "+40"]]}], [{"k": "own", "h": 100}, {"k": "eq", "rows": ["3 + 40 = 43", "57 + 43 = 100"]}]]},
+  "ask": "Aisha has these coins. Aisha needs 100 dirhams. How much more does Aisha need? // Aisha has [57] dirhams.   [43] dirhams more"
  }
 }

@@ -31,16 +31,17 @@
  "warm-3": {
   "goal": "We find: 481 rounded to the nearest 100.",
   "steps": [
-   "481 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "481 is after halfway.",
-   "481 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 481 rounds to 500."
   ],
   "why": "481 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "481 is between 400 and 500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "481 rounds to 500."
   ],
   "answer": "481 rounds to 500."
@@ -180,7 +181,7 @@
    "It goes the way clock hands go: clockwise.",
    "So it is a three-quarter turn clockwise. Circle three-quarter."
   ],
-  "why": "The arrow goes round 3 of the 4 quarters.",
+  "why": "The arrow goes around 3 of the 4 quarters.",
   "say": [
    "I count the quarter turns.",
    "1, 2, 3.",

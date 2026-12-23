@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 6,750 rounded to the nearest 1,000.",
   "steps": [
-   "6,750 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,750 is after halfway.",
-   "6,750 is nearer 7,000 than 6,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 thousands and 1 more is how many? || 7 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,750 rounds to 7,000."
   ],
   "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
   "say": [
-   "6,750 is between 6,000 and 7,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."
@@ -601,7 +602,7 @@
    ],
    "see": [
     ["Look at the stars and the circles. Find 1 star and the 2 circles next to it.", {"k": "own", "marks": [["ring", 4, 1, 60, 62]], "crop": [-4, -4, 406, 140]}],
-    ["Draw a ring round 1 star and 2 circles.", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"]], "crop": [-4, -4, 406, 140]}],
+    ["Draw a ring around 1 star and 2 circles.", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["Do it again with the next star. Are there any shapes with no ring?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["Yes. Ring the last star and circles. Now look in 1 ring. Is every ring the same?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["So complete the sentence. Write the stars first, then the circles.", [{"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140], "h": 200}, {"k": "eq", "rows": ["every ? star : ? circles"]}]]

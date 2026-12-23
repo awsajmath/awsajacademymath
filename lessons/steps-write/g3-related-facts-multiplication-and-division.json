@@ -18,9 +18,12 @@
  "warm-1": {
   "goal": "We find: an estimate for 49 + 32.",
   "steps": [
-   "Round 49 to the nearest 10: 50.",
-   "Round 32 to the nearest 10: 30.",
-   "Add: 50 + 30 = 80.",
+   "49: circle the tens digit, 4. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 49 rounds to 50.",
+   "32: circle the tens digit, 3. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 32 rounds to 30.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "50 + 30 = 80.",
    "So 49 + 32 is about 80."
   ],
   "why": "49 is close to 50 and 32 is close to 30.",

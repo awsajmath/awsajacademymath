@@ -131,7 +131,7 @@ _NOTES = {
              tools=[NLT(98, 106, 1, [[105, 100, "−5"]])]),
         dict(intro="In this problem we find 1 less than 2,000.", point="1 less than 2,000 is 1,999: the number just before.",
              steps=["Count back 1 from 2,000.", "2,000, 1,999.", "Circle 1,999."], ell="Pre-teach “1 less” with a gesture down.",
-             tier2="Show 1,998 to 2,001 on a number line.", watch="Circling 1,900. Response: “1 less, not 100 less.”",
+             tier2="Show 1,998 to 2,001 on a number line.", watch="Writing 1,900. Response: “1 less, not 100 less.”",
              tools=[NLT(1997, 2002, 1, [[2000, 1999, "−1"]])]),
         dict(intro="In this problem we subtract 700 − 348 in columns.", point="Two exchanges: 352. This is slow; today we find a quicker way.",
              steps=["Ones: 0 − 8? Exchange.", "No tens: exchange a hundred, then a ten.", "10 − 8 = 2, 9 − 4 = 5, 6 − 3 = 3: 352."],

@@ -1,0 +1,492 @@
+{
+ "id": "G2_Non_unit_fractions_of_a_set_of_objects",
+ "module": "g2_non_unit_fractions_of_a_set_of_objects",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says, “To find 2/3 of 18, divide by 2. Then multiply by 3.” Do you agree?\",\n             svg=F(3, 18, 2, 6, w=420), work=choices([\"Agree\", \"Disagree\"]),\n             a=\"Disagree. Divide by 3 (the denominator): 6. Multiply by 2 (the numerator): 12.\",\n             notes=\"ASK: “How many equal parts in the bar?” (3.) SAY: “The denominator tells us to divide by 3. The numerator tells us to take 2.” Yousef mixed up the two numbers.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3], &quot;shade&quot;: {&quot;3&quot;: 2}}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef's method.</p><h4>Teaching point</h4><p>The denominator (3) is the number of parts, so divide by 3. The numerator (2) is how many we take.</p><h4>How to do it</h4><ol><li>Count the parts: 3.</li><li>18 ÷ 3 = 6.</li><li>2 × 6 = 12. Circle Disagree.</li></ol><h4>ELL access</h4><p>Students say: “I *divide* by 3, / the denominator. | 18 ÷ 3 = [6]. / [2] × [6] = [12]. / Yousef is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the 3 and say, 3 equal parts. Then 18 ÷ 3 = 6, and take 2 parts.</p><h4>Watch for</h4><p>Agreeing. Response: “Try Yousef's way: 18 ÷ 2 = 9, 9 × 3 = 27. Is 27 less than 18?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 3, &quot;each&quot;: 6}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Share 18 counters into 3 equal groups.</li><li>Take 2 groups.</li><li>Count the counters you took.</li><li>Compare your count with Yousef's steps.</li></ol><h5>Visual</h5><ol><li>Point to the 3 parts of the bar: 6 in each.</li><li>Count the counters in the 2 blue parts.</li><li>Compare your count with Yousef's steps.</li></ol><h5>Teacher words</h5><p>“Divide by the bottom number. Multiply by the top number.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me your answer.&quot;, &quot;frame&quot;: &quot;It is ___.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): Disagree. Divide by 3 (the denominator): 6. Multiply by 2 (the numerator): 12.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 2}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Yousef’s way to find 2/3 of 18 right?",
+    "steps": [
+     "The bottom number, 3, tells the equal parts. Divide by 3.",
+     "18 ÷ 3 = 6. That is 1 part.",
+     "The top number is 2. Take 2 parts: 2 × 6 = 12.",
+     "Yousef divides by 2 and multiplies by 3. That is the wrong way round.",
+     "So circle Disagree. 2/3 of 18 is 12."
+    ],
+    "why": "2/3 means 2 of 3 equal parts, so we divide by 3 first.",
+    "say": [
+     "Divide by the bottom number.",
+     "Multiply by the top number.",
+     "I disagree."
+    ],
+    "answer": "Disagree. 2/3 of 18 = 12.",
+    "pic": {
+     "fp": "1l7o65n",
+     "make": [
+      [
+       "Take 18 counters. Try Yousef's way. First, divide by 2.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9
+       }
+      ],
+      [
+       "Share 18 counters into 2 groups. How many are in each group?",
+       [
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 9
+        },
+        {
+         "k": "grp",
+         "n": 2,
+         "each": 9,
+         "done": 0,
+         "names": [
+          "?",
+          "?"
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 9 in each group. Then Yousef says: multiply by 3. 9 × 3 = ?",
+       [
+        {
+         "k": "grp",
+         "n": 2,
+         "each": 9
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "18 ÷ 2 = 9",
+          "9 × 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "9 × 3 = 27. We have only 18 counters. Can a part of 18 be 27?",
+       [
+        {
+         "k": "grp",
+         "n": 2,
+         "each": 9
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "18 ÷ 2 = 9",
+          "9 × 3 = 27"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. The whole is 18. 2/3 of the bar is blue.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count all the equal parts of the bar.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          172,
+          "?",
+          "r",
+          22
+         ],
+         [
+          "t",
+          216,
+          172,
+          "?",
+          "r",
+          22
+         ],
+         [
+          "t",
+          356,
+          172,
+          "?",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         432,
+         190
+        ]
+       }
+      ],
+      [
+       "There are 3 equal parts. The bottom number of 2/3 is 3. 18 ÷ 3 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           172,
+           "1",
+           "n",
+           28
+          ],
+          [
+           "t",
+           216,
+           172,
+           "2",
+           "n",
+           28
+          ],
+          [
+           "t",
+           356,
+           172,
+           "3",
+           "n",
+           28
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          432,
+          190
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "18 ÷ 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "18 ÷ 3 = 6. There are 6 counters in each part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M6,79 h140 v74 h-140 Z",
+           "r"
+          ]
+         ],
+         "h": 190
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "18 ÷ 3 = 6"
+         ]
+        }
+       ]
+      ],
+      [
+       "The top number of 2/3 is 2. We take 2 parts, the blue parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M6,79 h140 v74 h-140 Z",
+           "r"
+          ],
+          [
+           "path",
+           "M146,79 h140 v74 h-140 Z",
+           "r"
+          ]
+         ],
+         "h": 190
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 × 6 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare the 2 ways. Circle Agree or Disagree.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tbl",
+           [
+            [
+             "",
+             "First",
+             "Then"
+            ],
+            [
+             "Yousef",
+             "divide by 2",
+             "multiply by 3"
+            ],
+            [
+             "The bar",
+             "divide by 3",
+             "multiply by 2"
+            ]
+           ]
+          ],
+          [
+           "opt",
+           [
+            "Agree",
+            "Disagree"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          172,
+          "1",
+          "n",
+          28
+         ],
+         [
+          "t",
+          216,
+          172,
+          "2",
+          "n",
+          28
+         ],
+         [
+          "t",
+          356,
+          172,
+          "3",
+          "n",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         432,
+         190
+        ],
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "18 ÷ 3 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,79 h140 v74 h-140 Z",
+          "r"
+         ]
+        ],
+        "h": 190
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "18 ÷ 3 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,79 h140 v74 h-140 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M146,79 h140 v74 h-140 Z",
+          "r"
+         ]
+        ],
+        "h": 190
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2 × 6 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tbl",
+          [
+           [
+            "",
+            "First",
+            "Then"
+           ],
+           [
+            "Yousef",
+            "divide by 2",
+            "multiply by 3"
+           ],
+           [
+            "The bar",
+            "divide by 3",
+            "multiply by 2"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tbl",
+          [
+           [
+            "",
+            "First",
+            "Then"
+           ],
+           [
+            "Yousef",
+            "divide by 2",
+            "multiply by 3"
+           ],
+           [
+            "The bar",
+            "divide by 3",
+            "multiply by 2"
+           ]
+          ]
+         ],
+         [
+          "opt",
+          [
+           "Agree",
+           [
+            "Disagree",
+            "now"
+           ]
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Yousef says, “To find 2/3 of 18, divide by 2. Then multiply by 3.” Do you agree? {Agree|*Disagree}",
+    "mid": {
+     "2": [
+      "6"
+     ],
+     "3": [
+      "12"
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at which number Yousef divides by.",
+    "ask": "Do you agree with Yousef?",
+    "right": "Disagree. Divide by 3 (the denominator): 6. Multiply by 2 (the numerator): 12.",
+    "mistake": "Agrees: mixes up the numerator and the denominator."
+   },
+   "materials": "18 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Find 5/6 of 18.\", svg=fbar(6, 18, parts=[None] * 6, w=520), work=fr(f\"5/6 of 18 = {BOX}\"),\n             a=\"18 ÷ 6 = 3. 5 × 3 = 15. 5/6 of 18 = 15.\",\n             notes=\"Partners: “18 ÷ 6 = 3. Each part is 3.” Count 5 parts in 3s: 3, 6, 9, 12, 15.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 6, &quot;each&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 6, &quot;each&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;fractionofset&quot;, &quot;total&quot;: 18, &quot;num&quot;: 5, &quot;den&quot;: 6, &quot;answer&quot;: 15}]\" data-meta=\"{&quot;fractionofset&quot;: {&quot;name&quot;: &quot;Fraction of an amount&quot;, &quot;why&quot;: &quot;Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it.&quot;, &quot;planned&quot;: true}}\"></div><h4>Introduce</h4><p>In this problem we find 5 sixths of 18.</p><h4>Teaching point</h4><p>18 ÷ 6 = 3 in each part; 5 parts are 15.</p><h4>How to do it</h4><ol><li>18 ÷ 6 = 3.</li><li>Write 3 in each part.</li><li>Count 5 parts in 3s: 15.</li></ol><h4>ELL access</h4><p>Students say: “6 *equal parts*. / I take 5 parts. | 18 ÷ 6 = [3]. / 5 × [3] = [15]. / 5 sixths of 18 = [15].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 sixth of 18 first (3). Then count 5 parts in 3s.</p><h4>Watch for</h4><p>Writing 18 ÷ 5. Response: “The bar has 6 parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 6, &quot;each&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 18, &quot;rows&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count out 18 counters.</li><li>Share them into 6 equal groups.</li><li>Take 5 groups.</li><li>Count the counters.</li></ol><h5>Visual</h5><ol><li>Share 18 counters into the 6 parts of the bar.</li><li>Write how many are in each part.</li><li>Shade 5 parts.</li><li>Count the counters in the shaded parts.</li></ol><h5>Teacher words</h5><p>“Divide by 6 to find 1 part. Then take 5 parts.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;correct_when&quot;: &quot;Shows 15 after the steps: 18 \\u00f7 6 = 3. 5 \\u00d7 3 = 15. 5 sixths of 18 = 15.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 6, &quot;each&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 5/6 of 18.",
+    "steps": [
+     "Draw a bar for 18 in 6 equal parts.",
+     "Find 1 part: 18 ÷ 6 = 3.",
+     "5/6 is 5 parts. Count in 3s: 3, 6, 9, 12, 15.",
+     "So 5/6 of 18 = 15."
+    ],
+    "why": "1 part is 3, and 5/6 is 5 parts: 5 × 3 = 15.",
+    "say": [
+     "1 part: 18 ÷ 6 = 3.",
+     "Take 5 parts.",
+     "5/6 of 18 is 15."
+    ],
+    "answer": "5/6 of 18 = 15."
+   },
+   "g3": {
+    "say": "Share 18 into 6 equal parts, then take 5 parts.",
+    "ask": "What is 5/6 of 18?",
+    "right": "18 ÷ 6 = 3. 5 × 3 = 15. 5/6 of 18 = 15.",
+    "mistake": "Divides 18 by 5, the numerator, not by 6."
+   },
+   "materials": "18 counters"
+  }
+ ]
+}

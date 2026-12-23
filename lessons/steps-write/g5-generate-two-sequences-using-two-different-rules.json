@@ -33,16 +33,17 @@
  "warm-1": {
   "goal": "We find: 5,349 rounded to the nearest hundred.",
   "steps": [
-   "5,349 is between 5,300 and 5,400.",
-   "Mark halfway: 5,350.",
-   "5,349 is before halfway.",
-   "5,349 is nearer 5,300 than 5,400.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 3.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 5,349 rounds to 5,300."
   ],
   "why": "5,349 is before halfway, 5,350, so it is nearer 5,300.",
   "say": [
-   "5,349 is between 5,300 and 5,400.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "5,349 rounds to 5,300."
   ],
   "answer": "5,349 rounds to 5,300."

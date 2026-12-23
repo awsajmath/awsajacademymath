@@ -1,0 +1,209 @@
+{
+ "id": "K_1_more_and_1_less",
+ "module": "k_1_more_and_1_less",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Sara says: “1 more than my number is 12.” What is Sara's number?\", svg=T(ring=(12,)), work=fr(\"Sara's number is {B}.\"),\n             a=\"11. 1 more than 11 is 12.\",\n             notes=\"ASK: '12 is 1 more than Sara's number. So Sara's number is 1 step back from 12.' Finger on 12, step left: 11. Check: '1 more than 11 is 12.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15, &quot;marker&quot;: 12}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 11, &quot;frames&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we find Sara's number.</p><h4>Teaching point</h4><p>Work backwards: 12 is 1 more than Sara's number, so Sara's number is 1 less: 11.</p><h4>How to do it</h4><ol><li>12 is 1 more than Sara's number.</li><li>So I go back 1.</li><li>Sara's number is 11.</li></ol><h4>Teacher words</h4><p>“12 is 1 more. So go 1 step back.”</p><h4>Students say</h4><p>“12 is 1 more than Sara's number. So I go back 1. Sara's number is 11.”</p><h4>ELL access</h4><p>Students say: “12 is *1 more* / than Sara's number. / So I go back 1. | Sara's number / is [11].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is it 11 or 13? Check 1 more than each one.</p><h4>Watch for</h4><p>Answering 13 (stepping the wrong way). Say: “Check it: is 1 more than 13 equal to 12?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 more and 1 less within 10. Use counters: 6 and 1 more is 7, so 6 is 1 less than 7.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15, &quot;marker&quot;: 12}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 11, &quot;frames&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 12 on your desk track.</li><li>Step the counter 1 box back.</li><li>Read the number under the counter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;marker&quot;: 12}]\"></div><h5>Visual</h5><ol><li>Point to 12 on the track on the slide.</li><li>Jump 1 box left.</li><li>Write the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;marker&quot;: 12}]\"></div><h5>Teacher words</h5><p>“12 is 1 more. So Sara's number is 1 less: 11.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15, &quot;marker&quot;: 12}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [12]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [10, 11, 12], &quot;answer&quot;: 11, &quot;correct_when&quot;: &quot;Shows the 11 card: 11. 1 more than 11 is 12.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 15, &quot;marker&quot;: 12}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Sara's number.",
+    "steps": [
+     "1 more than Sara's number is 12.",
+     "Then go back 1 from 12.",
+     "Check: 1 more than that number is 12.",
+     "So Sara's number is 11."
+    ],
+    "why": "1 more than 11 is 12.",
+    "say": [
+     "12 is 1 more.",
+     "I go back 1.",
+     "Sara's number is 11."
+    ],
+    "answer": "Sara's number is 11.",
+    "pic": {
+     "make": [
+      [
+       "Put a counter on 12 on a floor line.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 17,
+        "step": 1,
+        "ask": [
+         11
+        ],
+        "pts": [
+         [
+          12
+         ]
+        ],
+        "lab": 1
+       }
+      ],
+      [
+       "12 is 1 more than Sara's number. Step back 1.",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 17,
+        "step": 1,
+        "ask": [
+         11
+        ],
+        "pts": [
+         [
+          12
+         ]
+        ],
+        "jumps": [
+         [
+          12,
+          11,
+          "back 1"
+         ]
+        ],
+        "lab": 1
+       }
+      ],
+      [
+       "Check: step on 1. Do you land on 12?",
+       {
+        "k": "line",
+        "lo": 10,
+        "hi": 17,
+        "step": 1,
+        "ask": [
+         11
+        ],
+        "pts": [
+         [
+          12
+         ]
+        ],
+        "jumps": [
+         [
+          11,
+          12,
+          "1 more"
+         ]
+        ],
+        "lab": 1
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to 12.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Sara's number and 1 more make 12.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Sara",
+          "parts": [
+           [
+            11,
+            "?",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "1 more",
+          "parts": [
+           [
+            11,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "1",
+            "g"
+           ]
+          ],
+          "top": "12"
+         }
+        ]
+       }
+      ],
+      [
+       "Find 12 on the track. Our number is just before.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -50,
+         646,
+         118
+        ],
+        "marks": [
+         [
+          "fill",
+          65,
+          7,
+          52,
+          52,
+          "w"
+         ],
+         [
+          "t",
+          91.0,
+          33.0,
+          "?",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M145 0 Q120 -40 95 0 M106 -5 L95 0 L96 -12",
+          "r"
+         ],
+         [
+          "t",
+          120.0,
+          -34,
+          "back 1",
+          "r",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "So write Sara's number.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "1 more than [?] is 12",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "5sq8io"
+    },
+    "fill": [
+     "11"
+    ]
+   },
+   "g3": {
+    "say": "Let's find Sara's number.",
+    "ask": "What is Sara's number?",
+    "right": "11. 1 more than 11 is 12.",
+    "mistake": "Answers 13 (stepping the wrong way)."
+   },
+   "materials": "1 counter, 1 number track"
+  }
+ ]
+}

@@ -27,6 +27,7 @@
   "0181c0f1c6": "A *dash* means / no stop. / Fewer stops is faster. | It skips [2] stations. / 1 h 19 min, / not 1 h 23 min.",
   "28475cd3a9": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: 2 hours. / 14:15 to 14:31 is 16. / It takes [2 h 16 min].",
   "2cc60efc7c": "I *count on*. | [1 hour 19 minutes] / and [1 hour 23 minutes]. / It is [false], [4] minutes longer.",
-  "73535e21e8": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: [2 hours]. / 14:15 to 14:31 is [16]. / It takes [2 h 16 min]."
+  "73535e21e8": "I *jump* the hours, / then count the minutes. | 12:15 to 14:15: [2 hours]. / 14:15 to 14:31 is [16]. / It takes [2 h 16 min].",
+  "cc2de792a2": "I *count on*. | [1 hour 23 minutes] / and [1 hour 21 minutes]. / It is [false], [2] minutes longer."
  }
 }

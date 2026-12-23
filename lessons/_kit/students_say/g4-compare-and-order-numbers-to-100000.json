@@ -26,6 +26,8 @@
   "a0d2b1ba63": "I work out / each side *first*. | 4,000 + 10,000 = [14,000]. / [14,000] [>] 13,000.",
   "9846560240": "I compare each / with *50,500*. | I circle [55,000] / and [51,000].",
   "6c1f8d75f6": "The thousands are the same. / The *hundreds* decide. / The digit is less than 4. | It can be / [0], [1], [2] / or [3].",
-  "2383d9ba64": "I start at / the *greatest place*. / The first different digit decides. | 2 thousands is [more] / than 1 thousand. / It is [true]."
+  "2383d9ba64": "I start at / the *greatest place*. / The first different digit decides. | 2 thousands is [more] / than 1 thousand. / It is [true].",
+  "1a4884982f": "I line up / the *ones*. / More digits means greater. | 27,430 is [greater]. / Khalid is [not right]. / I circle [False].",
+  "3a1ecdc5f2": "Numbers get greater / to the *right*. | A is further right. / [68,400] is greater. / I circle [a]."
  }
 }

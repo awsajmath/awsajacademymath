@@ -457,5 +457,41 @@
   ],
   "answer": "No. The next number is 1.",
   "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"]]}, {"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ask": [1]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "top": "10 tenths = 1 whole"}]}], [{"k": "line", "lo": 0.5, "hi": 1.2, "step": 0.1, "lab": [0.5, 0.6, 0.7, 0.8, 0.9, 1], "jumps": [[0.7, 0.8, "+0.1"], [0.8, 0.9, "+0.1"], [0.9, 1.0, "+0.1"]], "ring": [1]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: which chart shows 4.1?",
+  "steps": [
+   "4.1 is 4 ones and 1 tenth.",
+   "Chart A has 1 one and 4 tenths. It shows 1.4.",
+   "Chart B has 4 ones and 1 tenth.",
+   "So chart B shows 4.1. Circle B."
+  ],
+  "why": "The column gives the counter its value. The ones come before the decimal point.",
+  "say": [
+   "4.1 is 4 ones, 1 tenth.",
+   "Chart A is 1.4.",
+   "Chart B is 4.1."
+  ],
+  "answer": "Chart B. It has 4 ones and 1 tenth.",
+  "pic": {"fp": "xbrvka", "make": [["Make chart A. Put in 1 one counter and 4 tenths counters.", {"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 4}]}], ["Make chart B under it. Put in 4 ones counters and 1 tenth counter.", [{"k": "pv", "cols": "O . t", "cnt": [{"O": 1, "t": 4}]}, {"k": "pv", "cols": "O . t", "cnt": [{"O": 4, "t": 1}]}]], ["Take the number card 4.1. How many ones and tenths does it need?", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": ["4.1"]}]], ["4.1 needs 4 ones and 1 tenth. Put the card under the chart that matches.", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}]]], "see": [["Look at charts A and B. Read the names of the columns.", {"k": "own", "marks": [], "crop": [-6, -6, 648, 204]}], ["We want 4.1. How many ones? How many tenths?", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "pv", "cols": "O . t", "rows": ["4.1"]}]], ["4.1 is 4 ones and 1 tenth. Now look at chart A. What does it have?", {"k": "own", "marks": [["t", 52, 174, "?", "r", 26], ["t", 236, 174, "?", "r", 26]], "crop": [-6, -6, 648, 204]}], ["Chart A has 1 one and 4 tenths. Now you count the counters in chart B.", {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "?", "r", 26], ["t", 584, 174, "?", "r", 26]], "crop": [-6, -6, 648, 204]}], ["So circle the chart that has 4 ones and 1 tenth.", [{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}]]], "write": [[{"k": "own", "marks": [], "crop": [-6, -6, 648, 204], "h": 180}, {"k": "cards", "items": [["4.1", "4 ones and 1 tenth"]]}], {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26]], "crop": [-6, -6, 648, 204]}, {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "4 ones", "r", 26], ["t", 584, 174, "1 tenth", "r", 26]], "crop": [-6, -6, 648, 204]}, {"k": "own", "marks": [["t", 52, 174, "1 one", "r", 26], ["t", 236, 174, "4 tenths", "r", 26], ["t", 400, 174, "4 ones", "r", 26], ["t", 584, 174, "1 tenth", "r", 26], ["ring", 336, -4, 310, 200, "b"]], "crop": [-8, -8, 666, 212]}]},
+  "ask": "Which chart shows 4.1? Circle A or B. {A|*B}"
+ },
+ "youdo-9": {
+  "goal": "We find: the ones, the tenths and the number.",
+  "steps": [
+   "Read the digit in each column.",
+   "Ones: 5. Tenths: 8.",
+   "Write each count in the sentences.",
+   "Write the ones, the decimal point, then the tenths.",
+   "So there are 5 ones and 8 tenths. The number is 5.8."
+  ],
+  "why": "Ones go before the point and tenths after it: 5 ones and 8 tenths is 5.8.",
+  "say": [
+   "Read each digit.",
+   "Ones, the point, then tenths.",
+   "The number is 5.8."
+  ],
+  "answer": "5 ones and 8 tenths. The number is 5.8.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  }
 }

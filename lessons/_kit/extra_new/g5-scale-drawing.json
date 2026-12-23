@@ -1,0 +1,157 @@
+{
+ "id": "G5_Scale_drawing",
+ "module": "g5_scale_drawing",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Each square represents 6 m. A wall is 7 squares long on the drawing. How long is the real wall? Circle the answer.\", work=mc([\"13 m\", \"7 m\", \"42 m\", \"1 m\"]), a=\"c) 42 m\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 42, &quot;step&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [42]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 42, &quot;step&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [42]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42, &quot;unit&quot;: &quot;m&quot;}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;label&quot;: &quot;squares&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 42, &quot;step&quot;: 6, &quot;label&quot;: &quot;m&quot;}, &quot;pairs&quot;: [[7, &quot;?&quot;]], &quot;answers&quot;: [42]}]\"></div><h4>Introduce</h4><p>In this problem we choose the real length.</p><h4>Teaching point</h4><p>7 squares of 6 m: 7 × 6 = 42 m.</p><h4>How to do it</h4><ol><li>7 squares.</li><li>7 × 6 = 42.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “Each square / *represents* 6 m. | 7 × 6 = [42]. / I circle [c) 42 m].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 1 square is 6 m, 2 squares are 12 m. Student finds 7 squares.</p><h4>Watch for</h4><p>Circling 13 m (added). Response: “7 groups of 6.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 42, &quot;step&quot;: 6, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [42]}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a strip of cubes: 1 cube stands for 6 m.</li><li>Line up 7 cubes for the wall: count in 6s.</li><li>7 cubes, so 42 m.</li></ol><h5>Visual</h5><ol><li>Double number line: squares 0, 1, 2 ... 7 on top; m 0, 6, 12 ... 42 below.</li></ol><h5>Teacher words</h5><p>“Each square stands for 6 m. How long are 7 squares?”</p></details>",
+   "steps": {
+    "goal": "We find: how long the real wall is.",
+    "steps": [
+     "1 square is 6 m.",
+     "The wall is 7 squares: 7 groups of 6 m.",
+     "So 7 × 6 = 42. The real wall is 42 m. Circle c)."
+    ],
+    "why": "Every square on the drawing is 6 m of the real wall.",
+    "say": [
+     "1 square is 6 meters.",
+     "7 groups of 6 is 42."
+    ],
+    "answer": "c) The real wall is 42 m long.",
+    "pic": {
+     "make": [
+      [
+       "Take 7 cubes. Put them in a line. This is the wall.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 7,
+        "as": "cube"
+       }
+      ],
+      [
+       "Each cube stands for 6 m. Write 6 m on a paper for each cube.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           7,
+           6,
+           "6 m",
+           "b"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Touch the cubes one by one. Count in 6s to the end of the wall.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           7,
+           6,
+           [
+            "6",
+            "12",
+            "18",
+            "24",
+            "30",
+            "36",
+            "?"
+           ],
+           "b"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 6 m and 7 squares.",
+       {
+        "k": "story",
+        "nums": [
+         "1 square is 6 m",
+         "7 squares"
+        ],
+        "q": "How long is the real wall?"
+       }
+      ],
+      [
+       "Draw squares on top and meters under. 1 square is 6 m.",
+       {
+        "k": "dline",
+        "top": [
+         "squares",
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7
+        ],
+        "bot": [
+         "m",
+         0,
+         6,
+         "",
+         "",
+         "",
+         "",
+         "",
+         "?"
+        ]
+       }
+      ],
+      [
+       "Each square is 6 m more. Count on in 6s.",
+       {
+        "+": 1,
+        "bot": [
+         "m",
+         0,
+         6,
+         12,
+         18,
+         24,
+         30,
+         36,
+         "?"
+        ]
+       }
+      ],
+      [
+       "So find 7 groups of 6 m. Circle the letter beside that length.",
+       {
+        "k": "cards",
+        "items": [
+         "a) 13 m",
+         "b) 7 m",
+         "c) 42 m",
+         "d) 1 m"
+        ]
+       }
+      ]
+     ],
+     "fp": "3qm2r"
+    }
+   },
+   "g3": {
+    "say": "Each square represents 6 m.",
+    "ask": "What is 7 × 6?",
+    "right": "c) 42 m",
+    "mistake": "Choosing a) 13 m: adds 7 + 6."
+   },
+   "materials": "7 linking cubes"
+  }
+ ]
+}

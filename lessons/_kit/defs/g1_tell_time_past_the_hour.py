@@ -1,6 +1,6 @@
 """Grade 1 · Tell time past the hour.
 Sources: WRM Y2 Summer Block 2 (Time) Step 3 teaching slides, worksheet, answers, true or false, TA pre-teach and its
-Guide D teaching guide (Curriculum Hub). Each number on the clock is 5 minutes apart: count in 5s round the face to 60.
+Guide D teaching guide (Curriculum Hub). Each number on the clock is 5 minutes apart: count in 5s around the face to 60.
 The number the minute hand points to, counted in 5s, is the minutes past the hour (on 4: 20 minutes past). 15 minutes
 past is quarter past and 30 minutes past is half past. The hour hand creeps on past the hour. Only "past" times (5 to 30
 minutes). Test formats practiced: 3-option multiple choice, circle all that apply, true or false, "explain why".
@@ -36,7 +36,7 @@ L = dict(
     intro=dict(
         vocab=[("minutes past", "minutes after the hour"), ("minute hand", "the long hand"), ("1 hour", "60 minutes")],
         svg=clk(10, 20, r=96, five=True),
-        rule="Count in 5s round the clock: 5, 10, 15, 20. The minute hand points to 4: 20 minutes past. The hour hand has just passed 10. It is 20 minutes past 10.",
+        rule="Count in 5s around the clock: 5, 10, 15, 20. The minute hand points to 4: 20 minutes past. The hour hand has just passed 10. It is 20 minutes past 10.",
         stem="When the minute hand points to ___, it is ___ minutes past ___.",
     ),
     ido=[
@@ -73,7 +73,7 @@ L = dict(
         dict(wide=True, prompt="Circle another way to say 15 minutes past 9.", work=mc(["quarter past 9", "quarter to 9", "half past 9"]), a="a) quarter past 9"),
     ],
 )
-L["student_intro"] = "In this lesson we will tell the time in minutes past the hour. We count in 5s round the clock."
+L["student_intro"] = "In this lesson we will tell the time in minutes past the hour. We count in 5s around the clock."
 finish_warm(L, WARM4, "Make 10 first with cubes; set quarter past 9 on a clock; turn your arm a half turn; count in tens with ten rods.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 2 · Step 3 · Tell time past the hour"
@@ -87,10 +87,10 @@ L["guide"] = guide(
     checks=["Quarter past 6.", "5, 10, 15, 20, 25.", "The minute hand is the long hand."],
     gate="if quarter past and half past are not secure, run the instructional assistant pre-teach first (quarter past on 3, half past on 6 with the hour hand halfway).",
     vocab=[("minutes past", "minutes after the hour"), ("minute hand", "the long hand"), ("1 hour", "60 minutes")],
-    words=["“Count in 5s round the clock.”", "“Which number does the minute hand point to? Count in 5s to it.”",
+    words=["“Count in 5s around the clock.”", "“Which number does the minute hand point to? Count in 5s to it.”",
            "“What do you notice about the hour hand?”", "“It is ___ minutes past ___.”"],
     routine="Point to the minute hand, count in 5s to it, read the hour hand, say the time: minutes first, then the hour.",
-    route=["Recap o’clock, half past, quarter past.", "Count in 5s round the face to 60: 1 hour is 60 minutes.",
+    route=["Recap o’clock, half past, quarter past.", "Count in 5s around the face to 60: 1 hour is 60 minutes.",
            "Label 5, 10, 15 (quarter past), 20, 25, 30 (half past).", "Move the minute hand; watch the hour hand creep.",
            "Read a time: which number, how many minutes, which hour.", "Students read, match and draw: past times only."],
     ido_watch=["<b>Says “1 past” for 5 minutes past:</b> “Count in 5s: the 1 means 5 minutes.”",
@@ -99,24 +99,24 @@ L["guide"] = guide(
     wedo_watch=["<b>Agrees with Talal (1 minute past):</b> “Each number is 5 minutes. Count: 5.”",
                 "<b>Draws the hour hand on the number:</b> “It is past 6, so the short hand moves a little past 6.”"],
     stuck="Put sticky notes 5, 10, 15 … round a clock. Touch each one as you count to the minute hand.",
-    indep="Check every student's first ★ problem within 2 minutes. Pupil clocks on the tables. Read each question aloud.",
+    indep="Check every student's first ★ problem within 2 minutes. Student clocks on the tables. Read each question aloud.",
     skip="Protect: count in 5s to read and draw minutes past. Leave Khadija and the same-or-different problem (★★★) until reading is secure.",
     exits=["20 minutes past 2: number, then minutes, then the hour.", "Quarter past 9: knows 15 minutes past is quarter past."],
     show="Show 10 minutes past 3 drawn with the minute hand on 10 (Khadija). “What went wrong?” (10 minutes is the 2: count 5, 10.)",
     stems="“When the minute hand points to ___, it is ___ minutes past ___.” “15 minutes past is quarter past.” “30 minutes past is half past.”",
-    support="A geared demo clock with 5-minute labels, pupil clocks, a number line in 5s to 60.",
+    support="A geared demo clock with 5-minute labels, student clocks, a number line in 5s to 60.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: minutes past, minute hand, 1 hour.",
                       point="The minute hand goes around once in 60 minutes. The 12 numbers split 60 into 12 equal steps of 5, so we count in 5s to the minute hand.",
                       ell="Point to each number and chant: “5, 10, 15 … 60.” Say “minutes past” with the long hand on 4: “20 minutes past.” Students echo.",
                       student="“When the minute hand points to 4, it is 20 minutes past 10.” Rehearse: choral, partner, on your own.",
-                      tier2="Stick 5, 10, 15 … labels round a pupil clock. Touch and count in 5s to the long hand.")
+                      tier2="Stick 5, 10, 15 … labels around a student clock. Touch and count in 5s to the long hand.")
 
 NL5 = {"k": "numberline", "from": 0, "to": 60, "step": 5}
 attach(L, {
     "prereq": [
         N("In this problem we read quarter past 6.", "Minute hand on 3: quarter past; hour hand just past 6.", ["Minute hand: 3.", "Hour hand: just past 6.", "Write 6."],
-          "Frame: “It is quarter past 6.”", "A pupil clock set to the time.", "Writing 3. Response: “The short hand tells the hour.”", tools=[CLK(6, 15)],
+          "Frame: “It is quarter past 6.”", "A student clock set to the time.", "Writing 3. Response: “The short hand tells the hour.”", tools=[CLK(6, 15)],
           stuck="Gate: if quarter past is not secure, run the instructional assistant pre-teach first."),
         N("In this problem we count in 5s.", "Counting in 5s goes 5, 10, 15, 20, 25.", ["Say 5, 10, 15.", "Go on: 20, 25.", "Write 20 and 25."],
           "Choral count in 5s with a clap.", "Use a number line in 5s.", "Writing 16, 17. Response: “Add 5 each time.”", tools=[NL5]),
@@ -126,7 +126,7 @@ attach(L, {
     "ido": [
         N("In this problem we read 5 minutes past 10.", "The numbers are 5 minutes apart, so the minute hand on 1 means 5 minutes, not 1.",
           ["Minute hand: on 1.", "Count in 5s: 5.", "Hour hand: just past 10.", "Write 5 and 10."],
-          "Point to the blue 5 by the 1. Frame: “When the minute hand points to 1, it is 5 minutes past 10.”", "Stick 5-minute labels on a pupil clock.",
+          "Point to the blue 5 by the 1. Frame: “When the minute hand points to 1, it is 5 minutes past 10.”", "Stick 5-minute labels on a student clock.",
           "Saying 1 minute past. Response: “Each number is 5 minutes.”", say="“Which number does the minute hand point to? Count in 5s to it.”",
           student="“When the minute hand points to 1, it is 5 minutes past 10.”", tools=[CLK(10, 5)]),
         N("In this problem we read 20 minutes past 10.", "Count in 5s to the minute hand: 5, 10, 15, 20. The hour hand has crept a little past 10 because time has passed.",
@@ -136,11 +136,11 @@ attach(L, {
     "wedo": [
         N("In this problem we find 25 minutes past 3.", "25 minutes is the 5 (5, 10, 15, 20, 25); the hour hand just past 3: A.",
           ["Count to 25: the 5.", "Minute hand on 5: A.", "Hour hand just past 3: A.", "Circle A."], "Partner talk: “It is ___ minutes past ___.”",
-          "Set 25 minutes past 3 on a pupil clock.", "Circling C. Response: “Count in 5s to 25.”", tools=[CLK(3, 25)]),
+          "Set 25 minutes past 3 on a student clock.", "Circling C. Response: “Count in 5s to 25.”", tools=[CLK(3, 25)]),
         N("In this problem we read 10 minutes past 7.", "Minute hand on 2: 5, 10. Hour hand just past 7.", ["Minute hand: 2.", "Count: 5, 10.", "Write 10 and 7."],
           "Frame: “It is 10 minutes past 7.”", "Count on the 5-minute labels.", "Writing 2. Response: “Count in 5s.”", tools=[CLK(7, 10)]),
         N("In this problem we draw 20 minutes past 6.", "20 minutes is the 4; the hour hand moves a little past 6.", ["Count to 20: the 4.", "Long hand to 4.", "Short hand just past 6."],
-          "Frame: “Long hand to 4. Short hand just past 6.”", "Set a pupil clock first.", "Long hand to 20 or 10. Response: “Find 20 in the blue numbers.”",
+          "Frame: “Long hand to 4. Short hand just past 6.”", "Set a student clock first.", "Long hand to 20 or 10. Response: “Find 20 in the blue numbers.”",
           tools=[CLK(6, 20)]),
         N("In this problem Talal says 1 minute past 2.", "The minute hand on 1 is 5 minutes, not 1, so Talal is wrong.", ["Minute hand: on 1.", "Count in 5s: 5.", "Circle False."],
           "Frame: “It is false. It is 5 minutes past 2.”", "Count the small marks from 12 to 1: 5.", "Circling True. Response: “How many small marks from 12 to 1?”",
@@ -154,13 +154,13 @@ attach(L, {
           "Frame: “It is 25 minutes past 9.”", "Use the blue numbers.", "Writing 5. Response: “The 5 means 25 minutes.”",
           tell="“Say minutes first, then the hour.”", tools=[CLK(9, 25)]),
         N("In this problem we draw 5 minutes past 8.", "5 minutes is the 1; the hour hand just past 8.", ["Long hand to 1.", "Short hand just past 8."],
-          "Frame: “Long hand to 1. Short hand just past 8.”", "Set a pupil clock first.", "Long hand to 5. Response: “5 minutes is the 1.”",
+          "Frame: “Long hand to 1. Short hand just past 8.”", "Set a student clock first.", "Long hand to 5. Response: “5 minutes is the 1.”",
           tell="“Find 5 in the blue numbers.”", tools=[CLK(8, 5)]),
         N("In this problem we read 20 minutes past 11 with no blue numbers.", "★★ Count in 5s to the 4 in your head: 20.", ["Minute hand: 4.", "Count: 5, 10, 15, 20.", "Hour hand: just past 11."],
           "Frame: “It is 20 minutes past 11.”", "Touch each number as you count in 5s.", "Writing 4. Response: “Count in 5s.”",
           tell="“Touch each number and count in 5s.”", tools=[CLK(11, 20)]),
         N("In this problem we choose the right time.", "★★ Minute hand on 5: 25 minutes; hour hand just past 6: a.", ["Count to the 5: 25.", "Hour hand: just past 6.", "Circle a."],
-          "Read the 3 choices aloud.", "A pupil clock set to the time.", "Circling c. Response: “Which number has the short hand passed?”",
+          "Read the 3 choices aloud.", "A student clock set to the time.", "Circling c. Response: “Which number has the short hand passed?”",
           tell="“Check both hands.”", tools=[CLK(6, 25)]),
         N("In this problem we find all the ways to say the time.", "★★ 15 minutes past is quarter past: a and b are both right.", ["Count to the 3: 15.", "15 minutes past is quarter past.", "Circle a and b."],
           "Read: “all” means more than one.", "Shade a quarter of a paper clock.", "Circling c (3 minutes). Response: “Count in 5s.”",
@@ -209,7 +209,7 @@ def _read(h, m, draw=False):
     if draw: c[-1] = f"Copy it: long hand to {n}, short hand just past {h}."
     return _s(c, [f"Draw a number line 0 to 60 in 5s.", f"Jump in 5s {n} times: {m}.", f"{n} jumps is the number {n} on the clock."],
               f"“Each number is 5 minutes. The long hand on {n} is {m} minutes past {h}.”", [CLK(h, m), NLm(m)],
-              "Stick 5, 10, 15 … labels round a paper plate clock.")
+              "Stick 5, 10, 15 … labels around a paper plate clock.")
 
 
 _add("prereq", [
@@ -223,7 +223,7 @@ _add("wedo", [_read(3, 25), _read(7, 10), _read(6, 20, True),
 _add("youdo", [_read(4, 10), _read(9, 25), _read(8, 5, True), _read(11, 20), _read(6, 25),
                _s(["Set 12 o’clock. Turn the long hand to 3.", "Count: 5, 10, 15.", "A quarter of the face is gone: quarter past."], ["Shade 12 to 3 on a clock: a quarter.", "15 minutes past = quarter past."], "“15 minutes past is a quarter of the hour. 2 names, 1 time.”", [CLK(12, 15), NLm(15)]),
                _s(["Set 3 o’clock.", "Count in 5s to 10: the long hand stops on 2.", "Compare with Khadija: on 10 is 50 minutes."], ["Draw a number line 0 to 60 in 5s.", "Mark 10 (2 jumps) and 50 (10 jumps)."], "“The clock number 10 means 50 minutes. 10 minutes is the 2.”", [CLK(3, 10), NLm(10)]),
-               _s(["Set 5 o’clock.", "Turn the long hand half way round to 6: 30.", "Fold a paper clock in half: same place."], ["Shade half a clock face, 12 to 6."], "“30 minutes is half of 60, so 30 minutes past is half past.”", [CLK(5, 30), NLm(30)])])
+               _s(["Set 5 o’clock.", "Turn the long hand half way around to 6: 30.", "Fold a paper clock in half: same place."], ["Shade half a clock face, 12 to 6."], "“30 minutes is half of 60, so 30 minutes past is half past.”", [CLK(5, 30), NLm(30)])])
 _add("exit", [_read(2, 20),
               _s(["Set 9 o’clock.", "Turn the long hand to 3: 15 minutes.", "A quarter of the way around: quarter past 9."], ["Shade 12 to 3 on a clock face."], "“15 minutes past is quarter past.”", [CLK(9, 15), NLm(15)])])
 for p, t in zip(L["exit"] + [L["prereq"][2]], [[CLK(2, 20), NLm(20)], [CLK(9, 15)], [CLK(3, 0)]]):
@@ -236,7 +236,7 @@ L["warm4_guides"] = [
           support=_s(["Put 8 counters on a ten frame.", "Add 7: 2 fill it, 5 go on the next frame.", "10 and 5: 15."], ["Draw a number line 6 to 16.", "Jump +2 to 10, then +5."], "“Fill the ten first. 10 and 5 make 15.”",
                      [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
     _gd26(intro="In this box we read quarter past.", steps=["Long hand on 3: quarter past.", "Short hand just past 9.", "Write 9."], point="A quarter of the way around from 12 is quarter past; the short hand tells the hour.",
-          ell="Frame: “It is quarter past ___.”", tier2="A pupil clock set to the time.", watch="Writing 3. Response: “The short hand tells the hour.”",
+          ell="Frame: “It is quarter past ___.”", tier2="A student clock set to the time.", watch="Writing 3. Response: “The short hand tells the hour.”",
           tools=[CLK(9, 15)], support=_s(["Set a clock to 9 o’clock.", "Turn the long hand to 3.", "The short hand moves just past 9."], ["Shade 12 to 3: a quarter."], "“The long hand went a quarter of the way around. The short hand is just past 9.”", [CLK(9, 15)])),
     _gd26(intro="In this box we name a turn.", steps=["Find where the arrow starts.", "Follow it round to where it ends.", "It points the other way: half turn."], point="A half turn faces the opposite way: 2 quarter turns.",
           ell="Frame: “It is a ___ turn.”", tier2="Stand up and turn with the class.", watch="Choosing quarter turn. Response: “Does it face the other way?”",

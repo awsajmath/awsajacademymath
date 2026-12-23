@@ -1,0 +1,1088 @@
+{
+ "id": "K_Add_by_counting_on_within_20",
+ "module": "k_add_by_counting_on_within_20",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Ali and Maryam find 5 + 5. Who is correct?\",\n             svg=nc(line(4, 10, start=5, jumps=5, unit=60, fs=34)),\n             work=fr(\"Ali: 5, 6, 7, 8, 9\") + fr(\"Maryam: 6, 7, 8, 9, 10\") + fr(pick(\"Ali\", \"Maryam\")), a=\"Maryam. 5 + 5 = 10.\",\n             notes=\"ASK: “Ali said 5 first. Is that a jump?” No. “The first jump lands on 6.” Maryam is correct: 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem Ali and Maryam count on.</p><h4>Teaching point</h4><p>The start number is not a jump: the first jump lands on 6.</p><h4>How to do it</h4><ol><li>Touch 5.</li><li>First jump: 6.</li><li>5 jumps land on 10.</li><li>Maryam is correct.</li></ol><h4>ELL access</h4><p>Students say: “The start number / is *not a jump*. | 6, 7, 8, 9, [10]. / 5 + 5 = [10]. / [Maryam] is correct.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 5 + 1 on the track. Ask, where does the first jump land?</p><h4>Watch for</h4><p>Choosing Ali. Response: “Did Ali jump when Ali said 5?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 5 on your desk number line.</li><li>Say 5 without moving.</li><li>Say each number as you jump 5 times.</li><li>Compare your numbers with what Ali and Maryam say.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h5>Visual</h5><ol><li>Point to 5 on the line on the slide.</li><li>Point to the 5 jumps from 5.</li><li>Point to where the first jump lands.</li><li>Point to where the last jump lands.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h5>Teacher words</h5><p>“Saying the start number is not a jump. Maryam is correct.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 5, &quot;count2&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 5], &quot;answer&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the Ali card or the Maryam card.&quot;, &quot;choices&quot;: [&quot;Ali&quot;, &quot;Maryam&quot;], &quot;answer&quot;: &quot;Maryam&quot;, &quot;correct_when&quot;: &quot;Shows Maryam: Maryam. 5 + 5 = 10.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5], &quot;jumps&quot;: [[5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: who finds 5 + 5 the right way?",
+    "steps": [
+     "Start at 5. 5 is not a jump.",
+     "The first jump lands on 6.",
+     "Ali says 5 for the first jump. Ali is not correct.",
+     "So circle Maryam. Maryam lands on 10."
+    ],
+    "why": "5 is the start number. Count only the jumps.",
+    "say": [
+     "Start at 5.",
+     "The first jump lands on 6.",
+     "6, 7, 8, 9, 10."
+    ],
+    "answer": "Maryam is correct. 5 + 5 = 10.",
+    "pic": {
+     "fp": "5lshb9",
+     "make": [
+      [
+       "Stand on 5. Do not jump yet.",
+       {
+        "k": "line",
+        "lo": 4,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          5
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 1. Say the number you land on.",
+       {
+        "k": "line",
+        "lo": 4,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          5
+         ]
+        ],
+        "jumps": [
+         [
+          5,
+          6,
+          "1"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 4 more times. Say each number.",
+       {
+        "k": "line",
+        "lo": 4,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          5
+         ]
+        ],
+        "jumps": [
+         [
+          5,
+          6,
+          "1"
+         ],
+         [
+          6,
+          7,
+          "2"
+         ],
+         [
+          7,
+          8,
+          "3"
+         ],
+         [
+          8,
+          9,
+          "4"
+         ],
+         [
+          9,
+          10,
+          "5"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 5. We start here.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the first jump. Where does it land?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          80,
+          20,
+          68,
+          56
+         ]
+        ]
+       }
+      ],
+      [
+       "Read Ali's 5 numbers. Read Maryam's 5 numbers.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "1st jump",
+         "2nd",
+         "3rd",
+         "4th",
+         "5th"
+        ],
+        "rows": [
+         [
+          "Ali",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+         ],
+         [
+          "Maryam",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+         ]
+        ],
+        "first": true
+       }
+      ],
+      [
+       "Look at jump 1. Who says the right number?",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "marks": [
+          [
+           "ring",
+           80,
+           20,
+           68,
+           56
+          ]
+         ]
+        },
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "1st jump",
+          "2nd",
+          "3rd",
+          "4th",
+          "5th"
+         ],
+         "rows": [
+          [
+           "Ali",
+           "5",
+           "6",
+           "7",
+           "8",
+           "9"
+          ],
+          [
+           "Maryam",
+           "6",
+           "7",
+           "8",
+           "9",
+           "10"
+          ]
+         ],
+         "first": true,
+         "hc": [
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the name of who is correct.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Ali",
+            "Maryam"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         80,
+         20,
+         68,
+         56
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "head": [
+        "",
+        "1st jump",
+        "2nd",
+        "3rd",
+        "4th",
+        "5th"
+       ],
+       "rows": [
+        [
+         "Ali",
+         "5",
+         "6",
+         "7",
+         "8",
+         "9"
+        ],
+        [
+         "Maryam",
+         "6",
+         "7",
+         "8",
+         "9",
+         "10"
+        ]
+       ],
+       "first": true,
+       "hc": [
+        1
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Ali",
+           [
+            "Maryam",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Ali and Maryam find 5 + 5. Who is correct? // Ali: 5, 6, 7, 8, 9. Maryam: 6, 7, 8, 9, 10. {Ali|*Maryam}"
+   },
+   "g3": {
+    "say": "Ali and Maryam count on.",
+    "ask": "Who is correct?",
+    "right": "Maryam. 5 + 5 = 10.",
+    "mistake": "Chooses Ali: Ali counts the 5 again."
+   },
+   "materials": "1 counter, 1 number line"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Yousef starts at 2. Lulwa starts at 8. They find 2 + 8. Who makes fewer jumps?\",\n             work=big(\"2 + 8 = {B}\") + fr(pick(\"Yousef\", \"Lulwa\")), a=\"10. Lulwa (2 jumps, not 8).\",\n             notes=\"Both answers are 10. ASK: “Who counts fewer?” Lulwa starts at 8 and counts 2. “Start at the greater number: fewer jumps.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;jumps&quot;: [[2, 3, &quot;+1&quot;], [3, 4, &quot;+1&quot;], [4, 5, &quot;+1&quot;], [5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem Yousef and Lulwa start at different numbers.</p><h4>Teaching point</h4><p>2 + 8 and 8 + 2 are both 10. Starting at 8 means fewer jumps.</p><h4>How to do it</h4><ol><li>2 + 8 = 10.</li><li>Yousef starts at 2 and makes 8 jumps.</li><li>Lulwa starts at 8 and makes 2 jumps.</li><li>Both land on 10, but Lulwa makes fewer jumps.</li></ol><h4>ELL access</h4><p>Students say: “Start at 8 / for *fewer jumps*. | 2 + 8 = [10]. / [Lulwa] makes fewer jumps.”</p><h4>Tier 2-3 access</h4><p>Pair it: 2 + 8 and 8 + 2 on the track. Ask, which has fewer jumps?</p><h4>Watch for</h4><p>Thinking the answers are different. Response: “Count both. Are they the same?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2], &quot;jumps&quot;: [[2, 3, &quot;+1&quot;], [3, 4, &quot;+1&quot;], [4, 5, &quot;+1&quot;], [5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;], [8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 2 cubes and a tower of 8 cubes.</li><li>Start at 2 and count on 8 cubes.</li><li>Start at 8 and count on 2 cubes.</li><li>Compare how many cubes you counted on each time.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [2, 8]}]\"></div><h5>Visual</h5><ol><li>Draw 2 number lines from 0 to 10.</li><li>Line 1: start at 2 and draw 8 jumps.</li><li>Line 2: start at 8 and draw 2 jumps.</li><li>Count the jumps on each line.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2, 8]}]\"></div><h5>Teacher words</h5><p>“Same answer. Starting at the greater number means fewer jumps.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 8}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;correct_when&quot;: &quot;Shows 10 (fingers or the 10 card): 10. Lulwa (2 jumps, not 8).&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8], &quot;jumps&quot;: [[8, 9, &quot;+1&quot;], [9, 10, &quot;+1&quot;]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 2 + 8, and who makes fewer jumps.",
+    "steps": [
+     "Yousef starts at 2 and makes 8 jumps.",
+     "Lulwa starts at 8 and makes 2 jumps.",
+     "Both land on the same number.",
+     "2 jumps is fewer than 8 jumps.",
+     "So 2 + 8 = 10. Circle Lulwa."
+    ],
+    "why": "It is the same total, but starting at 8 needs only 2 jumps.",
+    "say": [
+     "Start at 8.",
+     "Count on 2: 9, 10.",
+     "Lulwa makes fewer jumps."
+    ],
+    "answer": "2 + 8 = 10. Lulwa makes fewer jumps.",
+    "pic": {
+     "fp": "kr2fkm",
+     "first": true,
+     "make": [
+      [
+       "Get 2 red counters and 8 blue counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            2,
+            "r"
+           ]
+          ]
+         ],
+         [
+          "cu",
+          [
+           [
+            8,
+            "b"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Yousef has 2. Count on the 8 blue counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Yousef",
+           "r",
+           26
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "r"
+            ],
+            [
+             8,
+             "b"
+            ]
+           ],
+           {
+            "d": 42
+           }
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Lulwa has 8. Count on the 2 red counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Yousef",
+           "r",
+           26
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "r"
+            ],
+            [
+             8,
+             "b"
+            ]
+           ],
+           {
+            "d": 42
+           }
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "Lulwa",
+           "b",
+           26
+          ],
+          [
+           "cu",
+           [
+            [
+             8,
+             "b"
+            ],
+            [
+             2,
+             "r"
+            ]
+           ],
+           {
+            "d": 42
+           }
+          ],
+          {
+           "gap": 28
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Who counts on fewer counters?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 number lines. Point to 2. Point to 8.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "Yousef starts at 2.",
+          "r",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [],
+           "m": {
+            "2": "r"
+           },
+           "l": 1
+          }
+         ],
+         [
+          "t",
+          "Lulwa starts at 8.",
+          "b",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [],
+           "m": {
+            "8": "r"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Yousef starts at 2. Make 8 jumps.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "Yousef starts at 2.",
+          "r",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [
+            [
+             2,
+             3
+            ],
+            [
+             3,
+             4
+            ],
+            [
+             4,
+             5
+            ],
+            [
+             5,
+             6
+            ],
+            [
+             6,
+             7
+            ],
+            [
+             7,
+             8
+            ],
+            [
+             8,
+             9
+            ],
+            [
+             9,
+             10
+            ]
+           ],
+           "m": {
+            "2": "r",
+            "10": "?"
+           },
+           "l": 1
+          }
+         ],
+         [
+          "t",
+          "Lulwa starts at 8.",
+          "b",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [],
+           "m": {
+            "8": "r"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Lulwa starts at 8. Make 2 jumps.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "Yousef starts at 2.",
+          "r",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [
+            [
+             2,
+             3
+            ],
+            [
+             3,
+             4
+            ],
+            [
+             4,
+             5
+            ],
+            [
+             5,
+             6
+            ],
+            [
+             6,
+             7
+            ],
+            [
+             7,
+             8
+            ],
+            [
+             8,
+             9
+            ],
+            [
+             9,
+             10
+            ]
+           ],
+           "m": {
+            "2": "r",
+            "10": "?"
+           },
+           "l": 1
+          }
+         ],
+         [
+          "t",
+          "Lulwa starts at 8.",
+          "b",
+          24
+         ],
+         [
+          "nl",
+          0,
+          10,
+          1,
+          {
+           "j": [
+            [
+             8,
+             9
+            ],
+            [
+             9,
+             10
+            ]
+           ],
+           "m": {
+            "8": "r",
+            "10": "?"
+           },
+           "l": 1
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So write where they land. Circle who makes fewer jumps.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "2 + 8 = [?]",
+          44
+         ],
+         [
+          "opt",
+          [
+           "Yousef",
+           [
+            "Lulwa",
+            ""
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Yousef starts at 2.",
+         "r",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            2,
+            3
+           ],
+           [
+            3,
+            4
+           ],
+           [
+            4,
+            5
+           ],
+           [
+            5,
+            6
+           ],
+           [
+            6,
+            7
+           ],
+           [
+            7,
+            8
+           ],
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "2": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "t",
+         "Lulwa starts at 8.",
+         "b",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [],
+          "m": {
+           "8": "r"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Yousef starts at 2.",
+         "r",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            2,
+            3
+           ],
+           [
+            3,
+            4
+           ],
+           [
+            4,
+            5
+           ],
+           [
+            5,
+            6
+           ],
+           [
+            6,
+            7
+           ],
+           [
+            7,
+            8
+           ],
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "2": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "t",
+         "Lulwa starts at 8.",
+         "b",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "8": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Yousef starts at 2.",
+         "r",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            2,
+            3
+           ],
+           [
+            3,
+            4
+           ],
+           [
+            4,
+            5
+           ],
+           [
+            5,
+            6
+           ],
+           [
+            6,
+            7
+           ],
+           [
+            7,
+            8
+           ],
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "2": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "t",
+         "Lulwa starts at 8.",
+         "b",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "8": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "Yousef: 8 jumps",
+         "r",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            2,
+            3
+           ],
+           [
+            3,
+            4
+           ],
+           [
+            4,
+            5
+           ],
+           [
+            5,
+            6
+           ],
+           [
+            6,
+            7
+           ],
+           [
+            7,
+            8
+           ],
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "2": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ],
+        [
+         "t",
+         "Lulwa: 2 jumps",
+         "b",
+         24
+        ],
+        [
+         "nl",
+         0,
+         10,
+         1,
+         {
+          "j": [
+           [
+            8,
+            9
+           ],
+           [
+            9,
+            10
+           ]
+          ],
+          "m": {
+           "8": "r",
+           "10": "?"
+          },
+          "l": 1
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "2 + 8 = [?]",
+         44
+        ],
+        [
+         "opt",
+         [
+          "Yousef",
+          [
+           "Lulwa",
+           "now"
+          ]
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "fill": [
+     "10"
+    ],
+    "ask": "Yousef starts at 2. Lulwa starts at 8. They find 2 + 8. Who makes fewer jumps? // 2 + 8 = [10] {Yousef|*Lulwa}"
+   },
+   "g3": {
+    "say": "Yousef and Lulwa start at different numbers.",
+    "ask": "Who makes fewer jumps?",
+    "right": "10. Lulwa (2 jumps, not 8).",
+    "mistake": "Thinks the answers are different."
+   },
+   "materials": "10 linking cubes"
+  }
+ ]
+}

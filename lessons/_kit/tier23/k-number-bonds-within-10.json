@@ -22,6 +22,7 @@
   "e9c3730188": "Fewer: check only 0 + 6 and 3 + 4. Ask, which makes 6?",
   "ff022d4fdf": "Fewer: check only 2 + 7 and 8 + 2 first. Then the other 4.",
   "f020a7ad70": "Prerequisite first: 3 + 0 = 3. Then the whole is 7 and one part is 7.",
-  "4a2af05e4a": "Give the fact: 5 + 1 = 6 is written. Ask, is 6 the same as 5?"
+  "4a2af05e4a": "Give the fact: 5 + 1 = 6 is written. Ask, is 6 the same as 5?",
+  "98adf7e83a": "Fewer: check only 2 + 5 and 4 + 2. Ask, which makes 7?"
  }
 }

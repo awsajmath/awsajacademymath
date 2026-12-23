@@ -1,0 +1,458 @@
+{
+ "id": "G1_Describe_turns",
+ "module": "g1_describe_turns",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"True or false? A quarter turn clockwise ends the same as a quarter turn counterclockwise. Explain.\",\n             svg=row_of([turn_dial(1, True, r=54, label=\"clockwise\", fs=16), turn_dial(1, False, r=54, label=\"counterclockwise\", fs=16)], 50),\n             work=TF + fr(\"I know because ___.\") + lines(1), a=\"False. One faces right and one faces left.\",\n             notes=\"Try both with a pencil that points up. Clockwise, it ends pointing right. Counterclockwise, it ends pointing left. False.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;}]\"></div><h4>Introduce</h4><p>In this problem we test an idea.</p><h4>Teaching point</h4><p>From the top, a quarter turn clockwise ends facing right. A quarter turn counterclockwise ends facing left. So it is false.</p><h4>How to do it</h4><ol><li>Turn a pencil a quarter turn clockwise.</li><li>Start again. Turn it a quarter turn counterclockwise.</li><li>One points right, one points left: False.</li></ol><h4>ELL access</h4><p>Students say: “A *quarter turn* clockwise / faces right. | A quarter turn counterclockwise / faces left. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Act it out: 2 students do a quarter turn, one each way. Ask, do they face the same way?</p><h4>Watch for</h4><p>Saying true. Response: “Try both. Where do they end?”</p><h4>This shows</h4><p>Sees that direction changes where a quarter turn ends.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>2 students each hold a paper arrow pointing up.</li><li>Student 1 does a quarter turn clockwise.</li><li>Student 2 does a quarter turn counterclockwise.</li><li>Compare where the 2 arrows point.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 2 circles, each cut in 4 equal parts.</li><li>Draw a clockwise arrow around 1 part of circle 1. Start at the top.</li><li>Draw a counterclockwise arrow around 1 part of circle 2. Start at the top.</li><li>Compare where the 2 arrows end.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 4, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“A quarter turn ends at the right one way, and at the left the other way.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}, {&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 5, &quot;start&quot;: [2, 2], &quot;face&quot;: &quot;up&quot;, &quot;mode&quot;: &quot;turns&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. One faces right and one faces left.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: do the 2 quarter turns end the same?",
+    "steps": [
+     "Start at the top. A quarter turn clockwise stops at the right.",
+     "Start at the top again. Go counterclockwise.",
+     "A quarter turn stops at the left this time.",
+     "So the turns do not end the same. Circle False."
+    ],
+    "why": "A quarter turn goes to one side. The other way goes to the other side.",
+    "say": [
+     "One stops right. One stops left.",
+     "They do not end the same."
+    ],
+    "answer": "False. One faces right and one faces left.",
+    "pic": {
+     "fp": "z8kbdy",
+     "make": [
+      [
+       "Put 2 arrow cards on the table. They both point up.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1090 12L1114.8 47.2L1098.8 47.2L1098.8 92L1081.2 92L1081.2 47.2L1065.2 47.2Z",
+          "r"
+         ],
+         [
+          "t",
+          1090,
+          122,
+          "card 1",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1270,
+          122,
+          "card 2",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -6,
+         360,
+         144
+        ]
+       }
+      ],
+      [
+       "Turn card 1 a quarter turn clockwise. It points right.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z",
+          "r"
+         ],
+         [
+          "t",
+          1090,
+          122,
+          "card 1",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1270,
+          122,
+          "card 2",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -6,
+         360,
+         144
+        ]
+       }
+      ],
+      [
+       "Turn card 2 a quarter turn counterclockwise. Where does it point?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z",
+          "r"
+         ],
+         [
+          "t",
+          1090,
+          122,
+          "card 1",
+          "n",
+          20
+         ],
+         [
+          "t",
+          1270,
+          52,
+          "?",
+          "o",
+          48
+         ],
+         [
+          "t",
+          1270,
+          122,
+          "card 2",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -6,
+         360,
+         144
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 circles. Both turns start at the top.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          61,
+          5,
+          26,
+          24
+         ],
+         [
+          "ring",
+          251,
+          5,
+          26,
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         338,
+         190
+        ]
+       }
+      ],
+      [
+       "Clockwise: go round 1 fourth of the circle. Where does it stop?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M74.0 6.0A64 64 0 0 1 137.2 60",
+          "r"
+         ],
+         [
+          "arrow",
+          135.8,
+          53.4,
+          138.0,
+          70.0,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         338,
+         190
+        ]
+       }
+      ],
+      [
+       "Counterclockwise: go the other way from the top. Finish the quarter turn.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M74.0 6.0A64 64 0 0 1 137.2 60",
+          "r"
+         ],
+         [
+          "arrow",
+          135.8,
+          53.4,
+          138.0,
+          70.0,
+          "r"
+         ],
+         [
+          "path",
+          "M264.0 6.0A64 64 0 0 0 218.7 24.7",
+          "b"
+         ],
+         [
+          "arrow",
+          222.5,
+          21.1,
+          212.5,
+          32.1,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         338,
+         190
+        ]
+       }
+      ],
+      [
+       "So do both turns stop at the same place? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M74.0 6.0A64 64 0 0 1 137.2 60",
+           "r"
+          ],
+          [
+           "arrow",
+           135.8,
+           53.4,
+           138.0,
+           70.0,
+           "r"
+          ],
+          [
+           "path",
+           "M264.0 6.0A64 64 0 0 0 218.7 24.7",
+           "b"
+          ],
+          [
+           "arrow",
+           222.5,
+           21.1,
+           212.5,
+           32.1,
+           "b"
+          ]
+         ],
+         "crop": [
+          0,
+          -14,
+          338,
+          190
+         ],
+         "h": 230
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M74.0 6.0A64 64 0 0 1 137.2 60",
+         "r"
+        ],
+        [
+         "arrow",
+         135.8,
+         53.4,
+         138.0,
+         70.0,
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        338,
+        190
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M74.0 6.0A64 64 0 0 1 137.2 60",
+         "r"
+        ],
+        [
+         "arrow",
+         135.8,
+         53.4,
+         138.0,
+         70.0,
+         "r"
+        ],
+        [
+         "path",
+         "M264.0 6.0A64 64 0 0 0 218.7 24.7",
+         "b"
+        ],
+        [
+         "arrow",
+         222.5,
+         21.1,
+         212.5,
+         32.1,
+         "b"
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        338,
+        190
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M74.0 6.0A64 64 0 0 1 137.2 60",
+         "r"
+        ],
+        [
+         "arrow",
+         135.8,
+         53.4,
+         138.0,
+         70.0,
+         "r"
+        ],
+        [
+         "path",
+         "M264.0 6.0A64 64 0 0 0 200.8 60",
+         "b"
+        ],
+        [
+         "arrow",
+         202.2,
+         53.4,
+         200.0,
+         70.0,
+         "b"
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        338,
+        190
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M74.0 6.0A64 64 0 0 1 137.2 60",
+          "r"
+         ],
+         [
+          "arrow",
+          135.8,
+          53.4,
+          138.0,
+          70.0,
+          "r"
+         ],
+         [
+          "path",
+          "M264.0 6.0A64 64 0 0 0 200.8 60",
+          "b"
+         ],
+         [
+          "arrow",
+          202.2,
+          53.4,
+          200.0,
+          70.0,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         338,
+         190
+        ],
+        "h": 190
+       },
+       {
+        "k": "cards",
+        "items": [
+         "True",
+         "False"
+        ]
+       }
+      ]
+     ],
+     "first": true
+    },
+    "ask": "True or false? A quarter turn clockwise ends the same as a quarter turn counterclockwise. Explain. {True|*False} // I know because [one faces right and one faces left]."
+   },
+   "g3": {
+    "say": "Let's look where each quarter turn ends.",
+    "ask": "Where does each quarter turn end?",
+    "right": "False. One faces right and one faces left.",
+    "mistake": "Says True because both are quarter turns."
+   },
+   "materials": "2 paper arrows"
+  }
+ ]
+}

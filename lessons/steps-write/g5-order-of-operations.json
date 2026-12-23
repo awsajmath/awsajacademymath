@@ -58,7 +58,7 @@
   "goal": "We find: where to draw brackets so 5 + 5 × 5 = 50.",
   "steps": [
    "Without brackets: 5 × 5 = 25, then 5 + 25 = 30.",
-   "Try brackets round 5 + 5: (5 + 5) × 5.",
+   "Try brackets around 5 + 5: (5 + 5) × 5.",
    "10 × 5 = 50.",
    "So (5 + 5) × 5 = 50."
   ],
@@ -507,5 +507,25 @@
     {"k": "gk", "p": [["eq", "{b:(}35 − 27{b:)} ÷ 2 = 4", 46], ["t", "8 ÷ 2 = 4", "k", 28], ["eq", "{b:(}3 + 2{b:)} × 4 = 20", 46], ["t", "5 × 4 = 20", "k", 28]]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 12 − 5 + 3.",
+  "steps": [
+   "The signs are − and +. There are no brackets.",
+   "− and + are on the same level. Go from left to right.",
+   "Step 1: 12 − 5 = 7.",
+   "Step 2: add 7 and 3.",
+   "So step 2: 7 + 3 = 10. 12 − 5 + 3 = 10."
+  ],
+  "why": "+ and − are on the same level. We work from left to right.",
+  "say": [
+   "Same level: left to right.",
+   "12 − 5 = 7.",
+   "7 + 3 = 10."
+  ],
+  "answer": "Step 1: 12 − 5 = 7. Step 2: 7 + 3 = 10.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "ask": "+ and − are on the same level. Number the steps from left to right in the circles. Then work it out. // 12 − 5 + 3 = [10]",
+  "pic": {"fp": "16vpvj8", "first": true, "make": [["Put 12 cubes in a row.", {"k": "arr", "r": 1, "c": 12, "as": "cube"}], ["Go from left to right. − 5 is first. Take away 5 cubes.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "xo": 5}], ["7 cubes are left. + 3 is next. Put 3 red cubes. How many cubes now?", [{"k": "gk", "p": [["grid", 10, 1, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [4, 0, "b"], [5, 0, "b"], [6, 0, "b"], [7, 0, "r"], [8, 0, "r"], [9, 0, "r"]]}]]}, {"k": "eq", "rows": ["? cubes"]}]]], "see": [["Look at the 2 signs. Go from left to right. Which sign is first?", {"k": "own", "marks": [["ring", 60, 14, 42, 46], ["ring", 134, 14, 42, 46]]}], ["− is first: write 1 in its circle. + is next: write 2.", {"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]]}], ["Step 1: start at 12. Jump back 5. Where do you land?", [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[12, 7, "− 5"]], "ask": [7]}]], ["You land on 7. Step 2: jump 3 to the right. Where do you land?", [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[7, 10, "+ 3"]], "ask": [10]}]], ["So write the number you land on in the box.", [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[7, 10, "+ 3"]], "ask": [10]}]]], "write": [{"k": "own", "marks": [["ring", 60, 14, 42, 46], ["ring", 134, 14, 42, 46]]}, {"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]]}, [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[12, 7, "− 5"]], "ring": [7]}], [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[7, 10, "+ 3"]], "ask": [10]}], [{"k": "own", "marks": [["t", 82, 93, "1", "b", 30], ["t", 156, 93, "2", "b", 30], ["t", 301, 36, "10", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[7, 10, "+ 3"]], "ring": [10]}]]}
  }
 }

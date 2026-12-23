@@ -1,0 +1,1323 @@
+{
+ "id": "G1_Recognise_tens_and_ones",
+ "module": "g1_recognise_tens_and_ones",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Count the straws.\", svg=bundles(5, loose=4, s=0.8), work=TO, a=\"5 tens 4 ones · 54\", notes=\"ASK: 'Do we count each straw? Or count in tens?' Cold call one student to say the stem.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we count bundles of straws.</p><h4>Teaching point</h4><p>Count in tens, then ones.</p><h4>How to do it</h4><ol><li>Count the bundles in tens: 50.</li><li>Count on: 51, 52, 53, 54.</li><li>Write 54.</li></ol><h4>Teacher words</h4><p>“Count in tens or ones?”</p><h4>Students say</h4><p>“A bundle is 1 ten. Count tens, then ones. 5 tens and 4 ones is 54.”</p><h4>ELL access</h4><p>Students say: “A bundle is *1 ten*. / Count tens, then ones. | [5] tens and [4] ones / is [54].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 10, 20, 30, 40, 50 is said. Student counts on the 4 ones.</p><h4>Watch for</h4><p>Writing 45. Response: “Tens digit first.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the tens digit comes first. Put digit cards on a T | O chart: tens on the left.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 54}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;hide&quot;: [54]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the picture with bundles of 10 straws and loose straws.</li><li>Touch each ten and count in tens.</li><li>Count on the ones.</li><li>Put the tens under T and the ones under O on a chart.</li></ol><h5>Visual</h5><ol><li>Count the bundles in tens.</li><li>Count on the loose straws.</li><li>Write the number: tens first, then ones.</li></ol><h5>Teacher words</h5><p>“Each ten is worth 10, so we count them in 10s. 5 tens and 4 ones is 54.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 54}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show how many with your number cards.&quot;, &quot;choices&quot;: [53, 54, 55], &quot;answer&quot;: 54, &quot;correct_when&quot;: &quot;Shows 54 (the number cards): 5 tens 4 ones \\u00b7 54&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many straws?",
+    "steps": [
+     "Each bundle is 10 straws. Count the bundles in 10s.",
+     "5 tens is 50.",
+     "Count on the 4 loose straws from 50.",
+     "So 5 tens and 4 ones is 54 straws."
+    ],
+    "why": "5 tens is 50. 4 more make 54.",
+    "say": [
+     "Count the bundles in 10s.",
+     "Count on the loose ones.",
+     "5 tens and 4 ones is 54."
+    ],
+    "answer": "There are 54 straws: 5 tens and 4 ones.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "pic": {
+     "make": [
+      [
+       "Count out 10 straws. Tie them. This is 1 ten.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          44.8,
+          -10,
+          120,
+          120,
+          "w"
+         ]
+        ],
+        "crop": [
+         -56.0,
+         -3,
+         156.8,
+         86.8
+        ],
+        "h": 210
+       }
+      ],
+      [
+       "Make 5 bundles. Count in 10s. How many is 5 tens?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          244.8,
+          92.8
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 tens = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "10, 20, 30, 40, 50. 5 tens is 50.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          244.8,
+          92.8
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 tens = 50"
+         ]
+        }
+       ]
+      ],
+      [
+       "Put 4 loose straws next to them.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put the tens under T and the ones under O. What is the number?",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "tab",
+         "head": [
+          "T",
+          "O"
+         ],
+         "rows": [
+          [
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the straws. Find the bundles.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Each bundle is 10. Count the bundles in 10s.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          22.4,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          70.4,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          118.4,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          166.4,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          214.4,
+          -6,
+          "?",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         307.6,
+         114.8
+        ]
+       }
+      ],
+      [
+       "10, 20, 30, 40, 50. 5 tens is 50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          22.4,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          70.4,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          118.4,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          166.4,
+          -6,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          214.4,
+          -6,
+          "50",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         307.6,
+         114.8
+        ]
+       }
+      ],
+      [
+       "Now the ones. How many loose straws?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          22.4,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          70.4,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          118.4,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          166.4,
+          -6,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          214.4,
+          -6,
+          "50",
+          "b",
+          18
+         ],
+         [
+          "path",
+          "M247.0 1.0H288.2V83.8H247.0Z",
+          "r"
+         ],
+         [
+          "t",
+          267.6,
+          -6,
+          "?",
+          "r",
+          22.5
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         307.6,
+         114.8
+        ]
+       }
+      ],
+      [
+       "There are 4 loose straws. That is 4 ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          22.4,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          70.4,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          118.4,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          166.4,
+          -6,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          214.4,
+          -6,
+          "50",
+          "b",
+          18
+         ],
+         [
+          "path",
+          "M247.0 1.0H288.2V83.8H247.0Z",
+          "r"
+         ],
+         [
+          "t",
+          267.6,
+          -6,
+          "4",
+          "r",
+          22.5
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         307.6,
+         114.8
+        ]
+       }
+      ],
+      [
+       "So put the tens and ones together. Write the number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           22.4,
+           -6,
+           "10",
+           "b",
+           18
+          ],
+          [
+           "t",
+           70.4,
+           -6,
+           "20",
+           "b",
+           18
+          ],
+          [
+           "t",
+           118.4,
+           -6,
+           "30",
+           "b",
+           18
+          ],
+          [
+           "t",
+           166.4,
+           -6,
+           "40",
+           "b",
+           18
+          ],
+          [
+           "t",
+           214.4,
+           -6,
+           "50",
+           "b",
+           18
+          ],
+          [
+           "path",
+           "M247.0 1.0H288.2V83.8H247.0Z",
+           "r"
+          ],
+          [
+           "t",
+           267.6,
+           -6,
+           "4",
+           "r",
+           22.5
+          ]
+         ],
+         "crop": [
+          -6,
+          -24,
+          307.6,
+          114.8
+         ],
+         "h": 215
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "50 + 4 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "4du9nw"
+    }
+   },
+   "g3": {
+    "say": "Count the bundles in tens.",
+    "ask": "How many bundles are there?",
+    "right": "5 tens 4 ones · 54",
+    "mistake": "Writes 9, counting each bundle as 1."
+   },
+   "materials": "54 straws (5 bundles of 10 and 4), 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Count the straws.\", svg=bundles(4, loose=3, s=0.85), work=TO, a=\"4 tens 3 ones · 43\", notes=\"SAY: 'Each bundle has 10 straws. We do not untie it.' Count 10, 20, 30, 40, then 41, 42, 43. Watch for counting each bundle as 1.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we count bundles of straws.</p><h4>Teaching point</h4><p>A bundle is a ten we do not untie.</p><h4>How to do it</h4><ol><li>Each bundle is 10.</li><li>Count 10, 20, 30, 40.</li><li>Count on: 41, 42, 43.</li><li>Write 43.</li></ol><h4>Teacher words</h4><p>“Do we untie the bundle?”</p><h4>Students say</h4><p>“A bundle is 10 straws. A bundle is 1 ten. 4 tens and 3 ones is 43.”</p><h4>ELL access</h4><p>Students say: “A bundle is 10 straws. / A bundle is *1 ten*. | [4] tens and [3] ones / is [43].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count 10 straws and tie them as 1 bundle. Then 4 bundles and 3 straws.</p><h4>Watch for</h4><p>Writing 7 (4 + 3). Response: “Each bundle is 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: a bundle is 10 straws. Untie one bundle and count it, then tie it again and count bundles in tens.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 43}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;hide&quot;: [43]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the picture with bundles of 10 straws and loose straws.</li><li>Touch each ten and count in tens.</li><li>Count on the ones.</li><li>Put the tens under T and the ones under O on a chart.</li></ol><h5>Visual</h5><ol><li>Count the bundles in tens.</li><li>Count on the loose straws.</li><li>Write the number: tens first, then ones.</li></ol><h5>Teacher words</h5><p>“Each ten is worth 10, so we count them in 10s. 4 tens and 3 ones is 43.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 43, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 43}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show how many with your number cards.&quot;, &quot;choices&quot;: [42, 43, 44], &quot;answer&quot;: 43, &quot;correct_when&quot;: &quot;Shows 43 (the number cards): 4 tens 3 ones \\u00b7 43&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many straws?",
+    "steps": [
+     "Each bundle is 10 straws. Count the bundles in 10s.",
+     "4 tens is 40.",
+     "Count on the 3 loose straws from 40.",
+     "So 4 tens and 3 ones is 43 straws."
+    ],
+    "why": "4 tens is 40. 3 more make 43.",
+    "say": [
+     "Count the bundles in 10s.",
+     "Count on the loose ones.",
+     "4 tens and 3 ones is 43."
+    ],
+    "answer": "There are 43 straws: 4 tens and 3 ones.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "pic": {
+     "make": [
+      [
+       "Count out 10 straws. Tie them. This is 1 ten.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          47.35,
+          -10,
+          120,
+          120,
+          "w"
+         ]
+        ],
+        "crop": [
+         -56.0,
+         -3,
+         159.35,
+         91.6
+        ],
+        "h": 210
+       }
+      ],
+      [
+       "Make 4 bundles. Count in 10s. How many is 4 tens?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          208.1,
+          97.6
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 tens = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "10, 20, 30, 40. 4 tens is 40.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          208.1,
+          97.6
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 tens = 40"
+         ]
+        }
+       ]
+      ],
+      [
+       "Put 3 loose straws next to them.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put the tens under T and the ones under O. What is the number?",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "tab",
+         "head": [
+          "T",
+          "O"
+         ],
+         "rows": [
+          [
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the straws. Find the bundles.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Each bundle is 10. Count the bundles in 10s.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          23.55,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          74.55,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          125.55,
+          -6,
+          "?",
+          "b",
+          18
+         ],
+         [
+          "t",
+          176.55,
+          -6,
+          "?",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         263.15,
+         119.6
+        ]
+       }
+      ],
+      [
+       "10, 20, 30, 40. 4 tens is 40.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          23.55,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          74.55,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          125.55,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          176.55,
+          -6,
+          "40",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         263.15,
+         119.6
+        ]
+       }
+      ],
+      [
+       "Now the ones. How many loose straws?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          23.55,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          74.55,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          125.55,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          176.55,
+          -6,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "path",
+          "M211.0 1.0H243.35V88.6H211.0Z",
+          "r"
+         ],
+         [
+          "t",
+          227.18,
+          -6,
+          "?",
+          "r",
+          22.5
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         263.15,
+         119.6
+        ]
+       }
+      ],
+      [
+       "There are 3 loose straws. That is 3 ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          23.55,
+          -6,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          74.55,
+          -6,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          125.55,
+          -6,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          176.55,
+          -6,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "path",
+          "M211.0 1.0H243.35V88.6H211.0Z",
+          "r"
+         ],
+         [
+          "t",
+          227.18,
+          -6,
+          "3",
+          "r",
+          22.5
+         ]
+        ],
+        "crop": [
+         -6,
+         -24,
+         263.15,
+         119.6
+        ]
+       }
+      ],
+      [
+       "So put the tens and ones together. Write the number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           23.55,
+           -6,
+           "10",
+           "b",
+           18
+          ],
+          [
+           "t",
+           74.55,
+           -6,
+           "20",
+           "b",
+           18
+          ],
+          [
+           "t",
+           125.55,
+           -6,
+           "30",
+           "b",
+           18
+          ],
+          [
+           "t",
+           176.55,
+           -6,
+           "40",
+           "b",
+           18
+          ],
+          [
+           "path",
+           "M211.0 1.0H243.35V88.6H211.0Z",
+           "r"
+          ],
+          [
+           "t",
+           227.18,
+           -6,
+           "3",
+           "r",
+           22.5
+          ]
+         ],
+         "crop": [
+          -6,
+          -24,
+          263.15,
+          119.6
+         ],
+         "h": 215
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "40 + 3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "4du9nw"
+    }
+   },
+   "g3": {
+    "say": "A bundle is 10 straws, so count the bundles in 10s.",
+    "ask": "How many bundles are there?",
+    "right": "4 tens 3 ones · 43",
+    "mistake": "Writes 7, counting each bundle as 1."
+   },
+   "materials": "43 straws (4 bundles of 10 and 3), 1 place value chart"
+  },
+  {
+   "for": "wedo-2",
+   "k": 9,
+   "item": "dict(prompt=\"Write the number.\", svg=B10(6, 5), work=TO, a=\"6 tens 5 ones · 65\", notes=\"ASK: 'Where can you see a ten?' Students point to a rod. Count rods in tens, then cubes in ones.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we count rods and cubes.</p><h4>Teaching point</h4><p>Rods are tens, cubes are ones.</p><h4>How to do it</h4><ol><li>Count the rods in tens: 60.</li><li>Count on the cubes: 61 ... 65.</li><li>Write 65.</li></ol><h4>Teacher words</h4><p>“Where can you see a ten?”</p><h4>Students say</h4><p>“A rod is 1 ten. A cube is 1 one. 6 tens and 5 ones is 65.”</p><h4>ELL access</h4><p>Students say: “A rod is *1 ten*. / A cube is 1 one. | [6] tens and [5] ones / is [65].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 tens and 5 ones first (25), then 6 tens and 5 ones.</p><h4>Watch for</h4><p>Writing 11 (6 + 5). Response: “A rod is worth 10, not 1.”</p><h4>If stuck</h4><p>Reteach the prerequisite: a rod is 10 cubes. Lay 10 cubes next to a rod, then count rods in tens: 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;hide&quot;: [65]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the picture with rods and cubes.</li><li>Touch each ten and count in tens.</li><li>Count on the ones.</li><li>Put the tens under T and the ones under O on a chart.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 65, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Count the yellow rods in tens.</li><li>Count on the red cubes.</li><li>Write the number: tens first, then ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 65, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“Each ten is worth 10, so we count them in 10s. 6 tens and 5 ones is 65.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 65, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 65}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the number with your number cards.&quot;, &quot;choices&quot;: [64, 65, 66], &quot;answer&quot;: 65, &quot;correct_when&quot;: &quot;Shows 65 (the number cards): 6 tens 5 ones \\u00b7 65&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number the rods and cubes show.",
+    "steps": [
+     "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+     "Count on the cubes from 60.",
+     "So 6 tens is 60. 5 more ones: 65."
+    ],
+    "why": "6 tens is 60. 5 more ones make 65.",
+    "say": [
+     "Count the tens in 10s.",
+     "Then count on the ones.",
+     "6 tens and 5 ones is 65."
+    ],
+    "answer": "6 tens and 5 ones is 65.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "pic": {
+     "make": [
+      [
+       "Take 6 rods. Each rod is 10.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods in 10s. How many is 6 tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "10, 20, 30, 40, 50, 60. 6 tens is 60.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {
+           "lab": "60"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 5 cubes. Put them next to the rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          5,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the tens under T and the ones under O. What is the number?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           5,
+           {}
+          ]
+         ]
+        },
+        {
+         "k": "tab",
+         "head": [
+          "T",
+          "O"
+         ],
+         "rows": [
+          [
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the rods and the cubes.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Each rod is 10. Count the rods in 10s.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          69.5,
+          -10,
+          "?",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -6,
+         -22,
+         212,
+         196.0
+        ]
+       }
+      ],
+      [
+       "10, 20, 30, 40, 50, 60. 6 tens is 60.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          12,
+          -6,
+          "10",
+          "b",
+          19
+         ],
+         [
+          "t",
+          35,
+          -6,
+          "20",
+          "b",
+          19
+         ],
+         [
+          "t",
+          58,
+          -6,
+          "30",
+          "b",
+          19
+         ],
+         [
+          "t",
+          81,
+          -6,
+          "40",
+          "b",
+          19
+         ],
+         [
+          "t",
+          104,
+          -6,
+          "50",
+          "b",
+          19
+         ],
+         [
+          "t",
+          127,
+          -6,
+          "60",
+          "b",
+          19
+         ]
+        ],
+        "crop": [
+         -6,
+         -22,
+         212,
+         196.0
+        ]
+       }
+      ],
+      [
+       "Now the ones. How many cubes?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          12,
+          -6,
+          "10",
+          "b",
+          19
+         ],
+         [
+          "t",
+          35,
+          -6,
+          "20",
+          "b",
+          19
+         ],
+         [
+          "t",
+          58,
+          -6,
+          "30",
+          "b",
+          19
+         ],
+         [
+          "t",
+          81,
+          -6,
+          "40",
+          "b",
+          19
+         ],
+         [
+          "t",
+          104,
+          -6,
+          "50",
+          "b",
+          19
+         ],
+         [
+          "t",
+          127,
+          -6,
+          "60",
+          "b",
+          19
+         ],
+         [
+          "path",
+          "M149.0 101.0H193.0V167.0H149.0Z",
+          "r"
+         ],
+         [
+          "t",
+          171,
+          91,
+          "?",
+          "r",
+          17.5
+         ]
+        ],
+        "crop": [
+         -6,
+         -22,
+         212,
+         196.0
+        ]
+       }
+      ],
+      [
+       "There are 5 cubes. That is 5 ones.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          12,
+          -6,
+          "10",
+          "b",
+          19
+         ],
+         [
+          "t",
+          35,
+          -6,
+          "20",
+          "b",
+          19
+         ],
+         [
+          "t",
+          58,
+          -6,
+          "30",
+          "b",
+          19
+         ],
+         [
+          "t",
+          81,
+          -6,
+          "40",
+          "b",
+          19
+         ],
+         [
+          "t",
+          104,
+          -6,
+          "50",
+          "b",
+          19
+         ],
+         [
+          "t",
+          127,
+          -6,
+          "60",
+          "b",
+          19
+         ],
+         [
+          "path",
+          "M149.0 101.0H193.0V167.0H149.0Z",
+          "r"
+         ],
+         [
+          "t",
+          171,
+          91,
+          "5",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -6,
+         -22,
+         212,
+         196.0
+        ]
+       }
+      ],
+      [
+       "So put the tens and ones together. Write the number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           12,
+           -6,
+           "10",
+           "b",
+           12
+          ],
+          [
+           "t",
+           35,
+           -6,
+           "20",
+           "b",
+           12
+          ],
+          [
+           "t",
+           58,
+           -6,
+           "30",
+           "b",
+           12
+          ],
+          [
+           "t",
+           81,
+           -6,
+           "40",
+           "b",
+           12
+          ],
+          [
+           "t",
+           104,
+           -6,
+           "50",
+           "b",
+           12
+          ],
+          [
+           "t",
+           127,
+           -6,
+           "60",
+           "b",
+           12
+          ],
+          [
+           "t",
+           171,
+           91,
+           "5",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          -6,
+          -22,
+          212,
+          196.0
+         ],
+         "h": 215
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "60 + 5 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "13gicn3"
+    }
+   },
+   "g3": {
+    "say": "Find each ten first.",
+    "ask": "How many tens are there?",
+    "right": "6 tens 5 ones · 65",
+    "mistake": "Writes 56, mixing up tens and ones."
+   },
+   "materials": "6 base 10 rods, 5 base 10 unit cubes, 1 place value chart"
+  }
+ ]
+}

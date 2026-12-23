@@ -27,6 +27,9 @@
   "f9e6dcfdd7": "Smaller: round 482 to the nearest 1,000 first (0). Then 36,482.",
   "b91b949a76": "Choice of 2: 0 or 100. Ask, is 37 before or after 50?",
   "a63fc45a06": "Partly done: 365 rounds to 370 is written. Student tries 374, then 375.",
-  "40c5794737": "Smaller: round 85 to the nearest 10 first (90). Then 8,500 to the nearest 1,000."
+  "40c5794737": "Smaller: round 85 to the nearest 10 first (90). Then 8,500 to the nearest 1,000.",
+  "4e5cd353f2": "Fewer: check 831 and 835 only. Say: 835 rounds up to 840.",
+  "90307cab73": "Prerequisite first: say multiples of 1,000: 7,000, 8,000, 9,000. Ask, is 8,038 one of them?",
+  "d08360b2a0": "Smaller: round 482 to the nearest 10 and 100 first (480, 500). Then 326,482."
  }
 }

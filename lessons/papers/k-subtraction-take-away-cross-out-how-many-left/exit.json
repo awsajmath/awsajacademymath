@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Subtraction - take away cross out (How many left )",
+  "subtitle": "Subtraction - take away cross out (How many left)",
   "grade": "K",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"6 cookies. Cross out 4. Count how many are left.\" Point to the picture.",
    "ccss": "K.OA.A.1",
    "source_lesson": {
-    "title": "Subtraction - take away cross out (How many left )",
+    "title": "Subtraction - take away cross out (How many left)",
     "url": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
     "problem": "Exit 1"
    },
@@ -50,7 +50,7 @@
    "read_aloud": "Say: \"First there were 5. Then 3 were taken away. Complete the sentence.\" Point to the picture.",
    "ccss": "K.OA.A.1",
    "source_lesson": {
-    "title": "Subtraction - take away cross out (How many left )",
+    "title": "Subtraction - take away cross out (How many left)",
     "url": "lessons/k-subtraction-take-away-cross-out-how-many-left/",
     "problem": "Exit 2"
    },

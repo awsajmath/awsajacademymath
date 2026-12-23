@@ -24,6 +24,8 @@
   "59c3c3108c": "8 lengths is / *8 equal parts* of 25 m. | 8 × 25 = [200]. / The distance is [200] m.",
   "6bb756463c": "1 L is 1,000 mL. / 1 fourth of a liter / is [250 mL]. | 220 + [250] = [470]. / Dalal collects [470] mL.",
   "ac568d97c7": "I use the *same unit* / before I add or subtract. / 1.2 kg = [1,200] g. | [1,200] + 800 = [2,000] g. / 2,000 g = [2] kg. / I circle [a].",
-  "28c599c44d": "24 is [3 times] 8, / so the flour is [3 times]. | [3] × 120 = [360] g. / 360 g = [0.36] kg."
+  "28c599c44d": "24 is [3 times] 8, / so the flour is [3 times]. | [3] × 120 = [360] g. / 360 g = [0.36] kg.",
+  "11901500ac": "4 times as long / is *4 equal parts* of 58 cm. | 4 × 58 = [232] cm. / 232 cm = [2.32] m.",
+  "dcfeeaacd5": "*Same unit* first. / 2 L + 600 mL / is 2,600 mL, not 602. | 1st is [true]. / 2nd is [false]. / 3rd is [true]."
  }
 }

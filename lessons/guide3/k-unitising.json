@@ -156,10 +156,10 @@
   },
   {
    "n": 18,
-   "say": "Amal says the total is 4.",
-   "ask": "Is Amal right?",
+   "say": "Dana says the total is 6.",
+   "ask": "Is Dana right?",
    "look_for": {
-    "right": "False. The total value is 8.",
+    "right": "False. The total value is 12.",
     "mistake": "Circles True: counts the counters, not the value."
    }
   },

@@ -663,5 +663,24 @@
   ],
   "answer": "A",
   "keep": [{"k": "own", "marks": [["ring", -8, -8, 144, 88], ["t", 64, 100, "QR 10", "b", 26]], "crop": [-12, -12, 324, 288]}, {"k": "own", "marks": [["t", 64, 96, "QR 10", "b", 26], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "QR 10", "g"]]}, {"lab": "B", "parts": [[3, "QR 3", "y"]]}]}, {"k": "own", "marks": [["ring", -14, -12, 156, 290], ["t", 64, 96, "QR 10", "b", 26]], "crop": [-18, -16, 336, 298]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how many QR 50 notes there are.",
+  "steps": [
+   "Look for 50 on each note.",
+   "Do not count QR 1, QR 5 and QR 10.",
+   "So count the QR 50 notes: 1, 2, 3. There are 3 QR 50 notes."
+  ],
+  "why": "Read the number on each note. Count only one kind.",
+  "say": [
+   "I look for 50.",
+   "I count each one once.",
+   "There are 3 QR 50 notes."
+  ],
+  "answer": "There are 3 QR 50 notes.",
+  "pic": {"fp": "wacurf", "make": [["Put out play notes like this.", {"k": "own", "crop": [-48, 0, 362, 236]}], ["Make a pile for QR 50. Put one note in it.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50"], {"q": 1}]]]]}]], ["Find each QR 50 note. Put it in the pile.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 170}, {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50", "n50"], {"q": 1}]]]]}]], ["Count the notes in the QR 50 pile.", {"k": "gk", "p": [["col", ["row", ["t", "QR 50 pile", "k", 24], ["mon", ["n50", "n50"], {"q": 1}]], ["row", ["t", "How many?", "k", 24], ["eq", "[?]", 32]]]]}]], "see": [["Point to each note. Read the number.", {"k": "own", "crop": [-48, 0, 362, 236]}], ["Which notes are not QR 50?", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300}], ["QR 5, QR 10 and QR 1 are not QR 50. Cross them out.", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64]]}], ["Count only the QR 50 notes: 1, 2 ...", {"k": "own", "crop": [-48, 0, 362, 236], "h": 300, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64], ["t", 290, 36, "1", "b", 28], ["t", -24, 118, "2", "b", 28], ["t", 290, 200, "?", "b", 28]]}], ["So write how many in the sentence.", [{"k": "own", "crop": [-48, 0, 362, 236], "h": 230, "marks": [["x", 4, 4, 120, 64], ["x", 142, 86, 120, 64], ["x", 4, 168, 120, 64]]}, {"k": "gk", "p": [["t", "There are ? QR 50 notes.", "k", 32]]}]]]},
+  "fill": [
+   "3"
+  ]
  }
 }

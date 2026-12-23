@@ -434,5 +434,25 @@
     ["So put 10 and 1 together. Circle True or False.", [{"k": "own", "crop": [-6, -6, 300, 210], "h": 170, "marks": [["t", 260, 150, "1", "b", 36], ["t", 260, 48, "10", "b", 36]]}, {"k": "gk", "p": [["eq", "19 − 8 = 1", 38], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 9 − 3 and 19 − 3.",
+  "steps": [
+   "9 − 3: draw 9 dots. Cross out 3.",
+   "Count the dots that are not crossed out.",
+   "19 is 1 ten and 9 ones. The ten stays.",
+   "19 − 3: put the ten with the ones left.",
+   "So 9 − 3 = 6 and 19 − 3 = 16."
+  ],
+  "why": "Both take 3 from the same 9 ones. 19 has a ten that stays.",
+  "say": [
+   "19 is 1 ten, 9 ones.",
+   "9 − 3 = 6.",
+   "The ten stays.",
+   "19 − 3 = 16."
+  ],
+  "answer": "9 − 3 = 6. 19 − 3 = 16.",
+  "pic": {"fp": "qwnwb", "first": true, "write": [{"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 10, 9], ["eq", "19 = 10 + 9", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = {b:6}", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = {b:16}", 36]]}], "see": [["9 − 3: cross out 3 of the 9 dots. How many are left?", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}], ["19 is 1 ten and 9 ones. The ten stays.", {"k": "gk", "p": [["tf", 10, 9], ["eq", "19 = 10 + 9", 36]]}], ["19 − 3: cross out 3 of the 9 ones. How many are left now?", {"k": "gk", "p": [["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}], ["So write both answers.", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36], ["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}]], "make": [["Put 9 counters on a ten frame.", {"k": "gk", "p": [["tf", 9, 0]]}], ["Take away 3. How many are left?", {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − 3 = [?]", 36]]}], ["Put a full ten frame next to 9. This is 19.", {"k": "gk", "p": [["tf", 10, 9]]}], ["Take away 3 from the 9. How many now?", {"k": "gk", "p": [["tf", 10, 9, {"x": 3}], ["eq", "19 − 3 = [?]", 36]]}]]},
+  "ask": "Complete. // 9 − 3 = [6]  19 − 3 = [16]"
  }
 }

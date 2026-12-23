@@ -1,6 +1,6 @@
 """Kindergarten · Make equal groups - sharing.
 Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 9 teaching slides, worksheet (Joud and Majid share 8
-sweets, 5 children share 10 grapes, 20 bananas into 5 boxes, 30 counters shared 3 ways), TA pre-teach, true or false
+candies, 5 children share 10 grapes, 20 bananas into 5 boxes, 30 counters shared 3 ways), TA pre-teach, true or false
 and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: share by giving 1 to each group at
 a time until none are left, then check the groups are equal: “___ shared into ___ equal groups is ___ in each group.”
 No ÷ symbol and no number sentences yet. Pictures are our own: things to share above empty plates. Year build yb35."""
@@ -100,8 +100,8 @@ L["guide"] = guide(
     words=["“One for this plate, one for that plate.”", "“Keep going until none are left.”", "“Is it fair? Are the groups equal?”",
            "“How many in each group?”"],
     routine="Deal 1 at a time, cross off each one you share, count 1 group, check the others are the same. Choral, partner, on your own.",
-    route=["8 candies, 2 plates: deal 1 to each plate, cross off each sweet.", "None left: count 1 plate: 4.", "Check the other plate: 4. “8 shared into 2 equal groups is 4 in each group.”"],
-    ido_watch=["<b>Grabs a handful</b>: “One at a time to each plate.”", "<b>Forgets which were shared</b>: “Cross off each sweet as you share it.”"],
+    route=["8 candies, 2 plates: deal 1 to each plate, cross off each candy.", "None left: count 1 plate: 4.", "Check the other plate: 4. “8 shared into 2 equal groups is 4 in each group.”"],
+    ido_watch=["<b>Grabs a handful</b>: “One at a time to each plate.”", "<b>Forgets which were shared</b>: “Cross off each candy as you share it.”"],
     talk="Partner A deals the counters one at a time; partner B checks each group. Swap. Both say the stem.",
     wedo_watch=["<b>Says Yes to 3, 2, 3</b>: “Count each plate. Are they all the same?”", "<b>Writes 10</b> for the apples: “How many does ONE child get?”"],
     stuck="Give real counters and paper plates; deal them out, then draw what is on the plates.",
@@ -124,8 +124,8 @@ L["learn_guide"] = learn_guide(
 
 fin(L, {
     "prereq": [
-        N("In this problem we count the candies.", "Count each sweet once: 8.", ["Touch each sweet.", "Say the last number: 8.", "Write 8."],
-          "Frame: “There are 8 candies.”", "Put a counter on each sweet.", "Counting a sweet twice. Response: “Touch each one once.”", tools=[CNT(8, 4)]),
+        N("In this problem we count the candies.", "Count each candy once: 8.", ["Touch each candy.", "Say the last number: 8.", "Write 8."],
+          "Frame: “There are 8 candies.”", "Put a counter on each candy.", "Counting a candy twice. Response: “Touch each one once.”", tools=[CNT(8, 4)]),
         N("In this problem we check if the groups are equal.", "3 and 3 are the same, so the groups are equal.",
           ["Count each plate: 3 and 3.", "The same: equal.", "Circle Yes."], "Forced choice: “equal or not equal?”",
           "Pair the counters one to one.", "Circling No. Response: “Count each plate.”", tools=[EQG(2, 3)]),
@@ -135,7 +135,7 @@ fin(L, {
     ],
     "ido": [
         N("In this problem we share 8 candies between 2 plates.", "We give 1 to each plate at a time, so both plates get the same: 4 and 4.",
-          ["Give 1 sweet to each plate. Cross off 2 candies.", "Again and again until none are left.", "Count 1 plate: 4.", "Check the other plate: 4."],
+          ["Give 1 candy to each plate. Cross off 2 candies.", "Again and again until none are left.", "Count 1 plate: 4.", "Check the other plate: 4."],
           "Chorus: “one for this plate, one for that plate”.", "Real plates and 8 counters; deal them out first.",
           "Putting 5 on one plate. Response: “Is it fair? One at a time.”",
           say="“One for this plate, one for that plate. Keep going until none are left.”", student="“8 shared into 2 equal groups is 4 in each group.”",
@@ -222,7 +222,7 @@ def EQ(groups, thing="counters"):
 
 
 cards = {
-    "prereq": [S(["Put a counter on each sweet.", "Slide each counter off as you count: 1 to 8."], ["Cross off each sweet as you count it.", "The last number is 8."],
+    "prereq": [S(["Put a counter on each candy.", "Slide each counter off as you count: 1 to 8."], ["Cross off each candy as you count it.", "The last number is 8."],
                  "“Touch each one once.”", [CNT(8, 4)]),
                EQ([3, 3]),
                S(["Show 4 fingers on one hand and 4 on the other.", "Count all the fingers: 8."], ["Draw 4 dots and 4 dots.", "Count all: 8."],

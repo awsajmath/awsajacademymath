@@ -438,5 +438,25 @@
    ]
   },
   "fill": ["10", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: QR 73 − QR 46 = ?",
+  "steps": [
+   "Write 73 above 46. Line up the ones.",
+   "Ones: 3 − 6? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 6 − 4 = 2.",
+   "So QR 73 − QR 46 = QR 27. Khalid has QR 27 left."
+  ],
+  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+  "say": [
+   "3 take 6: not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "QR 27 is left."
+  ],
+  "answer": "QR 27",
+  "keep": [{"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "27", "heads": true, "ex": {"0": "13", "1": "6"}}],
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}],
+  "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [2, 3, 4, 5]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
  }
 }

@@ -457,5 +457,24 @@
     [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"], ["path", "M196,85 v32", "r"], ["path", "M196,47 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2 + 2 = {b:8}", 34]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: which shapes have a perimeter?",
+  "steps": [
+   "A has a gap.",
+   "B has no gap. It is closed.",
+   "C has no gap. It is closed.",
+   "D has a gap.",
+   "So circle B and C."
+  ],
+  "why": "Only a closed shape has a perimeter. You can go all the way around it.",
+  "say": [
+   "A and D have gaps.",
+   "B and C are closed.",
+   "Circle B and C."
+  ],
+  "answer": "B and C have a perimeter because they are closed.",
+  "pic": {"fp": "x57a7e", "first": true, "make": [["Make the 4 shapes with string on the table.", {"k": "own", "crop": [-6, -8, 626, 182]}], ["Walk a finger around A. Start at the red dot. Can you get back to the dot?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}], ["A has a gap. You cannot get back to the dot. Put a counter on the gap.", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["path", "M34.5,41.4 L16.4,54.5 L34.6,110.5 L93.4,110.5 L111.6,54.5 L64,20 L45.9,33.1", "r"], ["dot", 40.2, 37.3, "b"]], "crop": [-6, -8, 626, 182]}], ["Walk a finger around B, C and D. Put a counter on each gap you find.", {"k": "own", "marks": [["dot", 40.2, 37.3, "b"], ["dot", 174, 10, "r"], ["dot", 386, 10, "r"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}]], "see": [["A perimeter goes all the way around. Trace A from the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace B. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M163,-4 h124 v174 h-124 Z", "y"], ["dot", 174, 10, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace C. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M325,-4 h124 v174 h-124 Z", "y"], ["dot", 386, 10, "r"]], "crop": [-6, -8, 626, 182]}], ["Trace D. Start at the red dot. Do you find a gap?", {"k": "own", "marks": [["path", "M486,-4 h124 v174 h-124 Z", "y"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}], ["So put a cross on each gap. Circle all the shapes with no gap.", [{"k": "own", "crop": [-6, -8, 626, 182]}, {"k": "cards", "items": ["A", "B", "C", "D"]}]]], "write": [{"k": "own", "marks": [["path", "M2,-4 h124 v174 h-124 Z", "y"], ["dot", 34.5, 41.4, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M163,-4 h124 v174 h-124 Z", "y"], ["dot", 174, 10, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M325,-4 h124 v174 h-124 Z", "y"], ["dot", 386, 10, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["path", "M486,-4 h124 v174 h-124 Z", "y"], ["dot", 498, 72, "r"]], "crop": [-6, -8, 626, 182]}, {"k": "own", "marks": [["ring", 163, -4, 124, 174, "b"], ["ring", 325, -4, 124, 174, "b"]], "crop": [-6, -8, 626, 182]}]},
+  "ask": "Which shapes have a perimeter? Circle all of them. {A|*B|*C|D}"
  }
 }

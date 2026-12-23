@@ -1,0 +1,336 @@
+{
+ "id": "G5_Area_of_any_triangle",
+ "module": "g5_area_of_any_triangle",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, work=True, prompt=\"A triangle has an area of 21 square cm. The base is 7 cm. Find the height.\",\n             a=\"The rectangle is 42 square cm. 7 × ___ = 42, so the height is 6 cm.\", notes=\"Double the area to get the rectangle: 42. 42 ÷ 7 = 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 42}]\"></div><h4>Introduce</h4><p>In this problem we work backwards.</p><h4>Teaching point</h4><p>Double the area for the rectangle (42); 42 ÷ 7 = 6 cm.</p><h4>How to do it</h4><ol><li>21 × 2 = 42.</li><li>7 × ___ = 42.</li><li>6 cm.</li></ol><h4>ELL access</h4><p>Students say: “The triangle is half, / so the *rectangle* is double. | 21 × 2 = [42]. / 7 × [6] = 42. / The height is [6] cm.”</p><h4>Tier 2-3 access</h4><p>Give the first step: the rectangle is 42 square cm is written. Student finds 7 × ? = 42.</p><h4>Watch for</h4><p>Writing 3 (21 ÷ 7). Response: “Double first.”</p><h4>This shows</h4><p>Reverses the formula.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make the rectangle twice the triangle: 42 squares.</li><li>Put 7 squares in each row.</li><li>Count the rows: 6.</li></ol><h5>Visual</h5><ol><li>Bar of 42 in rows of 7: 6 rows.</li></ol><h5>Teacher words</h5><p>“The rectangle is 2 × 21 = 42. 7 × ___ = 42.”</p></details>",
+   "steps": {
+    "goal": "We find: the height of the triangle.",
+    "steps": [
+     "The triangle is half of a rectangle. The rectangle is 2 × 21 = 42 square cm.",
+     "Base times height is the rectangle: 7 × ? = 42.",
+     "So 42 ÷ 7 = 6. The height is 6 cm."
+    ],
+    "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+    "say": [
+     "The triangle is half.",
+     "The rectangle is 42.",
+     "I divide by 7."
+    ],
+    "answer": "The height is 6 cm.",
+    "pic": {
+     "make": [
+      [
+       "Cut out 2 equal paper triangles. Each one has an area of 21 squares.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "o",
+          "t": "21 squares"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "g",
+          "t": "21 squares"
+         }
+        ]
+       }
+      ],
+      [
+       "Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 21 = 42 squares.",
+       {
+        "k": "grid",
+        "noax": true,
+        "x": [
+         0,
+         7
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "polys": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            3,
+            6
+           ],
+           [
+            0,
+            6
+           ]
+          ],
+          "c": "g"
+         },
+         {
+          "p": [
+           [
+            7,
+            0
+           ],
+           [
+            7,
+            6
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       }
+      ],
+      [
+       "Take 42 square tiles. The base is 7. Put 7 tiles in the first row.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 7,
+        "as": "sq",
+        "top": "7"
+       }
+      ],
+      [
+       "Make more rows of 7 until all 42 tiles are used. Count the rows.",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 7,
+        "as": "sq",
+        "top": "7",
+        "side": "?"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw the triangle. The base is 7 cm. We do not know the height.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "o",
+          "t": "21 square cm",
+          "sides": [
+           "7 cm",
+           "",
+           ""
+          ],
+          "cut": [
+           [
+            3,
+            0,
+            3,
+            6,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 21 = 42.",
+       {
+        "k": "grid",
+        "noax": true,
+        "x": [
+         0,
+         7
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "polys": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            7,
+            6
+           ],
+           [
+            0,
+            6
+           ]
+          ],
+          "c": "g",
+          "dash": true
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            3,
+            6
+           ]
+          ],
+          "c": "o",
+          "t": "21"
+         }
+        ]
+       }
+      ],
+      [
+       "How many rows of 7 make 42? Count in 7s: 7, 14, 21, 28, 35, 42.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 42,
+        "step": 7,
+        "lab": 7,
+        "jumps": [
+         [
+          0,
+          7,
+          "7"
+         ],
+         [
+          7,
+          14,
+          "7"
+         ],
+         [
+          14,
+          21,
+          "7"
+         ],
+         [
+          21,
+          28,
+          "7"
+         ],
+         [
+          28,
+          35,
+          "7"
+         ],
+         [
+          35,
+          42,
+          "7"
+         ]
+        ]
+       }
+      ],
+      [
+       "So count the rows of 7. That is the height in cm.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 7,
+         "as": "sq",
+         "top": "7",
+         "side": "?"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 × ? = 42"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1hyq2vs"
+    },
+    "fill": [
+     "6",
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "The triangle is half of a rectangle. Double the area first.",
+    "ask": "What is the height?",
+    "right": "The rectangle is 42 square cm. 7 × 6 = 42, so the height is 6 cm.",
+    "mistake": "Writes 3 cm: does 21 ÷ 7 and forgets to double the area."
+   },
+   "materials": "42 square tiles"
+  }
+ ]
+}

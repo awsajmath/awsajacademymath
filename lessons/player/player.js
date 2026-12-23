@@ -1125,7 +1125,7 @@
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
   function fillOne(area) {
-    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
+    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn', 'learntop'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
       if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
     area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
     fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
@@ -1147,23 +1147,28 @@
     // the words at their own size, or smaller down to the 0.75x floor; for each, the biggest picture that still fits
     // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
     const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
-    let best = null;
-    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
-    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
-    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
-    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
-      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
-      zw(z, cw); set(0.05); if (!fits()) continue;
+    // the layouts are scored on the picture AND on how big the key words are: a big picture beside tiny words loses to a
+    // smaller picture with words the class can read (full audit, 23 Dec: 1 more). Three layouts are tried: the picture
+    // rule's own, the words beside the picture, and the words in a row across the top with the picture under them
+    const bw = L.querySelector('.chip b'), wh = () => bw ? bw.getBoundingClientRect().height / k : 1, NEED = 1;
+    const tx = [...sv.querySelectorAll('text')].filter(e => e.textContent.trim()), small = () => tx.length ? Math.min(1, Math.min(...tx.map(e => e.getBoundingClientRect().height || 99)) / k / 34) : 1;   // the smallest words in the picture
+    const score = (sz, z, t = 1) => sz * Math.pow(Math.min(1, z / NEED), 2) * t;
+    zw(1, 0.5); const full = wh() || 1; let best = null;
+    const grow = (z, top, cw) => {
+      zw(z, cw); set(0.05); if (!fits()) return;
       let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
-      for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
-      set(lo); const sz = fits() ? size() : 0;
-      if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
+      for (let n = 0; n < 9; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+      set(lo); const sz = fits() ? size() : 0, v = score(sz, z, small());
+      if (sz && (!best || v > best.v + 0.015)) best = { v, z, cw, lo, top };
+    };
+    if (w0 && h0) {
+      for (const z of [1, 0.9, 0.8, 0.72, 0.65, 0.6, 0.55, 0.5, 0.44, 0.38]) { if (best && (z < 0.55 || score(1, z) <= best.v)) break; for (const cw of [0.5, 0.6, 0.7]) grow(z, false, cw); }
+      if (L.querySelectorAll('.chip').length > 1) { inn.classList.add('learntop'); for (const z of [1, 0.9, 0.8, 0.72, 0.65, 0.6]) { if (best && score(1, z) <= best.v) break; grow(z, true, 1); } inn.classList.remove('learntop'); }
     }
-    // key words smaller than the floor only for a much bigger picture, not for a few pixels (final audit, 23 Dec: Order decimals)
-    if (best && best.sz > s0 + (best.z < 0.75 ? 0.15 : 0.01)) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
-    inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
-    // the rule's layout was bigger: put it back
-    inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
+    // the picture rule's own layout, scored the same way
+    const put = () => { inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = ''; inn.classList.remove('fillearn', 'learntop'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep; };
+    const zi = inn.style.cssText; put(); const v0 = score(s0, wh() / full, small());
+    if (best && best.v > v0 + 0.01) { unSide(area); inn.classList.add('fillearn'); inn.classList.toggle('learntop', best.top); [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; }); inn.style.cssText = zi; sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none'; zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; }
   }
   // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
   // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as

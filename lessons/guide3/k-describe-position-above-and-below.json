@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "top cube red, bottom cube blue", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: above · 2: below · 3: top cube red, bottom cube blue", "mistake": "1: circles below: mixes up above and below."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Is it above or below?", "look_for": {"right": "above", "mistake": "Circles below: looks at the star, not the heart."}},
-  {"n": 19, "say": "Let's draw a circle below the square.", "ask": "Can you draw a circle below the square?", "look_for": {"right": "a circle under the square", "mistake": "Draws it beside the square."}},
+  {"n": 19, "say": "Let's draw a triangle below the circle.", "ask": "Can you draw a triangle below the circle?", "look_for": {"right": "a triangle under the circle", "mistake": "Draws it beside the circle."}},
   {"n": 20, "say": "Let's use 2 cubes.", "ask": "Is it above or below?", "look_for": {"right": "above", "mistake": "Circles below: looks at the green cube first."}},
   {"n": 21, "say": "Let's draw a star above the circle.", "ask": "Can you draw a star above the circle?", "look_for": {"right": "a star above the circle", "mistake": "Draws it beside the circle, not higher."}},
   {"n": 22, "say": "Let's choose the right word.", "ask": "Is it above or behind?", "look_for": {"right": "above", "mistake": "Circles behind: mixes up behind and above."}},

@@ -25,6 +25,7 @@
   "cae157fb55": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "8d737a780c": "Fewer: find the next 1 term only. Whole numbers first: 79, 76, 73, next?",
   "ffbc15e7f7": "Fewer: find week 3 only. Give QR 3.00 + QR 1.50 as QR 3 + QR 1, then 50 dirhams.",
-  "0147328daf": "Fewer: find the 4th term only, 2.7 + 0.9. Then add 0.9 once more."
+  "0147328daf": "Fewer: find the 4th term only, 2.7 + 0.9. Then add 0.9 once more.",
+  "54bc08008b": "Prerequisite first: 0.8 + 0.2 = 1.0. Then 6.8 + 0.2. Ask, is Yousef right?"
  }
 }

@@ -1,0 +1,315 @@
+{
+ "id": "G1_Two_step_problems",
+ "module": "g1_two_step_problems",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Khalid has QR 73. Khalid spends QR 46. Subtract in columns. How much is left?\", svg=__import__(\"defs._yb24\", fromlist=[\"colm\"]).colm(\"73\", \"46\", \"−\", n=2), a=\"QR 27\", notes=\"Ones: 3 − 6? Exchange 1 ten: 13 − 6 = 7. Tens: 6 − 4 = 2. QR 27.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 73, &quot;b&quot;: 46}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 73, &quot;b&quot;: 46}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[73, 27, &quot;\\u221246&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 73, &quot;b&quot;: 46, &quot;op&quot;: &quot;-&quot;}]\"></div><h4>Introduce</h4><p>In this problem we subtract in columns.</p><h4>Teaching point</h4><p>73 − 46: exchange 1 ten for 10 ones. 13 − 6 = 7, 6 − 4 = 2.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 73 and 46.</li><li>Draw a Take away bar.</li><li>Write 73 − 46 = ?</li><li>Subtract in columns: 73 − 46 = 27.</li><li>Check: 27 + 46 = 73.</li><li>Why? Point to the part left.</li></ol><h4>ELL access</h4><p>Students say: “3 − 6? / I *exchange* 1 ten / for 10 ones. | 13 − 6 = [7]. / 6 − 4 = [2]. / 73 − 46 = [27].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 13 − 6 = 7 alone. Then exchange 1 ten in 73 and do 73 − 46.</p><h4>Watch for</h4><p>Writing 33 (6 − 3). Response: “Top number first: 3 − 6.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 73, &quot;b&quot;: 46}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 73 with 7 rods and 3 cubes.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 4 rods and 6 cubes.</li><li>Count the tens and ones left.</li></ol><h5>Visual</h5><ol><li>Draw 73 as sticks and dots.</li><li>Break 1 stick into 10 dots.</li><li>Cross out 46.</li><li>Count the sticks and dots left.</li></ol><h5>Teacher words</h5><p>“We exchange 1 ten for 10 ones so there are enough ones.”</p><h5>More ideas</h5><p>Act it out: one student is the shop, one pays with play money.</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right amount.&quot;, &quot;choices&quot;: [&quot;QR 26&quot;, &quot;QR 27&quot;, &quot;QR 28&quot;], &quot;answer&quot;: &quot;QR 27&quot;, &quot;correct_when&quot;: &quot;Points to or taps QR 27: QR 27&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: QR 73 − QR 46 = ?",
+    "steps": [
+     "Write 73 above 46. Line up the ones.",
+     "Ones: 3 − 6? Not enough. Exchange 1 ten for 10 ones.",
+     "Ones: 13 − 6 = 7.",
+     "Tens: 6 − 4 = 2.",
+     "So QR 73 − QR 46 = QR 27. Khalid has QR 27 left."
+    ],
+    "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+    "say": [
+     "3 take 6: not enough.",
+     "Exchange 1 ten for 10 ones.",
+     "QR 27 is left."
+    ],
+    "answer": "QR 27",
+    "keep": [
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "??",
+      "heads": true
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "??",
+      "heads": true,
+      "hi": [
+       0,
+       1
+      ],
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "?7",
+      "heads": true,
+      "hi": [
+       0
+      ],
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "?7",
+      "heads": true,
+      "hi": [
+       1
+      ],
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "27",
+      "heads": true,
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     }
+    ],
+    "seePics": [
+     -1,
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "??",
+      "heads": true,
+      "hi": [
+       0
+      ],
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     },
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "73",
+       "46"
+      ],
+      "ans": "?7",
+      "heads": true,
+      "hi": [
+       1
+      ],
+      "ex": {
+       "0": "13",
+       "1": "6"
+      }
+     }
+    ],
+    "makePics": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {}
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {
+         "x": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {
+         "x": [
+          2,
+          3,
+          4,
+          5
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "n10",
+         "n10",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1",
+         "n1"
+        ],
+        {}
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Take away in columns.",
+    "ask": "What is 73 − 46?",
+    "right": "QR 27",
+    "mistake": "Writes QR 33, taking 3 from 6."
+   },
+   "materials": "7 base 10 rods, 13 base 10 unit cubes"
+  }
+ ]
+}

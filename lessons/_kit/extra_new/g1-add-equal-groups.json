@@ -1,0 +1,374 @@
+{
+ "id": "G1_Add_equal_groups",
+ "module": "g1_add_equal_groups",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Noor has 6 coins. Each coin is 10 dh. Find how many dirhams.\", svg=coins_svg([10, 10, 10, 10, 10, 10], grade=\"Grade 1\"),\n             work=eq(\"10 + 10 + 10 + 10 + 10 + 10 = {B}\"), a=\"10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams\",\n             notes=\"ASK: 'Are the coins the same? Yes: equal groups of 10.' Count in 10s: 10, 20, 30, 40, 50, 60. SAY: 'Noor has 60 dirhams.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 10]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 10, &quot;total&quot;: 60}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 10]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 10, &quot;total&quot;: 60}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem Noor has 6 coins of 10 dh.</p><h4>Teaching point</h4><p>Coins of one value are equal groups: each 10 dh coin is a group of 10.</p><h4>How to do it</h4><ol><li>6 coins, all 10 dh.</li><li>10 + 10 + 10 + 10 + 10 + 10.</li><li>Count in 10s: 60 dirhams.</li></ol><h4>Teacher words</h4><p>“Count in 10s: 10, 20 ...”</p><h4>Students say</h4><p>“Each coin is a group of 10. I count in 10s. 10, 20, 30, 40, 50, 60. Noor has 60 dirhams.”</p><h4>ELL access</h4><p>Students say: “Each coin / is a *group of 10*. / I count in 10s. | 10, 20, 30, 40, 50, [60]. / Noor has [60] dirhams.”</p><h4>Tier 2-3 access</h4><p>Fewer: count 2 coins first (10 + 10). Then all 6 coins.</p><h4>Watch for</h4><p>Writing 6 dirhams (counting coins). Response: “Each coin is worth 10, not 1.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 10], &quot;price&quot;: &quot;60 dh&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;], [50, 60, &quot;+10&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 6 coin cards of 10 dh.</li><li>Put a ten rod on each coin.</li><li>Count the rods in 10s.</li></ol><h5>Visual</h5><ol><li>Point to the 6 coins.</li><li>Touch each coin and say 10.</li><li>Draw 6 jumps of 10 on a number line. Write where you land.</li></ol><h5>Teacher words</h5><p>“Each coin is worth 10. 6 groups of 10 is 60 dirhams.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then show each number with your cards.&quot;, &quot;frame&quot;: &quot;10 + 10 + 10 + 10 + 10 = ___&quot;, &quot;correct_when&quot;: &quot;Says 10 + 10 + 10 + 10 + 10 + 10 = 60 \\u00b7 60 dirhams (or holds up the cards): 10 + 10 + 10 + 10 + 10 + 10 = 60 \\u00b7 60 ...&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 10]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many dirhams Noor has.",
+    "steps": [
+     "Noor has 6 coins. Each coin is 10 dh.",
+     "Draw a number line from 0. Make 6 jumps of 10.",
+     "Count in 10s: 10, 20, 30, 40, 50, 60.",
+     "So 10 + 10 + 10 + 10 + 10 + 10 = 60. Noor has 60 dirhams."
+    ],
+    "why": "Each coin is a group of 10, so we count in 10s.",
+    "say": [
+     "Each coin is 10.",
+     "I count in 10s.",
+     "10, 20, 30, 40, 50, 60.",
+     "Noor has 60 dirhams."
+    ],
+    "answer": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams"
+   },
+   "g3": {
+    "say": "Each coin is 10 dirhams, so count in 10s.",
+    "ask": "How many dirhams are 6 coins of 10 dh?",
+    "right": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams",
+    "mistake": "Writes 6 dirhams, counting the coins, not the 10s."
+   },
+   "materials": "6 coin cards (10 dh), 6 base 10 rods"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Aisha says: “5 + 5 + 5 = 3 + 3 + 3 + 3 + 3.” Circle True or False.\", svg=svg.stack(grp([5, 5, 5], r=10, color=RED), grp([3, 3, 3, 3, 3], r=10), gap=14),\n             work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + eq(\"Both make {B}.\"), a=\"True. Both make 15.\",\n             notes=\"ASK: 'Top: 3 groups of 5. Bottom: 5 groups of 3. Count each.' Both 15. SAY: 'Different groups, the same total. Aisha is right.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we check Aisha's words.</p><h4>Teaching point</h4><p>Assessment format: true or false. Different equal groups can make the same total.</p><h4>How to do it</h4><ol><li>Top: 5 + 5 + 5 = 15.</li><li>Bottom: 3 + 3 + 3 + 3 + 3 = 15.</li><li>Both 15: True.</li></ol><h4>Teacher words</h4><p>“Count each picture. Same total?”</p><h4>Students say</h4><p>“Different equal groups can make the same total. Both make 15. It is true.”</p><h4>ELL access</h4><p>Students say: “Different *equal groups* / can make the same total. | Both make [15]. / It is [true].”</p><h4>Tier 2-3 access</h4><p>Fewer: find 5 + 5 + 5 only. Then ask, is 3 + 3 + 3 + 3 + 3 also 15?</p><h4>Watch for</h4><p>Saying False because the sentences look different. Response: “Find each total.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 3, &quot;total&quot;: 15}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 towers of 5 cubes.</li><li>Count all the cubes.</li><li>Make 5 towers of 3 cubes.</li><li>Count all the cubes.</li></ol><h5>Visual</h5><ol><li>Point to the 3 groups of 5 red dots.</li><li>Point to the 5 groups of 3 blue dots.</li><li>Count the dots in each picture.</li></ol><h5>Teacher words</h5><p>“Same cubes, new groups. Both make 15.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;true&quot;, &quot;correct_when&quot;: &quot;Shows true: True. Both make 15.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 5, &quot;total&quot;: 15}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 5 + 5 + 5 the same as 3 + 3 + 3 + 3 + 3?",
+    "steps": [
+     "Count the top picture in 5s: 3 groups of 5.",
+     "5 + 5 + 5 = 15.",
+     "Count the bottom picture in 3s: 3, 6, 9, 12, 15.",
+     "So the totals are the same. Circle True. Both make 15."
+    ],
+    "why": "Different equal groups can make the same total.",
+    "say": [
+     "3 groups of 5 is 15.",
+     "5 groups of 3 is 15.",
+     "It is true."
+    ],
+    "answer": "True. Both make 15.",
+    "pic": {
+     "make": [
+      [
+       "Make 3 towers of 5 cubes. Lay them in a line.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 15,
+        "as": "cube",
+        "cuts": [
+         5,
+         10
+        ],
+        "top": "5 + 5 + 5"
+       }
+      ],
+      [
+       "Make 5 towers of 3 cubes. Lay them in a line.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 15,
+        "as": "cube",
+        "cuts": [
+         3,
+         6,
+         9,
+         12
+        ],
+        "top": "3 + 3 + 3 + 3 + 3"
+       }
+      ],
+      [
+       "Put 1 counter for each cube. Is one line longer?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "r"
+           ],
+           [
+            5,
+            "b"
+           ],
+           [
+            5,
+            "r"
+           ]
+          ],
+          {
+           "per": 16
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            3,
+            "b"
+           ],
+           [
+            3,
+            "r"
+           ],
+           [
+            3,
+            "b"
+           ],
+           [
+            3,
+            "r"
+           ]
+          ],
+          {
+           "per": 16
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 pictures: groups of 5 and groups of 3.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Draw a bar with 3 parts of 5.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           2,
+           240,
+           72
+          ]
+         ],
+         "h": 140
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "5s",
+           "parts": [
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ]
+           ],
+           "top": "?"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw a bar with 5 parts of 3 under it.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           0,
+           80,
+           372,
+           76
+          ]
+         ],
+         "h": 140,
+         "crop": [
+          -4,
+          0,
+          380,
+          160
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "5s",
+           "parts": [
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ]
+           ],
+           "top": "?"
+          },
+          {
+           "lab": "3s",
+           "parts": [
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             4,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the ends of the bars. Count each bar.",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "5s",
+           "parts": [
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ],
+            [
+             5,
+             "5"
+            ]
+           ],
+           "top": "?"
+          },
+          {
+           "lab": "3s",
+           "parts": [
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ],
+            [
+             3,
+             "3",
+             "g"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             4,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False. Write what both make.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1wjc371"
+    }
+   },
+   "g3": {
+    "say": "Count each side and check the totals.",
+    "ask": "What is 3 + 3 + 3 + 3 + 3?",
+    "right": "True. Both make 15.",
+    "mistake": "Says False because the additions look different."
+   },
+   "materials": "15 linking cubes"
+  }
+ ]
+}

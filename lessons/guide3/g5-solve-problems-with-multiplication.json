@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check each one with a quick way.",
-   "ask": "Is 45 × 99 the same as 4,500 − 99?",
+   "ask": "Is 72 × 99 the same as 7,200 − 99?",
    "look_for": {
-    "right": "True; True; False (45 × 99 = 4,500 − 45)",
-    "mistake": "Saying True for 45 × 99 = 4,500 − 99."
+    "right": "True; False (72 × 99 = 7,200 − 72); True",
+    "mistake": "Saying True for 72 × 99 = 7,200 − 99."
    }
   },
   {

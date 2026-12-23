@@ -20,7 +20,7 @@
   {"n": 18, "say": "In this problem we find Ali's points, then the points altogether.", "ask": "How many points do they score altogether?", "look_for": {"right": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points.", "mistake": "Stops at 1,123."}},
   {"n": 19, "say": "Let's check your answers.", "ask": "How many points does Ali score?", "look_for": {"right": "1: 2,111 · 2: 4,612 · 3: 5,001 · 4: 2,476 points", "mistake": "Writes 1,123 for 4: stops at Ali's points."}},
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 5,624 − 2,301?", "look_for": {"right": "1: 3,323 · 2: 7,001", "mistake": "Writes 3,365 for 2: puts 404 under the thousands."}},
-  {"n": 21, "say": "Let's find the away fans.", "ask": "What is 3,658 − 3,443?", "look_for": {"right": "215 tickets", "mistake": "Writes 7,101: adds instead of subtracts."}},
+  {"n": 21, "say": "Let's find the children.", "ask": "What is 4,786 − 4,532?", "look_for": {"right": "254 children", "mistake": "Writes 9,318: adds instead of subtracts."}},
   {"n": 22, "say": "Make 3,412 and cross out 1,201.", "ask": "What is 4 − 2 hundreds?", "look_for": {"right": "2,211", "mistake": "Writes 4,613: adds instead of subtracts."}},
   {"n": 23, "say": "Work out each subtraction.", "ask": "What is 6,500 − 4,000?", "look_for": {"right": "5,400 − 3,400 and 8,275 − 6,275", "mistake": "Circles 6,500 − 4,000: looks only at the thousands, 6 − 4 = 2."}},
   {"n": 24, "say": "Find how many pencils are not blue.", "ask": "What is 3,749 − 1,642?", "look_for": {"right": "2,107 pencils", "mistake": "Writes 5,391: adds instead of subtracts."}},

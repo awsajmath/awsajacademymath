@@ -554,5 +554,25 @@
     ["So circle the tool that fits a tall bookcase better.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["ruler", "meter stick"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the height of the plant with its pot.",
+  "steps": [
+   "The plant is taller than 1 m.",
+   "Count on from 1 m in 10s: 10, 20, 30, ...",
+   "Stop at the red line.",
+   "So the plant is 1 m and 40 cm tall."
+  ],
+  "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+  "say": [
+   "Find 1 m first.",
+   "Count on in 10s.",
+   "1 m and 40 cm."
+  ],
+  "answer": "The plant is 1 m and 40 cm tall.",
+  "pic": {"fp": "ja1sh8", "make": [["Stand a meter stick next to the plant. The plant is taller than 1 m.", {"k": "own", "marks": [["fill", 114, 0, 118, 134, "w"], ["fill", 162, 110, 70, 38, "w"], ["t", 188, 136, "1 m", "n", 26]], "crop": [0, 0, 270, 265.2]}], ["Put a second meter stick on top of the first one.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"]], "crop": [0, 0, 270, 265.2]}], ["Start at 1 m. Count on in 10s to the top of the plant.", {"k": "own", "marks": [["path", "M120,135 H160 V20 H120 Z", "r"], ["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 89.0, "?", "r", 18]], "crop": [0, 0, 280, 165]}]], "see": [["Look at the plant. Follow the red line from the top to the stick.", {"k": "own", "marks": [["arrow", 22, 89.0, 116, 89.0, "r"]], "crop": [0, 0, 270, 265.2]}], ["Find 1 m on the stick. The plant goes past 1 m.", {"k": "own", "marks": [["ring", 162, 123, 54, 26]], "crop": [0, 0, 270, 265.2]}], ["Start at 1 m. Count on in 10s. Each small mark here is 10 cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24]], "crop": [0, 0, 280, 165]}], ["So count on to the red line. Write 1 m and the extra cm.", {"k": "own", "marks": [["t", 226, 123.5, "10", "r", 24], ["t", 226, 112.0, "20", "r", 24], ["t", 226, 100.5, "30", "r", 24], ["t", 258, 89.0, "?", "r", 18]], "crop": [0, 0, 280, 165]}]]},
+  "fill": [
+   "40"
+  ]
  }
 }

@@ -332,7 +332,7 @@ _add_support(L, {
         _S(["Build cube towers of 4.", "Count them in 4s: 4, 8, 12, 16."], ["Number line 0 to 20: jump 4 each time.", "After 12 comes 16."], "“Add 4 each time.”", [NL4(4)]),
         _S(["Put 6 counters in one ten frame and 6 in another.", "Move 4 to fill the first frame: 10 and 2. 12."], ["Draw 6 dots and 6 more dots. Count all: 12."], "“Double means the same again.”",
            [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}]),
-        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring round each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
+        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring around each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
            [{"k": "equalgroups", "groups": 3, "each": 4}]),
     ],
     "ido": [_groups(8), _dd(7)],

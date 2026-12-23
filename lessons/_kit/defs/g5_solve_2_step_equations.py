@@ -192,7 +192,7 @@ attach(L, {
           "Read aloud; no prompting.", "Writing 7.67 or 23. Note it.", reveals="Correct order of inverses."),
         N("In this problem we solve and check.", "The equation is the other way around: 4b + 2 = 26. 26 − 2 = 24, 24 ÷ 4 = 6. Check: 4 × 6 + 2 = 26.",
           ["Subtract 2.", "Divide by 4.", "Substitute back."], "Read the question aloud.", "Read aloud.", "Writing 7 (added 2) or no check. Note it.",
-          reveals="Solves an equation written the other way round and checks."),
+          reveals="Solves an equation written the other way around and checks."),
     ],
 })
 

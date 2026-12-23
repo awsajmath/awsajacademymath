@@ -252,16 +252,17 @@
  "warm-3": {
   "goal": "We find: 4,362 rounded to the nearest 100.",
   "steps": [
-   "4,362 is between 4,300 and 4,400.",
-   "Mark halfway: 4,350.",
-   "4,362 is after halfway.",
-   "4,362 is nearer 4,400 than 4,300.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "3 hundreds and 1 more is how many? || 4 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,362 rounds to 4,400."
   ],
   "why": "4,362 is after halfway, 4,350, so it is nearer 4,400.",
   "say": [
-   "4,362 is between 4,300 and 4,400.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "4,362 rounds to 4,400."
   ],
   "answer": "4,362 rounds to 4,400."
@@ -414,5 +415,43 @@
    ]
   },
   "fill": ["24"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which calculation finds the perimeter?",
+  "steps": [
+   "Perimeter needs 2 lengths and 2 widths.",
+   "a) 2 × 9 + 5 has only 1 width. b) 9 × 5 is the area.",
+   "c) 9 + 5 is only half the way around.",
+   "d) 2 × (9 + 5) has 2 lengths and 2 widths: 2 × 14 = 28.",
+   "So circle d) 2 × (9 + 5). It is 28 cm."
+  ],
+  "why": "9 + 5 is half the way around, so double it.",
+  "say": [
+   "2 lengths and 2 widths.",
+   "I circle d."
+  ],
+  "answer": "d) 2 × (9 + 5) = 28 cm.",
+  "ask": "Circle the calculation for the perimeter. // {a) 2 × 9 + 5|b) 9 × 5|c) 9 + 5|*d) 2 × (9 + 5)}",
+  "pic": {"fp": "7qa3xt", "first": true, "make": [["Take a card 9 cm long and 5 cm wide. Walk a finger along 1 length and 1 width.", {"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"]], "crop": [8, 8, 424, 222]}], ["Is this all the way around? Walk along the other 2 sides too.", {"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222]}]], "see": [["Perimeter is the way around. The length is 9 cm. The width is 5 cm.", {"k": "own", "marks": [], "crop": [8, 8, 424, 222]}], ["Trace 1 length and 1 width. How far around are we?", [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222], "h": 210}, {"k": "eq", "rows": ["9 + 5"]}]], ["Trace the other length and the other width. Now we are all the way around.", {"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222]}], ["So find the calculation with 2 lengths and 2 widths. Circle it.", {"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222]}]], "write": [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222]}, [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222], "h": 210}, {"k": "eq", "rows": ["2 × 9 + 5"]}], [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222], "h": 210}, {"k": "eq", "rows": ["9 + 5"]}], [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222], "h": 210}, {"k": "eq", "rows": ["2 × (9 + 5) = 28"]}], [{"k": "own", "marks": [["line", 120.4, 57.9, 345.4, 57.9, "r"], ["line", 345.4, 57.9, 345.4, 182.9, "b"], ["line", 120.4, 182.9, 345.4, 182.9, "r"], ["line", 120.4, 57.9, 120.4, 182.9, "b"], ["t", 232.9, 212, "9 cm", "r", 32], ["t", 392, 122, "5 cm", "b", 32]], "crop": [8, 8, 424, 222], "h": 210}, {"k": "eq", "rows": ["2 × (9 + 5) = 28 cm"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: can we find the perimeter from 1 side?",
+  "steps": [
+   "The shape is a square. All 4 sides are 7 m.",
+   "7 + 7 = 14.",
+   "14 + 7 = 21.",
+   "So 21 + 7 = 28. The perimeter is 28 m. Khalid is not right: circle False."
+  ],
+  "why": "A square has 4 equal sides. 1 side tells us all the sides.",
+  "say": [
+   "All 4 sides are 7 m.",
+   "4 × 7 = 28.",
+   "The perimeter is 28 m."
+  ],
+  "answer": "False. All 4 sides of a square are equal: 4 × 7 = 28. The perimeter is 28 m.",
+  "pic": {"fp": "p99w6y", "make": [["Cut 4 straws. Make each one 7 cm long. 1 cm stands for 1 m.", {"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 7, "7 cm"]}], ["Make a square with the 4 straws. How long is each other side?", {"k": "gk", "p": [["rect", ["7 m", "?", "?", "?"], {"r": 1}]]}], ["All the straws are the same. Every side is 7 m. Put the 4 straws in a line. How long is it?", {"k": "bar", "rows": [{"top": "?", "n": [4, 7, "7 m", "y"]}]}]], "see": [["Read Khalid's words. The shape is a square. We know 1 side: 7 m.", {"k": "own"}], ["Look at the small mark on each side. What do the marks tell us?", {"k": "own", "marks": [["ring", 86, 47, 22, 17], ["ring", 172, 127, 20, 26], ["ring", 84, 215, 26, 20], ["ring", 2, 127, 20, 26]], "crop": [-4, -2, 202, 242]}], ["The same mark means the same length. Every side is 7 m.", {"k": "own", "marks": [["t", 144, 140, "7 m", "r"], ["t", 97, 198, "7 m", "r"], ["t", 50, 140, "7 m", "r"]], "crop": [-4, -2, 202, 242]}], ["Add 2 sides first. 7 + 7 = ?", [{"k": "own", "marks": [["line", 12, 55.2, 182, 55.2, "r"], ["line", 182, 55.2, 182, 225.2, "r"], ["t", 144, 140, "7 m", "r"], ["t", 97, 198, "7 m", "r"], ["t", 50, 140, "7 m", "r"]], "h": 200}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "ask": [14], "jumps": [[0, 7, "+ 7"], [7, 14, "+ 7"]], "lab": [0, 7]}]], ["7 + 7 = 14. Now add the other 2 sides.", [{"k": "own", "marks": [["line", 182, 225.2, 12, 225.2, "r"], ["line", 12, 55.2, 12, 225.2, "r"], ["t", 144, 140, "7 m", "r"], ["t", 97, 198, "7 m", "r"], ["t", 50, 140, "7 m", "r"]], "h": 200}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "ask": [28], "jumps": [[0, 7, "+ 7"], [7, 14, "+ 7"], [14, 21, "+ 7"], [21, 28, "+ 7"]], "lab": [0, 7, 14]}]], ["So circle True or False. Write the perimeter.", [{"k": "own", "marks": [["t", 144, 140, "7 m", "r"], ["t", 97, 198, "7 m", "r"], ["t", 50, 140, "7 m", "r"]], "h": 200}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "The perimeter is [?] m.", 30]]}]]]},
+  "fill": [
+   "28"
+  ]
  }
 }

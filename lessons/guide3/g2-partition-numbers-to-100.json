@@ -24,8 +24,8 @@
   {"n": 22, "say": "58 is 5 tens and 8 ones.", "ask": "Which is the same as 58?", "look_for": {"right": "b) 50 + 8", "mistake": "Circles a) 5 + 8: reads the digits, not 50 and 8."}},
   {"n": 23, "say": "Break 1 ten into 10 ones to start.", "ask": "What is 62 = 50 + what?", "look_for": {"right": "12; 30", "mistake": "Writes 2: keeps the old ones, but 50 + 2 is 52."}},
   {"n": 24, "say": "Each time the tens part goes down 10, the ones go up 10.", "ask": "What is 45 = 30 + what?", "look_for": {"right": "5; 15; 25", "mistake": "Writes 5 every time: copies the ones digit and does not regroup."}},
-  {"n": 25, "say": "Let's add 4 + 3 and check.", "ask": "Is Talal right?", "look_for": {"right": "No. 43 = 40 + 3. The 4 is worth 40.", "mistake": "Circles Yes: reads the digits 4 and 3, not 40 and 3."}},
-  {"n": 26, "say": "Break 1 ten into 10 ones, then count the cubes.", "ask": "What is 34 = 20 + what?", "look_for": {"right": "14", "mistake": "Writes 4: forgets the 10 ones from the broken ten."}},
+  {"n": 25, "say": "Let's add 6 + 4 and check.", "ask": "Is Sara right?", "look_for": {"right": "No. 64 = 60 + 4. The 6 is worth 60.", "mistake": "Circles Yes: reads the digits 6 and 4, not 60 and 4."}},
+  {"n": 26, "say": "Break 1 ten into 10 ones, then count the cubes.", "ask": "What is 52 = 40 + what?", "look_for": {"right": "12", "mistake": "Writes 2: forgets the 10 ones from the broken ten."}},
   {"n": 27, "say": "16 ones is 1 ten and 6 ones.", "ask": "What do 1 ten and 16 ones make?", "look_for": {"right": "1 ten and 16 ones make 26: 16 ones is 1 ten and 6 ones", "mistake": "Says 17: counts the ten as 1 one."}},
   {"n": 28, "say": "Add the two parts and check they make 45.", "ask": "Is 45 = 20 + 15 true?", "look_for": {"right": "True; False (35); True", "mistake": "Circles True for 45 = 20 + 15: sees the 5s match and does not add."}}
  ]}

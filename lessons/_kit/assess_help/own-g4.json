@@ -3716,8 +3716,8 @@
 "why": "Each box is in 1 row and 1 column, so it tells 2 things."
 }
 },
-"14946561ec8e": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 31 × 99. Use 31 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 100</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 31</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 452.0 144.0 L 452.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"254.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 99</text></svg></div><div class=\"frame\">31 × 100 = <span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span><br><span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span> − 31 = <span class=\"jbox\" data-an=\"3,069\"><span class=\"jd\"><span class=\"kd ans\">3,069</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,100 and 3,100 − 31 = 3,069</div></section>",
+"3a83c5d745b6": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 31 × 99. Use 31 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 99</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 31</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 496.0 144.0 L 496.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"276.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 100</text></svg></div><div class=\"frame\">31 × 100 = <span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span><br><span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span> − 31 = <span class=\"jbox\" data-an=\"3,069\"><span class=\"jd\"><span class=\"kd ans\">3,069</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,100 and 3,100 − 31 = 3,069</div></section>",
 "card": "<h4>Teaching point</h4><p>31 × 100 = 3,100. 99 groups is 1 group less: 3,100 − 31 = 3,069.</p><h4>How to do it</h4><ol><li>99 is 1 less than 100.</li><li>Find 31 × 100.</li><li>Take away 1 group of 31.</li></ol><h4>ELL access</h4><p>Students say: “99 groups is / *1 group less* than 100 groups. | 31 × 100 = [3,100]. / 3,100 − 31 = [3,069].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 31 × 100 with counters: 3 thousands and 1 hundred.</li><li>Exchange 1 hundred. Take away 31.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 31 × 100. Color 1 group of 31 red.</li><li>The other part is 99 groups.</li></ol><h5>Teacher words</h5><p>“We take away 1 group of 31, not 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 3100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[3100, 3069, &quot;− 31&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;3100&quot;, &quot;b&quot;: &quot;31&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3100, &quot;parts&quot;: [31, &quot;?&quot;], &quot;answer&quot;: 3069}]\"></div>",
 "l": "g4-solve-problems-with-multiplication",
 "q": "youdo-0",
@@ -4667,8 +4667,8 @@
 ]
 }
 },
-"1a48649168e8": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Area of compound shapes</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">Find the area of the shape.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 608 371\" width=\"608\" height=\"371\"><polygon points=\"106.1,53.5 282.1,53.5 282.1,141.5 502.1,141.5 502.1,317.5 106.1,317.5\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"></polygon><text x=\"194.1\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"339.4\" y=\"108.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"392.1\" y=\"129.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"559.4\" y=\"240.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"304.1\" y=\"350.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9 cm</text><text x=\"48.8\" y=\"196.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text><line x1=\"282.1\" y1=\"141.5\" x2=\"282.1\" y2=\"317.5\" stroke=\"#c0392b\" stroke-width=\"3.4\" stroke-dasharray=\"10 7\"></line><text x=\"194.1\" y=\"197.5\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">A</text><text x=\"392.1\" y=\"241.5\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">B</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"44\"><span class=\"jd\"><span class=\"kd ans\">44</span></span></span> cm²</div><div class=\"answer\" hidden=\"\">Answer: 44 cm²</div></section>",
+"44b3c8d4c10b": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Area of compound shapes</small></div><b class=\"badge pb\">2</b><div class=\"prompt\">Find the area of the shape.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 608 371\" width=\"608\" height=\"371\"><polygon points=\"106.1,53.5 282.1,53.5 282.1,141.5 502.1,141.5 502.1,317.5 106.1,317.5\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\" data-cell=\"0\"></polygon><text x=\"194.1\" y=\"41.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"339.4\" y=\"108.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2 cm</text><text x=\"446\" y=\"129.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"559.4\" y=\"240.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4 cm</text><text x=\"304.1\" y=\"350.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">9 cm</text><text x=\"48.8\" y=\"196.3\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">6 cm</text><line x1=\"282.1\" y1=\"141.5\" x2=\"282.1\" y2=\"317.5\" stroke=\"#c0392b\" stroke-width=\"3.4\" stroke-dasharray=\"10 7\"></line><text x=\"194.1\" y=\"197.5\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">A</text><text x=\"392.1\" y=\"241.5\" font-family=\"Andika, sans-serif\" font-size=\"36\" font-weight=\"700\" fill=\"#1f4e8c\" text-anchor=\"middle\">B</text></svg></div><div class=\"frame\"><span class=\"jbox\" data-an=\"44\"><span class=\"jd\"><span class=\"kd ans\">44</span></span></span> cm²</div><div class=\"answer\" hidden=\"\">Answer: 44 cm²</div></section>",
 "card": "<h4>Teaching point</h4><p>Split the shape into 2 rectangles: A is 4 by 6, B is 5 by 4.</p><h4>How to do it</h4><ol><li>1. A: 4 × 6 = 24.</li><li>2. B: 5 × 4 = 20.</li><li>3. Add: 44 cm².</li></ol><h4>ELL access</h4><p>Students say: “I *split* the shape / into 2 rectangles. | 4 × 6 = [24]. / 5 × 4 = [20]. / [24] + [20] = [44] cm².”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Draw the shape on cm grid paper and cut it out.</li><li>Cut along the split line: A and B.</li><li>Count the squares in each piece: A: 4 × 6 = 24; B: 5 × 4 = 20.</li><li>Add: 24 + 20 = 44 cm².</li></ol><h5>Visual</h5><ol><li>Shade each rectangle in its own color.</li><li>Write length × width inside each one.</li><li>Add the areas: 44 cm².</li></ol><h5>Teacher words</h5><p>“B starts where A ends. The bottom side is 9 cm, so B is 9 − 4 = 5 cm long.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}, {&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [24, 20], &quot;answer&quot;: 44}]\"></div>",
 "l": "g4-area-of-compound-shapes",
 "q": "wedo-1",
@@ -9211,229 +9211,6 @@
 "So 900,000 + 10,000 + 8,000 + 100 + 5 = 918,105."
 ],
 "why": "Each part fills one place, and 0 holds a place with nothing in it."
-}
-},
-"3a83c5d745b6": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 31 × 99. Use 31 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 99</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 31</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 496.0 144.0 L 496.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"276.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 100</text></svg></div><div class=\"frame\">31 × 100 = <span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span><br><span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span> − 31 = <span class=\"jbox\" data-an=\"3,069\"><span class=\"jd\"><span class=\"kd ans\">3,069</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,100 and 3,100 − 31 = 3,069</div></section>",
-"card": "<h4>Teaching point</h4><p>31 × 100 = 3,100. 99 groups is 1 group less: 3,100 − 31 = 3,069.</p><h4>How to do it</h4><ol><li>99 is 1 less than 100.</li><li>Find 31 × 100.</li><li>Take away 1 group of 31.</li></ol><h4>ELL access</h4><p>Students say: “99 groups is / *1 group less* than 100 groups. | 31 × 100 = [3,100]. / 3,100 − 31 = [3,069].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 31 × 100 with counters: 3 thousands and 1 hundred.</li><li>Exchange 1 hundred. Take away 31.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 31 × 100. Color 1 group of 31 red.</li><li>The other part is 99 groups.</li></ol><h5>Teacher words</h5><p>“We take away 1 group of 31, not 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 3100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[3100, 3069, &quot;− 31&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;3100&quot;, &quot;b&quot;: &quot;31&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3100, &quot;parts&quot;: [31, &quot;?&quot;], &quot;answer&quot;: 3069}]\"></div>",
-"l": "g4-solve-problems-with-multiplication",
-"q": "youdo-0",
-"write": {
-"answer": "31 × 100 = 3,100. 3,100 − 31 = 3,069.",
-"goal": "We find: 31 × 99. We use 31 × 100 first.",
-"pic": {
-"make": [
-[
-"Build 31 with counters: 3 tens and 1 one.",
-{
-"cnt": [
-{
-"O": 1,
-"T": 3
-}
-],
-"cols": "Th H T O",
-"k": "pv"
-}
-],
-[
-"Make 100 groups of 31. Each counter moves 2 places left. This is 31 × 100.",
-{
-"cnt": [
-{
-"H": 1,
-"Th": 3
-}
-],
-"cols": "Th H T O",
-"k": "pv"
-}
-],
-[
-"99 groups is 1 group less. Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones.",
-{
-"cnt": [
-{
-"O": 10,
-"T": 9,
-"Th": 3
-}
-],
-"cols": "Th H T O",
-"k": "pv"
-}
-],
-[
-"Take away 1 group of 31: 3 tens and 1 one. Count what is left.",
-{
-"+": 1,
-"gone": {
-"O": 1,
-"T": 3
-}
-}
-]
-],
-"see": [
-[
-"The whole bar, blue and red, is 31 × 100. The blue part is 31 × 99.",
-{
-"k": "own",
-"marks": []
-}
-],
-[
-"Look at the red part. It is 1 group of 31.",
-{
-"k": "own",
-"marks": [
-[
-"ring",
-446,
-38,
-56,
-102
-]
-]
-}
-],
-[
-"First find the whole bar. 31 × 100 = ?",
-[
-{
-"h": 150,
-"k": "own",
-"marks": [
-[
-"ring",
-206,
-152,
-140,
-40
-]
-]
-},
-{
-"cols": "Th H T O",
-"k": "pv",
-"move": [
-0,
-1
-],
-"rows": [
-"31",
-"????"
-]
-}
-]
-],
-[
-"31 × 100 = 3,100. Take away the red part, 31. First jump back 30.",
-[
-{
-"h": 150,
-"k": "own",
-"marks": [
-[
-"ring",
-446,
-38,
-56,
-102
-]
-]
-},
-{
-"hi": 3100,
-"jumps": [
-[
-3100,
-3070,
-"− 30",
-"b"
-]
-],
-"k": "line",
-"lab": [
-3060,
-3070,
-3100
-],
-"lo": 3060,
-"pts": [
-[
-3070,
-"?"
-]
-],
-"step": 1
-}
-]
-],
-[
-"You are at 3,070. Now jump back 1 more. Where do you land?",
-[
-{
-"h": 150,
-"k": "own",
-"marks": [
-[
-"ring",
-446,
-38,
-56,
-102
-]
-]
-},
-{
-"hi": 3100,
-"jumps": [
-[
-3100,
-3070,
-"− 30",
-"b"
-],
-[
-3070,
-3069,
-"",
-"b"
-]
-],
-"k": "line",
-"lab": [
-3060,
-3070,
-3100
-],
-"lo": 3060,
-"pts": [
-[
-3069,
-"?"
-]
-],
-"step": 1
-}
-]
-]
-]
-},
-"say": [
-"31 × 100 = 3,100.",
-"Take away 1 group of 31.",
-"31 × 99 = 3,069."
-],
-"steps": [
-"99 is 1 less than 100.",
-"100 groups: 31 × 100 = 3,100.",
-"That is 1 group too many. Take away 1 group of 31.",
-"Take away 30: 3,100 − 30 = 3,070. Then 1 more.",
-"So 3,100 − 31 = 3,069. 31 × 99 = 3,069."
-],
-"why": "99 groups of 31 is 1 group of 31 less than 100 groups."
 }
 },
 "3af5caf3e761": {
@@ -29684,8 +29461,8 @@
 "why": "Start at the left. When the digits are the same, go to the next column."
 }
 },
-"c20033ed0298": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find emergent features (e.g., units digit cycle)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Start at 2. Add 3. Write the next 2 numbers.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 442 190\" width=\"442\" height=\"190\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><rect x=\"78\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"110.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">2</tspan></text><rect x=\"152\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"184.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">5</tspan></text><rect x=\"226\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"258.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">8</tspan></text><rect x=\"300\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"374\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><path d=\"M113,50 Q147,22 181,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"180.8,50.0 166.3,47.1 175.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"147.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M187,50 Q221,22 255,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"254.8,50.0 240.3,47.1 249.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"221.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M261,50 Q295,22 329,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"328.8,50.0 314.3,47.1 323.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"295.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M335,50 Q369,22 403,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"402.8,50.0 388.3,47.1 397.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"369.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><text x=\"4.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\"> </text></g><g transform=\"translate(0,128) scale(1) translate(-0,-0)\"><rect x=\"78\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"152\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"226\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"300\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"374\" y=\"4\" width=\"64\" height=\"52\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"4.0\" y=\"38.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\">O or E</text></g></svg></div><div class=\"answer\" hidden=\"\">Answer: 11, 14</div></section>",
+"651d127422a3": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Find emergent features (e.g., units digit cycle)</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">Start at 2. Add 3. Write the next 2 numbers.</div><div class=\"pvis\"><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 122\" width=\"442\" height=\"122\"><g transform=\"translate(0,0) scale(1) translate(-0,-0)\"><rect x=\"78\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"110.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">2</tspan></text><rect x=\"152\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"184.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">5</tspan></text><rect x=\"226\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"#eef5fc\" stroke=\"#444\" stroke-width=\"2.5\"></rect><text x=\"258.0\" y=\"94.1\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\"><tspan fill=\"#E08A1E\">8</tspan></text><rect x=\"300\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><rect x=\"374\" y=\"52\" width=\"64\" height=\"64\" rx=\"8\" fill=\"white\" stroke=\"#444\" stroke-width=\"2.5\"></rect><path d=\"M113,50 Q147,22 181,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"180.8,50.0 166.3,47.1 175.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"147.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M187,50 Q221,22 255,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"254.8,50.0 240.3,47.1 249.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"221.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M261,50 Q295,22 329,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"328.8,50.0 314.3,47.1 323.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"295.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><path d=\"M335,50 Q369,22 403,50\" fill=\"none\" stroke=\"#E08A1E\" stroke-width=\"2.6\"></path><polygon points=\"402.8,50.0 388.3,47.1 397.3,36.3\" fill=\"#E08A1E\" stroke=\"#E08A1E\" stroke-width=\"1\" stroke-linejoin=\"round\"></polygon><text x=\"369.0\" y=\"22.0\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#E08A1E\" text-anchor=\"middle\">+ 3</text><text x=\"4.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"20\" font-weight=\"700\" fill=\"#555\" text-anchor=\"start\"> </text></g></svg></div><div class=\"answer\" hidden=\"\">Answer: 11, 14</div></section>",
 "card": "<h4>Teaching point</h4><p>Add 3 each time: 8 + 3 = 11, then 11 + 3 = 14.</p><h4>How to do it</h4><ol><li>1. The rule is add 3.</li><li>2. 8 + 3 = 11.</li><li>3. 11 + 3 = 14.</li></ol><h4>ELL access</h4><p>Students say: “*Add 3* / each time. | 8 + 3 = [11]. / 11 + 3 = [14].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Make 2, 5 and 8 with counters.</li><li>Each group has 3 more. Add 3 to 8: 11. Add 3 to 11: 14.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 15.</li><li>Start at 2. Jump 3 each time: 5, 8, 11, 14.</li></ol><h5>Teacher words</h5><p>“Every jump is the same: + 3.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 15, &quot;step&quot;: 1, &quot;jumps&quot;: [[2, 5, &quot;+ 3&quot;], [5, 8, &quot;+ 3&quot;], [8, 11, &quot;+ 3&quot;], [11, 14, &quot;+ 3&quot;]]}, {&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;+ 3&quot;, &quot;inputs&quot;: [2, 5, 8, 11], &quot;outputs&quot;: [5, 8, 11, 14]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [2, 5, 8, 11, 14], &quot;window&quot;: [1, 20]}]\"></div>",
 "l": "g4-find-emergent-features-e-g-units-digit-cycle",
 "q": "exit-0",
@@ -37967,8 +37744,8 @@ null
 "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°."
 }
 },
-"fccdf0947b65": {
-"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 31 × 99. Use 31 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 100</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 31</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 452.0 144.0 L 452.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"254.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 99</text></svg></div><div class=\"frame\">31 × 100 = <span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span><br><span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span> − 31 = <span class=\"jbox\" data-an=\"3,069\"><span class=\"jd\"><span class=\"kd ans\">3,069</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,100 and 3,100 − 31 = 3,069</div></section>",
+"36ec08102e44": {
+"ask": "<section data-sec=\"You Do\"><div class=\"bar\"><span>You Do</span><small>Solve problems with multiplication</small></div><b class=\"badge pb\">1</b><div class=\"prompt\">★ Find 31 × 99. Use 31 × 100 first.</div><div class=\"pvis\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewbox=\"0 0 526 194\" width=\"526\" height=\"194\"><rect x=\"56\" y=\"44\" width=\"440\" height=\"90\" fill=\"#9ecbe8\" stroke=\"#222\" stroke-width=\"2.5\"></rect><text x=\"254.0\" y=\"100.0\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 99</text><text x=\"28.0\" y=\"99.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31</text><rect x=\"452\" y=\"44\" width=\"44\" height=\"90\" fill=\"#f6c9c3\" stroke=\"#C0392B\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"></rect><line x1=\"452\" y1=\"134\" x2=\"496\" y2=\"44\" stroke=\"#C0392B\" stroke-width=\"3\"></line><text x=\"474.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#C0392B\" text-anchor=\"middle\">− 31</text><path d=\"M 56.0 156.0 L 56.0 144.0 L 496.0 144.0 L 496.0 156.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"></path><text x=\"276.0\" y=\"182.0\" font-family=\"Andika, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">31 × 100</text></svg></div><div class=\"frame\">31 × 100 = <span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span><br><span class=\"jbox\" data-an=\"3,100\"><span class=\"jd\"><span class=\"kd ans\">3,100</span></span></span> − 31 = <span class=\"jbox\" data-an=\"3,069\"><span class=\"jd\"><span class=\"kd ans\">3,069</span></span></span></div><div class=\"answer\" hidden=\"\">Answer: 3,100 and 3,100 − 31 = 3,069</div></section>",
 "card": "<h4>Teaching point</h4><p>31 × 100 = 3,100. 99 groups is 1 group less: 3,100 − 31 = 3,069.</p><h4>How to do it</h4><ol><li>99 is 1 less than 100.</li><li>Find 31 × 100.</li><li>Take away 1 group of 31.</li></ol><h4>ELL access</h4><p>Students say: “99 groups is / *1 group less* than 100 groups. | 31 × 100 = [3,100]. / 3,100 − 31 = [3,069].”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><h5>Concrete (hands-on)</h5><ol><li>Build 31 × 100 with counters: 3 thousands and 1 hundred.</li><li>Exchange 1 hundred. Take away 31.</li></ol><h5>Visual</h5><ol><li>Draw a bar for 31 × 100. Color 1 group of 31 red.</li><li>The other part is 99 groups.</li></ol><h5>Teacher words</h5><p>“We take away 1 group of 31, not 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 3100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[3100, 3069, &quot;− 31&quot;]]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: &quot;3100&quot;, &quot;b&quot;: &quot;31&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3100, &quot;parts&quot;: [31, &quot;?&quot;], &quot;answer&quot;: 3069}]\"></div>",
 "l": "g4-solve-problems-with-multiplication",
 "q": "youdo-0",

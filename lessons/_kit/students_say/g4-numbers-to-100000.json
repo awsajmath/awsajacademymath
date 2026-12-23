@@ -17,8 +17,8 @@
   "e4fdc1a3a4": "5 jumps from / 60,000 to 65,000. / Each mark is *1,000*. | 61,000, [62,000]. / The arrow is at [62,000].",
   "61bd1785be": "The *0s hold* / the thousands and hundreds. | 40,020 = [40,000] + 20. / I circle [False].",
   "ff4b720379": "I count / *each place*. / Then I put the comma. | The number is [24,153].",
-  "6e78346fd9": "No tens, / so I write *0*. | The number is [31,205].",
-  "f2b0a2ba33": "I count / *each place*. / Then I put the comma. | The number is [42,163].",
+  "7e711f980f": "No tens, / so I write *0*. | The number is [31,205].",
+  "461a248218": "I count / *each place*. / Then I put the comma. | The number is [42,163].",
   "df053f8add": "The *comma* is where / I say thousand. | [Fifty-eight thousand, thirty-six]. / The 5 is worth [50,000].",
   "a51c656a44": "One part / for *each place*. | 70,300 = [70,000] + [300].",
   "23166815bf": "The digit's *place* / gives its value. | In 83,145, / the 3 is worth [3,000]. / I circle [c].",
@@ -29,6 +29,8 @@
   "ac2e38aee8": "9 + 3 = [12] hundreds. / I *exchange* 10 hundreds / for 1 thousand. | 28,950 + 300 / = [29,250].",
   "03c906dc11": "The *0 holds* / the thousands place. | In 30,500 the 3 / is worth [30,000]. / In 3,500 it is [3,000].",
   "7265f522ad": "5 jumps from / 60,000 to 65,000. / Each mark is *1,000*. | 61,000, [62,000]. / The arrow is at [62,000].",
-  "2eb62a7c0f": "After the comma / I need *3 digits*. | Forty-one thousand, / two hundred six / is [41,206]."
+  "2eb62a7c0f": "After the comma / I need *3 digits*. | Forty-one thousand, / two hundred six / is [41,206].",
+  "497cf83e51": "5 jumps from / 70,000 to 75,000. / Each mark is *1,000*. | 71,000, 72,000, [73,000]. / The arrow is at [73,000].",
+  "14d1e2fd04": "The *0s hold* / the thousands and hundreds. | 30,060 = [30,000] + 60. / I circle [False]."
  }
 }

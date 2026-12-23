@@ -477,5 +477,23 @@
     {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+5", "r", 26], ["path", "M228 2Q260.0 -30 292 2", "r"], ["t", 260.0, -25, "+5", "r", 26], ["t", 228, 35, "20", "b", 54], ["t", 292, 35, "25", "b", 54]], "crop": [0, -36, 328, 106]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is QR 5 and 4 coins of 25 dh QR 9?",
+  "steps": [
+   "Count the coins: 25, 50, 75, 100 dh.",
+   "100 dh is QR 1, not QR 4.",
+   "Now add QR 5 and QR 1.",
+   "So QR 5 + QR 1 = QR 6. Circle False. The total is QR 6."
+  ],
+  "why": "Each coin is 25 dh, not QR 1. 4 of them make QR 1.",
+  "say": [
+   "4 coins are 100 dh, QR 1.",
+   "QR 5 and QR 1.",
+   "That is QR 6."
+  ],
+  "answer": "False. The total is QR 6, because 4 coins of 25 dh make 100 dh, QR 1.",
+  "pic": {"fp": "1cnn0hu", "make": [["Put down the QR 5 note and 4 coins of 25 dh.", {"k": "gk", "p": [["mon", ["n5"]], ["mon", ["c25", "c25", "c25", "c25"]]]}], ["Count the coins: 25, 50, 75, 100 dh.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"], {"lab": "25, 50, 75, 100 dh"}]]}], ["100 dh is the same as QR 1. Exchange the 4 coins for 1 note.", {"k": "gk", "p": [["mon", ["c25", "c25", "c25", "c25"], {"lab": "100 dh"}], ["mon", ["n1"], {"lab": "the same as QR 1"}]]}]], "see": [["Read what Dana says. Point to the note. Point to the coins.", {"k": "own"}], ["Count the 4 coins: 25, 50, 75, 100 dh.", [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": 1, "u": " dh", "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 75, "25 dh"], [75, 100, "25 dh"]]}]], ["100 dh is QR 1. Are 4 coins the same as QR 4?", [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25 dh"], [25, "25 dh"], [25, "25 dh"], [25, "25 dh"]], "top": "QR 1 = 100 dh"}]}]], ["Put QR 5 and QR 1 together. Is it as long as QR 9?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[5, "QR 5"], [1, "QR 1"]], "top": "QR ?"}, {"lab": "Dana", "parts": [[9, "QR 9", "b"]]}]}]], ["So write the total. Circle True if Dana is right. Circle False if not.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "Total: QR [?]", 34], ["opt", ["True", "False"]]]}]]], "first": true, "write": [[{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "line", "lo": 0, "hi": 100, "step": 25, "lab": 1, "u": " dh", "jumps": [[0, 25, "25 dh"], [25, 50, "25 dh"], [50, 75, "25 dh"], [75, 100, "25 dh"]]}], [{"k": "own", "marks": [["ring", 166, 2, 462, 106]], "h": 120, "crop": [-4, -4, 640, 118]}, {"k": "bar", "rows": [{"lab": "", "parts": [[25, "25 dh"], [25, "25 dh"], [25, "25 dh"], [25, "25 dh"]], "top": "QR 1 = 100 dh"}]}], [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[5, "QR 5"], [1, "QR 1"]], "top": "QR ?"}, {"lab": "Dana", "parts": [[9, "QR 9", "b"]]}]}], [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "Total: QR {b:6}", 34], ["opt", ["True", "False"]]]}]]},
+  "ask": "Dana says: “QR 5 and 4 coins of 25 dh is QR 9.” True or false? Explain. {True|*False} // The total is QR [6]. I know because [4 coins of 25 dh make QR 1]."
  }
 }

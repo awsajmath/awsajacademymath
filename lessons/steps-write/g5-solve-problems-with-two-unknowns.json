@@ -65,16 +65,17 @@
  "warm-3": {
   "goal": "We find: 4.68 rounded to 1 decimal place.",
   "steps": [
-   "Count in tenths: 4.68 is between 4.6 and 4.7.",
-   "Mark halfway: 4.65.",
-   "4.68 is after halfway.",
-   "4.68 is nearer 4.7 than 4.6.",
+   "Circle the tenths digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 tenths and 1 more is how many? || 7 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
    "So 4.68 rounds to 4.7."
   ],
   "why": "4.68 is after halfway, 4.65, so it is nearer 4.7.",
   "say": [
-   "4.68 is between 4.6 and 4.7.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "4.68 rounds to 4.7."
   ],
   "answer": "4.68 rounds to 4.7."
@@ -529,5 +530,45 @@
    ]
   },
   "fill": ["4", "4", "4", "4"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which value of y is right?",
+  "steps": [
+   "y is 1 part and x is 3 parts.",
+   "1 + 3 = 4. 4 equal parts make 48.",
+   "y is 1 of these parts.",
+   "So 48 ÷ 4 = 12. y = 12. Circle c)."
+  ],
+  "why": "x and y are made of equal parts. Share 48 equally between all the parts.",
+  "say": [
+   "y is 1 part.",
+   "x is 3 parts.",
+   "4 equal parts make 48."
+  ],
+  "answer": "c) y = 12. Then x = 36, and 36 + 12 = 48.",
+  "pic": {"fp": "vjcm9c", "make": [["Take 48 cubes. They are x and y together.", {"k": "arr", "r": 4, "c": 12, "as": "cube"}], ["y is 1 tower. x is 3 towers of the same size. How many towers do we need?", {"k": "cards", "items": [["tower", "y"], ["tower", "x"], ["tower", "x"], ["tower", "x"]], "w": 4}], ["4 towers. Put 1 cube in each tower. Go on until no cubes are left. How many in 1 tower?", {"k": "grp", "n": 4, "each": 1, "as": "cube", "left": 44, "names": ["y", "in x", "in x", "in x"]}]], "see": [["Look at the bars. y is 1 part. x is 3 parts of the same size. Together they make 48.", {"k": "own", "marks": []}], ["Count all the parts. 1 + 3 = ?", {"k": "own", "marks": [["t", 103.8, 35, "part", "n", 24], ["t", 103.8, 117, "part", "n", 24], ["t", 223.8, 117, "part", "n", 24], ["t", 343.8, 117, "part", "n", 24]]}], ["1 + 3 = 4. 4 equal parts make 48. What is 1 part? 48 ÷ 4 = ?", {"k": "own", "marks": [["t", 103.8, 35, "?", "r", 30], ["t", 103.8, 117, "?", "r", 30], ["t", 223.8, 117, "?", "r", 30], ["t", 343.8, 117, "?", "r", 30]]}], ["So find y: y is 1 part. Circle the value of y.", [{"k": "own", "marks": [["t", 103.8, 35, "?", "r", 30], ["t", 103.8, 117, "?", "r", 30], ["t", 223.8, 117, "?", "r", 30], ["t", 343.8, 117, "?", "r", 30]], "h": 150}, {"k": "cards", "items": ["a) y = 16", "b) y = 24", "c) y = 12", "d) y = 36"], "w": 4}]]]},
+  "fill": [
+   "12",
+   "12",
+   "12",
+   "12"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: do a = 25 and b = 25 fit?",
+  "steps": [
+   "25 + 25 = 50, but 25 is not 8 more than 25.",
+   "Take away the 8 extra: 50 − 8 = 42.",
+   "Share 42 into 2 equal parts for b. Add 8 for a.",
+   "So b = 42 ÷ 2 = 21 and a = 21 + 8 = 29. Circle False."
+  ],
+  "why": "Both facts must fit: the total is 50 and the difference is 8.",
+  "say": [
+   "The bars are not equal.",
+   "Take away the extra 8."
+  ],
+  "answer": "False. b = 21 and a = 29.",
+  "pic": {"fp": "1gj47di", "make": [["Take 50 cubes. Make Yousef's 2 rows of 25. Is one row 8 longer?", {"k": "arr", "r": 2, "c": 25, "as": "cube", "rcuts": [1], "top": "25 and 25"}], ["a has 8 more. Put 8 cubes to one side. 42 cubes are left.", {"k": "arr", "r": 5, "c": 10, "as": "cube", "xo": 8, "top": "50 − 8"}], ["Share the 42 cubes into 2 equal rows. How many are in each row?", {"k": "grp", "n": 2, "as": "txt", "t": "?", "names": ["b", "a"], "each": 1}], ["Put the 8 cubes back on a. Now a is 8 more than b.", {"k": "grp", "n": 2, "as": "txt", "t": ["?", "? + 8"], "names": ["b", "a"], "ring": [1], "each": 1}]], "see": [["Draw Yousef's bars: 25 and 25. Look for the 8 more.", {"k": "bar", "rows": [{"parts": [[25, "25"]], "lab": "b"}, {"parts": [[25, "25"]], "lab": "a"}]}], ["Now draw the bars the way the problem says. a is 8 longer than b.", {"k": "bar", "rows": [{"parts": [[21, ""]], "lab": "b"}, {"parts": [[21, ""], [8, "8", "g"]], "lab": "a"}]}], ["Put the bars end to end. Take away the 8: 50 − 8 = 42. Two equal parts make 42.", {"k": "bar", "rows": [{"parts": [[21, ""], [21, ""], [8, "8", "g"]], "top": "50", "under": [[0, 1, "42"]]}]}], ["So circle True or False. Then share 42 to find b, and add 8 to find a.", {"k": "bar", "rows": [{"parts": [[21, "?"]], "lab": "b"}, {"parts": [[21, "?"], [8, "8", "g"]], "lab": "a"}]}]], "write": [{"k": "bar", "rows": [{"parts": [[25, "25"]], "lab": "b"}, {"parts": [[25, "25"]], "lab": "a"}]}, {"k": "bar", "rows": [{"parts": [[21, ""], [21, ""], [8, "8", "g"]], "top": "50", "under": [[0, 1, "42"]]}]}, {"k": "bar", "rows": [{"parts": [[21, "?"]], "lab": "b"}, {"parts": [[21, "?"], [8, "8", "g"]], "lab": "a"}]}, {"k": "bar", "rows": [{"parts": [[21, "21"]], "lab": "b"}, {"parts": [[21, "21"], [8, "8", "g"]], "lab": "a", "under": [[0, 1, "29"]]}]}]},
+  "ask": "a + b = 50. a is 8 more than b. Yousef says: “a = 25 and b = 25.” Circle True or False. Explain. {True|*False} // b = [21], a = [29]"
  }
 }

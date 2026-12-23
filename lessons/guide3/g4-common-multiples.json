@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Keep the same step each time.",
-   "ask": "What are the common multiples of 3 and 9?",
+   "say": "Bus A goes every 15 minutes. Bus B goes every 20 minutes.",
+   "ask": "Which time is in both lists?",
    "look_for": {
-    "right": "8:30 (30 is the first common multiple of 10 and 15)",
-    "mistake": "Writes 27 only: misses 9 and 18."
+    "right": "10:00 (60 is the first common multiple of 15 and 20)",
+    "mistake": "Writes 9:35: adds 15 and 20."
    }
   },
   {

@@ -1,0 +1,413 @@
+{
+ "id": "K_Measure_length_using_objects",
+ "module": "k_measure_length_using_objects",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says: “The straw is 8 cubes long.” Is Noor right? Circle Yes or No.\", svg=meas(\"straw\", 6, n=8, start=2), work=TFP, a=\"No. The straw does not start level with the cubes. It is 6 cubes long.\", notes=\"ASK: 'Where does the straw start? Where do the cubes start?' Move a finger down the start line. Count only the cubes under the straw: 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;aligned&quot;: false}]\"></div><h4>Introduce</h4><p>In this problem we check Noor. Look at the start.</p><h4>Teaching point</h4><p>Measure from the start of the object, or extra cubes get counted.</p><h4>How to do it</h4><ol><li>Find the start of the straw.</li><li>Find the start of the cubes.</li><li>Not level: circle No.</li><li>Count only the cubes under the straw: 6.</li></ol><h4>Teacher words</h4><p>“Where does the straw begin?”</p><h4>Students say</h4><p>“I start level with the straw. It does not start level. I circle No. It is 6 cubes long.”</p><h4>ELL access</h4><p>Students say: “I start / *level* with the straw. | It does not start level. / I circle [No]. / It is [6] cubes long.”</p><h4>Tier 2-3 access</h4><p>Point: student runs a finger down the start line of the straw, then the cubes. Ask, the same?</p><h4>Watch for</h4><p>Agreeing with Noor. Response: “Is the first cube under the straw?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;aligned&quot;: false}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 8 cubes in a row.</li><li>Lay a paper strip as long as the straw, starting at cube 3 like the slide.</li><li>Slide the strip so its end is level with the first cube.</li><li>Count the cubes under it.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Point to the start of the straw and the first cube on the slide.</li><li>Look if they are level.</li><li>Count the cubes under the straw.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;aligned&quot;: false}]\"></div><h5>Teacher words</h5><p>“Start level, or extra cubes get counted. The straw is 6 cubes long.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;aligned&quot;: false}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;jumps&quot;: [[0, 1, &quot;&quot;], [1, 2, &quot;&quot;], [2, 3, &quot;&quot;], [3, 4, &quot;&quot;], [4, 5, &quot;&quot;], [5, 6, &quot;&quot;]], &quot;marks&quot;: [{&quot;at&quot;: 6, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 6}]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [6], &quot;work&quot;: {&quot;do&quot;: &quot;train&quot;, &quot;obj&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;start&quot;: 2, &quot;claim&quot;: 8, &quot;who&quot;: &quot;Noor&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Noor right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No. The straw does not start level with the cubes. It is 6 cubes long.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;straw&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}], &quot;aligned&quot;: false}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right?",
+    "steps": [
+     "Noor counts all 8 cubes.",
+     "The straw does not start level with the cubes.",
+     "2 cubes are not under the straw.",
+     "So the straw is 6 cubes long, not 8. Circle No."
+    ],
+    "why": "Measure from the start of the straw. Count only the cubes under it.",
+    "say": [
+     "Look at the start.",
+     "The straw does not start level.",
+     "The straw is 6 cubes long."
+    ],
+    "answer": "No. The straw does not start level. It is 6 cubes long.",
+    "pic": {
+     "make": [
+      [
+       "Put 8 cubes in a row. Put a straw over them like this.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "Point to the start of the cubes. Is the straw there?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          14,
+          4,
+          14,
+          128,
+          "r"
+         ],
+         [
+          "arrow",
+          26,
+          35,
+          120,
+          35,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "Move the straw. Now both start at the line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          18,
+          8,
+          482,
+          48,
+          "w"
+         ],
+         [
+          "fill",
+          14,
+          28,
+          336,
+          15,
+          "r"
+         ],
+         [
+          "fill",
+          14,
+          28,
+          336,
+          15,
+          "r"
+         ],
+         [
+          "path",
+          "M14,28 h336 v15 h-336 Z",
+          "k"
+         ],
+         [
+          "line",
+          14,
+          6,
+          14,
+          126,
+          "k"
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "Count only the cubes under the straw.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          18,
+          8,
+          482,
+          48,
+          "w"
+         ],
+         [
+          "fill",
+          14,
+          28,
+          336,
+          15,
+          "r"
+         ],
+         [
+          "fill",
+          14,
+          28,
+          336,
+          15,
+          "r"
+         ],
+         [
+          "path",
+          "M14,28 h336 v15 h-336 Z",
+          "k"
+         ],
+         [
+          "line",
+          14,
+          6,
+          14,
+          126,
+          "k"
+         ],
+         [
+          "t",
+          42,
+          90,
+          "1",
+          "k",
+          28
+         ],
+         [
+          "t",
+          98,
+          90,
+          "2",
+          "k",
+          28
+         ],
+         [
+          "t",
+          154,
+          90,
+          "?",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Noor says. Point to the straw.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "Where do the cubes start? Where does the straw start?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          14,
+          2,
+          14,
+          130,
+          "r"
+         ],
+         [
+          "line",
+          126,
+          2,
+          126,
+          130,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "The orange cubes are not under the straw.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          62,
+          56,
+          56,
+          "r"
+         ],
+         [
+          "fill",
+          70,
+          62,
+          56,
+          56,
+          "r"
+         ],
+         [
+          "line",
+          126,
+          2,
+          126,
+          130,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "Count only the cubes under the straw.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          14,
+          62,
+          56,
+          56,
+          "r"
+         ],
+         [
+          "fill",
+          70,
+          62,
+          56,
+          56,
+          "r"
+         ],
+         [
+          "t",
+          154,
+          90,
+          "1",
+          "k",
+          28
+         ],
+         [
+          "t",
+          210,
+          90,
+          "2",
+          "k",
+          28
+         ],
+         [
+          "t",
+          266,
+          90,
+          "3",
+          "k",
+          28
+         ],
+         [
+          "t",
+          322,
+          90,
+          "4",
+          "k",
+          28
+         ],
+         [
+          "t",
+          378,
+          90,
+          "5",
+          "k",
+          28
+         ],
+         [
+          "t",
+          434,
+          90,
+          "?",
+          "k",
+          28
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         482,
+         152
+        ]
+       }
+      ],
+      [
+       "So circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           14,
+           62,
+           56,
+           56,
+           "r"
+          ],
+          [
+           "fill",
+           70,
+           62,
+           56,
+           56,
+           "r"
+          ]
+         ],
+         "crop": [
+          0,
+          -4,
+          482,
+          152
+         ],
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "lftkvo"
+    }
+   },
+   "g3": {
+    "say": "Let's check Noor.",
+    "ask": "Is Noor right?",
+    "right": "No.",
+    "mistake": "Says Yes: counts all 8 cubes, not from the straw's start."
+   },
+   "materials": "8 linking cubes, 1 paper strip"
+  }
+ ]
+}

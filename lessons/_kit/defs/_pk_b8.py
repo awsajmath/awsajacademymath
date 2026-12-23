@@ -395,7 +395,7 @@ def loops(groups, kind="duck", s=58, gap=40, col=None, loop=True, write=False):
 
 
 def spread(n, kind="ball", per=4, s=64, gx=30, gy=26, col=None, write=True):
-    """n things in loose rows with room between them (to draw loops round groups)."""
+    """n things in loose rows with room between them (to draw loops around groups)."""
     rows = (n + per - 1) // per
     pts = [(10 + s / 2 + (i % per) * (s + gx), 10 + s / 2 + (i // per) * (s + gy)) for i in range(n)]
     out = svg._svg(20 + per * (s + gx) - gx, 20 + rows * (s + gy) - gy, "".join(pkpic(kind, x, y, s, col) for x, y in pts))
@@ -585,7 +585,7 @@ def _warms():
         "shorter_t": (W4("Circle the <b>shortest</b> tower.", side(tower(5, 44, ORG), tower(2, 44, PUR), tower(6, 44, BLU), gap=60), "the purple tower (in the middle)", "Circle the shortest tower.", "Height", "last term"),
                       "Build the towers with real cubes."),
         "heavier": (W4("Circle the <b>heavier</b> one.", balance("sweet", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last term"),
-                    "Hold a sweet and a brick in your hands."),
+                    "Hold a candy and a brick in your hands."),
         "lighter": (W4("Circle the <b>lighter</b> one.", balance("teddy", "feather", heavy="left"), "the feather (its side is up)", "Circle the lighter one.", "Mass", "last term"),
                     "Hold a teddy and a feather in your hands."),
         "full": (W4("Circle the <b>full</b> cup.", side(container("cup", 0.3, s=130), container("cup", 1.0, s=130), container("cup", 0.0, s=130), gap=40), "the cup in the middle",

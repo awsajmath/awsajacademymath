@@ -305,7 +305,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we read half past 7.", steps=["The long hand points to 6: half past.", "The short hand is past 7.", "Circle half past 7."], point="At half past, the long hand has gone half way around, and the short hand is half way to the next hour.",
         ell="Frame: “It is half past 7.”", tier2="Use a geared clock.", watch="Circling half past 6. Response: “Which number has the short hand just passed?”",
         tools=[{"k": "clock", "time": "7:30"}],
-        support=dict(concrete=["Set a geared clock to 7 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 8."],
+        support=dict(concrete=["Set a geared clock to 7 o'clock.", "Turn the long hand half way around to 6.", "The short hand moves half way to 8."],
                      visual=["Draw a clock. Shade the half the long hand went around."], say="“Half past 7: half an hour after 7 o'clock.”", tools=[{"k": "clock", "time": "7:00", "to": "7:30"}])),
     _gd(intro="In this box we count tens and ones.", steps=["Count the rods in 10s: 10, 20.", "Count on the ones to 26.", "Write 26."],
         point="A rod is 1 ten. Count the tens first, then count on the ones.", ell="Frame: “2 tens and 6 ones is 26.”",

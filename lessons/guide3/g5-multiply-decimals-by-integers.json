@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "21.3 is 213 ÷ 10.",
-   "ask": "What are 21.3 × 4 and 2.13 × 4?",
+   "say": "32.6 is 326 ÷ 10.",
+   "ask": "What are 32.6 × 3 and 3.26 × 3?",
    "look_for": {
-    "right": "85.2 and 8.52",
-    "mistake": "Writing 852 for both."
+    "right": "97.8 and 9.78",
+    "mistake": "Writing 978 for both."
    }
   },
   {

@@ -24,6 +24,8 @@
   "5a76c588fd": "1 hundred is 10 tens. / I *exchange* the hundreds. | 2 hundreds = [20] tens. / [20] + 3 = [23] tens. / 230 ÷ 10 = [23].",
   "3e233c0efa": "Same digits, / *different places*. | 270 ÷ 10 = [27]. / 720 ÷ 10 = [72].",
   "ea9c57c8f1": "Multiply *undoes* divide. | 52 × 10 = [520]. / 9 × 10 = [90].",
-  "029a13e12b": "First ÷ 10, / then *÷ 3*. | 360 ÷ 10 = [36]. / [36] ÷ 3 = [12]."
+  "029a13e12b": "First ÷ 10, / then *÷ 3*. | 360 ÷ 10 = [36]. / [36] ÷ 3 = [12].",
+  "a14d4a717d": "*Every digit* moves / 1 place right. | 460 ÷ 10 = [46], / not 406. / Maryam is [not right].",
+  "b28b100740": "Boxes of 10: / I count the *tens*. | 180 is [18] tens. / 180 ÷ 10 = [18]. / [18] boxes."
  }
 }

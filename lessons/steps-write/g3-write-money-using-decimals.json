@@ -146,17 +146,17 @@
  "warm-3": {
   "goal": "We find: 345 rounded to the nearest 10.",
   "steps": [
-   "345 is between 340 and 350.",
-   "Mark halfway: 345.",
-   "345 is exactly halfway.",
-   "Halfway rounds up to 350.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 345 rounds to 350."
   ],
   "why": "345 is exactly halfway between 340 and 350, and halfway rounds up.",
   "say": [
-   "345 is between 340 and 350.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "345 rounds to 350."
   ],
   "answer": "345 rounds to 350."

@@ -237,7 +237,7 @@ L["warm4_guides"] = [
                      say="“2 tens and 5 ones is 25.”", tools=[{"k": "bundles", "tens": 2, "ones": 5}])),
     _gd(intro="In this box we read half past 9.", steps=["The long hand points to 6: half past.", "The short hand is past 9.", "Write 9."], point="At half past, the long hand has gone half way around from 12.",
         ell="Frame: “It is half past 9.”", tier2="Use a geared clock.", watch="Writing 6 (the long hand). Response: “The short hand tells the hour.”", tools=[{"k": "clock", "time": "9:30"}],
-        support=dict(concrete=["Set a geared clock to 9 o'clock.", "Turn the long hand half way round to 6.", "The short hand moves half way to 10."], visual=["Draw a clock. Shade the half the long hand went around."],
+        support=dict(concrete=["Set a geared clock to 9 o'clock.", "Turn the long hand half way around to 6.", "The short hand moves half way to 10."], visual=["Draw a clock. Shade the half the long hand went around."],
                      say="“Half past 9 is half an hour after 9 o'clock.”", tools=[{"k": "clock", "time": "9:00", "to": "9:30"}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g

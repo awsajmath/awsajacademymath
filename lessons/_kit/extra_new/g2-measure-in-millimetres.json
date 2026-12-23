@@ -1,0 +1,1031 @@
+{
+ "id": "G2_Measure_in_millimetres",
+ "module": "g2_measure_in_millimetres",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Joud says, “The line is 67 mm long.” Is Joud right? Circle.\", wide=True, svg=on_ruler(4.7, color=\"purple\", start=2, n=8),\n work=choices([\"Yes\", \"No\"]) + frame(f\"The line is {BOX} mm long.\"), a=\"No. It starts at 20 mm, not 0. It is 47 mm long.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 2, &quot;end&quot;: 6.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Joud's answer.</p><h4>Teaching point</h4><p>The line starts at 2 cm (20 mm), not 0. From 20 mm to 67 mm is 47 mm.</p><h4>How to do it</h4><ol><li>Find the start: 20 mm.</li><li>Find the end: 67 mm.</li><li>67 − 20 = 47.</li><li>Circle No.</li></ol><h4>Teacher words</h4><p>“Where does the line start?”</p><h4>Students say</h4><p>“The line starts at 20 mm, not 0. 67 − 20 = 47. It is 47 mm, not 67. Joud is not right.”</p><h4>ELL access</h4><p>Students say: “The line *starts at 20 mm*, / not 0. | 67 − 20 = [47]. / It is [47] mm, not 67. / Joud is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: a line from 20 mm to 50 mm is 30 mm. Then point to where this line starts.</p><h4>Watch for</h4><p>Agreeing with Joud. Response: “Is the start at 0? Line up 0.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 2, &quot;end&quot;: 6.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [20, 67]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a paper strip on a ruler from 2 cm to 6 cm and 7 mm.</li><li>Count the mm it covers.</li><li>Slide the strip to 0 to check.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 2, &quot;end&quot;: 6.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the left end of the purple line at 2 cm: 20 mm.</li><li>Point to its right end at 67 mm.</li><li>Count the mm from 20 to 67.</li></ol><h5>Teacher words</h5><p>“It does not start at 0. Count from the start.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 2, &quot;end&quot;: 6.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;label&quot;: &quot;cm&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 10, &quot;label&quot;: &quot;mm&quot;}, &quot;pairs&quot;: [[6.7, 67]]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 2, 10], &quot;job&quot;: {&quot;t&quot;: &quot;measure&quot;, &quot;v&quot;: 47, &quot;want&quot;: &quot;small&quot;, &quot;th&quot;: &quot;line&quot;, &quot;from&quot;: 20, &quot;claim&quot;: 67}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Joud right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. It starts at 20 mm, not 0. It is 47 mm long.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 2, &quot;end&quot;: 6.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the line 67 mm long?",
+    "steps": [
+     "The line ends at 67 mm.",
+     "It starts at 2 cm. 2 cm = 20 mm.",
+     "Joud read only the end. Take the first 20 mm away.",
+     "So 67 − 20 = 47. Circle No. The line is 47 mm long."
+    ],
+    "why": "The length goes from the start to the end. This line does not start at 0.",
+    "say": [
+     "The line starts at 20 mm.",
+     "It ends at 67 mm.",
+     "67 − 20 = 47."
+    ],
+    "answer": "No. The line starts at 20 mm, not 0. It is 47 mm long.",
+    "pic": {
+     "make": [
+      [
+       "Cut a paper strip as long as the line. Lay it on the ruler where the line is.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          114,
+          34,
+          206.8,
+          14,
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Joud read only the end, 67 mm. Where does the strip start?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          114,
+          34,
+          206.8,
+          14,
+          "o"
+         ],
+         [
+          "ring",
+          103,
+          74,
+          24,
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "It starts at 2 cm. That is 20 mm, not 0.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          114,
+          34,
+          206.8,
+          14,
+          "o"
+         ],
+         [
+          "t",
+          114,
+          8,
+          "20 mm",
+          "r",
+          23
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         404,
+         118
+        ]
+       }
+      ],
+      [
+       "Slide the strip back until it starts at 0. Read the end now.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          114,
+          34,
+          206.8,
+          14,
+          "o"
+         ],
+         [
+          "arrow",
+          112,
+          41,
+          28,
+          41,
+          "r"
+         ],
+         [
+          "t",
+          52,
+          18,
+          "slide",
+          "r",
+          23
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line and the ruler. Find the start and the end of the line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          114,
+          22,
+          "r"
+         ],
+         [
+          "dot",
+          320.8,
+          22,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "The end is at 67 mm. The start is at 2 cm. How many mm is 2 cm?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          114,
+          -8,
+          "?",
+          "r",
+          23
+         ],
+         [
+          "t",
+          320.8,
+          -8,
+          "67 mm",
+          "b",
+          23
+         ],
+         [
+          "dot",
+          114,
+          22,
+          "r"
+         ],
+         [
+          "dot",
+          320.8,
+          22,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         404,
+         132
+        ]
+       }
+      ],
+      [
+       "The start is at 20 mm. The line does not start at 0.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          114,
+          -8,
+          "20 mm",
+          "r",
+          23
+         ],
+         [
+          "t",
+          320.8,
+          -8,
+          "67 mm",
+          "b",
+          23
+         ],
+         [
+          "dot",
+          114,
+          22,
+          "r"
+         ],
+         [
+          "dot",
+          320.8,
+          22,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         404,
+         132
+        ]
+       }
+      ],
+      [
+       "From 0 to 20 there is no line. We must not count this part.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          114,
+          -8,
+          "20 mm",
+          "r",
+          23
+         ],
+         [
+          "t",
+          320.8,
+          -8,
+          "67 mm",
+          "b",
+          23
+         ],
+         [
+          "dot",
+          114,
+          22,
+          "r"
+         ],
+         [
+          "dot",
+          320.8,
+          22,
+          "r"
+         ],
+         [
+          "x",
+          28,
+          24,
+          84,
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         404,
+         132
+        ]
+       }
+      ],
+      [
+       "So take the 20 mm away from 67 mm. Write the length. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           114,
+           -8,
+           "20 mm",
+           "r",
+           23
+          ],
+          [
+           "t",
+           320.8,
+           -8,
+           "67 mm",
+           "b",
+           23
+          ],
+          [
+           "t",
+           217,
+           2,
+           "?",
+           "r",
+           20
+          ],
+          [
+           "dot",
+           114,
+           22,
+           "r"
+          ],
+          [
+           "dot",
+           320.8,
+           22,
+           "r"
+          ],
+          [
+           "x",
+           28,
+           24,
+           84,
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          -24,
+          404,
+          132
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "18u9uxr"
+    },
+    "fill": [
+     "47"
+    ]
+   },
+   "g3": {
+    "say": "Look at where the line starts on the ruler.",
+    "ask": "Is Joud right?",
+    "right": "No. It starts at 20 mm, not 0. It is 47 mm long.",
+    "mistake": "Says yes: reads the end, 67, and forgets the line starts at 20."
+   },
+   "materials": "1 ruler, 1 paper strip (47 mm)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Draw a line 57 mm long. Start at the dot.\", wide=True, svg=draw_on(8), work=\"\", a=\"a line from 0 to 57 mm (5 cm and 7 small marks)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 0, &quot;end&quot;: 5.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}]\"></div><h4>Introduce</h4><p>In this problem we draw a line 57 mm long.</p><h4>Teaching point</h4><p>57 mm is 50 mm and 7 more: 5 cm, then 7 small intervals.</p><h4>How to do it</h4><ol><li>Put the pencil on the dot.</li><li>Find 5 cm, which is 50 mm.</li><li>Count on 7 small intervals and mark.</li><li>Join the dot and the mark.</li><li>Your line is 57 mm long.</li></ol><h4>ELL access</h4><p>Students say: “57 mm is / *50 mm and 7 more*. | I draw to 5 cm, / then [7] small marks.”</p><h4>Tier 2-3 access</h4><p>Partly done: 5 cm is marked with a sticker. Student counts on 7 small marks.</p><h4>Watch for</h4><p>Stopping at 7 cm. Response: “57 is 5 tens and 7 ones of mm.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 0, &quot;end&quot;: 5.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [57]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put the ruler 0 on the dot.</li><li>Count 5 cm: that is 50 mm.</li><li>Make a mark 7 small marks past 5 cm.</li><li>Join the dot and the mark.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 8, &quot;start&quot;: 0, &quot;end&quot;: 1, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the dot at 0 on the ruler.</li><li>Point to 5 cm: 50 mm.</li><li>Count 7 small marks on to 57 mm.</li></ol><h5>Teacher words</h5><p>“50 mm and 7 more is 57 mm.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 0, &quot;end&quot;: 5.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;label&quot;: &quot;cm&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 10, &quot;label&quot;: &quot;mm&quot;}, &quot;pairs&quot;: [[5.7, 57]]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 2, 10], &quot;job&quot;: {&quot;t&quot;: &quot;measure&quot;, &quot;v&quot;: 57, &quot;want&quot;: &quot;small&quot;, &quot;th&quot;: &quot;line&quot;, &quot;draw&quot;: 1}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the ruler to show a line 57 mm long.&quot;, &quot;correct_when&quot;: &quot;Builds it: a line from 0 to 57 mm (5 cm and 7 small marks)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 10, &quot;start&quot;: 0, &quot;end&quot;: 5.7, &quot;mm&quot;: true, &quot;object&quot;: &quot;ribbon&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where a line of 57 mm ends.",
+    "steps": [
+     "Put 0 on the dot.",
+     "50 mm = 5 cm. Go to 5 on the ruler.",
+     "Count on 7 small spaces: 50 + 7 = 57.",
+     "So make a mark at 57 mm. Join the dot and the mark."
+    ],
+    "why": "10 mm make 1 cm, so we jump 5 cm first. Then we count single mm.",
+    "say": [
+     "Start at the dot.",
+     "5 cm is 50 mm.",
+     "7 more is 57 mm."
+    ],
+    "answer": "The line goes from 0 to 57 mm. That is 5 cm and 7 small spaces.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip and a ruler. Put the end of the strip on 0.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          26,
+          56,
+          330,
+          13,
+          "o"
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "57 mm is 50 mm and 7 mm. How many cm is 50 mm?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          26,
+          56,
+          330,
+          13,
+          "o"
+         ],
+         [
+          "t",
+          90,
+          8,
+          "50 mm = ? cm",
+          "b",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "50 mm is 5 cm. Put a finger on 5.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          26,
+          56,
+          330,
+          13,
+          "o"
+         ],
+         [
+          "t",
+          90,
+          8,
+          "50 mm = 5 cm",
+          "b",
+          22
+         ],
+         [
+          "ring",
+          231.0,
+          95,
+          30,
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "Count 7 small marks more. Cut the strip there. Lay it at the dot.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          26,
+          56,
+          330,
+          13,
+          "o"
+         ],
+         [
+          "t",
+          90,
+          8,
+          "50 mm = 5 cm",
+          "b",
+          22
+         ],
+         [
+          "ring",
+          231.0,
+          95,
+          30,
+          30
+         ],
+         [
+          "arrow",
+          246.0,
+          46,
+          270.0,
+          46,
+          "r"
+         ],
+         [
+          "t",
+          264.0,
+          30,
+          "7 more",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the dot. It is above 0 on the ruler. The line starts here.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          13,
+          35,
+          26,
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "Each cm is 10 mm. How many cm make 50 mm?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M26,66 Q48.0,38 70,66",
+          "b"
+         ],
+         [
+          "t",
+          48.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "t",
+          92,
+          44,
+          "?",
+          "b",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "5 cm make 50 mm. Now we are at 5 on the ruler.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M26.0,66 Q48.0,38 70.0,66",
+          "b"
+         ],
+         [
+          "t",
+          48.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M70.0,66 Q92.0,38 114.0,66",
+          "b"
+         ],
+         [
+          "t",
+          92.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M114.0,66 Q136.0,38 158.0,66",
+          "b"
+         ],
+         [
+          "t",
+          136.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M158.0,66 Q180.0,38 202.0,66",
+          "b"
+         ],
+         [
+          "t",
+          180.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M202.0,66 Q224.0,38 246.0,66",
+          "b"
+         ],
+         [
+          "t",
+          224.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "ring",
+          231.0,
+          95,
+          30,
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ],
+      [
+       "57 mm is 7 mm more. Look closely after 5. Each colored space is 1 mm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          246.0,
+          70,
+          4.4,
+          14,
+          "r"
+         ],
+         [
+          "fill",
+          250.4,
+          70,
+          4.4,
+          14,
+          "g"
+         ],
+         [
+          "t",
+          248.2,
+          64,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "t",
+          252.6,
+          64,
+          "2",
+          "g",
+          22
+         ],
+         [
+          "t",
+          262.8,
+          62,
+          "?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         212.0,
+         46,
+         112,
+         80
+        ]
+       }
+      ],
+      [
+       "So count on to 57. Make a mark. Join the dot and the mark with a ruler.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M26.0,66 Q48.0,38 70.0,66",
+          "b"
+         ],
+         [
+          "t",
+          48.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M70.0,66 Q92.0,38 114.0,66",
+          "b"
+         ],
+         [
+          "t",
+          92.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M114.0,66 Q136.0,38 158.0,66",
+          "b"
+         ],
+         [
+          "t",
+          136.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M158.0,66 Q180.0,38 202.0,66",
+          "b"
+         ],
+         [
+          "t",
+          180.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "path",
+          "M202.0,66 Q224.0,38 246.0,66",
+          "b"
+         ],
+         [
+          "t",
+          224.0,
+          37.3,
+          "10",
+          "b",
+          21
+         ],
+         [
+          "fill",
+          246.0,
+          70,
+          4.4,
+          14,
+          "r"
+         ],
+         [
+          "fill",
+          250.4,
+          70,
+          4.4,
+          14,
+          "g"
+         ],
+         [
+          "t",
+          289.2,
+          40,
+          "?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -14,
+         404,
+         144
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         13,
+         35,
+         26,
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        404,
+        144
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M26.0,66 Q48.0,38 70.0,66",
+         "b"
+        ],
+        [
+         "t",
+         48.0,
+         37.3,
+         "10",
+         "b",
+         21
+        ],
+        [
+         "path",
+         "M70.0,66 Q92.0,38 114.0,66",
+         "b"
+        ],
+        [
+         "t",
+         92.0,
+         37.3,
+         "10",
+         "b",
+         21
+        ],
+        [
+         "path",
+         "M114.0,66 Q136.0,38 158.0,66",
+         "b"
+        ],
+        [
+         "t",
+         136.0,
+         37.3,
+         "10",
+         "b",
+         21
+        ],
+        [
+         "path",
+         "M158.0,66 Q180.0,38 202.0,66",
+         "b"
+        ],
+        [
+         "t",
+         180.0,
+         37.3,
+         "10",
+         "b",
+         21
+        ],
+        [
+         "path",
+         "M202.0,66 Q224.0,38 246.0,66",
+         "b"
+        ],
+        [
+         "t",
+         224.0,
+         37.3,
+         "10",
+         "b",
+         21
+        ],
+        [
+         "ring",
+         231.0,
+         95,
+         30,
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        404,
+        144
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         246.0,
+         70,
+         4.4,
+         14,
+         "r"
+        ],
+        [
+         "fill",
+         250.4,
+         70,
+         4.4,
+         14,
+         "g"
+        ],
+        [
+         "t",
+         248.2,
+         64,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "t",
+         252.6,
+         64,
+         "2",
+         "g",
+         22
+        ],
+        [
+         "t",
+         262.8,
+         62,
+         "?",
+         "r",
+         20
+        ]
+       ],
+       "crop": [
+        212.0,
+        46,
+        112,
+        80
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         26,
+         48,
+         276.8,
+         48,
+         "b"
+        ],
+        [
+         "line",
+         276.8,
+         36,
+         276.8,
+         70,
+         "r"
+        ],
+        [
+         "t",
+         151.4,
+         26,
+         "57 mm",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -14,
+        404,
+        144
+       ]
+      }
+     ],
+     "fp": "kekk3w"
+    }
+   },
+   "g3": {
+    "say": "5 cm, then 7 small marks.",
+    "ask": "How long is your line in mm?",
+    "right": "a line from 0 to 57 mm (5 cm and 7 small marks)",
+    "mistake": "Stopping at 7 cm."
+   },
+   "materials": "1 ruler"
+  }
+ ]
+}

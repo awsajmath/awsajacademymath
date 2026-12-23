@@ -15,7 +15,7 @@
   "21f1851b33": "Fewer: do the count on track only. Then the count back track.",
   "6e236421ed": "Fewer: shade 1 to 10 only. Ask, what are the ones digits?",
   "541aa6781e": "Smaller: next and before for 18 first (20 and 16). Then 198.",
-  "0f2710b5c8": "Fewer: sort 52 and 9 only. Cover all but the ones digit.",
+  "0f2710b5c8": "Fewer: sort 34 and 7 only. Cover all but the ones digit.",
   "c6d53359e1": "Smaller: fill 8 and 10 only. Check with the 12.",
   "0d466846ca": "Smaller: fill 14 and 10 only. Check with the 12.",
   "d2afc7e3cd": "Choice of 2: show only 38 and 23. Ask, which ones digit is even?",
@@ -26,6 +26,7 @@
   "e4c3b5253c": "Fewer: do 2 × 6 only. Give the fact: 2 × 5 = 10, then 1 more 2.",
   "c926ea47bd": "Prerequisite first: count 9 pairs of counters, 18. Then ask, is 2 × 9 = 19?",
   "283f6640b0": "Point: cover the 3 and the 5. Ask, is 4 even?",
-  "5265e1ef9b": "Fewer: do the count on track only. Then the count back track."
+  "5265e1ef9b": "Fewer: do the count on track only. Then the count back track.",
+  "94d36bf5d9": "Smaller: next and before for 18 first (20 and 16). Then 298."
  }
 }

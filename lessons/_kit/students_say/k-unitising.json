@@ -24,6 +24,7 @@
   "0e18428606": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8, [10]. / The total is [10].",
   "28925d1fd4": "Each coin / is *worth 10*. / I count in 10s. | 10, 20, 30, [40]. / The total is [40] dirhams.",
   "c3b80e863d": "I count / by each *value*. | A is 5, [10]. / B is 2, 4, [6]. / [A] makes 10.",
-  "f82defadff": "The counter / is worth [1]. | It is the same / as the [1 dh] coin."
+  "f82defadff": "The counter / is worth [1]. | It is the same / as the [1 dh] coin.",
+  "11039063d2": "Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8, 10, [12]. / Dana is [not right]. / The total is [12]."
  }
 }

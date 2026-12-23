@@ -539,5 +539,39 @@
   ],
   "answer": "Next: 32. Before: 28.",
   "keep": [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30], "ask": [32], "jumps": [[30, 32, "+2"]], "pts": [[30, "start", "r"]]}, {"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": [30, 32], "ask": [28], "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "pts": [[30, "start", "r"]]}, [{"k": "line", "lo": 26, "hi": 34, "step": 2, "lab": 2, "jumps": [[30, 32, "+2"], [30, 28, "−2"]], "ring": [28, 32]}, {"k": "gk", "p": [["eq", "Next: {b:32}   Before: {b:28}", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the multiples of 2 next to 298.",
+  "steps": [
+   "298 ends in 8. It is a multiple of 2.",
+   "The next one is 2 more. The one before is 2 less.",
+   "Next: 8 ones and 2 ones make a new ten.",
+   "So 298 + 2 = 300 and 298 − 2 = 296."
+  ],
+  "why": "When we count in 2s, each number is 2 more than the one before.",
+  "say": [
+   "2 more than 298 is 300.",
+   "2 less than 298 is 296."
+  ],
+  "answer": "Next: 300. Before: 296.",
+  "pic": {"fp": "9rnjeu", "make": [["Build 298: 2 flats, 9 rods and 8 cubes.", {"k": "gk", "p": [["b10", 2, 9, 8, {"lab": "298"}]]}], ["Add 2 cubes to find the next multiple. 8 ones + 2 ones = ? ones", {"k": "gk", "p": [["row", ["b10", 2, 9, 8, {"lab": "298"}], ["b10", 0, 0, 2, {"lab": "+2"}]]]}], ["10 ones. Exchange them for 1 rod. Now there are 10 rods. What is the number?", {"k": "gk", "p": [["b10", 2, 9, 0, {"a": [0, 1, 0], "lab": "?"}]]}], ["Start again with 298. Take 2 cubes away to find the one before. How many are left?", {"k": "gk", "p": [["b10", 2, 9, 8, {"x": [0, 0, 2], "lab": "298 − 2 = ?"}]]}]], "see": [["Read the number: 298. It ends in 8. It is a multiple of 2.", {"k": "own", "marks": [["ring", 116, 12, 46, 62]]}], ["Find 298 on the number line. Multiples of 2 are 2 apart.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]]}]], ["Next: jump 2 on. 298 + 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}]], ["Before: jump 2 back. 298 − 2 = ?", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 296, "−2"]], "ask": [296]}]], ["So write the next multiple of 2 and the one before.", [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}]]], "write": [{"k": "own", "marks": [["ring", 116, 12, 46, 62]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ask": [296, 300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 298, 302, 304], "pts": [[298, "298", "b"]], "jumps": [[298, 300, "+2"]], "ask": [300]}], [{"k": "own", "h": 130}, {"k": "line", "lo": 292, "hi": 304, "step": 1, "lab": [292, 294, 296, 298, 300, 302, 304], "pts": [[298, "298", "n"], [296, "", "b"], [300, "", "b"]], "jumps": [[298, 300, "+2"], [298, 296, "−2"]], "ring": [296, 300]}, {"k": "gk", "p": [["row", ["eq", "298 + 2 = {b:300}", 30], ["eq", "298 − 2 = {b:296}", 30], {"gap": 50}]]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: which numbers are even and which are odd?",
+  "steps": [
+   "Even numbers end in 0, 2, 4, 6 or 8.",
+   "518 ends in 8. 34 ends in 4. 400 ends in 0.",
+   "Odd numbers end in 1, 3, 5, 7 or 9.",
+   "63 ends in 3. 7 ends in 7. 285 ends in 5.",
+   "So even: 518, 34, 400. Odd: 63, 7, 285."
+  ],
+  "why": "An odd number has 1 left over when we make pairs. The ones digit shows it.",
+  "say": [
+   "Look at the ones digit.",
+   "518, 34 and 400 are even.",
+   "63, 7 and 285 are odd."
+  ],
+  "answer": "Even: 518, 34, 400. Odd: 63, 7, 285.",
+  "pic": {"fp": "1lf6n4j", "make": [["Write each number on a card. Point to the ones digit of each card.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}], ["Take 34. The ones digit is 4. Take 4 counters. Then take 7 counters for 7.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]]]}], ["Put the counters in pairs. Which number has 1 left over?", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["cu", [[4, "r"]], {"per": 11}]], ["row", ["t", "  7:", "n", 28], ["cu", [[7, "r"]], {"per": 11}]]], ["t", "1 left over: ?", "n", 24]]}], ["7 has 1 left over. It is odd. 34 has 0 left over. It is even.", {"k": "gk", "p": [["col", ["row", ["t", "34:", "n", 28], ["grp", 2, 2, {"k": "ring"}]], ["row", ["t", "  7:", "n", 28], ["grp", 3, 2, {"k": "ring"}], ["cu", [[1, "r"]], {}]]]]}], ["Do the same for the ones digits of 63, 518, 400 and 285.", {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "dim": [2, 3]}]], "see": [["Look at the table. It has a row for even and a row for odd.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]], ["Learn the ones digits. Even numbers make pairs. Odd numbers have 1 left over.", {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}], ["Write the numbers in a chart. Look at the ones column.", {"k": "pv", "cols": "H T O", "rows": ["63", "518", "34", "7", "400", "285"], "hl": ["O"]}], ["Look at 63. The 6 is in the tens. Which digit do we check?", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["We check the ones digit, 3. Find 3 in the list.", [{"k": "pv", "cols": "H T O", "rows": ["63"], "hl": ["O"], "ring": [[0, "O"]]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}]], ["So check each number. Write it in the even row or the odd row.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6}]]], "write": [{"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]]}, [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [1, 2, 4]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [0]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": [0, 3, 5]}, {"k": "tab", "first": true, "head": ["", "ones digit"], "rows": [["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], "hr": [1]}], [{"k": "own", "marks": [["t", 213, 34, "518, 34, 400", "b", 30], ["t", 213, 96, "63, 7, 285", "b", 30]], "h": 190}, {"k": "cards", "items": ["63", "518", "34", "7", "400", "285"], "w": 6, "now": []}]]}
  }
 }

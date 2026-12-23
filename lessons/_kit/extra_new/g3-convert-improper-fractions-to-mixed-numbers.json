@@ -1,0 +1,432 @@
+{
+ "id": "G3_Convert_improper_fractions_to_mixed_numbers",
+ "module": "g3_convert_improper_fractions_to_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef divides. Is Yousef finished? Explain why.\",\n             svg=pic(SAYS(\"Yousef\", [(30, 7), \"=\", M(3, 9, 7)]), EQ((30, 7), \"=\", M(None, None, 7), fs=40)),\n             work=yes_no() + fr(\"I know because\") + lines(1),\n             a=\"No. 9 sevenths is more than 1 whole, so Yousef can make 1 more whole. 30 ÷ 7 = 4 r 2, so 4 and 2 sevenths.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 30, &quot;bars&quot;: 5}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 30, &quot;bars&quot;: 5}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;num&quot;: 30, &quot;den&quot;: 7, &quot;show&quot;: &quot;improper&quot;}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 30, &quot;each&quot;: 7, &quot;mode&quot;: &quot;group&quot;, &quot;answer&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef's answer and explain why.</p><h4>Teaching point</h4><p>Explain why: 9 sevenths is more than 1 whole, so Yousef did not finish. 30 ÷ 7 = 4 r 2: 4 and 2 sevenths.</p><h4>How to do it</h4><ol><li>9 sevenths is more than 1 whole.</li><li>Yousef did not finish.</li><li>30 ÷ 7 = 4 r 2.</li><li>4 and 2 sevenths.</li><li>Yousef is not finished.</li></ol><h4>Students say</h4><p>“9 sevenths is more than 1 whole. Yousef did not finish. 30 ÷ 7 = 4 r 2. 4 and 2 sevenths. Yousef is not finished.”</p><h4>ELL access</h4><p>Students say: “9 sevenths is / *more than* 1 whole. / Yousef did not finish. | 30 ÷ 7 = [4] r [2]. / [4 and 2 sevenths]. / Yousef is [not finished].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: is 9 sevenths more than 1 whole? Then 30 ÷ 7.</p><h4>Watch for</h4><p>Saying Yousef is finished. Response: “Can the remainder be bigger than the denominator? Can you make another whole?”</p><h4>This shows</h4><p>Knows the remainder must be smaller than the denominator.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 30, &quot;bars&quot;: 5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 30 seventh pieces.</li><li>Make wholes of 7 sevenths. Keep going.</li><li>Count the wholes and the sevenths left.</li><li>Compare with Yousef's 3 and 9 sevenths.</li></ol><h5>Visual</h5><ol><li>Draw bars cut into 7 equal parts.</li><li>Shade 30 parts, one bar at a time.</li><li>Count the full bars and the parts on the last bar.</li></ol><h5>Teacher words</h5><p>“The remainder must be smaller than the denominator.”</p><h5>More ideas</h5><p>Show 9 seventh pieces: make 1 whole and see 2 left.</p></details>",
+   "steps": {
+    "goal": "We decide: did Yousef finish the mixed number for 30/7?",
+    "steps": [
+     "7 sevenths make 1 whole.",
+     "3 9/7 has the same total, but 9 sevenths is more than 1 whole. Yousef can make 1 more whole.",
+     "Divide: 30 ÷ 7 = 4 r 2.",
+     "So circle No. 30/7 = 4 2/7."
+    ],
+    "why": "In a finished mixed number, the fraction part is less than 1 whole.",
+    "say": [
+     "9 sevenths is more than 1 whole.",
+     "Make 1 more whole.",
+     "4 and 2 sevenths."
+    ],
+    "answer": "No. 9 sevenths is more than 1 whole. 30/7 = 4 2/7.",
+    "pic": {
+     "fp": "1spgu7d",
+     "first": true,
+     "make": [
+      [
+       "Yousef has 30 sevenths. Make 1 whole with 7 sevenths.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          7,
+          7,
+          "1 whole"
+         ]
+        ],
+        "as": "circle"
+       }
+      ],
+      [
+       "Yousef made 3 wholes. 9 sevenths are left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "Left",
+          "n": [
+           9,
+           1,
+           "1/7",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put 1 whole under the 9 sevenths. Can Yousef make 1 more whole?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Left",
+          "n": [
+           9,
+           1,
+           "1/7",
+           "g"
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Yousef's answer: 3 9/7. Look at the fraction part.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          208,
+          48,
+          46,
+          86
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 1 whole. It is 7 sevenths. Draw 9 sevenths under it. Which is longer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           208,
+           48,
+           46,
+           86
+          ]
+         ],
+         "crop": [
+          25,
+          -4,
+          260,
+          172
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "1 whole",
+           "n": [
+            7,
+            1,
+            "1/7",
+            "o"
+           ]
+          },
+          {
+           "lab": "Yousef",
+           "n": [
+            9,
+            1,
+            "1/7",
+            "g"
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Check with division. Jump in 7s to 30. How many jumps fit?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          25,
+          -4,
+          260,
+          172
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 35,
+         "step": 1,
+         "lab": [
+          0,
+          7,
+          14,
+          21,
+          30
+         ],
+         "jumps": [
+          [
+           0,
+           7,
+           "7"
+          ],
+          [
+           7,
+           14,
+           "7"
+          ],
+          [
+           14,
+           21,
+           "7"
+          ],
+          [
+           21,
+           28,
+           "7"
+          ]
+         ],
+         "ring": [
+          30
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No for Yousef. Write why. Then write the mixed number.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          208,
+          48,
+          46,
+          86
+         ]
+        ],
+        "crop": [
+         25,
+         -4,
+         260,
+         172
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "Yousef",
+          "n": [
+           9,
+           1,
+           "1/7",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          208,
+          48,
+          46,
+          86
+         ]
+        ],
+        "crop": [
+         25,
+         -4,
+         260,
+         172
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1 whole",
+          "n": [
+           7,
+           1,
+           "1/7",
+           "o"
+          ]
+         },
+         {
+          "lab": "Yousef",
+          "n": [
+           9,
+           1,
+           "1/7",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         25,
+         -4,
+         260,
+         172
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 35,
+        "step": 1,
+        "lab": [
+         0,
+         7,
+         14,
+         21,
+         28
+        ],
+        "jumps": [
+         [
+          0,
+          7,
+          "7"
+         ],
+         [
+          7,
+          14,
+          "7"
+         ],
+         [
+          14,
+          21,
+          "7"
+         ],
+         [
+          21,
+          28,
+          "7"
+         ],
+         [
+          28,
+          30,
+          "+2"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         25,
+         -4,
+         260,
+         172
+        ],
+        "h": 150
+       },
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         182,
+         318,
+         108
+        ],
+        "h": 130,
+        "marks": [
+         [
+          "t",
+          179.6,
+          235,
+          "4",
+          "b",
+          44
+         ],
+         [
+          "t",
+          265.6,
+          212,
+          "2",
+          "b",
+          32
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "note": "3 9/7 has the same value as 30/7. It is not finished, because the fraction part is more than 1 whole.",
+    "ask": "Yousef divides: 30/7 = 3 9/7. Is Yousef finished? Explain why. {Yes|*No}"
+   },
+   "g3": {
+    "say": "Yousef says 30 sevenths = 3 and 9 sevenths.",
+    "ask": "Can 9 sevenths make another whole?",
+    "right": "No. 4 r 2, so 4 and 2 sevenths.",
+    "mistake": "Says Yousef is finished: leaves a fraction bigger than 1."
+   },
+   "materials": "30 fraction pieces (sevenths)"
+  }
+ ]
+}

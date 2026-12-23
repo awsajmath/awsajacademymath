@@ -67,7 +67,7 @@
   "goal": "We find: how many candies in each bag. 15 candies shared equally into 3 bags.",
   "steps": [
    "There are 15 candies and 3 bags.",
-   "Share: put 1 in each bag, round and round.",
+   "Share: put 1 in each bag, around and around.",
    "Stop when none are left. Count the candies in 1 bag.",
    "So 15 ÷ 3 = 5. There are 5 candies in each bag."
   ],
@@ -393,5 +393,39 @@
     ["So look at the ends of the rows. Circle equal or not equal.", [{"k": "gk", "p": [["col", ["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "r"]], {"per": 11}], ["cu", [[2, "r"]], {"per": 11}]]]}, {"k": "cards", "items": ["equal", "not equal"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the number in each part.",
+  "steps": [
+   "The whole is 28. There are 4 equal parts.",
+   "Think: ? × 4 = 28.",
+   "7 × 4 = 28.",
+   "So 28 ÷ 4 = 7. Write 7 in each part."
+  ],
+  "why": "4 parts of 7 make 28.",
+  "say": [
+   "7 × 4 = 28.",
+   "So 28 ÷ 4 = 7.",
+   "7 in each part."
+  ],
+  "answer": "28 ÷ 4 = 7.",
+  "ask": "Use the bar model. Write the number in each part. // 28 ÷ 4 = [7]",
+  "pic": {"fp": "nd0114", "first": true, "make": [["Take 28 counters. Share them into 4 equal groups.", {"k": "grp", "n": 4, "each": 7, "done": 0}], ["Give 1 to each group, again and again. How many are in each group?", {"k": "grp", "n": 4, "each": 7, "names": ["?", "?", "?", "?"]}]], "see": [["Look at the bar. The whole is 28.", {"k": "own"}], ["Count the equal parts.", {"k": "own", "marks": [["t", 44, 78, "1", "n", 30], ["t", 124, 78, "2", "n", 30], ["t", 204, 78, "3", "n", 30], ["t", 284, 78, "4", "n", 30]]}], ["4 equal parts make 28. ? × 4 = 28", [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["? × 4 = 28"]}]], ["So find the number. Write it in each part.", [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["t", 44, 78, "?", "b", 36], ["t", 124, 78, "?", "b", 36], ["t", 204, 78, "?", "b", 36], ["t", 284, 78, "?", "b", 36]]}, {"k": "eq", "rows": ["? × 4 = 28"]}], [{"k": "own", "marks": [["t", 44, 78, "7", "b", 36], ["t", 124, 78, "7", "b", 36], ["t", 204, 78, "7", "b", 36], ["t", 284, 78, "7", "b", 36]]}, {"k": "eq", "rows": ["7 × 4 = 28"]}], [{"k": "own", "marks": [["t", 44, 78, "7", "b", 36], ["t", 124, 78, "7", "b", 36], ["t", 204, 78, "7", "b", 36], ["t", 284, 78, "7", "b", 36]]}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many teams of 3 from 18 children. Is it sharing or grouping?",
+  "steps": [
+   "We know each team has 3. We make groups of 3: grouping.",
+   "Count in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the groups: 6.",
+   "So 18 ÷ 3 = 6 teams. It is grouping."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "3, 6, 9, 12, 15, 18.",
+   "6 teams.",
+   "It is grouping."
+  ],
+  "answer": "18 ÷ 3 = 6 teams. It is grouping."
  }
 }

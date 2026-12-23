@@ -85,7 +85,7 @@ L["guide"] = guide(
     one="We partition into tens and ones, divide the tens first, then the ones, then add: “___ divided by ___ is equal to ___.”",
     dnm="tens first: 63 ÷ 3 is 60 ÷ 3 = 20 and 3 ÷ 3 = 1, so 21. Every group must be worth the same, not just have the same number of counters.",
     model="A Tens | Ones chart with one row per group (share the tens counters, then the ones), then a part-whole model with ÷ on each part.",
-    avoid="Short division (the bus stop layout); numbers that need an exchange; remainders.",
+    avoid="Short division; numbers that need an exchange; remainders.",
     strands=["multiplication facts (fluency)", "multiply by 10 (last week)", "number bonds to 100 (last month)",
              "place value (last term)"],
     checks=["63 = 60 + 3.", "6 ÷ 3 = 2.", "60 ÷ 3 = 20."],

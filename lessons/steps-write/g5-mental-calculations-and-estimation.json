@@ -2,16 +2,17 @@
  "pre-0": {
   "goal": "We find: 39 rounded to the nearest 10.",
   "steps": [
-   "39 is between 30 and 40.",
-   "Mark halfway: 35.",
-   "39 is after halfway.",
-   "39 is nearer 40 than 30.",
+   "Circle the tens digit: 3.",
+   "Underline its neighbor: 9. The neighbor decides.",
+   "Look at 9. Is it 4 or less, or 5 or more? || 9 is 5 or more. Up the score.",
+   "3 tens and 1 more is how many? || 4 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 39 rounds to 40."
   ],
   "why": "39 is after halfway, 35, so it is nearer 40.",
   "say": [
-   "39 is between 30 and 40.",
-   "It is after halfway.",
+   "9 is 5 or more.",
+   "Up the score.",
    "39 rounds to 40."
   ],
   "answer": "39 rounds to 40."
@@ -19,8 +20,11 @@
  "wedo-2": {
   "goal": "We find: an estimate of 680 − 410.",
   "steps": [
-   "680 is between 600 and 700. It rounds to 700.",
-   "410 is between 400 and 500. It rounds to 400.",
+   "680: circle the hundreds digit, 6. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. 680 rounds to 700.",
+   "410: circle the hundreds digit, 4. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 410 rounds to 400.",
+   "Check on the number line. Each number goes to its nearer end.",
    "700 − 400 = 300.",
    "So 680 − 410 ≈ 700 − 400 = 300."
   ],
@@ -147,9 +151,12 @@
  "exit-1": {
   "goal": "We find: about how much 790 − 210 is.",
   "steps": [
-   "790 is near 800.",
-   "210 is near 200.",
-   "Subtract the easy numbers.",
+   "790: circle the hundreds digit, 7. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 790 rounds to 800.",
+   "210: circle the hundreds digit, 2. Its neighbor is 1.",
+   "1 is 4 or less. Let it rest. 210 rounds to 200.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "800 − 200 = 600.",
    "So 800 − 200 = 600. 790 − 210 is about 600."
   ],
   "why": "Round each number to the nearest hundred. Then the subtraction is easy.",
@@ -159,20 +166,7 @@
    "The answer is about 600."
   ],
   "answer": "790 − 210 is about 800 − 200 = 600.",
-  "pic": {
-   "fp": "1avvgzc",
-   "make": [
-    ["Build 790: 7 hundreds and 9 tens. Put 1 more ten. 10 tens make 1 hundred, so 790 is near 800.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 10}], "add": {"T": 1}, "hl": ["T"]}],
-    ["Build 210: 2 hundreds and 1 ten. Take the 1 ten away. 210 is near 200.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1}], "gone": {"T": 1}, "hl": ["T"]}],
-    ["Now use only hundreds. Put 8 hundreds. Take away 2 hundreds. Count what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8}], "gone": {"H": 2}}]
-   ],
-   "see": [
-    ["790 is between 700 and 800. Which hundred is nearer? Jump 10 more to 800.", {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[790, "790"]], "jumps": [[790, 800, "10", "b"]], "half": 750, "ring": [800]}],
-    ["210 is between 200 and 300. Which hundred is nearer? Jump back 10 to 200.", {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 300], "pts": [[210, "210"]], "jumps": [[210, 200, "10", "b"]], "half": 250, "ring": [200]}],
-    ["So start at 800. Jump back 200. Write the estimate.", {"k": "line", "lo": 0, "hi": 900, "step": 100, "ask": [600], "pts": [[800]], "jumps": [[800, 600, "− 200"]]}]
-   ]
-  },
-  "fill": ["600"]
+  "pic": {"fp": "1avvgzc", "make": [["Build 790: 7 hundreds and 9 tens. Put 1 more ten. 10 tens make 1 hundred, so 790 is near 800.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 10}], "add": {"T": 1}, "hl": ["T"]}], ["Build 210: 2 hundreds and 1 ten. Take the 1 ten away. 210 is near 200.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 1}], "gone": {"T": 1}, "hl": ["T"]}], ["Now use only hundreds. Put 8 hundreds. Take away 2 hundreds. Count what is left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8}], "gone": {"H": 2}}]], "see": [["790 is between 700 and 800. Which hundred is nearer? Jump 10 more to 800.", {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[790, "790"]], "jumps": [[790, 800, "10", "b"]], "half": 750, "ring": [800]}], ["210 is between 200 and 300. Which hundred is nearer? Jump back 10 to 200.", {"k": "line", "lo": 200, "hi": 300, "step": 10, "lab": [200, 300], "pts": [[210, "210"]], "jumps": [[210, 200, "10", "b"]], "half": 250, "ring": [200]}], ["So start at 800. Jump back 200. Write the estimate.", {"k": "line", "lo": 0, "hi": 900, "step": 100, "ask": [600], "pts": [[800]], "jumps": [[800, 600, "− 200"]]}]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["790", 2], ["210", 2]], "op": "−"}, "at": "end"}]}
  },
  "pre-2": {
   "goal": "We find: 40 + 13.",
@@ -514,8 +508,12 @@
  "youdo-4": {
   "goal": "We decide: which is the best estimate of 720 − 290?",
   "steps": [
-   "Round 720 to the nearest 100. It is nearer 700.",
-   "Round 290 to the nearest 100. It is nearer 300.",
+   "720: circle the hundreds digit, 7. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 720 rounds to 700.",
+   "290: circle the hundreds digit, 2. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 290 rounds to 300.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "700 − 300 = 400.",
    "So 700 − 300 = 400. Circle b)."
   ],
   "why": "Round numbers are easy to use in your head. The exact answer is 430, and 400 is near it.",
@@ -525,22 +523,7 @@
    "700 minus 300 is 400."
   ],
   "answer": "b) 400.",
-  "pic": {
-   "fp": "shpxtr",
-   "make": [
-    ["Show 290 with place value counters. Is it nearer 2 hundreds or 3 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 9}]}],
-    ["9 tens are nearly 1 hundred. 290 is nearer 3 hundreds. Use 3 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}],
-    ["Show 720. Is it nearer 7 hundreds or 8 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2}]}],
-    ["2 tens are few. 720 is nearer 7 hundreds. Now take 3 hundreds away.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7}]}, {"k": "eq", "rows": ["7 hundreds − 3 hundreds = ?"]}]]
-   ],
-   "see": [
-    ["Look at 290 on the line. Which hundred is nearer: 200 or 300?", {"k": "own", "marks": []}],
-    ["290 is nearer 300. Use 300.", {"k": "own", "marks": [["ring", 378, 80, 64, 40]]}],
-    ["Now look at 720. Which hundred is nearer: 700 or 800?", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]]}]],
-    ["720 is nearer 700. Use 700.", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]], "ring": [700]}]],
-    ["So find 700 − 300. Circle the best estimate.", [{"k": "eq", "rows": ["720 − 290", "700 − 300 = ?"]}, {"k": "cards", "items": ["a) 300", "b) 400", "c) 500", "d) 1,000"]}]]
-   ]
-  }
+  "pic": {"fp": "shpxtr", "make": [["Show 290 with place value counters. Is it nearer 2 hundreds or 3 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 9}]}], ["9 tens are nearly 1 hundred. 290 is nearer 3 hundreds. Use 3 hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3}]}], ["Show 720. Is it nearer 7 hundreds or 8 hundreds?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 2}]}], ["2 tens are few. 720 is nearer 7 hundreds. Now take 3 hundreds away.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 7}]}, {"k": "eq", "rows": ["7 hundreds − 3 hundreds = ?"]}]]], "see": [["Look at 290 on the line. Which hundred is nearer: 200 or 300?", {"k": "own", "marks": []}], ["290 is nearer 300. Use 300.", {"k": "own", "marks": [["ring", 378, 80, 64, 40]]}], ["Now look at 720. Which hundred is nearer: 700 or 800?", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]]}]], ["720 is nearer 700. Use 700.", [{"k": "own", "marks": [["ring", 378, 80, 64, 40]], "h": 130}, {"k": "line", "lo": 700, "hi": 800, "step": 10, "lab": [700, 800], "pts": [[720, "720", "r"]], "ring": [700]}]], ["So find 700 − 300. Circle the best estimate.", [{"k": "eq", "rows": ["720 − 290", "700 − 300 = ?"]}, {"k": "cards", "items": ["a) 300", "b) 400", "c) 500", "d) 1,000"]}]]], "write": [{"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 0}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 1}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 2}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 3}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 4}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": 5}, {"k": "rnd", "rd": {"kind": "est", "it": [["720", 2], ["290", 2]], "op": "−"}, "at": "end"}]}
  },
  "youdo-5": {
   "goal": "We find: about how much all 4 things cost.",

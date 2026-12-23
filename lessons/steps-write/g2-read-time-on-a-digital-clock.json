@@ -3,7 +3,7 @@
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
    "The long hand goes around once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
   "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
@@ -421,5 +421,57 @@
    ]
   },
   "fill": ["55", "5", "55"]
+ },
+ "youdo-8": {
+  "goal": "We find: where the hands go for 1:50.",
+  "steps": [
+   "Read the digital clock: 1:50. The hour is before the :. The minutes are after it.",
+   "1:50 is 50 minutes past 1.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 10, and the short hand is between 1 and 2."
+  ],
+  "why": "50 minutes past 1: the long hand counts the minutes, and the short hand has gone past 1.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 1:50."
+  ],
+  "answer": "The long hand points to 10. The short hand is between 1 and 2."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 25 past 7 written 25:7?",
+  "steps": [
+   "The hour comes first: 7.",
+   "Then the minutes: 25.",
+   "25:7 has the minutes first.",
+   "So circle False. The time is 7:25."
+  ],
+  "why": "A digital clock shows the hour, then the minutes.",
+  "say": [
+   "The hour comes first.",
+   "Then the minutes.",
+   "25 past 7 is 7:25."
+  ],
+  "answer": "False. 25 past 7 is 7:25.",
+  "ask": "Hamad writes 25 past 7 as 25:7. Circle True or False. {True|*False} // [7] : [25]",
+  "pic": {"fp": "k1q488", "first": true, "make": [["Set a clock to 25 past 7.", {"k": "gk", "p": [["clk", 7, 25, {"r": 100, "lab": "25 past 7"}]]}], ["Read the hour. Then read the minutes.", {"k": "gk", "p": [["row", ["clk", 7, 25, {"r": 88, "lab": "25 past 7"}], ["col", ["pv", ["Hour", "Minutes"], [["?", "?"]], {}]], {"gap": 40}]]}], ["Look at what Hamad writes. Which number comes first?", {"k": "gk", "p": [["row", ["clk", 7, 25, {"r": 88, "lab": "25 past 7"}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}]]}]], "see": [["A digital clock has the hour first, then the minutes.", {"k": "gk", "p": [["pv", ["Hour", "Minutes"], [["", ""]], {}]]}], ["The time is 25 past 7. Which number is the hour?", {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["?", ""]], {}]]}], ["Which number is the minutes?", {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["?", "?"]], {}]]}], ["So write the hour, then the minutes. Is it 25:7? Circle True or False.", {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["?", "?"]], {}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}], ["opt", ["True", "False"], {"per": 2}]]}]], "write": [{"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["7", ""]], {}]]}, {"k": "gk", "p": [["t", "25 past 7", "b", 34], ["pv", ["Hour", "Minutes"], [["7", "25"]], {}]]}, {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["7", "25"]], {}], ["col", ["t", "Hamad writes:", "k", 24], ["dig", "25:7"]], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["pv", ["Hour", "Minutes"], [["7", "25"]], {}], ["dig", "7:25"], {"gap": 40}], ["opt", ["True", "False"], {"per": 2}]]}]}
+ },
+ "youdo-10": {
+  "goal": "We find: where the hands go for 8:20.",
+  "steps": [
+   "Read the digital clock: 8:20. The hour is before the :. The minutes are after it.",
+   "8:20 is 20 minutes past 8.",
+   "Count in 5s from 12: 5, 10, 15, 20. Stop there.",
+   "The short hand has gone less than half way to the next number.",
+   "So draw both hands: the long hand points to 4, and the short hand is between 8 and 9."
+  ],
+  "why": "20 minutes past 8: the long hand counts the minutes, and the short hand has gone past 8.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 8:20."
+  ],
+  "answer": "The long hand points to 4. The short hand is between 8 and 9."
  }
 }

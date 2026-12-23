@@ -1,0 +1,414 @@
+{
+ "id": "G4_Round_to_nearest_10_100_or_1000",
+ "module": "g4_round_to_nearest_10_100_or_1000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle all the numbers that round to 830 (nearest 10).\", work=pick(\"835\", \"828\", \"725\", \"825\", \"831\", \"823\"),\n             a=\"828, 825, 831\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we circle all that round to 830.</p><h4>Teaching point</h4><p>Numbers from 825 to 834 round to 830: 828, 825, 831. 835 rounds to 840.</p><h4>How to do it</h4><ol><li>Check each number.</li><li>Is it between 825 and 834?</li><li>Circle all of them.</li></ol><h4>Teacher words</h4><p>“Which 2 multiples of 10? Where is halfway?”</p><h4>ELL access</h4><p>Students say: “825 up to 834 / round to *830*. / 835 rounds up to 840. | I circle [828], [825] / and [831].”</p><h4>Tier 2-3 access</h4><p>Fewer: check 831 and 835 only. Say: 835 rounds up to 840.</p><h4>Watch for</h4><p>Circling 835. Response: “835 is halfway: it goes to 840.”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 820, &quot;to&quot;: 840, &quot;step&quot;: 1, &quot;marks&quot;: [835, 828, 725, 825, 831, 823], &quot;labels&quot;: [820, 825, 830, 835, 840]}]\"></div><h4>If stuck</h4><p>Reteach the prerequisite: halfway. Fold a strip between the 2 multiples in half: the fold is halfway.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 820, &quot;to&quot;: 840, &quot;step&quot;: 1, &quot;marks&quot;: [835, 828, 725, 825, 831, 823], &quot;labels&quot;: [820, 825, 830, 835, 840]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a strip from 820 to 840.</li><li>Shade from 825 up to just before 835: these round to 830.</li><li>Put a counter on each number. Circle the ones in the shaded part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 820, &quot;to&quot;: 840, &quot;step&quot;: 1, &quot;marks&quot;: [835, 828, 725, 825, 831, 823], &quot;labels&quot;: [820, 825, 830, 835, 840]}]\"></div><h5>Visual</h5><ol><li>Draw the number line and mark 825 and 835.</li><li>825 is halfway: it rounds up to 830. 835 rounds up past it.</li><li>828, 825, 831.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 820, &quot;to&quot;: 840, &quot;step&quot;: 1, &quot;marks&quot;: [835, 828, 725, 825, 831, 823], &quot;labels&quot;: [820, 825, 830, 835, 840]}]\"></div><h5>Teacher words</h5><p>“Numbers from 825 to just below 835 round to 830.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 820, &quot;to&quot;: 840, &quot;step&quot;: 1, &quot;marks&quot;: [835, 828, 725, 825, 831, 823], &quot;labels&quot;: [820, 825, 830, 835, 840]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 831}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 831, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the numbers that round to 830.",
+    "steps": [
+     "Round each number to the nearest 10.",
+     "835 → 840, 828 → 830, 725 → 730.",
+     "825 → 830, 831 → 830, 823 → 820.",
+     "So circle 828, 825 and 831."
+    ],
+    "why": "Only the numbers whose nearer ten is 830 round to it.",
+    "say": [
+     "Round each number.",
+     "Is it 830?",
+     "Circle the ones that are."
+    ],
+    "answer": "The numbers that round to 830: 828, 825, 831.",
+    "pic": {
+     "make": [
+      [
+       "Lay a paper strip from 820 to 840. Put a card on 830.",
+       {
+        "k": "line",
+        "lo": 820,
+        "hi": 840,
+        "step": 1,
+        "lab": [
+         820,
+         830,
+         840
+        ],
+        "ring": [
+         830
+        ]
+       }
+      ],
+      [
+       "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+       {
+        "+": 1,
+        "pts": [
+         [
+          825,
+          "fold"
+         ],
+         [
+          835,
+          "fold"
+         ]
+        ]
+       }
+      ],
+      [
+       "Halfway rounds up. Color from 825 to just before 835. These numbers round to 830.",
+       {
+        "+": 1,
+        "shade": [
+         [
+          825,
+          834.4
+         ]
+        ]
+       }
+      ],
+      [
+       "Place each number card. Is it in the colored part?",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "835",
+          "828",
+          "725",
+          "825",
+          "831",
+          "823"
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 820,
+         "hi": 840,
+         "step": 1,
+         "lab": [
+          820,
+          830,
+          840
+         ],
+         "shade": [
+          [
+           825,
+           834.4
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Mark halfway on each side of 830. Halfway rounds up.",
+       {
+        "k": "line",
+        "lo": 820,
+        "hi": 840,
+        "step": 1,
+        "lab": [
+         820,
+         830,
+         840
+        ],
+        "ring": [
+         830
+        ],
+        "pts": [
+         [
+          825,
+          "825"
+         ],
+         [
+          835,
+          "835"
+         ]
+        ]
+       }
+      ],
+      [
+       "825 rounds up to 830. Shade from 825 to just before 835, because 835 rounds up to 840.",
+       {
+        "+": 1,
+        "shade": [
+         [
+          825,
+          834.4
+         ]
+        ]
+       }
+      ],
+      [
+       "Mark 823, 828 and 831. Which ones are inside the shaded part?",
+       {
+        "+": 1,
+        "pts": [
+         [
+          823,
+          "823"
+         ],
+         [
+          828,
+          "828"
+         ],
+         [
+          831,
+          "831"
+         ]
+        ]
+       }
+      ],
+      [
+       "725 has only 7 hundreds. Is it near 830?",
+       {
+        "k": "line",
+        "lo": 700,
+        "hi": 900,
+        "step": 10,
+        "lab": 50,
+        "shade": [
+         [
+          825,
+          834.4
+         ]
+        ],
+        "pts": [
+         [
+          725,
+          "725"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle every number that is in the shaded part.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "835",
+          "828",
+          "725",
+          "825",
+          "831",
+          "823"
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 820,
+         "hi": 840,
+         "step": 1,
+         "lab": [
+          820,
+          830,
+          840
+         ],
+         "shade": [
+          [
+           825,
+           834.4
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "7owimg"
+    }
+   },
+   "g3": {
+    "say": "Halfway goes to the next multiple.",
+    "ask": "Which numbers round to 830?",
+    "right": "828, 825, 831",
+    "mistake": "Circles 835: forgets that halfway rounds up, so 835 goes to 840."
+   },
+   "materials": "1 paper strip, 6 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Khalid says 7,638 rounds to 8,038 (nearest 1,000). Circle True or False. Explain.\", work=TF + fr(\"7,638 rounds to {B}\"),\n             a=\"False. A multiple of 1,000 ends in 000: 7,638 rounds to 8,000.\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>A multiple of 1,000 ends in 000. 7,638 is between 7,000 and 8,000, past 7,500: 8,000.</p><h4>How to do it</h4><ol><li>Is 8,038 a multiple of 1,000? No.</li><li>7,000 or 8,000.</li><li>8,000.</li></ol><h4>Teacher words</h4><p>“Is 8,038 a multiple of 1,000? Count in 1,000s.”</p><h4>ELL access</h4><p>Students say: “8,038 does not / *end in 000*. | 7,638 is past 7,500. / It rounds to [8,000]. / Khalid is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: say multiples of 1,000: 7,000, 8,000, 9,000. Ask, is 8,038 one of them?</p><h4>Watch for</h4><p>Circling True. Response: “Count in 1,000s. Do we say 8,038?”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 100, &quot;marks&quot;: [7638], &quot;labels&quot;: [7000, 7500, 8000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 7638}]\"></div><h4>If stuck</h4><p>Reteach the prerequisite: the 2 multiples. Count in 10s, 100s or 1,000s on a number line and say the one before and the one after.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 100, &quot;marks&quot;: [7638], &quot;labels&quot;: [7000, 7500, 8000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 7638}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 7,638 with place value counters.</li><li>Lay a strip from 7,000 to 8,000 with halfway 7,500 marked.</li><li>Put a counter on 7,638. Which end is closer? 8,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 100, &quot;marks&quot;: [7638], &quot;labels&quot;: [7000, 7500, 8000]}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 7,000 to 8,000.</li><li>Mark halfway: 7,500.</li><li>Mark 7,638. Write the closer multiple: 8,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 100, &quot;marks&quot;: [7638], &quot;labels&quot;: [7000, 7500, 8000]}]\"></div><h5>Teacher words</h5><p>“7,638 is between 7,000 and 8,000. Halfway is 7,500. We choose the closer multiple; halfway goes to the next one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7000, &quot;to&quot;: 8000, &quot;step&quot;: 100, &quot;marks&quot;: [7638], &quot;labels&quot;: [7000, 7500, 8000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 7638}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 7638, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid right that 7,638 rounds to 8,038?",
+    "steps": [
+     "To the nearest 1,000, the answer ends in 000.",
+     "7,638 is between 7,000 and 8,000.",
+     "Mark halfway: 7,500. 7,638 is after halfway.",
+     "So circle False. 7,638 rounds to 8,000."
+    ],
+    "why": "A multiple of 1,000 ends in 000, and 7,638 is nearer 8,000.",
+    "say": [
+     "7,638 is after halfway.",
+     "It rounds to 8,000.",
+     "8,038 is not a thousand."
+    ],
+    "answer": "False. 7,638 rounds to 8,000.",
+    "pic": {
+     "make": [
+      [
+       "Make 7,638 with counters.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 7,
+          "H": 6,
+          "T": 3,
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Lay a paper strip from 7,000 to 8,000. Fold it in half: 7,500.",
+       {
+        "k": "line",
+        "lo": 7000,
+        "hi": 8000,
+        "step": 100,
+        "lab": [
+         7000,
+         7500,
+         8000
+        ],
+        "half": 7500
+       }
+      ],
+      [
+       "Put a counter on 7,638. Which end is closer?",
+       {
+        "+": 1,
+        "pts": [
+         [
+          7638,
+          "7,638"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "7,638 is between two thousands. Mark it on a line.",
+       {
+        "k": "line",
+        "lo": 7000,
+        "hi": 8100,
+        "step": 100,
+        "lab": [
+         7000,
+         7500,
+         8000
+        ],
+        "pts": [
+         [
+          7638,
+          "7,638"
+         ]
+        ]
+       }
+      ],
+      [
+       "Mark halfway: 7,500. Is 7,638 before or after halfway?",
+       {
+        "+": 1,
+        "half": 7500
+       }
+      ],
+      [
+       "Mark Khalid's 8,038. Multiples of 1,000 end in 000. Is 8,038 a multiple of 1,000?",
+       {
+        "k": "line",
+        "lo": 7000,
+        "hi": 8100,
+        "step": 100,
+        "lab": [
+         7000,
+         7500,
+         8000
+        ],
+        "pts": [
+         [
+          7638,
+          "7,638"
+         ],
+         [
+          8038,
+          "8,038",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write the closer thousand.",
+       {
+        "k": "line",
+        "lo": 7000,
+        "hi": 8100,
+        "step": 100,
+        "lab": [
+         7000,
+         7500,
+         8000
+        ],
+        "half": 7500,
+        "pts": [
+         [
+          7638,
+          "7,638"
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1w8g17w"
+    }
+   },
+   "g3": {
+    "say": "Find the 2 multiples of 1,000 that 7,638 is between.",
+    "ask": "Is Khalid right?",
+    "right": "False. 7,638 rounds to 8,000.",
+    "mistake": "Circles True: changes only one digit."
+   },
+   "materials": "24 place value counters, 1 paper strip, 1 counter"
+  },
+  {
+   "for": "wedo-4",
+   "k": 2,
+   "item": "dict(prompt=\"Round 326,482.\", work=frs(\"to the nearest 10: {B}\", \"to the nearest 100: {B}\", \"to the nearest 1,000: {B}\"),\n             a=\"326,480; 326,500; 326,000\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we round 1 big number 3 ways.</p><h4>Teaching point</h4><p>326,482: tens digit 8, ones 2: 326,480. Hundreds: 326,500. Thousands: 326,000.</p><h4>How to do it</h4><ol><li>Nearest 10: look at the ones.</li><li>Nearest 100: look at the tens.</li><li>Nearest 1,000: look at the hundreds.</li></ol><h4>Teacher words</h4><p>“Which digit do we look at for the nearest 10? 100? 1,000?”</p><h4>ELL access</h4><p>Students say: “I check the digit / *to the right*. / The rest become zeros. | Nearest 10: [326,480]. / Nearest 100: [326,500]. / Nearest 1,000: [326,000].”</p><h4>Tier 2-3 access</h4><p>Smaller: round 482 to the nearest 10 and 100 first (480, 500). Then 326,482.</p><h4>Watch for</h4><p>Changing the other digits. Response: “Only the rounding place changes. Then zeros.”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 326482}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326480, &quot;to&quot;: 326490, &quot;step&quot;: 1, &quot;marks&quot;: [326482], &quot;labels&quot;: [326480, 326485, 326490], &quot;label&quot;: &quot;Number line: nearest 10&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326400, &quot;to&quot;: 326500, &quot;step&quot;: 10, &quot;marks&quot;: [326482], &quot;labels&quot;: [326400, 326450, 326500], &quot;label&quot;: &quot;Number line: nearest 100&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326000, &quot;to&quot;: 327000, &quot;step&quot;: 100, &quot;marks&quot;: [326482], &quot;labels&quot;: [326000, 326500, 327000], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}]\"></div><h4>If stuck</h4><p>Reteach the prerequisite: a digit's value. Put 326,482 in a place value chart and say each digit's value.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 326482}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326480, &quot;to&quot;: 326490, &quot;step&quot;: 1, &quot;marks&quot;: [326482], &quot;labels&quot;: [326480, 326485, 326490], &quot;label&quot;: &quot;Number line: nearest 10&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326400, &quot;to&quot;: 326500, &quot;step&quot;: 10, &quot;marks&quot;: [326482], &quot;labels&quot;: [326400, 326450, 326500], &quot;label&quot;: &quot;Number line: nearest 100&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326000, &quot;to&quot;: 327000, &quot;step&quot;: 100, &quot;marks&quot;: [326482], &quot;labels&quot;: [326000, 326500, 327000], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 326,482 with place value counters.</li><li>For each place, find the 2 multiples on a number line strip and halfway.</li><li>Put a counter on 326,482 each time. Write the closer multiple: 326,480; 326,500; 326,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 326482}]\"></div><h5>Visual</h5><ol><li>Draw 3 number lines: 10s, 100s, 1,000s.</li><li>Mark 326,482 on each and the halfway point.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326480, &quot;to&quot;: 326490, &quot;step&quot;: 1, &quot;marks&quot;: [326482], &quot;labels&quot;: [326480, 326485, 326490], &quot;label&quot;: &quot;Number line: nearest 10&quot;}]\"></div><h5>Teacher words</h5><p>“Same number, different places to round to: each time we find the 2 multiples and halfway.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 326482}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 326480, &quot;to&quot;: 326490, &quot;step&quot;: 1, &quot;marks&quot;: [326482], &quot;labels&quot;: [326480, 326485, 326490], &quot;label&quot;: &quot;Number line: nearest 10&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 326482, &quot;split&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: 326,482 rounded to the nearest 10, 100 and 1,000.",
+    "steps": [
+     "Nearest 10: 326,482 is between 326,480 and 326,490, before 326,485. It is nearer 326,480.",
+     "Nearest 100: 326,482 is between 326,400 and 326,500, after 326,450. It is nearer 326,500.",
+     "Nearest 1,000: 326,482 is between 326,000 and 327,000, before 326,500. It is nearer 326,000.",
+     "So 326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
+    ],
+    "why": "326,482 is before halfway for the nearest 10 and 1,000; after halfway for the nearest 100.",
+    "say": [
+     "Find the numbers before and after.",
+     "Mark halfway.",
+     "Go to the nearer one."
+    ],
+    "answer": "326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
+   },
+   "g3": {
+    "say": "Only the rounding place changes; the rest become zeros.",
+    "ask": "What is 326,482 to the nearest 10, 100 and 1,000?",
+    "right": "326,480; 326,500; 326,000",
+    "mistake": "Changes the other digits too."
+   },
+   "materials": "25 place value counters, 3 paper strips, 1 counter"
+  }
+ ]
+}

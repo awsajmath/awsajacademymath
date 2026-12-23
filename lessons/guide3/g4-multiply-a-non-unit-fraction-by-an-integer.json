@@ -174,16 +174,16 @@
   },
   {
    "n": 20,
-   "say": "Multiply the numerator by 3 and keep the fourths.",
-   "ask": "What is 3/4 × 3?",
+   "say": "Multiply the numerator by 4 and keep the fifths.",
+   "ask": "What is 2/5 × 4?",
    "look_for": {
-    "right": "b) 9/4",
-    "mistake": "Circles a) 9/12: multiplies the denominator by 3 too."
+    "right": "d) 8/5",
+    "mistake": "Circles a) 8/20: multiplies the denominator by 4 too."
    }
   },
   {
    "n": 21,
-   "say": "The number of lots is the integer.",
+   "say": "The number of groups is the integer.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "2. 8/11.",

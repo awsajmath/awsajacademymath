@@ -11,8 +11,8 @@
   "ee1a942ffc": "An *equivalent* fraction / names the same amount. | 1 half = [50] hundredths / = [0.5].",
   "798f010d30": "Half of 100 is 50. / *Same amount*, / different form. | 1 half = [50] hundredths / = [0.5].",
   "ce8f5a9382": "4 × 25 = 100, / so I multiply / the top by *25* too. | 1 fourth = [25] hundredths / = [0.25].",
-  "02433f1c65": "1 fifth = 0.2. / 3 fifths is / *3 lots* of 1 fifth. | 3 × 0.2 = [0.6]. / 3 fifths = [0.6].",
-  "a7654dfd7c": "1 fourth = 25 hundredths. / 3 fourths is *3 lots*. | 3 fourths = [75] hundredths / = [0.75].",
+  "02433f1c65": "1 fifth = 0.2. / 3 fifths is / *3 groups* of 1 fifth. | 3 × 0.2 = [0.6]. / 3 fifths = [0.6].",
+  "a7654dfd7c": "1 fourth = 25 hundredths. / 3 fourths is *3 groups*. | 3 fourths = [75] hundredths / = [0.75].",
   "2441413ab4": "5 *equal intervals* / from 0 to 1. / Each one is 1 fifth. | 1 fifth = [0.2].",
   "435ab341b5": "20 × 5 = 100, / so I multiply / the top by *5* too. | 3 twentieths = [15] hundredths / = [0.15], not 0.3. / I [disagree].",
   "195c3d2f95": "I make each fraction / into *hundredths*. | 1 half = [0.5], / 1 fourth = [0.25], / 1 fifth = [0.2].",
@@ -22,9 +22,10 @@
   "d898226b07": "1 fifth = [20] hundredths. / A *0 in the hundredths* / changes nothing. | 1 fifth = 0.5 is [false]. / 2.50 = 2.5 is [true].",
   "4d428e39aa": "I make *hundredths* first. | 1 fourth = [0.25]. / 3 fifths = [0.6].",
   "add7e3248d": "5 × 20 = 100, / so I multiply / the top by *20* too. | 4 fifths = [80] hundredths / = [0.8].",
-  "2797ccbc02": "1 fourth = 0.25. / 3 fourths is *3 lots*. | 3 × 0.25 = [0.75]. / I circle [b].",
+  "2797ccbc02": "1 fourth = 0.25. / 3 fourths is *3 groups*. | 3 × 0.25 = [0.75]. / I circle [b].",
   "c38f3c4338": "0.5 is [5] *tenths*. / I divide top and bottom / by 5. | 0.5 = [5] tenths / = [1 half].",
   "357fa3c00a": "1 fourth is / [25] *hundredths*. / Khadija used the denominator. | 1 fourth = [0.25], / not 0.4.",
-  "6dfaac1245": "5 *equal intervals*, / so each one is / 1 fifth. | 1 fifth = [0.2]."
+  "6dfaac1245": "5 *equal intervals*, / so each one is / 1 fifth. | 1 fifth = [0.2].",
+  "84ce5352fe": "I make each fraction / into *hundredths*. | 3 fourths = [0.75], / 3 fifths = [0.6], / 3 tenths = [0.3]."
  }
 }

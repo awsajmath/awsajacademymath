@@ -1,0 +1,661 @@
+{
+ "id": "G3_Multiply_2digit_by_1digit",
+ "module": "g3_multiply_a_2digit_number_by_a_1digit_number",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Omar says, “6 × 43 = 248.” Do you agree?\", svg=SHORT(43, 6, \"???\"), work=choices([\"Agree\", \"Disagree\"]),\n             a=\"Disagree. 3 × 6 = 18: write 8, exchange 1 ten. 4 tens × 6 = 24 tens, + 1 = 25 tens. 258.\",\n             notes=\"ASK: “3 ones × 6?” (18.) “Where does the 1 ten go?” Omar forgot the exchanged ten. 25 tens: 258.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;43&quot;, &quot;b&quot;: &quot;6&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;43&quot;, &quot;b&quot;: &quot;6&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 6, &quot;b&quot;: 43, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 43, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 258}]\"></div><h4>Introduce</h4><p>In this problem we check Omar's answer.</p><h4>Teaching point</h4><p>3 × 6 = 18 gives an exchanged ten; 24 tens + 1 ten = 25 tens. 258.</p><h4>How to do it</h4><ol><li>3 × 6 = 18: write 8, exchange 1.</li><li>4 tens × 6 = 24 tens.</li><li>24 + 1 = 25 tens. 258. Disagree.</li></ol><h4>ELL access</h4><p>Students say: “18 ones is / 1 ten and 8 ones. / I *exchange* 1 ten. | 24 tens + 1 ten / = [25] tens. / 6 × 43 = [258]. I [disagree].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3 × 6 = 18, 1 ten exchanged is written. Student does 4 tens × 6.</p><h4>Watch for</h4><p>Agreeing. Response: “Check the ones: 3 × 6.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 43, &quot;total&quot;: 258}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;43&quot;, &quot;b&quot;: &quot;6&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 43 with 4 ten counters and 3 one counters.</li><li>Count the ones 6 times.</li><li>Count the tens 6 times.</li><li>Compare the total of the 2 parts with 248.</li></ol><h5>Visual</h5><ol><li>Draw an H T O chart with 6 rows of 43.</li><li>Find 3 × 6 and 40 × 6.</li><li>Add the parts.</li><li>Compare with 248.</li></ol><h5>Teacher words</h5><p>“Ones first, then tens. 4 tens × 6 is 24 tens, so 240.”</p><h5>More ideas</h5><p>Do the expanded method first: 18 + 240 = 258. Compare with Omar's 248.</p></details>",
+   "steps": {
+    "goal": "We decide: is 6 × 43 = 248 right?",
+    "steps": [
+     "Split 43 into 40 and 3. 3 × 6 = 18.",
+     "40 × 6 = 240.",
+     "Both parts are ready: 240 and 18.",
+     "Add the parts to check Omar's answer: 240 + 18.",
+     "So 240 + 18 = 258. 6 × 43 = 258, not 248. Circle Disagree."
+    ],
+    "why": "18 has 1 ten in it. Omar did not add this ten.",
+    "say": [
+     "Split 43 into 40 and 3.",
+     "The parts are 240 and 18.",
+     "6 × 43 = 258, not 248."
+    ],
+    "answer": "Disagree. 240 + 18 = 258, so 6 × 43 = 258, not 248.",
+    "pic": {
+     "make": [
+      [
+       "Make 43 with 4 tens and 3 ones. We need 6 groups of 43.",
+       {
+        "k": "pv",
+        "cols": "T O",
+        "cnt": [
+         {
+          "T": 4,
+          "O": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Put the ones together: 6 groups of 3. How many ones?",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 3,
+        "as": "dot"
+       }
+      ],
+      [
+       "There are 18 ones. Take the 10 yellow ones. Exchange them for 1 ten.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            10,
+            "y"
+           ],
+           [
+            8,
+            "r"
+           ]
+          ],
+          {
+           "per": 10
+          }
+         ],
+         [
+          "t",
+          "10 ones = 1 ten"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the tens together: 6 groups of 4 tens. How many tens?",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 1,
+        "as": "txt",
+        "t": "10 10 10 10"
+       }
+      ],
+      [
+       "There are 24 tens. Add the 1 exchanged ten. How many tens now?",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "24 tens + 1 ten = ? tens"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at 43 × 6. Omar's answer is 248.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Split 43 into 40 and 3. First, 3 × 6 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           182,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           132,
+           182,
+           "4",
+           "r",
+           26
+          ],
+          [
+           "t",
+           188,
+           182,
+           "8",
+           "r",
+           26
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "area",
+         "w": [
+          40,
+          3
+         ],
+         "h": [
+          6
+         ],
+         "cells": [
+          [
+           "",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "3 × 6 = 18. Now 40 × 6 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           182,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           132,
+           182,
+           "4",
+           "r",
+           26
+          ],
+          [
+           "t",
+           188,
+           182,
+           "8",
+           "r",
+           26
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "area",
+         "w": [
+          40,
+          3
+         ],
+         "h": [
+          6
+         ],
+         "cells": [
+          [
+           "?",
+           "18"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "40 × 6 = 240. Both parts are ready.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           182,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           132,
+           182,
+           "4",
+           "r",
+           26
+          ],
+          [
+           "t",
+           188,
+           182,
+           "8",
+           "r",
+           26
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "area",
+         "w": [
+          40,
+          3
+         ],
+         "h": [
+          6
+         ],
+         "cells": [
+          [
+           "240",
+           "18"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Add the parts. Is the total the same as Omar's answer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           182,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           132,
+           182,
+           "4",
+           "r",
+           26
+          ],
+          [
+           "t",
+           188,
+           182,
+           "8",
+           "r",
+           26
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "240 + 18 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Agree or Disagree.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           76,
+           182,
+           "2",
+           "r",
+           26
+          ],
+          [
+           "t",
+           132,
+           182,
+           "4",
+           "r",
+           26
+          ],
+          [
+           "t",
+           188,
+           182,
+           "8",
+           "r",
+           26
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Agree",
+          "Disagree"
+         ]
+        }
+       ]
+      ]
+     ],
+     "w": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "area",
+        "w": [
+         40,
+         3
+        ],
+        "h": [
+         6
+        ],
+        "cells": [
+         [
+          "",
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "area",
+        "w": [
+         40,
+         3
+        ],
+        "h": [
+         6
+        ],
+        "cells": [
+         [
+          "?",
+          "18"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "area",
+        "w": [
+         40,
+         3
+        ],
+        "h": [
+         6
+        ],
+        "cells": [
+         [
+          "240",
+          "18"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "240 + 18 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          76,
+          182,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          132,
+          182,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "t",
+          188,
+          182,
+          "8",
+          "r",
+          26
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "240 + 18 = {b:258}",
+          34
+         ],
+         [
+          "eq",
+          "6 × 43 = {b:258}",
+          34
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "Agree",
+         "Disagree"
+        ]
+       }
+      ]
+     ],
+     "fp": "1vzlz55"
+    }
+   },
+   "g3": {
+    "say": "In this problem we check Omar's answer.",
+    "ask": "Do you agree?",
+    "right": "Disagree. 3 × 6 = 18: write 8, exchange 1 ten. 4 tens × 6 = 24 tens, + 1 = 25 tens. 258.",
+    "mistake": "Agreeing."
+   },
+   "materials": "7 place value counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Pens cost QR 4 each. 67 pens are sold. How much money is that?\", work=fr(f\"QR {BOX}\"),\n             a=\"67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.\",\n             notes=\"ASK: “Add or multiply? Why?” (67 groups of 4.) Partition: 7 × 4 = 28, 60 × 4 = 240. 268. Answer in riyals: QR 268.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 4, &quot;b&quot;: 67, &quot;split&quot;: &quot;place&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the money for 67 pens.</p><h4>Teaching point</h4><p>67 pens at QR 4 is 67 groups of 4: 28 + 240 = 268.</p><h4>How to do it</h4><ol><li>Choose multiply: 67 × 4.</li><li>7 × 4 = 28.</li><li>60 × 4 = 240.</li><li>QR 268.</li></ol><h4>ELL access</h4><p>Students say: “67 pens of QR 4 / is *67 groups* of 4. | 7 × 4 = [28]. / 60 × 4 = [240]. / [28] + [240] = QR [268].”</p><h4>Tier 2-3 access</h4><p>Smaller: 7 pens first (7 × 4 = 28). Then 67 pens.</p><h4>Watch for</h4><p>Adding 67 + 4. Response: “67 groups of 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;67&quot;, &quot;b&quot;: &quot;4&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 67 with 6 ten counters and 7 one counters.</li><li>Count the ones 4 times.</li><li>Count the tens 4 times.</li><li>Add the parts.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 4 equal parts of 67.</li><li>Find 7 × 4 and 60 × 4.</li><li>Add the parts.</li></ol><h5>Teacher words</h5><p>“67 pens at QR 4 each is 67 groups of 4. Multiply.”</p><h5>More ideas</h5><p>Count in 4s for 7 pens first: 28.</p></details>",
+   "steps": {
+    "goal": "We find: how much money 67 pens at QR 4 make.",
+    "steps": [
+     "The story is 67 × 4.",
+     "Partition 67: 60 + 7.",
+     "7 × 4 = 28. 60 × 4 = 240.",
+     "28 + 240 = 268.",
+     "So the pens make QR 268."
+    ],
+    "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 67.",
+    "say": [
+     "Partition 67: 60 + 7.",
+     "Multiply each part by 4.",
+     "Add the parts: 268."
+    ],
+    "answer": "67 × 4 = 268. The money is QR 268."
+   },
+   "g3": {
+    "say": "In this problem we find the money for 67 pens.",
+    "ask": "How much money is that?",
+    "right": "67 × 4: 7 × 4 = 28, 60 × 4 = 240, 28 + 240 = 268. QR 268.",
+    "mistake": "Adds 67 + 4."
+   },
+   "materials": "13 place value counters"
+  }
+ ]
+}

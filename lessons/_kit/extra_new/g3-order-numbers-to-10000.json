@@ -1,0 +1,550 @@
+{
+ "id": "G3_Order_numbers_to_10000",
+ "module": "g3_order_numbers_to_10000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"The table shows how far 4 children ran. Who ran the shortest distance?\", svg=table([(\"Dana\", \"6,120 m\"), (\"Maryam\", \"2,385 m\"), (\"Hamad\", \"4,260 m\"), (\"Yousef\", \"2,347 m\")]),\n             work=choices([\"Dana\", \"Maryam\", \"Hamad\", \"Yousef\"]), a=\"Yousef (2,347 m)\",\n             notes=\"ASK: 'Shortest means the smallest number.' Maryam and Yousef have 2 thousands. 'Hundreds: 3 and 3. Tens: 8 and 4.' Yousef ran the shortest distance.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2385}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2347}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2385}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2347}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 2385, &quot;b&quot;: 2347, &quot;op&quot;: &quot;show&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find who ran the shortest distance.</p><h4>Teaching point</h4><p>Shortest means the smallest number. Maryam and Yousef have 2 thousands; the tens decide: 4 &lt; 8.</p><h4>How to do it</h4><ol><li>Shortest = smallest.</li><li>Thousands: 6, 2, 4, 2.</li><li>Maryam and Yousef: tens 8 and 4.</li><li>Circle Yousef.</li></ol><h4>ELL access</h4><p>Students say: “*Shortest* means / the least number. / Same thousands? The tens decide. | 2,347 &lt; 2,385. / [Yousef] ran the shortest.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: Maryam or Yousef? Compare 2,385 and 2,347 only.</p><h4>Watch for</h4><p>Circling Dana (longest). Response: “Shortest: smallest or greatest?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2385}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 2347}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Write each distance on a card.</li><li>Put the 2 cards with 2 thousands together.</li><li>Compare their hundreds, then their tens.</li><li>Find the name on the smaller card.</li></ol><h5>Visual</h5><ol><li>Point to the 4 distances in the table.</li><li>Circle the 2 distances with 2 thousands.</li><li>Compare their tens: 8 and 4.</li></ol><h5>Teacher words</h5><p>“Shortest means the smallest number.”</p><h5>More ideas</h5><p>Compare just Maryam and Yousef.</p></details>",
+   "steps": {
+    "goal": "We find: who ran the shortest distance.",
+    "steps": [
+     "Shortest means the smallest number.",
+     "Thousands: 6, 2, 4 and 2. Maryam and Yousef have 2 thousands.",
+     "Maryam and Yousef: hundreds the same. Tens: 8 and 4.",
+     "So Yousef ran the shortest distance: 2,347 m."
+    ],
+    "why": "Yousef's distance has 2 thousands and fewer tens than Maryam's.",
+    "say": [
+     "Shortest is smallest.",
+     "Thousands first, then tens.",
+     "Yousef ran the shortest."
+    ],
+    "answer": "Yousef ran the shortest distance (2,347 m).",
+    "note": "The numbers are only in the card's picture; taken from the key and guide.",
+    "pic": {
+     "fp": "5uhha7",
+     "first": true,
+     "make": [
+      [
+       "Cut a paper strip for each child: 1 cm for every 100 m. Which 2 strips are short?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dana",
+          "parts": [
+           [
+            6120,
+            "6,120 m",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "Maryam",
+          "parts": [
+           [
+            2385,
+            "",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "2,385 m"
+           ]
+          ]
+         },
+         {
+          "lab": "Hamad",
+          "parts": [
+           [
+            4260,
+            "4,260 m",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "Yousef",
+          "parts": [
+           [
+            2347,
+            "",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "2,347 m"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The strips of Maryam and Yousef are short. They look almost the same.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dana",
+          "parts": [
+           [
+            6120,
+            "6,120 m",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "Maryam",
+          "parts": [
+           [
+            2385,
+            "",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "2,385 m"
+           ]
+          ]
+         },
+         {
+          "lab": "Hamad",
+          "parts": [
+           [
+            4260,
+            "4,260 m",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "Yousef",
+          "parts": [
+           [
+            2347,
+            "",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "2,347 m"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Build 2,385 for Maryam and 2,347 for Yousef. Start at the thousands. Which place is different first?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 3,
+          "T": 8,
+          "O": 5
+         },
+         {
+          "Th": 2,
+          "H": 3,
+          "T": 4,
+          "O": 7
+         }
+        ]
+       }
+      ],
+      [
+       "The thousands and hundreds are the same. The tens are different. Which row has fewer tens?",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 3,
+          "T": 8,
+          "O": 5
+         },
+         {
+          "Th": 2,
+          "H": 3,
+          "T": 4,
+          "O": 7
+         }
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. The shortest distance is the smallest number.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Compare the thousands. Maryam and Yousef have the fewest: 2 thousands.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           106,
+           356,
+           46
+          ],
+          [
+           "ring",
+           6,
+           206,
+           356,
+           46
+          ]
+         ],
+         "h": 160
+        },
+        {
+         "k": "pv",
+         "cols": "Th H T O",
+         "rows": [
+          [
+           "Dana",
+           "6,120"
+          ],
+          [
+           "Maryam",
+           "2,385"
+          ],
+          [
+           "Hamad",
+           "4,260"
+          ],
+          [
+           "Yousef",
+           "2,347"
+          ]
+         ],
+         "hl": [
+          "Th"
+         ],
+         "ring": [
+          [
+           1,
+           "Th"
+          ],
+          [
+           3,
+           "Th"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Compare Maryam and Yousef. Are the hundreds the same?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           106,
+           356,
+           46
+          ],
+          [
+           "ring",
+           6,
+           206,
+           356,
+           46
+          ]
+         ],
+         "h": 160
+        },
+        {
+         "k": "pv",
+         "cols": "Th H T O",
+         "rows": [
+          [
+           "Maryam",
+           "2,385"
+          ],
+          [
+           "Yousef",
+           "2,347"
+          ]
+         ],
+         "hl": [
+          "H"
+         ]
+        }
+       ]
+      ],
+      [
+       "Yes. Both have 3 hundreds. Now look at the tens: 8 tens and 4 tens.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           106,
+           356,
+           46
+          ],
+          [
+           "ring",
+           6,
+           206,
+           356,
+           46
+          ]
+         ],
+         "h": 160
+        },
+        {
+         "k": "pv",
+         "cols": "Th H T O",
+         "rows": [
+          [
+           "Maryam",
+           "2,385"
+          ],
+          [
+           "Yousef",
+           "2,347"
+          ]
+         ],
+         "hl": [
+          "T"
+         ]
+        }
+       ]
+      ],
+      [
+       "So choose the smaller number. Circle the name.",
+       [
+        {
+         "k": "own",
+         "h": 160
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Dana",
+          "Maryam",
+          "Hamad",
+          "Yousef"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own"
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          106,
+          356,
+          46
+         ],
+         [
+          "ring",
+          6,
+          206,
+          356,
+          46
+         ]
+        ],
+        "h": 160
+       },
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "Dana",
+          "6,120"
+         ],
+         [
+          "Maryam",
+          "2,385"
+         ],
+         [
+          "Hamad",
+          "4,260"
+         ],
+         [
+          "Yousef",
+          "2,347"
+         ]
+        ],
+        "hl": [
+         "Th"
+        ],
+        "ring": [
+         [
+          1,
+          "Th"
+         ],
+         [
+          3,
+          "Th"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          106,
+          356,
+          46
+         ],
+         [
+          "ring",
+          6,
+          206,
+          356,
+          46
+         ]
+        ],
+        "h": 160
+       },
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "rows": [
+         [
+          "Maryam",
+          "2,385"
+         ],
+         [
+          "Yousef",
+          "2,347"
+         ]
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "ring",
+          6,
+          206,
+          356,
+          46,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Dana",
+           "Maryam",
+           "Hamad",
+           [
+            "Yousef",
+            "now"
+           ]
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "The table shows how far 4 children ran. Who ran the shortest distance? {Dana|Maryam|Hamad|*Yousef}"
+   },
+   "g3": {
+    "say": "In this problem we find who ran the shortest distance.",
+    "ask": "Who ran the shortest distance?",
+    "right": "Yousef (2,347 m)",
+    "mistake": "Circles Dana (longest)."
+   },
+   "materials": "4 blank cards"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Order the numbers from smallest to greatest.\", svg=cards([\"4,310\", \"3,465\", \"3,420\", \"4,052\"]),\n             work=UP(4), a=\"3,420 < 3,465 < 4,052 < 4,310\",\n             notes=\"Partners: A finds the smallest, B the next, then change jobs. 3 thousands: 3,420 and 3,465 (tens 2 and 6). 4 thousands: 4,052 and 4,310.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 5000, &quot;step&quot;: 200, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [4310, 3465, 3420, 4052]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 5000, &quot;step&quot;: 200, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [4310, 3465, 3420, 4052]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 3465, &quot;b&quot;: 3420, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Number&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;rows&quot;: [&quot;4,310&quot;, &quot;3,465&quot;, &quot;3,420&quot;, &quot;4,052&quot;], &quot;data&quot;: [[4, 3, 1, 0], [3, 4, 6, 5], [3, 4, 2, 0], [4, 0, 5, 2]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Number&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;rows&quot;: [[&quot;4,310&quot;, &quot;4@1&quot;, &quot;3@3&quot;, &quot;1&quot;, &quot;0&quot;], [&quot;3,465&quot;, &quot;3@1&quot;, &quot;4@2&quot;, &quot;6@2&quot;, &quot;5&quot;], [&quot;3,420&quot;, &quot;3@1&quot;, &quot;4@2&quot;, &quot;2@2&quot;, &quot;0&quot;], [&quot;4,052&quot;, &quot;4@1&quot;, &quot;0@3&quot;, &quot;5&quot;, &quot;2&quot;]], &quot;hl&quot;: [-1, [1, 2], [1, 2], [0, 3], -1], &quot;say&quot;: [&quot;Write each number in its {places}.&quot;, &quot;Compare the thousands. |3 thousands| is less than |4 thousands|.&quot;, &quot;3,465 and 3,420 have the same hundreds. ~2 tens~ is less than ~6 tens~.&quot;, &quot;4,052 has 0 hundreds. 4,310 has 3 hundreds. 0 is less than 3.&quot;, &quot;The order is [3,420 &lt; 3,465 &lt; 4,052 &lt; 4,310]. // Start with the biggest place. Same? Go to the next. // Thousands, then *hundreds*, then *tens*.&quot;], &quot;eq&quot;: [&quot;Order:&quot;, &quot;3,420, 3,465, 4,052, 4,310&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we order 4 numbers from smallest to greatest.</p><h4>Teaching point</h4><p>Group by thousands first, then order inside each group.</p><h4>How to do it</h4><ol><li>3 thousands: 3,420 and 3,465.</li><li>Tens: 2 then 6.</li><li>4 thousands: 4,052 then 4,310.</li><li>Write all 4.</li></ol><h4>ELL access</h4><p>Students say: “The *thousands* decide first. / Same thousands? / Then the next place. | Least first: [3,420], / [3,465], [4,052], / [4,310].”</p><h4>Tier 2-3 access</h4><p>Fewer: order 3,420, 3,465 and 4,310 only. Thousands first.</p><h4>Watch for</h4><p>Missing a number. Response: “Count: 4 cards, 4 boxes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 5000, &quot;step&quot;: 200, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [4310, 3465, 3420, 4052]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Write each number on a card.</li><li>Sort the cards into 2 groups: 3 thousands and 4 thousands.</li><li>Order each group by its hundreds, then its tens.</li><li>Line up all 4 cards from smallest to greatest.</li></ol><h5>Visual</h5><ol><li>Draw a number line 3,000 to 5,000.</li><li>Mark each number.</li><li>Read left to right.</li></ol><h5>Teacher words</h5><p>“Make 2 groups by thousands. Order each group.”</p><h5>More ideas</h5><p>Order the 3 thousands group first.</p></details>",
+   "steps": {
+    "goal": "We find: the numbers in order, smallest first.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "Compare the thousands: 4, 3, 3 and 4.",
+     "3,465 and 3,420 have the same thousands and hundreds. Compare the tens: 6 and 2.",
+     "4,310 and 4,052 have the same thousands. Compare the hundreds: 3 and 0.",
+     "So 3,420 < 3,465 < 4,052 < 4,310."
+    ],
+    "why": "Start at the left. When the digits are the same, go to the next column.",
+    "say": [
+     "Line up the digits.",
+     "Start at the left.",
+     "Same digits? Go to the next column."
+    ],
+    "answer": "3,420 < 3,465 < 4,052 < 4,310.",
+    "note": "Some numbers are only in the card picture or choice chips."
+   },
+   "g3": {
+    "say": "Let's order 4 numbers, smallest first.",
+    "ask": "Which is smaller, 3,465 or 3,420?",
+    "right": "3,420 < 3,465 < 4,052 < 4,310",
+    "mistake": "Puts 3,465 before 3,420: does not compare the tens."
+   },
+   "materials": "4 blank cards"
+  }
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "id": "G4_Calculate_with_timetables",
+ "module": "g4_calculate_with_timetables",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, multistep=False, prompt=\"Yousef is at School at 08:20. 1. Find the next bus. 2. Find when it gets to the Library.\", svg=BUS,\n             work=frs('Next bus: <span class=\"box\" data-an=\"C\"></span>', 'It gets to the Library at <span class=\"box\" data-an=\"09:20\"></span>.'), a=\"Bus C; 09:20\",\n             notes=\"Bus A left at 07:45 and Bus B left at 08:10, so the next bus is Bus C at 08:40. Read across the Library row: 09:20.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Bus timetable&quot;, &quot;cols&quot;: [&quot;Bus A&quot;, &quot;Bus B&quot;, &quot;Bus C&quot;], &quot;rows&quot;: [&quot;School&quot;, &quot;Souq&quot;, &quot;Park&quot;, &quot;Library&quot;], &quot;data&quot;: [[&quot;07:45&quot;, &quot;08:10&quot;, &quot;08:40&quot;], [&quot;07:58&quot;, &quot;08:23&quot;, &quot;-&quot;], [&quot;08:12&quot;, &quot;08:37&quot;, &quot;09:06&quot;], [&quot;08:30&quot;, &quot;08:55&quot;, &quot;09:20&quot;]], &quot;highlight&quot;: [[0, 2], [3, 2]]}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;08:40&quot;, &quot;to&quot;: &quot;09:20&quot;, &quot;digital&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we find the next bus.</p><h4>Teaching point</h4><p>At 08:20 Bus A (07:45) and Bus B (08:10) have gone; Bus C leaves at 08:40 and reaches the Library at 09:20.</p><h4>How to do it</h4><ol><li>Find buses after 08:20 at School.</li><li>Bus C: 08:40.</li><li>Go down to the Library: 09:20.</li></ol><h4>ELL access</h4><p>Students say: “I find the *first bus* / after 08:20. | The next bus is [Bus C]. / It gets to the Library / at [09:20].”</p><h4>Tier 2-3 access</h4><p>Fewer: step 1 only, find the first School time after 08:20. Then give the Library row.</p><h4>Watch for</h4><p>Choosing Bus B. Response: “Has 08:10 already passed?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Bus timetable&quot;, &quot;cols&quot;: [&quot;Bus A&quot;, &quot;Bus B&quot;, &quot;Bus C&quot;], &quot;rows&quot;: [&quot;School&quot;, &quot;Souq&quot;, &quot;Park&quot;, &quot;Library&quot;], &quot;data&quot;: [[&quot;07:45&quot;, &quot;08:10&quot;, &quot;08:40&quot;], [&quot;07:58&quot;, &quot;08:23&quot;, &quot;-&quot;], [&quot;08:12&quot;, &quot;08:37&quot;, &quot;09:06&quot;], [&quot;08:30&quot;, &quot;08:55&quot;, &quot;09:20&quot;]], &quot;highlight&quot;: [[0, 2], [3, 2]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cover the buses that left before 08:20 (Bus A at 07:45 and Bus B at 08:10).</li><li>The first bus left is Bus C at 08:40.</li><li>Slide down the Bus C column to the Library: 09:20.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Bus timetable&quot;, &quot;cols&quot;: [&quot;Bus A&quot;, &quot;Bus B&quot;, &quot;Bus C&quot;], &quot;rows&quot;: [&quot;School&quot;, &quot;Souq&quot;, &quot;Park&quot;, &quot;Library&quot;], &quot;data&quot;: [[&quot;07:45&quot;, &quot;08:10&quot;, &quot;08:40&quot;], [&quot;07:58&quot;, &quot;08:23&quot;, &quot;-&quot;], [&quot;08:12&quot;, &quot;08:37&quot;, &quot;09:06&quot;], [&quot;08:30&quot;, &quot;08:55&quot;, &quot;09:20&quot;]], &quot;highlight&quot;: [[0, 2], [3, 2]]}]\"></div><h5>Visual</h5><ol><li>Time line: 08:10, 08:20 (Yousef), 08:40.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;08:40&quot;, &quot;end&quot;: &quot;09:20&quot;, &quot;ticks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;08:40&quot;, &quot;to&quot;: &quot;09:20&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“The next bus is the first one after 08:20.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;title&quot;: &quot;Bus timetable&quot;, &quot;cols&quot;: [&quot;Bus A&quot;, &quot;Bus B&quot;, &quot;Bus C&quot;], &quot;rows&quot;: [&quot;School&quot;, &quot;Souq&quot;, &quot;Park&quot;, &quot;Library&quot;], &quot;data&quot;: [[&quot;07:45&quot;, &quot;08:10&quot;, &quot;08:40&quot;], [&quot;07:58&quot;, &quot;08:23&quot;, &quot;-&quot;], [&quot;08:12&quot;, &quot;08:37&quot;, &quot;09:06&quot;], [&quot;08:30&quot;, &quot;08:55&quot;, &quot;09:20&quot;]], &quot;highlight&quot;: [[0, 2], [3, 2]]}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;08:40&quot;, &quot;end&quot;: &quot;09:20&quot;, &quot;ticks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;08:40&quot;, &quot;to&quot;: &quot;09:20&quot;, &quot;digital&quot;: true, &quot;task&quot;: {&quot;t&quot;: &quot;list&quot;, &quot;at&quot;: &quot;08:20&quot;, &quot;rows&quot;: [[&quot;Bus B: School&quot;, &quot;08:10&quot;], [&quot;Bus C: School&quot;, &quot;08:40&quot;], [&quot;Bus C: Library&quot;, &quot;09:20&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;Yousef is at School at [y:08:20].&quot;, &quot;at&quot;: &quot;08:20&quot;, &quot;under&quot;: &quot;now 08:20&quot;, &quot;upto&quot;: 1}, {&quot;say&quot;: &quot;Bus B has gone. [a:Bus C] at 08:40 is the next bus.&quot;, &quot;at&quot;: &quot;08:40&quot;, &quot;win&quot;: 1, &quot;no&quot;: [0], &quot;under&quot;: &quot;08:40&quot;, &quot;upto&quot;: 1}, {&quot;say&quot;: &quot;Go down the Bus C column to the Library: [a:09:20].&quot;, &quot;at&quot;: &quot;09:20&quot;, &quot;win&quot;: 2, &quot;no&quot;: [0], &quot;under&quot;: &quot;09:20&quot;, &quot;upto&quot;: 2, &quot;why&quot;: &quot;First the next bus. Then its column.&quot;, &quot;echo&quot;: &quot;*Bus C* gets there at *09:20*.&quot;}], &quot;ans&quot;: [&quot;bus c&quot;, &quot;09:20&quot;], &quot;h&quot;: &quot;Next bus:&quot;, &quot;show&quot;: &quot;Bus C, 09:20&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We find: the next bus, and when it gets to the Library.",
+    "steps": [
+     "Bus A left at 07:45. Bus B left at 08:10. Both are before 08:20.",
+     "Bus C leaves at 08:40.",
+     "The first time after 08:20 is 08:40.",
+     "So the next bus is Bus C. It gets to the Library at 09:20."
+    ],
+    "why": "The next bus is the first one after the time now.",
+    "say": [
+     "Bus A and Bus B have gone.",
+     "08:40 is the first time after 08:20.",
+     "Read down to the Library."
+    ],
+    "answer": "The next bus is Bus C. It gets to the Library at 09:20.",
+    "pic": {
+     "fp": "zhof3a",
+     "make": [
+      [
+       "Use the bus timetable. Put a green paper strip under the School row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -4,
+          119,
+          596,
+          9,
+          "g"
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ],
+      [
+       "Yousef comes at 08:20. Bus A and Bus B have left. Cover the 2 columns.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -4,
+          119,
+          596,
+          9,
+          "g"
+         ],
+         [
+          "fill",
+          189,
+          4,
+          264,
+          290,
+          "w"
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ],
+      [
+       "Look at the School row again. Find the first time after 08:20.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -4,
+          119,
+          596,
+          9,
+          "g"
+         ],
+         [
+          "fill",
+          189,
+          4,
+          264,
+          290,
+          "w"
+         ],
+         [
+          "arrow",
+          150,
+          113,
+          572,
+          113,
+          "r"
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ],
+      [
+       "Stay in the column of that bus. Move your finger down to the Library row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          189,
+          4,
+          264,
+          290,
+          "w"
+         ],
+         [
+          "ring",
+          7,
+          241,
+          180,
+          48
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Yousef is at School. It is 08:20.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          7,
+          67,
+          180,
+          48
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ],
+      [
+       "Look at the School row. These are the times the buses leave.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M7,66 H582 V116 H7 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ],
+      [
+       "Draw a time line. Put Yousef at 08:20. Put the buses A, B and C on it.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "ring",
+           199,
+           69,
+           112,
+           44
+          ],
+          [
+           "ring",
+           331,
+           69,
+           112,
+           44
+          ],
+          [
+           "ring",
+           463,
+           69,
+           112,
+           44
+          ]
+         ],
+         "crop": [
+          -8,
+          -2,
+          605,
+          122
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 460,
+         "hi": 525,
+         "step": 5,
+         "fmt": "t",
+         "lab": [
+          465,
+          490,
+          500,
+          520
+         ],
+         "pts": [
+          [
+           465,
+           "A",
+           "o"
+          ],
+          [
+           500,
+           "Yousef",
+           "r"
+          ],
+          [
+           490,
+           "B",
+           "o"
+          ],
+          [
+           520,
+           "C",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The next bus is the first one after Yousef. Find it on the line.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "path",
+           "M7,66 H582 V116 H7 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -8,
+          -2,
+          605,
+          122
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 460,
+         "hi": 525,
+         "step": 5,
+         "fmt": "t",
+         "lab": [
+          465,
+          490,
+          500,
+          520
+         ],
+         "pts": [
+          [
+           465,
+           "A",
+           "n"
+          ],
+          [
+           500,
+           "Yousef",
+           "r"
+          ],
+          [
+           490,
+           "B",
+           "n"
+          ],
+          [
+           520,
+           "C",
+           "o"
+          ]
+         ],
+         "shade": [
+          [
+           500,
+           525,
+           "y"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the next bus. Go down its column to the Library. Write the time.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M7,66 H582 V116 H7 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M7,240 H582 V290 H7 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -8,
+         -2,
+         605,
+         308
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Yousef is at School at 08:20. Find the next bus. Find when it gets to the Library. // Next bus: [C]. It gets to the Library at [09:20]."
+   },
+   "g3": {
+    "say": "Read the School row and find the first time after 08:20.",
+    "ask": "Which bus leaves School next after 08:20?",
+    "right": "Bus C; 09:20",
+    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
+   },
+   "materials": ""
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Sara says: “07:45 to 08:20 is 75 minutes. I did 820 − 745.” Circle True or False.\", work=TF,\n             a=\"False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.\",\n             notes=\"Count on to the o'clock. Column subtraction treats an hour as 100 minutes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;07:45&quot;, &quot;to&quot;: &quot;08:20&quot;, &quot;digital&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Sara's method.</p><h4>Teaching point</h4><p>Sara treats an hour as 100 minutes. Count on: 15 + 20 = 35 minutes.</p><h4>How to do it</h4><ol><li>To 08:00: 15 min.</li><li>To 08:20: 20 min.</li><li>35 minutes: False.</li></ol><h4>ELL access</h4><p>Students say: “1 hour is *60 minutes*, / not 100. | 15 + 20 = [35] minutes. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 07:45 to 08:00 is 15 minutes. Say: 1 hour is 60 minutes.</p><h4>Watch for</h4><p>Circling True. Response: “Count on on a time line.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;07:45&quot;, &quot;to&quot;: &quot;08:20&quot;, &quot;digital&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to 07:45.</li><li>Turn the minute hand to the next o'clock. Count the minutes.</li><li>Keep turning to 08:20. Count each part.</li><li>Add the parts: 15 + 20 = 35 minutes, not 75.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;07:45&quot;, &quot;to&quot;: &quot;08:20&quot;, &quot;digital&quot;: true}]\"></div><h5>Visual</h5><ol><li>Draw a time line: 07:45, 08:00, 08:20.</li><li>Write each jump above the line. Add the jumps.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;07:45&quot;, &quot;end&quot;: &quot;08:20&quot;, &quot;ticks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;07:45&quot;, &quot;to&quot;: &quot;08:20&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;07:45&quot;, &quot;to&quot;: &quot;08:20&quot;, &quot;digital&quot;: true}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;07:45&quot;, &quot;end&quot;: &quot;08:20&quot;, &quot;ticks&quot;: 5}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 75, &quot;to&quot;: 820, &quot;open&quot;: true, &quot;jumps&quot;: [[820, 75, &quot;\\u2212745&quot;]]}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is 07:45 to 08:20 75 minutes?",
+    "steps": [
+     "Count on from 07:45 to 08:00: 15 minutes.",
+     "Count on from 08:00 to 08:20: 20 minutes.",
+     "Sara used 100 minutes for an hour. An hour has 60.",
+     "So 15 + 20 = 35 minutes, not 75. Circle False."
+    ],
+    "why": "Times are not like whole numbers: an hour has 60 minutes, not 100.",
+    "say": [
+     "Count on to 08:00.",
+     "Then count on to 08:20.",
+     "It is 35 minutes. False."
+    ],
+    "answer": "False. 07:45 to 08:20 is 35 minutes.",
+    "pic": {
+     "fp": "1y657dd",
+     "make": [
+      [
+       "Set a clock to 07:45.",
+       {
+        "k": "clock",
+        "times": [
+         "7:45"
+        ],
+        "names": [
+         "07:45"
+        ]
+       }
+      ],
+      [
+       "Turn the minute hand to the 12. Now it is 08:00. Count in 5s: 5, 10, 15 minutes.",
+       {
+        "k": "clock",
+        "times": [
+         "7:45",
+         "8:00"
+        ],
+        "names": [
+         "07:45",
+         "08:00"
+        ],
+        "shade": [
+         45,
+         60
+        ]
+       }
+      ],
+      [
+       "Turn on to 08:20. Count in 5s again: 5, 10, 15, 20 minutes.",
+       {
+        "k": "clock",
+        "times": [
+         "8:00",
+         "8:20"
+        ],
+        "names": [
+         "08:00",
+         "08:20"
+        ],
+        "shade": [
+         0,
+         20
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a time line from 07:45 to 08:20. Sara says it is 75 minutes.",
+       {
+        "k": "open",
+        "stops": [
+         "07:45",
+         "08:20"
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "75 minutes?"
+         ]
+        ],
+        "at": [
+         0,
+         35
+        ]
+       }
+      ],
+      [
+       "Sara did 820 − 745. That counts 100 minutes in an hour. A real hour has 60.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Sara's hour",
+          "parts": [
+           [
+            100,
+            "100 min",
+            "r"
+           ]
+          ]
+         },
+         {
+          "lab": "real hour",
+          "parts": [
+           [
+            60,
+            "60 min",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Count on. Jump from 07:45 to 08:00: 15 minutes.",
+       {
+        "k": "open",
+        "stops": [
+         "07:45",
+         "08:00",
+         "08:20"
+        ],
+        "at": [
+         0,
+         15,
+         35
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "+ 15 min"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump from 08:00 to 08:20: 20 more minutes.",
+       {
+        "+": 1,
+        "jumps": [
+         [
+          0,
+          1,
+          "+ 15 min"
+         ],
+         [
+          1,
+          2,
+          "+ 20 min"
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the 2 jumps. Is it 75 minutes? Circle True or False.",
+       [
+        {
+         "k": "open",
+         "stops": [
+          "07:45",
+          "08:00",
+          "08:20"
+         ],
+         "at": [
+          0,
+          15,
+          35
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "+ 15 min"
+          ],
+          [
+           1,
+           2,
+           "+ 20 min"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "15 + 20 = ? minutes"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "35"
+    ]
+   },
+   "g3": {
+    "say": "Count on to 08:00, then add the extra minutes.",
+    "ask": "How long is it from 07:45 to 08:20?",
+    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
+    "mistake": "Agrees with Sara: subtracts like whole numbers."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

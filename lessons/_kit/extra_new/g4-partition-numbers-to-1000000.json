@@ -1,0 +1,691 @@
+{
+ "id": "G4_Partition_numbers_to_1000000",
+ "module": "g4_partition_numbers_to_1000000",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Write 256,718 in expanded form.\", svg=pvchart([256718]), work=big(\"256,718 =\") + frs(f\"{B7} + {B6} + {B5} +\", f\"{B5} + {wb(3)} + {wb(2)}\"),\n             a=\"200,000 + 50,000 + 6,000 + 700 + 10 + 8\", notes=\"This is an assessment question. One part for each digit, the value of that digit.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;256718&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write expanded form. This is an assessment question.</p><h4>Teaching point</h4><p>Expanded form adds the value of every digit: 200,000 + 50,000 + 6,000 + 700 + 10 + 8.</p><h4>How to do it</h4><ol><li>Read each column.</li><li>Write each value.</li><li>Join with +.</li></ol><h4>Teacher words</h4><p>“Write the value of each digit. Join them with +.”</p><h4>ELL access</h4><p>Students say: “*Expanded form* adds / the value of every digit. | [200,000] + [50,000] / + [6,000] + [700] / + [10] + [8].”</p><h4>Tier 2-3 access</h4><p>Smaller: 718 = 700 + 10 + 8 first. Then 256,718.</p><h4>Watch for</h4><p>Writing 2 + 5 + 6 + .... Response: “What is each digit worth?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a digit's value. Put the number in a place value chart and say the value of each digit.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;256718&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 256718, &quot;parts&quot;: [200000, 50000, 6000, 700, 10, 8]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 256,718 with counters.</li><li>Say each column's value as you point.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;256718&quot;}]\"></div><h5>Visual</h5><ol><li>Write each value under the chart. Join them with +.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;256718&quot;}]\"></div><h5>Teacher words</h5><p>“Expanded form adds every digit's value.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;256718&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 256718, &quot;split&quot;: true}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 256718, &quot;parts&quot;: [200000, 50000, 6000, 700, 10, 8]}]\"></div>",
+   "steps": {
+    "goal": "We find: 256,718 in parts by place.",
+    "steps": [
+     "Write 256,718 in a place value chart.",
+     "2 hundred thousands is 200,000. 5 ten thousands is 50,000.",
+     "6 thousands is 6,000. 7 hundreds is 700.",
+     "1 ten is 10. 8 ones is 8.",
+     "So 256,718 = 200,000 + 50,000 + 6,000 + 700 + 10 + 8."
+    ],
+    "why": "Each digit is worth its place, so the parts add up to 256,718.",
+    "say": [
+     "Find each digit.",
+     "Say what it is worth.",
+     "Add the parts to check."
+    ],
+    "answer": "256,718 = 200,000 + 50,000 + 6,000 + 700 + 10 + 8."
+   },
+   "g3": {
+    "say": "Write the value of each digit.",
+    "ask": "What is 256,718 in expanded form?",
+    "right": "200,000 + 50,000 + 6,000 + 700 + 10 + 8",
+    "mistake": "Writes 2 + 5 + 6 + 7 + 1 + 8: writes the digits, not their values."
+   },
+   "materials": "29 place value counters"
+  },
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"Lulwa writes: 83,592 = 80 + 30,000 + 500 + 9 + 2,000. Circle True or False. Explain.\", svg=pvchart([83592], cols=COLS5), work=TF + lines(1),\n             a=\"False. 80,000 + 3,000 + 500 + 90 + 2\", notes=\"Each digit's value depends on its column. The 8 is 80,000, not 80.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;83592&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Lulwa.</p><h4>Teaching point</h4><p>Lulwa used the digits in the wrong columns: the 8 is 80,000 and the 9 is 90.</p><h4>How to do it</h4><ol><li>Find each digit's column.</li><li>8: 80,000. 3: 3,000.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Add Lulwa's parts. Is it 83,592?”</p><h4>ELL access</h4><p>Students say: “The digit's *place* / gives its value. | Lulwa is [not right]. / [80,000] + [3,000] + 500 / + [90] + 2.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: the 8 in 83,592 is worth 80,000. Ask, did Lulwa write 80,000?</p><h4>Watch for</h4><p>Agreeing with Lulwa (the total is the same digits). Response: “Add her parts. Do you get 83,592?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a digit's value. Put the number in a place value chart and say the value of each digit.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;83592&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;32589&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build Lulwa's parts: 80 is 8 tens, 30,000 is 3 ten thousands.</li><li>Build 83,592. Compare the two.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;83592&quot;}]\"></div><h5>Visual</h5><ol><li>Add Lulwa's parts: 32,589. Is it 83,592?</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;32589&quot;}]\"></div><h5>Teacher words</h5><p>“The 8 is in the ten thousands, so it is 80,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;83592&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 83592, &quot;split&quot;: true}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [80, 30000], &quot;answer&quot;: 30080}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 83,592 = 80 + 30,000 + 500 + 9 + 2,000?",
+    "steps": [
+     "83,592: the 8 is 80,000 and the 3 is 3,000.",
+     "The 5 is 500, the 9 is 90, the 2 is 2.",
+     "Lulwa has 80, 30,000, 9 and 2,000.",
+     "So circle False: 83,592 = 80,000 + 3,000 + 500 + 90 + 2."
+    ],
+    "why": "Each part must match the place of its digit.",
+    "say": [
+     "Find each column.",
+     "Lulwa mixed them up.",
+     "Circle False."
+    ],
+    "answer": "False. 80,000 + 3,000 + 500 + 90 + 2",
+    "pic": {
+     "fp": "7blc16",
+     "make": [
+      [
+       "Build 83,592 with counters.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 8,
+          "Th": 3,
+          "H": 5,
+          "T": 9,
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Now build Lulwa's parts under it. Start with 30,000 and 2,000.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 8,
+          "Th": 3,
+          "H": 5,
+          "T": 9,
+          "O": 2
+         },
+         {
+          "TTh": 3,
+          "Th": 2
+         }
+        ]
+       }
+      ],
+      [
+       "Add Lulwa's 500, 80 and 9.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 8,
+          "Th": 3,
+          "H": 5,
+          "T": 9,
+          "O": 2
+         },
+         {
+          "TTh": 3,
+          "Th": 2,
+          "H": 5,
+          "T": 8,
+          "O": 9
+         }
+        ]
+       }
+      ],
+      [
+       "Look down each column. Are the 2 rows the same?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at 83,592. Read the column over each digit.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       }
+      ],
+      [
+       "Look at the 8. What is it worth?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          8,
+          82,
+          88,
+          66
+         ],
+         [
+          "t",
+          52,
+          180,
+          "?",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       }
+      ],
+      [
+       "The 8 is worth 80,000. Look for it in Lulwa's parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           8,
+           82,
+           88,
+           66
+          ],
+          [
+           "t",
+           52,
+           180,
+           "80,000",
+           "b",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          488,
+          204
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 + 30,000 + 500 + 9 + 2,000"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "Now look at the 9. What is it worth?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           296,
+           82,
+           88,
+           66
+          ],
+          [
+           "t",
+           52,
+           180,
+           "80,000",
+           "b",
+           26
+          ],
+          [
+           "t",
+           340,
+           180,
+           "?",
+           "b",
+           30
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          488,
+          204
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 + 30,000 + 500 + 9 + 2,000"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "The 9 is worth 90. Look for it in Lulwa's parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           296,
+           82,
+           88,
+           66
+          ],
+          [
+           "t",
+           52,
+           180,
+           "80,000",
+           "b",
+           26
+          ],
+          [
+           "t",
+           340,
+           180,
+           "90",
+           "b",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          488,
+          204
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 + 30,000 + 500 + 9 + 2,000"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "So check the other digits the same way. Then circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           52,
+           180,
+           "80,000",
+           "b",
+           26
+          ],
+          [
+           "t",
+           340,
+           180,
+           "90",
+           "b",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          488,
+          204
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 + 30,000 + 500 + 9 + 2,000",
+          "True or False"
+         ],
+         "size": 28
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          8,
+          82,
+          88,
+          66
+         ],
+         [
+          "ring",
+          104,
+          82,
+          88,
+          66
+         ],
+         [
+          "t",
+          52,
+          180,
+          "80,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          148,
+          180,
+          "3,000",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "80 + 30,000 + 500 + 9 + 2,000"
+        ],
+        "size": 30
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          200,
+          82,
+          88,
+          66
+         ],
+         [
+          "ring",
+          296,
+          82,
+          88,
+          66
+         ],
+         [
+          "ring",
+          392,
+          82,
+          88,
+          66
+         ],
+         [
+          "t",
+          52,
+          180,
+          "80,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          148,
+          180,
+          "3,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          244,
+          180,
+          "500",
+          "b",
+          26
+         ],
+         [
+          "t",
+          340,
+          180,
+          "90",
+          "b",
+          26
+         ],
+         [
+          "t",
+          436,
+          180,
+          "2",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "80 + 30,000 + 500 + 9 + 2,000"
+        ],
+        "size": 30
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52,
+          180,
+          "80,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          148,
+          180,
+          "3,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          244,
+          180,
+          "500",
+          "b",
+          26
+         ],
+         [
+          "t",
+          340,
+          180,
+          "90",
+          "b",
+          26
+         ],
+         [
+          "t",
+          436,
+          180,
+          "2",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "80 + 30,000 + 500 + 9 + 2,000"
+        ],
+        "size": 30
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52,
+          180,
+          "80,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          148,
+          180,
+          "3,000",
+          "b",
+          26
+         ],
+         [
+          "t",
+          244,
+          180,
+          "500",
+          "b",
+          26
+         ],
+         [
+          "t",
+          340,
+          180,
+          "90",
+          "b",
+          26
+         ],
+         [
+          "t",
+          436,
+          180,
+          "2",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         488,
+         204
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "80,000 + 3,000 + 500 + 90 + 2"
+        ],
+        "size": 30
+       },
+       {
+        "k": "cards",
+        "items": [
+         "True",
+         "False"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Add Lulwa's parts.",
+    "ask": "Is Lulwa right?",
+    "right": "False. 80,000 + 3,000 + 500 + 90 + 2",
+    "mistake": "Agrees with Lulwa: sees the same digits."
+   },
+   "materials": "38 place value counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(wide=True, prompt=\"Write the number in standard form.\", work=big(f\"90,000 + 4,000 + 700 + 30 + 6 = {B6}\"), a=\"94,736\",\n             notes=\"This is an assessment question. Put each value in its column: 9 TTh, 4 Th, 7 H, 3 T, 6 O.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;94736&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write standard form. This is an assessment question.</p><h4>Teaching point</h4><p>Put each value in its column: 9 TTh, 4 Th, 7 H, 3 T, 6 O: 94,736.</p><h4>How to do it</h4><ol><li>90,000: 9 in TTh.</li><li>4,000: 4 in Th.</li><li>700, 30, 6.</li><li>Read 94,736.</li></ol><h4>Teacher words</h4><p>“Put each value in its own column.”</p><h4>ELL access</h4><p>Students say: “I put each value / in its *column*. | 90,000 + 4,000 + 700 / + 30 + 6 / = [94,736].”</p><h4>Tier 2-3 access</h4><p>Smaller: 700 + 30 + 6 = 736 first. Then 94,736.</p><h4>Watch for</h4><p>Writing 9,473,6 or 904,736. Response: “One digit per column.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 0 holds a place. Build the number with counters and write 0 in each empty column.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;94736&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 94736, &quot;parts&quot;: [90000, 4000, 700, 30, 6]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 9, 4, 7, 3, 6 counters in the TTh, Th, H, T, O columns.</li><li>Read the chart.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;94736&quot;}]\"></div><h5>Visual</h5><ol><li>Write each value in a chart, one digit per column.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;94736&quot;}]\"></div><h5>Teacher words</h5><p>“One digit in each column.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;94736&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 94736, &quot;split&quot;: true}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 94736, &quot;parts&quot;: [90000, 4000, 700, 30, 6]}]\"></div>",
+   "steps": {
+    "goal": "We find: the number for 90,000 + 4,000 + 700 + 30 + 6.",
+    "steps": [
+     "90,000 is 9 ten thousands. 4,000 is 4 thousands.",
+     "700 is 7 hundreds. 30 is 3 tens.",
+     "6 is 6 ones.",
+     "So 90,000 + 4,000 + 700 + 30 + 6 = 94,736."
+    ],
+    "why": "Each part fills one place.",
+    "say": [
+     "Each part fills one place.",
+     "Read the digits in order.",
+     "94,736."
+    ],
+    "answer": "90,000 + 4,000 + 700 + 30 + 6 = 94,736.",
+    "seePics": [
+     -1,
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "9473?"
+      ]
+     },
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "9473?"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "the number: ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Put each value in its own column.",
+    "ask": "What is the number in standard form?",
+    "right": "94,736",
+    "mistake": "Writes 904,736: adds a column."
+   },
+   "materials": "1 place value chart, 29 place value counters"
+  },
+  {
+   "for": "wedo-2",
+   "k": 10,
+   "item": "dict(wide=True, prompt=\"Write 412,375 in words.\", work=frs(wb(14), \"thousand,\", wb(14)),\n             a=\"four hundred twelve thousand, three hundred seventy-five\", notes=\"This is an assessment question. Read the thousands group, say “thousand”, then the last 3 digits.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;412375&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write word form. This is an assessment question.</p><h4>Teaching point</h4><p>Read the first 3 digits and say “thousand”, then the last 3: four hundred twelve thousand, three hundred seventy-five.</p><h4>How to do it</h4><ol><li>Cover the last 3 digits: 412.</li><li>Say “four hundred twelve thousand”.</li><li>Read 375.</li><li>Write both parts.</li></ol><h4>Teacher words</h4><p>“Read the thousands group. Say thousand. Then read the last 3 digits.”</p><h4>ELL access</h4><p>Students say: “The *comma* is where / I say thousand. | [Four hundred twelve thousand], / [three hundred seventy-five].” Word bank: hundred, thousand, twelve, seventy. Choral read.</p><h4>Tier 2-3 access</h4><p>Say it first: read 412 thousand. Then read 375.</p><h4>Watch for</h4><p>Writing “four one two”. Response: “Read it as a number.”</p><h4>If stuck</h4><p>Reteach the prerequisite: write 3-digit numbers in words: 384 is three hundred eighty-four.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;412375&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cover the last 3 digits with a card. Read “412 thousand”.</li><li>Uncover. Read “375”.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;412375&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a line at the comma. Write the words for each group.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 400000, &quot;to&quot;: 500000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [412375]}]\"></div><h5>Teacher words</h5><p>“The comma tells us to say thousand.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;412375&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 412375, &quot;split&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 400000, &quot;to&quot;: 500000, &quot;step&quot;: 10000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [412375]}]\"></div>",
+   "steps": {
+    "goal": "We find: 412,375 in words.",
+    "steps": [
+     "Split 412,375 at the comma: 412 and 375.",
+     "412 is four hundred twelve: say thousand.",
+     "375 is three hundred seventy-five.",
+     "So it is four hundred twelve thousand, three hundred seventy-five."
+    ],
+    "why": "Read each group of 3, then say its name.",
+    "say": [
+     "Split at the comma.",
+     "Read each group.",
+     "Say thousand."
+    ],
+    "answer": "four hundred twelve thousand, three hundred seventy-five",
+    "ask": "Write 412,375 in words. [four hundred twelve] thousand, [three hundred seventy-five]"
+   },
+   "g3": {
+    "say": "Read the thousands group, say thousand, then the rest.",
+    "ask": "What is 412,375 in words?",
+    "right": "four hundred twelve thousand, three hundred seventy-five",
+    "mistake": "Writes four one two, digit by digit."
+   },
+   "materials": ""
+  }
+ ]
+}

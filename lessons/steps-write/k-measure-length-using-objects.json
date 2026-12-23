@@ -494,5 +494,22 @@
     {"k": "own", "marks": [["line", 14, 6, 14, 134, "r"], ["t", 42, 98, "1", "k", 28], ["t", 98, 98, "2", "k", 28], ["t", 154, 98, "3", "k", 28], ["t", 210, 98, "4", "k", 28], ["t", 266, 98, "5", "k", 28], ["fill", 14, 24, 280, 28, "r"], ["fill", 14, 24, 280, 28, "r"], ["path", "M14,24 h280 v28 h-280 Z", "k"], ["line", 294, 16, 294, 134, "b"], ["t", 154, 38, "5 cubes long", "k", 28]], "crop": [0, 0, 482, 140]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right?",
+  "steps": [
+   "Noor counts all 8 cubes.",
+   "The straw does not start level with the cubes.",
+   "2 cubes are not under the straw.",
+   "So the straw is 6 cubes long, not 8. Circle No."
+  ],
+  "why": "Measure from the start of the straw. Count only the cubes under it.",
+  "say": [
+   "Look at the start.",
+   "The straw does not start level.",
+   "The straw is 6 cubes long."
+  ],
+  "answer": "No. The straw does not start level. It is 6 cubes long.",
+  "pic": {"fp": "lftkvo", "make": [["Put 8 cubes in a row. Put a straw over them like this.", {"k": "own", "crop": [0, -4, 482, 152]}], ["Point to the start of the cubes. Is the straw there?", {"k": "own", "marks": [["line", 14, 4, 14, 128, "r"], ["arrow", 26, 35, 120, 35, "r"]], "crop": [0, -4, 482, 152]}], ["Move the straw. Now both start at the line.", {"k": "own", "marks": [["fill", 18, 8, 482, 48, "w"], ["fill", 14, 28, 336, 15, "r"], ["fill", 14, 28, 336, 15, "r"], ["path", "M14,28 h336 v15 h-336 Z", "k"], ["line", 14, 6, 14, 126, "k"]], "crop": [0, -4, 482, 152]}], ["Count only the cubes under the straw.", {"k": "own", "marks": [["fill", 18, 8, 482, 48, "w"], ["fill", 14, 28, 336, 15, "r"], ["fill", 14, 28, 336, 15, "r"], ["path", "M14,28 h336 v15 h-336 Z", "k"], ["line", 14, 6, 14, 126, "k"], ["t", 42, 90, "1", "k", 28], ["t", 98, 90, "2", "k", 28], ["t", 154, 90, "?", "b", 28]], "crop": [0, -4, 482, 152]}]], "see": [["Read what Noor says. Point to the straw.", {"k": "own", "crop": [0, -4, 482, 152]}], ["Where do the cubes start? Where does the straw start?", {"k": "own", "marks": [["line", 14, 2, 14, 130, "r"], ["line", 126, 2, 126, 130, "b"]], "crop": [0, -4, 482, 152]}], ["The orange cubes are not under the straw.", {"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["line", 126, 2, 126, 130, "b"]], "crop": [0, -4, 482, 152]}], ["Count only the cubes under the straw.", {"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"], ["t", 154, 90, "1", "k", 28], ["t", 210, 90, "2", "k", 28], ["t", 266, 90, "3", "k", 28], ["t", 322, 90, "4", "k", 28], ["t", 378, 90, "5", "k", 28], ["t", 434, 90, "?", "k", 28]], "crop": [0, -4, 482, 152]}], ["So circle Yes or No.", [{"k": "own", "marks": [["fill", 14, 62, 56, 56, "r"], ["fill", 70, 62, 56, 56, "r"]], "crop": [0, -4, 482, 152], "h": 190}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]]}
  }
 }

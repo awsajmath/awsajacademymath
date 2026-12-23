@@ -234,7 +234,7 @@ _add26(L, {
     "prereq": [
         (None, _S(["Hold a feather in one hand and a brick in the other.", "Which pulls your hand down? The brick."], ["Draw 2 hands.", "Draw the hand with the brick lower."],
                   "“The brick is hard to lift. It is heavy.”", [BAL(["leaf"], C4, "feather and brick")])),
-        (None, _S(["Hold a big ball and a small ball side by side.", "Which takes up more space?"], ["Draw round both balls.", "Point to the bigger drawing."],
+        (None, _S(["Hold a big ball and a small ball side by side.", "Which takes up more space?"], ["Draw around both balls.", "Point to the bigger drawing."],
                   "“The big ball takes up more space.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red", "size": "small"}, {"kind": "ball", "n": 1, "color": "red"}]}])),
     ],
     "ido": [

@@ -258,17 +258,17 @@
  "warm-3": {
   "goal": "We find: 750 rounded to the nearest 100.",
   "steps": [
-   "750 is between 700 and 800.",
-   "Mark halfway: 750.",
-   "750 is exactly halfway.",
-   "Halfway rounds up to 800.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 750 rounds to 800."
   ],
   "why": "750 is exactly halfway between 700 and 800, and halfway rounds up.",
   "say": [
-   "750 is between 700 and 800.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "750 rounds to 800."
   ],
   "answer": "750 rounds to 800."

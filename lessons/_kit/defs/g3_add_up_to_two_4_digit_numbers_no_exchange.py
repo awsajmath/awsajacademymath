@@ -453,7 +453,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find a time 30 minutes later.", steps=["Show 4:15 on the clock.", "Move the minute hand on 30 minutes.", "Read 4:45."],
         point="30 minutes is half an hour: the minute hand moves half way around.", ell="Frame: “30 minutes after 4:15 is ___.”", tier2="Give a clock to move the hands.",
         watch="Writing 4:30 (adding 15). Response: “Start at 4:15 and count on 30 minutes.”", tools=[{"k": "clock", "time": "4:15", "to": "4:45"}],
-        support=S(["Set a clock to 4:15.", "Count on in 5s round the clock: 6 jumps of 5 minutes.", "Read 4:45."], ["Draw a time line from 4:15.", "Jump + 30 minutes to 4:45."],
+        support=S(["Set a clock to 4:15.", "Count on in 5s around the clock: 6 jumps of 5 minutes.", "Read 4:45."], ["Draw a time line from 4:15.", "Jump + 30 minutes to 4:45."],
                   "“15 minutes and 30 minutes make 45 minutes.”", "Count on in 10s: 4:25, 4:35, 4:45.", [{"k": "clock", "time": "4:15", "to": "4:45"}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

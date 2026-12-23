@@ -27,6 +27,10 @@
   "d65e2db720": "9 tens is 90. / 9 ones is 9. | 90 [>] 9. / [9 tens] is greater.",
   "ca5348c63a": "10 ones make *1 ten*. / 13 ones is / 1 ten and 3 ones. | 2 tens and 13 ones / is [33]. / [33] [>] 30. It is [False].",
   "0f789ee01a": "I work out each side. / Then I *compare*. | 50 [<] 57. / 45 [=] 45. / 30 [>] 26.",
-  "ba2b2e3476": "I compare / the *tens* first. / 6 tens is [60]. | 48 > [40], for example. / [10] < 15, for example. / 6 tens = [60]."
+  "ba2b2e3476": "I compare / the *tens* first. / 6 tens is [60]. | 48 > [40], for example. / [10] < 15, for example. / 6 tens = [60].",
+  "87b217cfd4": "I work out each number. / Then I *compare*. | 30 + 8 = [38]. / 38 [<] 78. / 62 [>] 49.",
+  "4a2fcdbcf6": "The tens are the same. / I compare / the *ones*. | 3 is less than 7. / 83 [<] 87.",
+  "8f0c7d58a0": "I compare / the *tens* first. / If the same, the ones. | 64 [<] 82. / 64 [>] 58. / 64 [<] 69.",
+  "77565bb893": "Further along the line / is *greater*. | 62 is after 57. / 62 is [greater than] 57."
  }
 }

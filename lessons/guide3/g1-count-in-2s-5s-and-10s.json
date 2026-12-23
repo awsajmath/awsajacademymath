@@ -26,8 +26,8 @@
   {"n": 24, "say": "Counting back means the numbers get smaller.", "ask": "What is 5 less than 50?", "look_for": {"right": "45, 40, 30", "mistake": "Counts up and writes 55."}},
   {"n": 25, "say": "Say the count aloud and listen.", "ask": "Do we say 9 when we count in 2s?", "look_for": {"right": "9 · 26", "mistake": "Circles 10 because it is the biggest."}},
   {"n": 26, "say": "The ones digit stays 7.", "ask": "What is 10 more than 37?", "look_for": {"right": "47, 57, 67 · 27, 17, 7", "mistake": "Writes 40, 50, 60, jumping to a round 10."}},
-  {"n": 27, "say": "Color the numbers as we count in 5s.", "ask": "What comes after 25 in 5s?", "look_for": {"right": "5, 10, 15, 20, 25, 30, 35, 40, 45, 50", "mistake": "Colors 26, counting in 1s."}},
-  {"n": 28, "say": "Take away 2 each time.", "ask": "What is 2 less than 16?", "look_for": {"right": "14, 12, 10, 8, 6, 4", "mistake": "Writes 18 after 16: counts up, not back."}},
-  {"n": 29, "say": "The ones go 5, 0, 5, 0.", "ask": "What comes after 10 in 5s?", "look_for": {"right": "15, 20, 25, 30, 35, 40", "mistake": "Writes 20 after 10, counting in 10s."}},
+  {"n": 27, "say": "Color the numbers as we count in 2s.", "ask": "What comes after 12 in 2s?", "look_for": {"right": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30", "mistake": "Colors 13, counting in 1s."}},
+  {"n": 28, "say": "Take away 2 each time.", "ask": "What is 2 less than 26?", "look_for": {"right": "24, 22, 20, 18, 16, 14", "mistake": "Writes 28 after 26: counts up, not back."}},
+  {"n": 29, "say": "The ones go 5, 0, 5, 0.", "ask": "What comes after 40 in 5s?", "look_for": {"right": "45, 50, 55, 60, 65, 70", "mistake": "Writes 50 after 40, counting in 10s."}},
   {"n": 30, "say": "Look at the ones digit.", "ask": "What digit do the 5s end in?", "look_for": {"right": "No. In 5s from 0, every number ends in 5 or 0. 32 ends in 2.", "mistake": "Says Yes because 32 is near 30."}}
  ]}

@@ -20,7 +20,7 @@
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
    "The second hand goes around once in 1 minute.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 minute = 60 seconds."
   ],
   "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
@@ -565,5 +565,28 @@
    "1 hour is longer."
   ],
   "answer": "1 hour is longer than 1 minute."
+ },
+ "youdo-8": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "A is 80 seconds. B is 1 minute: 60 seconds. C is 2 minutes: 120 seconds.",
+   "60 is the least, then 80, then 120.",
+   "So the order is B, A, C."
+  ],
+  "why": "60 seconds < 80 seconds < 120 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "60, 80, 120 seconds.",
+   "B, A, C."
+  ],
+  "answer": "B, A, C.",
+  "note": "Card text has no times; A 80 seconds, B 1 minute, C 2 minutes are from the guide.",
+  "pic": {"fp": "1f32qna", "make": [["Each paper strip is 10 seconds. 1 minute is 60 seconds. Make 2 minutes. How many seconds?", [{"k": "bar", "rows": [{"lab": "2 minutes", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 5, "1 minute"], [6, 11, "1 minute"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]], ["60 + 60 = 120. 2 minutes is 120 seconds.", [{"k": "bar", "rows": [{"lab": "2 minutes", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 5, "1 minute"], [6, 11, "1 minute"]]}]}, {"k": "eq", "rows": ["60 + 60 = 120"]}]], ["Make each time with strips. Look at how long the 3 rows are.", {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}, {"lab": "B", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "C", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"]]}]}], ["Put the 3 cards in order. Start with the shortest time. Which card is first?", [{"k": "cards", "items": [["80 seconds", "A"], ["1 minute", "B"], ["2 minutes", "C"]]}, {"k": "cards", "items": ["?", "?", "?"]}]]], "see": [["Look at the 3 times. The units are not all the same.", {"k": "own"}], ["We need the same unit: seconds. How many seconds are in 1 minute?", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "? seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M216,35 H410 V113 H216 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["1 minute = ? seconds"]}]], ["1 minute is 60 seconds.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M216,35 H410 V113 H216 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["1 minute = 60 seconds"]}]], ["2 minutes is 60 seconds and 60 seconds more.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M428,35 H622 V113 H428 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]], ["60 + 60 = 120. 2 minutes is 120 seconds.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24], ["path", "M428,35 H622 V113 H428 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["60 + 60 = 120"]}]], ["Mark the 3 numbers on a number line in seconds. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "pts": [[80, "80", "o"], [60, "60", "o"], [120, "120", "o"]]}]], ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]]},
+  "fill": [
+   "B",
+   "A",
+   "C"
+  ]
  }
 }

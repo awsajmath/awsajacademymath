@@ -1,0 +1,641 @@
+{
+ "id": "G4_Solve_problems_with_multiplication",
+ "module": "g4_solve_problems_multiplication",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Find 132 × 15. Use a factor pair: 15 = 3 × 5.\",\n             svg=eqm([\"132 × 15  =  132 × 3 × 5\"], fs=34),\n             work=S(\"132 × 3 = □\", \"□ × 5 = □\"), a=\"132 × 3 = 396, 396 × 5 = 1,980\",\n             notes=\"ASK: 'Which factor pair of 15 can we use?' 3 × 5. Partner A: 132 × 3 = 396. Partner B: 396 × 5 = 1,980.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;132&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;396&quot;, &quot;b&quot;: &quot;5&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we use a factor pair for 15.</p><h4>Teaching point</h4><p>Factor pair: × 15 = × 3 × 5. 1,980.</p><h4>How to do it</h4><ol><li>15 = 3 × 5.</li><li>132 × 3 = 396.</li><li>396 × 5 = 1,980.</li></ol><h4>Teacher words</h4><p>“Which factor pair of 15 can we use?”</p><h4>ELL access</h4><p>Students say: “15 is 3 × 5. / I use a *factor pair*: / × 3, then × 5. | 132 × 3 = [396]. / [396] × 5 = [1,980].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 132 × 3 = 396 is written. Student does × 5.</p><h4>Watch for</h4><p>Using × 3 then × 12 (3 + 12 = 15). “Multiply the factors: does 3 × 12 make 15?”</p><h4>If stuck</h4><p>List the factor pairs of 15 first.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;132&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;396&quot;, &quot;b&quot;: &quot;5&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 132 three times with counters: 396.</li><li>Make 5 copies of 396: 1,980.</li><li>3 × 5 = 15 groups.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;132&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 5 boxes, each 132 × 3 = 396.</li><li>396 × 10 = 3,960. Half of 3,960 is 1,980, so 396 × 5 = 1,980.</li><li>Check: 3 × 5 = 15.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;396&quot;, &quot;b&quot;: &quot;5&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“× 15 is × 3, then × 5, because 3 × 5 = 15.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00d7&quot;, &quot;a&quot;: &quot;132&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 132, &quot;b&quot;: 3, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 132, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 396}]\"></div>",
+   "steps": {
+    "goal": "We find: 132 × 15 with a factor pair.",
+    "steps": [
+     "15 = 3 × 5.",
+     "132 × 3 = 396.",
+     "Now we have 3 groups. We need 5 times as many.",
+     "So 396 × 5 = 1,980. 132 × 15 = 1,980."
+    ],
+    "why": "15 groups is the same as 3 groups, 5 times.",
+    "say": [
+     "15 is 3 times 5.",
+     "First multiply by 3.",
+     "Then multiply by 5."
+    ],
+    "answer": "132 × 15 = 1,980.",
+    "pic": {
+     "make": [
+      [
+       "132 × 15 is 15 groups of 132. Write 132 on 15 cards.",
+       {
+        "k": "cards",
+        "items": [
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132"
+        ],
+        "w": 5
+       }
+      ],
+      [
+       "Put the cards in 5 equal rows. How many cards are in each row?",
+       {
+        "k": "cards",
+        "items": [
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132"
+        ],
+        "w": 3
+       }
+      ],
+      [
+       "There are 3 cards in each row. One row is 132 × 3.",
+       {
+        "k": "cards",
+        "items": [
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132"
+        ],
+        "w": 3,
+        "now": [
+         0,
+         1,
+         2
+        ]
+       }
+      ],
+      [
+       "Find the number for one row. Then think: how many rows do you need?",
+       {
+        "k": "cards",
+        "items": [
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132",
+         "132"
+        ],
+        "w": 3,
+        "now": [
+         0,
+         1,
+         2
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the factor pair. 15 is written as 3 × 5.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "First find 132 × 3. Multiply each part by 3: 100 × 3, 30 × 3 and 2 × 3.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 100
+        },
+        {
+         "k": "area",
+         "w": [
+          100,
+          30,
+          2
+         ],
+         "h": [
+          3
+         ],
+         "cells": [
+          [
+           "?",
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The parts are 300, 90 and 6. 300 + 90 + 6 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 100
+        },
+        {
+         "k": "area",
+         "w": [
+          100,
+          30,
+          2
+         ],
+         "h": [
+          3
+         ],
+         "cells": [
+          [
+           "300",
+           "90",
+           "6"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "300 + 90 + 6 = 396. This is 3 groups of 132.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "",
+            "w",
+            "d"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "3 groups"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "We need 15 groups. How many times do we need 3 groups?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "?",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "?",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "?",
+            "w",
+            "d"
+           ],
+           [
+            396,
+            "?",
+            "w",
+            "d"
+           ]
+          ],
+          "top": "15 groups of 132",
+          "under": [
+           [
+            0,
+            0,
+            "3 groups"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "3 × 5 = 15. We need 3 groups 5 times.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ]
+          ],
+          "top": "15 groups of 132",
+          "under": [
+           [
+            0,
+            0,
+            "3 groups"
+           ],
+           [
+            1,
+            1,
+            "3 groups"
+           ],
+           [
+            2,
+            2,
+            "3 groups"
+           ],
+           [
+            3,
+            3,
+            "3 groups"
+           ],
+           [
+            4,
+            4,
+            "3 groups"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So find 396 × 5. Write the number for the whole bar.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ],
+           [
+            396,
+            "396",
+            "o"
+           ]
+          ],
+          "top": "?",
+          "under": [
+           [
+            0,
+            4,
+            "396 × 5"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "fp": "gu3tg0"
+    },
+    "fill": [
+     "1,980"
+    ]
+   },
+   "g3": {
+    "say": "Multiply by 3 first, then multiply that answer by 5.",
+    "ask": "What is 132 × 3, and then × 5?",
+    "right": "132 × 3 = 396, 396 × 5 = 1,980",
+    "mistake": "Writes 1,056: finds 132 × 3 and 132 × 5, then adds them."
+   },
+   "materials": "98 place value counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"14 children raise QR 65 each. 6 children raise QR 70 each. How much do they raise altogether?\",\n             svg=None, work=True, a=\"14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.\", calc=False, multistep=True,\n             notes=\"ASK: 'How many groups? What is in each group?' Two × then +. 'First I ___, then I ___, then I added.' QR 1,330.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 70, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;910&quot;, &quot;b&quot;: &quot;420&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem children raise riyals.</p><h4>Teaching point</h4><p>Two equal-group parts, then add: 14 × 65 and 6 × 70.</p><h4>How to do it</h4><ol><li>14 × 65 = 910.</li><li>6 × 70 = 420.</li><li>910 + 420 = QR 1,330.</li></ol><h4>Teacher words</h4><p>“You found one group. What about the 6 children?”</p><h4>ELL access</h4><p>Students say: “I find *2 totals*, / then add. | 14 × 65 = [910]. / 6 × 70 = [420]. / The total is QR [1,330].”</p><h4>Tier 2-3 access</h4><p>Fewer: find 6 × 70 only first (420). Then 14 × 65, then add.</p><h4>Watch for</h4><p>Stopping at 910. “Did you find the 6 children too?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 70, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;910&quot;, &quot;b&quot;: &quot;420&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use play notes: 14 piles of QR 65.</li><li>Make 6 piles of QR 70.</li><li>Count each kind, then put them together.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 2 bars: 14 boxes of 65 and 6 boxes of 70.</li><li>14 × 65 = 910 and 6 × 70 = 420.</li><li>Add: QR 1,330.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“Two groups of children. Find each total, then add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;14 children raise QR 65 each. 6 children raise QR 70 each. How much do they raise altogether?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 14, &quot;each&quot;: 65, &quot;total&quot;: &quot;?&quot;}}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;910&quot;, &quot;b&quot;: &quot;420&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: how much all the children raise.",
+    "steps": [
+     "14 children: 14 × 65 = 910.",
+     "6 children: 6 × 70 = 420.",
+     "Add the two amounts.",
+     "So 910 + 420 = 1,330. They raise QR 1,330."
+    ],
+    "why": "Each group of children has equal amounts. Multiply each group, then add.",
+    "say": [
+     "14 groups of 65.",
+     "6 groups of 70.",
+     "Then add the two totals."
+    ],
+    "answer": "They raise QR 1,330 altogether.",
+    "pic": {
+     "make": [
+      [
+       "Make QR 65 for 1 child: 50 + 10 + 5.",
+       {
+        "k": "money",
+        "items": [
+         "QR 50",
+         "QR 10",
+         "QR 5"
+        ]
+       }
+      ],
+      [
+       "Make 14 piles of QR 65. 10 piles are 650. 4 piles are 260. Altogether 910.",
+       {
+        "k": "grp",
+        "n": 14,
+        "each": 1,
+        "as": "txt",
+        "t": "QR 65"
+       }
+      ],
+      [
+       "Make 6 piles of QR 70. Count in 70s to 420.",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 1,
+        "as": "txt",
+        "t": "QR 70"
+       }
+      ],
+      [
+       "Push the two amounts together. How much is there?",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 1,
+        "as": "txt",
+        "t": [
+         "QR 910",
+         "QR 420"
+        ],
+        "names": [
+         "14 children",
+         "6 children"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle all 4 numbers.",
+       {
+        "k": "story",
+        "nums": [
+         "14 children",
+         "QR 65",
+         "6 children",
+         "QR 70"
+        ],
+        "q": "How much do they raise altogether?"
+       }
+      ],
+      [
+       "Draw 14 parts of 65. Draw 6 parts of 70.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "14 children",
+          "n": [
+           14,
+           65,
+           "65",
+           "o"
+          ]
+         },
+         {
+          "lab": "6 children",
+          "n": [
+           6,
+           70,
+           "",
+           "g"
+          ],
+          "under": [
+           [
+            0,
+            5,
+            "6 parts of 70"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Find 14 × 65. Cut it up: 600 + 50 + 240 + 20 = 910.",
+       {
+        "k": "area",
+        "w": [
+         60,
+         5
+        ],
+        "h": [
+         10,
+         4
+        ],
+        "cells": [
+         [
+          "600",
+          "50"
+         ],
+         [
+          "240",
+          "20"
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 6 × 70 = 420. Write both totals.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "14 children",
+          "n": [
+           14,
+           65,
+           "65",
+           "o"
+          ],
+          "under": [
+           [
+            0,
+            13,
+            "910"
+           ]
+          ]
+         },
+         {
+          "lab": "6 children",
+          "n": [
+           6,
+           70,
+           "",
+           "g"
+          ],
+          "under": [
+           [
+            0,
+            5,
+            "420"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So put the two totals in one bar. Add to find the money altogether.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "parts": [
+           [
+            910,
+            "910",
+            "o"
+           ],
+           [
+            420,
+            "420",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "fp": "12yqcyf"
+    },
+    "fill": [
+     "1,330"
+    ]
+   },
+   "g3": {
+    "say": "Find each group's total first, then add the 2 totals.",
+    "ask": "How much do they raise altogether?",
+    "right": "14 × 65 = 910. 6 × 70 = 420. 910 + 420 = QR 1,330.",
+    "mistake": "Writes QR 910: forgets to add the QR 420 from the 6 children."
+   },
+   "materials": "60 notes (14 piles of QR 65, 6 piles of QR 70)"
+  }
+ ]
+}

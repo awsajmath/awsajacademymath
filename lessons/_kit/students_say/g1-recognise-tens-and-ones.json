@@ -26,6 +26,9 @@
   "56a037ce1a": "42 is [4] tens and [2] ones. / I draw *1 rod* for each ten. | I draw [4] rods / and [2] cubes.",
   "9999ffde60": "Each bundle / is worth *10*. / Count the value. | 2 tens and 5 ones / is [25], [not 70]. / I circle [No].",
   "10deb29200": "68 is 6 tens and 8 ones. / 4 boxes is *4 tens*. | Yousef needs [2] tens / and [8] ones. / That is [28].",
-  "7b6928969c": "A rod is *1 ten*. / Count the *value*, / not the pieces. | [8] tens and [6] ones / is [86], not 14."
+  "7b6928969c": "A rod is *1 ten*. / Count the *value*, / not the pieces. | [8] tens and [6] ones / is [86], not 14.",
+  "748a476616": "A bundle is *1 ten*. / Count tens, then ones. | [5] tens and [4] ones / is [54].",
+  "c84f025d72": "A bundle is 10 straws. / A bundle is *1 ten*. | [4] tens and [3] ones / is [43].",
+  "411a818b33": "A rod is *1 ten*. / A cube is 1 one. | [6] tens and [5] ones / is [65]."
  }
 }

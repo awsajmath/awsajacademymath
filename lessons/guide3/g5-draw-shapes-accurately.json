@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "The angles in a triangle add to 180°.",
-   "ask": "Is Khawla right?",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
-    "mistake": "Agreeing that 100° and 90° can fit."
+    "right": "False. 110 + 85 = 195. The angles in a triangle sum to 180°.",
+    "mistake": "Agreeing that 110° and 85° can fit."
    }
   },
   {

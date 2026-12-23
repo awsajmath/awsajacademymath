@@ -1,0 +1,1722 @@
+{
+ "id": "G4_Thousandths_as_fractions",
+ "module": "g4_thousandths_as_fractions",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Partition 367/1000 another way. Complete.\", work=big(f\"367/1000 = 3/10 + 5/100 + {FD(1000)}\"), a=\"17/1000\",\n             notes=\"SAY: “Exchange 1 hundredth for 10 thousandths.” 6 hundredths become 5 hundredths; 7 thousandths become 17 thousandths. Check: 300 + 50 + 17 = 367.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.367&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we partition 367 thousandths another way.</p><h4>Teaching point</h4><p>Exchange 1 hundredth for 10 thousandths: 5 hundredths and 17 thousandths.</p><h4>How to do it</h4><ol><li>Standard: 3 tenths + 6 hundredths + 7 thousandths.</li><li>Exchange 1 hundredth: 10 thousandths.</li><li>5 hundredths and 17 thousandths.</li></ol><h4>ELL access</h4><p>Students say: “I *exchange* 1 hundredth / for 10 thousandths. | 3 tenths + 5 hundredths / + [17] thousandths.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3 tenths + 6 hundredths + 7 thousandths is written. Student exchanges 1 hundredth.</p><h4>Watch for</h4><p>Writing 7. Response: “Add the 10 from the exchange.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.367&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 367 thousandths with place value counters: 3 tenths, 6 hundredths, 7 thousandths.</li><li>Check: 1 tenth = 100 thousandths, 1 hundredth = 10 thousandths.</li><li>Exchange 1 hundredth for 10 thousandths: 3 tenths, 5 hundredths, 17 thousandths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.367&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Visual</h5><ol><li>Chart before and after the exchange. Check: 300 + 50 + 17 = 367.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.367&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Teacher words</h5><p>“We exchange 1 hundredth for 10 thousandths. The total stays the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.367&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;thousandgrid&quot;, &quot;shaded&quot;: 367}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: &quot;0.36&quot;, &quot;to&quot;: &quot;0.37&quot;, &quot;step&quot;: 0.001, &quot;decimals&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.367&quot;]}]\" data-meta=\"{&quot;thousandgrid&quot;: {&quot;name&quot;: &quot;Thousandths grid (decimal 1,000)&quot;, &quot;why&quot;: &quot;A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the missing thousandths.",
+    "steps": [
+     "367 thousandths is 300 + 60 + 7.",
+     "Now use 5 hundredths. That is 50 thousandths, not 60.",
+     "60 − 50 = 10. Put the 10 thousandths with the 7.",
+     "So 7 + 10 = 17. 367/1000 = 3/10 + 5/100 + 17/1000."
+    ],
+    "why": "The bar stays the same length, so the amount stays the same.",
+    "say": [
+     "1 hundredth is 10 thousandths.",
+     "7 and 10 make 17."
+    ],
+    "answer": "367/1000 = 3/10 + 5/100 + 17/1000.",
+    "pic": {
+     "fp": "1rqby4x",
+     "make": [
+      [
+       "Build 367/1000 with counters: 3 tenths, 6 hundredths and 7 thousandths.",
+       {
+        "k": "pv",
+        "cols": "t h th",
+        "cnt": [
+         {
+          "t": 3,
+          "h": 6,
+          "th": 7
+         }
+        ]
+       }
+      ],
+      [
+       "The card has only 5 hundredths. Take 1 hundredth away to exchange it.",
+       {
+        "k": "pv",
+        "cols": "t h th",
+        "cnt": [
+         {
+          "t": 3,
+          "h": 6,
+          "th": 7
+         }
+        ],
+        "gone": {
+         "h": 1
+        }
+       }
+      ],
+      [
+       "Put 10 new thousandths in its place. The amount is the same. Count the thousandths.",
+       {
+        "k": "pv",
+        "cols": "t h th",
+        "cnt": [
+         {
+          "t": 3,
+          "h": 5,
+          "th": 17
+         }
+        ],
+        "add": {
+         "th": 10
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write each part in thousandths. 3/10 = 300/1000. 6/100 = 60/1000. Then 7/1000.",
+       {
+        "k": "tab",
+        "head": [
+         "tenths",
+         "hundredths",
+         "thousandths"
+        ],
+        "rows": [
+         [
+          "3/10",
+          "6/100",
+          "7/1000"
+         ],
+         [
+          "300/1000",
+          "60/1000",
+          "7/1000"
+         ]
+        ],
+        "hr": [
+         1
+        ]
+       }
+      ],
+      [
+       "Draw 367 thousandths. The parts are 300, 60 and 7.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "367 thousandths",
+          "parts": [
+           [
+            300,
+            "300",
+            "o"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            7,
+            "",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Now use only 5 hundredths: 50 thousandths. The bar must stay the same length.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "367 thousandths",
+          "parts": [
+           [
+            300,
+            "300",
+            "o"
+           ],
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            7,
+            "",
+            "p"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            300,
+            "300",
+            "o"
+           ],
+           [
+            50,
+            "50",
+            "g"
+           ],
+           [
+            17,
+            "?",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So find the missing part of the new bar. Write how many thousandths.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "367 thousandths",
+           "parts": [
+            [
+             300,
+             "300",
+             "o"
+            ],
+            [
+             50,
+             "50",
+             "g"
+            ],
+            [
+             17,
+             "?",
+             "p"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "367/1000 = 3/10 + 5/100 + ?/1000"
+         ]
+        }
+       ]
+      ]
+     ],
+     "w": [
+      1,
+      2,
+      2,
+      3
+     ]
+    },
+    "fill": [
+     "17",
+     "17"
+    ]
+   },
+   "g3": {
+    "say": "1 hundredth was exchanged for 10 thousandths.",
+    "ask": "What is the missing part?",
+    "right": "17/1000",
+    "mistake": "Writes 7: forgets the 10 from the exchange."
+   },
+   "materials": "26 place value counters"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Ali says, “16/1000 is greater than 2/100, because 16 is greater than 2.” Do you agree?\",\n             work=choices([\"Agree\", \"Disagree\"]) + big(f\"2/100 = {FD(1000)}\"), a=\"Disagree. 2/100 = 20/1000, and 20/1000 > 16/1000.\",\n             notes=\"ASK: “How many thousandths make 2 hundredths?” (20.) “So 2/100 = 20/1000. Compare 20 thousandths and 16 thousandths.” Ali compared numerators with different denominators.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.02&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Ali.</p><h4>Teaching point</h4><p>2 hundredths = 20 thousandths, so 2 hundredths are greater than 16 thousandths.</p><h4>How to do it</h4><ol><li>2 hundredths = 20 thousandths.</li><li>Compare 20 thousandths and 16 thousandths.</li><li>Disagree.</li></ol><h4>ELL access</h4><p>Students say: “2 hundredths = / *20 thousandths*. | 20 thousandths &gt; 16 thousandths. / I [disagree] with Ali.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 2 hundredths = 20 thousandths. Then compare 20 and 16 thousandths.</p><h4>Watch for</h4><p>Agreeing. Response: “Are 2 boxes bigger than 16 thin parts?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.02&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.016&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 2 hundredths counters.</li><li>Exchange each one for 10 thousandths counters.</li><li>Put 16 thousandths counters beside them. 20 is more than 16.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.02&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}]\"></div><h5>Visual</h5><ol><li>Thousandths grid: shade 2 boxes (20 thin parts) and 16 thin parts. Compare.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 2}]\"></div><h5>Teacher words</h5><p>“2 hundredths is 20 thousandths, so it is more than 16 thousandths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.02&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;, &quot;th&quot;]}, {&quot;k&quot;: &quot;thousandgrid&quot;, &quot;shaded&quot;: 16}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: &quot;0.02&quot;, &quot;step&quot;: 0.001, &quot;decimals&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.016&quot;]}]\" data-meta=\"{&quot;thousandgrid&quot;: {&quot;name&quot;: &quot;Thousandths grid (decimal 1,000)&quot;, &quot;why&quot;: &quot;A whole split into 1,000: tenths columns, hundredths squares, thousandths slivers, to read and compare decimals.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: do we agree with Ali?",
+    "steps": [
+     "The parts are different sizes. Change 2/100 to thousandths.",
+     "Cut each hundredth into 10 equal parts. Each part is 1 thousandth.",
+     "2 hundredths make 20 thousandths. Then compare the top numbers.",
+     "So 2/100 = 20/1000. 20 is more than 16. Circle Disagree."
+    ],
+    "why": "Compare the top numbers only when the parts are the same size.",
+    "say": [
+     "2 hundredths is 20 thousandths.",
+     "20 is more than 16."
+    ],
+    "answer": "Disagree. 20/1000 > 16/1000.",
+    "pic": {
+     "fp": "1xzintx",
+     "make": [
+      [
+       "Take 2 hundredths counters. Take 16 thousandths counters for Ali's number.",
+       {
+        "k": "pv",
+        "cols": "t h th",
+        "cnt": [
+         {
+          "h": 2
+         },
+         {
+          "th": 16
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange each hundredths counter for 10 thousandths counters.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 10
+       }
+      ],
+      [
+       "Now all the counters are thousandths. How many are in the 2 groups of 10? Is it more than 16?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Ali compares 16 and 2. But look at the size of the parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "2/100",
+          "parts": [
+           [
+            10,
+            "1 hundredth",
+            "o"
+           ],
+           [
+            10,
+            "1 hundredth",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "16/1000",
+          "parts": [
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cut each hundredth into 10 equal parts. Now all the parts are thousandths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "2/100",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "16/1000",
+          "parts": [
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Count the thin parts in each bar. Which bar is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "2/100",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            19,
+            "?"
+           ]
+          ]
+         },
+         {
+          "lab": "16/1000",
+          "parts": [
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So do you agree with Ali? Circle a word. Then complete the fraction.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "2/100",
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ]
+           ]
+          },
+          {
+           "lab": "16/1000",
+           "parts": [
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ],
+            [
+             1,
+             "",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2/100 = ?/1000"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2/100",
+         "parts": [
+          [
+           10,
+           "1 hundredth",
+           "o"
+          ],
+          [
+           10,
+           "1 hundredth",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "16/1000",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2/100",
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "16/1000",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2/100",
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           19,
+           "20"
+          ]
+         ]
+        },
+        {
+         "lab": "16/1000",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2/100",
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           19,
+           "20"
+          ]
+         ]
+        },
+        {
+         "lab": "16/1000",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "ask": "Ali says, “16/1000 is greater than 2/100, because 16 is greater than 2.” Do you agree? {Agree|*Disagree} // 2/100 = [20/1000]"
+   },
+   "g3": {
+    "say": "Change 2/100 into thousandths.",
+    "ask": "Do you agree with Ali?",
+    "right": "Disagree. 2/100 = 20/1000, and 20/1000 > 16/1000.",
+    "mistake": "Agrees with Ali: compares only the top numbers."
+   },
+   "materials": "38 place value counters"
+  }
+ ]
+}

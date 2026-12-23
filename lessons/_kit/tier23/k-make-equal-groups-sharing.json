@@ -5,11 +5,11 @@
   "9fcd82d0e8": "Choice of 2: show only the square and a triangle. Ask, which has 4 equal sides?",
   "272358c28c": "Smaller: 5 or 8 first. Then 15 or 18. Ask, which comes later?",
   "4ad7a216b6": "Pattern first: after 19 comes 20, after 29 comes 30. Then after 69.",
-  "21a17c0c8c": "Smaller: count 4 candies first, then all 8.",
+  "1cc082142d": "Smaller: count 4 candies first, then all 8.",
   "83b377beee": "Choice of 2: show 3 and 3, and 3 and 2. Ask, which plates are the same?",
   "64e3c5e8ae": "Smaller: double 2 on fingers first. Then double 4.",
   "0f7010253a": "Act it out: student deals 6 counters onto 2 plates, 1 to each at a time. Count 1 plate: 3.",
-  "6f916f931b": "Smaller: share 4 candies between 2 plates first: 2 each. Then 8.",
+  "06ef2f5ccc": "Smaller: share 4 candies between 2 plates first: 2 each. Then 8.",
   "d8100f9cfd": "Smaller: share 3 counters into 3 groups first: 1 each. Then 6.",
   "1c20fa0a2a": "Choice of 2: show 3, 3, 3 and 3, 2, 3. Ask, which is shared equally?",
   "c00c8e75a3": "Act it out: 5 students share 5 counters first: 1 each. Then 10.",
@@ -24,6 +24,7 @@
   "c0bae2f159": "Smaller: share 10 balls into 5 boxes first: 2 each. Then 20.",
   "6ae4121d51": "Prerequisite first: share 4 counters into 2 groups: 2 and 2. Ask, is 3 and 1 equal? Then 10.",
   "a7f5f84c8a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "5729d7f091": "Smaller: 5 or 8 first. Then 15 or 18. Ask, which comes later?"
+  "5729d7f091": "Smaller: 5 or 8 first. Then 15 or 18. Ask, which comes later?",
+  "262f33d154": "Smaller: share 6 apples between 2 plates first: 3 each. Then 14."
  }
 }

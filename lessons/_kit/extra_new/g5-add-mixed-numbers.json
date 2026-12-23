@@ -1,0 +1,38 @@
+{
+ "id": "G5_Add_mixed_numbers",
+ "module": "g5_add_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "padd(M(1, 4, 5), M(3, 1, 2))",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 3, &quot;den&quot;: 10, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 53, &quot;bars&quot;: 6}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5], &quot;to&quot;: 1}]\"></div><h4>Introduce</h4><p>We find <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> + <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span>.</p><h4>Teaching point</h4><p>Wholes: 1 + 3 = 4. 10 is a multiple of 5 and 2: <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> = <span class=\"sfrac\"><span class=\"fn\">8</span><span class=\"fd\">10</span></span>, <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">10</span></span>. Parts: <span class=\"sfrac\"><span class=\"fn\">8</span><span class=\"fd\">10</span></span> + <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">10</span></span> = <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span>. <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> is more than 1 whole: <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>, so carry 1 whole. Answer <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>.</p><h4>How to do it</h4><ol><li>Wholes: 1 + 3 = 4.</li><li>Change: <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> = <span class=\"sfrac\"><span class=\"fn\">8</span><span class=\"fd\">10</span></span>, <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> = <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">10</span></span>.</li><li>Parts: 8 + 5 = 13. Keep 10.</li><li><span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>. Write <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “I add the *wholes*: / 1 + 3 = 4. / Parts: 8 + 5 = 13 tenths. | 13 tenths = [1 and 3 tenths]. / The total is [5 and 3 tenths].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 13 tenths is written. Student says 1 and 3 tenths, then adds 4.</p><h4>Watch for</h4><p>Leaving <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span>. Response: “<span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> is more than 1 whole. Make 1 more whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 3, &quot;den&quot;: 10, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5, 10], &quot;to&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> and <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> with whole strips and fraction strips.</li><li>Put the whole strips together: 4.</li><li>Lay 10-part strips under the parts: 8 + 5 = 13 parts. <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> is more than 1: ring 10 parts as 1 whole.</li><li>Read the total: <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 2, 5, 10]}]\"></div><h5>Visual</h5><ol><li>Draw 4 whole bars, then the 2 part bars cut into 10.</li><li>Shade 8 and 5 parts.</li><li>Wholes, parts, total: 3 lines.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 53, &quot;bars&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Wholes with wholes, parts with parts. The parts must be the same size.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 3, &quot;den&quot;: 10, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5], &quot;to&quot;: 1}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 2, 5]}]\"></div>",
+   "steps": {
+    "goal": "We find: 1 4/5 + 3 1/2.",
+    "steps": [
+     "Make the denominators the same: 10.",
+     "4/5 = 8/10 and 1/2 = 5/10.",
+     "Put the wholes together. 1 and 3 make 4 wholes.",
+     "Parts: 8/10 + 5/10 = 13/10.",
+     "13/10 is 1 whole and 3/10. 4 + 1 = 5 wholes.",
+     "So 1 4/5 + 3 1/2 = 5 3/10. It is the same as 53/10."
+    ],
+    "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+    "say": [
+     "Same denominators first.",
+     "Wholes: 4. Parts: 13/10.",
+     "13/10 is 1 3/10.",
+     "The total is 5 3/10."
+    ],
+    "answer": "1 4/5 + 3 1/2 = 5 3/10."
+   },
+   "g3": {
+    "say": "Change both parts to tenths.",
+    "ask": "What is 1 4/5 + 3 1/2?",
+    "right": "5 3/10",
+    "mistake": "Writing 4 13/10 and stopping."
+   },
+   "materials": "4 whole strips, 2 sets of fraction strips"
+  }
+ ]
+}

@@ -448,5 +448,23 @@
   ],
   "answer": "26 × 5 = 130.",
   "keep": [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "26 × 10", "under": [[0, 4, "26 × 5 = ?"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"]], "top": "26 × 10 = 260"}]}, {"k": "gk", "p": [["eq", "26 × 10 = 260", 36]]}], [{"k": "bar", "rows": [{"lab": "260", "parts": [[200, "200", "b"], [60, "60", "g"]]}, {"lab": "halve", "parts": [[100, "100", "b"], [100, "100", "w"], [30, "30", "g"], [30, "30", "w"]]}]}, {"k": "gk", "p": [["eq", "100 + 30 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "b"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"], [26, "26", "w"]], "top": "260", "under": [[0, 4, "130"]]}]}, {"k": "gk", "p": [["eq", "Half of 260 = {b:130}", 36], ["eq", "26 × 5 = {b:130}", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 22 × 5. We halve one number and double the other.",
+  "steps": [
+   "Halve 22: 11.",
+   "Double 5: 10.",
+   "11 × 10 = 110.",
+   "So 22 × 5 = 110."
+  ],
+  "why": "22 × 5 and 11 × 10 are the same array, cut and turned.",
+  "say": [
+   "Halve 22: 11.",
+   "Double 5: 10.",
+   "22 × 5 = 110."
+  ],
+  "answer": "22 × 5 = 11 × 10 = 110.",
+  "ask": "Halve one number. Double the other. Work out 22 × 5. // So 22 × 5 = [110]",
+  "pic": {"fp": "1lyggb5", "first": true, "make": [["Take a paper array with 5 rows of 22 squares.", {"k": "arr", "r": 5, "c": 22, "as": "sq"}], ["Cut it into 2 equal halves. How many columns are in each half?", {"k": "arr", "r": 5, "c": 22, "as": "sq", "cuts": [11]}], ["Put one half under the other. Count the columns and the rows.", {"k": "arr", "r": 10, "c": 11, "as": "sq", "rcuts": [5]}]], "see": [["Look at the card. We halve 22 and double 5.", {"k": "own"}], ["Draw 22 × 5. Cut the 22 in half.", [{"k": "own", "h": 150}, {"k": "arr", "r": 5, "c": 22, "as": "sq", "cuts": [11]}]], ["Put the halves one under the other. The 22 is halved. The 5 rows are doubled.", [{"k": "own", "h": 130}, {"k": "arr", "r": 10, "c": 11, "as": "sq", "rcuts": [5]}]], ["So write the 2 new numbers and multiply them.", {"k": "own"}]], "write": [[{"k": "own", "marks": [["t", 75, 181, "11", "b", 40]], "crop": [0, 10, 340, 204], "h": 150}, {"k": "arr", "r": 5, "c": 22, "as": "sq", "cuts": [11], "top": "22"}], [{"k": "own", "marks": [["t", 75, 181, "11", "b", 40], ["t", 245, 181, "10", "b", 40]], "crop": [0, 10, 340, 204], "h": 130}, {"k": "arr", "r": 10, "c": 11, "as": "sq", "rcuts": [5]}], [{"k": "own", "marks": [["t", 75, 181, "11", "b", 40], ["t", 245, 181, "10", "b", 40]], "crop": [0, 10, 340, 204], "h": 200}, {"k": "eq", "rows": ["11 × 10 = ?"]}], [{"k": "own", "marks": [["t", 75, 181, "11", "b", 40], ["t", 245, 181, "10", "b", 40]], "crop": [0, 10, 340, 204], "h": 200}, {"k": "eq", "rows": ["22 × 5 = 110"]}]]}
  }
 }

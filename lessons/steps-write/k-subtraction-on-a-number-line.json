@@ -515,5 +515,24 @@
    ]
   },
   "fill": ["5", "5"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many shells Noor has left.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 10 and 7.",
+   "Draw a Take away bar. The whole is 10. 7 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 7.",
+   "So 10 − 7 = 3. Noor has 3 shells left."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 7 + 3 = 10.",
+  "say": [
+   "A part is missing.",
+   "10 − 7 = 3.",
+   "Noor has 3 shells left."
+  ],
+  "answer": "10 − 7 = 3. Noor has 3 shells left.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "3", "g"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = 3"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many shells Noor has left.", "k", 26]}, {"k": "story", "nums": ["10", "7"], "q": "Find how many shells Noor has left."}, {"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "r"], [3, "?", "o", "d"]], "top": "10"}]}, {"k": "eq", "rows": ["10 − 7 = ?"]}]]
  }
 }

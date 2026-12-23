@@ -6,7 +6,7 @@
   "457073649f": "Say it first: chant Sunday, Monday together, twice. Then ask, what comes next?",
   "cdef0de012": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
   "25cbfec33e": "Say it first: chant the 7 days together. Hold up a finger for each one.",
-  "a0e1ffd123": "Choice of 2: Thursday or Saturday? Chant the days to Friday first.",
+  "2e2e533bd9": "Choice of 2: Thursday or Saturday? Chant the days to Friday first.",
   "446c58ddeb": "Smaller: 1, 2, and the next first. Then 10, 11, and the next.",
   "35b6d7d708": "Act it out: 12 students hold the month cards in order. Each says their month.",
   "abd2311e13": "Smaller: count the first 6 month cards. Then count on to 12.",
@@ -24,6 +24,8 @@
   "e495572ab2": "Point: student traces to the last number on the calendar and reads it.",
   "cbd99779cb": "Smaller: one month between April and June first: May. Then April to August.",
   "e7262779df": "Point: student puts a finger on 3 and slides up to the top. Read the day.",
-  "bb47cc3d2a": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "bb47cc3d2a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3459fc716e": "Prerequisite first: count the 12 month cards together. Then ask, true or false, 11 months?",
+  "a8adfe5078": "Point: student puts a finger on 19 and slides up to the top. Read the day."
  }
 }

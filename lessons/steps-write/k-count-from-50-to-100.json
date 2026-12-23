@@ -505,5 +505,39 @@
     ["So circle the number with 6 tens.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers when we count back from 65.",
+  "steps": [
+   "Read the track: 65, 64, 63.",
+   "Each box is 1 less. Jump −1.",
+   "Count back: 62, 61, 60.",
+   "So the boxes are 62, 61, 60."
+  ],
+  "why": "Each box is 1 less: 63, then 62, 61, 60.",
+  "say": [
+   "Backwards is 1 less each time.",
+   "65, 64, 63, 62, 61, 60."
+  ],
+  "answer": "The missing numbers are 62, 61 and 60."
+ },
+ "youdo-9": {
+  "goal": "We find: what number is missing?",
+  "steps": [
+   "Count on: 77, 78, 79.",
+   "Khalid says 81 after 79.",
+   "But 1 more than 79 is not 81. It is a new ten.",
+   "So 79 + 1 = 80. The missing number is 80."
+  ],
+  "why": "80 comes after 79 and before 81.",
+  "say": [
+   "79, then a new ten: 80.",
+   "77, 78, 79, 80, 81, 82."
+  ],
+  "answer": "The missing number is 80.",
+  "pic": {"fp": "1e9kj7n", "make": [["Build 79: 7 rods and 9 cubes.", {"k": "gk", "p": [["b10", 0, 7, 9, {"lab": "79"}]]}], ["Add 1 cube. How many cubes now?", {"k": "gk", "p": [["b10", 0, 7, 9, {"a": [0, 0, 1], "lab": "79 and 1 more"}]]}], ["Now there are 10 cubes. 9 and 1 make 10.", {"k": "gk", "p": [["b10", 0, 7, 9, {"a": [0, 0, 1], "lab": "7 rods and 10 cubes"}]]}], ["Exchange 10 cubes for 1 rod. Say the number.", {"k": "gk", "p": [["b10", 0, 7, 0, {"a": [0, 1, 0], "lab": "?"}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each number.", {"k": "own", "crop": [-4, -54, 388, 128]}], ["Jump 1 more each time: 77, 78, 79.", {"k": "own", "crop": [-4, -54, 388, 128], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32.4, "+1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32.4, "+1", "b", 22]]}], ["Jump 1 more from 79. Khalid did not say this number.", {"k": "own", "crop": [-4, -54, 388, 128], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32.4, "+1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32.4, "+1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32.4, "+1", "b", 22], ["t", 221.0, 32.0, "?", "b", 32]]}], ["Jump 1 more again. Now we land on 81.", {"k": "own", "crop": [-4, -54, 388, 128], "marks": [["path", "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12", "b"], ["t", 66.0, -32.4, "+1", "b", 22], ["path", "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12", "b"], ["t", 128.0, -32.4, "+1", "b", 22], ["path", "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12", "b"], ["t", 190.0, -32.4, "+1", "b", 22], ["path", "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12", "b"], ["t", 252.0, -32.4, "+1", "b", 22], ["t", 221.0, 32.0, "?", "b", 32]]}], ["So write the number Khalid missed.", {"k": "own", "crop": [-4, -54, 388, 128], "marks": [["t", 221.0, 32.0, "?", "b", 32]]}]]},
+  "fill": [
+   "80"
+  ]
  }
 }

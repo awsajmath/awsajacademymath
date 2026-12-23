@@ -190,7 +190,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 def _addcard(a, b, ans, cols, ex):
     return _S([f"Build {a:,} and {b:,} with counters on a place value chart, one row each.", "Push the two rows together, one column at a time from the ones.",
                f"{ex}", f"Read the counters in each column: {ans}."],
-              [f"Write {a:,} over {b:,}, ones under ones.", "Draw a ring round each column as you add it.", f"Write the exchanged 1 small, under the next column."],
+              [f"Write {a:,} over {b:,}, ones under ones.", "Draw a ring around each column as you add it.", f"Write the exchanged 1 small, under the next column."],
               "“Same column, same value. 10 in a column is 1 in the next column.”", [COL("+", a, b), PV(a, cols)])
 
 

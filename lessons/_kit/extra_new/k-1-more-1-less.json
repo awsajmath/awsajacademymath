@@ -1,0 +1,34 @@
+{
+ "id": "K_1_more_1_less",
+ "module": "k_1_more_1_less",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"What is 1 less than 30?\", svg=tfn(30, cell=28, per=2, take=1), work=fr(LESS), a=\"1 less than 30 is 29.\",\n             notes=\"ASK: 'Is it 39? No! 1 less is smaller.' Count back: 30, 29. SAY: 'Take 1 from a full frame. 2 full tens and 9: 29.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 25, &quot;to&quot;: 32, &quot;marker&quot;: 30}]\"></div><h4>Introduce</h4><p>In this problem we find 1 less than 30.</p><h4>Teaching point</h4><p>1 less than a ten: 30, 29.</p><h4>How to do it</h4><ol><li>Start at 30.</li><li>Jump back 1 to 29.</li><li>1 less than 30 is 29.</li></ol><h4>Teacher words</h4><p>“Is 1 less than 30 bigger or smaller?”</p><h4>Students say</h4><p>“1 less goes back past a ten. 1 less than 30 is 29.”</p><h4>ELL access</h4><p>Students say: “1 less goes / *back past a ten*. | 1 less than 30 / is [29].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 less than 10 is 9. Then 1 less than 30.</p><h4>Watch for</h4><p>Saying 39. Response: “Is 39 smaller than 30? Count back: 30, 29.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 less within 20. Make 17 on ten frames, take 1 counter, count back: 17, 16.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 27, &quot;to&quot;: 33, &quot;marker&quot;: 30}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 30: counters on 3 ten frames.</li><li>Take 1 counter away.</li><li>Count back 1 from 30.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Point to the 3 full ten frames: 30.</li><li>Point to the counter with the blue cross.</li><li>Count the rest.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}]\"></div><h5>Teacher words</h5><p>“1 less is the number before. We take away one ONE, so we count back one: 30, 29.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 26, &quot;to&quot;: 30, &quot;hide&quot;: [29], &quot;marker&quot;: 30}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 30}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [28, 29, 30], &quot;answer&quot;: 29, &quot;correct_when&quot;: &quot;Shows the 29 card: 1 less than 30 is 29.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 30, &quot;frames&quot;: 3}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 1 less than 30.",
+    "steps": [
+     "Start at 30.",
+     "Jump back 1.",
+     "We go back past a ten.",
+     "So 1 less than 30 is 29."
+    ],
+    "why": "29 comes just before 30.",
+    "say": [
+     "1 less goes back past a ten.",
+     "1 less than 30 is 29."
+    ],
+    "answer": "1 less than 30 is 29."
+   },
+   "g3": {
+    "say": "Let's find 1 less than 30.",
+    "ask": "What is 1 less than 30?",
+    "right": "1 less than 30 is 29.",
+    "mistake": "Says 39: keeps 3 tens and only changes the ones."
+   },
+   "materials": "30 counters, 3 ten frames"
+  }
+ ]
+}

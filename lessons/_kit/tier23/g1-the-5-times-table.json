@@ -25,6 +25,8 @@
   "cd5eb118e9": "Give the first step: 4 × 5 = 20 and 2 × 5 = 10 are written. Student adds, then finds 6 × 5.",
   "bf81e58bb6": "Give the fact: 6 × 5 = 30 is written. Student adds 1 more 5 for 7 × 5.",
   "cb53f963a2": "Smaller: 2 coins first, 5, 10. Then 5 coins.",
-  "ee0ea49bba": "Smaller: 2 jumps first, 5, 10. Then 4 jumps."
+  "ee0ea49bba": "Smaller: 2 jumps first, 5, 10. Then 4 jumps.",
+  "67f67c0dc7": "Smaller: compare 2 × 5 and 3 × 5 first. Ask, which has more groups?",
+  "7d11397990": "Fewer: do 45 = 5 × ? only. Count 5s to 45 on fingers."
  }
 }

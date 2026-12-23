@@ -1,0 +1,824 @@
+{
+ "id": "G3_Equivalent_fractions_on_a_number_line",
+ "module": "g3_equivalent_fractions_on_a_number_line",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Noor says, “3/4 is equivalent to 5/6 because they line up.” Is Noor right?\", svg=col(nl(4, 0, 1, w=480, fs=26, label_all=True), nl(6, 0, 1, w=360, fs=26, label_all=True), gap=0),\n             work=choices([\"Yes\", \"No\"]) + f'<p class=\"frame\">The lines are not the {BOX} length.</p>', a=\"No. The lines are different lengths, so 0 and 1 are not lined up. 3/4 is not equal to 5/6.\",\n             notes=\"ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (No.) SAY: 'Line up 0 and 1 first. Only then do marks at the same point show equivalent fractions.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;to&quot;: 1, &quot;marks&quot;: [&quot;3/4&quot;, &quot;5/6&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check what Noor says.</p><h4>Teaching point</h4><p>We can only compare points when 0 and 1 line up: the whole must be the same size.</p><h4>How to do it</h4><ol><li>Are the lines the same length? No.</li><li>0 and 1 are not lined up.</li><li>Circle No.</li><li>3 fourths and 5 sixths are not equal.</li></ol><h4>Teacher words</h4><p>“Are the lines the same length?”</p><h4>Students say</h4><p>“0 and 1 must line up. The lines are different lengths. 3 fourths is not equal to 5 sixths. Noor is not right.”</p><h4>ELL access</h4><p>Students say: “0 and 1 must *line up*. / The lines are / different lengths. | 3 fourths is [not equal] / to 5 sixths. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Point: put a finger on 1 on each line. Ask, do they line up?</p><h4>Watch for</h4><p>Agreeing because the marks look lined up. Response: “Check 0 and 1 first. Do they line up?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;to&quot;: 1, &quot;marks&quot;: [&quot;3/4&quot;, &quot;5/6&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold one paper strip into fourths.</li><li>Fold a strip just as long into sixths.</li><li>Line up the 0 ends.</li><li>Compare 3 fourths with 5 sixths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [4, 6]}]\"></div><h5>Visual</h5><ol><li>Draw 2 equal lines from 0 to 1.</li><li>Mark 3 fourths on one line.</li><li>Mark 5 sixths on the other line.</li><li>Compare the two marks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;to&quot;: 1, &quot;marks&quot;: [&quot;3/4&quot;, &quot;5/6&quot;]}]\"></div><h5>Teacher words</h5><p>“The lines must be the same length, from 0 to 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;to&quot;: 1, &quot;marks&quot;: [&quot;3/4&quot;, &quot;5/6&quot;]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 4, 6]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0, &quot;labelParts&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right that 3/4 is equivalent to 5/6?",
+    "steps": [
+     "Look at the 2 lines. One line is longer.",
+     "0 and 1 do not line up. We cannot compare the points.",
+     "On lines of the same length, 3/4 and 5/6 are at different points.",
+     "So no, Noor is not right. The lines are not the same length."
+    ],
+    "why": "We can compare fractions only when the wholes are the same size.",
+    "say": [
+     "The lines are not the same length.",
+     "0 and 1 do not line up.",
+     "The 2 fractions are not equal."
+    ],
+    "answer": "No. The lines are not the same length, and 3/4 is not equal to 5/6.",
+    "pic": {
+     "fp": "1qgilvs",
+     "first": true,
+     "make": [
+      [
+       "Look at 2 paper strips like Noor's. One is long and one is short. Is it fair to compare?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "fourths",
+          "n": [
+           4,
+           120,
+           "",
+           "w"
+          ]
+         },
+         {
+          "lab": "sixths",
+          "n": [
+           6,
+           60,
+           "",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 2 strips of the same length. Fold one into fourths. Fold one into sixths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "fourths",
+          "n": [
+           4,
+           120,
+           "",
+           "w"
+          ]
+         },
+         {
+          "lab": "sixths",
+          "n": [
+           6,
+           80,
+           "",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Color 3/4 and 5/6. Do the colored parts end at the same place?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3/4",
+          "parts": [
+           [
+            120,
+            "",
+            "o"
+           ],
+           [
+            120,
+            "",
+            "o"
+           ],
+           [
+            120,
+            "",
+            "o"
+           ],
+           [
+            120,
+            "",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "5/6",
+          "parts": [
+           [
+            80,
+            "",
+            "g"
+           ],
+           [
+            80,
+            "",
+            "g"
+           ],
+           [
+            80,
+            "",
+            "g"
+           ],
+           [
+            80,
+            "",
+            "g"
+           ],
+           [
+            80,
+            "",
+            "g"
+           ],
+           [
+            80,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 3/4 and 5/6. Noor sees them one under the other.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          370,
+          43,
+          40,
+          64
+         ],
+         [
+          "ring",
+          370,
+          155,
+          40,
+          64
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 0 and 1 on each line. Do the 0s line up? Do the 1s line up?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          12,
+          47,
+          36,
+          37
+         ],
+         [
+          "ring",
+          492,
+          47,
+          36,
+          37
+         ],
+         [
+          "ring",
+          72,
+          159,
+          36,
+          37
+         ],
+         [
+          "ring",
+          432,
+          159,
+          36,
+          37
+         ]
+        ]
+       }
+      ],
+      [
+       "Put both fractions on one line from 0 to 1. Now the whole is the same.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1,
+         "step": 0.08333333333333333,
+         "lab": [
+          0,
+          1
+         ],
+         "pts": [
+          [
+           0.75,
+           "3/4",
+           "o"
+          ],
+          [
+           0.8333333333333334,
+           "5/6",
+           "g"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Then finish the sentence about the length of the lines.",
+       {
+        "k": "own",
+        "h": 260
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         12,
+         47,
+         36,
+         37
+        ],
+        [
+         "ring",
+         492,
+         47,
+         36,
+         37
+        ],
+        [
+         "ring",
+         72,
+         159,
+         36,
+         37
+        ],
+        [
+         "ring",
+         432,
+         159,
+         36,
+         37
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1,
+        "step": 0.08333333333333333,
+        "lab": [
+         0,
+         1
+        ],
+        "pts": [
+         [
+          0.75,
+          "3/4",
+          "o"
+         ],
+         [
+          0.8333333333333334,
+          "5/6",
+          "g"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "h": 260
+      }
+     ]
+    },
+    "ask": "Noor says, “3/4 is equivalent to 5/6 because they line up.” Is Noor right? {Yes|*No} // The lines are not the [same] length."
+   },
+   "g3": {
+    "say": "Noor says 3/4 and 5/6 are equal because they line up.",
+    "ask": "Do 0 and 1 line up on both lines?",
+    "right": "No, the lines are different lengths, so 3/4 is not equal to 5/6.",
+    "mistake": "Says yes: trusts marks that only look lined up."
+   },
+   "materials": "2 paper strips"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Use the number lines. Which fraction is equal to 1/3? Circle it.\",\n             svg=dnl(3, 9, 0, 1, top=\"improper\", bot=\"wholes\", w=520, fs=28),\n             work=choices([\"1/9\", \"3/9\", \"2/9\", \"4/9\"]), a=\"3/9\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [3, 9], &quot;to&quot;: 1, &quot;marks&quot;: [{&quot;at&quot;: &quot;1/3&quot;, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we answer an assessment question: which fraction is equal to 1 third?</p><h4>Teaching point</h4><p>Equal fractions are at the same point. 1 third lines up with 3 ninths because each third is cut into 3 ninths.</p><h4>How to do it</h4><ol><li>Find 1 third on the top line.</li><li>Go straight down to the bottom line.</li><li>Count the ninths from 0: 1, 2, 3. It is 3 ninths.</li><li>Circle 3 ninths.</li></ol><h4>Teacher words</h4><p>“Where is 1 third? Go straight down. How many ninths from 0?”</p><h4>Students say</h4><p>“The same point is the same value. 1 third = 3 ninths.”</p><h4>ELL access</h4><p>Students say: “The same point / is the *same value*. | 1 third = [3] ninths.”</p><h4>Tier 2-3 access</h4><p>Assessment: no change to the task. Read it aloud; answer by pointing or saying.</p><h4>Watch for</h4><p>Circling 1 ninth (same numerator). Response: “Is 1 ninth at the same point as 1 third? Use the ruler.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [3, 9], &quot;to&quot;: 1, &quot;marks&quot;: [&quot;1/3&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold one paper strip into 3 equal parts.</li><li>Fold a strip the same length into 9 equal parts.</li><li>Line up the 0 ends.</li><li>Count the ninths up to the 1 third fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [3, 9]}]\"></div><h5>Visual</h5><ol><li>Point to 1 third on the top line.</li><li>Count the small jumps on the bottom line to the same point.</li><li>Circle that fraction.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [3, 9], &quot;marks&quot;: [&quot;1/3&quot;], &quot;to&quot;: 1, &quot;labels&quot;: false}]\"></div><h5>Teacher words</h5><p>“Same point on the line, same value.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [3, 9], &quot;to&quot;: 1, &quot;marks&quot;: [{&quot;at&quot;: &quot;1/3&quot;, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3, 9]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 0, &quot;labelParts&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the fraction equal to 1/3.",
+    "steps": [
+     "Find 1/3 on the top line. Go straight down.",
+     "The bottom line is in ninths. Each jump is 1/9.",
+     "Count the ninths from 0 to this point: 1, 2, 3.",
+     "So 1/3 = 3/9. Circle 3/9."
+    ],
+    "why": "Equal fractions are at the same point when the lines are the same length.",
+    "say": [
+     "Find 1 third. Go straight down.",
+     "Count 3 ninths.",
+     "1 third equals 3 ninths."
+    ],
+    "answer": "1/3 = 3/9.",
+    "pic": {
+     "fp": "xliozj",
+     "first": true,
+     "make": [
+      [
+       "Fold a paper strip into 3 equal parts. Color 1 part. This is 1/3.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "1/3",
+            "o"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold a strip of the same length into 9 equal parts. Put it under the first strip.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "1/3",
+            "o"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Color 1 ninth. Is it as long as 1/3? Color more ninths until they match.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "1/3",
+            "o"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ],
+           [
+            3,
+            "",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/9",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 lines. They are the same length. Both go from 0 to 1.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Find 1/3 on the top line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          188,
+          24,
+          42,
+          60
+         ]
+        ]
+       }
+      ],
+      [
+       "Go straight down to the bottom line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          188,
+          24,
+          42,
+          60
+         ],
+         [
+          "arrow",
+          209,
+          92,
+          209,
+          134,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count in ninths from 0. The first jump is 1/9. Go on to the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          209,
+          92,
+          209,
+          134,
+          "r"
+         ],
+         [
+          "path",
+          "M36,164 Q65,188 94,164",
+          "g"
+         ],
+         [
+          "t",
+          64,
+          196,
+          "1/9",
+          "g",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the fraction at the arrow.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "arrow",
+           209,
+           92,
+           209,
+           134,
+           "r"
+          ]
+         ],
+         "h": 230
+        },
+        {
+         "k": "cards",
+         "items": [
+          "1/9",
+          "3/9",
+          "2/9",
+          "4/9"
+         ],
+         "w": 4
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         188,
+         24,
+         42,
+         60
+        ],
+        [
+         "arrow",
+         209,
+         92,
+         209,
+         134,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         209,
+         92,
+         209,
+         134,
+         "r"
+        ],
+        [
+         "path",
+         "M36,164 Q65,188 94,164",
+         "g"
+        ],
+        [
+         "t",
+         64,
+         196,
+         "1/9",
+         "g",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         209,
+         92,
+         209,
+         134,
+         "r"
+        ],
+        [
+         "path",
+         "M36.0,164 Q65.0,188 93.6,164",
+         "g"
+        ],
+        [
+         "t",
+         64.5,
+         196,
+         "1",
+         "g",
+         22
+        ],
+        [
+         "path",
+         "M93.7,164 Q122.7,188 151.3,164",
+         "g"
+        ],
+        [
+         "t",
+         122.2,
+         196,
+         "2",
+         "g",
+         22
+        ],
+        [
+         "path",
+         "M151.4,164 Q180.4,188 209.0,164",
+         "g"
+        ],
+        [
+         "t",
+         179.9,
+         196,
+         "3",
+         "g",
+         22
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          209,
+          92,
+          209,
+          134,
+          "r"
+         ],
+         [
+          "path",
+          "M36.0,164 Q65.0,188 93.6,164",
+          "g"
+         ],
+         [
+          "t",
+          64.5,
+          196,
+          "1",
+          "g",
+          22
+         ],
+         [
+          "path",
+          "M93.7,164 Q122.7,188 151.3,164",
+          "g"
+         ],
+         [
+          "t",
+          122.2,
+          196,
+          "2",
+          "g",
+          22
+         ],
+         [
+          "path",
+          "M151.4,164 Q180.4,188 209.0,164",
+          "g"
+         ],
+         [
+          "t",
+          179.9,
+          196,
+          "3",
+          "g",
+          22
+         ]
+        ],
+        "h": 230
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "1/9",
+           [
+            "3/9",
+            "now"
+           ],
+           "2/9",
+           "4/9"
+          ],
+          {
+           "per": 4
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Use the number lines. Which fraction is equal to 1/3? Circle it. {1/9|*3/9|2/9|4/9}"
+   },
+   "g3": {
+    "say": "Find the ninths at the same point as 1 third.",
+    "ask": "Is 1 ninth at the same point as 1 third?",
+    "right": "3/9",
+    "mistake": "Circles 1/9: keeps the same numerator."
+   },
+   "materials": "2 paper strips"
+  }
+ ]
+}

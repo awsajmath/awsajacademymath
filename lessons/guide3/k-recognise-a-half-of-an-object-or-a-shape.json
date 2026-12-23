@@ -21,7 +21,7 @@
   {"n": 19, "say": "Let's find the triangle that shows a half.", "ask": "Which triangle shows a half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
   {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: A · 2: B · 3: Yes · 4: B and C · 5: A and C · 6: B", "mistake": "Circles B for 1: does not check the parts are equal."}},
   {"n": 21, "say": "Show me what you learned today.", "ask": "Which circle shows a half?", "look_for": {"right": "B", "mistake": "Circles A: does not check the parts are equal."}},
-  {"n": 22, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "No", "mistake": "Circles Yes because a part is shaded."}},
+  {"n": 22, "say": "Let's check if half of the rectangle is shaded.", "ask": "Is half of the rectangle shaded?", "look_for": {"right": "No", "mistake": "Circles Yes because a part is shaded."}},
   {"n": 23, "say": "Let's check if half of the shape is shaded.", "ask": "Is half of the shape shaded?", "look_for": {"right": "Yes.", "mistake": "Says No because the shaded parts are apart."}},
   {"n": 24, "say": "Ahmed says 2 parts is always a half.", "ask": "Is Ahmed right?", "look_for": {"right": "False. The 2 parts must be equal.", "mistake": "Circles True: forgets the parts must be equal."}},
   {"n": 25, "say": "Let's check if half of the square is shaded.", "ask": "Is half of the square shaded?", "look_for": {"right": "Yes. The 2 parts are equal.", "mistake": "Circles No because of the slant line."}}

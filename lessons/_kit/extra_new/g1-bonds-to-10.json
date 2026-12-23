@@ -1,0 +1,281 @@
+{
+ "id": "G1_Bonds_to_10",
+ "module": "g1_bonds_to_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Add or subtract. Write the answer under the line.\", svg=cols((7, \"+\", 3), (10, \"−\", 4), gap=90),\n a=\"10, 6\", notes=\"Line up the digits. 7 + 3: a bond to 10. 10 − 4: 4 and 6 make 10, so 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 7, &quot;b&quot;: 3, &quot;mode&quot;: &quot;manual&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 10, &quot;b&quot;: 4, &quot;mode&quot;: &quot;manual&quot;}]\"></div><h4>Introduce</h4><p>In this problem the sums are in columns.</p><h4>Teaching point</h4><p>A column sum is the same bond, written up and down.</p><h4>How to do it</h4><ol><li>Read the top number, then the bottom.</li><li>7 + 3 = 10: write 10 under the line.</li><li>10 − 4: 4 and 6 make 10, so 6.</li></ol><h4>ELL access</h4><p>Students say: “The same bond, / *up and down*. | 7 + 3 = [10]. / 4 and 6 make 10. / [10] − 4 = [6].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 7 + 3 only. Then 10 − 4: 4 and what make 10?</p><h4>Watch for</h4><p>Writing 73. Response: “Add them. What is 7 and 3?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 7, &quot;b&quot;: 3, &quot;mode&quot;: &quot;manual&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 10, &quot;b&quot;: 4, &quot;mode&quot;: &quot;manual&quot;}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 7 and 3 counters on a ten frame. Count them.</li><li>Put 10 counters. Take away 4. Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 10, &quot;parts&quot;: [7, 3], &quot;layout&quot;: &quot;frame&quot;}]\"></div><h5>Visual</h5><ol><li>For 7 + 3, draw 7 dots and 3 dots on a ten frame.</li><li>Count all the dots.</li><li>For 10 − 4, draw 10 dots. Cross out 4.</li><li>Count the dots that are left.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The column is the same bond, written up and down.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 10}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 7, &quot;b&quot;: 3, &quot;mode&quot;: &quot;manual&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Show the 1st missing number.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 10 and 6 (or holds up the cards): 10, 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 7 + 3 = ? and 10 − 4 = ?",
+    "steps": [
+     "7 + 3: start at 7. Jump 3 more.",
+     "10 − 4: start at 10. Jump back 4.",
+     "Write each answer under its line.",
+     "So 7 + 3 = 10 and 10 − 4 = 6."
+    ],
+    "why": "7 and 3 more is 10. 4 back from 10 is 6.",
+    "say": [
+     "Start at 7. Jump 3 more.",
+     "7 + 3 = 10.",
+     "Start at 10. Jump back 4.",
+     "10 − 4 = 6."
+    ],
+    "answer": "The answers are 10 and 6.",
+    "pic": {
+     "fp": "1m6l3y9",
+     "make": [
+      [
+       "Put 7 counters on a ten frame.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          7,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 3 counters. Is the frame full?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          7,
+          3
+         ]
+        ]
+       }
+      ],
+      [
+       "Now put out 10 counters. Take 1 away. Keep going until you take 4.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0,
+          {
+           "x": 1
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read down: 7 + 3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2 12H136V149H2Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 7. Jump 3 more. Where do you stop?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          7,
+          10,
+          "+3"
+         ]
+        ],
+        "ask": [
+         10
+        ]
+       }
+      ],
+      [
+       "Read down: 10 − 4.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M230 12H360V149H230Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 10. Jump back 4. Where do you stop?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          10,
+          6,
+          "−4"
+         ]
+        ],
+        "ask": [
+         6
+        ]
+       }
+      ],
+      [
+       "So write the 2 answers under the lines.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          96,
+          199,
+          "?",
+          "b",
+          26
+         ],
+         [
+          "t",
+          324,
+          199,
+          "?",
+          "b",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "marks": [
+         [
+          "path",
+          "M2 12H136V149H2Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          7,
+          10,
+          "+3"
+         ]
+        ],
+        "ask": [
+         10
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "marks": [
+         [
+          "path",
+          "M230 12H360V149H230Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "lab": 1,
+        "jumps": [
+         [
+          10,
+          6,
+          "−4"
+         ]
+        ],
+        "ask": [
+         6
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         96,
+         199,
+         "?",
+         "b",
+         26
+        ],
+        [
+         "t",
+         324,
+         199,
+         "?",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         96,
+         199,
+         "10",
+         "b",
+         40
+        ],
+        [
+         "t",
+         324,
+         199,
+         "6",
+         "b",
+         40
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Add or subtract. Write the answer under the line."
+   },
+   "g3": {
+    "say": "Use the bond to 10 to help.",
+    "ask": "What is the answer to each one?",
+    "right": "10, 6",
+    "mistake": "Writes 14 for 10 − 4: adds when the sign says take away."
+   },
+   "materials": "10 counters, 1 ten frame"
+  }
+ ]
+}

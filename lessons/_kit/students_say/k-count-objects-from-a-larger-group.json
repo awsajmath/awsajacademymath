@@ -10,7 +10,7 @@
   "6da0bd7fcf": "I count from the *first* / to the last. | There are [4] cubes.",
   "9c9c9ee812": "I count / only the *red* cubes. | *Count out* means / [take that many].",
   "abfae0a18b": "I touch only *red*. / I skip the yellow. | There are [4] red cubes.",
-  "1d447d2ec5": "*Circle 3* means / a group of 3. / I stop at 3. | I circled [3] cars.",
+  "0ddc0f8a8f": "*Circle 3* means / a group of 3. / I stop at 3. | I circled [3] cars.",
   "3f93d1d8bd": "1, 2 are done. / I touch only *red*. | 3, 4, [5]. / There are [5] red cubes.",
   "5bfa0f8410": "I touch only *yellow*. / Red is not counted. | There are [5] yellow cubes.",
   "0b110b6adb": "3 are in the ring. / The rest are *left*. | [5] are not circled.",
@@ -25,6 +25,8 @@
   "e07c948816": "2 are in the ring. / The rest are *left*. | [4] are not circled.",
   "edbc4ab4be": "4 are in the ring. / The rest are *left*. | [5] are not circled.",
   "f8b05df092": "*Count out 4* means / take only 4. | Noor is [not right]. / Noor needs [4] cubes.",
-  "8c9c76d35d": "I touch each apple *once*. | There are [7] apples. / I write [7]."
+  "8c9c76d35d": "I touch each apple *once*. | There are [7] apples. / I write [7].",
+  "7624555bf6": "I touch each frog *once*. | There are [8] frogs. / I write [8].",
+  "fb3ec3d794": "*Circle 6* means / a group of 6. | Ebtisam is [not right]. / I ring [all 6] bears."
  }
 }

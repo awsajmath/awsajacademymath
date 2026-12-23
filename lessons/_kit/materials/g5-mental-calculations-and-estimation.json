@@ -188,7 +188,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Turn the minute hand round the clock 3 times.",
+   "example": "Turn the minute hand around the clock 3 times.",
    "sources": [
     "Warm-up 3"
    ]

@@ -8,7 +8,7 @@
   "fac6f6cb6d": "Pattern first: 1, 2, 3, 4, 5, then 10, 20, 30, 40.",
   "eb5a860f60": "Prerequisite first: count the top row, 5. Then count on 6 to 10.",
   "505d7e3153": "Act it out: stand 10 cubes next to 1 rod. Ask, are they the same length?",
-  "1a8a900acc": "Act it out: put a band round 10 straws and say 1 ten. Then count 4 bundles: 10, 20, 30, 40.",
+  "1a8a900acc": "Act it out: put a band around 10 straws and say 1 ten. Then count 4 bundles: 10, 20, 30, 40.",
   "459dbea18a": "Smaller: 2 bundles first: 10, 20. Then 4 bundles.",
   "b9f58918fc": "Choice of 2: show 70 and 73. Ask, which has no extra ones?",
   "cc03762676": "Smaller: 3 bundles first: 10, 20, 30. Then 6 bundles.",
@@ -25,6 +25,8 @@
   "73409047c4": "Smaller: 3 bags first: 10, 20, 30. Then 8 bags.",
   "a26e4670af": "Prerequisite first: 8 tens is 80. Then add 1 loose straw: 81.",
   "00a9fefe96": "Act it out: lay 10 cubes next to 1 rod. Ask, the same amount? Then circle.",
-  "07dc9286cc": "Smaller: 3 darts first: 10, 20, 30. Then 9 darts."
+  "07dc9286cc": "Smaller: 3 darts first: 10, 20, 30. Then 9 darts.",
+  "0242ebfdc1": "Fewer: do the 5 tens row only. Then 7 tens.",
+  "5f41839225": "Pattern first: count 1 to 9 on fingers, then 10 to 90 in tens on fingers."
  }
 }

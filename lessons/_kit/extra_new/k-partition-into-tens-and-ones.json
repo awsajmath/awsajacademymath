@@ -1,0 +1,35 @@
+{
+ "id": "K_Partition_into_tens_and_ones",
+ "module": "k_partition_into_tens_and_ones",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"Partition 40 into tens and ones.\", svg=W(svg.side_by_side(TO(4, 0), pwm(40, None, None, orient=\"down\", r=58, fs=40, write=True), gap=50)), a=\"40 and 0\", notes=\"4 tens is 40. There are no ones: 0. The parts are 40 and 0.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [40, 0]}]\"></div><h4>Introduce</h4><p>In this problem we partition 40.</p><h4>Teaching point</h4><p>4 tens is 40 and there are no ones, so the ones part is 0.</p><h4>How to do it</h4><ol><li>Count the rods: 10, 20, 30, 40.</li><li>Tens part: 40.</li><li>Ones part: 0.</li></ol><h4>Teacher words</h4><p>“How many ones? Write 0.”</p><h4>ELL access</h4><p>Students say: “4 tens is *40*. / There are no ones. | 40 is [40] / and [0].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count 4 rods: 10, 20, 30, 40. Ask, how many ones? Then write 0.</p><h4>Watch for</h4><p>Leaving the ones part empty. Response: “How many ones? 0.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 0 means none. Build 40 with 4 rods and no cubes.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [40, 0]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 40 with 4 rods in the whole of a part-whole mat.</li><li>Slide the rods to one part.</li><li>Count the rods in 10s.</li><li>Count the cubes left for the other part.</li></ol><h5>Visual</h5><ol><li>Point to the 4 tens on the slide.</li><li>Count them in 10s.</li><li>Look for any ones.</li><li>Write the tens and the ones in the 2 parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;], &quot;answers&quot;: [40, 0]}]\"></div><h5>Teacher words</h5><p>“4 tens is 40. There are no ones, so the ones part is 0.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [40, &quot;?&quot;], &quot;answer&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use counters on the part-whole model to partition 40 into tens and ones.&quot;, &quot;correct_when&quot;: &quot;Builds it: 40 and 0&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 40, &quot;parts&quot;: [40, &quot;?&quot;], &quot;answer&quot;: 0}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the parts of 40.",
+    "steps": [
+     "40 is the whole.",
+     "Put the rods in one part. Count the rods in 10s.",
+     "There are no cubes. The other part is 0.",
+     "So the parts are 40 and 0."
+    ],
+    "why": "40 is 4 tens and 0 ones.",
+    "say": [
+     "The whole is 40.",
+     "The tens part is 40.",
+     "The ones part is 0."
+    ],
+    "answer": "The parts are 40 and 0."
+   },
+   "g3": {
+    "say": "Let's partition 40.",
+    "ask": "What are the tens and ones in 40?",
+    "right": "40 and 0",
+    "mistake": "Leaves the ones part empty."
+   },
+   "materials": "4 base 10 rods, 1 part-whole mat"
+  }
+ ]
+}

@@ -460,5 +460,23 @@
    "20, 30, 40."
   ],
   "answer": "The missing number is 40."
+ },
+ "youdo-8": {
+  "goal": "We find: how much is shaded.",
+  "steps": [
+   "Count the equal parts: 3.",
+   "Count the shaded parts: 1.",
+   "1 of 3 equal parts is shaded.",
+   "So circle C, one third."
+  ],
+  "why": "1 of the 3 equal parts is shaded, so it is one third.",
+  "say": [
+   "3 equal parts.",
+   "1 part is shaded.",
+   "It is one third."
+  ],
+  "answer": "C, one third, is shaded.",
+  "ask": "How much is shaded? {A. one fourth|B. one half|*C. one third}",
+  "pic": {"fp": "1tj49l1", "first": true, "make": [["Cut a paper circle into 3 equal parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L70,4 M70,70 L127.2,103 M70,70 L12.8,103", "r"]]}], ["Lay the parts on each other. Are they the same size?", {"k": "own", "h": 290}], ["How many parts are blue?", [{"k": "own", "h": 230}, {"k": "eq", "rows": ["? of 3 parts"]}]]], "see": [["Look at the circle. Count the equal parts.", {"k": "own", "h": 290}], ["There are 3 equal parts.", {"k": "own", "h": 290, "marks": [["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}], ["Now count the blue parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"]]}], ["1 of the 3 equal parts is blue.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}], ["So read A, B and C. Circle the words for 1 of 3 equal parts.", {"k": "own", "h": 290, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}]], "write": [[{"k": "own", "h": 230, "marks": [["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}, {"k": "eq", "rows": ["3 equal parts"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 70, 104, "1", "n", 42]]}, {"k": "eq", "rows": ["1 part is shaded"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"], ["t", 98, 52, "1", "n", 42], ["t", 70, 104, "2", "n", 42], ["t", 42, 52, "3", "n", 42]]}, {"k": "eq", "rows": ["1 of 3 equal parts"]}], [{"k": "own", "h": 230, "marks": [["path", "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z", "y"]]}, {"k": "eq", "rows": ["C. one third"]}]]}
  }
 }

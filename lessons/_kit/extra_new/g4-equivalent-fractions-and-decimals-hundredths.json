@@ -1,0 +1,35 @@
+{
+ "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+ "module": "g4_equivalent_fractions_and_decimals_hundredths",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"True or false? 70/100 = 0.70 = 0.7\", svg=row(HG(70), HG(70), gap=30), work=choices([\"True\", \"False\"]),\n a=\"True. 70 hundredths fill 7 columns: 7 tenths.\",\n notes=\"ASK: “How many squares? How many columns?” (70 squares, 7 columns.) “70 hundredths and 7 tenths are the same amount. True.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}]\"></div><h4>Introduce</h4><p>In this problem we check 70 hundredths = 0.70 = 0.7.</p><h4>Teaching point</h4><p>70 hundredths fill 7 columns, which are 7 tenths: all the same amount.</p><h4>How to do it</h4><ol><li>70 squares = 70 hundredths.</li><li>70 squares = 7 columns = 7 tenths.</li><li>True.</li></ol><h4>ELL access</h4><p>Students say: “70 hundredths fill / 7 columns, / which are 7 *tenths*. | 70 hundredths = 0.70 / = 0.7 is [true].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 70 hundredths = 0.7 only. Ask, how many full columns?</p><h4>Watch for</h4><p>Saying false (different digits). Response: “Compare the shaded parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.70&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 70 hundredths counters in the h column.</li><li>Exchange each 10 hundredths for 1 tenth: 7 tenths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;0.70&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;]}]\"></div><h5>Visual</h5><ol><li>Shade 70 squares: they fill 7 columns.</li><li><span class=\"sfrac\"><span class=\"fn\">70</span><span class=\"fd\">100</span></span>, 0.70 and 0.7 shade the same.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}]\"></div><h5>Teacher words</h5><p>“70 hundredths and 7 tenths are the same amount.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.7&quot;]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: &quot;0.7&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;levels&quot;: 1}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 70/100 = 0.70 = 0.7 true?",
+    "steps": [
+     "70/100 is 70 hundredths.",
+     "70 hundredths fill 7 columns: 7 tenths.",
+     "0.70 and 0.7 are both 7 tenths.",
+     "So circle True. They are the same amount."
+    ],
+    "why": "70 hundredths fill 7 columns, which are 7 tenths.",
+    "say": [
+     "70 hundredths is 7 tenths.",
+     "All three are the same."
+    ],
+    "answer": "True. 70/100 = 0.70 = 0.7.",
+    "ask": "True or false? 70/100 = 0.70 = 0.7 {*True|False}"
+   },
+   "g3": {
+    "say": "Count the full columns, then compare the 3 numbers.",
+    "ask": "Is 70/100 equal to 0.7?",
+    "right": "True. 70 hundredths fill 7 columns: 7 tenths.",
+    "mistake": "Says False: thinks 0.7 is smaller than 0.70."
+   },
+   "materials": "77 place value counters, 1 place value chart"
+  }
+ ]
+}

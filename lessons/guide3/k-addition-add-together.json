@@ -20,7 +20,7 @@
   {"n": 18, "say": "In this problem Tariq has 3 apples and 7 pears.", "ask": "What is your answer?", "look_for": {"right": "10 pieces of fruit. 3 + 7 = 10", "mistake": "Drawing 7 apples."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 white, 3 brown. 7 bears in all. 4 + 3 = 7 · 2: 10 balls. 5 + 5 = 10 · 3: 8. 6 + 2 = 8 · 4: 9 cars. 1 + 8 = 9 · 5: 10 pieces of fruit. 3 + 7 = 10", "mistake": "3: draws 8 counters and forgets the 1 blue car."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "What is 5 + 3?", "look_for": {"right": "1: 8. 5 + 3 = 8 · 2: 9 in the top circle. 4 + 5 = 9", "mistake": "2: writes 4 or 5 in the top circle, not the whole."}},
-  {"n": 21, "say": "Lulwa says the whole is 10, so let's check.", "ask": "What is 2 + 3?", "look_for": {"right": "5. Lulwa is wrong.", "mistake": "Agrees with Lulwa and says 10 without counting."}},
+  {"n": 21, "say": "Noor says the whole is 12, so let's check.", "ask": "What is 3 + 3?", "look_for": {"right": "6. Noor is wrong.", "mistake": "Agrees with Noor and says 12 without counting."}},
   {"n": 22, "say": "Let's find how many pets.", "ask": "How many pets in all?", "look_for": {"right": "5 pets. 1 + 4 = 5", "mistake": "Writes 4 or 1 in the whole: counts one part."}},
   {"n": 23, "say": "Ahmed says 2 + 7 = 8, so let's check.", "ask": "Is Ahmed right?", "look_for": {"right": "No. 2 + 7 = 9", "mistake": "Says yes: agrees with Ahmed without counting."}},
   {"n": 24, "say": "Let's make our own 2 parts.", "ask": "What are your 2 parts?", "look_for": {"right": "Any 2 parts that make 6, like 2 + 4 = 6", "mistake": "Colors all 6 one color: makes only 1 part."}}

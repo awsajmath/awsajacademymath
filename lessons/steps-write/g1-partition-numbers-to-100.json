@@ -566,5 +566,39 @@
    "50 + 8 = 58."
   ],
   "answer": "The number is 58."
+ },
+ "youdo-10": {
+  "goal": "We decide: which one makes 68.",
+  "steps": [
+   "68 has 6 tens: 60.",
+   "68 has 8 ones: 8.",
+   "6 + 8 is 14. 80 + 6 is 86.",
+   "So circle 60 + 8. It makes 68."
+  ],
+  "why": "60 + 8 is the tens and the ones of 68.",
+  "say": [
+   "68 is 6 tens and 8 ones.",
+   "68 = 60 + 8."
+  ],
+  "answer": "60 + 8 makes 68.",
+  "ask": "Circle the one that makes 68. {80 + 6|6 + 8|*60 + 8}",
+  "pic": {"fp": "blwr2l", "first": true, "make": [["Build 68 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 6, 8, {}]]}], ["Count the rods in tens.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "? tens"}], ["b10", 0, 0, 8, {"lab": "ones"}]]]}], ["Now count the cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 tens"}], ["b10", 0, 0, 8, {"lab": "? ones"}]]]}]], "see": [["Look at the digits of 68. How many tens? How many ones?", [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "8"]], {}]]}, {"k": "gk", "p": [["b10", 0, 6, 8, {}]]}]], ["The 6 is 6 tens. How much are 6 tens worth?", [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "8"]], {"hl": 0}]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {}], ["eq", "6 tens = [?]", 36]]}]], ["The 8 is 8 ones.", [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "8"]], {"hl": 1}]]}, {"k": "gk", "p": [["b10", 0, 0, 8, {}], ["eq", "8 ones = 8", 36]]}]], ["So find the card with the tens and the ones of 68. Circle it.", {"k": "gk", "p": [["b10", 0, 6, 8, {}], ["opt", ["80 + 6", "6 + 8", "60 + 8"], {}]]}]], "write": [{"k": "gk", "p": [["b10", 0, 6, 0, {}], ["eq", "6 tens = {r:60}", 36]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 8]}], ["eq", "8 ones = {b:8}", 36]]}, {"k": "gk", "p": [["opt", [["80 + 6", "dim"], ["6 + 8", "dim"], "60 + 8"], {}], ["eq", "6 + 8 = 14", 36], ["eq", "80 + 6 = 86", 36]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 8]}], ["opt", ["80 + 6", "6 + 8", ["60 + 8", "now"]], {}]]}]}
+ },
+ "youdo-11": {
+  "goal": "We decide: is Faisal right that 54 is 5 and 4?",
+  "steps": [
+   "5 + 4 = 9.",
+   "9 is not 54. The parts must make the whole.",
+   "The 5 in 54 means 5 tens, not 5 ones.",
+   "So circle No. 5 tens is 50, and 54 = 50 + 4."
+  ],
+  "why": "The 5 in 54 is 5 tens. It is worth 50.",
+  "say": [
+   "The parts must add back.",
+   "5 + 4 = 9, not 54.",
+   "54 = 50 + 4."
+  ],
+  "answer": "No. 54 = 50 + 4.",
+  "pic": {"fp": "1tvsplk", "make": [["Build 54 with rods and cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["Show Faisal’s parts: 5 counters and 4 counters. How many counters?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}], {"gap": 70}]]}], ["5 + 4 = 9. Is it the same as 54?", {"k": "gk", "p": [["row", ["b10", 0, 5, 4, {"lab": "54"}], ["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}], {"gap": 70}]]}], ["Look at the 5 rods. How much are they?", {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "?"}], ["b10", 0, 0, 4, {"lab": "4"}], {"gap": 80}]]}]], "see": [["Read what Faisal does. Look at the 2 parts.", {"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "crop": [-6, -6, 214, 204]}], ["Put Faisal’s parts together. 5 + 4 = ?", [{"k": "own", "marks": [["ring", 2, 106, 84, 84], ["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = ?"}]]}]], ["5 + 4 = 9. Is 9 the same as the whole, 54?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"lab": "5 + 4 = 9"}]]}]], ["Draw 54. How many rods?", [{"k": "own", "marks": [["ring", 59, 2, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}]], ["5 rods. Count them in tens.", [{"k": "own", "marks": [["ring", 2, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "5 tens = ?"}], ["b10", 0, 0, 4, {"lab": "4 ones"}], {"gap": 80}]]}]], ["So circle Yes or No. Then write the missing part.", [{"k": "own", "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "54 = [?] + 4", 32]]}]]]}
  }
 }

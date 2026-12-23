@@ -24,8 +24,8 @@
   {"n": 22, "say": "Read the tens and the ones in each sentence.", "ask": "What is 80 + 5?", "look_for": {"right": "9 tens and 3 ones · 85", "mistake": "Writes 58 for 8 tens and 5 ones."}},
   {"n": 23, "say": "The whole is a 2-digit number.", "ask": "What is 50 + 9?", "look_for": {"right": "59", "mistake": "Writes 14, adding 5 and 9."}},
   {"n": 24, "say": "The parts can swap places.", "ask": "Is 5 + 40 the same as 45?", "look_for": {"right": "A, B and D", "mistake": "Circles A and B only: thinks D is wrong because the parts swap."}},
-  {"n": 25, "say": "Let's check what each one makes.", "ask": "What are 8 tens worth?", "look_for": {"right": "80 + 7", "mistake": "Circles 8 + 7: reads the digits, not their values."}},
-  {"n": 26, "say": "Let's check what the 3 in 32 is worth.", "ask": "What are 3 tens worth?", "look_for": {"right": "No. 32 = 30 + 2", "mistake": "Says Yes because 32 has a 3 and a 2."}},
+  {"n": 25, "say": "Let's check what each one makes.", "ask": "What are 6 tens worth?", "look_for": {"right": "60 + 8", "mistake": "Circles 6 + 8: reads the digits, not their values."}},
+  {"n": 26, "say": "Let's check what the 5 in 54 is worth.", "ask": "What are 5 tens worth?", "look_for": {"right": "No. 54 = 50 + 4", "mistake": "Says Yes because 54 has a 5 and a 4."}},
   {"n": 27, "say": "The first card is the tens.", "ask": "What is 59 split into tens and ones?", "look_for": {"right": "For example 59 = 50 + 9 or 15 = 10 + 5.", "mistake": "Makes 59 and writes 5 + 9: forgets 5 tens is 50."}},
   {"n": 28, "say": "Find which part is the tens.", "ask": "What is 90 + 3?", "look_for": {"right": "No. 90 + 3 = 93", "mistake": "Agrees with Dana that it is 39."}}
  ]}

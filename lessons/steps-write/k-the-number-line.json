@@ -644,5 +644,24 @@
     {"k": "own", "crop": [-6, -52, 370, 134], "marks": [["path", "M42,2 Q74.0,-38 106,2 M106,2 l-11,-4 M106,2 l0,-12", "g"], ["t", 74.0, -32, "1 more", "g", 28], ["path", "M112,2 Q144.0,-38 176,2 M176,2 l-11,-4 M176,2 l0,-12", "g"], ["t", 144.0, -32, "1 more", "g", 28], ["path", "M182,2 Q214.0,-38 246,2 M246,2 l-11,-4 M246,2 l0,-12", "g"], ["t", 214.0, -32, "1 more", "g", 28], ["t", 249, 37, "3", "b", 58]]}
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We decide: does the arrow point to 7?",
+  "steps": [
+   "Start at 0.",
+   "Count the marks: 1, 2, 3.",
+   "Count on: 4, 5, 6. The arrow is next.",
+   "So the arrow points to 7. Circle True."
+  ],
+  "why": "The arrow is 7 marks from 0.",
+  "say": [
+   "I count the marks.",
+   "Circle True."
+  ],
+  "answer": "True. The arrow is 7 marks from 0.",
+  "pic": {"fp": "tx2wjj", "make": [["Stand on 0. Find the arrow.", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[7, "arrow"]]}], ["Step on each mark. Say 1, 2, 3 ...", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[7, "arrow"]], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}], ["Step to the arrow. What number do you say?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": [0, 10], "pts": [[7, "arrow"]], "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]], "ask": [7]}]], "see": [["Point to 0. Point to the red arrow.", {"k": "own", "crop": [-6, -22, 672, 176]}], ["Start at 0. Count the marks: 1, 2, 3 ...", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28]]}], ["Count on: 4, 5, 6. The arrow is next.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "5", "g", 28], ["t", 389.2, 120, "6", "g", 28], ["t", 448.4, 120, "?", "b", 30]]}], ["So does the arrow point to 7? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "5", "g", 28], ["t", 389.2, 120, "6", "g", 28], ["t", 448.4, 120, "?", "b", 30]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "w": [0, 1, 2, 3]},
+  "fill": [
+   "7"
+  ]
  }
 }

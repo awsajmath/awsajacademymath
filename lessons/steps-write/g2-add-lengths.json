@@ -418,5 +418,22 @@
   },
   "fill": ["8"],
   "mid": {"2": ["8"]}
+ },
+ "youdo-8": {
+  "goal": "We decide: True or False for each row.",
+  "steps": [
+   "Row 1: 40 mm = 4 cm. 4 cm and 10 cm make 14 cm, not 50 cm.",
+   "Row 2: 70 cm + 30 cm = 100 cm. That is 1 m.",
+   "1 m and 1 m make 2 m. Row 2 is right.",
+   "So circle False, then True."
+  ],
+  "why": "We change to the same unit first.",
+  "say": [
+   "40 mm is 4 cm.",
+   "100 cm is 1 m."
+  ],
+  "answer": "Row 1 is False: it is 14 cm. Row 2 is True.",
+  "ask": "Circle True or False for each one. // 40 mm + 10 cm = 50 cm {True|*False} // 1 m 70 cm + 30 cm = 2 m {*True|False}",
+  "pic": {"fp": "1es2fim", "first": true, "make": [["Row 1: cut a strip 40 mm long. How many cm is it?", {"k": "gk", "p": [["ruler", 15, {"o": [[0, 4, "40 mm"]]}]]}], ["Put a 10 cm strip next to it. How long are they together?", {"k": "gk", "p": [["ruler", 15, {"o": [[0, 4, "40 mm"], [4, 14, "10 cm"]]}]]}], ["Row 2: put a 70 cm strip and a 30 cm strip in a line. Do they make 1 m?", {"k": "gk", "p": [["bar", [["", [[70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "?"}]]}]], "see": [["Row 1: one length is in mm, one is in cm. Change mm to cm.", {"k": "gk", "p": [["bar", [["", [[4, "40 mm", "r"], [10, "10 cm", "b"]]]], {"top": "?"}], ["eq", "10 mm = 1 cm", 32]]}], ["40 mm is 4 cm. Now add 10 cm.", {"k": "gk", "p": [["bar", [["", [[4, "4 cm", "r"], [10, "10 cm", "b"]]]], {"top": "? cm"}]]}], ["Row 2: look for parts that make 100 cm.", {"k": "gk", "p": [["bar", [["", [[100, "1 m", "r"], [70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "?"}]]}], ["70 cm and 30 cm make 1 m. Add the other 1 m.", {"k": "gk", "p": [["bar", [["", [[100, "1 m", "r"], [100, "1 m", "b"]]]], {"top": "?"}]]}], ["So compare each total with the card. Circle True or False.", {"k": "gk", "p": [["bar", [["", [[4, "4 cm", "r"], [10, "10 cm", "b"]]]], {"top": "? cm"}], ["bar", [["", [[100, "1 m", "r"], [70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "? m"}]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[4, "4 cm", "r"], [10, "10 cm", "b"]]]], {"top": "14 cm"}]]}, {"k": "gk", "p": [["bar", [["", [[70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "100 cm = 1 m"}]]}, {"k": "gk", "p": [["bar", [["", [[100, "1 m", "r"], [70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "2 m"}]]}, {"k": "gk", "p": [["bar", [["", [[4, "4 cm", "r"], [10, "10 cm", "b"]]]], {"top": "14 cm, not 50 cm"}], ["bar", [["", [[100, "1 m", "r"], [70, "70 cm", "b"], [30, "30 cm", "g"]]]], {"top": "2 m"}]]}]}
  }
 }

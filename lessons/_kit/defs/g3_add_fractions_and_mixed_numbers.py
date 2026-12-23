@@ -441,7 +441,7 @@ for p, g in zip(L["prereq"], [
         tier2="Shade 2, then 2 more, on one fifths strip and count the shaded parts.",
         watch="Writing 4 tenths (adding the denominators). Response: “The parts are still fifths. Only count how many.”"),
     _gd(point="5 fifths make 1 whole, so 7 fifths = 1 and 2 fifths.", say="“How many fifths make 1 whole? What is left?”",
-        ell="Gesture: hands round a circle for “1 whole”. Frame: “7 fifths is 1 whole and ___ fifths.”",
+        ell="Gesture: hands around a circle for “1 whole”. Frame: “7 fifths is 1 whole and ___ fifths.”",
         tier2="Fill one fifths strip with 5 pieces, put the extra 2 on a second strip.",
         watch="Writing 1 and 7 fifths. Response: “Take 5 fifths out to make the whole. What is left?”"),
 ]): p["guide"] = g

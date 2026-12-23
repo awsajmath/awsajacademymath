@@ -2,14 +2,14 @@
  "slug": "g2-divide-by-4",
  "scripts": {
   "4c97fb5b54": "*Multiply* is equal groups. / 6 groups of 5. | 5, 10, 15, 20, / 25, [30]. / 6 × 5 = [30].",
-  "30c090dd2f": "*Share* means / the same in each group. | [5] and [5] make 10. / [5] in each group.",
+  "5c631570e1": "*Share* means / the same in each group. | [5] and [5] make 10. / [5] in each group.",
   "185c9fd573": "*Half* means / 2 equal parts. | [8] + [8] = 16. / Half of 16 is [8].",
   "fdc7eb9b3d": "I take away 28 / in *parts*. | 72 − 20 = [52]. / [52] − 2 = [50]. / [50] − 6 = [44].",
   "d7e9d1d202": "*Multiply* is equal groups. / 5 groups of 4. | 5 × 4 = [20].",
   "a7c1055a2b": "*Count in 4s* / adds 4 each time. | 4, 8, 12, [16].",
   "80d60eb636": "*Half* means / 2 equal parts. | [6] + [6] = 12. / Half of 12 is [6].",
   "48cb82d674": "*Divide* is sharing equally. / Share into 4 groups, / or make groups of 4. | 12 ÷ 4 = [3]. / [3] × 4 = 12.",
-  "cd78d3718b": "*Share* 1 to each plate / in turn. | [3] on each plate. / 12 ÷ 4 = [3].",
+  "babbd60351": "*Share* 1 to each plate / in turn. | [3] on each plate. / 12 ÷ 4 = [3].",
   "6b5ff4f021": "I make / *groups of 4*. / I count the groups. | [4] groups of 4. / 16 ÷ 4 = [4].",
   "e28c9d062c": "*Divide undoes multiply*. / 8 × 4 = 32. | 32 ÷ 4 = [8].",
   "dc9013179a": "*Share* 1 to each bag / in turn. | [6] in each bag. / 24 ÷ 4 = [6].",
@@ -25,6 +25,7 @@
   "dbb4ba5635": "*Count in 4s* to 28. / I count the 4s. | [7] groups of 4. / 28 ÷ 4 = [7]. / I circle [b].",
   "7b6beb2201": "*Divide undoes multiply*. | [10] × 4 = 40. / [10] pencils in each pot.",
   "ae110dfe8e": "First find / *all the stickers*. / Then share into 4 rows. | 20 + 12 = [32]. / [32] ÷ 4 = [8]. / [8] stickers in each row.",
-  "a16e0859b1": "*Halve*, / then halve again. | 32 ÷ 2 = [16]. / [16] ÷ 2 = [8]. / 32 ÷ 4 = [8]."
+  "a16e0859b1": "*Halve*, / then halve again. | 32 ÷ 2 = [16]. / [16] ÷ 2 = [8]. / 32 ÷ 4 = [8].",
+  "05631023be": "I make / *groups of 4* from 14. | 3 groups, [2] left over. / Mo is [not right]."
  }
 }

@@ -468,5 +468,21 @@
     [{"k": "arr", "r": 6, "c": 8, "as": "sq", "on": 48, "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["6 × 8 = 48", "Area = 48 cm²"], "size": 30}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 70/100 = 0.70 = 0.7 true?",
+  "steps": [
+   "70/100 is 70 hundredths.",
+   "70 hundredths fill 7 columns: 7 tenths.",
+   "0.70 and 0.7 are both 7 tenths.",
+   "So circle True. They are the same amount."
+  ],
+  "why": "70 hundredths fill 7 columns, which are 7 tenths.",
+  "say": [
+   "70 hundredths is 7 tenths.",
+   "All three are the same."
+  ],
+  "answer": "True. 70/100 = 0.70 = 0.7.",
+  "ask": "True or false? 70/100 = 0.70 = 0.7 {*True|False}"
  }
 }

@@ -25,6 +25,7 @@
   "b9e60e3b7c": "Fewer: do 1.8 only. Sketch a line from 1 to 2 first.",
   "db042de4fc": "Smaller: 9.8 first (rounds to 10). Then 99.8.",
   "efdb74f68f": "Choice of 2: QR 3 or QR 4. Ask first, is 3.6 before or after 3.5?",
-  "4ef0884507": "Say it first: halfway rounds up. Then 9.5 rounds to 10, then 3.5."
+  "4ef0884507": "Say it first: halfway rounds up. Then 9.5 rounds to 10, then 3.5.",
+  "3a123ed188": "Choice of 2: 34 or 35 (cross out 34.9: not a whole number). Count the tenths to each end."
  }
 }

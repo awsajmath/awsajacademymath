@@ -21,6 +21,8 @@
   "806154e243": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "ba0644d35a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "26dd44d62a": "Give the split: 9 is 6 and 3 is written. Student takes away 3 from 50, then checks 47 = 47.",
-  "cdf881c2a6": "Give the first step: 28 + 43 = 71 is written. Student finds 41 and what make 71."
+  "cdf881c2a6": "Give the first step: 28 + 43 = 71 is written. Student finds 41 and what make 71.",
+  "a0b9c82eec": "Give the split: 8 is 3 and 5 is written. Student takes away 5 from 40, then checks 35 = 35.",
+  "5f0a3f01f9": "Prerequisite first: 64 + 3 = 67. Then ask, 62 and what make 67?"
  }
 }

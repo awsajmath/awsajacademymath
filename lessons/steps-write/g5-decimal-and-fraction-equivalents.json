@@ -455,16 +455,17 @@
  "warm-3": {
   "goal": "We find: 47,362 rounded to the nearest thousand.",
   "steps": [
-   "47,362 is between 47,000 and 48,000.",
-   "Mark halfway: 47,500.",
-   "47,362 is before halfway.",
-   "47,362 is nearer 47,000 than 48,000.",
+   "Circle the thousands digit: 7.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 7.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 47,362 rounds to 47,000."
   ],
   "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
   "say": [
-   "47,362 is between 47,000 and 48,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "47,362 rounds to 47,000."
   ],
   "answer": "47,362 rounds to 47,000."

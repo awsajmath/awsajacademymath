@@ -1,0 +1,790 @@
+{
+ "id": "K_Number_bonds_within_10",
+ "module": "k_number_bonds_within_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the bonds to 7.\", svg=sums_grid([\"2 + 5\", \"4 + 2\", \"5 + 3\", \"5 + 2\"], cols=2), work='', a=\"2 + 5 and 5 + 2\", notes=\"ASK for each: 'Is the whole 7?' Build it with counters if unsure. 4 + 2 is 6, 5 + 3 is 8: not bonds to 7. 2 + 5 and 5 + 2 are both bonds to 7: the same 2 parts in the other order.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the bonds to 7.</p><h4>Teaching point</h4><p>Check the whole: is it 7?</p><h4>How to do it</h4><ol><li>Read a sentence.</li><li>Is the whole 7? Build it to check.</li><li>Circle it if it makes 7.</li></ol><h4>Teacher words</h4><p>“Is the whole 7? Build it.”</p><h4>ELL access</h4><p>Students say: “Is the *whole* 7? / I check each one. | [2 + 5] makes 7. / [5 + 2] makes 7.” Read each sentence aloud; students thumbs up for 7, thumbs down for not 7.</p><h4>Tier 2-3 access</h4><p>Fewer: check only 2 + 5 and 4 + 2. Ask, which makes 7?</p><h4>Watch for</h4><p>Circling 5 + 3 because it starts with 5. Response: “Count on from 5: 6, 7, 8. Is the whole 7?”</p><h4>This shows</h4><p>Checks each sentence against the whole.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 2 towers for each sentence: 2 and 5, 4 and 2, 5 and 3, 5 and 2.</li><li>Count all the cubes in each pair.</li><li>Keep the pairs that make 7.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [2, 5]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 2]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 3]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 2]}]\"></div><h5>Visual</h5><ol><li>Draw dots for each sentence.</li><li>Circle the ones with 7 dots.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 7, &quot;layout&quot;: &quot;dice&quot;, &quot;parts&quot;: [2, 5]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 6, &quot;layout&quot;: &quot;dice&quot;, &quot;parts&quot;: [4, 2]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 8, &quot;layout&quot;: &quot;dice&quot;, &quot;parts&quot;: [5, 3]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 7, &quot;layout&quot;: &quot;dice&quot;, &quot;parts&quot;: [5, 2]}]\"></div><h5>Teacher words</h5><p>“A bond to 7 must make 7 in all.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, 5]}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;2 + 5&quot;, &quot;right&quot;: &quot;7&quot;, &quot;show&quot;: &quot;cubes&quot;}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7, &quot;rows&quot;: 7}]\" data-meta=\"{&quot;equationbalance&quot;: {&quot;name&quot;: &quot;Number balance (equations)&quot;, &quot;why&quot;: &quot;A balance with numbers (or cubes) on each side: = means \\&quot;the same as\\&quot;; find the missing number.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the bonds to 7.&quot;, &quot;correct_when&quot;: &quot;Points to 2 + 5 and 5 + 2&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, 5]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the bonds to 7.",
+    "steps": [
+     "Check 2 + 5 = 7. Yes.",
+     "Check 4 + 2 = 6. No.",
+     "Check 5 + 3 = 8. No.",
+     "Check 5 + 2 = 7. Yes.",
+     "So the bonds to 7 are 2 + 5 and 5 + 2."
+    ],
+    "why": "Only 2 + 5 and 5 + 2 have a whole of 7.",
+    "say": [
+     "Is the whole 7?",
+     "I check each one.",
+     "2 + 5 makes 7.",
+     "5 + 2 makes 7."
+    ],
+    "answer": "2 + 5 and 5 + 2 are bonds to 7.",
+    "pic": {
+     "fp": "8y18tk",
+     "make": [
+      [
+       "Put 7 blue counters in a row. This is your check row.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            7,
+            "b"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "check: 7"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 2 + 5 under it. Is it as long as the check row?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             7,
+             "b"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "r"
+            ],
+            [
+             5,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "2 + 5",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 4 + 2. Is it as long?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             7,
+             "b"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             4,
+             "r"
+            ],
+            [
+             2,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "4 + 2",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Build the other boxes. Check each one.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             7,
+             "b"
+            ]
+           ],
+           {
+            "per": 11,
+            "lab": "check: 7"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read each box. We look for a whole of 7.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ]
+       }
+      ],
+      [
+       "2 + 5. How many? Is it the same as 7?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,4 h118 v62 h-118 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              2,
+              "r"
+             ],
+             [
+              5,
+              "y"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "eq",
+           "2 + 5 = [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "4 + 2. How many counters in all?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M122,4 h118 v62 h-118 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ],
+             [
+              2,
+              "y"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "eq",
+           "4 + 2 = [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "4 + 2 = 6. Is 6 the same as 7?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M122,4 h118 v62 h-118 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ],
+             [
+              2,
+              "y"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "eq",
+           "4 + 2 = 6",
+           38
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 + 3. How many? Is it the same as 7?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,66 h118 v62 h-118 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ],
+             [
+              3,
+              "y"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "eq",
+           "5 + 3 = [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 + 2. How many? Is it the same as 7?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M122,66 h118 v62 h-118 Z",
+           "g"
+          ]
+         ],
+         "crop": [
+          -4,
+          -4,
+          252,
+          140
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ],
+             [
+              2,
+              "y"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              7,
+              "e"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ],
+          [
+           "eq",
+           "5 + 2 = [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the bonds to 7.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h118 v62 h-118 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             2,
+             "r"
+            ],
+            [
+             5,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "e"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "2 + 5 = 7",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M122,4 h118 v62 h-118 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             4,
+             "r"
+            ],
+            [
+             2,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "e"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "4 + 2 = 6",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,66 h118 v62 h-118 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             3,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "e"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "5 + 3 = 8",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M122,66 h118 v62 h-118 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -4,
+         -4,
+         252,
+         140
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             2,
+             "y"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "e"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ],
+         [
+          "eq",
+          "5 + 2 = 7",
+          38
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -4,
+        252,
+        140
+       ],
+       "marks": [
+        [
+         "path",
+         "M7,7 h112 v56 h-112 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M125,69 h112 v56 h-112 Z",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Circle the bonds to 7."
+   },
+   "g3": {
+    "say": "Let's find the bonds to 7.",
+    "ask": "Which ones are bonds to 7?",
+    "right": "2 + 5 and 5 + 2",
+    "mistake": "Circles 5 + 3 because it starts with 5."
+   },
+   "materials": "28 linking cubes"
+  }
+ ]
+}

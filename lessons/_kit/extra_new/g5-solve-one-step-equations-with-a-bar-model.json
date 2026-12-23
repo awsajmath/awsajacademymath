@@ -1,0 +1,357 @@
+{
+ "id": "G5_Solve_one_step_equations_with_a_bar_model",
+ "module": "g5_solve_one_step_equations_with_a_bar_model",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "P(E(\"+\", 8, 34, flip=True), upto=0, blanks=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 34, &quot;parts&quot;: [&quot;?&quot;, 8]}]\"></div><h4>Introduce</h4><p>We solve 34 = n + 8 with a bar model.</p><h4>Teaching point</h4><p>34 is the whole. n and 8 are the parts. The inverse of + 8 is − 8: n = 34 − 8 = 26.</p><h4>How to do it</h4><ol><li>Draw the bar: 34 is the whole. n and 8 are the parts.</li><li>Use the inverse: − 8. n = 34 − 8.</li><li>n = 26.</li><li>Check: 26 + 8 = 34.</li></ol><h4>ELL access</h4><p>Students say: “34 is the whole. / Subtract *undoes* add. | n = 34 − 8 = [26]. / Check: [26] + 8 = 34.”</p><h4>Tier 2-3 access</h4><p>Give the first step: the bar is drawn with the whole and the parts. Student writes n = 34 − 8 and solves.</p><h4>Watch for</h4><p>Stuck because 34 is on the left. Response: “The = can be on either side. 34 is the whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 34, &quot;parts&quot;: [&quot;?&quot;, 8]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Paper strip: write 34 on it. Cut off a piece for 8.</li><li>The other piece is n: 34 − 8 = 26.</li></ol><h5>Visual</h5><ol><li>Draw the bar: 34 is the whole. n and 8 are the parts.</li><li>Write the inverse: n = 34 − 8.</li></ol><h5>Teacher words</h5><p>“Do the inverse. Check it.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 34, &quot;parts&quot;: [&quot;?&quot;, 8]}, {&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;balance&quot;, &quot;left&quot;: [&quot;n&quot;, 8], &quot;right&quot;: [34]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 20, &quot;to&quot;: 34, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[34, 26, &quot;\\u22128&quot;]]}]\"></div>",
+   "steps": {
+    "goal": "We find: n in 34 = n + 8.",
+    "steps": [
+     "Read it the other way: n + 8 = 34.",
+     "Draw a bar. 34 is the whole. n and 8 are the parts.",
+     "The inverse of + 8 is − 8: take 8 away from 34.",
+     "So n = 34 − 8 = 26. Check: 26 + 8 = 34."
+    ],
+    "why": "Taking away undoes adding.",
+    "say": [
+     "Take 8 away from the whole.",
+     "What is left is n."
+    ],
+    "answer": "n = 26. Check: 26 + 8 = 34.",
+    "ask": "Solve 34 = n + 8. Use the bar model. // n = [26], Check: [26] + 8 = 34",
+    "pic": {
+     "fp": "o717w0",
+     "first": true,
+     "make": [
+      [
+       "Put 34 cubes on one side. Put a bag called n and 8 cubes on the other side. It is level.",
+       {
+        "k": "bal",
+        "l": [
+         "34"
+        ],
+        "r": [
+         "n",
+         "8"
+        ]
+       }
+      ],
+      [
+       "Take 8 cubes off each side. It is still level.",
+       {
+        "k": "bal",
+        "l": [
+         "34 − 8"
+        ],
+        "r": [
+         "n"
+        ]
+       }
+      ],
+      [
+       "The bag has the same number as the cubes that are left. How many are left?",
+       [
+        {
+         "k": "bal",
+         "l": [
+          "?"
+         ],
+         "r": [
+          "n"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "34 − 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bars. 34 is the whole. n and 8 are the 2 parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          4,
+          632,
+          196
+         ]
+        ]
+       }
+      ],
+      [
+       "Read it the other way: n + 8 = 34. Which part do we want to find?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             34,
+             "34",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "",
+           "parts": [
+            [
+             26,
+             "n",
+             "o"
+            ],
+            [
+             8,
+             "8",
+             "b"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "n + 8 = 34"
+         ]
+        }
+       ]
+      ],
+      [
+       "The inverse of + 8 is − 8. Take 8 away from 34. What is left is n.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             34,
+             "34",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "",
+           "parts": [
+            [
+             26,
+             "n",
+             "o"
+            ],
+            [
+             8,
+             "8",
+             "b",
+             "x"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "34 − 8 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write n. Then put n back in to check.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             34,
+             "34",
+             "w"
+            ]
+           ]
+          },
+          {
+           "lab": "",
+           "parts": [
+            [
+             26,
+             "n",
+             "o"
+            ],
+            [
+             8,
+             "8",
+             "b",
+             "x"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "n = 34 − 8",
+          "n = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            34,
+            "34",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "",
+          "parts": [
+           [
+            26,
+            "n",
+            "o"
+           ],
+           [
+            8,
+            "8",
+            "b"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "n + 8 = 34"
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         4,
+         4,
+         632,
+         196
+        ]
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            34,
+            "34",
+            "w"
+           ]
+          ]
+         },
+         {
+          "lab": "",
+          "parts": [
+           [
+            26,
+            "n",
+            "o"
+           ],
+           [
+            8,
+            "8",
+            "b",
+            "x"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "n = 34 − 8"
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         225,
+         122,
+         44,
+         54,
+         "y"
+        ],
+        [
+         "t",
+         247,
+         150,
+         "26",
+         "b",
+         30
+        ],
+        [
+         "t",
+         869,
+         106,
+         "8",
+         "b",
+         24
+        ],
+        [
+         "t",
+         792,
+         146,
+         "26",
+         "b",
+         24
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Use the bar model on your own.",
+    "ask": "Is 34 the whole or a part?",
+    "right": "26 (check: 26 + 8 = 34)",
+    "mistake": "Does the same operation, not the inverse: n = 42."
+   },
+   "materials": "1 paper strip (to cut)"
+  }
+ ]
+}

@@ -18,8 +18,8 @@
   {"n": 16, "say": "35 is 3 more than 32, so we add 3 less than 17.", "ask": "Is Amna right that it is 20?", "look_for": {"right": "No. 14 (35 is 3 more than 32, so add 3 less than 17)", "mistake": "Says Yes, 20, adding 3 more."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 17 − 3?", "look_for": {"right": "1: 2 · 2: 5 · 3: No. 14 (35 is 3 more than 32, so add 3 less than 17)", "mistake": "2: writes 7: does 17 − 10 and forgets the + 2."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 9 − 5?", "look_for": {"right": "1: 4 · 2: 6", "mistake": "Writes 29, the total of the left side."}},
-  {"n": 19, "say": "30 is 4 less than 34, so take away 4 less.", "ask": "What is 7 − 4?", "look_for": {"right": "3", "mistake": "Writes 11, adding 4 and 7."}},
-  {"n": 20, "say": "42 is 1 less than 43, so add 1 more.", "ask": "What is 5 + 1?", "look_for": {"right": "6", "mistake": "Writes 4, taking 1 away."}},
+  {"n": 19, "say": "40 is 3 less than 43, so take away 3 less.", "ask": "What is 8 − 3?", "look_for": {"right": "5", "mistake": "Writes 11, adding 3 and 8."}},
+  {"n": 20, "say": "62 is 2 less than 64, so add 2 more.", "ask": "What is 3 + 2?", "look_for": {"right": "5", "mistake": "Writes 1, taking 2 away."}},
   {"n": 21, "say": "50 is 6 less than 56, so take away 6 less.", "ask": "What is 9 − 6?", "look_for": {"right": "3", "mistake": "Writes 15, adding 6 and 9."}},
   {"n": 22, "say": "The two totals are equal.", "ask": "What is 28 + 43?", "look_for": {"right": "30 riyals", "mistake": "Writes 71 riyals, the total."}}
  ]}

@@ -1,4 +1,4 @@
-"""Kindergarten · Subtraction - take away (How many left ).
+"""Kindergarten · Subtraction - take away (How many left).
 Sources: WRM Y1 Autumn Block 2 Step 15 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 lesson notes and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: First / Then / Now story bands,
 ten frames with the counters taken away crossed out, and rows of pictures to cross out, big and uncluttered for
@@ -74,7 +74,7 @@ L = dict(
     id="K_Subtraction_take_away_How_many_left", warm_h=30, check_h=48,
     tools=["tenframe", "counters", "partwhole", "cube"],
     grade="Kindergarten",
-    title="Subtraction - take away (How many left )",
+    title="Subtraction - take away (How many left)",
     ican="I can take away and write how many are left.",
     ccss="K.OA.A.2",
     wrm="WRM Year 1 · Autumn Block 2 · Step 15",

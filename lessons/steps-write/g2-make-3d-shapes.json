@@ -265,7 +265,7 @@
     ["Lift the top layer off. Now you see all the cubes. Count both layers.", [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "bottom layer"}]]
    ],
    "see": [
-    ["Look at the shape. It has 2 layers. You can not see every cube.", {"k": "own"}],
+    ["Look at the shape. It has 2 layers. You cannot see every cube.", {"k": "own"}],
     ["Count the top layer: 1, 2, 3, 4. The top layer has 4 cubes.", {"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["t", 76.5, 24.5, "1", "n", 22], ["t", 126.5, 24.5, "2", "n", 22], ["t", 51.5, 45.5, "3", "n", 22], ["t", 101.5, 45.5, "4", "n", 22]]}],
     ["Look at the bottom layer. It is the same as the top. 1 cube is hidden at the back.", {"k": "own", "marks": [["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]]}],
     ["So add the two layers. Write how many cubes.", [{"k": "own", "marks": [["path", "M14,56 L64,14 L164,14 L164,64 L114,106 L14,106 Z", "r"], ["path", "M14,106 L114,106 L164,64 L164,114 L114,156 L14,156 Z", "g"]], "h": 210}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]
@@ -383,8 +383,8 @@
    ],
    "see": [
     ["Look at the picture of the pyramid. An edge is a straight line where 2 faces meet.", {"k": "own", "crop": [-14, -2, 176, 150]}],
-    ["Each edge is 1 straw. Count the edges at the bottom: 1, 2, 3, 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["t", 127, 120, "1", "r", 22], ["t", 55, 130, "2", "r", 22], ["t", 42, 103, "3", "r", 22], ["t", 80, 101, "4", "r", 22]], "crop": [-14, -2, 176, 150]}],
-    ["Now count the edges that go up to the top. Go on from 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["t", 127, 120, "1", "r", 22], ["t", 55, 130, "2", "r", 22], ["t", 42, 103, "3", "r", 22], ["t", 80, 101, "4", "r", 22], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150]}],
+    ["Each edge is 1 straw. Count the edges at the bottom: 1, 2, 3, 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"]], "crop": [-14, -2, 176, 150]}],
+    ["Now count the edges that go up to the top. Go on from 4.", {"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150]}],
     ["So can we know the number of straws from the edges? Circle True or False for Tariq.", [{"k": "own", "marks": [["line", 134, 97.8, 99.5, 121.4, "r"], ["line", 99.5, 121.4, 14, 111.8, "r"], ["line", 14, 111.8, 48.5, 88.3, "r"], ["line", 48.5, 88.3, 134, 97.8, "r"], ["line", 14, 111.8, 74, 14, "g"], ["line", 99.5, 121.4, 74, 14, "g"], ["line", 134, 97.8, 74, 14, "g"], ["line", 48.5, 88.3, 74, 14, "g"]], "crop": [-14, -2, 176, 150], "h": 210}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
@@ -395,7 +395,7 @@
    "The cone has 1 point and a round bottom.",
    "The cone has a curved surface.",
    "A cube has only flat faces.",
-   "So we can not make a cone from cubes. Circle False."
+   "So we cannot make a cone from cubes. Circle False."
   ],
   "why": "Flat faces do not make a curved surface.",
   "say": [
@@ -449,7 +449,7 @@
    ],
    "see": [
     ["Look at the pyramid. Each edge is 1 straw. Each corner is 1 ball.", {"k": "own", "crop": [-14, -2, 166, 140]}],
-    ["Count the edges at the bottom: 1, 2, 3, 4. Then count the edges that go up.", {"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["t", 118, 112, "1", "r", 22], ["t", 50, 121, "2", "r", 22], ["t", 40, 96, "3", "r", 22], ["t", 74, 93, "4", "r", 22], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"]], "crop": [-14, -2, 166, 140]}],
+    ["Count the edges at the bottom: 1, 2, 3, 4. Then count the edges that go up.", {"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"]], "crop": [-14, -2, 166, 140]}],
     ["Count the corners. 4 are at the bottom. Then count the top.", {"k": "own", "marks": [["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "o"], ["t", 0, 103, "1", "n", 22], ["t", 97, 127, "2", "n", 22], ["t", 137, 91, "3", "n", 22], ["t", 57, 74, "4", "n", 22], ["t", 90, 10, "?", "n", 18]], "crop": [-14, -2, 166, 140]}],
     ["Write the numbers in a table. Ali has 10 straws and 6 balls.", [{"k": "own", "crop": [-14, -2, 166, 140], "h": 170}, {"k": "tab", "head": ["", "straws", "balls"], "rows": [["Ali has", "10", "6"], ["The pyramid needs", "?", "?"]], "first": true}]],
     ["So does Ali have enough straws and enough balls? Circle Yes or No.", [{"k": "own", "marks": [["line", 124, 90.8, 92.3, 112.4, "r"], ["line", 92.3, 112.4, 14, 103.7, "r"], ["line", 14, 103.7, 45.7, 82.1, "r"], ["line", 45.7, 82.1, 124, 90.8, "r"], ["line", 14, 103.7, 69, 14, "g"], ["line", 92.3, 112.4, 69, 14, "g"], ["line", 124, 90.8, 69, 14, "g"], ["line", 45.7, 82.1, 69, 14, "g"], ["dot", 14, 103.7, "o"], ["dot", 92.3, 112.4, "o"], ["dot", 124, 90.8, "o"], ["dot", 45.7, 82.1, "o"], ["dot", 69, 14, "o"]], "crop": [-14, -2, 166, 140], "h": 200}, {"k": "gk", "p": [["tbl", [["", "straws", "balls"], ["Ali has", "10", "6"], ["It needs", "?", "?"]]], ["opt", ["Yes", "No"], {"per": 2}]]}]]

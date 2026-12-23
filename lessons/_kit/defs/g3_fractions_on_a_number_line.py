@@ -27,7 +27,7 @@ def S(concrete, visual, say, tools, ideas):
     return dict(concrete=concrete, visual=visual, say=say, tools=tools, ideas=ideas)
 
 
-HOP = lambda d: [f"Lay a paper strip folded into {d} equal parts along a 0 to 1 line.", "Jump a counter along each part from 0 to 1.", f"Count the hops: {d}."]
+HOP = lambda d: [f"Lay a paper strip folded into {d} equal parts along a 0 to 1 line.", "Jump a counter along each part from 0 to 1.", f"Count the jumps: {d}."]
 SEE = lambda d: [f"Draw a 0 to 1 line. Color each interval a different color.", f"Count the colors: {d}.", f"Write 1/{d} over each interval."]
 
 L = dict(
@@ -110,7 +110,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Jump, do not count the marks.”</li><li>“How many jumps from 0 to 1?”</li><li>“Marks between = intervals − 1.”</li></ul>
 <h4>Routine</h4><p>Check the intervals are equal, jump and count them, name each interval 1/n, jump from 0 to find a fraction.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>0 to 1 in 4: each interval 1/4.</li><li>4 marks but 5 intervals: fifths.</li><li>3 jumps of 1/4 from 0: 3/4.</li></ol>
-<h4>Watch for</h4><ul><li><b>Counting marks:</b> “Jump the spaces.”</li><li><b>Counting 0 and 1 as hops:</b> “Start at 0. Jump to the next mark: 1 interval.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Counting marks:</b> “Jump the spaces.”</li><li><b>Counting 0 and 1 as jumps:</b> “Start at 0. Jump to the next mark: 1 interval.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A jumps and counts the intervals, partner B checks they are equal; both say the stem.</p>
 <h4>Watch for</h4><ul><li><b>Drawing 4 marks for 4 intervals:</b> “Count the spaces you made.”</li><li><b>Accepting unequal intervals:</b> “Are the spaces the same size?”</li></ul>
 <h4>If stuck</h4><p>Lay a folded paper strip (4 parts) along the line; mark at each fold.</p>""",
@@ -151,7 +151,7 @@ finish(L, {
              steps=["Find 0 and 1.", "Jump each interval: 1, 2, 3, 4.", "Say: “0 to 1 is split into 4 equal intervals.”", "Each interval is 1/4."],
              say="“Count the jumps, not the marks.”", student="“0 to 1 is split into 4 equal intervals. Each interval is 1/4.”",
              ell="Gesture a jump with a finger on each interval.", tier2="Lay a strip folded in 4 on the line.",
-             watch="Saying 3 (counts the inner marks) or 5 (all the marks). Response: “Jump the spaces. How many hops?”", tools=TL(4),
+             watch="Saying 3 (counts the inner marks) or 5 (all the marks). Response: “Jump the spaces. How many jumps?”", tools=TL(4),
              support=S(HOP(4), SEE(4), "“4 jumps from 0 to 1: quarters.”", TL(4), "Walk it on a floor number line: 4 steps.")),
         dict(intro="In this problem we count the marks, then the intervals.", point="4 marks between 0 and 1 make 5 intervals. There is always 1 more interval than marks in between.",
              steps=["Count the marks between 0 and 1: 4.", "Jump the intervals: 5.", "Each interval is 1/5."],
@@ -161,7 +161,7 @@ finish(L, {
              support=S(HOP(5), SEE(5), "“Marks between 0 and 1 are 1 fewer than intervals.”", TL(5), "Fingers: hold up 4 fingers; count the gaps around them as fences and spaces.")),
         dict(intro="In this problem we jump from 0 to find a fraction.", point="Each interval is 1/4. 3 jumps of 1/4 from 0 land on 3/4: the numerator counts the jumps.",
              steps=["Each interval is 1/4.", "Start at 0. Hop: 1 quarter, 2 quarters, 3 quarters.", "Write 3/4 at the arrow."],
-             say="“How many jumps from 0? How big is each hop?”", student="“3 jumps of 1/4 is 3/4.”",
+             say="“How many jumps from 0? How big is each jump?”", student="“3 jumps of 1/4 is 3/4.”",
              ell="Count the jumps aloud together: “1 quarter, 2 quarters, 3 quarters.”", tier2="Jump a counter along the line.",
              watch="Writing 3/3 or 1/3. Response: “How many intervals make the whole? That is the bottom number.”", tools=TL(4, [3]),
              support=S(["Fold a strip into 4. Lay it on the line.", "Jump a counter 3 parts from 0.", "Color the 3 parts: 3 quarters."], ["Draw the line in quarters.", "Draw 3 jumps from 0.", "Write 1/4 over each jump."],

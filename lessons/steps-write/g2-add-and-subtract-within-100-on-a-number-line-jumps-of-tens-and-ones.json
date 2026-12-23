@@ -577,5 +577,45 @@
     {"k": "own", "marks": [["t", 164.4, 126, "38", "o", 24], ["path", "M164.4,52 Q245.9,4 327.4,52", "g"], ["path", "M316.4,43 L327.4,52 L329.4,39", "g"], ["t", 245.9, 15, "+10", "g", 20], ["path", "M327.4,52 Q408.9,4 490.4,52", "g"], ["path", "M479.4,43 L490.4,52 L492.4,39", "g"], ["t", 408.9, 15, "+10", "g", 20], ["t", 327.4, 126, "48", "o", 24], ["t", 490.4, 126, "58", "o", 24], ["path", "M490.4,52 Q498.5,24 506.7,52", "b"], ["path", "M495.7,43 L506.7,52 L508.7,39", "b"], ["path", "M506.7,52 Q514.9,24 523.0,52", "b"], ["path", "M512.0,43 L523.0,52 L525.0,39", "b"], ["path", "M523.0,52 Q531.1,24 539.3,52", "b"], ["path", "M528.3,43 L539.3,52 L541.3,39", "b"], ["path", "M539.3,52 Q547.4,24 555.6,52", "b"], ["path", "M544.6,43 L555.6,52 L557.6,39", "b"], ["path", "M555.6,52 Q563.7,24 571.9,52", "b"], ["path", "M560.9,43 L571.9,52 L573.9,39", "b"], ["t", 548, 14, "5 jumps of +1", "b", 20], ["t", 571.9, 126, "63", "b", 28]], "crop": [140, -16, 480, 176]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the number sentence for the jumps.",
+  "steps": [
+   "Start at 77. The jumps go back. Use −.",
+   "2 jumps of 10 are 20. 3 jumps of 1 are 3.",
+   "Take away 20 + 3 = 23.",
+   "So 77 − 23 = 54."
+  ],
+  "why": "Jumps back mean subtract. The last number is where we land.",
+  "say": [
+   "Start at 77.",
+   "Jump back 23.",
+   "77 − 23 = 54."
+  ],
+  "answer": "The number sentence is 77 − 23 = 54.",
+  "pic": {"fp": "1rut5x8", "make": [["The dot is on 77. Build 77: 7 rods and 7 cubes.", [{"k": "own"}, {"k": "gk", "p": [["b10", 0, 7, 7, {"lab": "77"}]]}]], ["The 2 big jumps go back 10 and 10. Take away 2 rods.", [{"k": "own"}, {"k": "gk", "p": [["b10", 0, 7, 7, {"x": [0, 2, 0]}]]}]], ["The 3 small jumps go back 1, 1 and 1. Take away 3 cubes. Count what is left.", [{"k": "own"}, {"k": "gk", "p": [["b10", 0, 7, 7, {"x": [0, 2, 0]}]]}]]], "see": [["Find the dot. Count back from 80: 79, 78, 77. The start is 77.", {"k": "own", "marks": [["t", 368.8, 156, "77", "o", 22]], "crop": [0, 0, 440, 186]}], ["The jumps go back, to the left. This is taking away.", {"k": "own", "marks": [["t", 368.8, 156, "77", "o", 22], ["arrow", 330, 154, 150, 154, "r"]], "crop": [0, 0, 440, 186]}], ["Count the big jumps: 10, 20. Then count the small jumps: 1, 2, 3.", [{"k": "own", "marks": [["t", 368.8, 156, "77", "o", 22]], "crop": [0, 0, 440, 186]}, {"k": "eq", "rows": ["10 + 10 = 20", "1 + 1 + 1 = 3"]}]], ["Look where the last jump lands. Count on from 50.", {"k": "own", "marks": [["t", 368.8, 156, "77", "o", 22], ["t", 83.6, 166, "?", "r", 22]], "crop": [0, 0, 440, 186]}], ["So write the start, the take away sign, all the jumps together and the landing number.", [{"k": "own", "marks": [["t", 368.8, 156, "77", "o", 22], ["t", 83.6, 166, "?", "r", 22]], "crop": [0, 0, 440, 186]}, {"k": "eq", "rows": ["? − ? = ?"]}]]]},
+  "fill": [
+   "54",
+   "77",
+   "23",
+   "54"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: how many riyals Lulwa has now.",
+  "steps": [
+   "Lulwa has 61 riyals and gets 30 more. Add.",
+   "30 is 3 tens.",
+   "Jump on 10 from 61 to 71. Then jump on 10 two more times.",
+   "So 61 + 30 = 91. Lulwa has 91 riyals."
+  ],
+  "why": "Lulwa gets more, and we jump forward. Only the tens change.",
+  "say": [
+   "30 is 3 tens.",
+   "61, 71, 81, 91.",
+   "Lulwa has 91 riyals."
+  ],
+  "answer": "Lulwa has 91 riyals now.",
+  "pic": {"fp": "2avf8y", "make": [["Put out 61 riyals: QR 50, QR 10 and QR 1.", {"k": "gk", "p": [["mon", ["n50", "n10", "n1"]]]}], ["Lulwa gets 30 riyals more. That is 3 notes of QR 10. Add the first QR 10.", {"k": "gk", "p": [["mon", ["n50", "n10", "n1", "n10"]]]}], ["Now there are 71 riyals. Add the other 2 notes of QR 10. Count all the money.", {"k": "gk", "p": [["mon", ["n50", "n10", "n1", "n10"], {"q": 1}]]}]], "see": [["Read the story two times. Circle 61 and 30.", [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22]], "crop": [0, -10, 440, 170]}]], ["Lulwa gets more. Start at 61 and jump forward.", [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22], ["arrow", 74.3, 140, 174.3, 140, "g"]], "crop": [0, -10, 440, 170]}]], ["30 is 3 tens. Draw the first jump of 10. It lands on 71.", [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22], ["path", "M43.3,68 Q89.8,12 136.3,68", "g"], ["path", "M125.3,59 L136.3,68 L138.3,55", "g"], ["t", 89.8, 27, "+10", "g", 20], ["t", 136.3, 140, "71", "o", 22]], "crop": [0, -10, 440, 170]}]], ["So draw 2 more jumps of 10. Write how many riyals.", [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["path", "M43.3,68 Q89.8,12 136.3,68", "g"], ["path", "M125.3,59 L136.3,68 L138.3,55", "g"], ["t", 89.8, 27, "+10", "g", 20], ["t", 43.3, 140, "61", "o", 22], ["t", 136.3, 140, "71", "o", 22]], "crop": [0, -10, 440, 170]}]]], "write": [[{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22], ["arrow", 74.3, 140, 174.3, 140, "g"]], "crop": [0, -10, 440, 170]}], [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22], ["path", "M43.3,68 Q89.8,12 136.3,68", "g"], ["path", "M125.3,59 L136.3,68 L138.3,55", "g"], ["t", 89.8, 27, "+10", "g", 20], ["t", 136.3, 140, "71", "o", 22]], "crop": [0, -10, 440, 170]}], [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["t", 43.3, 140, "61", "o", 22], ["path", "M43.3,68 Q89.8,12 136.3,68", "g"], ["path", "M125.3,59 L136.3,68 L138.3,55", "g"], ["t", 89.8, 27, "+10", "g", 20], ["t", 136.3, 140, "71", "o", 22]], "crop": [0, -10, 440, 170]}], [{"k": "gk", "p": [["row", ["mon", ["n50", "n10", "n1"], {"lab": "61 riyals"}], ["mon", ["n10", "n10", "n10"], {"lab": "30 riyals more"}]]]}, {"k": "own", "marks": [["path", "M43.3,68 Q89.8,12 136.3,68", "g"], ["path", "M125.3,59 L136.3,68 L138.3,55", "g"], ["t", 89.8, 27, "+10", "g", 20], ["t", 43.3, 140, "61", "o", 22], ["t", 136.3, 140, "71", "o", 22], ["path", "M136.3,68 Q182.8,12 229.3,68", "g"], ["path", "M218.3,59 L229.3,68 L231.3,55", "g"], ["t", 182.8, 27, "+10", "g", 20], ["t", 229.3, 140, "81", "o", 22], ["path", "M229.3,68 Q275.8,12 322.3,68", "g"], ["path", "M311.3,59 L322.3,68 L324.3,55", "g"], ["t", 275.8, 27, "+10", "g", 20], ["t", 322.3, 140, "91", "b", 26]], "crop": [0, -10, 440, 170]}]]}
  }
 }

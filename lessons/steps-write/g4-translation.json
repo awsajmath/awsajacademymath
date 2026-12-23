@@ -474,5 +474,39 @@
    ]
   },
   "fill": ["3", "2"]
+ },
+ "youdo-8": {
+  "goal": "We find: how A moves to B.",
+  "steps": [
+   "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+   "Count the squares right or left: 4 squares left.",
+   "Then count the squares up or down: 2 squares up.",
+   "So A to B is 4 squares left and 2 squares up."
+  ],
+  "why": "Every vertex moves the same, so one vertex shows the whole move.",
+  "say": [
+   "I count from the same vertex.",
+   "4 squares left,",
+   "2 squares up."
+  ],
+  "answer": "4 squares left; 2 squares up",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-9": {
+  "goal": "We decide: did Noor translate A 5 squares right?",
+  "steps": [
+   "The left vertices moved 5 squares right.",
+   "The right vertices moved 6 squares right.",
+   "B is bigger than A. The shape changed.",
+   "So circle No. Every vertex must move 5 squares."
+  ],
+  "why": "In a translation every vertex moves the same way, and the size stays the same.",
+  "say": [
+   "Count each vertex move.",
+   "B is bigger than A.",
+   "Every vertex must move 5 squares."
+  ],
+  "answer": "No. B is bigger than A: the vertices moved different amounts. Every vertex must move 5 squares.",
+  "pic": {"fp": "oweymt", "make": [["Trace shape A on paper. Cut it out.", {"k": "own", "marks": [["path", "M54,54 h80 v120 h-80 Z", "r"]]}], ["Slide the paper 5 squares right. Do not turn it.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 14, "5 squares", "r", 22]], "crop": [0, -12, 468, 320]}], ["Does your paper cover all of B? Look at the right side.", {"k": "own", "marks": [["path", "M254,54 h80 v120 h-80 Z", "r"], ["t", 354, 114, "?", "r", 30]]}]], "see": [["Look at A and B. Noor says A moved 5 squares right.", {"k": "own", "marks": []}], ["Start at the top left vertex of A. Count the squares to the same vertex of B.", {"k": "own", "marks": [["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 34, 252, 34, "r"], ["t", 154, 18, "?", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 5 squares. Now count for the top right vertex.", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 18, "?", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["It moved 6 squares. Did the 2 vertices move the same number of squares?", {"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320]}], ["So circle Yes or No. Write how many squares every vertex must move for Noor to be right.", [{"k": "own", "marks": [["dot", 134, 54, "r"], ["dot", 374, 54, "r"], ["arrow", 134, 34, 372, 34, "r"], ["t", 254, 14, "6", "r", 26], ["dot", 54, 54, "r"], ["dot", 254, 54, "r"], ["arrow", 54, 194, 252, 194, "r"], ["t", 154, 220, "5", "r", 26]], "crop": [0, -12, 468, 320], "h": 280}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

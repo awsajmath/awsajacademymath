@@ -448,7 +448,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cu
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Measure with units (cubes or clips laid end to end, no gaps, from the start) first; then a real cube train of that
-# length; then the jumps of one unit on a number line (each cube is one hop: the bridge to a ruler later).
+# length; then the jumps of one unit on a number line (each cube is one jump: the bridge to a ruler later).
 from lessons import set_best, set_support_tools  # noqa: E402
 UM = lambda n, name, color, unit="cubes", **k: dict({"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": name, "len": n, "color": color}]}, **k)
 UM2 = lambda a, na, ca, b, nb, cb, unit="cubes": {"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": na, "len": a, "color": ca}, {"name": nb, "len": b, "color": cb}]}

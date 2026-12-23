@@ -1,0 +1,457 @@
+{
+ "id": "G2_Hundreds_tens_and_ones",
+ "module": "g2_hundreds_tens_and_ones",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Dana has 7 tens, 2 ones and 5 hundreds. What is Dana’s number?\",\n svg=svg.speech(\"Dana\", \"7 tens, 2 ones, 5 hundreds\", 300), work=eq(\"{B}\"), a=\"572\",\n notes=\"SAY: 'The parts are in a different order. Put them in a chart: hundreds first.' 5 hundreds, 7 tens, 2 ones: 572.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 572}]\"></div><h4>Introduce</h4><p>In this problem Dana says the parts in a different order.</p><h4>Teaching point</h4><p>The order we say the parts does not change the number; the chart puts them in order.</p><h4>How to do it</h4><ol><li>Find the hundreds: 5.</li><li>Find the tens: 7.</li><li>Find the ones: 2.</li><li>Write 572.</li></ol><h4>Teacher words</h4><p>“Hundreds first. How many hundreds?”</p><h4>Students say</h4><p>“The order we say does not change the number. 5 hundreds, 7 tens, 2 ones. Dana's number is 572.”</p><h4>ELL access</h4><p>Students say: “The order we say / does not change / the *number*. | 5 hundreds, 7 tens, / 2 ones. / Dana's number is [572].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: write each part in a chart: hundreds, tens, ones. Then read the number.</p><h4>Watch for</h4><p>Writing 725. Response: “Which part is the hundreds?”</p><h4>If stuck</h4><p>Reteach the prerequisite: hundreds go first. Write each part in an H T O chart.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 572}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put the counters in the chart: hundreds first, then tens, then ones.</li><li>Read the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a place value chart.</li><li>Draw 7 tens, 2 ones and 5 hundreds counters.</li><li>Write the digits under H, T and O.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Teacher words</h5><p>“The order we say them does not matter. The place does.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 572, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 572}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 572, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [571, 572, 573], &quot;answer&quot;: 572, &quot;correct_when&quot;: &quot;Shows 572 (number cards, arrow cards or base ten): 572&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 572, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Dana's number from 7 tens, 2 ones and 5 hundreds.",
+    "steps": [
+     "Start with the biggest place: 5 hundreds.",
+     "Hundreds: 5. Tens: 7. Ones: 2.",
+     "Read the digits from the left. Check: 500 + 70 + 2.",
+     "So Dana's number is 572."
+    ],
+    "why": "Each count goes in its own column, in any order: 5 hundreds, 7 tens, 2 ones is 572.",
+    "say": [
+     "Biggest place first.",
+     "5 hundreds, 7 tens, 2 ones.",
+     "Dana's number is 572."
+    ],
+    "answer": "Dana's number is 572."
+   },
+   "g3": {
+    "say": "Put the hundreds first, then the tens, then the ones.",
+    "ask": "What is Dana's number?",
+    "right": "572",
+    "mistake": "Writing 725 in the order given."
+   },
+   "materials": "14 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(multistep=False, prompt=\"Ali has 8 place value counters. 5 counters are hundreds. The other counters are tens or ones. Write a number Ali can make.\",\n svg=counters_loose(\"hhhhh\", r=22, cols=5), work=eq(\"{B}\"), a=\"530, 521, 512 or 503\",\n notes=\"SAY: '5 hundreds is 500. There are 3 more counters.' Try 3 tens: 530. Try 2 tens and 1 one: 521. ASK: 'Is there another way?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 530}]\"></div><h4>Introduce</h4><p>In this problem Ali uses 8 counters. 5 are hundreds.</p><h4>Teaching point</h4><p>The same number of counters can make different numbers, because each column has its own value.</p><h4>How to do it</h4><ol><li>5 hundreds is 500.</li><li>There are 3 more counters.</li><li>Try 3 tens: 530.</li><li>Try 2 tens, 1 one: 521.</li></ol><h4>Teacher words</h4><p>“Is there another way?”</p><h4>Students say</h4><p>“Each column has its own value. 3 counters are tens or ones. Ali can make 530, 521, 512 or 503.”</p><h4>ELL access</h4><p>Students say: “Each column has / its *own value*. / 3 counters are tens or ones. | Ali can make [530], / [521], [512] or [503].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 5 hundreds is 500 is written. Student puts 3 counters in the tens: 530.</p><h4>Watch for</h4><p>Writing 58. Response: “5 hundreds. What is that worth?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 hundred counter is 100. Put 5 hundreds in a chart, then add the other 3 counters.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 530}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 503}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 8 place value counters.</li><li>Put 5 hundreds counters in the Hundreds column.</li><li>Put the other 3 counters in tens or ones.</li><li>Read the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 500}]\"></div><h5>Visual</h5><ol><li>Point to the 5 hundreds counters.</li><li>Draw 3 more counters in the tens or ones.</li><li>Write the number.</li><li>Try another way.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 500}]\"></div><h5>Teacher words</h5><p>“5 hundreds first. The rest can move.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 530}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 530, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 530, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to a number Ali can make.&quot;, &quot;correct_when&quot;: &quot;Points to 530, 521, 512 or 503&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 530}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number Ali can make with 8 counters.",
+    "steps": [
+     "5 hundreds is 500.",
+     "8 − 5 = 3. There are 3 more counters.",
+     "Put each one in the tens or the ones.",
+     "So with 3 tens it is 530. Ali can also make 521, 512 or 503."
+    ],
+    "why": "Any way to put 3 counters in the tens and ones works. An empty column gets a 0.",
+    "say": [
+     "5 hundreds is 500.",
+     "3 counters are left.",
+     "530 is one answer."
+    ],
+    "answer": "Ali can make 530, 521, 512 or 503.",
+    "pic": {
+     "make": [
+      [
+       "Take 8 counters. 5 of them are hundreds. Put 5 in the hundreds column.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 5
+         }
+        ]
+       }
+      ],
+      [
+       "How many other counters are there? 8 − 5 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "eq",
+          "8 − 5 = [?]",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "8 − 5 = 3. You have 3 more counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            5,
+            "b"
+           ],
+           [
+            3,
+            "e"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "eq",
+          "8 − 5 = 3",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Put each of the 3 counters in the tens or in the ones. You choose.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 5
+          }
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             3,
+             "e"
+            ]
+           ],
+           {
+            "per": 10
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Ali has 8 counters. Look at the 5 hundreds.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "There are 8 counters in all. 5 are hundreds. How many more?",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          0,
+          0,
+          454,
+          74
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             3,
+             "?",
+             "w"
+            ]
+           ],
+           "top": "8 counters",
+           "under": [
+            [
+             0,
+             4,
+             "5 hundreds"
+            ],
+            [
+             5,
+             5,
+             "tens or ones"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw 3 more. Each new counter is 1 ten or 1 one.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "marks": [
+          [
+           "path",
+           "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           308,
+           35,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           364,
+           28,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           420,
+           35,
+           "?",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          454,
+          74
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            8,
+            1,
+            ""
+           ],
+           "shade": 5,
+           "top": "8 counters",
+           "under": [
+            [
+             0,
+             4,
+             "5 hundreds"
+            ],
+            [
+             5,
+             7,
+             "tens or ones"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Write 5 in the hundreds column. The tens digit and the ones digit must make 3.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "marks": [
+          [
+           "path",
+           "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           308,
+           35,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           364,
+           28,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           420,
+           35,
+           "?",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          454,
+          74
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "5??"
+         ]
+        }
+       ]
+      ],
+      [
+       "So choose how many tens and how many ones. Write your number.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "marks": [
+          [
+           "path",
+           "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           308,
+           35,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           364,
+           28,
+           "?",
+           "r",
+           24
+          ],
+          [
+           "path",
+           "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z",
+           "n"
+          ],
+          [
+           "t",
+           420,
+           35,
+           "?",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          454,
+          74
+         ]
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "5??"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "17hjoy3"
+    },
+    "note": "Many answers: 530, 521, 512 or 503.",
+    "fill": [
+     "10",
+     "10",
+     "10",
+     "0",
+     "3"
+    ]
+   },
+   "g3": {
+    "say": "5 counters are hundreds, so 3 counters are tens or ones.",
+    "ask": "What number can Ali make?",
+    "right": "530, 521, 512 or 503",
+    "mistake": "Writes 58: writes 5 hundreds as 5, not 500."
+   },
+   "materials": "8 place value counters, 1 place value chart"
+  }
+ ]
+}

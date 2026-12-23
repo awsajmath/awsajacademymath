@@ -226,14 +226,14 @@ L["warm4_guides"] = [
           ell="Frame: “10 take away 4 is ___.”", tier2="10 cubes.", watch="Writing 14. Response: “Take away makes fewer.”",
           tools=[{"k": "tenframe", "count": 10}], support=_s(["Put 10 counters on a ten frame.", "Take 4 away.", "Count what is left: 6."], ["Draw a ten frame. Cross out 4."], "“10 is 6 and 4. Take the 4 away: 6.”", [{"k": "tenframe", "count": 10}, {"k": "partwhole", "whole": 10, "parts": [4, "?"]}])),
     _gd26(intro="In this box we read half past.", steps=["Long hand on 6: half past.", "Short hand between 7 and 8.", "Write 7."], point="Half past: the long hand has gone half way around; the short hand is half way to the next hour.",
-          ell="Frame: “It is half past ___.”", tier2="A pupil clock set to the time.", watch="Writing 8. Response: “It is past 7, not 8 yet.”",
+          ell="Frame: “It is half past ___.”", tier2="A student clock set to the time.", watch="Writing 8. Response: “It is past 7, not 8 yet.”",
           tools=[CL("7:30")], support=_s(["Set a clock to 7 o’clock.", "Turn the long hand half way around, to 6.", "The short hand moves half way to 8."], ["Shade half a clock face, 12 to 6."], "“Half way around is half past 7.”", [CL("7:30")])),
     _gd26(intro="In this box we count back in 5s.", steps=["Say 60, 55, 50.", "Take 5 more away.", "Write 45."], point="Counting back in 5s takes 5 away each time.",
           ell="Frame: “After 50 comes ___.”", tier2="Number line in 5s.", watch="Writing 49. Response: “Jump back 5, not 1.”",
           tools=[{"k": "numberline", "from": 40, "to": 60, "step": 5, "jumps": [[60, 55, "−5"], [55, 50, "−5"], [50, 45, "−5"]]}],
           support=_s(["Make 12 towers of 5 cubes: 60.", "Take 1 tower away each time: 55, 50, 45."], ["Draw a number line 40 to 60 in 5s.", "Jump back 5 each time."], "“Each jump back takes 5 away.”", [{"k": "hundred", "multiples": 5, "window": [41, 60]}])),
     _gd26(intro="In this box we draw half past 4.", steps=["Long hand to 6.", "Short hand between 4 and 5."], point="Half past: the long hand is half way around, so the short hand is half way from 4 to 5.",
-          ell="Frame: “The long hand is on 6.”", tier2="Set a pupil clock first.", watch="Short hand on 4. Response: “Half the hour has gone: half way to 5.”",
+          ell="Frame: “The long hand is on 6.”", tier2="Set a student clock first.", watch="Short hand on 4. Response: “Half the hour has gone: half way to 5.”",
           tools=[CL("4:30")], support=_s(["Set a clock to 4 o’clock.", "Turn the long hand to 6.", "Copy where the short hand is: between 4 and 5."], ["Shade half a clock face, 12 to 6."], "“Half past 4: half way from 4 to 5.”", [CL("4:30")])),
 ]
 

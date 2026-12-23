@@ -35,7 +35,7 @@
   "goal": "We find: half of 18.",
   "steps": [
    "Half means 2 equal groups.",
-   "Share 18 into 2 groups. Deal 1 to each, round and round.",
+   "Share 18 into 2 groups. Deal 1 to each, around and around.",
    "Each group has 9.",
    "So half of 18 = 9."
   ],
@@ -387,5 +387,25 @@
   ],
   "answer": "21 ÷ 7 = 3 and 56 ÷ 7 = 8.",
   "keep": [{"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14, 21], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"]]}, {"k": "line", "lo": 0, "hi": 21, "step": 7, "lab": [0, 7, 14, 21], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"]]}, {"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"]]}, {"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [0, 7, "1", "b"]]}, [{"k": "line", "lo": 0, "hi": 56, "step": 7, "lab": [0, 7, 14, 21, 28, 35, 42, 49, 56], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"], [42, 49, "7"], [49, 56, "7"], [0, 7, "1", "b"], [7, 14, "2", "b"], [14, 21, "3", "b"], [21, 28, "4", "b"], [28, 35, "5", "b"], [35, 42, "6", "b"], [42, 49, "7", "b"], [49, 56, "8", "b"]], "h": 120}, {"k": "eq", "rows": ["21 ÷ 7 = 3", "56 ÷ 7 = 8"], "h": 90}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 7 × 8 = 5 × 8 + 2 = 42 true or false?",
+  "steps": [
+   "Split 7 into 5 + 2. Both parts are groups of 8.",
+   "5 × 8 = 40.",
+   "Yousef added only 2. We need 2 groups of 8: 2 × 8 = 16.",
+   "Add the parts: 40 + 16 = 56.",
+   "So circle False. 7 × 8 = 56, not 42."
+  ],
+  "why": "Yousef added 2, not 2 eights. 5 × 8 + 2 × 8 = 40 + 16 = 56.",
+  "say": [
+   "5 × 8 = 40.",
+   "2 × 8 = 16.",
+   "40 + 16 = 56.",
+   "It is false."
+  ],
+  "answer": "False. 7 × 8 = 40 + 16 = 56, not 42.",
+  "ask": "Yousef says: “7 × 8 = 5 × 8 + 2 = 42.” Circle True or False. {True|*False}",
+  "pic": {"fp": "1d0g8h4", "first": true, "make": [["Make 7 rows of 8 counters.", {"k": "arr", "r": 7, "c": 8, "as": "dot"}], ["Move 2 rows down. Now there are 5 rows of 8 and 2 rows of 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}], ["Look at the 2 rows. How many counters are in them? Is it 2?", {"k": "arr", "r": 2, "c": 8, "as": "dot"}]], "see": [["Draw 7 rows of 8. This is 7 × 8.", {"k": "arr", "r": 7, "c": 8, "as": "dot", "side": "7"}], ["Split it: 5 rows and 2 rows. First find 5 × 8.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}]], ["Now find the 2 rows. Yousef wrote + 2. Is that right?", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}]], ["So add the 2 parts. Is the total 42? Circle True or False.", [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 + 2 × 8 = ?"]}]]], "write": [[{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 5 × 8 + 2 × 8"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["5 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["2 × 8 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["40 + 16 = ?"]}], [{"k": "arr", "r": 7, "c": 8, "as": "dot", "rcuts": [5]}, {"k": "eq", "rows": ["7 × 8 = 56"]}]]}
  }
 }

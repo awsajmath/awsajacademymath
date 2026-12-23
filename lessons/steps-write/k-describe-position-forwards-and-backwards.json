@@ -60,36 +60,36 @@
   "answer": "10 and 3 more is 13."
  },
  "exit-0": {
-  "fill": ["3"],
-  "goal": "We decide: does the car move forward or backward.",
+   "fill": ["3"],
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
    "Put your finger on the car at the start.",
-   "The car faces right. Forward is right.",
+   "The car faces right. Forwards is right.",
    "It moves 3 squares right, the way it faces.",
-   "So the car moves forward. Circle forwards."
+   "So the car moves forwards. Circle forwards."
   ],
-  "why": "Forward is the way the car faces, and it moves that way.",
+  "why": "Forwards is the way the car faces, and it moves that way.",
   "say": [
    "Look at the arrow.",
    "It moves the way it faces.",
-   "That is forward."
+   "That is forwards."
   ],
-  "answer": "forward (circle forwards)",
+  "answer": "forwards (circle forwards)",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 66, 2, 68, 68]], "crop": [0, -4, 392, 106]}, {"k": "own", "marks": [["ring", 66, 2, 68, 68], ["arrow", 136, 36, 192, 36, "b"], ["t", 228, 36, "forward", "b", 28]], "crop": [0, -4, 392, 106]}, {"k": "own", "marks": [["fill", 134, 6, 60, 60, "y"], ["fill", 198, 6, 60, 60, "y"], ["fill", 262, 6, 60, 60, "y"], ["t", 164, 18, "1", "b", 30], ["t", 228, 18, "2", "b", 30], ["t", 292, 18, "3", "b", 30]], "crop": [0, -4, 392, 106]}, [{"k": "own", "marks": [["fill", 134, 6, 60, 60, "y"], ["fill", 198, 6, 60, 60, "y"], ["fill", 262, 6, 60, 60, "y"], ["t", 164, 18, "1", "b", 30], ["t", 228, 18, "2", "b", 30], ["t", 292, 18, "3", "b", 30]], "crop": [0, -4, 392, 106]}, {"k": "gk", "p": [["opt", [["forwards", "now"], "backwards"], {"per": 2}]]}]]
+  "keep": [{"k": "own", "marks": [["ring", 66, 2, 68, 68]], "crop": [0, -4, 392, 106]}, {"k": "own", "marks": [["ring", 66, 2, 68, 68], ["arrow", 136, 36, 192, 36, "b"], ["t", 228, 36, "forwards", "b", 28]], "crop": [0, -4, 392, 106]}, {"k": "own", "marks": [["fill", 134, 6, 60, 60, "y"], ["fill", 198, 6, 60, 60, "y"], ["fill", 262, 6, 60, 60, "y"], ["t", 164, 18, "1", "b", 30], ["t", 228, 18, "2", "b", 30], ["t", 292, 18, "3", "b", 30]], "crop": [0, -4, 392, 106]}, [{"k": "own", "marks": [["fill", 134, 6, 60, 60, "y"], ["fill", 198, 6, 60, 60, "y"], ["fill", 262, 6, 60, 60, "y"], ["t", 164, 18, "1", "b", 30], ["t", 228, 18, "2", "b", 30], ["t", 292, 18, "3", "b", 30]], "crop": [0, -4, 392, 106]}, {"k": "gk", "p": [["opt", [["forwards", "now"], "backwards"], {"per": 2}]]}]]
  },
  "exit-1": {
-  "goal": "We find: where the bus stops after 2 squares forward.",
+  "goal": "We find: where the bus stops after 2 squares forwards.",
   "steps": [
-   "The bus faces left. Forward is left.",
+   "The bus faces left. Forwards is left.",
    "Put your finger on the bus.",
    "Move 2 squares left: 1, 2.",
    "So draw a dot in the 3rd square."
   ],
-  "why": "Forward is the way the bus faces, so we move left.",
+  "why": "Forwards is the way the bus faces, so we move left.",
   "say": [
    "The bus faces left.",
-   "Forward is left.",
+   "Forwards is left.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 3rd square",
@@ -99,40 +99,40 @@
   "makePics": [{"k": "own", "marks": [["ring", 262, 6, 60, 60], ["arrow", 282, -14, 162, -14, "b"], ["t", 214, -42, "forwards", "b", 26], ["arrow", 302, -14, 422, -14, "r"], ["t", 370, -42, "backwards", "r", 26]], "crop": [0, -66, 432, 164.0]}, {"k": "own", "marks": [["dot", 292, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 262, 6, 60, 60], ["path", "M288.0,2.0 Q260.0,-32.0 232.0,2.0 M240.5,-0.9 L232.0,2.0 L233.2,-6.9", "o"], ["t", 260.0, -32.0, "1", "r", 28], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["t", 196.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "ido-0": {
-  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "goal": "We find: does the car move forwards or backwards, and how many squares.",
   "steps": [
-   "The car faces right. Forward is right.",
+   "The car faces right. Forwards is right.",
    "The dot is to the right: the way it faces.",
    "Put your finger on the car. Move to the dot: 1, 2, 3.",
    "So circle forwards. Write 3 squares."
   ],
-  "why": "The car moves the way it faces, so it moves forward.",
+  "why": "The car moves the way it faces, so it moves forwards.",
   "say": [
    "It faces right.",
-   "It moves forward.",
+   "It moves forwards.",
    "1, 2, 3 squares."
   ],
-  "answer": "forward (circle forwards); 3 squares",
+  "answer": "forwards (circle forwards); 3 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
   "keep": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["arrow", 110, -14, 250, -14, "b"], ["t", 181.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["ring", 262, 6, 60, 60], ["arrow", 110, -14, 250, -14, "b"], ["t", 181.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "1", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "2", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "1", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "2", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", [["forwards", "now"], "backwards"], {"per": 2}]]}]],
   "seePics": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["arrow", 110, -14, 230, -14, "b"], ["t", 178, -42, "forwards", "b", 26], ["arrow", 90, -14, -30, -14, "r"], ["t", 22, -42, "backwards", "r", 26]], "crop": [-40, -66, 432.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", "backwards"], {"per": 2}]]}]],
   "makePics": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["arrow", 110, -14, 250, -14, "b"], ["t", 181.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["dot", 100, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "ido-1": {
-  "goal": "We find: does the bus move forward or backward, and how many squares.",
+  "goal": "We find: does the bus move forwards or backwards, and how many squares.",
   "steps": [
-   "The bus faces left. Forward is left.",
+   "The bus faces left. Forwards is left.",
    "The dot is to the right: the other way.",
    "Put your finger on the bus. Move to the dot: 1, 2.",
    "So circle backwards. Write 2 squares."
   ],
-  "why": "The bus moves the other way from where it faces, so it moves backward.",
+  "why": "The bus moves the other way from where it faces, so it moves backwards.",
   "say": [
    "It faces left.",
    "It moves right.",
-   "Backward, 2 squares."
+   "Backwards, 2 squares."
   ],
-  "answer": "backward (circle backwards); 2 squares",
+  "answer": "backwards (circle backwards); 2 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
   "keep": [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["arrow", 154, -14, 14, -14, "b"], ["t", 83.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["ring", 262, 6, 60, 60], ["arrow", 174, -14, 314, -14, "r"], ["t", 245.0, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"], ["t", 260.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", ["backwards", "now"]], {"per": 2}]]}]],
   "seePics": [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["arrow", 154, -14, 34, -14, "b"], ["t", 86, -42, "forwards", "b", 26], ["arrow", 174, -14, 294, -14, "r"], ["t", 242, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", "backwards"], {"per": 2}]]}]],
@@ -155,37 +155,37 @@
   "answer": "left"
  },
  "wedo-0": {
-  "goal": "We find: does the car move forward or backward, and how many squares.",
+  "goal": "We find: does the car move forwards or backwards, and how many squares.",
   "steps": [
-   "The car faces right. Forward is right.",
+   "The car faces right. Forwards is right.",
    "The dot is to the left: the other way.",
    "Put your finger on the car. Move to the dot: 1, 2.",
    "So circle backwards. Write 2 squares."
   ],
-  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "why": "The car moves the other way from where it faces, so it moves backwards.",
   "say": [
    "It faces right.",
    "It moves left.",
-   "Backward, 2 squares."
+   "Backwards, 2 squares."
   ],
-  "answer": "backward (circle backwards); 2 squares",
+  "answer": "backwards (circle backwards); 2 squares",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
   "keep": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 238, -14, 378, -14, "b"], ["t", 309.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60], ["arrow", 218, -14, 78, -14, "r"], ["t", 147.0, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"], ["t", 132.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"], ["t", 132.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", ["backwards", "now"]], {"per": 2}]]}]],
   "seePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 70, 6, 60, 60]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 238, -14, 358, -14, "b"], ["t", 306, -42, "forwards", "b", 26], ["arrow", 218, -14, 98, -14, "r"], ["t", 150, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", "backwards"], {"per": 2}]]}]],
   "makePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 238, -14, 378, -14, "b"], ["t", 309.0, -42, "forwards", "b", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["dot", 228, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "wedo-1": {
-  "goal": "We find: where the bus stops after 3 squares forward.",
+  "goal": "We find: where the bus stops after 3 squares forwards.",
   "steps": [
-   "The bus faces left. Forward is left.",
+   "The bus faces left. Forwards is left.",
    "Put your finger on the bus.",
    "Move 3 squares left: 1, 2, 3.",
    "So draw a dot in the 3rd square."
   ],
-  "why": "Forward is the way the bus faces, so we move left.",
+  "why": "Forwards is the way the bus faces, so we move left.",
   "say": [
    "The bus faces left.",
-   "Forward is left.",
+   "Forwards is left.",
    "1, 2, 3. Draw the dot."
   ],
   "answer": "a dot in the 3rd square",
@@ -195,17 +195,17 @@
   "makePics": [{"k": "own", "marks": [["ring", 326, 6, 60, 60], ["arrow", 346, -14, 226, -14, "b"], ["t", 278, -42, "forwards", "b", 26], ["arrow", 366, -14, 486, -14, "r"], ["t", 434, -42, "backwards", "r", 26]], "crop": [0, -66, 496, 164.0]}, {"k": "own", "marks": [["dot", 356, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 326, 6, 60, 60], ["path", "M352.0,2.0 Q324.0,-32.0 296.0,2.0 M304.5,-0.9 L296.0,2.0 L297.2,-6.9", "o"], ["t", 324.0, -32.0, "1", "r", 28], ["path", "M288.0,2.0 Q260.0,-32.0 232.0,2.0 M240.5,-0.9 L232.0,2.0 L233.2,-6.9", "o"], ["t", 260.0, -32.0, "2", "r", 28], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["t", 196.0, -32.0, "3", "r", 28]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "wedo-2": {
-  "goal": "We find: where the car stops after 2 squares backward.",
+  "goal": "We find: where the car stops after 2 squares backwards.",
   "steps": [
-   "The car faces right. Backward is the other way: left.",
+   "The car faces right. Backwards is the other way: left.",
    "Put your finger on the car.",
    "Move 2 squares left: 1, 2.",
    "So draw a dot in the 2nd square."
   ],
-  "why": "Backward is the other way from where the car faces, so we move left.",
+  "why": "Backwards is the other way from where the car faces, so we move left.",
   "say": [
    "The car faces right.",
-   "Backward is left.",
+   "Backwards is left.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 2nd square",
@@ -215,39 +215,39 @@
   "makePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 238, -14, 358, -14, "b"], ["t", 306, -42, "forwards", "b", 26], ["arrow", 218, -14, 98, -14, "r"], ["t", 150, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["dot", 228, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M224.0,2.0 Q196.0,-32.0 168.0,2.0 M176.5,-0.9 L168.0,2.0 L169.2,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M160.0,2.0 Q132.0,-32.0 104.0,2.0 M112.5,-0.9 L104.0,2.0 L105.2,-6.9", "o"], ["t", 132.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "youdo-0": {
-  "goal": "We decide: does the car move forward or backward.",
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
    "Put your finger on the car. Then find the dot.",
-   "The car faces right. Forward is right.",
+   "The car faces right. Forwards is right.",
    "The dot is to the right: the way it faces.",
-   "So the car moves forward. Circle forwards."
+   "So the car moves forwards. Circle forwards."
   ],
-  "why": "The car moves the way it faces, so it moves forward.",
+  "why": "The car moves the way it faces, so it moves forwards.",
   "say": [
    "Look at the arrow.",
    "Same way as it faces.",
-   "That is forward."
+   "That is forwards."
   ],
-  "answer": "forward (circle forwards)",
+  "answer": "forwards (circle forwards)",
   "keep": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 134, 6, 60, 60]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 46, -14, 186, -14, "b"], ["t", 117.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 134, 6, 60, 60], ["arrow", 46, -14, 186, -14, "b"], ["t", 117.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 134, 6, 60, 60], ["arrow", 46, -14, 186, -14, "b"], ["t", 117.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "gk", "p": [["opt", [["forwards", "now"], "backwards"], {"per": 2}]]}]],
   "seePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["ring", 134, 6, 60, 60]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 46, -14, 166, -14, "b"], ["t", 114, -42, "forwards", "b", 26], ["arrow", 26, -14, -94, -14, "r"], ["t", -42, -42, "backwards", "r", 26]], "crop": [-104, -66, 432.0, 164.0]}, [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 46, -14, 166, -14, "b"], ["t", 114, -42, "forwards", "b", 26], ["arrow", 26, -14, -94, -14, "r"], ["t", -42, -42, "backwards", "r", 26]], "crop": [-104, -66, 432.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", "backwards"], {"per": 2}]]}]],
   "makePics": [{"k": "own", "marks": [["ring", 6, 6, 60, 60], ["arrow", 46, -14, 186, -14, "b"], ["t", 117.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["dot", 36, 36, "r"]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 6, 6, 60, 60], ["path", "M40.0,2.0 Q68.0,-32.0 96.0,2.0 M94.8,-6.9 L96.0,2.0 L87.5,-0.9", "o"], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"]], "crop": [0, -66, 328.0, 164.0]}]
  },
  "youdo-1": {
-  "goal": "We decide: does the car move forward or backward.",
+  "goal": "We decide: does the car move forwards or backwards.",
   "steps": [
    "Put your finger on the car. Then find the dot.",
-   "The car faces left. Forward is left.",
+   "The car faces left. Forwards is left.",
    "The dot is to the right: the other way.",
-   "So the car moves backward. Circle backwards."
+   "So the car moves backwards. Circle backwards."
   ],
-  "why": "The car moves the other way from where it faces, so it moves backward.",
+  "why": "The car moves the other way from where it faces, so it moves backwards.",
   "say": [
    "Look at the arrow.",
    "It moves the other way.",
-   "That is backward."
+   "That is backwards."
   ],
-  "answer": "backward (circle backwards)",
+  "answer": "backwards (circle backwards)",
   "keep": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 218, -14, 78, -14, "b"], ["t", 147.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 262, 6, 60, 60], ["arrow", 238, -14, 322, -14, "r"], ["t", 281.0, -42, "backwards", "r", 26]], "crop": [0, -66, 328.0, 164.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 262, 6, 60, 60], ["arrow", 238, -14, 322, -14, "r"], ["t", 281.0, -42, "backwards", "r", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", ["backwards", "now"]], {"per": 2}]]}]],
   "seePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["ring", 262, 6, 60, 60]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 218, -14, 98, -14, "b"], ["t", 150, -42, "forwards", "b", 26], ["arrow", 238, -14, 358, -14, "r"], ["t", 306, -42, "backwards", "r", 26]], "crop": [0, -66, 368, 164.0]}, [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 218, -14, 98, -14, "b"], ["t", 150, -42, "forwards", "b", 26], ["arrow", 238, -14, 358, -14, "r"], ["t", 306, -42, "backwards", "r", 26]], "crop": [0, -66, 368, 164.0]}, {"k": "gk", "p": [["opt", ["forwards", "backwards"], {"per": 2}]]}]],
   "makePics": [{"k": "own", "marks": [["ring", 198, 6, 60, 60], ["arrow", 218, -14, 78, -14, "b"], ["t", 147.0, -42, "forwards", "b", 26]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["dot", 228, 36, "r"]], "crop": [0, -66, 328.0, 164.0]}, {"k": "own", "marks": [["ring", 198, 6, 60, 60], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 328.0, 164.0]}]
@@ -274,17 +274,17 @@
   "makePics": [{"k": "own", "marks": [["dot", 100, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M286.8,-6.9 L288.0,2.0 L279.5,-0.9", "o"]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "youdo-3": {
-  "goal": "We find: where the bus stops after 2 squares forward.",
+  "goal": "We find: where the bus stops after 2 squares forwards.",
   "steps": [
-   "The bus faces right. Forward is right.",
+   "The bus faces right. Forwards is right.",
    "Put your finger on the bus.",
    "Move 2 squares right: 1, 2.",
    "So draw a dot in the 4th square."
   ],
-  "why": "Forward is the way the bus faces, so we move right.",
+  "why": "Forwards is the way the bus faces, so we move right.",
   "say": [
    "The bus faces right.",
-   "Forward is right.",
+   "Forwards is right.",
    "1, 2. Draw the dot."
   ],
   "answer": "a dot in the 4th square",
@@ -294,17 +294,17 @@
   "makePics": [{"k": "own", "marks": [["ring", 70, 6, 60, 60], ["arrow", 110, -14, 230, -14, "b"], ["t", 178, -42, "forwards", "b", 26], ["arrow", 90, -14, -30, -14, "r"], ["t", 22, -42, "backwards", "r", 26]], "crop": [-40, -66, 432.0, 164.0]}, {"k": "own", "marks": [["dot", 100, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 70, 6, 60, 60], ["path", "M104.0,2.0 Q132.0,-32.0 160.0,2.0 M158.8,-6.9 L160.0,2.0 L151.5,-0.9", "o"], ["t", 132.0, -32.0, "1", "r", 28], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M222.8,-6.9 L224.0,2.0 L215.5,-0.9", "o"], ["t", 196.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}]
  },
  "youdo-4": {
-  "goal": "We find: where the bus stops after 3 squares backward.",
+  "goal": "We find: where the bus stops after 3 squares backwards.",
   "steps": [
-   "The bus faces left. Backward is the other way: right.",
+   "The bus faces left. Backwards is the other way: right.",
    "Put your finger on the bus.",
    "Move 3 squares right: 1, 2, 3.",
    "So draw a dot in the 6th square."
   ],
-  "why": "Backward is the other way from where the bus faces, so we move right.",
+  "why": "Backwards is the other way from where the bus faces, so we move right.",
   "say": [
    "The bus faces left.",
-   "Backward is right.",
+   "Backwards is right.",
    "1, 2, 3. Draw the dot."
   ],
   "answer": "a dot in the 6th square",
@@ -316,16 +316,16 @@
  "youdo-6": {
   "goal": "We find: where the car stops after 2 moves.",
   "steps": [
-   "The car faces right. Forward is right. Backward is left.",
+   "The car faces right. Forwards is right. Backwards is left.",
    "Put your finger on the car.",
    "Move 4 squares right: 1, 2, 3, 4.",
    "Then move 1 square left: 1.",
    "So draw a dot in the 4th square, 3 squares right of the start."
   ],
-  "why": "4 squares forward and 1 square back leaves the car 3 squares from the start.",
+  "why": "4 squares forwards and 1 square back leaves the car 3 squares from the start.",
   "say": [
-   "4 forward.",
-   "Then 1 backward.",
+   "4 forwards.",
+   "Then 1 backwards.",
    "3 squares from the start."
   ],
   "answer": "a dot in the 4th square (3 squares to the right of the start)",
@@ -475,5 +475,42 @@
     ["So look at the 2 arrows. Circle Yes or No. Say why.", [{"k": "own", "crop": [-4, -34, 400, 110], "marks": [["arrow", 100, -14, 160, -14, "r"], ["arrow", 292, -14, 232, -14, "b"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is backwards always to the left?",
+  "steps": [
+   "Find the front of the bus. It has a light.",
+   "Backwards is the other way from the front.",
+   "This bus faces left. Its backwards is to the right.",
+   "So backwards is not always to the left. Circle False."
+  ],
+  "why": "Backwards is the other way from the front. It can be left or right.",
+  "say": [
+   "Find the front.",
+   "This bus goes backwards to the right.",
+   "Backwards is not always left."
+  ],
+  "answer": "False. The bus faces left, so backwards is to the right.",
+  "pic": {"fp": "1f00g4k", "make": [["Put a toy bus on the table like this.", {"k": "own"}], ["Pull it backwards. The back goes first.", {"k": "own", "crop": [-8, -10, 260, 126], "marks": [["ring", 2, 68, 19, 24], ["arrow", 192, 12, 236, 12, "r"]]}], ["Turn the bus round. Pull it backwards. Which way does it go now?", {"k": "own", "crop": [-8, 14, 208, 122], "marks": [["fill", -60, -30, 320, 190, "w"], ["fill", 6, 32, 180, 61, "y"], ["fill", 6, 32, 180, 61, "y"], ["fill", 6, 32, 180, 61, "y"], ["fill", 6, 32, 180, 61, "y"], ["path", "M6,32 h180 v61 h-180 Z", "k"], ["fill", 17, 40, 25, 22, "w"], ["fill", 17, 40, 25, 22, "b"], ["path", "M17,40 h25 v22 h-25 Z", "k"], ["fill", 53, 40, 25, 22, "w"], ["fill", 53, 40, 25, 22, "b"], ["path", "M53,40 h25 v22 h-25 Z", "k"], ["fill", 89, 40, 25, 22, "w"], ["fill", 89, 40, 25, 22, "b"], ["path", "M89,40 h25 v22 h-25 Z", "k"], ["fill", 125, 40, 25, 22, "w"], ["fill", 125, 40, 25, 22, "b"], ["path", "M125,40 h25 v22 h-25 Z", "k"], ["path", "M48,95.5 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M46.7,95.5 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 M45.4,95.5 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0 M44.1,95.5 a4.9,4.9 0 1,0 9.8,0 a4.9,4.9 0 1,0 -9.8,0 M42.8,95.5 a6.2,6.2 0 1,0 12.4,0 a6.2,6.2 0 1,0 -12.4,0 M41.5,95.5 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 M40.2,95.5 a8.8,8.8 0 1,0 17.6,0 a8.8,8.8 0 1,0 -17.6,0 M38.9,95.5 a10.1,10.1 0 1,0 20.2,0 a10.1,10.1 0 1,0 -20.2,0 M37.6,95.5 a11.4,11.4 0 1,0 22.8,0 a11.4,11.4 0 1,0 -22.8,0 M36.3,95.5 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 M35,95.5 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M33.7,95.5 a15.3,15.3 0 1,0 30.6,0 a15.3,15.3 0 1,0 -30.6,0", "k"], ["path", "M142,95.5 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M140.7,95.5 a2.3,2.3 0 1,0 4.6,0 a2.3,2.3 0 1,0 -4.6,0 M139.4,95.5 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0 M138.1,95.5 a4.9,4.9 0 1,0 9.8,0 a4.9,4.9 0 1,0 -9.8,0 M136.8,95.5 a6.2,6.2 0 1,0 12.4,0 a6.2,6.2 0 1,0 -12.4,0 M135.5,95.5 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 M134.2,95.5 a8.8,8.8 0 1,0 17.6,0 a8.8,8.8 0 1,0 -17.6,0 M132.9,95.5 a10.1,10.1 0 1,0 20.2,0 a10.1,10.1 0 1,0 -20.2,0 M131.6,95.5 a11.4,11.4 0 1,0 22.8,0 a11.4,11.4 0 1,0 -22.8,0 M130.3,95.5 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 M129,95.5 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M127.7,95.5 a15.3,15.3 0 1,0 30.6,0 a15.3,15.3 0 1,0 -30.6,0", "k"], ["fill", 174.5, 73, 12, 12.5, "w"], ["path", "M173.4,79.2 a7.2,7.2 0 1,0 14.4,0 a7.2,7.2 0 1,0 -14.4,0", "k"], ["t", 20, 124, "left", "k", 30], ["t", 172, 124, "right", "k", 30]]}]], "see": [["Read what Hamad says. Look at the bus.", {"k": "own"}], ["Find the light. It is on the front.", {"k": "own", "marks": [["ring", 2, 68, 19, 24]]}], ["The arrow shows forwards. Backwards is the other way.", {"k": "own", "marks": [["ring", 2, 68, 19, 24], ["path", "M60,-7 h72 v27 h-72 Z", "b"]]}], ["Is backwards to the left? Look at the words.", {"k": "own", "crop": [-4, -10, 200, 146], "marks": [["t", 20, 122, "left", "k", 30], ["t", 172, 122, "right", "k", 30]]}], ["So circle True or False.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: where the car stops after 2 squares backward.",
+  "steps": [
+   "The car faces left. Backward is the other way: right.",
+   "Put your finger on the car.",
+   "Move 2 squares right: 1, 2.",
+   "So draw a dot in the 5th square."
+  ],
+  "why": "Backward is the other way from where the car faces, so we move right.",
+  "say": [
+   "The car faces left.",
+   "Backward is right.",
+   "1, 2. Draw the dot."
+  ],
+  "answer": "a dot in the 5th square",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["arrow", 154, -14, 34, -14, "b"], ["t", 86, -42, "forwards", "b", 26], ["arrow", 174, -14, 294, -14, "r"], ["t", 242, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M215.5,-0.9 L224.0,2.0 L222.8,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M279.5,-0.9 L288.0,2.0 L286.8,-6.9", "o"], ["t", 260.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M215.5,-0.9 L224.0,2.0 L222.8,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M279.5,-0.9 L288.0,2.0 L286.8,-6.9", "o"], ["t", 260.0, -32.0, "2", "r", 28], ["dot", 292, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["arrow", 154, -14, 34, -14, "b"], ["t", 86, -42, "forwards", "b", 26], ["arrow", 174, -14, 294, -14, "r"], ["t", 242, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M215.5,-0.9 L224.0,2.0 L222.8,-6.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M279.5,-0.9 L288.0,2.0 L286.8,-6.9", "o"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M215.5,-0.9 L224.0,2.0 L222.8,-6.9", "o"], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M279.5,-0.9 L288.0,2.0 L286.8,-6.9", "o"], ["t", 292, 36, "?", "r", 44]], "crop": [0, -66, 392.0, 164.0]}],
+  "makePics": [{"k": "own", "marks": [["ring", 134, 6, 60, 60], ["arrow", 154, -14, 34, -14, "b"], ["t", 86, -42, "forwards", "b", 26], ["arrow", 174, -14, 294, -14, "r"], ["t", 242, -42, "backwards", "r", 26]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["dot", 164, 36, "r"]], "crop": [0, -66, 392.0, 164.0]}, {"k": "own", "marks": [["ring", 134, 6, 60, 60], ["path", "M168.0,2.0 Q196.0,-32.0 224.0,2.0 M215.5,-0.9 L224.0,2.0 L222.8,-6.9", "o"], ["t", 196.0, -32.0, "1", "r", 28], ["path", "M232.0,2.0 Q260.0,-32.0 288.0,2.0 M279.5,-0.9 L288.0,2.0 L286.8,-6.9", "o"], ["t", 260.0, -32.0, "2", "r", 28]], "crop": [0, -66, 392.0, 164.0]}]
  }
 }

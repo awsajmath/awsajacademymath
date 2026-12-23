@@ -58,7 +58,7 @@
   {
    "n": 7,
    "say": "Find the 2 ends, mark halfway, and round to the nearer end.",
-   "ask": "Which way does halfway round?",
+   "ask": "Which way does halfway around?",
    "look_for": {
     "right": "Halfway rounds up.",
     "mistake": "Thinks halfway rounds down."
@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Tariq rounds 2.5 down.",
-   "ask": "Which way does halfway round?",
+   "ask": "Which way does halfway around?",
    "look_for": {
     "right": "False. 2.5 is exactly halfway. Halfway rounds up, so 3.",
     "mistake": "Saying True: 2.5 is in the middle, so keep 2."
