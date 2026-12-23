@@ -18,7 +18,7 @@
 
   const icon = n => window.AwsajIcons && window.AwsajIcons.has && window.AwsajIcons.has(n) ? window.AwsajIcons.svg(n, { cls: 'bd-ic' }) : '';
 
-  // the space between the pen rail and the Guide, under the header and over the bottom bar
+  // the space between the pen rail and the Guide, under the header (and an MW4K sheet's own bar, lessons/sheet) and over the bottom bar
   function bounds() {
     let l = 0, r = innerWidth, t = 0, b = innerHeight;
     const vis = el => { if (!el) return null; const q = el.getBoundingClientRect(), cs = getComputedStyle(el); return q.width && q.height && cs.display !== "none" ? q : null; };
@@ -26,7 +26,7 @@
       const q = vis(document.querySelector(s)); if (!q || q.height < innerHeight / 3) return;
       if (q.left + q.width / 2 < innerWidth / 2) l = Math.max(l, q.right); else r = Math.min(r, q.left);
     });
-    ['#aphdr', '#navbar'].forEach(s => { const q = vis(document.querySelector(s)); if (q && q.top < innerHeight / 3) t = Math.max(t, q.bottom); });
+    ['#aphdr', '#navbar', '#mwBar'].forEach(s => { const q = vis(document.querySelector(s)); if (q && q.top < innerHeight / 3) t = Math.max(t, q.bottom); });
     // a bar at the foot counts only where it lies under the board (the A+ bottom bar sits under the Guide only)
     ['#apbar', '#seqbar', '#sbar'].forEach(s => { const q = vis(document.querySelector(s)); if (q && q.height > 4 && q.top > innerHeight / 2 && q.right > l + 20 && q.left < r - 20) b = Math.min(b, q.top); });
     return { l, t, w: Math.max(200, r - l), h: Math.max(160, b - t) };
@@ -63,6 +63,8 @@
       else if (k === 'add') { addPage(); fit(); }
     });
     box.addEventListener('pointerdown', e => e.stopPropagation());
+    // a button that joins the strip later (Feedback) can make it higher: the paper fits under it again
+    if (window.ResizeObserver) new ResizeObserver(() => { if (open) fit(); }).observe(box.querySelector('.bd-top'));
   }
 
   function addPage() {
@@ -84,6 +86,7 @@
     if (!box || box.hidden) return;
     const b = bounds();
     Object.assign(box.style, { left: b.l + 'px', top: b.t + 'px', width: b.w + 'px', height: b.h + 'px' });
+    box.classList.toggle('tight', b.w < 1080);   // the strip stays on one line beside the Guide
     if (!S.pages.length) addPage();
     const p = pg(), area = box.querySelector('.bd-area'), aw = area.clientWidth - 16, ah = area.clientHeight - 16;
     cv._lh = p.lh;
@@ -157,6 +160,7 @@
 #bdBox .bd-pages [data-bd=prev],#bdBox .bd-pages [data-bd=next]{width:38px;padding:0;justify-content:center}
 #bdBox .bd-pn{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
 #bdBox .bd-gap{flex:1}
+#bdBox.tight .bd-top{gap:6px;padding:6px 8px}#bdBox.tight button{padding:0 8px;white-space:nowrap}#bdBox.tight .bd-pn{min-width:44px}#bdBox.tight .bd-pages{gap:4px}
 #bdBox .bd-back{background:var(--c-acc,#1a56c4);color:#fff;border-color:var(--c-acc,#1a56c4)}
 #bdBox .bd-back:not(:disabled):hover{filter:brightness(1.08)}
 #bdBox .bd-area{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:8px;box-sizing:border-box}
