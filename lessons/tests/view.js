@@ -110,7 +110,7 @@
 
   // the Show me buttons of one page. A question's number is small type at the left edge of its box: in the left column, or beside
   // the last one in the right column. Numbers run on through the paper, so each page looks for the next one. Checked on all 1,527
-  // papers (lessons/_kit/tests/paper_showme_test.js): every question found, never two places for one number.
+  // papers (lessons/_kit/handoff/team/tests/paper_showme_test.js): every question found, never two places for one number.
   async function showButtons(pg, v0, page, n) {
     const T = (await pg.getTextContent()).items, X = i => i.transform[4], Y = i => i.transform[5], found = [];
     const nums = T.filter(i => /^\d{1,3}$/.test(i.str.trim()) && i.transform[0] >= 9 && i.transform[0] <= 13.5);
