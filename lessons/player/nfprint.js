@@ -305,7 +305,7 @@ ${many ? '' : tags}</div>
     return { word, idx: pick.map(x => x.i), table };
   }
   function secretHTML(sw, key) {
-    return `<div class="secret"><div class="swl"><div class="swh"><b class="swt">Secret word${key ? ': ' + esc(sw.word) : ''}</b><span class="swi">Find each answer in the table. Write its letter.</span></div>
+    return `<div class="secret"><div class="swl"><div class="swh"><b class="swt">Secret word${key ? ': ' + esc(sw.word) : ''}</b>${key ? '' : '<span class="swi">Find each answer in the table. Write its letter.</span>'}</div>
 <div class="swb">${sw.idx.map((i, j) => `<span class="sb"><b class="n">${i + 1}</b><u>${key ? esc(sw.word[j]) : ''}</u></span>`).join('')}</div></div>
 <div class="swk">${sw.table.map(e => `<span><b>${esc(e.a)}</b><i>${esc(e.L)}</i></span>`).join('')}</div></div>`;
   }
@@ -345,7 +345,7 @@ ${many ? '' : tags}</div>
       if (!v.length) return { ok: false, why: 'Needs facts like 7 + 5 or 6 × 4. These picks have none.' };
       const ops = [...new Set(v.map(f => VERT.exec(f.t)[2]))];
       const len = Math.max(...v.map(f => Math.max(...VERT.exec(f.t).slice(1, 4).filter((x, i) => i !== 1).map(s => s.length), f.a.length)));
-      const cols = len >= 6 ? 5 : len >= 5 ? 6 : 8, cap = cols * Math.floor(space / 31), cv = capOf(v);
+      const cols = len >= 7 ? 4 : len >= 6 ? 5 : len >= 5 ? 6 : 8, cap = cols * Math.floor(space / 31), cv = capOf(v);
       if (type === 'stacked') { const n0 = want(opt, cap), n = Math.min(n0, cv); return { ok: true, cols, cap, n, pools, short: n < n0, note: n < n0 ? 'Short sheet: only ' + (cv / REP) + ' different facts stack, so the page has ' + n + ' (each fact at most twice).' : v.length < all.length ? 'Only the facts that stack are used.' : '' }; }
       if (ops.length < 2) return { ok: false, why: 'Needs two signs (like + and −). These picks have only ' + ops[0] + '.' };
       const maxRows = Math.floor(space / 31), wantN = want(opt, cap);
