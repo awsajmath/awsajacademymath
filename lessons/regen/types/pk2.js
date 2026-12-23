@@ -730,10 +730,10 @@
     return g;
   }
   function shPic(cards, P, keys) {
-    var W = 150, H = 150, gap = 18, per = cards.length > 4 ? 3 : cards.length, top = P.lt ? 36 : 0, body = '';
+    var W = 150, H = 150, gap = 18, per = cards.length > 4 ? 3 : cards.length, top = P.lt ? 42 : 0, body = '';
     cards.forEach(function (c, i) {
       var x = (i % per) * (W + gap), y = top + Math.floor(i / per) * (H + gap + top);
-      if (P.lt) body += text(x + W / 2, y - 8, 'ABCDEF'[i], 26, NAVY);
+      if (P.lt) body += text(x + W / 2, y - 14, 'ABCDEF'[i], 26, NAVY);
       body += '<g data-set="' + i + '">' + shCard(c, x, y, W, H) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
     });
     var rows = Math.ceil(cards.length / per);
@@ -774,7 +774,7 @@
       var steps = [{ text: 'Count each ' + (plates ? 'plate' : 'card') + '.', change: counts, say: 'Touch and count: ' + counts + '.' },
         { text: 'Find every one with ' + n + '.', change: right.length + ' show ' + n, say: thereAre(right.length) + ' with ' + n + '.' },
         { text: 'Circle them all.', change: txt, say: 'I circle ' + txt + '.' }];
-      return { prompt: prompt, frame: '', picture: shPic(v.cards, P, null), ans: [], steps: steps, mistake: 'Count each one. ' + (n + 1) + ' is not ' + n + '.',
+      return { prompt: prompt, frame: '', picture: shPic(v.cards, P, null), ans: [], steps: steps, mistake: 'Count each one. ' + v.cards.filter(function (c) { return c.n !== n; })[0].n + ' is not ' + n + '.',
         meta: { check: 'teacher', answerText: txt, keyPicture: shPic(v.cards, P, right), max: n } };
     }
   });
@@ -888,10 +888,10 @@
     return g;
   }
   function psPic(cards, keys) {
-    var W = 230, H = 170, gap = 22, top = 36, body = '';
+    var W = 230, H = 170, gap = 22, top = 42, body = '';
     cards.forEach(function (c, i) {
       var x = (i % 2) * (W + gap), y = top + Math.floor(i / 2) * (H + gap + top);
-      body += text(x + W / 2, y - 8, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H, psThin(cards, W)) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
+      body += text(x + W / 2, y - 14, 'ABCD'[i], 26, NAVY) + '<g data-set="' + i + '">' + psCard(c, x, y, W, H, psThin(cards, W)) + (keys && keys.indexOf(i) >= 0 ? loopRect(x, y, W, H) : '') + '</g>';
     });
     var rows = Math.ceil(cards.length / 2);
     return svgWrap(2 * W + gap + 20, rows * (H + gap + top) - gap + 20, '<g transform="translate(10,10)">' + body + '</g>', 'base 10 pictures');

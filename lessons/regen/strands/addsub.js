@@ -1555,7 +1555,7 @@
       var rr = mulberry(v.ord || 1), items = [[res, '']].concat(wrong), order = K.shuffle(rr, items.map(function (x, i) { return i; }));
       var list = order.map(function (i) { return items[i]; }), right = order.indexOf(0);
       var e = from ? fmt(v.w) + ' ' + MINUS + ' ' + A : comp ? A + ' + [] = ' + fmt(v.w) : A + ' ' + S + ' ' + B;
-      var prompt = from ? 'Find ' + fmt(v.w) + ' ' + MINUS + ' ' + A + '. Circle the answer.' : comp ? A + ' + [] = ' + fmt(v.w) + '. Which number is missing? Circle it.' : diff ? 'Circle the difference between ' + A + ' and ' + B + '.' : 'Circle the answer to ' + e + '.';
+      var prompt = from ? 'Find ' + fmt(v.w) + ' ' + MINUS + ' ' + A + '. Circle the answer.' : comp ? A + ' + ? = ' + fmt(v.w) + '. Which number is missing? Circle it.' : diff ? 'Circle the difference between ' + A + ' and ' + B + '.' : 'Circle the answer to ' + e + '.';
       var work = comp ? fmt(v.w) + ' ' + MINUS + ' ' + A + ' = ' + fmt(res) : A + ' ' + S + ' ' + B + ' = ' + fmt(res);
       return {
         prompt: prompt, frame: '', picture: '', ans: [P.style === 'circle' ? fmt(res) : LETTERS_ABC[right]],

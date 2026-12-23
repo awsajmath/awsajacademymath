@@ -84,7 +84,7 @@
     if (k <= 6) { W = H = k >= 5 ? 92 : 5 * r + 16; } else { W = 5 * 2.3 * r + 16; H = 2 * 2.3 * r + 16; }
     perRow = 1;
     for (var q = 1, best = 1e9; q <= Math.min(n, 5); q++) {
-      var rr = Math.ceil(n / q), cost = Math.abs(Math.log((q * W + (q - 1) * gap) / (rr * H + (rr - 1) * gap) / 0.9));
+      var rr = Math.ceil(n / q), cost = Math.abs(Math.log((q * W + (q - 1) * gap) / (rr * H + (rr - 1) * gap) / 1.3));
       if (cost < best - 1e-9) { best = cost; perRow = q; }
     }
     for (var g = 0; g < n; g++) {

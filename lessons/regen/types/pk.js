@@ -113,7 +113,7 @@
     return [{ k: 2, nlo: 1, nhi: 5, gap: 2, simple: 1 }, { k: 2, nlo: 6, nhi: 10, gap: 2, simple: 1 }, { k: 2, nlo: 6, nhi: 10, gap: 1 }, { k: 3, nlo: 6, nhi: 10, gap: 1 }];
   }
   function spPic(counts, P, kind, right, key) {
-    var look = P.look || 'obj', k = counts.length, body = '', x = 0, gap = P.hw === 'plate' || P.hw === 'bowl' ? 50 : 34, top = P.lt ? 38 : (P.hw === 'plate' || P.hw === 'bowl' ? 14 : 4), H = 0, boxes = [];
+    var look = P.look || 'obj', k = counts.length, body = '', x = 0, gap = P.hw === 'plate' || P.hw === 'bowl' ? 50 : 34, top = P.lt ? 44 : (P.hw === 'plate' || P.hw === 'bowl' ? 14 : 4), H = 0, boxes = [];
     var max = Math.max.apply(null, counts);
     counts.forEach(function (n, i) {
       var w, h, g = '';
@@ -988,7 +988,7 @@
       var prompt = (P.rel === 'eq' ? 'Draw a picture to show ' : 'Draw towers to show ') + a + ' ' + rel + ' ' + b + '.';
       var steps = [{ text: 'Draw a tower of ' + cubes(a) + '.', change: cubes(a), say: 'Count as you draw.' }, { text: 'Draw a tower of ' + cubes(b) + '.', change: cubes(b), say: 'Count as you draw.' },
         { text: 'Compare the towers.', change: txt, say: a + ' ' + rel + ' ' + b + '.' }];
-      return { prompt: prompt, frame: a + ' ' + b, picture: twPic(a, b, false), ans: [], steps: steps, mistake: a === b ? 'Drawing one tower taller: the numbers are the same, so the towers are the same height.' : 'Drawing the towers the same height: count the cubes in each tower.',
+      return { prompt: prompt, frame: '', picture: twPic(a, b, false), ans: [], steps: steps, mistake: a === b ? 'Drawing one tower taller: the numbers are the same, so the towers are the same height.' : 'Drawing the towers the same height: count the cubes in each tower.',
         meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: twPic(a, b, true), max: Math.max(a, b) } };
     }
   });

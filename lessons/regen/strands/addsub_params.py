@@ -140,7 +140,7 @@ def wording(t, text, answer="", svg=""):
             elif P.get("form") == "comp":
                 P["lead"] = _tmpl(first, ["a", "w"])
                 if P["lead"]:
-                    P["lead"] = P["lead"].replace("___", "[]")
+                    P["lead"] = P["lead"].replace("___", "?")
             elif P.get("form") == "diff":
                 P["lead"] = _tmpl(first, ["a", "b"])
             else:
