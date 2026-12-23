@@ -157,8 +157,8 @@ for p, g in zip(L["ido"], [
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we draw an enlargement.", point="Every side of the L × 2: 1-square sides become 2, 2-square sides become 4.",
-        steps="1. Count each side. 2. Double each one. 3. Draw side by side, going round the shape. 4. Check every side.",
-        say="“Go round the shape. Double each side.”", ell="Frame: “This side is ___, so the new side is ___.”",
+        steps="1. Count each side. 2. Double each one. 3. Draw side by side, going around the shape. 4. Check every side.",
+        say="“Go around the shape. Double each side.”", ell="Frame: “This side is ___, so the new side is ___.”",
         tier2="Build the L with tiles, then with 2 × 2 blocks for each tile.", watch="Doubling only the long sides. Response: “Check every side.”",
         tools=[GRID(9, 5)]),
     _gd(intro="In this problem we find a scale factor from cm sides.", point="3 × 3 = 9 and 2 × 3 = 6: both sides × 3, so the scale factor is 3.",
@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we compare perimeters.", point="★★★ A: 12 cm. B is 12 cm by 6 cm: 36 cm. 36 = 12 × 3: the perimeter is × 3 too.",
         steps="1. Add A's sides. 2. × 3 each side to get B. 3. Add B's sides. 4. Compare the two perimeters.",
         tell="“Find B's sides first.”", ell="Frame: “The perimeter of B is ___ times the perimeter of A.”", tier2="Draw A and B on squared paper.",
-        watch="Adding only 2 sides. Response: “Perimeter goes all the way round: 4 sides.”", tools=[GRID(14, 8)],
+        watch="Adding only 2 sides. Response: “Perimeter goes all the way around: 4 sides.”", tools=[GRID(14, 8)],
         reveals="Sees that perimeter scales by the same factor. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -245,8 +245,8 @@ _SUP = {
            "“Same × for every side.”", [RT("× 4", [6, 5]), {"k": "barmodel", "mode": "equal", "groups": 4, "each": 6, "total": 24}]),
     ],
     "wedo": [
-        _S(["Build the L with 3 tiles.", "Replace each tile with a 2 by 2 block of tiles: the new L.", "Count each side: 2, 4, 4, 2, 2, 2."], ["Go round the L on squared paper. Double each side as you draw."],
-           "“Go round the shape. Double each side.”", [GRID(9, 5)]),
+        _S(["Build the L with 3 tiles.", "Replace each tile with a 2 by 2 block of tiles: the new L.", "Count each side: 2, 4, 4, 2, 2, 2."], ["Go around the L on squared paper. Double each side as you draw."],
+           "“Go around the shape. Double each side.”", [GRID(9, 5)]),
         _SF(3, 2, 9, 6),
         _S(["Make a 4-cube tower. Make it 3 times as tall: 12 cubes.", "Now add 3 cubes to a 4-cube tower: 7. Not 3 times as tall."], ["Bar model: 3 parts of 4 = 12. Compare with 4 + 3 = 7."],
            "“Times as long means multiply.”", [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": 12}]),

@@ -190,7 +190,7 @@ SUP = {
     "ido": [
         S(["Take 2 ninths strips in blue, 2 in yellow, 2 in green.", "Lay them on a whole strip in ninths.", "Count all the ninths: 6."],
           ["Draw a bar in 9 parts.", "Shade 2 parts, 3 times, a new color each time.", "6 ninths shaded."], "“3 lots of 2 ninths. The parts stay ninths.”", [FBAR(9, 6, 1)]),
-        S(["Make a paper strip from 0 to 2 in sevenths.", "Hop a counter 2 sevenths, 4 times: 2, 4, 6, 8.", "It lands past 1: 1 and 1 seventh."],
+        S(["Make a paper strip from 0 to 2 in sevenths.", "Jump a counter 2 sevenths, 4 times: 2, 4, 6, 8.", "It lands past 1: 1 and 1 seventh."],
           ["Draw 2 bars in 7 parts.", "Shade 8 parts: 1 full bar and 1 part."], "“7 sevenths is 1 whole. 1 seventh more.”", [NLF(2, 7), MIX(8, 7)]),
         S(["Make 6 bars of 5 sixths with fraction strips.", "Move sixths to fill wholes: 6 sixths each.", "30 sixths fill 5 wholes."],
           ["Draw 5 bars in 6 parts, all shaded.", "Count: 30 sixths. 5 wholes."], "“6 sixths is 1 whole. 30 sixths is 5 wholes.”", [MIX(30, 6), FBAR(6, 30, 5)]),
@@ -215,7 +215,7 @@ SUP = {
           "“3 lots of 3 tenths is 9 tenths.”", [FBAR(10, 9, 1)]),
         S(["Lay 5 eighths strips, 3 times: 15 eighths.", "Fill 1 whole with 8 eighths.", "7 eighths left: 1 and 7 eighths."],
           ["Draw 2 bars in 8 parts.", "Shade 15 parts: 1 full bar and 7 parts."], "“8 eighths is 1 whole.”", [MIX(15, 8), FBAR(8, 15, 2)]),
-        S(["Hop a counter 3 fifths, 3 times on a 0 to 2 strip.", "It lands on 9 fifths: past 1.", "5 fifths = 1 whole, 4 fifths left."],
+        S(["Jump a counter 3 fifths, 3 times on a 0 to 2 strip.", "It lands on 9 fifths: past 1.", "5 fifths = 1 whole, 4 fifths left."],
           ["Draw 2 bars in 5 parts. Shade 9 parts."], "“5 fifths is 1 whole. 4 fifths more.”", [NLF(2, 5), MIX(9, 5)]),
         S(["Use 5 paper cups. Put a 3 quarters strip in each.", "Count the quarters: 15.", "Make wholes: 4 quarters each. 3 wholes, 3 quarters left."],
           ["Draw 4 bars in 4 parts.", "Shade 15 parts: 3 full bars and 3 parts."], "“5 pots, 3 quarters each. 15 quarters is 3 and 3 quarters.”",

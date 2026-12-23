@@ -92,7 +92,7 @@ L["guide"] = guide(
     words=["“Do you know a part or the whole?”", "“How many equal parts are in the whole?”", "“If one part is ___, what are the other parts?”",
            "“How can you build the whole from one part?”"],
     routine="Part or whole? Draw the boxes. Put the part in one box. Copy it into every box. Count them all.",
-    route=["Whole known: 8 in 4 equal parts, each part 2.", "Turn it round: one part known (4), 3 parts.", "Copy the part into every box.",
+    route=["Whole known: 8 in 4 equal parts, each part 2.", "Turn it around: one part known (4), 3 parts.", "Copy the part into every box.",
            "Count all the boxes: the whole.", "Use numbers in the boxes: 5, 10, 15, 20."],
     ido_watch=["<b>Finds a fraction of the number:</b> “We know a PART. We build UP to the whole.”", "<b>Leaves the other boxes empty:</b> “Every part is the same. Copy it.”"],
     talk="Partner A points to the known part and says “One part is ___.” Partner B copies it into each box and says “The whole is ___.” Swap.",

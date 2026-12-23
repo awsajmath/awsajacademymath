@@ -415,7 +415,7 @@
     ["Put 3 equal boxes on one side. Put 100 g and 50 g on the other side.", {"k": "own"}],
     ["Take counters. Each counter is 10 g. Take 10 for 100 g and 5 for 50 g. How many g?", {"k": "gk", "p": [["cu", [[10, "o"]], {"per": 11, "lab": "100 g"}], ["cu", [[5, "g"]], {"per": 11, "lab": "50 g"}]]}],
     ["That is 150 g. Take 3 cups, 1 for each box.", {"k": "gk", "p": [["cu", [[10, "o"], [5, "g"]], {"per": 15, "lab": "150 g"}], ["grp", 3, 0, {"lab": "box"}]]}],
-    ["Put 1 counter in each cup. Go round again until no counters are left.", {"k": "gk", "p": [["cu", [[7, "o"], [5, "g"]], {"per": 15, "lab": "12 left to share"}], ["grp", 3, 1, {"lab": "box", "c": ["o", "o", "o"]}]]}]
+    ["Put 1 counter in each cup. Go around again until no counters are left.", {"k": "gk", "p": [["cu", [[7, "o"], [5, "g"]], {"per": 15, "lab": "12 left to share"}], ["grp", 3, 1, {"lab": "box", "c": ["o", "o", "o"]}]]}]
    ],
    "see": [
     ["Look at the balance. It is level. 3 equal boxes have the same mass as 100 g and 50 g.", {"k": "own"}],

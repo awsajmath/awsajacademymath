@@ -248,7 +248,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count in 5s from 35.", steps=["Read 35, 40, 45.", "Add 5: 50.", "Add 5: 55."],
         point="Counting in 5s adds 5 each time; the ones digits go 5, 0, 5, 0.", ell="Hold up a hand for each 5.", tier2="Use a hundred square.",
         watch="Writing 46. Response: “Add 5, not 1.”", tools=[{"k": "numberline", "from": 30, "to": 60, "step": 5, "jumps": [[45, 50, "+5"], [50, 55, "+5"]]}],
-        support=S(["Put a counter on 45 on a 100 square.", "Hop 5 squares: 50. Hop 5: 55."], ["Draw jumps of 5 from 45."], "“45, then 50, then 55.”",
+        support=S(["Put a counter on 45 on a 100 square.", "Jump 5 squares: 50. Jump 5: 55."], ["Draw jumps of 5 from 45."], "“45, then 50, then 55.”",
                   [{"k": "hundred", "multiples": 5, "window": [31, 60]}])),
     _gd(intro="In this box we find a bond to 10.", steps=["Show 3 in a ten frame.", "Add 7.", "The frame is full: 10."],
         point="3 and 7 fill a ten frame, so they are a number bond to 10.", ell="Frame: “3 + 7 = 10.”", tier2="Give a ten frame and counters.",

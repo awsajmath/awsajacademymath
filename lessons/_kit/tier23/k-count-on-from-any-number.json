@@ -11,7 +11,7 @@
   "50f2fd1760": "Smaller: start at 2 and count on 1: 3. Then start at 4.",
   "40312322f3": "Smaller: start at 5, count on 1 yellow: 6. Then the next one.",
   "b8aa46e112": "Smaller: start at 5, count on to 7. Then keep going to 10.",
-  "400c6b0a70": "Smaller: count on 1 from 3, then 2. Then all 4 hops.",
+  "400c6b0a70": "Smaller: count on 1 from 3, then 2. Then all 4 jumps.",
   "0881d7b1e7": "Give the first step: 5 is said. Student says the next: 6, 7.",
   "e6df6176c8": "Partly done: 6 is written. Student says 7, 8.",
   "897507b629": "Fewer: fill 4, 5, 6 only. Then 8, 9.",
@@ -25,12 +25,12 @@
   "a980b973e5": "Fewer: write 5, 6, 7 only. Then 8, 9, 10.",
   "867560fd33": "Smaller: count on 2 from 2 first: 4. Then count on 5.",
   "b4d24033ba": "Give the first step: three is shown as 3. Student counts on: 4, 5, 6.",
-  "937521ba7a": "Smaller: count on 1 from 4: 5. Then count on 3.",
+  "1c7cdb96d9": "Smaller: count on 1 from 4: 5. Then count on 3.",
   "a7bac66e5e": "Smaller: count on 1 from 7: 8. Then count on 3 with fingers.",
   "5371399930": "Say it first: count 5, 6, 7, 8 together. Then say the next number.",
-  "8325e208ab": "Smaller: start at 5, count on to 7. Then keep going to 10.",
-  "ba7c6d4955": "Smaller: count on 1 from 3, then 2. Then all 4 hops.",
-  "50a2de5fd7": "Smaller: start at 6, count on 1: 7. Then count on 3.",
-  "ea3ac0a1f4": "Smaller: count on 2 from 2 first: 4. Then count on 5."
+  "479aaf0148": "Smaller: start at 5, count on to 7. Then keep going to 10.",
+  "ff410d62f9": "Smaller: count on 1 from 3, then 2. Then all 4 jumps.",
+  "e2264d5445": "Smaller: start at 6, count on 1: 7. Then count on 3.",
+  "452d61a3b2": "Smaller: count on 2 from 2 first: 4. Then count on 5."
  }
 }

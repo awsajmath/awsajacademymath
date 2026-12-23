@@ -76,7 +76,7 @@ L = dict(
              a="4 counters, 1 gap. Full would be 5.",
              notes="ASK: 'How many counters?' Count: 4. ASK: 'Is the five frame full?' No: 1 gap. SAY: 'Full is 5. 1 gap is 4.' "
                    "A child puts 1 more counter in: now it is full: 5. Take it out again: 4."),
-        dict(prompt="Kipper is 4. Which cake has the right candles?", svg=side(numcard(4, w=100, h=120, fs=80, fill="#fff3c4"), cake(5, s=210), cake(4, s=210), gap=44),
+        dict(prompt="Joud is 4. Which cake has the right candles?", svg=side(numcard(4, w=100, h=120, fs=80, fill="#fff3c4"), cake(5, s=210), cake(4, s=210), gap=44),
              a="the cake on the right (4 candles)",
              notes="SAY: 'Kipper is 4 today. The birthday card says 4.' ASK: 'Which cake has 4 candles?' Count each cake together: 4, then 5. "
                    "A child points to the cake with 4. Then children make dough cakes with 4 or 5 straws for candles and match them to birthday cards 4 and 5."),
@@ -248,7 +248,7 @@ _add26(L, {
         _S(["Put 4 counters on a five frame.", "Point to the empty box: 1 gap.", "Put 1 more in: full, 5."], ["Point to each counter: 4.", "Point to the gap: 1."],
            "“4 and 1 gap. Full is 5.”", [TF5(4)]),
         _S(["Make 2 dough cakes: 5 straws and 4 straws.", "Count the straws on each.", "Match the cake with 4 to the card 4."], ["Point to each candle and count.", "Ring the cake with 4."],
-           "“Kipper is 4, so 4 candles.”", [{"k": "numcards", "from": 1, "to": 5}, TF5(4)]),
+           "“Joud is 4, so 4 candles.”", [{"k": "numcards", "from": 1, "to": 5}, TF5(4)]),
     ],
     "youdo": [
         _S(["Push 5 straws into a dough cake.", "Count: 1 to 5. Stop."], ["Draw 1 candle at a time.", "Count as you draw. Stop at 5."],

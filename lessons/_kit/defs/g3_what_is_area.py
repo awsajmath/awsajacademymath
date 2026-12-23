@@ -139,7 +139,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: area, unit square a
                        watch="Counting the lines or the edge. Response: “We count the squares inside, not the sides.”")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we name a shape.", point="4 equal sides and 4 square corners make a square.",
-        say="“Count the sides. Are they the same length?”", ell="Frame: “It is a square.”", tier2="Run a finger round the 4 sides.",
+        say="“Count the sides. Are they the same length?”", ell="Frame: “It is a square.”", tier2="Run a finger around the 4 sides.",
         watch="Calling it a rectangle only. Response: “A square is a special rectangle: all 4 sides are equal.”", tools=[{"k": "shapes2d"}]),
     _gd(intro="In this problem we compare 2 numbers.", point="15 is more than 12, so 15 &gt; 12. The open side faces the greater number.",
         say="“Which number is greater?”", ell="Frame: “15 is greater than 12.”", tier2="Show 15 and 12 on a number line.",

@@ -322,11 +322,11 @@
   "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
   "steps": [
    "a) 7 + 8? No. That is adding: 15.",
-   "b) 8 × 7? Yes. Turn the array round.",
+   "b) 8 × 7? Yes. Turn the array around.",
    "c) 7 × 4? No. That is only half of 7 × 8.",
    "So 8 × 7 is the same as 7 × 8. Circle b) 8 × 7."
   ],
-  "why": "7 rows of 8 turned round is 8 rows of 7. Both are 56.",
+  "why": "7 rows of 8 turned around is 8 rows of 7. Both are 56.",
   "say": [
    "Multiply in any order.",
    "7 × 8 = 8 × 7.",

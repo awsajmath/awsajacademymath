@@ -317,7 +317,7 @@ L["warm4_guides"] = [
         point="Perimeter is the distance all the way around. Opposite sides of a rectangle are equal.", ell="Frame: “The perimeter is 26 cm.”",
         tier2="Trace the sides with a finger and say each length.", watch="Writing 13 (2 sides) or 36 (area). Response: “Go all the way around.”",
         tools=[{"k": "grid", "cols": 10, "rows": 5}],
-        support=S(["Draw a 9 by 4 rectangle on cm grid paper.", "Count the cm along each side as you go round: 26."], ["Sketch the rectangle. Label every side: 9, 4, 9, 4."],
+        support=S(["Draw a 9 by 4 rectangle on cm grid paper.", "Count the cm along each side as you go around: 26."], ["Sketch the rectangle. Label every side: 9, 4, 9, 4."],
                   "“Perimeter: all the way around.”", [{"k": "grid", "cols": 10, "rows": 5}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

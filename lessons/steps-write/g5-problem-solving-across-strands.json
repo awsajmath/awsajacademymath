@@ -504,7 +504,7 @@
    "make": [
     ["Put 8 square tiles in a row. Each tile is 1 m². How many rows make 5 m?", {"k": "arr", "r": 5, "c": 8, "as": "sq", "on": 8, "top": "8 m", "side": "5 m"}],
     ["5 rows make 5 m. Put down 5 rows of 8. The tiles cover the inside: this is the area.", {"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 m", "side": "5 m"}],
-    ["Now put string round the outside. Use 2 long pieces and 2 short pieces. This is the perimeter.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3], "grid": true}]}]
+    ["Now put string around the outside. Use 2 long pieces and 2 short pieces. This is the perimeter.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3], "grid": true}]}]
    ],
    "see": [
     ["Look at the garden. It is 8 m long and 5 m wide.", {"k": "own", "marks": []}],

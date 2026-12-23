@@ -287,7 +287,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one.", "Circle it."],
           point="A circle is round. It has no corners and no straight sides.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
           watch="Circling the square. Response: “Does it have corners? A circle has none.”", tools=[{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "hideNames": True}],
-          support=_S(["Hold a triangle, a circle and a square tile.", "Run a finger round each edge. Find the round one."], ["Draw a circle.", "Show it has no corners."],
+          support=_S(["Hold a triangle, a circle and a square tile.", "Run a finger around each edge. Find the round one."], ["Draw a circle.", "Show it has no corners."],
                      "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "circle", "square"], "show": ["vertices"]}])),
     _gd26(intro="In this box we find the tallest tower.", steps=["Look at the 3 tops.", "Find the highest top.", "Circle the orange tower."],
           point="The tallest reaches up highest. The towers stand on the same line.", ell="Frame: “The orange tower is the tallest.”", tier2="Build the towers: 3, 2 and 5 cubes.",

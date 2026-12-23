@@ -51,7 +51,7 @@ Grade and title of the step, then what was dropped and what was added. Slugs are
 | PK Combine 2 groups | PK Double to 8 (make a double) | PK Composition of 6, 7 and 8 | Combining two groups (K.OA.A.1, put together) rests on composing numbers from parts, not on doubles; a double is a special case taught alongside, not before. |
 | K Less than, greater than, equal to | PK Bonds to 10 (3 parts) | PK Compare numbers to 10 | Three-part bonds to 10 have nothing to do with comparison symbols. The PK step that compares numbers to 10 (K.CC.C.6/7) is the real precursor. |
 | K 1 more | PK 1 less | PK 1 more | K 1 more builds on PK 1 more, not PK 1 less (same idea, same direction). |
-| K Count backwards within 10 | PK Build numbers beyond 10 (10 -13) | PK 1 less | Counting back within 10 builds on 1 less (each number back is one less), not on building teen numbers. |
+| K Count backwards within 10 | PK Build numbers beyond 10 (10-13) | PK 1 less | Counting back within 10 builds on 1 less (each number back is one less), not on building teen numbers. |
 | K Order objects and numbers | PK Match objects | PK Compare numbers to 10 | Ordering numbers needs comparing numbers; matching objects is a sorting step. |
 | K Compare numbers to 20 | K Estimate on a number line to 20 | K Count within 20 | Comparing numerals to 20 (K.CC.C.7) rests on knowing the count sequence to 20 (later in the count = more). Estimating a position on a number line is not needed. |
 | K 1 more, 1 less | K Estimate on a number line to 50 | K Count from 20 to 50 | 1 more and 1 less within 50 needs the count sequence to 50 (K.CC.A.1/2), not estimation. |
@@ -391,7 +391,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | PK Composition to 10 (`pk-composition-to-10`) | PK Conceptual subitising to 10 (`pk-conceptual-subitising-to-10`) | wrm-order | KEEP |
 | PK Bonds to 10 (2 parts) (`pk-bonds-to-10-2-parts`) | PK Composition to 10 (`pk-composition-to-10`) | wrm-order | KEEP |
 | PK Make arrangements of 10 (`pk-make-arrangements-of-10`) | PK Bonds to 10 (2 parts) (`pk-bonds-to-10-2-parts`) | wrm-order | KEEP |
-| PK Continue patterns beyond 10 (10-13) (`pk-continue-patterns-beyond-10-10-13`) | PK Build numbers beyond 10 (10 -13) (`pk-build-numbers-beyond-10-10-13`) | wrm-order | KEEP |
+| PK Continue patterns beyond 10 (10-13) (`pk-continue-patterns-beyond-10-10-13`) | PK Build numbers beyond 10 (10-13) (`pk-build-numbers-beyond-10-10-13`) | wrm-order | KEEP |
 | PK Build numbers beyond 10 (14-20) (`pk-build-numbers-beyond-10-14-20`) | PK Continue patterns beyond 10 (10-13) (`pk-continue-patterns-beyond-10-10-13`) | wrm-order | KEEP |
 | PK Continue patterns beyond 10 (14-20) (`pk-continue-patterns-beyond-10-14-20`) | PK Build numbers beyond 10 (14-20) (`pk-build-numbers-beyond-10-14-20`) | wrm-order | KEEP |
 | PK Verbal counting beyond 20 (`pk-verbal-counting-beyond-20`) | PK Continue patterns beyond 10 (14-20) (`pk-continue-patterns-beyond-10-14-20`) | wrm-order | KEEP |
@@ -404,7 +404,7 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | K 1 more (`k-1-more`) | K Count on from any number (`k-count-on-from-any-number`) | wrm-order | KEEP |
 | K 1 more (`k-1-more`) | PK 1 less (`pk-1-less`) | cross-grade | DROP |
 | K Count backwards within 10 (`k-count-backwards-within-10`) | K 1 more (`k-1-more`) | wrm-order | KEEP |
-| K Count backwards within 10 (`k-count-backwards-within-10`) | PK Build numbers beyond 10 (10 -13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | DROP |
+| K Count backwards within 10 (`k-count-backwards-within-10`) | PK Build numbers beyond 10 (10-13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | DROP |
 | K 1 less (`k-1-less`) | K Count backwards within 10 (`k-count-backwards-within-10`) | wrm-order | KEEP |
 | K 1 less (`k-1-less`) | PK 1 less (`pk-1-less`) | cross-grade | KEEP |
 | K Less than, greater than, equal to (`k-less-than-greater-than-equal-to`) | K Fewer, more, same (`k-fewer-more-same`) | wrm-order | KEEP |
@@ -429,9 +429,9 @@ Kind: `wrm-order` = the step before it in the same pacing unit; `cross-grade` = 
 | K Tens to 100 (`k-tens-to-100`) | K Count from 50 to 100 (`k-count-from-50-to-100`) | wrm-order | KEEP |
 | K Tens to 100 (`k-tens-to-100`) | PK Verbal counting patterns (`pk-verbal-counting-patterns`) | cross-grade | KEEP |
 | K Understand 10 (`k-understand-10`) | K Order numbers to 20 (`k-order-numbers-to-20`) | wrm-order | KEEP |
-| K Understand 10 (`k-understand-10`) | PK Build numbers beyond 10 (10 -13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | KEEP |
+| K Understand 10 (`k-understand-10`) | PK Build numbers beyond 10 (10-13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | KEEP |
 | K Understand 11, 12 and 13 (`k-understand-11-12-and-13`) | K Understand 10 (`k-understand-10`) | wrm-order | KEEP |
-| K Understand 11, 12 and 13 (`k-understand-11-12-and-13`) | PK Build numbers beyond 10 (10 -13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | KEEP |
+| K Understand 11, 12 and 13 (`k-understand-11-12-and-13`) | PK Build numbers beyond 10 (10-13) (`pk-build-numbers-beyond-10-10-13`) | cross-grade | KEEP |
 | K Understand 14, 15 and 16 (`k-understand-14-15-and-16`) | K Understand 11, 12 and 13 (`k-understand-11-12-and-13`) | wrm-order | KEEP |
 | K Understand 14, 15 and 16 (`k-understand-14-15-and-16`) | PK Build numbers beyond 10 (14-20) (`pk-build-numbers-beyond-10-14-20`) | cross-grade | KEEP |
 | K Understand 17, 18 and 19 (`k-understand-17-18-and-19`) | K Understand 14, 15 and 16 (`k-understand-14-15-and-16`) | wrm-order | KEEP |

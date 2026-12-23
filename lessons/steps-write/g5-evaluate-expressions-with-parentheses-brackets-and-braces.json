@@ -457,7 +457,7 @@
   "say": [
    "2 times 6 is 12.",
    "3 plus 4 minus 1 is 6.",
-   "Brackets go round this part."
+   "Brackets go around this part."
   ],
   "answer": "2 × [(3 + 4) − 1] = 12.",
   "pic": {

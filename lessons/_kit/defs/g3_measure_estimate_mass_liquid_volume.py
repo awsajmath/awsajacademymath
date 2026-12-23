@@ -52,7 +52,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Read the mass.", svg=dial(3, maxv=5, major=1, minor=0.5, unit="kg", r=110), work=FR(f'{BOX} kg'), a="3 kg",
-             notes="Partners: find 0, count round in kg: 1, 2, 3. ASK: “What do the small lines show?” (halves.) The pointer is on 3: 3 kg."),
+             notes="Partners: find 0, count around in kg: 1, 2, 3. ASK: “What do the small lines show?” (halves.) The pointer is on 3: 3 kg."),
         dict(prompt="Read the liquid volume.", svg=jug(350, maxv=500, major=100, minor=50, unit="mL"), work=FR(f'{BOX} mL'), a="350 mL",
              notes="ASK: “Which numbers is the water between?” (300 and 400.) “What is the small line?” (350, halfway.) The liquid volume is 350 mL."),
         dict(prompt="Circle g or kg for each.", work=FR('a paper clip: <span class="pick">g</span> <span class="pick">kg</span>') + FR('a bag of rice: <span class="pick">g</span> <span class="pick">kg</span>'), a="clip: g; bag of rice: kg",
@@ -112,7 +112,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 problems from earlier
                       point="Warm-up is review, not new learning. Boxes 1 and 2 first, then 3 and 4.",
                       steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
                       ell="Read each box aloud once. Point to the key word: area, perimeter.",
-                      tier2="Square tiles for box 2; trace round the sides for box 3; count in 7s or 9s for box 4.",
+                      tier2="Square tiles for box 2; trace around the sides for box 3; count in 7s or 9s for box 4.",
                       watch="Mixing area and perimeter. Response: “Area: count the squares inside. Perimeter: add the sides.”")
 L["learn_guide"] = _gd(intro="In this lesson we will read scales and jugs, and choose g or kg, mL or L.",
                        point="A scale is a number line: find what each small line is worth, then read where the pointer or liquid stops. Grams and milliliters are small; kilograms and liters are big.",
@@ -131,9 +131,9 @@ for p, g in zip(L["prereq"], [
         point="A heavier thing has more mass; a melon is heavier than an apple.", ell="Forced choice: “apple or melon?”", tier2="Hold real objects in each hand.", watch="Choosing by color. Response: “Which is harder to lift?”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
-    _gd(intro="In this problem we read the mass on a scale.", steps=["Find 0 at the top.", "Each long line is 100.", "Count round: 100, 200, 300, 400.", "Say: “400 grams.”"],
+    _gd(intro="In this problem we read the mass on a scale.", steps=["Find 0 at the top.", "Each long line is 100.", "Count around: 100, 200, 300, 400.", "Say: “400 grams.”"],
         tools=[SC(400)], point="The big lines go up in 100s, so count the 100s to the pointer.", say="“Where is the pointer?”", student="“The mass is 400 g.”",
-        ell="Point to g: “grams.”", tier2="Trace round the dial with a finger from 0.", watch="Reading 500 (next label). Response: “Is the pointer on 500?”"),
+        ell="Point to g: “grams.”", tier2="Trace around the dial with a finger from 0.", watch="Reading 500 (next label). Response: “Is the pointer on 500?”"),
     _gd(intro="In this problem we read the liquid volume in a jug.", steps=["Look at the top of the water.", "Labels go up in 200s.", "Each long line is 100.", "Say: “600 milliliters.”"],
         tools=[JG(600)], point="The labels go up in 200s with lines between: each line is 100 mL.", say="“What is each line worth?”", student="“The liquid volume is 600 mL.”",
         ell="Point to mL: “milliliters.”", tier2="Pour water into a real jug to 600.", watch="Reading 500 or 700. Response: “Count the lines: 400, 500, 600.”"),
@@ -246,7 +246,7 @@ L["warm4_guides"] = [
         support=S(["Cover the rectangle with 20 square tiles: 4 rows of 5."], ["Count the squares by rows: 5, 10, 15, 20."], "“4 rows of 5 squares.”", "Count 1 by 1 to check.",
                   [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}])),
     _gd(intro="In this box we find the perimeter.", steps=["Add all 4 sides.", "6 + 2 + 6 + 2 = 16.", "Write 16 cm."], point="Perimeter is the distance all around: add all 4 sides.",
-        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round the sides with a finger.", watch="Writing 12 (area) or 8 (2 sides). Response: “All 4 sides.”",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace around the sides with a finger.", watch="Writing 12 (area) or 8 (2 sides). Response: “All 4 sides.”",
         tools=[{"k": "grid", "cols": 6, "rows": 2}],
         support=S(["Lay a string all around the rectangle.", "Measure the string: 16 cm."], ["Write the length on every side.", "Add: 6 + 2 + 6 + 2."], "“Go all the way around.”",
                   "Tick each side as you add it.", [{"k": "grid", "cols": 6, "rows": 2}])),

@@ -300,7 +300,7 @@ L["warm4_guides"] = [
                      ideas="Try 42 − 18 first with the same jumps.",
                      tools=[{"k": "pvchart", "cols": ["T", "O"], "digits": 62}, {"k": "numberline", "from": 20, "to": 70, "step": 1, "labels": [28, 30, 60, 62], "open": True, "jumps": [[28, 30, "+2"], [30, 60, "+30"], [60, 62, "+2"]]}])),
     _gd(intro="In this box we count the sides of a shape.",
-        steps=["Put a finger on one side.", "Count each side as you go round.", "Stop at the first side: 6 sides."],
+        steps=["Put a finger on one side.", "Count each side as you go around.", "Stop at the first side: 6 sides."],
         tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],
         point="A side is a straight edge. A shape with 6 sides is a hexagon.",
         ell="Frame: “It has ___ sides. It is a ___.”", tier2="Mark each side with a dot as you count.",

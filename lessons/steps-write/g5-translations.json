@@ -233,7 +233,7 @@
   "goal": "We decide: is a translation a slide, a flip or a turn?",
   "steps": [
    "A flip turns the shape over.",
-   "A turn spins the shape round a point.",
+   "A turn spins the shape around a point.",
    "In a translation, every corner moves the same way. The shape does not flip or turn.",
    "So a translation is a slide."
   ],
@@ -509,9 +509,9 @@
   "goal": "We decide: which shapes are translations of A?",
   "steps": [
    "A has its square corner at the bottom. Its long side goes up.",
-   "B is the same way round as A. It is a slide.",
+   "B is the same way around as A. It is a slide.",
    "C has its square corner at the top. Its long side goes down. It is flipped.",
-   "D is the same way round as A. It is a slide.",
+   "D is the same way around as A. It is a slide.",
    "So circle B and D."
   ],
   "why": "A translation only slides. The shape keeps its size and the way it points.",

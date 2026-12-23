@@ -178,7 +178,7 @@ attach(L, {
     "youdo": [
         N("In this problem we find an area.", "6 × 4 = 24 m².", ["Length × width.", "6 × 4 = 24."], "Frame: “The area is 24 m².”", "Squared paper sketch.",
           "Writing 20. Response: “Area is inside: multiply.”", tell="“Write m² for area.”", tools=[GRID]),
-        N("In this problem we find a perimeter.", "6 + 4 + 6 + 4 = 20 m.", ["Add all 4 sides.", "20 m."], "Frame: “The perimeter is 20 m.”", "Trace round the bed.",
+        N("In this problem we find a perimeter.", "6 + 4 + 6 + 4 = 20 m.", ["Add all 4 sides.", "20 m."], "Frame: “The perimeter is 20 m.”", "Trace around the bed.",
           "Writing 24. Response: “Perimeter is around: add the sides.”", tell="“Add all 4 sides.”", tools=[GRID]),
         N("In this problem we find a cost.", "20 m × QR 15 = QR 300.", ["20 × 15 = 300.", "Write QR."], "Frame: “The fence costs QR 300.”", "20 × 10 = 200, 20 × 5 = 100.",
           "Writing 35 (20 + 15). Response: “QR 15 for each meter. How many meters?”", tell="“Each meter costs QR 15.”"),

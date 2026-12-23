@@ -48,11 +48,11 @@
  "ido-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The minute hand points to 6. It has gone half way round: half past.",
+   "The minute hand points to 6. It has gone half way around: half past.",
    "The hour hand is halfway between 1 and 2. It has gone past 1.",
    "So the hour hand is between 1 and 2. It is half past 1."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 1.",
+  "why": "Half way around is half past, and the short hand has gone past 1.",
   "say": [
    "The minute hand is on 6.",
    "That means half past.",
@@ -63,11 +63,11 @@
  "ido-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 7 and 8. It has gone past 7.",
    "So the time is half past 7."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 7.",
+  "why": "Half way around is half past, and the short hand has gone past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -78,11 +78,11 @@
  "wedo-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 9 and 10. It has gone past 9.",
    "So the time is half past 9."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 9.",
+  "why": "Half way around is half past, and the short hand has gone past 9.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -93,7 +93,7 @@
  "wedo-2": {
   "goal": "We find: where the hands go for half past 2.",
   "steps": [
-   "Half past: the long hand goes half way round from 12.",
+   "Half past: the long hand goes half way around from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 2 and 3."
   ],
@@ -108,11 +108,11 @@
  "youdo-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 4 and 5. It has gone past 4.",
    "So the time is half past 4."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 4.",
+  "why": "Half way around is half past, and the short hand has gone past 4.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -123,11 +123,11 @@
  "youdo-1": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 10 and 11. It has gone past 10.",
    "So the time is half past 10."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 10.",
+  "why": "Half way around is half past, and the short hand has gone past 10.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -138,13 +138,13 @@
  "youdo-2": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 6 and 7. It has gone past 6.",
    "6 o’clock: no. The long hand is not on 12.",
    "Half past 6: yes.",
    "So circle half past 6."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 6.",
+  "why": "Half way around is half past, and the short hand has gone past 6.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -155,7 +155,7 @@
  "youdo-3": {
   "goal": "We find: where the hands go for half past 5.",
   "steps": [
-   "Half past: the long hand goes half way round from 12.",
+   "Half past: the long hand goes half way around from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 5 and 6."
   ],
@@ -170,11 +170,11 @@
  "exit-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 8 and 9. It has gone past 8.",
    "So the time is half past 8."
   ],
-  "why": "Half way round is half past, and the short hand has gone past 8.",
+  "why": "Half way around is half past, and the short hand has gone past 8.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -187,16 +187,16 @@
  "youdo-5": {
   "goal": "We decide: where the minute hand points at half past.",
   "steps": [
-   "Half past: the minute hand goes half way round from 12.",
+   "Half past: the minute hand goes half way around from 12.",
    "12: no. That is o’clock.",
-   "6: yes. It is half way round.",
-   "3: no. That is not half way round.",
+   "6: yes. It is half way around.",
+   "3: no. That is not half way around.",
    "So circle 6."
   ],
-  "why": "Half way round from 12 is the bottom of the clock.",
+  "why": "Half way around from 12 is the bottom of the clock.",
   "say": [
    "Half past.",
-   "Half way round.",
+   "Half way around.",
    "The minute hand points to 6."
   ],
   "answer": "At half past, the minute hand points to 6."
@@ -204,7 +204,7 @@
  "exit-1": {
   "goal": "We find: where the hands go for half past 11.",
   "steps": [
-   "Half past: the long hand goes half way round from 12.",
+   "Half past: the long hand goes half way around from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 11 and 12."
   ],
@@ -239,10 +239,10 @@
   "steps": [
    "Start at the gray arrow.",
    "Follow the blue arrow to the red arrow.",
-   "Count the quarters it goes round: 1, 2.",
+   "Count the quarters it goes around: 1, 2.",
    "So it is a half turn."
   ],
-  "why": "A quarter turn goes 1 fourth of the way round; a half turn goes 2 quarters.",
+  "why": "A quarter turn goes 1 fourth of the way around; a half turn goes 2 quarters.",
   "say": [
    "Count the quarters.",
    "It goes round 2 quarters.",

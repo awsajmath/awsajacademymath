@@ -187,7 +187,7 @@ _SUP = {
                     say="“There are 7 days in a week.”", tools=[{"k": "numcards", "from": 1, "to": 7}]),
                dict(concrete=["Lay the 7 day cards in order.", "Point to Friday. Step 1 card back: Thursday."], visual=["Write Thursday, Friday, Saturday in a row.", "Ring the one before Friday."],
                     say="“Before means it comes first: Thursday, then Friday.”", tools=[{"k": "calendar", "month": "June", "year": 2026}]),
-               dict(concrete=["Put a counter on 11 on a number track.", "Move 1 step: 12."], visual=["Draw a track 9 to 13. Ring 11.", "Hop 1 right: 12."],
+               dict(concrete=["Put a counter on 11 on a number track.", "Move 1 step: 12."], visual=["Draw a track 9 to 13. Ring 11.", "Jump 1 right: 12."],
                     say="“10, 11, 12. The next number is 12.”", tools=[{"k": "numbertrack", "from": 9, "to": 13, "marker": 11}])],
     "ido": [dict(concrete=["Lay the 12 month cards in a line.", "Turn each card over as you count: 1 to 12."], visual=["Write 1 to 12 under the cards.", "The last number is 12."],
                  say="“There are 12 months in a year. January is first, December is last.”", tools=[YR, {"k": "numcards", "from": 1, "to": 12}]),

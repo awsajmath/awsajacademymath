@@ -2,8 +2,8 @@
  "slug": "g4-count-through-zero-in-1s",
  "lines": {
   "bd04c61ee2": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
-  "9d81b7312b": "Prerequisite first: count in 5s around a clock face to 60.",
-  "0a6de50992": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 6 cm by 4 cm.",
+  "8bda17602f": "Prerequisite first: count in 5s around a clock face to 60.",
+  "5560ff46d1": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 6 cm by 4 cm.",
   "64545b6e82": "Smaller: 65 − 38 first (one exchange). Then 615 − 238.",
   "702e1e0d74": "Act it out: hold up 5 fingers and put one down each time you say a number.",
   "b9689d2b03": "Choice of 2: point to 2 and 6 on a number line. Ask, which is further left?",

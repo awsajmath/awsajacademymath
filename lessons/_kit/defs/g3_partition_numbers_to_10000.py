@@ -121,7 +121,7 @@ L["guide"] = guide(
     stems="“There are ___ thousands, ___ hundreds, ___ tens and ___ ones.” “The 3 is worth 300 because it is in the hundreds column.” “6,038 = 6,000 + 30 + 8.”",
     support="Place value counters, base-10, a Th | H | T | O chart mat, mini whiteboards.",
 )
-finish_warm(L, WARM4, "Counters in 8 groups of 6 for box 1; a paper right-angle checker for box 2; a clock for box 3; walk round the rectangle and add each side for box 4.")
+finish_warm(L, WARM4, "Counters in 8 groups of 6 for box 1; a paper right-angle checker for box 2; a clock for box 3; walk around the rectangle and add each side for box 4.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: partition, value and expanded form.",
                       point="Each digit is worth its digit times its column: 2 thousands is 2,000. The number is the total of the column values, so we can write it as parts.",
                       ell="Point to each column and chorus its name. Frame: “The ___ is worth ___ because it is in the ___ column.”",
@@ -263,9 +263,9 @@ L["warm4_guides"] = [
        support=S(["Turn the long hand on a geared clock from 12 all the way around.", "Count in 5s: 5, 10 ... 60."], ["Write 5, 10, 15 ... around a clock face."],
                  "“One full turn of the long hand is 60 minutes, 1 hour.”", "Use a timer for 1 minute first.", [{"k": "clock", "time": "3:00", "to": "4:00"}])),
     gd(intro="In this box we find the perimeter.", steps=["Write each side: 6, 3, 6, 3.", "Add: 6 + 3 + 6 + 3 = 18.", "Write 18 cm."], point="Perimeter is the distance all around: add all 4 sides.",
-       ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the sides.", watch="Writing 9 (2 sides) or 18 square cm. Response: “All 4 sides. Perimeter is in cm.”",
+       ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger around the sides.", watch="Writing 9 (2 sides) or 18 square cm. Response: “All 4 sides. Perimeter is in cm.”",
        tools=[{"k": "grid", "cols": 6, "rows": 3}],
-       support=S(["Lay a string round the rectangle.", "Measure the string: 18 cm."], ["Write the length on every side.", "Tick each side as you add."], "“All the way around: 4 sides.”",
+       support=S(["Lay a string around the rectangle.", "Measure the string: 18 cm."], ["Write the length on every side.", "Tick each side as you add."], "“All the way around: 4 sides.”",
                  "Double 6 + 3 = 9.", [{"k": "grid", "cols": 6, "rows": 3}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

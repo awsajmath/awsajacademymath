@@ -180,7 +180,7 @@ def WARM(L):
         _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Write the 4 sides: 9, 4, 9, 4.", "Add: 9 + 4 + 9 + 4 = 26 cm."],
             point="Perimeter is the distance all the way around: add all 4 sides.", ell="Frame: “The perimeter is ___ cm.”", tier2="Trace the sides with a finger.",
             watch="Writing 36 (area) or 13 (2 sides). Response: “Go all the way around.”", tools=[{"k": "grid", "cols": 9, "rows": 4}],
-            support=SP(["Make the rectangle with 9 cm and 4 cm strips.", "Walk a finger round: 9, 4, 9, 4."], ["Draw it on squared paper.", "Label all 4 sides, then add."],
+            support=SP(["Make the rectangle with 9 cm and 4 cm strips.", "Walk a finger around: 9, 4, 9, 4."], ["Draw it on squared paper.", "Label all 4 sides, then add."],
                        "“Around the outside: 9 + 4 + 9 + 4 = 26.”", [{"k": "grid", "cols": 9, "rows": 4}])),
         _gd(intro="In this box we find a fraction equal to 1/2.", steps=["Half of 8 eighths is 4 eighths.", "Circle 4/8."],
             point="1/2 of 8 equal parts is 4 parts, so 4/8 = 1/2.", ell="Frame: “4 out of 8 is ___.”", tier2="Fraction strips: halves and eighths.",

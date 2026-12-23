@@ -339,7 +339,7 @@ L["warm4_guides"] = [
          support=SP(["Make towers of 25 cubes, one at a time.", "Count: 25, 50, 75, 100."], ["Draw a number line 0 to 100.", "Jump +25 four times."], "“Each jump is the same: 25.”",
                     [{"k": "numberline", "from": 0, "to": 100, "step": 25, "labels": "all", "marks": [100]}])),
     _gd0(intro="In this box we find the perimeter of a 6 cm by 4 cm rectangle.", steps=["Write all 4 sides: 6, 4, 6, 4.", "Add: 6 + 4 + 6 + 4 = 20.", "Write 20 cm."],
-         point="Perimeter is the distance all the way around, so we add all 4 sides, not only the 2 we see labeled.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger round the rectangle saying each side.",
+         point="Perimeter is the distance all the way around, so we add all 4 sides, not only the 2 we see labeled.", ell="Frame: “The perimeter is ___ cm.”", tier2="Walk a finger around the rectangle saying each side.",
          watch="Writing 10 (2 sides) or 24 (area). Response: “How many sides does it have?”", tools=[{"k": "grid", "cols": 8, "rows": 6}],
          support=SP(["Make the rectangle with 6 cm and 4 cm straws.", "Lay the straws in a line and measure: 20 cm."], ["Draw it on 1 cm grid paper.", "Count the edge lengths round: 20."], "“Go all the way around.”", [{"k": "grid", "cols": 8, "rows": 6}])),
 ]

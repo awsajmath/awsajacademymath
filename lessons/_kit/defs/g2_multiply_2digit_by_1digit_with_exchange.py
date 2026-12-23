@@ -273,8 +273,8 @@ warm(L, [
     W("In this box we read the time.", ["The long hand points to 6: half past.", "The short hand is past 2.", "Half past 2."],
       "When the long hand points to 6, it is half past.", "Frame: “It is half past ___.”", "Use a real clock.",
       "Saying half past 3. Response: “The short hand has just passed 2.”", [CLK("2:30", digital=False, hands=True)],
-      S(["Set a toy clock to 2 o’clock.", "Move the long hand half way round, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
-        "“Half way round is half past.”", [CLK("2:30", digital=False, hands=True)])),
+      S(["Set a toy clock to 2 o’clock.", "Move the long hand half way around, to 6."], ["Draw a clock. Shade the half from 12 to 6."],
+        "“Half way around is half past.”", [CLK("2:30", digital=False, hands=True)])),
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")

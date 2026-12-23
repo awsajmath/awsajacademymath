@@ -70,7 +70,7 @@ L = dict(
              a="the ball"),
         dict(stars=1, prompt="My rule is: all red. Circle the one that does not belong.", svg=_w(btns([("round4", RED, 1), ("square2", RED, 1), ("round2", BLU, 1), ("heart2", RED, 1)], s=88, gap=30)),
              a="the blue button"),
-        dict(stars=2, prompt="My rule is: all round. Circle the one that belongs.", svg=_w(stack(myset([("round4", RED), ("round2", BLU), ("round4", YEL)], s=60, w=280, h=130),
+        dict(stars=2, prompt="My rule is: all around. Circle the one that belongs.", svg=_w(stack(myset([("round4", RED), ("round2", BLU), ("round4", YEL)], s=60, w=280, h=130),
                                                                                                 btns([("square4", GRN, 1), ("star2", PUR, 1), ("round2", RED, 1)], s=84, gap=40), gap=24)),
              a="the round button (right)"),
         dict(stars=3, prompt="My rule is: all have 4 holes. Draw 1 more.", svg=_w(myset([("round4", RED), ("square4", BLU), ("round4", YEL)], s=70, w=380, h=210)),
@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Look at each one, find what is the same, say the rule, test one more.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Put buttons in my set one at a time.</li><li>Ask for guesses after each one.</li><li>Say the rule; test a button that does not belong.</li></ol>
 <h4>Watch for</h4><ul><li><b>Names a difference, not the rule:</b> “Different colors. What is the same?”</li></ul>""",
-    "We Do": """<h4>Whole-class activities</h4><p>Guess my rule (all round), odd one out, which button can go in my set, make a rule for pens and pencils.</p>
+    "We Do": """<h4>Whole-class activities</h4><p>Guess my rule (all around), odd one out, which button can go in my set, make a rule for pens and pencils.</p>
 <h4>Watch for</h4><ul><li><b>Picks an odd one out with no reason:</b> “Why does it not belong?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Check every child's first ★ problem within 2 minutes. Buttons and a hoop on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the odd one out and say why. Leave the ★★★ drawing until this is secure.</p>""",
@@ -156,7 +156,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="My rule is: all red. One does not belong.", steps=["Say the rule: all red.", "Check each button: red?", "Circle the one that is not red."],
         tools=[{"k": "objects", "items": [{"kind": "cube", "n": 3, "color": "red"}, {"kind": "cube", "n": 1, "color": "blue"}], "label": "Sorting hoops: 3 red, 1 blue"}], point="★ The rule is all red, so the blue button does not belong.", ell="Frame: “It is not red.”", tier2="Hold a red card next to each.",
         tell="“Look at the color only.”", watch="Circling the heart (a different shape). Response: “The rule is about color. Is it red? Then it belongs.”"),
-    _gd(intro="My rule is: all round. Which button belongs?", steps=["Look at my set: all round.", "Look at each button below.", "Circle the round one."],
+    _gd(intro="My rule is: all around. Which button belongs?", steps=["Look at my set: all around.", "Look at each button below.", "Circle the round one."],
         tools=[{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "square", "circle"]}], point="★★ The rule is all round, so the round button belongs.", ell="Frame: “It belongs. It is round.”", tier2="Trace each button.",
         tell="“Round like a circle.”", watch="Circling the red button because of color. Response: “The rule is round. Is the square round?”"),
     _gd(intro="My rule is: all have 4 holes. Draw 1 more.", steps=["Look at the holes: 4.", "Draw a button.", "Draw 4 holes in it."],
@@ -215,8 +215,8 @@ _add26(L, {
                         ["Point to the holes in each button.", "Count: 1, 2."], "“The colors are different. Every one has 2 holes.”", [{"k": "dotcards", "n": 2, "label": "Dot cards: 2 holes"}])),
     ],
     "wedo": [
-        (None, None, _S(["Trace each button with a finger: round.", "Hold up a square button. Is it round? No."], ["Draw a circle around each button.", "All round."],
-                        "“Different colors, all round. Round is the rule.”", [{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "circle"]}])),
+        (None, None, _S(["Trace each button with a finger: round.", "Hold up a square button. Is it round? No."], ["Draw a circle around each button.", "All around."],
+                        "“Different colors, all around. Round is the rule.”", [{"k": "shapes2d", "shapes": ["circle", "circle", "circle", "circle"]}])),
         (None, None, _S(["Put an apple, a pear, an orange and a toy car on a tray.", "Put the fruit together.", "The car is left: the odd one out."], ["Point to each picture: fruit?", "Circle the one that is not fruit."],
                         "“3 are fruit. The car is not fruit, so it does not belong.”", [_O([{"kind": "apple", "n": 1, "color": "red"}, {"kind": "apple", "n": 1, "color": "green"}, {"kind": "apple", "n": 1, "color": "orange"}, {"kind": "car", "n": 1, "color": "blue"}])])),
         (None, None, _S(["Put square buttons in a hoop.", "Hold each button below next to the hoop: square?", "Put the square one in."], ["Trace each button below.", "Thumbs up for the square one."],
@@ -369,7 +369,7 @@ add_problem(L, "wedo", dict(prompt="Guess my rule.", svg=side(myset([("round4", 
                  steps=["Point to each button in my set: yellow, yellow.", "Point to the button that is out: blue. It does not belong.", "Children say the rule."],
                  say="“The blue button is out. What is the same in my set?”", student="“My rule is: all the buttons are yellow.”",
                  ell="Frame: “My rule is: all ___.”", tier2="Put real buttons in a real hoop, one at a time.",
-                 watch="Saying “buttons” or “round”. Response: “Are they all round? Look at the color. What is the same?”", stuck=_SAME,
+                 watch="Saying “buttons” or “round”. Response: “Are they all around? Look at the color. What is the same?”", stuck=_SAME,
                  tools=[_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue"))]),
             _S(["Put 4 yellow buttons in a hoop and 1 blue one out.", "Hold up each one: “Yellow? Yes.”"], ["Point to each button in the set: yellow.", "Point to the blue one: not yellow."],
                "“All yellow. My rule is: all the buttons are yellow.”", [_O("Sorting hoops: 4 yellow, 1 blue", ("cube", 4, "yellow"), ("cube", 1, "blue"))]),

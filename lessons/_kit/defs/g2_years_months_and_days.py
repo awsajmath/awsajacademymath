@@ -216,8 +216,8 @@ JUNE_T = {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}
 _sup(L, {
     "prereq": [_S(["Put 7 day cards in order on a line.", "Point to Monday. Move 1 card on."], ["Draw the 7 days in a circle. Draw an arrow from Monday to the next day."],
                   "“After Monday comes Tuesday.”", {"k": "calendar", "month": "June", "start": "Tuesday", "days": 30}),
-               _S(["Put 12 month cards in a circle.", "Point to January. Move 1 card back."], ["Draw the months in a circle. The year goes round: December, January."],
-                  "“The year goes round: December comes before January.”", {"k": "calendar", "mode": "year"}),
+               _S(["Put 12 month cards in a circle.", "Point to January. Move 1 card back."], ["Draw the months in a circle. The year goes around: December, January."],
+                  "“The year goes around: December comes before January.”", {"k": "calendar", "mode": "year"}),
                _wk(2)],
     "ido": [_wk(2), _chart("April"),
             _S(["Make 4 trains of 7 cubes: 28 (4 weeks).", "Make a train of 31 (March). Line them up: 3 left over."], ["Draw March on a calendar. Ring 4 rows of 7. 3 days are left."],

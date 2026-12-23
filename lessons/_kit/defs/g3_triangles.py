@@ -233,7 +233,7 @@ done(L, warm=[
     wmul(8, 4),
     wsub(500, 275, "dh"),
     W("In this box we find the perimeter of a square with sides of 5 cm.", ["A square has 4 equal sides.", "5 + 5 + 5 + 5.", "20 cm."],
-      "Perimeter is all the way round. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 5 cm.",
+      "Perimeter is all the way around. A square has 4 equal sides.", "Frame: “The perimeter is ___ cm.”", "Make a square with 4 straws of 5 cm.",
       "Writing 5 or 25. Response: “How many sides? Add them all.”", [GRID(5, 5)],
       S(["Make a square with 4 straws of 5 cm.", "Lay them end to end: 20 cm."], ["Draw the square. Write 5 on every side.", "Count in 5s: 20."], "“4 equal sides.”", [GRID(5, 5)])),
     wdiv(24, 3),

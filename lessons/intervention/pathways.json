@@ -1092,7 +1092,7 @@
       {
        "step": "pk-build-numbers-beyond-10-10-13",
        "kind": "core",
-       "title": "Build numbers beyond 10 (10 -13)",
+       "title": "Build numbers beyond 10 (10-13)",
        "critical": false,
        "ccss": "K.CC.B.5, K.NBT.A.1",
        "unit": "PK.CC.7",

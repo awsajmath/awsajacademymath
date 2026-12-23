@@ -60,7 +60,7 @@ L = dict(
         dict(prompt="Put a sticker on each edge. Count the stickers.", svg=mh(edged("pyramid", 170, "yellow", "stickers"), 28),
              work=edges("square-based pyramid"), a="A square-based pyramid has 8 edges: 4 on the bottom and 4 going up to the top.",
              notes="Put a sticker on each edge of a real pyramid as you count. SAY: 'A sticker means I counted it. I will not count it again.' "
-                   "4 edges round the bottom square, 4 edges up to the top: 8."),
+                   "4 edges around the bottom square, 4 edges up to the top: 8."),
     ],
     wedo=[
         dict(wide=True, prompt="Which cube shows its edges?", svg=mh(row_pics([edged("cube", 120, "yellow", "vertices"), edged("cube", 120, "yellow", "all"),
@@ -79,7 +79,7 @@ L = dict(
                    "3 + 3 = 6. ASK: 'Did we count the dashed edge?'"),
         dict(prompt="How many edges does a cylinder have?", svg=mh(solid("cylinder", 150, "teal"), 30),
              work=frame(f'A cylinder has {BOX} curved edges.'), a="2 curved edges: one round the top, one round the bottom.",
-             notes="Give each pair a tin. Run a finger round the top circle: 'A flat face meets the curved surface. That is an edge.' "
+             notes="Give each pair a tin. Run a finger around the top circle: 'A flat face meets the curved surface. That is an edge.' "
                    "Then the bottom: 2. ASK: 'Are the lines at the sides edges?' (No. Only the outline of the picture. No surfaces meet there.)"),
     ],
     youdo=[
@@ -171,14 +171,14 @@ for p, g in zip(L["wedo"], [
         tier2="Trace an edge, tap a vertex and press a face on a real cube.", watch="Choosing A (vertices). Response: “Is a circle on a corner a line?”"),
     _gd(intro="Is Luay right? Count all the edges.", point="The dashed edges are at the back: 9 + 3 = 12.", say="“Do you agree with Luay? Count the dashed edges too.”",
         student="“Luay is wrong. A cube has 12 edges.”", ell="Teach “dashed” and “at the back”: trace a dashed line with a finger.",
-        tier2="Real cube: sticker each edge, turn it round.", watch="Agreeing with Luay. Response: “Turn the real cube. Count the back edges.”",
+        tier2="Real cube: sticker each edge, turn it around.", watch="Agreeing with Luay. Response: “Turn the real cube. Count the back edges.”",
         reveals="Whether students count hidden edges."),
     _gd(intro="Count the bottom, then the sides.", point="A triangle-based pyramid has 3 + 3 = 6 edges.", say="“Count the bottom edges. Then the edges going up.”",
         student="“A triangle-based pyramid has 6 edges.”", ell="Frame: “___ on the bottom and ___ going up.”",
         tier2="Real triangle-based pyramid; trace with a finger.", watch="Saying 5 (missing the dashed edge). Response: “Did you count the dashed one?”"),
     _gd(intro="Find the edges of a cylinder.", point="A cylinder has 2 curved edges, where the flat faces meet the curved surface.",
         say="“Do 2 surfaces meet here? Then it is an edge.”", student="“A cylinder has 2 curved edges.”",
-        ell="Gesture: run a finger round the top, then the bottom: “1, 2”.", tier2="Real tin: trace round the top and bottom.",
+        ell="Gesture: run a finger around the top, then the bottom: “1, 2”.", tier2="Real tin: trace around the top and bottom.",
         watch="Saying 4 (counting the side lines of the picture). Response: “Feel the side. No surfaces meet there.”"),
 ]): p["guide"] = g
 _count = "1. Hold the real shape. 2. Count the top edges. 3. Count the bottom edges. 4. Count the sides. 5. Add them and say “A ___ has ___ edges.”"
@@ -246,11 +246,11 @@ add_support(L, {
     "wedo": [
         S(["Hold a cube.", "Point to a corner (vertex), a flat face, a line (edge).", "Find the picture with the lines marked."], ["Look at the red marks.", "Lines are edges. Dots are vertices."],
           "“Edges are the lines where surfaces meet.”", [SH3("cube", show=["edges", "vertices"])]),
-        S(["Hold a cube. Count the edges you can see: 9.", "Turn it round: 3 more at the back.", "12 edges."], ["Draw the cube with dashed back edges.", "Count the solid and the dashed lines."],
+        S(["Hold a cube. Count the edges you can see: 9.", "Turn it around: 3 more at the back.", "12 edges."], ["Draw the cube with dashed back edges.", "Count the solid and the dashed lines."],
           "“Turn it. Count the hidden edges too.”", [_E("cube")]),
         S(["Put a sticker on each edge of a triangle-based pyramid.", "Bottom: 3. Going up: 3.", "6 edges."], ["Draw the pyramid.", "Tick each edge as you count it."],
           "“Bottom first, then up to the top.”", [_E("triangular pyramid")]),
-        S(["Hold a can (a cylinder).", "Run a finger round the top rim, then the bottom rim.", "2 curved edges."], ["Draw the cylinder.", "Color the top circle and the bottom circle."],
+        S(["Hold a can (a cylinder).", "Run a finger around the top rim, then the bottom rim.", "2 curved edges."], ["Draw the cylinder.", "Color the top circle and the bottom circle."],
           "“An edge can be curved.”", [_E("cylinder")]),
     ],
     "youdo": [

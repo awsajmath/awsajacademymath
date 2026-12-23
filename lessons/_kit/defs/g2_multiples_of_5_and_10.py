@@ -112,7 +112,7 @@ L["guide_src"] = "Guide D · WRM Y3 · Autumn · Block 3 · Step 4 · Multiples 
 L["guide_url"] = "https://drive.google.com/file/d/1cUldrSAxEGXsTSgxxdVGGijH4Bx6Cb_c/view"
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A multiple of 5 ends in 5 or 0, a multiple of 10 ends in 0, and every multiple of 10 is also a multiple of 5: “A multiple of 5 has a 5 or 0 in the ones place; a multiple of 10 has a 0.”</p>
-<div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way round.</div>
+<div class="dnm"><b>Do not miss:</b> the ones digit tells you. 5 or 0: a multiple of 5. Only 0: a multiple of 10. All 10s are 5s, not the other way around.</div>
 <h4>Key model</h4><p>Number lines counting in 5s and in 10s, lined up; then the 1 to 50 square.</p>
 <h4>Avoid</h4><p>“Ends in 5 or 0” as a trick with no counting model behind it. Saying multiples of 5 are even.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: subtract, shapes, length, fractions.</p>""",

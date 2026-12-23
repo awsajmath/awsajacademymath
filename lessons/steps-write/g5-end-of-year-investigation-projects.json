@@ -270,7 +270,7 @@
     ["So write the 3 numbers for each box.", {"k": "eq", "rows": ["3 × 2 × ? = 24", "6 × 1 × ? = 24"]}]
    ]
   },
-  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned round."
+  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned around."
  },
  "pre-2": {
   "goal": "We find: what fraction 6 is of 24.",

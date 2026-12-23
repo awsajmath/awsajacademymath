@@ -34,7 +34,7 @@ def T(x, y, t, fs=28, anchor="middle", col=INK, bold=True):
 # ---------------------------------------------------------------- angles
 def angle(deg, rot=0, r1=120, r2=None, mark=True, col=INK, mcol=RED, pad=18, label=None, fs=30, mr=None, deg_label=False):
     """an angle of `deg` degrees: ray 1 at `rot` degrees (counterclockwise from pointing right), ray 2 at rot + deg.
-    The mark is a small square for 90, else an arc (the long way round for a reflex angle)."""
+    The mark is a small square for 90, else an arc (the long way around for a reflex angle)."""
     r2 = r1 if r2 is None else r2
     mr = mr or min(34, 0.3 * min(r1, r2))
     P = lambda a, r: (r * math.cos(math.radians(a)), -r * math.sin(math.radians(a)))

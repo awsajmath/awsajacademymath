@@ -296,7 +296,7 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger and count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "hideNames": True}],
-        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle", "rectangle"], "show": ["sides"]}])),
     _gd(intro="In this box we find the bigger number.", steps=["Find 4 and 7 on a number track.", "7 comes later, so it is bigger.", "Circle 7."],
         point="Counting on, each number is 1 more, so a number further along the track is bigger.", ell="Frame: “7 is bigger than 4.”",
@@ -315,7 +315,7 @@ L["warm4_guides"] = [
         tier2="Point along a hundred square row.", watch="Writing 40 or 410. Response: “After 49 comes a new ten: 50.”",
         tools=[{"k": "hundred", "window": [41, 60], "hide": [50]}],
         support=S(["Show 4 tens rods and 7 cubes: 47.", "Add 1 cube at a time: 48, 49.", "One more cube makes a new ten: 50."],
-                  ["Draw the track 47, 48, 49, ___.", "Hop on 1 box: 50."], "“1 more than 49 fills a new ten: 50.”",
+                  ["Draw the track 47, 48, 49, ___.", "Jump on 1 box: 50."], "“1 more than 49 fills a new ten: 50.”",
                   [{"k": "numbertrack", "from": 45, "to": 52, "hide": [50]}, {"k": "bundles", "tens": 4, "ones": 9}])),
 ]
 

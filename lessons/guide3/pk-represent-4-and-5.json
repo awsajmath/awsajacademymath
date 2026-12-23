@@ -13,7 +13,7 @@
   {"n": 11, "say": "Look at the 2 groups of dates.", "ask": "How many dates?", "look_for": {"right": "4 dates. I can see 1 and 3.", "mistake": "Says 1 and 3 is 13."}},
   {"n": 12, "say": "Show 5 on your fingers 2 ways.", "ask": "How else can you show 5?", "look_for": {"right": "5 on one hand, or 3 and 2 on 2 hands.", "mistake": "Shows 3 and 3."}},
   {"n": 13, "say": "Count the counters, then the gaps.", "ask": "How many counters?", "look_for": {"right": "4 counters, 1 gap. Full would be 5.", "mistake": "Says 5: counts the empty box too."}},
-  {"n": 14, "say": "Kipper is 4.", "ask": "Which cake has 4 candles?", "look_for": {"right": "The cake on the right (4 candles).", "mistake": "Picks the cake with 5 candles."}},
+  {"n": 14, "say": "Joud is 4.", "ask": "Which cake has 4 candles?", "look_for": {"right": "The cake on the right (4 candles).", "mistake": "Picks the cake with 5 candles."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many camels?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many dates?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "How many dates?", "look_for": {"right": "1: 4 · 2: 4", "mistake": "Circles 3: misses the last date."}},

@@ -47,13 +47,13 @@
  "warm-3": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 5 and 6. It has gone past 5.",
    "Half past 5: yes.",
    "5 o’clock: no. The long hand is not on 12.",
    "So the time is half past 5."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 5.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",

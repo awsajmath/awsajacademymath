@@ -134,7 +134,7 @@ L["learn_guide"] = _gd(point="Round to the closer multiple of 10. The halfway ma
                        tier2="Model on the number line before any rule. Keep the line visible while students round.")
 for p, g in zip(L["ido"], [
     _gd(point="73 is closer to 70: 3 jumps back, 7 jumps on.", say="“73 is between 70 and 80. It is closer to 70.”", steps="1. Find the two tens. 2. Count the jumps each way. 3. Fewer jumps = closer. 4. Say the stem.",
-        student="“73 rounded to the nearest 10 is 70.”", ell="Point to 70, then 80, then the arrow; choral echo.", tier2="Hop a finger along the jumps.",
+        student="“73 rounded to the nearest 10 is 70.”", ell="Point to 70, then 80, then the arrow; choral echo.", tier2="Jump a finger along the jumps.",
         watch="Saying “round down to 60”. Response: “Never down: it is closer to 70.”"),
     _gd(point="Exactly halfway: a 5 goes to the next ten, so 75 → 80.", say="“5 jumps back, 5 jumps on. A 5 goes to the next multiple of 10.”", student="“A 5 rounds to the next multiple of 10.”",
         ell="Point to the red halfway mark and say “halfway”.", tier2="Color the halfway mark red on a personal line.", watch="Answering 70 or “both”. Response: “It is the rule: 5 goes to the next ten.”"),
@@ -155,7 +155,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="27 is after halfway: 30.", steps="1. The two tens: 20 and 30. 2. Is 27 before or after the red halfway mark? 3. After: 30.", tell="“Look at the red halfway mark.”",
         ell="Frame: “27 rounds to ___.”", tier2="Count the jumps each way.", watch="Writing 20. Response: “Count the jumps to 30: 3.”"),
     _gd(point="23 is before halfway: 20.", steps="1. The two tens: 20 and 30. 2. Before or after halfway? 3. Before: 20.", tell="“Fewer jumps means closer.”",
-        ell="Point to 20, say “closer”.", tier2="Hop a finger back to 20.", watch="Writing 30 (always going to the next ten). Response: “Which end is closer?”"),
+        ell="Point to 20, say “closer”.", tier2="Jump a finger back to 20.", watch="Writing 30 (always going to the next ten). Response: “Which end is closer?”"),
     _gd(point="45 is exactly halfway: 50.", steps="1. The two tens: 40 and 50. 2. 45 is on the red halfway mark. 3. A 5 goes to the next ten.", tell="“On halfway? Go to the next ten.”",
         ell="Say the rule: “A 5 rounds to the next ten.”", tier2="Point to the red mark.", watch="Writing 40. Response: “Halfway goes to the next ten.”"),
     _gd(point="★★ Use the ones digit: 0 to 4 back, 5 to 9 on.", steps="1. Find the two tens. 2. Check the ones digit. 3. Less than 5: the ten before. 5 or more: the next ten.",

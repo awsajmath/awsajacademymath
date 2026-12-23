@@ -377,7 +377,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the missing number on a track.", steps=["Read 38, 39.", "After 39 comes a new ten: 40.", "Check: 40, then 41. Write 40."],
         point="After 9 ones we make a new ten: 3 tens and 9, then 4 tens.", ell="Frame: “After 39 comes 40.”", tier2="Count on along a hundred square from 38.",
         watch="Writing 30 or 310. Response: “3 tens and 9, 1 more makes 4 tens.”", tools=[{"k": "numbertrack", "from": 38, "to": 41, "hide": [40], "marker": 39}],
-        support=S(["Show 3 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 4 tens: 40."], ["Draw the track 38, 39, ___, 41.", "Hop on 1 from 39: 40."], "“1 more than 39 is 40.”",
+        support=S(["Show 3 tens and 9 ones.", "Add 1 one: 10 ones make a new ten. 4 tens: 40."], ["Draw the track 38, 39, ___, 41.", "Jump on 1 from 39: 40."], "“1 more than 39 is 40.”",
                   [{"k": "bundles", "tens": 3, "ones": 9}, {"k": "hundred", "window": [31, 50], "shade": [39]}])),
     _gd(intro="In this box we find the missing part.", steps=["The whole is 9.", "One part is 5.", "5 and 4 make 9. Write 4."],
         point="The 2 parts together make the whole: 5 and 4 make 9.", ell="Frame: “5 and 4 make 9.”", tier2="Put 9 counters on the whole. Move 5 to a part. Count the rest.",

@@ -478,7 +478,7 @@
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at 1 side.",
-   "Go round. Count each side once.",
+   "Go around. Count each side once.",
    "So the shape has 6 sides."
   ],
   "why": "Each straight edge is 1 side.",

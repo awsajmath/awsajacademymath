@@ -2,7 +2,7 @@
  "slug": "g2-add-two-numbers-across-a-10",
  "lines": {
   "e30cabb73f": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2 = 10, then 10 + 3.",
-  "83c08297a9": "Prerequisite first: half of 6 is 3. Then half of 60.",
+  "cea8e1a796": "Prerequisite first: half of 6 is 3. Then half of 60.",
   "2f2bef2ce9": "Prerequisite first: compare 52 and 25, tens first. Then 452 and 425.",
   "b4538ca678": "Smaller: 95 + 10 first (105). Then 395 + 10.",
   "2e4fa7d49d": "Give the split: 6 is 3 and 3 is written. Student does 7 + 3 = 10, then 10 + 3.",

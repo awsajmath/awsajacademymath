@@ -528,7 +528,7 @@
   "pic": {
    "fp": "4wapff",
    "make": [
-    ["Put a string round the rectangle. The string is 40 cm long. Each short side is 5 cm.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"], ["t", 286, 125, "string: 40 cm", "r", 28]]}],
+    ["Put a string around the rectangle. The string is 40 cm long. Each short side is 5 cm.", {"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"], ["t", 286, 125, "string: 40 cm", "r", 28]]}],
     ["Open the string. Cross out the 2 short sides. 40 − 5 − 5 = ?", {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [5, "5", "g", "x"], [15, "2x + 1", "o"], [5, "5", "g", "x"]], "top": "40 cm"}]}],
     ["40 − 5 − 5 = 30. Fold the 30 cm string in half. How long is 1 half?", {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"]], "top": "30 cm"}]}],
     ["1 half is 15 cm. It is 1 long side: x, x and 1 more. What is x?", {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm"}]}]

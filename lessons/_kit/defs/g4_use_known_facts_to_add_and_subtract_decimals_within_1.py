@@ -277,7 +277,7 @@ L["warm4_guides"] = [
                     "“After halfway, so it rounds to the next ten.”", [{"k": "numberline", "from": 340, "to": 350, "step": 1, "labels": "all", "marks": [345, 346]}])),
     gd(intro="In this box we find the perimeter of a rectangle.", steps=["The sides are 8, 5, 8 and 5 cm.", "8 + 5 + 8 + 5 = 26.", "Write 26 cm."],
        point="Perimeter is the distance all the way around: 2 long sides and 2 short sides, 26 cm.", ell="Frame: “The perimeter is 26 cm.”",
-       tier2="Draw it on squared paper and count round the edge.", watch="Writing 13 (2 sides) or 40 (the area). Response: “Go all the way round: 4 sides.”",
+       tier2="Draw it on squared paper and count around the edge.", watch="Writing 13 (2 sides) or 40 (the area). Response: “Go all the way around: 4 sides.”",
        tools=[{"k": "grid", "cols": 10, "rows": 7}],
        support=_sup(["Make the rectangle with straws: 2 of 8 cm, 2 of 5 cm.", "Lay them end to end on a ruler: 26 cm."], ["Draw it on cm squared paper. Label all 4 sides. Add them."],
                     "“Perimeter is all the way around.”", [{"k": "grid", "cols": 10, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 26}])),

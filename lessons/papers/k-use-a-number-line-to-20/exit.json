@@ -66,7 +66,7 @@
     "say": "“Read it yourself. 1 jump forward, 1 jump back.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and hop 1 box forward, then 1 box back."
+    "if_stuck": "Reteach the prerequisite: 1 more and 1 less. Put a counter on a number track and jump 1 box forward, then 1 box back."
    }
   }
  ]
