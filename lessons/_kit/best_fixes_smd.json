@@ -82,6 +82,99 @@
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   }
  ],
+ "g1-add-equal-groups": [
+  {
+   "q": "smd-23dec youdo-7",
+   "items": [
+    {
+     "old": {
+      "k": "equalgroups",
+      "groups": 3,
+      "each": 2,
+      "total": 6
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "How many"
+      ],
+      "rows": [
+       "1st",
+       "2nd",
+       "3rd",
+       "4th"
+      ],
+      "data": [
+       [
+        "2"
+       ],
+       [
+        "2"
+       ],
+       [
+        "2"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Group",
+      "work": {
+       "do": "table",
+       "head": [
+        "Group",
+        "How many"
+       ],
+       "rows": [
+        [
+         "1st",
+         "2"
+        ],
+        [
+         "2nd",
+         "2"
+        ],
+        [
+         "3rd",
+         "2"
+        ],
+        [
+         "4th",
+         "3@1"
+        ]
+       ],
+       "hl": [
+        0,
+        2,
+        3
+       ],
+       "say": [
+        "Count the first group: {2}.",
+        "Count the next 2 groups: 2 and |2|. They are the same.",
+        "Count the last group: [3]. 3 is not 2. The groups are not equal. Circle No. // Equal groups have the same number. // *3* is not the same as 2."
+       ],
+       "eq": [
+        "2, 2, 2 and",
+        "3"
+       ]
+      }
+     },
+     "why": "did not fit the problem"
+    },
+    {
+     "old": {
+      "k": "array",
+      "rows": 3,
+      "cols": 2
+     },
+     "new": null,
+     "why": "did not fit the problem"
+    }
+   ],
+   "pre": "algroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 2, &quot;total&quot;: 6}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we explain why it is not equal groups.</p><h4>Teachin"
+  }
+ ],
  "g1-block-diagrams": [
   {
    "q": "smd-22dec exit-1",
@@ -19380,6 +19473,99 @@
    "post": ""
   }
  ],
+ "g4-area-of-compound-shapes": [
+  {
+   "q": "smd-23dec wedo-2",
+   "items": [
+    {
+     "old": {
+      "k": "grid",
+      "cols": 7,
+      "rows": 7
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Work",
+       "Size"
+      ],
+      "rows": [
+       "missing side",
+       "A",
+       "B",
+       "whole shape"
+      ],
+      "data": [
+       [
+        "7 − 3",
+        "4 cm"
+       ],
+       [
+        "3 × 7",
+        "21 cm²"
+       ],
+       [
+        "4 × 3",
+        "12 cm²"
+       ],
+       [
+        "21 + 12",
+        "?"
+       ]
+      ],
+      "corner": "Part",
+      "work": {
+       "do": "table",
+       "head": [
+        "Part",
+        "Work",
+        "Size"
+       ],
+       "rows": [
+        [
+         "missing side",
+         "7 − 3",
+         "4 cm"
+        ],
+        [
+         "A",
+         "3 × 7",
+         "21 cm²"
+        ],
+        [
+         "B",
+         "4 × 3",
+         "12 cm²"
+        ],
+        [
+         "whole shape",
+         "21 + 12",
+         "33 cm²@1"
+        ]
+       ],
+       "hl": [
+        0,
+        2,
+        3
+       ],
+       "say": [
+        "The bottom is 7 cm. The top is 3 cm. 7 − 3 = {4 cm}. That is the missing side.",
+        "A is 3 × 7 = 21. B is 4 × 3 = |12|.",
+        "21 + 12 = [33 cm²]. // The 2 rectangles make the whole shape. // The area is *33* square centimeters."
+       ],
+       "eq": [
+        "21 + 12 =",
+        "33 cm²"
+       ]
+      }
+     },
+     "why": "did not fit the problem"
+    }
+   ],
+   "pre": "/div><h5>Teacher words</h5><p>“Opposite sides are the same length in total.”</p></details>",
+   "post": ""
+  }
+ ],
  "g4-calculate-with-timetables": [
   {
    "q": "smd-22dec exit-1",
@@ -30764,6 +30950,142 @@
    ],
    "pre": "t;, &quot;shape&quot;: &quot;cube&quot;, &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we name the faces of a cube.</p><h4>Teaching point</h"
+  }
+ ],
+ "g5-numbers-to-10000000": [
+  {
+   "q": "smd-23dec youdo-9",
+   "items": [
+    {
+     "old": {
+      "k": "pvchart",
+      "digits": 5020000,
+      "show": "hidden",
+      "cols": [
+       "M",
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "new": {
+      "k": "pvchart",
+      "digits": 5002000,
+      "show": "hidden",
+      "cols": [
+       "M",
+       "HTh",
+       "TTh",
+       "Th",
+       "H",
+       "T",
+       "O"
+      ]
+     },
+     "why": "did not fit the problem"
+    },
+    {
+     "old": {
+      "k": "arrowcards",
+      "n": "5020000"
+     },
+     "new": {
+      "k": "datatable",
+      "cols": [
+       "Digit"
+      ],
+      "rows": [
+       "millions",
+       "hundred thousands",
+       "ten thousands",
+       "thousands"
+      ],
+      "data": [
+       [
+        "5"
+       ],
+       [
+        "0"
+       ],
+       [
+        "0"
+       ],
+       [
+        "?"
+       ]
+      ],
+      "corner": "Place",
+      "work": {
+       "do": "table",
+       "head": [
+        "Place",
+        "Digit"
+       ],
+       "rows": [
+        [
+         "millions",
+         "5"
+        ],
+        [
+         "hundred thousands",
+         "0"
+        ],
+        [
+         "ten thousands",
+         "0"
+        ],
+        [
+         "thousands",
+         "2@1"
+        ]
+       ],
+       "hl": [
+        0,
+        2,
+        3
+       ],
+       "say": [
+        "5,002,000 has {5} millions.",
+        "There are no hundred thousands and no ten thousands. Write |0| in both places.",
+        "There are [2] thousands. The 0s keep the 2 in the thousands place. // Without the 2 zeros, 5 and 2 move together. // An empty place needs a *0*."
+       ],
+       "eq": [
+        "Thousands in 5,002,000:",
+        "2"
+       ]
+      }
+     },
+     "why": "did not fit the problem"
+    },
+    {
+     "old": {
+      "k": "numberline",
+      "from": 5000000,
+      "to": 6000000,
+      "step": 100000,
+      "labels": "ends",
+      "marks": [
+       5020000
+      ]
+     },
+     "new": {
+      "k": "numberline",
+      "from": 5000000,
+      "to": 5010000,
+      "step": 1000,
+      "labels": "ends",
+      "marks": [
+       5002000
+      ]
+     },
+     "why": "did not fit the problem"
+    }
+   ],
+   "pre": "ot;: [5020000]}]\"></div><h5>Teacher words</h5><p>“A 0 holds an empty place.”</p></details>",
+   "post": ""
   }
  ],
  "g5-order-of-operations": [
