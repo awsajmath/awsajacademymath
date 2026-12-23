@@ -45,7 +45,29 @@
    "2 × 5 = 10.",
    "50 + 10 = 60."
   ],
-  "answer": "50 + 10 = 60. 12 × 5 = 60."
+  "answer": "50 + 10 = 60. 12 × 5 = 60.",
+  "keep": [{"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "?"]], "hi": [[0, 0]]}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 1]]}, [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = ?"], "size": 36}], [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = 60", "12 × 5 = 60"], "size": 34}]],
+  "pic": {
+   "fp": "b5e1y5",
+   "first": true,
+   "make": [
+    ["On squared paper, draw a rectangle 12 squares long and 5 squares tall.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "12", "side": "5"}],
+    ["Cut it after 10 squares. Now there are 2 parts: 10 long and 2 long.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "10 and 2", "side": "5", "cuts": [10]}]
+   ],
+   "see": [
+    ["Look at the 2 parts. Both parts are 5 tall.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "10 and 2", "side": "5", "cuts": [10]}],
+    ["Draw the area model: 10 and 2 on top, 5 at the side.", {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]}],
+    ["Multiply in each part: 10 × 5 and 2 × 5.", {"k": "area", "w": [10, 2], "h": [5], "cells": [["10 × 5", "2 × 5"]]}],
+    ["Then add the 2 parts.", [{"k": "area", "w": [10, 2], "h": [5], "cells": [["10 × 5", "2 × 5"]]}, {"k": "eq", "rows": ["? + ? = ?"], "size": 36}]]
+   ],
+   "write": [
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]},
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "?"]], "hi": [[0, 0]]},
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 1]]},
+    [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = ?"], "size": 36}],
+    [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = 60", "12 × 5 = 60"], "size": 34}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 4,368 rounded to the nearest 100.",

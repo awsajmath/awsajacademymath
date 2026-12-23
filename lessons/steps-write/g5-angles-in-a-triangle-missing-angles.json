@@ -76,7 +76,8 @@
    "5 × 2 = 10.",
    "10 × 3 = 30 cubic cm."
   ],
-  "answer": "The volume is 30 cubic cm."
+  "answer": "The volume is 30 cubic cm.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "warm-1": {
   "goal": "We find: the mean of 2, 4, 6 and 8.",

@@ -109,6 +109,18 @@
     for (let i = 0; i < t.length; i++) { const u = +t[i].text; if (!u || all % u || all / u < 2) continue; let k = 1; while (t[i + k] && +t[i + k].text === u * (k + 1)) k++; if (k * u === all) return { u, t: t.slice(i, i + k) }; }
     return null;
   }
+  // "Count the empty squares", "Count the white parts": the places with nothing in them, never the counters beside them. null: the step
+  // counts something else; []: it does, but the picture does not show them one by one (then nothing is ringed)
+  const EMPTY = /\bcount\b[^.:]*\b(?:empty|white|not (?:shaded|colou?red))\b/i, FULL = /\bcount all\b|\bdo not count\b|\bto each empty\b|\b(?:shaded|blue|red|colou?red|parts) and (?:the )?white\b|\bwhite and\b|\bthen the white\b|\bwhite (?:bears|cars|beads|counters|cubes)\b/i;
+  function emptiesOf(now, text) {
+    if (!EMPTY.test(text) || FULL.test(text)) return null;
+    const c = now.filter(n => /^(rect|circle)$/.test(n.tag) && !attr(n.e, 'opacity') && n.b.width >= 10 && n.b.height >= 10 && n.b.width <= 260 && n.b.height <= 260), like = (a, b) => a.tag === b.tag && Math.abs(a.b.width - b.b.width) < 2 && Math.abs(a.b.height - b.b.height) < 2;
+    const free = c.filter(n => !solid(n.fill) && solid(n.stroke) && c.filter(z => like(z, n)).length > 1 && !now.some(z => z !== n && (z.tag === 'text' || solid(z.fill)) && area(z) > 20 && area(z) <= area(n) * 1.1 && hold(n, z)));
+    const size = n => free.filter(z => like(z, n)).length, best = free.slice().sort((a, b) => size(b) - size(a))[0];
+    return best ? free.filter(n => like(n, best)).sort((a, b) => Math.abs(a.b.y - b.b.y) > a.b.height / 2 ? a.b.y - b.b.y : a.b.x - b.b.x) : [];
+  }
+  // counters with a line or a cross over them ("Count the counters that are not crossed out")
+  const crossed = (n, now) => now.some(z => /^(path|line)$/.test(z.tag) && solid(z.stroke) && z.b.width > n.b.width * .4 && z.b.width < n.b.width * 2.2 && z.b.height > n.b.height * .4 && z.b.height < n.b.height * 2.2 && Math.abs(z.b.x + z.b.width / 2 - n.b.x - n.b.width / 2) < n.b.width * .3 && Math.abs(z.b.y + z.b.height / 2 - n.b.y - n.b.height / 2) < n.b.height * .3);
   // the columns or pieces of a place value picture that the step names, in its order: [[shape], [shape] ...]
   const PLACE_RE = /(?<!\bin )(?:\b(1) )?\b(rings|hundred thousand|ten thousand|million|thousand|hundred|ten|one)(s\b| rods?\b| flats?\b| counters\b|\b)(?! group)|\bcubes?\b|\blast 2 digits\b/gi;
   function placesOf(svg, text) {
@@ -259,8 +271,8 @@
         let steps; const round1 = sets || (many && homes.length > 1 ? homes.map(h => h.in) : null);
         if (round1) { const gap = Math.min(900, 10000 / round1.length); t += 300; round1.forEach((g, i) => { const c = boxRound(g); svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); if (sets) say((i + 1) * by - 1, t + i * gap + gap * .3); note('count'); }); t += round1.length * gap; }
         else if (by > 1 && (steps = stopsOf(now, by, text)).length > 1) { const gap = Math.min(900, 10000 / steps.length); t += 300; steps.forEach((g, i) => { const c = boxRound([g]); svg.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); note('count'); }); t += steps.length * gap; }
-        else { const tour = onesStep && cn.length > 10 ? cn.slice(10) : one && homes.length > 1 ? homes[0].in : cn;
-          if (tour.length > 1 || (one && tour.length)) { const gap = Math.min(750, 12000 / tour.length); t += 400;
+        else { const free = emptiesOf(now, text), left = /\bcount\b[^.]*\bnot crossed\b/i.test(text) ? cn.filter(n => !crossed(n, now)) : cn, tour = free || (onesStep && cn.length > 10 ? cn.slice(10) : one && homes.length > 1 ? homes[0].in : left);
+          if (tour.length > 1 || ((one || free) && tour.length)) { const gap = Math.min(750, 12000 / tour.length); t += 400;
             tour.forEach((n, i) => { const c = document.createElementNS(NS, n.tag), r = +attr(n.e, 'r'); c.setAttribute('class', 'mo-x'); ['cx', 'cy', 'x', 'y', 'width', 'height', 'rx', 'transform'].forEach(k => { if (n.e.hasAttribute(k)) c.setAttribute(k, attr(n.e, k)); });
               if (r) c.setAttribute('r', r + 3.5); c.setAttribute('fill', 'none'); c.setAttribute('stroke', GOLD); c.setAttribute('stroke-width', 5); c.style.opacity = '0'; n.e.parentNode.appendChild(c); extra.push(c); flash(c, t + i * gap, gap); if (tour === cn) say(i, t + i * gap + gap * .3); note('count'); }); t += tour.length * gap; } } }
       if (totals && !totals.said) totals.t.forEach(n => done(go(n.e, [{ opacity: 0 }, { opacity: 1 }], { duration: 350, delay: t0 })));

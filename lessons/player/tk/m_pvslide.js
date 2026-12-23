@@ -112,7 +112,7 @@
       if (zs.length) s3 += mul ? `0 fills the empty place${zs.length > 1 ? 's' : ''}. ` : `0 goes in the ${zs.map(p => PV[p][2]).join(' and ')}. `;
       if (nd) s3 += `The 0${nd > 1 ? 's' : ''} after the point drop${nd > 1 ? '' : 's'} off. `;
       const bk = BACK((P && P.text) || ''), miss = bk && bk.op === s0.op && bk.by === s0.by && fmtN(bk.n).replace(/,/g, '') === s0.nTxt.replace(/,/g, '');
-      const why = miss ? `Check: ${res} ${mul ? '÷' : '×'} ${fmtN(s0.by)} = ${s0.nTxt}.` : `Each digit is ${fmtN(s0.by)} times ${mul ? 'bigger' : 'smaller'}.`;
+      const why = miss ? `Check: ${res} ${mul ? '÷' : '×'} ${fmtN(s0.by)} = ${s0.nTxt}.` : `Each digit moves to a place that is worth ${mul ? `${fmtN(s0.by)} times as much` : `1/${fmtN(s0.by)} as much`}.`;
       const echo = `${mul ? 'Multiply' : 'Divide'} by ${esc(fmtN(s0.by))}. Slide ${k} place${k > 1 ? 's' : ''} ${dir}.`;   // givens: plain
       const steps = [
         { say: s1, run: S => { S.row2 = false; S.shift = 0; S.lit = 'r1'; }, anim: c => def.inOrder(c, '[data-r1]') },

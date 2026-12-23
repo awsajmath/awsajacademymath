@@ -58,7 +58,28 @@
    "3 × 3 × 2 = 18.",
    "60 + 18 = 78."
   ],
-  "answer": "The volume is 78 cm³."
+  "answer": "The volume is 78 cm³.",
+  "keep": [{"k": "own"}, [{"k": "box", "l": 4, "w": 3, "h": 5, "cubes": true, "labs": ["4 cm", "3 cm", "5 cm"], "t": "part A"}, {"k": "eq", "rows": ["4 × 3 × 5 = 60"], "size": 36}], [{"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "labs": ["3 cm", "3 cm", "2 cm"], "t": "part B"}, {"k": "eq", "rows": ["3 × 3 × 2 = 18"], "size": 36}], [{"k": "own", "h": 200}, {"k": "eq", "rows": ["60 + 18 = ?"], "size": 36}], [{"k": "own", "h": 200}, {"k": "eq", "rows": ["60 + 18 = 78"], "size": 36}]],
+  "pic": {
+   "fp": "735ydg",
+   "first": true,
+   "make": [
+    ["Build part A with cubes: 4 by 3, 5 layers.", {"k": "box", "l": 4, "w": 3, "h": 5, "cubes": true, "labs": ["4 cm", "3 cm", "5 cm"], "t": "part A"}],
+    ["Build part B with cubes: 3 by 3, 2 layers.", {"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "labs": ["3 cm", "3 cm", "2 cm"], "t": "part B"}]
+   ],
+   "see": [
+    ["Look at the solid. It is not one full box. There is empty space above the short part.", {"k": "own"}],
+    ["Split the solid into part A and part B.", [{"k": "box", "l": 4, "w": 3, "h": 5, "cubes": true, "labs": ["4 cm", "3 cm", "5 cm"], "t": "part A"}, {"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "labs": ["3 cm", "3 cm", "2 cm"], "t": "part B"}]],
+    ["Find each volume: length × width × height. Then add.", [{"k": "box", "l": 4, "w": 3, "h": 5, "cubes": true, "labs": ["4 cm", "3 cm", "5 cm"], "t": "part A"}, {"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "labs": ["3 cm", "3 cm", "2 cm"], "t": "part B"}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "box", "l": 4, "w": 3, "h": 5, "cubes": true, "labs": ["4 cm", "3 cm", "5 cm"], "t": "part A"}, {"k": "eq", "rows": ["4 × 3 × 5 = 60"], "size": 36}],
+    [{"k": "box", "l": 3, "w": 3, "h": 2, "cubes": true, "labs": ["3 cm", "3 cm", "2 cm"], "t": "part B"}, {"k": "eq", "rows": ["3 × 3 × 2 = 18"], "size": 36}],
+    [{"k": "own", "h": 200}, {"k": "eq", "rows": ["60 + 18 = ?"], "size": 36}],
+    [{"k": "own", "h": 200}, {"k": "eq", "rows": ["60 + 18 = 78"], "size": 36}]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 6,003 − 2,478 = .",
@@ -185,7 +206,8 @@
    "4 × 3 = 12.",
    "12 × 2 = 24 cm³."
   ],
-  "answer": "The volume is 24 cm³."
+  "answer": "The volume is 24 cm³.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "wedo-0": {
   "goal": "We find: the cubes in A, the cubes in B, and the total.",
@@ -223,7 +245,8 @@
    "24 + 30 = 54 cm³."
   ],
   "answer": "A = 24 cm³, B = 30 cm³. Total = 54 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, 3, 3]
  },
  "wedo-2": {
   "goal": "We find: the volume of the solid.",
@@ -314,7 +337,8 @@
    "8 + 8 = 16 cm³."
   ],
   "answer": "A = 8 cm³, B = 8 cm³. Total = 16 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, 3, 3]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid.",

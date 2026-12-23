@@ -181,6 +181,12 @@
     const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
     const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
   }
+  // the slide's picture keeps the slide's own zoom: made smaller when it runs past the step's picture side (a cube cut at the bottom)
+  function fitOwn(host) {
+    const v = host.querySelector('.cpa-pic > .pvis'); if (!v || !v.style.zoom) return;
+    const H = host.getBoundingClientRect(), D = [v, ...v.querySelectorAll('svg, img')].map(e => e.getBoundingClientRect()), h = Math.max(...D.map(r => r.bottom)) - Math.min(...D.map(r => r.top));
+    if (H.height > 40 && h > H.height) v.style.zoom = v.style.zoom * H.height / h * 0.97;
+  }
   function slidePic(st, old) {   // old: the last step's picture, still in the Steps box, counts too
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
     const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb' + (old ? '' : ', .ps-layer')) && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
@@ -256,7 +262,7 @@
     markQ(box, x.stage === 'see' ? x.text : '');
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0 || (wasAsk && i === st.moAt), was = Mo && fwd ? Mo.shot(host) : null, fresh = !(wasAsk && i === st.moAt) && (i === 0 || L2[i - 1].stage !== x.stage);   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
-    host.innerHTML = pic;
+    host.innerHTML = pic; fitOwn(host);
     const before = fresh ? [] : st.picTx; if (ask) try { if (!SS._askMask(host, ask, before) && ask.only) ask = st.ask = null; } catch (e) { /* the picture stays as drawn */ }
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -278,7 +284,7 @@
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
     fitNext(box); st.moAt = i; st.moWas = 'pre';
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, at: i + 1, of: N, stAt: i - L2.findIndex(y => y.stage === x.stage) + 1, stOf: L2.filter(y => y.stage === x.stage).length, text: x.text, ask: ask ? ask.text : '', guide: {} } }));
   }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
@@ -387,7 +393,9 @@
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) keepPic(st); fillLast(st); return; }
+    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) { keepPic(st);
+        const wn = k === M - 1 && !st.ask && st.view !== 'all' && box.querySelector('.ps-big .ps-note .ps-w'); if (wn && !wn.querySelector('.cpa-why')) wn.insertAdjacentHTML('beforeend', whyH(st)); }   // no Know it here (exit tickets): the reason comes with the answer
+      fillLast(st); return; }
     keepPic(st); fillLast(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
@@ -439,6 +447,10 @@
     let n = 0; const room = () => { const r = note.getBoundingClientRect(), b = box.getBoundingClientRect(); return r.bottom <= b.bottom - 8; };
     (function step() { if (!note.isConnected || n++ > 8 || room()) return; note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .9) + 'px'; requestAnimationFrame(step); })();
   }
+  // the reason (steps-write "why"), the last line of the walk: students see it, one short line (it was only in the Guide)
+  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>');
+  function whyH(st) { let w = txt(String((st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
+    return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
@@ -447,8 +459,8 @@
     box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); if (drawn) box.classList.add('cpa-ownpic'); box.dataset.stage = 'know';
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
-      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')
-      + (ans ? `<span class="cpa-ans">${esc(ans)}</span>` : '') + `</span></div>`;
+      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${frs(esc(x))}</span>`).join('')}` : '')
+      + (ans ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
     const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
     if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
@@ -461,8 +473,8 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
     box.dataset.step = String(N);
     stageRow(st, show, 'know');
-    fitKnow(box, say.length + (ans ? 1 : 0));
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
+    fitKnow(box, say.length + (ans ? 1 : 0) + (whyH(st) ? 1 : 0));
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', at: N, of: N, stAt: 1, stOf: 1, text: '', ask: '', why: String(st.data.src.why || '').replace(/^Why\?\s*/, ''), guide: {} } }));
   }
 
   // the shared motion kit (tk/motion.js)

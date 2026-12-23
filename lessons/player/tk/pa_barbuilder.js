@@ -614,7 +614,7 @@
     return { steps: [{ say: `${Yy(`${a}/${b}`)} of the whole is ${Oo(X.e(p))}: ${a} of ${b} equal parts.`, D: { rows: [{ id: 'r0', segs: cells(0) }], braces: [b1], scale: b } }]
       .concat(a > 1 ? [{ say: `Find 1 part: ${te(p)} ÷ ${a} = ${B(te(q))}.`, D: { rows: [{ id: 'r0', segs: cells(1) }], braces: [b1], scale: b } }] : [])
       .concat([{ say: `Every part is ${B(te(q))}. The whole has ${B(b)} parts.`, D: { rows: [{ id: 'r0', segs: cells(2) }], braces: [bw('?', 'q')], scale: b } },
-        { say: `${b} × ${te(q)} = ${Ay(te(W))}. The whole is ${Ay(X.e(W))}.` + TK.EQ.end(`Check: ${a}/${b} of ${te(W)} is ${te(p)}.`, `${B(b)} parts of ${B(te(q))} is ${B(te(W))}.`), D: { rows: [{ id: 'r0', segs: cells(2) }], braces: [bw(bt(W), 'a')], scale: b } }]),
+        { say: `${b} × ${te(q)} = ${Ay(te(W))}. The whole is ${Ay(X.e(W))}.` + TK.EQ.end(`All ${b} parts are the same size. So if we know 1 part, we know the whole.`, `${B(b)} parts of ${B(te(q))} is ${B(te(W))}.`), D: { rows: [{ id: 'r0', segs: cells(2) }], braces: [bw(bt(W), 'a')], scale: b } }]),
     eq: done => Eg(`${a}/${b}`) + Ew('of') + Ea(W, done) + Eis + Eg(p) };
   }
   // t ÷ e with some left over; up: the ones left over need one more
