@@ -17724,7 +17724,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const M = all.length - 1, sum = e => `${e.a} ${e.op} ${e.b}`, still = g => g.replace(/ data-(?:tour|at)="\d+"/g, '');
     const none = !all.some((t, j) => j && j < M && E.some(e => t.includes(sum(e))));   // the steps work out the first sum only: the second one is finished on the last step
     const P = E.map((e, q) => { const own = all.map((t, j) => j).filter(j => j && j < M && (none ? !q : all[j].includes(sum(e)))), W = csWrite(e.a, e.b, e.op === '+' ? '+' : '-'), r = e.op === '+' ? e.a + e.b : e.a - e.b, top = `Write ${e.a} over ${e.b}, ones under ones.`, so = `So ${sum(e)} = ${r}.`;
-      let S = [top, ...own.map(j => all[j]), so]; const pic = at => W(S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 });
+      let S = [top, ...own.map(j => all[j]), so]; const pic = at => W(S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1, rest: !own.includes(k) });
       if (none ? !q && !pic(0) : !own.length) return ''; if (!pic(0)) S = [top, asdColWords(e), so];
       const at = k === M ? S.length - 1 : own.includes(k) ? Math.min(S.length - 2, 1 + own.indexOf(k)) : own.length && own[own.length - 1] < k ? S.length - 2 : 0; let g = pic(at);
       if (g && !own.includes(k) && k < M && at) g = g.replace(/<rect[^>]*fill="#[0-9A-Fa-f]+"[^>]*stroke-width="4"\/>/g, '');   // a finished sum: its columns no longer lit
@@ -18696,7 +18696,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   // Write it in columns: the column drawing of the Steps (probsteps.js drawColumn), planned from the written steps, so each sum lights its own
   // column and writes its own digit; the card's own empty column steps aside
-  const csWrite = (a, b, op) => { const p = { a, b, op, r: op === '+' ? a + b : op === '-' ? a - b : a * b }; return (said, now, z) => { const S = window.AwsajSteps; return (S && S._col && S._col(p, z.all, z.k)) || ''; }; };
+  const csWrite = (a, b, op) => { const p = { a, b, op, r: op === '+' ? a + b : op === '-' ? a - b : a * b }; return (said, now, z) => { const S = window.AwsajSteps; return (S && S._col && S._col(p, z.all, z.k, z.rest)) || ''; }; };
   T.push({ id: 'column-subtract', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -18872,7 +18872,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   function adePairW(E) {
     const W = E.map(e => csWrite(e.v[0], e.v[1], '+')), sum = e => `${e.s} = ${fmt(e.v[0] + e.v[1])}`, still = z => z.replace(/ data-tour="\d+"/g, '').replace(/ data-at="\d+"/g, '');
     return (said, now, z) => { const all = z.all.map(x => x.replace(/\u00a0/g, ' ')), L = all.length - 1, own = []; let c = 0; all.forEach((x, k) => { const i = E.findIndex(e => x.includes(e.s)); if (k && k < L && i >= 0) c = i; own[k] = k === 0 || k === L ? -1 : c; });
-      const P = E.map((e, i) => { const ks = all.map((x, k) => k).filter(k => own[k] === i), gen = [0, 1, 2].filter(k => 10 ** k <= Math.max(...e.v)).map(k => { const D = e.v.map(v => Math.floor(v / 10 ** k) % 10), c = e.v.reduce((q, v) => q + v % 10 ** k, 0) >= 10 ** k ? 1 : 0, t = D[0] + D[1] + c; return `${['Ones', 'Tens', 'Hundreds'][k]}: ${D[0]} + ${D[1]}${c ? ' + 1' : ''} = ${t}.${t > 9 && k < 2 ? ` Exchange 10 ${['ones', 'tens'][k]} for 1 ${['ten', 'hundred'][k]}.` : ''}`; }), S = [`Write ${e.s.split(' + ').join(' over ')}, ones under ones.`].concat(ks.length ? ks.map(k => all[k]) : gen, `So ${sum(e)}.`), at = z.k === 0 ? 0 : z.k === L ? S.length - 1 : own[z.k] === i ? 1 + ks.indexOf(z.k) : ks.length && ks[0] < z.k ? S.length - 1 : 0, g = W[i](S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1 }) || adeChart(e.v, ndig(e.v[0] + e.v[1]), {}); return own[z.k] === i ? g : still(g); });
+      const P = E.map((e, i) => { const ks = all.map((x, k) => k).filter(k => own[k] === i), gen = [0, 1, 2].filter(k => 10 ** k <= Math.max(...e.v)).map(k => { const D = e.v.map(v => Math.floor(v / 10 ** k) % 10), c = e.v.reduce((q, v) => q + v % 10 ** k, 0) >= 10 ** k ? 1 : 0, t = D[0] + D[1] + c; return `${['Ones', 'Tens', 'Hundreds'][k]}: ${D[0]} + ${D[1]}${c ? ' + 1' : ''} = ${t}.${t > 9 && k < 2 ? ` Exchange 10 ${['ones', 'tens'][k]} for 1 ${['ten', 'hundred'][k]}.` : ''}`; }), S = [`Write ${e.s.split(' + ').join(' over ')}, ones under ones.`].concat(ks.length ? ks.map(k => all[k]) : gen, `So ${sum(e)}.`), at = z.k === 0 ? 0 : z.k === L ? S.length - 1 : own[z.k] === i ? 1 + ks.indexOf(z.k) : ks.length && ks[0] < z.k ? S.length - 1 : 0, g = W[i](S.slice(0, at + 1).join(' '), S[at], { k: at, all: S, last: at === S.length - 1, rest: own[z.k] !== i && z.k !== L }) || adeChart(e.v, ndig(e.v[0] + e.v[1]), {}); return own[z.k] === i ? g : still(g); });
       const V = P.map(g => { const m = /viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"/.exec(g), v = m ? m.slice(1).map(Number) : [0, 0, 400, 300], X = []; for (const r of g.matchAll(/<rect[^>]*? x="([-\d.]+)"[^>]*? width="([\d.]+)"/g)) X.push(+r[1], +r[1] + +r[2]); for (const r of g.matchAll(/<text[^>]*? x="([-\d.]+)"/g)) X.push(+r[1] - 20, +r[1] + 20);
         const a = X.length ? Math.max(v[0], Math.min(...X) - 12) : v[0], b = X.length ? Math.min(v[0] + v[2], Math.max(...X) + 12) : v[0] + v[2]; return [a, v[1], b - a, v[3]]; }), sc = V.map(v => 330 / v[3]); let x = 0;   // each picture cut to its columns, both the same height
       const body = P.map((g, i) => { const r = `<g transform="translate(${x - V[i][0] * sc[i]} ${-V[i][1] * sc[i]}) scale(${sc[i]})">${g.replace(/^\s*<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '')}</g>`; x += V[i][2] * sc[i] + 40; return r; }).join(''); return svg(x - 40, 330, body); };
@@ -32541,22 +32541,12 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // step before it stays, else the next step's shows early. Read and Circle steps mark the problem itself (cpa.js markQ)
   const READ_STEP = /^(?:Read (?:it|the (?:story|problem)) (?:two|2) times|Circle (?:[−-]?\d[\d,./ ]*|1 full ten frame)(?:,| and |\.))/;
   function fillGaps(r, t) {
-    const isRead = x => READ_STEP.test(x.text.replace(/\u00a0/g, ' ')); turnPics(r, t); makePics(r.make, t);
+    const isRead = x => READ_STEP.test(x.text.replace(/\u00a0/g, ' ')); makePics(r.make, t);
     for (const L of [r.see, r.make]) {
       L.forEach(x => { if (x.pic || x.fall || isRead(x)) return; const h = gapPic(x.text.replace(/\u00a0/g, ' '), t) || unitFact(x.text.replace(/\u00a0/g, ' ')); if (h) x.fall = () => h; });
       L.forEach((x, i) => { if (x.pic || x.fall || isRead(x)) return;
         const b = L.slice(0, i).reverse().find(y => y.pic || y.fall), n = L.slice(i + 1, L === r.make ? L.length : L.length - 1).find(y => y.pic || y.fall), y = b || n || (L === r.make ? r.see.find(z => z.pic) || r.see.find(z => z.fall) : null); if (y) x.fall = y.pic || y.fall; }); }
     r.make.concat(r.see).forEach(x => { if (x.fall) { let v = ''; try { v = x.fall(); } catch (e) { console.warn('cpa gap', e); } x.fall = () => v; } });
-  }
-  // g1-describe-turns You Do 1 to 3: the arrows and the clock are on the student sheet only, so they are drawn here as printed there
-  function turnPics(r, t) {
-    if (r.type !== 'position-direction' || !/describe-turns/i.test(String((window.LESSON || {}).id || '').replace(/_/g, '-'))) return;
-    const arrow = (cx, a) => `<path transform="translate(${cx} 90) rotate(${a})" d="M0 -62L42 -14H18V60H-18V-14H-42Z" fill="${RED}" stroke="${INK}" stroke-width="3"/>`, lab = (cx, s) => txt(cx, 190, s, { size: 24 });
-    const two = after => svg(400, 210, arrow(100, after ? 0 : 90) + lab(100, 'Before') + (after ? arrow(300, 180) : `<rect x="230" y="20" width="140" height="140" rx="10" fill="#fff" stroke="${INK}" stroke-width="3" stroke-dasharray="9 7"/>` + txt(300, 92, '?', { size: 40, fill: '#6E4300' })) + lab(300, 'After'));
-    const clock = svg(260, 240, `<circle cx="130" cy="135" r="84" fill="#fff" stroke="${INK}" stroke-width="3"/>` + [['12', 130, 70], ['3', 197, 136], ['6', 130, 202], ['9', 63, 136]].map(q => txt(q[1], q[2], q[0], { size: 24 })).join('') + `<path d="M130 135V92M130 135H168" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><path d="M188 58A98 98 0 0 0 40 96" fill="none" stroke="#EF6C00" stroke-width="7"/><polygon points="30,116 28,84 58,96" fill="#EF6C00"/>`);
-    if (/^[^A-Z]*Circle the turn\. It is a/.test(t) || /^[^A-Z]*Circle the turn\.\s*$/.test(t)) { r.see.forEach(x => { x.pic = () => two(true); }); r.see[0].text = 'Look at the arrow before and after the turn.'; }
-    else if (/The arrow does a full turn\. Draw the arrow after/.test(t)) r.see.forEach(x => { x.pic = () => two(false); });
-    else if (/Circle the way it turns/.test(t)) { r.see.forEach((x, i) => { if (i === 0 || i === r.see.length - 1) x.pic = () => clock; }); r.see[0].text = 'Look at the orange arrow. It shows the way it turns.'; }
   }
   // Make it with things you take away, add or put together: the things are drawn from the words of the first line, then each next line
   // adds a tag ("take away 157") to the same drawing. Never the result
