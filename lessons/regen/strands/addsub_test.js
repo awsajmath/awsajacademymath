@@ -55,30 +55,30 @@ module.exports = {
         const lo = Math.min(a, at), hi = Math.max(a, at), cross = Math.floor(lo / 10) !== Math.floor(hi / 10) && hi % 10 !== 0;
         return { answer: [H.fmt(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : hi <= 999 ? 3 : 4, cross ? 1 : 0] };
       }
-      const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3];
+      const m = /^([\d,]+) (\+|−) (\d+) = \[\]$/.exec(p.frame), a = n(m[1]), op = m[2], b = +m[3], u = +((/ Each jump is (10)\./.exec(p.steps.map((s) => s.text).join(' ')) || [])[1] || 1);
       // the lesson's own instruction (params.lead): its numbers and its operation are this problem's
       const lf = /(?:Count on from ([\d,]+)\. )?(?:Find|Work out) ([\d,]+) (\+|−) (\d+)\.$/.exec(p.prompt);
       H.ok(lf ? n(lf[2]) === a && lf[3] === op && +lf[4] === b && (!lf[1] || n(lf[1]) === a) : !/\d/.test(p.prompt) && !(/subtraction|Count back/.test(p.prompt) && op === '+') && !(/addition|Count on/.test(p.prompt) && op === '−'), 'addsub_numberline: the prompt fits the sentence');
       const svg = p.picture;
       const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([\d,]+)<\/text>/g)].map((x) => ({ x: +x[1], v: n(x[2]) }));
       const l0 = labels[0], l1 = labels[labels.length - 1], val = (x) => l0.v + (x - l0.x) * (l1.v - l0.v) / (l1.x - l0.x);
-      const unit = (l1.x - l0.x) / (l1.v - l0.v);
+      const unit = u * (l1.x - l0.x) / (l1.v - l0.v); // one hop
       const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="[\d.]+" x2="\1" y2="[\d.]+" stroke="#222"/g)].length;
-      H.ok(ticks === l1.v - l0.v + 1, 'addsub_numberline: one tick for each number');
+      H.ok(ticks === (l1.v - l0.v) / u + 1, 'addsub_numberline: one tick for each 1 (or each 10)');
       const sx = +/<g data-part="start"><circle cx="([\d.]+)"/.exec(svg)[1];
-      H.ok(Math.abs(val(sx) - a) < 0.02, 'addsub_numberline: the dot is on the start number'); // positions are rounded to 0.01 px
+      H.ok(Math.abs(val(sx) - a) < 0.02 * u, 'addsub_numberline: the dot is on the start number'); // positions are rounded to 0.01 px
       const hops = [...svg.matchAll(/<g data-part="hop"><path d="M([\d.]+) [\d.]+ Q[\d. ]+ ([\d.]+) [\d.]+"[^>]*\/><polygon points="[\d.,]+ [\d.,]+ ([\d.]+),/g)].map((x) => ({ a: +x[1], b: +x[2], tip: +x[3] }));
-      H.ok(hops.length === b, 'addsub_numberline: one hop for each 1');
+      H.ok(hops.length === b / u, 'addsub_numberline: one hop for each 1 (or each 10)');
       const dir = op === '+' ? 1 : -1;
       let at = a, okHops = true;
       hops.forEach((h) => {
-        if (Math.abs(val(h.a) - at) > 0.2 || Math.round(val(h.b)) !== at + dir || Math.abs(h.b - h.tip) > 1e-6) okHops = false;
+        if (Math.abs(val(h.a) - at) > 0.2 * u || u * Math.round(val(h.b) / u) !== at + dir * u || Math.abs(h.b - h.tip) > 1e-6) okHops = false;
         if (Math.abs(h.a - h.b) >= unit) okHops = false; // a visible gap between hops
-        at += dir;
+        at += dir * u;
       });
       H.ok(okHops, 'addsub_numberline: hops of 1 from the start, arrow tips on the hop ends');
       H.ok(at === calc(a, op, b) && at >= l0.v && at <= l1.v, 'addsub_numberline: the landing is on the line');
-      const lo = Math.min(a, at), hi = Math.max(a, at), cross = Math.floor(lo / 10) !== Math.floor(hi / 10) && hi % 10 !== 0;
+      const lo = Math.min(a, at), hi = Math.max(a, at), cross = Math.floor(lo / (10 * u)) !== Math.floor(hi / (10 * u)) && hi % (10 * u) !== 0;
       return { answer: [H.fmt(at)], score: [hi <= 10 ? 0 : hi <= 20 ? 1 : hi <= 99 ? 2 : hi <= 999 ? 3 : 4, cross ? 1 : 0] };
     },
     addsub_tens(p, H) {
@@ -87,7 +87,7 @@ module.exports = {
       if (p.picture) H.ok(H.readBlocks(p.picture) === a, 'addsub_tens: the blocks show the start number');
       const k = String(b).length - 1, dm = +String(b)[0], d = Math.floor(a / Math.pow(10, k)) % 10;
       const cross = op === '+' ? d + dm >= 10 : d < dm;
-      return { answer: [H.fmt(calc(a, op, b))], score: [cross ? 1 : 0, nd(a), dm > 3 ? 1 : 0] };
+      return { answer: [H.fmt(calc(a, op, b))], score: Math.max(a, calc(a, op, b)) <= 10 ? [0, 0, 0] : [cross ? 1 : 0, Math.max(a, calc(a, op, b)) <= 20 ? 1 : nd(a), dm > 3 ? 1 : 0] };
     },
     addsub_column(p, H) {
       const m = new RegExp('^Work out ' + NUM + ' (\\+|−) ' + NUM + '\\.$').exec(p.prompt), a = n(m[1]), op = m[2], b = n(m[3]);
@@ -100,6 +100,7 @@ module.exports = {
       }
       const ans = calc(a, op, b);
       H.ok(ans > 0, 'addsub_column: a positive answer');
+      H.ok(!/^G[23]$/.test(p.grade) || nd(Math.max(a, b)) !== 3 || ans < 1000, 'addsub_column: G2 and G3 3-digit sums stay within 1,000');
       return { answer: [H.fmt(ans)], score: [nd(Math.max(a, b)), Math.min(ex, 2)] };
     },
     addsub_missing(p, H) {
@@ -316,7 +317,7 @@ module.exports = {
   },
   params: {
     addsub_objects: [{ op: '+' }, { op: '−' }],
-    addsub_numberline: [{ op: '+' }, { op: '−' }, { op: '+', tier: 5, grades: ['G2'] }, { op: '−', tier: 5, grades: ['G2'] },
+    addsub_numberline: [{ op: '+' }, { op: '−' }, { op: '+', unit: 10, grades: ['G2'] }, { op: '−', unit: 10, grades: ['G2'] }, { op: '+', tier: 5, grades: ['G2'] }, { op: '−', tier: 5, grades: ['G2'] },
       { op: '−', lead: 'Use the number line. Complete the subtraction.' }, { op: '+', lead: 'Count on from {a}. Find {a} + {b}.' }, { op: '−', lead: 'Use the number line. Find {a} − {b}.' }],
     addsub_bond: [{}, { tier: 5, grades: ['G2'] }, { lead: 'The whole is {w}. One part is {a}. Find the other part.' }, { lead: 'Find how many more make {w}.', tier: 5, grades: ['G2'] }],
     addsub_missing: [{}, { tier: 9, grades: ['G4'] }],
@@ -359,7 +360,7 @@ S.addsub_wholefirst = S.addsub_wholeparts = S.addsub_whole;
 
 // True or False / Yes or No for a fact said in words (check_asdiff, check_asbond). The solver reads the
 // claim and works out whether it is true; the choices (A True, B False or A Yes, B No) must have exactly that one right.
-function solveTF(p) {
+function solveTF(p, H) {
   const f = p.frame;
   let m, truth, score;
   if ((m = /^The difference between ([\d,]+) and ([\d,]+) is ([\d,]+)\.$/.exec(f))) {
@@ -367,6 +368,7 @@ function solveTF(p) {
     truth = Math.abs(a - b) === n(m[3]); score = [hi <= 10 ? 0 : hi <= 20 ? 1 : 2];
   } else if ((m = /^([\d,]+) and ([\d,]+) (?:are a bond to (5|10)|are complements to (100|1,000))\.$/.exec(f))) {
     const a = n(m[1]), b = n(m[2]), N = n(m[3] || m[4]);
+    if (H && H.ok) H.ok(p.steps[0].change === H.fmt(a) + ' + ' + H.fmt(b) + ' = ' + H.fmt(a + b), 'check_asbond: the first step adds the two numbers of the claim');
     truth = a + b === N; score = [N === 5 ? 0 : N === 10 ? 1 : N === 1000 ? 4 : a % 10 === 0 ? 2 : 3];
   } else throw new Error('check_as: unknown claim ' + f);
   const items = p.choices.items, right = items.indexOf(truth ? items[0] : items[1]);
@@ -474,7 +476,7 @@ Object.assign(S, {
   },
   addsub_pick(p, H) {
     let res, k, m;
-    if ((m = /([\d,]+) \+ \[\] = ([\d,]+)/.exec(p.prompt))) { res = n(m[2]) - n(m[1]); k = 10 + String(n(m[2])).length; }
+    if ((m = /([\d,]+) \+ \? = ([\d,]+)/.exec(p.prompt))) { res = n(m[2]) - n(m[1]); k = 10 + String(n(m[2])).length; }
     else if ((m = /difference between ([\d,]+) and ([\d,]+)/.exec(p.prompt))) { const a = n(m[1]), b = n(m[2]); res = Math.abs(a - b); k = PICK_K.indexOf(calcKind(Math.max(a, b), '−', Math.min(a, b))); }
     else { m = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt); const a = n(m[1]), b = n(m[3]); res = calc(a, m[2], b); k = /^100+$/.test(String(a)) && m[2] === '−' ? 10 + String(a).length : PICK_K.indexOf(calcKind(a, m[2], b)); }
     const its = p.choices.items, right = its.indexOf(H.fmt(res));
@@ -743,7 +745,7 @@ S.addsub_pk = function (p, H) {
   H.ok(xs === 0 && !/data-key=/.test(pic), 'addsub_pk: nothing is drawn yet');
   let m, ans, w, key = p.meta.keyPicture;
   if ((m = /^Draw an X on (\d+) \w+\. Circle how many are left\.$/.exec(q))) { w = objs; ans = w - +m[1]; if (key) H.ok(H.countFill(key, XS) === +m[1], 'addsub_pk: the key crosses out'); }
-  else if ((m = /^Draw (\d+) more counters\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + +m[1]; }
+  else if ((m = /^Draw (1 more counter|\d+ more counters)\. Circle how many now\.$/.exec(q))) { H.ok(yel === 0, 'addsub_pk: only the first counters'); ans = w = red + parseInt(m[1], 10); }
   else if ((m = /^Start with (\d+)\. Add (\d+) more\. Circle how many now\.$/.exec(q))) { H.ok(red === +m[1] && yel === 0, 'addsub_pk: the frame shows the start'); ans = w = red + +m[2]; }
   else if (/^Count the yellow counters\. Circle how many were added\.$/.test(q)) { ans = yel; w = red + yel; }
   else if (/^Count the empty circles\. Circle how many were taken away\.$/.test(q)) { ans = empty; w = red + empty; }
@@ -886,7 +888,7 @@ S.addsub_fill = function (p, H) {
     const v = n(m[1]), u = m[2] === 'tens' ? 10 : 100; H.ok(v % u === 0, 'addsub_fill unit: a whole number of ' + m[2]);
     return { answer: [H.fmt(v / u)], score: [u === 100 ? 2 : v < 100 ? 0 : 1] };
   }
-  if ((m = /^([\d,]+) has \[\] (\w+)$/.exec(F)) || (m = /^Write how many (\w+) are in ([\d,]+)\.$/.exec(P))) {
+  if ((m = /^([\d,]+) has \[\] (\w+)$/.exec(F)) || (m = /^Write how many (\w+) are in ([\d,]+)\. Look at the \1 digit\.$/.exec(P))) {
     const num = /^\d/.test(m[1]) ? n(m[1]) : n(m[2]), place = ui(/^\d/.test(m[1]) ? m[2] : m[1]);
     if (pic) H.ok(H.readBlocks(pic) === num, 'addsub_fill has: the blocks show the number');
     return { answer: [String(Math.floor(num / 10 ** place) % 10)], score: [num < 20 ? 0 : String(num).length - 1] };
@@ -1031,11 +1033,23 @@ module.exports.pages.push([[{ type: 'addsub_wp2', params: { grade: 'G2', kind: '
 
 // ---- addsub_xone: counts the exchanges column by column, ones first
 const exColsT = (a, b, op) => { const out = []; let c = 0; const D = Math.max(nd(a), nd(b)); for (let k = 0; k < D; k++) { const x = Math.floor(a / 10 ** k) % 10, y = Math.floor(b / 10 ** k) % 10; c = op === '+' ? (x + y + c >= 10 ? 1 : 0) : (x - c < y ? 1 : 0); out.push(!!c); } return out; };
+// the key's words: "1 ten", never "1 tens", for every type of this file
+Object.keys(S).filter((t) => /^addsub_/.test(t)).forEach((t) => {
+  const f = S[t];
+  S[t] = function (p, H) {
+    const w = (p.steps || []).map((s) => [s.text, s.change, s.say].join(' | ')).join(' | ');
+    H.ok(!/(?:^|[^\d.,/])1 (?:ones|tens|hundreds|thousands|jumps|cards|counters|marbles|shells)\b/.test(w), t + ': 1 one, 1 ten in the steps');
+    return f.apply(this, arguments);
+  };
+});
+
 S.addsub_xone = function (p, H) {
   const c = p.choices, items = c.items, pr = p.prompt, st = p.story || '';
   const parse = (s) => { const m = /^(?:[a-d]\) )?([\d,]+) ([+−]) ([\d,]+)$/.exec(s); return { a: n(m[1]), op: m[2], b: n(m[3]) }; };
   let right, m, D;
   if ((m = /^Which (sum|subtraction) (needs an exchange in the ones|needs an exchange in the tens|has 2 exchanges|needs 2 exchanges|needs no exchange)\? Circle (?:one|it)\.$/.exec(pr))) {
+    // the words "needs an exchange in the ones" are true of one card only, a card with two exchanges counted too
+    if (/in the/.test(m[2])) H.ok(items.filter((s) => { const q = parse(s); return exColsT(q.a, q.b, q.op)[/ones/.test(m[2]) ? 0 : 1]; }).length === 1, 'addsub_xone: only one card has the exchange asked for');
     const fits = items.map((s) => { const q = parse(s), cols = exColsT(q.a, q.b, q.op), k = cols.filter(Boolean).length; H.ok((q.op === '+') === (m[1] === 'sum'), 'addsub_xone: the cards match the question'); return /ones/.test(m[2]) ? cols[0] && k === 1 : /tens/.test(m[2]) ? cols[1] && k === 1 : /2 exch/.test(m[2]) ? k === 2 : k === 0; });
     H.ok(fits.filter(Boolean).length === 1, 'addsub_xone: exactly one card fits'); right = fits.indexOf(true); D = nd(parse(items[0]).a);
   } else if ((m = /^How many exchanges are in ([\d,]+) ([+−]) ([\d,]+)\? Circle one\.$/.exec(pr))) {

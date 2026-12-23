@@ -71,9 +71,9 @@
 .nbfb.c4 .g .h{font-size:14pt}.nbfc .g .c.lg .h{font-size:10.5pt;line-height:1.3;padding-top:4mm}.nbfc .g .c.lg .db i{width:5mm;height:7.6mm;font-size:12pt;line-height:7.4mm}`,
     plan(picks, opt, K) {
       const n0 = [4, 6, 8].includes(+opt.cards) ? +opt.cards : opt.small ? 4 : 6;   // PK4 and K: 4 cards (Tim 20 Dec)
-      const P = picks.map(p => Object.assign({}, p, { pool: (p.facts || []).filter(f => CARDF(f, K.width, n0)) })).filter(p => p.pool.length >= 4);
+      const P = picks.map(p => Object.assign({}, p, { pool: (p.facts || []).filter(f => CARDF(f, K.width, n0)) })).filter(p => K.capOf(p.pool) / K.REP >= 4);   // 4 different facts, so a card never repeats one
       if (!P.length) return { ok: false, why: 'Needs 4 or more short facts written in numbers. Clocks, money and pictures do not fit on a small card.' };
-      const n = Math.max(1, Math.min(n0, P.reduce((t, p) => t + Math.floor((K.capOf(p.pool) - 1) / 4), 0)));   // each fact at most twice on the sheet
+      const n = Math.max(1, Math.min(n0, P.reduce((t, p) => t + Math.floor((K.capOf(p.pool) - 1) / 4), 0), Math.floor((K.capOf(P.flatMap(p => p.pool)) - 1) / 4)));   // each fact at most twice on the sheet, also when two picks share facts
       return { ok: true, n: n * 4, cards: n, P, short: n < n0, note: n < n0 ? 'Short sheet: these picks have few different facts, so the page has ' + n + (n > 1 ? ' cards' : ' card') + ' (each fact at most twice).' : '' };
     },
     build(ctx, K) {
@@ -82,17 +82,17 @@
         const p = pl.P.map((_, j) => pl.P[(c + j) % pl.P.length]).find(q => q.pool.filter(free).length >= 4) || pl.P[c % pl.P.length], by = {};   // a pick with room left
         p.pool.forEach(f => { const s = signOf(f); (by[s] = by[s] || []).push(f); });
         const signs = OPS.filter(o => by[o]), take = [];
-        const grab = (list, last) => { const fresh = K.shuffle(list, r).filter(f => !take.includes(f)), ok = fresh.filter(free); const f = ok.find(f => !seen.has(kOf(K, f))) || ok[0] || (last ? fresh[0] : null); if (f) { take.push(f); seen.add(kOf(K, f)); cnt.set(kOf(K, f), (cnt.get(kOf(K, f)) || 0) + 1); } };
+        const grab = (list, last) => { const on = new Set(take.map(f => kOf(K, f))), fresh = K.shuffle(list, r).filter(f => !on.has(kOf(K, f))), ok = fresh.filter(free); const f = ok.find(f => !seen.has(kOf(K, f))) || ok.find(f => !cnt.get(kOf(K, f))) || ok[0] || (last ? fresh[0] : null); if (f) { take.push(f); seen.add(kOf(K, f)); cnt.set(kOf(K, f), (cnt.get(kOf(K, f)) || 0) + 1); } };
         if (signs.length >= 2) signs.forEach(o => grab(by[o]));
         for (let g = 0; take.length < 4 && g < 8; g++) grab(p.pool);
-        const any = pl.P.flatMap(q => q.pool); while (take.length < 4) grab(any.some(f => free(f) && !take.includes(f)) ? any : p.pool, true);
-        const four = signs.length === 4;
-        cards.push({ p, list: take.slice(0, 4), title: four ? 'One for each operation' : signs.length >= 2 ? 'One for each sign' : isLevelName(p.name) || p.name.length > 28 ? 'Four facts' : p.name });
+        const any = pl.P.flatMap(q => q.pool); while (take.length < 4) grab(any.some(f => free(f) && !take.some(x => kOf(K, x) === kOf(K, f))) ? any : p.pool, true);
+        const on = new Set(take.slice(0, 4).map(signOf).filter(Boolean));   // the signs that are really on this card
+        cards.push({ p, list: take.slice(0, 4), title: on.size === 4 ? 'One for each sign' : on.size >= 2 ? 'Look at the sign' : isLevelName(p.name) || p.name.length > 28 ? 'Four facts' : p.name });
       }
       const used = [], secs = [];
       cards.forEach((cd, i) => { secs.push({ L: String(i + 1), name: 'Card ' + (i + 1), from: used.length, to: used.length + 4 }); cd.list.forEach(f => used.push(useOf(K, f))); });
       const o = { title: 'Four-box cards', total: 4, instr: `Cut on the dashed lines. One card for each student.<small>Score: __ / 4 on each card.</small>`, foot: 'Four-box cards',
-        tags: [n + ' cards to cut out', 'All different'].concat(ctx.tags) };
+        tags: [n + (n > 1 ? ' cards' : ' card') + ' to cut out'].concat(n > 1 && new Set(cards.map(c => c.list.map(f => kOf(K, f)).sort().join(' '))).size === n ? ['Each card is different'] : []).concat(ctx.tags) };
       const card = (cd, i, key) => `<div class="nbfc"><div class="nbfh"><b>${i + 1}</b><span>${esc(cd.title)}</span>${lvTag(cd.p) ? `<em>${lvTag(cd.p)}</em>` : ''}</div>
 <div class="nbfn">Name: <i class="ln"></i><span class="sc"><u>${key ? 4 : ''}</u> / 4</span></div>${K.grid(2, cd.list.map((f, j) => K.cell(j + 1, K.inner(f, key), K.width(f) > 40 ? 'lg' : '')), ['1fr', '1fr'], '', false)}</div>`;
       const mk = key => page(K, Object.assign({}, o, { total: 4 }), `<div class="nbfb c${n < 4 ? 4 : n}"${n < 4 ? ' style="grid-template-rows:repeat(2,minmax(0,1fr))"' : ''}>${cards.map((cd, i) => card(cd, i, key)).join('')}</div>`, key, 'nbcards');
@@ -131,8 +131,8 @@
       uniq.forEach(f => { const s = signOf(f); (by[s] = by[s] || []).push(f); });
       const signs = OPS.filter(o => by[o]);
       // the biggest facts first: a random one from the top quarter, not one used in set 1
-      const grab = list => { const s = list.filter(f => !take.includes(f)).sort((a, b) => size(b) - size(a)); if (!s.length) return; const top = s.slice(0, Math.max(2, Math.ceil(s.length / 4)));
-        const f = K.shuffle(top, r).find(f => !seen.has(kOf(K, f))) || K.shuffle(s, r).find(f => !seen.has(kOf(K, f))) || top[0]; take.push(f); seen.add(kOf(K, f)); };
+      const grab = list => { const s = list.filter(f => !take.includes(f)).sort((a, b) => size(b) - size(a)); if (!s.length) return; const top = K.shuffle(s.slice(0, Math.max(2, Math.ceil(s.length / 4))), r);
+        const f = top.find(f => !seen.has(kOf(K, f))) || K.shuffle(s, r).find(f => !seen.has(kOf(K, f))) || top[0]; take.push(f); seen.add(kOf(K, f)); };
       if (signs.length >= 2) signs.forEach(o => grab(by[o]));
       while (take.length < 4) grab(uniq);
       const list = take.slice(0, 4), used = list.map(f => useOf(K, f));
@@ -303,8 +303,9 @@
   // a picture of a + b = c: ten frames to 20, else a bar in two parts
   function pic(K, a, b, c, kind, sub) {
     if (c <= 20) { if (kind === 'double' && a <= 6) return `<span class="dd2">${K.dotsHTML(a)}${K.dotsHTML(a)}</span>`; return sub ? tfN(c, 0, b, c) : tfN(a, kind === 'bond' ? 0 : b, 0, c); }
+    // the ? is always the number the student writes: the whole for a + b and a double, the first part for c − b, the other part for a bond
     const wa = Math.max(18, Math.min(82, Math.round(a / c * 100)));
-    return `<span class="nbbar"><span class="w">${kind === 'add' && !sub ? '?' : fmt(c)}</span><span class="pp"><span style="flex:${wa}">${fmt(a)}</span><span style="flex:${100 - wa}">${kind === 'bond' || sub ? '?' : fmt(b)}</span></span></span>`;
+    return `<span class="nbbar"><span class="w">${kind !== 'bond' && !sub ? '?' : fmt(c)}</span><span class="pp"><span style="flex:${wa}">${sub ? '?' : fmt(a)}</span><span style="flex:${100 - wa}">${kind === 'bond' ? '?' : fmt(b)}</span></span></span>`;
   }
   NP.add({
     id: 'steppr', name: 'Step practice (2 pages)', what: 'First days of a new step. Page 1 with pictures: match, circle, fill in. Page 2 without, then fact families.',
@@ -337,7 +338,7 @@
     build(ctx, K) {
       const { pl, r } = ctx, { kind, top, name } = pl, sh = a => K.shuffle(a, r);
       // set 2 takes the facts set 1 used last
-      const avoid = new Set(ctx.avoid || []), was = t => avoid.has(fmt(t[0]) + ' + ' + fmt(t[1]) + ' = □|' + fmt(t[2])) || avoid.has(fmt(t[0]) + ' + □ = ' + fmt(t[2]) + '|' + fmt(t[1])) ? 1 : 0;
+      const avoid = new Set(ctx.avoid || []), was = t => avoid.has(fmt(t[0]) + ' + ' + fmt(t[1]) + '|' + fmt(t[2]) + '|') || avoid.has(fmt(t[0]) + ' + □ = ' + fmt(t[2]) + '|' + fmt(t[1]) + '|') ? 1 : 0;
       const pool = sh(pl.tr).sort((x, y) => was(x) - was(y));
       const cyc = (k, n) => Array.from({ length: n }, (_, i) => pool[(k + i) % pool.length]);
       const F = (t, a) => ({ t, a: fmt(a) });

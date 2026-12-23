@@ -112,13 +112,13 @@ const solve = {
     if (p.meta.check === 'teacher') {
       const left = /left over/.test(p.prompt);
       H.ok(left ? rem > 0 : rem === 0, 'multdiv_pkdraw: fair share, or some left over');
-      return { answer: [], key: left ? rem + ' left over' : each + ' on each ' + one, score };
+      return { answer: [], key: left ? rem + ' left over' : each + (one === 'teddy' ? ' for each ' : ' on each ') + one, score };
     }
     H.ok(rem === 0, 'multdiv_pkdraw: equal groups');
     return { answer: [String(each)], score };
   },
   multdiv_pkgroup(p, H) {
-    const n = objs(p.picture), nums = (p.prompt.match(/\d+/g) || []).map(Number), k = nums.find((x) => x !== n);
+    const n = objs(p.picture), nums = (p.prompt.replace(/(^|\. )\d\. /g, "$1").match(/\d+/g) || []).map(Number), k = nums.find((x) => x !== n);   // not the step numbers "1. ... 2. ..."
     H.ok(k >= 2 && k < n, 'multdiv_pkgroup: the group size is in the words');
     const left = /left over|left\?|what is left|Any left/i.test(p.prompt), ans = left ? n % k : Math.floor(n / k);
     H.ok(left ? n % k > 0 : n % k === 0, 'multdiv_pkgroup: no left over when counting groups');
