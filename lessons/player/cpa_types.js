@@ -27879,6 +27879,118 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (o.ask) s += txt(w + 14, Y1 + S / 2 + 2, '?', { size: 44, w: 800, fill: GOLD });
     return { w: w + 50, h: 104 + S + 20, s };
   }
+  // ---- subtract-within-20, step by step: every step (Make it, See it, Write it) is drawn from its own words
+  const swdR = v => +v.toFixed(1);
+  // a value in a box: ? gold, the answer blue. ans: the value to show
+  const swdVal = (x, y, v, blue) => { const w = Math.max(48, String(v).length * 19 + 20), c = blue ? BLUE : GOLD; return `<rect x="${swdR(x - w / 2)}" y="${y - 23}" width="${w}" height="46" rx="8" fill="${blue ? '#E8F0FB' : '#FFF8E1'}" stroke="${c}" stroke-width="3"/>` + txt(swdR(x), y + 1, v, { size: 30, w: 800, fill: blue ? BLUE : '#6E4300' }); };
+  // "8 − 3 = [?]": P: a list of words and {v} boxes, in one centered line
+  function swdLineOf(cx, y, P, blue) {
+    const W = P.map(p => p.v != null ? Math.max(48, String(p.v).length * 19 + 20) + 4 : String(p).length * 15.4), tot = mcSum(W) + 10 * (P.length - 1); let x = cx - tot / 2, s = '';
+    P.forEach((p, i) => { s += p.v != null ? swdVal(x + W[i] / 2, y, p.v, blue) : txt(swdR(x + W[i] / 2), y + 1, p, { size: 28, w: 800 }); x += W[i] + 10; }); return s;
+  }
+  const swdNum = (x, y, v, blue) => { const q = v === '?', w = Math.max(34, String(v).length * 13 + 14); return `<rect x="${swdR(x - w / 2)}" y="${y - 15}" width="${w}" height="30" rx="7" fill="${blue ? '#E8F0FB' : q ? '#fff' : '#FFF8E1'}" stroke="${blue ? BLUE : q ? INK : GOLD}" stroke-width="2.4"/>` + txt(swdR(x), y + 1, v, { size: 21, w: 800, fill: blue ? BLUE : '#6E4300' }); };
+  const swdCross = (p, col, sq) => `<path d="${sq ? `M${swdR(p.x - p.r)} ${swdR(p.y - p.r)}h${2 * p.r}v${2 * p.r}h${-2 * p.r}z` : `M${swdR(p.x - p.r)} ${p.y}a${p.r} ${p.r} 0 1 0 ${2 * p.r} 0a${p.r} ${p.r} 0 1 0 ${-2 * p.r} 0z`}" fill="#fff" fill-opacity=".72"/><path d="M${swdR(p.x - p.r * .8)} ${swdR(p.y - p.r * .8)}L${swdR(p.x + p.r * .8)} ${swdR(p.y + p.r * .8)}M${swdR(p.x + p.r * .8)} ${swdR(p.y - p.r * .8)}L${swdR(p.x - p.r * .8)} ${swdR(p.y + p.r * .8)}" fill="transparent" stroke="${col || GOLD}" stroke-width="5.5" stroke-linecap="round"/>`;
+  const swdPiece = (p, c, sq) => sq ? `<rect x="${swdR(p.x - p.r)}" y="${swdR(p.y - p.r)}" width="${2 * p.r}" height="${2 * p.r}" rx="5" fill="${c}" stroke="${INK}" stroke-width="1.8"/>` : `<circle cx="${swdR(p.x)}" cy="${swdR(p.y)}" r="${p.r}" fill="${c}" stroke="${INK}" stroke-width="1.8"/>`;
+  const swdAt = (i, s) => i == null ? s : fdpAt(i, s);
+  // the words of a story (or whole and part) over the picture; L: [[number, words, color]], ring: they are circled
+  function swdStrip(W, L, ring, blue) {
+    const w = L.map(([n, t]) => Math.max(46, String(n).length * 20 + 24) + 18 + t.length * 12.4), g = 34, tot = mcSum(w) + g * (L.length - 1); let x = Math.max(10, (W - tot) / 2), s = '';
+    L.forEach(([n, t, c], i) => { const q = n === '?', bw = Math.max(46, String(n).length * 20 + 24), col = q ? GOLD : c; s += `<rect x="${swdR(x)}" y="12" width="${bw}" height="46" rx="8" fill="${q ? '#FFF8E1' : c === BLUE ? '#E8F0FB' : c === INK ? '#fff' : '#FDECEC'}" stroke="${col}" stroke-width="3"/>` + txt(swdR(x + bw / 2), 36, n, { size: 29, w: 800, fill: q ? '#6E4300' : col }) + txt(swdR(x + bw + 18), 36, t, { size: 23, w: 600, anchor: 'start' });
+      if (ring) s += fdpG(i, swdR(x - 6), 4, bw + 12, 62) + fdpAt(i, `<ellipse cx="${swdR(x + bw / 2)}" cy="35" rx="${bw / 2 + 11}" ry="33" fill="transparent" stroke="${GOLD}" stroke-width="4.5"/>`); x += w[i] + g; });
+    return s;
+  }
+  // where the pieces go. kind frame: ten frames, room for a number over the top row and under the bottom row; dots: rows of 5 (rows of 10 past 10), a number under each
+  function swdSpots(n, kind, y0, W) {
+    const P = [], big = n > 10;
+    if (kind === 'frame') { const c = big ? 58 : 74, nf = big ? 2 : 1, tw = nf * 5 * c + (nf - 1) * 30, x0 = (W - tw) / 2, F = [];
+      for (let f = 0; f < nf; f++) { const fx = x0 + f * (5 * c + 30); F.push({ x: fx, y: y0 + 34, w: 5 * c, h: 2 * c, c }); for (let i = 0; i < 10; i++) { const top = i < 5; P.push({ x: fx + (i % 5 + .5) * c, y: y0 + 34 + (top ? .5 : 1.5) * c, r: c * .35, ly: top ? y0 + 15 : y0 + 34 + 2 * c + 19 }); } }
+      return { P, F, h: 2 * c + 70 }; }
+    const per = big ? 10 : 5, sp = big ? 60 : 84, r = big ? 23 : 29, rows = Math.ceil(n / per), rh = 2 * r + 56; for (let i = 0; i < n; i++) { const m = Math.min(per, n); P.push({ x: W / 2 + (i % per - (m - 1) / 2) * sp, y: y0 + r + 6 + Math.floor(i / per) * rh, r, ly: y0 + 2 * r + 25 + Math.floor(i / per) * rh }); }
+    return { P, F: [], h: rows * rh + 6 };
+  }
+  const swdFrame = f => { let s = ''; for (let i = 0; i < 10; i++) s += `<rect x="${swdR(f.x + (i % 5) * f.c)}" y="${swdR(f.y + Math.floor(i / 5) * f.c)}" width="${f.c}" height="${f.c}" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; return s; };
+  const swdRing = (x, y, w, h) => `<rect x="${swdR(x)}" y="${swdR(y)}" width="${swdR(w)}" height="${swdR(h)}" rx="14" fill="transparent" stroke="${GOLD}" stroke-width="5"/>`;
+  // the words of one stage, read from the first step to step k: what is there already and what this step does
+  function swdRead(all, k) {
+    const S = { shown: 0, gone: 0, part: 0, count: 0, eq: 0 }, now = {};
+    all.slice(0, k + 1).forEach((x, i) => { const on = i === k, set = (f, t) => { if (t) { if (on && !S[f]) now[f] = 1; S[f] = 1; } }, y = x.replace(/not crossed out|not cross/g, '');
+      set('read', /^Read it/.test(x)); set('ring', /^Circle \d+ and \d+/.test(x)); if (on) now.ringed = /^Circle \d+ and \d+/.test(x);
+      if (/^(Read it|Circle \d+ and)/.test(x)) return; S.body = 1;
+      set('frame', /ten frame/.test(x)); set('shown', 1);
+      set('say', /^Say \d/.test(x)); set('gone', /cross(?:ed)? out|^Take away 1 counter|Take away \d+ (?:ones|cubes?|counters?)|^(?:Jump back|Start at \d+\. Count back)/i.test(y)); set('part', /Ring \d|blue\.$/.test(x));
+      set('full', /full ten frame|1 ten\b|^The ones in|^\d\d −/i.test(x)); set('stay', /\bstays\b/.test(x)); set('names', /is 1 ten and/.test(x)); set('last', /^The last number/.test(x));
+      if (on) now.stays = /\bstays\b/.test(x);
+      set('count', /^(?:.*: )?count the (?:ones|dots|cubes|counters|red counters)|Count the ones|^The last number/i.test(x)); set('with', /\bwith (?:the ten|the ones|those ones)|^Only the full ten/i.test(x)); set('eq', /^So\b/.test(x)); set('line', /^Start at/.test(x));
+      set('two', /^Make a row of \d+ blue|Draw a row.*Draw a row|Draw the 2 rows|Line up|^Draw a row of \d+ cubes\. /.test(x)); set('match', /^Match|no match/.test(x)); set('left', /no match/.test(x)); set('fact', /^You know/.test(x)); set('both', /^So \d+ − \d+ = \d+ and|^So write both/.test(x)); });
+    return { S, now };
+  }
+  // the last line: what is written. K.end says which blank the card has; w: the words of the written answer
+  function swdEnd(K, see, w) {
+    const { a, b } = K, r = see ? '?' : K.ans, eq = [`${a} − ${b} =`, { v: r }];
+    if (K.k === 'difference' && (see ? !K.thing : !/−/.test(w))) return K.big ? [`${K.big} has`, { v: r }, 'more'] : ['The difference is', { v: r }];
+    if (see && K.end === 'now') return ['Now there are', { v: r }]; if (see && K.end === 'end') return ['I end on', { v: r }]; if (K.end === 'before') return [{ v: r }, `= ${a} − ${b}`];
+    return see && K.end === 'both' ? eq.concat(['I land on', { v: r }]) : eq;
+  }
+  function swdDraw(K, stage, all, k, fin) {
+    const { a, b } = K, { S, now } = swdRead(all, k), make = stage === 'make', blue = fin && stage === 'write', W = 640, end = blue ? K.ans : '?'; let s = '', y = 0, T = 0, tail = '';
+    const story = K.st, st = !make && (story || K.k === 'part');
+    if (st) { const L = story ? [[story.a[0], story.a[1], RED], [story.b[0], story.b[1], BLUE]] : [[a, 'whole', RED]].concat(S.part ? [[b, 'part', BLUE]] : []); if (K.k === 'part' && S.count) L.push([end, story ? 'do not' : 'part', BLUE]); s += swdStrip(W, L, S.ring && now.ringed); y = 74; }
+    const fit = h => svg(W, h, s + tail), eqH = make ? 0 : 62, putEq = Y => { if (S.eq) tail += swdLineOf(W / 2, Y, swdEnd(K, stage === 'see', all[k]), blue); };
+    if (K.k === 'difference') { const nm = K.big ? [K.big, K.small] : null, lw = nm ? Math.max(...nm.map(n => n.length)) * 15 + 12 : 0, x0 = lw + 68, sp = Math.min(62, (W - x0 - 8) / a), r = swdR(sp * .42), Yb = nm ? 146 : 34, Ys = nm ? 34 : 146, row = (n, Y, c) => Array.from({ length: n }, (_, i) => swdPiece({ x: x0 + sp * (i + .5), y: Y, r }, c, 1)).join('');
+      const nb = (v, Y, c) => box(lw + 32, Y, v, c), lab = (n, Y) => nm ? txt(4, Y + 1, n, { size: 24, w: 700, anchor: 'start' }) : ''; let y2 = Yb + (nm ? 0 : 0); const rows = [[a, Yb, RED, nm && nm[0]], [b, Ys, BLUE, nm && nm[1]]].sort((p, q) => p[1] - q[1]);
+      if (!S.body) { rows.forEach(([v, Y, c, n], i) => { s += lab(n, Y) + nb(v, Y, c); if (now.ringed) s += fdpG(i, lw + 4, Y - 32, 56, 64) + fdpAt(i, `<ellipse cx="${lw + 32}" cy="${Y}" rx="36" ry="33" fill="transparent" stroke="${GOLD}" stroke-width="4.5"/>`); }); return svg(W, 292, s); }
+      rows.forEach(([v, Y, c, n]) => { if (make && !S.two && c === BLUE) { s += lab(n, Y); return; } s += lab(n, Y) + nb(v, Y, c) + row(v, Y, c); });
+      if (S.match) for (let i = 0; i < b; i++) s += `<path d="M${swdR(x0 + sp * (i + .5))} ${swdR(34 + r + 3)}V${swdR(146 - r - 3)}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+      if (S.left) { const ly = nm ? 194 : 34 + r + 24; for (let i = b; i < a; i++) { const x = x0 + sp * (i + .5), v = i === a - 1 ? end : i - b + 1; if (now.left) s += fdpG(T, swdR(x - sp / 2), swdR(Yb - r - 5), swdR(sp), swdR(2 * r + 10)); s += swdAt(now.left ? T : null, swdNum(x, ly, v, blue && i === a - 1)); T++; } }
+      putEq(250); return fit(make ? 222 : 284); }
+    if (K.k === 'count-back' && !make) { const hi = a > 10 ? 20 : 10, e = a - b, gp = hi > 10 ? 29.5 : 57, x0 = 34, X = v => x0 + v * gp, Y = y + 92; let q = defs;
+      if (st && !S.body) return svg(W, 74 + 236, s);
+      q += `<path d="M${X(0) - 16} ${Y}H${X(hi) + 16}" stroke="${INK}" stroke-width="3.4" fill="none"/>` + `<path d="${Array.from({ length: hi + 1 }, (_, v) => `M${swdR(X(v))} ${Y - 10}V${Y + 10}`).join('')}" stroke="${INK}" stroke-width="3" fill="none"/>`;
+      for (let v = 0; v <= hi; v++) { const land = S.gone && v === e, go = v === a; q += go ? `<ellipse cx="${X(v)}" cy="${Y + 38}" rx="24" ry="24" fill="#FDECEC" stroke="${RED}" stroke-width="4"/>` : land ? `<rect x="${X(v) - 23}" y="${Y + 15}" width="46" height="46" rx="8" fill="${blue ? '#E8F0FB' : '#FFF8E1'}" stroke="${blue ? BLUE : GOLD}" stroke-width="4"/>` : ''; q += txt(X(v), Y + 39, land ? end : v, { size: hi > 10 ? 20 : 27, w: go || land ? 800 : 600, fill: go ? RED : land ? blue ? BLUE : '#6E4300' : INK }); }
+      if (S.gone) for (let v = a; v > e; v--) q += `<path d="M${X(v)} ${Y - 12}Q${swdR((X(v) + X(v - 1)) / 2)} ${Y - 76} ${swdR(X(v - 1) + 2)} ${Y - 13}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt(swdR((X(v) + X(v - 1)) / 2), Y - 62, '−1', { size: hi > 10 ? 17 : 22, fill: '#6E4300' });
+      s += q; putEq(Y + 112); return fit(Y + 144); }
+    if (K.pair && !make) { const c = 54, x1 = 14, x2 = 14 + 5 * c + 26, u = K.u, r = c * .35, y1 = 36, lo = u - b > 5 ? 34 : 6, y2 = y1 + 2 * c + lo + 62, ex = x1 + 2.5 * c, ey = y1 + c, sp = (x, yy, i) => ({ x: x + (i % 5 + .5) * c, y: yy + (i < 5 ? .5 : 1.5) * c, r, ly: i < 5 ? yy - 17 : yy + 2 * c + 17 }), xs = blue || now.both;
+      const G1 = S.gone, w2 = stage === 'write' ? S.full : 1, g2 = stage === 'write' ? S.full : all.slice(0, k + 1).some(x => /^\d\d − \d: cross/.test(x)), g2n = stage === 'see' && /^\d\d − \d: cross/.test(all[k]), cnt = S.count, nw = i => i === k, eq = (cx, yy, n, v, sh) => sh ? swdLineOf(cx, yy, [`${n} − ${b} =`, { v }], blue) : txt(cx, yy + 1, `${n} − ${b}`, { size: 28, w: 800 });
+      const row = (x, yy, gone, goneN, t0) => { let o = swdFrame({ x, y: yy, c }); for (let i = 0; i < u; i++) o += swdPiece(sp(x, yy, i), RED); if (gone) for (let i = u - b; i < u; i++) { const p = sp(x, yy, i); if (goneN) o += fdpG(i - u + b, swdR(p.x - c / 2), swdR(p.y - c / 2), c, c); o += swdAt(goneN ? i - u + b : null, swdCross(p)); } return o; }, L = u - b;
+      s += eq(ex, ey, u, end, xs) + row(x2, y1, G1, now.gone);
+      if (cnt) for (let i = 0; i < L; i++) { const p = sp(x2, y1, i); if (now.count) s += fdpG(i, swdR(p.x - c / 2), swdR(p.y - c / 2), c, c); s += swdAt(now.count ? i : null, swdNum(p.x, p.ly, i === L - 1 ? (blue ? L : '?') : i + 1, blue && i === L - 1)); }
+      const top = eq(ex, ey, u, blue ? L : '?', xs); s = s.replace(eq(ex, ey, u, end, xs), top);
+      if (w2) { s += eq(ex, y2 - 34, 10 + u, blue ? 10 + L : '?', xs) + swdFrame({ x: x1, y: y2, c }); for (let i = 0; i < 10; i++) s += swdPiece(sp(x1, y2, i), RED); s += row(x2, y2, g2, g2n);
+        if (now.stays) s += swdRing(x1 - 7, y2 - 7, 5 * c + 14, 2 * c + 14);
+        if (S.with) { if (now.with) s += fdpG(0, x1, y2, 5 * c, 2 * c); s += swdAt(now.with ? 0 : null, swdNum(x1 + 2.5 * c, y2 + 2 * c + 17, L ? 10 : end, 0)); for (let i = 0; i < L; i++) { const p = sp(x2, y2, i); if (now.with) s += fdpG(i + 1, swdR(p.x - c / 2), swdR(p.y - c / 2), c, c); s += swdAt(now.with ? i + 1 : null, swdNum(p.x, p.ly, i === L - 1 ? (blue ? 10 + L : '?') : 11 + i, blue && i === L - 1)); } } }
+      return svg(x2 + 5 * c + 14, y2 + 2 * c + 36, s); }
+    if (K.k === 'teen') { const u = K.u, n = 10 + u, hd = y + (make ? 66 : 56), sp = swdSpots(n, 'frame', hd, W), L = u - b, F = sp.F, ten = stage === 'make' ? (K.pair ? S.full : 1) : K.fact != null ? all.slice(0, k + 1).some(x => /^(The ones in|\d+ is 1 ten)/.test(x)) : 1, tenN = ten && !swdHad(all, k, K, stage), P = sp.P;
+      if (ten) { s += swdFrame(F[0]); for (let i = 0; i < 10; i++) s += swdPiece(P[i], RED); } s += swdFrame(F[1]); for (let i = 10; i < n; i++) s += swdPiece(P[i], RED);
+      const goneS = S.gone || S.fact && K.fact != null; if (goneS) for (let j = 0; j < b; j++) { const p = P[n - 1 - j]; if (now.gone && !S.fact) s += fdpG(j, swdR(p.x - 30), swdR(p.y - 30), 60, 60); s += swdAt(now.gone && !S.fact ? j : null, swdCross(p)); }
+      const mid = F[1].x + F[1].w / 2, w = all[k], bH = (cx, v, w2) => box(cx - 62, 28, v, RED) + (w2 ? txt(cx, 29, '−', { size: 34, w: 800 }) + box(cx + 62, 28, b, BLUE) : '');
+      if (make) s += bH(ten ? W / 2 : mid, ten ? n : u, goneS); else { const own = /^The ones in/.test(w); if (own) s += swdRing(F[1].x - 8, F[1].y - 8, F[1].w + 16, F[1].h + 16); const onesT = S.fact && now.names ? `${u} ones` : K.fact != null && S.fact ? `${u} − ${b} = ${K.fact}` : goneS ? `${u} − ${b}` : `${u} ones`; s += (goneS || S.names ? txt(mid, 28, onesT, { size: 28, w: 800 }) : '') + (ten && (S.names || S.stay) ? txt(F[0].x + F[0].w / 2, 28, '1 ten', { size: 28, w: 800 }) : ''); }
+      if (now.stays || tenN && make) s += swdRing(F[0].x - 8, F[0].y - 8, F[0].w + 16, F[0].h + 16);
+      if (S.with) { if (now.with) s += fdpG(0, F[0].x, F[0].y, F[0].w, F[0].h); s += swdAt(now.with ? 0 : null, swdNum(F[0].x + F[0].w / 2, F[0].y + F[0].h + 19, L ? 10 : end, !L && blue)); for (let i = 0; i < L; i++) { const p = P[10 + i]; if (now.with) s += fdpG(i + 1, swdR(p.x - 30), swdR(p.y - 30), 60, 60); s += swdAt(now.with ? i + 1 : null, swdNum(p.x, p.ly, i === L - 1 ? end : 11 + i, blue && i === L - 1)); } }
+      else if (S.count) for (let i = 0; i < L; i++) { const p = P[10 + i]; if (now.count) s += fdpG(i, swdR(p.x - 30), swdR(p.y - 30), 60, 60); s += swdAt(now.count ? i : null, swdNum(p.x, p.ly, i === L - 1 ? '?' : i + 1)); }
+      putEq(hd + sp.h + 34); return fit(hd + sp.h + eqH + 4); }
+    /* take away, count back with counters, find a part */
+    const kind = make && !K.sq || S.frame || all.some(x => /ten frame/.test(x)) ? 'frame' : 'dots', hd = y + (make ? 66 : 0), sp = swdSpots(a, kind, hd, W), chips = make && K.k === 'count-back', H = hd + sp.h + (chips ? 66 : 0) + eqH;
+    if (st && !S.body) return svg(W, H, s);
+    if (make) s += box(W / 2 - 62, 28, a, RED) + (S.gone || S.part ? txt(W / 2, 29, '−', { size: 34, w: 800 }) + box(W / 2 + 62, 28, b, BLUE) : '');
+    s += sp.F.map(swdFrame).join(''); const L = a - b, P = sp.P;
+    for (let i = 0; i < a; i++) s += swdPiece(P[i], make && S.part && i >= L ? BLUE : RED, K.sq);
+    if (S.gone) for (let j = 0; j < b; j++) { const p = P[a - 1 - j]; if (now.gone) s += fdpG(j, swdR(p.x - p.r - 6), swdR(p.y - p.r - 6), 2 * p.r + 12, 2 * p.r + 12); s += swdAt(now.gone ? j : null, swdCross(p, null, K.sq)); }
+    if (S.part && !make) { const per = a > 10 ? 10 : 5; for (let q = 0; q * per < a; q++) { const i0 = Math.max(L, q * per), i1 = Math.min(a, (q + 1) * per) - 1; if (i0 <= i1) s += `<rect x="${swdR(P[i0].x - P[i0].r - 7)}" y="${swdR(P[i0].y - P[i0].r - 6)}" width="${swdR(P[i1].x - P[i0].x + 2 * P[i0].r + 14)}" height="${2 * P[i0].r + 12}" rx="${P[i0].r + 6}" fill="transparent" stroke="${BLUE}" stroke-width="5"/>`; } }
+    if (chips) { const cw = Math.min(58, 600 / (b + 1)), cx = i => W / 2 + (i - b / 2) * cw, cy = hd + sp.h + 34; if (S.say) s += swdNum(cx(0), cy, a); if (S.gone) for (let j = 0; j < b; j++) s += swdAt(now.gone ? j : null, swdNum(cx(j + 1), cy, j === b - 1 ? '?' : a - j - 1));
+      if (S.last) s += fdpG(0, swdR(cx(b) - 24), cy - 22, 48, 44) + swdRing(cx(b) - 23, cy - 21, 46, 42) + (L ? txt(swdR(Math.min(cx(b) + 54, 604)), cy + 1, 'left', { size: 24, w: 700 }) : ''); }
+    else if (S.count) for (let i = 0; i < L; i++) { const p = P[i]; if (now.count) s += fdpG((now.gone ? b : 0) + i, swdR(p.x - p.r - 6), swdR(p.y - p.r - 6), 2 * p.r + 12, 2 * p.r + 12); s += swdAt(now.count ? (now.gone ? b : 0) + i : null, swdNum(p.x, p.ly, i === L - 1 ? end : i + 1, blue && i === L - 1)); }
+    if (S.count && !L && !chips) s += fdpG(now.gone ? b : 0, W / 2 - 60, hd + sp.h - 32, 120, 36) + swdAt(now.count ? now.gone ? b : 0 : null, swdNum(W / 2 - 26, hd + sp.h - 14, end, blue) + txt(W / 2 + 24, hd + sp.h - 13, 'left', { size: 24, w: 700 }));
+    putEq(H - 30); return fit(H);
+  }
+  // was the full ten there one step before?
+  const swdHad = (all, k, K, stage) => stage !== 'make' || !K.pair ? 1 : all.slice(0, k).some(x => /full ten frame/.test(x));
+  // every picture of the problem, drawn from its words
+  function swdWire(r, K, noun) {
+    if (!r || K.k === 'jumps') return r; const J = Object.assign({}, K, { sq: K.noun === 'cubes', st: noun }), clean = z => String(z || '').replace(/<[^>]*>/g, '').replace(/\u00a0/g, ' ').replace(/^Answer(?=So)/, '').replace(/\s+/g, ' ').trim();
+    if (J.k === 'teen') { J.a = 10 + J.u; } J.ans = J.a - J.b;
+    ['make', 'see'].forEach(st => { const A = r[st].map(x => clean(x.text)); r[st].forEach((x, i) => { x.pic = () => swdDraw(J, st, A, i, i === A.length - 1); }); });
+    return cuMark(r, (said, now, o) => swdDraw(J, 'write', o.all.map(clean), o.k, o.last));
+  }
   T.push({ id: 'subtract-within-20', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', el = ctx.el;
@@ -27889,8 +28001,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/True|False|Which|\bsays?\b|Explain|\bYes\b|correct|right\?|wrong|notice|[+×÷<>\/]|\d\.\d|\b(cm|kg|g|L|dh|QR)\b/.test(t)) return null;
     if (/Circle/.test(t) && !/^Circle (the start\. Draw the jumps back|\d+\. Draw \d+ jumps back)\./.test(t)) return null;
     const cs = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
-    const ret = (kind, make, see) => quick ? { type: 'subtract-within-20', kind, make: [], see: [see[0]] } : { type: 'subtract-within-20', kind, make, see };
     let m, K = null;
+    const ret = (kind, make, see) => swdWire(quick ? { type: 'subtract-within-20', kind, make: [], see: [see[0]] } : { type: 'subtract-within-20', kind, make, see }, K || {}, K && K.noun && K.noun !== 'cubes' && !quick && K.k !== 'difference' ? { a: [K.a, K.noun], b: [K.b, K.k === 'part' ? `have ${K.has}` : K.verb ? K.verb.replace(/^\d+ /, '') : 'crossed out'] } : null);
     const AWAY = '(fly away|flies away|jumps? away|go away|goes away|get off|gets off|are eaten|is eaten|are taken away|is taken away)';
 
     /* ---- the picture has the counters: "2 are crossed out. Write how many are left." */
