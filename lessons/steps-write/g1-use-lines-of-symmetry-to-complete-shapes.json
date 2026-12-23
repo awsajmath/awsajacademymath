@@ -414,7 +414,8 @@
     ["E: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M578 14.7L553 58L578 101.3L628 101.3L653 58L628 14.7Z", "r"], ["path", "M603 -4V2 M603 6V12 M603 16V22 M603 26V32 M603 36V42 M603 46V52 M603 56V62 M603 66V72 M603 76V82 M603 86V92 M603 96V102 M603 106V112 M603 116V122", "n"]], "crop": [0, -8, 670, 186]}],
     ["So circle each shape that matches when we fold it.", {"k": "own"}]
    ]
-  }
+  },
+  "box": [null, "✓", "✓", null, "✓"]
  },
  "youdo-4": {
   "goal": "We decide: which shapes have a line of symmetry?",
@@ -450,6 +451,7 @@
     ["E: fold on the line. Red shows the flipped shape. Does it match?", {"k": "own", "marks": [["path", "M553 58a50 50 0 1 0 100 0a50 50 0 1 0 -100 0", "r"], ["path", "M603 -4V2 M603 6V12 M603 16V22 M603 26V32 M603 36V42 M603 46V52 M603 56V62 M603 66V72 M603 76V82 M603 86V92 M603 96V102 M603 106V112 M603 116V122", "n"]], "crop": [0, -8, 670, 186]}],
     ["So circle each shape that matches when we fold it.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["✓", null, "✓", null, "✓"]
  }
 }

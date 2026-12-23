@@ -139,7 +139,8 @@
     ["Tariq says the whole is 4. Compare 4 with 1 part.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 part", "parts": [[8, "8", "o"]]}, {"lab": "Tariq", "parts": [[4, "4", "p"]]}]}]],
     ["So circle Yes or No. Then add the parts.", [{"k": "own", "marks": [["t", 118, 78, "8", "b", 30]], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "8 + 8 = [?]", 34]]}]]
    ]
-  }
+  },
+  "fill": ["16", "16"]
  },
  "wedo-3": {
   "goal": "We find: the whole when 1/3 is 2.",
@@ -391,7 +392,8 @@
     ["Point to each part. Count: 1, 2 ...", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36]]}],
     ["So count to the last part. Write the number.", {"k": "own", "marks": [["t", 42, 36, "1", "r", 36], ["t", 118, 36, "2", "r", 36], ["t", 194, 36, "?", "b", 36]]}]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "pre-2": {
   "goal": "We decide: is 6 the part or the whole?",

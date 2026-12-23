@@ -227,7 +227,8 @@
     ["Start with the biggest coin. Jump 10, then 5, then 1.", [{"k": "own", "h": 125}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": [0, 5, 10], "jumps": [[0, 10, "10 dh"], [10, 15, "5 dh"], [15, 16, "1"]], "ask": [16]}]],
     ["So check: is it 3 dh? Circle True or False. Write the total.", [{"k": "own", "h": 125}, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 10, "10 dh"], [10, 15, "5 dh"], [15, 16, "1"]], "m": {"3": "r", "16": "?"}, "l": [0, 3, 5, 10]}], ["opt", ["True", "False"], {}]]}]]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "wedo-3": {
   "goal": "We find: all the sets that make 60 dh.",
@@ -372,7 +373,8 @@
     ["Start with the biggest coin. Jump 25, then 5, then 1.", [{"k": "own", "h": 125}, {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": [0, 5, 10, 15, 20, 25], "jumps": [[0, 25, "25 dh"], [25, 30, "5 dh"], [30, 31, "1"]], "ask": [31]}]],
     ["So check: is it 3 dh? Circle True or False. Write the total.", [{"k": "own", "h": 125}, {"k": "gk", "p": [["nl", 0, 35, 1, {"j": [[0, 25, "25 dh"], [25, 30, "5 dh"], [30, 31, "1"]], "m": {"3": "r", "31": "?"}, "l": [0, 3, 10, 15, 20, 25]}], ["opt", ["True", "False"], {}]]}]]
    ]
-  }
+  },
+  "fill": ["31"]
  },
  "youdo-7": {
   "goal": "We find: the note Sara still needs.",
@@ -402,7 +404,8 @@
     ["Look at the gap. Count on from 15 to 20.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "Has", "parts": [[10, "QR 10", "o"], [5, "QR 5", "g"], [5, "?", "w", "d"]], "under": [[0, 1, "15"]]}, {"lab": "Needs", "parts": [[20, "QR 20", "p"]]}]}]],
     ["So write how much more Sara needs.", "="]
    ]
-  }
+  },
+  "fill": ["QR 5"]
  },
  "youdo-0": {
   "goal": "We find: coins that make 15 dh.",

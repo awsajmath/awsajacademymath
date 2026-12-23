@@ -380,6 +380,7 @@
     ["Where did 1 ten go? It is now 10 ones.", {"k": "own", "marks": [["path", "M10 181H152V201H10Z", "b"], ["path", "M162 144H288V195H162Z", "b"], ["t", 80, 213, "1 ten", "b", 26], ["t", 240, 207, "= 10 ones", "b", 24]]}],
     ["So write the 2 numbers. Say what you notice.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 tens 1 one = ?", "2 tens 11 ones = ?"]}]]
    ]
-  }
+  },
+  "fill": ["31", "31"]
  }
 }

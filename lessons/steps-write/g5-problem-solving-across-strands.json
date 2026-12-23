@@ -15,7 +15,8 @@
    "It ends at 10:10."
   ],
   "answer": "The bus arrives at 10:10.",
-  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0.0, 59.5, 79.8, 100.0]}, {"k": "open", "stops": ["8:45", "9:45", "", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "10:10"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}]
+  "keep": [{"k": "open", "stops": ["8:45", "", "", "?"], "at": [0.0, 59.5, 79.8, 100.0]}, {"k": "open", "stops": ["8:45", "9:45", "", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "?"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}, {"k": "open", "stops": ["8:45", "9:45", "10:00", "10:10"], "at": [0.0, 59.5, 79.8, 100.0], "jumps": [[0, 1, "+1 h"], [1, 2, "+15 min"], [2, 3, "+10 min"]]}],
+  "makePics": [-1, -1, -1, {"k": "clock", "times": ["10:10"], "shade": [0, 10]}]
  },
  "pre-0": {
   "goal": "We find: 1 kg = ? g.",
@@ -356,7 +357,8 @@
     ["2 parts walk: 2 × 6 = 12.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"]]}]}],
     ["So find the parts that do not walk. Write how many students.", {"k": "bar", "rows": [{"top": "30 students", "n": [5, 6, "6", "o"], "shade": 2, "under": [[0, 1, "12 walk"], [2, 4, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "wedo-3": {
   "goal": "We decide: is half of 30 more than 2/5 of 30?",
@@ -415,7 +417,8 @@
     ["Cut the rope into 6 equal pieces.", {"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, "", "o"]}]}],
     ["So divide 300 into the 6 pieces. Write how long 1 piece is.", [{"k": "bar", "rows": [{"top": "300 cm", "n": [6, 50, ["?", "", "", "", "", ""], "o"]}]}, {"k": "eq", "rows": ["300 ÷ 6 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["50", "50"]
  },
  "youdo-5": {
   "goal": "We find: how many juices the shop sells in 2 weeks.",
@@ -478,7 +481,8 @@
     ["Draw a new bar for the 60 in Grade 5. Cut it into 3 equal parts.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, "", "g"], "shade": 0}]}],
     ["So shade 1 part for football. Write 60 ÷ 3.", {"k": "bar", "fit": true, "rows": [{"lab": "school", "top": "240 students", "n": [4, 60, "60", "o"], "shade": 1}, {"lab": "Grade 5", "top": "60 students", "n": [3, 20, ["?", "", ""], "g"], "shade": 1}]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "ido-1": {
   "goal": "We find: the area and the perimeter of the garden.",
@@ -510,6 +514,7 @@
     ["8 + 5 = 13. The other 2 sides are 8 m and 5 m too.", {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [2, 3]}]}],
     ["So write the area in m² and the perimeter in m.", [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 5], [0, 5]], "sides": ["8 m", "5 m", "8 m", "5 m"], "trace": [0, 1, 2, 3]}]}, {"k": "eq", "rows": ["Area = 8 × 5 = ? m²", "Perimeter = 13 + 13 = ? m"], "size": 32}]]
    ]
-  }
+  },
+  "fill": ["40", "26"]
  }
 }

@@ -375,7 +375,8 @@
     ["Think of the 4 hundreds. 2 hundreds are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "400", ["?", "200"]]]}]],
     ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19]]}]
    ]
-  }
+  },
+  "box": ["2"]
  },
  "youdo-7": {
   "goal": "We find: the missing digit.",
@@ -410,7 +411,8 @@
     ["Think of the 7 hundreds. 5 hundreds are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "700", ["?", "500"]]]}]],
     ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19]]}]
    ]
-  }
+  },
+  "box": ["2"]
  },
  "ido-2": {
   "goal": "We find: Nouf's mistake and the correct total.",
@@ -444,7 +446,8 @@
     ["12 is 1 ten and 2 ones. Write 2 in the ones. Write a small 1 under the tens.", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]}],
     ["So add the tens with the small 1. Then add the hundreds. Write the correct total.", {"k": "own", "marks": [["t", 177, 175, "2", "g", 30], ["t", 123, 216, "1", "g", 24]]}]
    ]
-  }
+  },
+  "box": ["4", "8"]
  },
  "wedo-0": {
   "goal": "We decide: which column needs an exchange?",
@@ -473,6 +476,12 @@
     ["Look at the tens: 4 + 2, and maybe 1 new ten. Is it 10 or more?", {"k": "own", "marks": [["ring", 97, 37, 52, 108]]}],
     ["Look at the hundreds: 2 + 3. Is it 10 or more?", {"k": "own", "marks": [["ring", 43, 37, 52, 108]]}],
     ["So circle the column that makes 10 or more. Then find the total.", [{"k": "own"}, {"k": "cards", "items": ["ones", "tens", "hundreds"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["ring", 151, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["ring", 97, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    {"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["t", 69, 175, "5", "b", 36], ["ring", 43, 37, 52, 108]], "crop": [0, 0, 224, 236]},
+    [{"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["t", 69, 175, "5", "b", 36]], "crop": [0, 0, 224, 236]}, {"k": "cards", "items": ["ones", "tens", "hundreds"]}]
    ]
   }
  }

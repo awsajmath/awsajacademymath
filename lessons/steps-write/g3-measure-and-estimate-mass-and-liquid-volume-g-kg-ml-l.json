@@ -414,7 +414,8 @@
     ["That is 8 L. Keep jumping in 4s to 20. Count the jumps.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 4, 8, 20], "jumps": [[0, 4, "4 L"], [4, 8, "4 L"]]}]],
     ["So write the division. Then write the liters in 1 bucket.", [{"k": "own", "h": 110}, {"k": "bar", "rows": [{"lab": "", "n": [4, 5, "?"], "top": "20 L"}]}]]
    ]
-  }
+  },
+  "fill": ["5", "5", "5", "5"]
  },
  "exit-1": {
   "goal": "We decide: the better estimate for the mass of a melon.",

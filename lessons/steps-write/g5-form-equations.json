@@ -104,7 +104,8 @@
     ["The answer is 19. The whole bar is just as long as a bar of 19.", {"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "5", "w"]]}, {"parts": [[19, "19", "n"]]}]}],
     ["So write the top bar as letters and numbers. It is equal to 19.", [{"k": "bar", "rows": [{"parts": [[7, "n", "o"], [7, "n", "o"], [5, "5", "w"]]}, {"parts": [[19, "19", "n"]]}]}, {"k": "eq", "rows": ["? = 19"]}]]
    ]
-  }
+  },
+  "fill": ["2n + 5"]
  },
  "pre-1": {
   "goal": "We find: how many x's are in x + x + x.",
@@ -126,7 +127,8 @@
     ["The parts are equal. Adding equal parts is the same as groups of x.", {"k": "grp", "n": 3, "each": 0, "as": "txt", "t": "x"}],
     ["So count the x's. Write how many x's there are.", [{"k": "bar", "rows": [{"parts": [[1, "x", "o"], [1, "x", "o"], [1, "x", "o"]]}]}, {"k": "eq", "rows": ["x + x + x = ?x"]}]]
    ]
-  }
+  },
+  "fill": ["3"]
  },
  "wedo-2": {
   "goal": "We decide: does x + 3 mean 3 groups of x?",
@@ -155,7 +157,8 @@
     ["Test a number. Put 5 in for x. Add up each bar.", {"k": "bar", "rows": [{"parts": [[5, "5", "o"], [3, "3", "w"]], "lab": "x + 3"}, {"parts": [[5, "5", "o"], [5, "5", "o"], [5, "5", "o"]], "lab": "3 groups of x"}]}],
     ["So circle True or False. Then write 3 groups of x the short way.", [{"k": "cards", "items": ["True", "False"]}, {"k": "eq", "rows": ["x + x + x = ?"]}]]
    ]
-  }
+  },
+  "fill": ["3x"]
  },
  "wedo-3": {
   "goal": "We decide: which one is an equation?",
@@ -248,7 +251,8 @@
     ["The answer is 11. That is the part that is left.", {"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}, {"parts": [[11, "11", "n"], [4, "", "n", "x"]], "under": [[1, 1, "take 4"]]}]}],
     ["So write the picture as an equation: the n's, then take away, then = 11.", [{"k": "bar", "rows": [{"parts": [[5, "n", "o"], [5, "n", "o"], [5, "n", "o"]]}, {"parts": [[11, "11", "n"], [4, "", "n", "x"]], "under": [[1, 1, "take 4"]]}]}, {"k": "eq", "rows": ["? = 11"]}]]
    ]
-  }
+  },
+  "fill": ["3n − 4"]
  },
  "youdo-5": {
   "goal": "We find: an equation for the cost.",
@@ -279,7 +283,8 @@
     ["All of it costs 18. Write 18 over the whole bar.", {"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "3", "w"]], "top": "18", "under": [[0, 4, "5 pens"], [5, 5, "ruler"]]}]}],
     ["So write the parts of the bar as an equation. They are equal to 18.", [{"k": "bar", "rows": [{"parts": [[3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "p", "o"], [3, "3", "w"]], "top": "18", "under": [[0, 4, "5 pens"], [5, 5, "ruler"]]}]}, {"k": "eq", "rows": ["? = 18"]}]]
    ]
-  }
+  },
+  "fill": ["5p + 3"]
  },
  "youdo-7": {
   "goal": "We decide: is 3 + 2n = 17 right for the words?",
@@ -337,7 +342,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["2x+3"]
  },
  "ido-0": {
   "goal": "We find: an equation for the cubes and counters.",
@@ -376,7 +382,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["2x + 3"]
  },
  "ido-1": {
   "goal": "We find: an equation for the bar model.",
@@ -407,7 +414,8 @@
     ["Add the parts: a + a + a. The top bar tells us they make 21.", [{"k": "own", "marks": [["t", 86, 118, "1", "r", 22], ["t", 246, 118, "2", "r", 22], ["t", 406, 118, "3", "r", 22]], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21"]}]],
     ["So write a + a + a the short way. Then write = 21.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["a + a + a = 21", "? = 21"]}]]
    ]
-  }
+  },
+  "fill": ["3a"]
  },
  "wedo-0": {
   "goal": "We find: an equation for the cubes.",
@@ -438,7 +446,8 @@
     ["The 3 cubes make 18. The whole bar is 18.", [{"k": "own", "marks": [["ring", 362, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[6, "x"], [6, "x"], [6, "x"]], "top": "18", "under": [[0, 2, "3 cubes"]]}]}]],
     ["So write x + x + x the short way. Then write = 18.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["x + x + x = 18", "? = 18"]}]]
    ]
-  }
+  },
+  "fill": ["3x"]
  },
  "wedo-1": {
   "goal": "We find: an equation for the bar model.",
@@ -469,7 +478,8 @@
     ["Add all the parts. Together they make 20.", [{"k": "own", "marks": [["t", 94.9, 118, "1", "r", 22], ["t", 272.7, 118, "2", "r", 22]], "h": 170}, {"k": "eq", "rows": ["y + y + 4 = 20"]}]],
     ["So write y + y the short way. Keep the 4 and the = 20.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["y + y + 4 = 20", "? = 20"]}]]
    ]
-  }
+  },
+  "fill": ["2y + 4"]
  },
  "youdo-0": {
   "goal": "We find: an equation for the cubes.",
@@ -500,7 +510,8 @@
     ["The 4 cubes make 12. The whole bar is 12.", [{"k": "own", "marks": [["ring", 482, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[3, "c"], [3, "c"], [3, "c"], [3, "c"]], "top": "12", "under": [[0, 3, "4 cubes"]]}]}]],
     ["So write c + c + c + c the short way. Then write = 12.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["c + c + c + c = 12", "? = 12"]}]]
    ]
-  }
+  },
+  "fill": ["4c"]
  },
  "youdo-1": {
   "goal": "We find: an equation for the cube and counters.",
@@ -531,7 +542,8 @@
     ["The cube and the ones are equal to 9. The whole bar is 9.", [{"k": "own", "marks": [["ring", 458, 28, 118, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [5, "", "g"]], "top": "9", "under": [[0, 0, "1 cube"], [1, 1, "5 ones"]]}]}]],
     ["So write the cube, add the ones, and write = 9.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["? + ? = 9"]}]]
    ]
-  }
+  },
+  "fill": ["x", "5"]
  },
  "youdo-2": {
   "goal": "We find: an equation for the bar model.",
@@ -562,7 +574,8 @@
     ["Add the parts: p + p + p + p. They make 32.", [{"k": "own", "marks": [["t", 66, 118, "1", "r", 22], ["t", 186, 118, "2", "r", 22], ["t", 306, 118, "3", "r", 22], ["t", 426, 118, "4", "r", 22]], "h": 170}, {"k": "eq", "rows": ["p + p + p + p = 32"]}]],
     ["So write p + p + p + p the short way. Then write = 32.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["p + p + p + p = 32", "? = 32"]}]]
    ]
-  }
+  },
+  "fill": ["4p"]
  },
  "youdo-6": {
   "goal": "We find: 2 different equations for the same bar model.",
@@ -596,7 +609,8 @@
     ["So write both equations. Write x + x the short way.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["? = 30", "30 − 6 = ?"]}]]
    ]
   },
-  "note": "Other right answers: x + x + 6 = 30, 30 = 2x + 6, 30 − 2x = 6."
+  "note": "Other right answers: x + x + 6 = 30, 30 = 2x + 6, 30 − 2x = 6.",
+  "fill": ["2x + 6", "2x"]
  },
  "exit-0": {
   "goal": "We find: the equation for the bar model.",

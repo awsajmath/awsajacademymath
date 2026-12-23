@@ -94,7 +94,8 @@
     ["120 + 10 = 130. 7 seconds are still left.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "130"], "jumps": [[0, 1, "+10"]], "at": [0, 10]}]],
     ["So jump the last 7. Write how many seconds.", [{"k": "own", "marks": [["path", "M12,0 V-8 H499 V0", "r"], ["t", 255, -28, "120", "r", 24]], "crop": [0, -64, 580, 148], "h": 130}, {"k": "open", "stops": ["120", "130", "?"], "jumps": [[0, 1, "+10"], [1, 2, "+7"]], "at": [0, 10, 17]}]]
    ]
-  }
+  },
+  "fill": ["137"]
  },
  "ido-2": {
   "goal": "We find: 75 seconds in minutes and seconds.",
@@ -141,7 +142,8 @@
     ["Now draw a bar for the 30 seconds next to it.", [{"k": "own", "marks": [["ring", 136, 108, 80, 66]], "h": 170}, {"k": "bar", "rows": [{"parts": [[60, "60", "p"], [30, "30", "y"]], "under": [[0, 0, "1 minute"], [1, 1, "30 seconds"]]}]}]],
     ["So add the 2 parts. 60 + 30 = ? Write how many seconds.", [{"k": "own", "h": 170}, {"k": "bar", "rows": [{"parts": [[60, "60", "p"], [30, "30", "y"]], "top": "?"}]}]]
    ]
-  }
+  },
+  "fill": ["90"]
  },
  "wedo-1": {
   "goal": "We decide: <, > or = for 1 minute and 23 seconds and 81 seconds.",
@@ -208,7 +210,8 @@
     ["A fast runner needs less time. Does the fastest runner have the shortest or the longest bar?", [{"k": "own", "h": 150}, {"k": "chart", "as": "bar", "cats": ["Ali", "Sara", "Omar"], "vals": [40, 3, 30], "max": 50, "step": 10, "yl": "seconds"}]],
     ["So write the names. Start with the runner who needs the least time.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["1st", "2nd", "3rd"], "rows": [["?", "?", "?"]]}]]
    ]
-  }
+  },
+  "fill": ["Sara", "Omar", "Ali"]
  },
  "youdo-0": {
   "goal": "We find: the seconds in 1 minute.",

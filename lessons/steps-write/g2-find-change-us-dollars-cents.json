@@ -403,6 +403,7 @@
     ["Count up from QR 5 to QR 9. It is QR 4 more.", [{"k": "own", "h": 120}, {"k": "open", "stops": ["QR 4 and 25 dh", "QR 5", "QR 9"], "at": [0, 3, 7], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 4"]]}]],
     ["So put the 2 jumps together. Find this price on the menu. Circle the breakfast.", [{"k": "own", "h": 120}, {"k": "open", "stops": ["QR 4 and 25 dh", "QR 5", "QR 9"], "at": [0, 3, 7], "jumps": [[0, 1, "75 dh"], [1, 2, "QR 4"], [0, 2, "QR ?", "b"]]}]]
    ]
-  }
+  },
+  "fill": ["=QR 4 and 75 dh"]
  }
 }

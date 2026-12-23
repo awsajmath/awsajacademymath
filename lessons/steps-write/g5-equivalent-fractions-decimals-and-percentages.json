@@ -166,6 +166,13 @@
     ["Look at 3/4. Cut the hundred square into 4 equal parts of 25. Count 3 parts: 25, 50, 75.", {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]}],
     ["Look at 7.5 and 0.075. The 7 is in a new place. 0.75 has 7 tenths.", {"k": "pv", "cols": "O . t h th", "rows": ["0.75", "7.5", "0.075"], "hl": ["t"]}],
     ["So circle every amount that is equal to 75 out of 100.", {"k": "cards", "items": ["0.75", "3/4", "7.5", "75/100", "0.075"]}]
+   ],
+   "write": [
+    {"k": "sq100", "n": 75, "names": ["75%"]},
+    {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["0.75", "7.5", "0.075"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["0.75", "7.5", "0.075"], "hl": ["t"]},
+    {"k": "cards", "items": ["0.75", "3/4", "7.5", "75/100", "0.075"], "now": [0, 1, 3]}
    ]
   }
  },
@@ -215,6 +222,13 @@
     ["Row 2: 0.3 and 30%. Color 3 of the 10 equal parts.", [{"k": "own", "marks": [["path", "M7,159 H571 V249 H7 Z", "y"], ["t", 99, 204, "?", "r", 44]], "h": 210}, {"k": "bar", "rows": [{"top": "1 whole", "n": [10, 10, "0.1"], "shade": 3, "under": [[0, 2, "?"]]}]}]],
     ["Row 3: 1/4 and 25%. Cut 1 whole into 4 parts. 1 part is 25 hundredths.", [{"k": "own", "marks": [["path", "M7,255 H571 V345 H7 Z", "y"], ["t", 289, 300, "?", "r", 40]], "h": 210}, {"k": "bar", "rows": [{"top": "100 hundredths", "n": [4, 25, "25"], "shade": 1, "under": [[0, 0, "?"]]}]}]],
     ["So write the missing form in each row.", {"k": "own", "marks": [["t", 479, 108, "?", "r", 40], ["t", 99, 204, "?", "r", 44], ["t", 289, 300, "?", "r", 40]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["path", "M7,63 H571 V153 H7 Z", "y"], ["t", 479, 108, "?", "r", 40]], "h": 210}, {"k": "bar", "rows": [{"top": "100%", "n": [10, 10, "10%"], "shade": 5, "under": [[0, 4, "?"]]}]}],
+    [{"k": "own", "marks": [["path", "M7,159 H571 V249 H7 Z", "y"], ["t", 99, 204, "?", "r", 44]], "h": 210}, {"k": "bar", "rows": [{"top": "1 whole", "n": [10, 10, "0.1"], "shade": 3, "under": [[0, 2, "?"]]}]}],
+    [{"k": "own", "marks": [["path", "M7,255 H571 V345 H7 Z", "y"], ["t", 289, 300, "?", "r", 40]], "h": 210}, {"k": "bar", "rows": [{"top": "100 hundredths", "n": [4, 25, "25"], "shade": 1, "under": [[0, 0, "?"]]}]}],
+    {"k": "own", "marks": [["t", 479, 108, "50%", "b", 36], ["t", 99, 183, "3", "b", 30], ["t", 99, 225.5, "10", "b", 30], ["t", 289, 300, "0.25", "b", 36]]}
    ]
   }
  },
@@ -380,7 +394,8 @@
     ["4 divides 44 and 100. Join the small parts in 4s. The colored length stays the same.", {"k": "frac", "items": [[44, 100, "44/100"], [11, 25, "?/?", "g"]]}],
     ["So write 44% as a decimal. Then divide the top and the bottom by 4.", [{"k": "frac", "items": [[44, 100, "44/100"], [11, 25, "?/?", "g"]]}, {"k": "eq", "rows": ["44 ÷ 4 = ?", "100 ÷ 4 = ?"], "size": 28}]]
    ]
-  }
+  },
+  "fill": ["11", "25", "11", "25"]
  },
  "warm-0": {
   "goal": "We find: 48 ÷ 6 = ?",
@@ -445,6 +460,7 @@
     ["Shade 31 small squares: 3 columns and 1 more. This is 31%.", {"k": "sq100", "n": 31, "names": ["31%"]}],
     ["So write how many small squares are in the whole square.", {"k": "sq100", "n": 31, "names": ["31 out of ?"]}]
    ]
-  }
+  },
+  "fill": ["100"]
  }
 }

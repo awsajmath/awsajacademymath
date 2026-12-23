@@ -353,7 +353,8 @@
     ["Touch each square one time. Count: 1, 2, ...", {"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}],
     ["So count to the last square. Write how many squares.", [{"k": "own", "marks": [["t", 29, 29, "1", "b", 36], ["t", 79, 29, "2", "b", 36]], "crop": [-4, -30, 316, 92]}, {"k": "eq", "rows": ["? squares"], "size": 34}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "wedo-2": {
   "goal": "We decide: is forwards always up?",

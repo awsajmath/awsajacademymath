@@ -282,7 +282,8 @@
     ["Check 1 L 250 mL = 1,250 mL. 1 L is 1,000 mL. Count on 250 mL.", {"k": "line", "lo": 0, "hi": 1500, "step": 250, "u": "", "jumps": [[0, 1000, "1 L"], [1000, 1250, "250 mL"]], "lab": 250}],
     ["So check each statement. Circle True or False.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["5 L = 500 mL", "?"], ["2,000 mm = 2 m", "?"], ["1 L 250 mL = 1,250 mL", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✗", "✓", "✓"]
  },
  "youdo-6": {
   "goal": "We find: how much juice is left.",
@@ -331,7 +332,8 @@
     ["Look at 25 L. It is 25 big bottles. 250 L is even more. Do they fit in a cup?", {"k": "grp", "n": 25, "as": "txt", "t": "1 L"}],
     ["So circle the amount that is about a fourth of 1 L.", [{"k": "bar", "rows": [{"lab": "1 L", "top": "1,000 mL", "n": [4, 250, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}, {"k": "cards", "items": ["a) 25 mL", "b) 250 mL", "c) 25 L", "d) 250 L"]}]]
    ]
-  }
+  },
+  "fill": ["250 mL"]
  },
  "youdo-7": {
   "goal": "We decide: why 4,500 mm = 45 m is wrong.",
@@ -360,7 +362,8 @@
     ["Look at Dalal's 45 m in mm: 45 × 1,000 = 45,000 mm. Is it the same as 4,500 mm?", {"k": "pv", "cols": "TTh Th H T O", "rows": [["45 m", "45,000"], ["Card", "4,500"]]}],
     ["So write how many meters 4,500 mm is. Then write why Dalal is wrong.", [{"k": "dline", "top": ["mm", "0", "1,000", "2,000", "3,000", "4,000", "4,500", "5,000"], "bot": ["m", 0, 1, 2, 3, 4, "?", 5], "at": [0, 10, 20, 30, 40, 45, 50]}, {"k": "eq", "rows": ["4,500 ÷ 1,000 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["4.5", "4.5"]
  },
  "warm-1": {
   "goal": "We find: 0.25 = ? hundredths.",

@@ -327,7 +327,8 @@
     ["4 columns: write 4 tenths. 1 small square is 1 hundredth. Which digit goes in the hundredths place?", [{"k": "own", "marks": [["path", "M72,4 h17 v85 h-17 Z", "r"]], "crop": [-6, -6, 190, 190], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.4?"], "hl": ["h"]}]],
     ["So write the dirhams, the hundredths and the decimal.", [{"k": "own", "crop": [-6, -6, 190, 190], "h": 200}, {"k": "eq", "rows": ["? dh = ? hundredths of QR 1", "QR ?"]}]]
    ]
-  }
+  },
+  "fill": ["45", "45", "0.45"]
  },
  "ido-2": {
   "goal": "We find: QR 2 and 5 dh as a decimal.",
@@ -394,7 +395,8 @@
     ["1 dh is 1 hundredth of QR 1. Dirhams take 2 places after the point.", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"]], "crop": [0, -6, 520, 166]}, {"k": "pv", "cols": "O . t h", "rows": ["0.??"]}]],
     ["So write the amount at A as a decimal.", [{"k": "own", "marks": [["path", "M40,78 Q62,44 84,78", "r"], ["path", "M84,78 Q106,44 128,78", "r"], ["path", "M128,78 Q150,44 172,78", "r"], ["path", "M172,78 Q194,44 216,78", "r"], ["path", "M216,78 Q238,44 260,78", "r"], ["path", "M260,78 Q282,44 304,78", "r"], ["path", "M304,78 Q326,44 348,78", "r"]], "crop": [0, -6, 520, 166]}, {"k": "eq", "rows": ["A = QR ?"]}]]
    ]
-  }
+  },
+  "fill": ["0.70"]
  },
  "youdo-2": {
   "goal": "We find: the shaded amount in QR.",
@@ -427,7 +429,8 @@
     ["7 columns: write 7 tenths. 1 small square is 1 hundredth. Which digit goes in the hundredths place?", [{"k": "own", "marks": [["path", "M109,4 h15 v90 h-15 Z", "r"]], "crop": [-6, -6, 170, 170], "h": 200}, {"k": "pv", "cols": "O . t h", "rows": ["0.7?"], "hl": ["h"]}]],
     ["So write the shaded amount in QR.", [{"k": "own", "crop": [-6, -6, 170, 170], "h": 200}, {"k": "eq", "rows": ["? dh = QR ?"]}]]
    ]
-  }
+  },
+  "fill": ["76", "0.76"]
  },
  "exit-0": {
   "goal": "We find: QR 6 and 30 dh as a decimal.",

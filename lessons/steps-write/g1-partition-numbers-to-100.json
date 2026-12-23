@@ -37,7 +37,8 @@
     ["9 + 1 = 10. The ten frame is full. It is 1 new ten.", [{"k": "own", "marks": [["path", "M146 6H212V62H146Z", "g"]], "h": 100, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 1], {"gap": 40}]]}]],
     ["So write the number after 89.", [{"k": "own", "marks": [["path", "M146 6H212V62H146Z", "g"], ["t", 179, 34, "?", "r", 30]], "h": 120, "crop": [-2, -2, 222, 72]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "8 tens"}], ["tf", 9, 1], {"gap": 40}]]}]]
    ]
-  }
+  },
+  "fill": ["90"]
  },
  "warm-2": {
   "goal": "We decide: which line is longer, the top or the bottom.",
@@ -191,7 +192,8 @@
     ["Point to the cubes. The ones are the other part.", {"k": "own", "marks": [["ring", 129, 106, 50, 72], ["t", 194, 383, "?", "r", 40]]}],
     ["So count the cubes. Write the other part.", {"k": "own", "marks": [["t", 194, 383, "?", "r", 40]]}]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "wedo-1": {
   "goal": "We find: the parts of 48.",
@@ -223,7 +225,8 @@
     ["Point to the cubes. The ones are the other part.", {"k": "own", "marks": [["ring", 105, 83, 50, 95], ["t", 236, 177, "?", "r", 40], ["t", 366, 177, "?", "r", 40]]}],
     ["So write the 2 parts in the circles.", {"k": "own", "marks": [["t", 236, 177, "?", "r", 40], ["t", 366, 177, "?", "r", 40]]}]
    ]
-  }
+  },
+  "fill": ["40", "8"]
  },
  "wedo-2": {
   "goal": "We find: how many tens and ones 79 has.",
@@ -359,7 +362,8 @@
     ["Count all. Rods: 10, 20 ... Then count on the cubes.", {"k": "own", "marks": [["path", "M0 0H101V138H0Z", "g"], ["ring", 110, 117, 40, 21]], "crop": [-4, -4, 164, 146]}],
     ["So write the tens, the ones and the number.", [{"k": "own", "h": 170, "crop": [-4, -4, 164, 146]}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]
    ]
-  }
+  },
+  "fill": ["5", "2", "52"]
  },
  "youdo-4": {
   "goal": "We find: 86 = 80 + ?",
@@ -422,7 +426,8 @@
     ["The other part is 9. Draw 9 cubes.", [{"k": "own", "marks": [["ring", 116, 106, 84, 84]], "h": 170, "crop": [-6, -6, 214, 204]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 0, {"lab": "50"}], ["b10", 0, 0, 9, {"lab": "9"}], {"gap": 80}]]}]],
     ["So put the parts together. Write the whole.", [{"k": "own", "marks": [["t", 101, 44, "?", "r", 30]], "h": 200, "crop": [-6, -6, 214, 204]}, {"k": "eq", "rows": ["50 + 9 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["59", "59"]
  },
  "youdo-7": {
   "goal": "We decide: is Dana right that the whole is 39?",

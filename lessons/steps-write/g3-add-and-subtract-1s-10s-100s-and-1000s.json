@@ -212,7 +212,8 @@
     ["Jump 200 more. The 2 jumps of 200 make 400.", [{"k": "own", "h": 130, "marks": [["t", 426, 112, "4,812", "g", 28], ["ring", 455, 6, 84, 36]]}, {"k": "open", "stops": ["4,812", "5,012", "?"], "jumps": [[0, 1, "+ 200"], [1, 2, "+ 200"]]}]],
     ["So write the last number on the line. Then write the total.", {"k": "own", "marks": [["t", 426, 112, "4,812", "g", 28]]}]
    ]
-  }
+  },
+  "box": ["5,212"]
  },
  "exit-0": {
   "goal": "We find: 3,825 + 400.",
@@ -405,6 +406,7 @@
     ["Count the tens counters. Look at the ones column. It is empty.", {"k": "own", "marks": [["ring", 173, 37, 78, 114], ["ring", 257, 37, 78, 114]], "crop": [-4, -4, 348, 162]}],
     ["So write 1 digit for each column. An empty column gets a 0.", [{"k": "own", "crop": [-4, -4, 348, 162]}, {"k": "pv", "cols": "Th H T O", "rows": ["????"]}]]
    ]
-  }
+  },
+  "fill": ["0", "4", "3", "1"]
  }
 }

@@ -76,7 +76,8 @@
     ["The 1 lands in the hundreds. Now move the 2 the same way. Where does it land?", {"k": "own", "marks": [["ring", 353, 150, 44, 52], ["t", 45, 236, "3", "b", 46], ["t", 111, 236, "1", "b", 46], ["t", 177, 236, "?", "b", 30]]}],
     ["So write the 2. Look for the empty column before the point. Put a 0 there.", {"k": "own", "marks": [["t", 45, 236, "3", "b", 46], ["t", 111, 236, "1", "b", 46], ["t", 177, 236, "?", "b", 30], ["t", 243, 236, "?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["2", "0"]
  },
  "wedo-0": {
   "goal": "We find: 2.3 × 100.",
@@ -177,7 +178,8 @@
     ["0.382 × 1,000: every digit moves 3 places left. The tenths go to the hundreds.", {"k": "pv", "cols": "H T O . t h th", "rows": ["0.382", "???"], "move": [0, 1]}],
     ["So follow the arrows. Write the 3 answers.", {"k": "pv", "cols": "H T O . t h th", "rows": [["26.53 × 10", "???.?"], ["6.07 × 100", "???"], ["0.382 × 1,000", "???"]]}]
    ]
-  }
+  },
+  "fill": ["5", "6", "2", "3", "7", "0", "6", "2", "8", "3"]
  },
  "exit-0": {
   "goal": "We find: 4.7 × 100.",
@@ -289,7 +291,8 @@
     ["The digits move 2 places left. Follow the 8. Where does it land?", [{"k": "own", "marks": [["path", "M364,40 H464 V136 H364 Z", "y"], ["t", 234, 88, "8.4", "b", 46]], "h": 150}, {"k": "pv", "cols": "H T O . t", "rows": ["8.4", "?__"], "ring": [[0, "O"]]}]],
     ["So move the 4 like the 8. Put 0 in the empty ones. Write the last number.", [{"k": "own", "marks": [["path", "M364,40 H464 V136 H364 Z", "y"], ["t", 234, 88, "8.4", "b", 46], ["t", 414, 88, "?", "b", 30]], "h": 150}, {"k": "pv", "cols": "H T O . t", "rows": ["8.4", "8??"]}]]
    ]
-  }
+  },
+  "fill": ["840", "0", "4"]
  },
  "wedo-3": {
   "goal": "We decide: <, > or = for 7.2 × 10 × 10 and 7.2 × 1,000.",
@@ -320,7 +323,8 @@
     ["Put both products on a number line. Which one is more to the right?", {"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": 2000, "pts": [[720, "720", "r"], [7200, "7,200", "b"]]}],
     ["So circle <, > or = between the 2 products.", [{"k": "line", "lo": 0, "hi": 8000, "step": 1000, "lab": 2000, "pts": [[720, "720", "r"], [7200, "7,200", "b"]]}, {"k": "eq", "rows": ["7.2 × 10 × 10 ? 7.2 × 1,000"]}]]
    ]
-  }
+  },
+  "fill": ["<"]
  },
  "youdo-1": {
   "goal": "We find: the one equal to 3.6 × 100.",
@@ -351,7 +355,8 @@
     ["Look at c) 3.600. No digit moved. It is still 3.6.", {"k": "pv", "cols": "H T O . t h th", "rows": ["3.6", "3.600"]}],
     ["So find the choice with the 3 in the hundreds. Circle it.", [{"k": "pv", "cols": "H T O . t", "rows": ["3.6", "???"], "move": [0, 1], "hl": ["H"]}, {"k": "cards", "items": ["a) 36", "b) 360", "c) 3.600", "d) 3,600"], "w": 4}]]
    ]
-  }
+  },
+  "fill": ["0", "6", "3"]
  },
  "youdo-6": {
   "goal": "We decide: is Khadija right that 14.3 × 200 = 28.600?",
@@ -385,7 +390,8 @@
     ["The 2 lands in the thousands. Is this the same as Khadija's 28.600?", [{"k": "own", "marks": [], "h": 110}, {"k": "pv", "cols": "Th H T O . t", "rows": ["28.6", "2???"]}]],
     ["So move the 8 and the 6 too. Write the number. Circle Yes or No.", [{"k": "pv", "cols": "Th H T O . t", "rows": ["28.6", "2???"]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["0", "6", "8"]
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -415,7 +421,8 @@
     ["1.2 × 1,000: digits move 3 places left. Compare with the card.", {"k": "pv", "cols": "Th H T O . t", "rows": [["1.2", "1.2"], ["× 1,000", "1,200"], ["card", "1,200"]], "move": [0, 1]}],
     ["So check each card. Circle True when it is correct. Circle False when it is not.", {"k": "tab", "head": ["Card says", "True or False"], "rows": [["2.5 × 10 = 25", "?"], ["0.4 × 100 = 4", "?"], ["1.2 × 1,000 = 1,200", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "warm-3": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -503,7 +510,8 @@
     ["× 100 is × 10 and × 10 again. Each digit moves 2 places left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["32", "????"], "move": [0, 1]}],
     ["So read the new number. Circle 320, 3,200 or 32,000.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["32", "????"], "move": [0, 1]}, {"k": "cards", "items": ["320", "3,200", "32,000"]}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "2", "3"]
  },
  "pre-2": {
   "goal": "We find: how many times the size of 0.3 the number 3 is.",

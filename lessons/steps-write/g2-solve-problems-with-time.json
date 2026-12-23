@@ -99,6 +99,13 @@
     ["A quarter of an hour is 15 minutes. That is more than 1 minute.", [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}]]}]],
     ["Now 1 hour. The long hand goes all the way round. How many minutes?", [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "? minutes"}]]}]],
     ["So write the 4 times in order. Start with the shortest.", {"k": "tab", "head": ["Card", "Same as"], "rows": [["1 hour", "60 minutes"], ["1 minute", "60 seconds"], ["45 seconds", "45 seconds"], ["quarter of an hour", "15 minutes"]]}]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "marks": [["path", "M124,3 H257 V69 H124 Z", "r"], ["path", "M271.5,3 H431 V69 H271.5 Z", "r"]], "h": 80}, {"k": "bar", "rows": [{"lab": "45 seconds", "parts": [[45, "45", "o"]]}, {"lab": "1 minute", "parts": [[60, "60", "g"]]}]}],
+    [{"k": "own", "marks": [["path", "M446,3 H605 V69 H446 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}]]}],
+    [{"k": "own", "marks": [["path", "M3.5,3 H109.5 V69 H3.5 Z", "r"]], "h": 80}, {"k": "gk", "p": [["clk", 1, 0, {"a": [0, 59.9], "lab": "60 minutes"}]]}],
+    [{"k": "own", "h": 80}, {"k": "tab", "head": ["Order", "Card", "Same as"], "rows": [["1st", "45 seconds", "45 seconds"], ["2nd", "1 minute", "60 seconds"], ["3rd", "quarter of an hour", "15 minutes"], ["4th", "1 hour", "60 minutes"]], "hc": [1]}]
    ]
   }
  },
@@ -168,7 +175,8 @@
     ["It is 25 minutes. TV goes on to 5:15.", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:35", "5:00", "5:15"], "at": [225, 275, 300, 315], "jumps": [[1, 2, "25"]]}]],
     ["So jump from 5:00 to 5:15. Add the 2 TV jumps. Write the minutes.", [{"k": "own", "marks": [["path", "M192.9,40 H344 V110 H192.9 Z", "r"]], "h": 130}, {"k": "open", "stops": ["3:45", "4:35", "5:00", "5:15"], "at": [225, 275, 300, 315], "jumps": [[1, 2, "25"], [2, 3, "?"]]}]]
    ]
-  }
+  },
+  "fill": ["40", "40"]
  },
  "wedo-3": {
   "goal": "We find: the time the cake comes out.",
@@ -200,7 +208,8 @@
     ["It is 3:30. We need 20 more minutes to make 30.", [{"k": "own", "marks": [["path", "M2,2 H198 V198 H2 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 240, "step": 10, "fmt": "t", "lab": [200, 210, 240], "jumps": [[200, 210, "10"]]}]],
     ["So jump 20 more minutes. Draw the 2 hands on the empty clock. Write the time.", [{"k": "own", "marks": [["path", "M262,2 H458 V198 H262 Z", "r"]], "h": 150}, {"k": "line", "lo": 200, "hi": 240, "step": 10, "fmt": "t", "lab": [200, 210, 230], "jumps": [[200, 210, "10"], [210, 230, "20"]], "ask": [230]}]]
    ]
-  }
+  },
+  "fill": ["3:50"]
  },
  "youdo-0": {
   "goal": "We decide: which has more hours, a day or a week.",

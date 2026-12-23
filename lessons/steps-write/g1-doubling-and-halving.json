@@ -416,6 +416,7 @@
     ["Amir says 3. Is it as long as both parts?", [{"k": "own", "marks": [["path", "M1 59H205V111H1Z", "g"]], "h": 150, "crop": [-4, -4, 244, 120]}, {"k": "bar", "rows": [{"lab": "Khadija", "top": "?", "parts": [[6, "6"], [6, "6"]]}, {"lab": "Amir", "parts": [[3, "3", "g"]]}]}]],
     ["So circle Yes or No. Then write Khadija's number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "6 + 6 = [?]", 34]]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  }
 }

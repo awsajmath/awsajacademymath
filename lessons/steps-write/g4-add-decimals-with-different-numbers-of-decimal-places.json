@@ -409,7 +409,8 @@
     ["Write the 2 greatest numbers in columns. Line up the decimal points.", {"k": "col", "op": "+", "rows": ["11.46", "4.19"], "ans": "?"}],
     ["So add each place. Start with the hundredths: 6 + 9. Write the total.", {"+": 1, "hi": [-2]}]
    ]
-  }
+  },
+  "fill": ["15.65"]
  },
  "youdo-7": {
   "goal": "We find: the 2 missing digits.",
@@ -441,7 +442,8 @@
     ["Look at the tens. How many and 1 more make 3?", [{"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]], "hl": ["T"]}, {"k": "eq", "rows": ["? + 1 = 3"]}]],
     ["So write the 2 missing digits. Then add to check: you need 39.67.", {"k": "pv", "cols": "T O . t h", "rows": [["", "?4.3"], ["+", "1?.37"], ["=", "39.67"]]}]
    ]
-  }
+  },
+  "fill": ["2", "5"]
  },
  "wedo-1": {
   "goal": "We decide: is Rania's addition right?",
@@ -472,6 +474,7 @@
     ["Write the points in 1 column. Write 13.8 as 13.80.", {"k": "col", "op": "+", "rows": ["13.80", "1.95"], "ans": "?", "heads": true}],
     ["So circle True or False. Add with the points in 1 column to explain.", [{"k": "col", "op": "+", "rows": ["13.80", "1.95"], "ans": "?", "heads": true}, {"k": "cards", "items": ["True", "False"], "w": 2}]]
    ]
-  }
+  },
+  "fill": ["15.75"]
  }
 }

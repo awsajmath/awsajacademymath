@@ -335,6 +335,12 @@
     ["Look at the tenths. Compare 1 tenth and 3 tenths.", [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["t"]}]],
     ["Find both numbers on a number line. Which one is farther from 0?", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 0.4, "step": 0.01, "lab": 0.1, "fmt": "d1", "pts": [[0.16, "0.16", "o"], [0.3, "0.3", "g"]]}]],
     ["So circle Yes or No. Then write the tenths in the sentence.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No", "_ tenth is less than _ tenths"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["O"]}],
+    [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["O"]}],
+    [{"k": "own", "h": 120}, {"k": "pv", "cols": "O . t h", "rows": ["0.16", "0.3"], "hl": ["t"]}],
+    [{"k": "own", "h": 140}, {"k": "cards", "items": ["Yes", "No"]}, {"k": "gk", "p": [["eq", "{b:1} tenth is less than {b:3} tenths", 26]]}]
    ]
   }
  },

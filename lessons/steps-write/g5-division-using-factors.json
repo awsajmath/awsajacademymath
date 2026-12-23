@@ -147,7 +147,8 @@
     ["Cut each part into 2 again. Now the bar has 4 equal parts.", {"k": "bar", "rows": [{"top": "840", "n": [4, 210, "", "o"], "under": [[0, 1, "420"], [2, 3, "420"]]}]}],
     ["So write how much 1 of the 4 parts is.", {"k": "bar", "rows": [{"top": "840", "n": [4, 210, ["?", "", "", ""], "o"], "shade": 1, "under": [[0, 1, "420"], [2, 3, "420"]]}]}]
    ]
-  }
+  },
+  "fill": ["210"]
  },
  "wedo-1": {
   "goal": "We decide: can Joud divide by 10, then by 4, to find 2,100 ÷ 14?",
@@ -179,7 +180,8 @@
     ["Now share 1,050 into 7 parts.", {"k": "bar", "rows": [{"top": "2,100", "n": [14, 150, ["?", "", "", "", "", "", "", "", "", "", "", "", "", ""], "o"], "shade": 7, "under": [[0, 6, "1,050"], [7, 13, "1,050"]]}]}],
     ["So circle True or False for Joud. Then write how much 1 small part is.", "="]
    ]
-  }
+  },
+  "fill": ["150"]
  },
  "wedo-2": {
   "goal": "We decide: which ways find 5,440 ÷ 32?",
@@ -243,7 +245,8 @@
     ["Look at 1 part: 36. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"top": "360", "n": [10, 36, "36", "o"], "shade": 1}, {"top": "1 part: 36", "n": [4, 9, "", "g"]}], "fit": true}],
     ["So write how much 1 small part is.", {"k": "bar", "rows": [{"top": "360", "n": [10, 36, "36", "o"], "shade": 1}, {"top": "1 part: 36", "n": [4, 9, ["?", "", "", ""], "g"]}], "fit": true}]
    ]
-  }
+  },
+  "fill": ["9"]
  },
  "youdo-3": {
   "goal": "We find: 625 ÷ 25 with factors.",
@@ -273,7 +276,8 @@
     ["Look at 1 part: 125. Cut it into 5 equal parts.", {"k": "bar", "rows": [{"top": "625", "n": [5, 125, "125", "o"], "shade": 1}, {"top": "1 part: 125", "n": [5, 25, "", "g"]}], "fit": true}],
     ["So write how much 1 small part is.", {"k": "bar", "rows": [{"top": "625", "n": [5, 125, "125", "o"], "shade": 1}, {"top": "1 part: 125", "n": [5, 25, ["?", "", "", "", ""], "g"]}], "fit": true}]
    ]
-  }
+  },
+  "fill": ["25"]
  },
  "youdo-4": {
   "goal": "We find: 1,275 ÷ 15 with factors.",
@@ -303,7 +307,8 @@
     ["Look at 1 part: 255. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"top": "1,275", "n": [5, 255, "255", "o"], "shade": 1}, {"top": "1 part: 255", "n": [3, 85, "", "g"]}], "fit": true}],
     ["So write how much 1 small part is.", {"k": "bar", "rows": [{"top": "1,275", "n": [5, 255, "255", "o"], "shade": 1}, {"top": "1 part: 255", "n": [3, 85, ["?", "", ""], "g"]}], "fit": true}]
    ]
-  }
+  },
+  "fill": ["85"]
  },
  "youdo-5": {
   "goal": "We decide: which ways find 3,024 ÷ 36?",
@@ -369,7 +374,8 @@
     ["Share 3,600 into its 9 parts. 1 part is the cost of 1 laptop.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, ["?", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""], "o"], "shade": 1, "under": [[0, 8, "QR 3,600"], [9, 17, "QR 3,600"]]}]}],
     ["So write the cost of 1 laptop. Then write the cost of 3 parts.", {"k": "bar", "rows": [{"top": "QR 7,200", "n": [18, 400, "", "o"], "shade": 3, "under": [[0, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["1,200"]
  },
  "youdo-7": {
   "goal": "We decide: who is correct, Mo or Dana? Then we find 2,560 ÷ 16.",
@@ -401,7 +407,8 @@
     ["Take 1 part: 640. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"top": "2,560", "n": [4, 640, "640", "o"], "shade": 1}, {"top": "1 part: 640", "n": [4, 160, "", "g"]}], "fit": true}],
     ["So circle who makes 16 parts. Then write how much 1 small part is.", {"k": "bar", "rows": [{"top": "2,560", "n": [4, 640, "640", "o"], "shade": 1}, {"top": "1 part: 640", "n": [4, 160, ["?", "", "", ""], "g"]}], "fit": true}]
    ]
-  }
+  },
+  "fill": ["160"]
  },
  "ido-0": {
   "goal": "We find: all the factor pairs of 30, and the easiest pair to use.",
@@ -435,7 +442,8 @@
     ["Make 5 rows with the 30 counters. Count one row.", [{"k": "own", "marks": [], "h": 140}, {"k": "arr", "r": 5, "c": 6, "as": "dot", "side": "5", "top": "?"}]],
     ["So write all the pairs. Circle the pair that is easiest to divide by.", [{"k": "own", "marks": [], "h": 140}, {"k": "cards", "items": ["1 × 30", "2 × ?", "3 × 10", "5 × ?"]}]]
    ]
-  }
+  },
+  "fill": ["15", "6"]
  },
  "ido-1": {
   "goal": "We find: 390 ÷ 30.",
@@ -467,7 +475,8 @@
     ["Look at one part of 39. Cut it into 3 equal parts. How big is one small part?", [{"k": "own", "marks": [["ring", 113, 90, 95, 60], ["t", 326, 40, "39", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"top": "39", "n": [3, 13, "?", "g"]}]}]],
     ["So work out 39 ÷ 3. Write it in the last box.", {"k": "own", "marks": [["t", 326, 40, "39", "r", 34], ["t", 308.4, 120, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "wedo-0": {
   "goal": "We find: 260 ÷ 20.",
@@ -499,7 +508,8 @@
     ["Look at one part of 26. Cut it into 2 equal parts. How big is one small part?", [{"k": "own", "marks": [["ring", 113, 90, 95, 60], ["t", 326, 40, "26", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"top": "26", "n": [2, 13, "?", "g"]}]}]],
     ["So work out 26 ÷ 2. Write it in the last box.", {"k": "own", "marks": [["t", 326, 40, "26", "r", 34], ["t", 308.4, 120, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "youdo-0": {
   "goal": "We find: 360 ÷ 30.",
@@ -531,7 +541,8 @@
     ["Look at one part of 36. Cut it into 3 equal parts. How big is one small part?", [{"k": "own", "marks": [["ring", 113, 90, 95, 60], ["t", 326, 40, "36", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"top": "36", "n": [3, 12, "?", "g"]}]}]],
     ["So work out 36 ÷ 3. Write it in the last box.", {"k": "own", "marks": [["t", 326, 40, "36", "r", 34], ["t", 308.4, 120, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-1": {
   "goal": "We find: 480 ÷ 24.",
@@ -563,7 +574,8 @@
     ["Look at one part of 120. Cut it into 6 equal parts. How big is one small part?", [{"k": "own", "marks": [["ring", 113, 90, 95, 60], ["t", 308.4, 40, "120", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"top": "120", "n": [6, 20, "?", "g"]}]}]],
     ["So work out 120 ÷ 6. Write it in the last box.", {"k": "own", "marks": [["t", 308.4, 40, "120", "r", 34], ["t", 308.4, 120, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "youdo-2": {
   "goal": "We find: 240 ÷ 60.",
@@ -595,7 +607,8 @@
     ["Look at one part of 24. Cut it into 6 equal parts. How big is one small part?", [{"k": "own", "marks": [["ring", 113, 90, 95, 60], ["t", 326, 40, "24", "r", 34]], "h": 170}, {"k": "bar", "rows": [{"top": "24", "n": [6, 4, "?", "g"]}]}]],
     ["So work out 24 ÷ 6. Write it in the last box.", {"k": "own", "marks": [["t", 326, 40, "24", "r", 34], ["t", 308.4, 120, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "ido-2": {
   "goal": "We find: 720 ÷ 24 in 2 ways.",
@@ -630,7 +643,8 @@
     ["Compare the small green parts of the 2 ways. Are they the same size?", {"k": "bar", "rows": [{"lab": "Way 1", "n": [6, 120, "120"]}, {"lab": "÷ 4", "parts": [[30, "?", "g"], [30, "?", "g"], [30, "?", "g"], [30, "?", "g"], [600, "", "w"]]}, {"lab": "Way 2", "n": [12, 60, "60"]}, {"lab": "÷ 2", "parts": [[30, "?", "g"], [30, "?", "g"], [660, "", "w"]]}]}],
     ["So finish both machines: 120 ÷ 4 and 60 ÷ 2. Write the last numbers.", {"k": "own", "marks": [["t", 308.4, 40, "120", "r", 32], ["t", 326, 220, "60", "r", 32], ["t", 308.4, 120, "?", "r", 30], ["t", 308.4, 300, "?", "r", 30]]}]
    ]
-  }
+  },
+  "fill": ["30", "30"]
  },
  "exit-0": {
   "goal": "We find: 864 ÷ 24 with factors.",

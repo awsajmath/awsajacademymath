@@ -419,7 +419,8 @@
     ["Now look at 10 tens. Is it the same as the frame?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens"}]]}]],
     ["So circle True or False. Write how many ones.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] ones in 1 ten", 34]]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "youdo-4": {
   "goal": "We find: the ten frame that shows 10.",

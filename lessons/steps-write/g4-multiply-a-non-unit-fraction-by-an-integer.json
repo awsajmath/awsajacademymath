@@ -382,7 +382,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["9/4"]
  },
  "youdo-1": {
   "goal": "We find: the missing numbers.",
@@ -410,7 +411,8 @@
     ["Add 4/11 more. Count the groups of 4/11. That is the × number.", {"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/11"], [4, 7, "4/11"]]}]}],
     ["So write the × number. Then count the colored parts and write the fraction.", [{"k": "bar", "rows": [{"top": "1 whole", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 3, "4/11"], [4, 7, "4/11"]]}]}, {"k": "eq", "rows": ["4/11 × ? = ?/11"]}]]
    ]
-  }
+  },
+  "fill": ["2", "8"]
  },
  "youdo-6": {
   "goal": "We decide: is Tamim right?",
@@ -440,7 +442,8 @@
     ["Tamim multiplied the top and the bottom. The bottom number tells the size of the parts.", {"k": "bar", "rows": [{"lab": "1/7", "parts": [[1, "", "o"], [2, "", "w"]]}, {"lab": "1/21", "parts": [[0.3333333333333333, "", "y"], [2.6666666666666665, "", "w"]]}]}],
     ["So decide if Tamim is right. Circle Yes or No. Explain with the sevenths.", {"k": "bar", "rows": [{"lab": "3/7 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 8, "?"]]}, {"lab": "9/21", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"], [0.3333333333333333, "", "w"]]}]}]
    ]
-  }
+  },
+  "fill": ["9/7"]
  },
  "youdo-7": {
   "goal": "We find: the 2 missing numbers.",
@@ -472,7 +475,8 @@
     ["Mark groups of 2/9 until you use all 10 ninths. Count the groups.", {"k": "bar", "rows": [{"top": "10 ninths", "parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "g"], [1, "1/9", "g"], [1, "1/9", "p"], [1, "1/9", "p"], [1, "1/9", "y"], [1, "1/9", "y"], [1, "1/9", "r"], [1, "1/9", "r"]], "under": [[0, 1, "2/9"], [2, 3, "2/9"], [4, 5, "2/9"], [6, 7, "2/9"], [8, 9, "2/9"]]}]}],
     ["So write the number in each group for row 1. Write the number of groups for row 2.", {"k": "eq", "rows": ["?/7 × 3 = 12/7", "2/9 × ? = 10/9"]}]
    ]
-  }
+  },
+  "fill": ["4", "5"]
  },
  "ido-1": {
   "goal": "We find: 2/7 × 4 as a fraction and as a mixed number.",
@@ -506,7 +510,8 @@
     ["7 sevenths make 1 whole. The last jump goes past 1.", {"k": "own", "marks": [["path", "M24,204 H170", "r"], ["t", 97, 190, "7 sevenths", "r", 22]], "crop": [-6, 0, 352, 216]}],
     ["So count on to the last jump. Write the sevenths. Then write 1 whole and the sevenths left.", [{"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}, {"k": "eq", "rows": ["2/7 × 4 = ?/7 = 1 ?/7"]}]]
    ]
-  }
+  },
+  "fill": ["8", "8", "1"]
  },
  "youdo-4": {
   "goal": "We find: 3/5 × 3 as a fraction and as a mixed number.",
@@ -540,6 +545,7 @@
     ["5 fifths make 1 whole. The last jump goes past 1.", {"k": "own", "marks": [["path", "M24,204 H170", "r"], ["t", 97, 190, "5 fifths", "r", 22]], "crop": [-6, 0, 352, 216]}],
     ["So count on to the last jump. Write the fifths. Then write 1 whole and the fifths left.", [{"k": "own", "marks": [], "crop": [-6, 0, 352, 216]}, {"k": "eq", "rows": ["3/5 × 3 = ?/5 = 1 ?/5"]}]]
    ]
-  }
+  },
+  "fill": ["9", "9", "4"]
  }
 }

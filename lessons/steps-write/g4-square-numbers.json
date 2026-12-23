@@ -284,7 +284,8 @@
     ["Draw a bar for 81 tiles. 50 are already on the garden. Find the other part.", {"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}],
     ["So take 50 away from 81. Write how many more tiles are needed.", [{"k": "bar", "rows": [{"top": "81 tiles", "parts": [[50, "50 on", "o"], [31, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["81 − 50 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["31", "31"]
  },
  "exit-0": {
   "goal": "We decide: is 25 a square number?",
@@ -350,7 +351,8 @@
     ["Look at the pattern: each number is a number times itself. Which number comes next?", {"k": "tab", "rows": [["1 × 1", "1"], ["2 × 2", "4"], ["3 × 3", "9"], ["? × ?", "16"]], "head": ["rows × columns", "squares"]}],
     ["So write the 2 equal numbers that make 16.", [{"k": "arr", "r": 4, "c": 4, "as": "sq", "side": "?", "top": "?"}, {"k": "eq", "rows": ["? × ? = 16"]}]]
    ]
-  }
+  },
+  "fill": ["4", "4", "4", "4"]
  },
  "warm-1": {
   "goal": "We find: 4 quarts = ? pints.",
@@ -466,6 +468,7 @@
     ["4 + 4 = 8. Go on. Count in 4s for the next rows.", {"k": "own", "marks": [["path", "M2,2 H110 V84 H2 Z", "r"], ["t", 132, 17, "4", "b", 28], ["t", 132, 43, "8", "b", 28], ["t", 132, 69, "?", "b", 28]], "crop": [-4, -4, 160, 122]}],
     ["So write how many squares there are in 4 rows.", {"k": "own", "marks": [["path", "M2,2 H110 V110 H2 Z", "r"], ["t", 132, 17, "4", "b", 28], ["t", 132, 43, "8", "b", 28], ["t", 132, 69, "?", "b", 28], ["t", 132, 95, "?", "b", 28]], "crop": [-4, -4, 160, 122]}]
    ]
-  }
+  },
+  "fill": ["12", "16"]
  }
 }

@@ -123,6 +123,12 @@
     ["Look at the points in the chart. The points are in 1 column.", {"k": "own", "marks": [["ring", 178, 48, 28, 120]]}],
     ["Add the hundredths. Then add the tenths. Tth is tenths and Hth is hundredths.", {"k": "own", "marks": [["ring", 196, 46, 62, 120], ["ring", 266, 46, 62, 120]]}],
     ["So add the ones and the ten. Write the total cost.", {"k": "own", "marks": [["ring", 56, 46, 62, 120], ["ring", 126, 46, 62, 120]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 126, 46, 204, 56], ["ring", 56, 106, 274, 56]]},
+    {"k": "own", "marks": [["ring", 196, 46, 62, 120], ["ring", 266, 46, 62, 120], ["t", 227, 204, "9", "b", 48], ["t", 297, 204, "5", "b", 48]]},
+    {"k": "own", "marks": [["ring", 56, 46, 62, 120], ["ring", 126, 46, 62, 120], ["t", 227, 204, "9", "b", 48], ["t", 297, 204, "5", "b", 48]]},
+    {"k": "own", "marks": [["t", 227, 204, "9", "b", 48], ["t", 297, 204, "5", "b", 48], ["t", 87, 204, "1", "b", 48], ["t", 157, 204, "6", "b", 48]]}
    ]
   }
  },
@@ -473,6 +479,7 @@
     ["Tenths: 6 + 1 + 1 = 8. Shade 80 hundredths. It is also 8 full columns, 8 tenths.", {"k": "sq100", "n": 80, "names": ["80 hundredths = 8 tenths"]}],
     ["So write the sum. Is it the same as 2.8? Circle True or False.", {"k": "eq", "rows": ["1.62 + 1.18 = ?"]}]
    ]
-  }
+  },
+  "fill": ["2.8"]
  }
 }

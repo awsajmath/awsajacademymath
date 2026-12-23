@@ -415,6 +415,12 @@
     ["The pencil is QR 2 and 80 dh. It is nearer to QR 3.", [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.8, "pencil", "o"]], "half": 2.5}]],
     ["Put Sara's QR 10 under the estimate. We rounded both prices up. The real cost is a little less.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"lab": "estimate", "parts": [[7, "QR 7", "o"], [3, "QR 3", "b"]]}, {"lab": "Sara", "parts": [[10, "QR 10", "p"]]}]}]],
     ["So write the 2 rounded prices and add. Then circle yes or no.", [{"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": [6, 7], "pts": [[6.95, "cap", "r"]], "half": 6.5}],
+    [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.8, "pencil", "o"]], "half": 2.5}],
+    [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"lab": "estimate", "parts": [[7, "QR 7", "o"], [3, "QR 3", "b"]]}, {"lab": "Sara", "parts": [[10, "QR 10", "p"]]}]}],
+    [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 190}, {"k": "gk", "p": [["eq", "QR {b:7} + QR {b:3} = QR {b:10}", 36]]}, {"k": "cards", "items": ["yes", "no"], "now": [0]}]
    ]
   }
  },

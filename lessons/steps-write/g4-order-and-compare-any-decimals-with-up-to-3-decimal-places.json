@@ -296,7 +296,8 @@
     ["Look at the 2 numbers on a line. Which one is further right?", {"k": "line", "lo": 0.3, "hi": 0.33, "step": 0.001, "lab": 0.01, "fmt": "d2", "pts": [[0.32, "0.32", "o"], [0.302, "0.302", "g"]]}],
     ["So write 0.32 with 3 decimal places. Then write < or >.", [{"k": "pv", "cols": "O . t h th", "rows": ["0.32?", "0.302"], "hl": ["h"]}, {"k": "cards", "items": ["<", ">"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "wedo-2": {
   "goal": "We find: the heights in order, smallest first.",
@@ -331,6 +332,13 @@
     ["The pair with 4 tenths is smaller. Compare their hundredths: 5 and 0.", [{"k": "own", "marks": [["ring", 140, 2, 141.6, 68], ["ring", 295.6, 2, 160.2, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[1, "h"], [2, "h"]]}]],
     ["Now the pair with 5 tenths. Compare their hundredths: 0 and 4.", [{"k": "own", "marks": [["ring", 3, 2, 123, 68], ["ring", 469.8, 2, 141.6, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[0, "h"], [3, "h"]]}]],
     ["So write the 4 heights. Start with the smallest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [["ring", 140, 2, 141.6, 68], ["ring", 295.6, 2, 160.2, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[1, "h"], [2, "h"]]}],
+    [{"k": "own", "marks": [["ring", 3, 2, 123, 68], ["ring", 469.8, 2, 141.6, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["1.5 m", "1.500"], ["1.45 m", "1.450"], ["1.405 m", "1.405"], ["1.54 m", "1.540"]], "ring": [[0, "h"], [3, "h"]]}],
+    [{"k": "cards", "items": [["1.405 m", "1st"], ["1.45 m", "2nd"], ["1.5 m", "3rd"], ["1.54 m", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.405 m", "1.405"], ["1.45 m", "1.450"], ["1.5 m", "1.500"], ["1.54 m", "1.540"]]}]
    ]
   }
  },
@@ -365,6 +373,13 @@
     ["Write 2.05 and 2.005. Look at the 5 again. Now it is in a new place.", {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500", "2.05", "2.005"], "hl": ["t"]}],
     ["2 and 5 tenths in words: 2 ones and 5 tenths. Compare it with 2.5.", {"k": "pv", "cols": "O . t", "rows": [["2.5", "2.5"], ["2 and 5 tenths", "2.5"]], "hl": ["t"]}],
     ["So circle every number with 2 ones and 5 tenths, and nothing more.", {"k": "cards", "items": ["2.50", "2.05", "2.500", "2.005", "2 and 5 tenths"], "w": 3}]
+   ],
+   "write": [
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t h th", "rows": ["2.5", "2.50", "2.500", "2.05", "2.005"], "hl": ["t"]},
+    {"k": "pv", "cols": "O . t", "rows": [["2.5", "2.5"], ["2 and 5 tenths", "2.5"]], "hl": ["t"]},
+    {"k": "cards", "items": ["2.50", "2.05", "2.500", "2.005", "2 and 5 tenths"], "w": 3, "now": [0, 2, 4]}
    ]
   }
  },
@@ -401,6 +416,13 @@
     ["The pair with 0 tenths is smaller. Their hundredths are the same. Compare the thousandths.", [{"k": "own", "marks": [["ring", 158.6, 2, 160.2, 68], ["ring", 525.6, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "th"], [3, "th"]]}]],
     ["Now the pair with 2 tenths. Compare the thousandths again.", [{"k": "own", "marks": [["ring", 3, 2, 141.6, 68], ["ring", 332.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[0, "th"], [2, "th"]]}]],
     ["So write the 4 masses. Start with the smallest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["3.2 kg", "3.200"], ["3.02 kg", "3.020"], ["3.202 kg", "3.202"], ["3.022 kg", "3.022"]], "ring": [[1, "t"], [3, "t"]]}],
+    [{"k": "cards", "items": [["3.02 kg", "1st"], ["3.022 kg", "2nd"], ["3.2 kg", "3rd"], ["3.202 kg", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["3.02 kg", "3.020"], ["3.022 kg", "3.022"], ["3.2 kg", "3.200"], ["3.202 kg", "3.202"]]}]
    ]
   }
  },
@@ -433,7 +455,8 @@
     ["The numbers between are greater than 0.400 and less than 0.410.", {"k": "line", "lo": 0.4, "hi": 0.41, "step": 0.001, "lab": "ends", "fmt": "d3", "shade": [[0.4, 0.41]]}],
     ["So pick one mark inside the line. Count the jumps from 0.400 and write it.", [{"k": "line", "lo": 0.4, "hi": 0.41, "step": 0.001, "lab": "ends", "fmt": "d3", "shade": [[0.4, 0.41]]}, {"k": "eq", "rows": ["0.4 < ? < 0.41"]}]]
    ]
-  }
+  },
+  "fill": ["0.405"]
  },
  "youdo-7": {
   "goal": "We decide: is Noor right that 0.8 is less than 0.75?",
@@ -504,6 +527,7 @@
     ["Shade 1 part. This is 1 fourth of 24.", {"k": "bar", "rows": [{"n": [4, 6, "", "o"], "shade": 1, "top": "24", "under": [[0, 0, "?"]]}]}],
     ["So share 24 into the 4 parts. Write how much is in 1 part.", [{"k": "bar", "rows": [{"n": [4, 6, "", "o"], "shade": 1, "top": "24", "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["24 ÷ 4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6", "6"]
  }
 }

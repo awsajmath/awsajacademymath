@@ -146,6 +146,13 @@
     ["Factors make equal rows with 9 counters, none left over. Look at the 2 ways.", [{"k": "own", "marks": [], "h": 120}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}]],
     ["Count in 9s. Look where 18, 27 and 36 are.", [{"k": "own", "marks": [["ring", 14, 44, 145, 34]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "jumps": [[0, 9, "+ 9"], [9, 18, "+ 9"], [18, 27, "+ 9"], [27, 36, "+ 9"]], "lab": [0, 9, 18, 27, 36], "ask": [], "ring": [18, 27, 36]}]],
     ["So decide: are Mo's numbers factors of 9? Circle Yes or No. Then write the factors.", [{"k": "own", "marks": [], "h": 120}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 120}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}],
+    [{"k": "own", "marks": [["ring", 14, 44, 145, 34]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "jumps": [[0, 9, "+ 9"], [9, 18, "+ 9"], [18, 27, "+ 9"], [27, 36, "+ 9"]], "lab": [0, 9, 18, 27, 36], "ask": [], "ring": [18, 27, 36]}],
+    [{"k": "own", "marks": [["ring", 14, 44, 145, 34]], "h": 120}, {"k": "line", "lo": 0, "hi": 36, "step": 1, "jumps": [[0, 9, "+ 9"], [9, 18, "+ 9"], [18, 27, "+ 9"], [27, 36, "+ 9"]], "lab": [0, 9, 18, 27, 36], "ask": [], "ring": [18, 27, 36]}],
+    [{"k": "own", "marks": [], "h": 120}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}],
+    [{"k": "own", "marks": [], "h": 110}, {"k": "gk", "p": [["row", ["arr", 1, 9], ["arr", 3, 3]]]}, {"k": "eq", "rows": ["Factors of 9: 1, 3, 9"], "size": 28}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -353,6 +360,13 @@
     ["Jump in 5s. Look at 32.", {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, null]], "pts": [[32, "32", "b"]]}],
     ["Jump in 8s. Look at 48.", {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"], [40, 48, "8"]], "pts": [[48, "48", "b"]]}],
     ["So check each sentence. Circle True if it is a factor. Circle False if it is not.", {"k": "cards", "items": ["3 is a factor of 27", "5 is a factor of 32", "8 is a factor of 48"], "w": 1}]
+   ],
+   "write": [
+    {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"]], "pts": [[27, "27", "b"]]},
+    {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"]], "pts": [[27, "27", "b"]]},
+    {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": 5, "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, null]], "pts": [[32, "32", "b"]]},
+    {"k": "line", "lo": 0, "hi": 56, "step": 2, "lab": 8, "jumps": [[0, 8, "8"], [8, 16, "8"], [16, 24, "8"], [24, 32, "8"], [32, 40, "8"], [40, 48, "8"]], "pts": [[48, "48", "b"]]},
+    {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["3 is a factor of 27", "True"], ["5 is a factor of 32", "False"], ["8 is a factor of 48", "True"]]}
    ]
   }
  },
@@ -384,6 +398,13 @@
     ["Draw 7 columns of 6 dots. The number in all has 2, 3 and 7 as factors.", {"k": "arr", "r": 6, "c": 7, "side": "2 × 3", "top": "7"}],
     ["Jump by this number again and again. The green part is the 2-digit numbers.", {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 10, "shade": [[10, 99, "g"]], "jumps": [[0, 42, null], [42, 84, null], [84, 126, null]], "pts": [[42, "?", "r"], [84, "?", "r"], [126, "126", "r"]]}],
     ["So write the numbers that land in the green.", "="]
+   ],
+   "write": [
+    {"k": "arr", "r": 6, "c": 7, "side": "2 × 3", "top": "7"},
+    {"k": "arr", "r": 6, "c": 7, "side": "2 × 3", "top": "7"},
+    {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 10, "shade": [[10, 99, "g"]], "jumps": [[0, 42, null], [42, 84, null], [84, 126, null]], "pts": [[42, "?", "r"], [84, "?", "r"], [126, "126", "r"]]},
+    {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 10, "shade": [[10, 99, "g"]], "jumps": [[0, 42, null], [42, 84, null], [84, 126, null]], "pts": [[42, "?", "r"], [84, "?", "r"], [126, "126", "r"]]},
+    {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 10, "shade": [[10, 99, "g"]], "jumps": [[0, 42, null], [42, 84, null], [84, 126, null]], "pts": [[42, "42", "b"], [84, "84", "b"], [126, "126", "r"]]}
    ]
   }
  },
@@ -500,6 +521,7 @@
     ["Start with the biggest coin, 0.50. Then add the 0.25 coin.", [{"k": "own", "marks": [["ring", 3, -1, 70, 72], ["ring", 81, 1, 66, 68]], "crop": [-6, -8, 304, 88], "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.5, 0.75], "jumps": [[0, 0.5, "0.50"], [0.5, 0.75, "0.25"]], "ask": []}]],
     ["So add the two 0.10 coins. Write the total.", [{"k": "own", "marks": [["ring", 154, 2, 133, 66]], "crop": [-6, -8, 304, 88], "h": 130}, {"k": "line", "lo": 0, "hi": 1, "step": 0.05, "fmt": "d2", "lab": [0, 0.5, 0.75], "jumps": [[0, 0.5, "0.50"], [0.5, 0.75, "0.25"], [0.75, 0.85, "0.10"], [0.85, 0.95, "0.10"]], "ask": [0.95]}]]
    ]
-  }
+  },
+  "fill": ["0.95"]
  }
 }

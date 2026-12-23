@@ -406,7 +406,8 @@
     ["10 − 3 = 7. Write 7 tens.", [{"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [1]}]],
     ["So subtract the hundreds. Write the answer. Is it 221? Circle Yes or No.", [{"k": "col", "op": "−", "rows": ["413", "234"], "heads": true, "ans": "?79", "ex": {"2": "3", "1": "10", "0": "13"}, "hi": [2]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["1"]
  },
  "wedo-3": {
   "goal": "We find: the missing digit in the hundreds.",
@@ -438,6 +439,12 @@
     ["12 − 7 = 5. This matches. Now 2 tens are left on top. 2 − 1 = ?", {"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
     ["2 − 1 = 1. This matches too. Now look only at the hundreds.", {"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]}],
     ["So put the 2 parts together: 4 hundreds and 4 hundreds. Write the missing digit.", [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "bar", "rows": [{"top": "? hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M150 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]},
+    {"k": "own", "marks": [["path", "M96 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26]]},
+    [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"]], "h": 170, "crop": [-2, -2, 228, 211]}, {"k": "bar", "rows": [{"top": "? hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}],
+    [{"k": "own", "marks": [["path", "M42 3 h54 v200 h-54 Z", "r"], ["line", 112, 86, 132, 60, "r"], ["t", 137, 47, "2", "r", 26], ["line", 166, 86, 188, 54, "r"], ["t", 192, 46, "12", "r", 26], ["t", 69, 63, "8", "b", 36]], "h": 230}, {"k": "bar", "rows": [{"top": "8 hundreds", "parts": [[4, "4", "b"], [4, "4", "o"]]}]}]
    ]
   }
  }

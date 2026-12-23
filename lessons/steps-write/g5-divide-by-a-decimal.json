@@ -369,7 +369,8 @@
     ["Cut every QR 1 the same way.", {"k": "bar", "rows": [{"top": "QR 3", "parts": [[0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"]], "under": [[0, 3, "4 coins"], [4, 7, "4 coins"], [8, 11, "4 coins"]]}]}],
     ["So count all the coins. Write the number in the boxes.", [{"k": "bar", "rows": [{"top": "QR 3", "parts": [[0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"], [0.25, "0.25", "o"]], "under": [[0, 11, "?"]]}]}, {"k": "eq", "rows": ["3.00 ÷ 0.25 = 300 ÷ 25 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["12", "12"]
  },
  "youdo-4": {
   "goal": "We decide: is each division true or false?",
@@ -432,7 +433,8 @@
     ["Check: make both numbers 10 times bigger. 6 is now 60, and 0.2 is now 2.", [{"k": "pv", "cols": "T O . t", "rows": [["6", "6"], ["× 10", "60"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["0.2", "0.2"], ["× 10", "2"]], "move": [0, 1]}]],
     ["So find 6 groups of 5, or 60 ÷ 2. Circle the letter.", [{"k": "eq", "rows": ["6 ÷ 0.2 = 60 ÷ 2 = ?"]}, {"k": "cards", "items": ["a) 3", "b) 30", "c) 0.3", "d) 12"]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "youdo-6": {
   "goal": "We decide: is 3 ÷ 0.5 = 1.5?",
@@ -462,7 +464,8 @@
     ["Look at Bilal's 1.5. It is half of 3. That is 3 ÷ 2, not 3 ÷ 0.5.", {"k": "bar", "rows": [{"top": "3", "n": [2, 1.5, "1.5", "g"]}]}],
     ["So count the jumps. Is it 1.5? Circle Yes or No.", [{"k": "line", "lo": 0, "hi": 3, "step": 0.5, "jumps": [[0.0, 0.5, "0.5"], [0.5, 1.0, "0.5"], [1.0, 1.5, "0.5"], [1.5, 2.0, "0.5"], [2.0, 2.5, "0.5"], [2.5, 3.0, "0.5"]]}, {"k": "eq", "rows": ["3 ÷ 0.5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-7": {
   "goal": "We find: the money left, then how many stickers Sara buys.",
@@ -495,6 +498,7 @@
     ["Count on in 35s, in dirhams. Stop at the money left.", {"k": "line", "lo": 0, "hi": 280, "step": 35, "ask": [280], "jumps": [[0, 35, "35"], [35, 70, "35"], [70, 105, "35"], [105, 140, "35"], [140, 175, "35"], [175, 210, "35"], [210, 245, "35"], [245, 280, "35"]]}],
     ["So write the money left. Then divide it by 0.35. Write how many stickers.", {"k": "eq", "rows": ["5.00 − 2.20 = ?", "? ÷ 0.35 = ?"]}]
    ]
-  }
+  },
+  "fill": ["2.80", "2.80", "8"]
  }
 }

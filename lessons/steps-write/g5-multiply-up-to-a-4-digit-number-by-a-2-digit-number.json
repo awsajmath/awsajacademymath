@@ -289,7 +289,8 @@
     ["60 is 10 times 6. The answer is 10 times 72.", {"k": "tab", "rows": [["12 × 6", "72"], ["12 × 60", "?"]], "side": [[0, 1, "× 10"]]}],
     ["So move the 7 and the 2 one column to the left. Write the new number.", {"k": "pv", "cols": "H T O", "rows": ["72", "???"], "move": [0, 1]}]
    ]
-  }
+  },
+  "fill": ["0", "2", "7"]
  },
  "youdo-3": {
   "goal": "We find: the best estimate for 2,031 × 29.",
@@ -379,7 +380,8 @@
     ["Draw one bar for all 3,910 spaces. Mark the 1,250 with a car.", {"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}],
     ["So take the cars away from all the spaces. Write how many are empty.", [{"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}, {"k": "eq", "rows": ["3,910 − 1,250 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2,660", "2,660"]
  },
  "youdo-6": {
   "goal": "We find: the cost of all the tiles.",
@@ -443,6 +445,12 @@
     1,
     2,
     3
+   ],
+   "write": [
+    {"k": "tab", "head": ["", "smallest", "largest"], "rows": [["4-digit", "1,000", "9,999"], ["2-digit", "10", "99"]], "first": true},
+    {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["989,901"]},
+    {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]},
+    [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000", "10,000"], "move": [0, 1]}, {"k": "eq", "rows": ["1,000 × 10 = 10,000"]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },

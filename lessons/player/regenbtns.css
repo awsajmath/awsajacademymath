@@ -43,6 +43,8 @@ body.inking #rgpop .rgp-ink{pointer-events:auto;cursor:crosshair;touch-action:no
 .rgw-cw{position:relative;flex:none;overflow:hidden}
 .rgw-cw>.rgw-v{position:absolute;left:0;top:0;width:560px;height:290px;border:0;border-radius:0;background:transparent;transform-origin:0 0}
 .acell .rgw-p{margin-top:0}
+.acell:has(.aval.stephide) .rgw-cw+.rgw-cw,.acell:not(:has(.aval.stephide)) .rgw-cw:has(+.rgw-cw){display:none}
+.acell .rgw-cw:has(+.rgw-cw){pointer-events:none}
 .rgw-p .rgw-lv{font:400 18px Lexend,Andika,sans-serif;color:#6a4a2a;background:#fff3e0;border-radius:8px;padding:2px 10px;margin:0 60px 6px 50px;text-align:center}
 .rgw-p .rgw-key{display:none;font:700 30px Andika,sans-serif;color:#c62828}
 section:has(.answer:not([hidden])) .rgw-p .rgw-key{display:block}

@@ -1437,7 +1437,10 @@
     const pop = $('ydpop');
     if (pop && !pop.hidden) { const r = pop.querySelector('.ypi') || pop; return { kind: 'pop', root: r, probs: [r] }; }
     const sec = slides[cur()]; if (!sec) return null;
-    if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer') };
+    if (/answers/i.test((sec.querySelector('.bar span') || {}).textContent || '')) {
+      const P = window.AwsajPlayer, st = P && P.answer && P.answer.steps ? P.answer.steps() : [];
+      return { kind: 'slide', root: sec, probs: [], line: sec.querySelector('.answer'), steps: st.length ? st : null };
+    }
     const cells = [...sec.querySelectorAll(PROB_SEL)];
     return { kind: 'slide', root: sec, probs: cells.length ? cells : [sec], line: sec.querySelector('.answer') };
   }
@@ -1450,11 +1453,12 @@
   function ansHas() {
     if (keyUrl()) return onQuestion();
     const S = ansScope(); if (!S) return false;
-    if (S.line && S.kind === 'slide') return true;
+    if (S.steps || (S.line && S.kind === 'slide')) return true;
     return S.probs.some(p => !!probAns(S, p));
   }
   function ansShown() {
     const S = ansScope(); if (!S) return false;
+    if (S.steps) return !S.steps.some(x => x.classList.contains('stephide'));
     if (S.line && S.kind === 'slide') return !S.line.hidden;
     return S.root.getAttribute('data-mg-rev') === '1';
   }
@@ -1490,6 +1494,8 @@
   function ansToggle() {
     if (keyUrl()) { if (onQuestion()) location.assign(keyUrl() + '&reveal=1#slide=' + (cur() + 1)); return false; }
     const S = ansScope(); if (!S) return false;
+    // an answers slide (Warm-up, Check, You Do answers): every answer at once, then all hidden again (Tim 23 Dec)
+    if (S.steps) { const on = S.steps.some(x => x.classList.contains('stephide')); S.steps.forEach(x => x.classList.toggle('stephide', !on)); return on; }
     if (S.line && S.kind === 'slide') { S.line.hidden = !S.line.hidden; return !S.line.hidden; }
     if (S.root.getAttribute('data-mg-rev') === '1') { hideIn(S.root); return false; }
     if (!revealIn(S)) { toast('No answer is stored for this problem.'); return false; }

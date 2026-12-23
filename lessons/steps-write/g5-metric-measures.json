@@ -88,7 +88,8 @@
     ["Fit fields into 1 km. It takes about 10 fields.", {"k": "line", "lo": 0, "hi": 1050, "step": 50, "lab": [0, 1000], "u": " m", "shade": [[0, 100, "g"]], "jumps": [[0, 100, "1"], [100, 200, "2"], [200, 300, "3"], [300, 400, "4"], [400, 500, "5"], [500, 600, "6"], [600, 700, "7"], [700, 800, "8"], [800, 900, "9"], [900, 1000, "10"]]}],
     ["So circle the unit that fits the field. Write why.", [{"k": "cards", "items": ["m", "km"]}, {"k": "eq", "rows": ["A soccer field is about 100 ?"]}]]
    ]
-  }
+  },
+  "fill": ["m"]
  },
  "pre-0": {
   "goal": "We decide: which unit is a unit of mass.",
@@ -199,7 +200,8 @@
     ["So circle Yes or No. Then write why and name a better unit.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["A better unit for a desk: ?"]}]]
    ]
   },
-  "note": "Any good reason is right. cm and m are both good units for a desk."
+  "note": "Any good reason is right. cm and m are both good units for a desk.",
+  "fill": ["cm"]
  },
  "youdo-0": {
   "goal": "We find: all the units of length.",
@@ -294,7 +296,8 @@
     ["Check the car. 1 t is 1,000 kg. An adult is about 70 kg. A small car is as heavy as 14 adults.", {"k": "line", "lo": 0, "hi": 1200, "step": 100, "lab": [0, 500, 1000], "u": " kg", "pts": [[70, "adult", "o"], [1000, "small car", "g"]]}],
     ["So check each statement. Circle True or False.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["A spoon holds about 5 mL.", "?"], ["A door is about 2 km tall.", "?"], ["A car has a mass of about 1 t.", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-5": {
   "goal": "We decide: the best unit for each one.",
@@ -327,7 +330,8 @@
     ["Classroom: we ask how long. It is about 9 big steps.", [{"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["length of a road", "how long?", "?"], ["mass of a child", "how heavy?", "?"], ["water in a bath", "how much liquid?", "?"], ["length of a classroom", "how long?", "?"]], "hr": [3]}, {"k": "cards", "items": ["m", "km", "kg", "L"]}]],
     ["So write the best unit on each line.", [{"k": "tab", "head": ["Thing", "We ask", "Unit"], "rows": [["length of a road", "how long?", "?"], ["mass of a child", "how heavy?", "?"], ["water in a bath", "how much liquid?", "?"], ["length of a classroom", "how long?", "?"]]}, {"k": "cards", "items": ["m", "km", "kg", "L"]}]]
    ]
-  }
+  },
+  "fill": [null, "km", null, "kg", null, "L", null, "m"]
  },
  "youdo-6": {
   "goal": "We decide: is a soccer field about 100 km long?",
@@ -357,7 +361,8 @@
     ["Eman's number can stay. Look at the unit: is the field 100 big steps or 100 long walks?", {"k": "cards", "items": [["100 m", "100 big steps"], ["100 km", "100 long walks"]]}],
     ["So circle Yes or No and write why. Then write a better unit.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["A field is about 100 ?"]}]]
    ]
-  }
+  },
+  "fill": ["m"]
  },
  "pre-2": {
   "goal": "We find: the length of the bar in cm.",
@@ -380,6 +385,11 @@
     ["Each space from one number to the next is 1 cm.", {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"], ["path", "M20,68 H58 V98 H20 Z", "y"]]}],
     ["Go to the end of the bar. Follow the line down to the ruler.", {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"], ["line", 286, 14, 286, 96, "r"], ["fill", 274, 100, 24, 26, "w"], ["t", 286, 113, "?", "r", 24]]}],
     ["So count the spaces from 0 to the red line. Write the number and cm.", {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"], ["line", 286, 14, 286, 96, "r"], ["fill", 274, 100, 24, 26, "w"], ["t", 286, 113, "?", "r", 24], ["line", 58, 16, 58, 60, "w"], ["line", 96, 16, 96, 60, "w"], ["t", 39, 38, "1", "n", 20], ["t", 77, 38, "2", "n", 20]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"]]},
+    {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"], ["path", "M20,68 H58 V98 H20 Z", "y"]]},
+    {"k": "own", "marks": [["line", 20, 14, 20, 96, "r"], ["line", 286, 14, 286, 96, "r"], ["fill", 274, 100, 24, 26, "w"], ["t", 286, 113, "7", "b", 28], ["line", 58, 16, 58, 60, "w"], ["line", 96, 16, 96, 60, "w"], ["line", 134, 16, 134, 60, "w"], ["line", 172, 16, 172, 60, "w"], ["line", 210, 16, 210, 60, "w"], ["line", 248, 16, 248, 60, "w"], ["t", 39, 38, "1", "k", 24], ["t", 77, 38, "2", "k", 24], ["t", 115, 38, "3", "k", 24], ["t", 153, 38, "4", "k", 24], ["t", 191, 38, "5", "k", 24], ["t", 229, 38, "6", "k", 24], ["t", 267, 38, "7", "k", 24]]}
    ]
   }
  },
@@ -411,6 +421,11 @@
     ["Mass is how heavy. Look for names with \"gram\" or \"ton\".", [{"k": "own", "marks": [["path", "M204,4 H396 V246 H204 Z", "y"]], "h": 130}, {"k": "cards", "items": [["mm", "millimeter"], ["g", "gram"], ["L", "liter"], ["km", "kilometer"], ["kg", "kilogram"], ["mL", "milliliter"], ["cm", "centimeter"], ["t", "metric ton"], ["m", "meter"]], "w": 5}]],
     ["Capacity is how much it holds. Look for names with \"liter\".", [{"k": "own", "marks": [["path", "M404,4 H596 V246 H404 Z", "y"]], "h": 130}, {"k": "cards", "items": [["mm", "millimeter"], ["g", "gram"], ["L", "liter"], ["km", "kilometer"], ["kg", "kilogram"], ["mL", "milliliter"], ["cm", "centimeter"], ["t", "metric ton"], ["m", "meter"]], "w": 5}]],
     ["So write each unit in its column. Go from small to big.", [{"k": "own", "marks": [["t", 100, 151, "?", "r", 40], ["t", 300, 151, "?", "r", 40], ["t", 500, 151, "?", "r", 40]], "h": 170}, {"k": "cards", "items": ["mm", "g", "L", "km", "kg", "mL", "cm", "t", "m"], "w": 9}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M4,4 H196 V246 H4 Z", "y"]], "h": 130}, {"k": "cards", "items": [["mm", "millimeter"], ["g", "gram"], ["L", "liter"], ["km", "kilometer"], ["kg", "kilogram"], ["mL", "milliliter"], ["cm", "centimeter"], ["t", "metric ton"], ["m", "meter"]], "w": 5}],
+    [{"k": "own", "marks": [["path", "M204,4 H396 V246 H204 Z", "y"]], "h": 130}, {"k": "cards", "items": [["mm", "millimeter"], ["g", "gram"], ["L", "liter"], ["km", "kilometer"], ["kg", "kilogram"], ["mL", "milliliter"], ["cm", "centimeter"], ["t", "metric ton"], ["m", "meter"]], "w": 5}],
+    {"k": "own", "marks": [["t", 100, 115, "mm, cm,", "b", 30], ["t", 100, 185, "m, km", "b", 30], ["t", 300, 115, "g, kg,", "b", 30], ["t", 300, 185, "t", "b", 30], ["t", 500, 150, "mL, L", "b", 30]], "h": 260}
    ]
   }
  },

@@ -14,7 +14,8 @@ const fix = (v, ...of) => +v.toFixed(Math.max(0, ...of.map(dp)));
 const N = v => { const [i, d] = String(v).split('.'); return i.replace(/\B(?=(\d{3})+$)/g, ',') + (d ? '.' + d : ''); };
 const isF = v => /\//.test(String(v)), isD = v => !Number.isInteger(+v);
 const nice = span => { for (const s of [.1, .2, .5, 1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000, 1e4, 2e4, 5e4, 1e5, 5e5, 1e6, 1e7]) if (span / s <= 12) return s; return span / 10; };
-const line = (lo, hi, o = {}) => { const st = o.step || nice(hi - lo), from = Math.floor(lo / st + 1e-9) * st, to = Math.ceil(hi / st - 1e-9) * st; return Object.assign({ k: 'numberline', from: +from.toFixed(3), to: +(to === from ? from + st : to).toFixed(3), step: st, labels: 'all' }, o); };
+// whole numbers only: no ticks between them
+const line = (lo, hi, o = {}) => { const whole = [lo, hi, ...(o.marks || [])].every(v => Number.isInteger(+v)), st = o.step || Math.max(whole ? 1 : 0, nice(hi - lo)), from = Math.floor(lo / st + 1e-9) * st, to = Math.ceil(hi / st - 1e-9) * st; return Object.assign({ k: 'numberline', from: +from.toFixed(3), to: +(to === from ? from + st : to).toFixed(3), step: st, labels: 'all' }, o); };
 const pick = (...t) => t.filter(Boolean).slice(0, 3);
 const PV = ['O', 'T', 'H', 'Th', 'TTh', 'HTh', 'M'];
 const chart = n => ({ k: 'pvchart', digits: N(n) });
@@ -176,11 +177,42 @@ const T = {
 // tools that have no Show me for a kind of problem go after the ones that do (checked in a browser, 23 Dec)
 const LAST = { seq: ['numbertrack', 'hundred', 'fractionlines', 'fractionbar'], count: ['numbertrack'], num: ['numbertrack'], percent: ['doublenumberline'], stats: ['lineplot', 'cube'], simplify: ['fractionbar', 'factorpairs'], fdec: ['numberline'], pctof: ['decimalgrid'], lcm: ['multchart'], joined: ['areatiles', 'areamodel'], improper: ['numberline'], volume: ['column'], mul: ['fractionstrips', 'pvchart'], div: ['pvchart'], usd: ['pvchart', 'tenframe', 'cube'], change: ['tenframe'] };
 for (const t in LAST) { const f = T[t], late = x => LAST[t].includes(x.k) ? 1 : 0; T[t] = (...v) => { const m = f(...v); m.tools = [...m.tools].sort((a, b) => late(a) - late(b)); return m; }; }
+const ownS = () => typeof require === 'function' && typeof module !== 'undefined' ? require('./ownsteps.js').own : root.AwsajSheetOwn;
+const MWD = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const mdays = (m, y) => new Date(y || 2023, MWD.indexOf(m) + 1, 0).getDate(), weekday = (st, d) => DAY[(DAY.findIndex(x => x.slice(0, 3) === String(st || 'Sun').slice(0, 3)) + d - 1) % 7];
+const FLAT = { cube: 6, cuboid: 6, 'square pyramid': 5, 'triangular pyramid': 4, 'triangular prism': 5, cylinder: 2, cone: 1 };
+const ruleOut = (r, x) => { let v = +x; for (const [, o, n] of String(r).matchAll(/([+−\-×÷])\s*(\d+(?:\.\d+)?)/g)) v = o === '+' ? v + +n : o === '×' ? v * n : o === '÷' ? v / n : v - n; return +v.toFixed(4); };
+const ORDN = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
+const turnTo = (size, dir) => ['up', 'right', 'down', 'left'][((dir === 'clockwise' ? 1 : -1) * ({ quarter: 1, half: 2, 'three-quarter': 3, full: 4 }[size] || 1) + 4) % 4];
 /* The problem in words for the tools (never shown): many tools plan their Show me from the problem's words and its answer.
    A few kinds have no line on the screen, because the numbers are the answer. */
 const WORDS = { num: v => [`What number is it?`, N(String(v).replace(/,/g, ''))], clock: t => ['What time does the clock show?', t], count: n => ['How many are there?', n], frac: f => ['What fraction is shaded?', f],
-  points: (...p) => ['Plot the points ' + p.map(([x, y]) => `(${x}, ${y})`).join(' '), ''], groups: (a, b) => [`Compare ${a} and ${b}. Which has more?`, Math.max(a, b)], temp: (v, u) => ['Read the thermometer.', `${v} ${u || '°C'}`], angle: d => ['Measure the angle.', d + '°'], net: x => [`Which solid does the net make?`, x],
-  shapes: (...x) => ['Name the shape. How many sides and corners does it have?', x.join(', ')], solids: (...x) => ['Name the solid. How many faces, edges and vertices does it have?', x.join(', ')] };
+  points: (...p) => ['Plot the points ' + p.map(([x, y]) => `(${x}, ${y})`).join(' '), ''], groups: (a, b) => [`Compare ${a} and ${b}. Which has more?`, Math.max(a, b)], temp: (v, u) => ['Read the thermometer.', `${v} ${u || '°C'}`], angle: d => ['Measure the angle.', d + '°'], net: x => FLAT[x] ? [`The net makes a ${x}. How many ${FLAT[x] < 4 ? 'flat ' : ''}faces does it have?`, FLAT[x]] : ['Which solid does the net make?', x],
+  order: (...v) => ['Order the numbers from smallest to greatest: ' + v.map(x => isF(x) ? x : N(x)).join(', ') + '.', T.order(...v).ans],
+  month: (m, y) => [`How many days are in ${m}?`, mdays(m, y)],
+  months: m => m ? [`Which month comes after ${m}?`, MWD[(MWD.indexOf(m) + 1) % 12]] : ['How many months are in 1 year? Count the months.', '12'],
+  days: d => d ? [`Which day comes after ${d}?`, DAY[(DAY.indexOf(d) + 1) % 7]] : ['How many days are in 1 week? Count the days.', '7'],
+  tally: (cats, vals) => cats.length > 1 ? ['Complete the tally chart. Find the totals. ' + cats.map((c, i) => `${c} ${vals[i]}`).join(', '), vals.join(', ')] : ['How many tally marks are there?', vals[0]],
+  bars: (cats, vals) => ['Which has the most?', cats[vals.indexOf(Math.max(...vals))]],
+  lines: (xs, ys) => [`What is the value for ${xs[ys.indexOf(Math.max(...ys))]}? Which is the greatest?`, Math.max(...ys)],
+  units: (n, u = 'cubes') => u === 'clips' ? ['How many paper clips long is the object?', `${n} paper clips`] : ['How long is the object? Count the cubes.', `${n} cubes`],
+  longer: (a, b) => ['Which is longer, the first or the second?', a > b ? 'the first' : a < b ? 'the second' : 'the same'],
+  weigh: (l, r) => { const O = ownS(), h = O && O.heavier ? O.heavier(l[0], r[0]) : ''; return [`Which is heavier, the ${l[0]} or the ${r[0]}?`, h]; },
+  sym: (...s) => [['vertical', 'horizontal', 'diagonal'].includes(s[s.length - 1]) ? 'Is the dashed line a line of symmetry?' : 'How many lines of symmetry does the shape have?', ''],
+  half: () => ['Complete the symmetric figure. Reflect the shape in the mirror line.', ''],
+  rule: (r, ins, hide) => { const out = ins.map(x => ruleOut(r, x)); return hide ? ['Find the rule. ' + ins.map((x, i) => `Input ${x}, output ${out[i]}.`).join(' '), r] : [`The rule is ${r}. Input ${ins.join(' ')} Output ${ins.map(() => '?').join(' ')}`, out.join(', ')]; },
+  equiv: (a, b) => { const m = T.equiv(a, b); return [m.q, m.ans === '' ? b : b.replace('?', m.ans)]; },
+  rate: (a, b, c) => [`The ratio is ${a} : ${b}. Find an equal ratio. ${c} : ?`, +(b / a * c).toFixed(4)],
+  simplify: a => [`Write ${a} in simplest form.`, T.simplify(a).ans],
+  pattern: (p, items) => ['Look at the pattern. What comes next?', ''],
+  ordinal: (n, i) => [`Which one is the ${ORDN(i)}? Count from the start.`, i],
+  turn: (size, dir = 'clockwise') => [`The arrow points up. It turns a ${size} turn ${dir}. Which way does it point now?`, turnTo(size, dir)],
+  tri: (b, h) => [`Find the area of the triangle. The base is ${b}. The height is ${h}.`, +(b * h / 2).toFixed(4)],
+  para: (b, h) => [`Find the area of the rectangle. ${b} × ${h} = ?`, +(b * h).toFixed(4)],
+  cells: (n, w, h) => n === w * h ? ['Count the squares. What is the area?', n] : ['Count the squares.', n],
+  ratio: (a, b, k) => k ? [`${a} : ${b} = ${a * k} : ?`, b * k] : [`The ratio is ${a} : ${b}. Find an equal ratio. ${a * 2} : ?`, b * 2],
+  evenodd: (...n) => [`Is ${n[0]} odd or even?`, n[0] % 2 ? 'odd' : 'even'],
+  shapes: (...x) => ['Name the shape. How many sides and corners does it have?', x.join(', ')], solids: (...x) => x.length === 1 && FLAT[x[0]] ? [`How many ${FLAT[x[0]] < 4 ? 'flat ' : ''}faces does the ${x[0]} have?`, FLAT[x[0]]] : ['Name the solid. How many faces, edges and vertices does it have?', x.join(', ')] };
 const words = (t, v, m) => { const w = WORDS[t] ? WORDS[t](...v) : [m.w || m.q, m.ans]; return { text: String(w[0]), ans: String(w[1]) }; };
 // which of the 32 files a sheet's numbers are in
 const shard = id => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % 32;

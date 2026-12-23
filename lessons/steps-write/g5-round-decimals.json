@@ -455,7 +455,8 @@
     ["3 fourths is 3 parts. Shade 3 parts.", {"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "shade": 3, "top": "24", "under": [[0, 2, "?"]]}]}],
     ["So multiply 1 part by 3. Write how much is shaded.", [{"k": "bar", "rows": [{"n": [4, 6, "6", "o"], "shade": 3, "top": "24", "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["18", "18"]
  },
  "pre-1": {
   "goal": "We find: the number at the arrow.",
@@ -481,6 +482,7 @@
     ["Start at 2. Count on in tenths: 2.1, 2.2. Keep going to the arrow.", {"k": "own", "marks": [["path", "M34.0,52 Q50.6,22 67.2,52", "p"], ["path", "M67.2,52 Q83.80000000000001,22 100.4,52", "p"], ["t", 67, 94, "2.1", "p", 17], ["t", 102, 94, "2.2", "p", 17]], "crop": [0, -10, 400, 150]}],
     ["So write the number at the arrow.", {"k": "own", "marks": [["t", 300, 26, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["2.7"]
  }
 }

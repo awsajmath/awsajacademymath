@@ -284,7 +284,8 @@
     ["10 + 10 = 20. There are 20 eggs in 2 boxes.", {"k": "own", "marks": [["t", 69.5, 88, "1 box: 10", "b", 28], ["t", 214.5, 88, "2 boxes: 20", "b", 28], ["ring", 0, 0, 284, 70]], "crop": [-4, -4, 437, 112]}],
     ["So add 1 more ten for 3 boxes. Write the 3 numbers.", {"k": "own", "marks": [["t", 69.5, 88, "1 box: 10", "b", 28], ["t", 214.5, 88, "2 boxes: 20", "b", 28], ["t", 359.5, 88, "3 boxes: ?", "b", 28], ["ring", 0, 0, 429, 70]], "crop": [-4, -4, 437, 112]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "ido-1": {
   "goal": "We find: 16 × 10.",
@@ -416,6 +417,12 @@
     ["Look at 200, 89 and 90. Point to each ones digit.", {"k": "own", "marks": [["line", 296.9, 45.6, 308.6, 45.6, "r"], ["line", 375.0, 45.6, 386.7, 45.6, "r"], ["line", 459.0, 45.6, 470.7, 45.6, "r"]]}],
     ["Put the numbers in a chart. Look down the ones column. Where do you see 0 ones?", {"k": "pv", "cols": "H T O", "rows": ["1", "30", "501", "200", "89", "90"], "hl": ["O"]}],
     ["So sort the numbers. 0 ones: multiple of 10. Other ones digit: not a multiple of 10.", [{"k": "own", "h": 80}, {"k": "tab", "head": ["Multiples of 10", "Not multiples of 10"], "rows": [["?", "?"]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 123, 42.6, 134.7, 42.6, "r"], ["line", 296.9, 42.6, 308.59999999999997, 42.6, "r"], ["line", 459, 42.6, 470.7, 42.6, "r"]]},
+    {"k": "pv", "cols": "H T O", "rows": ["1", "30", "501", "200", "89", "90"], "hl": ["O"]},
+    [{"k": "own", "marks": [], "h": 80}, {"k": "tab", "head": ["Multiples of 10", "Not multiples of 10"], "rows": [["30", "1"], ["200", "501"], ["90", "89"]]}]
    ]
   }
  },
@@ -447,6 +454,12 @@
     ["Start at 0. 1 pack is a jump of 10. 2 packs: 10 + 10 = ?", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ask": [20]}]],
     ["10 + 10 = 20. 2 packs have 20 pencils.", [{"k": "own", "marks": [["ring", 1, 1, 114, 59], ["ring", 123, 1, 114, 59]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [20]}]],
     ["So keep jumping in tens. Stop at 40. Write how many packs.", [{"k": "own", "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"]], "ring": [40]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20]], "crop": [-3, -4, 488, 96]},
+    [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]], "ring": [40]}],
+    [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]], "ring": [40]}, {"k": "gk", "p": [["eq", "10 × [?] = 40", 30]]}],
+    [{"k": "own", "marks": [["t", 58, 76, "10", "b", 20], ["t", 180, 76, "10", "b", 20], ["t", 302, 76, "10", "b", 20], ["t", 424, 76, "10", "b", 20]], "crop": [-3, -4, 488, 96], "h": 110}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1 pack"], [10, 20, "2 packs"], [20, 30, "3 packs"], [30, 40, "4 packs"]], "ring": [40]}, {"k": "gk", "p": [["eq", "10 × {b:4} = 40", 30]]}]
    ]
   }
  },
@@ -480,6 +493,12 @@
     ["Look at 302. It has a 0 in it. Is the 0 in the ones place?", [{"k": "own", "marks": [["ring", 249, 60, 70, 54]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["302"], "hl": ["O"]}]],
     ["No. The 0 is in the tens place. 302 has 2 ones.", [{"k": "own", "marks": [["ring", 249, 60, 70, 54]], "h": 150}, {"k": "pv", "cols": "H T O", "rows": ["302"], "hl": ["O"], "ring": [[0, "O"]]}]],
     ["So circle the numbers with 0 ones. Then write your sentence.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["t", "I know ___ is a multiple of 10", "n", 26], ["t", "because ___.", "n", 26]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 38, 42.6, 49.7, 42.6, "r"], ["line", 207.9, 42.6, 219.6, 42.6, "r"], ["line", 289.9, 42.6, 301.59999999999997, 42.6, "r"], ["line", 125.9, 102.6, 137.6, 102.6, "r"]]},
+    {"k": "own", "marks": [["line", 120, 42.6, 131.7, 42.6, "r"], ["line", 43.9, 102.6, 55.599999999999994, 102.6, "r"], ["line", 202, 102.6, 213.7, 102.6, "r"], ["line", 289.9, 102.6, 301.59999999999997, 102.6, "r"]]},
+    [{"k": "own", "marks": [["path", "M175,2 H229 Q238,2 238,11 V43 Q238,52 229,52 H175 Q166,52 166,43 V11 Q166,2 175,2 Z", "b"], ["path", "M257,2 H311 Q320,2 320,11 V43 Q320,52 311,52 H257 Q248,52 248,43 V11 Q248,2 257,2 Z", "b"], ["path", "M93,62 H147 Q156,62 156,71 V103 Q156,112 147,112 H93 Q84,112 84,103 V71 Q84,62 93,62 Z", "b"]], "crop": [-4, -4, 330, 122], "h": 190}, {"k": "gk", "p": [["t", "I know 50 is a multiple of 10", "b", 26], ["t", "because it ends in 0.", "b", 26]]}]
    ]
   },
   "note": "The sentence can use any one of the 4 circled numbers."
@@ -513,6 +532,12 @@
     ["Look at 806. It has a 0 in it. Is the 0 in the ones place?", [{"k": "own", "marks": [["ring", 276, 0, 86, 54]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["806"], "hl": ["O"]}]],
     ["No. The 0 is in the tens place. 806 has 6 ones.", [{"k": "own", "marks": [["ring", 276, 0, 86, 54]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["806"], "hl": ["O"], "ring": [[0, "O"]]}]],
     ["So circle the numbers with 0 ones. Then write how you know.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["t", "I know ___ is a multiple of 10", "n", 26], ["t", "because ___.", "n", 26]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["line", 43, 42.6, 54.7, 42.6, "r"], ["line", 135, 42.6, 146.7, 42.6, "r"], ["line", 232.9, 42.6, 244.6, 42.6, "r"], ["line", 324.9, 42.6, 336.59999999999997, 42.6, "r"]]},
+    {"k": "own", "marks": [["line", 43, 42.6, 54.7, 42.6, "r"], ["line", 232.9, 42.6, 244.6, 42.6, "r"]]},
+    [{"k": "own", "marks": [["ring", 276, 0, 86, 54]], "h": 110}, {"k": "pv", "cols": "H T O", "rows": ["806"], "hl": ["O"], "ring": [[0, "O"]]}],
+    [{"k": "own", "marks": [], "crop": [-4, -4, 370, 62], "h": 130}, {"k": "gk", "p": [["t", "I know 70 is a multiple of 10", "b", 26], ["t", "because it ends in 0.", "b", 26]]}]
    ]
   }
  }

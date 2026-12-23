@@ -29,7 +29,8 @@
     ["Count on the loose straws from 30.", {"k": "own", "marks": [["t", 69, 178, "10", "r", 26], ["t", 229, 178, "20", "r", 26], ["t", 389, 178, "30", "r", 26], ["t", 490.5, 178, "31", "b", 24], ["t", 605.5, 186, "?", "o", 22], ["arrow", 512.5, 178, 581.5, 178, "b"]], "crop": [0, 0, 644, 210]}],
     ["So write the groups of 10, how many more, and the number.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["? groups of 10 and ? more", "The number is ?"]}]]
    ]
-  }
+  },
+  "fill": ["3", "6", "36"]
  },
  "ido-1": {
   "goal": "We find: how many apples. Circle groups of 10.",
@@ -62,7 +63,8 @@
     ["Count the groups: 10, 20. Then count on.", {"k": "own", "marks": [["path", "M3 3H385V52H98V99H3Z", "b"], ["path", "M102 55H385V100H194V146H3V103H102Z", "g"], ["t", 218, 151, "21", "b", 17], ["t", 266, 151, "22", "b", 17], ["t", 314, 156, "?", "o", 17]], "crop": [0, 0, 388, 176]}],
     ["So write the groups of 10, how many more, and the number.", [{"k": "own", "marks": [["path", "M3 3H385V52H98V99H3Z", "b"], ["path", "M102 55H385V100H194V146H3V103H102Z", "g"]], "h": 150}, {"k": "eq", "rows": ["? groups of 10 and ? more", "The number is ?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "3", "23"]
  },
  "wedo-0": {
   "goal": "We find: the number. 4 groups of 10 and 7 more.",
@@ -92,7 +94,8 @@
     ["Count on the loose straws from 40.", {"k": "own", "marks": [["t", 69, 178, "10", "r", 26], ["t", 229, 178, "20", "r", 26], ["t", 389, 178, "30", "r", 26], ["t", 549, 178, "40", "r", 26], ["t", 650.5, 178, "41", "b", 24], ["t", 788.5, 186, "?", "o", 22], ["arrow", 672.5, 178, 764.5, 178, "b"]], "crop": [0, 0, 834, 210]}],
     ["So write the number for 4 groups of 10 and 7 more.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["The number is ?"]}]]
    ]
-  }
+  },
+  "fill": ["47"]
  },
  "wedo-1": {
   "goal": "We find: how many stars. ? groups of 10, ? in all.",
@@ -123,7 +126,8 @@
     ["Point to the stars with no loop. Count on from 40.", [{"k": "own", "h": 170, "marks": [["t", -52, 51, "10", "r", 34], ["t", 546, 51, "20", "r", 34], ["t", -52, 167, "30", "r", 34], ["t", 546, 167, "40", "r", 34], ["path", "M2 236H148V336H2Z", "b"]], "crop": [-110, 0, 716, 342]}, {"k": "own", "h": 190, "crop": [-20, 236, 200, 100], "marks": [["t", 28, 265, "41", "b", 15], ["t", 74, 265, "42", "b", 15], ["t", 120, 265, "43", "b", 15], ["t", 28, 311, "44", "b", 15], ["t", 116, 311, "?", "o", 13]]}]],
     ["So write the groups of 10 and how many in all.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? groups of 10", "? in all"]}]]
    ]
-  }
+  },
+  "fill": ["4", "45"]
  },
  "wedo-2": {
   "goal": "We find: how many cubes.",
@@ -154,7 +158,8 @@
     ["The last row is not full. Count on from 40.", {"k": "own", "marks": [["t", 420, 21.0, "10", "r", 22], ["t", 420, 65.0, "20", "r", 22], ["t", 420, 109.0, "30", "r", 22], ["t", 420, 153.0, "40", "r", 22], ["t", 21.0, 197.0, "41", "w", 18], ["t", 59.0, 197.0, "42", "w", 18], ["t", 97.0, 197.0, "43", "w", 18], ["t", 135.0, 197.0, "44", "w", 18], ["t", 173.0, 197.0, "45", "w", 18], ["t", 221.0, 197.0, "46", "w", 18], ["t", 259.0, 197.0, "47", "w", 18], ["fill", 283, 183.0, 28, 28, "w"], ["t", 297.0, 197.0, "?", "o", 18]], "crop": [0, -2, 446, 220]}],
     ["So write how many cubes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["There are ? cubes"]}]]
    ]
-  }
+  },
+  "fill": ["48"]
  },
  "wedo-3": {
   "goal": "We decide: Luay says there are 24 straws. Is Luay right?",
@@ -187,7 +192,8 @@
     ["Luay's 24 has 2 tens and 4 ones. Look at the straws. Same?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 0, 2, 4, {"lab": "24"}]]}]],
     ["So is 24 right? Circle Yes or No. Write the number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}], ["eq", "The number is [?]"]]}]]
    ]
-  }
+  },
+  "fill": ["42"]
  },
  "youdo-0": {
   "goal": "We find: how many straws.",
@@ -282,7 +288,8 @@
     ["The last row is not full. Count on from 30.", {"k": "own", "marks": [["t", 420, 21.0, "10", "r", 22], ["t", 420, 65.0, "20", "r", 22], ["t", 420, 109.0, "30", "r", 22], ["t", 21.0, 153.0, "31", "w", 18], ["t", 59.0, 153.0, "32", "w", 18], ["t", 97.0, 153.0, "33", "w", 18], ["t", 135.0, 153.0, "34", "w", 18], ["fill", 159, 139.0, 28, 28, "w"], ["t", 173.0, 153.0, "?", "o", 18]], "crop": [0, -2, 446, 176]}],
     ["So write how many cubes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["There are ? cubes"]}]]
    ]
-  }
+  },
+  "fill": ["35"]
  },
  "youdo-4": {
   "goal": "We find: how many balls. Circle groups of 10.",
@@ -315,7 +322,8 @@
     ["Count the groups: 10, 20, 30. Then count on.", {"k": "own", "marks": [["path", "M3 3H369V46H93V92H3Z", "b"], ["path", "M96 49H369V92H185V138H3V96H96Z", "g"], ["path", "M188 96H369V142H277V185H3V142H188Z", "r"], ["t", 301, 197, "31", "b", 18], ["t", 347, 197, "?", "o", 18]], "crop": [0, 0, 372, 212]}],
     ["So write the groups of 10 and how many in all.", [{"k": "own", "marks": [["path", "M3 3H369V46H93V92H3Z", "b"], ["path", "M96 49H369V92H185V138H3V96H96Z", "g"], ["path", "M188 96H369V142H277V185H3V142H188Z", "r"]], "h": 150}, {"k": "eq", "rows": ["? groups of 10", "? in all"]}]]
    ]
-  }
+  },
+  "fill": ["3", "32"]
  },
  "youdo-5": {
   "goal": "We find: how many cubes. Circle the answer.",
@@ -429,7 +437,8 @@
     ["The last row is not full. Count on from 40.", {"k": "own", "marks": [["t", 380, 19.0, "10", "r", 22], ["t", 380, 59.0, "20", "r", 22], ["t", 380, 99.0, "30", "r", 22], ["t", 380, 139.0, "40", "r", 22], ["t", 19.0, 179.0, "41", "w", 16], ["t", 53.0, 179.0, "42", "w", 16], ["t", 87.0, 179.0, "43", "w", 16], ["t", 121.0, 179.0, "44", "w", 16], ["t", 155.0, 179.0, "45", "w", 16], ["fill", 187, 167.0, 24, 24, "w"], ["t", 199.0, 179.0, "?", "o", 16]], "crop": [0, -2, 406, 200]}],
     ["So write how many cubes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["There are ? cubes"]}]]
    ]
-  }
+  },
+  "fill": ["46"]
  },
  "warm-0": {
   "goal": "We find: 10 + 4 = ?",

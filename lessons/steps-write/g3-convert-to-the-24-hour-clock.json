@@ -223,7 +223,8 @@
     ["Find 6 p.m. on the day line. Start at 12:00. Count on 6 hours.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[720, 1080, "+ 6 hours"]], "ask": [1080]}]],
     ["So write the new hour first. The minutes stay the same.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["6:20 p.m. = [?] : 20"]}]]
    ]
-  }
+  },
+  "fill": ["18"]
  },
  "youdo-3": {
   "goal": "We decide: which time is 2:35 p.m.",
@@ -389,7 +390,8 @@
     ["Find 10 a.m. on the day line. Count 10 hours from 0:00. It is before 12:00.", [{"k": "own", "marks": [["ring", 257, 48, 132, 136]], "crop": [-4, -4, 400, 212], "h": 150}, {"k": "line", "lo": 0, "hi": 1440, "step": 60, "fmt": "t", "lab": [0, 360, 720, 1080, 1440], "jumps": [[0, 600, "10 hours"]]}]],
     ["So does the hour stay the same in the morning? Write the hour, then the minutes.", [{"k": "own", "crop": [-4, -4, 400, 212], "h": 170}, {"k": "eq", "rows": ["[?] : [?]"]}]]
    ]
-  }
+  },
+  "fill": ["10", "25"]
  },
  "youdo-10": {
   "goal": "We decide: which time is 9:10 p.m.",

@@ -419,7 +419,8 @@
     ["Line 3: 3 quarter turns. Make 3 jumps of 90. Is the end 270?", {"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 90, "u": "°", "jumps": [[0, 90, "90"], [90, 180, "90"], [180, 270, "90"]]}],
     ["So decide for each line. Circle True or False.", {"k": "tab", "head": ["Statement", "True or False"], "rows": [["2 right angles = 180°", "?"], ["A full turn = 300°", "?"], ["3 quarter turns = 270°", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✓", "✗", "✓"]
  },
  "youdo-7": {
   "goal": "We decide: is a 360° turn the same as a 300° turn?",
@@ -447,7 +448,8 @@
     ["Find the gap on a line. From 300 to 360 is 60 more degrees.", {"k": "line", "lo": 0, "hi": 360, "step": 10, "lab": 60, "u": "°", "shade": [[300, 360]], "pts": [[300, "300°"], [360, "360°", "g"]], "jumps": [[300, 360, "60", "b"]]}],
     ["So decide: are the 2 turns the same? Circle True or False. Then name the 360° turn.", {"k": "angle", "angles": [{"parts": [[360, ""]], "t": "?"}, {"parts": [[300, ""], [60, "60°", "w"]], "t": "300°"}]}]
    ]
-  }
+  },
+  "fill": ["360°"]
  },
  "pre-2": {
   "goal": "We find: the angle that is greater than a right angle.",

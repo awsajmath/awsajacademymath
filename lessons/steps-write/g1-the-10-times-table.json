@@ -329,7 +329,8 @@
     ["There are 3 rods. That is 3 tens.", {"k": "own", "marks": [["t", 14, 190, "1", "b", 28], ["t", 44, 190, "2", "b", 28], ["t", 74, 190, "3", "b", 28]], "crop": [-80, -4, 248, 214]}],
     ["So count in 10s. Write how many cubes.", {"k": "own", "marks": [["t", 14, 190, "10", "b", 28], ["t", 44, 190, "20", "b", 28], ["t", 74, 190, "?", "b", 28]], "crop": [-80, -4, 248, 214]}]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "ido-0": {
   "goal": "We find: how many cookies are in 6 jars of 10.",
@@ -362,7 +363,8 @@
     ["We are at 20. Jump 10 for each jar.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"]], "hide": [60]}]],
     ["So make the last jump. Write the fact.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"]], "ask": [60]}]]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "ido-1": {
   "goal": "We find: the fact for the bar.",

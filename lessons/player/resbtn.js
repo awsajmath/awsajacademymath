@@ -57,12 +57,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apRes .bl{display:none}html.a
       h += `<div class="rg"><div class="rt" style="color:${c}">${t}</div><div class="rs">${xs.map(f => a(f.u, esc(nice(f.l)), f.n, f.s ? 'star' : '')).join('')}</div></div>`; });
     if ((e.own || []).length) h += `<div class="rg"><div class="rt" style="color:#1565C0">This lesson's own files</div><div class="rs">${e.own.map(f => a(f.u, esc(f.l), f.n, f.s ? 'star' : '')).join('')}</div></div>`;
     if (!(e.wr || []).length && !(e.own || []).length) h += `<div class="rnote">White Rose has no file for this lesson (it is a CCSS lesson made for this site). Use the practice links below.</div>`;
-    const ws = e.ws || {}, nws = (ws.c || []).length + (ws.p || []).length;
+    const ws = e.ws || {}, nws = ['c', 'p', 'r'].reduce((n, k) => n + (ws[k] || []).length, 0);
     h += `<div class="rg"><div class="rt" style="color:#2E7D32">More practice</div><div class="rs">` +
       a(e.tw, 'Twinkl', 'Search Twinkl for this lesson topic (school sign-in)') +
       (nws ? `<button type="button" class="ra" data-ws>MW4K sheets <small>(${nws})</small></button>` : '') +
       (e.ixl || []).slice(0, 3).map(x => a(x.u, 'IXL <small>' + esc(x.n.replace(/^Search IXL: /, 'search')) + '</small>', x.n)).join('') + `</div>` +
-      (nws ? `<div class="rws">${[['c', 'This skill'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(sheetUrl(s))}">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
+      (nws ? `<div class="rws">${[['c', 'This skill'], ['r', 'Related skills'], ['p', 'Skills before this one']].map(([k, t]) => (ws[k] || []).length ? `<div class="wl">${t.toUpperCase()}</div>` + ws[k].map(s => `<a href="${esc(sheetUrl(s))}">${esc(s.n)}</a>`).join('') : '').join('')}</div>` : '') + `</div>`;
     const pd = e.pd || [], std = e.std || [];
     if (pd.length || std.length) h += `<div class="rg"><div class="rt" style="color:#8A7F6D">For me</div><div class="rs">` +
       pd.map(p => a(p.u, '▶ ' + esc(p.l.charAt(0) + p.l.slice(1).toLowerCase()), p.n)).join('') +

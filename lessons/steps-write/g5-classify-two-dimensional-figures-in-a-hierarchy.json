@@ -1,5 +1,42 @@
 {
- "exit-0": {"goal": "We decide: are all rhombuses squares? True or False.", "steps": ["What makes a rhombus? 4 equal sides.", "What makes a square? 4 equal sides and 4 right angles.", "Look at the corners of the rhombus. They are not right angles.", "So a rhombus is not always a square. Circle False.", "So write the missing word: a square must have 4 right angles."], "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.", "say": ["Both have 4 equal sides.", "A square must have 4 right angles.", "All rhombuses are squares: false."], "answer": "False. A square must have 4 right angles.", "pic": {"fp": "483ui2", "first": true, "make": [["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}], ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]], "see": [["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}], ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}], ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}], ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]], "w": [0, 1, 2, 3, 1]}},
+ "exit-0": {
+  "goal": "We decide: are all rhombuses squares? True or False.",
+  "steps": [
+   "What makes a rhombus? 4 equal sides.",
+   "What makes a square? 4 equal sides and 4 right angles.",
+   "Look at the corners of the rhombus. They are not right angles.",
+   "So a rhombus is not always a square. Circle False.",
+   "So write the missing word: a square must have 4 right angles."
+  ],
+  "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.",
+  "say": [
+   "Both have 4 equal sides.",
+   "A square must have 4 right angles.",
+   "All rhombuses are squares: false."
+  ],
+  "answer": "False. A square must have 4 right angles.",
+  "pic": {
+   "fp": "483ui2",
+   "first": true,
+   "make": [
+    ["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "see": [
+    ["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}],
+    ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}],
+    ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}],
+    ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    1
+   ]
+  }
+ },
  "exit-1": {
   "goal": "We decide: are all squares rhombuses? True or False.",
   "steps": [
@@ -368,7 +405,8 @@
     ["Look at the yellow part. 1 layer has 4 cubes. There is only 1 layer.", {"k": "own", "marks": [["path", "M104,44 L164,44 L134,69.2 L74,69.2 Z", "r"]]}],
     ["So add the blue cubes and the yellow cubes. Write how many cubes.", [{"k": "own", "marks": [], "h": 170}, {"k": "eq", "rows": ["8 + 4 = ? cubes"]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "warm-2": {
   "goal": "We find: the missing angle in the triangle.",
@@ -391,6 +429,7 @@
     ["The 3 angles of a triangle add to 180°. Draw a bar for 180°. Mark 60° and 70°.", [{"k": "own", "marks": [], "h": 165}, {"k": "bar", "rows": [{"top": "180°", "parts": [[60, "60°", "o"], [70, "70°", "g"], [50, "?", "y"]]}]}]],
     ["So take 60° and 70° away from 180°. Write the missing angle.", [{"k": "own", "marks": [], "h": 165}, {"k": "eq", "rows": ["180 − 60 − 70 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["50°", "50"]
  }
 }

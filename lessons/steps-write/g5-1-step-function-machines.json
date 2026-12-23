@@ -300,7 +300,8 @@
     ["Go back from 14 to 5. The jump back is the same size.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 14], "jumps": [[5, 14, "+ 9"], [14, 5, "?", "b"]]}],
     ["So write the operation that takes us back to the start.", {"k": "mach", "in": "5", "ops": ["+ 9"], "out": "14", "back": ["?"]}]
    ]
-  }
+  },
+  "fill": ["− 9"]
  },
  "pre-2": {
   "goal": "We find: the missing number in 12 × ? = 84.",
@@ -404,7 +405,8 @@
     ["Do the same for 5 dogs and 10 dogs.", [{"k": "own", "h": 150, "marks": [["path", "M318,6 H450 V118 H318 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"lab": "5 dogs", "n": [5, 4, "4"]}, {"lab": "10 dogs", "n": [10, 4, "4"]}]}]],
     ["So fill the 3 empty boxes. Then write the rule.", {"k": "own", "marks": [["path", "M250,6 H450 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}]
    ]
-  }
+  },
+  "fill": ["4", "12", "20", "40"]
  },
  "wedo-3": {
   "goal": "We find: another rule that turns 5 into 15.",
@@ -434,7 +436,8 @@
     ["Try groups of 5. Start at 0. Jump 5 each time until you reach 15.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× ?", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [15]}]],
     ["So count the jumps of 5. Write the new rule: × ?", [{"k": "own", "marks": [["t", 170, 60, "× ?", "r", 30]]}, {"k": "eq", "rows": ["5 × ? = 15"]}]]
    ]
-  }
+  },
+  "fill": ["3", "3"]
  },
  "youdo-7": {
   "goal": "We decide: whose rule turns 6 into 15?",
@@ -463,6 +466,12 @@
     ["Test Dana's rule. Start at 6. Jump + 9. Look where it lands.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 9", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 6, 10, 15], "jumps": [[6, 15, "+ 9"]]}]],
     ["Test Dhiyab's rule. Make 6 jumps of 2.5. Look where they land.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}]],
     ["So look at both tests. Circle Dana, Dhiyab or Both.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "?", "r", 30]]}, {"k": "cards", "items": [["Dana", "6 + 9"], ["Dhiyab", "6 × 2.5"], "Both"]}]]
+   ],
+   "write": [
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 9", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 6, 10, 15], "jumps": [[6, 15, "+ 9"]]}],
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "gk", "p": [["eq", "6 × 2 = 12", 36]]}, {"k": "gk", "p": [["eq", "half of 6 = 3", 36]]}],
+    [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}],
+    [{"k": "mach", "in": "6", "ops": ["+ 9"], "out": "15"}, {"k": "mach", "in": "6", "ops": ["× 2.5"], "out": "15"}, {"k": "cards", "items": [["Dana", "6 + 9 = 15"], ["Dhiyab", "6 × 2.5 = 15"], "Both"]}]
    ]
   }
  }

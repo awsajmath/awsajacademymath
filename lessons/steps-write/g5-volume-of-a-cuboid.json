@@ -387,7 +387,8 @@
     ["So write 3 lengths: your layer (2 numbers) and your number of layers.", {"k": "box", "l": 4, "w": 3, "h": 4, "cubes": true, "labs": ["4 in", "3 in", "?"]}]
    ]
   },
-  "note": "Many answers are right: any 3 numbers that multiply to 48, for example 6 × 4 × 2, 8 × 3 × 2 or 12 × 2 × 2."
+  "note": "Many answers are right: any 3 numbers that multiply to 48, for example 6 × 4 × 2, 8 × 3 × 2 or 12 × 2 × 2.",
+  "fill": ["4 in"]
  },
  "youdo-7": {
   "goal": "We find: the volume of the water.",

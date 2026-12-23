@@ -263,6 +263,11 @@
     ["Read it. 1 fourth means 1 of 4 equal parts. We need 1 fourth of 20.", {"k": "own"}],
     ["Draw a bar for 20. Cut it into 4 equal parts. Color 1 part.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "?", "o"], "shade": 1}]}]],
     ["So share 20 dots into the 4 parts, 1 at a time. Count the dots in 1 part.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["cu", [[16, "r"]], {"per": 21}], ["grp", 4, 1, {"k": "box"}]]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"top": "20", "n": [4, 5, "?", "o"], "shade": 1}]}],
+    [{"k": "own", "marks": [["t", 278, 57, "5", "b", 40]], "h": 110}, {"k": "gk", "p": [["grp", 4, 5, {"k": "box"}]]}]
    ]
   }
  },
@@ -316,7 +321,8 @@
     ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
     ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["0.7", "0.03"]
  },
  "ido-1": {
   "goal": "We find: the 2 parts of 0.73.",
@@ -346,7 +352,8 @@
     ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
     ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["0.6", "0.13"]
  },
  "ido-2": {
   "goal": "We find: the 2 parts of 0.73.",
@@ -376,7 +383,8 @@
     ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 468, 66], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
     ["So write the 2 parts as decimals. Check: together they still make 0.73.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["0.5", "0.23"]
  },
  "wedo-2": {
   "goal": "We find: the missing part of 3.06.",
@@ -406,7 +414,8 @@
     ["Now look at the tenths column. The missing part tells how many tenths there are.", {"k": "own", "marks": [["ring", 164, 54, 130, 94]]}],
     ["So count the counters in the tenths column. Write that number in the box.", {"k": "own", "marks": [["arrow", 229, 120, 229, 176, "r"]]}]
    ]
-  }
+  },
+  "box": ["0"]
  },
  "youdo-0": {
   "goal": "We find: the 2 parts of 0.85.",
@@ -436,7 +445,8 @@
     ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 545, 62], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
     ["So write the 2 parts as decimals. Check: together they still make 0.85.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["0.7", "0.15"]
  },
  "youdo-1": {
   "goal": "We find: the 2 parts of 0.85.",
@@ -466,7 +476,8 @@
     ["Write each group in a chart. How many tenths? How many hundredths?", [{"k": "own", "crop": [0, -2, 545, 62], "h": 90}, {"k": "tab", "head": ["", "ones", "tenths", "hundredths"], "rows": [["group 1", "0", "?", "0"], ["group 2", "0", "?", "?"]], "first": true}]],
     ["So write the 2 parts as decimals. Check: together they still make 0.85.", {"k": "own"}]
    ]
-  }
+  },
+  "box": ["0.4", "0.45"]
  },
  "youdo-7": {
   "goal": "We decide: is Majid right?",
@@ -497,7 +508,8 @@
     ["Look at 0.57 again. 4 columns are orange. The green part is 0.07 and what else?", [{"k": "own", "h": 150}, {"k": "sq100", "n": 40, "n2": 17}]],
     ["So circle Yes or No. Then write the correct middle part in the box.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["0.1"]
  },
  "exit-0": {
   "goal": "We find: 2 ways to partition 0.62.",

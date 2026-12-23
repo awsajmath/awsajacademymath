@@ -401,7 +401,8 @@
     ["Look at Joud's 213. It has 2 hundreds. Do you see hundreds?", [{"k": "own", "marks": [["path", "M88 124H158V288H88Z", "b"]], "crop": [-4, -4, 206, 296], "h": 210}, {"k": "pv", "cols": "H T O", "rows": ["213"], "hl": ["H"]}]],
     ["So circle True or False. Then write the number.", [{"k": "own", "marks": [["path", "M88 124H158V288H88Z", "b"]], "crop": [-4, -4, 206, 296], "h": 210}, {"k": "gk", "p": [["opt", ["True", "False"], {}], ["eq", "2 tens and 13 ones = [?]", 28]]}]]
    ]
-  }
+  },
+  "fill": ["33"]
  },
  "warm-3": {
   "goal": "We find: what time the clock shows.",

@@ -189,7 +189,8 @@
     ["Each gallon adds 4 quarts. Count on in 4s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["gallons", 0, 1, 2, 3, 4], "bot": ["quarts", 0, 4, 8, "?", "?"], "jumps": [[0, 1, "+ 4", "b"], [1, 2, "+ 4", "b"], [2, 3, "+ 4", "b"], [3, 4, "+ 4", "b"]]}]],
     ["So multiply 3 by 4. Then multiply 4 by 4. Write the quarts.", {"k": "own", "marks": [["t", 138, 80, "× 4", "r", 26], ["t", 138, 132, "× 4", "r", 26], ["t", 138, 184, "× 4", "r", 26], ["t", 138, 236, "× 4", "r", 26], ["ring", 178, 161, 160, 46], ["ring", 178, 213, 160, 46]]}]
    ]
-  }
+  },
+  "box": ["12", "16"]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers in the table.",
@@ -219,7 +220,8 @@
     ["Each pint adds 2 cups. Count on in 2s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["pints", 0, 1, 2, 3, 4, 5], "bot": ["cups", 0, 2, 4, "?", "", "?"], "jumps": [[0, 1, "+ 2", "b"], [1, 2, "+ 2", "b"], [2, 3, "+ 2", "b"], [3, 4, "+ 2", "b"], [4, 5, "+ 2", "b"]]}]],
     ["So multiply 3 by 2. Then multiply 5 by 2. Write the cups.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["t", 138, 132, "× 2", "r", 26], ["t", 138, 184, "× 2", "r", 26], ["t", 138, 236, "× 2", "r", 26], ["ring", 178, 161, 160, 46], ["ring", 178, 213, 160, 46]]}]
    ]
-  }
+  },
+  "box": ["6", "10"]
  },
  "wedo-3": {
   "goal": "We decide: is 3 quarts = 3 pints right?",
@@ -247,6 +249,11 @@
     ["Draw 3 quarts. Draw Eman's 3 pints under them. Start at the same place.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}]],
     ["1 quart is 2 pints. Put 2 pints under each quart. Go on to the last quart.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "w", "d"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}]],
     ["So decide: is 3 quarts the same as 3 pints? Circle Yes or No.", [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "gk", "p": [["bar", [["3 quarts", [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]], ["pints", [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "e"]]], ["Eman", [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]]]], ["opt", ["Yes", "No"]]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M62,36 H346 V202 H62 Z", "r"]]},
+    [{"k": "own", "marks": [], "h": 130, "crop": [60, 36, 290, 166]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [2, "?", "w", "d"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}],
+    [{"k": "own", "marks": [["t", 254.4, 240.3, "6", "b", 40]], "h": 60, "crop": [0, 208, 413, 63]}, {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[2, "1 quart", "y"], [2, "1 quart", "y"], [2, "1 quart", "y"]]}, {"lab": "pints", "parts": [[1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"], [1, "1 pint", "o"]]}, {"lab": "Eman", "parts": [[1, "1 pint", "p"], [1, "1 pint", "p"], [1, "1 pint", "p"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
  },
@@ -277,7 +284,8 @@
     ["Each quart adds 2 pints. Count on in 2s on the bottom line.", [{"k": "own", "marks": [], "h": 160}, {"k": "dline", "top": ["quarts", 0, 1, 2, 3, 4], "bot": ["pints", 0, 2, "?", "", "?"], "jumps": [[0, 1, "+ 2", "b"], [1, 2, "+ 2", "b"], [2, 3, "+ 2", "b"], [3, 4, "+ 2", "b"]]}]],
     ["So multiply 2 by 2. Then multiply 4 by 2. Write the pints.", {"k": "own", "marks": [["t", 138, 80, "× 2", "r", 26], ["t", 138, 132, "× 2", "r", 26], ["t", 138, 184, "× 2", "r", 26], ["ring", 178, 109, 160, 46], ["ring", 178, 161, 160, 46]]}]
    ]
-  }
+  },
+  "box": ["4", "8"]
  },
  "exit-1": {
   "goal": "We find: the missing numbers in the table.",
@@ -325,7 +333,8 @@
     ["Now draw 10 pints. Start at the same place.", {"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"], [1, "1", "o"]]}, {"lab": "10 pints", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]]}]}],
     ["So compare the pints. Circle the greater amount.", [{"k": "bar", "rows": [{"lab": "3 quarts", "parts": [[6, "? pints", "o"]]}, {"lab": "10 pints", "parts": [[10, "10 pints", "g"]]}]}, {"k": "cards", "items": ["3 quarts", "10 pints"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-7": {
   "goal": "We find: how many pints of milk are left.",
@@ -356,7 +365,8 @@
     ["Mr. Ali uses 2 pints. Cross out 2 pints.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[4, 5, "used"]]}]}],
     ["So write how many pints 3 quarts are, then how many are left.", {"k": "bar", "rows": [{"lab": "quarts", "n": [3, 2, "1 quart", "g"]}, {"lab": "pints", "n": [6, 1, ["1 pint", "1 pint", "1 pint", "1 pint", "", ""], "o"], "gone": 2, "under": [[0, 3, "?"], [4, 5, "used"]]}]}]
    ]
-  }
+  },
+  "fill": ["4"]
  },
  "pre-2": {
   "goal": "We decide: which holds more?",

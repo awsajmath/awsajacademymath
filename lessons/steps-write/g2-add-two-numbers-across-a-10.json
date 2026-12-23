@@ -248,7 +248,8 @@
     ["12 ones are 1 ten and 2 ones. Write 2. Write a small 1 in the tens.", {"k": "own", "marks": [["t", 175, 168, "2", "b", 32], ["t", 121, 208, "1", "r", 22]]}],
     ["So add the tens and the small 1. Then add the hundreds. Write the total.", {"k": "own", "marks": [["t", 67, 168, "?", "r", 28], ["t", 121, 168, "?", "r", 28], ["t", 175, 168, "2", "b", 32], ["t", 121, 208, "1", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["3", "9"]
  },
  "youdo-5": {
   "goal": "We find: 349 + 135.",
@@ -281,7 +282,8 @@
     ["14 ones are 1 ten and 4 ones. Write 4. Write a small 1 in the tens.", {"k": "own", "marks": [["t", 175, 168, "4", "b", 32], ["t", 121, 208, "1", "r", 22]]}],
     ["So add the tens and the small 1. Then add the hundreds. Write the total.", {"k": "own", "marks": [["t", 67, 168, "?", "r", 28], ["t", 121, 168, "?", "r", 28], ["t", 175, 168, "4", "b", 32], ["t", 121, 208, "1", "r", 22]]}]
    ]
-  }
+  },
+  "fill": ["4", "8"]
  },
  "ido-0": {
   "goal": "We find: how many riyals Ali earns in all.",
@@ -314,7 +316,8 @@
     ["10 ones are in the ring. Exchange them for 1 ten. Write 2 and a small 1 in the tens.", {"k": "own", "marks": [["arrow", 297, 340, 214, 340, "r"], ["t", 618, 188, "2", "b", 36], ["t", 556, 231, "1", "r", 24]]}],
     ["So add the tens and the small 1. Then add the hundreds. Write the total.", {"k": "own", "marks": [["arrow", 297, 340, 214, 340, "r"], ["t", 618, 188, "2", "b", 36], ["t", 556, 231, "1", "r", 24], ["t", 556, 188, "?", "r", 32], ["t", 494, 188, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["6", "2"]
  },
  "wedo-0": {
   "goal": "We decide: is Nasser correct?",
@@ -417,7 +420,8 @@
     3,
     3
    ]
-  }
+  },
+  "fill": ["5", "9", "0"]
  },
  "wedo-3": {
   "goal": "We find: the missing digits.",
@@ -449,7 +453,8 @@
     ["Look at the hundreds: ? + 5 = 7. Draw a bar for 7. Mark 5.", [{"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28], ["t", 121, 214, "1", "r", 24], ["path", "M40,33 H94 V195 H40 Z", "r"]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "7", "parts": [[5, "5", "o"], [2, "?", "w"]]}]}]],
     ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 67, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 168, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]
    ]
-  }
+  },
+  "fill": ["2", "6", "6"]
  },
  "youdo-6": {
   "goal": "We find: the missing digits.",
@@ -480,7 +485,8 @@
     ["Look at the tens: ? + 3 + 1 = 7. Draw a bar for 7. Mark 3 and 1.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24], ["path", "M94,33 H148 V195 H94 Z", "r"]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "7", "parts": [[3, "?", "w"], [3, "3", "o"], [1, "1", "g"]]}]}]],
     ["So write the 2 missing digits. Then write the addition.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 121, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}, {"k": "eq", "rows": ["? + ? = 672"]}]]
    ]
-  }
+  },
+  "fill": ["3", "6", "436", "236"]
  },
  "youdo-3": {
   "goal": "We decide: which additions need an exchange?",

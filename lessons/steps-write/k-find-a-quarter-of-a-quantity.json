@@ -195,7 +195,8 @@
     ["Point to 1 plate. Count the dots on it.", {"k": "own", "crop": [-6, -6, 574, 148], "marks": [["path", "M4,68 a64,64 0 1,0 128,0 a64,64 0 1,0 -128,0 Z", "y"]]}],
     ["So write how many are in each group.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["There are ? in each group."], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "youdo-2": {
   "goal": "We decide: are the 4 groups equal?",
@@ -289,6 +290,12 @@
     ["Count the plates: 1, 2, 3, 4.", {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 32], ["t", 210, 158, "2", "b", 32], ["t", 352, 158, "3", "b", 32], ["t", 494, 158, "4", "b", 32]]}],
     ["The plates are equal. A fourth is 1 of 4 equal plates.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"n": [4, 2, "1 plate", "g"], "shade": 1, "under": [[0, 0, "a fourth"]]}]}]],
     ["So circle a fourth. Write how many apples.", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["A fourth of 8 is ?"], "size": 32}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "crop": [0, 0, 562, 180], "marks": [["t", 68, 158, "1", "b", 32], ["t", 210, 158, "2", "b", 32], ["t", 352, 158, "3", "b", 32], ["t", 494, 158, "4", "b", 32]]},
+    [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"n": [4, 2, "1 plate", "g"], "shade": 1, "under": [[0, 0, "a fourth"]]}]}],
+    [{"k": "own", "h": 150, "crop": [-6, -6, 574, 148], "marks": [["path", "M2,68 a66,66 0 1,0 132,0 a66,66 0 1,0 -132,0", "r"]]}, {"k": "gk", "p": [["eq", "A fourth of 8 is {b:2}", 32]]}]
    ]
   },
   "note": "Any 1 plate is right."
@@ -338,7 +345,8 @@
     ["Draw a line down: 4 equal parts. Count 1 fourth.", {"k": "own", "crop": [-4, -4, 274, 98], "marks": [["line", 0, 45, 266, 45, "g"], ["line", 133, 0, 133, 90, "p"]]}],
     ["So write the 2 numbers.", [{"k": "own", "crop": [-4, -4, 274, 98], "h": 150, "marks": [["line", 0, 45, 266, 45, "g"], ["line", 133, 0, 133, 90, "p"]]}, {"k": "eq", "rows": ["Half of 12 is ?", "A fourth of 12 is ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["6", "3"]
  },
  "warm-0": {
   "goal": "We find: 5 − 1 = ?",
