@@ -70305,7 +70305,7 @@
        3
       ],
       "say": [
-       "B is below {(2, 8)}. So its x must be {2}. Check each card.",
+       "B is below {(2, 8)}. So its x is {2}. Check each card.",
        "(8, 6): x is |8|, no. (0, 9): x is |0|, no.",
        "(1, 7): x is ~1~, no. (2, 1): x is ~2~, yes.",
        "B is [(2, 1)]. // A side up and down keeps x the same. // Only *(2, 1)* has x = 2."
@@ -70693,7 +70693,7 @@
        2
       ],
       "say": [
-       "C is level with {(2, 8)}. So its y must be {8}. Check each card.",
+       "C is level with {(2, 8)}. So its y is {8}. Check each card.",
        "(7, 2): y is |2|, no. (9, 7): y is |7|, no.",
        "(8, 8): y is ~8~, yes. (2, 10): y is ~10~, no.",
        "C is [(8, 8)]. // A side across keeps y the same. // Only *(8, 8)* has y = 8."

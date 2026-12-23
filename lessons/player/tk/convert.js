@@ -595,13 +595,13 @@
         g += r.v ? `<rect data-vb="${r.id}" x="${x0}" y="${yy + fs * 1.25}" width="${Math.max(5, r.v / mx * bw).toFixed(1)}" height="${bh}" rx="4" fill="${CO[c][0]}" stroke="${win && !D.num ? CO.b[1] : CO[c][1]}" stroke-width="${win && !D.num ? 7 : 4}"/>` : ''; g += '</g>'; });
       H = 6 + n * rh; if (D.tag) { g += pill(D.tag, 300, H + 26, 'b', ' data-ans="1"'); H += 58; } else if (D.sign) { const L = D.rows.map(r => r.w.split(' = ')[0]).join(` ${D.sign} `); g += pill(L, 300, H + 26, 'b', ' data-ans="1"'); H += 58; }
     } else if (D.t === 'join') {
-      const x0 = 14, bw = 572, k = bw / D.tot, C3 = ['o', 'g', 'p'];
+      const x0 = 14, bw = 572, k = bw / D.tot, C3 = ['o', 'g', 'p'], same = D.parts.length > 3 ? [...new Set(D.parts.map(p => p.w))] : null;   // many parts: the same size has the same color
       if (D.whole) {
         g += `<g data-whole="1">${bx(x0, 14, bw, 84, 'o')}${tx(D.whole, 300, 56, 40)}</g>`;
         if (D.parts.length) { let x = x0 + D.rv * k; g += `<g data-rest="1"><rect x="${x0}" y="126" width="${(D.rv * k).toFixed(1)}" height="84" rx="8" fill="${D.ans ? CO.b[0] : '#fff'}" stroke="${D.ans ? CO.b[1] : '#7b8896'}" stroke-width="5"${D.ans ? '' : ' stroke-dasharray="10 8"'}/>${tx(D.rest, x0 + D.rv * k / 2, 168, fit(D.rest, D.rv * k - 8, 38), { c: D.ans ? CO.b[1] : INK })}</g>`;
           D.parts.forEach((p, i) => { const w = p.v * k; g += `<g data-cut="${i}">${bx(x, 126, w, 84, i ? 'p' : 'g')}${w > 60 ? tx(p.w, x + w / 2, 168, fit(p.w, w - 8, 34)) : ''}${w > 60 ? '' : tx('− ' + p.w, Math.min(x + w / 2, 580 - p.w.length * 9), 238 + (i ? 30 : 0), 27)}</g>`; x += w; }); }
         H = D.parts.length > 1 ? 292 : 262;
-      } else { let x = x0; D.parts.forEach((p, i) => { const w = p.v * k; g += `<g data-pt="${i}">${bx(x, 30, w, 96, D.hot ? 'b' : C3[D.eq ? i % 2 : i])}${w > 66 || D.eq ? tx(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, x + w / 2, 78, fit(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, w - 8, 38)) : tx(p.w, Math.max(60, Math.min(540, x + w / 2)), 14, 26)}</g>`; x += w; });
+      } else { let x = x0; D.parts.forEach((p, i) => { const w = p.v * k; g += `<g data-pt="${i}">${bx(x, 30, w, 96, D.hot ? 'b' : C3[D.eq ? i % 2 : same ? same.indexOf(p.w) % 3 : i])}${w > 66 || D.eq ? tx(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, x + w / 2, 78, fit(D.eq && w < 100 ? p.w.replace(/ \D+$/, '') : p.w, w - 8, 38)) : tx(p.w, Math.max(60, Math.min(540, x + w / 2)), 14, 26)}</g>`; x += w; });
         g += `<path data-br="1" d="M${x0} 142 v18 h${bw} v-18" fill="none" stroke="${INK}" stroke-width="5"/>` + pill(D.lab, 300, 200, D.ans ? 'b' : 'w', D.ans ? ' data-ans="1"' : '', 38); H = 240; }
     } else if (D.t === 'ref') {   // a row for each size: its name, a thing we know, does it fit; the thing we ask about slides to its row
       const n = D.rows.length, y0 = D.top ? 78 : 6, h = Math.min(92, (D.top ? 330 : 400) / n), lw = Math.min(210, Math.max(110, ...D.rows.map(r => r.l.length * 19 + 34)));

@@ -18618,7 +18618,7 @@
         2
        ],
        "say": [
-        "Each key must work for {40, 25 and 50}.",
+        "Each key has to work for {40, 25 and 50}.",
         "Key of 2: count in 2s. We say 24, 26. We miss |25|.",
         "Key of 10: count in 10s. We say 20, 30. We miss ~25~.",
         "Key of 5: 40 is 8 circles, 25 is 5, 50 is 10. All are whole. Circle [key of 5]. // 40, 25 and 50 are all in the 5s. // *Key of 5* works."
@@ -56398,7 +56398,7 @@
        "say": [
         "One box looks {big}. We cannot tell its mass by looking.",
         "Put both on a balance. This time the |small box goes down|. It is heavier.",
-        "The big box is [not heavy] here. We test it on a balance. // Big does not always mean heavy. // We *test* it on a balance."
+        "The big box is [not heavy] here. We check it on a balance. // Big does not always mean heavy. // We *check* it on a balance."
        ],
        "eq": [
         "Is the big box heavy?",

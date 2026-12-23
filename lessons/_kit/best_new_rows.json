@@ -12760,69 +12760,6 @@
        "25"
       ]
      }
-    },
-    {
-     "k": "barchart",
-     "cats": [
-      "3",
-      "25",
-      "500"
-     ],
-     "vals": [
-      3,
-      25,
-      500
-     ],
-     "step": 100,
-     "max": 500,
-     "work": {
-      "do": "bars",
-      "bars": [
-       [
-        "3",
-        [
-         [
-          3,
-          "o",
-          0,
-          "3"
-         ]
-        ]
-       ],
-       [
-        "25",
-        [
-         [
-          25,
-          "b",
-          0,
-          "25"
-         ]
-        ]
-       ],
-       [
-        "500",
-        [
-         [
-          500,
-          "g",
-          0,
-          "500"
-         ]
-        ]
-       ]
-      ],
-      "max": 500,
-      "say": [
-       "3 is {too few}. A class has more.",
-       "500 is |too many|. It is a whole school.",
-       "25 is like our class. Circle [25]. // Think of our class. // About *25* students."
-      ],
-      "eq": [
-       "A class:",
-       "25"
-      ]
-     }
     }
    ]
   }
