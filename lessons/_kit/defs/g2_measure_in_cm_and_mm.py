@@ -362,9 +362,9 @@ close_gaps(L, {
     dict(intro="In this box we find 4 × 3.", steps=["4 groups of 3.", "Count in 3s: 3, 6, 9, 12."], point="4 × 3 is 4 groups of 3.",
          ell="Frame: “4 groups of 3 is ___.”", tier2="Make 4 groups of 3 cubes.", watch="Writing 7 (adds). Response: “Count every cube.”", tools=[EQG(4, 3)],
          support=S(["Put 3 cubes on each of 4 plates. Count in 3s."], ["Draw 4 circles of 3 dots."], "“4 threes is 12.”", [ARR(4, 3)])),
-    dict(intro="In this box we say how many minutes in half an hour.", steps=["1 hour is 60 minutes.", "Half of 60 is 30."], point="The long hand goes half way round: 30 minutes.",
+    dict(intro="In this box we say how many minutes in half an hour.", steps=["1 hour is 60 minutes.", "Half of 60 is 30."], point="The long hand goes half way around: 30 minutes.",
          ell="Frame: “Half an hour is ___ minutes.”", tier2="Count in 5s from 12 to 6.", watch="Writing 50 or 15. Response: “Count in 5s to the 6.”", tools=[CLK("3:00", "3:30")],
-         support=S(["Set a clock to 3:00. Move the long hand to 6: 30."], ["Draw the clock. Shade half."], "“Half way round is 30 minutes.”", [CLK("3:00", "3:30")])),
+         support=S(["Set a clock to 3:00. Move the long hand to 6: 30."], ["Draw the clock. Shade half."], "“Half way around is 30 minutes.”", [CLK("3:00", "3:30")])),
 ])
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

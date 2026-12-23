@@ -107,7 +107,7 @@ L["guide"] = guide(
     support="A geared demo clock with 5-minute labels, pupil clocks, a number line in 5s to 60.",
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: minutes past, minute hand, 1 hour.",
-                      point="The minute hand goes round once in 60 minutes. The 12 numbers split 60 into 12 equal steps of 5, so we count in 5s to the minute hand.",
+                      point="The minute hand goes around once in 60 minutes. The 12 numbers split 60 into 12 equal steps of 5, so we count in 5s to the minute hand.",
                       ell="Point to each number and chant: “5, 10, 15 … 60.” Say “minutes past” with the long hand on 4: “20 minutes past.” Students echo.",
                       student="“When the minute hand points to 4, it is 20 minutes past 10.” Rehearse: choral, partner, on your own.",
                       tier2="Stick 5, 10, 15 … labels round a pupil clock. Touch and count in 5s to the long hand.")
@@ -213,9 +213,9 @@ def _read(h, m, draw=False):
 
 
 _add("prereq", [
-    _s(["Set a clock to 6 o’clock.", "Turn the long hand a quarter of the way round, to 3.", "The short hand is just past 6."], ["Shade a quarter of a clock face, 12 to 3."], "“A quarter of the way round is quarter past. The short hand tells the hour: 6.”", [CLK(6, 15)]),
+    _s(["Set a clock to 6 o’clock.", "Turn the long hand a quarter of the way around, to 3.", "The short hand is just past 6."], ["Shade a quarter of a clock face, 12 to 3."], "“A quarter of the way around is quarter past. The short hand tells the hour: 6.”", [CLK(6, 15)]),
     _s(["Make towers of 5 cubes.", "Count the towers in 5s: 5, 10, 15, 20, 25."], ["Draw a number line 0 to 30 in 5s.", "Jump in 5s."], "“Each jump is 5 more.”", [NLm(25), {"k": "hundred", "multiples": 5, "window": [1, 30]}]),
-    _s(["Hold a long pencil and a short pencil on a clock.", "The long one goes round fast: minutes."], ["Draw a clock. Color the long hand blue."], "“The long hand is the minute hand. The short hand is the hour hand.”", [CLK(3, 0)]),
+    _s(["Hold a long pencil and a short pencil on a clock.", "The long one goes around fast: minutes."], ["Draw a clock. Color the long hand blue."], "“The long hand is the minute hand. The short hand is the hour hand.”", [CLK(3, 0)]),
 ])
 _add("ido", [_read(10, 5), _read(10, 20)])
 _add("wedo", [_read(3, 25), _read(7, 10), _read(6, 20, True),
@@ -225,7 +225,7 @@ _add("youdo", [_read(4, 10), _read(9, 25), _read(8, 5, True), _read(11, 20), _re
                _s(["Set 3 o’clock.", "Count in 5s to 10: the long hand stops on 2.", "Compare with Khadija: on 10 is 50 minutes."], ["Draw a number line 0 to 60 in 5s.", "Mark 10 (2 jumps) and 50 (10 jumps)."], "“The clock number 10 means 50 minutes. 10 minutes is the 2.”", [CLK(3, 10), NLm(10)]),
                _s(["Set 5 o’clock.", "Turn the long hand half way round to 6: 30.", "Fold a paper clock in half: same place."], ["Shade half a clock face, 12 to 6."], "“30 minutes is half of 60, so 30 minutes past is half past.”", [CLK(5, 30), NLm(30)])])
 _add("exit", [_read(2, 20),
-              _s(["Set 9 o’clock.", "Turn the long hand to 3: 15 minutes.", "A quarter of the way round: quarter past 9."], ["Shade 12 to 3 on a clock face."], "“15 minutes past is quarter past.”", [CLK(9, 15), NLm(15)])])
+              _s(["Set 9 o’clock.", "Turn the long hand to 3: 15 minutes.", "A quarter of the way around: quarter past 9."], ["Shade 12 to 3 on a clock face."], "“15 minutes past is quarter past.”", [CLK(9, 15), NLm(15)])])
 for p, t in zip(L["exit"] + [L["prereq"][2]], [[CLK(2, 20), NLm(20)], [CLK(9, 15)], [CLK(3, 0)]]):
     p["guide"] = _gd26(tools=t) + p["guide"]
 
@@ -235,9 +235,9 @@ L["warm4_guides"] = [
           tools=[{"k": "tenframe", "count": 10, "frames": 2, "count2": 5}],
           support=_s(["Put 8 counters on a ten frame.", "Add 7: 2 fill it, 5 go on the next frame.", "10 and 5: 15."], ["Draw a number line 6 to 16.", "Jump +2 to 10, then +5."], "“Fill the ten first. 10 and 5 make 15.”",
                      [{"k": "tenframe", "count": 8}, {"k": "numberline", "from": 6, "to": 16, "jumps": [[8, 10, "+2"], [10, 15, "+5"]]}])),
-    _gd26(intro="In this box we read quarter past.", steps=["Long hand on 3: quarter past.", "Short hand just past 9.", "Write 9."], point="A quarter of the way round from 12 is quarter past; the short hand tells the hour.",
+    _gd26(intro="In this box we read quarter past.", steps=["Long hand on 3: quarter past.", "Short hand just past 9.", "Write 9."], point="A quarter of the way around from 12 is quarter past; the short hand tells the hour.",
           ell="Frame: “It is quarter past ___.”", tier2="A pupil clock set to the time.", watch="Writing 3. Response: “The short hand tells the hour.”",
-          tools=[CLK(9, 15)], support=_s(["Set a clock to 9 o’clock.", "Turn the long hand to 3.", "The short hand moves just past 9."], ["Shade 12 to 3: a quarter."], "“The long hand went a quarter of the way round. The short hand is just past 9.”", [CLK(9, 15)])),
+          tools=[CLK(9, 15)], support=_s(["Set a clock to 9 o’clock.", "Turn the long hand to 3.", "The short hand moves just past 9."], ["Shade 12 to 3: a quarter."], "“The long hand went a quarter of the way around. The short hand is just past 9.”", [CLK(9, 15)])),
     _gd26(intro="In this box we name a turn.", steps=["Find where the arrow starts.", "Follow it round to where it ends.", "It points the other way: half turn."], point="A half turn faces the opposite way: 2 quarter turns.",
           ell="Frame: “It is a ___ turn.”", tier2="Stand up and turn with the class.", watch="Choosing quarter turn. Response: “Does it face the other way?”",
           tools=[{"k": "turns", "start": "up", "turn": "half", "end": True, "hide": True}],

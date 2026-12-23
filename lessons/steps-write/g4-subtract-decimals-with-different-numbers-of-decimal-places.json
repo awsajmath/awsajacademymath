@@ -320,7 +320,7 @@
   "pic": {
    "fp": "1mgx9o3",
    "see": [
-    ["The minute hand goes all the way round once. That is 1 hour: 60 minutes.", {"k": "clock", "times": ["8:00", "9:00"], "names": ["start", "1 hour later"]}],
+    ["The minute hand goes all the way around once. That is 1 hour: 60 minutes.", {"k": "clock", "times": ["8:00", "9:00"], "names": ["start", "1 hour later"]}],
     ["Draw a bar for 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"lab": "", "top": "2 hours", "n": [2, 60, "60 min", "o"]}]}],
     ["So add the 2 parts. Write how many minutes.", {"k": "bar", "rows": [{"top": "?", "n": [2, 60, "60 min", "o"]}]}]
    ]

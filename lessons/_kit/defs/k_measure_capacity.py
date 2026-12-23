@@ -246,7 +246,7 @@ L["warm4_guides"] = [
        S(["Put an apple on one pan.", "Add cubes to the other pan until it is level. Count: 3."], ["Draw the scale level.", "Draw 3 cubes on one side."], "“Level means the same.”", [{"k": "scale", "mode": "balance", "left": ["apple"], "right": ["cube", "cube", "cube"]}])),
     WG("In this box we count on to 20.", ["Say 17, 18, 19.", "The next number is 20.", "Write 20."], "After 19 comes 20: 2 full tens.",
        "Frame: “After 19 comes 20.”", "Point along a number track.", "Writing 110. Response: “After 19 comes twenty.”", [{"k": "numbertrack", "from": 15, "to": 20, "hide": [20]}],
-       S(["Fill 2 ten frames to 19.", "Add 1 counter: 20."], ["Draw the track 17 to 20.", "Hop 1 box after 19."], "“19 and 1 more is 20.”", [{"k": "tenframe", "count": 19, "frames": 2}])),
+       S(["Fill 2 ten frames to 19.", "Add 1 counter: 20."], ["Draw the track 17 to 20.", "Jump 1 box after 19."], "“19 and 1 more is 20.”", [{"k": "tenframe", "count": 19, "frames": 2}])),
     WG("In this box we add 5 and 3.", ["Count the top row: 5.", "Count on the bottom row: 6, 7, 8.", "Write 8."], "Add means put together: 5 and 3 make 8.",
        "Frame: “5 and 3 make 8.”", "Use 5 red and 3 yellow counters.", "Writing 53. Response: “Put them together and count.”", [{"k": "tenframe", "count": 8}],
        S(["Put 5 red and 3 yellow counters on a ten frame.", "Count all: 8."], ["Draw 5 dots and 3 dots.", "Count on from 5: 6, 7, 8."], "“5 and 3 make 8.”", [{"k": "partwhole", "whole": "?", "parts": [5, 3], "answer": 8}])),

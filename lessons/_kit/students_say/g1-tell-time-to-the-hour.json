@@ -2,9 +2,9 @@
  "slug": "g1-tell-time-to-the-hour",
  "scripts": {
   "2cc125e2ff": "[6] and 4 *make 10*. | 10 take away 4 / is [6].",
-  "b8c328c7f2": "The long hand on 6 / means *half past*. / Short hand: between 7 and 8. | It is half past [7].",
+  "4e23b5f984": "The long hand on 6 / means *half past*. / Short hand: between 7 and 8. | It is half past [7].",
   "7ad77aa6f2": "I *count back* in 5s. / 5 less each time. | 60, 55, 50, / [45].",
-  "f6bc09722e": "*Half past*: the long hand / is half way round. | The long hand on [6]. / The short hand / between [4] and [5].",
+  "6a47972f0b": "*Half past*: the long hand / is half way around. | The long hand on [6]. / The short hand / between [4] and [5].",
   "b4801392c0": "Each number is *5 minutes*. / Right side: *past*. | 5, 10, 15, [20]. / It is [20] minutes past.",
   "3397989e1b": "*Quarter to* is / 15 minutes to the hour. | 5, 10, 15 back from 12. / The minute hand is on [9].",
   "866a859819": "I *count back* in 5s. / 5 less each time. | 20, 15, 10, / [5].",

@@ -230,7 +230,7 @@
   "goal": "We find: how we know the ball is a sphere.",
   "steps": [
    "Look at the ball and the sphere.",
-   "Trace round each. Any corners?",
+   "Trace around each. Any corners?",
    "So the ball is a sphere, round all over."
   ],
   "why": "A sphere is round all over. It has no corners.",

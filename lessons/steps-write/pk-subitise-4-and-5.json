@@ -277,14 +277,14 @@
  "wedo-3": {
   "goal": "We find: which number goes with each plate.",
   "steps": [
-   "Look at the top plate. Count the dots.",
+   "Look at the top plate. How many dots do you see?",
    "It has 5. Which card says 5?",
    "Draw a line from 5 dots to 5.",
    "So 5 dots go to 5. 4 dots go to 4."
   ],
   "why": "We match each plate to the number of its dots.",
   "say": [
-   "Count the dots.",
+   "See the dots.",
    "5 dots go to 5.",
    "4 dots go to 4."
   ],
@@ -330,12 +330,12 @@
   "goal": "We find: the plate with 4 dots.",
   "steps": [
    "Look at the 3 plates of dots.",
-   "Count the dots on each plate.",
+   "See how many dots are on each plate.",
    "So color the first plate. It has 4 dots."
   ],
   "why": "The first plate shows 2 and 2, so it has 4.",
   "say": [
-   "Count each plate.",
+   "See each plate.",
    "The first plate has 4.",
    "Color that plate."
   ],
@@ -382,12 +382,12 @@
   "goal": "We find: the plate with 5 dots.",
   "steps": [
    "Look at the 2 plates of dots.",
-   "Count the dots on each plate.",
+   "See how many dots are on each plate.",
    "So color the plate on the right. It has 5 dots."
   ],
   "why": "The right plate shows 1, 2 and 2, so it has 5.",
   "say": [
-   "Count each plate.",
+   "See each plate.",
    "The right plate has 5.",
    "Color that plate."
   ],
@@ -407,12 +407,12 @@
   "goal": "We find: the plate with 4 dots.",
   "steps": [
    "Look at the 2 plates of dots.",
-   "Count the dots on each plate.",
+   "See how many dots are on each plate.",
    "So color the plate on the left. It has 4 dots."
   ],
   "why": "The left plate shows 3 and 1, so it has 4.",
   "say": [
-   "Count each plate.",
+   "See each plate.",
    "The left plate has 4.",
    "Color that plate."
   ],
@@ -431,14 +431,14 @@
  "youdo-3": {
   "goal": "We find: which hand goes with each plate.",
   "steps": [
-   "Look at the top plate. Count the dots.",
+   "Look at the top plate. How many dots do you see?",
    "It has 5. Find the hand with 5 fingers.",
    "Draw a line to that hand.",
    "So 5 dots go to 5 fingers. 3 dots go to 3 fingers."
   ],
   "why": "We match each plate to a hand with the same number.",
   "say": [
-   "Count the dots.",
+   "See the dots.",
    "5 dots go to 5 fingers.",
    "3 dots go to 3 fingers."
   ],
@@ -459,12 +459,12 @@
   "goal": "We find: the 2 plates with 5 dots.",
   "steps": [
    "Look at the 3 plates of dots.",
-   "Count the dots on each plate.",
+   "See how many dots are on each plate.",
    "So circle these 2 plates. Both have 5 dots."
   ],
   "why": "A plate of 5 can look round or look like 2 and 3.",
   "say": [
-   "Count each plate.",
+   "See each plate.",
    "The first plate has 5.",
    "The last plate has 5 too."
   ],

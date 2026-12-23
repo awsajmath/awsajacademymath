@@ -37,7 +37,7 @@
    "work": "<p class=\"frame\">4 × 5 <span class=\"box sm\"></span> 5 × 4</p><p class=\"frame\">I know because</p><div class=\"wline\"></div>",
    "teacher": {
     "introduce": "In this problem we compare 4 × 5 and 5 × 4.",
-    "ell": "Students use the stem: “The factors are the same the other way round, so ___.”",
+    "ell": "Students use the stem: “The factors are the same the other way around, so ___.”",
     "tier2": "Allow counters to build both arrays."
    }
   },

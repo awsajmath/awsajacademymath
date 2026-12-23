@@ -370,7 +370,7 @@ L["warm4_guides"] = [
     _gd(intro="Box 3: we count dirhams.", steps=["50.", "60.", "61, 62, 63."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
         tier2="Use play coins.", watch="Writing 5 (coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 1, 1, 1]}],
         support=_S(["Lay out play coins 50, 10, 1, 1, 1.", "Count on: 50, 60, 61, 62, 63."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 1, 1, 1]}])),
-    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count round: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
+    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count around: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
         tier2="Trace each side with a finger.", watch="Writing 7 or 9. Response: “Start at the dot.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}],
         support=_S(["Make the shape with 8 straws.", "Count the straws: 8."], ["Draw the shape. Number each side 1 to 8."], "“Each straw is one side.”", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}])),
 ]

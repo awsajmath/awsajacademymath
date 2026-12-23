@@ -62,7 +62,7 @@
    "boxes": 1,
    "teacher": {
     "introduce": "In this problem we start on 5 and jump 3 more.",
-    "ell": "Read “start on 5” and “jump 3” aloud and show the hop gesture once.",
+    "ell": "Read “start on 5” and “jump 3” aloud and show the jump gesture once.",
     "tier2": "Read aloud; allow a finger on the line for each jump."
    }
   }

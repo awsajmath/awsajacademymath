@@ -299,7 +299,7 @@
    "make": [
     ["Make a triangle with 3 straws. All the ends touch.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}],
     ["Look at the shape on the card. Make it with straws. Cut a piece out of the left straw.", {"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154]}],
-    ["Put a finger on the red dot. Move along the straws. Can you go all the way round?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
+    ["Put a finger on the red dot. Move along the straws. Can you go all the way around?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
    ],
    "see": [
     ["Look at the shape. Look at the ends of the lines.", {"k": "own"}],

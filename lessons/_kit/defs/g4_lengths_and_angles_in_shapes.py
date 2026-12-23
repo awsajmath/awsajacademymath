@@ -253,7 +253,7 @@ SUPP = {
     "wedo": [SP(["Make a square with 4 equal straws: 36 cm in all.", "Share 36 into 4 equal sides."], ["Bar of 36 in 4 equal parts: 9 each."], "“4 equal sides: 36 ÷ 4.”", [{"k": "barmodel", "mode": "share", "total": 36, "groups": 4, "each": "?", "answer": 9}]),
              TRI(2), OPP(9, 4), HALF],
     "youdo": [CORNER(60), OPP(12, 5), HALF, LSH(6, 3, 10, 7), TRI(3),
-              SP(["Put 2 squares of 5 cm side by side.", "Walk a finger round the outside: 10, 5, 10, 5."], ["Draw it on grid paper. Do not count the middle line."], "“Perimeter is only the outside.”", [{"k": "grid", "cols": 10, "rows": 5}]),
+              SP(["Put 2 squares of 5 cm side by side.", "Walk a finger around the outside: 10, 5, 10, 5."], ["Draw it on grid paper. Do not count the middle line."], "“Perimeter is only the outside.”", [{"k": "grid", "cols": 10, "rows": 5}]),
               SP(["Build the house with a square and a triangle of 6 cm straws.", "Take away the shared side: 5 straws on the outside."], ["Trace the outside. Count the sides: 5."], "“The dashed line is inside: 5 sides of 6 cm.”", [{"k": "shapes2d", "shapes": ["square", "equilateral triangle"]}, {"k": "equalgroups", "groups": 5, "each": 6, "total": 30}]),
               HALF],
     "exit": [CORNER(28), LSH(4, 2, 9, 6)],

@@ -355,7 +355,7 @@ L["warm4_guides"] = [
         tools=[{"k": "compare", "a": 47, "b": 74}],
         support=dict(concrete=["Build 47: 4 rods, 7 cubes. Build 74: 7 rods, 4 cubes.", "Line up the rods: 7 rods is longer."], visual=["Mark 47 and 74 on a 0 to 100 line.", "The one further right is greater."],
                      say="“More tens means a greater number.”", tools=[{"k": "compare", "a": 47, "b": 74}, {"k": "numberline", "from": 0, "to": 100, "step": 10, "marks": [47, 74]}])),
-    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Go round: 1, 2, 3.", "Write 3."], point="A side is a straight edge; a triangle has 3.",
+    _gd(intro="In this box we count the sides of a triangle.", steps=["Put a finger on one side.", "Go around: 1, 2, 3.", "Write 3."], point="A side is a straight edge; a triangle has 3.",
         ell="Frame: “A triangle has 3 sides.”", tier2="Trace each side of a triangle tile.", watch="Counting a side twice. Response: “Stop at your start.”",
         tools=[{"k": "shapes2d", "shape": "triangle", "show": ["sides"]}],
         support=dict(concrete=["Hold a triangle tile.", "Run a finger along each side: 1, 2, 3."], visual=["Tick each side of the drawing.", "Count the ticks."],

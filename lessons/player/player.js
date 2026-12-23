@@ -713,6 +713,20 @@
       g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
     });
   }
+  /* "1. Count the sides. 2. Circle the shape.": each numbered job starts on its own line */
+  function listLines(root) {
+    root.querySelectorAll('.prompt, .ctxt, .etxt').forEach(P => {
+      if (P.dataset.ll || P.closest('svg, .ylist')) return; P.dataset.ll = '1';
+      const all = P.textContent; if (!/(^|\s)1\. \S/.test(all) || !/[.?!”]\s+2\. \S/.test(all)) return;
+      [...P.childNodes].forEach(n => {
+        if (n.nodeType !== 3) return;
+        const parts = n.nodeValue.split(/\s+(?=[1-9]\. [A-Z“])/); if (parts.length < 2) return;
+        const f = document.createDocumentFragment();
+        parts.forEach((x, i) => { if (i && !/^\s*★*\s*$/.test(parts[i - 1])) f.append(document.createElement('br')); else if (i) f.append(' '); f.append(x); });
+        n.replaceWith(f);
+      });
+    });
+  }
   /* A number is never split over two lines: a mixed number ("2" + "1/3"), a fraction or a box and the mark or the unit right
      after it, and the numbers on both sides of + − × ÷ stay together (.mglue, no wrap). A long sentence may still turn at "=";
      a short one of numbers only ("5 + 3 = 8") stays whole. */
@@ -756,6 +770,7 @@
     seqGlue(box);
     let area = box.querySelector(':scope > .fillarea');
     if (area) return area;
+    try { listLines(box); } catch (e) { console.warn('listLines', e); }
     try { mathGlue(box); } catch (e) { console.warn('mathGlue', e); }
     const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
     if (!kids.length) return null;

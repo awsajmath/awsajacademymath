@@ -196,7 +196,7 @@ STRAW = lambda n, how: [f"Build {ROMAN[n]} with straws: {how}.", f"Find {ROMAN[n
 LINE = lambda *ns: ["Draw a number line 1 to 12.", "Write the Roman numeral under each number.", "Find " + ", ".join(ROMAN[n] for n in ns) + "."]
 for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Set a clock to 4 o'clock.", "Long hand on 12, short hand on 4."], ["Draw a clock.", "Color the short hand red: it points to 4."], "“The long hand on 12 means o'clock.”", [CLK("4:00")]),
-    (["Set a clock to 2:30.", "Move the long hand from 12 to 6: half way round."], ["Draw a clock.", "Shade the half from 12 to 6."], "“The long hand on 6 means half past.”", [CLK("2:30")]),
+    (["Set a clock to 2:30.", "Move the long hand from 12 to 6: half way around."], ["Draw a clock.", "Shade the half from 12 to 6."], "“The long hand on 6 means half past.”", [CLK("2:30")]),
     (["Hold up 10 fingers.", "Fold down 1: 9 fingers."], ["Number track 1 to 12.", "Start on 10. Step back 1: 9."], "“1 less than 10 is 9.”", [TRKM(10)]),
     (["Build I, II, III with 1, 2, 3 straws.", "Make V with 2 straws: 5.", "Put 1 straw before V (IV) and after V (VI)."], LINE(1, 2, 3, 4, 5, 6), "“Before V: take away. After V: add.”", [TRKM(1), CLK("6:00")]),
     (["Make V with straws.", "Put 1 straw on the left: IV. 5 − 1 = 4.", "Move it to the right: VI. 5 + 1 = 6."], ["Draw V.", "Write IV under 4 and VI under 6 on a number line."], "“Same letters, different places.”", [TRKM(4), TRKM(6)]),

@@ -234,7 +234,7 @@
       const k = k0 === 'cuboid' ? 'square cuboid' : k0, m = mesh(k), N1 = k0 === 'triangular pyramid' && /triangular-based/.test(all) ? 'triangular-based pyramid' : nm(k0), side = f => f.v.map((v, i) => Math.hypot(...V3.sub(m.V[v], m.V[f.v[(i + 1) % f.v.length]]))), sqF = m.F.filter(f => { const L = side(f); return L.length === 4 && Math.max(...L) - Math.min(...L) < 1e-6; }).map(f => f.id), rest = m.F.map(f => f.id).filter(i => !sqF.includes(i));
       let G = k0 === 'cube' ? [['o', sqF, 'square']] : k0 === 'cuboid' ? [['o', rest, 'rectangle'], ['g', sqF, 'square']] : groupsF(k0).slice().sort((p, q) => (k0 === 'square pyramid' ? 0 : q[1].length - p[1].length)).map((x, i) => ['og'[i], x[1], x[2]]);
       const kk = G.map(x => pl(x[1].length, x[2])), tot = m.F.length, dd = (i, o2) => ({ sh: [Object.assign({ k, open: 1, fc: ofC(G.slice(0, i)), num: { f: idsC(G.slice(0, i)) } }, o2)] }); if (many && (k0 !== 'cube' || !SM.agrees(I, 6))) return null; if (which && !names(k0)) return null; if (tell && !SM.agrees(I, G.map(x => x[1].length))) return null;
-      const HOW = { cube: 'The squares close up with no gap.', cuboid: 'The rectangles go round. The 2 squares close the ends.', 'square pyramid': 'The triangles go up and meet at a point.', 'triangular pyramid': '3 triangles go up and meet at a point.', 'triangular prism': 'The rectangles make a tube. The triangles close the ends.', 'hexagonal prism': 'The rectangles go round. The hexagons close the ends.' }[k0];
+      const HOW = { cube: 'The squares close up with no gap.', cuboid: 'The rectangles go around. The 2 squares close the ends.', 'square pyramid': 'The triangles go up and meet at a point.', 'triangular pyramid': '3 triangles go up and meet at a point.', 'triangular prism': 'The rectangles make a tube. The triangles close the ends.', 'hexagonal prism': 'The rectangles go around. The hexagons close the ends.' }[k0];
       const st = many || tell ? [{ say: `This is ${aan(N1)}. Open it out flat to see its ${y('net')}.`, D: { sh: [{ k }] } }] : [{ say: `A ${y('net')} is flat. It folds up to make a 3D shape. Look at each face.`, D: dd(0) }];
       G.forEach((x, i) => st.push({ say: `Count the ${x[2]}s: ${colr[x[0]](cntL(x[1].length))}.${i && which ? ` That is ${tot} faces in all.` : ''}`, D: Object.assign(dd(i + 1), { note: kk.slice(0, i + 1).join(', ') }) }));
       if (!tell) st.push({ say: `Fold it up. ${HOW}`, D: { sh: [{ k, fc: ofC(G) }] } });
@@ -253,7 +253,7 @@
     function countS(k, w, brief) {
       const S = [], m = mesh(k), n = nOf(k, w), word = w === 'f' ? flatW(k) : cW[w];
       if (w === 'f') {
-        if (m.sphere) return [{ say: `Look all round the sphere. It is 1 ${o('curved surface')}. It has ${g('0 flat faces')}.`, D: { sh: [{ k, fc: { 0: 'o' }, yaw: YAW + PI / 2 }], note: '0 flat faces' } }];
+        if (m.sphere) return [{ say: `Look all around the sphere. It is 1 ${o('curved surface')}. It has ${g('0 flat faces')}.`, D: { sh: [{ k, fc: { 0: 'o' }, yaw: YAW + PI / 2 }], note: '0 flat faces' } }];
         if (!POLY(k)) return [{ say: k === 'cone' ? `Turn it to see under it. The bottom is a circle: ${g('1 flat face')}.` : `The top is a circle: ${g('1 flat face')}.`, D: { sh: [{ k, fc: { 0: 'g' }, num: { f: [0] }, pitch: k === 'cone' ? -0.5 : PITCH }] } }].concat(k === 'cone' ? [] : [{ say: `Turn it over. The bottom is a circle too: ${g('2 flat faces')}.`, D: { sh: [{ k, fc: { 0: 'g', 1: 'g' }, num: { f: [0, 1] }, pitch: -0.42 }] } }])
           .concat([{ say: `The side is 1 ${o('curved surface')}. It is not a flat face.`, D: { sh: [{ k, fc: Object.assign(k === 'cone' ? { 0: 'g', 1: 'o' } : { 0: 'g', 1: 'g', 2: 'o' }), pitch: k === 'cone' ? -0.5 : -0.42 }], note: k === 'cone' ? '1 flat face, 1 curved surface' : '2 flat faces, 1 curved surface' } }]);
         const G = groupsF(k), box = /cube|cuboid/.test(k), fc1 = ofC(G.slice(0, 1)), fc = ofC(G);
@@ -593,7 +593,7 @@
           const grp = ids.slice(a, b), last = b === n, back = k === 'f' && a >= nf && nf > 0;
           const O1 = one[0].toUpperCase() + one.slice(1), Ws = word[0].toUpperCase() + word.slice(1);
           const what = b - a === 1 ? `${O1} ${b}` : `${Ws} ${a + 1} to ${b}`;
-          L.push({ say: `${back && a === nf ? 'Turn it round. ' : ''}${what}: ${b} ${b === 1 ? one : word}${last ? `. ${done}` : ' so far'}`,
+          L.push({ say: `${back && a === nf ? 'Turn it around. ' : ''}${what}: ${b} ${b === 1 ? one : word}${last ? `. ${done}` : ' so far'}`,
             run: S => { S.sols[i][mk] = ids.slice(0, b); if (back) turn(S); else unturn(S); if (last) S.rev[k + i] = true; },
             hi: k === 'e' ? edgeHi(grp) : grp.map(x => `${cell} [data-${k}="${x}"]`) });
         });

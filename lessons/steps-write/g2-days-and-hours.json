@@ -133,7 +133,7 @@
    "fp": "150tlrh",
    "make": [
     ["Set a clock to 11 o’clock. Say it is morning. This is 11 a.m.", {"k": "gk", "p": [["clk", 11, 0, {"lab": "11 a.m., morning"}]]}],
-    ["Turn the hour hand all the way round. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}],
+    ["Turn the hour hand all the way around. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}],
     ["The clock shows 11 o’clock again. Now it is night. Do the 2 clocks look the same?", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning"}], ["clk", 11, 0, {"lab": "11 p.m., night"}]]]}]
    ],
    "see": [
@@ -151,7 +151,7 @@
    "Each time round is 12 hours. Add 12 + 12.",
    "So 1 day = 24 hours."
   ],
-  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "why": "The hour hand goes around once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
   "say": [
    "The hour hand goes round 2 times.",
    "12 + 12 = 24.",

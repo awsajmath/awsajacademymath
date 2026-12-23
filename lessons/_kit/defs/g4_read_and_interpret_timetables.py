@@ -321,7 +321,7 @@ _warm(L, [
        support=dict(concrete=["Make 7 rows of 6 counters.", "Split after 5 rows: 30 and 12."], visual=["Draw a 7 by 6 array split after 5 rows."],
                     say="“7 rows of 6 is 42.”", tools=[{"k": "array", "rows": 7, "cols": 6, "split": 5, "showTotal": True}])),
     gd(intro="In this box we find the perimeter of a square.", point="A square has 4 equal sides: 9 + 9 + 9 + 9 = 36 cm, or 4 × 9.",
-       steps=["Write the 4 sides: 9, 9, 9, 9.", "4 × 9 = 36 cm."], ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round a 9 cm square on cm grid paper.",
+       steps=["Write the 4 sides: 9, 9, 9, 9.", "4 × 9 = 36 cm."], ell="Frame: “The perimeter is ___ cm.”", tier2="Trace around a 9 cm square on cm grid paper.",
        watch="Writing 81 (area). Response: “Perimeter goes around the edge.”", tools=[{"k": "grid", "cols": 11, "rows": 11}],
        support=dict(concrete=["Lay 4 strips of 9 cm round a square.", "Measure all the way around: 36 cm."], visual=["Draw the square. Label each side 9 cm."],
                     say="“4 sides of 9 cm make 36 cm.”", tools=[{"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 9}])),

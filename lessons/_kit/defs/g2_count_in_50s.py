@@ -220,7 +220,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count boxes of 50 from 0: 2 boxes make 100.</li><li>Line up the 5s and the 50s: 15 and 150, 25 and 250.</li><li>Then count back together: −50 each jump.</li><li>Cross each hundred slowly: 150, 200, 250.</li></ol>
 <h4>Watch for</h4><ul><li><b>50, 100, 200</b> (skips 150): “One more 50 after 100 is 150, then 200.”</li><li><b>50, 100, 105</b> (back to 5s): “We add 50, not 5. Say fifty each jump.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to a box, partner B says “50 more than ___ is ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Counting back turns round</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Counting back turns around</b> (250, 200, 250): red −50 arrows, “Keep going down: 200, 150.”</li><li><b>Each mark is 1 or 10:</b> “Read 2 labels. 200, then 250. Each step is 50.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is it 150 or 105?” Then drop to the 5s (15) and back to the 50s (150).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a track marked in 50s on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",

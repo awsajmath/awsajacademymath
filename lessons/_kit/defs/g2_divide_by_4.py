@@ -129,7 +129,7 @@ attach(L, {
         N("In this problem we make groups of 4.", "16 in groups of 4 makes 4 groups: 16 ÷ 4 = 4. This is the other meaning of ÷ 4.",
           ["Ring 4.", "Ring 4 more until none are left.", "Count the rings: 4."], "Frame: “There are 4 groups of 4 in 16.”", "Push real counters into fours.",
           "Rings of different sizes. Response: “4 in every ring.”", say="“Make groups of 4: how many groups?”", tools=[GRP(16)]),
-        N("In this problem we use a 4s fact.", "8 rows of 4 make 32, so 32 makes 8 groups of 4: 32 ÷ 4 = 8.", ["Read 8 × 4 = 32.", "Turn it round.", "32 ÷ 4 = 8."],
+        N("In this problem we use a 4s fact.", "8 rows of 4 make 32, so 32 makes 8 groups of 4: 32 ÷ 4 = 8.", ["Read 8 × 4 = 32.", "Turn it around.", "32 ÷ 4 = 8."],
           "Frame: “8 × 4 = 32, so 32 ÷ 4 = 8.”", "Count the rows of the array.", "Writing 4. Response: “How many rows of 4?”", tools=[AR(8)]),
     ],
     "wedo": [
@@ -149,7 +149,7 @@ attach(L, {
           "Writing 4. Response: “How many on 1 plate?”", tell="“Count 1 plate.”", tools=[SH(8)]),
         N("In this problem we use a bar model.", "★ 28 in 4 equal parts: 7 each (7 × 4 = 28).", ["1. The whole is 28.", "2. 4 equal parts.", "3. Try 7: 7 × 4 = 28."],
           "Frame: “28 ÷ 4 = 7.”", "Deal 28 counters onto the 4 parts.", "Writing 24. Response: “Each part is the same.”", tell="“Use the 4s.”", tools=[SH(28)]),
-        N("In this problem we use a 4s fact.", "★★ 9 × 4 = 36, so 36 ÷ 4 = 9.", ["1. Read the fact.", "2. Turn it round.", "3. Write 9."], "Frame: “9 × 4 = 36, so 36 ÷ 4 = 9.”",
+        N("In this problem we use a 4s fact.", "★★ 9 × 4 = 36, so 36 ÷ 4 = 9.", ["1. Read the fact.", "2. Turn it around.", "3. Write 9."], "Frame: “9 × 4 = 36, so 36 ÷ 4 = 9.”",
           "Multiplication chart down the 4 column.", "Writing 4. Response: “How many 4s?”", tell="“Use the fact.”", tools=[AR(9)]),
         N("In this problem we choose the number of groups.", "★★ 28 makes 7 groups of 4 (an assessment format: circle 1 answer).", ["1. Count in 4s to 28.", "2. Count the 4s: 7.", "3. Circle b."],
           "Read the 3 choices aloud.", "Counters in groups of 4.", "Circling 24. Response: “Count the 4s.”", tell="“Count in 4s.”", tools=[GRP(28)]),

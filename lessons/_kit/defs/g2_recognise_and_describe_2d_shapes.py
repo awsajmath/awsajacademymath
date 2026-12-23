@@ -104,7 +104,7 @@ L["guide"] = guide(
     ido_watch=["<b>Says “not a pentagon, it is not neat”:</b> “Count the sides. 5 sides is a pentagon.”",
                "<b>Calls the curved shape a triangle:</b> “Are all the sides straight?”"],
     talk="Partner A traces and counts the sides aloud; partner B says the stem “It is a ___ because it has ___ straight sides.” Swap.",
-    wedo_watch=["<b>Only the neat hexagon:</b> “Count the sides of B and C.”", "<b>Counts a side twice:</b> “Start at one vertex; mark it; go round once.”"],
+    wedo_watch=["<b>Only the neat hexagon:</b> “Count the sides of B and C.”", "<b>Counts a side twice:</b> “Start at one vertex; mark it; go around once.”"],
     stuck="Put a dot on the first vertex and tick each side as you count it.",
     indep="Check every student's first ★ problem within 2 minutes. Shape cards on the tables. Read each question aloud.",
     skip="Protect: closed, straight, count the sides, name 3 to 6 sides. Leave Rashid's house and the drawing until naming is secure.",
@@ -115,7 +115,7 @@ L["guide"] = guide(
 )
 L["learn_guide"] = gd(intro="In this part we learn 3 words: side, vertex, closed.",
                       point="The number of straight sides names the shape, so we count sides, not judge how it looks.",
-                      ell="Trace a side: “side”. Touch a corner: “vertex”. Trace all round: “closed”. Students echo and point.",
+                      ell="Trace a side: “side”. Touch a corner: “vertex”. Trace all around: “closed”. Students echo and point.",
                       student="“This shape is a pentagon because it has 5 straight sides.” Rehearse: choral, partner, on your own.",
                       tier2="Give a shape card; students put a counter on each side as they count.",
                       watch="Students who name by look (“it is not a pentagon, it is crooked”). Response: “Count the sides.”")
@@ -124,7 +124,7 @@ T1 = "“Count the straight sides, then name it.”"
 attach(L, {
     "prereq": [
         N("In this problem we count sides.", "A triangle has 3 straight sides.", ["Trace each side.", "Count: 1, 2, 3.", "Write 3."],
-          "Frame: “A triangle has 3 sides.”", "Trace the sides with a finger.", "Counting a side twice. Response: “Start at one vertex, go round once.”", tools=[SH("triangle")]),
+          "Frame: “A triangle has 3 sides.”", "Trace the sides with a finger.", "Counting a side twice. Response: “Start at one vertex, go around once.”", tools=[SH("triangle")]),
         N("In this problem we count vertices.", "A square has 4 vertices, where the sides meet.", ["Touch each vertex.", "Count 4.", "Write 4."],
           "Frame: “A square has 4 vertices.”", "Put a counter on each vertex.", "Writing 3. Response: “Touch each corner point once.”", tools=[SH("square")]),
         N("In this problem we find a closed shape.", "B is closed: the sides join up. A has a gap.", ["Trace A: a gap.", "Trace B: back to the start.", "Circle b."],
@@ -217,7 +217,7 @@ GEO = lambda: {"k": "grid", "cols": 7, "rows": 5}
 
 def _name(n, name, tool):
     return S([f"Hold a shape card like the picture (or make it on a geoboard).", f"Put a counter on each side as you trace it: {n} counters.", f"{n} straight sides: it is a {name}."],
-             ["Put a dot on one vertex. Tick each side as you go round once.", f"Write {n} by the shape, then the name: {name}."],
+             ["Put a dot on one vertex. Tick each side as you go around once.", f"Write {n} by the shape, then the name: {name}."],
              f"“The number of straight sides gives the name, not how it looks.”", [tool, DOTS])
 
 

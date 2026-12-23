@@ -2031,7 +2031,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2066,7 +2066,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2095,7 +2095,7 @@
 "essential": [
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -21991,7 +21991,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"title": "Build numbers beyond 10 (10 -13)",
+"title": "Build numbers beyond 10 (10-13)",
 "kind": "core",
 "critical": false,
 "short": true,

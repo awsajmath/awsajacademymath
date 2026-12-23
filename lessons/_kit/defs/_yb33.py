@@ -540,7 +540,7 @@ def chk(L):
 
 def nl_seg(lo, hi, d, marks=(), hop=None, w=560, fs=30):
     """a number line from lo to hi (wholes) cut in 1/d steps; whole numbers labeled. marks = [(value Fraction, label
-    token)] shown with a dot and the label above; hop = (from, to) a red arc with a box under it (count on)."""
+    token)] shown with a dot and the label above; jump = (from, to) a red arc with a box under it (count on)."""
     n = (hi - lo) * d
     x0, y = 30, 110
     step = (w - 2 * x0) / n

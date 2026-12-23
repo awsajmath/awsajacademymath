@@ -283,7 +283,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the groups of 2.", steps=["Point to each box: 2 apples.", "Count the boxes: 1, 2, 3.", "There are 3 groups of 2."],
           point="We count the groups, not the apples: 3 groups.", ell="Frame: “There are 3 groups of 2.”", tier2="Put a counter on each box as you count.",
           watch="Saying 6 (the apples). Response: “Count the groups. How many boxes?”", tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}],
-          support=_S(["Put 2 cubes on each of 3 plates.", "Touch each plate and count: 1, 2, 3 groups."], ["Draw a loop round each 2 apples.", "Count the loops: 3."],
+          support=_S(["Put 2 cubes on each of 3 plates.", "Touch each plate and count: 1, 2, 3 groups."], ["Draw a loop around each 2 apples.", "Count the loops: 3."],
                      "“Each group has 2. We count the groups: 3.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}, {"k": "counters", "n": 6, "color": "red", "rows": 2}])),
     _gd26(intro="In this box we find the night picture.", steps=["Look at each picture.", "Find the moon and stars.", "Circle the night."],
           point="At night the sky is dark: we see the moon and stars. In the day we see the sun.", ell="Frame: “It is night. I see the moon.”", tier2="Show a sun card and a moon card.",

@@ -186,7 +186,7 @@ for p, g in zip(L["wedo"], [
         watch="Thinking different sums must have different answers. Response: “Count the rods and cubes in each. Same?”",
         reveals="Uses tens to reason instead of counting in ones."),
     _gd(point="Jumps of 10 on a number line.", say="“50 is how many tens? How many jumps?”",
-        ell="Teach “jump” with a hand hop. Students count the jumps aloud: “33, 43, 53, 63, 73”.",
+        ell="Teach “jump” with a hand jump. Students count the jumps aloud: “33, 43, 53, 63, 73”.",
         tier2="Point to each jump as the class counts.",
         watch="Making 50 jumps of 1 or 4 jumps. Response: “50 is 5 tens. Hold up 5 fingers, one per jump.”"),
     _gd(point="Column subtraction of tens: tens under tens, ones under ones. 6 tens take away 4 tens is 2 tens, so 60 − 40 = 20, the same as 6 − 4 = 2 with tens.",
@@ -195,7 +195,7 @@ for p, g in zip(L["wedo"], [
         tier2="Build 60 with 6 rods; take 4 rods away; then write the column. Cover the ones column with a card for the tens step.",
         watch="Writing 2 (forgets the 0 ones) or 02. Response: “The 2 is in the tens. Write 0 in the ones: 20.”"),
     _gd(point="Jump back in 10s to subtract tens.", say="“30 is 3 tens. 3 jumps back.”",
-        ell="Teach “jump back” with a hand hop to the left. Partners count back together: “77, 67, 57.”",
+        ell="Teach “jump back” with a hand jump to the left. Partners count back together: “77, 67, 57.”",
         tier2="Use a hundred square: move up 3 rows from 87, saying each number.",
         watch="Jumping forwards (117). Response: “Subtract means back. Which way is back on the line?”"),
 ]): p["guide"] = g

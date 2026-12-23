@@ -117,16 +117,16 @@
     const pj = P.J || [], nw = V.J.slice(pj.length), n = nw.length; if (!n || n > 9 || pj.some((h, k) => h[0] !== V.J[k][0] || h[1] !== V.J[k][1])) return undefined;
     const st = nw[0][0], d = nw[0][1] - st; if (nw.some((h, k) => h[1] - h[0] !== d || k && h[0] !== nw[k - 1][1])) return undefined;
     const to = nw.map(h => h[1]), sz = Math.abs(d), on = d > 0 ? 'on' : 'back', all = pj.length + n, w = k => `${k} hop${k === 1 ? '' : 's'}`;
-    const ask = sz === 1 ? pj.length ? `Now hop ${on} until you have ${w(all)}. Tap each square.` : n === 1 ? `${/That is/.test(rows[i].say) ? `Hop ${on} 1.` : rows[i].say} Tap the square.` : `Hop ${on} 1 at a time. Make ${w(n)}. Tap each square.` : pj.length ? `Hop ${on} ${sz} each time. Make ${w(all)} in all. Tap the squares.` : `Hop ${on} ${sz}. Tap the square.`;
+    const ask = sz === 1 ? pj.length ? `Now jump ${on} until you have ${w(all)}. Tap each square.` : n === 1 ? `${/That is/.test(rows[i].say) ? `Jump ${on} 1.` : rows[i].say} Tap the square.` : `Jump ${on} 1 at a time. Make ${w(n)}. Tap each square.` : pj.length ? `Jump ${on} ${sz} each time. Make ${w(all)} in all. Tap the squares.` : `Jump ${on} ${sz}. Tap the square.`;
     return { move: true, ask, start: S => { S.J = pj.slice(); S.col = Object.assign({}, P.col || V.col); S.blue = []; S.rev = {}; (P.w || []).forEach(v => { S.rev['q' + v] = true; }); S.T = { m: 'hop', st, to, d, h: [], n0: pj.length, c: nw[0][3], t: nw[0][2] }; S.m0 = S.mk = st; },
-      check: S => { const T = S.T, h = T.h; if (!h.length) return 'Tap a square to hop.'; const b = h.findIndex((v, k) => v - (k ? h[k - 1] : st) !== d); if (b >= 0) { const g = h[b] - (b ? h[b - 1] : st); return g * d < 0 ? `That hop goes ${g > 0 ? 'on' : 'back'}. Hop ${on}.` : `One hop is ${Math.abs(g)}. Make each hop ${sz}.`; } return h.length === n ? true : `You made ${w(h.length + T.n0)}.`; } };
+      check: S => { const T = S.T, h = T.h; if (!h.length) return 'Tap a square to jump.'; const b = h.findIndex((v, k) => v - (k ? h[k - 1] : st) !== d); if (b >= 0) { const g = h[b] - (b ? h[b - 1] : st); return g * d < 0 ? `That jump goes ${g > 0 ? 'on' : 'back'}. Jump ${on}.` : `One jump is ${Math.abs(g)}. Make each jump ${sz}.`; } return h.length === n ? true : `You made ${w(h.length + T.n0)}.`; } };
   }
   function drawHop(ctx, def) {
     const s = ctx.s, T = s.T, c = T.c || O, at = T.h.length ? T.h[T.h.length - 1] : T.st, J0 = s.J; let p = T.st;
     s.J = J0.concat(T.h.map((v, k) => { const l = Math.abs(v - p) > 1 || /^[+−]/.test(T.t || '') ? (v > p ? '+' : '−') + Math.abs(v - p) : T.t ? String(T.n0 + k + 1) : '', q = [p, v, l, c]; p = v; return q; }));
     def.fit(ctx); const G = geo(s); const T1 = s.T, m1 = s.mk; s.T = null; s.mk = null; try { def.draw(ctx); } finally { s.T = T1; s.J = J0; s.mk = m1; }
     const svg = ctx.svg(), H2 = G.H + 58; svg.setAttribute('viewBox', `0 0 ${G.W} ${H2}`); size(ctx, G.W, H2); const k = Math.max(G.W / Math.max(60, ctx.room().w), H2 / Math.max(60, ctx.room().h)); let g = '';
-    for (let i = 0; i < G.n; i++) { const x = val(s, i); if (x === at) continue; const [bx, by] = G.at(x), ah = (x - at) * T.d > 0, far = Math.abs(x - at) > Math.max(3, 2 * Math.abs(T.d)); g += `<g data-hand="v${x}" role="button" tabindex="0" aria-label="Hop to square ${i + 1}" style="cursor:pointer;outline:none;touch-action:manipulation"><rect x="${bx}" y="${by - (S < 48 * k ? (48 * k - S) / 2 : 0)}" width="${G.SW}" height="${Math.max(S, 48 * k)}" fill="transparent"/>${ah && !far ? `<rect x="${bx + 6}" y="${by + 6}" width="${G.SW - 12}" height="${S - 12}" rx="10" fill="none" stroke="#1857b8" stroke-width="4" stroke-dasharray="9 6"/>` : ''}</g>`; }
+    for (let i = 0; i < G.n; i++) { const x = val(s, i); if (x === at) continue; const [bx, by] = G.at(x), ah = (x - at) * T.d > 0, far = Math.abs(x - at) > Math.max(3, 2 * Math.abs(T.d)); g += `<g data-hand="v${x}" role="button" tabindex="0" aria-label="Jump to square ${i + 1}" style="cursor:pointer;outline:none;touch-action:manipulation"><rect x="${bx}" y="${by - (S < 48 * k ? (48 * k - S) / 2 : 0)}" width="${G.SW}" height="${Math.max(S, 48 * k)}" fill="transparent"/>${ah && !far ? `<rect x="${bx + 6}" y="${by + 6}" width="${G.SW - 12}" height="${S - 12}" rx="10" fill="none" stroke="#1857b8" stroke-width="4" stroke-dasharray="9 6"/>` : ''}</g>`; }
     const [mx, my] = G.at(at), cx = mx + G.SW / 2, cy = my + S - 1; g += `<g class="nt-mk" pointer-events="none"><path d="M${cx} ${cy} l-13 20 h26 z"/><circle cx="${cx}" cy="${cy + 30}" r="12"/></g>`;
     if (T.h.length) g += window.AwsajArr.backBtn(G.at(at)[0] < G.W * 0.5 ? G.W - 30 * k : 30 * k, H2 - 30 * k, k);
     svg.setAttribute('data-try', 'hop'); svg.insertAdjacentHTML('beforeend', g);
@@ -141,14 +141,14 @@
     if (T.kind === 'hop') {
       const up = T.b > T.a, on = up ? 'on' : 'back', J = ones(T.a, T.b, T.d > 1), J1 = ones(T.a, T.b), e = T.E ? `${T.E[0]} ${T.E[1]} ${T.E[2]}` : null, sg = up ? '+' : '−';
       add(T.inv ? `${T.inv}. Go the other way. Start at ${y(T.a)}.` : T.mv ? `Start at ${y(T.a)}. Move ${T.mv}.` : T.read ? `Start at ${y(T.a)}. Count on to the arrow.` : T.pic ? `There are ${y(T.a)}. Start at ${fmt(T.a)}.` : `Start at ${y(T.a)}.`, { mk: T.a, col: { [T.a]: Y } });
-      if (T.d === 1) add(T.more ? `1 ${T.more} means hop ${on} 1.` : T.ab ? `${T.ab === 'after' ? 'After' : 'Before'} means hop ${on} 1.` : `Hop ${on} 1.`, { J: [[T.a, T.b, sg + '1', O]], col: { [T.a]: Y } });
-      else { add(`Hop ${on} 1. That is 1 hop.`, { J: J.slice(0, 1), col: { [T.a]: Y } }); add(T.read ? `Keep hopping to the arrow: ${o(UNIT(T.d))}.` : `Hop ${on} ${o(T.d)}. Count the hops.`, { J, col: { [T.a]: Y } }); }
-      const res = T.inv ? `${T.chk.replace(/than (\d+)/, (m, x) => 'than ' + b(+x))}.` : T.d === 1 && T.more ? `1 ${T.more} than ${fmt(T.a)} is ${b(T.b)}.` : T.d === 1 && T.ab ? `${b(T.b)} comes ${T.ab} ${fmt(T.a)}.` : T.read ? `The arrow is on ${b(T.b)}.` : e ? `${e} = ${b(T.b)}.` : `Start at ${fmt(T.a)}. Hop ${on} ${T.d}. Land on ${b(T.b)}.`;
-      fin(`We land on ${a_(T.b)}.` + (e ? ` So ${e} = ${a_(T.b)}.` : T.read ? ` The arrow is on ${a_(T.b)}${T.not ? `, not ${T.not}` : ''}.${T.w ? ` The answer is ${a_(T.w)}.` : ''}` : ''), T.read ? `${fmt(T.b)} is ${UNIT(T.d)} after ${fmt(T.a)}.` : up ? 'Hopping on makes the number greater.' : 'Hopping back makes the number less.', res, { J: T.d === 1 ? [[T.a, T.b, sg + '1', O]] : J, col: { [T.a]: Y, [T.b]: B }, w: [T.b] }); void J1;
+      if (T.d === 1) add(T.more ? `1 ${T.more} means jump ${on} 1.` : T.ab ? `${T.ab === 'after' ? 'After' : 'Before'} means jump ${on} 1.` : `Jump ${on} 1.`, { J: [[T.a, T.b, sg + '1', O]], col: { [T.a]: Y } });
+      else { add(`Jump ${on} 1. That is 1 jump.`, { J: J.slice(0, 1), col: { [T.a]: Y } }); add(T.read ? `Keep jumping to the arrow: ${o(UNIT(T.d))}.` : `Jump ${on} ${o(T.d)}. Count the jumps.`, { J, col: { [T.a]: Y } }); }
+      const res = T.inv ? `${T.chk.replace(/than (\d+)/, (m, x) => 'than ' + b(+x))}.` : T.d === 1 && T.more ? `1 ${T.more} than ${fmt(T.a)} is ${b(T.b)}.` : T.d === 1 && T.ab ? `${b(T.b)} comes ${T.ab} ${fmt(T.a)}.` : T.read ? `The arrow is on ${b(T.b)}.` : e ? `${e} = ${b(T.b)}.` : `Start at ${fmt(T.a)}. Jump ${on} ${T.d}. Land on ${b(T.b)}.`;
+      fin(`We land on ${a_(T.b)}.` + (e ? ` So ${e} = ${a_(T.b)}.` : T.read ? ` The arrow is on ${a_(T.b)}${T.not ? `, not ${T.not}` : ''}.${T.w ? ` The answer is ${a_(T.w)}.` : ''}` : ''), T.read ? `${fmt(T.b)} is ${UNIT(T.d)} after ${fmt(T.a)}.` : up ? 'Jumping on makes the number greater.' : 'Jumping back makes the number less.', res, { J: T.d === 1 ? [[T.a, T.b, sg + '1', O]] : J, col: { [T.a]: Y, [T.b]: B }, w: [T.b] }); void J1;
       hint = `Drag the marker ${on} ${UNIT(T.d)}.`;
     } else if (T.kind === 'both') {
       const c = T.a, col = { [c]: Y }, J1 = [[c, c + 1, '+1', O]], G = '#1e8a4c', J2 = J1.concat([[c, c - 1, '−1', G]]);
-      add(`Start at ${y(c)}.`, { mk: c, col }); add(T.cb ? 'Hop on 1 to the next number.' : '1 more means hop on 1.', { J: J1, col }); add(T.cb ? 'Hop back 1 to the number before.' : '1 less means hop back 1.', { J: J2, col });
+      add(`Start at ${y(c)}.`, { mk: c, col }); add(T.cb ? 'Jump on 1 to the next number.' : '1 more means jump on 1.', { J: J1, col }); add(T.cb ? 'Jump back 1 to the number before.' : '1 less means jump back 1.', { J: J2, col });
       fin(T.cb ? `${fmt(c)} comes after ${a_(c - 1)} and before ${a_(c + 1)}.` : `1 more is ${a_(c + 1)}. 1 less is ${a_(c - 1)}.`, T.cb ? `When we count: ${fmt(c - 1)}, ${fmt(c)}, ${fmt(c + 1)}.` : 'After is 1 more. Before is 1 less.', T.cb ? `${b(c - 1)}, ${fmt(c)}, ${b(c + 1)}.` : `1 more than ${fmt(c)} is ${b(c + 1)}. 1 less is ${b(c - 1)}.`, { J: J2, col: Object.assign({}, col, { [c + 1]: B, [c - 1]: B }), w: [c - 1, c + 1] }); hint = 'Drag the marker 1 more. Then 1 less.';
     } else if (T.kind === 'fill') {
       const L = T.L, st = T.st, on = st > 0 ? 'on' : 'back', ml = st > 0 ? 'more' : 'less', q = L.filter(x => x.q).map(x => x.v), kn = L.filter(x => !x.q).map(x => x.v), col = {}; kn.forEach(v => { col[v] = Y; });
@@ -162,19 +162,19 @@
     } else if (T.kind === 'skip') {
       const L = T.L.map(x => x.v), q = T.L.filter(x => x.q).map(x => x.v), J = L.slice(1).map((v, i) => [L[i], v, (T.st > 0 ? '+' : '−') + T.s, O]), on = T.st > 0 ? 'on' : 'back', col = {}; (T.pat ? T.L.filter(x => !x.q).map(x => x.v) : [0]).forEach(v => { col[v] = Y; }); const cb = Object.assign({}, col); q.forEach(v => { cb[v] = B; });
       add(T.pat ? `Find the numbers we know: ${T.L.filter(x => !x.q).slice(0, 4).map(x => y(x.v)).join(', ')}.` : T.rep ? `${T.rep} is ${o(UNIT(T.n))} of ${o(T.s)}. Start at 0.` : `${T.n} × ${T.s} is ${o(UNIT(T.n))} of ${o(T.s)}. Start at 0.`, { col, mk: T.pat ? null : 0 });
-      add(`Hop ${on} ${o(T.s)}.`, { J: J.slice(0, 1), col }); if (J.length > 1) add(`Hop ${on} ${T.s} each time.`, { J, col });
-      fin(q.length === 1 ? `We land on ${a_(q[0])}.` + (T.E ? ` So ${T.E[0]} × ${T.E[2]} = ${a_(q[0])}.` : T.rep ? ` So ${T.rep} = ${a_(q[0])}.` : '') : `The missing numbers are ${q.map(a_).join(', ')}.`, T.pat ? `Each number is ${T.s} ${T.st > 0 ? 'more' : 'less'} than the one before.` : `${UNIT(T.n)} of ${T.s} make ${L[L.length - 1]}.`, T.E ? `${UNIT(T.n)} of ${T.s}. ${T.E[0]} × ${T.E[2]} = ${b(q[0])}.` : T.rep ? `${UNIT(T.n)} of ${T.s} is ${b(q[0])}.` : `Count ${on} by ${T.s}: ${T.L.slice(-4).map(x => x.q ? b(x.v) : fmt(x.v)).join(', ')}.`, { J, col: cb, w: q }); hint = `Drag the marker. Hop ${T.s} each time.`;
+      add(`Jump ${on} ${o(T.s)}.`, { J: J.slice(0, 1), col }); if (J.length > 1) add(`Jump ${on} ${T.s} each time.`, { J, col });
+      fin(q.length === 1 ? `We land on ${a_(q[0])}.` + (T.E ? ` So ${T.E[0]} × ${T.E[2]} = ${a_(q[0])}.` : T.rep ? ` So ${T.rep} = ${a_(q[0])}.` : '') : `The missing numbers are ${q.map(a_).join(', ')}.`, T.pat ? `Each number is ${T.s} ${T.st > 0 ? 'more' : 'less'} than the one before.` : `${UNIT(T.n)} of ${T.s} make ${L[L.length - 1]}.`, T.E ? `${UNIT(T.n)} of ${T.s}. ${T.E[0]} × ${T.E[2]} = ${b(q[0])}.` : T.rep ? `${UNIT(T.n)} of ${T.s} is ${b(q[0])}.` : `Count ${on} by ${T.s}: ${T.L.slice(-4).map(x => x.q ? b(x.v) : fmt(x.v)).join(', ')}.`, { J, col: cb, w: q }); hint = `Drag the marker. Jump ${T.s} each time.`;
     } else if (T.kind === 'count' || T.kind === 'find') {
       const n = T.b, f = T.kind === 'find', cc = {}; for (let v = T.a; v <= n; v++) cc[v] = v === n ? B : Y; const c1 = Object.assign({}, cc); if (!f) delete c1[n]; else delete c1[n];
       add(f ? n > T.a ? `We look for ${y(n)}. Start at ${fmt(T.a)}.` : `We look for ${y(n)}. Start at ${fmt(n + 2)}.` : `Start at ${y(T.a)}. Say 1 number for each one.`, { col: f && n === T.a ? {} : { [T.a]: Y }, mk: f && n === T.a ? n + 2 : T.a }); if (n > T.a) add(f ? `Say each number: ${fmt(T.a)}, ${fmt(T.a + 1)} ...` : `Count on. Touch 1 thing for each number.`, { J: f ? ones(T.a, n) : ones(T.a, n).slice(0, -1), col: c1 }); else add(`Count back to the start: ${fmt(n + 2)}, ${fmt(n + 1)} ...`, { J: ones(n + 2, n), col: {} });
-      fin(f ? `Stop. This is ${a_(n)}.` : `We stop at ${a_(n)}. There are ${a_(n)}.`, f ? (n > T.a ? `${fmt(n)} comes after ${fmt(n - 1)}.` : 'It is the first number.') : 'The last number we say tells how many.', f ? n > T.a ? `${b(n)} comes after ${fmt(n - 1)}.` : `${b(n)} is the first number.` : `The last number is how many. ${b(n)}.`, { J: f && n === T.a ? ones(n + 2, n) : ones(T.a, n), col: cc }); hint = f ? `Drag the marker to ${fmt(n)}.` : 'Drag the marker. Say 1 number each hop.';
+      fin(f ? `Stop. This is ${a_(n)}.` : `We stop at ${a_(n)}. There are ${a_(n)}.`, f ? (n > T.a ? `${fmt(n)} comes after ${fmt(n - 1)}.` : 'It is the first number.') : 'The last number we say tells how many.', f ? n > T.a ? `${b(n)} comes after ${fmt(n - 1)}.` : `${b(n)} is the first number.` : `The last number is how many. ${b(n)}.`, { J: f && n === T.a ? ones(n + 2, n) : ones(T.a, n), col: cc }); hint = f ? `Drag the marker to ${fmt(n)}.` : 'Drag the marker. Say 1 number each jump.';
     } else if (T.kind === 'place') {
       const l = T.l, col = { [T.a]: Y }, C2 = ['#1e8a4c', O, '#7b3fb5'], cc = k => { const c = Object.assign({}, col); l.slice(0, k).forEach((v, i) => { c[v] = C2[i]; }); return c; }, ed = Object.assign({}, col); l.forEach(v => { ed[v] = B; });
       add(`Start at ${y(T.a)}. Each number is 1 more.`, { mk: T.a, col });
-      l.forEach((v, i) => { const s0 = i ? l[i - 1] : T.a, sy = `Hop on ${v - s0} from ${fmt(s0)}: ${v - s0 > 5 ? `${fmt(s0 + 1)}, ${fmt(s0 + 2)} ... ${fmt(v)}` : Array.from({ length: v - s0 }, (_, k) => fmt(s0 + k + 1)).join(', ')}.`; if (i < l.length - 1 || l.length === 1) add(sy, { J: ones(T.a, v), col: cc(i + 1) }); if (i === l.length - 1) fin(`${l.length > 1 ? sy + ' ' : ''}Draw ${l.length > 1 ? 'arrows' : 'an arrow'} at ${l.map(a_).join(', ')}.${T.bt != null ? ` ${fmt(v)} is between ${a_(T.bt)} and ${a_(T.bt + 10)}.` : ''}`, 'Count on by ones to each number.', `${b(v)} is ${v - T.a} after ${fmt(T.a)}.`, { J: ones(T.a, v), col: ed }); }); hint = 'Drag the marker to each number.';
+      l.forEach((v, i) => { const s0 = i ? l[i - 1] : T.a, sy = `Jump on ${v - s0} from ${fmt(s0)}: ${v - s0 > 5 ? `${fmt(s0 + 1)}, ${fmt(s0 + 2)} ... ${fmt(v)}` : Array.from({ length: v - s0 }, (_, k) => fmt(s0 + k + 1)).join(', ')}.`; if (i < l.length - 1 || l.length === 1) add(sy, { J: ones(T.a, v), col: cc(i + 1) }); if (i === l.length - 1) fin(`${l.length > 1 ? sy + ' ' : ''}Draw ${l.length > 1 ? 'arrows' : 'an arrow'} at ${l.map(a_).join(', ')}.${T.bt != null ? ` ${fmt(v)} is between ${a_(T.bt)} and ${a_(T.bt + 10)}.` : ''}`, 'Count on by ones to each number.', `${b(v)} is ${v - T.a} after ${fmt(T.a)}.`, { J: ones(T.a, v), col: ed }); }); hint = 'Drag the marker to each number.';
     } else if (T.kind === 'dist') {
       const J = ones(T.a, T.b), Jn = ones(T.a, T.b, true).map(j => [j[0], j[1], j[2], B]), col = { [T.a]: Y, [T.b]: Y }, on = T.b > T.a ? 'on' : 'back', w = T.sq ? ['square', 'squares'] : ['hop', 'hops'], e = T.E ? T.E[1] === '−' ? `${T.E[0]} − ${T.E[2]} = ${T.d}` : T.E[3] === 0 ? `${T.d} + ${T.E[2]} = ${T.E[4]}` : `${T.E[0]} + ${T.d} = ${T.E[4]}` : '';
-      add(`Start at ${y(T.a)}. Go ${on} to ${y(T.b)}.`, { col, mk: T.a }); add(`Hop ${on} 1 at a time. Stop at ${fmt(T.b)}.`, { J, col }); fin(`Count the hops: ${a_(T.d)}.` + (T.add ? ` ${fmt(T.d)} ${T.d === 1 ? 'was' : 'were'} ${T.add}.` : e ? ` So ${e}.` : ''), `It takes ${T.d} ${w[T.d === 1 ? 0 : 1]} to get from ${fmt(T.a)} to ${fmt(T.b)}.`, e ? `Start at ${fmt(T.a)}. Hop to ${fmt(T.b)}. ${b(T.d)} hops.` : `Count the ${w[1]}, not the start. ${b(T.d)}.`, { J: Jn, col, lb: 1 }); hint = `Drag the marker to ${fmt(T.b)}. Count the hops.`;
+      add(`Start at ${y(T.a)}. Go ${on} to ${y(T.b)}.`, { col, mk: T.a }); add(`Jump ${on} 1 at a time. Stop at ${fmt(T.b)}.`, { J, col }); fin(`Count the hops: ${a_(T.d)}.` + (T.add ? ` ${fmt(T.d)} ${T.d === 1 ? 'was' : 'were'} ${T.add}.` : e ? ` So ${e}.` : ''), `It takes ${T.d} ${w[T.d === 1 ? 0 : 1]} to get from ${fmt(T.a)} to ${fmt(T.b)}.`, e ? `Start at ${fmt(T.a)}. Jump to ${fmt(T.b)}. ${b(T.d)} jumps.` : `Count the ${w[1]}, not the start. ${b(T.d)}.`, { J: Jn, col, lb: 1 }); hint = `Drag the marker to ${fmt(T.b)}. Count the jumps.`;
     } else if (T.kind === 'big') {
       const col = { [T.a]: Y, [T.b]: Y }, J = ones(T.a, T.b); add(`Find ${y(T.a)} and ${y(T.b)}.`, { col }); add(`Count on from ${fmt(T.a)} to ${fmt(T.b)}. Numbers get greater.`, { J, col }); fin(`${a_(T.w)} is ${T.up ? 'greater' : 'less'}.`, `${fmt(T.b)} comes after ${fmt(T.a)} when we count.`, `${b(T.w)} is ${T.up ? 'greater' : 'less'} than ${fmt(T.up ? T.a : T.b)}.`, { J, col: Object.assign({}, col, { [T.w]: B }) }); hint = 'Find both numbers. Which comes later?';
     } else return null;
@@ -201,7 +201,7 @@
     fix(ctx) { const s = ctx.s; s.hid = s.hid || []; s.ring = s.ring || []; s.mode = s.mode || 'hop'; },
     // no readings: the marker is the stepper under the picture, the hops are in the note
     read: () => [],
-    note(ctx) { const s = ctx.s, h = s.mk == null || s.m0 == null ? 0 : Math.abs(s.mk - s.m0); return h ? `<span class="w2-big">${fmt(s.m0)} to ${fmt(s.mk)}: ${h} hop${h === 1 ? '' : 's'}</span>` : ''; },
+    note(ctx) { const s = ctx.s, h = s.mk == null || s.m0 == null ? 0 : Math.abs(s.mk - s.m0); return h ? `<span class="w2-big">${fmt(s.m0)} to ${fmt(s.mk)}: ${h} jump${h === 1 ? '' : 's'}</span>` : ''; },
     // what the model shows (tools_touch_test): every number on the track not hidden, the marker, the hops
     shows(ctx) {
       const s = ctx.s, G = geo(s), out = [];
@@ -221,8 +221,8 @@
       const rg = (a, z, why) => { if (def.range(s, a, z) === false) { ctx.toast(why); return false; } };
       return [
         { t: 'step', k: 'm', label: 'Marker', val: s.mk == null ? NaN : s.mk, html: s.mk == null ? '–' : fmt(s.mk), min: lo, max: hi, inc: () => this.step(ctx, 1), dec: () => this.step(ctx, -1) },
-        { t: 'seg', k: 'mode', label: 'Tap a number to', val: s.mode, opt: true, opts: [['hop', 'Hop there'], ['hide', 'Hide it'], ['ring', 'Ring it']], pick: v => { s.mode = v; } },
-        { t: 'btn', k: 'h0', label: 'Count hops from the marker', ic: 'reset', opt: true, dis: s.mk == null || s.m0 === s.mk, why: s.mk == null ? 'There is no marker yet' : 'The hops already start here', run: () => { s.m0 = s.mk; } },
+        { t: 'seg', k: 'mode', label: 'Tap a number to', val: s.mode, opt: true, opts: [['hop', 'Jump there'], ['hide', 'Hide it'], ['ring', 'Ring it']], pick: v => { s.mode = v; } },
+        { t: 'btn', k: 'h0', label: 'Count jumps from the marker', ic: 'reset', opt: true, dis: s.mk == null || s.m0 === s.mk, why: s.mk == null ? 'There is no marker yet' : 'The jumps already start here', run: () => { s.m0 = s.mk; } },
         { t: 'step', k: 'a', label: 'Track starts at', val: s.a, html: fmt(s.a), opt: true, inc: () => rg(s.a + 1, s.z, 'The track needs at least 2 squares'), dec: () => rg(s.a - 1, s.z, 'Up to 120 squares') },
         { t: 'step', k: 'z', label: 'Track ends at', val: s.z, html: fmt(s.z), opt: true, inc: () => rg(s.a, s.z + 1, 'Up to 120 squares'), dec: () => rg(s.a, s.z - 1, 'The track needs at least 2 squares') },
         { t: 'btn', k: 'unhide', label: 'Show every number', ic: 'eye', opt: true, dis: !s.hid.length, why: 'No number is hidden', run: () => { s.hid = []; s.all = false; } },
@@ -239,7 +239,7 @@
         out.push({ say: `Start at ${fmt(m0)}`, run: S => { S.mk = m0; S.m0 = m0; }, hi: sq(m0) });
         for (let x = m0 + d, k = 1; x !== tg + d; x += d, k++) {
           const xx = x, kk = k;
-          out.push({ say: `Hop ${kk}: ${fmt(m0)} ${op} ${kk} = ${fmt(xx)}`, run: S => { S.m0 = m0; S.mk = xx; if (S.hid.includes(xx)) S.rev['q' + xx] = true; }, hi: sq(xx) });
+          out.push({ say: `Jump ${kk}: ${fmt(m0)} ${op} ${kk} = ${fmt(xx)}`, run: S => { S.m0 = m0; S.mk = xx; if (S.hid.includes(xx)) S.rev['q' + xx] = true; }, hi: sq(xx) });
         }
       }
       hid.filter(x => x !== tg || !out.length).slice(0, 10 - out.length).forEach(x => {
@@ -340,19 +340,19 @@
     sqC(ctx, x) { const G = geo(ctx.s), [bx, by] = G.at(clamp(x, Math.min(ctx.s.a, ctx.s.z), Math.max(ctx.s.a, ctx.s.z))); return P2S(ctx, bx + G.SW / 2, by + S / 2); },
     mkC(ctx) { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return P2S(ctx, bx + G.SW / 2, by - 30); },
     help: [
-      { demo: 'drag', say: 'Drag the marker to a number. The hops show under the track.', show: ctx => { const s = ctx.s, m = s.mk == null ? s.a : s.mk; return { pts: [def.mkC(ctx), def.sqC(ctx, m + 2 * s.dir)] }; } },
-      { demo: 'tap', say: 'Tap a number to hop there.', show: ctx => ({ tap: true, pts: [def.sqC(ctx, ctx.s.a + ctx.s.dir)] }) },
+      { demo: 'drag', say: 'Drag the marker to a number. The jumps show under the track.', show: ctx => { const s = ctx.s, m = s.mk == null ? s.a : s.mk; return { pts: [def.mkC(ctx), def.sqC(ctx, m + 2 * s.dir)] }; } },
+      { demo: 'tap', say: 'Tap a number to jump there.', show: ctx => ({ tap: true, pts: [def.sqC(ctx, ctx.s.a + ctx.s.dir)] }) },
       { demo: 'step', say: 'Use Marker + for 1 more and Marker − for 1 less.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-cc="m"][data-cd="1"]')] }) },
       { demo: 'tap', say: 'The gear has more: hide or ring numbers, or change where the track starts and ends.', show: ctx => ({ tap: true, pts: [elC(ctx, '[data-t="gear"]')] }) },
       { demo: 'field', say: 'Tap a ? on the track to see the number.', show: ctx => { const x = ctx.s.hid[0]; return { tap: true, pts: [x != null ? def.sqC(ctx, x) : def.sqC(ctx, ctx.s.a)] }; } },
     ],
-    tips: ['Ask "What is 1 more? 1 less?" and let a student drag the marker; the hops under the track show each step.',
+    tips: ['Ask "What is 1 more? 1 less?" and let a student drag the marker; the jumps under the track show each step.',
       'For a missing-number puzzle, pick "Tap a number to: Hide it" in the gear, then tap numbers to hide them.',
-      '"Count hops from the marker" (in the gear) starts counting again from the marker.',
+      '"Count jumps from the marker" (in the gear) starts counting again from the marker.',
       'The gear changes where the track starts and ends: teen numbers, or counting back (from 20 to 10).'],
     coach: [
-      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return R2S(ctx, bx, by - TOP + 4, G.SW, TOP + S); }, say: 'Drag the marker to hop along the track.', side: 'below' },
-      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.a); return R2S(ctx, bx, by, G.SW, S); }, say: 'Tap a number to hop there.', side: 'below' },
+      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.mk == null ? s.a : s.mk); return R2S(ctx, bx, by - TOP + 4, G.SW, TOP + S); }, say: 'Drag the marker to jump along the track.', side: 'below' },
+      { at: ctx => { const s = ctx.s, G = geo(s), [bx, by] = G.at(s.a); return R2S(ctx, bx, by, G.SW, S); }, say: 'Tap a number to jump there.', side: 'below' },
       HELPBTN],
     geo,
   };

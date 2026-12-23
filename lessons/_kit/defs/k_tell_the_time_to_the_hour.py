@@ -233,8 +233,8 @@ for p, s in zip(L["ido"], [read(3), draw(10)]): _set(p, support=s)
 w1 = read(9); w1["concrete"] = ["Set 3 teaching clocks to 5, 9 and 2 o’clock.", "All the long hands point to 12. Look at the short hands.", "The short hand on 9: that clock is 9 o’clock."]
 w4 = read(5); w4["say"] = "“Nouf read the long hand. The long hand on 12 only tells o’clock. The short hand points to 5, so it is 5 o’clock.”"
 for p, s in zip(L["wedo"], [w1, read(8), draw(4), w4]): _set(p, support=s)
-pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way round: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
-         ["Number track 1 to 12: hop 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
+pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way around: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
+         ["Number track 1 to 12: jump 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
 lunch = _S(["Set one clock to 3 o’clock and one to 12 o’clock.", "Act out the school day: morning lessons, then lunch in the middle of the day."],
            ["Draw the sun high in the sky at 12 o’clock."], "“Lunch is in the middle of the day, at about 12 o’clock.”", [CLK(12), CLK(3)])
 t4 = read(4); t4["say"] = "“The long hand points to 12, but the short hand tells the hour. It points to 4, so it is 4 o’clock, not 12 o’clock.”"
@@ -256,7 +256,7 @@ L["warm4_guides"] = [
          support=_S(["Put 7 toy cars or counters in a line. Move each one as you count."], ["Draw a dot on each car: 4 and 3."], "“The last number tells how many: 7.”",
                     [{"k": "objects", "kind": "car", "n": 7}, {"k": "tenframe", "count": 7}])),
     _lgd(intro="In this box we count the sides of a square.", steps=["Put a finger on one side.", "Count each side: 1, 2, 3, 4.", "Write 4."], point="A square has 4 straight sides, all the same length.",
-         ell="Frame: “A square has ___ sides.”", tier2="Trace a real square tile.", watch="Counting a side twice. Response: “Start at a dot. Go round once.”",
+         ell="Frame: “A square has ___ sides.”", tier2="Trace a real square tile.", watch="Counting a side twice. Response: “Start at a dot. Go around once.”",
          tools=[{"k": "shapes2d", "shape": "square", "show": ["sides"]}],
          support=_S(["Make a square with 4 straws. Count the straws: 4."], ["Number each side of the square 1 to 4."], "“4 straight sides make a square.”",
                     [{"k": "shapes2d", "shape": "square", "show": ["sides"]}])),

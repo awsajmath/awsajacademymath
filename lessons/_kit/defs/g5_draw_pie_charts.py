@@ -135,7 +135,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: degrees, sector, pro
 attach(L, {
     "prereq": [
         N("In this problem we remember a full turn.", "A full turn is 4 right angles: 4 × 90° = 360°.", ["1 right angle = 90°.", "4 right angles = 360°."],
-          "Turn your arm all the way round. Frame: “A full turn is 360°.”", "Show 4 right-angle corners round a point.", "Writing 180°. Response: “That is a half turn.”",
+          "Turn your arm all the way around. Frame: “A full turn is 360°.”", "Show 4 right-angle corners round a point.", "Writing 180°. Response: “That is a half turn.”",
           tools=[PRO(90)]),
         N("In this problem we divide 360.", "36 × 10 = 360, so 360 ÷ 36 = 10.", ["Think: 36 × ? = 360.", "36 × 10 = 360."],
           "Frame: “360 ÷ 36 = ___.”", "Multiplication chart.", "Writing 100. Response: “36 × 100 is 3,600.”",
@@ -219,7 +219,7 @@ def _cards(kind, cards):
 def PIE(total, rows, unit="children"):
     """support: find each sector angle. rows = [(name, n)]"""
     one = 360 // total
-    return _sup([f"Take {total} cubes, one for each of the {total} {unit}. Make a ring of them round a paper circle.",
+    return _sup([f"Take {total} cubes, one for each of the {total} {unit}. Make a ring of them around a paper circle.",
                  f"The full turn is 360°, so each cube gets 360 ÷ {total} = {one}°.",
                  "Group the cubes by color: " + ", ".join(f"{n} × {one} = {n * one}°" for _, n in rows) + "."],
                 [f"Table: add a column “× {one}”.", "Check: the angles add to 360°."],
@@ -240,7 +240,7 @@ def DRAW(angles):
 
 
 _cards("prereq", [
-    _sup(["Stand up. Turn all the way round: 1 full turn.", "Do 4 quarter turns: 90° each.", "4 × 90° = 360°."], ["Circle with 4 right angles marked."],
+    _sup(["Stand up. Turn all the way around: 1 full turn.", "Do 4 quarter turns: 90° each.", "4 × 90° = 360°."], ["Circle with 4 right angles marked."],
          "“A quarter turn is 90°. 4 quarter turns make 360°.”", [{"k": "turns", "turn": "full", "end": True}, PRO(90)]),
     _sup(["Make 360 with place value counters: 3 hundreds, 6 tens.", "Share them into 36 groups: think 36 × 10 = 360.", "10 in each."],
          ["Bar of 360 in 36 equal parts of 10."], "“How many 36s make 360? 36 × 10 = 360.”", [{"k": "column", "op": "÷", "a": 360, "b": 36}]),

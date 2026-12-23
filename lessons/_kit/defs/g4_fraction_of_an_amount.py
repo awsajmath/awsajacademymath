@@ -278,7 +278,7 @@ L["warm4_guides"] = [
                       "“8 fives and 8 twos make 8 sevens.”", [{"k": "array", "rows": 8, "cols": 7, "split": 5, "showTotal": True}])),
     _gd0(intro="In this box we find the perimeter of a square.", steps=["A square has 4 equal sides.", "Add the sides: 5 + 5 + 5 + 5.", "Write 20 cm."],
          point="Perimeter is the distance all the way around. A square has 4 sides of 5 cm: 20 cm.", ell="Frame: “The perimeter is 20 cm.”",
-         tier2="Trace round a square on grid paper and count.", watch="Writing 25 (area). Response: “Go round the edge, not inside.”",
+         tier2="Trace around a square on grid paper and count.", watch="Writing 25 (area). Response: “Go around the edge, not inside.”",
          tools=[{"k": "grid", "cols": 7, "rows": 7}],
          support=_sup(["Make a square with 4 straws of 5 cm.", "Lay the straws in a line and measure: 20 cm."], ["Draw a 5 by 5 square on grid paper. Count the edges round it."],
                       "“Perimeter: all the way around.”", [{"k": "grid", "cols": 7, "rows": 7}, {"k": "ruler", "unit": "cm", "length": 20, "start": 0, "end": 20}])),

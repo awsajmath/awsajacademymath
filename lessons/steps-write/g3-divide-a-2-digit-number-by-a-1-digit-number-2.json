@@ -71,7 +71,7 @@
    "Share the 13 ones into 3 rows: 4 ones each. 1 one is left over.",
    "So one row is 2 tens and 4 ones, with 1 left over. 73 ÷ 3 = 24 r 1."
   ],
-  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go round is the remainder.",
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Exchange the tens left.",
@@ -122,7 +122,7 @@
    "Share the 28 ones into 3 rows: 9 ones each. 1 one is left over.",
    "So one row is 1 ten and 9 ones, with 1 left over. 58 ÷ 3 = 19 r 1."
   ],
-  "why": "We share the tens first. The tens left are exchanged for ones, then we share the ones. What cannot go round is the remainder.",
+  "why": "We share the tens first. The tens left are exchanged for ones, then we share the ones. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Exchange the tens left.",
@@ -232,7 +232,7 @@
    "Share the 19 ones into 3 rows: 6 ones each. 1 one is left over.",
    "So one row is 2 tens and 6 ones, with 1 left over. 79 ÷ 3 = 26 r 1."
   ],
-  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go round is the remainder.",
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Exchange the tens left.",
@@ -248,7 +248,7 @@
    "Share the 5 ones into 2 rows: 2 ones each. 1 one is left over.",
    "So one row is 3 tens and 2 ones, with 1 left over. 65 ÷ 2 = 32 r 1."
   ],
-  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Read one row.",
@@ -263,7 +263,7 @@
    "Share the 9 ones into 4 rows: 2 ones each. 1 one is left over.",
    "So one row is 2 tens and 2 ones, with 1 left over. 89 ÷ 4 = 22 r 1."
   ],
-  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Read one row.",

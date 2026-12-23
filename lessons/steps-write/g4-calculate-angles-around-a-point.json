@@ -369,7 +369,7 @@
  "wedo-3": {
   "goal": "We decide: is it true that x is 50°?",
   "steps": [
-   "The angles go all the way round a point. The sum is 360°.",
+   "The angles go all the way around a point. The sum is 360°.",
    "Jassim used 180: 180 − 130 = 50. That is for a straight line.",
    "Take 130 away from 360.",
    "So 360 − 130 = 230. x is 230°, not 50°. Circle False."
@@ -384,12 +384,12 @@
   "pic": {
    "fp": "bsa26z",
    "make": [
-    ["Cut out a paper circle. All the way round the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
+    ["Cut out a paper circle. All the way around the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
     ["Mark the 130° angle. The rest of the circle is x.", {"k": "angle", "parts": [[130, "130°", "o"], [230, "x", "w"]], "from": -40, "turn": 360}],
     ["Jassim says 50°. Put a 50° paper angle in x. Does it fill x?", {"k": "angle", "parts": [[130, "130°", "o"], [180, "?", "w"], [50, "50°", "g"]], "from": -40, "turn": 360}]
    ],
    "see": [
-    ["Look at the picture. 130° and x go all the way round the point. This is a full turn.", {"k": "own", "marks": []}],
+    ["Look at the picture. 130° and x go all the way around the point. This is a full turn.", {"k": "own", "marks": []}],
     ["Draw a bar for the full turn, 360. The parts are 130 and x.", [{"k": "own", "h": 165, "marks": [["ring", 203, 111, 134, 52], ["ring", 62, 212, 48, 44]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"top": "360", "parts": [[130, "130", "o"], [230, "x", "w"]]}]}]],
     ["Jassim's 50 comes from 180 − 130. But 180° is only a straight line, half a turn.", [{"k": "own", "h": 165, "marks": [["ring", 203, 111, 134, 52]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"lab": "Full turn", "top": "360", "parts": [[130, "130", "o"], [230, "x", "w"]]}, {"lab": "Jassim", "parts": [[130, "130", "o"], [50, "50", "g"]], "under": [[0, 1, "180"]]}]}]],
     ["So decide: is x 50°? Circle True or False. Then work out 360 − 130.", [{"k": "own", "h": 165, "marks": [["ring", 62, 212, 48, 44]], "crop": [30, 50, 310, 240]}, {"k": "bar", "rows": [{"top": "360", "parts": [[130, "130", "o"], [230, "?", "w"]]}]}]]
@@ -415,7 +415,7 @@
   "pic": {
    "fp": "ywrfw",
    "make": [
-    ["Cut out a paper circle. All the way round the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
+    ["Cut out a paper circle. All the way around the center is a full turn, 360°.", {"k": "angle", "parts": [[360, "360°", "y"]], "turn": 360}],
     ["Put a 90° paper corner at the center. Put a second one next to it.", {"k": "angle", "parts": [[90, "90°", "y"], [90, "90°", "y"], [180, "", "w"]], "turn": 360, "from": -90}],
     ["Put in a third corner. Look at the part that is left. This is angle c.", {"k": "angle", "parts": [[90, "90°", "y"], [90, "90°", "y"], [90, "90°", "y"], [89.9, "c", "w"]], "turn": 360, "from": 180}]
    ],
@@ -452,7 +452,7 @@
     ["Fold the white part in half. The 2 angles are equal. Each one is c.", {"k": "angle", "parts": [[70, "c", "g"], [70, "c", "p"]], "from": 90}]
    ],
    "see": [
-    ["Look at the picture. 220°, c and c go all the way round the point.", {"k": "own", "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]]}],
+    ["Look at the picture. 220°, c and c go all the way around the point.", {"k": "own", "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]]}],
     ["Draw a bar for the full turn, 360. The parts are 220 and the rest.", [{"k": "own", "h": 165, "marks": [["ring", 205, 189, 138, 52]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [140, "rest", "w"]]}]}]],
     ["The 2 angles c share the rest. They are equal. Cut the rest into 2 equal parts.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "rest"]]}]}]],
     ["So take 220 away from 360 to find the rest. Then divide the rest by 2. Write c.", [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "c", "g"], [70, "c", "p"]], "under": [[1, 2, "?"]]}]}]]

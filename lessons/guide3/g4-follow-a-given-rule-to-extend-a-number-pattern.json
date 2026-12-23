@@ -93,7 +93,7 @@
   },
   {
    "n": 11,
-   "say": "Hop 8, then write the number.",
+   "say": "Jump 8, then write the number.",
    "ask": "What are the next numbers?",
    "look_for": {
     "right": "18, 26, 34, 42, 50, 58",

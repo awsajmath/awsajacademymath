@@ -132,7 +132,7 @@
     const xp = morePlan(s, I); if (xp !== undefined) return xp;
     if (!s.endQ) { const dp = dayPlan(s, I); if (dp) return dp; }
     // hours in a day
-    if (/hours?.{0,12}in (1|a|one) day|1 day|new day starts|24 hours|a day is|hour hand goes round/.test(Q) && !/how long|unit/.test(Q) && I.ans.concat(TK.numsIn(I.how.join(' ')), TK.numsIn(I.tp)).includes(24) && !/week|\b[2-9] days/.test(Q)) {
+    if (/hours?.{0,12}in (1|a|one) day|1 day|new day starts|24 hours|a day is|hour hand goes a?round/.test(Q) && !/how long|unit/.test(Q) && I.ans.concat(TK.numsIn(I.how.join(' ')), TK.numsIn(I.tp)).includes(24) && !/week|\b[2-9] days/.test(Q)) {
       const cl = isClaim(I) ? (Q.replace(/^.*?(says|false)/, '').match(/(\d+) hours/) || Q.match(/(\d+) hours/) || [])[1] : '', jd = cl ? judge(I, +cl === 24) : ''; if (jd === undefined) return null;
       return { kind: 'day', eq: d => cl ? `${EQ('1 day is ' + cl + ' hours')}${TK.EQ.a(jd, d)}` : `${EQ('Hours in 1 day')}${TK.EQ.a('24', d)}`, steps: [
         { say: 'Start at 12 at night: midnight.', D: { ...T0, hh: 720, mm: 0, on: 'hm', note: 'Midnight' } },
@@ -177,7 +177,7 @@
     const asks = !Q || /what time|write the .{0,8}time|read the|circle (the|another|all the) (time|clock|way)|the time\b|half past|quarter|o'?.?clock|minutes? (past|to)|shows?\b|says?:?/.test(Q);
     if (!asks || !said || T.some(x => x.ap) && T.length > 1) return null;
     const isTo0 = !Q && s.dig === 'on' ? clockTxt(t, false) : wordsFor(t, I), ap = apOf(I), dgw = /\d:\d/.test(isTo0), w = isTo0 + (ap && dgw ? ` ${ap}.m.` : ''), isTo = m > 30 && /\bto\b/.test(isTo0), n5 = isTo ? 60 - m : m, r5 = n5 % 5, k = m / 5;
-    const lng = m === 0 ? `The long hand points to ${o('12')}: o'clock.` : m === 30 ? `The long hand points to ${o('6')}. It went halfway round: half past.` : m === 15 ? `The long hand points to ${o('3')}. It went a quarter of the way round: quarter past.`
+    const lng = m === 0 ? `The long hand points to ${o('12')}: o'clock.` : m === 30 ? `The long hand points to ${o('6')}. It went halfway round: half past.` : m === 15 ? `The long hand points to ${o('3')}. It went a quarter of the way around: quarter past.`
       : m === 45 && isTo ? `The long hand points to ${g('9')}. A quarter is left: quarter to.` : isTo ? `The long hand is on the left: minutes to. ${n5 < 5 ? `Count the small marks back from 12: ${g(Array.from({ length: n5 }, (_, i) => i + 1).join(', '))}` : `Count back from 12 in 5s: ${g(say5(n5 - r5))}${r5 ? `, then ${r5} more: ${g(n5 + ' minutes')}` : ''}`}.`
         : m % 5 ? (m < 5 ? `Count the small marks from 12: ${o(Array.from({ length: m }, (_, i) => i + 1).join(', '))}.` : `Count in 5s from 12: ${say5(m - m % 5)}, then ${m % 5} more: ${o(m + ' minutes')}.`) : `Count from 12 to the long hand in 5s: ${o(say5(m))}.`;
     const sweep = m ? [isTo ? { a: m * 6, b: 360, c: 'g' } : { a: 0, b: m * 6, c: 'o' }] : [], five = m === 0 || m === 15 || m === 30 || (m === 45 && isTo) ? null : isTo ? [60, m + r5] : [0, m - m % 5];
@@ -189,7 +189,7 @@
     return { kind: 'read', eq: E, steps: [
       { say: 'The short hand tells the hour. ' + sh, D: { hh: t, mm: m, on: 'hm', lit: 'h' } },
       { say: lng, D: { hh: t, mm: m, on: 'hm', lit: 'm', sw: sweep, five } },
-      { say: same ? `${T[0].w} and ${T[1].w}: the long hand is on ${k} for both. It is ${a('the same')} time.` + SM.end('Half way round is 30 minutes.', `<b>${T[0].w}</b> is <b>${T[1].w}</b>.`) : ways && ways.length > 1 ? `${both ? `${ways[0]} is the same as ${ways[1]}. ${a('Both')} are correct.` : `It is ${ways.map(x => a(x)).join(' and ')}.`}` + SM.end(both ? `${m} + ${60 - m} = 60 minutes.` : 'A quarter of 60 minutes is 15 minutes.', `<b>${ways[0]}</b> is <b>${ways[1]}</b>.`) : fin, D: { hh: t, mm: m, on: 'hm', sw: sweep, five, dig: s.dig === 'off' ? w : dg, digA: 1, ans: 1 } }] };
+      { say: same ? `${T[0].w} and ${T[1].w}: the long hand is on ${k} for both. It is ${a('the same')} time.` + SM.end('Half way around is 30 minutes.', `<b>${T[0].w}</b> is <b>${T[1].w}</b>.`) : ways && ways.length > 1 ? `${both ? `${ways[0]} is the same as ${ways[1]}. ${a('Both')} are correct.` : `It is ${ways.map(x => a(x)).join(' and ')}.`}` + SM.end(both ? `${m} + ${60 - m} = 60 minutes.` : 'A quarter of 60 minutes is 15 minutes.', `<b>${ways[0]}</b> is <b>${ways[1]}</b>.`) : fin, D: { hh: t, mm: m, on: 'hm', sw: sweep, five, dig: s.dig === 'off' ? w : dg, digA: 1, ans: 1 } }] };
   }
   function handsPlan(t, I, o0) {
     const { y, o, g, a } = SM, h = h12(t), m = t % 60, k = m / 5, w = o0.w || wordsFor(t, I), isTo = m > 30 && /\bto\b/.test(w), n5 = isTo ? 60 - m : m, r5 = n5 % 5, which = o0.which;
@@ -310,10 +310,10 @@
     if (/(which|what).{0,12}(minute|hour) hand|which hand|hand (is )?(long|short)(er)?|hour hand long or short/.test(Q) && !/where|point/.test(Q)) {
       const min = /minute hand|longer/.test(Q), nm = min ? 'minute' : 'hour', ab = min ? 'long' : 'short', ok = new RegExp(min ? 'long|red|minute' : 'short|blue|hour').test(near); if (!ok) return null;
       const lg = 'The long red hand shows the minutes.', sh = 'The short blue hand shows the hour.';
-      return parts([{ say: 'A clock has 2 hands. One is long. One is short.', D: { ...W0 } }, { say: min ? sh : lg, D: { ...W0, lit: min ? 'h' : 'm' } }, { say: `${min ? lg : sh} The ${nm} hand is ${a(ab)}.` + SM.end(min ? 'It goes all the way round in 1 hour.' : 'It moves slowly from number to number.', `The <b>${nm}</b> hand is <b>${ab}</b>.`), D: { ...W0, lit: min ? 'm' : 'h', note: `${nm} hand: ${ab}`, ans: 1 } }], `The ${nm} hand is`, ab);
+      return parts([{ say: 'A clock has 2 hands. One is long. One is short.', D: { ...W0 } }, { say: min ? sh : lg, D: { ...W0, lit: min ? 'h' : 'm' } }, { say: `${min ? lg : sh} The ${nm} hand is ${a(ab)}.` + SM.end(min ? 'It goes all the way around in 1 hour.' : 'It moves slowly from number to number.', `The <b>${nm}</b> hand is <b>${ab}</b>.`), D: { ...W0, lit: min ? 'm' : 'h', note: `${nm} hand: ${ab}`, ans: 1 } }], `The ${nm} hand is`, ab);
     }
     const wh = Q.match(/at (half past|quarter past|quarter to|(\d+) o'?clock),? where (?:does|is) the minute hand/);
-    if (wh) { const n = wh[2] ? 12 : { 'half past': 6, 'quarter past': 3, 'quarter to': 9 }[wh[1]], v = wh[2] ? (+wh[2] % 12) * 60 : (Math.floor(t / 60) % 12) * 60 + n * 5; if (!SM.agrees(I, n)) return null; const f = wh[2] ? '' : n === 6 ? 'halfway round' : n === 3 ? 'a quarter of the way round' : '3 quarters of the way round', X = { hh: v, mm: v % 60 };
+    if (wh) { const n = wh[2] ? 12 : { 'half past': 6, 'quarter past': 3, 'quarter to': 9 }[wh[1]], v = wh[2] ? (+wh[2] % 12) * 60 : (Math.floor(t / 60) % 12) * 60 + n * 5; if (!SM.agrees(I, n)) return null; const f = wh[2] ? '' : n === 6 ? 'halfway round' : n === 3 ? 'a quarter of the way around' : '3 quarters of the way around', X = { hh: v, mm: v % 60 };
       return parts([{ say: `Start with the long hand on ${y('12')}. That is o'clock.`, D: { hh: 0, mm: 0, on: 'm' } }, wh[2] ? { say: `Look for ${wh[2]} o'clock: the short hand points to ${y(wh[2])}.`, D: { ...X, on: 'hm', lit: 'h' } } : { say: `${wh[1][0].toUpperCase() + wh[1].slice(1)}: the long hand goes ${o(f)}.`, D: { ...X, on: 'm', cut: n === 6 ? 2 : 4, sw: [{ a: 0, b: n * 30, c: 'o' }] }, turn: { from: 0, to: n * 5 } }, { say: `The long hand points to ${a(n)}.` + SM.end(wh[2] ? 'On 12, there are 0 extra minutes.' : n === 9 ? 'A quarter is left to the next hour.' : `${n} jumps of 5 is ${n * 5} minutes.`, `${wh[1][0].toUpperCase() + wh[1].slice(1)}: long hand on <b>${n}</b>.`), D: { ...X, on: 'hm', lit: 'm', num: [n], ans: 1 } }], 'The long hand is on', n); }
     const hp = Q.match(/minute hand points to (\d+): how many minutes/);
     if (hp) { const n = +hp[1]; if (!SM.agrees(I, n * 5)) return null; return parts([{ say: `The long hand points to ${y(n)}. Each number is 5 minutes.`, D: { ...W0, mm: n * 5, lit: 'm', num: [n] } }, { say: `Count in 5s from 12: ${o(say5(n * 5))}.`, D: { ...W0, mm: n * 5, sw: [{ a: 0, b: n * 30, c: 'o' }], five: [0, n * 5] } }, { say: `It is ${a(n * 5 + ' minutes')} past.` + SM.end(`${n} jumps of 5 is ${n * 5}.`, `<b>${n}</b> on the clock is <b>${n * 5}</b> minutes.`), D: { ...W0, mm: n * 5, sw: [{ a: 0, b: n * 30, c: 'o' }], five: [0, n * 5], note: n * 5 + ' minutes', ans: 1 } }], 'Minutes past', n * 5); }
@@ -327,7 +327,7 @@
       if (!I.exact || !/^\W*[a-d]\b/i.test(I.answer) || I.answer.length > 14) return null; const k = all[1], pick = I.answer.trim().replace(/\.$/, ''), n = k === 'half past' ? 6 : k === 'quarter past' ? 3 : 9, tt = /hour/.test(k), nm = tt ? '"to" the hour' : k;
       return { kind: 'hands', eq: d => `${EQ(tt ? 'Minutes to' : nm[0].toUpperCase() + nm.slice(1))}${TK.EQ.a(pick, d)}`, steps: [
         { say: `We want clocks that show ${y(nm)}. Start with the long hand on 12.`, D: { hh: 0, mm: 0, on: 'm' } },
-        { say: tt ? `On the ${o('left side')} the long hand is on its way to the next hour: minutes to.` : `${n === 6 ? 'Half' : n === 3 ? 'A quarter' : '3 quarters'} of the way round: the long hand points to ${o(n)}.`, D: { hh: 0, mm: n * 5, on: 'm', cut: n === 6 || tt ? 2 : 4, sw: [tt ? { a: 180, b: 360, c: 'o' } : { a: 0, b: n * 30, c: 'o' }] }, turn: { from: 0, to: n * 5 } },
+        { say: tt ? `On the ${o('left side')} the long hand is on its way to the next hour: minutes to.` : `${n === 6 ? 'Half' : n === 3 ? 'A quarter' : '3 quarters'} of the way around: the long hand points to ${o(n)}.`, D: { hh: 0, mm: n * 5, on: 'm', cut: n === 6 || tt ? 2 : 4, sw: [tt ? { a: 180, b: 360, c: 'o' } : { a: 0, b: n * 30, c: 'o' }] }, turn: { from: 0, to: n * 5 } },
         { say: `Find every clock with the long hand ${tt ? 'on the left side' : 'on ' + n}: ${a(pick)}.` + SM.end(tt ? 'The left side has less than half an hour left.' : 'The short hand can be at any hour.', tt ? 'Left side: minutes <b>to</b>.' : `${nm[0].toUpperCase() + nm.slice(1)}: long hand on <b>${n}</b>.`), D: { hh: 0, mm: n * 5, on: 'm', cut: n === 6 || tt ? 2 : 4, sw: [tt ? { a: 180, b: 360, c: 'o' } : { a: 0, b: n * 30, c: 'o' }], ans: 1 } }] };
     }
     // ---- 60 seconds in 1 minute
@@ -348,7 +348,7 @@
       return { kind: 'longer', eq: d => jd ? `${EQ(SM.clean((I.claim || { say: 'Right' }).say).replace(/[.]$/, ''))}${TK.EQ.a(jd, d)}` : askS ? `${TK.EQ.g(cmp[0])}${TK.EQ.a(sg, d)}${TK.EQ.g(cmp[1])}` : `${EQ('Longer')}${TK.EQ.a(ans, d)}`, steps: [
         { say: `Start with the ${U[3]} on 12.${U[2] === 's' ? ' It counts seconds.' : ''}`, D: Z(0) },
         { say: `In ${o(mi)} the ${U[3]} moves ${M1 === 1 ? '1 small mark' : M1 % 5 ? M1 + ' small marks' : 'to ' + M1 / 5}.`, D: { ...Z(M1), sw: [{ a: 0, b: M1 * 6, c: 'o' }], note: mi }, turn: { from: 0, to: M1 } },
-        { say: `In ${g(big)} it goes all the way round: ${g(tot)}.`, D: { ...Z(0), sw: [{ a: 0, b: 360, c: 'g' }, { a: 0, b: M1 * 6, c: 'o' }], note: tot }, turn: { from: 0, to: 60, i: 0 } },
+        { say: `In ${g(big)} it goes all the way around: ${g(tot)}.`, D: { ...Z(0), sw: [{ a: 0, b: 360, c: 'g' }, { a: 0, b: M1 * 6, c: 'o' }], note: tot }, turn: { from: 0, to: 60, i: 0 } },
         { say: `${tot} is more than ${M1}. ${jd ? `${big} is longer. ${a(jd)}.` : askS ? `Write ${a(sg)}.` : `The ${/shorter/.test(Q) ? 'shorter' : 'longer'} time is ${a(ans)}.`}` + SM.end(`${big} is ${tot}.`, `<b>${big}</b> is longer than <b>${mi}</b>.`), D: { ...Z(0), sw: [{ a: 0, b: 360, c: 'g' }, { a: 0, b: M1 * 6, c: 'o' }], note: `${big} is longer`, ans: 1 } }] };
     }
     // ---- the angle between the hands at an o'clock
@@ -557,7 +557,7 @@
         if (can(x) && /^(span|back|hour|order|timetable|compare|two)/.test(p.kind)) { const d = Math.abs(x.turn.to - x.turn.from), back = x.turn.to < x.turn.from, given = p.end || back || p.kind === 'timetable', nx = S[i + 1] && S[i + 1].D.five;
           T[i] = turn(i, p.kind === 'order' ? `${bare(x.say).replace(/^.*?(?=Next is)/, '')} Turn the long hand. Tap the clock.` : `Turn the long hand ${back ? 'back ' : ''}${given ? d + ' minutes' : `to ${n12(x.D.mm)}`}. Tap the clock.${given || nx ? '' : ` How many minutes is that? [[${d}]]`}`, { hint: given ? 'Count 5 minutes for each number.' : 'Look for the number.' }); }
         else if (p.kind === 'day' && i === 1) T[i] = { ask: 'The short hand goes round 1 time, from 12 to 12. How many hours is that? [[12]]', hint: 'Count the numbers on the clock.' };
-        else if (x.D.five && !x.turn && i < S.length - 1 && x.D.five[0] === 0 && five(x.D.five[1]) && x.D.five[1] >= 15) { const n = x.D.five[1] / 5; T[i] = Y.step({ ask: 'Count in 5s round the clock. Tap + for each number.', want: n, max: 12, low: n === 12 ? 'Count all the way round.' : 'Count on to the long hand.', plusL: 'The next number', D: v => ({ ...x.D, five: [0, v * 5] }) }); }
+        else if (x.D.five && !x.turn && i < S.length - 1 && x.D.five[0] === 0 && five(x.D.five[1]) && x.D.five[1] >= 15) { const n = x.D.five[1] / 5; T[i] = Y.step({ ask: 'Count in 5s round the clock. Tap + for each number.', want: n, max: 12, low: n === 12 ? 'Count all the way around.' : 'Count on to the long hand.', plusL: 'The next number', D: v => ({ ...x.D, five: [0, v * 5] }) }); }
       });
     }
     return T;
@@ -756,7 +756,7 @@
     ],
     tips: ['Ask "Where is the short hand? Where is the long hand?" before showing the digital time.',
       'Hide the hands (in the gear) to ask students to show a time; tap Show the hands to check.',
-      'Add an end clock (in the gear) for the time between: the hops on the time line count the hours and minutes.',
+      'Add an end clock (in the gear) for the time between: the jumps on the time line count the hours and minutes.',
       'Color the hands with the magic pen when students mix them up: hour hand blue, minute hand red.'],
     coach: [
       { at: ctx => { const p = def.handC(ctx, 'm0', 0.5); return p && { left: p[0] - 30, top: p[1] - 30, right: p[0] + 30, bottom: p[1] + 30, width: 60, height: 60 }; }, say: 'Drag the long hand to change the time.', side: 'right' },

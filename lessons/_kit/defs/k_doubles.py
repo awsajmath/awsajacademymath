@@ -326,7 +326,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the square.", steps=["Look at the 3 shapes.", "Find 4 straight sides, all the same.", "Circle the square."],
         point="A square has 4 straight sides that are the same length and 4 corners.", ell="Frame: “This is a square. It has 4 sides.”",
         tier2="Trace each shape with a finger. Count the sides.", watch="Circling the triangle. Response: “Count the sides: 3 or 4?”", tools=[SH3],
-        support=S(["Hold a circle, a square and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
+        support=S(["Hold a circle, a square and a triangle block.", "Run a finger around each. Count the sides."], ["Draw a square.", "Number its 4 sides."],
                   "“4 sides, all the same: a square.”", [{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["sides"]}])),
     _gd(intro="In this box we find the smaller number.", steps=["Read 9 and 6.", "Find them on a number track.", "6 comes first: circle 6."],
         point="On a number track the smaller number comes first. 6 is less than 9.", ell="Frame: “6 is smaller than 9.”", tier2="Build towers of 9 and 6. Which is shorter?",

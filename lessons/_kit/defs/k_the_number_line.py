@@ -35,7 +35,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("number line", "a line with numbers in order: 0 to 10"), ("mark", "a small line; each mark has a number"),
-               ("jump", "a hop from one mark to the next")],
+               ("jump", "a jump from one mark to the next")],
         svg=KL(jumps=(2, 5)),
         rule="Each number sits on a mark. The numbers go up by 1. Count the jumps, not the numbers.",
         stem="I start at ___. I count ___ jumps. I land on ___.",
@@ -83,7 +83,7 @@ L["guide"] = guide(
     checks=["0, 1, 2, 3, 4.", "1 more than 8 is 9.", "1 less than 3 is 2."],
     gate="if children cannot say 1 more and 1 less on a track, stay on the track first.",
     vocab=[("number line", "a line with numbers in order: 0 to 10"), ("mark", "a small line; each mark has a number"),
-           ("jump", "a hop from one mark to the next")],
+           ("jump", "a jump from one mark to the next")],
     words=["“Touch each mark and say the number.”", "“1 more is 1 jump this way. 1 less is 1 jump back.”",
            "“Count the jumps, not the numbers.”", "“How do you know?”"],
     routine="Put a finger on 0, touch each mark, say the number; to count jumps, say 1 at each landing.",
@@ -103,7 +103,7 @@ L["guide"] = guide(
 finish_warm(L, WARM4, "Touch each counter; trace the circle; count back on fingers; count on from 4 with fingers.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: number line, mark, jump.",
                       point="A number line is like a track with marks instead of boxes. Each jump goes 1 number, so 2 to 5 is 3 jumps.",
-                      ell="Point to a mark: “This mark is 6.” Hop a finger: “jump”. Students echo each word.",
+                      ell="Point to a mark: “This mark is 6.” Jump a finger: “jump”. Students echo each word.",
                       student="“I start at 2. I count 3 jumps. I land on 5.” Choral, partner, alone.",
                       tier2="Put the track and the line side by side. Match each box to its mark.",
                       watch="Children who count 2 as a jump. Response: “Count when you land.”")
@@ -124,7 +124,7 @@ attach(L, {
           ["Finger on 0.", "Touch each mark: 0 to 6.", "Circle 6."], "Pre-teach “mark”. Frame: “This mark is 6.”", "Match a track box to each mark.",
           "Circling between marks. Response: “The number is on the mark.”", say="“Where do we start?”", tools=[NL()]),
         N("In this problem we find 1 more than 6.", "1 more is 1 jump to the right, the way the numbers get bigger: 7.",
-          ["Find 6.", "1 jump right.", "Land on 7."], "Frame: “1 more than 6 is 7.”", "Hop a finger 1 mark.",
+          ["Find 6.", "1 jump right.", "Land on 7."], "Frame: “1 more than 6 is 7.”", "Jump a finger 1 mark.",
           "Writing 5. Response: “More: the numbers get bigger.”", tools=[NL(7, jumps=[[6, 7, "+1"]])]),
         N("In this problem we count the jumps from 8 to 5.", "Each jump is 1 number. We count when we land: 7, 6, 5 is 3 jumps.",
           ["Finger on 8.", "Jump and count: 1 (7), 2 (6), 3 (5).", "Write 3."], "Frame: “I start at 8. I count 3 jumps. I land on 5.”",
@@ -134,7 +134,7 @@ attach(L, {
         N("In this problem we fill in the number line.", "The numbers go up 1 each mark: after 6 comes 7, 8, 9, 10.", ["Read 0 to 6.", "Say the next: 7.", "Write 7, 8, 9, 10."],
           "Frame: “After 6 comes 7.”", "Point to each mark.", "Writing 6 again. Response: “What comes after 6?”", tools=[NL(7, 8, 9, 10)]),
         N("In this problem we find 1 less than 5.", "1 less is 1 jump back, to the left: 4.", ["Find 5.", "1 jump back.", "Circle 4."],
-          "Frame: “1 less than 5 is 4.”", "Hop a finger back.", "Circling 6. Response: “Less: jump back.”", tools=[NL(jumps=[[5, 4, "−1"]])]),
+          "Frame: “1 less than 5 is 4.”", "Jump a finger back.", "Circling 6. Response: “Less: jump back.”", tools=[NL(jumps=[[5, 4, "−1"]])]),
         N("In this problem we check the arrow.", "Only 0 and 10 are written. Count the marks from 0: the arrow is on 5. True.",
           ["Finger on 0.", "Count the marks to the arrow: 5.", "Circle True."], "Frame: “The arrow points to 5.”", "Lay a labeled line above it.",
           "Counting 0 as 1. Response: “0 is the start.”", tools=[NL_T(0, 10, labels="ends")]),
@@ -186,7 +186,7 @@ def _find(n):
 def _jumps(a, b):
     k = abs(b - a)
     return dict(concrete=["Lay a floor number line 0 to 10.", f"Stand on {a}. Jump to {b}.", f"Say 1 each time you land: {k} jumps."],
-                visual=[f"Ring {a} and {b}.", f"Draw a hop for each jump from {a} to {b}.", f"Count the hops: {k}."],
+                visual=[f"Ring {a} and {b}.", f"Draw a jump for each jump from {a} to {b}.", f"Count the hops: {k}."],
                 say=f"“We count when we land, not where we start. {a} to {b} is {k} jumps.”", tools=[NL_T(0, 10, jumps=J(a, b))])
 
 
@@ -201,7 +201,7 @@ def _miss(lo, hi, vals):
 def _onemore(a, more=True):
     b = a + 1 if more else a - 1
     return dict(concrete=[f"Put a counter on {a} on a floor number line.", f"Jump 1 {'forward' if more else 'back'}.", f"Read the mark: {b}."],
-                visual=[f"Ring {a}.", f"Draw 1 hop {'right' if more else 'left'}.", f"Write {b}."],
+                visual=[f"Ring {a}.", f"Draw 1 jump {'right' if more else 'left'}.", f"Write {b}."],
                 say=f"“1 {'more' if more else 'less'} is 1 jump {'on' if more else 'back'}. 1 {'more' if more else 'less'} than {a} is {b}.”",
                 tools=[NL_T(0, 10, jumps=[[a, b, "+1" if more else "−1"]]), {"k": "numbertrack", "from": 0, "to": 10, "marker": a}])
 
@@ -253,7 +253,7 @@ L["warm4_guides"] = [
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
-# The 0 to 10 number line: the line with the problem's marks, "?" boxes and hops (the lesson's model: each number is a
+# The 0 to 10 number line: the line with the problem's marks, "?" boxes and jumps (the lesson's model: each number is a
 # mark, a jump is the space between two marks) first; the number track (a box for each number: the step before the
 # line, and the floor line children walk on) second; number cards laid in order and turned over (missing numbers) or a
 # cube train from 0 (6 is 6 cubes along) third.
@@ -360,7 +360,7 @@ for _at, _n in ((1, 4), (2, 9)):
                      stuck="Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10.", tools=[NL()]),
                 _find(_n), best=FIND(_n), tools=(TR(0), NL(jumps=HOP(0, _n))), nopencil=_FIND_NP(_n), at=_at)
 _C = "Reteach the prerequisite: count to 10 in order. Point along a number track: 0, 1, 2 ... 10."
-_M = "Reteach the prerequisite: 1 more and 1 less on a track. Hop a finger 1 box forward, then 1 box back."
+_M = "Reteach the prerequisite: 1 more and 1 less on a track. Jump a finger 1 box forward, then 1 box back."
 _J = "Reteach the prerequisite: count jumps. Walk a floor number line and say 1 number each time you land."
 fill_teacher(L, {
     "prereq": [("“0, 1, 2. What comes next?”", _C), ("“Say 8. What is 1 more?”", "Reteach the prerequisite: 1 more. Build 8 cubes and add 1."),

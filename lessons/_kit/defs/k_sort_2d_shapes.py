@@ -267,7 +267,7 @@ add_support(L, {
     "youdo": [
         S(["Copy the group with tiles.", "Count the sides of each: 3."], ["Write 3 on each shape.", "All 3: triangles."], "“Turned or not, 3 sides is a triangle.”",
           [SH("triangle", "right triangle", T("triangle", 180), {"name": "triangle", "regular": False})]),
-        S(["Hold 4 circle tiles.", "Run a finger round: no sides, no corners."], ["Draw the 4 shapes.", "Mark the corners: there are none."], "“Round, no corners: circles.”", [SH("circle", "circle", "circle", "circle", show=("vertices",))]),
+        S(["Hold 4 circle tiles.", "Run a finger around: no sides, no corners."], ["Draw the 4 shapes.", "Mark the corners: there are none."], "“Round, no corners: circles.”", [SH("circle", "circle", "circle", "circle", show=("vertices",))]),
         S(["Put 2 hoops: triangles and circles.", "Drop each tile in its hoop."], ["Draw 2 rings.", "Write A, D in triangles, B, C in circles."], "“Each shape goes in 1 group.”", [SH("triangle", "circle", "circle", "right triangle")]),
         S(["Copy the groups with colored tiles.", "Group 1: all yellow. Group 2: all red."], ["Draw the groups.", "Color each shape. Ring the color that is the same."], "“The shapes are mixed. The colors are the same: sorted by color.”",
           [SH("square", "triangle", "circle", "rectangle", "right triangle", T("square", 20), show=())]),
@@ -302,12 +302,12 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the number after 29.", steps=["Read 28, 29.", "After 29 comes the next ten: 30.", "Write 30."],
         point="After 9 ones we make a new ten: 29, then 30.", ell="Frame: “After 29 comes 30.”", tier2="Point along a number track.",
         watch="Writing 20 or 210. Response: “2 tens and 9, then 3 tens.”", tools=[NT(26, 30, hide=[30], marker=29)],
-        support=S(["Show 2 ten frames full and 9 counters.", "Add 1: a new full ten. 3 tens: 30."], ["Draw the track 28, 29, ___.", "Hop on 1: 30."], "“1 more than 29 is 30.”",
+        support=S(["Show 2 ten frames full and 9 counters.", "Add 1: a new full ten. 3 tens: 30."], ["Draw the track 28, 29, ___.", "Jump on 1: 30."], "“1 more than 29 is 30.”",
                   [NT(26, 30, hide=[30], marker=29), {"k": "bundles", "tens": 2, "ones": 9}])),
     _gd(intro="In this box we count backwards from 50.", steps=["Say 50, 49, 48.", "1 less each time.", "Write 47."],
         point="Counting back, each number is 1 less.", ell="Frame: “50, 49, 48, 47.”", tier2="Point back along a number track.",
         watch="Writing 49 or 57. Response: “Back is 1 less.”", tools=[NT(50, 45, hide=[47], marker=48)],
-        support=S(["Show 5 tens.", "Break 1 ten into 10 ones and take 1 away each time: 49, 48, 47."], ["Draw the track 50, 49, 48, ___.", "Hop back 1 box: 47."], "“Back 1 box is 1 less.”",
+        support=S(["Show 5 tens.", "Break 1 ten into 10 ones and take 1 away each time: 49, 48, 47."], ["Draw the track 50, 49, 48, ___.", "Jump back 1 box: 47."], "“Back 1 box is 1 less.”",
                   [NT(50, 45, hide=[47], marker=48)])),
 ]
 

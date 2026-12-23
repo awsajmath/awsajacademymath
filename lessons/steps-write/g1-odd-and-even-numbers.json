@@ -64,13 +64,13 @@
  "warm-1": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 6 and 7. It has gone past 6.",
    "6 o’clock: no. The long hand is not on 12.",
    "Half past 6: yes.",
    "So circle half past 6."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 6.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -82,7 +82,7 @@
   "goal": "We decide: is 18 odd or even.",
   "steps": [
    "Draw 18 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. No dot is left over.",
    "So 18 is even."
   ],
@@ -152,7 +152,7 @@
   "goal": "We decide: is 9 odd or even.",
   "steps": [
    "Draw 9 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. 1 dot is left over.",
    "So 9 is odd."
   ],
@@ -220,7 +220,7 @@
   "goal": "We decide: is 10 odd or even.",
   "steps": [
    "Draw 10 dots in pairs: 2 in each column.",
-   "Draw a loop round each pair.",
+   "Draw a loop around each pair.",
    "Look at the end. No dot is left over.",
    "So 10 is even."
   ],

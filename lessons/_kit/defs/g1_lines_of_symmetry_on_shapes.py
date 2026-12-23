@@ -207,7 +207,7 @@ for p, g in zip(L["youdo"], [
         watch="Marking C and D because they have a line. Response: “Is it exactly in the middle?”", reveals="Judges a line, not just its presence."),
     _gd(intro="In this problem we complete a shape from its half.", point="★★ Complete a triangle from its half.", steps=_comp, tell="“The other half is a mirror. Same distance from the line.”",
         ell="Frame: “It has ___ sides and ___ vertices.”", tier2="Use a mirror on the line to see the whole shape first.",
-        watch="Copying the half the same way round, not mirrored. Response: “Mirror it: the slope goes the other way.”"),
+        watch="Copying the half the same way around, not mirrored. Response: “Mirror it: the slope goes the other way.”"),
     _gd(intro="In this problem we complete a shape from its half.", point="★★ Complete a pentagon (house) from its half.", steps=_comp, tell="“Count the squares. Make both sides the same.”",
         ell="Name the shape when it is done.", tier2="Put a counter on each vertex of the half, then copy each one across.",
         watch="Counting the line of symmetry as a side. Response: “The dashed line is a fold line, not a side.”"),

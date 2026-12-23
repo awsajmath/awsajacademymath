@@ -46,7 +46,7 @@
    "Go round and count: 1, 2, 3.",
    "So a triangle has 3 sides."
   ],
-  "why": "Going round the triangle once, we pass 3 straight edges.",
+  "why": "Going around the triangle once, we pass 3 straight edges.",
   "say": [
    "A side is a straight edge.",
    "A triangle has 3 sides."

@@ -200,7 +200,7 @@ for p, g in zip(L["youdo"], [
         reveals="Sees a shape can belong to more than one group. Skip if overloaded."),
     _gd(intro="In this problem we sort by roll.", steps=["Look at each shape.", "Curved surface: rolls.", "Only flat faces: does not roll.", "Write each letter."], tools=SH3("sphere", "cube", "cylinder", "square pyramid", "cone", "cuboid"),
         point="★★★ Sort a new way: roll or not.", tell="“A cone can roll round in a circle.”", ell="Read the labels: rolls, does not roll.",
-        tier2="Roll each real shape first.", watch="Putting the cone in “does not roll”. Response: “Roll it. It goes round.”", reveals="Sorts the same set by a new rule. Skip if overloaded."),
+        tier2="Roll each real shape first.", watch="Putting the cone in “does not roll”. Response: “Roll it. It goes around.”", reveals="Sorts the same set by a new rule. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we find the odd one out.", steps=["Name each shape.", "3 are cubes.", "Circle the cylinder (the 4th shape)."], tools=SH3("cube", "cylinder"),

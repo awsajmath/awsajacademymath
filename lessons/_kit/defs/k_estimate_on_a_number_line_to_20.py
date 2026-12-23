@@ -132,7 +132,7 @@ attach(L, {
           "Halfway: 2 hands meet in the middle.", "Fold a 0 to 10 paper strip in half.", "Writing 10. Response: “10 is the end. Where is the middle?”",
           stuck="Gate: run the instructional assistant pre-teach midpoint game first.", tools=[NL(0, 10)]),
         N("In this problem we say which end is closer.", "2 is 2 steps from 0 and 8 steps from 10, so 2 is closer to 0.", ["Find 2.", "Look at 0. Look at 10.", "Circle 0."],
-          "Frame: “2 is closer to 0.”", "Hop a finger from 2 to each end and count the hops.", "Circling 10. Response: “Which end did you reach first?”", tools=[NL(0, 10)]),
+          "Frame: “2 is closer to 0.”", "Jump a finger from 2 to each end and count the jumps.", "Circling 10. Response: “Which end did you reach first?”", tools=[NL(0, 10)]),
     ],
     "ido": [
         N("In this problem we find halfway on 10 to 20.", "The ends are 10 and 20. The middle is 15, not 5: halfway depends on the ends.",
@@ -161,13 +161,13 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we say which end is closer.", "19 is after halfway (15) and 1 step from 20, so it is closer to 20.", ["Find 19.", "Is it after 15?", "Circle 20."],
-          "Frame: “19 is closer to 20.”", "Hop from 19 to each end and count the hops.", "Circling 10. Response: “Which end do you reach first?”",
+          "Frame: “19 is closer to 20.”", "Jump from 19 to each end and count the jumps.", "Circling 10. Response: “Which end do you reach first?”",
           tell="“Look at halfway first.”", tools=[NL(10, 20, marks=[15, 19])]),
         N("In this problem we write numbers between 15 and 20.", "Between 15 and 20: 16, 17, 18 or 19.", ["Find 15 and 20.", "Look at the gap.", "Write 2 numbers."],
           "Frame: “16 is between 15 and 20.”", "Number track from 15 to 20.", "Writing 15 or 20. Response: “Not the ends: in between.”",
           tell="“Between means in the gap.”", tools=[{"k": "numbertrack", "from": 15, "to": 20}]),
         N("In this problem we say which end is closer.", "12 is before halfway (15), so it is closer to 10.", ["Find 12.", "Is it before 15?", "Circle 10."],
-          "Frame: “12 is closer to 10.”", "Hop from 12 to each end and count.", "Circling 20. Response: “Is 12 more than 15?”",
+          "Frame: “12 is closer to 10.”", "Jump from 12 to each end and count.", "Circling 20. Response: “Is 12 more than 15?”",
           tell="“Look at halfway first.”", tools=[NL(10, 20, marks=[12, 15])]),
         N("In this problem we draw an arrow for 16.", "16 is just after 15, so the arrow goes just right of halfway.", ["Find 15.", "16 is 1 more.", "Draw the arrow just after 15."],
           "Frame: “16 is just after halfway.”", "Forced choice: before or after 15?", "Drawing it at 20. Response: “16 is just 1 more than 15.”",
@@ -221,7 +221,7 @@ add_support(L, {
     "prereq": [
         S(["Lay number cards 0 to 10 in a line; turn 7 face down.", "Count along the cards: 6, then 7."], ["Draw the line 0 to 10.", "Touch each mark from 0. Write 7."], "“Each mark is 1 more.”", [NTR(0, 10, hide=[7])]),
         S(["Fold a 0 to 10 paper strip in half.", "Open it. The fold is on 5."], ["Draw the line 0 to 10.", "Count 5 marks from each end. They meet at 5."], "“Halfway is the middle: 5 steps from each end.”", [NL(0, 10, labels="all"), RK(5)]),
-        S(["Put a counter on 2 on a 0 to 10 track.", "Hop to 0: 2 hops. Hop to 10: 8 hops."], ["Draw the line.", "Draw the hops to each end. Count them."], "“Fewer hops means closer: 2 is closer to 0.”", [NTR(0, 10, marker=2)]),
+        S(["Put a counter on 2 on a 0 to 10 track.", "Jump to 0: 2 jumps. Jump to 10: 8 jumps."], ["Draw the line.", "Draw the jumps to each end. Count them."], "“Fewer jumps means closer: 2 is closer to 0.”", [NTR(0, 10, marker=2)]),
     ],
     "ido": [
         S([FOLD, "Lay number cards 10 to 20 under it."], ["Draw the line 10 to 20.", "Count 5 marks from each end. They meet at 15."], "“The ends are 10 and 20. The middle is 15.”", [NL(10, 20, labels="all"), RK(15)]),
@@ -236,9 +236,9 @@ add_support(L, {
         S(["Slide 19 beads on a rekenrek.", "See: 1 short of 20."], ["Draw the line.", "Count back 1 mark from 20: 19."], "“Close to 20, a little less: about 19.”", [RK(19), NL(10, 20, marks=[19])]),
     ],
     "youdo": [
-        S(["Put a counter on 19 on a 10 to 20 track.", "Hop to 20: 1 hop. Hop to 10: 9 hops."], ["Draw the line with 15 in the middle.", "19 is after 15, next to 20."], "“1 hop to 20, so 19 is closer to 20.”", [NTR(10, 20, marker=19)]),
+        S(["Put a counter on 19 on a 10 to 20 track.", "Jump to 20: 1 jump. Jump to 10: 9 jumps."], ["Draw the line with 15 in the middle.", "19 is after 15, next to 20."], "“1 jump to 20, so 19 is closer to 20.”", [NTR(10, 20, marker=19)]),
         S(["Lay cards 15 and 20 with a gap.", "Fill the gap: 16, 17, 18, 19."], ["Draw the line 15 to 20.", "Write a number on 2 marks in the gap."], "“Between 15 and 20 means 16, 17, 18 or 19.”", [NTR(15, 20, hide=[16, 17, 18, 19])]),
-        S(["Put a counter on 12 on a 10 to 20 track.", "Hop to 10: 2 hops. Hop to 20: 8 hops."], ["Draw the line with 15 in the middle.", "12 is before 15."], "“12 is before halfway, so it is closer to 10.”", [NTR(10, 20, marker=12)]),
+        S(["Put a counter on 12 on a 10 to 20 track.", "Jump to 10: 2 jumps. Jump to 20: 8 jumps."], ["Draw the line with 15 in the middle.", "12 is before 15."], "“12 is before halfway, so it is closer to 10.”", [NTR(10, 20, marker=12)]),
         S([FOLD, "Put a counter just right of the fold: 16."], ["Mark 15 in the middle.", "16 is 1 more: draw the arrow just after 15."], "“16 is just 1 more than halfway.”", [NL(10, 20, marks=[15, 16])]),
         S(["Slide 18 beads on a rekenrek: 10 and 8.", "8 of the second 10: near the end."], ["Draw the line. Mark 15.", "Look after 15 near 20: C."], "“18 is after 15, close to 20.”", [RK(18), NL(10, 20, marks=[15])]),
         S(["Slide 11 beads on a rekenrek: 10 and 1.", "Just 1 past 10."], ["Draw the line.", "Count on 1 mark from 10: 11."], "“The arrow is near 10, a little more: about 11.”", [RK(11), NL(10, 20, marks=[11])]),
@@ -417,22 +417,22 @@ move(L, "youdo", 2, 1)
 add_problem(L, "youdo", dict(stars=1, wide=True, prompt="Is 17 closer to 10 or to 20? Circle.", svg=kline(10, 20, 1, label_list=[10, 17, 20], mid=H),
                              work=fr(pick("10", "20")), a="20"),
             dict(intro="In this problem we say which end is closer.", point="★ 17 is after halfway (15), so it is closer to 20.", steps=["Find 17.", "Is it after 15?", "Circle 20."],
-                 tell="“Look at halfway first.”", ell="Frame: “17 is closer to 20.”", tier2="Hop from 17 to each end and count the hops.",
+                 tell="“Look at halfway first.”", ell="Frame: “17 is closer to 20.”", tier2="Jump from 17 to each end and count the jumps.",
                  watch="Circling 10. Response: “Is 17 before or after 15?”",
-                 stuck="Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer.",
+                 stuck="Reteach the prerequisite: closer on 0 to 10. Jump from 2 to each end: 2 jumps to 0, 8 jumps to 10. Fewer jumps is closer.",
                  tools=[NL(10, 20, marks=[15, 17])]),
-            S(["Put a counter on 17 on a 10 to 20 track.", "Hop to 20: 3 hops. Hop to 10: 7 hops."], ["Draw the line with 15 in the middle.", "17 is after 15."],
-              "“3 hops to 20, so 17 is closer to 20.”", [NTR(10, 20, marker=17)]),
+            S(["Put a counter on 17 on a 10 to 20 track.", "Jump to 20: 3 jumps. Jump to 10: 7 jumps."], ["Draw the line with 15 in the middle.", "17 is after 15."],
+              "“3 jumps to 20, so 17 is closer to 20.”", [NTR(10, 20, marker=17)]),
             best=[{"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 17]}, {"k": "estimateline", "from": 10, "to": 20, "half": True, "ticks": "none", "n": 17}, {"k": "rekenrek", "beads": 20, "show": 17}],
             tools=({"k": "numbertrack", "from": 10, "to": 20, "marker": 17}, {"k": "numberline", "from": 10, "to": 20, "labels": "ends", "marks": [15, 17]}),
             nopencil=dict(mode='tap', card='number', prompt='Point to the closer end.', choices=[10, 20], answer=20, correct_when='Points to or taps 20: 20',
                           tool={'k': 'numberline', 'from': 10, 'to': 20, 'labels': 'ends', 'marks': [15, 17]}),
             at=2)
 _H = "Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5."
-_C = "Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer."
+_C = "Reteach the prerequisite: closer on 0 to 10. Jump from 2 to each end: 2 jumps to 0, 8 jumps to 10. Fewer jumps is closer."
 _O = "Reteach the prerequisite: count 10 to 20 on a number track, finger on each box."
 fill_teacher(L, {
-    "prereq": [("“Touch each mark. What comes after 6?”", _O), ("“Where do the 2 halves meet?”", None), ("“Hop to each end. Which is fewer hops?”", _H)],
+    "prereq": [("“Touch each mark. What comes after 6?”", _O), ("“Where do the 2 halves meet?”", None), ("“Jump to each end. Which is fewer hops?”", _H)],
     "ido": [(None, _H), ("“3 on the top line. Go straight down. What is under it?”", _H), ("“Is 17 before or after halfway?”", _C)],
     "wedo": [(None, None), ("“Is 12 more or less than 15?”", _C), ("“Between means in the gap.”", _O), ("“Where is 15? Is the arrow there?”", _H),
              ("“Which end is the arrow near?”", _C)],

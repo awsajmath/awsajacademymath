@@ -236,7 +236,7 @@ _add_support(L, {
         _ms(M(2, 3, 4), M(1, 2, 3)), _ms(M(5, 4, 5), M(2, 1, 3)), _ms(M(1, 3, 4), M(2, 1, 3)),
         _sup(["Cut 3 paper strips 2 1/2, 1 2/3 and 3 1/4 units long (1 unit = 12 squares).", "Lay them end to end: 6 wholes.", "Count the twelfths: 6 + 8 + 3 = 17 = 1 5/12."],
              ["Draw the triangle and label each side.", "Line 1: wholes 6. Line 2: parts 17/12 = 1 5/12. Line 3: 7 5/12 cm."],
-             "“Perimeter is all the way round: add the 3 sides.”", [tools_fl([2, 3, 4, 12], to=2), tools_fb(12, 17, 2)]),
+             "“Perimeter is all the way around: add the 3 sides.”", [tools_fl([2, 3, 4, 12], to=2), tools_fb(12, 17, 2)]),
         _sup(["Build 1 2/5 with strips. Count on to 4 1/2.", "Wholes: 1 to 4 is 3.", "Parts in tenths: 4/10 to 5/10 is 1/10."],
              ["Number line 1 to 5 in tenths. Mark 1 4/10 and 4 5/10.", "Jump 3 wholes, then 1 tenth."],
              "“Work back: what do we add to 1 2/5 to make 4 1/2?”", [{"k": "numberline", "from": 1, "to": 5, "den": 10, "marks": ["1 4/10", "4 5/10"], "jumps": [["1 4/10", "4 4/10", "+3"], ["4 4/10", "4 5/10", "+1/10"]]}, tools_mx(4, 5, 10)]),

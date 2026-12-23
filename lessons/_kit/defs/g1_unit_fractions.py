@@ -368,7 +368,7 @@ L["warm4_guides"] = [
                      visual=["Draw a number line 0 to 20.", "Jump 7 to 7, then 3 to 10, then 4 to 14."],
                      say="“Double 7: 7 and 7. Make 10, then 4 more.”",
                      tools=[{"k": "tenframe", "count": 7, "count2": 7}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[0, 7, "+7"], [7, 10, "+3"], [10, 14, "+4"]]}])),
-    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once, going round.", "Write 6."],
+    _gd(intro="In this box we count the sides of a hexagon.", steps=["Put a finger on 1 side.", "Count each side once, going around.", "Write 6."],
         point="A side is a straight edge. Mark where you start so you count each side once.", ell="Frame: “It has 6 sides.”", tier2="Trace a paper hexagon with a finger.",
         watch="Counting a side twice (7). Response: “Mark the first side with a dot.”",
         tools=[{"k": "shapes2d", "shape": "hexagon", "show": ["sides"]}],

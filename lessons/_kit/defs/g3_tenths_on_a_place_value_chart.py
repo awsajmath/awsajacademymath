@@ -330,8 +330,8 @@ done(L, warm=[
       S(["Fold a strip into 7 parts. Shade 2, then 3 more.", "Count the shaded parts: 5."], ["Draw a bar in 7 parts. Shade 2 and 3 in 2 colors.", "5 sevenths."], "“Add the parts. The part size stays.”", [FB(7, 5)])),
     wadd(462, 375),
     W("In this box we find the perimeter of a rectangle 8 cm by 3 cm.", ["Label all 4 sides: 8, 3, 8, 3.", "Add them: 8 + 3 + 8 + 3.", "22 cm."],
-      "Perimeter is the distance all the way round.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count round the edge.",
-      "Writing 11 (2 sides) or 24 (the area). Response: “Walk a finger round the edge.”", [GRID(8, 3)],
+      "Perimeter is the distance all the way around.", "Frame: “The perimeter is ___ cm.”", "Draw the rectangle on cm grid paper and count around the edge.",
+      "Writing 11 (2 sides) or 24 (the area). Response: “Walk a finger around the edge.”", [GRID(8, 3)],
       S(["Make the rectangle with straws: 2 of 8 cm and 2 of 3 cm.", "Lay them end to end: 22 cm."], ["Draw the rectangle. Write 8, 3, 8, 3 on the sides.", "Tick each side as you add it."], "“All 4 sides.”", [GRID(8, 3)])),
 ], sup={
     "prereq": [

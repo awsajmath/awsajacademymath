@@ -201,7 +201,7 @@ for p, g in zip(L["ido"], [
         point="Counting in tenths: the numerator counts on, the denominator stays 10; 10/10 = 1.",
         say="“1 tenth, 2 tenths, 3 tenths … 10 tenths is 1 whole.”",
         student="“10 tenths is the same as 1 whole.”",
-        ell="Choral count with a clap on each tenth.", tier2="Hop a finger along each jump.",
+        ell="Choral count with a clap on each tenth.", tier2="Jump a finger along each jump.",
         watch="Writing 3/3 or 4/11. Response: “The denominator stays 10. Only the numerator counts on.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -265,7 +265,7 @@ for p, g in zip(L["youdo"], [
         tools=[{"k": "numberline", "from": 0, "to": 1, "den": 10, "marks": [{"at": 0.4, "show": "?"}, {"at": 0.8, "show": "?"}], "answers": ["4/10", "8/10"]}],
         point="★★ Each jump on a 0 to 1 line in tenths is 1/10.",
         tell="“Count jumps from 0, not marks.”", ell="Frame: “The arrow points to ___ tenths.”",
-        tier2="Hop a finger from 0 and count the jumps.", watch="Writing 5/10 for 4/10 (counting the 0 mark). Response: “Start at 0. Count the jumps.”"),
+        tier2="Jump a finger from 0 and count the jumps.", watch="Writing 5/10 for 4/10 (counting the 0 mark). Response: “Start at 0. Count the jumps.”"),
     _gd(intro="In this problem we find the pictures that show 4/10.",
         steps=["Count the parts in each picture.", "Are they 10 EQUAL parts?", "Count the shaded parts: 4.", "Circle A and C."],
         tools=[{"k": "fractionbar", "den": 10, "shaded": 4, "bars": 1}],

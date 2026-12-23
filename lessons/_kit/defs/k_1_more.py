@@ -1,7 +1,7 @@
 """Kindergarten · 1 more (within 10). K W02.
 Sources: WRM Y1 Autumn Block 1 (Place value within 10) Step 7 teaching slides, worksheet, answers, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). 1 more is the next number when we count on: build a tower or a ten frame,
-add 1 cube or counter, say the new number; then hop 1 box right on a number track. Both stems: "1 more than 4 is 5"
+add 1 cube or counter, say the new number; then jump 1 box right on a number track. Both stems: "1 more than 4 is 5"
 and "5 is 1 more than 4". No + sign yet. Pictures are our own: ten frames (the new counter yellow), cube towers,
 frogs, number tracks 0 to 10.
 Test formats practised: write the numeral, circle 1 of 3, True / False, color on a track. K rules: at most 2 frame
@@ -45,7 +45,7 @@ L = dict(
         dict(prompt="First 2 frogs. Then 1 more frog jumps in. How many now?", svg=nc(objs("frog", 2, add=1, s=64)), work=fr("1 more than 2 is {B}."),
              a="1 more than 2 is 3.", notes="First 2, then 1 more, now 3. Point to the yellow ring: the new frog."),
         dict(prompt="Use the track. Find 1 more than 8.", svg=TRK(list(range(0, 11)), cell=60, ring=(8,)), work=fr("1 more than 8 is {B}."),
-             a="1 more than 8 is 9.", notes="Finger on 8. Hop 1 box to the right: 9. 1 more is the next number."),
+             a="1 more than 8 is 9.", notes="Finger on 8. Jump 1 box to the right: 9. 1 more is the next number."),
     ],
     wedo=[
         dict(prompt="Draw 1 more counter.", svg=TEN(7, cell=62, write=True), work=fr("1 more than 7 is {B}."), a="Draw 1 counter. 1 more than 7 is 8."),
@@ -76,17 +76,17 @@ L["guide_url"] = "https://drive.google.com/file/d/1Hvk0_YHXPYBUSV7QMTMEd_riDUBJn
 L["guide"] = guide(
     one="1 more is the next number when we count on: “1 more than ___ is ___.” and “___ is 1 more than ___.”",
     dnm="start at the number and count on just 1; do not count from 0 every time. Say both stems.",
-    model="A cube tower or ten frame plus 1 (the new one yellow), then a number track: hop 1 box to the right.",
+    model="A cube tower or ten frame plus 1 (the new one yellow), then a number track: jump 1 box to the right.",
     avoid="The + sign and addition equations (later); numbers over 10.",
     strands=["counting (fluency)", "shape (last term)", "compare (last week)", "number order (last month)"],
     checks=["After 4 comes 5.", "Count 6 counters.", "The number after 3 is 4."],
     gate="if children cannot say the number after (3 → 4), count on the 0 to 10 track together first (instructional assistant pre-teach).",
     vocab=[("1 more", "add 1: the next number"), ("next", "the number just after"), ("count on", "keep counting from a number")],
     words=["“Start at 4. Count on 1: 5.”", "“1 more than 4 is 5.”", "“5 is 1 more than 4.”", "“How do you know?”"],
-    routine="Build it, add 1, say the number, then hop 1 box right on the track and say the stem.",
+    routine="Build it, add 1, say the number, then jump 1 box right on the track and say the stem.",
     route=["Build 4 cubes, add 1: 5.", "Story: first 2 frogs, then 1 more, now 3.", "Track: 1 more than 8 is the next box, 9.",
            "Draw 1 more on a ten frame.", "Say it both ways: “8 is 1 more than 7.”"],
-    ido_watch=["<b>Counts all from 1:</b> “We know there are 4. Say 4, then 1 more.”", "<b>Hops 2 boxes:</b> “1 more is ONE hop.”"],
+    ido_watch=["<b>Counts all from 1:</b> “We know there are 4. Say 4, then 1 more.”", "<b>Jumps 2 boxes:</b> “1 more is ONE jump.”"],
     talk="Partner A builds a tower. Partner B adds 1 cube and says “1 more than ___ is ___.” Swap.",
     wedo_watch=["<b>Says Luay is right:</b> “Is 4 more or less than 5? 1 more goes up.”", "<b>Missing number: writes 6:</b> “1 more than WHAT is 5?”"],
     stuck="Use real cubes. Build the number, add 1 cube, count on from the number.",
@@ -121,15 +121,15 @@ attach(L, {
         N("In this problem we tell a story.", "First 2 frogs, then 1 more, now 3. 1 more than 2 is 3.",
           ["First: 2 frogs.", "Then: 1 more jumps in.", "Now: 3."], "Gesture “jump in”. Frame: “First ___, then 1 more, now ___.”", "Act it out with 3 children.",
           "Saying 2 (not counting the new frog). Response: “Point to the yellow ring.”", tools=[{"k": "counters", "n": 3}]),
-        N("In this problem we use the track.", "On the track, 1 more is 1 hop to the right: the next number. 1 more than 8 is 9.",
-          ["Finger on 8.", "Hop 1 box right.", "Say 9."], "Point right: “next”. Frame: “1 more than 8 is 9.”", "Put a counter on 8 and slide it 1 box.",
-          "Hopping left to 7. Response: “More goes to the bigger numbers.”", tools=[NT(0, 10)]),
+        N("In this problem we use the track.", "On the track, 1 more is 1 jump to the right: the next number. 1 more than 8 is 9.",
+          ["Finger on 8.", "Jump 1 box right.", "Say 9."], "Point right: “next”. Frame: “1 more than 8 is 9.”", "Put a counter on 8 and slide it 1 box.",
+          "Jumping left to 7. Response: “More goes to the bigger numbers.”", tools=[NT(0, 10)]),
     ],
     "wedo": [
         N("In this problem we draw 1 more counter.", "7 counters and 1 more is 8: the next number.", ["Count 7.", "Draw 1 counter in an empty box.", "Count on: 8."],
           "Frame: “1 more than 7 is 8.”", "Real counters on a ten frame.", "Drawing 2 counters. Response: “1 more is one counter.”", tools=[TF_T(7)]),
-        N("In this problem we circle 1 more on the track.", "1 more than 6 is the next box: 7.", ["Find 6.", "Hop 1 right.", "Circle 7."],
-          "Frame: “1 more than 6 is 7.”", "Slide a counter from 6.", "Circling 6 or 5. Response: “Start at 6. Hop 1 box.”", tools=[NT(1, 8)]),
+        N("In this problem we circle 1 more on the track.", "1 more than 6 is the next box: 7.", ["Find 6.", "Jump 1 right.", "Circle 7."],
+          "Frame: “1 more than 6 is 7.”", "Slide a counter from 6.", "Circling 6 or 5. Response: “Start at 6. Jump 1 box.”", tools=[NT(1, 8)]),
         N("In this problem we check Luay.", "1 more makes the number bigger. 1 more than 5 is 6, not 4.", ["Count 5.", "Add 1: 6.", "Circle False."],
           "Frame: “Luay is wrong. 1 more than 5 is 6.”", "Add a real counter to 5.", "Circling True. Response: “4 is 1 LESS than 5.”", tools=[TF_T(5)]),
         N("In this problem we find the missing number.", "5 is 1 more than 4, so the missing number is 4: the number before 5.",
@@ -139,15 +139,15 @@ attach(L, {
     "youdo": [
         N("In this problem we draw 1 more counter.", "3 and 1 more is 4.", ["Count 3.", "Draw 1 counter.", "Write 4."], "Frame: “1 more than 3 is 4.”",
           "Real counters.", "Drawing more than 1. Response: “Just 1 more.”", tell="“Draw ONE counter. Then count on.”", tools=[TF_T(3)]),
-        N("In this problem we circle 1 more than 1.", "The next number after 1 is 2.", ["Find 1.", "Hop 1 right.", "Circle 2."], "Frame: “1 more than 1 is 2.”",
-          "Slide a counter.", "Circling 1. Response: “Hop 1 box.”", tell="“Start at 1. Hop once.”", tools=[NT(1, 8)]),
+        N("In this problem we circle 1 more than 1.", "The next number after 1 is 2.", ["Find 1.", "Jump 1 right.", "Circle 2."], "Frame: “1 more than 1 is 2.”",
+          "Slide a counter.", "Circling 1. Response: “Jump 1 box.”", tell="“Start at 1. Jump once.”", tools=[NT(1, 8)]),
         N("In this problem we count balls.", "5 balls and 1 more is 6.", ["Count 5.", "1 more comes.", "Write 6."], "Frame: “1 more than 5 is 6.”",
           "Line up 5 cubes, add 1.", "Writing 5. Response: “Count the new ball too.”", tell="“Count the yellow ring too.”", tools=[{"k": "counters", "n": 6}]),
         N("In this problem we circle 1 more than 7.", "1 more than 7 is the next number, 8.", ["Count 7.", "Say the next number: 8.", "Circle 8."],
           "Frame: “1 more than 7 is 8.”", "Add a real counter.", "Circling 6. Response: “6 is less. More goes up.”", tell="“Say the next number.”", tools=[TF_T(7)]),
-        N("In this problem we find 1 more than 9.", "The next number after 9 is 10: a full ten frame.", ["Find 9.", "Hop 1 right: 10.", "Write 10."],
-          "Frame: “1 more than 9 is 10.”", "9 counters on a ten frame, add 1: full.", "Writing 8. Response: “More: hop right.”", tell="“After 9 comes 10.”", tools=[NT(6, 10)]),
-        N("In this problem we find 1 more than 0.", "0 is none. 1 more than none is 1.", ["Find 0.", "Hop 1 right: 1.", "Write 1."], "Frame: “1 more than 0 is 1.”",
+        N("In this problem we find 1 more than 9.", "The next number after 9 is 10: a full ten frame.", ["Find 9.", "Jump 1 right: 10.", "Write 10."],
+          "Frame: “1 more than 9 is 10.”", "9 counters on a ten frame, add 1: full.", "Writing 8. Response: “More: jump right.”", tell="“After 9 comes 10.”", tools=[NT(6, 10)]),
+        N("In this problem we find 1 more than 0.", "0 is none. 1 more than none is 1.", ["Find 0.", "Jump 1 right: 1.", "Write 1."], "Frame: “1 more than 0 is 1.”",
           "Empty ten frame, add 1 counter.", "Writing 0. Response: “Add 1 counter. How many now?”", tell="“0 means none.”", tools=[NT(0, 4)]),
         N("In this problem we find the missing number.", "9 is 1 more than 8, so the missing number is 8.", ["Find 9.", "Step back 1: 8.", "Check: 1 more than 8 is 9."],
           "Frame: “1 more than 8 is 9.”", "Forced choice: 8 or 10?", "Writing 10. Response: “Check: is 1 more than 10 equal to 9?”",
@@ -176,15 +176,15 @@ def _more(n, track=False, back=False):
     if back:
         con = [f"Put {b} counters on a ten frame.", "Take 1 off. Count what is left: " + str(a) + ".",
                f"Put it back: “1 more than {a} is {b}.”"]
-        vis = [f"Draw a number track 0 to {b + 1}.", f"Find {b}. Step back 1 box: {a}.", f"Check: hop 1 right from {a}. You land on {b}."]
+        vis = [f"Draw a number track 0 to {b + 1}.", f"Find {b}. Step back 1 box: {a}.", f"Check: jump 1 right from {a}. You land on {b}."]
         say = f"“Which number is just before {b}? 1 more than {a} is {b}.”"
     else:
         con = [f"Put {a} counters on a ten frame.", "Add 1 yellow counter.", f"Count on: “{a} ... {b}.”"]
         if track:
-            con = [f"Put a counter on {a} on a floor number track.", "Hop it 1 box to the right.", f"Read the box: {b}."]
+            con = [f"Put a counter on {a} on a floor number track.", "Jump it 1 box to the right.", f"Read the box: {b}."]
         vis = [f"Draw {a} dots in a ten frame.", "Draw 1 more dot.", f"Touch the new dot and say {b}."]
         if track:
-            vis = [f"Draw a number track. Ring {a}.", "Draw 1 hop to the right.", f"Write {b} under the hop."]
+            vis = [f"Draw a number track. Ring {a}.", "Draw 1 jump to the right.", f"Write {b} under the jump."]
         say = f"“{a} and 1 more is the next number: {b}.” “How do you know?”"
     return dict(concrete=con, visual=vis, say=say, ideas="Build it with cubes too: a tower of " + str(a) + ", add 1 cube.",
                 tools=[TF_T(a), NT(0, 10, marker=a)])
@@ -199,7 +199,7 @@ _SUP = {
              visual=["Draw the frame with 6 dots.", "Cross each dot as you count it."],
              say="“5 on top. 1 more is 6. There are 6 counters.”", tools=[TF_T(6)]),
         dict(concrete=["Hold up 3 fingers.", "Put up 1 more finger.", "Say the number: 4. 4 comes after 3."],
-             visual=["Draw a track 1 to 6.", "Ring 3. Hop 1 box right: 4."],
+             visual=["Draw a track 1 to 6.", "Ring 3. Jump 1 box right: 4."],
              say="“After 3 comes 4. 2 is before 3. 6 is too far.”", tools=[{"k": "fingers", "n": 3}, NT(1, 6, marker=3)]),
     ],
     "ido": [
@@ -213,7 +213,7 @@ _SUP = {
     ],
     "wedo": [_more(7), _more(6, track=True),
              dict(concrete=["Put 5 counters on a ten frame.", "Add 1 counter. Count on: 6.", "Is it 4? No. Luay is wrong."],
-                  visual=["Draw a track 3 to 7. Ring 5.", "Hop 1 right: 6. 4 is to the left: 1 less."],
+                  visual=["Draw a track 3 to 7. Ring 5.", "Jump 1 right: 6. 4 is to the left: 1 less."],
                   say="“1 more makes the number bigger. 1 more than 5 is 6, not 4.”", tools=[TF_T(5), NT(3, 7, marker=5)]),
              _more(5, back=True)],
     "youdo": [_more(3), _more(1, track=True), _more(5), _more(7), _more(9, track=True), _more(0, track=True), _more(9, back=True),
@@ -422,8 +422,8 @@ fill_teacher(L, {
     "prereq": [("“Say it with me: 2, 3, 4. What comes next?”", _AF), ("“Touch each counter once. How many?”", "Reteach the prerequisite: count a set. Touch each counter once and say one number."),
                ("“Count 1, 2, 3. What comes next?”", None)],
     "ido": [(None, _ON), ("“First 2 frogs. Then 1 more. How many now?”", "Reteach the prerequisite: count a small set. Act it out with 2 children, then 1 more joins."),
-            ("“Finger on 8. Hop 1 box. What number?”", _AF)],
-    "wedo": [(None, None), ("“Count 7. Draw 1 more. How many now?”", _ON), ("“Find 6. Hop 1 box right.”", _AF),
+            ("“Finger on 8. Jump 1 box. What number?”", _AF)],
+    "wedo": [(None, None), ("“Count 7. Draw 1 more. How many now?”", _ON), ("“Find 6. Jump 1 box right.”", _AF),
              ("“Is 4 more or less than 5?”", "Reteach the prerequisite: more and less. Build towers of 4, 5 and 6: which is taller?"),
              ("“1 more than what is 5?”", "Reteach the prerequisite: the number before. Point to 5 on the track. Step back 1 box.")],
     "youdo": [(None, None), (None, None), (None, None), (None, _ON), (None, _AF), (None, _ON), (None, _ON), (None, _AF),

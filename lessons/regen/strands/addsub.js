@@ -93,7 +93,7 @@
       body += '<g data-part="hop"><path d="M' + a.toFixed(2) + ' ' + (y - 6) + ' Q' + m.toFixed(2) + ' ' + top.toFixed(2) + ' ' + b.toFixed(2) + ' ' + (y - 12) + '" fill="none" stroke="#C45500" stroke-width="3.5"/>' +
         '<polygon points="' + (b - 6).toFixed(2) + ',' + (y - 15) + ' ' + (b + 6).toFixed(2) + ',' + (y - 15) + ' ' + b.toFixed(2) + ',' + (y - 4) + '" fill="#C45500"/></g>';
     }
-    return svgWrap(W, y + 58, body, 'number line with hops');
+    return svgWrap(W, y + 58, body, 'number line with jumps');
   }
   // base-ten blocks (kit colors: flats #8cc63f, rods #f2c300, cubes #d62828) with the flats in a grid
   // of up to 3 across (2 rows above 3), so 3-digit numbers stay big on a narrow card; rods and cubes in a row under them
@@ -749,7 +749,7 @@
     },
     demo: [
       { label: 'G1, 10 less and 10 more than 32', params: { grade: 'G1' }, values: { n: 32, d: 10 }, src: 'Grade 1 · 10 more, 10 less · I Do: "Find 10 less and 10 more than 32." (exact)' },
-      { label: 'K, 1 less and 1 more than 7', params: { grade: 'K' }, values: { n: 7, d: 1 }, src: 'one number line, both hops (Tim, 4 Dec, choice C)' }]
+      { label: 'K, 1 less and 1 more than 7', params: { grade: 'K' }, values: { n: 7, d: 1 }, src: 'one number line, both jumps (Tim, 4 Dec, choice C)' }]
   });
 
   // ------------------------------------------------------------ 11. fact families (part-whole model, four facts)

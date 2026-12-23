@@ -2,7 +2,7 @@
 Sources: WRM Reception Spring Block 4 (Length, height and time) Step 3: the teaching slides (which flower is tall / short;
 which tower is tall / short; two children build towers with crates, one shorter, one taller; two towers of boxes the same
 height; build a tower the same height, shorter and taller), the step page (key questions, sentence stems, adult-led ideas:
-junk-model beanstalks, draw round each other, partner towers, how tall before it falls) and its Guide D teaching guide.
+junk-model beanstalks, draw around each other, partner towers, how tall before it falls) and its Guide D teaching guide.
 All pictures are redrawn."""
 from lessons import _gd
 from defs._pk_b5 import (V, finish, heights, balance, domino, side, stack, lengths, frame, RED, BLU, GRN, YEL, PNK, PUR, ORG, LBLU, _w)

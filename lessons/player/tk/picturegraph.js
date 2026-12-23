@@ -700,7 +700,7 @@
     const s = ctx.s, T = s.tr, p = ctx._pg; if (!p || p.tr.mode !== 'count') return;
     const R = p.R; if (r !== R.r) return ctx.act(() => { T.hint = `Count the ${p.G.rows[R.r].name} row.`; });
     const n = fullRow(R.q).length;
-    return ctx.act(() => { T.hops = Math.min(n, (T.hops || 0) + 1); T.hint = ''; if (T.hops >= n) ctx.toast(`${T.hops} circle${T.hops === 1 ? '' : 's'}: now pick the number`); });
+    return ctx.act(() => { T.hops = Math.min(n, (T.hops || 0) + 1); T.hint = ''; if (T.hops >= n) ctx.toast(`${T.jumps} circle${T.jumps === 1 ? '' : 's'}: now pick the number`); });
   }
   function tapRow(ctx, r) {
     const s = ctx.s, T = s.tr, p = ctx._pg; if (!p) return;
@@ -783,7 +783,7 @@
         const side = want[k] < 1 ? 'r' : 'l';
         return { r, k, side, part: want[k], el: box.querySelector(`[data-slot="${r}:${k}"][data-side="${side}"]`) };
       }
-      if (p.tr.mode === 'count') { if (Y.pick) return { pick: Y.pick.ans }; return { el: box.querySelector(`[data-hit="${p.R.r}:${T.hops || 0}"]`) }; }
+      if (p.tr.mode === 'count') { if (Y.pick) return { pick: Y.pick.ans }; return { el: box.querySelector(`[data-hit="${p.R.r}:${T.jumps || 0}"]`) }; }
       if (p.tr.mode === 'compare') { if (Y.pick) return { pick: Y.pick.ans }; const longer = p.R.a >= p.R.b ? p.R.i : p.R.j; return { el: box.querySelector(`[data-row="${longer}"]`), r: longer }; }
       if (p.tr.mode === 'total') { if (Y.pick) return { pick: Y.pick.ans }; const k = G.rows.findIndex((_, i) => !(T.seen || []).includes(i)); return { el: box.querySelector(`[data-row="${k}"]`), r: k }; }
       return null;

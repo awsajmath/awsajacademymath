@@ -1,7 +1,7 @@
 """Grade 4 · Classify angles (site title "Classify angles").
 Sources: WRM Y5 Summer Block 1 (Shape) Step 2 teaching slides, worksheet, answers, true or false, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Pictures redrawn to the true size: each angle has 2 rays and a red mark
-(an arc, or a small square for a right angle; a reflex angle's arc goes the long way round); plain shapes with letters
+(an arc, or a small square for a right angle; a reflex angle's arc goes the long way around); plain shapes with letters
 at the corners; squared paper to draw on. No protractor measuring in this step: we classify by comparing with a right
 angle (90°) and a straight line (180°); the protractor tool only shows the size.
 CCSS test formats added (G4 Geometry test, 4.G.A.1 / 4.G.A.2): draw an acute, a right and an obtuse angle; draw a
@@ -48,7 +48,7 @@ L = dict(
         dict(prompt="Name the angle.", svg=angle(130, 20, r1=130), work=fr(KINDS), a="obtuse",
              notes="Bigger than the right angle, but not a straight line yet: between 90° and 180°. Obtuse."),
         dict(prompt="Name the marked angle.", svg=angle(250, 40, r1=120), work=fr(KINDS), a="reflex",
-             notes="The mark goes the long way round, past a straight line: greater than 180°. Reflex."),
+             notes="The mark goes the long way around, past a straight line: greater than 180°. Reflex."),
     ],
     wedo=[
         dict(prompt="Bilal says angle x is acute and angle y is obtuse. True or false? Explain why.",
@@ -103,7 +103,7 @@ L["guide"] = guide(
            "“Compare it with the corner. Do not look at the line length.”", "“What fact helps you decide?”"],
     routine="Look at the mark, compare with a right angle, compare with a straight line, name it, say why.",
     route=["Fix the 2 benchmarks: a right angle is 90°, a straight line is 180°.", "Compare: smaller than a right angle is acute.",
-           "Between a right angle and a straight line is obtuse.", "Past a straight line is reflex: the mark goes the long way round.",
+           "Between a right angle and a straight line is obtuse.", "Past a straight line is reflex: the mark goes the long way around.",
            "Bilal: same opening, different line lengths: same angle."],
     ido_watch=["<b>Says the longer lines make a bigger angle:</b> “The angle is the turn, not the lines.”",
                "<b>Reads the reflex angle as acute:</b> “Which way does the mark go? Past a straight line?”"],
@@ -149,9 +149,9 @@ attach(L, {
           ["Compare with the corner: bigger.", "Compare with a straight line: smaller.", "Between 90° and 180°: obtuse."],
           "Frame: “It is greater than 90° but less than 180°, so it is obtuse.”", "Use a paper corner and a ruler as a straight line.",
           "Saying reflex. Response: “Is it past a straight line?”", tools=[PR(130)]),
-        N("In this problem we name a reflex angle.", "The mark goes the long way round, past a straight line, so it is greater than 180°: reflex.",
+        N("In this problem we name a reflex angle.", "The mark goes the long way around, past a straight line, so it is greater than 180°: reflex.",
           ["Follow the red mark with a finger.", "Does it go past a straight line?", "Yes: greater than 180°. Reflex."],
-          "Frame: “It is greater than 180°, so it is reflex.”", "Turn a ruler round the long way to show the turn.",
+          "Frame: “It is greater than 180°, so it is reflex.”", "Turn a ruler around the long way to show the turn.",
           "Saying acute (looks at the small gap). Response: “Which side has the mark?”", tools=[AN(250)]),
     ],
     "wedo": [
@@ -247,7 +247,7 @@ _add_support(L, {
            "“Smaller than a right angle is acute.”", [PR(40)]),
         _S([CORNER, "The angle is wider than the corner.", "Lay a ruler: it is not a straight line yet. Obtuse."],
            ["Draw a right angle and a straight line on the angle.", "It sits between them: obtuse."], "“Bigger than 90°, less than 180°: obtuse.”", [PR(130)]),
-        _S(["Hold 2 rulers as the 2 lines.", "Turn one ruler the long way round, past a straight line.", "That big turn is reflex."],
+        _S(["Hold 2 rulers as the 2 lines.", "Turn one ruler the long way around, past a straight line.", "That big turn is reflex."],
            ["Trace the red mark with a finger.", "Shade the inside of the mark: more than half a circle."], "“The mark goes past a straight line, so it is greater than 180°.”", [AN(250)]),
     ],
     "wedo": [

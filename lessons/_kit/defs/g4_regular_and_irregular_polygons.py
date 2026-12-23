@@ -207,7 +207,7 @@ SA = lambda *n: {"k": "shapes2d", "shapes": list(n), "show": ["sides", "angles"]
 PROT = lambda d: {"k": "protractor", "deg": d}
 SUP = {
     "prereq": [
-        S(["Hold a paper circle and a paper square.", "Run a finger round each: the circle has no straight sides."], ["Draw both. Mark the straight sides of the square."],
+        S(["Hold a paper circle and a paper square.", "Run a finger around each: the circle has no straight sides."], ["Draw both. Mark the straight sides of the square."],
           "“A polygon has straight sides. A circle curves.”", [S2D("circle", "square")]),
         S(["Hold a hexagon pattern block.", "Put a counter on each side: 6."], ["Draw the hexagon. Number the sides 1 to 6."],
           "“Hexa means 6.”", [SA("hexagon")]),
@@ -271,12 +271,12 @@ L["warm4_guides"] = [
        tools=[{"k": "multchart", "col": 8, "hit": [9, 8]}, {"k": "array", "rows": 8, "cols": 9, "showTotal": True}],
        support=S(["Make 8 rows of 10 counters: 80.", "Take 1 counter off each row: 72."], ["Draw an 8 by 9 array. Split after 4 rows: 36 + 36."],
                  "“8 nines is 8 tens take away 8.”", [{"k": "array", "rows": 8, "cols": 9, "split": 4, "showTotal": True}])),
-    gd(intro="In this box we find the minutes in 1 hour.", steps=["Watch the minute hand go all the way round.", "Count in 5s: 5, 10 ... 60.", "Write 60."],
-       point="The minute hand goes once round the clock in 1 hour: 12 jumps of 5 minutes is 60 minutes.", ell="Frame: “1 hour is 60 minutes.”",
+    gd(intro="In this box we find the minutes in 1 hour.", steps=["Watch the minute hand go all the way around.", "Count in 5s: 5, 10 ... 60.", "Write 60."],
+       point="The minute hand goes once around the clock in 1 hour: 12 jumps of 5 minutes is 60 minutes.", ell="Frame: “1 hour is 60 minutes.”",
        tier2="Count the 5s on a clock face with a finger.", watch="Writing 100 or 12. Response: “Count the minutes in 5s.”",
        tools=[{"k": "clock", "time": "3:00", "to": "4:00"}],
        support=S(["Turn the minute hand of a clock from 3:00 to 4:00.", "Count each 5 minutes: 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
-                 "“Once round is 60 minutes.”", [{"k": "clock", "time": "3:00", "to": "4:00"}])),
+                 "“Once around is 60 minutes.”", [{"k": "clock", "time": "3:00", "to": "4:00"}])),
     gd(intro="In this box we find the fraction equal to 1 half.", steps=["Shade 1 half of a bar.", "Shade 2 quarters of a bar the same size.", "They match: circle 2 quarters."],
        point="Equivalent fractions are the same amount: 2 quarters cover the same part as 1 half.", ell="Frame: “2 quarters is equal to 1 half.”",
        tier2="Lay 2 quarter strips on a half strip.", watch="Circling 2 thirds. Response: “Do they cover the same amount?”",

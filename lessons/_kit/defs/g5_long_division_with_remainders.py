@@ -285,11 +285,11 @@ L["warm4_guides"] = [
         support=dict(concrete=["Put 2,048,300 in a place value chart with counters.", "Point to the column with 4 counters: ten thousands.", "4 × 10,000 = 40,000."],
                      visual=["Label each column above the digits."], say="“Read the column name. 4 ten thousands.”",
                      tools=[{"k": "pvchart", "cols": ["M", "HTh", "TTh", "Th", "H", "T", "O"], "digits": "2,048,300", "show": "number"}])),
-    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Add all 4 sides: 12 + 7 + 12 + 7.", "= 38 cm."], point="Perimeter is the distance all the way round: 2 long sides and 2 short sides.",
-        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace round the rectangle with a finger.", watch="Writing 84 (the area) or 19 (only 2 sides).",
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Add all 4 sides: 12 + 7 + 12 + 7.", "= 38 cm."], point="Perimeter is the distance all the way around: 2 long sides and 2 short sides.",
+        ell="Frame: “The perimeter is ___ cm.”", tier2="Trace around the rectangle with a finger.", watch="Writing 84 (the area) or 19 (only 2 sides).",
         tools=[{"k": "grid", "cols": 14, "rows": 9}],
         support=dict(concrete=["Make the rectangle with a string on a geoboard (12 by 7).", "Straighten the string along a ruler: 38 cm."], visual=["Bar: 12 | 7 | 12 | 7 = 38."],
-                     say="“All the way round.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 7, 12, 7], "answer": 38}, {"k": "grid", "cols": 14, "rows": 9}])),
+                     say="“All the way around.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [12, 7, 12, 7], "answer": 38}, {"k": "grid", "cols": 14, "rows": 9}])),
 ]
 for w, g in zip(L["warm4"], L["warm4_guides"]): w["guide"] = g
 

@@ -239,7 +239,7 @@ _add26(L, {
         _S(["Put a red, a black and a white counter in a row.", "Put the same 3 again under the band.", "Loop the 3 with your finger."],
            ["Point to each triangle: red, black, white.", "Find red again. Ring red, black, white."], "“Red, black, white is the part that repeats.”", [PM("ABC", "colors", 3, 0)]),
         _S(["Put red and yellow counters round a paper plate.", "Say each color as you put it down.", "Check the last one next to the first one."],
-           ["Point to each bead round the plate.", "Say the color for each gap: red, yellow, red, yellow."], "“Red, yellow all the way round. Yellow is next to red at the end, so it fits.”",
+           ["Point to each bead round the plate.", "Say the color for each gap: red, yellow, red, yellow."], "“Red, yellow all the way around. Yellow is next to red at the end, so it fits.”",
            [{"k": "counters", "n": 10, "color": "red"}, PM("AB", "colors", 3, 4)]),
         _S(["Print a star, then a heart, on long paper.", "Print star, heart again.", "Keep going to the end."],
            ["Point and say: star, heart, star, heart.", "Draw what comes next: star, then heart."], "“Star, heart repeats. Same order each time.”", [PM("AB", "shapes", 2, 4)]),

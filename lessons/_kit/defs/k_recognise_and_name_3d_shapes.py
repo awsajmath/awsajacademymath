@@ -243,7 +243,7 @@ def match(pairs):
 
 
 for p, s in zip(L["prereq"], [
-    _S(["Hold paper shapes: square, circle, triangle.", "Run a finger round each edge. The circle has no corners."], ["Trace the circle: round, no corners."],
+    _S(["Hold paper shapes: square, circle, triangle.", "Run a finger around each edge. The circle has no corners."], ["Trace the circle: round, no corners."],
        "“A circle is round with no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"]}]),
     _S(["Hold a paper square and a real cube.", "The paper square is flat; you can hold the cube in your hand."], ["The cube picture shows more than 1 face: it is solid."],
        "“A 3D shape is solid. You can hold it.”", [{"k": "shapes2d", "shape": "square"}, T3("cube")]),

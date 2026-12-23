@@ -161,7 +161,7 @@
  "wedo-3": {
   "goal": "We decide: are there 100 minutes in an hour?",
   "steps": [
-   "The long hand goes round once in 1 hour.",
+   "The long hand goes around once in 1 hour.",
    "Count in 5s round the clock: 5, 10 ... 60.",
    "60 is not 100.",
    "So circle False. There are 60 minutes."
@@ -177,13 +177,13 @@
  "youdo-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
+   "The long hand goes around once in 1 hour.",
    "Count in 5s round the clock: 5, 10, 15 ... 60.",
    "So there are 60 minutes in 1 hour."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -212,7 +212,7 @@
    "a) 4 minutes: no. c) 25 minutes: no.",
    "So circle b) 15 minutes."
   ],
-  "why": "A quarter of the way round, 12 to the 3, is 3 jumps of 5: 15 minutes.",
+  "why": "A quarter of the way around, 12 to the 3, is 3 jumps of 5: 15 minutes.",
   "say": [
    "A quarter of an hour.",
    "12 round to the 3.",
@@ -319,12 +319,12 @@
   "pic": {
    "fp": "rsckgv",
    "make": [
-    ["Turn the minute hand all the way round. This is 1 hour.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60], "r": 100}]]}],
-    ["Now turn it half way round. This is half an hour.", {"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30], "r": 100}]]}],
+    ["Turn the minute hand all the way around. This is 1 hour.", {"k": "gk", "p": [["clk", 12, 0, {"a": [0, 60], "r": 100}]]}],
+    ["Now turn it half way around. This is half an hour.", {"k": "gk", "p": [["clk", 12, 30, {"a": [0, 30], "r": 100}]]}],
     ["Take 6 rods: 60 minutes. Make 2 equal groups. How many in 1 group?", {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 4, 0, {"lab": "4 rods to share"}], {"gap": 60}]]}]
    ],
    "see": [
-    ["Look at the clock. Go all the way round. Read the last number.", {"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["ring", 126, 8, 32, 27]]}],
+    ["Look at the clock. Go all the way around. Read the last number.", {"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["ring", 126, 8, 32, 27]]}],
     ["Now look at half of the clock. Count the 5s to the 6.", {"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]]}],
     ["1 hour is 60 minutes. Cut 60 into 2 equal parts.", [{"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 hour", "parts": [[60, "60", "o"]]}, {"lab": "2 halves", "parts": [[30, "?", "g"], [30, "?", "g"]]}]}]],
     ["So write the minutes in 1 hour. Then write half of 60.", [{"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1 hour = _ minutes", "half of 60 = ?"]}]]
@@ -344,7 +344,7 @@
    "A quarter of an hour: count in 5s to the 3: 5, 10, 15.",
    "So 1 hour is 60 minutes. A quarter of an hour is 15 minutes."
   ],
-  "why": "Once round is 60 minutes; a quarter of the way round, to the 3, is 15.",
+  "why": "Once around is 60 minutes; a quarter of the way around, to the 3, is 15.",
   "say": [
    "1 hour is 60 minutes.",
    "A quarter is to the 3.",
@@ -352,7 +352,7 @@
   ],
   "answer": "1 hour is 60 minutes. A quarter of an hour is 15 minutes.",
   "note": "Exit answer key is empty; 60 and 15 are from the guide.",
-  "keep": [{"k": "gk", "p": [["clk", 1, 0, {"a": [0, 60], "lab": "1 hour: once round", "r": 92}], ["trk", ["5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60"], {"per": 12}]]}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour: to the 3", "r": 92}], ["trk", ["5", "10", "15"], {}]]}, {"k": "gk", "p": [["row", ["clk", 1, 0, {"a": [0, 60], "lab": "1 hour", "r": 92}], ["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour", "r": 92}]], ["eq", "1 hour = {b:60} minutes", 32], ["eq", "quarter of an hour = {b:15} minutes", 32]]}]
+  "keep": [{"k": "gk", "p": [["clk", 1, 0, {"a": [0, 60], "lab": "1 hour: once around", "r": 92}], ["trk", ["5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60"], {"per": 12}]]}, {"k": "gk", "p": [["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour: to the 3", "r": 92}], ["trk", ["5", "10", "15"], {}]]}, {"k": "gk", "p": [["row", ["clk", 1, 0, {"a": [0, 60], "lab": "1 hour", "r": 92}], ["clk", 12, 15, {"a": [0, 15], "lab": "quarter of an hour", "r": 92}]], ["eq", "1 hour = {b:60} minutes", 32], ["eq", "quarter of an hour = {b:15} minutes", 32]]}]
  },
  "exit-1": {
   "goal": "We find: 1 hour and 15 minutes in minutes.",
@@ -388,11 +388,11 @@
  "pre-0": {
   "goal": "We find: what time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 6 and 7. It has gone past 6.",
    "So the time is half past 6."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 6.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
