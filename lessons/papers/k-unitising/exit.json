@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Unitising",
+  "subtitle": "Unitizing",
   "grade": "K",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"What is the total value? Count in 2s.\" Point to the picture.",
    "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)",
    "source_lesson": {
-    "title": "Unitising",
+    "title": "Unitizing",
     "url": "lessons/k-unitising/",
     "problem": "Exit 1"
    },
@@ -51,7 +51,7 @@
    "read_aloud": "Say: \"Circle the coin with the same value as the counter.\" Point to the picture.",
    "ccss": "K.CC.A.1, 2.MD.C.8 (readiness)",
    "source_lesson": {
-    "title": "Unitising",
+    "title": "Unitizing",
     "url": "lessons/k-unitising/",
     "problem": "Exit 2"
    },

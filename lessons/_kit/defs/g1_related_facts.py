@@ -135,7 +135,7 @@ for p, g in zip(L["wedo"], [
         ell="Point to the same 3 numbers in both facts.", tier2="2 ten frames: 7 red, add yellow to 13.", watch="Writing 20 (adding 13 + 7). Response: “The whole is 13.”"),
     _gd(intro="In this problem we check Mo. Is 30 + 10 = 400?", steps=["3 tens + 1 ten = 4 tens.", "4 tens = 40.", "Circle No."], tools=[BU(3), BU(1)],
         point="Count tens, do not “add zeros”.", say="“How many tens?”", student="“Mo is wrong. 30 + 10 = 40.”", ell="Frame: “Mo is wrong because ___.”",
-        tier2="Build with rods.", watch="Agreeing with Mo. Response: “Is 400 rods 4 tens?”"),
+        tier2="Build with rods.", watch="Agreeing with Mo. Response: “Is 4 tens the same as 400?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 4 + 2. Then 40 + 20.", steps=["Cubes: 4 + 2 = 6.", "Rods: 4 tens + 2 tens = 6 tens.", "6 tens = 60."], tools=[BU(4), BU(2)],

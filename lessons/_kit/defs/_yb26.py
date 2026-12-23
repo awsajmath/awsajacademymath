@@ -69,7 +69,7 @@ def arr(rows, cols, r=13, gap=36, color=RED, lines=None, ring=None):
 
 
 def _obj(kind, cx, cy, s):
-    """small plain objects for arrays: apple, cake, star, egg, sweet, flower."""
+    """small plain objects for arrays: apple, cake, star, egg, candy, flower."""
     if kind == "apple":
         return (f'<circle cx="{cx}" cy="{cy+2}" r="{s*0.42}" fill="{RED}" stroke="{INK}" stroke-width="1.4"/>'
                 f'<line x1="{cx}" y1="{cy-s*0.38}" x2="{cx+3}" y2="{cy-s*0.55}" stroke="#6b3e12" stroke-width="2.4"/>'
@@ -92,7 +92,7 @@ def _obj(kind, cx, cy, s):
         out = "".join(f'<circle cx="{cx+s*0.22*dx}" cy="{cy+s*0.22*dy}" r="{s*0.16}" fill="#f7a8d0" stroke="{INK}" stroke-width="1"/>'
                       for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)))
         return out + f'<circle cx="{cx}" cy="{cy}" r="{s*0.13}" fill="{YEL}" stroke="{INK}" stroke-width="1"/>'
-    # sweet
+    # candy
     return (f'<polygon points="{cx-s*0.5},{cy-s*0.2} {cx-s*0.28},{cy} {cx-s*0.5},{cy+s*0.2}" fill="{BLUE}" stroke="{INK}" stroke-width="1.2"/>'
             f'<polygon points="{cx+s*0.5},{cy-s*0.2} {cx+s*0.28},{cy} {cx+s*0.5},{cy+s*0.2}" fill="{BLUE}" stroke="{INK}" stroke-width="1.2"/>'
             f'<ellipse cx="{cx}" cy="{cy}" rx="{s*0.3}" ry="{s*0.22}" fill="{BLUE}" stroke="{INK}" stroke-width="1.4"/>')

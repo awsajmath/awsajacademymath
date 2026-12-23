@@ -210,7 +210,7 @@ def PT(start, route, end):
              "“Translate means slide. Left or right changes the first number. Up or down changes the second.”", "Do one direction at a time.",
              [GM(tuple(int(v) for v in start.strip("()").split(", ")), route)])
 def SH(pts, route):
-    return S(["Cut out the shape from grid paper.", f"Slide it {route}. Do not turn it.", "Draw round it."],
+    return S(["Cut out the shape from grid paper.", f"Slide it {route}. Do not turn it.", "Draw around it."],
              ["Mark each vertex.", f"Move each vertex {route}.", "Join the new vertices."],
              "“Every vertex moves the same way. The shape does not change.”", "Tick each vertex after it moves.", [CG(pts, 8, 7)])
 _SUP = {

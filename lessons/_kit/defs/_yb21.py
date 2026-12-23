@@ -101,7 +101,7 @@ def pvd(cols, rows, cw=74, rh=64, fs=40, shift=None, labels=None, hl=None, head=
 
 def _shift_hops(cols, rows, shift, op, cw):
     """The jumps of pvd(shift=...): sizes and draw(y of row 0, row height, bottom of the chart). op: the move's own label
-    ("÷ 100"); "?" in it hides the move (hops labeled "?", the move not named)."""
+    ("÷ 100"); "?" in it hides the move (jumps labeled "?", the move not named)."""
     from defs._w07_g5 import hop, _halo, _tw, HOP_GAP
     k_, d = shift
     s = 1 if d == "right" else -1

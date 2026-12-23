@@ -3,7 +3,7 @@ Sources: WRM Y1 Summer Block 1 (Multiplication and division) Step 8 teaching sli
 false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: start with a total, put it
 into equal groups of a set size, then count the GROUPS: “There are ___ equal groups of ___. There are ___ in all.”
 No ÷ symbol, no word "divide" and no sharing language (that is the next step). Test formats practised: circle groups,
-Yes / No, circle 1 answer (a, b, c), True / False. Pictures are our own: objects in rows, red rings round each group.
+Yes / No, circle 1 answer (a, b, c), True / False. Pictures are our own: objects in rows, red rings around each group.
 Year build yb57."""
 from defs._yb35 import (vis, big, fr, choices, TF, w4, wshape, wcmp, wtrack, rows_of, ringed, kids, mc, fin, N, guide,
                         learn_guide, warm_guide, CNT, EQG, wide3)
@@ -85,7 +85,7 @@ L["guide_url"] = "https://drive.google.com/file/d/1KjEIIQtvWSP6XiNp2XEXCQvHIOo1B
 L["guide"] = guide(
     one="Grouping starts with a total, puts it into equal groups of a set size and counts how many groups: “There are ___ equal groups of ___. There are ___ in all.”",
     dnm="count the GROUPS, not the objects. Every group has the same number. Ring a group, then the next, until none are left.",
-    model="Real counters and hoops (a grouping mat); objects in a row with red rings round each group; skip count to check.",
+    model="Real counters and hoops (a grouping mat); objects in a row with red rings around each group; skip count to check.",
     avoid="The ÷ symbol and the word divide (later). Sharing language (“one for you, one for me”): this lesson is grouping.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "count to 100 (last week)"],
     checks=["Count in 2s: 2, 4, 6, 8.", "Equal groups: 3 in each group.", "Count a set: 8 stars."],

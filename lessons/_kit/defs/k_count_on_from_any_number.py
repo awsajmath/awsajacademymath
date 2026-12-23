@@ -86,7 +86,7 @@ L["guide"] = guide(
     routine="Finger on the start number, say it, jump 1 box and say the next number, keep going.",
     route=["Ten frame: 5 counters, add 1 at a time: 6, 7.", "Track: start at 5, count on to 10.", "Start at 3, count on 4: count the jumps, end at 7.",
            "Complete tracks from 3 and from 2.", "Spot Khalid's mistake."],
-    ido_watch=["<b>Restarts at 1:</b> “We know there are 5. Start at 5.”", "<b>Counts the start as a hop:</b> “The first jump lands on 4.”"],
+    ido_watch=["<b>Restarts at 1:</b> “We know there are 5. Start at 5.”", "<b>Counts the start as a jump:</b> “The first jump lands on 4.”"],
     talk="Partner A says a start number. Partner B counts on to 10. Swap.",
     wedo_watch=["<b>Skips or repeats a number:</b> “Touch each box as you say it.”", "<b>Says Khalid is right:</b> “Count with me: 3, 4, ...?”"],
     stuck="Count from 0 up to the start number quietly, then say the rest out loud. Next time start at the number.",
@@ -100,7 +100,7 @@ L["guide"] = guide(
 finish_warm(L, WARM4, "Touch each counter; trace the circle; show each number with counters; read the 3 words aloud and show 5 fingers.")
 L["learn_guide"] = gd(intro="In this part we learn 3 words: count on, start and the number after.",
                       point="We do not have to begin at 0: the start number already tells how many, so we say the next numbers. 4, then 5, 6, 7.",
-                      ell="Point to 4: “start.” Hop: “count on.” Students echo each word with the gesture.",
+                      ell="Point to 4: “start.” Jump: “count on.” Students echo each word with the gesture.",
                       student="“I start at 4. The number after 4 is 5.” Choral, partner, alone.",
                       tier2="Put 4 counters on a ten frame. Add 1 at a time and point to the next box on the track.",
                       watch="Children who go back to 0. Response: “The 4 is already counted. Start at 4.”")

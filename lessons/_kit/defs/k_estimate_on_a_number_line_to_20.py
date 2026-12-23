@@ -432,7 +432,7 @@ _H = "Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half
 _C = "Reteach the prerequisite: closer on 0 to 10. Jump from 2 to each end: 2 jumps to 0, 8 jumps to 10. Fewer jumps is closer."
 _O = "Reteach the prerequisite: count 10 to 20 on a number track, finger on each box."
 fill_teacher(L, {
-    "prereq": [("“Touch each mark. What comes after 6?”", _O), ("“Where do the 2 halves meet?”", None), ("“Jump to each end. Which is fewer hops?”", _H)],
+    "prereq": [("“Touch each mark. What comes after 6?”", _O), ("“Where do the 2 halves meet?”", None), ("“Jump to each end. Which is fewer jumps?”", _H)],
     "ido": [(None, _H), ("“3 on the top line. Go straight down. What is under it?”", _H), ("“Is 17 before or after halfway?”", _C)],
     "wedo": [(None, None), ("“Is 12 more or less than 15?”", _C), ("“Between means in the gap.”", _O), ("“Where is 15? Is the arrow there?”", _H),
              ("“Which end is the arrow near?”", _C)],

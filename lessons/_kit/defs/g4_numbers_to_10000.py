@@ -283,7 +283,7 @@ L["warm4_guides"] = [
                       say="“7 rows of 3 make 21.”", tools=[{"k": "equalgroups", "groups": 7, "each": 3, "total": 21}])),
     _gd0(intro="In this box we read the time.", steps=["The short hand is just past 3.", "The long hand points to 3: 15 minutes.", "Write 3:15."],
          point="The long hand counts minutes in 5s: 3 on the clock is 15 minutes past.", ell="Frame: “It is ___ fifteen.”",
-         tier2="Count the 5s round the clock with a finger.", watch="Writing 3:03. Response: “Count the minutes in 5s.”",
+         tier2="Count the 5s around the clock with a finger.", watch="Writing 3:03. Response: “Count the minutes in 5s.”",
          tools=[{"k": "clock", "time": "3:15"}],
          support=dict(concrete=["Set 3:15 on a toy clock.", "Count in 5s to the long hand: 5, 10, 15."], visual=["Draw a clock. Shade a quarter from 12 to 3."],
                       say="“Quarter past 3 is 3:15.”", tools=[{"k": "clock", "time": "3:15"}])),

@@ -220,7 +220,7 @@ L = dict(
              notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it around: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
         dict(prompt="How many vertices?", svg=mh(vsolids(["sphere", "cylinder"], 150, ["red", "yellow"], box=True), 26),
              work="", a="sphere 0 · cylinder 0",
-             notes="Pass round a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
+             notes="Pass around a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
     ],
     wedo=[
         dict(prompt="Rashid says: “A cube has 7 vertices.” Is Rashid right?", svg=mh(vsolid("cube", 160, "green", dots="visible"), 26),
@@ -271,9 +271,9 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting from a flat picture with no solid to check. Mixing up vertex, edge and face.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the faces of a cube: 6.</li><li>Name a cylinder.</li><li>Count the vertices of a triangle: 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not count faces with a system (touch and mark each one), run the WR instructional assistant pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot count faces with a system (touch and mark each one), run the WR instructional assistant pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex (vertices)</b> = a corner point where edges meet</li><li><b>edge</b> = a line where 2 faces meet</li><li><b>face</b> = a flat surface on a 3D shape</li></ul>
-<h4>Teacher words</h4><ul><li>“Point to a vertex. Edges meet here.”</li><li>“Put a sticker on each vertex you count.”</li><li>“Turn the shape. Is there a vertex you can not see?”</li><li>“Does a sphere have a corner point? How many vertices?”</li></ul>
+<h4>Teacher words</h4><ul><li>“Point to a vertex. Edges meet here.”</li><li>“Put a sticker on each vertex you count.”</li><li>“Turn the shape. Is there a vertex you cannot see?”</li><li>“Does a sphere have a corner point? How many vertices?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Point to a vertex, an edge and a face on one cube.</li><li>Count a cube's vertices with stickers: 4 on the top, 4 on the bottom.</li><li>Count a triangular prism: 3 at the front, 3 at the back.</li><li>Sphere and cylinder: no corner points, 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says 7 for a cube:</b> “Turn the cube. Find the vertex at the back.”</li></ul>""",
@@ -335,7 +335,7 @@ for p, g in zip(L["wedo"], [
         steps=["Count Rashid's dots: 7.", "Turn a real cube.", "Find the vertex at the back.", "Say: “A cube has 8 vertices.”"],
         tools=[S3("cube")],
         point="A picture hides a vertex: a cube has 8.", say="“Is Rashid right? Count on a real cube.”", student="“Rashid is not right. A cube has 8 vertices.”",
-        ell="Teach “hidden” = at the back, we can not see it.", tier2="Real cube with stickers on all 8 vertices.",
+        ell="Teach “hidden” = at the back, we cannot see it.", tier2="Real cube with stickers on all 8 vertices.",
         watch="Agreeing with Rashid. Response: “Turn the cube. Is there a vertex at the back?”", reveals="Whether students count the hidden vertex."),
     _gd(intro="In this problem we check Esraa: a cuboid has 8 vertices like a cube.",
         steps=["Count the top vertices: 4.", "Count the bottom vertices: 4.", "4 and 4 make 8.", "Say: “Esraa is right.”"],
@@ -449,7 +449,7 @@ add_support(L, {
     "ido": [
         V3("cube", 8, (4, 4)),
         V3("triangular prism", 6, (3, 3)),
-        S(["Pass round a ball and a tin.", "Look for a corner point.", "There is none: 0."], ["Draw a ball and a tin.", "Write 0 under each."], "“No corner points: 0 vertices.”",
+        S(["Pass around a ball and a tin.", "Look for a corner point.", "There is none: 0."], ["Draw a ball and a tin.", "Write 0 under each."], "“No corner points: 0 vertices.”",
           [S3s("sphere", "cylinder")]),
     ],
     "wedo": [

@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Try to find 14 counters in 9: you can not.",
+   "example": "Try to find 14 counters in 9: you cannot.",
    "sources": [
     "Warm-up 1",
     "Check 6",

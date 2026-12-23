@@ -26,7 +26,7 @@ def _arrow(w=70, h=40):
 
 
 def _plus1(base, kind, s=90, col=None):
-    """a group, then 1 more of the same picture with a green ring round it."""
+    """a group, then 1 more of the same picture with a green ring around it."""
     extra = svg._svg(s + 20, s + 20, pkpic(kind, 10 + s / 2, 10 + s / 2, s, col) +
                      f'<circle cx="{10+s/2}" cy="{10+s/2}" r="{s/2+7}" fill="none" stroke="#3f9b3a" stroke-width="4" stroke-dasharray="7 5"/>')
     return side(base, caption(extra, "1 more", fs=24), gap=40)

@@ -2809,7 +2809,7 @@
      "why": "Pattern blocks cannot show this problem; Geoboard is in the row"
     }
    ],
-   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it can not be a triangle.”</p></details>",
+   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it cannot be a triangle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: "
   },
   {
@@ -52679,7 +52679,7 @@
      "why": "2D shapes cannot show this problem; 3D shapes is in the row"
     }
    ],
-   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all round.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {
@@ -63464,7 +63464,7 @@
      "why": "no steps on this problem"
     }
    ],
-   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Round and round. No corners.”</p></details>",
+   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Around and around. No corners.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: "
   },
   {

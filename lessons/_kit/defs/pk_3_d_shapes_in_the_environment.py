@@ -55,7 +55,7 @@ L = dict(
                    "Then go on a shape hunt round the classroom for cylinders and cubes, holding a real solid to compare."),
         dict(prompt="The ball is a sphere. Explain how you know.", svg=same(obj("ball", 200), "sphere", "red", "ball"),
              a="The ball is a sphere. “I know it is a sphere because it is round all over: a curved surface.”",
-             notes="Pass round a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
+             notes="Pass around a ball and a sphere. ASK: 'What is the same?' (round all over, it rolls) "
                    "All say: 'I know it is a sphere because it has a curved surface.'"),
         dict(prompt="The party hat is a cone. Explain how you know.", svg=same(obj("hat", 200), "cone", "green", "party hat"),
              a="The party hat is a cone. “It is a cone because it has a point, a curved surface and a circle face.”",

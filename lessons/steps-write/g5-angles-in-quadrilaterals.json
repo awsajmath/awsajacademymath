@@ -452,7 +452,7 @@
     ["Tear off the corners. Put 1 corner on a dot. It is 90°.", {"k": "angle", "parts": [[90, "90°", "o"], [270, "", "w"]], "turn": 360}],
     ["Put the next corner beside it. How many degrees now? 90 + 90 = ?", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [180, "", "w"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 = ?"]}]],
     ["90 + 90 = 180. The 2 corners make 180°.", [{"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [180, "", "w"]], "turn": 360}, {"k": "eq", "rows": ["90 + 90 = 180"]}]],
-    ["Put the last 2 corners round the dot. Is there a gap? Keep counting in 90s.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]], "turn": 360}]
+    ["Put the last 2 corners around the dot. Is there a gap? Keep counting in 90s.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "p"], [90, "90°", "b"]], "turn": 360}]
    ],
    "see": [
     ["Point to the 4 square marks. Each one is a right angle: 90°.", {"k": "own", "marks": [["path", "M22,270 H52 V240 H22 Z", "o"], ["path", "M270,270 H240 V240 H270 Z", "g"], ["path", "M270,22 H240 V52 H270 Z", "p"], ["path", "M22,22 H52 V52 H22 Z", "b"]]}],
@@ -517,7 +517,7 @@
    "fp": "1ymzqe6",
    "make": [
     ["Take 3 square paper corners. Each one is a right angle: 90°.", {"k": "angle", "angles": [{"parts": [[90, "90°", "o"]]}, {"parts": [[90, "90°", "g"]]}, {"parts": [[90, "90°", "b"]]}]}],
-    ["The 4 angles of a quadrilateral make a full turn, 360°. Put your 3 corners round a dot.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "w"]], "turn": 360}],
+    ["The 4 angles of a quadrilateral make a full turn, 360°. Put your 3 corners around a dot.", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "w"]], "turn": 360}],
     ["Look at the gap. This is the 4th angle. Try a square corner in the gap. Does it fit?", {"k": "angle", "parts": [[90, "90°", "o"], [90, "90°", "g"], [90, "90°", "b"], [90, "?", "p"]], "turn": 360}]
    ],
    "see": [

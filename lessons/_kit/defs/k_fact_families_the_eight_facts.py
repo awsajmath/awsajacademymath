@@ -153,7 +153,7 @@ L["guide"] = {
     "Exit": f"""<h4>Exit ticket (about 4 minutes)</h4><ul><li>2, 5, 7: all 8 facts. 2 + 5 = 7, 5 + 2 = 7, 7 = 2 + 5, 7 = 5 + 2, 7 {M} 2 = 5, 7 {M} 5 = 2, 5 = 7 {M} 2, 2 = 7 {M} 5. Shows: writes all 8 with the whole placed correctly.</li><li>8 {M} 3 = 5 so 3 {M} 8 = 5: False. Shows: knows subtraction does not swap.</li></ul>
 <h4>Show call</h4><p>Bag and cup: 5 counters split between a bag and a cup. “Write 8 number sentences for your split. How do you know you have them all?”</p>""",
     "Sheet": f"""<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
-<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I can not swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-color counters, cubes and + / {M} / = cards on the tables.</p>""",
+<h4>Sentence stem</h4><p>“___ is a part, ___ is a part and ___ is the whole.” “I know I have them all because there are 8.” “I cannot swap a subtraction. The whole must come first.”</p><h4>Support</h4><p>Part-whole mats, two-color counters, cubes and + / {M} / = cards on the tables.</p>""",
 }
 L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     steps=["Read each box aloud.", "Students do box 1 and box 2.", "Then box 3 and box 4.", "Check the answers together."],
@@ -175,7 +175,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, part and fac
                        ell="Pre-teach 3 words only: whole, part, fact family. Point to the model as you say each; students repeat.",
                        student="“___ is a part, ___ is a part and ___ is the whole.” Rehearse: choral, partner, on your own.",
                        tier2="Keep a part-whole mat with counters on the desk; read every fact off the model. Color the whole one color, the parts another.",
-                       watch=f"Flipping subtraction like addition. Say: “Add facts can swap. Subtract facts can not: the whole comes first, before the {M}.”")
+                       watch=f"Flipping subtraction like addition. Say: “Add facts can swap. Subtract facts cannot: the whole comes first, before the {M}.”")
 for p, g in zip(L["ido"], [
     _gd(point=f"2 add facts and 2 subtract facts from one picture. The {M} means take away.",
         steps=f"1. Say the stem. 2. Add: 2 + 3, 3 + 2. 3. Cover a part: 5 {M} 2. 4. Cover the other part: 5 {M} 3.",
@@ -334,8 +334,8 @@ add_support(L, {
           "“The = can come first. 9 is equal to 2 plus 7.”", [PW(9, 2, 7), CT(9)]),
         S(["Put 9 counters in the whole.", "Cover 6: 3 are left. Cover 3: 6 are left.", "Say each fact both ways round the =."],
           ["Draw the model: 9, 6 and 3.", "Write 9 − 6 = 3, then 3 = 9 − 6."], "“Every subtract fact starts with the whole, 9.”", [PW(9, 6, 3), FF(9, 6, 3)]),
-        S(["Put 1 counter on the table.", "Try to take away 6. You can not.", "Start with 6 counters. Take away 1: 5 are left."], ["Draw the model: 6, 1 and 5.", "Write 6 − 1 = 5."],
-          "“The whole must come first. We can not take 6 from 1.”", [PW(6, 1, 5), CT(6)]),
+        S(["Put 1 counter on the table.", "Try to take away 6. You cannot.", "Start with 6 counters. Take away 1: 5 are left."], ["Draw the model: 6, 1 and 5.", "Write 6 − 1 = 5."],
+          "“The whole must come first. We cannot take 6 from 1.”", [PW(6, 1, 5), CT(6)]),
         S(["Lay out the cards 4, 6 and 10.", "Count out 10 counters: the biggest card is the whole.", "Take away 4: 6 left. Take away 6: 4 left."],
           ["Draw the model with the 3 cards.", "Write 10 − 4 = 6 and 10 − 6 = 4."], "“The biggest number is the whole: 10.”", [PW(10, 4, 6), CT(10, 5)]),
         S(["Put 1 red and 3 yellow counters for the T-shirts.", "Say the 4 add facts as you move them.", "Say the 4 subtract facts as you cover a part."],
@@ -345,7 +345,7 @@ add_support(L, {
     "exit": [
         S(["Put 7 counters in the whole.", "Take away 2: 5 left. Take away 5: 2 left."], ["Draw 7 dots.", "Cross out 2, then cross out 5."],
           "“Start with the whole, 7.”", [PW(7, 2, 5), CT(7)]),
-        S(["Put 3 counters on the table.", "Try to take away 8. You can not.", "Start with 8: take away 3, 5 are left."], ["Draw the model: 8, 3 and 5.", "Ring the whole: it goes first."],
+        S(["Put 3 counters on the table.", "Try to take away 8. You cannot.", "Start with 8: take away 3, 5 are left."], ["Draw the model: 8, 3 and 5.", "Ring the whole: it goes first."],
           "“Subtraction does not swap. The whole comes first.”", [PW(8, 3, 5), CT(8)]),
     ],
 })

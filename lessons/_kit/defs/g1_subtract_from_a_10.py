@@ -172,7 +172,7 @@ for p, g in zip(L["youdo"], [
         tell="“Use your bonds to 10. 2 and 8 make 10.”", ell="Frame: “10 take away 2 is ___.”", tier2="Put real counters on the frame and remove them.",
         watch="Writing 12 (added). Response: “Take away means fewer.”"),
     _gd(point="Subtract from 20: one full ten stays.", steps="1. Use the bond: 10 − 2 = 8. 2. One full ten stays. 3. Write 18.",
-        tell="“The answers to Q1 help. Add a ten to each one.”", ell="Frame: “If 10 − 2 = 8, then 20 − 2 = 18.”",
+        tell="“Use the bond to 10. Then add the full ten.”", ell="Frame: “If 10 − 2 = 8, then 20 − 2 = 18.”",
         tier2="Cover the left frame and do the right frame first.", watch="Writing 8 (forgot the full ten). Response: “Is the left frame still there?”"),
     _gd(point="Count back from a ten on the line.", steps="1. Put your finger on 40. 2. Jump back 1 at a time. 3. Write where you land.",
         tell="“Go back, to the left. The answers are in the 30s.”", ell="Say each jump aloud: “39, 38 ...”", tier2="Use a real number line strip and a counter.",

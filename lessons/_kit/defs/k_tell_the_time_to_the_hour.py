@@ -211,7 +211,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 def read(h):                         # read an o'clock time
     return _S([f"Use a big teaching clock. Set the long hand to 12 and the short hand to {h}.", "Put a finger on the short hand. Follow it to the number: " + str(h) + ".",
                "Put a finger on the long hand: it points to 12, so it is o’clock.", f"Say: “It is {h} o’clock.”"],
-              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand red and ring the 12.", "Lay a 1 to 12 number track round the clock face: it is the same numbers."],
+              [f"Draw an arrow along the short hand to the {h}.", "Color the long hand red and ring the 12.", "Lay a 1 to 12 number track around the clock face: it is the same numbers."],
               f"“The short hand tells the hour. The long hand on 12 means o’clock. So it is {h} o’clock.”", [CLK(h), {"k": "numbertrack", "from": 1, "to": 12, "marker": h}])
 
 

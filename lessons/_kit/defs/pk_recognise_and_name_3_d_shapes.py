@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the shape name. Explain how you know.", svg=named("sphere", "red", "sphere"),
              a="“This shape is a sphere. It has a curved surface.”",
-             notes="Pass round a ball. ASK: 'Is it flat anywhere?' (no) SAY: 'It has a curved surface. It rolls.' "
+             notes="Pass around a ball. ASK: 'Is it flat anywhere?' (no) SAY: 'It has a curved surface. It rolls.' "
                    "Watch for 'circle': 'A circle is flat. This is solid: a sphere.' All say the stem."),
         dict(prompt="Find the shape name. Explain how you know.", svg=named("cylinder", "purple", "cylinder"),
              a="“This shape is a cylinder. It has flat faces and a curved surface.”",
@@ -254,7 +254,7 @@ _add26(L, {
            "“A cuboid is like a box: flat faces, and it is longer than a cube.”", [S3("cuboid", "cube", show=["faces"])]),
     ],
     "wedo": [
-        _S(["Pass round a ball.", "Feel all over: no flat part.", "Roll it."], ["Trace the round edge of the sphere picture.", "No corners, no flat faces."],
+        _S(["Pass around a ball.", "Feel all over: no flat part.", "Roll it."], ["Trace the round edge of the sphere picture.", "No corners, no flat faces."],
            "“A sphere has a curved surface all over. It rolls.”", [S3("sphere")]),
         _S(["Hold a tube or a can.", "Rub the 2 ends: flat. Rub the side: curved.", "Roll it, then stand it up."], ["Point to the 2 flat ends.", "Trace the curved side."],
            "“A cylinder has 2 flat faces and a curved surface. It rolls and it stacks.”", [S3("cylinder", show=["faces", "faces2d"])]),

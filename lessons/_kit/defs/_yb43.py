@@ -2,7 +2,7 @@
 to the half hour; G1 W20: shape patterns with turns, o'clock and half past, make equal groups by sharing, find a third,
 quarter past and quarter to, tell time past the hour). Not a lesson (the leading underscore keeps it from auto-loading).
 Re-exports the yb40 / yb36 note and sheet helpers and adds big, plain pictures: an analog clock (short black hour hand,
-long blue minute hand, a blank face to draw the hands on, a shaded quarter, 5-minute labels round the outside), a
+long blue minute hand, a blank face to draw the hands on, a shaded quarter, 5-minute labels around the outside), a
 digital time card, a 1 to 12 number line with a "halfway" arrow, and shape patterns made by turning one shape.
 Every picture uses svg._svg (width, height, viewBox)."""
 import math

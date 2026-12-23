@@ -42,7 +42,7 @@ WARM4 = [
 
 
 def _room(s, more=8):
-    """room under the letters A, B, C: the slide draws a choice box round each one."""
+    """room under the letters A, B, C: the slide draws a choice box around each one."""
     import re
     w, h = re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', s).groups()
     n = round(float(h) + more, 1)
@@ -270,7 +270,7 @@ def NEXT(row, unit, nxt, pat, tools):
 add_support(L, {
     "prereq": [
         S(["Hold a flat paper triangle and a solid pyramid.", "Lay them on the table. Only the pyramid stands up.", "The solid one is 3D: B."], ["Draw the triangle flat.", "Draw the pyramid with its back edges dashed."],
-          "“A 3D shape is solid. We can hold it all round.”", [S3("square pyramid"), S2("triangle")]),
+          "“A 3D shape is solid. We can hold it all around.”", [S3("square pyramid"), S2("triangle")]),
         S(["Hold a real cube.", "Touch its faces: all squares.", "Try to roll it: it does not roll."], ["Draw a square face.", "Count the faces on the tool: 6."],
           "“6 square faces: a cube.”", [{"k": "shapes3d", "shape": "cube", "show": ["faces"]}]),
         S(["Do the actions: hand up, hand down, up, down.", "Stop. What comes next? Hand up."], ["Draw arrows ↑ ↓ ↑ ↓.", "Draw the next arrow: ↑."],
@@ -304,7 +304,7 @@ add_support(L, {
     ],
     "exit": [
         NEXT("circle, circle, square, circle, circle, square", "circle, circle, square", "circle, circle", "AAB", [PM("AAB"), S2("circle", "square")]),
-        S(["Lay real shapes: square, triangle, square, triangle.", "Put a hoop round the first 2.", "The same 2 come again: square, triangle."], ["Draw the row.", "Ring square, triangle each time."],
+        S(["Lay real shapes: square, triangle, square, triangle.", "Put a hoop around the first 2.", "The same 2 come again: square, triangle."], ["Draw the row.", "Ring square, triangle each time."],
           "“The part that repeats is square, triangle.”", [PM("AB", blanks=0), S2("square", "triangle")]),
     ],
 })

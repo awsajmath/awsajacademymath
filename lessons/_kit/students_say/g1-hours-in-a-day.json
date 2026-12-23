@@ -6,7 +6,7 @@
   "bff002e55a": "Count in 2s: / *2 more* each time. | 18, 20, 22, [24].",
   "71cd29bab2": "*10 less*: / the tens digit / goes down 1. | 24 − 10 = [14].",
   "ed40c79302": "Minute hand on 12 / is *o'clock*. | Hour hand on [8] / It is [8] o'clock.",
-  "c3441f5d6c": "The minute hand / goes *all the way around*. | 1 hour is [60] minutes.",
+  "6fc3121d78": "The minute hand / goes *all the way around*. | 1 hour is [60] minutes.",
   "c1e8326ae8": "The *moon* is up / at night. | It is night / when the [moon is up].",
   "46b5ca135b": "The hour hand / goes around *2 times* / in 1 day. | 12 + 12 = [24]. / There are [24] hours / in a day.",
   "45d098f428": "1 turn of the hour hand / is *12 hours*. | 12 + 12 = [24]. / 2 turns is [24] hours.",
@@ -24,6 +24,6 @@
   "5eeea50544": "A clap is / *very short*. / Short times are [seconds]. | I circle [seconds].",
   "12785427c1": "We sleep / *at night*. | I circle [a], [2 at night], / and [c], [half past 10 at night].",
   "7bef72e2f0": "A school day / is *long*. / Long times are [hours]. | I circle [hours].",
-  "d98e931449": "The hour hand / goes round [2 times]. | It goes round [2] times. / 12 + 12 = [24]."
+  "9335629ffc": "The hour hand / goes around [2 times]. | It goes around [2] times. / 12 + 12 = [24]."
  }
 }

@@ -6164,7 +6164,7 @@
       {
        "step": "k-subtraction-take-away-cross-out-how-many-left",
        "kind": "core",
-       "title": "Subtraction - take away cross out (How many left )",
+       "title": "Subtraction - take away cross out (How many left)",
        "critical": false,
        "ccss": "K.OA.A.1",
        "unit": "K.OA.1",
@@ -6192,7 +6192,7 @@
        "needed_for": [
         {
          "step": "k-subtraction-take-away-how-many-left",
-         "title": "Subtraction - take away (How many left )",
+         "title": "Subtraction - take away (How many left)",
          "strand": "addition-subtraction"
         }
        ],
@@ -6201,7 +6201,7 @@
       {
        "step": "k-subtraction-take-away-how-many-left",
        "kind": "core",
-       "title": "Subtraction - take away (How many left )",
+       "title": "Subtraction - take away (How many left)",
        "critical": true,
        "ccss": "K.OA.A.2",
        "unit": "K.OA.1",
@@ -6228,7 +6228,7 @@
        "builds_on": [
         {
          "step": "k-subtraction-take-away-cross-out-how-many-left",
-         "title": "Subtraction - take away cross out (How many left )",
+         "title": "Subtraction - take away cross out (How many left)",
          "strand": "addition-subtraction",
          "grade": "K"
         },
@@ -31313,7 +31313,7 @@
       {
        "step": "k-subtraction-take-away-how-many-left",
        "kind": "core",
-       "title": "Subtraction - take away (How many left )",
+       "title": "Subtraction - take away (How many left)",
        "critical": true,
        "ccss": "K.OA.A.2",
        "unit": "K.OA.1",
@@ -31340,7 +31340,7 @@
        "builds_on": [
         {
          "step": "k-subtraction-take-away-cross-out-how-many-left",
-         "title": "Subtraction - take away cross out (How many left )",
+         "title": "Subtraction - take away cross out (How many left)",
          "strand": "addition-subtraction",
          "grade": "K"
         },

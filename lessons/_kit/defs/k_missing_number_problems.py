@@ -300,7 +300,7 @@ add_support(L, {
         S(["Put 3 counters for the frogs.", "Add counters one at a time, counting on: 4, 5, 6, 7, 8.", "Count the new counters: 5."], ["Draw 3 dots.", "Draw more dots to 8. Count the new ones: 5."],
           "“3 and 5 more make 8. 5 frogs jumped in.”", [PW(8, 3, "?", 5), {"k": "tenframe", "count": 8}]),
         PART(9, 5, 4),
-        S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you can not."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
+        S(["Count 9 counters into the whole.", "Move 5 into one part. 4 are left.", "Try to find 14 counters in 9: you cannot."], ["Draw 9 dots. Ring 5. Count the rest: 4."],
           "“A part is never bigger than the whole. The part is 4, not 14.”", [PW(9, 5, "?", 4), CT(9)]),
         S(["Count 8 counters: Esraa gets 8.", "Take away the 3 Esraa added.", "Count the rest: 5."], ["Draw 8 dots.", "Cross out 3. Count the rest: 5."],
           "“8 is the whole and 3 is a part, so Esraa's number is 5.”", [PW(8, "?", 3, 5), CT(8)]),

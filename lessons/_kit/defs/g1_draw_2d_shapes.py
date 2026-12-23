@@ -62,7 +62,7 @@ L = dict(
              work=yes_no() + frame(f'The sides are not {GAP}'), a="No. The sides are not straight.",
              notes="ASK: 'Has Nouf drawn a triangle? Why?' Run a ruler along a side: it bends. SAY: 'A triangle has 3 straight sides. Nouf's sides are curved, so it is not a triangle.'"),
         dict(prompt="Khadija's shape has 4 vertices. It is not a square or a rectangle. Draw it.", svg=paper(**SQ, kind="dot"), work=frame(f'It has {BOX} sides.'), a="any 4-sided shape that is not a square or a rectangle (e.g. a kite). It has 4 sides.",
-             notes="ASK: 'How many vertices? So how many sides?' (4.) SAY: 'It can not be a square or a rectangle.' Draw a kite together, counting vertices. ASK: 'Is there more than one answer?' (Yes, lots of different 4-sided shapes.)"),
+             notes="ASK: 'How many vertices? So how many sides?' (4.) SAY: 'It cannot be a square or a rectangle.' Draw a kite together, counting vertices. ASK: 'Is there more than one answer?' (Yes, lots of different 4-sided shapes.)"),
         dict(prompt="Paint hides part of Mo's shape. Can it be a triangle?",
              svg=paper(**SQ, draw=[dict(p=[(1, 6), (1, 3), (3, 1), (5, 3), (5, 6)], fill="blue"), dict(blob=(4, 2, 1.5))], write=False),
              work=yes_no() + frame(f'I can see {BOX} sides.'), a="No. I can see 4 sides, so it has at least 4 sides. It could be a pentagon.",
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Name it, count the sides, draw and count, check straight.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the shape: how many sides and vertices?</li><li>Find a start dot or corner on the grid.</li><li>Draw one straight side along the grid; count “1”.</li><li>Turn at a vertex; draw the next side; keep counting.</li><li>Stop when the count is right; join back to the start.</li><li>Check: right number of sides, all straight? Then draw a different one.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws, partner B counts each side aloud; swap.</p>
-<h4>Watch for</h4><ul><li><b>Wobbly sides (Nouf):</b> “Are the sides straight? Use a ruler or the grid.”</li><li><b>Paint hides the shape:</b> “It has at least 4 sides, so it can not be a triangle.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Wobbly sides (Nouf):</b> “Are the sides straight? Use a ruler or the grid.”</li><li><b>Paint hides the shape:</b> “It has at least 4 sides, so it cannot be a triangle.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ drawing within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw a square, rectangle, triangle and hexagon accurately. Leave the ★★★ octagon and the instructions problem until basic drawing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a shape with 5 straight sides: a pentagon. Shows: draws and names by counting sides.</li></ul>
@@ -145,7 +145,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we draw Khadija's shape with 4 vertices.", point="4 vertices means 4 sides. A 4-sided shape does not have to be a square or a rectangle.", say="“Is there more than one answer?”", student="“My shape has 4 vertices and 4 sides. It is not a square.”",
         ell="Frame: “It has ___ vertices. It has ___ sides.”", tier2="Put 4 counters on the dots first (not in a box shape), then join them.",
         watch="Starting a line away from a vertex and making an extra side. Response: “Start each line at a vertex.”"),
-    _gd(intro="In this problem we find out if Mo's shape can be a triangle.", point="Reason about hidden parts: at least 4 sides, so not a triangle.", say="“How many sides can you see? Can it be a triangle?”", student="“It can not be a triangle because I can see 4 sides.”",
+    _gd(intro="In this problem we find out if Mo's shape can be a triangle.", point="Reason about hidden parts: at least 4 sides, so not a triangle.", say="“How many sides can you see? Can it be a triangle?”", student="“It cannot be a triangle because I can see 4 sides.”",
         ell="Teach “at least”: 4 or more.", tier2="Trace each side you can see with a finger and count.",
         watch="“It must be a triangle” from the pointed top. Response: “It has at least 4 sides, so it is NOT a triangle.”"),
 ]): p["guide"] = g
@@ -241,7 +241,7 @@ SUP = {
           ["Draw 4 dots, then join them.", "Check: are the sides equal? Square corners? If not, it is not a square or a rectangle."],
           "“4 vertices means 4 sides. Many shapes have 4 sides.”", [DT, SH("kite", "trapezoid")]),
         S(["Cover part of a pentagon tile with paper.", "Count the sides you can see: 4.", "Take the paper off: 5 sides."], ["Tick each side you can see in the picture.", "Count the ticks: 4. A triangle has only 3."],
-          "“It has at least 4 sides, so it can not be a triangle.”", [SH("triangle", "pentagon")]),
+          "“It has at least 4 sides, so it cannot be a triangle.”", [SH("triangle", "pentagon")]),
     ],
     "youdo": [
         DRAW("square", 4),

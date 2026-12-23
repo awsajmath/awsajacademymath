@@ -160,7 +160,7 @@ L["warm_guide"] = warm_guide(["place value (last month)", "subtract (last week)"
                              "Read the boxes aloud. Have base 10, grid paper, plain dirham coins and a real clock on the table.")
 L["learn_guide"] = _gd(intro="In this lesson we will count the equal parts in a whole. The number of equal parts is the denominator.",
     point="A fraction names equal parts of one whole. The denominator says how many equal parts make the whole, so we count ALL of them.",
-    ell="Pre-teach 3 words: whole (sweep a hand round the shape), equal parts (two hands level), denominator (point to the bottom number).",
+    ell="Pre-teach 3 words: whole (sweep a hand around the shape), equal parts (two hands level), denominator (point to the bottom number).",
     student="“The whole is split into ___ equal parts. The denominator is ___.” Choral, partner, alone.",
     tier2="Fold a paper strip into 4 equal parts. Shade 1. Count all 4 parts: the denominator is 4.",
     watch="Students who count only the white parts. Response: “Count ALL the equal parts.”")

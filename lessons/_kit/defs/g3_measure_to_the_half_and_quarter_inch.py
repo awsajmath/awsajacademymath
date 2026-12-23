@@ -231,7 +231,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find a time 2 hours later.", steps=["Start at 7:30.", "1 hour later: 8:30.", "2 hours later: 9:30."],
         point="Hours later: the hour goes up; the minutes stay the same.", ell="Frame: “The break is at ___.”", tier2="Give a geared clock.",
         watch="Writing 7:32. Response: “2 hours, not 2 minutes.”", tools=[{"k": "clock", "time": "7:30", "to": "9:30"}],
-        support=S(["Set a geared clock to 7:30.", "Turn the minute hand all the way round 2 times."], ["Draw a time line: 7:30, 8:30, 9:30."], "“Each turn of the long hand is 1 hour.”", "Count the hours on fingers.",
+        support=S(["Set a geared clock to 7:30.", "Turn the minute hand all the way around 2 times."], ["Draw a time line: 7:30, 8:30, 9:30."], "“Each turn of the long hand is 1 hour.”", "Count the hours on fingers.",
                   [{"k": "clock", "time": "7:30", "to": "9:30"}])),
     _gd(intro="In this box we find the area.", steps=["Count the rows: 3.", "Count the squares in a row: 8.", "3 × 8 = 24 square units."],
         point="Area is the number of unit squares that cover the shape: 3 rows of 8.", ell="Frame: “The area is ___ square units.”", tier2="Give square tiles.",

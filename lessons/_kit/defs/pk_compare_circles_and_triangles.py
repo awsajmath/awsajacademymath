@@ -126,7 +126,7 @@ attach(L, {
     "prereq": [
         _gd(intro="Look at the shapes. Find the triangle.", steps=["Look at each shape.", "Find 3 corners.", "Circle the triangle."],
             tools=S("circle", "triangle"), point="A triangle has 3 straight sides and 3 corners. That is how we know it is a triangle.", ell="Frame: “This shape is a triangle.”", tier2="Hold real tiles.",
-            watch="Circling the circle. Response: “Run your finger round it. Does it have corners? A triangle has 3.”", say="“Which one is the triangle? How do you know?”"),
+            watch="Circling the circle. Response: “Run your finger around it. Does it have corners? A triangle has 3.”", say="“Which one is the triangle? How do you know?”"),
         _gd(intro="Look at the circles. Find the big one.", steps=["Look at both circles.", "Which is big?", "Circle it."],
             tools=S("circle"), point="Big and small: put one circle on top of the other. The big one sticks out all around.", ell="Show big with wide arms, small with hands close.", tier2="Put real circles on top of each other.",
             watch="Circling the small one. Response: “Put one on top. Which one sticks out? That is the big one.”",
@@ -215,19 +215,19 @@ _add26(L, {
     "prereq": [
         (None, _S(["Put a circle tile and a triangle tile on the table.", "Run a finger around each edge.", "Count the corners: the triangle has 3."],
                   ["Draw a dot on each corner.", "3 dots: circle that shape."], "“A triangle has 3 corners. A circle has none.”", [SV("circle", "triangle", hideNames=True)])),
-        (None, _S(["Put the small circle on top of the big circle.", "The big one sticks out all around."], ["Draw round both circles.", "Point to the bigger drawing."],
+        (None, _S(["Put the small circle on top of the big circle.", "The big one sticks out all around."], ["Draw around both circles.", "Point to the bigger drawing."],
                   "“The big circle sticks out all around.”", [{"k": "shapes2d", "shapes": ["circle", "circle"]}, {"k": "compare", "a": 2, "b": 1, "towers": False}])),
     ],
     "ido": [
         (None, _S(["Tip 5 tiles on a tray: circles and triangles.", "Feel each edge: round or corners?", "Put round ones on one side, corner ones on the other."],
-                  ["Draw a ring round each circle.", "Dot the 3 corners of each triangle."], "“Round: a circle. 3 corners: a triangle. Color does not change the shape.”",
+                  ["Draw a ring around each circle.", "Dot the 3 corners of each triangle."], "“Round: a circle. 3 corners: a triangle. Color does not change the shape.”",
                   [SV("circle", "triangle", "right triangle", "circle", {"name": "triangle", "rotate": 180})])),
         (None, _S(["Hold a triangle tile with the point up.", "Turn it slowly until the point is down.", "Count the corners again: 3."],
                   ["Draw the triangle point down.", "Dot the 3 corners and count them."], "“Turning does not change the corners. Still 3. Still a triangle.”",
                   [SV({"name": "triangle", "rotate": 180}, "triangle")])),
     ],
     "wedo": [
-        (None, _S(["Hold the blue circle next to the yellow circle.", "Run a finger round both: round, no corners."], ["Draw both circles.", "Color them different colors."],
+        (None, _S(["Hold the blue circle next to the yellow circle.", "Run a finger around both: round, no corners."], ["Draw both circles.", "Color them different colors."],
                   "“Different color, same shape: both are circles.”", [SV("circle", "circle", "triangle", "right triangle")])),
         (None, _S(["Hold the red triangle.", "Feel each tile on the tray for corners.", "The circle has no corners: it is different."],
                   ["Draw the triangle and the circle.", "Dot the corners: 3 and 0."], "“The circle is different because it is round.”",

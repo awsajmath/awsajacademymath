@@ -203,7 +203,7 @@ _add26(L, {
            "“One touch, one number. The last number is how many: 2.”", [{"k": "counters", "n": 2, "color": "red"}, FG(2)]),
     ],
     "ido": [
-        _S(["Put 3 teddies on the table.", "Touch each one: 1, 2, 3.", "Sweep your hand over all: 3 in all."], ["Point to each bear in the picture.", "Draw a ring round all 3."],
+        _S(["Put 3 teddies on the table.", "Touch each one: 1, 2, 3.", "Sweep your hand over all: 3 in all."], ["Point to each bear in the picture.", "Draw a ring around all 3."],
            "“The last number we say is how many: 3 bears.”", [OB("teddy", 3, "brown"), TF5(3)]),
         _S(["Put 1 cup in front of each teddy.", "Touch and count the cups: 1, 2, 3."], ["Draw a line from each bear to a cup.", "Count the cups: 3."],
            "“1 cup for each bear. 3 bears, 3 cups.”", [OB("cup", 3, "blue"), TF5(3)]),

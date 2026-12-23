@@ -257,7 +257,7 @@ L["warm4_guides"] = [
                    [{"k": "tenframe", "count": 7, "count2": 6, "frames": 2}])),
     _gd(intro="Box 2: we read the clock.", steps=["The minute hand is on 6.", "That is half way around: half past.", "The hour hand is past 3: half past 3."], point="When the minute hand is on 6 it has gone half way around, so it is half past the hour.",
         ell="Frame: “It is half past ___.”", tier2="Use a geared clock.", watch="Choosing 3 o’clock. Response: “Where is the long hand?”", tools=[{"k": "clock", "time": "3:30"}],
-        support=_S(["Set a clock to 3:00.", "Turn the minute hand half way round to 6: half past 3."], ["Draw a clock. Shade half of it from 12 to 6."], "“Half way around is half past.”", [{"k": "clock", "time": "3:30"}])),
+        support=_S(["Set a clock to 3:00.", "Turn the minute hand half way around to 6: half past 3."], ["Draw a clock. Shade half of it from 12 to 6."], "“Half way around is half past.”", [{"k": "clock", "time": "3:30"}])),
     _gd(intro="Box 3: we count dirhams.", steps=["25.", "35.", "40."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
         tier2="Use play coins.", watch="Writing 3. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 5]}],
         support=_S(["Lay out play coins 25, 10, 5.", "Count on: 25, 35, 40."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [25, 10, 5]}])),

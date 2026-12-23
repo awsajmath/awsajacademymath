@@ -430,7 +430,7 @@ _sup(L, {
     "ido": [
         ([PWQ(["h", 3], "cm"), {"k": "ruler", "unit": "cm", "length": 30, "start": 0, "end": 20, "object": "ribbon"}],
          ["Hold a ribbon for Reem's height: we do not know it, call it h.", "Add a 3 cm piece to the end.", "Say: “h and 3 more is h + 3.”"], ["Bar: a long part h, a short part 3.", "Write h + 3 under the whole."], "“We do not know h, but we know it grows by 3: h + 3.”"),
-        ([OBJ(2, 3)], ["Put 2 green cubes and 3 red squares on the desk.", "Sort them: cubes in one pile, ones in the other.", "Say: “2 cubes and 3 ones is 2x + 3.”"], ["Draw a ring round the cubes and a ring round the ones.", "Write 2x under the cubes, 3 under the ones."], "“The number in front of x counts the cubes.”"),
+        ([OBJ(2, 3)], ["Put 2 green cubes and 3 red squares on the desk.", "Sort them: cubes in one pile, ones in the other.", "Say: “2 cubes and 3 ones is 2x + 3.”"], ["Draw a ring around the cubes and a ring around the ones.", "Write 2x under the cubes, 3 under the ones."], "“The number in front of x counts the cubes.”"),
     ],
     "wedo": [
         ([PWQ(["f", 2])], ["Put a cup with a lid for Majid's frogs: f.", "Put 2 counters beside it.", "Say: “f and 2 more.”"], ["Bar: part f and part 2.", "Write f + 2."], "“We do not know how many frogs, so we use a letter.”"),

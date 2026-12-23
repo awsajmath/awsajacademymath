@@ -286,7 +286,7 @@ L["warm4_guides"] = [
        point="Each hour is 60 minutes, so 2 hours are 60 + 60 = 120 minutes.", ell="Frame: “2 hours is 120 minutes.”",
        tier2="Turn the clock hand 2 full turns.", watch="Writing 200. Response: “An hour is 60 minutes, not 100.”",
        tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2, 3]}],
-       support=_sup(["Turn the minute hand of a clock all the way round 2 times.", "Each turn is 60 minutes: 120."], ["Bar model: 2 equal parts of 60."],
+       support=_sup(["Turn the minute hand of a clock all the way around 2 times.", "Each turn is 60 minutes: 120."], ["Bar model: 2 equal parts of 60."],
                     "“1 hour is 60 minutes.”", [{"k": "clock", "time": "1:00", "to": "3:00"}])),
     gd(intro="In this box we subtract 604 − 275.", steps=["Exchange: 604 is 5 hundreds, 9 tens, 14 ones.", "Ones 14 − 5 = 9. Tens 9 − 7 = 2. Hundreds 5 − 2 = 3.", "Write 329."],
        point="604 has 0 tens, so we exchange 1 hundred for 10 tens, then 1 ten for 10 ones.", ell="Frame: “I exchange 1 hundred for 10 tens.”",

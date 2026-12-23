@@ -53,7 +53,7 @@ def _o(kind, cx, cy, s, col=None):
 
 
 def ring_rows(groups, kind="counter", s=44, gap=8, vgap=18, ring=True, write=False, col=None):
-    """each group is one row of objects with a red ring round it; the rows stack one under another (K grouping:
+    """each group is one row of objects with a red ring around it; the rows stack one under another (K grouping:
     "3 equal groups of 10"). ring=False: the same rows without rings (students circle each row)."""
     pad = 12
     per = max(groups)
@@ -72,7 +72,7 @@ def ring_rows(groups, kind="counter", s=44, gap=8, vgap=18, ring=True, write=Fal
 
 
 def ring_grid(n, size, per_row, kind="counter", s=44, gap=8, ring=True, write=False, col=None, sep=26):
-    """n objects in groups of `size`, `per_row` groups on each row, a red ring round each group (ring=False: plain,
+    """n objects in groups of `size`, `per_row` groups on each row, a red ring around each group (ring=False: plain,
     the groups still sit apart so students can circle them)."""
     pad = 12
     k = n // size

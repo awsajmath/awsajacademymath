@@ -369,7 +369,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='19 is ___ 41.', correct_when='Says it: 19 < 41 (19 is less than 41)', tool={'k': 'compare', 'a': 19, 'b': 41}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='It is ___.', correct_when='Says it: 75 68', tool={'k': 'compare', 'a': 75, 'b': 68}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Compare the tens first: 1 ten < 4 tens, so 19 < 41.', tool={'k': 'compare', 'a': 19, 'b': 41}),
-        dict(mode='point', prompt='Point to the is that true.', correct_when='Points to b) 51 > 24', tool={'k': 'compare', 'a': 51, 'b': 24}),
+        dict(mode='point', prompt='Point to the true one.', correct_when='Points to b) 51 > 24', tool={'k': 'compare', 'a': 51, 'b': 24}),
     ],
     "youdo": [
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='30 is ___ 60.', correct_when='Says it: 30 < 60 (30 is less than 60)', tool={'k': 'compare', 'a': 30, 'b': 60}),

@@ -4,7 +4,7 @@ numbers; K W32: count in 5s, recognise equal groups, sort 3-D shapes). Not a les
 from auto-loading).
 Re-exports the yb58 / yb48 note and sheet helpers and adds big, plain pictures: number lines through zero (the true
 minus sign), thermometers in degrees Celsius, bus timetables, time lines with jumps to the next o'clock, square dot
-arrays, cubes built from small cubes, two-color counter rows with rings round each "for every" group, ratio bars,
+arrays, cubes built from small cubes, two-color counter rows with rings around each "for every" group, ratio bars,
 and hands of 5 fingers. Every picture uses svg._svg (width, height, viewBox)."""
 import svg
 from lessons import BOX, SBOX  # noqa: F401

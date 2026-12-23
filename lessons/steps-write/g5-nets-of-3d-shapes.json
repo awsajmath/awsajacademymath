@@ -250,7 +250,7 @@
    "A has a row of 4 and 1 square on each side. It closes. Yes.",
    "B has a row of 5. Square 5 lands on square 1. No.",
    "C has a row of 4 and 1 square on each side. It closes. Yes.",
-   "D has 4 squares round one corner. It cannot fold. No.",
+   "D has 4 squares around one corner. It cannot fold. No.",
    "So circle A and C."
   ],
   "why": "A cube has 6 faces. Each square of the net must cover a different face.",
@@ -416,7 +416,7 @@
   "goal": "We find: all the nets of a cube.",
   "steps": [
    "A has a column of 4 and 1 square on each side. It closes. Yes.",
-   "B has 4 squares round one corner. It cannot fold. No.",
+   "B has 4 squares around one corner. It cannot fold. No.",
    "C is like stairs. The 6 squares cover 6 different faces. Yes.",
    "So circle A and C."
   ],

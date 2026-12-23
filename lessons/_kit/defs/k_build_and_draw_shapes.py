@@ -234,7 +234,7 @@ add_support(L, {
         S(["Make a rectangle on a geoboard, 4 pegs across and 3 down.", "Count the sides: 4."], ["Draw over the dashed lines, dot to dot.", "Number the sides: 1, 2, 3, 4."],
           "“The rectangle has 4 straight sides: 2 long, 2 short.”", [GRID(6, 5), sh("rect")]),
         BUILD(5, "pentagon", "pent"),
-        S(["Put 3 counters on a geoboard or dot paper.", "Stretch a band round all 3."], ["Choose 3 dots that are not in a line.", "Join them with 3 straight lines."],
+        S(["Put 3 counters on a geoboard or dot paper.", "Stretch a band around all 3."], ["Choose 3 dots that are not in a line.", "Join them with 3 straight lines."],
           "“3 straight sides that meet at 3 corners make a triangle.”", [{"k": "dots"}, GRID(5, 4), sh("tri")]),
         S(["Give 3 straws. Try to build a square.", "There is a gap: 1 more straw is needed."], ["Draw a square.", "Number its sides: 4."],
           "“A square has 4 sides, so it needs 4 sticks. Joud is wrong.”", [sh("sq")]),

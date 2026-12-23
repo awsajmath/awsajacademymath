@@ -88,7 +88,7 @@ L["guide"] = guide(
            "“To add 3 ones, how many times do you jump 1?”", "“Can you count on instead of counting all?”"],
     routine="Build it, change the ones, say the stem, write it.",
     route=["Name tens and ones in base 10.", "Add or take 1 ones cube; say which column changed.", "Say the stem.",
-           "Show the same on a number track (hops of 1).", "Add 2, 3, 4 in one jump (count on).", "Use a known fact: 3 + 5 = 8, so 83 + 5 = 88.",
+           "Show the same on a number track (jumps of 1).", "Add 2, 3, 4 in one jump (count on).", "Use a known fact: 3 + 5 = 8, so 83 + 5 = 88.",
            "Count on and back on a 0 to 20 number line (start at ___, count ___)."],
     ido_watch=["<b>Changes the tens (35 + 2 = 55):</b> “Which column did the cubes go in?”", "<b>Counts all from 1:</b> “Start at 65. Count on.”"],
     talk="Partner A builds a number in base 10. Partner B adds or takes 1 ones cube and says the stem. Swap.",

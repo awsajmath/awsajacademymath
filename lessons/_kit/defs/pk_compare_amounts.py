@@ -214,7 +214,7 @@ _add26(L, {
         (None, None, _S(["Put 3 real balls in a line.", "Touch each one and count: 1, 2, 3."], ["Point to each ball in the picture.", "The last number is how many: 3."],
                         "“One number for each ball. The last number tells how many.”", [OB(("ball", 3, None)), {"k": "fingers", "n": 3}])),
         ("In this problem we sort socks into 2 groups.", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))],
-         _S(["Put 2 red and 2 yellow socks in a pile.", "Put the red socks in one hoop, the yellow socks in the other."], ["Color a circle round each red sock.", "Color a different circle round each yellow sock."],
+         _S(["Put 2 red and 2 yellow socks in a pile.", "Put the red socks in one hoop, the yellow socks in the other."], ["Color a circle around each red sock.", "Color a different circle around each yellow sock."],
             "“Things that are the same go together: red with red, yellow with yellow.”", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))])),
     ],
     "ido": [

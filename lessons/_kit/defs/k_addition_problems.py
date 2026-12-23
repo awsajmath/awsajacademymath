@@ -166,7 +166,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 8 (adding 3 and 5). Say: “5 is the total. What goes with 3 to make 5?”",
         stuck="Gate: if bonds within 10 are shaky, run the instructional assistant pre-teach (bonds inside 3 + ___ = 5) before the story problems."),
     _gd(point="In all: count both colors.", say="“How many red? How many yellow? How many in all?”",
-        ell="Gesture “in all”: sweep both hands round both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
+        ell="Gesture “in all”: sweep both hands around both colors.", tier2="Touch each counter once. Start from 4 and count on: 5, 6, 7.",
         watch="Counting only one color (4). Say: “In all means red and yellow.”"),
     _gd(point="Add on a number line: start at 7, jump 2.", say="“Put your finger on 7. Jump 1, jump 2.”",
         ell="Say the stem: “Start at 7. Count on 2. I land on 9.”", tier2="Count on with fingers from 7: 8, 9. Or use a number line.",
@@ -211,7 +211,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(point="Two children: add the 2 parts.", steps="1. Count Majid's candies. 2. Count Joud's candies. 3. Write ___ + ___ = ___.",
         tell="“Count each child's row. Then put them together.”", ell="Read the story aloud. Students point to Majid, then Joud.",
-        tier2="Put a counter on each sweet, then move them onto a ten frame. Use a bond: 6 and 4 make 10.",
+        tier2="Put a counter on each candy, then move them onto a ten frame. Use a bond: 6 and 4 make 10.",
         watch="Writing 6 + 4 = 64 or only 10. Say: “Show me the sentence: part plus part equals total.”"),
     _gd(point="Two hands: add the 2 parts.", steps="1. Count this hand: 6. 2. Count that hand: 1. 3. Add: 6 + 1 = 7.", tell="“There are 2 hands. Count both hands.”",
         ell="Show your two hands: “This hand 6. This hand 1.”", tier2="Hold 6 cubes in one hand and 1 in the other, then put them together.",

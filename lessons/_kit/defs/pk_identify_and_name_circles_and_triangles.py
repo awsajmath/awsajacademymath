@@ -223,7 +223,7 @@ _add26(L, {
         _S(["Match a triangle tile to each picture.", "Turn the tile to fit the upside-down one.", "Count its corners: 3."], ["Put a dot on each corner.", "Circle the shapes with 3 dots."],
            "“3 corners: a triangle, even upside down.”", [_SH("triangle", "circle"), {"k": "shapes2d", "shapes": [{"name": "triangle", "rotate": 180}], "show": ["sides", "vertices"]}]),
         _S(["Trace around a real circle tile on paper.", "Go slowly, no corners."], ["Trace the dotted circle with a finger first.", "Then trace it with a crayon."],
-           "“Round and round. No corners.”", [_SH("circle")]),
+           "“Around and around. No corners.”", [_SH("circle")]),
         _S(["Put circle tiles of 3 sizes on the pictures.", "Round ones fit. Triangles do not."], ["Point to each shape: round or corners?", "Color the round ones."],
            "“Big or small, round is a circle.”", [_SH("circle", "triangle")]),
         _S(["Make a triangle with 3 straws.", "Join the ends: 3 corners."], ["Draw 3 dots.", "Join the dots with 3 straight lines."],
@@ -265,7 +265,7 @@ L["warm4_guides"] = [
 
 # ---- best tools (Tim, 27 Nov; handoff/team/BESTTOOLS.md): 2-3 ranked tools per problem, then the support card's
 # concrete and visual tools. Circles and triangles: shapes2d with sides and corners to tap (built), pattern-block
-# triangles to fit and turn, and geoboard (planned: stretch a band round 3 pegs, 3 sides and 3 corners).
+# triangles to fit and turn, and geoboard (planned: stretch a band around 3 pegs, 3 sides and 3 corners).
 from lessons import set_best as _sb, set_support_tools as _sst  # noqa: E402
 import defs._bestpkb as bt  # noqa: E402
 o = lambda s, i, j=0, **k: bt.own(L, s, i, j, **k)

@@ -601,7 +601,7 @@
    ],
    "see": [
     ["Look at the stars and the circles. Find 1 star and the 2 circles next to it.", {"k": "own", "marks": [["ring", 4, 1, 60, 62]], "crop": [-4, -4, 406, 140]}],
-    ["Draw a ring round 1 star and 2 circles.", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"]], "crop": [-4, -4, 406, 140]}],
+    ["Draw a ring around 1 star and 2 circles.", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["Do it again with the next star. Are there any shapes with no ring?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["Yes. Ring the last star and circles. Now look in 1 ring. Is every ring the same?", {"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140]}],
     ["So complete the sentence. Write the stars first, then the circles.", [{"k": "own", "marks": [["path", "M3,2 H196 V65 H3 Z", "r"], ["path", "M201,2 H394 V65 H201 Z", "r"], ["path", "M3,69 h192 v62 h-192 z", "r"]], "crop": [-4, -4, 406, 140], "h": 200}, {"k": "eq", "rows": ["every ? star : ? circles"]}]]

@@ -62,7 +62,7 @@
    "fp": "si6ivw",
    "make": [
     ["Take shape card A. Run your finger all the way around. Is there a gap? Is there a curve?", {"k": "own", "marks": [["path", "M95.0 29.5 L151.0 120.5 L39.0 120.5 Z", "g"]], "crop": [0, -10, 190, 206]}],
-    ["Take card B. Run your finger round it. Is there a gap? Is there a curve?", {"k": "own", "crop": [190, -10, 190, 206]}],
+    ["Take card B. Run your finger around it. Is there a gap? Is there a curve?", {"k": "own", "crop": [190, -10, 190, 206]}],
     ["Take card C. Run your finger from one end. Can you go all the way around?", {"k": "own", "marks": [["path", "M426.0 50.5 L426.0 117.0 L524.0 117.0 L489.0 33.0", "g"], ["t", 470, 48, "?", "r", 22]], "crop": [380, -10, 190, 206]}],
     ["Test D, E and F too. Put each card in one of 2 piles.", [{"k": "own", "crop": [570, -10, 570, 206]}, {"k": "cards", "items": ["polygon", "not a polygon"]}]]
    ],

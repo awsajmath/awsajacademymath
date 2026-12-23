@@ -58,7 +58,7 @@
   "goal": "We find: where to draw brackets so 5 + 5 × 5 = 50.",
   "steps": [
    "Without brackets: 5 × 5 = 25, then 5 + 25 = 30.",
-   "Try brackets round 5 + 5: (5 + 5) × 5.",
+   "Try brackets around 5 + 5: (5 + 5) × 5.",
    "10 × 5 = 50.",
    "So (5 + 5) × 5 = 50."
   ],
