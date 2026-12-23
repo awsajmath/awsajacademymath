@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Is half of the counters circled?", svg=ringed([4, 2], "counter", s=40, only=[0]),
              work=YN, a="No. 4 and 2 are not equal."),
         dict(stars=3, prompt="Dana says each plate is half. Is Dana right?", svg=plates([3, 4], "orange", s=28),
-             work=YN + fr("{B} and {B} are not equal."), a="No. 3 and 4 are not equal."),
+             work=YN + fr("The plates have {B} and {B}."), a="No. 3 and 4 are not equal."),
         dict(stars=3, prompt="Circle half of the counters.", svg=rows_of(10, 5, "counter", s=56, write=True),
              work=EACH(10), a="Circle 5. Each group is half of 10."),
     ],
