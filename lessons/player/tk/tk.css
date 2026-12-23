@@ -749,3 +749,12 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card .dm-t { font-size: calc(23px * var(--z, 1)); line-height: 1.35; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { padding: 12px 14px; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-play { order: 2; }
+/* a thin panel (an upright tablet): the step card on its own full row, the buttons in one row under it, the sum on its own row */
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) { grid-template-columns: auto minmax(0, 1fr); }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-play { grid-column: 2; grid-row: 2; min-height: 58px; }
+.wyt.dmstack.wy-thin .wy-dm:has(.dm-card) .dm-opt { grid-column: 1 / -1; grid-row: 3; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow { flex-wrap: wrap; justify-content: center; gap: 6px; padding: 6px 6px 2px; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mrow .wy-eqn { flex: 1 1 100%; justify-content: center; }
+.wyt.dmstack.wy-thin.wy-dmon .wy-mode button { padding: 6px 8px; font-size: 15px; }
