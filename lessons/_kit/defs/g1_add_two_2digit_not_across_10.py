@@ -78,7 +78,7 @@ L = dict(
              work=ns("+", 11, 36) + ns("+", 36, 11), a="47 · 47. The order does not matter.",
              notes="SAY: 'Yousef started with 11 and added 36. Huda started with 36 and added 11.' Work out both. ASK: 'Which way do you prefer? Why?' (start with the larger number)."),
         dict(prompt="Mariam has 12 marbles. Khalid has 13 more than Mariam. How many does Khalid have? How many altogether?",
-             svg=fit(named([("Mariam", svg.packs(1, 2, "ball")), ("Khalid: 13 more", svg.packs(1, 3, "ball"))], lw=140), 300),
+             svg=fit(named([("Mariam", svg.packs(1, 2, "ball")), ("Khalid: 13 more", svg.packs(1, 3, "ball"))], lw=180), 300),
              work=eq("Khalid: 12 + 13 = {B}") + eq("Altogether: 12 + {B} = {B}"), a="Khalid has 25 · altogether 12 + 25 = 37",
              notes="ASK: 'Does Khalid have 13?' (no, 13 MORE than Mariam). Work out Khalid first: 12 + 13 = 25. Then altogether: 12 + 25 = 37. Joud said 25 altogether: that is only Khalid."),
     ],
