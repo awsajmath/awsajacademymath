@@ -101,6 +101,8 @@
   const SP = (k, x) => `<span class="dm-${k}">${x}</span>`, EQOP = '<span class="eq-op">=</span>';
   const near = (a, b) => Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a));
   const plural = p => INFO(p)[5] + 's', nmN = (p, n) => n === 1 ? INFO(p)[5] : plural(p);
+  // the choice keys keep room for a long word ("hundreds") in a narrow side panel (the frame's keys may shrink to 0)
+  if (!document.getElementById('hd-room')) { const e = document.createElement('style'); e.id = 'hd-room'; e.textContent = '.wyt .tr-pad.tr-pick button { min-width: max-content; padding: 0 8px; }'; document.head.appendChild(e); }
   /* ================================================================ Try it with the hands (23 Dec): the moves the place
      value tools share. The student adds pieces (tap a dashed box with +; tap a piece to take it off), exchanges 10 for 1
      (tap the 10), breaks 1 into 10 (tap the 1), takes pieces away (tap them; tap again to put one back) or slides digits.
@@ -154,10 +156,10 @@
       let r; if ((r = t.match(/^(.*?)\b(Count[^:.]*): (\d[\d, …]*)\./)) && !/\d/.test(r[2])) {      // "Count the tens: 10, 20, 30."
         const L = r[3].split(/, | … /).map(x => x.trim()).filter(Boolean), z = L.pop(); return `${esc(r[1])}${esc(r[2])}: ${L.length > (L[0] === '1' ? 2 : 3) ? L.slice(0, 2).join(', ') + ' … ' : L.length ? L.join(', ') + (r[3].includes('…') ? ' … ' : ', ') : ''}[[${z}]].`; }
       if (/^No [a-z ]+\.\s*Write 0\. /.test(t)) return h.replace('Write 0', 'Write [[0]]');
-      if (/ is \d+\. \S/.test(t)) return null;
+      if (/ is \d+\. \S|So we have/.test(t)) return null;
       // "The 5 is in the tens place. 5 tens." / "Find the 7. It is in the tens place."
       if ((r = t.match(new RegExp(`(?:The \\d is|It is|^\\d) in the ${u} place`)))) { const all = ['thousands', 'hundreds', 'tens', 'ones', 'tenths', 'hundredths'], w = r[1], i = all.indexOf(w); if (i < 0) return null; const L = i < 1 ? all.slice(0, 3) : i > 3 ? all.slice(3) : all.slice(1, 4);
-        return h.replace(new RegExp(`(in the )${w}( place)`), `$1[[${L.join('|')}:${w}]]$2`).replace(new RegExp(`(\\.|<br>)\\s*(?:That is )?${N('\\d')} ${u}\\.?\\s*$`), '.'); }
+        return h.replace(new RegExp(`(in the )${w}( place)`), `$1[[${L.join('|')}:${w}]]$2`).replace(new RegExp(`(\\.|<br>)\\s*(?:That is )?${N('\\d')} ${u}\\.?\\s*$`), '.').replace(/\.\.$/, '.'); }
       // "4 tens and 6 tens. 6 tens is more."
       if (new RegExp(`\\d+ ${u} is (more|less|the most|the least)`).test(t)) return h.replace(new RegExp(`${N('(\\d+)')} (${u} is (?:more|less|the most|the least))`), '[[$1]] $2');
       // "every digit moves 2 places to the left"
@@ -170,6 +172,10 @@
       if ((r = t.match(new RegExp(`(?:Write|Put) (\\d) in the ${u} place`)))) return h.replace(new RegExp(`(Write |Put )${N(r[1])}( in the)`), `$1[[${r[1]}]]$2`);
       return null;
     },
+    // "76 in words is seventy-six": pick the words (the digits the other way round and a near number are the other two)
+    wordAsk(say) {
+      const h = String(say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), m = h.match(/(\d+) in words is <span class="dm-a">([a-z -]+)<\/span>/i); if (!m) return null; const n = +m[1]; if (n < 11 || n > 99) return null; const b = +String(n).split('').reverse().join(''), L = [n]; [b, n < 20 ? (n - 10) * 10 : n - 1, n + 1, n - 1].forEach(x => { if (L.length < 3 && x > 9 && x < 100 && !L.includes(x)) L.push(x); });
+      const W = x => wordsOfN(x).toLowerCase(); return h.slice(0, m.index) + `${n} in words is [[${L.sort((x, y) => x - y).map(W).join('|')}:${W(n)}]]` + h.slice(m.index + m[0].length); },
     nm: (p, n) => nmN(p, n),
     counts(steps, S0, A, o) {
       o = o || {}; const A0 = o.A0 || A, cl = x => JSON.parse(JSON.stringify(x)), st = [cl(S0)], M = [];
@@ -202,7 +208,7 @@
       });
       const keep = M.slice().sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2);
       keep.forEach(m => { if (!m.k) m.run = steps[0].run; steps[m.k].try = HAND.move(m, m.k ? A : A0, o); });
-      steps.forEach((x, k) => { if (!('try' in x)) { const a = HAND.ask(x.say); if (a && a.includes('[[')) x.try = { ask: a }; } });
+      steps.forEach((x, k) => { if (!('try' in x)) { const a = HAND.wordAsk(x.say) || HAND.ask(x.say); if (a && a.includes('[[')) x.try = { ask: a }; } });
       return steps;
     },
     // the next 1 to break: the smallest place that still needs it and has one

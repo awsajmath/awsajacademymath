@@ -130,10 +130,49 @@
     if (J && J.kind === 'sum' && J.role === 'r' && !J.same && J.tf == null && J.b >= 1 && J.b <= 9) { const { a, b, r, op } = J, u = op === '+'; go(`Start at ${SP('o', a)}.`, S => { cards(rng(a, r), rng(a, r).slice(1))(S); S.c[0].m = 'o'; }); go(`Count ${u ? 'on' : 'back'} ${b}. Jump 1 card each time.`, S => jump(S, u ? 1 : -1)); go(`${rng(a, r).slice(1, -1).concat(bl(r)).join(', ')}.<br>${C.so(J)}`, S => { open(S, rng(a, r).slice(1, -1), 'g'); open(S, [r]); }); return [J, st]; }
     return null;
   }
+  /* Try it, one step at a time: tap the card (the one to find, the next in order, the answer); a hidden card is a box. At most
+     2 moves a problem. */
+  function tapHands(d, ctx) {
+    const HD = TK.hand; if (!HD || !ctx.start) return d; const cl = x => JSON.parse(JSON.stringify(x)), L = [], cap = x => x[0].toUpperCase() + x.slice(1); let S = cl(JSON.parse(ctx.start));
+    const tx = z => HD.text(String(z).replace(/<br>/g, ' ')).replace(/\s+/g, ' ').trim(), cut = z => String(z).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, '');
+    d.steps.forEach((x, k) => {
+      if ('try' in x) return; const A = cl(S); try { x.run(S); } catch (e) { return; } const Z = cl(S); if (!Z.c) return; const h = cut(x.say), w = tx(h), was = v => (A.c || []).find(c => c.v === v) || {}, open = Z.c.filter(c => c.m && !c.q && (!k || c.m !== was(c.v).m) && !(k && was(c.v).q)), wd = Z.wd, B = cl(k ? A : Z); let ids = null, ask = null, m;
+      if (!k) B.c.forEach(c => { if (open.some(o => o.v === c.v)) delete c.m; });
+      const An = open.filter(c => c.m === 'a').map(c => c.v), aw = [...(() => { const e = document.createElement('div'); e.innerHTML = h; return e.querySelectorAll('.dm-a'); })()].map(e => e.textContent), lab = v => wd ? wd[v] : String(v);
+      if (/^Find /.test(w) && /^Find (?!the )/.test(w) && open.length === 1 && open[0].m !== 'a') { ids = [open[0].v]; ask = h.replace(/<br>[\s\S]*$/, '').replace(/\.? *$/, '.') + ' Tap it.'; }
+      else if (/ Find it\.$/.test(w) && open.length === 1) { ids = [open[0].v]; ask = h + ' Tap the card.'; }
+      else if ((m = w.match(/^Find the (smallest|greatest)( of the rest)?: \d+\./)) && k) { const f = Z.c.filter(c => c.m === 'a').map(c => c.v), v = f[f.length - 1]; ids = [v]; ask = `Find the ${m[1]}${m[2] || ''}. Tap it.`; }
+      else if (wd && (m = w.match(/ (first|next|last)\.$|^(Then) /)) && !/dm-a"/.test(h) && k && Z.c.length < 4 && !Object.values(wd).includes('morning')) { const f = Z.c.filter(c => c.m === 'g').map(c => c.v), q = m[1] || 'next'; ids = [f[f.length - 1]]; ask = `Which one is ${q}? Tap it.`; }
+      else if (An.length && wd && aw.length === An.length && aw.every(a => An.some(v => lab(v).toLowerCase() === a.toLowerCase()))) { ids = An; ask = An.length > 1 ? (m = w.match(/They are ([^.]+)\.$/)) ? `Tap all the ${m[1]}.` : null : /^\S+( \S+)? is first/.test(w) ? 'Which one is first? Tap it.' : h.replace(/<span class="dm-a">[^<]+<\/span>/, '<b>?</b>').replace('</b>.', '</b>') + ' Tap the card.'; }
+      else if (An.length === 1 && !wd && (m = w.match(/^Card (\d+) is the (\d+(?:st|nd|rd|th))/))) { ids = An; ask = `Tap the <span class="dm-g">${m[2]}</span> card.`; }
+      if (ids && ask && ids.every(v => v != null)) L.push({ k, B, ids, ask, w: An.length || /smallest|greatest|Which/.test(ask) ? 3 : 2, lab: cl(wd || {}) });
+    });
+    L.sort((a, b) => b.w - a.w || a.k - b.k).slice(0, 2).forEach(m => { d.steps[m.k].try = tapTry(m); });
+    d.steps.forEach(x => { if ('try' in x) return; const h = cut(x.say); let a = null, m;
+      if ((m = h.match(/^1 (more|less) is the card (after|before)\.?/))) a = `1 ${m[1]} is the card [[before|after:${m[2]}]].`;
+      else if ((m = h.match(/Each card is (\d+) (more|less)\.$/)) && !/dm-a/.test(h)) a = h.slice(0, m.index) + `Each card is [[${m[1]}]] ${m[2]}.`;
+      else if (/dm-a"/.test(h) && S.wd) { const W = Object.values(S.wd), pick = z => { const i = W.findIndex(y => y.toLowerCase() === z.toLowerCase()); if (i < 0) return null; const s0 = Math.max(0, Math.min(i - 1, W.length - 3)), O = W.slice(s0, s0 + 3).map(cap); return `[[${O.join('|')}:${cap(W[i])}]]`; }, many = (h.match(/dm-a"/g) || []).length > 2;
+        a = h.replace(/<span class="dm-a">([^<]+)<\/span>/g, (z, y) => /^(true|false)$/i.test(y) ? `[[True|False:${cap(y.toLowerCase())}]]` : /^(before|after)$/.test(y) ? `[[before|after:${y}]]` : /^\d/.test(y) ? `[[${y}]]` : many ? `<b>${y}</b>` : pick(y) || `<b>${y}</b>`); }
+      else if (!/dm-a"/.test(h)) a = HD.ask(x.say);
+      if (a && a.includes('[[')) x.try = { ask: a }; });
+    return d;
+  }
+  function tapTry(m) {
+    const n = m.ids.length; return { move: true, m, ask: m.ask, start: S => { Object.assign(S, JSON.parse(JSON.stringify(m.B))); S.sh = 1; S.tm = { t: 'tap', on: [] }; }, next: c => c._hand.findIndex(x => m.ids.includes(x.q) && !c.s.tm.on.includes(x.q)),
+      check: S => { const T = S.tm.on; if (T.length === n && m.ids.every(v => T.includes(v))) return true; if (!T.length) return 'Tap a card.'; if (n > 1) return T.every(v => m.ids.includes(v)) ? 'There are more. Look at the other cards.' : 'Look at each card again.'; return `That is ${m.lab[T[0]] || T[0]}. Look again.`; } };
+  }
+  function tapPaint(ctx) {
+    const HD = TK.hand; if (!HD || !HD.on(ctx)) return; const s = ctx.s, t = ctx.dplan.steps[ctx.tr.k].try, m = t && t.m; if (!m) return; const svg = ctx.svg(), T = []; let g = '';
+    s.c.forEach(c => { const r = svg.querySelector(`[data-ncv="${c.v}"] rect`); if (!r) return; const b = r.getBBox(), on = s.tm.on.includes(c.v), B = [b.x - 5, b.y - 5, b.width + 10, b.height + 10];
+      if (on) g += `<rect x="${b.x}" y="${b.y}" width="${b.width}" height="${b.height}" rx="12" fill="rgba(24,87,184,.12)" stroke="#1857b8" stroke-width="9" pointer-events="none"/>`;
+      T.push({ q: c.v, b: B, k: on ? 'hit' : 'ring', l: `Card ${s.wd ? s.wd[c.v] : c.v}`, f: () => { if (on) s.tm.on = s.tm.on.filter(v => v !== c.v); else s.tm.on = m.ids.length > 1 ? s.tm.on.concat(c.v) : [c.v]; } }); });
+    if (g) { const l = document.createElementNS(NS, 'g'); l.innerHTML = g; svg.appendChild(l); } HD.show(ctx, T);
+  }
   const inOrder = s => s.c.every((c, i) => i === 0 || (s.desc ? c.v < s.c[i - 1].v : c.v > s.c[i - 1].v));
   const bySize = s => (x, y) => s.desc ? y.v - x.v : x.v - y.v;
   const def = {
-    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const r = plan(C, P, ctx.start ? JSON.parse(ctx.start) : ctx.s); return r && C.plan(r[0], r[1], { hint: r[0].kind === 'words' ? 'Now you try. Say the cards in order.' : r[0].kind === 'order' ? 'Now you try. Drag the cards in order.' : 'Say the number. Then tap the ? card.' }); },
+    demo(ctx, P) { const d = this.demo0(ctx, P); return d && d.steps ? tapHands(d, ctx) : d; },
+    demo0(ctx, P) { const C = window.AwsajCount; if (!C) return null; const r = plan(C, P, ctx.start ? JSON.parse(ctx.start) : ctx.s); return r && C.plan(r[0], r[1], { hint: r[0].kind === 'words' ? 'Now you try. Say the cards in order.' : r[0].kind === 'order' ? 'Now you try. Drag the cards in order.' : 'Say the number. Then tap the ? card.' }); },
     // the problem's own numbers when the set-up's cards do not have them
     fromProb(c, P) {
       if (c.words) return null; const Z = wordJob(P); if (Z) { const o = Z.sh ? Z.sh.map(x => Z.L.indexOf(x) + 1) : null; return { from: 1, to: Z.L.length, hide: Z.hide, words: Z.L, seq: o || undefined, label: 'Order the cards' }; }
@@ -209,7 +248,7 @@
       set(best);
     },
     draw(ctx) {
-      const show = ctx.mode === 'show' && ctx.stp && ctx.stp.demo && ctx.s.sh; if (!show) ctx._nc0 = ctx._nc1 = null;
+      const show = (ctx.mode === 'show' || (TK.hand && TK.hand.on(ctx))) && ctx.stp && ctx.stp.demo && ctx.s.sh; if (!show) ctx._nc0 = ctx._nc1 = null;
       const rm = ctx.room(); Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });
       this.fit(ctx);
       const { s, v } = ctx, G = geo(s.c.length, s._per, s._ra), sel = ctx.sel || {}, H = G.H, W = G.W;
@@ -222,7 +261,7 @@
         const J = []; if (one && s.jv) { const a = s.c.findIndex(c => c.v === s.jv[0]), b = s.c.findIndex(c => c.v === s.jv[1]); if (a >= 0 && b >= 0) J.push([a, b, s.jt ? '' : b > a ? '+1' : '−1']); } else if (one && s.jmp) for (let i = 1; i < s.c.length; i++) J.push([i - 1, i, (s.jmp > 0 ? '+' : '−') + Math.abs(s.jmp)]);
         J.forEach(([a, b, t]) => { const xa = pos(G, a)[0] + G.w / 2 + (b > a ? 8 : -8), xb = pos(G, b)[0] + G.w / 2 + (b > a ? -8 : 8), y = y00 - 6, u = G.w * 0.3, s1 = b > a ? -1 : 1; g += `<g data-ncj="${a}"><path d="M${xa} ${y}Q${(xa + xb) / 2} ${y - u * 1.5} ${xb} ${y}" fill="none" stroke="#1e8a4c" stroke-width="5"/><path d="M${xb + s1 * 14} ${y - 13}L${xb} ${y}L${xb + s1 * -3} ${y - 19}" fill="none" stroke="#1e8a4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="${(xa + xb) / 2}" y="${y - u * 0.75 - G.w * 0.13}" font-size="${G.w * (s.c.length > 6 ? 0.32 : 0.24)}" font-weight="800" fill="#1e8a4c" text-anchor="middle" stroke="#fff" stroke-width="6" paint-order="stroke">${t}</text></g>`; });
         const j = JSON.stringify(now); if (!ctx._nc1 || ctx._nc1.j !== j) { ctx._nc0 = ctx._nc1; ctx._nc1 = Object.assign(now, { j }); }
-        v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H1}" xmlns="${NS}" role="img" aria-label="Number cards">${g}</svg>`; size(ctx, W, H1); return;
+        v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H1}" xmlns="${NS}" role="img" aria-label="Number cards">${g}</svg>`; size(ctx, W, H1); tapPaint(ctx); return;
       }
       s.c.forEach((c, i) => {
         const [x, y] = pos(G, i), col = s.col['v' + c.v], dn = this.hidden(ctx, c);
