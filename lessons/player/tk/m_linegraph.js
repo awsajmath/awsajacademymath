@@ -242,6 +242,7 @@
     coach: [HELPBTN],
     axis,
   };
+  if (window.AwsajJobs) window.AwsajJobs.wrap(def);   // the set-up field job: 'grid' (a line graph worked step by step; its fields: tk/gridmap.js)
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { linegraph: ['📈 Plot and join', c => TK.open('linegraph', c)] });
 })();
