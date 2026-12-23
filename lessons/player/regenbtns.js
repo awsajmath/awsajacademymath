@@ -95,7 +95,7 @@
     });
     const yl = sl('You Do', s => s.querySelector('.ylist') && !s.querySelector('.ylist.ans'))[0];
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [];
-    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s)));
+    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
     yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row' }; else if (single.length === yd.length) at[key] = { el: single[i], kind: 'slide' }; });

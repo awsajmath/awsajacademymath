@@ -3114,7 +3114,7 @@
     const yl = sl('You Do', s => s.querySelector('.ylist') && !s.querySelector('.ylist.ans'))[0];
     const ya = sl('You Do', s => s.querySelector('.ylist.ans'))[0];
     const lis = yl ? [...yl.querySelectorAll('.ylist > li')] : [], yas = ya ? [...ya.querySelectorAll('.ylist.ans > li')] : [];
-    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !/^Extra Practice/.test(bar(s)));
+    const single = sl('You Do', s => s.querySelector(':scope > .badge.pb') && !s.dataset.ms && !/^Extra Practice/.test(bar(s)));
     const yd = Object.keys(GP).filter(k => k.startsWith('youdo-') && /^You Do \d+/.test(GP[k].label));
     yd.forEach(k => { const i = num(k, 'You Do'), key = 'youdo-' + k.split('-')[1];
       if (lis.length === yd.length) at[key] = { el: lis[i], kind: 'row', ans: yas[i] ? (yas[i].querySelector('.a') || {}).textContent || '' : '', ansEl: yas[i] ? yas[i].querySelector('.a') : null, tpl: [...yl.querySelectorAll('template.ypop')][i] };
@@ -3126,16 +3126,18 @@
     const xp = Object.keys(GP).filter(k => /^Extra Practice \d+/.test(GP[k].label));
     if (extra.length === xp.length) xp.forEach(k => { const part = k.split('-')[0];
       if (part === 'youdo' || part === 'exit') at[part + '-' + k.split('-')[1]] = { el: extra[num(k, 'Extra Practice')], kind: 'slide' }; });
+    // Mastery Practice (mastery.js): each problem's slide carries its key
+    secs.forEach(s => { const q = s.dataset.msq; if (q && GP[q]) at[q] = { el: s, kind: 'slide' }; });
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say';
+  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {
     if (!el) return '';
     const c = el.cloneNode(true);
-    c.querySelectorAll('.sbox, .jbox, .kd').forEach(b => b.replaceWith(' □ '));
+    c.querySelectorAll('.sbox, .jbox, .kd, .prompt .ms-ln').forEach(b => b.replaceWith(' □ '));
     c.querySelectorAll('.sch, .spick').forEach(x => x.after(' '));   // choice chips side by side: "heavier lighter", not "heavierlighter"
     c.querySelectorAll(SKIP).forEach(x => x.remove());
     if (!raw) { c.querySelectorAll('.wansv').forEach(x => x.remove()); fracNodes(c); }   // not the answer view a cell may show ("(74 < 94)")

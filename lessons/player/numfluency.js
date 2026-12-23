@@ -74,6 +74,7 @@ html.aplus #aphdr #apNF .bs{display:none}
 @media (max-width:1500px){html.aplus #aphdr #apNF .bl{display:none}html.aplus #aphdr #apNF .bs{display:inline}}
 @media (max-width:1240px){html.aplus #aphdr #apNF .bs{display:none}html.aplus #aphdr #apNF{min-width:56px;padding-left:10px;padding-right:10px}}
 html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:none}
+html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index:99995!important}html.nf-over #fbm{z-index:100000!important}
 #navbar .nb-nf{background:#fff;color:#1C2733;border:2px solid #1C2733;margin-right:10px;display:inline-flex;align-items:center;gap:6px}
 @media (max-width:1300px){#navbar .nb-nf .rl{display:none}}
 `;
@@ -201,6 +202,25 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:10px}
 .nf .mlist div{border:2px solid #c9d0da;border-radius:10px;padding:8px 12px;font-size:28px;display:flex;align-items:center;gap:10px}
 .nf .seat{font:700 22px Lexend;color:#1F4E8C;background:#E6EEF8;border-radius:10px;padding:6px 12px;position:absolute;left:50%;transform:translateX(-50%);top:16px}
+/* print for a drill: a small picture of each sheet, as it prints */
+.nf .shs{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding:8px 16px 10px;background:#e6f4e8;border:2px solid #2E7D32;border-radius:12px;font-family:Lexend,sans-serif}
+.nf .shh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.nf .shh b{font:700 19px Lexend;color:#1C6B2A}.nf .shl{font:700 15px Lexend;color:#1C2733}.nf .shh .seg{padding:3px;background:#fff}.nf .shh .seg button{flex:0 0 auto;white-space:nowrap;min-height:40px;min-width:40px;font-size:15px;padding:0 9px}.nf .shh .seg button.on{background:#2E7D32;color:#fff}.nf .shh .b{min-height:44px;font-size:15px}
+.nf .shg{display:flex;gap:18px;justify-content:space-evenly}.nf .sh{flex:1 1 0;min-width:0;max-width:300px;display:grid;grid-template-columns:var(--shw,96px) minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;row-gap:3px;align-items:start}
+.nf .shp{grid-row:1/4;width:100%;aspect-ratio:210/297;padding:0;border:2px solid #1C2733;border-radius:4px;background:#fff;overflow:hidden;position:relative;display:block}.nf .shp:hover{outline:4px solid #F6C96A}
+.nf .sh.pk .shp{box-shadow:4px 4px 0 -1px #fff,4px 4px 0 0 #1C2733,8px 8px 0 -1px #fff,8px 8px 0 0 #1C2733}
+.nf .shp iframe{position:absolute;left:0;top:0;width:794px;height:1123px;border:0;transform-origin:0 0;pointer-events:none;background:#fff}
+.nf .sh>b{font:700 17px/1.2 Lexend}.nf .sh>small{font:400 14px/1.3 Lexend;color:#38424D}.nf .sh>.b{min-height:48px;padding:0 12px;font-size:16px;justify-self:start;background:#fff}
+.nf .rdtwo{flex:1;min-height:0;display:flex}.nf .rdtwo .rdbody{flex:1}.nf .rdside{flex:none;width:min(720px,46%);overflow:auto;border-left:3px solid #1A1614;background:#e6f4e8}.nf .rdside .shs{margin:0;border:0;border-radius:0;min-height:100%;box-sizing:border-box}.nf .rdside .shg{gap:12px}.nf .rdside .sh{grid-template-columns:1fr;grid-template-rows:none;text-align:center;justify-items:center}.nf .rdside .shp{grid-row:auto}.nf .rdside .sh>.b{justify-self:center}.nf .rdside .sh>small{min-height:36px}
+.nf .rdside .sh{row-gap:5px}.nf .rdside .shp{grid-row:auto;max-width:max(110px,min(100%,calc((100vh - 620px)*.707)))}.nf .rdside .sh>.b{justify-self:center;padding:0 10px;white-space:nowrap}.nf .rdside .shs{padding:10px 12px}.nf .rdside .shh{gap:8px}.nf .rdside .sh>small{min-height:18px;font-size:13px}
+/* a smaller screen: the sheets are small cards, two in a row, so the step itself keeps its room */
+@media (max-width:1500px),(max-height:780px){.nf .rdside{width:410px}.nf .rdside .shs{padding:8px 10px;gap:8px}.nf .rdside .shh{display:grid;grid-template-columns:auto 1fr auto;gap:6px 8px}.nf .rdside .shh .sp{display:none}.nf .rdside .shh>b{grid-column:1/3}.nf .rdside .shh .b{grid-column:3;grid-row:1}.nf .rdside .shh .shl{grid-row:2}.nf .rdside .shh .seg{grid-column:2/4;grid-row:2}.nf .rdside .shn{display:none}.nf .rdside .shh b{font-size:18px}.nf .rdside .shh .seg{flex:1}.nf .rdside .shh .seg button{flex:1 1 auto;padding:0 6px}
+.nf .rdside .shg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.nf .rdside .sh{grid-template-columns:62px minmax(0,1fr);grid-template-rows:auto 1fr;justify-items:start;text-align:left;column-gap:10px}.nf .rdside .shp{grid-row:1/3;max-width:none}.nf .rdside .sh>small{display:none}.nf .rdside .sh>b{font-size:16px}.nf .rdside .sh>.b{justify-self:start;align-self:start;min-height:44px;font-size:15px;padding:0 8px}
+.nf .rdtwo .rdtile{min-height:98px;padding:12px 8px 6px}.nf .rdtwo .rdtiles.t4 .rdpic{min-height:44px;margin:0}.nf .rdtwo .rdtiles.t4 .rdtile>small{display:none}.nf .rdtwo .rdsix .rdbig{font-size:28px}.nf .rdtwo .rdq{margin-bottom:14px}.nf .rdtwo .rdfx{font-size:24px;white-space:nowrap}.nf .rdtwo .rdq h2{font-size:26px}
+.nf .rdtwo .rdready{min-height:0}.nf .rdtwo .rdready :is(.rdrl,.rdrr){padding:12px 16px}.nf .rdtwo .rdall b{font-size:52px}.nf .rdtwo .rdpart{font-size:17px;padding:6px 12px 6px 8px;white-space:nowrap}.nf .rdtwo .rdsent>span{display:none}.nf .rdtwo .rdsent{gap:10px}}
+@media (max-height:720px){.nf .rdh{padding:4px 14px}.nf .rdband{padding:5px 18px}.nf .rddot small{display:none}.nf .rdtwo .rdq p{display:none}.nf .rdtwo .rdnum{width:36px;height:36px}.nf .rdtwo .rdbody{padding-top:8px}.nf .rdtwo .rdready .rdp{display:none}.nf .rdtwo .rdall b{font-size:44px}.nf .rdtwo .rdsent{margin:10px 0}.nf .rdfoot{padding-top:6px;padding-bottom:6px}.nf .rdtray{padding:4px 18px}}
+.nf .rdtwo:has(+.rdtray) .rdside .shp{max-width:max(96px,min(100%,calc((100vh - 668px)*.707)))}
+.nf .rdtwo .rdtiles.t4{grid-template-columns:1fr 1fr!important}.nf .rdtwo .rdtiles{gap:14px 16px}.nf .rdtwo .rdtile{min-height:132px;padding:14px 10px 8px}.nf .rdtwo .rdsix .rdbig{font-size:44px}
+.nf .shover{position:absolute;left:12px;right:12px;top:12px;bottom:150px;z-index:6;background:#e6f4e8;border:3px solid #2E7D32;border-radius:16px;overflow:auto;cursor:default}.nf.full .shover{left:84px}.nf .shover .shs{margin:0;border:0;min-height:100%;box-sizing:border-box;background:none}.nf .shover .shg{margin:auto 0;gap:26px}.nf .shover .sh{grid-template-columns:1fr;grid-template-rows:none;max-width:min(270px,29vh);justify-items:center;text-align:center}.nf .shover .shp{grid-row:auto}.nf .shover .sh>.b{justify-self:center}
 /* a tap on the seconds or the page stops the clock and opens the settings (Tim 23 Dec) */
 .nf .tstrip{position:relative}.nf .tstrip:has(#nfBar),.nf .pc.tapp{cursor:pointer}
 .nf .tstrip button.left,.nf .tstrip button.meta{border:2px solid transparent;border-radius:10px;background:none;padding:6px 10px;min-height:52px;text-align:left}.nf .tstrip button.left{font:700 30px Lexend;color:inherit;display:inline-flex;align-items:center;gap:12px}
@@ -617,7 +637,22 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return penRounds.get(r) + '/' + (G ? [G.mode, G.card ? 'card' : G.end ? 'end' : G.intv ? 'ready' : '', G.v || 0, G.rev ? 'rev' : G.k || 0, G.i || 0, G.set || 0, G.c || 0] : [M.mode, M.mode === 'one' ? M.i : '', M.sec]).join('.') + big + one;
   }
   function headerBottom() { const h = $('aphdr') || $('navbar') || $('nfTop'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
-  function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
+  // the lesson's top bar stays in use over Number Fluency: what its buttons open (Resources, Print, How this works, More)
+  // stands in front of the panel and its pens, and a running round waits (Tim 23 Dec)
+  const TOPS = ['navResBox', 'navPrintBox', 'lyMap', 'sbMore'], topUp = () => TOPS.some(id => { const e = $(id); return e && e.getClientRects().length && getComputedStyle(e).visibility !== 'hidden'; });
+  // More > a button for the lesson itself (Guide, Tools, Highlight ...): the lesson comes to the front first, or nothing would show
+  const ANYWHERE = ['print', 'settings', 'fb', 'stimer', 'tour'];
+  const over = on => document.documentElement.classList.toggle('nf-over', on);
+  const holdRound = () => {   // wait while one is open; between two problems, as soon as the next one is up
+    if (!G || G.end || G.paused || AWAY || !topUp()) return;
+    if (G.card || G.rev || G.up) setTimeout(holdRound, 150); else togglePause();
+  };
+  document.addEventListener('click', e => {
+    if (!isOpen() || AWAY || !e.target.closest) return;
+    const m = e.target.closest('#sbMore [data-sb]'); if (m && !m.disabled && !e.target.closest('[data-pin]') && !ANYWHERE.includes(m.dataset.sb)) return away(true);
+    if (e.target.closest('#aphdr, #navbar')) setTimeout(holdRound, 0);
+  }, true);
+  function setBtns(on) { over(on); document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); try { document.dispatchEvent(new CustomEvent('awsaj-nf', { detail: { on } })); } catch (e) { } }
   // the Lesson | Number Fluency switch (nfswitch.js, wave 3): a round sits under the lesson top bar so the switch stays in view
   const fullTop = () => (window.AwsajNFSwitch ? headerBottom() : 0) + 'px';
   function open(t) {
@@ -645,7 +680,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <span class="sp"></span>${window.AwsajPlayer && window.AwsajPlayer.feedback ? `<button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>` : ''}<button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
-    if (!root || root.classList.contains('full')) return;
+    if (!root || root.classList.contains('full')) return; setTimeout(shFill, 0);
     savePicks(); kidRounds();
     let h = nav();
     if (tab === 'door' && window.AwsajNFDoors) h += window.AwsajNFDoors.html(doorCtx()); else if (tab === 'mix' || tab === 'door') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView() + saveDlg() + optsDlg() + qmixDlg(); else if (tab === 'set') h += setView(); else if (tab === 'run') h += runView(); else if (tab === 'mark') h += markView();
@@ -825,7 +860,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return `<div class="rd"><div class="rdh"><span class="rdz">${I('zap')}</span><span class="rdt"><b>Run a drill</b> <i>step by step</i></span><span class="sp"></span>
       <div class="rdclock"><small>On the clock</small><b>${ck ? fmtT(ck.t) : 'No timer'}</b><em>${ck ? ck.by : 'you set the pace'}</em></div></div>
       <div class="rdband"><div class="rdyd"><small>Your drill</small><b>${RD.step > 4 ? 'Ready' : 'Step ' + RD.step + ' of 4'}</b></div><div class="rddots">${rdDots()}</div></div>
-      <div class="rdbody">${body}</div>${tray || ''}<div class="rdfoot">${foot}</div></div>`;
+      <div class="rdtwo"><div class="rdbody">${body}</div>${picks.length ? `<aside class="rdside" aria-label="Print for this drill">${shHTML(drillOf())}</aside>` : ''}</div>${tray || ''}<div class="rdfoot">${foot}</div></div>`;
   }
   const rdQ = (n, t, s) => `<div class="rdq"><span class="rdnum">${n}</span><div><h2>${t}</h2>${s ? `<p>${s}</p>` : ''}</div></div>`;
   const rdTile = (on, act, v, inner, rec, extra) => `<button class="rdtile${on ? ' on' : ''}${rec ? ' rec' : ''}" data-act="${act}" data-v="${v}"${extra || ''}>${rec ? `<span class="rdrec">${I('star')} Recommended</span>` : ''}${inner}</button>`;
@@ -907,6 +942,40 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     one: () => `<span class="rdpic rdstu">${I('user')}<span class="ok">${I('check')}</span><span class="no">${I('x')}</span></span>`,
     say: () => `<span class="rdpic rdstu">${I('chat')}</span>`,
   };
+  /* Print for a drill (Tim 23 Dec): the answer sheet its students write on, and practice sheets of the same facts (mixed,
+     by section, one skill a page, and the drill's own page), each drawn small as it prints. A packet has a new sheet for each day. */
+  const SH_ANS = { four: 'recfour', chain: 'recchain' }, SH_OWN = { four: ['fourwork', 'Four-box work page', 'One set of four'], chain: ['chains', 'Number chains', 'Three chains'] };
+  // the skills on the sheets: one level is split into its own skills, so it can print by section and one skill a page
+  const shPicks = () => { const p = picks[0], D = p && cache[p.g] && cache[p.g].v, lv = picks.length === 1 && p.k === 'L' && D && levelOf(D, p.id); return lv ? lv.skills.map(id => ({ g: p.g, k: 'S', id })).filter(x => pool(x).length) : picks; };
+  function shList(d) {
+    const many = shPicks().length > 1, L = [];
+    if (d === 'four' || d === 'chain') L.push(['ans', 'Answer sheet', 'Write the answers here']); else if (d === 'paper') L.push(['ans', 'Recording paper', 'Write the answers here']);
+    if (SH_OWN[d] && fitG(SH_OWN[d][0])) L.push(SH_OWN[d]);
+    return L.concat(many ? [['across', 'Mixed', 'All the skills together'], ['sections', 'By section', 'One part for each skill'], ['each', 'Single skill', 'One page for each skill']] : [['across', 'Practice sheet', 'This one skill']]);
+  }
+  const shDays = () => [1, 2, 3, 4, 5, 10].includes(+SET.pdays) ? +SET.pdays : 1;
+  const shDocs = new Map();
+  function shDoc(d, t) {         // the whole printable packet as HTML; null while its files load, '' when these facts have no such sheet
+    const fonts = new URL(DIR + 'fonts/', location.href).href;
+    if (t === 'ans' && !SH_ANS[d]) return recDoc({ 15: '15x3', 20: '20x2' }[+SET.count] || '10x4');
+    const NP = window.AwsajNFPrint, T = window.AwsajNFTemplates; if (!NP || !NP.ready || !T) return null;
+    if (t === 'ans') { const D = T.doc(SH_ANS[d], { grade: GID, fonts }); return D ? D.html : ''; }
+    const n = shDays(), ps = t === 'sections' || t === 'each' ? shPicks() : picks, key = JSON.stringify([t, ps, pcode, GID, n, SET.pkeys, SET.pcount, SET.ptimer]); if (shDocs.has(key)) return shDocs.get(key);
+    const o = Object.assign(pOpt(), { sets: n, week: n === 5, days: n > 1, keys: pKeys() === 'none' ? 'none' : n > 1 ? 'end' : 'each' }), P = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length);
+    const D = P.length && NP.doc(t, P, Object.assign(o, t === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], o, pcode + i)) } : { codeStr: encCode(t, ps, o, pcode) }));
+    if (shDocs.size > 30) shDocs.clear(); shDocs.set(key, D ? D.html : ''); return D ? D.html : '';
+  }
+  const shHTML = d => { const n = shDays();
+    return `<div class="shs"><div class="shh"><b>Print for this drill</b><span class="sp"></span><span class="shl">Packet</span><span class="seg">${[1, 2, 3, 4, 5, 10].map(v => `<button class="${v === n ? 'on' : ''}" data-act="shdays" data-v="${v}" aria-pressed="${v === n}">${v === 1 ? '1 day' : v}</button>`).join('')}</span><button class="b sm${pKeys() === 'none' ? '' : ' keyon'}" data-act="shkey" aria-pressed="${pKeys() !== 'none'}">${I(pKeys() === 'none' ? 'x' : 'check')} Answer key</button></div>
+      <div class="shg">${shList(d).map(([k, t, w]) => `<div class="sh${k !== 'ans' && n > 1 ? ' pk' : ''}"><button class="shp" data-act="shprint" data-d="${d}" data-v="${k}" title="Open and print: ${t}"><iframe data-sh="${d}.${k}" tabindex="-1" aria-hidden="true"></iframe></button><b>${t}</b><small>${k !== 'ans' && n > 1 ? 'A new page each day' : w}</small><button class="b" data-act="shprint" data-d="${d}" data-v="${k}">${I('printer')} Print${k !== 'ans' && n > 1 ? `<span class="shn"> ${n} days</span>` : ''}</button></div>`).join('')}</div></div>`; };
+  function shFill() {            // draw the pages into the previews on the screen
+    const F = [...root.querySelectorAll('iframe[data-sh]')]; if (!F.length) return;
+    if (!(window.AwsajNFPrint && window.AwsajNFPrint.ready)) NPload(shFill);
+    F.forEach(f => { if (f.srcdoc) return; const [d, k] = f.dataset.sh.split('.'), h = shDoc(d, k); if (h == null) return; if (!h) { const c = f.closest('.sh'); if (c) c.remove(); return; }
+      f.style.transform = `scale(${f.parentNode.clientWidth / 794})`;
+      f.srcdoc = h.replace('</head>', '<style>html,body{margin:0!important;overflow:hidden!important;background:#fff!important}.tools{display:none!important}.paper,.sheet{margin:0!important;box-shadow:none!important}</style></head>'); });
+  }
+  function shPrint(d, k) { const win = window.open('', '_blank'); NPload(() => { const h = shDoc(d, k); if (h) openDoc(h, win); else if (win) win.close(); }); }
   function rdDrill() {
     kidRounds();
     const d = drillOf(), T = (v, b, s, rec) => rdTile(d === v, 'rddrill', v, PIC[v]() + `<b>${b}</b><small>${s}</small>`, rec);
@@ -935,7 +1004,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const total = ck ? Math.max(1, Math.round((ck.t + 45) / 60)) : 0;
     return `<div class="rdready"><div class="rdrl"><div class="rdlbl">Ready${HOME ? '' : ' · ' + esc(L.title || '')}</div>
       <div class="rdsent">${part(1, facts)}<span>·</span>${part(2, DRILLS[d])}<span>·</span>${part(3, SET.sec === 'tap' ? 'Tap, no timer' : SET.sec + ' seconds')}<span>·</span>${part(4, c.txt)}</div>
-      <p class="rdp">Tap a part above to change it. ${d === 'one' ? 'The student says each answer; you tap Right or Wrong.' : d === 'four' || d === 'chain' ? 'Print the answer sheet: Print, Recording paper, More answer sheets.' : d === 'say' ? 'One seat answers each problem; you tap thumbs up or down.' : 'Pencils ready: students write each answer on the recording paper.'}</p></div>
+      <p class="rdp">Tap a part above to change it. ${d === 'one' ? 'The student says each answer; you tap Right or Wrong.' : d === 'four' || d === 'chain' ? 'Students write on the answer sheet: it is in the green box.' : d === 'say' ? 'One seat answers each problem; you tap thumbs up or down.' : 'Pencils ready: students write each answer on the recording paper.'}</p></div>
       <div class="rdrr"><div class="rdlbl">In all</div><div class="rdall">${ck ? `<i>about</i> <b>${total}</b> <i>${total === 1 ? 'minute' : 'minutes'}</i>` : '<b class="sm">Your pace</b>'}</div><small>${ck ? ck.t + ' s of problems, then the answers' : 'no timer: tap to go on'}</small>
       <button class="rdstart" data-act="rdstart">${I('play')} Start</button></div></div>`;
   }
@@ -1016,7 +1085,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   // the topic of the week on the sheet's foot (CCSS ladders): when the sheet prints this grade's ladder levels
   const printTopic = () => { const D = cache[GID] && cache[GID].v, P = picks.filter(p => p.g === GID && p.k === 'L'); if (!D || !P.length) return null;
     const t = topicNow(D, P[0].id), sk = t && skillOf(D, t.skills[0]); return t && sk ? { name: t.name + (t.review ? ' (review)' : ''), weeks: t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + '-' + t.weeks[1], ex: sk.facts.slice(0, 1).map(f => /□/.test(f.t) ? f.t.replace(/ ?□/, ' ___') : f.t + ' = ___') } : null; };
-  const pOpt = () => ({ small: SMALLG(), count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  const pOpt = () => ({ small: SMALLG(), fresh: pcode !== oldCode, count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -1122,7 +1191,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return diff === 0 ? 'Today ' + hm : diff === 1 ? 'Yesterday ' + hm : d.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short' });
   }
   // set the panel up from a code (typed, or from My sheets)
+  let oldCode = 0;   // a sheet printed before 23 Dec: print it again exactly as it was (see twinRows in nfprint.js)
   function loadCode(c) {
+    oldCode = c.sets > 1 && !c.fresh ? c.seed : 0;
     pcode = c.seed; SET.ptype = c.type; SET.pcount = c.count; SET.ptimer = c.timer; SET.psets = c.sets; SET.pbeat = !!c.beat; SET.psecret = !!c.secret; SET.psec = c.ss ? 'strat' : 'skill'; SET.pnod = false; save();
     return Promise.all(c.ps.map(p => loadV(p.g))).then(() => c.ps.map(p => p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((cache[p.g].v.skills || [])[p.n] || {}).id }).filter(p => p.id));
   }
@@ -1233,8 +1304,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return h + '</span>';
   }
   const SPACES = { PK: 2, K: 2, G1: 3, G2: 3, G3: 4, G4: 4, G5: 5 };
-  function printRec() {
-    const [, n, r] = RECS.find(x => x[0] === SET.rec) || RECS[0], sp = SPACES[GID] || 3;
+  function recDoc(key) {
+    const [, n, r] = RECS.find(x => x[0] === key) || RECS[0], sp = SPACES[GID] || 3;
     // rows share out the page, so young writers get room
     const rowH = n === 30 ? 108 : n === 20 ? 84 : n === 15 ? 74 : r === 5 ? 60 : 78;
     const box = '<span class="ab">' + Array.from({ length: sp }, () => '<i></i>').join('') + '</span>';
@@ -1263,10 +1334,10 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       <h1>Number Fluency: recording paper</h1><div class="gl">Awsaj Academy · ${n} answers a round · ${r} ${r > 1 ? 'rounds' : 'round'} on this sheet</div>
       <div class="fican">Write each answer in the box with the same number. At the end, tick or cross the circle.</div>${rounds}
       <div class="foot"><span>Number Fluency · recording paper · ${n} answers × ${r} ${r > 1 ? 'rounds' : 'round'} · works with any skill</span><span>Awsaj Academy</span></div></div>`;
-    const w = window.open('', '_blank'); if (!w) return;
-    w.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency recording paper</title><style>${css}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; One A4 page. Print as many copies as you need.</div>${page}</body></html>`);
-    w.document.close();
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency recording paper</title><style>${css}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; One A4 page. Print as many copies as you need.</div>${page}</body></html>`;
   }
+  const openDoc = (html, win) => { const w = win || window.open('', '_blank'); if (!w) return; w.document.write(html); w.document.close(); };
+  const printRec = () => openDoc(recDoc(SET.rec));
 
   /* ---------------------------------------------------------------- play */
   let G = null;   // the game: {who, mode, list, i, marks[], t0, dur, raf, paused}
@@ -1297,7 +1368,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     redraw();
   }
   // draw the same problem again: the clock keeps its time, or starts again when G.left was cleared
-  function redraw() { if (!G || G.end || G.intv || G.card) return; const left = G.left; cancelAnimationFrame(G.raf); (G.draw || showProblem)(true); if (left != null) G.left = left; }
+  function redraw() { if (!G || G.end || G.intv || G.card) return; if (!G.paused) G.sheets = false; const left = G.left; cancelAnimationFrame(G.raf); (G.draw || showProblem)(true); if (left != null) G.left = left; if (G.sheets) setTimeout(shFill, 0); }
   const doneN = () => G.list.slice(0, G.i + 1).filter(f => f.back == null).length;      // problems used so far, without the ones that came back
   function setCount(n) {
     if (n < doneN()) return; SET.count = n; save();
@@ -1318,7 +1389,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     return `<div class="adj" role="dialog" aria-label="Paused: change the round"><div class="ag"><span class="al">${G.mode === 'chain' ? 'Seconds for each step' : 'Seconds for each problem'}</span><div class="ar">${seg('adjsec', secs.map(v => [v, v]).concat([['tap', 'No timer']]), SET.sec)}</div></div>
       <div class="ag lv"><span class="al">Easier or harder</span><div class="ar">${lvBtn(-1, 'lvstep')}<div class="now"><b>${esc(nm.length > 1 ? nm.length + ' skills' : nm[0].t)}</b><small>${esc(nm.length > 1 ? nm.map(x => x.t).join(', ') : nm[0].s)}</small></div>${lvBtn(1, 'lvstep')}</div></div>
       ${G.draw ? '' : `<div class="ag"><span class="al">Problems</span><div class="ar">${seg('adjn', [10, 15, 20].map(v => [v, v]), SET.count, v => v < doneN())}</div></div>`}
-      <button class="go" data-act="pause"><span>${I('play')} Go on</span></button></div>`;
+      <div class="ag"><span class="al">On paper</span><div class="ar"><button class="b${G.sheets ? ' on' : ''}" data-act="adjsh" aria-expanded="${!!G.sheets}" style="font-size:18px">${I('printer')} Sheets</button></div></div>
+      <button class="go" data-act="pause"><span>${I('play')} Go on</span></button></div>${G.sheets ? `<div class="shover" role="dialog" aria-label="Sheets for this drill">${shHTML(drillOf())}</div>` : ''}`;
   }
   function stopPlay() {
     if (G) { cancelAnimationFrame(G.raf); clearTimeout(G.to); G.intv && clearInterval(G.intv); }
@@ -1594,9 +1666,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); const n = p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)); put(Math.min(n, 31), 5); if (p.k === 'S' && n >= 31) put(n - 31, 5); }   // 20 Dec: skill 31 and up (Extra skills) is 31, then 5 more bits
-    const ext = opt.sets > 2 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
+    const ext = opt.sets > 1 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
     if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
-    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
+    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small || opt.fresh) put(opt.small ? 1 : 0, 1); if (opt.fresh) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
     let s = ''; for (let i = 0; i < bits.length; i += 5) s += B32[bits.slice(i, i + 5).reduce((v, b) => v * 2 + b, 0)];
     return 'NF-' + seed + '-' + s;
@@ -1611,12 +1683,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L'; let id = get(5); if (k === 'S' && id === 31) id += get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
-    let sets = sets2, beat = 0, secret = 0, small = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); }
+    let sets = sets2, beat = 0, secret = 0, small = 0, fresh = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); if (at < body.length) fresh = get(1); }
     if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
     if (!type || count == null || timer == null || c !== ck(body, seed)) return null;
     const set = +(m[3] || 1);
-    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, small, code: 'NF-' + seed + '-' + m[2] };
+    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, small, fresh, code: 'NF-' + seed + '-' + m[2] };
   }
   // the code for what is set up now (same seed, same picks, same page): printed on the sheet
   const codeNow = (type, ps) => encCode(type || SET.ptype, (ps || picks).filter(p => pool(p).length), pOpt(), pcode);
@@ -1887,7 +1959,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const ps = c.ps.map(p => { const D = cache[p.g].v; return p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((D.skills || [])[p.n] || {}).id }; });
       if (ps.some(p => p.k === 'S' && !p.id)) { MK.err = 'That code names a skill this site does not have.'; return; }
       const P0 = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length), S = c.ss ? stratPicks(P0) : [], P = S.length > 1 ? S : P0;
-      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, small: !!c.small, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
+      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, small: !!c.small, fresh: !!c.fresh, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
       const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
       const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
@@ -2148,6 +2220,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     // in play
     if (a === 'stop') return stopToPanel();
     if (a === 'pause') return togglePause();
+    if (a === 'shprint') return shPrint(d.d, d.v);
+    if (a === 'shdays' || a === 'shkey') { if (a === 'shdays') SET.pdays = +d.v; else SET.pkeys = pKeys() === 'none' ? 'each' : 'none'; save(); return G ? redraw() : render(); }
+    if (a === 'adjsh') { G.sheets = !G.sheets; return redraw(); }
     if (a === 'lvstep') return lvStep(+d.d);
     if (a === 'adjn') return setCount(+d.v);
     if (a === 'adjsec') { SET.sec = d.v === 'tap' ? 'tap' : +d.v; save(); G.left = null; return redraw(); }   // the problem gets its whole new time
@@ -2175,7 +2250,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'done') return stopToPanel();
   }
   window.addEventListener('keydown', e => {
-    if (!isOpen() || AWAY) return;
+    if (!isOpen() || AWAY || (e.key === 'Escape' && topUp())) return;
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     // while Number Fluency is open the lesson player must not move slides under it
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
@@ -2239,7 +2314,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // shows it again and the round goes on. The doors view (nfswitch.js AwsajNFDoors.html) gets what it shows from doorCtx.
   let AWAY = false;
   function away(on) {
-    AWAY = !!on; const h = $('nfRoot'); if (h) h.style.display = AWAY ? 'none' : '';
+    AWAY = !!on; const h = $('nfRoot'); if (h) h.style.display = AWAY ? 'none' : ''; over(!AWAY && !!isOpen());
     if (AWAY && G && !G.end && !G.paused && !G.card) { togglePause(); G.swPaused = true; }
     else if (!AWAY && G && G.swPaused) { G.swPaused = false; if (G.paused) togglePause(); }
   }

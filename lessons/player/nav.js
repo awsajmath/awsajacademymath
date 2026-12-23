@@ -25,6 +25,8 @@
   const barOf = s => ((s.querySelector('.bar span') || {}).textContent || '').trim();
   const XP0 = slides.findIndex(s => /Extra Practice/i.test(barOf(s)));
   const isXpSlide = i => XP0 >= 0 && i >= XP0 && /Extra Practice/i.test(barOf(slides[i]));
+  // Mastery Practice (mastery.js): its slides and its exit ticket, after Extra Practice
+  const isMsSlide = i => !!(slides[i] && slides[i].dataset.ms);
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
   // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
@@ -43,7 +45,7 @@
   function build() {
     const toc = [];
     PARTS.forEach(([sec, title, pfx]) => {
-      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i));
+      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i) && !isMsSlide(i));
       const probSlide = idx.find(i => slides[i].querySelectorAll(PROB_SEL).length);
       const keys = Object.keys(GP).filter(k => k.startsWith(pfx + '-') && !isXpLabel(GP[k].label)).sort((a, b) => num(a) - num(b));
       const items = [];
@@ -77,6 +79,13 @@
       for (let k = 0; k < n; k++) { const key = xk[k];
         items.push({ label: key ? GP[key].label : `Extra Practice ${k + 1}`, key, slide: xs[k] != null ? xs[k] : xs[0], xp: true, text: xs[k] != null ? slideText(xs[k]) : '' }); }
       toc.push({ sec: 'XP', title: 'Extra Practice', pfx: 'xp', color: xs.length ? colorOf('XP', xs[0]) : COLORS.XP, slide: xs.length ? xs[0] : null, slides: xs, items, xp: true });
+    }
+    // Mastery Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
+    const ms = slides.map((s, i) => i).filter(isMsSlide);
+    if (ms.length) {
+      const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
+        return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
+      toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
     }
     return toc;
   }
@@ -255,6 +264,8 @@
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
+      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
       const mps = MP() ? MP().forLesson(L) : [];
       h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
@@ -272,6 +283,7 @@
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
     h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
@@ -801,7 +813,7 @@ ${main}${tw}</body></html>`;
   function teacherParts(which, layout, opt) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
     twCur = opt.tw && typeof opt.tw === 'object' ? opt.tw : null;     // the print panel's switches (default: everything on)
-    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
+    const parts_ = TOC.filter(p => !p.ms && (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';

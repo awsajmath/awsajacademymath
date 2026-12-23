@@ -16,7 +16,7 @@ body.mw-start{margin:0;min-height:100vh;background:#FBF7EF;color:#1A1614;font:40
 body.mwsheet #partbar,body.mwsheet .pb-track,body.mwsheet .pb-pills,body.mwsheet #flFin,body.mwsheet #lyUnit{display:none!important}
 /* a sheet has no slides, Number Fluency switch, lesson resources or clock of its own */
 body.mwsheet .ly-view,body.mwsheet #flSw,body.mwsheet .res-btn,body.mwsheet #aphdr .ttl,body.mwsheet #coachChip{display:none!important}
-body.mwsheet .spage .pm,body.mwsheet .sfocus{display:none!important}
+body.mwsheet .spage .pm,body.mwsheet .sfocus:not(.mw-fr){display:none!important}
 #mwBar{position:fixed;left:0;right:0;z-index:60;background:#fff;display:flex;align-items:center;gap:12px;padding:0 14px;box-sizing:border-box;font:600 15px Archivo,'Segoe UI',sans-serif;color:#1A1614;border-bottom:2px solid #E5DED1}
 #mwBar .b{height:38px;display:inline-flex;align-items:center;gap:7px;border:2px solid #1A1614;border-radius:9px;padding:0 13px;font:700 15px Archivo,'Segoe UI',sans-serif;background:#fff;color:#1A1614;box-sizing:border-box;cursor:pointer;white-space:nowrap;text-decoration:none}
 #mwBar .b.back{box-shadow:3px 3px 0 #1A1614}
@@ -50,7 +50,8 @@ body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){displ
 .mw-lay{position:absolute;pointer-events:none;z-index:6}
 .mw-n{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;padding:0;border-radius:50%;border:2.5px solid #1565C0;background:#fff;color:#0D47A1;font:800 15px Archivo,'Segoe UI',sans-serif;cursor:pointer;pointer-events:auto;z-index:2}
 .mw-n::after{content:'';position:absolute;inset:-7px}.mw-n.on{background:#1565C0;color:#fff}.mw-n:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
-.mw-fr{position:absolute;border:4px solid #F0B429;border-radius:12px;box-sizing:border-box}.mw-fr[hidden]{display:none}
+#sheet.mw-over .spage{cursor:pointer}
+.mw-fr{position:absolute;border:4px solid #F0B429;border-radius:12px;box-sizing:border-box}.mw-fr[hidden]{display:none}.mw-fr.sfocus{border:4px solid #F0B429;border-radius:12px;mix-blend-mode:normal;animation:none}
 #mwSteps{padding:16px 18px 24px;font:400 20px/1.45 Lexend,Archivo,'Segoe UI',sans-serif;color:#1A1614;overflow:auto;height:100%;box-sizing:border-box}
 #mwSteps h3{font:800 21px Archivo,'Segoe UI',sans-serif;margin:0 0 12px}
 #mwSteps button{font:700 17px Archivo,'Segoe UI',sans-serif;cursor:pointer}#mwSteps button:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
@@ -82,3 +83,9 @@ body.mwsteps .mw-st #guide,body.mwsteps .mw-st>*:not(#mwSteps):not(#guide){displ
 #mwSteps .parts .on{background:#E3EDF8;border-width:3px}
 #mwSteps.has-tool .parts{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
 #mwSteps.has-tool .parts button{flex:none}
+
+/* the zoom's way back (steps.js) */
+#mwWhole{position:fixed;z-index:40;height:46px;padding:0 16px;border-radius:12px;border:2.5px solid #1A1614;background:#fff;color:#1A1614;font:800 16px Archivo,'Segoe UI',sans-serif;box-shadow:3px 3px 0 #1A1614;cursor:pointer}#mwWhole[hidden]{display:none}
+#mwWhole:focus-visible{outline:3px solid #F6C96A;outline-offset:2px}
+body.mwsteps #lyBot [data-sb=next]{min-width:186px;justify-content:center}
+body.inking #sheet.mw-zoom .mw-n{pointer-events:none}/* zoomed in, a number is big: a pen writes over it */

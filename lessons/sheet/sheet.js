@@ -123,25 +123,32 @@
       // the Tools tab first: this sheet has no Guide of its own
       if (!opened && n && A().activate) { opened = true; A().activate('tools'); }
       const a = at();
-      // the foot of the player names the page, not a slide (the player writes its own words there again as it runs)
-      document.querySelectorAll('#lyBot .sb-pos, #apPos').forEach(e => { const w = `<span>MW4K sheet</span><small>Page ${a + 1} of ${n || 1}</small>`; if (e.innerHTML !== w) e.innerHTML = w; });
+      const N = window.AwsajSheetNav;
+      // the foot of the player names the problem and the page, not a slide (the player writes its own words there again as it runs)
+      document.querySelectorAll('#lyBot .sb-pos, #apPos').forEach(e => { const w = `<span>${N && N.name() ? esc(N.name()) : 'MW4K sheet'}</span><small>Page ${a + 1} of ${n || 1}</small>`; if (e.innerHTML !== w) e.innerHTML = w; });
+      // with numbered problems on the sheet the big Back and Next go from problem to problem (steps.js)
+      if (N) document.querySelectorAll('#lyBot [data-sb=next] .sb-w').forEach(e => { if (e.textContent !== N.next()) e.textContent = N.next(); });
       if (a !== on) { on = a; pg.querySelectorAll('.b').forEach((b, i) => { b.classList.toggle('on', i === a); if (i === a) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); }); }
     };
     setInterval(place, 250); place();
     // the picture of page 1 goes when the real page is drawn and the side tabs are there (or after 20 s, whatever happens)
     const cv = document.getElementById('mwCover'); if (cv) { const t0 = Date.now(), w = setInterval(() => { const c = document.querySelector('.spage canvas'); if (n && c && c.offsetWidth > 100 && document.querySelector('.ap-tab') || Date.now() - t0 > 20000) { clearInterval(w); setTimeout(() => cv.remove(), 150); } }, 60); }
-    pg.onclick = e => { const b = e.target.closest('[data-p]'); if (b) go(+b.dataset.p); };
+    pg.onclick = e => { const b = e.target.closest('[data-p]'); if (b) { go(+b.dataset.p); if (window.AwsajSheetNav) window.AwsajSheetNav.page(+b.dataset.p); } };
     function go(i) { if (A().sheetPage) A().sheetPage(Math.max(0, Math.min(n - 1, i))); }
-    // Back, Next and the arrow keys turn the sheet's pages; Print asks: clean or with the writing
+    let tapped = 0;
+    const turn = d => { if (window.AwsajSheetNav) { window.AwsajSheetNav.step(d); place(); } else go(at() + d); };
+    // Back, Next and the left and right keys go from problem to problem (from page to page on a sheet with no numbered problems); Page Up and Page Down turn the pages; Print asks: clean or with the writing
     document.addEventListener('click', e => {
       const t = e.target.closest && e.target.closest('#lyBot [data-sb=next], #sbar [data-sb=next], #apNext, #lyBot [data-sb=back], #sbar [data-sb=back], #apPrev, #apHdrPrint'); if (!t) return;
       e.preventDefault(); e.stopImmediatePropagation();
-      if (t.id === 'apHdrPrint') printMenu(t); else go(at() + (t.id === 'apNext' || t.dataset.sb === 'next' ? 1 : -1));
+      // the bar presses apNext as the finger lifts (simplebar.js quickTap); the click that follows is the same tap
+      if (!e.isTrusted) tapped = Date.now(); else if (t.dataset.sb && Date.now() - tapped < 600) return;
+      if (t.id === 'apHdrPrint') printMenu(t); else turn(t.id === 'apNext' || t.dataset.sb === 'next' ? 1 : -1);
     }, true);
     window.addEventListener('keydown', e => {
       const t = e.target; if (e.ctrlKey || e.metaKey || e.altKey || (t && (/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) || t.isContentEditable || (t.closest && t.closest('#apdeck, .appane'))))) return;
       const d = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return;
-      e.preventDefault(); e.stopImmediatePropagation(); go(at() + d);
+      e.preventDefault(); e.stopImmediatePropagation(); if (/^Arrow/.test(e.key)) turn(d); else go(at() + d);
     }, true);
     // steps for each problem (steps.js, home/mw4k_steps.json: a sample of sheets; the numbers of every page for every other sheet: types.js, home/mw4k_p1); a problem's tools then open with its numbers
     let best = [], stepsOn = false;

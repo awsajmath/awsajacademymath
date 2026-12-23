@@ -228,10 +228,50 @@
       const lay = document.createElement('div'); lay.className = 'mw-lay'; const w = W(); Object.assign(lay.style, { left: w[0] / sp.offsetWidth * 100 + '%', top: w[1] / sp.offsetHeight * 100 + '%', width: w[2] / sp.offsetWidth * 100 + '%', height: w[3] / sp.offsetHeight * 100 + '%' });
       lay.innerHTML = '<span class="mw-fr" hidden></span>' + D.p[i].map((_, j) => `<button type="button" class="mw-n" data-i="${i}" data-j="${j}" style="left:${(D.c ? D.c[i][j][0] : D.at[i][j][0] + D.n[0] - (j > 8 ? D.n[2] || 0 : 0)) * 100}%;top:${(D.c ? D.c[i][j][1] : D.at[i][j][1] + D.n[1]) * 100}%" aria-label="Steps for problem ${esc(nm(j, i))}">${esc(nm(j, i))}</button>`).join('');
       sp.append(lay);
-      lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { pick(+b.dataset.i, +b.dataset.j); A().activate && A().activate('guide'); } });
+      lay.addEventListener('click', e => { const b = e.target.closest('.mw-n'); if (b) { e.stopPropagation(); tap(+b.dataset.i, +b.dataset.j); zoom(); } });
     });
-    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; if (on) { const a = D.at[pg][cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
+    function frame() { document.querySelectorAll('.spage').forEach((sp, i) => { const f = sp.querySelector('.mw-fr'); if (!f) return; const on = i === pg && cur >= 0; f.hidden = !on; f.classList.toggle('sfocus', on); if (on) { const a = D.at[pg][cur]; Object.assign(f.style, { left: a[0] * 100 + '%', top: a[1] * 100 + '%', width: a[2] * 100 + '%', height: a[3] * 100 + '%' }); }
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
+    // the hand on a problem: a click anywhere in its box opens it, not only on its number (a pen writes there, and a drag moves the page)
+    const under = e => { const sp = e.target.closest && e.target.closest('.spage'), lay = sp && sp.querySelector('.mw-lay'); if (!lay || document.body.classList.contains('inking') || /\bmg-(color|answer)\b/.test(document.body.className)) return null;
+      const i = [...document.querySelectorAll('.spage')].indexOf(sp), b = lay.getBoundingClientRect(), x = (e.clientX - b.left) / b.width, y = (e.clientY - b.top) / b.height;
+      const L = (D.at[i] || []).map((a, j) => [j, a]).filter(([, a]) => x >= a[0] && x <= a[0] + a[2] && y >= a[1] && y <= a[1] + a[3]).sort((p, q) => p[1][2] * p[1][3] - q[1][2] * q[1][3]);
+      return L.length && D.p[i][L[0][0]] ? [i, L[0][0]] : null; };
+    const sheet = document.getElementById('sheet'); let from = null;
+    sheet.addEventListener('pointerdown', e => { from = [e.clientX, e.clientY]; }, true);
+    sheet.addEventListener('click', e => { if (from && Math.hypot(e.clientX - from[0], e.clientY - from[1]) > 8) return; const h = under(e); if (h) { tap(...h); zoom(); } });
+    sheet.addEventListener('pointermove', e => { if (!e.buttons) sheet.classList.toggle('mw-over', !!under(e)); });
+    /* the problem goes into the tool that is open, or into Steps when that tool is not one of the problem's own (Tim, 23 Dec) */
+    const openTool = () => A().S && !A().S.collapsed && /^tool:/.test(A().S.active) ? A().W[A().S.active.slice(5)] : null;
+    function show(tool) { if (A().W) Object.values(A().W).forEach(w => { if (w.where !== 'tab') load(w); }); if (!(tool && load(tool)) && A().activate) A().activate('guide'); }
+    function tap(i, j) { const tool = openTool(); pick(i, j); show(tool); }
+    // the page zooms in to the problem (the player's own zoom for a lesson's PDF page); the Whole page button or Focus goes back
+    function zoom() { if (A().refocus) A().refocus(); }
+    const cam = () => A().cam && A().cam(), zoomed = () => { const c = cam(); return !!c && !c.free && !c.overview; };
+    const whole = document.createElement('button'); whole.type = 'button'; whole.id = 'mwWhole'; whole.textContent = 'Whole page'; whole.hidden = true;
+    whole.onclick = () => { const c = cam(); if (c) { c.overview = true; c.uz = 1; c.focus(); } whole.hidden = true; };
+    /* the big Back and Next go from problem to problem (its parts too), then on to the next page; the Page buttons turn the pages (Tim, 23 Dec).
+       What is open stays open with the new problem in it, and a zoom moves along. */
+    const last = () => !more() && cur === (D.p[pg] || []).length - 1, first = () => cur <= 0 && !pt;
+    function step(d) {
+      const z = zoomed(), tool = openTool();
+      if (d > 0 ? last() : first()) { const q = pg + d; if (q < 0 || q >= D.p.length) return; const L = D.p[q] || [], j = d > 0 && L.length ? 0 : L.length - 1, P = d < 0 && j >= 0 && partsOf(q, j); pick(q, j, P ? P.length - 1 : 0); if (!z || j < 0) A().sheetPage(q); }
+      else if (d > 0) { if (more()) pick(pg, cur, pt + 1); else pick(pg, cur + 1); }
+      else if (pt) pick(pg, cur, pt - 1); else pick(pg, cur - 1, (partsOf(pg, cur - 1) || [0]).length - 1);
+      show(tool); if (z && cur >= 0) zoom();
+    }
+    // a Page button: the whole page, with its first problem picked
+    const page = q => { if (q !== pg) { const tool = openTool(); pick(q, D.p[q] && D.p[q].length ? 0 : -1); if (tool) load(tool); } };
+    root.AwsajSheetNav = { step, page, end: d => d > 0 ? last() && pg >= D.p.length - 1 : first() && pg <= 0, next: () => more() ? 'Next part' : last() ? (pg < D.p.length - 1 ? 'Next page' : 'Next problem') : 'Next problem',
+      name: () => M ? `Problem ${nm(cur)}${D.names[pg] ? '' : ` of ${D.p[pg].length}`}${partsOf(pg, cur) ? `, ${partsOf(pg, cur)[pt].n}` : ''}` : '' };
+    const seen = new WeakMap(), now = () => [pg, cur, pt].join();   // the problem each open tool shows
+    function load(w) {
+      const TK = root.AwsajTK, d = TK && TK.defs[w.k], t = M && (M.mine || !M.only) && M.tools.find(t => t.k === w.k || d && TK.defs[t.k] === d); if (!t) return false;
+      A().openTool(Object.assign({}, t)); seen.set(w.el, now()); return true;
+    }
+    // a tool tab opened again after another problem was picked, or after a page turn
+    function fresh() { const w = openTool(); if (!w || !w.el) return;
+      if (seen.has(w.el) && seen.get(w.el) !== now()) load(w); seen.set(w.el, now()); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }
     /* a tool with no Show me for this problem shows our own steps (tk.js replan): the tool's own picture first (the real thing), then our pictures.
@@ -244,11 +284,8 @@
         return { ask: a ? chip(a.say) + (a.eq ? ` <span class="dm-own-e">${chip(a.eq)}</span>` : '') : '', say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
     };
     function pick(p, j, part = 0) { pg = p; cur = j; pt = part; k = 0; ph = ''; drop(); const P = partsOf(p, j); M = j < 0 ? null : make(P ? P[pt].x : D.p[p][j]); if (M) at(0); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}${P ? `, ${P[pt].n}` : ''}` : ''); }
-    // the next part of this problem, then the next problem
-    const more = () => { const P = partsOf(pg, cur); return P && pt < P.length - 1 ? P[pt + 1].n : ''; }, isEnd = () => !more() && cur === (D.p[pg] || []).length - 1;
-    const nextName = () => more() ? `${esc(more())} ›` : isEnd() ? 'Done' : `Problem ${esc(nm(cur + 1))} ›`;
-    const next = () => more() ? pick(pg, cur, pt + 1) : pick(pg, cur + 1), prev = () => { if (pt) pick(pg, cur, pt - 1); else pick(pg, cur - 1, (partsOf(pg, cur - 1) || [0]).length - 1); };
-    const goTo = () => `<button type="button" data-g="-1"${cur || pt ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${isEnd() ? ' disabled' : ''}>${nextName()}</button>`;
+    // the next part of this problem
+    const more = () => { const P = partsOf(pg, cur); return P && pt < P.length - 1 ? P[pt + 1].n : ''; };
     // the Show me of the problem's own tool, inside the tab: the first tool that can show this problem step by step
     let tool = null;
     function drop() { pane.classList.remove('has-tool'); if (tool) { tool.destroy(); tool = null; } }
@@ -258,8 +295,6 @@
       // a question about a graph: only the graph of the sheet's own kind, else our own steps, which draw that kind
       for (let i = 0; i < (M.graph ? 1 : M.tools.length) && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan && !c.dplan.sheetOwn) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
       if (!tool) { drop(); return false; }
-      // the problem's other tools are in the Tools tab, so the picture gets the room here
-      pane.insertAdjacentHTML('beforeend', `<div class="go">${goTo()}</div>`);
       const on = pane.querySelector('.nums .on'); if (on) { const r = on.parentElement; r.scrollLeft = on.offsetLeft - r.offsetLeft - r.clientWidth / 2 + 22; }
       tool.draw(); return true;
     }
@@ -269,14 +304,14 @@
       if (!M) { pane.innerHTML = list.length ? `<h3>Pick a problem</h3>${nums}` : '<h3>No problems to open on this page</h3><p>The Tools tab works on every page.</p>'; return; }
       const tl = M.tools.map((t, i) => `<button type="button" data-t="${i}">${esc(A().toolName ? A().toolName(t.k) : t.k)}</button>`).join('');
       if (only && !M.steps.length) { if (!M.first && embed(nums)) return; if (M.own.length) { M.steps = M.own; at(0); } }
-      if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : '') + `<div class="go">${goTo()}</div>`; return; }
+      if (!M.steps.length) { const q = M.q; pane.innerHTML = nums + `<div class="no pn">Problem ${esc(nm(cur))}</div>` + (q ? `<div class="q">${q.replace(/(\d+) (\d+)\/(\d+)|(\d+|\?)\/(\d+|\?)/g, (_, w, n, d, a, b) => w ? w + fr(n, d) : fr(a, b)).replace(/(^|[^>])\?/g, `$1${box('', false)}`)}</div>` : '') + (tl ? `<div class="tl big"><b>★ Tools with these numbers</b><div>${tl}</div></div>` : ''); return; }
       const n = M.steps.length, asks = ph === 'ask' ? askOf(k) : null, why = ph === 'why', last = k === n - 1 && !asks, done = last && (why || !M.end || !!root.AWSAJ_ASK_OFF), s = asks || M.steps[k];
       // the question stands over the picture of the step before, so the picture does not give the answer
       const pic = (asks && !k ? M.steps[0].askPic : (M.steps[asks ? k - 1 : k] || {}).pic) || '';
       pane.innerHTML = nums + `<div class="q">${M.line(last, asks ? k : k + 1)}</div><div class="pic">${pic}</div><div class="no">${why ? 'Why it works' : `Step ${k + 1} of ${n}`}</div>` +
         M.steps.slice(0, why ? n : k).map((x, i) => `<div class="old"><i>${i + 1}</i><span>${x.say}${x.eq ? ` <span class="e">${x.eq}</span>` : ''}</span></div>`).join('') +
         `<div class="now${asks ? ' ask' : why ? ' why' : ''}" aria-live="polite">${why ? `<div><b class="tg">Why?</b> ${M.end[0]}</div><div class="ec"><b class="tg">Class echo</b> ${M.end[1]}</div>` : `<div>${s.say}</div>${s.eq ? `<div class="e">${s.eq}</div>` : ''}`}</div>` +
-        `<div class="go"><button type="button" data-g="-1"${k || cur || pt || why ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${done && isEnd() ? ' disabled' : ''}>${done ? nextName() : 'Next step ›'}</button></div>` +
+        `<div class="go"><button type="button" data-g="-1"${k || why || (ph === '' && askOf(0) && !root.AWSAJ_ASK_OFF) ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${done ? ' disabled' : ''}>Next step ›</button></div>` +
         `<div class="tl"><b>★ Tools with these numbers</b><div>${tl}</div></div>`;
       const now = pane.querySelector('.now'); if (now.scrollIntoView && k) pane.querySelector('.go').scrollIntoView({ block: 'nearest' });
     }
@@ -285,11 +320,16 @@
       if (b.dataset.j) pick(pg, +b.dataset.j);
       else if (b.dataset.pt) pick(pg, cur, +b.dataset.pt);
       else if (b.dataset.t) A().openTool(Object.assign({}, M.tools[+b.dataset.t]));
-      else if (b.dataset.g) { const g = +b.dataset.g; const n = M ? M.steps.length : 0;
-        if (g > 0 && ph === 'ask') { ph = ''; draw(); } else if (g > 0 && k < n - 1) { at(k + 1); draw(); } else if (g > 0 && n && M.end && ph !== 'why' && !root.AWSAJ_ASK_OFF) { ph = 'why'; draw(); } else if (g > 0) next();
-        else if (ph === 'why') { ph = ''; draw(); } else if (k) { k--; ph = ''; draw(); } else if (cur || pt) { prev(); if (!tool && M) { k = Math.max(0, M.steps.length - 1); ph = ''; draw(); } } }
+      else if (b.dataset.g) { const g = +b.dataset.g, n = M.steps.length;
+        if (g > 0 && ph === 'ask') ph = ''; else if (g > 0 && k < n - 1) at(k + 1); else if (g > 0 && M.end && !root.AWSAJ_ASK_OFF) ph = 'why';
+        else if (g < 0 && ph === 'why') ph = ''; else if (g < 0 && k) { k--; ph = ''; } else if (g < 0) at(0);
+        draw(); }
     });
-    const tick = () => { tabName(); marks(); const p = api.page(); if (p !== pg && document.querySelector('.mw-n')) pick(p, D.p[p] && D.p[p].length ? 0 : -1); };
+    // the picked problem is still on the screen: the page is the same, also when a zoom shows some of the next page
+    const inView = () => { const f = document.querySelector('.mw-fr:not([hidden])'); if (!f) return false; const a = f.getBoundingClientRect(), b = sheet.getBoundingClientRect(); return Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > Math.min(a.height, b.height) * .4; };
+    document.body.append(whole);
+    const seeWhole = () => { whole.hidden = !zoomed(); sheet.classList.toggle('mw-zoom', !whole.hidden); if (whole.hidden) return; const d = document.getElementById('apdeck'), b = document.getElementById('mwBar'), l = d ? d.getBoundingClientRect().left : 0; whole.style.top = (b ? b.getBoundingClientRect().bottom : 0) + 10 + 'px'; whole.style.right = innerWidth - (l > innerWidth / 2 ? l : innerWidth) + 14 + 'px'; };   // at the top right of the page's room
+    const tick = () => { tabName(); marks(); const p = api.page(); seeWhole(); if (p !== pg && document.querySelector('.mw-n') && !inView()) pick(p, D.p[p] && D.p[p].length ? 0 : -1); fresh(); };
     setInterval(tick, 250); tick();
     if (A().activate) A().activate('guide');
     return true;
