@@ -20,7 +20,7 @@
     : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
   const FOLD = { 'Check': 'Warm-up', 'Where we are': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };   // Where we are (M15) sits between the warm-up and the check
-  const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
+  const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A', 'Homework': '#1E6B2E' };
   // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
   const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
@@ -30,13 +30,13 @@
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.concat(['Extra Practice', 'Mastery Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice', ms: n === 'Mastery Practice' }));
+    const out = PARTS.concat(['Extra Practice', 'Mastery Practice', 'Homework']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', hw: n === 'Homework', xp: n === 'Extra Practice', ms: n === 'Mastery Practice' }));
     (P.slides || []).forEach((s, i) => {
       let sec = FOLD[s.dataset.sec] || s.dataset.sec;
       if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
       if (s.dataset.ms) sec = 'Mastery Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
-      part.idx.push(i);
+      part.idx.push(i); if (part.hw) return;
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
     });
     return out.filter(p => p.idx.length);
@@ -44,7 +44,11 @@
   // the dots a part shows: one per slide; Mastery Practice (mastery.js) has about 20 slides, so one per chart (each type of
   // problem) and one for its exit ticket. A dot stands for the slides up to the next dot.
   function dotsOf(p) {
-    const S = P.slides || []; if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
+    const S = P.slides || [];
+    // Homework (homework.js): one dot for each group of questions on its paper (Facts, This year, Before)
+    if (p.hw) { const g = i => S[i].dataset.part || '', at = p.idx.filter((i, k) => !k || g(i) !== g(p.idx[k - 1]));
+      return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: g(i) || 'questions' })); }
+    if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
     const at = p.idx.filter((i, k) => S[i].dataset.ms === 'chart' || (S[i].dataset.ms === 'exit' && S[p.idx[k - 1]].dataset.ms !== 'exit'));
     return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: S[i].dataset.ms === 'exit' ? 'exit ticket' : 'type ' + (k + 1) }));
   }
@@ -120,7 +124,7 @@
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
-        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : esc(p.name)}</button>` +
+        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : p.xp ? 'Extra<span class="pb-nx"> Practice</span>' : esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
         dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
@@ -132,6 +136,7 @@
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
       if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      if (k === 'homework' && parts.some(p => p.hw)) return;  // Homework is a part of the lesson (Tim, 23 Dec: "I don't know how to get back")
       if (k === 'practice' && !(d && d.url)) return;         // no Practice deck yet: no grey "coming" pill (Extra Practice is a lesson part)
       const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
       h += d && d.url
@@ -139,6 +144,7 @@
         : `<span class="pb-pill pk-${k} soon" title="${esc(name)}: coming soon">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span></span>`;
     });
     el.innerHTML = h + '</div>';
+    if (window.AwsajFitParts) window.AwsajFitParts();
   }
   // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
