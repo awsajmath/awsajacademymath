@@ -4177,6 +4177,102 @@
 "note": "<h4>Introduce</h4><p>In this problem Dana is wrong.</p><h4>Teaching point</h4><p>Scale A goes to 4 kg, scale B to 10 kg; A shows 3 kg, B shows 5 kg, so B is heavier.</p><h4>How to do it</h4><ol><li>Find each biggest number.</li><li>Read A and B.</li><li>Compare.</li></ol><h4>Tell students</h4><p>“Re"
 }
 ],
+"g2-multiples-of-10": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 300,
+"to": 400,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "hundred",
+"multiples": 10
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 300
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 300,
+"to": 400,
+"step": 10,
+"labels": "all"
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"320 + 10",
+"340 + 10",
+"360 + 10"
+],
+"data": [
+[
+"330"
+],
+[
+"350"
+],
+[
+"?"
+]
+],
+"corner": "Count on in 10s",
+"work": {
+"do": "table",
+"head": [
+"Count on in 10s",
+"Number"
+],
+"rows": [
+[
+"320 + 10",
+"330"
+],
+[
+"340 + 10",
+"350"
+],
+[
+"360 + 10",
+"370@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"Each mark is 10 more. After 320 comes {330}.",
+"After 340 comes |350|.",
+"After 360 comes [370]. // 1 more ten each time. // 330, 350, *370*."
+],
+"eq": [
+"360 + 10 =",
+"370"
+]
+}
+},
+{
+"k": "countingstick",
+"step": 10,
+"from": 300
+}
+],
+"pre": ";: 10}]\"></div><h5>Teacher words</h5><p>“Each jump is 1 more ten.”</p></details>",
+"post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with nu"
+}
+],
 "g2-multiples-of-5-and-10": [
 {
 "from": [
@@ -6216,6 +6312,105 @@ null
 "post": ""
 }
 ],
+"g3-halves-and-quarters-as-decimals": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.25,
+"labels": "all"
+},
+{
+"k": "zoomline",
+"n": 0.25,
+"from": 0,
+"to": 1,
+"levels": 2
+},
+{
+"k": "decimalgrid",
+"grid": 100,
+"shaded": 25
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.25,
+"labels": "all"
+},
+{
+"k": "datatable",
+"cols": [
+"Decimal"
+],
+"rows": [
+"B, halfway",
+"A, half of 0.5",
+"C, halfway from 0.5 to 1"
+],
+"data": [
+[
+"0.5"
+],
+[
+"0.25"
+],
+[
+"?"
+]
+],
+"corner": "Arrow",
+"work": {
+"do": "table",
+"head": [
+"Arrow",
+"Decimal"
+],
+"rows": [
+[
+"B, halfway",
+"0.5"
+],
+[
+"A, half of 0.5",
+"0.25"
+],
+[
+"C, halfway from 0.5 to 1",
+"0.75@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"B is halfway from 0 to 1. B = {0.5}.",
+"A is halfway from 0 to 0.5. A = |0.25|.",
+"C is halfway from 0.5 to 1. C = [0.75]. // 0.5 + 0.25 = 0.75. // C is *0.75*."
+],
+"eq": [
+"C =",
+"0.75"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 100,
+"shaded": 25
+}
+],
+"pre": "/div><h5>Teacher words</h5><p>“Quarters of 1 are 0.25, 0.5, 0.75.”</p></details>",
+"post": ""
+}
+],
 "g3-informal-written-methods-for-multiplication": [
 {
 "from": null,
@@ -7019,6 +7214,127 @@ null
 "post": ""
 }
 ],
+"g3-order-decimals": [
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "4.08"
+},
+{
+"k": "numberline",
+"from": 4,
+"to": 5,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 4.08,
+"show": "?",
+"answer": "4.08"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 4.08,
+"from": 4,
+"to": 5,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"O",
+"t",
+"h"
+],
+"digits": "4.08"
+},
+{
+"k": "numberline",
+"from": 4,
+"to": 5,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 4.08,
+"show": "?",
+"answer": "4.08"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Tenths in order"
+],
+"rows": [
+"a",
+"c",
+"b"
+],
+"data": [
+[
+"2, 1, 0"
+],
+[
+"1, 0, 2"
+],
+[
+"?"
+]
+],
+"corner": "List",
+"work": {
+"do": "table",
+"head": [
+"List",
+"Tenths in order"
+],
+"rows": [
+[
+"a",
+"2, 1, 0"
+],
+[
+"c",
+"1, 0, 2"
+],
+[
+"b",
+"0, 1, 2@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"All have 4 ones. List a has tenths {2, 1, 0}. It goes down.",
+"List c has tenths |1, 0, 2|. It goes down, then up.",
+"List b has tenths [0, 1, 2]. It goes up. Circle b. // Ascending is least to greatest. // Circle *b*."
+],
+"eq": [
+"List b tenths:",
+"0, 1, 2"
+]
+}
+}
+],
+"pre": "h5><p>“Compare from the left. Ones, then tenths, then hundredths.”</p></details>",
+"post": ""
+}
+],
 "g3-partition-numbers-to-10000": [
 {
 "from": null,
@@ -7642,6 +7958,323 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we check Esraa: 1 and 1 quarter − 3 quarters.</p><h4>Teaching point</h4><p>Not enough parts: break a whole.</p><h4>How to do it</h4><ol><li>Only 1 quarter. We need 3.</li><li>Break 1 whole into 4 quarters: 5 quarters.</li><li>Cross out 3: 2 quarters left.</li><li"
 }
 ],
+"g3-tenths-on-a-number-line": [
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.2
+},
+{
+"k": "zoomline",
+"n": 0.2,
+"from": 0,
+"to": 1,
+"levels": 1
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 2
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1,
+"step": 0.2
+},
+{
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0 to 1",
+"equal intervals",
+"each interval"
+],
+"data": [
+[
+"10"
+],
+[
+"5"
+],
+[
+"?"
+]
+],
+"corner": "Look at",
+"work": {
+"do": "table",
+"head": [
+"Look at",
+"Tenths"
+],
+"rows": [
+[
+"0 to 1",
+"10"
+],
+[
+"equal intervals",
+"5"
+],
+[
+"each interval",
+"2@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"From 0 to 1 is {10 tenths}.",
+"There are |5 equal intervals|.",
+"10 ÷ 5 = 2. Each interval is [2] tenths. That is 0.2. Circle b. // Share the tenths equally. // Each interval is *0.2*."
+],
+"eq": [
+"10 ÷ 5 =",
+"2"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 2
+}
+],
+"pre": "<h5>Teacher words</h5><p>“Find what each interval is worth first.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1.5,
+"step": 0.3
+},
+{
+"k": "zoomline",
+"n": 0.3,
+"from": 0,
+"to": 1,
+"levels": 1
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 3
+}
+],
+"to": [
+{
+"k": "numberline",
+"from": 0,
+"to": 1.5,
+"step": 0.3
+},
+{
+"k": "datatable",
+"cols": [
+"Number"
+],
+"rows": [
+"0 to 1.5 is 5 jumps",
+"1 jump",
+"2 jumps",
+"3 jumps"
+],
+"data": [
+[
+"15 tenths"
+],
+[
+"0.3"
+],
+[
+"0.6"
+],
+[
+"?"
+]
+],
+"corner": "Jump",
+"work": {
+"do": "table",
+"head": [
+"Jump",
+"Number"
+],
+"rows": [
+[
+"0 to 1.5 is 5 jumps",
+"15 tenths"
+],
+[
+"1 jump",
+"0.3"
+],
+[
+"2 jumps",
+"0.6"
+],
+[
+"3 jumps",
+"0.9@1"
+]
+],
+"hl": [
+0,
+1,
+3
+],
+"say": [
+"0 to 1.5 is {15 tenths}. There are 5 jumps.",
+"15 ÷ 5 = 3. Each jump is 3 tenths, or |0.3|.",
+"Count on: 0.3, 0.6, 0.9. The arrow is at [0.9]. // Find 1 interval first. // 3 jumps make *0.9*."
+],
+"eq": [
+"3 jumps of 0.3 =",
+"0.9"
+]
+}
+},
+{
+"k": "decimalgrid",
+"grid": 10,
+"shaded": 3
+}
+],
+"pre": "<h5>Teacher words</h5><p>“Find what each interval is worth first.”</p></details>",
+"post": ""
+}
+],
+"g3-tenths-on-a-place-value-chart": [
+{
+"from": [
+{
+"k": "pvchart",
+"digits": "5.3",
+"cols": [
+"O",
+"t"
+]
+},
+{
+"k": "numberline",
+"from": 5,
+"to": 6,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 5.3,
+"show": "?",
+"answer": "5.3"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 5.3,
+"from": 5,
+"to": 6,
+"levels": 1
+}
+],
+"to": [
+{
+"k": "pvchart",
+"digits": "5.3",
+"cols": [
+"O",
+"t"
+]
+},
+{
+"k": "numberline",
+"from": 5,
+"to": 6,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 5.3,
+"show": "?",
+"answer": "5.3"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Ones",
+"Tenths"
+],
+"rows": [
+"5.3",
+"3.5"
+],
+"data": [
+[
+"5",
+"3"
+],
+[
+"3",
+"?"
+]
+],
+"corner": "Number",
+"work": {
+"do": "table",
+"head": [
+"Number",
+"Ones",
+"Tenths"
+],
+"rows": [
+[
+"5.3",
+"5",
+"3"
+],
+[
+"3.5",
+"3",
+"5@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"5.3 has {5 ones} and 3 tenths.",
+"3.5 has |3 ones|.",
+"3.5 has [5] tenths. The digits are in different places. Joud is not right. // The place gives the value. // 5.3 is *greater* than 3.5."
+],
+"eq": [
+"Tenths in 3.5:",
+"5"
+]
+}
+}
+],
+"pre": "}]}]\"></div><h5>Teacher words</h5><p>“The column tells the value.”</p></details>",
+"post": ""
+}
+],
 "g3-understand-angles-as-turns": [
 {
 "from": null,
@@ -7691,6 +8324,246 @@ null
 }
 ],
 "note": "<h4>Introduce</h4><p>In this problem we explain why Reem is right.</p><h4>Teaching point</h4><p>3 quarters clockwise and 1 quarter counterclockwise both end pointing left: together they make a full turn.</p><h4>How to do it</h4><ol><li>Try 3 quarters clockwise: left.</li><li>Try 1 quarter counterclo"
+}
+],
+"g3-write-money-using-decimals": [
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "8.60"
+},
+{
+"k": "numberline",
+"from": 8,
+"to": 9,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 8.6,
+"show": "?",
+"answer": "8.60"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 8.6,
+"from": 8,
+"to": 9,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "8.60"
+},
+{
+"k": "numberline",
+"from": 8,
+"to": 9,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 8.6,
+"show": "?",
+"answer": "8.60"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Riyals",
+"Dirhams"
+],
+"rows": [
+"QR 8 and 60 dh",
+"QR 8 and 6 dh"
+],
+"data": [
+[
+"8",
+"60"
+],
+[
+"8",
+"?"
+]
+],
+"corner": "Amount",
+"work": {
+"do": "table",
+"head": [
+"Amount",
+"Riyals",
+"Dirhams"
+],
+"rows": [
+[
+"QR 8 and 60 dh",
+"8",
+"60"
+],
+[
+"QR 8 and 6 dh",
+"8",
+"06@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"Write the riyals first: {8}.",
+"60 dh fills 2 places. Write |QR 8.60|.",
+"6 dh needs a 0 in front: [06]. Write QR 8.06. // 6 dh is 6 hundredths of a riyal. // 6 dh is *06*."
+],
+"eq": [
+"6 dh in 2 places:",
+"06"
+]
+}
+}
+],
+"pre": "0&quot;}]\"></div><h5>Teacher words</h5><p>“Dirhams take 2 places.”</p></details>",
+"post": ""
+},
+{
+"from": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "12.09"
+},
+{
+"k": "numberline",
+"from": 12,
+"to": 13,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 12.09,
+"show": "?",
+"answer": "12.09"
+}
+]
+},
+{
+"k": "zoomline",
+"n": 12.09,
+"from": 12,
+"to": 13,
+"levels": 2
+}
+],
+"to": [
+{
+"k": "pvchart",
+"cols": [
+"T",
+"O",
+"t",
+"h"
+],
+"digits": "12.09"
+},
+{
+"k": "numberline",
+"from": 12,
+"to": 13,
+"decimals": 1,
+"labels": "ends",
+"marks": [
+{
+"at": 12.09,
+"show": "?",
+"answer": "12.09"
+}
+]
+},
+{
+"k": "datatable",
+"cols": [
+"Riyals",
+"Dirhams"
+],
+"rows": [
+"QR 4 and 38 dh",
+"QR 12 and 9 dh"
+],
+"data": [
+[
+"4",
+"38"
+],
+[
+"12",
+"?"
+]
+],
+"corner": "Amount",
+"work": {
+"do": "table",
+"head": [
+"Amount",
+"Riyals",
+"Dirhams"
+],
+"rows": [
+[
+"QR 4 and 38 dh",
+"4",
+"38"
+],
+[
+"QR 12 and 9 dh",
+"12",
+"09@1"
+]
+],
+"hl": [
+0,
+0,
+1
+],
+"say": [
+"Write the riyals first. Then the point. {4}.",
+"38 dh fills 2 places. Write |QR 4.38|.",
+"9 dh needs a 0 in front: [09]. Write QR 12.09. // 9 dh is 9 hundredths of a riyal. // 9 dh is *09*."
+],
+"eq": [
+"9 dh in 2 places:",
+"09"
+]
+}
+}
+],
+"pre": "9&quot;}]\"></div><h5>Teacher words</h5><p>“Dirhams take 2 places.”</p></details>",
+"post": ""
 }
 ],
 "g3-years-months-weeks-and-days": [
@@ -9275,11 +10148,62 @@ null
 "labels": "all"
 },
 {
-"k": "zoomline",
-"n": "0.8",
-"from": 0,
-"to": 2,
-"levels": 1
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0.8",
+"0.9",
+"next: 1"
+],
+"data": [
+[
+"8"
+],
+[
+"9"
+],
+[
+"?"
+]
+],
+"corner": "Count",
+"work": {
+"do": "table",
+"head": [
+"Count",
+"Tenths"
+],
+"rows": [
+[
+"0.8",
+"8"
+],
+[
+"0.9",
+"9"
+],
+[
+"next: 1",
+"10@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"0.8 is {8 tenths}.",
+"0.9 is |9 tenths|.",
+"1 more makes [10] tenths. That is 1. Laith is not right. // 0.10 is only 1 tenth. // After 0.9 comes *1*."
+],
+"eq": [
+"9 tenths + 1 tenth =",
+"10"
+]
+}
 }
 ],
 "to": [
@@ -9291,11 +10215,62 @@ null
 "labels": "all"
 },
 {
-"k": "zoomline",
-"n": "0.8",
-"from": 0,
-"to": 2,
-"levels": 1
+"k": "datatable",
+"cols": [
+"Tenths"
+],
+"rows": [
+"0.8",
+"0.9",
+"next: 1"
+],
+"data": [
+[
+"8"
+],
+[
+"9"
+],
+[
+"?"
+]
+],
+"corner": "Count",
+"work": {
+"do": "table",
+"head": [
+"Count",
+"Tenths"
+],
+"rows": [
+[
+"0.8",
+"8"
+],
+[
+"0.9",
+"9"
+],
+[
+"next: 1",
+"10@1"
+]
+],
+"hl": [
+0,
+1,
+2
+],
+"say": [
+"0.8 is {8 tenths}.",
+"0.9 is |9 tenths|.",
+"1 more makes [10] tenths. That is 1. Laith is not right. // 0.10 is only 1 tenth. // After 0.9 comes *1*."
+],
+"eq": [
+"9 tenths + 1 tenth =",
+"10"
+]
+}
 },
 {
 "k": "countingstick",
@@ -10148,8 +11123,9 @@ null
 {
 "from": [
 {
-"k": "multchart",
-"col": 3
+"k": "countingstick",
+"step": 10,
+"start": 0
 },
 {
 "k": "hundred",
@@ -10241,8 +11217,9 @@ null
 ],
 "to": [
 {
-"k": "multchart",
-"col": 3
+"k": "countingstick",
+"step": 10,
+"start": 0
 },
 {
 "k": "datatable",
