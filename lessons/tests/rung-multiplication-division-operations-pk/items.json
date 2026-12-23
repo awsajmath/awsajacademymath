@@ -65,13 +65,13 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
@@ -89,85 +89,85 @@
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Play_with_and_build_doubles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Play_with_and_build_doubles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Play_with_and_build_doubles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Play_with_and_build_doubles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Sharing as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Sharing as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Grouping as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Grouping as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Play_with_and_build_doubles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.multiplication-division-operations.PK Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Play_with_and_build_doubles as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Play_with_and_build_doubles as the lesson has it"
      }
     ]
    },
@@ -182,6 +182,46 @@
       {
        "id": "RUNG_multiplication-division-operations_PK-rung-pre-1",
        "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 5 cookies between 2 plates. Circle the one left over.",
+       "form_prompt": "Share 5 cookies between 2 plates. Circle the one left over. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 on each plate; 1 cookie circled",
+       "answer_full": "2 on each plate; 1 cookie circled (left over)",
+       "points": 1,
+       "help": "Say: \"Share 5 cookies between 2 plates. Circle the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 5 cookies between 2 plates. Circle the one left over.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-pre-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -210,58 +250,13 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-1.png",
-       "source_lesson": {
-        "id": "PK_Sharing",
-        "title": "Sharing",
-        "url": "/lessons/pk-sharing/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "to_share"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-sharing"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-pre-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Share 4 cookies between 2 plates. Draw them.",
-       "form_prompt": "Share 4 cookies between 2 plates. Draw them. How many cookies are on each plate? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2",
-        "two",
-        "2 cookies",
-        "2 on each plate",
-        "2 cookies on each plate",
-        "2 each"
-       ],
-       "paper_answer": "2 cookies on each plate",
-       "answer_full": "2 cookies on each plate",
-       "points": 1,
-       "help": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Share 4 cookies between 2 plates. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
        "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-2.png",
        "source_lesson": {
         "id": "PK_Sharing",
         "title": "Sharing",
         "url": "/lessons/pk-sharing/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "to_share"
        },
        "how": "as in the lesson, no number to change",
@@ -357,6 +352,46 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
+       "prompt": "Circle the number doubled to make 10.",
+       "form_prompt": "Circle the number doubled to make 10. Type the number you circle.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (double 5 is 10)",
+       "points": 1,
+       "help": "Say: \"Circle the number doubled to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the number doubled to make 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Play_with_and_build_doubles",
+        "title": "Play with and build doubles",
+        "url": "/lessons/pk-play-with-and-build-doubles/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-play-with-and-build-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
        "prompt": "Double 4. Draw 4 more counters. Circle how many.",
        "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
        "form": "as on paper",
@@ -375,7 +410,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-5.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
        "source_lesson": {
         "id": "PK_Play_with_and_build_doubles",
         "title": "Play with and build doubles",
@@ -388,46 +423,6 @@
        "numbers_changed": {},
        "skill": 3,
        "step": "pk-play-with-and-build-doubles"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw the same spots on the other wing.",
-       "form_prompt": "Draw the same spots on the other wing. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 spots drawn; double 2 is 4",
-       "answer_full": "2 spots drawn; double 2 is 4",
-       "points": 1,
-       "help": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-pre-6.png",
-       "source_lesson": {
-        "id": "PK_Play_with_and_build_doubles",
-        "title": "Play with and build doubles",
-        "url": "/lessons/pk-play-with-and-build-doubles/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-play-with-and-build-doubles"
       }
      ]
     },
@@ -435,269 +430,11 @@
      "name": "After · Form A",
      "paper": "rung-multiplication-division-operations-pk/rung-post.pdf",
      "key": "rung-multiplication-division-operations-pk/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Share 3 apples between 3 teddies. Circle how many each.",
-       "form_prompt": "Share 3 apples between 3 teddies. Circle how many each.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-1.png",
-       "source_lesson": {
-        "id": "PK_Sharing",
-        "title": "Sharing",
-        "url": "/lessons/pk-sharing/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-sharing"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "K.CC.B.5"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.5",
-       "prompt": "Share 8 buttons between 4 teddies. Draw them.",
-       "form_prompt": "Share 8 buttons between 4 teddies. Draw them. How many buttons does each teddy get? Type the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2",
-        "two",
-        "2 buttons",
-        "2 buttons for each teddy",
-        "2 each"
-       ],
-       "paper_answer": "2 buttons for each teddy",
-       "answer_full": "2 buttons for each teddy",
-       "points": 1,
-       "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-2.png",
-       "source_lesson": {
-        "id": "PK_Sharing",
-        "title": "Sharing",
-        "url": "/lessons/pk-sharing/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "to_share"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-sharing"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 2. Circle the number.",
-       "form_prompt": "Count the groups of 2. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-3.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "a lesson problem with new numbers",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Draw 2 raisins on each cookie.",
-       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 raisins on each of the 3 cookies",
-       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
-       "points": 1,
-       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-4.png",
-       "source_lesson": {
-        "id": "PK_Grouping",
-        "title": "Grouping",
-        "url": "/lessons/pk-grouping/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-grouping"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Circle the domino that shows a double.",
-       "form_prompt": "Circle the domino that shows a double. Which one? Type top, middle or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
-       "accept": [
-        "middle",
-        "the middle one",
-        "the middle",
-        "middle domino",
-        "the middle domino",
-        "4 and 4"
-       ],
-       "paper_answer": "the middle domino",
-       "answer_full": "the middle domino (4 and 4)",
-       "points": 1,
-       "help": "Say: \"Circle the domino that shows a double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the domino that shows a double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-5.png",
-       "source_lesson": {
-        "id": "PK_Play_with_and_build_doubles",
-        "title": "Play with and build doubles",
-        "url": "/lessons/pk-play-with-and-build-doubles/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-play-with-and-build-doubles"
-      },
-      {
-       "id": "RUNG_multiplication-division-operations_PK-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Color the same tower. Circle how many in all.",
-       "form_prompt": "Color the same tower. Circle how many in all. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 cubes colored; circle 6",
-       "answer_full": "3 cubes colored; circle 6 (double 3 is 6)",
-       "points": 1,
-       "help": "Say: \"Color the same tower. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the same tower. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-6.png",
-       "source_lesson": {
-        "id": "PK_Play_with_and_build_doubles",
-        "title": "Play with and build doubles",
-        "url": "/lessons/pk-play-with-and-build-doubles/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-play-with-and-build-doubles"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-multiplication-division-operations-pk/rung-postb.pdf",
-     "key": "rung-multiplication-division-operations-pk/rung-postb-key.pdf",
      "pages": 3,
      "minutes": 7,
      "items": [
       {
-       "id": "RUNG_multiplication-division-operations_PK-rung-postb-1",
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-1",
        "n": 1,
        "ccss": [
         "K.CC.B.5"
@@ -727,7 +464,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-postb-1.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Sharing",
         "title": "Sharing",
@@ -742,7 +479,7 @@
        "step": "pk-sharing"
       },
       {
-       "id": "RUNG_multiplication-division-operations_PK-rung-postb-2",
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-2",
        "n": 2,
        "ccss": [
         "K.CC.B.5"
@@ -772,13 +509,266 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-postb-2.png",
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Sharing",
         "title": "Sharing",
         "url": "/lessons/pk-sharing/",
         "week": "W00",
         "problem": "You Do 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
+       "points": 1,
+       "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-grouping"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Count the groups of 3. Circle the number.",
+       "form_prompt": "Count the groups of 3. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-4.png",
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "a lesson problem with new numbers",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-grouping"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Double 4. Draw 4 more counters. Circle how many.",
+       "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+       "points": 1,
+       "help": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_Play_with_and_build_doubles",
+        "title": "Play with and build doubles",
+        "url": "/lessons/pk-play-with-and-build-doubles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-play-with-and-build-doubles"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.OA.A.1",
+       "prompt": "Draw the same spots on the other wing.",
+       "form_prompt": "Draw the same spots on the other wing. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 spots drawn; double 2 is 4",
+       "answer_full": "2 spots drawn; double 2 is 4",
+       "points": 1,
+       "help": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_Play_with_and_build_doubles",
+        "title": "Play with and build doubles",
+        "url": "/lessons/pk-play-with-and-build-doubles/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-play-with-and-build-doubles"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-multiplication-division-operations-pk/rung-postb.pdf",
+     "key": "rung-multiplication-division-operations-pk/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 7,
+     "items": [
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 3 apples between 3 teddies. Circle how many each.",
+       "form_prompt": "Share 3 apples between 3 teddies. Circle how many each.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "1",
+       "points": 1,
+       "help": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 3 apples between 3 teddies. Circle how many each.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-sharing"
+      },
+      {
+       "id": "RUNG_multiplication-division-operations_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.5",
+       "prompt": "Share 8 buttons between 4 teddies. Draw them.",
+       "form_prompt": "Share 8 buttons between 4 teddies. Draw them. How many buttons does each teddy get? Type the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2",
+        "two",
+        "2 buttons",
+        "2 buttons for each teddy",
+        "2 each"
+       ],
+       "paper_answer": "2 buttons for each teddy",
+       "answer_full": "2 buttons for each teddy",
+       "points": 1,
+       "help": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Share 8 buttons between 4 teddies. Draw them.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-multiplication-division-operations-pk/img/RUNG_multiplication-division-operations_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "week": "W00",
+        "problem": "You Do 3",
         "helper": "to_share"
        },
        "how": "as in the lesson, no number to change",
@@ -799,12 +789,12 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "3",
        "accept": [
-        "2"
+        "3"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
        "help": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -834,20 +824,20 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
-       "prompt": "Count the groups of 3. Circle the number.",
-       "form_prompt": "Count the groups of 3. Circle the number.",
+       "prompt": "Count the groups of 2. Circle the number.",
+       "form_prompt": "Count the groups of 2. Circle the number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "4",
        "accept": [
-        "3"
+        "4"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the groups of 3. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of 2. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -874,20 +864,25 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
-       "prompt": "Double 4. Draw 4 more counters. Circle how many.",
-       "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Circle the domino that shows a double.",
+       "form_prompt": "Circle the domino that shows a double. Which one? Type top, middle or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "middle",
        "accept": [
-        "8"
+        "middle",
+        "the middle one",
+        "the middle",
+        "middle domino",
+        "the middle domino",
+        "4 and 4"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+       "paper_answer": "the middle domino",
+       "answer_full": "the middle domino (4 and 4)",
        "points": 1,
-       "help": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the domino that shows a double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the domino that shows a double.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -898,8 +893,8 @@
         "title": "Play with and build doubles",
         "url": "/lessons/pk-play-with-and-build-doubles/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
+        "problem": "You Do 2",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -914,8 +909,8 @@
        ],
        "review": false,
        "ccss_label": "K.OA.A.1",
-       "prompt": "Draw the same spots on the other wing.",
-       "form_prompt": "Draw the same spots on the other wing. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Color the same tower. Circle how many in all.",
+       "form_prompt": "Color the same tower. Circle how many in all. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -923,11 +918,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "2 spots drawn; double 2 is 4",
-       "answer_full": "2 spots drawn; double 2 is 4",
+       "paper_answer": "3 cubes colored; circle 6",
+       "answer_full": "3 cubes colored; circle 6 (double 3 is 6)",
        "points": 1,
-       "help": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the same spots on the other wing.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color the same tower. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the same tower. Circle how many in all.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -938,7 +933,7 @@
         "title": "Play with and build doubles",
         "url": "/lessons/pk-play-with-and-build-doubles/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",

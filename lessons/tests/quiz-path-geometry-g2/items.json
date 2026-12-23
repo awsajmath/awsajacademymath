@@ -34,9 +34,7 @@
      "key_html": "quiz-path-geometry-g2/w01-key.html",
      "pages": 2,
      "minutes": 9,
-     "merged_weeks": [
-      2
-     ],
+     "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
@@ -46,14 +44,14 @@
        "title": "Recognize and describe 2D shapes"
       },
       {
-       "slug": "g2-recognise-and-describe-3d-shapes",
-       "id": "G2_Recognise_and_describe_3D_shapes",
-       "title": "Recognize and describe 3D shapes"
-      },
-      {
        "slug": "g2-draw-polygons",
        "id": "G2_Draw_polygons",
        "title": "Draw polygons"
+      },
+      {
+       "slug": "g2-recognise-and-describe-3d-shapes",
+       "id": "G2_Recognise_and_describe_3D_shapes",
+       "title": "Recognize and describe 3D shapes"
       }
      ],
      "gate": {
@@ -210,102 +208,6 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "cone",
-       "accept": [
-        "cone"
-       ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
-       "points": 1,
-       "help": "Write the name of the shape.",
-       "read_aloud": "Write the name of the shape.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g2/w01.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "slug": "g2-recognise-and-describe-3d-shapes",
-        "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-g2-w01-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2"
-       ],
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "sphere",
-       "accept": [
-        "sphere"
-       ],
-       "paper_answer": "sphere",
-       "answer_full": "sphere",
-       "points": 1,
-       "help": "Write the name of the shape.",
-       "read_aloud": "Write the name of the shape.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g2/w01.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "slug": "g2-recognise-and-describe-3d-shapes",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-g2-w01-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
         "2.G.A.1"
        ],
        "prompt": "Draw a hexagon. It has 6 sides.",
@@ -329,7 +231,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-g2/w01.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G2_Draw_polygons",
@@ -349,8 +251,8 @@
        }
       },
       {
-       "id": "quiz-path-geometry-g2-w01-6",
-       "n": 6,
+       "id": "quiz-path-geometry-g2-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -377,7 +279,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-g2/w01.html",
-        "cell": "youdo-5"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G2_Draw_polygons",
@@ -387,6 +289,102 @@
         "week": "Week 1",
         "problem": "You Do 6",
         "helper": "shapes_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "cone",
+       "accept": [
+        "cone"
+       ],
+       "paper_answer": "cone",
+       "answer_full": "cone",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

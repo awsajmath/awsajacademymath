@@ -56,15 +56,6 @@
      "tested": true
     },
     {
-     "id": "G4_Lines_of_symmetry",
-     "title": "Lines of symmetry",
-     "week": "W00",
-     "codes": [
-      "4.G.A.3"
-     ],
-     "tested": true
-    },
-    {
      "id": "G4_Angles_are_additive",
      "title": "Angles are additive: find an unknown angle in a decomposed angle",
      "week": "W00",
@@ -74,151 +65,144 @@
      "tested": true
     },
     {
-     "id": "G4_Lengths_and_angles_in_shapes",
-     "title": "Lengths and angles in shapes",
+     "id": "G4_Lines_of_symmetry",
+     "title": "Lines of symmetry",
      "week": "W00",
      "codes": [
-      "4.G.A.2",
-      "4.MD.C.7"
+      "4.G.A.3"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 22,
+    "warn": 21,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.geometry.G4 Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G4 Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G4 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G4 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.geometry.G4 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+      "msg": "no number to change: You Do 6 of G4_Angles_are_additive as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G4 Step pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Angles_are_additive as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step",
-      "rule": "coverage",
-      "msg": "4.G.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Angles_are_additive as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Points_lines_line_segments_and_rays as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Points_lines_line_segments_and_rays as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 7",
+      "where": "RUNG.geometry.G4 Step pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Lines_of_symmetry as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 8",
+      "where": "RUNG.geometry.G4 Step pre 10",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G4_Lines_of_symmetry as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.G4 Step postb 10",
+      "where": "RUNG.geometry.G4 Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Angles_are_additive as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Classify_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Angles_are_additive as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Lines_of_symmetry as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.G4 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Lines_of_symmetry as the lesson has it"
      }
     ]
    },
@@ -228,7 +212,7 @@
      "paper": "rung-geometry-g4/rung-pre.pdf",
      "key": "rung-geometry-g4/rung-pre-key.pdf",
      "pages": 4,
-     "minutes": 12,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G4-rung-pre-1",
@@ -238,27 +222,22 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle the ray.",
-       "form_prompt": "Circle the ray.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "C",
+       "prompt": "Draw a line segment from E to F.",
+       "form_prompt": "Draw a line segment from E to F. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "C",
-        "c"
+        "1"
        ],
-       "paper_answer": "C",
-       "answer_full": "C",
+       "paper_answer": "A straight segment from E to F, no arrows",
+       "answer_full": "A straight segment from E to F, no arrows",
        "points": 1,
-       "help": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a line segment from E to F.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line segment from E to F.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A B C",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-1.png",
@@ -267,8 +246,8 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "lettered"
+        "problem": "You Do 3",
+        "helper": "dotpaper"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -283,22 +262,25 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Draw a line segment from R to S.",
-       "form_prompt": "Draw a line segment from R to S. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Name the line segment.",
+       "form_prompt": "Name the line segment. line segment ___",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "GH",
        "accept": [
-        "1"
+        "GH",
+        "gh",
+        "HG",
+        "hg"
        ],
-       "paper_answer": "A straight segment from R to S, no arrows",
-       "answer_full": "A straight segment from R to S, no arrows",
+       "paper_answer": "line segment GH",
+       "answer_full": "line segment GH (or HG)",
        "points": 1,
-       "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Name the line segment.\" Point to the picture. Read the answer line: \"line segment blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name the line segment.\" Point to the picture. Read the answer line: \"line segment blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "line segment ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-2.png",
@@ -307,8 +289,8 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "dotpaper"
+        "problem": "You Do 4",
+        "helper": "figure"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -323,22 +305,23 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle all the shapes with an obtuse angle.",
-       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Name each angle in the shape.",
+       "form_prompt": "Name each angle in the shape. A (a) ___ B (b) ___ C (c) ___ D (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "right; obtuse; acute; right",
        "accept": [
-        "1"
+        "right; obtuse; acute; right",
+        "right, obtuse, acute, right"
        ],
-       "paper_answer": "B, D, F and H",
-       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+       "paper_answer": "A right, B obtuse, C acute, D right",
+       "answer_full": "A right, B obtuse, C acute, D right",
        "points": 1,
-       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Name each angle in the shape.\" Point to the picture. Read the answer line: \"A blank B blank C blank D blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Name each angle in the shape.\" Point to the picture. Read the answer line: \"A blank B blank C blank D blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A ___ B ___ C ___ D ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-3.png",
@@ -347,8 +330,8 @@
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "W"
+        "problem": "You Do 5",
+        "helper": "shape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -363,8 +346,8 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle all the acute angles.",
-       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the name of each angle.",
+       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -372,23 +355,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "45° acute, 120° obtuse, 300° reflex",
+       "answer_full": "45° acute, 120° obtuse, 300° reflex",
        "points": 1,
-       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "45°: acute obtuse reflex 120°: acute obtuse reflex 300°: acute obtuse reflex",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "You Do 1",
-        "helper": "W"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -483,90 +466,6 @@
        "id": "RUNG_geometry_G4-rung-pre-7",
        "n": 7,
        "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Draw all the lines of symmetry. Write how many.",
-       "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1",
-       "answer_full": "1",
-       "points": 1,
-       "help": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ lines",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
-       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No",
-       "points": 1,
-       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-8.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "Exit ticket 2",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-pre-9",
-       "n": 9,
-       "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
@@ -589,7 +488,7 @@
        "answer_line": "90 − 30 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-9.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -603,136 +502,128 @@
         "40": "30",
         "50": "60"
        },
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-pre-10",
-       "n": 10,
+       "id": "RUNG_geometry_G4-rung-pre-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
        "ccss_label": "4.MD.C.7",
        "prompt": "Find the whole angle.",
-       "form_prompt": "Find the whole angle. 50 + 20 = ___",
+       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "70",
+       "answer": "90",
        "accept": [
-        "70"
+        "90"
        ],
-       "paper_answer": "70°",
-       "answer_full": "70°",
+       "paper_answer": "30° + 30° + 30° = 90°",
+       "answer_full": "30° + 30° + 30° = 90°",
        "points": 1,
-       "help": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"50 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"50 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"30 + 30 + 30 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the whole angle.\" Point to the picture. Read the answer line: \"30 + 30 + 30 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "50 + 20 = ___",
+       "answer_line": "30 + 30 + 30 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-10.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 6",
         "helper": "A"
        },
-       "how": "a lesson problem with new numbers",
+       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-pre-11",
-       "n": 11,
+       "id": "RUNG_geometry_G4-rung-pre-9",
+       "n": 9,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.G.A.3",
+       "prompt": "Shade squares to make the shape symmetrical.",
+       "form_prompt": "Shade squares to make the shape symmetrical. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "42; 4",
+       "answer": "1",
        "accept": [
-        "42; 4",
-        "42, 4"
+        "1"
        ],
-       "paper_answer": "4",
-       "answer_full": "42; 4",
+       "paper_answer": "The mirror image below the line: each square has a partner the same number of rows below the line",
+       "answer_full": "The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded).",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Shade squares to make the shape symmetrical.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade squares to make the shape symmetrical.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-11.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-9.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "You Do 3",
+        "helper": "symgrid"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "12": "42"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       },
       {
-       "id": "RUNG_geometry_G4-rung-pre-12",
-       "n": 12,
+       "id": "RUNG_geometry_G4-rung-pre-10",
+       "n": 10,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.G.A.3",
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "32; 4",
+       "answer": "6",
        "accept": [
-        "32; 4",
-        "32, 4"
+        "6"
        ],
-       "paper_answer": "4",
-       "answer_full": "32; 4",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-12.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-pre-10.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "You Do 4",
+        "helper": "replace"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "12": "32"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       }
      ]
     },
@@ -741,7 +632,7 @@
      "paper": "rung-geometry-g4/rung-post.pdf",
      "key": "rung-geometry-g4/rung-post-key.pdf",
      "pages": 3,
-     "minutes": 12,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G4-rung-post-1",
@@ -751,8 +642,8 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle the line.",
-       "form_prompt": "Circle the line.",
+       "prompt": "Circle the ray.",
+       "form_prompt": "Circle the ray.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -760,16 +651,16 @@
         "B",
         "C"
        ],
-       "answer": "B",
+       "answer": "C",
        "accept": [
-        "B",
-        "b"
+        "C",
+        "c"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "C",
+       "answer_full": "C",
        "points": 1,
-       "help": "Say: \"Circle the line.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the line.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the ray.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "A B C",
        "scoring": "auto",
@@ -780,7 +671,7 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": "lettered"
        },
        "how": "as in the lesson, no number to change",
@@ -796,26 +687,22 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle the name.",
-       "form_prompt": "Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "line",
-        "line segment",
-        "ray"
-       ],
-       "answer": "line",
+       "prompt": "Draw a line segment from R to S.",
+       "form_prompt": "Draw a line segment from R to S. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "line"
+        "1"
        ],
-       "paper_answer": "line",
-       "answer_full": "line (line EF)",
+       "paper_answer": "A straight segment from R to S, no arrows",
+       "answer_full": "A straight segment from R to S, no arrows",
        "points": 1,
-       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\", \"line segment\", \"ray\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\", \"line segment\", \"ray\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "line line segment ray",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-2.png",
@@ -824,8 +711,8 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "figure"
+        "problem": "Exit ticket 2",
+        "helper": "dotpaper"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -840,8 +727,8 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle the obtuse angle.",
-       "form_prompt": "Circle the obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -849,11 +736,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "B",
-       "answer_full": "B",
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
        "points": 1,
-       "help": "Say: \"Circle the obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -864,7 +751,7 @@
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "You Do 2",
+        "problem": "Exit ticket 1",
         "helper": "W"
        },
        "how": "as in the lesson, no number to change",
@@ -880,8 +767,8 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Draw an acute angle, a right angle and an obtuse angle. Label them.",
-       "form_prompt": "Draw an acute angle, a right angle and an obtuse angle. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -889,11 +776,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "3 angles, for example 45°",
-       "answer_full": "3 angles, for example 45° (acute), 90° (right) and 135° (obtuse), each labeled.",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "Say: \"Draw an acute angle, a right angle and an obtuse angle. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw an acute angle, a right angle and an obtuse angle. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -904,8 +791,8 @@
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "You Do 4",
-        "helper": "sqpaper"
+        "problem": "You Do 1",
+        "helper": "W"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1000,90 +887,6 @@
        "id": "RUNG_geometry_G4-rung-post-7",
        "n": 7,
        "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Draw the line of symmetry.",
-       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 vertical line from the top vertex",
-       "answer_full": "1 vertical line from the top vertex.",
-       "points": 1,
-       "help": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-7.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-post-8",
-       "n": 8,
-       "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
-       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "Yes",
-        "No"
-       ],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
-       "points": 1,
-       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-8.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-post-9",
-       "n": 9,
-       "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
@@ -1106,7 +909,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-9.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1120,12 +923,12 @@
         "40": "10",
         "50": "80"
        },
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-post-10",
-       "n": 10,
+       "id": "RUNG_geometry_G4-rung-post-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1149,7 +952,7 @@
        "answer_line": "20 + 60 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-10.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1160,96 +963,92 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-post-11",
-       "n": 11,
+       "id": "RUNG_geometry_G4-rung-post-9",
+       "n": 9,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.G.A.3",
+       "prompt": "Draw all the lines of symmetry. Write how many.",
+       "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "22; 7",
+       "answer": "1",
        "accept": [
-        "22; 7",
-        "22, 7"
+        "1"
        ],
-       "paper_answer": "7",
-       "answer_full": "22; 7",
+       "paper_answer": "1",
+       "answer_full": "1",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "___ lines",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-11.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-9.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "Exit ticket 1",
+        "helper": "sshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "12": "22"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       },
       {
-       "id": "RUNG_geometry_G4-rung-post-12",
-       "n": 12,
+       "id": "RUNG_geometry_G4-rung-post-10",
+       "n": 10,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "22; 4",
-       "accept": [
-        "22; 4",
-        "22, 4"
+       "ccss_label": "4.G.A.3",
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "4",
-       "answer_full": "22; 4",
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-12.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-post-10.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "Exit ticket 2",
+        "helper": "sshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4",
-        "12": "22"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       }
      ]
     },
@@ -1257,8 +1056,8 @@
      "name": "After · Form B",
      "paper": "rung-geometry-g4/rung-postb.pdf",
      "key": "rung-geometry-g4/rung-postb-key.pdf",
-     "pages": 4,
-     "minutes": 12,
+     "pages": 3,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_G4-rung-postb-1",
@@ -1268,22 +1067,27 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Draw a line segment from E to F.",
-       "form_prompt": "Draw a line segment from E to F. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "Circle the line.",
+       "form_prompt": "Circle the line.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
        ],
-       "paper_answer": "A straight segment from E to F, no arrows",
-       "answer_full": "A straight segment from E to F, no arrows",
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Draw a line segment from E to F.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a line segment from E to F.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the line.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the line.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-1.png",
@@ -1292,8 +1096,8 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": "dotpaper"
+        "problem": "You Do 1",
+        "helper": "lettered"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1308,25 +1112,26 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Name the line segment.",
-       "form_prompt": "Name the line segment. line segment ___",
+       "prompt": "Circle the name.",
+       "form_prompt": "Circle the name.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "GH",
-       "accept": [
-        "GH",
-        "gh",
-        "HG",
-        "hg"
+       "kind": "choice",
+       "choices": [
+        "line",
+        "line segment",
+        "ray"
        ],
-       "paper_answer": "line segment GH",
-       "answer_full": "line segment GH (or HG)",
+       "answer": "line",
+       "accept": [
+        "line"
+       ],
+       "paper_answer": "line",
+       "answer_full": "line (line EF)",
        "points": 1,
-       "help": "Say: \"Name the line segment.\" Point to the picture. Read the answer line: \"line segment blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name the line segment.\" Point to the picture. Read the answer line: \"line segment blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\", \"line segment\", \"ray\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name.\" Point to the picture. Read the choices: \"line\", \"line segment\", \"ray\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "line segment ___",
+       "answer_line": "line line segment ray",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-2.png",
@@ -1335,7 +1140,7 @@
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
         "week": "W00",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "figure"
        },
        "how": "as in the lesson, no number to change",
@@ -1351,23 +1156,22 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Name each angle in the shape.",
-       "form_prompt": "Name each angle in the shape. A (a) ___ B (b) ___ C (c) ___ D (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle the obtuse angle.",
+       "form_prompt": "Circle the obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "right; obtuse; acute; right",
+       "answer": "1",
        "accept": [
-        "right; obtuse; acute; right",
-        "right, obtuse, acute, right"
+        "1"
        ],
-       "paper_answer": "A right, B obtuse, C acute, D right",
-       "answer_full": "A right, B obtuse, C acute, D right",
+       "paper_answer": "B",
+       "answer_full": "B",
        "points": 1,
-       "help": "Say: \"Name each angle in the shape.\" Point to the picture. Read the answer line: \"A blank B blank C blank D blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name each angle in the shape.\" Point to the picture. Read the answer line: \"A blank B blank C blank D blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A ___ B ___ C ___ D ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-3.png",
@@ -1376,8 +1180,8 @@
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "You Do 5",
-        "helper": "shape"
+        "problem": "You Do 2",
+        "helper": "W"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1392,8 +1196,8 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Circle the name of each angle.",
-       "form_prompt": "Circle the name of each angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw an acute angle, a right angle and an obtuse angle. Label them.",
+       "form_prompt": "Draw an acute angle, a right angle and an obtuse angle. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1401,23 +1205,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "45° acute, 120° obtuse, 300° reflex",
-       "answer_full": "45° acute, 120° obtuse, 300° reflex",
+       "paper_answer": "3 angles, for example 45°",
+       "answer_full": "3 angles, for example 45° (acute), 90° (right) and 135° (obtuse), each labeled.",
        "points": 1,
-       "help": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the name of each angle.\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an acute angle, a right angle and an obtuse angle. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an acute angle, a right angle and an obtuse angle. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "45°: acute obtuse reflex 120°: acute obtuse reflex 300°: acute obtuse reflex",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-4.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
         "week": "W00",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 4",
+        "helper": "sqpaper"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1512,86 +1316,6 @@
        "id": "RUNG_geometry_G4-rung-postb-7",
        "n": 7,
        "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Shade squares to make the shape symmetrical.",
-       "form_prompt": "Shade squares to make the shape symmetrical. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "The mirror image below the line: each square has a partner the same number of rows below the line",
-       "answer_full": "The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded).",
-       "points": 1,
-       "help": "Say: \"Shade squares to make the shape symmetrical.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Shade squares to make the shape symmetrical.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-7.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "symgrid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-postb-8",
-       "n": 8,
-       "ccss": [
-        "4.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.3",
-       "prompt": "Draw all the lines of symmetry. Write how many.",
-       "form_prompt": "Draw all the lines of symmetry. Write how many. ___ lines",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw all the lines of symmetry. Write how many.\" Point to the picture. Read the answer line: \"blank lines\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ lines",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-8.png",
-       "source_lesson": {
-        "id": "G4_Lines_of_symmetry",
-        "title": "Lines of symmetry",
-        "url": "/lessons/g4-lines-of-symmetry/",
-        "week": "W00",
-        "problem": "You Do 4",
-        "helper": "sshape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "g4-lines-of-symmetry"
-      },
-      {
-       "id": "RUNG_geometry_G4-rung-postb-9",
-       "n": 9,
-       "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
@@ -1614,7 +1338,7 @@
        "answer_line": "90 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-9.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-7.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1628,12 +1352,12 @@
         "40": "20",
         "50": "70"
        },
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-postb-10",
-       "n": 10,
+       "id": "RUNG_geometry_G4-rung-postb-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1657,7 +1381,7 @@
        "answer_line": "35 + 55 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-10.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-8.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1668,96 +1392,92 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 5,
+       "skill": 4,
        "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
       },
       {
-       "id": "RUNG_geometry_G4-rung-postb-11",
-       "n": 11,
+       "id": "RUNG_geometry_G4-rung-postb-9",
+       "n": 9,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "ccss_label": "4.G.A.3",
+       "prompt": "Draw the line of symmetry.",
+       "form_prompt": "Draw the line of symmetry. How many do you draw? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "32; 7",
+       "answer": "1",
        "accept": [
-        "32; 7",
-        "32, 7"
+        "1"
        ],
-       "paper_answer": "7",
-       "answer_full": "32; 7",
+       "paper_answer": "1 vertical line from the top vertex",
+       "answer_full": "1 vertical line from the top vertex.",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the line of symmetry.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-11.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-9.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
-        "problem": "You Do 2",
-        "helper": "rect"
+        "problem": "You Do 1",
+        "helper": "sshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "12": "32"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       },
       {
-       "id": "RUNG_geometry_G4-rung-postb-12",
-       "n": 12,
+       "id": "RUNG_geometry_G4-rung-postb-10",
+       "n": 10,
        "ccss": [
-        "4.MD.A.3"
+        "4.G.A.3"
        ],
        "review": false,
-       "ccss_label": "4.MD.A.3",
-       "prompt": "Find the missing lengths a and b.",
-       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "42; 7",
-       "accept": [
-        "42; 7",
-        "42, 7"
+       "ccss_label": "4.G.A.3",
+       "prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form_prompt": "Is the dashed line a line of symmetry? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
        ],
-       "paper_answer": "7",
-       "answer_full": "42; 7",
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
-       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is the dashed line a line of symmetry? Circle Yes or No.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ cm b = ___ cm",
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-12.png",
+       "image": "/lessons/tests/rung-geometry-g4/img/RUNG_geometry_G4-rung-postb-10.png",
        "source_lesson": {
-        "id": "G4_Lengths_and_angles_in_shapes",
-        "title": "Lengths and angles in shapes",
-        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "id": "G4_Lines_of_symmetry",
+        "title": "Lines of symmetry",
+        "url": "/lessons/g4-lines-of-symmetry/",
         "week": "W00",
         "problem": "You Do 2",
-        "helper": "rect"
+        "helper": "sshape"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7",
-        "12": "42"
-       },
-       "skill": 6,
-       "step": "g4-lengths-and-angles-in-shapes"
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g4-lines-of-symmetry"
       }
      ]
     }
@@ -1805,16 +1525,6 @@
   },
   {
    "skill": 4,
-   "step": "g4-lines-of-symmetry",
-   "title": "Lines of symmetry",
-   "ccss": "4.G.A.3",
-   "role": "key skill",
-   "lessons": [
-    "G4_Lines_of_symmetry"
-   ]
-  },
-  {
-   "skill": 5,
    "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
    "title": "Angles are additive: find an unknown angle in a decomposed angle",
    "ccss": "4.MD.C.7",
@@ -1824,13 +1534,13 @@
    ]
   },
   {
-   "skill": 6,
-   "step": "g4-lengths-and-angles-in-shapes",
-   "title": "Lengths and angles in shapes",
-   "ccss": "4.G.A.2, 4.MD.C.7",
+   "skill": 5,
+   "step": "g4-lines-of-symmetry",
+   "title": "Lines of symmetry",
+   "ccss": "4.G.A.3",
    "role": "key skill",
    "lessons": [
-    "G4_Lengths_and_angles_in_shapes"
+    "G4_Lines_of_symmetry"
    ]
   }
  ],

@@ -92,7 +92,7 @@ def build(root=ROOT):
     for s in pw['strands']:
         seq['pathway'].append({'id': s['id'], 'name': s['name'], 'rungs': [
             {'grade': r['grade'], 'steps': [{'slug': x['step'], 'title': x.get('title'), 'kind': x.get('kind'),
-                                             'critical': bool(x.get('critical')), 'ccss': x.get('ccss')} for x in r['steps']]}
+                                             'critical': bool(x.get('critical')), 'short': bool(x.get('short')), 'ccss': x.get('ccss')} for x in r['steps']]}
             for r in s['rungs']]})
     return seq
 

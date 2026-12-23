@@ -4,8 +4,8 @@ One "Grade N step" of a strand pathway (a rung) gets three parallel forms built 
     pre      optional baseline, before the first lesson of the step
     post     Form A, after the last lesson of the step
     postb    Form B, for a student who missed the exit bar, after the missed key skills are taught again
-Key skills = the rung's critical steps (critical=true) that make an item; too few (under 3): the rung's direct
-prerequisites (connection steps, then the steps a critical step requires), then its other core steps; too many: at most
+Only the rung's Short path steps (short=true) are checked. Key skills = the critical ones (critical=true) that make an
+item; too few (under 3): the steps a critical step requires, then the other Short path steps; too many: at most
 MAX_SKILLS, every standard first. Each key skill gets exactly 2 items, grouped, on every form.
 Exit bar (QUESTIONS 11): 80% overall AND every key skill passed (at least 1 of its 2 right).
 Fractions, Decimals and Percentages: G4 and G5 are split (QUESTIONS 22) into Fractions and Decimals and Percents
@@ -23,6 +23,7 @@ lesson and the read-aloud line, and a class record. Gate: render_unit_test.gate 
 (answers recomputed, true sentences stay true, forms differ, language), the student page words, check_test_layout.py.
 Output: lessons/tests/rung-<strand>-<grade>/ (Decimals and Percents: rung-decimals-percents-<grade>/).
 """
+import collections
 import os, re, sys, json, time, glob, math, zlib, html as H
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -68,6 +69,7 @@ def pathways():
 
 
 def dp_part(st):
+    if st.get('part'): return DP if st['part'] == 'decimals' else 'fractions'
     return DP if (DP_RE.search(st.get('title') or '') or DP_CODE.search(st.get('ccss') or '')) else 'fractions'
 
 
@@ -155,7 +157,10 @@ def step_lessons(uid, st, g, drop=()):
         if not RU.item_codes(l, g, uid): left.append((lid, f'no CCSS code at or below {g}')); continue
         cands = [x for x in RU.lesson_candidates(l, uid) if (lid, x[1].label) not in drop and
                  len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1 and (not pc or pc.get(x[1].label))]
-        if cands: good.append((l, cands))
+        if cands:
+            good.append((l, cands)); mine = {x[1].label for x in cands}
+            WIDE[(uid, lid)] = [x for x in RU.lesson_candidates(l, uid, wide=True) if x[1].label not in mine and (lid, x[1].label) not in drop and
+                                len(CF.split(lid, x[1].label, x[2][0], x[1].mod)) == 1 and (not pc or pc.get(x[1].label))]
         else: left.append((lid, 'no problem makes a parallel item'))
     return good, left
 
@@ -189,6 +194,21 @@ def as_lesson(uid, l, x, seed):
     return (d, i, x[1]) if d is not None else (x[2][0], x[2][1], x[1])
 
 
+WIDE = {}         # (uid, lesson id) -> its star 3 and multi-step problems, for a step that runs out of questions
+AGAIN = set()     # (uid, lesson id, problem) a question a step had to ask again
+
+
+def sig(d):
+    """a question's words and picture: the same on two forms = the same question"""
+    return tuple(re.sub(r'\s+', ' ', re.sub(r'id="[^"]*"|url\(#[^)]*\)', '', str(d.get(k) or ''))) for k in ('prompt', 'work', 'svg'))
+
+
+def repeats(sl):
+    """After A and After B of a skill ask the same question"""
+    a, b = ({sig(vs[i][0]) for _l, vs in sl} for i in (1, 2))
+    return bool(a & b)
+
+
 def slots(uid, good, k, nf):
     """k items for one skill: [(lesson, [(d, info, P)] one per form)]. Numbered problems first (new numbers on every
     form); then problems with no number to change, a different problem on each form where the lesson has enough."""
@@ -203,27 +223,45 @@ def slots(uid, good, k, nf):
         if len(out) >= k: break
     need = k - len(out)
     if need:
-        best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers']) for l, cands in good), key=lambda t: len(t[1]), default=None)
-        if not (best and len(best[1]) >= need):       # 13 Dec: a thin step: its numbered problems not used yet, as in the lesson
-            best = max(((l, [x for x in cands if x[2][1]['how'] != 'numbers' or x not in used]) for l, cands in good),
-                       key=lambda t: len(t[1]), default=None)
-        if not (best and len(best[1]) >= need):       # still short: any problem of the step again, with new numbers
-            best = max(((l, list(cands)) for l, cands in good), key=lambda t: len(t[1]), default=None)
-        if best and len(best[1]) >= need:
-            l, N = best; m = len(N); cnt = {}
+        # 22 Dec: no question twice in Before, After A and After B while the step has another one: first the problems with no
+        # number to change, then its numbered problems (new numbers each time), then its star 3 ones; only then one again
+        seen = {sig(v[0]) for _l, vs in out for v in vs}
+        good = sorted(good, key=lambda c: -(len(c[1]) + len(WIDE.get((uid, c[0].L['id']), []))))[:1]       # one lesson for the skill: the one with most problems
+        plain_ = [(l, x) for l, cands in good for x in cands if x[2][1]['how'] != 'numbers']
+        nums = [(l, x) for l, cands in good for x in cands if x[2][1]['how'] == 'numbers']
+        nums.sort(key=lambda t_: any(t_[1] is y for y in used))
+        wide = [(l, x) for l, _c in good for x in WIDE.get((uid, l.L['id']), [])]
+        pool, turn = plain_ + nums + wide, {}
+        if len(pool) < need: return out
+        def one(l, x):                             # this problem as a question not asked yet, or None
+            isn = x[2][1]['how'] == 'numbers'
+            for t_ in range(24 if isn else 1):
+                k_ = turn.get(id(x), 0); turn[id(x)] = k_ + 1
+                v = as_lesson(uid, l, x, k_ * (1000 if isn and k_ else 1))
+                if sig(v[0]) not in seen: return v
+            return None
+        def codes(l, v): return itemize(uid, 'post', 1, l, *v)['ccss'][:1]
+        grid = [[None] * nf for _ in range(need)]
+        order = ([1, 2, 0] if nf == 3 else list(range(nf)))      # After A and After B get their own questions first
+        q = list(pool); again = 0
+        for i in order:
             for j in range(need):
-                vs = []
-                for i in range(nf):
-                    x = N[(j + i * need) % m]
-                    cnt[x[1].label] = cnt.get(x[1].label, 0) + 1
-                    v = as_lesson(uid, l, x, cnt[x[1].label] - 1)
-                    if x[2][1]['how'] == 'numbers':     # a numbered problem used again: new numbers each time (13 Dec)
-                        seen_ = [(LI.visible_numbers(d), LI.svg_numbers(d)) for d, _, _ in vs + [w[i] for _l, w in out if len(w) > i]]
-                        for t in range(1, 40):
-                            if (LI.visible_numbers(v[0]), LI.svg_numbers(v[0])) not in seen_: break
-                            v = as_lesson(uid, l, x, cnt[x[1].label] - 1 + 1000 * t)
-                    vs.append(v)
-                out.append((l, vs))
+                v = None; lx = None
+                want = grid[j][order[0]] and codes(*grid[j][order[0]])       # the same standard as this question on the other forms, when there is one
+                if want: q.sort(key=lambda t_: codes(t_[0], (t_[1][2][0], t_[1][2][1], t_[1][1])) != want)
+                for a_ in range(len(q)):
+                    lx = q.pop(0); v = one(*lx)
+                    if v and lx[1][2][1]['how'] == 'numbers': q.append(lx)       # it can come again, with new numbers
+                    if v: break
+                if not v:                          # nothing new left: a problem again, not one already on this form
+                    here = {sig(g_[i][1][0]) for g_ in grid if g_[i]} | {sig(vs[i][0]) for _l, vs in out if len(vs) > i}
+                    for a_ in range(len(pool)):
+                        lx = pool[(again + a_) % len(pool)]; v = as_lesson(uid, lx[0], lx[1], turn.get(id(lx[1]), 0))
+                        if sig(v[0]) not in here: break
+                    again += a_ + 1; turn[id(lx[1])] = turn.get(id(lx[1]), 0) + 1
+                    AGAIN.add((uid, lx[0].L['id'], lx[1][1].label))
+                seen.add(sig(v[0])); grid[j][i] = (lx[0], v)
+        for row in grid: out.append((row[0][0], [v for _l, v in row]))
     return out
 
 
@@ -278,7 +316,7 @@ def earlier_steps(R):
     want = []
     for st in R['steps']:
         for q in (st.get('requires') or []) + [c['step'] for c in st.get('chain') or []]:
-            if q not in here and q not in want and q in _STEPS and GR.index(_STEPS[q][0]) < gi: want.append(q)
+            if q not in here and q not in want and q in _STEPS and _STEPS[q][1].get('short') and GR.index(_STEPS[q][0]) < gi: want.append(q)
     want.sort(key=lambda q: -GR.index(_STEPS[q][0]))
     return [_STEPS[q][1] for q in want]
 
@@ -312,19 +350,22 @@ def plan(R, drop=()):
     g, uid = R['grade'], R['uid']
     register(uid, R, 'rung', 'Step check', R['slug'])
     RU.SALT = f'rung|{uid}|'
-    steps = R['steps']
+    steps = [st for st in R['steps'] if st.get('short')]        # only what the Short path teaches (Tim, 22 Dec)
     crit = [st for st in steps if st.get('critical')]
     req = {q for st in crit for q in st.get('requires') or []}
-    pre_ = [st for st in steps if not st.get('critical') and (st.get('connection') or st['step'] in req)]
-    core = [st for st in steps if not st.get('critical') and st not in pre_ and st.get('kind') == 'core']
+    pre_ = [st for st in steps if not st.get('critical') and st['step'] in req]
+    core = [st for st in steps if not st.get('critical') and st not in pre_]
     skills, notes = [], []
     def take(group, role, limit):
         ok = []
         for st in group:
             good, left = step_lessons(uid, st, g, drop)
             sl = slots(uid, good, 2, 3) if good else []
-            if len(sl) == 2: ok.append(dict(step=st, role=role, slots=sl))
+            if len(sl) == 2: ok.append(dict(step=st, role=role, slots=sl, thin=repeats(sl)))
             else: notes.append(dict(step=st['step'], role=role, why='; '.join(f'{a}: {b}' for a, b in left) or 'only one problem makes an item'))
+        for x in [x for x in ok if x['thin']]:        # its After A and After B would ask the same question: another step of the same standard instead
+            if len(ok) > min(limit, 3) and any(not y['thin'] and base_code(y['step'], g) == base_code(x['step'], g) for y in ok):
+                ok.remove(x); notes.append(dict(step=x['step']['step'], role=role, why='too few questions for three different forms'))
         return spread(ok, limit, lambda s: base_code(s['step'], g))
     skills = take(crit, 'key skill', MAX_SKILLS[g])
     n_crit = len(skills)
@@ -735,9 +776,9 @@ def write_report(deleted=()):
           f'lesson has enough). 2 questions per key skill. Exit bar: 80% and every key skill 1 of 2.', '',
           '| Strand | Grade | Key skills | Critical used | Questions per form | New numbers | Pages pre / A / B | Gate |',
           '|---|---|---|---|---|---|---|---|'] + rows + ['',
-          '## Rungs with too few critical lessons', '',
-          f'A rung needs {MIN_SKILLS} key skills. Under that, the direct prerequisites (connection steps, then steps a critical step requires) '
-          'and then other core steps of the rung fill in; a rung where nothing makes 2 parallel questions has no check.', ''] + few + ['',
+          '## Rungs with too few critical Short path lessons', '',
+          f'A rung needs {MIN_SKILLS} key skills. Under that, the steps a critical step requires '
+          'and then the other Short path steps of the rung fill in; a rung where nothing makes 2 parallel questions has no check.', ''] + few + ['',
           '## Rungs with more critical steps than fit', '',
           f'At most {", ".join(f"{k} {v}" for k, v in MAX_SKILLS.items())} key skills (2 questions each), every standard of the rung first, then '
           'spread over the rung. The other critical steps are taught but not on the check.', ''] + cap + ['']
@@ -766,6 +807,20 @@ def write_report(deleted=()):
     open(os.path.join(OUT, 'STRAND_RUNG_REPORT.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 
 
+def same_questions(r, R):
+    """--changed: the step check on disk already asks what the builder would ask now (words, answer and picture)"""
+    try: v = list(json.load(open(os.path.join(OUT, R['slug'], 'items.json'), encoding='utf-8'))['versions'].values())[0]['forms']
+    except Exception: return False
+    for f, _, _ in FORMS:
+        a = [(it['prompt'], str(it['source']), str(it['svg'] or '')) for it in r['P']['forms'][f]]
+        h = open(os.path.join(OUT, R['slug'], f'rung-{f}.html'), encoding='utf-8').read()
+        b = [(x['prompt'], str(x['source_lesson']['problem'])) for x in v[f]['items']]
+        if len(a) != len(b) or any(x[1] != y[1] or RU.plain(x[0]) != RU.plain(y[0]) for x, y in zip(a, b)): return False
+        words = lambda s: collections.Counter(re.findall(r'<text [^>]*>([^<]*)</text>', s))
+        if words(''.join(x[2] for x in a)) - words(h): return False
+    return True
+
+
 def main(argv):
     if '--page' in argv: print(write_page()); return 0
     if '--report' in argv: write_report(argv[argv.index('--report') + 1:]); return 0
@@ -779,8 +834,10 @@ def main(argv):
     report, res = [], []
     t0 = time.time()
     for R in rungs(arg('--strand'), arg('--grade')):
+        if '--changed' in argv and same_questions(run(R, True, fc, []), R): print('same questions', R['slug'], flush=True); continue
         res.append(run(R, check_only, fc, report))
     nf = sum(r['fail'] for r in res)
+    if AGAIN: print('asked again (the lesson has no other question):', sorted(AGAIN))
     print(f'Gate: {sum(1 for r in res if r["test"])} steps with a check, {sum(1 for r in res if not r["test"])} without; {nf} FAIL findings')
     summary = dict(gate=[dict(rung=r['R']['uid'], test=r['test'], fail=r['fail'], skills=len(r['P']['skills']), n_crit=r['P']['n_crit'],
                               n_crit_all=r['P']['n_crit_all'], roles=sorted({s['role'] for s in r['P']['skills']}),

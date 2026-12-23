@@ -32,12 +32,19 @@
      "key": "quiz-path-multiplication-division-operations-g1/w01-key.pdf",
      "html": "quiz-path-multiplication-division-operations-g1/w01.html",
      "key_html": "quiz-path-multiplication-division-operations-g1/w01-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [
+      2
+     ],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "k-recognise-equal-groups",
+       "id": "K_Recognise_equal_groups",
+       "title": "Recognize equal groups"
+      },
       {
        "slug": "g1-doubling-and-halving",
        "id": "G1_Doubling_and_halving",
@@ -46,20 +53,8 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g1 W01",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-path-multiplication-division-operations-g1 W01",
-        "rule": "count",
-        "msg": "3 questions (pathway: 6)"
-       },
        {
         "level": "WARN",
         "where": "quiz-path-multiplication-division-operations-g1 W01 1",
@@ -77,6 +72,24 @@
         "where": "quiz-path-multiplication-division-operations-g1 W01 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
@@ -86,6 +99,159 @@
       {
        "id": "quiz-path-multiplication-division-operations-g1-w01-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Are the groups equal? Circle Yes or No.",
+       "form_prompt": "Are the groups equal? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No",
+       "points": 1,
+       "help": "Are the groups equal? Circle Yes or No. Is it Yes or No?",
+       "read_aloud": "Are the groups equal? Circle Yes or No. Is it Yes or No?",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Recognise_equal_groups",
+        "title": "Recognize equal groups",
+        "url": "/lessons/k-recognise-equal-groups/",
+        "slug": "k-recognise-equal-groups",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (a) ___ equal groups of (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 4",
+       "accept": [
+        "2; 4",
+        "2, 4"
+       ],
+       "paper_answer": "2 equal groups of 4",
+       "answer_full": "2 equal groups of 4",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "___ equal groups of ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Recognise_equal_groups",
+        "title": "Recognize equal groups",
+        "url": "/lessons/k-recognise-equal-groups/",
+        "slug": "k-recognise-equal-groups",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "ring_rows"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Are the groups equal? Circle Yes or No.",
+       "form_prompt": "Are the groups equal? Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Are the groups equal? Circle Yes or No. Is it Yes or No?",
+       "read_aloud": "Are the groups equal? Circle Yes or No. Is it Yes or No?",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Recognise_equal_groups",
+        "title": "Recognize equal groups",
+        "url": "/lessons/k-recognise-equal-groups/",
+        "slug": "k-recognise-equal-groups",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -112,7 +278,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g1/w01.html",
-        "cell": "youdo-0"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Doubling_and_halving",
@@ -132,8 +298,8 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g1-w01-2",
-       "n": 2,
+       "id": "quiz-path-multiplication-division-operations-g1-w01-5",
+       "n": 5,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -160,7 +326,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g1/w01.html",
-        "cell": "youdo-1"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Doubling_and_halving",
@@ -183,35 +349,40 @@
        }
       },
       {
-       "id": "quiz-path-multiplication-division-operations-g1-w01-3",
-       "n": 3,
+       "id": "quiz-path-multiplication-division-operations-g1-w01-6",
+       "n": 6,
        "section": "week",
        "review_of": null,
        "ccss": [
         "1.OA.C.6"
        ],
-       "prompt": "Draw the double. Complete.",
-       "form_prompt": "Draw the double. Complete. 3 + 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Majid says half of 12 is 10. Is Majid correct? Circle Yes or No.",
+       "form_prompt": "Majid says half of 12 is 10. Is Majid correct? Type Yes or No: (a) ___ Half of 12 is (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "No; 6",
        "accept": [
-        "6"
+        "No; 6",
+        "No;6",
+        "No, 6",
+        "no; 6",
+        "no;6",
+        "no, 6"
        ],
-       "paper_answer": "Draw 3 more cubes",
-       "answer_full": "Draw 3 more cubes (6 in all). 3 + 3 = 6",
+       "paper_answer": "No",
+       "answer_full": "No. Majid took away 2. Half of 12 = 6",
        "points": 1,
-       "help": "Draw the double. Complete.",
-       "read_aloud": "Draw the double. Complete.",
+       "help": "Majid says half of 12 is 10. Is Majid correct? Circle Yes or No. What is 12 divided by 2?",
+       "read_aloud": "Majid says half of 12 is 10. Is Majid correct? Circle Yes or No. What is 12 divided by 2?",
        "model_boxes": false,
-       "answer_line": "3 + 3 = ___",
+       "answer_line": "Yes No Half of 12 is ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-path-multiplication-division-operations-g1/w01.html",
-        "cell": "youdo-2"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G1_Doubling_and_halving",
@@ -219,15 +390,12 @@
         "url": "/lessons/g1-doubling-and-halving/",
         "slug": "g1-doubling-and-halving",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "pair"
+        "problem": "You Do 4",
+        "helper": "stack"
        },
-       "how": "numbers changed",
-       "reuse": "swapped in for a question above the grade or not taught yet",
-       "numbers_changed": {
-        "4": "3",
-        "8": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -242,5 +410,14 @@
  "strand_name": "Multiplication and Division",
  "lessons_per_week": 3,
  "skipped_optional": [],
- "left_out": []
+ "left_out": [
+  {
+   "lesson": "k-count-in-2s",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "k-make-equal-groups-grouping",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
 }

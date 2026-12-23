@@ -85,7 +85,7 @@
   function strandList(id, D, startG) {
     var S = (D.pw.strands || []).find(function (s) { return s.id === id; }); if (!S) return null;
     var rows = S.rungs.map(function (R) {
-      var steps = R.steps.filter(function (st) { return st.kind === "core"; }), items = [], n = 0;
+      var steps = R.steps.filter(function (st) { return st.short; }), items = [], n = 0;
       if (!steps.length) return null;
       items.push({ t: "a", key: "pre:" + id + ":" + R.grade, label: "Pre", full: GNAME[R.grade] + " step check, before", cls: "pre" });
       steps.forEach(function (st, i) {

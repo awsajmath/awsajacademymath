@@ -38,6 +38,15 @@
      "tested": true
     },
     {
+     "id": "PK_Compare_height",
+     "title": "Compare height",
+     "week": "W00",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "PK_Compare_mass_spring",
      "title": "Compare mass",
      "week": "W00",
@@ -54,164 +63,143 @@
       "K.MD.A.1"
      ],
      "tested": true
-    },
-    {
-     "id": "PK_Compare_height",
-     "title": "Compare height",
-     "week": "W00",
-     "codes": [
-      "K.MD.A.2"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 24,
+    "warn": 22,
     "findings": [
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.measurement.PK Step pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Explore_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Explore_capacity as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of PK_Compare_height as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_height as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_size as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_size as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_mass_spring as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Compare_height as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Compare_mass_spring as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Explore_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "RUNG.measurement.PK Step postb 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+      "msg": "no number to change: You Do 3 of PK_Explore_capacity as the lesson has it"
      }
     ]
    },
@@ -220,11 +208,358 @@
      "name": "Before",
      "paper": "rung-measurement-pk/rung-pre.pdf",
      "key": "rung-measurement-pk/rung-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 10,
      "items": [
       {
        "id": "RUNG_measurement_PK-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the tallest tower.",
+       "form_prompt": "Circle the tallest tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the yellow tower",
+       "answer_full": "the yellow tower (middle)",
+       "points": 1,
+       "help": "Say: \"Circle the tallest tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the tallest tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Compare_size",
+        "title": "Compare size",
+        "url": "/lessons/pk-compare-size/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compare-size"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
+       "accept": [
+        "left",
+        "the left one",
+        "the left apple"
+       ],
+       "paper_answer": "the left apple is bigger; the right apple is smaller",
+       "answer_full": "the left apple is bigger; the right apple is smaller",
+       "points": 1,
+       "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-2.png",
+       "source_lesson": {
+        "id": "PK_Compare_size",
+        "title": "Compare size",
+        "url": "/lessons/pk-compare-size/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "two_items"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-compare-size"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Draw a tower that is shorter than this tower.",
+       "form_prompt": "Draw a tower that is shorter than this tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a tower drawn that does not reach as high as the orange tower",
+       "answer_full": "a tower drawn that does not reach as high as the orange tower",
+       "points": 1,
+       "help": "Say: \"Draw a tower that is shorter than this tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a tower that is shorter than this tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-compare-height"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the tree",
+       "answer_full": "the tree",
+       "points": 1,
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-4.png",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-compare-height"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Draw something heavier than the feather.",
+       "form_prompt": "Draw something heavier than the feather. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "any heavier object",
+       "answer_full": "any heavier object (a book, a bag, a brick)",
+       "points": 1,
+       "help": "Say: \"Draw something heavier than the feather.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw something heavier than the feather.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the brick; “It went down",
+       "answer_full": "the brick; “It went down. It is lower.”",
+       "points": 1,
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Which jug holds more? Circle it.",
+       "form_prompt": "Which jug holds more? Circle it.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "the big jug",
+       "accept": [
+        "the big jug",
+        "The big jug",
+        "big",
+        "Big",
+        "big jug",
+        "Big jug"
+       ],
+       "paper_answer": "the big jug",
+       "answer_full": "the big jug (it holds 5 stones; the small jug holds 3)",
+       "points": 1,
+       "help": "Say: \"Which jug holds more? Circle it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which jug holds more? Circle it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-7.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "5"
+       },
+       "skill": 4,
+       "step": "pk-explore-capacity"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Which jug holds more? Circle it.",
+       "form_prompt": "Which jug holds more? Circle it.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "the big jug",
+       "accept": [
+        "the big jug",
+        "The big jug",
+        "big",
+        "Big",
+        "big jug",
+        "Big jug"
+       ],
+       "paper_answer": "the big jug",
+       "answer_full": "the big jug (it holds 4 stones; the small jug holds 3)",
+       "points": 1,
+       "help": "Say: \"Which jug holds more? Circle it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which jug holds more? Circle it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-8.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "_w"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "4"
+       },
+       "skill": 4,
+       "step": "pk-explore-capacity"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-measurement-pk/rung-post.pdf",
+     "key": "rung-measurement-pk/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "RUNG_measurement_PK-rung-post-1",
        "n": 1,
        "ccss": [
         "K.MD.A.2"
@@ -251,7 +586,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -266,7 +601,7 @@
        "step": "pk-compare-size"
       },
       {
-       "id": "RUNG_measurement_PK-rung-pre-2",
+       "id": "RUNG_measurement_PK-rung-post-2",
        "n": 2,
        "ccss": [
         "K.MD.A.2"
@@ -291,7 +626,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -306,168 +641,8 @@
        "step": "pk-compare-size"
       },
       {
-       "id": "RUNG_measurement_PK-rung-pre-3",
+       "id": "RUNG_measurement_PK-rung-post-3",
        "n": 3,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the brick; “It went down",
-       "answer_full": "the brick; “It went down. It is lower.”",
-       "points": 1,
-       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-3.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the bucket",
-       "answer_full": "the bucket (its side is lower)",
-       "points": 1,
-       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-4.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
-       "points": 1,
-       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-5.png",
-       "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-explore-capacity"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the glass colored blue right to the top",
-       "answer_full": "the glass colored blue right to the top",
-       "points": 1,
-       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-6.png",
-       "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-explore-capacity"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-pre-7",
-       "n": 7,
        "ccss": [
         "K.MD.A.2"
        ],
@@ -491,7 +666,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-7.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -502,12 +677,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "pk-compare-height"
       },
       {
-       "id": "RUNG_measurement_PK-rung-pre-8",
-       "n": 8,
+       "id": "RUNG_measurement_PK-rung-post-4",
+       "n": 4,
        "ccss": [
         "K.MD.A.2"
        ],
@@ -531,7 +706,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-pre-8.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -542,20 +717,180 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "pk-compare-height"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the brick; “It went down",
+       "answer_full": "the brick; “It went down. It is lower.”",
+       "points": 1,
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-5.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the bucket",
+       "answer_full": "the bucket (its side is lower)",
+       "points": 1,
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compare-mass-spring"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
+       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "The cup holds about 3 or 4 stones",
+       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "points": 1,
+       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-7.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-explore-capacity"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Color the water. Fill the glass to the top.",
+       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the glass colored blue right to the top",
+       "answer_full": "the glass colored blue right to the top",
+       "points": 1,
+       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-8.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-explore-capacity"
       }
      ]
     },
-    "post": {
-     "name": "After · Form A",
-     "paper": "rung-measurement-pk/rung-post.pdf",
-     "key": "rung-measurement-pk/rung-post-key.pdf",
-     "pages": 2,
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-measurement-pk/rung-postb.pdf",
+     "key": "rung-measurement-pk/rung-postb-key.pdf",
+     "pages": 3,
      "minutes": 10,
      "items": [
       {
-       "id": "RUNG_measurement_PK-rung-post-1",
+       "id": "RUNG_measurement_PK-rung-postb-1",
        "n": 1,
        "ccss": [
         "K.MD.A.2"
@@ -580,7 +915,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-1.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -595,7 +930,7 @@
        "step": "pk-compare-size"
       },
       {
-       "id": "RUNG_measurement_PK-rung-post-2",
+       "id": "RUNG_measurement_PK-rung-postb-2",
        "n": 2,
        "ccss": [
         "K.MD.A.2"
@@ -620,7 +955,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -635,168 +970,8 @@
        "step": "pk-compare-size"
       },
       {
-       "id": "RUNG_measurement_PK-rung-post-3",
+       "id": "RUNG_measurement_PK-rung-postb-3",
        "n": 3,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the lighter object.",
-       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the teddy",
-       "answer_full": "the teddy (its side is higher)",
-       "points": 1,
-       "help": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-3.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-post-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the shell",
-       "answer_full": "the shell (its side is lower)",
-       "points": 1,
-       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-4.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-post-5",
-       "n": 5,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Count the shells in the jug. Circle the number.",
-       "form_prompt": "Count the shells in the jug. Circle the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-5.png",
-       "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
-        "week": "W00",
-        "problem": "You Do 2",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-explore-capacity"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-post-6",
-       "n": 6,
-       "ccss": [
-        "K.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Draw stones. Fill the jug to the top.",
-       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "stones drawn up to the top of the jug",
-       "answer_full": "stones drawn up to the top of the jug (about 2 more)",
-       "points": 1,
-       "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-6.png",
-       "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
-        "week": "W00",
-        "problem": "You Do 3",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 3,
-       "step": "pk-explore-capacity"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-post-7",
-       "n": 7,
        "ccss": [
         "K.MD.A.2"
        ],
@@ -820,7 +995,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-7.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-3.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -831,12 +1006,12 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "pk-compare-height"
       },
       {
-       "id": "RUNG_measurement_PK-rung-post-8",
-       "n": 8,
+       "id": "RUNG_measurement_PK-rung-postb-4",
+       "n": 4,
        "ccss": [
         "K.MD.A.2"
        ],
@@ -873,7 +1048,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-post-8.png",
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-4.png",
        "source_lesson": {
         "id": "PK_Compare_height",
         "title": "Compare height",
@@ -884,190 +1059,19 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "skill": 4,
+       "skill": 2,
        "step": "pk-compare-height"
-      }
-     ]
-    },
-    "postb": {
-     "name": "After · Form B",
-     "paper": "rung-measurement-pk/rung-postb.pdf",
-     "key": "rung-measurement-pk/rung-postb-key.pdf",
-     "pages": 3,
-     "minutes": 10,
-     "items": [
-      {
-       "id": "RUNG_measurement_PK-rung-postb-1",
-       "n": 1,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
-       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which apple is bigger? Type left or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "left",
-       "accept": [
-        "left",
-        "the left one",
-        "the left apple"
-       ],
-       "paper_answer": "the left apple is bigger; the right apple is smaller",
-       "answer_full": "the left apple is bigger; the right apple is smaller",
-       "points": 1,
-       "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-1.png",
-       "source_lesson": {
-        "id": "PK_Compare_size",
-        "title": "Compare size",
-        "url": "/lessons/pk-compare-size/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "two_items"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-compare-size"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-postb-2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the big ball.",
-       "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the big ball",
-       "answer_full": "the big ball (right)",
-       "points": 1,
-       "help": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-2.png",
-       "source_lesson": {
-        "id": "PK_Compare_size",
-        "title": "Compare size",
-        "url": "/lessons/pk-compare-size/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 1,
-       "step": "pk-compare-size"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-postb-3",
-       "n": 3,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the brick; “It went down",
-       "answer_full": "the brick; “It went down. It is lower.”",
-       "points": 1,
-       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-3.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-postb-4",
-       "n": 4,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the heavier object.",
-       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the bucket",
-       "answer_full": "the bucket (its side is lower)",
-       "points": 1,
-       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-4.png",
-       "source_lesson": {
-        "id": "PK_Compare_mass_spring",
-        "title": "Compare mass",
-        "url": "/lessons/pk-compare-mass-spring/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 2,
-       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-postb-5",
        "n": 5,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
-       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the lighter object.",
+       "form_prompt": "Circle the lighter object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1075,39 +1079,39 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "The cup holds about 3 or 4 stones",
-       "answer_full": "The cup holds about 3 or 4 stones (counts to the top). The bowl holds more.",
+       "paper_answer": "the teddy",
+       "answer_full": "the teddy (its side is higher)",
        "points": 1,
-       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the lighter object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-5.png",
        "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
-        "problem": "Exit ticket 1",
-        "helper": "side"
+        "problem": "You Do 2",
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "pk-explore-capacity"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-postb-6",
        "n": 6,
        "ccss": [
-        "K.MD.A.1"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.1",
-       "prompt": "Color the water. Fill the glass to the top.",
-       "form_prompt": "Color the water. Fill the glass to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the heavier object.",
+       "form_prompt": "Circle the heavier object. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1115,100 +1119,60 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the glass colored blue right to the top",
-       "answer_full": "the glass colored blue right to the top",
+       "paper_answer": "the shell",
+       "answer_full": "the shell (its side is lower)",
        "points": 1,
-       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier object.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-6.png",
        "source_lesson": {
-        "id": "PK_Explore_capacity",
-        "title": "Explore capacity",
-        "url": "/lessons/pk-explore-capacity/",
+        "id": "PK_Compare_mass_spring",
+        "title": "Compare mass",
+        "url": "/lessons/pk-compare-mass-spring/",
         "week": "W00",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 3,
-       "step": "pk-explore-capacity"
+       "step": "pk-compare-mass-spring"
       },
       {
        "id": "RUNG_measurement_PK-rung-postb-7",
        "n": 7,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.A.1"
        ],
        "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the taller one.",
-       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Count the shells in the jug. Circle the number.",
+       "form_prompt": "Count the shells in the jug. Circle the number.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "4",
        "accept": [
-        "1"
+        "4"
        ],
-       "paper_answer": "the tree",
-       "answer_full": "the tree",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the shells in the jug. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-7.png",
        "source_lesson": {
-        "id": "PK_Compare_height",
-        "title": "Compare height",
-        "url": "/lessons/pk-compare-height/",
-        "week": "W00",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "skill": 4,
-       "step": "pk-compare-height"
-      },
-      {
-       "id": "RUNG_measurement_PK-rung-postb-8",
-       "n": 8,
-       "ccss": [
-        "K.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "K.MD.A.2",
-       "prompt": "Circle the shorter tower.",
-       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the blue tower",
-       "answer_full": "the blue tower",
-       "points": 1,
-       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-8.png",
-       "source_lesson": {
-        "id": "PK_Compare_height",
-        "title": "Compare height",
-        "url": "/lessons/pk-compare-height/",
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
         "week": "W00",
         "problem": "You Do 2",
         "helper": "_w"
@@ -1216,7 +1180,47 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "pk-compare-height"
+       "step": "pk-explore-capacity"
+      },
+      {
+       "id": "RUNG_measurement_PK-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Draw stones. Fill the jug to the top.",
+       "form_prompt": "Draw stones. Fill the jug to the top. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "stones drawn up to the top of the jug",
+       "answer_full": "stones drawn up to the top of the jug (about 2 more)",
+       "points": 1,
+       "help": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw stones. Fill the jug to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-measurement-pk/img/RUNG_measurement_PK-rung-postb-8.png",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-explore-capacity"
       }
      ]
     }
@@ -1244,6 +1248,16 @@
   },
   {
    "skill": 2,
+   "step": "pk-compare-height",
+   "title": "Compare height",
+   "ccss": "K.MD.A.2",
+   "role": "key skill",
+   "lessons": [
+    "PK_Compare_height"
+   ]
+  },
+  {
+   "skill": 3,
    "step": "pk-compare-mass-spring",
    "title": "Compare mass",
    "ccss": "K.MD.A.2",
@@ -1253,23 +1267,13 @@
    ]
   },
   {
-   "skill": 3,
+   "skill": 4,
    "step": "pk-explore-capacity",
    "title": "Explore capacity",
    "ccss": "K.MD.A.1",
    "role": "key skill",
    "lessons": [
     "PK_Explore_capacity"
-   ]
-  },
-  {
-   "skill": 4,
-   "step": "pk-compare-height",
-   "title": "Compare height",
-   "ccss": "K.MD.A.2",
-   "role": "key skill",
-   "lessons": [
-    "PK_Compare_height"
    ]
   }
  ],
