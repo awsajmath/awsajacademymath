@@ -236,7 +236,7 @@
         const n = A.n(s, q); T.push({ q, b: A2.plus(q), k: 'plus', l: `Add 1 ${nmN(A.p(q), 1)}`, f: () => { if (A.n(s, q) - m.base[q] >= HAND.MAX) return false; A.set(s, q, A.n(s, q) + 1); } });
         for (let i = m.base[q]; i < n; i++) T.push({ q, b: A2.piece(q, i), k: 'hit', l: 'Take it off', f: () => A.set(s, q, A.n(s, q) - 1) });
       });
-      if (m.t === 'x') A.keys(s).filter(q => A.row(q) === 0 && A.n(s, q) >= 10 && A.keys(s).includes(A.key(0, A.p(q) + 1))).forEach(q => { const n = A.n(s, q); T.push({ b: uni(bx(q, n - 10, n)), k: 'ring', l: `Exchange 10 ${nmN(A.p(q), 10)}`, f: () => { const u = A.key(0, A.p(q) + 1); A.set(s, q, n - 10); A.set(s, u, A.n(s, u) + 1); } }); });
+      if (m.t === 'x') A.keys(s).filter(q => A.row(q) === 0 && q in m.to && A.n(s, q) - 10 >= m.to[q] /* the next place may have 10 now: its exchange is the next step */ && A.keys(s).includes(A.key(0, A.p(q) + 1))).forEach(q => { const n = A.n(s, q); T.push({ b: uni(bx(q, n - 10, n)), k: 'ring', l: `Exchange 10 ${nmN(A.p(q), 10)}`, f: () => { const u = A.key(0, A.p(q) + 1); A.set(s, q, n - 10); A.set(s, u, A.n(s, u) + 1); } }); });
       if (m.t === 'brk') { const q = HAND.next(s, A); if (q) { const n = A.n(s, q); T.push({ b: uni(bx(q, n - 1, n)), k: 'ring', l: `Break 1 ${nmN(A.p(q), 1)} into 10`, f: () => { const u = A.key(0, A.p(q) - 1); A.set(s, q, n - 1); A.set(s, u, A.n(s, u) + 10); m.br[q]--; } }); } }
       if (m.t === 'take') E.forEach(q => {
         const n = A.n(s, q), out = m.out[q] = m.out[q] || []; let nx = n - 1; while (nx >= 0 && out.includes(nx)) nx--;
