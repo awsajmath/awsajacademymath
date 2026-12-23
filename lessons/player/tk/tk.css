@@ -14,8 +14,8 @@
   --b10-hun: #3f9b3a; --b10-hun-gl: #17461a; --b10-hun-edge: #17461a; --b10-th: #3d8be0; --b10-th-gl: #123e6e; --b10-th-edge: #123e6e;
   --bg: #efece5; --win: #ffffff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4;
   --accent: #2f6fbd; --accent-ink: #ffffff; --accent-soft: #e3edfa; --good: #2e8b57; --bad: #c0392b;
-  /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #b45f0e is 4.2:1 (large bold text) */
-  --q: #b45f0e; --q-soft: #fff3e6;
+  /* AA fix (TOOL_DESIGN 7.2): the light "?" orange was 2.99:1 on its soft fill; #a9560b is 4.8:1 (small "?" too) */
+  --q: #a9560b; --q-soft: #fff3e6;
   --go: #23744a; --go-ink: #ffffff;
   --stick: #e9b96e; --stick-edge: #8a5a1a; --band10: #c0392b; --band100: #1f5fbf;
   --colH: #edf2fb; --colT: #eef5ff; --colO: #fff6e6; --colEdge: #c9d3e0;
@@ -749,3 +749,55 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card .dm-t { font-size: calc(23px * var(--z, 1)); line-height: 1.35; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-card { padding: 12px 14px; }
 .wyt.dmstack.wy-dmside.wy-dmon .wy-dm .dm-play { order: 2; }
+
+/* ---------- readability (Tim's audit 6, 22 Dec): words that could not be read ---------- */
+/* Dark, Show me: the answer step was pale words on a pale card (the rule above looks for html.dark, which is never set);
+   answers in the light blue of base10's answers. Buttons keep the strong blue under white words */
+html[data-tk-theme="dark"] .dm-card.ans { background: #17301f; }
+html[data-tk-theme="dark"] :is(.dm-whyl, .dm-echo, .dm-rhyme) { color: var(--ink); }
+html[data-tk-theme="dark"] .wyt :is(.eq-a, .dm-a, .dm-echo b, .dm-play:not([aria-pressed="true"]), .dm-allb, .dm-opt[aria-pressed="true"]) { color: #7fb0f0; border-color: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .fs-pills .fs-pill:not([aria-pressed="true"]) { color: #1565C0; }
+html[data-tk-theme="dark"] .wyt .cu-hint { fill: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt .cu-add { stroke: #7fb0f0; }
+html[data-tk-theme="dark"] .wyt :is(.pw-lab.w, .pw-lab.c1) { fill: #4cc38a; }
+html[data-tk-theme="dark"] .wyt :is(.pw-lab.c0, .cs-qt) { fill: #f29a45; }
+html[data-tk-theme="dark"] :is(#p-shapes3d g[data-lab], #p-barmodel g[data-m="land"]) > text:is([fill="#1857b8"], [fill="var(--dm-blue)"]) { fill: #7fb0f0; }
+html[data-tk-theme="dark"] #p-array svg [stroke="#6B6158"] { stroke: #9eabba; }
+html[data-tk-theme="dark"] .cs-dm :is([stroke="#1857b8"], [stroke="var(--dm-blue, #1857b8)"]) { stroke: #7fb0f0; }
+/* Dark: pictures drawn in fixed dark ink get the same cream card as Compare, Tangram and Time line, with the light tokens inside */
+html[data-tk-theme="dark"] .panel:is(#p-rounding, #p-expr, #p-roman, #p-shapehunt, #p-walkedge, #p-sortc, #p-fracamount, #p-scale:has(.wy-dmon)) .wy-psvg svg { background: #F6F3EC; border-radius: 14px; }
+html[data-tk-theme="dark"] .panel:is(#p-rounding, #p-expr, #p-roman, #p-shapehunt, #p-walkedge, #p-sortc, #p-fracamount, #p-scale:has(.wy-dmon), #p-barbuilder) .wy-psvg svg {
+  --win: #fff; --win2: #f7f6f2; --ink: #1f2a37; --muted: #5d6877; --line: #dcdfe4; --accent: #2f6fbd; --accent-ink: #fff; --accent-soft: #e3edfa; --q: #a9560b; --q-soft: #fff3e6; }
+/* gray, orange and green words on white or cream: the next darker shade of the same color (3:1 before, 4.5:1 now) */
+.wyt .wy-psvg svg text[fill="#8a93a0"] { fill: #5d6877; }
+html[data-tk-theme="dark"] #p-order .wy-psvg svg text[fill="#8a93a0"] { fill: #9eabba; }
+.panel:is(#p-pour, #p-pourfill) .wy-psvg svg text[fill="#e07a1f"] { fill: #b0560d; }
+.wyt .wy-psvg svg text:is(.cp-t, .mf-t)[fill="#C77A1E"] { fill: #9A5B10; }
+.wyt .wy-psvg svg text:is(.cp-t, .mf-t)[fill="#4E8A35"] { fill: #3F742A; }
+.wyt .sh-badge circle[style*="1E88E5"] { fill: #1565C0 !important; }
+.wyt .pv-head .t-muted { fill: var(--ink); }
+#p-expr .wy-psvg svg text[fill="#9aa3ad"] { fill: #67717d; }
+#p-walkedge .wy-psvg svg text[fill="#1e8a4c"] { fill: #1a7a43; }
+/* Plot and join: the unit under the line sat on the last number */
+#p-linegraph .wy-psvg svg text[text-anchor="end"][font-size="24"][font-weight="800"] { transform: translateY(8px); }
+/* Sort circles: the set names sat on the card's top edge */
+#p-sortc .wy-psvg svg > text[y="34"] { transform: translateY(-13px); }
+/* controls beside the picture in a side panel: the - and + ran over the edge of the picture */
+.wyt.wy-side > .wy-top { padding-left: 8px; padding-right: 8px; }
+.wyt.wy-side > .wy-top .wy-sg { padding: 2px; gap: 1px; } .wyt.wy-side > .wy-top .wy-cv { min-width: 52px; padding: 0 2px; }
+.wyt.wy-side > .wy-top .wy-seg button { padding: 0 9px; }
+/* a small window (1100 wide): the Show me card is 120 px beside its buttons, one word a line and over the picture. It takes the full
+   row, the buttons go in the row under it, and the picture keeps a height it can be read at (the tool scrolls) */
+@media (max-width: 1200px) {
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-card { grid-column: 1 / -1; grid-row: 1; padding: 8px 10px; gap: 10px; }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-t { font-size: calc(18px * var(--z, 1)); }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; }
+  .wyt.tight.dmstack .wy-dm:has(.dm-card) :is(.dm-play, .dm-opt) { grid-column: 2; grid-row: 2; padding: 4px 8px; font-size: 15px; }
+  .wyt.tight.dmstack.wy-dmon .wy-main { overflow-y: auto; }
+  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-host { flex: 0 0 auto; min-height: 190px; }
+  .wyt.tight.dmstack.wy-dmon .wy-main > .wy-dm { flex: none; position: sticky; bottom: -12px; background: var(--win); padding: 6px 4px 8px; }
+  .wyt.tight.dmstack.wy-dmon .wy-mrow { column-gap: 6px; padding-left: 8px; padding-right: 8px; }
+  .wyt.tight.dmstack.wy-dmon .wy-mode button { padding-left: 11px; padding-right: 11px; }
+}
+/* a tool open on the problem: its round "bigger" handle sat on the word More */
+.panel.wyp:not([data-docked="1"]) .wy-bar { padding-right: 48px; }

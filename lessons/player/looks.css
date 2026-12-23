@@ -561,3 +561,51 @@ html.ly44[data-look=light] #lyBot #sbCount{color:var(--wl-ink)}
 /* More menu over the light bars */
 html[data-look=light] #sbMore{background:#fff;color:var(--wl-ink,#1A1614);border:2px solid #1A1614;box-shadow:6px 6px 0 rgba(26,22,20,.25)}
 html[data-look=light] #sbMore .sb-mb.on{background:#FFF4D9;color:#1A1614}
+
+/* ---------- readability (Tim's audit 6, 22 Dec) ---------- */
+html.aplus[data-look=dark] :is(#guide,#apSupport) .g3-say .g3tsub :is(p,.tws-say){color:#E6EDF7}
+html[data-look=dark] :is(#guide,#apSupport) .g3ok .g3i{color:#8FD694}html[data-look=dark] :is(#guide,#apSupport) .g3no .g3i{color:#FF8A80}
+html[data-look=dark] #sbMore .sb-sz i{background:var(--lk-text)}
+/* the panel's text size box (Aa) and the "Start the lesson" note stayed white in Dark, with pale words */
+html[data-look=dark] :is(#apTszPop,#apTszPop .tz-b){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-line)}
+html[data-look=dark] #wwnote{background:var(--lk-card);border-color:var(--lk-line);color:var(--lk-text)}
+html[data-look=dark] #wwnote :is(.wwn-h,.wwn-s){color:var(--lk-text)}html[data-look=dark] #wwnote .wwn-skip{background:var(--lk-panel);color:var(--lk-text)}
+/* Lesson clock pop-up (white buttons with pale words), How this works (Close: pale on gold), the running Stations chip */
+html[data-look=dark] #coachPop{border:2px solid var(--lk-edge)}
+html[data-look=dark] #coachPop .cpo-f button{background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #coachPop :is(.cpo-r span,.cpo-idle){color:var(--lk-mute)}
+html[data-look=dark] .ly-map .ly-mx{color:#1A1614}
+html[data-look=dark] #stChip:not(.up,.flash,.done) small{color:var(--lk-mute)}
+/* Print, Resources and Stations stayed white in Dark */
+html[data-look=dark] :is(.navpop,#navResBox,#stPanel){background:var(--lk-panel);color:var(--lk-text);border:2px solid var(--lk-edge)}
+html[data-look=dark] .navpop :is(.pm-dd:not(.on),.pm-ro:not(.on),.pm-build,.twlay button,.pp-pre button,.npo,.pm-chip,.pm-mp,.nti:not(.here)){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-blue)}
+html[data-look=dark] .navpop :is(.pm-row,.pp-row,.npi,.ntp:not(.here)){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-line)}
+html[data-look=dark] .navpop .ntp:not(.here){border-left-color:var(--pc)}
+html[data-look=dark] .navpop :is(.pm-row.on,.pp-row,.pm-chip,.pm-mp):is(.on,:has(input:checked)){background:#1E3A24;color:var(--lk-text);border-color:#8FD694}
+html[data-look=dark] .navpop :is(.pm-row,.pp-row,.npi,.twlay button,.pm-build,.pm-mp) small,html[data-look=dark] .navpop :is(.pp-more,.npnote,.nps){color:var(--lk-mute)}
+html[data-look=dark] .navpop .ntp:not(.here) .ntsec{color:var(--lk-text)}
+html[data-look=dark] .navpop :is(.pm-mh,.pp-more .npo){color:var(--lk-blue)}html[data-look=dark] .navpop .pp-more .npo{background:none}
+html[data-look=dark] .navpop :is(.pm-build,.npo,.npi,.ntsec):hover:not([disabled]){background:var(--lk-soft);color:var(--lk-text)}
+html[data-look=dark] #navResBox .ra:not(.star){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #navResBox :is(.ra:not(.star) small,.rsub,.rnote){color:var(--lk-mute)}html[data-look=dark] #navResBox .rt{color:var(--lk-mute)!important}
+html[data-look=dark] #navResBox .rws a{background:#1E3A24;color:var(--lk-text)}html[data-look=dark] #navResBox .rws .wl{color:#8FD694}
+html[data-look=dark] #stPanel :is(.st-ib,.st-btn:not(.pri),.st-chips button:not([aria-pressed=true]),.st-sw,.st-pm,.st-sec){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}
+html[data-look=dark] #stPanel :is(.st-clock:not(.up,.done),.st-name){border-color:var(--lk-edge)}
+html[data-look=dark] #stPanel .st-chips button[aria-pressed=true]{background:#F6C96A;color:#1A1614;border-color:#F6C96A}
+html[data-look=dark] #stPanel .st-name input{color:var(--lk-text)}
+html[data-look=dark] #stPanel :is(.st-k,.st-foot span.off){color:var(--lk-mute)}
+html[data-look=dark] #stPanel :is(a,.st-test,.st-sec em){color:var(--lk-blue)}
+html[data-look=dark] #stPanel .st-note{color:var(--lk-mute)}
+/* End of lesson card, every look: the Feedback button stretched over the top, under Close; now beside Close on the black head */
+html.ly44 .fl-end .fe-in>.pfb2{position:absolute;top:12px;right:120px;z-index:1;height:38px;min-height:38px;margin:0;color:#fff}
+html.ly44 .fl-end .fe-k{padding-right:240px}
+/* every look: Stations "Set up" is one column as wide as its panel (it ran past the right edge), and the hover tip leaves the pop-up it opened */
+html #stPanel{grid-template-columns:minmax(0,1fr)}
+html #stPanel .st-sw{padding:4px 6px;gap:5px;min-width:0;font-size:15px}
+#stPanel .st-sw svg{flex:none}
+body:has(:is(#stPanel,#coachPop):not([hidden])) #awTip.below{visibility:hidden}
+/* every look: Stations "Time is up": the button is red (green at the end) again; the simple bar painted it white under white words */
+html.ly44 #coachRow #stChip:is(.up,.flash){background:#B3261E;border-color:#B3261E;color:#fff}
+html.ly44 #coachRow #stChip.done{background:#E7F3E8;border-color:#2E7D32;color:#1B5E20}
+html[data-look] #coachRow #stChip:is(.up,.flash) small{color:#fff}
+html[data-look] #coachRow #stChip.done small{color:#1B5E20}
