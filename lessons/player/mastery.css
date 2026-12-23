@@ -35,8 +35,8 @@
 section .ms-cw{position:absolute;left:0;right:0;top:122px;bottom:10px;display:flex;align-items:center;justify-content:center}
 section .ms-cw>.ms-chart{flex:none}
 section .ms-two{position:absolute;left:50px;right:50px;top:124px;bottom:24px;display:grid;grid-template-columns:1fr 1fr;border:4px solid #1F4E8C;background:#fff}
-section .ms-two>div{position:relative;padding:26px 30px;min-width:0}section .ms-two>.a{background:#FFFDF3;border-right:4px solid #1F4E8C;padding-left:106px}
-section .ms-two>.a>.badge{position:absolute;left:28px;top:28px}
+section .ms-two>div{position:relative;padding:26px 30px;min-width:0}section .ms-two>.ms-l{background:#FFFDF3;border-right:4px solid #1F4E8C;padding-left:106px}
+section .ms-two>.ms-l>.badge{position:absolute;left:28px;top:28px}
 section .ms-two .prompt{margin:0;text-align:left;min-height:0;font-size:58px;line-height:1.25}section .ms-two .prompt.q{font-size:42px;line-height:1.35}
 section .ms-two .prompt .sfrac{font-size:.92em}
 section .ms-two .ms-ck{font-size:42px;line-height:1.2;margin-top:.7em;gap:.6em}

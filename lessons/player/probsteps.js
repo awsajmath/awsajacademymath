@@ -3131,7 +3131,7 @@
     return at;
   }
   // the problem's own words (blanks as □; not the badge, tag, buttons, the hidden answer)
-  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-ck, .ms .wk';
+  const SKIP = '.bar, .badge, .wtag, .rgb, .psb, .pm, .ps-layer, template, .answer, .aval, style, script, svg, .ican, .st, .lead, .np-strip, .stems, .fillwork, .say, .ms-n, .ms-ck, .ms-key, .wk';
   // raw: as main reads it (what decides the steps, the picture and their sources stays the same); else as shown: its
   // fractions as 1⁄4, its decimals whole
   function textOf(el, raw) {

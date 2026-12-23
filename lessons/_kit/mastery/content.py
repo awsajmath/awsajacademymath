@@ -72,10 +72,12 @@ K = dict(grade='K', cls='gk', std='K.OA.A.1', title='Add together', types=[
 
 
 # ------------------------------------------------------------------ Grade 1: add by making 10
-def g1_tools(a, b):
+def g1_tools(a, b, same=False):
     n = 10 - a
+    if same:     # a + b = 10 + ?
+        return [dict(k='equationbalance', left=f'{a} + {b}', right='10 + ?'), dict(k='partwhole', whole=b, parts=[n, b - n]), dict(k='barmodel', mode='partwhole', whole=a + b, parts=[10, '?'], answer=b - n)]
     j = [[a, 10, f'+{n}'], [10, a + b, f'+{b - n}']]
-    return [dict(k='tenframe', count=a, count2=b), dict(k='numberline', **{'from': 0}, to=20, step=1, jumps=j), dict(k='partwhole', whole=b, parts=[n, b - n])]
+    return [dict(k='tenframe', count=a, count2=b), dict(k='numberline', **{'from': 0}, to=20, step=1, jumps=j), dict(k='partwhole', whole='?', parts=[a, b], answer=a + b)]
 
 
 def g1_cv(a, b):
@@ -93,7 +95,7 @@ def g1_add(a, b, done=0, pic=False):
 
 def g1_same(a, b, done=0):
     n, r = 10 - a, a + b - 10
-    return P(f'{a} + {b} = 10 + ___', [f'{a} needs [[{n}]] to make 10.', f'Take {n} away: {b} {M} {n} = [[{r}]]', f'Check: both make [[{a + b}]]'], r, g1_tools(a, b),
+    return P(f'{a} + {b} = 10 + ___', [f'{a} needs [[{n}]] to make 10.', f'Take {n} away: {b} {M} {n} = [[{r}]]', f'Check: both make [[{a + b}]]'], r, g1_tools(a, b, True),
              (f'I move {n} from {b} to {a}. / {a} is now 10.', f'{a} + {b} is the same as / 10 + [{r}].'), g1_cv(a, b), done=done)
 
 
@@ -135,7 +137,7 @@ G1 = dict(grade='1', cls='g1', std='1.OA.C.6', title='Add by making 10', types=[
 def dg(n): return [n // 100, n // 10 % 10, n % 10]
 
 
-def g2_tools(a, b): return [dict(k='column', op='+', a=a, b=b, mode='steps'), dict(k='base10', a=a, b=b, op='+'), dict(k='pvchart', digits=a)]
+def g2_tools(a, b): return [dict(k='column', op='+', a=a, b=b, mode='steps'), dict(k='base10', a=a, b=b, op='+'), dict(k='barmodel', mode='partwhole', whole='?', parts=[a, b], answer=a + b)]
 
 
 def g2_cv(a, b):
@@ -351,9 +353,15 @@ G4 = dict(grade='4', cls='g4', std='4.NF.B.3', title='Add fractions within 1', t
 def dec(n, p): s = f'{n:0{p + 1}d}'; return s[:-p] + '.' + s[-p:] if p else s
 
 
-def g5_tools(a, p, b):
+def g5_tools(a, p, b, fact=False):
     s = dec(a, p)
-    return [dict(k='column', op='×', a=s, b=b, mode='steps'), dict(k='pvchart', cols=['T', 'O', 't', 'h'][1 if a < 10 ** (p + 1) else 0:2 + p], digits=s), dict(k='barmodel', mode='equal', groups=b, each=float(s), total='?', answer=float(dec(a * b, p)))]
+    if fact:
+        third = dict(k='pvchart', cols=['T', 'O', 't', 'h'][1 if a < 10 ** (p + 1) else 0:2 + p], digits=s)
+    else:        # b equal jumps on a number line
+        top, at = a * b / 10 ** p, [float(dec(a * i, p)) for i in range(b + 1)]
+        st = next(x for x in (1, 2, 4, 5, 10) if top / x <= 13)
+        third = dict(k='numberline', **{'from': 0}, to=st * int(top // st + 1), step=st, decimals=p, jumps=[[at[i], at[i + 1], s] for i in range(b)])
+    return [dict(k='column', op='×', a=s, b=b, mode='steps'), third, dict(k='barmodel', mode='equal', groups=b, each=float(s), total='?', answer=float(dec(a * b, p)))]
 
 
 def g5_cv(a, p, b):
@@ -393,7 +401,7 @@ def g5_mul(a, b, done=0, pic=False):
 def g5_fact(n, b, p, done=0):
     s, w = dec(n, p), n * b; r = dec(w, p); d = 10 ** p; W = f'{w:,}'
     e = round(n / d) if n > d else None
-    return P(f'{n} × {b} = {W}<br>Find {s} × {b}.', [f'Compare: {n} ÷ {{r:{d}}} = [[{s}]]', f'Divide: {W} ÷ {{r:{d}}} = [[{r}]]', (f'Check: {e} × {b} = [[{e * b}]]' if e else f'Check: is it less than {b}? [[Yes]]')], r, g5_tools(n, p, b),
+    return P(f'{n} × {b} = {W}<br>Find {s} × {b}.', [f'Compare: {n} ÷ {{r:{d}}} = [[{s}]]', f'Divide: {W} ÷ {{r:{d}}} = [[{r}]]', (f'Check: {e} × {b} = [[{e * b}]]' if e else f'Check: is it less than {b}? [[Yes]]')], r, g5_tools(n, p, b, True),
              (f'{s} is {n} divided by {d}. / So I divide the answer by {d}.', f'{s} × {b} = [{r}].'), g5_cv(n, p, b), done=done, q='m')
 
 

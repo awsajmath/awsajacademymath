@@ -218,7 +218,7 @@
       if (m) { try { const a = JSON.parse(txt(m[1])).answer; if (a != null && a !== '') ans = String(a); } catch (e) { /* */ } }
       if (!ans) { m = h.match(/Students say: ([\s\S]*?)<\/p>/i); if (m) ans = [...new Set([...m[1].split('|').pop().matchAll(/\[([^\]]+)\]/g)].map(x => txt(x[1])))].join(' ; '); } }   // the answer line only, each once: a blank can repeat
     const c = el.cloneNode(true);
-    c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small').forEach(x => x.remove());
+    c.querySelectorAll('.answer, .a, .aval, .bar, .badge, .st, small, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.textContent = ' □ '; });
     const words = plainT(TK.textOf(c, false, true).replace(/_{2,}/g, ' □ ').replace(/[★]+/g, ' ').replace(/([1-9])\.(?=0\.\d)/g, '$1. '));
     if (!words && !ans) return null;
@@ -544,7 +544,7 @@
   const UR = 'mm|cm|km|kg|mL|m|g|L|seconds?|minutes?|hours?|days?|dh';
   // every word and number on the problem, the picture's too, one space between them
   function rawOf(el, sep) {
-    if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button').forEach(x => x.remove());
+    if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('style, script, .answer, .a, .aval, .bar, .badge, .st, small, .jbox, .sbox, .wtag, .ps-btn, .psb, .pm, .np-strip, button, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     const w = document.createTreeWalker(c, 4), o = []; while (w.nextNode()) { const t = w.currentNode.nodeValue.trim(); if (t) o.push(t); } return plainT(o.join(typeof sep === 'string' ? sep : ' ').replace(/[★]+/g, ' '));
   }
   function amts(t) {
