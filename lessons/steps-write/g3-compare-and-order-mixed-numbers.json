@@ -245,5 +245,275 @@
    "Amir is right."
   ],
   "answer": "Amir is right, because 3 wholes is more than 1 whole."
+ },
+ "pre-2": {
+  "goal": "We find: the mixed number for the bars.",
+  "steps": [
+   "Count the full bars: 1, 2. There are 2 wholes.",
+   "The last bar has 4 equal parts. Each part is 1/4.",
+   "So 1 part is blue in the last bar. Write 2 1/4."
+  ],
+  "why": "A mixed number has wholes and a fraction.",
+  "say": [
+   "2 full bars are 2 wholes.",
+   "1 part of 4 is 1 fourth.",
+   "2 and 1 fourth."
+  ],
+  "answer": "The mixed number is 2 1/4.",
+  "pic": {
+   "fp": "1tugoio",
+   "see": [
+    ["Look at the full bars. All 4 parts are blue. Count the full bars.", {"k": "own", "marks": [["path", "M3 3 H119 V65 H3 Z", "y"], ["path", "M123 3 H239 V65 H123 Z", "y"]]}],
+    ["Look at the last bar. It has 4 equal parts. How many parts are blue?", {"k": "own", "marks": [["path", "M243 3 H359 V65 H243 Z", "y"]]}],
+    ["So write the number of full bars. Then write the fraction for the last bar.", [{"k": "own"}, {"k": "eq", "rows": ["? ?/4"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "Compare the wholes: 1 < 3 < 5. 1 1/6 is first and 5 2/6 is last.",
+   "2 numbers have 3 wholes: 3 4/6 and 3 3/6.",
+   "Compare the fractions: 3/6 < 4/6.",
+   "So the order is 1 1/6, 3 3/6, 3 4/6, 5 2/6."
+  ],
+  "why": "Wholes decide first. When the wholes are the same, the fractions decide.",
+  "say": [
+   "Compare the wholes first.",
+   "Same wholes? Compare the fractions.",
+   "3 sixths is less than 4 sixths."
+  ],
+  "answer": "1 1/6, 3 3/6, 3 4/6, 5 2/6.",
+  "pic": {
+   "fp": "vo6qhi",
+   "make": [
+    ["Write the 4 numbers on cards.", {"k": "cards", "items": ["3 4/6", "5 2/6", "1 1/6", "3 3/6"]}],
+    ["Look at the wholes: 3, 5, 1 and 3. Two cards have the same whole. Put them side by side.", {"k": "cards", "items": ["3 4/6", "5 2/6", "1 1/6", "3 3/6"], "now": [0, 3]}],
+    ["Fold strips into 6 parts. Make 3 4/6 and 3 3/6. The full strips are the same.", {"k": "frac", "items": [[22, 6, "3 4/6"], [21, 6, "3 3/6"]]}],
+    ["Now look only at the last strips. Which one has more parts colored?", {"k": "frac", "items": [[4, 6, "4/6"], [3, 6, "3/6"]]}]
+   ],
+   "see": [
+    ["Look at the wholes: 3, 5, 1 and 3. Two numbers have the same whole.", {"k": "own", "marks": [["ring", 17.5, 38, 38, 44], ["ring", 143.1, 38, 38, 44], ["ring", 268.7, 38, 38, 44], ["ring", 394.3, 38, 38, 44]]}],
+    ["Draw a line. Each small step is 1/6. 1 1/6 is 1 step after 1. 5 2/6 is 2 steps after 5.", {"k": "line", "lo": 0, "hi": 6, "step": 0.16666666666666666, "lab": 1, "pts": [[1.1666666666666667, "1 1/6", "r"], [5.333333333333333, "5 2/6", "b"]]}],
+    ["3 4/6 and 3 3/6 are both between 3 and 4. Look near: count 4 steps and 3 steps.", {"k": "line", "lo": 3, "hi": 4, "step": 0.16666666666666666, "lab": [3, 4], "fmt": "f6", "pts": [[3.6666666666666665, "3 4/6", "g"], [3.5, "3 3/6", "p"]]}],
+    ["The number on the left is smaller. The number on the right is greater.", {"k": "line", "lo": 3, "hi": 4, "step": 0.16666666666666666, "lab": [3, 4], "fmt": "f6", "pts": [[3.6666666666666665, "3 4/6", "g"], [3.5, "3 3/6", "p"]]}],
+    ["So write the 4 numbers. Start with the smallest.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is 6 7/9 < 6 2/9 true or false?",
+  "steps": [
+   "Compare the wholes: 6 and 6 are the same.",
+   "Compare the fractions: 7/9 is greater than 2/9.",
+   "The sentence says that 6 7/9 is less than 6 2/9.",
+   "So 6 7/9 > 6 2/9. The sentence is wrong. Circle False."
+  ],
+  "why": "The wholes are the same, so the fractions decide.",
+  "say": [
+   "The wholes are the same.",
+   "7 ninths is more than 2 ninths.",
+   "The sign is wrong."
+  ],
+  "answer": "False: 6 7/9 is greater than 6 2/9.",
+  "pic": {
+   "fp": "1aggj2n",
+   "make": [
+    ["Put 6 counters in a row for each number. The wholes are the same.", {"k": "gk", "p": [["t", "6 wholes"], ["cu", [[6, "r"]], {"per": 11}], ["t", "6 wholes"], ["cu", [[6, "b"]], {"per": 11}]]}],
+    ["Fold 2 paper strips into 9 equal parts. Color 7 parts on one and 2 parts on the other.", {"k": "frac", "items": [[7, 9, "7/9"], [2, 9, "2/9"]]}],
+    ["Read the number sentence. The sign < says that the left number is smaller. Look at your strips.", [{"k": "frac", "items": [[7, 9, "7/9"], [2, 9, "2/9"]]}, {"k": "eq", "rows": ["6 7/9 < 6 2/9"]}]]
+   ],
+   "see": [
+    ["Look at the wholes: 6 and 6. They are the same.", {"k": "own", "marks": [["ring", 4, 42, 42, 58], ["ring", 252, 42, 42, 58]], "crop": [-8, -4, 387, 150]}],
+    ["Now look at the fractions: 7/9 and 2/9. Both are ninths. Compare 7 parts and 2 parts.", {"k": "own", "marks": [["ring", 56, 4, 52, 128], ["ring", 304, 4, 52, 128]], "crop": [-8, -4, 387, 150]}],
+    ["Mark both numbers on a line from 6 to 7. The number on the right is greater.", {"k": "line", "lo": 6, "hi": 7, "step": 0.1111111111111111, "lab": [6, 7], "fmt": "f9", "pts": [[6.777777777777778, "6 7/9", "r"], [6.222222222222222, "6 2/9", "b"]]}],
+    ["The sign < says that 6 7/9 is smaller than 6 2/9. Is it on the left of 6 2/9?", [{"k": "line", "lo": 6, "hi": 7, "step": 0.1111111111111111, "lab": [6, 7], "fmt": "f9", "pts": [[6.777777777777778, "6 7/9", "r"], [6.222222222222222, "6 2/9", "b"]]}, {"k": "eq", "rows": ["6 7/9 < 6 2/9"]}]],
+    ["So decide if the number sentence is right. Circle True or False.", [{"k": "own", "crop": [-8, -4, 387, 150]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the place of each mixed number on the line.",
+  "steps": [
+   "There are 4 equal steps from 1 to 2. Each step is 1/4.",
+   "1 1/4: start at 1. Go 1 step to the right.",
+   "2 1/4: start at 2. Go 1 step to the right.",
+   "So for 2 3/4, start at 2 and go 3 steps to the right. Draw an arrow to each mark."
+  ],
+  "why": "The whole number tells where to start. The fraction tells how far to go.",
+  "say": [
+   "Find the whole number first.",
+   "Then count the fourths.",
+   "Draw the arrow."
+  ],
+  "answer": "1 1/4 is 1 step after 1, 2 1/4 is 1 step after 2, and 2 3/4 is 3 steps after 2.",
+  "pic": {
+   "fp": "1vlbdyc",
+   "make": [
+    ["Make a floor number line from 1 to 3 with tape. Mark 4 equal steps between the wholes.", {"k": "line", "lo": 1, "hi": 3, "step": 0.25, "lab": 1}],
+    ["Stand on 1. Take 1 small step. You are on 1 1/4.", {"k": "line", "lo": 1, "hi": 3, "step": 0.25, "lab": 1, "jumps": [[1, 1.25, "1/4"]]}],
+    ["Go to 2. Start here for 2 1/4 and 2 3/4. Count 1 step. Then count 3 steps from 2.", {"k": "line", "lo": 1, "hi": 3, "step": 0.25, "lab": 1, "ring": [2]}]
+   ],
+   "see": [
+    ["Look between 1 and 2. There are 4 equal steps. Each step is 1/4.", {"k": "own", "marks": [["t", 65, 158, "1/4", "r", 22], ["t", 135, 158, "1/4", "r", 22], ["t", 205, 158, "1/4", "r", 22], ["t", 275, 158, "1/4", "r", 22]], "crop": [-4, -6, 628, 240]}],
+    ["Look at the whole number on each card. It tells you where to start.", {"k": "own", "marks": [["ring", 153, 34, 30, 40], ["ring", 271, 34, 30, 40], ["ring", 389, 34, 30, 40], ["dot", 30, 130, "r"], ["dot", 310, 130, "r"]], "crop": [-4, -6, 628, 240]}],
+    ["Look at the fraction. The top number tells you how many steps to go to the right.", {"k": "own", "marks": [["ring", 192, 18, 30, 34], ["ring", 310, 18, 30, 34], ["ring", 428, 18, 30, 34]], "crop": [-4, -6, 628, 240]}],
+    ["So start at the whole, count the steps and draw an arrow for each card.", {"k": "own", "marks": [["dot", 30, 130, "r"], ["dot", 310, 130, "r"]], "crop": [-4, -6, 628, 240]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: do we agree with Amna?",
+  "steps": [
+   "Amna says 3 1/10 < 2 9/10.",
+   "Compare the wholes: 3 is more than 2.",
+   "2 9/10 is less than 3. 3 1/10 is more than 3.",
+   "So 3 1/10 > 2 9/10. Circle Disagree and write: 3 wholes is more than 2 wholes."
+  ],
+  "why": "The wholes decide first. 9 tenths looks big, but it is less than 1 whole.",
+  "say": [
+   "I look at the wholes first.",
+   "3 wholes is more than 2 wholes.",
+   "I disagree with Amna."
+  ],
+  "answer": "Disagree: 3 wholes is more than 2 wholes, so 3 1/10 > 2 9/10.",
+  "pic": {
+   "fp": "1auxys",
+   "make": [
+    ["Make 3 1/10 with paper strips: 3 full strips and 1 tenth.", {"k": "frac", "items": [[31, 10, "3 1/10"]]}],
+    ["Make 2 9/10 under it: 2 full strips and 9 tenths.", {"k": "frac", "items": [[31, 10, "3 1/10"], [29, 10, "2 9/10"]]}],
+    ["Look at the full strips in each row. Which row has more full strips?", {"k": "frac", "items": [[31, 10, "3 1/10"], [29, 10, "2 9/10"]]}]
+   ],
+   "see": [
+    ["Read what Amna says. The sign < says that 3 1/10 is smaller.", {"k": "own", "marks": [["ring", 139, 58, 79, 79]]}],
+    ["Look at the whole numbers first: 3 and 2.", {"k": "own", "marks": [["ring", 26, 68, 34, 58], ["ring", 226, 68, 34, 58]]}],
+    ["Draw a line. Start at 2 and go 9 tenths. 2 9/10 is just before 3.", {"k": "line", "lo": 2, "hi": 4, "step": 0.1, "lab": [2, 3, 4], "pts": [[2.9, "2 9/10", "b"]]}],
+    ["Start at 3 and go 1 tenth. 3 1/10 is just after 3.", {"k": "line", "lo": 2, "hi": 4, "step": 0.1, "lab": [2, 3, 4], "pts": [[2.9, "2 9/10", "b"], [3.1, "3 1/10", "r"]]}],
+    ["So is 3 1/10 less than 2 9/10? Circle one. Then use the wholes to say why.", [{"k": "line", "lo": 2, "hi": 4, "step": 0.1, "lab": [2, 3, 4], "pts": [[2.9, "2 9/10", "b"], [3.1, "3 1/10", "r"]]}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the 2 mixed numbers, and < or >.",
+  "steps": [
+   "Blue row: 3 full bars and 1 half. This is 3 1/2.",
+   "Orange row: 2 full bars and 1 half. This is 2 1/2.",
+   "Compare the wholes. 3 is more than 2.",
+   "So 3 1/2 > 2 1/2."
+  ],
+  "why": "Both rows have 1 half, but the blue row has more wholes.",
+  "say": [
+   "Count the full bars.",
+   "Then count the halves.",
+   "3 wholes is more than 2 wholes."
+  ],
+  "answer": "3 1/2 > 2 1/2.",
+  "pic": {
+   "fp": "12i9a2o",
+   "make": [
+    ["Fold strips in half. Copy the blue row. How many full strips do you use?", {"k": "frac", "items": [[7, 2, "top", "b"]]}],
+    ["Copy the orange row under it. How many full strips do you use?", {"k": "frac", "items": [[7, 2, "top", "b"], [5, 2, "bottom", "o"]]}],
+    ["Look at the 2 rows. Which row has more full strips?", {"k": "frac", "items": [[7, 2, "top", "b"], [5, 2, "bottom", "o"]]}]
+   ],
+   "see": [
+    ["Look at the full bars in each row. Both halves are colored. Count them.", {"k": "own", "marks": [["path", "M2 2 H222 V54 H2 Z", "y"], ["path", "M2 58 H148 V110 H2 Z", "y"]], "crop": [-4, -4, 306, 120]}],
+    ["Now look at the bar that is not full. How many halves are colored in it?", {"k": "own", "marks": [["path", "M225 2 H295 V54 H225 Z", "y"], ["path", "M151 58 H221 V110 H151 Z", "y"]], "crop": [-4, -4, 306, 120]}],
+    ["So write a mixed number for each row. Then compare the wholes. Write < or >.", [{"k": "own", "crop": [-4, -4, 306, 120]}, {"k": "gk", "p": [["row", ["t", "top row"], ["eq", "[] [?] []", 44], ["t", "bottom row"]]]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: < or > for each pair.",
+  "steps": [
+   "First pair: compare the wholes. 7 > 5.",
+   "Second pair: compare the wholes. 13 > 6.",
+   "8/9 is less than 1 whole. 6 8/9 is less than 7.",
+   "So 7 1/4 > 5 1/4 and 13 1/9 > 6 8/9."
+  ],
+  "why": "When the wholes are different, the greater whole is the greater number.",
+  "say": [
+   "Compare the wholes first.",
+   "A fraction part is less than 1.",
+   "The greater whole is greater."
+  ],
+  "answer": "7 1/4 > 5 1/4 and 13 1/9 > 6 8/9.",
+  "pic": {
+   "fp": "dq8uwx",
+   "make": [
+    ["Make 7 and 5 with cubes. Add a yellow 1/4 piece to each row.", {"k": "bar", "rows": [{"lab": "7 1/4", "parts": [[1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [0.25, "", "y"]]}, {"lab": "5 1/4", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [0.25, "", "y"]]}]}],
+    ["Make 13 and 6 with cubes. Which row is longer?", {"k": "bar", "rows": [{"lab": "13", "n": [13, 1, "", "r"]}, {"lab": "6", "n": [6, 1, "", "b"]}]}],
+    ["Fold a strip into 9 parts. Color 8 parts. Is it as big as 1 whole?", {"k": "frac", "items": [[8, 9, "8/9"]]}]
+   ],
+   "see": [
+    ["Look at the first pair. The wholes are 7 and 5. The fractions are the same.", {"k": "own", "marks": [["ring", 20, 38, 38, 56], ["ring", 240, 38, 38, 56]], "crop": [-4, -2, 373, 282]}],
+    ["Mark both numbers on a line. The number on the right is greater.", {"k": "line", "lo": 4, "hi": 8, "step": 0.25, "lab": 1, "pts": [[7.25, "7 1/4", "r"], [5.25, "5 1/4", "b"]]}],
+    ["Look at the second pair. The wholes are 13 and 6.", {"k": "own", "marks": [["ring", 0, 178, 78, 66], ["ring", 250, 178, 44, 66]], "crop": [-4, -2, 373, 282]}],
+    ["8/9 looks big, but it is less than 1 whole. 6 8/9 is still before 7.", {"k": "line", "lo": 6, "hi": 14, "step": 1, "pts": [[13.11111111111111, "13 1/9", "r"], [6.888888888888889, "6 8/9", "b"]]}],
+    ["So use the wholes to compare. Write < or > in each circle.", {"k": "own", "crop": [-4, -2, 373, 282]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the order from smallest to greatest.",
+  "steps": [
+   "4/5 has 0 wholes. It is less than 1, and it is first.",
+   "Compare the other wholes: 2, 7 and 2. 7 1/5 is last.",
+   "2 numbers have 2 wholes. Compare the fractions: 1/5 < 4/5.",
+   "So the order is 4/5, 2 1/5, 2 4/5, 7 1/5."
+  ],
+  "why": "Wholes decide first. When the wholes are the same, the fractions decide.",
+  "say": [
+   "4 fifths is less than 1.",
+   "Compare the wholes first.",
+   "Same wholes? Compare the fractions."
+  ],
+  "answer": "4/5, 2 1/5, 2 4/5, 7 1/5.",
+  "pic": {
+   "fp": "vo6qhi",
+   "make": [
+    ["Write the 4 numbers on cards. Find the card with no whole number.", {"k": "cards", "items": ["2 4/5", "7 1/5", "4/5", "2 1/5"]}],
+    ["Fold a strip into 5 parts. Color 4 parts. Is 4/5 more or less than 1 whole?", {"k": "frac", "items": [[4, 5, "4/5"]]}],
+    ["Two cards have 2 wholes. Make them with strips.", {"k": "frac", "items": [[14, 5, "2 4/5"], [11, 5, "2 1/5"]]}],
+    ["The full strips are the same. Look only at the last strips. Which has less?", {"k": "frac", "items": [[4, 5, "4/5"], [1, 5, "1/5"]]}]
+   ],
+   "see": [
+    ["Look at the wholes: 2, 7 and 2. One number has no whole.", {"k": "own", "marks": [["ring", 31.5, 38, 38, 44], ["ring", 157.1, 38, 38, 44], ["ring", 377.2, 38, 38, 44]]}],
+    ["Draw a line. Each small step is 1/5. 4/5 is before 1. 7 1/5 is just after 7.", {"k": "line", "lo": 0, "hi": 8, "step": 0.2, "lab": 1, "pts": [[0.8, "4/5", "r"], [7.2, "7 1/5", "b"]]}],
+    ["2 4/5 and 2 1/5 are both between 2 and 3. Count 4 steps and 1 step from 2.", {"k": "line", "lo": 2, "hi": 3, "step": 0.2, "lab": [2, 3], "fmt": "f5", "pts": [[2.8, "2 4/5", "g"], [2.2, "2 1/5", "p"]]}],
+    ["So write the 4 numbers. Start with the smallest.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: a number between 2 3/5 and 4 1/5.",
+  "steps": [
+   "The number must be greater than 2 3/5.",
+   "The number must be less than 4 1/5.",
+   "3 wholes is more than 2 3/5 and less than 4 1/5.",
+   "So one answer is 3 1/5: 2 3/5 < 3 1/5 < 4 1/5."
+  ],
+  "why": "A number between must fit both signs.",
+  "say": [
+   "Greater than 2 and 3 fifths.",
+   "Less than 4 and 1 fifth.",
+   "I check both signs."
+  ],
+  "answer": "One answer is 3 1/5. Other answers are 2 4/5, 3, 3 4/5 and 4.",
+  "pic": {
+   "fp": "hzylli",
+   "make": [
+    ["Fold strips into fifths. Make 2 3/5 and 4 1/5.", {"k": "frac", "items": [[13, 5, "2 3/5"], [21, 5, "4 1/5"]]}],
+    ["Your number must be longer than the first row and shorter than the second row.", {"k": "frac", "items": [[13, 5, "2 3/5"], [21, 5, "4 1/5"], [0, 5, "?"]]}],
+    ["Make a floor number line from 2 to 5. Put a cone on each number. Stand between the cones.", {"k": "line", "lo": 2, "hi": 5, "step": 0.2, "lab": 1, "pts": [[2.6, "2 3/5", "r"], [4.2, "4 1/5", "b"]]}]
+   ],
+   "see": [
+    ["Read the first sign. Your number must be greater than 2 3/5.", {"k": "own", "marks": [["path", "M-6 6 H102 V118 H-6 Z", "y"], ["ring", 141, 32, 54, 58]], "crop": [-14, 0, 608, 124]}],
+    ["Read the second sign. Your number must be less than 4 1/5.", {"k": "own", "marks": [["ring", 383, 32, 54, 58], ["path", "M462 6 H580 V118 H462 Z", "y"]], "crop": [-14, 0, 608, 124]}],
+    ["Mark both numbers on a line from 2 to 5. Each small step is 1/5.", {"k": "line", "lo": 2, "hi": 5, "step": 0.2, "lab": 1, "pts": [[2.6, "2 3/5", "r"], [4.2, "4 1/5", "b"]]}],
+    ["Look at the yellow part. All the numbers here fit between the 2 numbers.", {"k": "line", "lo": 2, "hi": 5, "step": 0.2, "lab": 1, "pts": [[2.6, "2 3/5", "r"], [4.2, "4 1/5", "b"]], "shade": [[2.6, 4.2, "y"]]}],
+    ["So choose one mark in the yellow part. Write its number in the box.", [{"k": "line", "lo": 2, "hi": 5, "step": 0.2, "lab": 1, "pts": [[2.6, "2 3/5", "r"], [4.2, "4 1/5", "b"]], "shade": [[2.6, 4.2, "y"]]}, {"k": "own", "crop": [-4, 0, 592, 124]}]]
+   ]
+  },
+  "note": "Many answers are possible. Every number greater than 2 3/5 and less than 4 1/5 is correct, for example 2 4/5, 3, 3 1/5, 3 4/5 or 4."
  }
 }

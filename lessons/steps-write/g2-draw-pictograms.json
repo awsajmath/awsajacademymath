@@ -184,5 +184,317 @@
    "Key 5 is best."
   ],
   "answer": "1 circle = 5 is the best key."
+ },
+ "ido-0": {
+  "goal": "We find: how many circles to draw for each fruit.",
+  "steps": [
+   "Read the key: 1 circle = 1 piece of fruit.",
+   "The number of circles is the same as the number of pieces.",
+   "Draw the circles in a line, from the left.",
+   "So draw apple 6, orange 8, banana 3 and pear 5 circles."
+  ],
+  "why": "Each piece of fruit gets 1 circle.",
+  "say": [
+   "1 circle is 1 piece.",
+   "6 pieces, 6 circles.",
+   "Start at the left."
+  ],
+  "answer": "Draw 6 circles for apple, 8 for orange, 3 for banana and 5 for pear.",
+  "pic": {
+   "fp": "1aii1sf",
+   "make": [
+    ["Read the first row. The apple row says 6. Take 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "apple: 6"}],
+    ["The key says 1 circle = 1 piece of fruit. Put 1 paper circle on each cube. Start with 2.", {"k": "own", "crop": [-2, -2, 671, 156], "marks": [["fill", -10, 63, 687, 329, "w"], ["path", "M160.5,120 h26 v26 h-26 Z", "r"], ["path", "M155.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M224.5,120 h26 v26 h-26 Z", "r"], ["path", "M219.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M288.5,120 h26 v26 h-26 Z", "r"], ["path", "M352.5,120 h26 v26 h-26 Z", "r"], ["path", "M416.5,120 h26 v26 h-26 Z", "r"], ["path", "M480.5,120 h26 v26 h-26 Z", "r"], ["path", "M409,2 h256 v56 h-256 Z", "r"]]}],
+    ["Now do the orange row: 8. How many circles do you need?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "top": "orange: 8"}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 piece of fruit.", {"k": "own", "marks": [["path", "M409,2 h256 v56 h-256 Z", "r"]], "crop": [-2, -2, 671, 393]}],
+    ["The apple row says 6. Draw 1 circle for each piece. Count: 1, 2. Keep going to 6.", {"k": "own", "marks": [["path", "M3,129 h661 v58 h-661 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "1", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "2", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 671, 393]}],
+    ["Now do the orange row. The number is 8. Start at the left. Keep the circles in line.", {"k": "own", "marks": [["path", "M3,189 h661 v58 h-661 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "1", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "2", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 218, "1", "n", 18], ["t", 337.8, 218, "?", "r", 24], ["line", 258.0, 132, 258.0, 366, "g"]], "crop": [-2, -2, 671, 393]}],
+    ["So finish every row. Check: count the circles in ones.", {"k": "own", "marks": [["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "1", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "2", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 218, "1", "n", 18], ["t", 337.8, 218, "?", "r", 24], ["t", 283.0, 278, "?", "r", 24], ["t", 283.0, 338, "?", "r", 24]], "crop": [-2, -2, 671, 393]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many circles to draw for each fruit.",
+  "steps": [
+   "Read the key: 1 circle = 2 pieces. Half a circle = 1 piece.",
+   "Apple 6 is 3 groups of 2. Orange 8 is 4 groups of 2.",
+   "Banana 3 is 1 group of 2 and 1 more.",
+   "Pear 5 is 2 groups of 2 and 1 more.",
+   "So draw apple 3, orange 4, banana 1 and a half, pear 2 and a half circles."
+  ],
+  "why": "Each circle is 2 pieces, and 1 piece is half of 2.",
+  "say": [
+   "Count in 2s.",
+   "1 circle is 2.",
+   "Half a circle is 1."
+  ],
+  "answer": "Apple 3, orange 4, banana 1 and a half, pear 2 and a half circles.",
+  "pic": {
+   "fp": "ayn5hd",
+   "make": [
+    ["Read the first row. The apple row says 6. Put 6 cubes in groups of 2.", {"k": "grp", "n": 3, "each": 2, "as": "cube"}],
+    ["The key says 1 circle = 2 pieces of fruit. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 525, 182], "marks": [["fill", -10, 63, 541, 329, "w"], ["path", "M183.5,146 h26 v26 h-26 Z", "r"], ["path", "M183.5,120 h26 v26 h-26 Z", "r"], ["path", "M178.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M247.5,146 h26 v26 h-26 Z", "r"], ["path", "M247.5,120 h26 v26 h-26 Z", "r"], ["path", "M242.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M311.5,146 h26 v26 h-26 Z", "r"], ["path", "M311.5,120 h26 v26 h-26 Z", "r"], ["path", "M249,2 h270 v56 h-270 Z", "r"]]}],
+    ["Now do the banana row: 3. Make groups of 2. 1 cube is left. What part of a circle is it?", {"k": "grp", "n": 1, "each": 2, "as": "cube", "left": 1}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 2 pieces of fruit.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 525, 393]}],
+    ["The apple row says 6. Draw 1 circle for every 2. Count: 2, 4. Keep going to 6.", {"k": "own", "marks": [["path", "M3,129 h515 v58 h-515 Z", "r"], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
+    ["1 circle is 2. Then half a circle is 1.", {"k": "own", "marks": [["path", "M249,2 h270 v56 h-270 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26]], "crop": [-2, -2, 525, 393]}],
+    ["The banana row says 3. Count in 2s: 2. 1 more is left. What do you draw for it?", {"k": "own", "marks": [["path", "M3,249 h515 v58 h-515 Z", "r"], ["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24]], "crop": [-2, -2, 525, 393]}],
+    ["So finish every row. Check: count the circles in 2s.", {"k": "own", "marks": [["path", "M51,12 A18,18 0 0 0 51,48 Z", "o"], ["t", 101, 30, "= 1", "o", 26], ["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["t", 386.6, 158, "?", "r", 24], ["path", "M265.0,278 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 278, "2", "n", 18], ["t", 337.8, 278, "?", "r", 24], ["t", 283.0, 218, "?", "r", 24], ["t", 283.0, 338, "?", "r", 24]], "crop": [-2, -2, 525, 393]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many circles to draw in each row.",
+  "steps": [
+   "Read the key: 1 circle = 2 children. Half a circle = 1 child.",
+   "8 is 4 groups of 2. 14 is 7 groups of 2.",
+   "9 is 4 groups of 2 and 1 more.",
+   "5 is 2 groups of 2 and 1 more.",
+   "So draw 4, 7, 4 and a half, and 2 and a half circles."
+  ],
+  "why": "Each circle is 2 children, and 1 child is half of 2.",
+  "say": [
+   "Count in 2s.",
+   "1 circle is 2 children.",
+   "Half a circle is 1 child."
+  ],
+  "answer": "0 pets 4, 1 pet 7, 2 pets 4 and a half, 3 pets 2 and a half circles.",
+  "pic": {
+   "fp": "4k27od",
+   "make": [
+    ["Read the first row. The 0 pets row says 8. Put 8 cubes in groups of 2.", {"k": "grp", "n": 4, "each": 2, "as": "cube"}],
+    ["The key says 1 circle = 2 children. Put 1 paper circle on each group. Start with 2.", {"k": "own", "crop": [-2, -2, 653, 182], "marks": [["fill", -10, 63, 669, 329, "w"], ["path", "M215.5,146 h26 v26 h-26 Z", "r"], ["path", "M215.5,120 h26 v26 h-26 Z", "r"], ["path", "M210.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M279.5,146 h26 v26 h-26 Z", "r"], ["path", "M279.5,120 h26 v26 h-26 Z", "r"], ["path", "M274.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M343.5,146 h26 v26 h-26 Z", "r"], ["path", "M343.5,120 h26 v26 h-26 Z", "r"], ["path", "M407.5,146 h26 v26 h-26 Z", "r"], ["path", "M407.5,120 h26 v26 h-26 Z", "r"], ["path", "M350,2 h297 v56 h-297 Z", "r"]]}],
+    ["Now do the 3 pets row: 5. Make groups of 2. 1 cube is left. What part of a circle is it?", {"k": "grp", "n": 2, "each": 2, "as": "cube", "left": 1}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 2 children.", {"k": "own", "marks": [["path", "M350,2 h297 v56 h-297 Z", "r"]], "crop": [-2, -2, 653, 393]}],
+    ["The 0 pets row says 8. Draw 1 circle for every 2. Count: 2, 4. Keep going to 8.", {"k": "own", "marks": [["path", "M3,129 h643 v58 h-643 Z", "r"], ["path", "M296.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 314.0, 158, "2", "n", 18], ["path", "M344.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 362.8, 158, "4", "n", 18], ["t", 417.6, 158, "?", "r", 24]], "crop": [-2, -2, 653, 393]}],
+    ["1 circle is 2. Then half a circle is 1.", {"k": "own", "marks": [["path", "M350,2 h297 v56 h-297 Z", "r"], ["path", "M152,12 A18,18 0 0 0 152,48 Z", "o"], ["t", 202, 30, "= 1", "o", 26]], "crop": [-2, -2, 653, 393]}],
+    ["The 3 pets row says 5. Count in 2s: 2, 4. 1 more is left. What do you draw for it?", {"k": "own", "marks": [["path", "M3,309 h643 v58 h-643 Z", "r"], ["path", "M152,12 A18,18 0 0 0 152,48 Z", "o"], ["t", 202, 30, "= 1", "o", 26], ["path", "M296.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 314.0, 158, "2", "n", 18], ["path", "M344.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 362.8, 158, "4", "n", 18], ["t", 417.6, 158, "?", "r", 24], ["path", "M296.0,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 314.0, 338, "2", "n", 18], ["path", "M344.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 362.8, 338, "4", "n", 18], ["t", 417.6, 338, "?", "r", 24]], "crop": [-2, -2, 653, 393]}],
+    ["So finish every row. Check: count the circles in 2s.", {"k": "own", "marks": [["path", "M152,12 A18,18 0 0 0 152,48 Z", "o"], ["t", 202, 30, "= 1", "o", 26], ["path", "M296.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 314.0, 158, "2", "n", 18], ["path", "M344.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 362.8, 158, "4", "n", 18], ["t", 417.6, 158, "?", "r", 24], ["path", "M296.0,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 314.0, 338, "2", "n", 18], ["path", "M344.8,338 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 362.8, 338, "4", "n", 18], ["t", 417.6, 338, "?", "r", 24], ["t", 314.0, 218, "?", "r", 24], ["t", 314.0, 278, "?", "r", 24]], "crop": [-2, -2, 653, 393]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many circles to draw for each color.",
+  "steps": [
+   "Read the key: 1 circle = 1 vote.",
+   "The number of circles is the same as the number of votes.",
+   "Draw the circles in a line, from the left.",
+   "So draw blue 6, yellow 7, green 5 and red 2 circles."
+  ],
+  "why": "Each vote gets 1 circle.",
+  "say": [
+   "1 circle is 1 vote.",
+   "6 votes, 6 circles.",
+   "Start at the left."
+  ],
+  "answer": "Draw 6 circles for blue, 7 for yellow, 5 for green and 2 for red.",
+  "pic": {
+   "fp": "onhzli",
+   "make": [
+    ["Read the first row. The blue row says 6. Take 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "blue: 6"}],
+    ["The key says 1 circle = 1 vote. Put 1 paper circle on each cube. Start with 2.", {"k": "own", "crop": [-2, -2, 607, 156], "marks": [["fill", -10, 63, 623, 329, "w"], ["path", "M128.5,120 h26 v26 h-26 Z", "r"], ["path", "M123.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M192.5,120 h26 v26 h-26 Z", "r"], ["path", "M187.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M256.5,120 h26 v26 h-26 Z", "r"], ["path", "M320.5,120 h26 v26 h-26 Z", "r"], ["path", "M384.5,120 h26 v26 h-26 Z", "r"], ["path", "M448.5,120 h26 v26 h-26 Z", "r"], ["path", "M358,2 h243 v56 h-243 Z", "r"]]}],
+    ["Now do the yellow row: 7. How many circles do you need?", {"k": "arr", "r": 1, "c": 7, "as": "cube", "top": "yellow: 7"}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 vote.", {"k": "own", "marks": [["path", "M358,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 607, 393]}],
+    ["The blue row says 6. Draw 1 circle for each vote. Count: 1, 2. Keep going to 6.", {"k": "own", "marks": [["path", "M3,129 h597 v58 h-597 Z", "r"], ["path", "M250.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 268.0, 158, "1", "n", 18], ["path", "M298.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24]], "crop": [-2, -2, 607, 393]}],
+    ["Now do the yellow row. The number is 7. Start at the left. Keep the circles in line.", {"k": "own", "marks": [["path", "M3,189 h597 v58 h-597 Z", "r"], ["path", "M250.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 268.0, 158, "1", "n", 18], ["path", "M298.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24], ["path", "M250.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 268.0, 218, "1", "n", 18], ["t", 322.8, 218, "?", "r", 24], ["line", 243.0, 132, 243.0, 366, "g"]], "crop": [-2, -2, 607, 393]}],
+    ["So finish every row. Check: count the circles in ones.", {"k": "own", "marks": [["path", "M250.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 268.0, 158, "1", "n", 18], ["path", "M298.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24], ["path", "M250.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 268.0, 218, "1", "n", 18], ["t", 322.8, 218, "?", "r", 24], ["t", 268.0, 278, "?", "r", 24], ["t", 268.0, 338, "?", "r", 24]], "crop": [-2, -2, 607, 393]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many squares to draw for each fruit.",
+  "steps": [
+   "Read the key: 1 square = 1 vote.",
+   "The number of squares is the same as the number of votes.",
+   "Draw the squares in a line, from the left.",
+   "So draw apple 8, banana 4, grapes 6 and melon 3 squares."
+  ],
+  "why": "Each vote gets 1 square.",
+  "say": [
+   "1 square is 1 vote.",
+   "8 votes, 8 squares.",
+   "Start at the left."
+  ],
+  "answer": "Draw 8 squares for apple, 4 for banana, 6 for grapes and 3 for melon.",
+  "pic": {
+   "fp": "9up6sm",
+   "make": [
+    ["Read the first row. The apple row says 8. Take 8 cubes.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "top": "apple: 8"}],
+    ["The key says 1 square = 1 vote. Put 1 paper square on each cube. Start with 2.", {"k": "own", "crop": [-2, -2, 656, 156], "marks": [["fill", -10, 63, 672, 329, "w"], ["path", "M89.0,120 h26 v26 h-26 Z", "r"], ["path", "M85.0,79 h34 v34 h-34 Z", "b"], ["path", "M153.0,120 h26 v26 h-26 Z", "r"], ["path", "M149.0,79 h34 v34 h-34 Z", "b"], ["path", "M217.0,120 h26 v26 h-26 Z", "r"], ["path", "M281.0,120 h26 v26 h-26 Z", "r"], ["path", "M345.0,120 h26 v26 h-26 Z", "r"], ["path", "M409.0,120 h26 v26 h-26 Z", "r"], ["path", "M473.0,120 h26 v26 h-26 Z", "r"], ["path", "M537.0,120 h26 v26 h-26 Z", "r"], ["path", "M407,2 h243 v56 h-243 Z", "r"]]}],
+    ["Now do the banana row: 4. How many squares do you need?", {"k": "arr", "r": 1, "c": 4, "as": "cube", "top": "banana: 4"}]
+   ],
+   "see": [
+    ["Look at the key. 1 square is 1 vote.", {"k": "own", "marks": [["path", "M407,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 656, 393]}],
+    ["The apple row says 8. Draw 1 square for each vote. Count: 1, 2. Keep going to 8.", {"k": "own", "marks": [["path", "M3,129 h646 v58 h-646 Z", "r"], ["path", "M251.0,141 h34 v34 h-34 Z", "b"], ["t", 268.0, 158, "1", "n", 18], ["path", "M299.8,141 h34 v34 h-34 Z", "b"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24]], "crop": [-2, -2, 656, 393]}],
+    ["Now do the banana row. The number is 4. Start at the left. Keep the squares in line.", {"k": "own", "marks": [["path", "M3,189 h646 v58 h-646 Z", "r"], ["path", "M251.0,141 h34 v34 h-34 Z", "b"], ["t", 268.0, 158, "1", "n", 18], ["path", "M299.8,141 h34 v34 h-34 Z", "b"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24], ["path", "M251.0,201 h34 v34 h-34 Z", "b"], ["t", 268.0, 218, "1", "n", 18], ["t", 322.8, 218, "?", "r", 24], ["line", 243.0, 132, 243.0, 366, "g"]], "crop": [-2, -2, 656, 393]}],
+    ["So finish every row. Check: count the squares in ones.", {"k": "own", "marks": [["path", "M251.0,141 h34 v34 h-34 Z", "b"], ["t", 268.0, 158, "1", "n", 18], ["path", "M299.8,141 h34 v34 h-34 Z", "b"], ["t", 316.8, 158, "2", "n", 18], ["t", 371.6, 158, "?", "r", 24], ["path", "M251.0,201 h34 v34 h-34 Z", "b"], ["t", 268.0, 218, "1", "n", 18], ["t", 322.8, 218, "?", "r", 24], ["t", 268.0, 278, "?", "r", 24], ["t", 268.0, 338, "?", "r", 24]], "crop": [-2, -2, 656, 393]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many circles to draw for each day.",
+  "steps": [
+   "Read the key: 1 circle = 10 minutes.",
+   "Count in 10s for each day.",
+   "60 is 6 tens. 20 is 2 tens. 50 is 5 tens. 80 is 8 tens.",
+   "So draw 6, 2, 5, 5 and 8 circles."
+  ],
+  "why": "Each circle is 10 minutes, and we count the tens.",
+  "say": [
+   "1 circle is 10 minutes.",
+   "Count in 10s.",
+   "60 is 6 circles."
+  ],
+  "answer": "Monday 6, Tuesday 2, Wednesday 5, Thursday 5 and Friday 8 circles.",
+  "pic": {
+   "fp": "3ar56w",
+   "make": [
+    ["1 rod is 10. Make 60 with 6 rods. This is Monday.", {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "60 minutes"}]]}],
+    ["1 circle = 10 minutes. Put 1 paper circle on each rod. Start with 2.", {"k": "own", "crop": [-2, -2, 726, 210], "marks": [["fill", -10, 63, 734, 389, "w"], ["path", "M182.0,120 h30 v80 h-30 Z", "r"], ["t", 197.0, 160.0, "10", "r", 20], ["path", "M179.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M246.0,120 h30 v80 h-30 Z", "r"], ["t", 261.0, 160.0, "10", "r", 20], ["path", "M243.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M310.0,120 h30 v80 h-30 Z", "r"], ["t", 325.0, 160.0, "10", "r", 20], ["path", "M374.0,120 h30 v80 h-30 Z", "r"], ["t", 389.0, 160.0, "10", "r", 20], ["path", "M438.0,120 h30 v80 h-30 Z", "r"], ["t", 453.0, 160.0, "10", "r", 20], ["path", "M502.0,120 h30 v80 h-30 Z", "r"], ["t", 517.0, 160.0, "10", "r", 20], ["path", "M411,2 h307 v56 h-307 Z", "r"]]}],
+    ["Now make Friday: 80 minutes. How many circles do you need?", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80 minutes"}]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 10 minutes.", {"k": "own", "marks": [["path", "M411,2 h307 v56 h-307 Z", "r"]], "crop": [-2, -2, 726, 453]}],
+    ["Monday is 60. Draw 1 circle for every 10. Count: 10, 20, 30. Keep going to 60.", {"k": "own", "marks": [["path", "M3,129 h708 v58 h-708 Z", "r"], ["path", "M312.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 330.0, 158, "10", "n", 18], ["path", "M360.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 378.8, 158, "20", "n", 18], ["path", "M409.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 427.6, 158, "30", "n", 18], ["t", 482.4, 158, "?", "r", 24]], "crop": [-2, -2, 718, 453]}],
+    ["Tuesday is 20. Count in 10s to 20. Start at the left.", {"k": "own", "marks": [["path", "M3,189 h708 v58 h-708 Z", "r"], ["path", "M312.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 330.0, 158, "10", "n", 18], ["path", "M360.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 378.8, 158, "20", "n", 18], ["path", "M409.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 427.6, 158, "30", "n", 18], ["t", 482.4, 158, "?", "r", 24], ["path", "M312.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 330.0, 218, "10", "n", 18], ["t", 384.8, 218, "?", "r", 24]], "crop": [-2, -2, 718, 453]}],
+    ["So finish every row. Check: count the circles in 10s.", {"k": "own", "marks": [["path", "M312.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 330.0, 158, "10", "n", 18], ["path", "M360.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 378.8, 158, "20", "n", 18], ["path", "M409.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 427.6, 158, "30", "n", 18], ["t", 482.4, 158, "?", "r", 24], ["path", "M312.0,218 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 330.0, 218, "10", "n", 18], ["t", 384.8, 218, "?", "r", 24], ["t", 330.0, 278, "?", "r", 24], ["t", 330.0, 338, "?", "r", 24], ["t", 330.0, 398, "?", "r", 24]], "crop": [-2, -2, 718, 453]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many circles show 12 cars.",
+  "steps": [
+   "Read the key: 1 circle = 2 cars.",
+   "Count in 2s: 2, 4, 6, 8, 10, 12.",
+   "Draw 1 circle for each 2 that you count.",
+   "So 12 is 6 groups of 2. Draw 6 circles."
+  ],
+  "why": "Each circle is 2 cars, and 6 groups of 2 make 12.",
+  "say": [
+   "1 circle is 2 cars.",
+   "Count in 2s to 12.",
+   "12 cars, 6 circles."
+  ],
+  "answer": "Draw 6 circles for 12 cars.",
+  "pic": {
+   "fp": "1ofcvcq",
+   "make": [
+    ["Take 12 cubes, 1 for each car.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "top": "12 cars"}],
+    ["1 circle = 2 cars. Put the cubes in groups of 2. Start with 2 groups.", [{"k": "grp", "n": 2, "each": 2, "as": "cube"}, {"k": "arr", "r": 1, "c": 8, "as": "cube", "top": "8 more cubes"}]],
+    ["Put 1 paper circle on each group of 2. Keep going until no cubes are left.", {"k": "own", "crop": [-2, -2, 573, 182], "marks": [["fill", -10, 63, 589, 149, "w"], ["path", "M111.5,146 h26 v26 h-26 Z", "r"], ["path", "M111.5,120 h26 v26 h-26 Z", "r"], ["path", "M106.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M175.5,146 h26 v26 h-26 Z", "r"], ["path", "M175.5,120 h26 v26 h-26 Z", "r"], ["path", "M170.5,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M324,2 h243 v56 h-243 Z", "r"], ["path", "M270,146 h26 v26 h-26 Z", "r"], ["path", "M304,146 h26 v26 h-26 Z", "r"], ["path", "M338,146 h26 v26 h-26 Z", "r"], ["path", "M372,146 h26 v26 h-26 Z", "r"], ["path", "M406,146 h26 v26 h-26 Z", "r"], ["path", "M440,146 h26 v26 h-26 Z", "r"], ["path", "M474,146 h26 v26 h-26 Z", "r"], ["path", "M508,146 h26 v26 h-26 Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 2 cars.", {"k": "own", "marks": [["path", "M324,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 573, 213]}],
+    ["Look at the number. We need to show 12 cars.", {"k": "own", "marks": [["path", "M133,130 h115 v56 h-115 Z", "r"]], "crop": [-2, -2, 573, 213]}],
+    ["Draw 1 circle for every 2 cars. Count in 2s: 2, 4, 6.", {"k": "own", "marks": [["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["path", "M362.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 158, "6", "n", 18]], "crop": [-2, -2, 573, 213]}],
+    ["So keep drawing circles until you count 12.", {"k": "own", "marks": [["path", "M265.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 283.0, 158, "2", "n", 18], ["path", "M313.8,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 331.8, 158, "4", "n", 18], ["path", "M362.6,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 380.6, 158, "6", "n", 18], ["t", 435.4, 158, "?", "r", 24]], "crop": [-2, -2, 573, 213]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many children voted, and how many more chose yellow than red.",
+  "steps": [
+   "Count each row: blue 6, yellow 7, green 5, red 2.",
+   "For question 1, add: 6 + 7 = 13. 13 + 5 = 18. Then add 2.",
+   "For question 2, take the red votes away from the yellow votes.",
+   "So 18 + 2 = 20 children voted. 7 − 2 = 5 more chose yellow."
+  ],
+  "why": "All the children means add every row. How many more means find the difference.",
+  "say": [
+   "Add every row.",
+   "How many more means subtract.",
+   "20 children. 5 more for yellow."
+  ],
+  "answer": "20 children voted. 5 more children chose yellow than red.",
+  "pic": {
+   "fp": "1p2exr1",
+   "make": [
+    ["Make a tower of cubes for each row: 6, 7, 5 and 2.", {"k": "bar", "rows": [{"lab": "blue", "n": [6, 1, "", "b"]}, {"lab": "yellow", "n": [7, 1, "", "y"]}, {"lab": "green", "n": [5, 1, "", "g"]}, {"lab": "red", "n": [2, 1, "", "r"]}]}],
+    ["Join blue and yellow: 6 + 7 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
+    ["Join blue and yellow: 6 + 7 = 13. Then join the other towers too. Count all the cubes.", {"k": "bar", "rows": [{"top": "13", "parts": [[6, "6", "b"], [7, "7", "y"]]}, {"parts": [[5, "5", "g"]]}, {"parts": [[2, "2", "r"]]}]}],
+    ["Put yellow next to red. Find the extra yellow cubes.", {"k": "bar", "rows": [{"lab": "yellow", "n": [7, 1, "", "y"]}, {"lab": "red", "n": [2, 1, "", "r"]}]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 1 vote. Each child has 1 vote.", {"k": "own", "marks": [["path", "M256,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 505, 376]}],
+    ["Count each row. How many votes?", {"k": "own", "marks": [["t", 527, 158, "?", "r", 26], ["t", 527, 218, "?", "r", 26], ["t", 527, 278, "?", "r", 26], ["t", 527, 338, "?", "r", 26]], "crop": [-2, -2, 559, 376]}],
+    ["Blue has 6 votes, yellow 7, green 5 and red 2.", {"k": "own", "marks": [["t", 527, 158, "6", "r", 26], ["t", 527, 218, "7", "r", 26], ["t", 527, 278, "5", "r", 26], ["t", 527, 338, "2", "r", 26]], "crop": [-2, -2, 559, 376]}],
+    ["Question 1 asks for all the children. Jump 6, then 7. 6 + 7 = ?", [{"k": "own", "marks": [["t", 527, 158, "6", "r", 26], ["t", 527, 218, "7", "r", 26], ["t", 527, 278, "5", "r", 26], ["t", 527, 338, "2", "r", 26]], "crop": [-2, -2, 559, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6], "ask": [13], "jumps": [[0, 6, "blue"], [6, 13, "yellow"]]}]],
+    ["6 + 7 = 13. Jump 5 more, then 2 more. Where do you land?", [{"k": "own", "marks": [["t", 527, 158, "6", "r", 26], ["t", 527, 218, "7", "r", 26], ["t", 527, 278, "5", "r", 26], ["t", 527, 338, "2", "r", 26]], "crop": [-2, -2, 559, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 6, 13], "ask": [20], "jumps": [[0, 6, "blue"], [6, 13, "yellow"], [13, 18, "green"], [18, 20, "red"]]}]],
+    ["Question 2 is about yellow and red. Match the 2 rows. The circles after the red line are extra.", {"k": "own", "marks": [["t", 527, 218, "7", "r", 26], ["t", 527, 338, "2", "r", 26], ["line", 239.2, 190, 239.2, 366, "r"], ["path", "M241.2,194 h244.0 v48 h-244.0 Z", "g"]], "crop": [-2, -2, 559, 376]}],
+    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 527, 158, "6", "r", 26], ["t", 527, 218, "7", "r", 26], ["t", 527, 278, "5", "r", 26], ["t", 527, 338, "2", "r", 26]], "crop": [-2, -2, 559, 376], "h": 200}, {"k": "eq", "rows": ["6 + 7 + 5 + 2 = ?", "7 − 2 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how many children voted, and how many more chose apple than melon.",
+  "steps": [
+   "Count each row: apple 8, banana 4, grapes 6, melon 3.",
+   "For question 1, add: 8 + 4 = 12. 12 + 6 = 18. Then add 3.",
+   "For question 2, take the melon votes away from the apple votes.",
+   "So 18 + 3 = 21 children voted. 8 − 3 = 5 more chose apple."
+  ],
+  "why": "All the children means add every row. How many more means find the difference.",
+  "say": [
+   "Add every row.",
+   "How many more means subtract.",
+   "21 children. 5 more for apple."
+  ],
+  "answer": "21 children voted. 5 more children chose apple than melon.",
+  "pic": {
+   "fp": "xpoc1i",
+   "make": [
+    ["Make a tower of cubes for each row: 8, 4, 6 and 3.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "banana", "n": [4, 1, "", "y"]}, {"lab": "grapes", "n": [6, 1, "", "p"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}],
+    ["Join apple and banana: 8 + 4 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
+    ["Join apple and banana: 8 + 4 = 12. Then join the other towers too. Count all the cubes.", {"k": "bar", "rows": [{"top": "12", "parts": [[8, "8", "b"], [4, "4", "y"]]}, {"parts": [[6, "6", "p"]]}, {"parts": [[3, "3", "g"]]}]}],
+    ["Put apple next to melon. Find the extra apple cubes.", {"k": "bar", "rows": [{"lab": "apple", "n": [8, 1, "", "b"]}, {"lab": "melon", "n": [3, 1, "", "g"]}]}]
+   ],
+   "see": [
+    ["Look at the key. 1 square is 1 vote. Each child has 1 vote.", {"k": "own", "marks": [["path", "M305,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 554, 376]}],
+    ["Count each row. How many votes?", {"k": "own", "marks": [["t", 576, 158, "?", "r", 26], ["t", 576, 218, "?", "r", 26], ["t", 576, 278, "?", "r", 26], ["t", 576, 338, "?", "r", 26]], "crop": [-2, -2, 608, 376]}],
+    ["Apple has 8 votes, banana 4, grapes 6 and melon 3.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376]}],
+    ["Question 1 asks for all the children. Jump 8, then 4. 8 + 4 = ?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8], "ask": [12], "jumps": [[0, 8, "apple"], [8, 12, "banana"]]}]],
+    ["8 + 4 = 12. Jump 6 more, then 3 more. Where do you land?", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 22, "step": 1, "lab": [0, 8, 12], "ask": [21], "jumps": [[0, 8, "apple"], [8, 12, "banana"], [12, 18, "grapes"], [18, 21, "melon"]]}]],
+    ["Question 2 is about apple and melon. Match the 2 rows. The squares after the red line are extra.", {"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 338, "3", "r", 26], ["line", 288.0, 130, 288.0, 366, "r"], ["path", "M290.0,134 h244.0 v48 h-244.0 Z", "g"]], "crop": [-2, -2, 608, 376]}],
+    ["So write the 2 answers.", [{"k": "own", "marks": [["t", 576, 158, "8", "r", 26], ["t", 576, 218, "4", "r", 26], ["t", 576, 278, "6", "r", 26], ["t", 576, 338, "3", "r", 26]], "crop": [-2, -2, 608, 376], "h": 200}, {"k": "eq", "rows": ["8 + 4 + 6 + 3 = ?", "8 − 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how many circles to draw for red, blue and green.",
+  "steps": [
+   "Red is 10 people. 10 is 2 groups of 5.",
+   "Blue is twice as many: 10 + 10 = 20. 20 is 4 groups of 5.",
+   "Green is half as many: 10 ÷ 2 = 5. 5 is 1 group of 5.",
+   "So draw red 2 circles, blue 4 circles and green 1 circle."
+  ],
+  "why": "Twice as many means 2 times. Half as many means 1 of 2 equal parts.",
+  "say": [
+   "Twice as many: double 10.",
+   "Half as many: half of 10.",
+   "Count in 5s for the circles."
+  ],
+  "answer": "Red has 2 circles, blue has 4 circles and green has 1 circle.",
+  "pic": {
+   "fp": "1vhxdka",
+   "make": [
+    ["Make red with 10 cubes. Blue is twice as many: make 10 and 10 more.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}]}],
+    ["Green is half as many as red. Share 10 cubes into 2 equal parts. Take 1 part: 5.", {"k": "bar", "rows": [{"lab": "red", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]], "under": [[0, 9, "10"]]}, {"lab": "blue", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 9, "10"], [10, 19, "10 more"]]}, {"lab": "green", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"], [1, "", "w", "d"]], "under": [[0, 4, "5"]]}]}],
+    ["1 circle = 5 people. Break red into towers of 5. Put 1 paper circle on each tower. Then do blue and green.", {"k": "own", "crop": [-2, -2, 408, 260], "marks": [["fill", -10, 63, 424, 269, "w"], ["path", "M157.0,224 h26 v26 h-26 Z", "r"], ["path", "M157.0,198 h26 v26 h-26 Z", "r"], ["path", "M157.0,172 h26 v26 h-26 Z", "r"], ["path", "M157.0,146 h26 v26 h-26 Z", "r"], ["path", "M157.0,120 h26 v26 h-26 Z", "r"], ["path", "M152.0,96 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["path", "M221.0,224 h26 v26 h-26 Z", "r"], ["path", "M221.0,198 h26 v26 h-26 Z", "r"], ["path", "M221.0,172 h26 v26 h-26 Z", "r"], ["path", "M221.0,146 h26 v26 h-26 Z", "r"], ["path", "M221.0,120 h26 v26 h-26 Z", "r"], ["path", "M132,2 h270 v56 h-270 Z", "r"]]}]
+   ],
+   "see": [
+    ["Look at the key. 1 circle is 5 people.", {"k": "own", "marks": [["path", "M132,2 h270 v56 h-270 Z", "r"]], "crop": [-2, -2, 408, 333]}],
+    ["Red is 10. Blue is twice as many, 10 and 10. Green is half of red, 5.", [{"k": "own", "h": 150, "crop": [-2, -2, 408, 333]}, {"k": "bar", "rows": [{"lab": "red", "parts": [[10, "10", "r"]]}, {"lab": "blue", "parts": [[10, "10", "b"], [10, "10", "b"]]}, {"lab": "green", "parts": [[5, "5", "g"], [5, "", "w", "d"]]}]}]],
+    ["Do the red row. Draw 1 circle for every 5. Count in 5s to 10.", {"k": "own", "marks": [["path", "M3,129 h398 v58 h-398 Z", "r"], ["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24]], "crop": [-2, -2, 408, 333]}],
+    ["So count in 5s for blue and for green. Finish every row.", {"k": "own", "marks": [["path", "M148.0,158 a18,18 0 1 0 36,0 a18,18 0 1 0 -36,0 Z", "o"], ["t", 166.0, 158, "5", "n", 18], ["t", 220.8, 158, "?", "r", 24], ["t", 166.0, 218, "?", "r", 24], ["t", 166.0, 278, "?", "r", 24]], "crop": [-2, -2, 408, 333]}]
+   ]
+  }
  }
 }

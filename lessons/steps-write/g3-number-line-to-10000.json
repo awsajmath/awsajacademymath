@@ -100,9 +100,9 @@
   "goal": "We decide: is each interval 500 ÷ 6?",
   "steps": [
    "From 5,000 to 5,500 is 500.",
-   "There are 6 marks, but 5 intervals.",
-   "500 ÷ 5 = 100. Each interval is 100.",
-   "Count on in 100s: 5,100, 5,200, 5,300, 5,400.",
+   "There are 6 marks, but only 5 intervals. We divide by the intervals.",
+   "500 ÷ 5 = 100.",
+   "Count on in 100s from 5,000.",
    "So circle No. The missing numbers are 5,100, 5,200, 5,300 and 5,400."
   ],
   "why": "We divide by the intervals, not the marks.",
@@ -111,7 +111,24 @@
    "500 ÷ 5 = 100.",
    "Count on in 100s."
   ],
-  "answer": "No. 500 ÷ 5 = 100 each. The missing numbers are 5,100, 5,200, 5,300 and 5,400."
+  "answer": "No. 500 ÷ 5 = 100 each. The missing numbers are 5,100, 5,200, 5,300 and 5,400.",
+  "pic": {
+   "fp": "3pfm8t",
+   "make": [
+    ["Make a floor line with tape: 5,000 at one end and 5,500 at the other end.", {"k": "own"}],
+    ["Walk from 5,000 to 5,500. Count your steps, not the marks. How many steps?", {"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["path", "M168 18Q232.0 -26 296 18", "r"], ["path", "M296 18Q360.0 -26 424 18", "r"], ["path", "M424 18Q488.0 -26 552 18", "r"], ["path", "M552 18Q616.0 -26 680 18", "r"]], "crop": [0, -46, 720, 130]}],
+    ["There are 5 steps. From 5,000 to 5,500 is 500. Share 500 into 5 equal steps.", [{"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["path", "M168 18Q232.0 -26 296 18", "r"], ["path", "M296 18Q360.0 -26 424 18", "r"], ["path", "M424 18Q488.0 -26 552 18", "r"], ["path", "M552 18Q616.0 -26 680 18", "r"], ["t", 104.0, -24, "1", "n", 26], ["t", 232.0, -24, "2", "n", 26], ["t", 360.0, -24, "3", "n", 26], ["t", 488.0, -24, "4", "n", 26], ["t", 616.0, -24, "5", "n", 26]], "crop": [0, -46, 720, 130], "h": 130}, {"k": "bar", "rows": [{"top": "500", "n": [5, 100, "?", "o"]}]}]]
+   ],
+   "see": [
+    ["Look at the line. It goes from 5,000 to 5,500. That is 500 more.", {"k": "own"}],
+    ["Khadija divides by 6. What did Khadija count? Count the marks.", {"k": "own", "marks": [["ring", 26, 8, 28, 34]], "crop": [0, -46, 720, 130]}],
+    ["There are 6 marks. Khadija counted the marks.", {"k": "own", "marks": [["t", 40, 0, "1", "g", 26], ["t", 168, 0, "2", "g", 26], ["t", 296, 0, "3", "g", 26], ["t", 424, 0, "4", "g", 26], ["t", 552, 0, "5", "g", 26], ["t", 680, 0, "6", "g", 26]], "crop": [0, -46, 720, 130]}],
+    ["But we need the intervals, the spaces between the marks. Jump over each one. How many?", {"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["path", "M168 18Q232.0 -26 296 18", "r"], ["path", "M296 18Q360.0 -26 424 18", "r"], ["path", "M424 18Q488.0 -26 552 18", "r"], ["path", "M552 18Q616.0 -26 680 18", "r"]], "crop": [0, -46, 720, 130]}],
+    ["There are 5 intervals. They share 500 equally. 500 ÷ 5 = ?", [{"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["path", "M168 18Q232.0 -26 296 18", "r"], ["path", "M296 18Q360.0 -26 424 18", "r"], ["path", "M424 18Q488.0 -26 552 18", "r"], ["path", "M552 18Q616.0 -26 680 18", "r"], ["t", 104.0, -24, "1", "n", 26], ["t", 232.0, -24, "2", "n", 26], ["t", 360.0, -24, "3", "n", 26], ["t", 488.0, -24, "4", "n", 26], ["t", 616.0, -24, "5", "n", 26]], "crop": [0, -46, 720, 130], "h": 130}, {"k": "bar", "rows": [{"top": "500", "n": [5, 100, "?", "o"]}]}]],
+    ["Put your number on the first jump. Count on from 5,000.", {"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["t", 104, -24, "+ ?", "r", 26], ["t", 168, 59, "?", "r", 26]], "crop": [0, -46, 720, 130]}],
+    ["So write the missing numbers. Then circle Yes or No.", [{"k": "own", "marks": [["t", 168, 59, "?", "r", 26], ["t", 296, 59, "?", "r", 26], ["t", 424, 59, "?", "r", 26], ["t", 552, 59, "?", "r", 26]], "crop": [0, 0, 720, 92], "h": 110}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: where 3,000 and 7,000 go on the number line.",
@@ -182,9 +199,8 @@
   "goal": "We decide: does this line go up in 1,000s?",
   "steps": [
    "The line goes from 0 to 10,000.",
-   "Count the intervals: 20.",
-   "10,000 ÷ 20 = 500.",
-   "So circle No. It goes up in 500s."
+   "There are 20 intervals. They share 10,000 equally.",
+   "So 10,000 ÷ 20 = 500. The line goes up in 500s, not 1,000s. Circle No."
   ],
   "why": "20 intervals share 10,000, so each one is 500.",
   "say": [
@@ -192,7 +208,23 @@
    "10,000 ÷ 20 = 500.",
    "Amna is not correct."
   ],
-  "answer": "No. 10,000 ÷ 20 = 500. It goes up in 500s."
+  "answer": "No. 10,000 ÷ 20 = 500. It goes up in 500s.",
+  "pic": {
+   "fp": "ov2uk3",
+   "make": [
+    ["Make a floor line from 0 to 10,000 with tape. It has equal steps.", {"k": "own"}],
+    ["Test Amna's idea. Each step is 1,000. Take 10 steps. What number do you say?", {"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["t", 190, -14, "?", "r", 22]], "crop": [0, -40, 390, 122]}],
+    ["You say 10,000. Look where you are. Are you at the end of the line?", {"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["t", 190, -16, "I say 10,000", "r", 20], ["arrow", 190, -5, 190, 10, "r"], ["ring", 298, 44, 86, 32]], "crop": [0, -40, 390, 122]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 10,000.", {"k": "own"}],
+    ["Jump over each interval. Count the intervals. How many are there?", {"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["path", "M190 18Q197.5 -2 205 18", "r"], ["path", "M205 18Q212.5 -2 220 18", "r"], ["path", "M220 18Q227.5 -2 235 18", "r"], ["path", "M235 18Q242.5 -2 250 18", "r"], ["path", "M250 18Q257.5 -2 265 18", "r"], ["path", "M265 18Q272.5 -2 280 18", "r"], ["path", "M280 18Q287.5 -2 295 18", "r"], ["path", "M295 18Q302.5 -2 310 18", "r"], ["path", "M310 18Q317.5 -2 325 18", "r"], ["path", "M325 18Q332.5 -2 340 18", "r"]], "crop": [0, -40, 390, 122]}],
+    ["There are 20 intervals.", {"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["path", "M190 18Q197.5 -2 205 18", "r"], ["path", "M205 18Q212.5 -2 220 18", "r"], ["path", "M220 18Q227.5 -2 235 18", "r"], ["path", "M235 18Q242.5 -2 250 18", "r"], ["path", "M250 18Q257.5 -2 265 18", "r"], ["path", "M265 18Q272.5 -2 280 18", "r"], ["path", "M280 18Q287.5 -2 295 18", "r"], ["path", "M295 18Q302.5 -2 310 18", "r"], ["path", "M310 18Q317.5 -2 325 18", "r"], ["path", "M325 18Q332.5 -2 340 18", "r"], ["t", 190, -16, "20 intervals", "r", 20]], "crop": [0, -40, 390, 122]}],
+    ["Amna says 1,000 each. How far do 20 jumps of 1,000 go?", [{"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["path", "M190 18Q197.5 -2 205 18", "r"], ["path", "M205 18Q212.5 -2 220 18", "r"], ["path", "M220 18Q227.5 -2 235 18", "r"], ["path", "M235 18Q242.5 -2 250 18", "r"], ["path", "M250 18Q257.5 -2 265 18", "r"], ["path", "M265 18Q272.5 -2 280 18", "r"], ["path", "M280 18Q287.5 -2 295 18", "r"], ["path", "M295 18Q302.5 -2 310 18", "r"], ["path", "M310 18Q317.5 -2 325 18", "r"], ["path", "M325 18Q332.5 -2 340 18", "r"]], "crop": [0, -40, 390, 122], "h": 150}, {"k": "bar", "rows": [{"lab": "The line", "parts": [[10000, "10,000", "b"]]}, {"lab": "Amna", "n": [20, 1000, "", "o"], "under": [[0, 19, "?"]]}]}]],
+    ["20 jumps of 1,000 go to 20,000. Does the line go that far?", [{"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["path", "M190 18Q197.5 -2 205 18", "r"], ["path", "M205 18Q212.5 -2 220 18", "r"], ["path", "M220 18Q227.5 -2 235 18", "r"], ["path", "M235 18Q242.5 -2 250 18", "r"], ["path", "M250 18Q257.5 -2 265 18", "r"], ["path", "M265 18Q272.5 -2 280 18", "r"], ["path", "M280 18Q287.5 -2 295 18", "r"], ["path", "M295 18Q302.5 -2 310 18", "r"], ["path", "M310 18Q317.5 -2 325 18", "r"], ["path", "M325 18Q332.5 -2 340 18", "r"], ["ring", 298, 44, 86, 32]], "crop": [0, -40, 390, 122], "h": 150}, {"k": "bar", "rows": [{"lab": "The line", "parts": [[10000, "10,000", "b"]]}, {"lab": "Amna", "n": [20, 1000, "", "o"], "under": [[0, 19, "20,000"]]}]}]],
+    ["So divide 10,000 by the intervals. Then circle Yes or No.", [{"k": "own", "marks": [["path", "M40 18Q47.5 -2 55 18", "r"], ["path", "M55 18Q62.5 -2 70 18", "r"], ["path", "M70 18Q77.5 -2 85 18", "r"], ["path", "M85 18Q92.5 -2 100 18", "r"], ["path", "M100 18Q107.5 -2 115 18", "r"], ["path", "M115 18Q122.5 -2 130 18", "r"], ["path", "M130 18Q137.5 -2 145 18", "r"], ["path", "M145 18Q152.5 -2 160 18", "r"], ["path", "M160 18Q167.5 -2 175 18", "r"], ["path", "M175 18Q182.5 -2 190 18", "r"], ["path", "M190 18Q197.5 -2 205 18", "r"], ["path", "M205 18Q212.5 -2 220 18", "r"], ["path", "M220 18Q227.5 -2 235 18", "r"], ["path", "M235 18Q242.5 -2 250 18", "r"], ["path", "M250 18Q257.5 -2 265 18", "r"], ["path", "M265 18Q272.5 -2 280 18", "r"], ["path", "M280 18Q287.5 -2 295 18", "r"], ["path", "M295 18Q302.5 -2 310 18", "r"], ["path", "M310 18Q317.5 -2 325 18", "r"], ["path", "M325 18Q332.5 -2 340 18", "r"], ["t", 190, -20, "10,000 ÷ 20 = ?", "n", 22]], "crop": [0, -40, 390, 122], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: the number the arrow points to.",
@@ -294,18 +326,35 @@
  "youdo-7": {
   "goal": "We find: what the missing numbers could be.",
   "steps": [
-   "The missing numbers are on each side of 2,400.",
-   "Choose a jump: 100.",
-   "One jump back: 2,400 − 100 = 2,300.",
-   "One jump on: 2,400 + 100 = 2,500.",
+   "2,400 is in the middle of the line. Both jumps are the same size.",
+   "Choose a jump of 100.",
+   "One jump back is 2,400 − 100. One jump on is 2,400 + 100.",
    "So the missing numbers could be 2,300 and 2,500."
   ],
-  "why": "The steps on each side of 2,400 must be equal.",
+  "why": "The jumps on each side of 2,400 must be equal.",
   "say": [
-   "Equal steps each side.",
-   "Choose a jump of 100."
+   "Equal jumps each side.",
+   "Choose a jump of 100.",
+   "2,300 and 2,500."
   ],
-  "answer": "They could be 2,300 and 2,500 (equal steps on each side of 2,400)."
+  "answer": "They could be 2,300 and 2,500 (equal jumps on each side of 2,400).",
+  "pic": {
+   "fp": "d96c3b",
+   "make": [
+    ["Build 2,400 with counters: 2 thousands and 4 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4}]}],
+    ["Choose a jump, for example 1 hundred. Take 1 hundred away. What number is left?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 4}], "gone": {"H": 1}}],
+    ["Build 2,400 again. Put 1 more hundred with it. What number do you have now?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 5}], "add": {"H": 1}}]
+   ],
+   "see": [
+    ["Look at the line. 2,400 is in the middle. The 2 end numbers are missing.", {"k": "own"}],
+    ["Look at the 2 spaces. Are they the same size?", {"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "", "r", 20], ["t", 265, -28, "", "r", 20]], "crop": [0, -46, 380, 130]}],
+    ["Yes. The jump back and the jump on must be the same number.", {"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "− same", "r", 20], ["t", 265, -28, "+ same", "r", 20]], "crop": [0, -46, 380, 130]}],
+    ["Choose a jump. Many jumps work. Here are 2 ideas: 100 or 200.", [{"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "− ?", "r", 20], ["t", 265, -28, "+ ?", "r", 20]], "crop": [0, -46, 380, 130], "h": 150}, {"k": "cards", "items": ["100", "200", "your own"]}]],
+    ["Try 100. Jump back 100 from 2,400. Jump on 100 from 2,400.", {"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "− 100", "r", 20], ["t", 265, -28, "+ 100", "r", 20], ["t", 40, 59, "?", "r", 20], ["t", 340, 59, "?", "r", 20]], "crop": [0, -46, 380, 130]}],
+    ["So write the 2 missing numbers for the jump you choose.", {"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "− ?", "r", 20], ["t", 265, -28, "+ ?", "r", 20], ["t", 40, 59, "?", "r", 20], ["t", 340, 59, "?", "r", 20]], "crop": [0, -46, 380, 130]}]
+   ]
+  },
+  "note": "Many answers are right. Check that both jumps are the same: a jump of 200 gives 2,200 and 2,600."
  },
  "pre-2": {
   "goal": "We find: how many intervals (gaps) from 0 to 1,000?",

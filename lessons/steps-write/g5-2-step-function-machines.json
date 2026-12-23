@@ -270,77 +270,9 @@
   "pic": {
    "fp": "1fhf98x",
    "see": [
-    [
-     "Start with 2. × 5 makes 5 equal parts of 2. That is 10.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "o"
-         ]
-        ],
-        "lab": "start"
-       },
-       {
-        "lab": "× 5",
-        "n": [
-         5,
-         2,
-         "2",
-         "o"
-        ],
-        "top": "10"
-       }
-      ]
-     }
-    ],
-    [
-     "Now go back. How do you get from 10 to just 1 of the 5 equal parts?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "o"
-         ]
-        ],
-        "lab": "start"
-       },
-       {
-        "lab": "go back",
-        "n": [
-         5,
-         2,
-         "2",
-         "o"
-        ],
-        "shade": 1,
-        "top": "10"
-       }
-      ]
-     }
-    ],
-    [
-     "So write what takes 10 back to 2.",
-     {
-      "k": "mach",
-      "ops": [
-       "× 5"
-      ],
-      "out": "10",
-      "in": "2",
-      "back": [
-       "?"
-      ]
-     }
-    ]
+    ["Start with 2. × 5 makes 5 equal parts of 2. That is 10.", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "start"}, {"lab": "× 5", "n": [5, 2, "2", "o"], "top": "10"}]}],
+    ["Now go back. How do you get from 10 to just 1 of the 5 equal parts?", {"k": "bar", "rows": [{"parts": [[2, "2", "o"]], "lab": "start"}, {"lab": "go back", "n": [5, 2, "2", "o"], "shade": 1, "top": "10"}]}],
+    ["So write what takes 10 back to 2.", {"k": "mach", "ops": ["× 5"], "out": "10", "in": "2", "back": ["?"]}]
    ]
   }
  },
@@ -361,50 +293,9 @@
   "pic": {
    "fp": "16jdxuk",
    "see": [
-    [
-     "3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.",
-     {
-      "k": "line",
-      "lo": 3.4,
-      "hi": 3.5,
-      "step": 0.01,
-      "lab": "ends",
-      "pts": [
-       [
-        3.47,
-        "3.47"
-       ]
-      ],
-      "fmt": "d1"
-     }
-    ],
-    [
-     "Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        3.47,
-        3.4,
-        "7 hundredths",
-        "b"
-       ],
-       [
-        3.47,
-        3.5,
-        "3 hundredths",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the end that is closer to 3.47.",
-     {
-      "+": 1,
-      "half": 3.45
-     }
-    ]
+    ["3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.", {"k": "line", "lo": 3.4, "hi": 3.5, "step": 0.01, "lab": "ends", "pts": [[3.47, "3.47"]], "fmt": "d1"}],
+    ["Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.", {"+": 1, "jumps": [[3.47, 3.4, "7 hundredths", "b"], [3.47, 3.5, "3 hundredths", "b"]]}],
+    ["So write the end that is closer to 3.47.", {"+": 1, "half": 3.45}]
    ]
   }
  },
@@ -426,194 +317,159 @@
   "pic": {
    "fp": "hzikic",
    "make": [
-    [
-     "Take 1 cube. × 5 makes 5 cubes. × 2 makes 2 groups of 5. Count the cubes.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 5,
-      "as": "cube"
-     }
-    ],
-    [
-     "Take 1 cube. Put 12 more, then take 2 away. How many more than 1 are there now?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 13,
-      "as": "cube",
-      "cuts": [
-       1
-      ],
-      "xo": 2
-     }
-    ],
-    [
-     "Take 1 cube. × 8 makes 8 cubes. ÷ 2: share them into 2 groups and keep 1 group.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 4,
-      "as": "cube",
-      "names": [
-       "keep",
-       ""
-      ],
-      "ring": [
-       0
-      ]
-     }
-    ],
-    [
-     "Now start with 2 cubes. Do the 2 steps, then your one step. Do both end the same?",
-     [
-      {
-       "k": "mach",
-       "ops": [
-        "× 5",
-        "× 2"
-       ],
-       "out": "20",
-       "in": "2",
-       "mid": [
-        "10"
-       ]
-      },
-      {
-       "k": "mach",
-       "ops": [
-        "?"
-       ],
-       "out": "20",
-       "in": "2"
-      }
-     ]
-    ]
+    ["Take 1 cube. × 5 makes 5 cubes. × 2 makes 2 groups of 5. Count the cubes.", {"k": "grp", "n": 2, "each": 5, "as": "cube"}],
+    ["Take 1 cube. Put 12 more, then take 2 away. How many more than 1 are there now?", {"k": "arr", "r": 1, "c": 13, "as": "cube", "cuts": [1], "xo": 2}],
+    ["Take 1 cube. × 8 makes 8 cubes. ÷ 2: share them into 2 groups and keep 1 group.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "names": ["keep", ""], "ring": [0]}],
+    ["Now start with 2 cubes. Do the 2 steps, then your one step. Do both end the same?", [{"k": "mach", "ops": ["× 5", "× 2"], "out": "20", "in": "2", "mid": ["10"]}, {"k": "mach", "ops": ["?"], "out": "20", "in": "2"}]]
    ],
    "see": [
-    [
-     "Put in 1. Do × 5, then × 2. What one step goes from 1 to 10?",
-     [
-      {
-       "k": "mach",
-       "ops": [
-        "× 5",
-        "× 2"
-       ],
-       "out": "10",
-       "in": "1",
-       "mid": [
-        "5"
-       ]
-      },
-      {
-       "k": "mach",
-       "ops": [
-        "?"
-       ],
-       "out": "10",
-       "in": "1"
-      }
-     ]
-    ],
-    [
-     "Put in 1. Jump 12 on, then 2 back. How far from 1 is the end?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 14,
-      "step": 1,
-      "jumps": [
-       [
-        1,
-        13,
-        "+ 12"
-       ],
-       [
-        13,
-        11,
-        "− 2",
-        "b"
-       ]
-      ],
-      "pts": [
-       [
-        1,
-        ""
-       ],
-       [
-        11,
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Put in 1. Do × 8, then ÷ 2. What one step goes from 1 to 4?",
-     [
-      {
-       "k": "mach",
-       "ops": [
-        "× 8",
-        "÷ 2"
-       ],
-       "out": "4",
-       "in": "1",
-       "mid": [
-        "8"
-       ]
-      },
-      {
-       "k": "mach",
-       "ops": [
-        "?"
-       ],
-       "out": "4",
-       "in": "1"
-      }
-     ]
-    ],
-    [
-     "Put in 2 as well. Your one step must work for 1 and for 2.",
-     {
-      "k": "tab",
-      "head": [
-       "Two steps",
-       "input 1",
-       "input 2"
-      ],
-      "rows": [
-       [
-        "× 5 then × 2",
-        "10",
-        "20"
-       ],
-       [
-        "+ 12 then − 2",
-        "11",
-        "12"
-       ],
-       [
-        "× 8 then ÷ 2",
-        "4",
-        "8"
-       ]
-      ],
-      "first": true
-     }
-    ],
-    [
-     "So write one step for each line.",
-     {
-      "k": "eq",
-      "rows": [
-       "× 5 then × 2 = ?",
-       "+ 12 then − 2 = ?",
-       "× 8 then ÷ 2 = ?"
-      ],
-      "size": 32
-     }
-    ]
+    ["Put in 1. Do × 5, then × 2. What one step goes from 1 to 10?", [{"k": "mach", "ops": ["× 5", "× 2"], "out": "10", "in": "1", "mid": ["5"]}, {"k": "mach", "ops": ["?"], "out": "10", "in": "1"}]],
+    ["Put in 1. Jump 12 on, then 2 back. How far from 1 is the end?", {"k": "line", "lo": 0, "hi": 14, "step": 1, "jumps": [[1, 13, "+ 12"], [13, 11, "− 2", "b"]], "pts": [[1, ""], [11, ""]]}],
+    ["Put in 1. Do × 8, then ÷ 2. What one step goes from 1 to 4?", [{"k": "mach", "ops": ["× 8", "÷ 2"], "out": "4", "in": "1", "mid": ["8"]}, {"k": "mach", "ops": ["?"], "out": "4", "in": "1"}]],
+    ["Put in 2 as well. Your one step must work for 1 and for 2.", {"k": "tab", "head": ["Two steps", "input 1", "input 2"], "rows": [["× 5 then × 2", "10", "20"], ["+ 12 then − 2", "11", "12"], ["× 8 then ÷ 2", "4", "8"]], "first": true}],
+    ["So write one step for each line.", {"k": "eq", "rows": ["× 5 then × 2 = ?", "+ 12 then − 2 = ?", "× 8 then ÷ 2 = ?"], "size": 32}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: do the two machines give the same output?",
+  "steps": [
+   "Top machine: 1 × 2 = 2.",
+   "Then 2 + 1 = 3. The top output is 3.",
+   "Bottom machine: 1 + 1 = 2.",
+   "Then 2 × 2 = 4. The bottom output is 4.",
+   "So 3 and 4 are different. Circle No."
+  ],
+  "why": "In the bottom machine the extra 1 is multiplied by 2 too. The order changes the output.",
+  "say": [
+   "The top output is 3.",
+   "The bottom output is 4.",
+   "The order changes the output."
+  ],
+  "answer": "Top: 2, then 3. Bottom: 2, then 4. No, the outputs are not the same.",
+  "pic": {
+   "fp": "8nm9lp",
+   "make": [
+    ["Top machine: take 1 cube. Make 2 groups of 1. 1 × 2 = ?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "?"}],
+    ["1 × 2 = 2. There are 2 cubes.", {"k": "arr", "r": 1, "c": 2, "as": "cube", "top": "2"}],
+    ["Then + 1: put 1 more cube in the empty place. Count.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "on": 2}],
+    ["Bottom machine: take 1 cube. Put 1 more. 1 + 1 = ?", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1], "top": "?"}],
+    ["1 + 1 = 2. There are 2 cubes.", {"k": "arr", "r": 1, "c": 2, "as": "cube", "cuts": [1], "top": "2"}],
+    ["Then × 2: make a second row the same. Count. Is it the same as the top?", {"k": "arr", "r": 2, "c": 2, "as": "cube", "on": 2}]
+   ],
+   "see": [
+    ["Top machine: 1 goes in. 1 × 2 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["1 × 2 = 2. Write 2 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "2", "b", 28]]}],
+    ["Next box: + 1. Start at 2 and count on 1.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 1 goes in. 1 + 1 = ?", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28]]}],
+    ["1 + 1 = 2. Write 2 in the small box.", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28]]}],
+    ["Next box: × 2. Make 2 groups of 2.", [{"k": "own", "marks": [["ring", 250, 202, 88, 76], ["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "bar", "rows": [{"n": [2, 2, "2"], "top": "?"}]}]],
+    ["So write both outputs. Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is Talal correct? Are the outputs the same?",
+  "steps": [
+   "Top machine: 1 × 5 = 5.",
+   "Then 5 + 2 = 7. The top output is 7.",
+   "Bottom machine: 1 + 2 = 3.",
+   "Then 3 × 5 = 15. The bottom output is 15.",
+   "So 7 and 15 are different. Talal is not correct. Circle No."
+  ],
+  "why": "In the bottom machine the extra 2 is multiplied by 5 too. The order changes the output.",
+  "say": [
+   "The top output is 7.",
+   "The bottom output is 15.",
+   "Talal is not correct."
+  ],
+  "answer": "No, Talal is not correct. The outputs are 7 and 15.",
+  "pic": {
+   "fp": "1qeq4o8",
+   "make": [
+    ["Top machine: take 1 cube. Make 5 groups of 1. 1 × 5 = ?", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "?"}],
+    ["1 × 5 = 5. There are 5 cubes.", {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5"}],
+    ["Then + 2: put 2 more cubes in the empty places. Count.", {"k": "arr", "r": 1, "c": 7, "as": "cube", "on": 5}],
+    ["Bottom machine: take 1 cube. Put 2 more. 1 + 2 = ?", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [1], "top": "?"}],
+    ["1 + 2 = 3. There are 3 cubes.", {"k": "arr", "r": 1, "c": 3, "as": "cube", "cuts": [1], "top": "3"}],
+    ["Then × 5: make 5 rows of 3. Count. Is it the same as the top?", {"k": "arr", "r": 5, "c": 3, "as": "cube", "on": 3}]
+   ],
+   "see": [
+    ["Top machine: 1 goes in. 1 × 5 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["1 × 5 = 5. Write 5 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "5", "b", 28]]}],
+    ["Next box: + 2. Start at 5 and count on 2.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 1 goes in. 1 + 2 = ?", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28]]}],
+    ["1 + 2 = 3. Write 3 in the small box.", {"k": "own", "marks": [["ring", 126, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28]]}],
+    ["Next box: × 5. Make 5 groups of 3.", [{"k": "own", "marks": [["ring", 250, 202, 88, 76], ["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "bar", "rows": [{"n": [5, 3, "3"], "top": "?"}]}]],
+    ["So write both outputs. Is Talal correct? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: both outputs, and one step that does the same.",
+  "steps": [
+   "Top machine: 2 × 4 = 8 and 8 × 6 = 48.",
+   "Bottom machine: 2 × 2 = 4 and 4 × 12 = 48.",
+   "Both outputs are 48. They are the same.",
+   "For one step, multiply the two boxes together.",
+   "So circle Yes. 4 × 6 = 24 and 2 × 12 = 24. The one step is × 24."
+  ],
+  "why": "When both boxes multiply, we can put them together: × 4 then × 6 is × 24.",
+  "say": [
+   "Both outputs are 48.",
+   "4 times 6 is 24.",
+   "2 times 12 is 24."
+  ],
+  "answer": "Top: 8, then 48. Bottom: 4, then 48. Yes, they are the same. One step: × 24.",
+  "pic": {
+   "fp": "15ov91v",
+   "make": [
+    ["Top machine: take 2 cubes. × 4 makes 4 rows of 2. 2 × 4 = ?", {"k": "arr", "r": 4, "c": 2, "as": "cube", "top": "?"}],
+    ["2 × 4 = 8. There are 8 cubes.", {"k": "arr", "r": 4, "c": 2, "as": "cube", "top": "8"}],
+    ["Then × 6: make 6 groups of 8. Here is the first group.", {"k": "grp", "n": 6, "each": 8, "as": "cube", "done": 1}],
+    ["Bottom machine: take 2 cubes. × 2 makes 2 rows of 2. 2 × 2 = ?", {"k": "arr", "r": 2, "c": 2, "as": "cube", "top": "?"}],
+    ["2 × 2 = 4. There are 4 cubes.", {"k": "arr", "r": 2, "c": 2, "as": "cube", "top": "4"}],
+    ["Then × 12: make 12 groups of 4. Count both sets of cubes. Compare.", {"k": "grp", "n": 12, "each": 4, "as": "cube", "done": 1}]
+   ],
+   "see": [
+    ["Top machine: 2 goes in. 2 × 4 = ?", {"k": "own", "marks": [["t", 232, 24, "?", "b", 28], ["ring", 126, 48, 88, 76], ["t", 418, 86, "?", "r", 34]]}],
+    ["2 × 4 = 8. Write 8 in the small box. Then find 8 × 6.", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["ring", 126, 48, 88, 76], ["t", 418, 86, "?", "r", 34]]}],
+    ["Bottom machine: 2 goes in. 2 × 2 = ?", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "?", "b", 28], ["ring", 126, 202, 88, 76], ["t", 418, 240, "?", "r", 34]]}],
+    ["2 × 2 = 4. Write 4 in the small box. Then find 4 × 12.", {"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "4", "b", 28], ["ring", 126, 202, 88, 76], ["t", 418, 240, "?", "r", 34]]}],
+    ["Top: each square is one group of 2. × 4 makes a row. × 6 makes 6 rows.", [{"k": "own", "h": 130, "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34]], "crop": [0, 0, 464, 128]}, {"k": "arr", "r": 6, "c": 4, "as": "sq", "top": "× 4", "side": "× 6", "on": 4}]],
+    ["Bottom: × 2 makes a row. × 12 makes 12 rows. Does it have as many squares?", [{"k": "own", "h": 130, "marks": [["t", 232, 178, "4", "b", 28], ["t", 418, 240, "?", "r", 34]], "crop": [0, 154, 464, 128]}, {"k": "arr", "r": 12, "c": 2, "as": "sq", "top": "× 2", "side": "× 12", "on": 2}]],
+    ["So write both outputs. Circle Yes or No. Write the one step.", [{"k": "own", "marks": [["t", 232, 24, "8", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "4", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No", "One step: × ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: how much Ali pays for 4 tickets and delivery.",
+  "steps": [
+   "4 tickets cost QR 3 each: 4 × 3 = 12.",
+   "The delivery is QR 2. Ali pays it one time.",
+   "So 12 + 2 = 14. Ali pays QR 14."
+  ],
+  "why": "The price of a ticket repeats 4 times. The delivery is only one time.",
+  "say": [
+   "4 tickets cost 12 riyals.",
+   "Delivery is 2 riyals more.",
+   "Ali pays 14 riyals."
+  ],
+  "answer": "Ali pays QR 14.",
+  "pic": {
+   "fp": "19n83en",
+   "make": [
+    ["Take 4 ticket cards. Put QR 3 on each card.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR 3", "names": "ticket"}],
+    ["Pay for the delivery one time. Put QR 2 on the table.", [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "QR 3", "names": "ticket"}, {"k": "money", "items": ["QR 1", "QR 1"]}]],
+    ["Count the ticket money first. Then count on the delivery money.", "="]
+   ],
+   "see": [
+    ["Read the story two times. Look at the machine. 4 tickets go in.", {"k": "own", "marks": [["ring", 2, 48, 88, 76]]}],
+    ["Look at × 3: each ticket is QR 3. Draw 4 equal parts for the 4 tickets.", [{"k": "own", "h": 150, "marks": [["ring", 126, 48, 88, 76]]}, {"k": "bar", "rows": [{"n": [4, 3, "QR 3"], "under": [[0, 3, "4 tickets"]]}]}]],
+    ["Look at + 2: the delivery is QR 2, one time. Draw 1 small part.", [{"k": "own", "h": 150, "marks": [["ring", 250, 48, 88, 76]]}, {"k": "bar", "rows": [{"parts": [[3, "QR 3"], [3, "QR 3"], [3, "QR 3"], [3, "QR 3"], [2, "QR 2", "g"]], "under": [[0, 3, "4 tickets"], [4, 4, "delivery"]], "top": "?"}]}]],
+    ["Use the machine. The tickets are 4 × 3 = ?", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "?", "b", 28]]}],
+    ["4 × 3 = 12. Write 12 in the small box.", {"k": "own", "marks": [["ring", 126, 48, 88, 76], ["t", 232, 24, "12", "b", 28]]}],
+    ["So add the delivery: + 2. Write how much Ali pays.", {"k": "own", "marks": [["ring", 250, 48, 88, 76], ["t", 232, 24, "12", "b", 28], ["t", 418, 86, "?", "r", 34]]}]
    ]
   }
  }

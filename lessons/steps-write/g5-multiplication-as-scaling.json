@@ -44,18 +44,27 @@
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "8 cm along the top, 3 cm down the side.",
-   "That is 3 rows of 8 square cm.",
-   "8 × 3 = 24.",
-   "So the area is 24 cm²."
+   "It is 8 cm long and 3 cm wide.",
+   "Each row has 8 squares. There are 3 rows.",
+   "So 8 × 3 = 24. The area is 24 cm²."
   ],
-  "why": "Each row has 8 squares and there are 3 rows, so multiply.",
+  "why": "Area is how many squares cover the shape. Rows of equal squares: multiply.",
   "say": [
    "Length times width.",
-   "8 × 3 = 24.",
-   "Say the square units."
+   "8 times 3.",
+   "24 square centimeters."
   ],
-  "answer": "The area is 24 cm²."
+  "answer": "The area is 24 cm².",
+  "pic": {
+   "fp": "1fy8y71",
+   "see": [
+    ["Look at the rectangle. It is 8 cm long and 3 cm wide.", {"k": "own", "marks": []}],
+    ["Draw squares of 1 cm on it. How many squares are in 1 row?", [{"k": "own", "marks": [], "h": 120}, {"k": "arr", "r": 3, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "3 cm"}]],
+    ["1 row has 8 squares. How many rows are there?", [{"k": "own", "marks": [], "h": 120}, {"k": "arr", "r": 3, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "3 cm", "hr": [0]}]],
+    ["There are 3 rows. Each row has 8 squares.", [{"k": "own", "marks": [], "h": 120}, {"k": "arr", "r": 3, "c": 8, "as": "sq", "on": 8, "top": "8 cm", "side": "3 cm", "hc": [0]}]],
+    ["So multiply 8 by 3. Write the area in square centimeters, cm².", {"k": "own", "marks": [["t", 259, 65, "?", "r", 44]]}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 5,204 − 1,368 = .",
@@ -155,180 +164,15 @@
   "pic": {
    "fp": "ga1gu3",
    "make": [
-    [
-     "Take 9 fourths pieces. Put 4 together to make each whole.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        9,
-        4,
-        "9/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put 1 whole strip above them. Which one is longer?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        9,
-        4,
-        "9/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now 1 whole strip is 40. Is 9/4 of 40 longer or shorter than the 40 strip?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "40",
-        "parts": [
-         [
-          4,
-          "40",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "9/4 of 40",
-        "parts": [
-         [
-          4,
-          "40",
-          "o"
-         ],
-         [
-          4,
-          "40",
-          "o"
-         ],
-         [
-          1,
-          "",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take 9 fourths pieces. Put 4 together to make each whole.", {"k": "frac", "items": [[9, 4, "9/4"]]}],
+    ["Put 1 whole strip above them. Which one is longer?", {"k": "frac", "items": [[1, 1, "1", "n"], [9, 4, "9/4"]]}],
+    ["Now 1 whole strip is 40. Is 9/4 of 40 longer or shorter than the 40 strip?", {"k": "bar", "rows": [{"lab": "40", "parts": [[4, "40", "n"]]}, {"lab": "9/4 of 40", "parts": [[4, "40", "o"], [4, "40", "o"], [1, "", "o"]]}]}]
    ],
    "see": [
-    [
-     "Mark 9/4 on a number line. 4/4 is 1. 8/4 is 2. Look at 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 3,
-      "step": 0.25,
-      "lab": [
-       0,
-       1,
-       2,
-       3
-      ],
-      "pts": [
-       [
-        2.25,
-        "9/4",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 40. Cut it into 4 equal parts. This is 1 × 40.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "40",
-        "n": [
-         4,
-         10,
-         "1/4",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 9 of the same parts under it. This is 9/4 of 40. Compare the lengths.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "40",
-        "n": [
-         4,
-         10,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "9/4 of 40",
-        "n": [
-         9,
-         10,
-         "1/4",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Use the 2 bars, do not multiply.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "40",
-         "n": [
-          4,
-          10,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "9/4 of 40",
-         "n": [
-          9,
-          10,
-          "",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "9/4 × 40 ? 40"
-       ]
-      }
-     ]
-    ]
+    ["Mark 9/4 on a number line. 4/4 is 1. 8/4 is 2. Look at 1.", {"k": "line", "lo": 0, "hi": 3, "step": 0.25, "lab": [0, 1, 2, 3], "pts": [[2.25, "9/4", "o"]], "ring": [1]}],
+    ["Draw a bar for 40. Cut it into 4 equal parts. This is 1 × 40.", {"k": "bar", "rows": [{"lab": "40", "n": [4, 10, "1/4", "n"]}]}],
+    ["Draw 9 of the same parts under it. This is 9/4 of 40. Compare the lengths.", {"k": "bar", "rows": [{"lab": "40", "n": [4, 10, "1/4", "n"]}, {"lab": "9/4 of 40", "n": [9, 10, "1/4", "o"]}]}],
+    ["So circle >, < or =. Use the 2 bars, do not multiply.", [{"k": "bar", "rows": [{"lab": "40", "n": [4, 10, "", "n"]}, {"lab": "9/4 of 40", "n": [9, 10, "", "o"]}]}, {"k": "eq", "rows": ["9/4 × 40 ? 40"]}]]
    ]
   }
  },
@@ -348,150 +192,15 @@
   "pic": {
    "fp": "1o31bog",
    "make": [
-    [
-     "Make a train of 8 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube",
-      "c1": "o"
-     }
-    ],
-    [
-     "Split it into 4 equal parts. Each part is 1/4 of the train.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube",
-      "cuts": [
-       2,
-       4,
-       6
-      ]
-     }
-    ],
-    [
-     "Keep only 3 of the 4 parts. That is 3/4 of 8. Is it longer or shorter than the whole train?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube",
-      "cuts": [
-       2,
-       4,
-       6
-      ],
-      "on": 6
-     }
-    ]
+    ["Make a train of 8 cubes.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "c1": "o"}],
+    ["Split it into 4 equal parts. Each part is 1/4 of the train.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [2, 4, 6]}],
+    ["Keep only 3 of the 4 parts. That is 3/4 of 8. Is it longer or shorter than the whole train?", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [2, 4, 6], "on": 6}]
    ],
    "see": [
-    [
-     "Mark 3/4 on a number line. Is it before 1 or after 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.25,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        0.75,
-        "3/4",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 8. This is 1 × 8. Cut it into 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "8",
-        "n": [
-         4,
-         2,
-         "1/4",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw it again. Shade only 3 parts. This is 3/4 of 8. 1 part is not used.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "8",
-        "n": [
-         4,
-         2,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "3/4 of 8",
-        "n": [
-         4,
-         2,
-         "1/4",
-         "o"
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Compare the shaded part with the whole 8.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "8",
-         "n": [
-          4,
-          2,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "3/4 of 8",
-         "n": [
-          4,
-          2,
-          "",
-          "o"
-         ],
-         "shade": 3
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3/4 × 8 ? 8"
-       ]
-      }
-     ]
-    ]
+    ["Mark 3/4 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "pts": [[0.75, "3/4", "o"]], "ring": [1]}],
+    ["Draw a bar for 8. This is 1 × 8. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "1/4", "n"]}]}],
+    ["Draw it again. Shade only 3 parts. This is 3/4 of 8. 1 part is not used.", {"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "1/4", "n"]}, {"lab": "3/4 of 8", "n": [4, 2, "1/4", "o"], "shade": 3}]}],
+    ["So circle >, < or =. Compare the shaded part with the whole 8.", [{"k": "bar", "rows": [{"lab": "8", "n": [4, 2, "", "n"]}, {"lab": "3/4 of 8", "n": [4, 2, "", "o"], "shade": 3}]}, {"k": "eq", "rows": ["3/4 × 8 ? 8"]}]]
    ]
   }
  },
@@ -511,75 +220,9 @@
   "pic": {
    "fp": "1327imf",
    "see": [
-    [
-     "Draw 1 whole. Cut it into 4 equal parts. 4/4 is 1 whole.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "n": [
-         4,
-         1,
-         "1/4",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 5 of the same parts under it. This is 5/4.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "n": [
-         4,
-         1,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "5/4",
-        "n": [
-         5,
-         1,
-         "1/4",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So look at which bar is longer. Circle greater than 1 or less than 1.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "n": [
-         4,
-         1,
-         "",
-         "n"
-        ]
-       },
-       {
-        "lab": "5/4",
-        "n": [
-         5,
-         1,
-         "",
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Draw 1 whole. Cut it into 4 equal parts. 4/4 is 1 whole.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "n"]}]}],
+    ["Draw 5 of the same parts under it. This is 5/4.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "1/4", "n"]}, {"lab": "5/4", "n": [5, 1, "1/4", "o"]}]}],
+    ["So look at which bar is longer. Circle greater than 1 or less than 1.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [4, 1, "", "n"]}, {"lab": "5/4", "n": [5, 1, "", "o"]}]}]
    ]
   }
  },
@@ -599,177 +242,15 @@
   "pic": {
    "fp": "9m5qfd",
    "make": [
-    [
-     "Take a paper strip. It is 10 cm long. Fold it into 4 equal parts: 4/4.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "10",
-        "n": [
-         4,
-         2.5,
-         "1/4",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Cut 1 more part of the same size. Put it next to the strip.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "10",
-        "n": [
-         4,
-         2.5,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "1 more",
-        "n": [
-         1,
-         2.5,
-         "1/4",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Now you have 5 parts: 5/4 of 10. Is it longer or shorter than the strip of 10?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "10",
-        "n": [
-         4,
-         2.5,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "5/4 of 10",
-        "n": [
-         5,
-         2.5,
-         "1/4",
-         "o"
-        ]
-       }
-      ]
-     }
-    ]
+    ["Take a paper strip. It is 10 cm long. Fold it into 4 equal parts: 4/4.", {"k": "bar", "rows": [{"lab": "10", "n": [4, 2.5, "1/4", "n"]}]}],
+    ["Cut 1 more part of the same size. Put it next to the strip.", {"k": "bar", "rows": [{"lab": "10", "n": [4, 2.5, "1/4", "n"]}, {"lab": "1 more", "n": [1, 2.5, "1/4", "o"]}]}],
+    ["Now you have 5 parts: 5/4 of 10. Is it longer or shorter than the strip of 10?", {"k": "bar", "rows": [{"lab": "10", "n": [4, 2.5, "1/4", "n"]}, {"lab": "5/4 of 10", "n": [5, 2.5, "1/4", "o"]}]}]
    ],
    "see": [
-    [
-     "Mark 5/4 on a number line. Is it before 1 or after 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.25,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        1.25,
-        "5/4",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "1 × 10 is 10. Draw 1 jump from 0 to 10.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 15,
-      "step": 2.5,
-      "lab": [
-       0,
-       10,
-       15
-      ],
-      "jumps": [
-       [
-        0,
-        10,
-        "1 × 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "5/4 of 10 is all of 10 and 1/4 of 10 more. Draw 1 more small jump.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        10,
-        "1 × 10"
-       ],
-       [
-        10,
-        12.5,
-        "1/4 of 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Look where the last jump lands. Compare with 10.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 15,
-       "step": 2.5,
-       "lab": [
-        0,
-        10,
-        15
-       ],
-       "jumps": [
-        [
-         0,
-         10,
-         "1 × 10"
-        ],
-        [
-         10,
-         12.5,
-         "1/4 of 10"
-        ]
-       ],
-       "ring": [
-        10
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "5/4 × 10 ? 10"
-       ]
-      }
-     ]
-    ]
+    ["Mark 5/4 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "pts": [[1.25, "5/4", "o"]], "ring": [1]}],
+    ["1 × 10 is 10. Draw 1 jump from 0 to 10.", {"k": "line", "lo": 0, "hi": 15, "step": 2.5, "lab": [0, 10, 15], "jumps": [[0, 10, "1 × 10"]]}],
+    ["5/4 of 10 is all of 10 and 1/4 of 10 more. Draw 1 more small jump.", {"+": 1, "jumps": [[0, 10, "1 × 10"], [10, 12.5, "1/4 of 10"]]}],
+    ["So circle >, < or =. Look where the last jump lands. Compare with 10.", [{"k": "line", "lo": 0, "hi": 15, "step": 2.5, "lab": [0, 10, 15], "jumps": [[0, 10, "1 × 10"], [10, 12.5, "1/4 of 10"]], "ring": [10]}, {"k": "eq", "rows": ["5/4 × 10 ? 10"]}]]
    ]
   }
  },
@@ -789,148 +270,15 @@
   "pic": {
    "fp": "3sg0b7",
    "make": [
-    [
-     "Make a train of 9 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 9,
-      "as": "cube",
-      "c1": "o"
-     }
-    ],
-    [
-     "Split it into 3 equal parts. Each part is 1/3 of the train.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 9,
-      "as": "cube",
-      "cuts": [
-       3,
-       6
-      ]
-     }
-    ],
-    [
-     "Keep only 2 of the 3 parts. That is 2/3 of 9. Is it longer or shorter than the whole train?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 9,
-      "as": "cube",
-      "cuts": [
-       3,
-       6
-      ],
-      "on": 6
-     }
-    ]
+    ["Make a train of 9 cubes.", {"k": "arr", "r": 1, "c": 9, "as": "cube", "c1": "o"}],
+    ["Split it into 3 equal parts. Each part is 1/3 of the train.", {"k": "arr", "r": 1, "c": 9, "as": "cube", "cuts": [3, 6]}],
+    ["Keep only 2 of the 3 parts. That is 2/3 of 9. Is it longer or shorter than the whole train?", {"k": "arr", "r": 1, "c": 9, "as": "cube", "cuts": [3, 6], "on": 6}]
    ],
    "see": [
-    [
-     "Mark 2/3 on a number line. Is it before 1 or after 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.3333333333333333,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        0.6666666666666666,
-        "2/3",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 9. This is 1 × 9. Cut it into 3 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "9",
-        "n": [
-         3,
-         3,
-         "1/3",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw it again. Shade only 2 parts. This is 2/3 of 9. 1 part is not used.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "9",
-        "n": [
-         3,
-         3,
-         "1/3",
-         "n"
-        ]
-       },
-       {
-        "lab": "2/3 of 9",
-        "n": [
-         3,
-         3,
-         "1/3",
-         "o"
-        ],
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Compare the shaded part with the whole 9.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "9",
-         "n": [
-          3,
-          3,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "2/3 of 9",
-         "n": [
-          3,
-          3,
-          "",
-          "o"
-         ],
-         "shade": 2
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "2/3 × 9 ? 9"
-       ]
-      }
-     ]
-    ]
+    ["Mark 2/3 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "lab": [0, 1, 2], "pts": [[0.6666666666666666, "2/3", "o"]], "ring": [1]}],
+    ["Draw a bar for 9. This is 1 × 9. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"lab": "9", "n": [3, 3, "1/3", "n"]}]}],
+    ["Draw it again. Shade only 2 parts. This is 2/3 of 9. 1 part is not used.", {"k": "bar", "rows": [{"lab": "9", "n": [3, 3, "1/3", "n"]}, {"lab": "2/3 of 9", "n": [3, 3, "1/3", "o"], "shade": 2}]}],
+    ["So circle >, < or =. Compare the shaded part with the whole 9.", [{"k": "bar", "rows": [{"lab": "9", "n": [3, 3, "", "n"]}, {"lab": "2/3 of 9", "n": [3, 3, "", "o"], "shade": 2}]}, {"k": "eq", "rows": ["2/3 × 9 ? 9"]}]]
    ]
   }
  },
@@ -950,143 +298,15 @@
   "pic": {
    "fp": "8yuz1o",
    "make": [
-    [
-     "Make a train of 12 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 12,
-      "as": "cube",
-      "c1": "o"
-     }
-    ],
-    [
-     "Split it into 4 equal parts. Each part is 1/4 of the train.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 12,
-      "as": "cube",
-      "cuts": [
-       3,
-       6,
-       9
-      ]
-     }
-    ],
-    [
-     "4/4 means keep all 4 parts. Push them together again. Did the train change?",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 12,
-      "as": "cube",
-      "c1": "o"
-     }
-    ]
+    ["Make a train of 12 cubes.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "c1": "o"}],
+    ["Split it into 4 equal parts. Each part is 1/4 of the train.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [3, 6, 9]}],
+    ["4/4 means keep all 4 parts. Push them together again. Did the train change?", {"k": "arr", "r": 1, "c": 12, "as": "cube", "c1": "o"}]
    ],
    "see": [
-    [
-     "Mark 4/4 on a number line. Look at 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.25,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        1.0,
-        "4/4",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 12. This is 1 × 12. Cut it into 4 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "12",
-        "n": [
-         4,
-         3,
-         "1/4",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw it again. Shade 4 of the 4 parts. This is 4/4 of 12.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "12",
-        "n": [
-         4,
-         3,
-         "1/4",
-         "n"
-        ]
-       },
-       {
-        "lab": "4/4 of 12",
-        "n": [
-         4,
-         3,
-         "1/4",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Compare the ends of the 2 bars.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "12",
-         "n": [
-          4,
-          3,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "4/4 of 12",
-         "n": [
-          4,
-          3,
-          "",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "4/4 × 12 ? 12"
-       ]
-      }
-     ]
-    ]
+    ["Mark 4/4 on a number line. Look at 1.", {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 1, 2], "pts": [[1.0, "4/4", "o"]], "ring": [1]}],
+    ["Draw a bar for 12. This is 1 × 12. Cut it into 4 equal parts.", {"k": "bar", "rows": [{"lab": "12", "n": [4, 3, "1/4", "n"]}]}],
+    ["Draw it again. Shade 4 of the 4 parts. This is 4/4 of 12.", {"k": "bar", "rows": [{"lab": "12", "n": [4, 3, "1/4", "n"]}, {"lab": "4/4 of 12", "n": [4, 3, "1/4", "o"]}]}],
+    ["So circle >, < or =. Compare the ends of the 2 bars.", [{"k": "bar", "rows": [{"lab": "12", "n": [4, 3, "", "n"]}, {"lab": "4/4 of 12", "n": [4, 3, "", "o"]}]}, {"k": "eq", "rows": ["4/4 × 12 ? 12"]}]]
    ]
   }
  },
@@ -1106,170 +326,15 @@
   "pic": {
    "fp": "3sf8j2",
    "make": [
-    [
-     "Cut a paper strip. It is 7 cm long.",
-     {
-      "k": "rule",
-      "hi": 8,
-      "unit": "cm",
-      "obj": [
-       0,
-       7,
-       "7 cm"
-      ]
-     }
-    ],
-    [
-     "Fold it into 3 equal parts. Color 1 part. That is 1/3 of 7.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "7 cm",
-        "n": [
-         3,
-         2.3333333333333335,
-         "1/3",
-         "o"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Cut off the colored part. Put it under a strip of 7 cm. Is it longer or shorter?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "7 cm",
-        "parts": [
-         [
-          7,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "1/3 of 7",
-        "parts": [
-         [
-          2.3333333333333335,
-          "1/3",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Cut a paper strip. It is 7 cm long.", {"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 7, "7 cm"]}],
+    ["Fold it into 3 equal parts. Color 1 part. That is 1/3 of 7.", {"k": "bar", "rows": [{"lab": "7 cm", "n": [3, 2.3333333333333335, "1/3", "o"], "shade": 1}]}],
+    ["Cut off the colored part. Put it under a strip of 7 cm. Is it longer or shorter?", {"k": "bar", "rows": [{"lab": "7 cm", "parts": [[7, "", "n"]]}, {"lab": "1/3 of 7", "parts": [[2.3333333333333335, "1/3", "o"]]}]}]
    ],
    "see": [
-    [
-     "Mark 1/3 on a number line. Is it before 1 or after 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.3333333333333333,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        0.3333333333333333,
-        "1/3",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 7. This is 1 × 7. Cut it into 3 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "7",
-        "n": [
-         3,
-         2.3333333333333335,
-         "1/3",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw it again. Shade only 1 part. This is 1/3 of 7. 2 parts are not used.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "7",
-        "n": [
-         3,
-         2.3333333333333335,
-         "1/3",
-         "n"
-        ]
-       },
-       {
-        "lab": "1/3 of 7",
-        "n": [
-         3,
-         2.3333333333333335,
-         "1/3",
-         "o"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Compare the shaded part with the whole 7.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "7",
-         "n": [
-          3,
-          2.3333333333333335,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "1/3 of 7",
-         "n": [
-          3,
-          2.3333333333333335,
-          "",
-          "o"
-         ],
-         "shade": 1
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1/3 × 7 ? 7"
-       ]
-      }
-     ]
-    ]
+    ["Mark 1/3 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.3333333333333333, "lab": [0, 1, 2], "pts": [[0.3333333333333333, "1/3", "o"]], "ring": [1]}],
+    ["Draw a bar for 7. This is 1 × 7. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"lab": "7", "n": [3, 2.3333333333333335, "1/3", "n"]}]}],
+    ["Draw it again. Shade only 1 part. This is 1/3 of 7. 2 parts are not used.", {"k": "bar", "rows": [{"lab": "7", "n": [3, 2.3333333333333335, "1/3", "n"]}, {"lab": "1/3 of 7", "n": [3, 2.3333333333333335, "1/3", "o"], "shade": 1}]}],
+    ["So circle >, < or =. Compare the shaded part with the whole 7.", [{"k": "bar", "rows": [{"lab": "7", "n": [3, 2.3333333333333335, "", "n"]}, {"lab": "1/3 of 7", "n": [3, 2.3333333333333335, "", "o"], "shade": 1}]}, {"k": "eq", "rows": ["1/3 × 7 ? 7"]}]]
    ]
   }
  },
@@ -1289,141 +354,15 @@
   "pic": {
    "fp": "aa6qb1",
    "make": [
-    [
-     "Put 20 cubes in 5 equal rows. Each row is 1/5 of 20. All 5 rows are 5/5: the whole 20.",
-     {
-      "k": "arr",
-      "r": 5,
-      "c": 4,
-      "as": "cube",
-      "c1": "o",
-      "side": "20"
-     }
-    ],
-    [
-     "6/5 is 1 row more. Put 1 more row of the same size.",
-     {
-      "k": "arr",
-      "r": 6,
-      "c": 4,
-      "as": "cube",
-      "rcuts": [
-       5
-      ]
-     }
-    ],
-    [
-     "Look at the 6 rows. Are there more or fewer cubes than 20?",
-     {
-      "+": 1,
-      "hr": [
-       5
-      ]
-     }
-    ]
+    ["Put 20 cubes in 5 equal rows. Each row is 1/5 of 20. All 5 rows are 5/5: the whole 20.", {"k": "arr", "r": 5, "c": 4, "as": "cube", "c1": "o", "side": "20"}],
+    ["6/5 is 1 row more. Put 1 more row of the same size.", {"k": "arr", "r": 6, "c": 4, "as": "cube", "rcuts": [5]}],
+    ["Look at the 6 rows. Are there more or fewer cubes than 20?", {"+": 1, "hr": [5]}]
    ],
    "see": [
-    [
-     "Mark 6/5 on a number line. Is it before 1 or after 1?",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 0.2,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "pts": [
-       [
-        1.2,
-        "6/5",
-        "o"
-       ]
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Draw a bar for 20. Cut it into 5 equal parts. This is 5/5 of 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "20",
-        "n": [
-         5,
-         4,
-         "1/5",
-         "n"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 6 of the same parts under it. This is 6/5 of 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "20",
-        "n": [
-         5,
-         4,
-         "1/5",
-         "n"
-        ]
-       },
-       {
-        "lab": "6/5 of 20",
-        "n": [
-         6,
-         4,
-         "1/5",
-         "o"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle >, < or =. Compare the lengths of the 2 bars.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "20",
-         "n": [
-          5,
-          4,
-          "",
-          "n"
-         ]
-        },
-        {
-         "lab": "6/5 of 20",
-         "n": [
-          6,
-          4,
-          "",
-          "o"
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "6/5 × 20 ? 20"
-       ]
-      }
-     ]
-    ]
+    ["Mark 6/5 on a number line. Is it before 1 or after 1?", {"k": "line", "lo": 0, "hi": 2, "step": 0.2, "lab": [0, 1, 2], "pts": [[1.2, "6/5", "o"]], "ring": [1]}],
+    ["Draw a bar for 20. Cut it into 5 equal parts. This is 5/5 of 20.", {"k": "bar", "rows": [{"lab": "20", "n": [5, 4, "1/5", "n"]}]}],
+    ["Draw 6 of the same parts under it. This is 6/5 of 20.", {"k": "bar", "rows": [{"lab": "20", "n": [5, 4, "1/5", "n"]}, {"lab": "6/5 of 20", "n": [6, 4, "1/5", "o"]}]}],
+    ["So circle >, < or =. Compare the lengths of the 2 bars.", [{"k": "bar", "rows": [{"lab": "20", "n": [5, 4, "", "n"]}, {"lab": "6/5 of 20", "n": [6, 4, "", "o"]}]}, {"k": "eq", "rows": ["6/5 × 20 ? 20"]}]]
    ]
   }
  },
@@ -1445,182 +384,15 @@
   "pic": {
    "fp": "199c9vl",
    "make": [
-    [
-     "Take 1 whole strip. Put 3/4 under it. Is 3/4 longer or shorter than 1 whole?",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        3,
-        4,
-        "3/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now take 5 thirds. 3 thirds make 1 whole. Compare it with the whole strip.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        5,
-        3,
-        "5/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Now take 1 tenth. Compare it with the whole strip.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        1,
-        10,
-        "1/10",
-        "p"
-       ]
-      ]
-     }
-    ]
+    ["Take 1 whole strip. Put 3/4 under it. Is 3/4 longer or shorter than 1 whole?", {"k": "frac", "items": [[1, 1, "1", "n"], [3, 4, "3/4"]]}],
+    ["Now take 5 thirds. 3 thirds make 1 whole. Compare it with the whole strip.", {"k": "frac", "items": [[1, 1, "1", "n"], [5, 3, "5/3", "g"]]}],
+    ["Now take 1 tenth. Compare it with the whole strip.", {"k": "frac", "items": [[1, 1, "1", "n"], [1, 10, "1/10", "p"]]}]
    ],
    "see": [
-    [
-     "1 × 15 is 15. Draw a number line. Mark 1.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 1,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "ring": [
-       1
-      ]
-     }
-    ],
-    [
-     "Mark each fraction: 3/4, 5/3 and 1/10.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 2,
-      "step": 1,
-      "lab": [
-       0,
-       1,
-       2
-      ],
-      "ring": [
-       1
-      ],
-      "pts": [
-       [
-        0.75,
-        "3/4",
-        "o"
-       ],
-       [
-        1.6666666666666667,
-        "5/3",
-        "g"
-       ],
-       [
-        0.1,
-        "1/10",
-        "p"
-       ]
-      ]
-     }
-    ],
-    [
-     "Before 1: the product is less than 15. After 1: the product is greater than 15.",
-     {
-      "+": 1,
-      "shade": [
-       [
-        1,
-        2,
-        "y"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the product with the fraction that is after 1.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 2,
-       "step": 1,
-       "lab": [
-        0,
-        1,
-        2
-       ],
-       "ring": [
-        1
-       ],
-       "shade": [
-        [
-         1,
-         2,
-         "y"
-        ]
-       ],
-       "pts": [
-        [
-         0.75,
-         "3/4",
-         "o"
-        ],
-        [
-         1.6666666666666667,
-         "5/3",
-         "g"
-        ],
-        [
-         0.1,
-         "1/10",
-         "p"
-        ]
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "3/4 × 15",
-        "5/3 × 15",
-        "1/10 × 15"
-       ]
-      }
-     ]
-    ]
+    ["1 × 15 is 15. Draw a number line. Mark 1.", {"k": "line", "lo": 0, "hi": 2, "step": 1, "lab": [0, 1, 2], "ring": [1]}],
+    ["Mark each fraction: 3/4, 5/3 and 1/10.", {"k": "line", "lo": 0, "hi": 2, "step": 1, "lab": [0, 1, 2], "ring": [1], "pts": [[0.75, "3/4", "o"], [1.6666666666666667, "5/3", "g"], [0.1, "1/10", "p"]]}],
+    ["Before 1: the product is less than 15. After 1: the product is greater than 15.", {"+": 1, "shade": [[1, 2, "y"]]}],
+    ["So circle the product with the fraction that is after 1.", [{"k": "line", "lo": 0, "hi": 2, "step": 1, "lab": [0, 1, 2], "ring": [1], "shade": [[1, 2, "y"]], "pts": [[0.75, "3/4", "o"], [1.6666666666666667, "5/3", "g"], [0.1, "1/10", "p"]]}, {"k": "cards", "items": ["3/4 × 15", "5/3 × 15", "1/10 × 15"]}]]
    ]
   }
  },
@@ -1641,203 +413,15 @@
   "pic": {
    "fp": "74qsmd",
    "make": [
-    [
-     "Take 2 paper strips. Fold each into 5 equal parts. Color 4/5 on both.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        4,
-        5,
-        "A"
-       ],
-       [
-        4,
-        5,
-        "B",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut off the white parts. Both strips are 4/5 long now: the same length. Put 1 whole above.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "parts": [
-         [
-          4,
-          "4/5",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "B",
-        "parts": [
-         [
-          4,
-          "4/5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold strip A into 4 equal parts. Fold strip B into 2 equal parts. Keep 1 part of each.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "parts": [
-         [
-          5,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "n": [
-         4,
-         1,
-         "",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "B",
-        "n": [
-         2,
-         2,
-         "",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Take 2 paper strips. Fold each into 5 equal parts. Color 4/5 on both.", {"k": "frac", "items": [[4, 5, "A"], [4, 5, "B", "g"]]}],
+    ["Cut off the white parts. Both strips are 4/5 long now: the same length. Put 1 whole above.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[5, "", "n"]]}, {"lab": "A", "parts": [[4, "4/5", "o"]]}, {"lab": "B", "parts": [[4, "4/5", "g"]]}]}],
+    ["Fold strip A into 4 equal parts. Fold strip B into 2 equal parts. Keep 1 part of each.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[5, "", "n"]]}, {"lab": "A", "n": [4, 1, "", "o"], "shade": 1}, {"lab": "B", "n": [2, 2, "", "g"], "shade": 1}]}]
    ],
    "see": [
-    [
-     "Look at A and B. What is the same? Ring it: 4/5 is in both.",
-     {
-      "k": "eq",
-      "rows": [
-       "A:  [4/5] × 1/4",
-       "B:  [4/5] × 1/2"
-      ]
-     }
-    ],
-    [
-     "Now look at what is different: 1/4 and 1/2. Draw them under 1 whole.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        1,
-        4,
-        "1/4"
-       ],
-       [
-        1,
-        2,
-        "1/2",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 4/5 two times. Shade 1/4 of it for A. Shade 1/2 of it for B.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "A",
-        "top": "4/5",
-        "n": [
-         4,
-         1,
-         "1/4",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "B",
-        "n": [
-         2,
-         2,
-         "1/2",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So circle the product with the longer shaded part. Write the missing word.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "A",
-         "n": [
-          4,
-          1,
-          "1/4",
-          "o"
-         ],
-         "shade": 1
-        },
-        {
-         "lab": "B",
-         "n": [
-          2,
-          2,
-          "1/2",
-          "g"
-         ],
-         "shade": 1
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1/2 is ? than 1/4"
-       ]
-      }
-     ]
-    ]
+    ["Look at A and B. What is the same? Ring it: 4/5 is in both.", {"k": "eq", "rows": ["A:  [4/5] × 1/4", "B:  [4/5] × 1/2"]}],
+    ["Now look at what is different: 1/4 and 1/2. Draw them under 1 whole.", {"k": "frac", "items": [[1, 1, "1", "n"], [1, 4, "1/4"], [1, 2, "1/2", "g"]]}],
+    ["Draw 4/5 two times. Shade 1/4 of it for A. Shade 1/2 of it for B.", {"k": "bar", "rows": [{"lab": "A", "top": "4/5", "n": [4, 1, "1/4", "o"], "shade": 1}, {"lab": "B", "n": [2, 2, "1/2", "g"], "shade": 1}]}],
+    ["So circle the product with the longer shaded part. Write the missing word.", [{"k": "bar", "rows": [{"lab": "A", "n": [4, 1, "1/4", "o"], "shade": 1}, {"lab": "B", "n": [2, 2, "1/2", "g"], "shade": 1}]}, {"k": "eq", "rows": ["1/2 is ? than 1/4"]}]]
    ]
   }
  },
@@ -1858,173 +442,15 @@
   "pic": {
    "fp": "1hzvfr",
    "make": [
-    [
-     "Take 2 paper strips. Fold each into 8 equal parts. Color 3/8 on both.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        3,
-        8,
-        "A"
-       ],
-       [
-        3,
-        8,
-        "B",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Cut off the white parts. Both strips are 3/8 long now: the same length. Put 1 whole above.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "parts": [
-         [
-          16,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "parts": [
-         [
-          6,
-          "3/8",
-          "o"
-         ]
-        ]
-       },
-       {
-        "lab": "B",
-        "parts": [
-         [
-          6,
-          "3/8",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Fold strip A into 2 equal parts. Fold strip B into 3 equal parts. Keep 1 part of each.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "1 whole",
-        "parts": [
-         [
-          16,
-          "",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "A",
-        "n": [
-         2,
-         3,
-         "",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "B",
-        "n": [
-         3,
-         2,
-         "",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Take 2 paper strips. Fold each into 8 equal parts. Color 3/8 on both.", {"k": "frac", "items": [[3, 8, "A"], [3, 8, "B", "g"]]}],
+    ["Cut off the white parts. Both strips are 3/8 long now: the same length. Put 1 whole above.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[16, "", "n"]]}, {"lab": "A", "parts": [[6, "3/8", "o"]]}, {"lab": "B", "parts": [[6, "3/8", "g"]]}]}],
+    ["Fold strip A into 2 equal parts. Fold strip B into 3 equal parts. Keep 1 part of each.", {"k": "bar", "rows": [{"lab": "1 whole", "parts": [[16, "", "n"]]}, {"lab": "A", "n": [2, 3, "", "o"], "shade": 1}, {"lab": "B", "n": [3, 2, "", "g"], "shade": 1}]}]
    ],
    "see": [
-    [
-     "Look at A and B. What is the same? Ring it: 3/8 is in both.",
-     {
-      "k": "eq",
-      "rows": [
-       "A:  [3/8] × 1/2",
-       "B:  [3/8] × 1/3"
-      ]
-     }
-    ],
-    [
-     "Now look at what is different: 1/2 and 1/3. Draw them under 1 whole.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        1,
-        "1",
-        "n"
-       ],
-       [
-        1,
-        2,
-        "1/2"
-       ],
-       [
-        1,
-        3,
-        "1/3",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 3/8 two times. Shade 1/2 of it for A. Shade 1/3 of it for B.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "A",
-        "top": "3/8",
-        "n": [
-         2,
-         3,
-         "1/2",
-         "o"
-        ],
-        "shade": 1
-       },
-       {
-        "lab": "B",
-        "n": [
-         3,
-         2,
-         "1/3",
-         "g"
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "So circle A, B or They are equal. Use 1/2 and 1/3 to explain.",
-     {
-      "+": 1
-     }
-    ]
+    ["Look at A and B. What is the same? Ring it: 3/8 is in both.", {"k": "eq", "rows": ["A:  [3/8] × 1/2", "B:  [3/8] × 1/3"]}],
+    ["Now look at what is different: 1/2 and 1/3. Draw them under 1 whole.", {"k": "frac", "items": [[1, 1, "1", "n"], [1, 2, "1/2"], [1, 3, "1/3", "g"]]}],
+    ["Draw 3/8 two times. Shade 1/2 of it for A. Shade 1/3 of it for B.", {"k": "bar", "rows": [{"lab": "A", "top": "3/8", "n": [2, 3, "1/2", "o"], "shade": 1}, {"lab": "B", "n": [3, 2, "1/3", "g"], "shade": 1}]}],
+    ["So circle A, B or They are equal. Use 1/2 and 1/3 to explain.", {"+": 1}]
    ]
   }
  },
@@ -2046,189 +472,109 @@
   "pic": {
    "fp": "ph2ya0",
    "make": [
-    [
-     "Test it with × 2. Make a train of 8 cubes. Make 2 trains. The number is greater.",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 8,
-      "as": "cube",
-      "rcuts": [
-       1
-      ]
-     }
-    ],
-    [
-     "Now test × 1/2. Start with 1 train of 8 cubes.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube",
-      "c1": "o"
-     }
-    ],
-    [
-     "× 1/2 means take half. Break the train into 2 equal parts. Keep 1 part.",
-     {
-      "k": "arr",
-      "r": 1,
-      "c": 8,
-      "as": "cube",
-      "cuts": [
-       4
-      ],
-      "on": 4
-     }
-    ],
-    [
-     "Compare the part you keep with the 8 cubes. Is it greater or less?",
-     {
-      "k": "arr",
-      "r": 2,
-      "c": 8,
-      "as": "cube",
-      "on": 12,
-      "rcuts": [
-       1
-      ]
-     }
-    ]
+    ["Test it with × 2. Make a train of 8 cubes. Make 2 trains. The number is greater.", {"k": "arr", "r": 2, "c": 8, "as": "cube", "rcuts": [1]}],
+    ["Now test × 1/2. Start with 1 train of 8 cubes.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "c1": "o"}],
+    ["× 1/2 means take half. Break the train into 2 equal parts. Keep 1 part.", {"k": "arr", "r": 1, "c": 8, "as": "cube", "cuts": [4], "on": 4}],
+    ["Compare the part you keep with the 8 cubes. Is it greater or less?", {"k": "arr", "r": 2, "c": 8, "as": "cube", "on": 12, "rcuts": [1]}]
    ],
    "see": [
-    [
-     "Khalid says always. Test a whole number: 8 × 2 = 16. It is greater than 8.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "8",
-        "parts": [
-         [
-          8,
-          "8",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "8 × 2",
-        "parts": [
-         [
-          8,
-          "8",
-          "o"
-         ],
-         [
-          8,
-          "8",
-          "o"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Test a fraction: 8 × 1/2. Draw a bar of 8. Cut it into 2 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "8",
-        "parts": [
-         [
-          8,
-          "8",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "8 × 1/2",
-        "n": [
-         2,
-         4,
-         "1/2",
-         "w"
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Half of 8 is only 1 of the parts. Shade it. Compare it with 8.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "8",
-        "parts": [
-         [
-          8,
-          "8",
-          "n"
-         ]
-        ]
-       },
-       {
-        "lab": "8 × 1/2",
-        "n": [
-         2,
-         4,
-         "1/2",
-         "g"
-        ],
-        "shade": 1,
-        "under": [
-         [
-          0,
-          0,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So decide: does × always make a greater number? Circle. Write your example.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "lab": "8",
-         "parts": [
-          [
-           8,
-           "8",
-           "n"
-          ]
-         ]
-        },
-        {
-         "lab": "8 × 1/2",
-         "n": [
-          2,
-          4,
-          "1/2",
-          "g"
-         ],
-         "shade": 1
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "8 × 1/2 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Khalid says always. Test a whole number: 8 × 2 = 16. It is greater than 8.", {"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "n"]]}, {"lab": "8 × 2", "parts": [[8, "8", "o"], [8, "8", "o"]]}]}],
+    ["Test a fraction: 8 × 1/2. Draw a bar of 8. Cut it into 2 equal parts.", {"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "n"]]}, {"lab": "8 × 1/2", "n": [2, 4, "1/2", "w"]}]}],
+    ["Half of 8 is only 1 of the parts. Shade it. Compare it with 8.", {"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "n"]]}, {"lab": "8 × 1/2", "n": [2, 4, "1/2", "g"], "shade": 1, "under": [[0, 0, "?"]]}]}],
+    ["So decide: does × always make a greater number? Circle. Write your example.", [{"k": "bar", "rows": [{"lab": "8", "parts": [[8, "8", "n"]]}, {"lab": "8 × 1/2", "n": [2, 4, "1/2", "g"], "shade": 1}]}, {"k": "eq", "rows": ["8 × 1/2 = ?"]}]]
    ]
   },
   "note": "Many examples are possible: any number × 1/2 is half of that number."
+ },
+ "ido-1": {
+  "goal": "We decide: is 1/2 × 6 greater or less than 6?",
+  "steps": [
+   "1/2 × 6 means one half of 6. 6 ÷ 2 = 3.",
+   "1/2 is less than 1 whole. We do not get all of 6.",
+   "So 3 is less than 6. Circle less."
+  ],
+  "why": "When we multiply by a fraction less than 1, the answer gets smaller.",
+  "say": [
+   "1/2 is less than 1.",
+   "Half of 6 is less than 6.",
+   "Circle less."
+  ],
+  "answer": "Less. 1/2 × 6 is less than 6.",
+  "pic": {
+   "fp": "6ughib",
+   "make": [
+    ["Make a train of 6 cubes.", {"k": "arr", "r": 1, "c": 6, "as": "cube", "top": "6"}],
+    ["1/2 × 6 is one half of 6. Break the train into 2 equal parts. How many cubes in 1 part?", {"k": "arr", "r": 1, "c": 6, "as": "cube", "cuts": [3], "top": "? in 1 part"}],
+    ["6 ÷ 2 = 3. 1 part has 3 cubes. Hold 1 part next to 6 cubes. Compare.", {"k": "bar", "rows": [{"n": [6, 1, "1", "y"], "lab": "train"}, {"n": [3, 1, "1", "b"], "lab": "1 part"}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The top bar is 6. The bottom bar is 1/2 × 6.", {"k": "own", "marks": []}],
+    ["Cut the top bar into 2 equal parts. How many parts long is the bottom bar?", {"k": "own", "marks": [["line", 278, 0, 278, 22, "r"], ["line", 278, 60, 278, 168, "r"]]}],
+    ["The bottom bar is only 1 of the 2 parts. It is 1/2 of 6.", {"k": "own", "marks": [["path", "M278,6 H128 V70 H278", "r"], ["path", "M128,96 H278 V160 H128 Z", "b"], ["line", 278, 0, 278, 22, "r"], ["line", 278, 60, 278, 168, "r"]]}],
+    ["Now look at the ends. Where does the top bar end? Where does the bottom bar end?", {"k": "own", "marks": [["arrow", 310, 128, 280, 128, "r"], ["arrow", 395, 128, 425, 128, "r"]]}],
+    ["So compare 1/2 × 6 with 6. Circle greater or less.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["greater", "less"]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is 1/2 × 10 greater or less than 10?",
+  "steps": [
+   "1/2 × 10 means one half of 10. 10 ÷ 2 = 5.",
+   "1/2 is less than 1 whole. We do not get all of 10.",
+   "So 5 is less than 10. Circle less."
+  ],
+  "why": "When we multiply by a fraction less than 1, the answer gets smaller.",
+  "say": [
+   "1/2 is less than 1.",
+   "Half of 10 is less than 10.",
+   "Circle less."
+  ],
+  "answer": "Less. 1/2 × 10 is less than 10.",
+  "pic": {
+   "fp": "wr84sn",
+   "make": [
+    ["Make a train of 10 cubes.", {"k": "arr", "r": 1, "c": 10, "as": "cube", "top": "10"}],
+    ["1/2 × 10 is one half of 10. Break the train into 2 equal parts. How many cubes in 1 part?", {"k": "arr", "r": 1, "c": 10, "as": "cube", "cuts": [5], "top": "? in 1 part"}],
+    ["10 ÷ 2 = 5. 1 part has 5 cubes. Hold 1 part next to 10 cubes. Compare.", {"k": "bar", "rows": [{"n": [10, 1, "1", "y"], "lab": "train"}, {"n": [5, 1, "1", "b"], "lab": "1 part"}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The top bar is 10. The bottom bar is 1/2 × 10.", {"k": "own", "marks": []}],
+    ["Cut the top bar into 2 equal parts. How many parts long is the bottom bar?", {"k": "own", "marks": [["line", 278, 0, 278, 22, "r"], ["line", 278, 60, 278, 168, "r"]]}],
+    ["The bottom bar is only 1 of the 2 parts. It is 1/2 of 10.", {"k": "own", "marks": [["path", "M278,6 H128 V70 H278", "r"], ["path", "M128,96 H278 V160 H128 Z", "b"], ["line", 278, 0, 278, 22, "r"], ["line", 278, 60, 278, 168, "r"]]}],
+    ["Now look at the ends. Where does the top bar end? Where does the bottom bar end?", {"k": "own", "marks": [["arrow", 310, 128, 280, 128, "r"], ["arrow", 395, 128, 425, 128, "r"]]}],
+    ["So compare 1/2 × 10 with 10. Circle greater or less.", [{"k": "own", "marks": [], "h": 150}, {"k": "cards", "items": ["greater", "less"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Omar's plant taller or shorter? How tall is it?",
+  "steps": [
+   "2/3 is less than 1 whole. Omar's plant is shorter.",
+   "Find 1/3 of 30: 30 ÷ 3 = 10.",
+   "So 2/3 is 10 × 2 = 20. Omar's plant is shorter. It is 20 cm tall."
+  ],
+  "why": "2/3 is less than 1, and Omar has only 2 of the 3 equal parts.",
+  "say": [
+   "2 thirds is less than 1.",
+   "1 third of 30 is 10.",
+   "2 thirds of 30 is 20."
+  ],
+  "answer": "Shorter. Omar's plant is 20 cm tall.",
+  "pic": {
+   "fp": "g9dmch",
+   "make": [
+    ["Cut a paper strip of 30 cm. This is Mona's plant.", {"k": "bar", "rows": [{"parts": [[30, "30 cm", "y"]], "lab": "Mona"}]}],
+    ["Fold the strip into 3 equal parts. How long is 1 part? 30 ÷ 3 = ?", {"k": "bar", "rows": [{"n": [3, 10, "?", "y"], "lab": "Mona", "top": "30 cm"}]}],
+    ["30 ÷ 3 = 10. Each part is 10 cm.", {"k": "bar", "rows": [{"n": [3, 10, "10 cm", "y"], "lab": "Mona", "top": "30 cm"}]}],
+    ["2/3 is 2 of the 3 parts. Cut them off for Omar's plant.", {"k": "bar", "rows": [{"n": [3, 10, "10 cm", "y"], "lab": "Mona", "top": "30 cm"}, {"parts": [[20, "?", "g"]], "lab": "Omar"}]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Where does each bar end? Compare Omar with Mona.", {"k": "own", "marks": []}],
+    ["Omar's plant is 2/3 of Mona's plant. Cut Mona's bar into 3 equal parts. 30 ÷ 3 = ?", {"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "?", "b", 24], ["t", 278, 38, "?", "b", 24], ["t", 378, 38, "?", "b", 24], ["t", 278, -16, "30 cm", "n", 24]], "crop": [0, -38, 440, 208]}],
+    ["30 ÷ 3 = 10. Each part is 10 cm.", {"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["t", 278, -16, "30 cm", "n", 24]], "crop": [0, -38, 440, 208]}],
+    ["Omar's bar is as long as 2 of these parts.", {"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["fill", 130, 8, 198, 60, "g"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["path", "M128,96 H328 V160 H128 Z", "g"], ["t", 278, -16, "30 cm", "n", 24]], "crop": [0, -38, 440, 208]}],
+    ["So circle taller or shorter. Then find 2 parts of 10 cm.", [{"k": "own", "marks": [["fill", 130, 8, 296, 60, "w"], ["line", 228, 6, 228, 70, "r"], ["line", 328, 6, 328, 70, "r"], ["t", 178, 38, "10 cm", "b", 24], ["t", 278, 38, "10 cm", "b", 24], ["t", 378, 38, "10 cm", "b", 24], ["t", 278, -16, "30 cm", "n", 24]], "h": 210, "crop": [0, -38, 440, 208]}, {"k": "cards", "items": ["taller", "shorter", ["? cm", "Omar's plant"]]}]]
+   ]
+  }
  }
 }

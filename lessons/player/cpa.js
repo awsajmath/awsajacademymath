@@ -219,7 +219,7 @@
   function paintPre(st, show) {
     const box = st.box, L2 = st.pre.lines, i = st.pi, x = L2[i], N = L2.length + st.data.plan.M + 1;   // + 1: Know it
     if (!box.classList.contains('ps-new')) { st.pi = -1; show(st, 0); return; }   // the old look has no room for it: Write it only
-    box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage;
+    box.classList.remove('ps-all', 'ps-atend'); box.classList.add('cpa-on'); box.dataset.stage = x.stage; box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');
     // ask first: a step that works something out shows ? until the next tap (askOf in probsteps.js)
     const SS = window.AwsajSteps || {}, wasAsk = !!st.ask; let ask = st.ask = st.first && SS._ask && st.pre.type !== 'gaps-g4-g5' ? SS._ask(x.text, { pre: true, said: L2.slice(0, i).map(y => y.text).join(' '), prompt: st.data.src.prompt, ans: txt(String(st.data.src.answer || '')), from: st.first === true ? 0 : st.first }) : null; st.first = false;
     let pic = ''; const like = !x.pic && /\bdo the same\b/i.test(x.text) ? L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop() : null;   // "Do the same for ..." with no picture of its own: the one to copy stays
@@ -269,11 +269,12 @@
     if (all) st.box.classList.add('cpa-ownpic');
     host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
-    if (a && qs.length === 1 && k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
+    const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
+    if (a && one && qs.length === 1 && k === st.data.plan.M - 1) { qs[0].textContent = a[1]; qs[0].setAttribute('fill', '#1565C0'); qs[0].setAttribute('font-weight', '800'); }
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
-    st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know');
+    st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
     if (!P0 && !st.pre.fold.length) return;
     keepPic(st);
@@ -284,7 +285,7 @@
     box.querySelectorAll('.ps-notes .ps-note .ps-n').forEach(e => { e.textContent = String(+e.closest('.ps-note').dataset.step + 1 + P0); });
     const prog = box.querySelector('.ps-prog'); if (prog && N > 1) prog.innerHTML = progH(k + P0, N);
     const dots = box.querySelector('.ps-dots'); if (dots) dots.innerHTML = Array.from({ length: N }, (_, j) => `<i class="${j === k + P0 ? 'ps-on' : ''}"></i>`).join('');
-    const of = box.querySelector('.ps-of'); if (of && !/Part/.test(of.textContent)) of.textContent = `Step ${k + 1 + P0} of ${N}`;
+    const own = st.pre.type === 'gaps-g4-g5', of = box.querySelector('.ps-of'); if (of && (own || !/Part/.test(of.textContent))) of.textContent = `Step ${k + 1 + P0} of ${N}`;
     if (k === 0 && P0) box.querySelectorAll('.ps-back').forEach(b => { b.disabled = false; });
     box.dataset.step = String(k + 1 + P0);
     const sy = box.querySelector('.ps-say'); if (sy) sy.hidden = true;   // the class echo is said in Know it

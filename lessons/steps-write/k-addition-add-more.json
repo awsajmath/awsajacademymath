@@ -321,5 +321,91 @@
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9. You land on 9."
+ },
+ "pre-0": {
+  "goal": "We find: the number after 7.",
+  "steps": [
+   "Start at 6. Say 6, 7.",
+   "Each number is 1 more.",
+   "The next number is 1 more than 7.",
+   "So the next number is 8."
+  ],
+  "why": "We count on from 6. We do not start at 1.",
+  "say": [
+   "Start at 6.",
+   "6, 7 ...",
+   "The next number is 8."
+  ],
+  "answer": "The next number is 8.",
+  "pic": {
+   "fp": "1wdeux4",
+   "see": [
+    ["Touch 6 and 7. Say them.", {"k": "own", "marks": [["ring", 4, 4, 176, 56]]}],
+    ["Start at 6. Jump 1 more each time.", {"k": "own", "crop": [0, -50, 272, 114], "marks": [["fill", 199.0, 7.0, 50, 50, "w"], ["t", 224, 32, "?", "b", 26], ["path", "M52 0 Q92.0 -40 132 0 M121 -5 L132 0 L131 -12", "r"], ["t", 92.0, -34, "1 more", "r", 18], ["path", "M140 0 Q180.0 -40 220 0 M209 -5 L220 0 L219 -12", "r"], ["t", 180.0, -34, "1 more", "r", 18]]}],
+    ["So say the number after 7. Write it.", {"k": "own", "marks": [["ring", 180, 4, 88, 56]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the number sentence for the beads.",
+  "steps": [
+   "First there are 4 red beads.",
+   "Then 1 more bead comes. It is yellow.",
+   "Start at 4. Count on 1.",
+   "So now there are 5 beads. 4 + 1 = 5."
+  ],
+  "why": "When more come, we add.",
+  "say": [
+   "First 4.",
+   "Then 1 more.",
+   "Now there are 5."
+  ],
+  "answer": "First there were 4. Then 1 more. Now there are 5. 4 + 1 = 5.",
+  "pic": {
+   "fp": "qht5lh",
+   "make": [
+    ["Put down 4 red beads.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}]]}],
+    ["Put down 1 yellow bead.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count all the beads.", {"k": "gk", "p": [["cu", [[4, "r"], [1, "y"]], {"lab": "?", "per": 11}]]}]
+   ],
+   "see": [
+    ["First: count the red beads.", {"k": "own", "marks": [["ring", 11, 2, 138, 38]]}],
+    ["Then: count the yellow beads. This is how many more.", {"k": "own", "marks": [["ring", 147, 2, 36, 38]]}],
+    ["Now: count the red and yellow beads.", {"k": "own", "marks": [["ring", 11, 2, 172, 38]]}],
+    ["Tell the story: First, then, now.", [{"k": "own"}, {"k": "cards", "items": ["First ?", "Then ? more", "Now ?"], "w": 3}]],
+    ["So write the number sentence.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[] + [] = []", 48]]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Esraa right?",
+  "steps": [
+   "There are 5 counters.",
+   "0 more means no new counters.",
+   "6 is 1 more than 5. Esraa added 1.",
+   "So No, Esraa is not right. 5 + 0 = 5."
+  ],
+  "why": "Adding 0 changes nothing.",
+  "say": [
+   "0 means none.",
+   "No new counters.",
+   "5 add 0 is 5."
+  ],
+  "answer": "No. 5 + 0 = 5. Adding 0 changes nothing.",
+  "pic": {
+   "fp": "1aerwo5",
+   "make": [
+    ["Put 5 counters on a ten frame.", {"k": "gk", "p": [["tf", 5, 0]]}],
+    ["Add 0 more. Put no new counters.", {"k": "gk", "p": [["tf", 5, 0], ["eq", "+ 0", 40]]}],
+    ["Count again. Is it 6?", {"k": "gk", "p": [["tf", 5, 0], ["t", "?"]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Look at the counters.", {"k": "own"}],
+    ["Point to each counter. Count: 5.", {"k": "own", "marks": [["ring", 2, 2, 204, 42]]}],
+    ["0 more means no new counters.", {"k": "own", "marks": [["ring", 2, 44, 204, 42]]}],
+    ["5 and 1 more is 6. Is 5 + 0 the same?", {"k": "gk", "p": [["row", ["t", "5 + 1"], ["tf", 5, 1]], ["row", ["t", "5 + 0"], ["tf", 5, 0]]]}],
+    ["So circle Yes or No. Write the total.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "5 + 0 = [?]", 44]]}]]
+   ]
+  }
  }
 }

@@ -328,5 +328,107 @@
    "It is true."
   ],
   "answer": "True. Both turns end pointing left."
+ },
+ "pre-0": {
+  "goal": "We decide: up, down, left or right?",
+  "steps": [
+   "Look at the tip of the arrow.",
+   "Point the same way. Look at that hand.",
+   "So the arrow points right."
+  ],
+  "why": "The tip shows the way.",
+  "say": [
+   "I look at the tip.",
+   "It points right."
+  ],
+  "answer": "right",
+  "pic": {
+   "fp": "4b6q99",
+   "see": [
+    ["Look at the arrow.", {"k": "own"}],
+    ["Find the tip. The tip is the sharp end of the arrow.", {"k": "own", "marks": [["ring", 66, 42, 42, 42]]}],
+    ["So point your arm the same way as the tip. Write the word.", [{"k": "own", "marks": [["ring", 66, 42, 42, 42]], "h": 230}, {"k": "cards", "items": ["up", "down", "left", "right"], "w": 4}]]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: which angle is a right angle?",
+  "steps": [
+   "Test each angle with a paper corner.",
+   "A is smaller than the paper corner. No.",
+   "C is bigger than the paper corner. No.",
+   "So B fits the paper corner. B is the right angle. Circle B."
+  ],
+  "why": "A right angle is a quarter turn. It fits a square corner.",
+  "say": [
+   "I use a paper corner.",
+   "A is smaller, C is bigger.",
+   "B fits."
+  ],
+  "answer": "B",
+  "pic": {
+   "fp": "j6r3wf",
+   "see": [
+    ["Look at the 3 angles. A right angle is a square corner, like a paper corner.", {"k": "own", "marks": [["fill", 314.8, 103, 16, 16.2, "w"], ["path", "M300.0 330.0 L370.0 330.0 L370.0 260.0 L300.0 260.0 Z", "g"], ["t", 335, 350, "paper corner", "g", 26]]}],
+    ["Put the paper corner on angle A. Does it fit both lines?", {"k": "own", "marks": [["fill", 314.8, 103, 16, 16.2, "w"], ["path", "M61.5 115.1 L130.4 102.9 L118.3 34.0 L49.3 46.1 Z", "g"], ["t", 150, 45, "?", "r", 26]]}],
+    ["Angle A is smaller than the paper corner. It does not fit.", {"k": "own", "marks": [["fill", 314.8, 103, 16, 16.2, "w"], ["path", "M61.5 115.1 L130.4 102.9 L118.3 34.0 L49.3 46.1 Z", "g"]]}],
+    ["So test B and C the same way. Circle the angle that fits the paper corner.", {"k": "own", "marks": [["fill", 314.8, 103, 16, 16.2, "w"], ["path", "M300.0 330.0 L370.0 330.0 L370.0 260.0 L300.0 260.0 Z", "g"], ["t", 335, 350, "paper corner", "g", 26], ["t", 368, 60, "?", "r", 26], ["t", 130, 262, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many quarters make 1 whole.",
+  "steps": [
+   "The whole circle is cut into equal parts.",
+   "Each part is 1 quarter.",
+   "So count 1, 2, 3, 4. 4 quarters make 1 whole."
+  ],
+  "why": "A quarter is 1 of 4 equal parts.",
+  "say": [
+   "Each part is 1 quarter.",
+   "4 quarters make 1 whole."
+  ],
+  "answer": "4 quarters make 1 whole.",
+  "pic": {
+   "fp": "10wzjkf",
+   "see": [
+    ["Look at the circle. It is 1 whole. All the parts are equal.", {"k": "own"}],
+    ["This part is 1 quarter. How many quarters are in half of the circle?", {"k": "own", "marks": [["path", "M98 98 L98 8 A90 90 0 0 1 188 98 Z", "r"], ["t", 130, 66, "1", "r", 30], ["t", 130, 130, "?", "r", 26]]}],
+    ["There are 2 quarters in half of the circle.", {"k": "own", "marks": [["path", "M98 98 L98 8 A90 90 0 0 1 188 98 Z", "r"], ["path", "M98 98 L188 98 A90 90 0 0 1 98 188 Z", "r"], ["t", 130, 66, "1", "r", 30], ["t", 130, 130, "2", "r", 30]]}],
+    ["So keep counting quarters until the circle is full. Write the number.", {"k": "own", "marks": [["path", "M98 98 L98 8 A90 90 0 0 1 188 98 Z", "r"], ["path", "M98 98 L188 98 A90 90 0 0 1 98 188 Z", "r"], ["t", 130, 66, "1", "r", 30], ["t", 130, 130, "2", "r", 30], ["t", 66, 98, "?", "r", 26]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: do the 2 half turns end in the same place?",
+  "steps": [
+   "Start at the top. A half turn clockwise ends at the bottom.",
+   "Start at the top again. A half turn counterclockwise ends at the bottom.",
+   "A half turn is half of the circle both ways.",
+   "So both turns end in the same place. Circle True."
+  ],
+  "why": "A half turn always ends facing the opposite way.",
+  "say": [
+   "Clockwise ends at the bottom.",
+   "Counterclockwise ends at the bottom.",
+   "It is the same place."
+  ],
+  "answer": "True. Both end facing the opposite way.",
+  "pic": {
+   "fp": "1fbpnrm",
+   "make": [
+    ["Take an arrow card. Point it up.", {"k": "own", "marks": [["fill", -20, -34, 240, 270, "w"], ["path", "M100 20 A80 80 0 0 1 100 180 A80 80 0 0 1 100 20 Z", "n"], ["arrow", 100, 160, 100, 34, "n"], ["t", 100, -14, "start", "n", 26]], "crop": [-20, -34, 240, 270]}],
+    ["Turn it a half turn clockwise. Where does it point now?", {"k": "own", "marks": [["fill", -20, -34, 240, 270, "w"], ["path", "M100 20 A80 80 0 0 1 100 180 A80 80 0 0 1 100 20 Z", "n"], ["arrow", 100, 160, 100, 34, "n"], ["t", 100, -14, "start", "n", 26], ["path", "M100 12 A88 88 0 0 1 188 100", "r"], ["arrow", 187, 90, 188, 106, "r"], ["t", 142, 160, "?", "r", 26]], "crop": [-20, -34, 240, 270]}],
+    ["It points down. Now point it up again.", {"k": "own", "marks": [["fill", -20, -34, 240, 270, "w"], ["path", "M100 20 A80 80 0 0 1 100 180 A80 80 0 0 1 100 20 Z", "n"], ["arrow", 100, 40, 100, 166, "r"], ["t", 100, 212, "end 1", "r", 26]], "crop": [-20, -34, 240, 270]}],
+    ["Turn it a half turn counterclockwise. Where does it point now?", {"k": "own", "marks": [["fill", -20, -34, 240, 270, "w"], ["path", "M100 20 A80 80 0 0 1 100 180 A80 80 0 0 1 100 20 Z", "n"], ["arrow", 100, 160, 100, 34, "n"], ["t", 100, -14, "start", "n", 26], ["path", "M100 12 A88 88 0 0 0 12 100", "g"], ["arrow", 13, 90, 12, 106, "g"], ["t", 58, 160, "?", "r", 26], ["t", 100, 212, "end 1: down", "r", 26]], "crop": [-20, -34, 240, 270]}]
+   ],
+   "see": [
+    ["Look at the circle. The line starts at the top. The blue part is a half turn clockwise.", {"k": "own", "marks": [["t", 100, -14, "start", "n", 26]], "crop": [-20, -34, 240, 270]}],
+    ["Follow the red arrow clockwise for a half turn. Where does it end?", {"k": "own", "marks": [["t", 100, -14, "start", "n", 26], ["path", "M100 12 A88 88 0 0 1 188 100", "r"], ["arrow", 187, 90, 188, 106, "r"], ["t", 100, 212, "?", "r", 26]], "crop": [-20, -34, 240, 270]}],
+    ["It ends at the bottom. Now go back to the top.", {"k": "own", "marks": [["t", 100, -14, "start", "n", 26], ["path", "M100 12 A88 88 0 0 1 112 187", "r"], ["arrow", 116, 186, 104, 188, "r"], ["dot", 100, 180, "r"], ["t", 100, 212, "end 1", "r", 26]], "crop": [-20, -34, 240, 270]}],
+    ["Follow the green arrow counterclockwise for a half turn. Where does it end?", {"k": "own", "marks": [["t", 100, -14, "start", "n", 26], ["dot", 100, 180, "r"], ["t", 100, 212, "end 1", "r", 26], ["path", "M100 12 A88 88 0 0 0 12 100", "g"], ["arrow", 13, 90, 12, 106, "g"], ["t", 42, 138, "?", "r", 26]], "crop": [-20, -34, 240, 270]}],
+    ["So are the 2 ends in the same place? Circle True or False.", [{"k": "own", "marks": [["t", 100, -14, "start", "n", 26], ["dot", 100, 180, "r"], ["t", 100, 212, "end 1", "r", 26], ["path", "M100 12 A88 88 0 0 0 12 100", "g"], ["arrow", 13, 90, 12, 106, "g"], ["t", 42, 138, "?", "r", 26]], "crop": [-20, -34, 240, 270], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

@@ -304,5 +304,107 @@
    "Blue is between green and red."
   ],
   "answer": "From top to bottom: yellow, red, blue, green."
+ },
+ "warm-2": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "A side is a straight edge.",
+   "Start at 1 side. Count each side 1 time: 1, 2, 3, 4, 5.",
+   "Count the last side.",
+   "So 5 + 1 = 6. A hexagon has 6 sides."
+  ],
+  "why": "Count each straight side 1 time.",
+  "say": [
+   "Count each side.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides.",
+  "pic": {
+   "fp": "1kw8s5e",
+   "see": [
+    ["Look at the hexagon. A side is a straight edge.", {"k": "own", "crop": [-22, -10, 194, 166]}],
+    ["Trace 1 side. Count: 1.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["t", 120, 14, "1", "r", 22]], "crop": [-22, -10, 194, 166]}],
+    ["Go round. Count each side 1 time.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["line", 140, 45, 140, 110, "r"], ["line", 140, 110, 75, 135, "r"], ["t", 120, 14, "1", "r", 22], ["t", 156, 78, "2", "r", 22], ["t", 116, 136, "3", "r", 22]], "crop": [-22, -10, 194, 166]}],
+    ["So count on to the last side. Write how many.", {"k": "own", "marks": [["line", 75, 8, 140, 45, "r"], ["line", 140, 45, 140, 110, "r"], ["line", 140, 110, 75, 135, "r"], ["t", 120, 14, "1", "r", 22], ["t", 156, 78, "2", "r", 22], ["t", 116, 136, "3", "r", 22], ["t", 34, 136, "?", "b", 20], ["t", -6, 78, "?", "b", 20], ["t", 30, 14, "?", "b", 20]], "crop": [-22, -10, 194, 166]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: which shape is the triangle.",
+  "steps": [
+   "A triangle has 3 straight sides.",
+   "A has no straight sides. No.",
+   "C has 4 straight sides. No.",
+   "So B has 3 straight sides. B is the triangle."
+  ],
+  "why": "We name a shape by its sides.",
+  "say": [
+   "Count the sides.",
+   "3 sides: a triangle."
+  ],
+  "answer": "B is the triangle.",
+  "pic": {
+   "fp": "1fuxkd7",
+   "see": [
+    ["Look at the 3 shapes: A, B and C.", {"k": "own"}],
+    ["A triangle has 3 straight sides. Look at A. Are there straight sides?", {"k": "own", "marks": [["path", "M45 7.5A33.5 33.5 0 1 1 44.9 7.5Z", "r"]]}],
+    ["Look at C. Trace the sides. How many?", {"k": "own", "marks": [["path", "M227.2 11.2H286.7V70.7H227.2Z", "r"]]}],
+    ["C has 4 straight sides. Now trace B. How many sides?", {"k": "own", "marks": [["path", "M151 9.5L186 69L116 69Z", "r"]]}],
+    ["So which shape has 3 sides? Circle.", {"k": "own"}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: which one is in the middle.",
+  "steps": [
+   "The ball is at one end.",
+   "The cat is at the other end.",
+   "So the car, B, is in the middle."
+  ],
+  "why": "The middle one has 1 thing on each side.",
+  "say": [
+   "Find the 2 ends.",
+   "The car is in the middle."
+  ],
+  "answer": "B, the car, is in the middle.",
+  "pic": {
+   "fp": "1wx4hrk",
+   "see": [
+    ["Look at the row: ball, car, cat.", {"k": "own"}],
+    ["Point to the 2 ends of the row.", {"k": "own", "marks": [["path", "M4 6H78V78H4Z", "r"], ["path", "M188 6H260V78H188Z", "r"]]}],
+    ["The middle has 1 thing on each side of it.", {"k": "own", "marks": [["t", 40, -14, "end", "r", 20], ["t", 224, -14, "end", "r", 20]], "crop": [0, -32, 264, 146]}],
+    ["So circle the one in the middle.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is the pear to the right of the ball?",
+  "steps": [
+   "Start at the ball. Go to the pear.",
+   "This is the way to the left hand.",
+   "So the pear is to the left of the ball. False."
+  ],
+  "why": "The left hand makes an L with the palms down.",
+  "say": [
+   "Start at the ball.",
+   "The pear is on the left."
+  ],
+  "answer": "False. The pear is to the left of the ball.",
+  "pic": {
+   "fp": "kh62ta",
+   "make": [
+    ["Put a pear and a ball in a row.", {"k": "own"}],
+    ["Put out your hands, palms down. The left hand makes an L.", {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22]], "crop": [0, 0, 222, 140]}],
+    ["Trace the L: pointing finger and thumb. This is your left.", {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22], ["path", "M57 28V78H93", "r"]], "crop": [0, 0, 222, 140]}],
+    ["Start at the ball. Point to the pear. Left or right?", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]]}, {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22], ["path", "M57 28V78H93", "r"]], "crop": [0, 0, 222, 140], "h": 170}]]
+   ],
+   "see": [
+    ["Look at the pear and the ball.", {"k": "own"}],
+    ["We start at the ball. Put a finger on it.", {"k": "own", "marks": [["ring", 134, 16, 74, 76]]}],
+    ["Draw an arrow from the ball to the pear.", {"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]]}],
+    ["Look at your hands. Does the arrow go left or right?", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]], "h": 170}, {"k": "own", "marks": [["fill", -10, -10, 242, 160, "w"], ["path", "M16 100V40Q22 32 27 40V60V28Q33 20 39 28V60V24Q45 16 51 24V60V30Q57 22 63 30V72L92 70Q100 77 92 84L63 88V100Z", "n"], ["path", "M206 100V40Q200 32 195 40V60V28Q189 20 183 28V60V24Q177 16 171 24V60V30Q165 22 159 30V72L130 70Q122 77 130 84L159 88V100Z", "n"], ["t", 42, 122, "left", "r", 22], ["t", 180, 122, "right", "b", 22]], "crop": [0, 0, 222, 140], "h": 170}]],
+    ["So is the pear to the right of the ball? Circle.", [{"k": "own", "marks": [["arrow", 134, 58, 82, 58, "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  }
 }

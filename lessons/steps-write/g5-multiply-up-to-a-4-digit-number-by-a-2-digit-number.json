@@ -46,126 +46,15 @@
   "pic": {
    "fp": "eoen97",
    "make": [
-    [
-     "Make 4 groups of 7 ones. Count them: 28 ones.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 7,
-      "as": "dot"
-     }
-    ],
-    [
-     "Put the 28 ones on the chart.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "O": 28
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange 20 ones for 2 tens. How many ones stay? That is the ones digit.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "cnt": [
-       {
-        "T": 2,
-        "O": 8
-       }
-      ],
-      "hl": [
-       "O"
-      ]
-     }
-    ]
+    ["Make 4 groups of 7 ones. Count them: 28 ones.", {"k": "grp", "n": 4, "each": 7, "as": "dot"}],
+    ["Put the 28 ones on the chart.", {"k": "pv", "cols": "H T O", "cnt": [{"O": 28}]}],
+    ["Exchange 20 ones for 2 tens. How many ones stay? That is the ones digit.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 2, "O": 8}], "hl": ["O"]}]
    ],
    "see": [
-    [
-     "Multiply each part of 3,257 by 4. The big parts end in 0. They make no ones.",
-     {
-      "k": "area",
-      "w": [
-       3000,
-       200,
-       50,
-       7
-      ],
-      "h": [
-       4
-      ],
-      "cells": [
-       [
-        "12,000",
-        "800",
-        "200",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     "Only 7 × 4 makes ones. Find 7 × 4.",
-     {
-      "k": "area",
-      "w": [
-       3000,
-       200,
-       50,
-       7
-      ],
-      "h": [
-       4
-      ],
-      "cells": [
-       [
-        "12,000",
-        "800",
-        "200",
-        "7 × 4"
-       ]
-      ],
-      "hi": [
-       [
-        0,
-        3
-       ]
-      ]
-     }
-    ],
-    [
-     "Now look at the ones digit in 13,024. It is 4.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "rows": [
-       "13,024"
-      ],
-      "hl": [
-       "O"
-      ],
-      "ring": [
-       [
-        0,
-        "O"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the ones digit of 7 × 4. Is it 4? Circle True or False for Eman.",
-     {
-      "k": "eq",
-      "rows": [
-       "7 × 4 = ?",
-       "ones digit in 13,024: [4]"
-      ]
-     }
-    ]
+    ["Multiply each part of 3,257 by 4. The big parts end in 0. They make no ones.", {"k": "area", "w": [3000, 200, 50, 7], "h": [4], "cells": [["12,000", "800", "200", ""]]}],
+    ["Only 7 × 4 makes ones. Find 7 × 4.", {"k": "area", "w": [3000, 200, 50, 7], "h": [4], "cells": [["12,000", "800", "200", "7 × 4"]], "hi": [[0, 3]]}],
+    ["Now look at the ones digit in 13,024. It is 4.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["13,024"], "hl": ["O"], "ring": [[0, "O"]]}],
+    ["So write the ones digit of 7 × 4. Is it 4? Circle True or False for Eman.", {"k": "eq", "rows": ["7 × 4 = ?", "ones digit in 13,024: [4]"]}]
    ]
   }
  },
@@ -393,54 +282,9 @@
   "pic": {
    "fp": "tklbcc",
    "see": [
-    [
-     "12 × 6 = 72. Write 72 in the chart: 7 tens and 2 ones.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "rows": [
-       "72"
-      ]
-     }
-    ],
-    [
-     "60 is 10 times 6. The answer is 10 times 72.",
-     {
-      "k": "tab",
-      "rows": [
-       [
-        "12 × 6",
-        "72"
-       ],
-       [
-        "12 × 60",
-        "?"
-       ]
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So move the 7 and the 2 one column to the left. Write the new number.",
-     {
-      "k": "pv",
-      "cols": "H T O",
-      "rows": [
-       "72",
-       "???"
-      ],
-      "move": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["12 × 6 = 72. Write 72 in the chart: 7 tens and 2 ones.", {"k": "pv", "cols": "H T O", "rows": ["72"]}],
+    ["60 is 10 times 6. The answer is 10 times 72.", {"k": "tab", "rows": [["12 × 6", "72"], ["12 × 60", "?"]], "side": [[0, 1, "× 10"]]}],
+    ["So move the 7 and the 2 one column to the left. Write the new number.", {"k": "pv", "cols": "H T O", "rows": ["72", "???"], "move": [0, 1]}]
    ]
   }
  },
@@ -462,165 +306,16 @@
   "pic": {
    "fp": "1r007dx",
    "make": [
-    [
-     "Make 2,031. The 3 tens and 1 one are small. Take them away: about 2,000.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "T": 3,
-        "O": 1
-       }
-      ],
-      "gone": {
-       "T": 3,
-       "O": 1
-      }
-     }
-    ],
-    [
-     "Make 29. Put 1 more one: 30. 29 is about 30.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "T": 2,
-        "O": 10
-       }
-      ],
-      "add": {
-       "O": 1
-      }
-     }
-    ],
-    [
-     "Make 3 groups of 2,000. That is 6 thousands.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 2
-       },
-       {
-        "Th": 2
-       },
-       {
-        "Th": 2
-       }
-      ]
-     }
-    ],
-    [
-     "30 groups is 10 times as many. Move each counter 1 column to the left. What is it now?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 2
-       },
-       {
-        "Th": 2
-       },
-       {
-        "Th": 2
-       }
-      ],
-      "hl": [
-       "TTh"
-      ]
-     }
-    ]
+    ["Make 2,031. The 3 tens and 1 one are small. Take them away: about 2,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2, "T": 3, "O": 1}], "gone": {"T": 3, "O": 1}}],
+    ["Make 29. Put 1 more one: 30. 29 is about 30.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 2, "O": 10}], "add": {"O": 1}}],
+    ["Make 3 groups of 2,000. That is 6 thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}]}],
+    ["30 groups is 10 times as many. Move each counter 1 column to the left. What is it now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 2}, {"Th": 2}, {"Th": 2}], "hl": ["TTh"]}]
    ],
    "see": [
-    [
-     "2,031 is very near 2,000. Round it to 2,000.",
-     {
-      "k": "line",
-      "lo": 1900,
-      "hi": 3100,
-      "step": 100,
-      "lab": [
-       2000,
-       2500,
-       3000
-      ],
-      "ring": [
-       2000
-      ],
-      "pts": [
-       [
-        2031,
-        "2,031",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "29 is very near 30. Round it to 30.",
-     {
-      "k": "line",
-      "lo": 19,
-      "hi": 31,
-      "step": 1,
-      "lab": [
-       20,
-       25,
-       30
-      ],
-      "ring": [
-       30
-      ],
-      "pts": [
-       [
-        29,
-        "29",
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "2,000 × 3 = 6,000. 2,000 × 30 is 10 times as big.",
-     {
-      "k": "tab",
-      "rows": [
-       [
-        "2,000 × 3",
-        "6,000"
-       ],
-       [
-        "2,000 × 30",
-        "?"
-       ]
-      ],
-      "side": [
-       [
-        0,
-        1,
-        "× 10"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the number that is 10 times 6,000.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 600",
-       "b) 6,000",
-       "c) 60,000",
-       "d) 600,000"
-      ],
-      "w": 2
-     }
-    ]
+    ["2,031 is very near 2,000. Round it to 2,000.", {"k": "line", "lo": 1900, "hi": 3100, "step": 100, "lab": [2000, 2500, 3000], "ring": [2000], "pts": [[2031, "2,031", "r"]]}],
+    ["29 is very near 30. Round it to 30.", {"k": "line", "lo": 19, "hi": 31, "step": 1, "lab": [20, 25, 30], "ring": [30], "pts": [[29, "29", "r"]]}],
+    ["2,000 × 3 = 6,000. 2,000 × 30 is 10 times as big.", {"k": "tab", "rows": [["2,000 × 3", "6,000"], ["2,000 × 30", "?"]], "side": [[0, 1, "× 10"]]}],
+    ["So circle the number that is 10 times 6,000.", {"k": "cards", "items": ["a) 600", "b) 6,000", "c) 60,000", "d) 600,000"], "w": 2}]
    ]
   }
  },
@@ -641,151 +336,16 @@
   "pic": {
    "fp": "gm5nf7",
    "make": [
-    [
-     "Round the numbers on cards. Now each side is easy.",
-     {
-      "k": "tab",
-      "head": [
-       "the card",
-       "about"
-      ],
-      "rows": [
-       [
-        "1,247 × 37",
-        "1,000 × 40"
-       ],
-       [
-        "2,031 × 29",
-        "2,000 × 30"
-       ]
-      ]
-     }
-    ],
-    [
-     "1,000 × 40 is 4 ten thousands. Put out 4 counters.",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 4
-       }
-      ]
-     }
-    ],
-    [
-     "2,000 × 30 is 6 ten thousands. Put 6 counters under them. Which row has more?",
-     {
-      "k": "pv",
-      "cols": "TTh Th H T O",
-      "cnt": [
-       {
-        "TTh": 4
-       },
-       {
-        "TTh": 6
-       }
-      ]
-     }
-    ]
+    ["Round the numbers on cards. Now each side is easy.", {"k": "tab", "head": ["the card", "about"], "rows": [["1,247 × 37", "1,000 × 40"], ["2,031 × 29", "2,000 × 30"]]}],
+    ["1,000 × 40 is 4 ten thousands. Put out 4 counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4}]}],
+    ["2,000 × 30 is 6 ten thousands. Put 6 counters under them. Which row has more?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4}, {"TTh": 6}]}]
    ],
    "see": [
-    [
-     "Mark the 2 estimates, 40,000 and 60,000. They are far apart.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 100000,
-      "step": 10000,
-      "lab": 50000,
-      "pts": [
-       [
-        40000,
-        "40,000",
-        "o"
-       ],
-       [
-        60000,
-        "60,000",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "Work out 1,247 × 37 in 2 parts, then add: 37,410 + 8,729 = 46,139.",
-     {
-      "k": "area",
-      "w": [
-       1247
-      ],
-      "h": [
-       30,
-       7
-      ],
-      "cells": [
-       [
-        "37,410"
-       ],
-       [
-        "8,729"
-       ]
-      ]
-     }
-    ],
-    [
-     "Work out 2,031 × 29 in 2 parts, then add: 40,620 + 18,279 = 58,899.",
-     {
-      "k": "area",
-      "w": [
-       2031
-      ],
-      "h": [
-       20,
-       9
-      ],
-      "cells": [
-       [
-        "40,620"
-       ],
-       [
-        "18,279"
-       ]
-      ]
-     }
-    ],
-    [
-     "Mark both answers on a number line. The one on the right is more.",
-     {
-      "k": "line",
-      "lo": 40000,
-      "hi": 60000,
-      "step": 2000,
-      "lab": 10000,
-      "pts": [
-       [
-        46139,
-        "46,139",
-        "o"
-       ],
-       [
-        58899,
-        "58,899",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the sign between the 2 numbers. The open side goes to the greater number.",
-     {
-      "k": "eq",
-      "rows": [
-       "46,139 ? 58,899",
-       "1,247 × 37 ? 2,031 × 29"
-      ]
-     }
-    ]
+    ["Mark the 2 estimates, 40,000 and 60,000. They are far apart.", {"k": "line", "lo": 0, "hi": 100000, "step": 10000, "lab": 50000, "pts": [[40000, "40,000", "o"], [60000, "60,000", "g"]]}],
+    ["Work out 1,247 × 37 in 2 parts, then add: 37,410 + 8,729 = 46,139.", {"k": "area", "w": [1247], "h": [30, 7], "cells": [["37,410"], ["8,729"]]}],
+    ["Work out 2,031 × 29 in 2 parts, then add: 40,620 + 18,279 = 58,899.", {"k": "area", "w": [2031], "h": [20, 9], "cells": [["40,620"], ["18,279"]]}],
+    ["Mark both answers on a number line. The one on the right is more.", {"k": "line", "lo": 40000, "hi": 60000, "step": 2000, "lab": 10000, "pts": [[46139, "46,139", "o"], [58899, "58,899", "g"]]}],
+    ["So write the sign between the 2 numbers. The open side goes to the greater number.", {"k": "eq", "rows": ["46,139 ? 58,899", "1,247 × 37 ? 2,031 × 29"]}]
    ]
   }
  },
@@ -805,192 +365,16 @@
   "pic": {
    "fp": "vimxld",
    "make": [
-    [
-     "Find all the spaces. Make 230 × 10 = 2,300 and 230 × 7 = 1,610 with counters.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 2,
-        "H": 3
-       },
-       {
-        "Th": 1,
-        "H": 6,
-        "T": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Push the rows together. There are 3,910 spaces.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 9,
-        "T": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Exchange 1 hundred for 10 tens. Then you can take away 5 tens.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 8,
-        "T": 11
-       }
-      ],
-      "add": {
-       "T": 10
-      }
-     }
-    ],
-    [
-     "Take away 1,250 for the parked cars. Count what is left.",
-     {
-      "k": "pv",
-      "cols": "Th H T O",
-      "cnt": [
-       {
-        "Th": 3,
-        "H": 8,
-        "T": 11
-       }
-      ],
-      "gone": {
-       "Th": 1,
-       "H": 2,
-       "T": 5
-      }
-     }
-    ]
+    ["Find all the spaces. Make 230 × 10 = 2,300 and 230 × 7 = 1,610 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}, {"Th": 1, "H": 6, "T": 1}]}],
+    ["Push the rows together. There are 3,910 spaces.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 9, "T": 1}]}],
+    ["Exchange 1 hundred for 10 tens. Then you can take away 5 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 11}], "add": {"T": 10}}],
+    ["Take away 1,250 for the parked cars. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 11}], "gone": {"Th": 1, "H": 2, "T": 5}}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 230, 17 and 1,250.",
-     {
-      "k": "story",
-      "nums": [
-       "230 rows",
-       "17 spaces",
-       "1,250 cars"
-      ],
-      "q": "Find the number of empty spaces."
-     }
-    ],
-    [
-     "230 rows of 17: find each part. 2,000 + 300 + 1,400 + 210 = 3,910 spaces.",
-     {
-      "k": "area",
-      "w": [
-       200,
-       30
-      ],
-      "h": [
-       10,
-       7
-      ],
-      "cells": [
-       [
-        "2,000",
-        "300"
-       ],
-       [
-        "1,400",
-        "210"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw one bar for all 3,910 spaces. Mark the 1,250 with a car.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "3,910",
-        "parts": [
-         [
-          1250,
-          "1,250",
-          "o"
-         ],
-         [
-          2660,
-          "?",
-          "w",
-          "d"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          0,
-          "cars"
-         ],
-         [
-          1,
-          1,
-          "empty"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So take the cars away from all the spaces. Write how many are empty.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "top": "3,910",
-         "parts": [
-          [
-           1250,
-           "1,250",
-           "o"
-          ],
-          [
-           2660,
-           "?",
-           "w",
-           "d"
-          ]
-         ],
-         "under": [
-          [
-           0,
-           0,
-           "cars"
-          ],
-          [
-           1,
-           1,
-           "empty"
-          ]
-         ]
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3,910 − 1,250 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 230, 17 and 1,250.", {"k": "story", "nums": ["230 rows", "17 spaces", "1,250 cars"], "q": "Find the number of empty spaces."}],
+    ["230 rows of 17: find each part. 2,000 + 300 + 1,400 + 210 = 3,910 spaces.", {"k": "area", "w": [200, 30], "h": [10, 7], "cells": [["2,000", "300"], ["1,400", "210"]]}],
+    ["Draw one bar for all 3,910 spaces. Mark the 1,250 with a car.", {"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}],
+    ["So take the cars away from all the spaces. Write how many are empty.", [{"k": "bar", "rows": [{"top": "3,910", "parts": [[1250, "1,250", "o"], [2660, "?", "w", "d"]], "under": [[0, 0, "cars"], [1, 1, "empty"]]}]}, {"k": "eq", "rows": ["3,910 − 1,250 = ?"]}]]
    ]
   }
  },
@@ -1011,143 +395,24 @@
   "pic": {
    "fp": "16g2mhb",
    "make": [
-    [
-     "Draw the floor on squared paper: 25 rows of 25 squares. 1 square is 1 tile.",
-     {
-      "k": "arr",
-      "r": 25,
-      "c": 25,
-      "as": "sq",
-      "top": "25",
-      "side": "25"
-     }
-    ],
-    [
-     "Cut it into 20 and 5 each way. Count the parts: 400 + 100 + 100 + 25.",
-     {
-      "k": "arr",
-      "r": 25,
-      "c": 25,
-      "as": "sq",
-      "top": "20 and 5",
-      "side": "25",
-      "cuts": [
-       20
-      ],
-      "rcuts": [
-       20
-      ]
-     }
-    ],
-    [
-     "Put QR 18 in notes on 1 tile. Every tile needs this much.",
-     {
-      "k": "money",
-      "items": [
-       "QR 10",
-       "QR 5",
-       "QR 1",
-       "QR 1",
-       "QR 1"
-      ]
-     }
-    ]
+    ["Draw the floor on squared paper: 25 rows of 25 squares. 1 square is 1 tile.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "25", "side": "25"}],
+    ["Cut it into 20 and 5 each way. Count the parts: 400 + 100 + 100 + 25.", {"k": "arr", "r": 25, "c": 25, "as": "sq", "top": "20 and 5", "side": "25", "cuts": [20], "rcuts": [20]}],
+    ["Put QR 18 in notes on 1 tile. Every tile needs this much.", {"k": "money", "items": ["QR 10", "QR 5", "QR 1", "QR 1", "QR 1"]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 25, 25 and QR 18.",
-     {
-      "k": "story",
-      "nums": [
-       "25 rows",
-       "25 tiles",
-       "QR 18 each"
-      ],
-      "q": "Find the cost of all the tiles."
-     }
-    ],
-    [
-     "Find how many tiles. 400 + 100 + 100 + 25 = 625.",
-     {
-      "k": "area",
-      "w": [
-       20,
-       5
-      ],
-      "h": [
-       20,
-       5
-      ],
-      "cells": [
-       [
-        "400",
-        "100"
-       ],
-       [
-        "100",
-        "25"
-       ]
-      ]
-     }
-    ],
-    [
-     "625 tiles cost QR 18 each. Cut 18 into 10 and 8. Find each part.",
-     {
-      "k": "area",
-      "w": [
-       625
-      ],
-      "h": [
-       10,
-       8
-      ],
-      "cells": [
-       [
-        "6,250"
-       ],
-       [
-        "5,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "So add the 2 parts. Write the cost in riyals.",
-     [
-      {
-       "k": "area",
-       "w": [
-        625
-       ],
-       "h": [
-        10,
-        8
-       ],
-       "cells": [
-        [
-         "6,250"
-        ],
-        [
-         "5,000"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "6,250 + 5,000 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Read the story two times. Circle 25, 25 and QR 18.", {"k": "story", "nums": ["25 rows", "25 tiles", "QR 18 each"], "q": "Find the cost of all the tiles."}],
+    ["Find how many tiles. 400 + 100 + 100 + 25 = 625.", {"k": "area", "w": [20, 5], "h": [20, 5], "cells": [["400", "100"], ["100", "25"]]}],
+    ["625 tiles cost QR 18 each. Cut 18 into 10 and 8. Find each part.", {"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}],
+    ["So add the 2 parts. Write the cost in riyals.", [{"k": "area", "w": [625], "h": [10, 8], "cells": [["6,250"], ["5,000"]]}, {"k": "eq", "rows": ["6,250 + 5,000 = ?"]}]]
    ]
   }
  },
  "youdo-7": {
   "goal": "We decide: does 4-digit × 2-digit always make 6 digits?",
   "steps": [
-   "“Always” means it works every time. One example that does not fit is enough.",
-   "Try the smallest numbers: 1,000 and 10.",
+   "Look at the smallest and the largest numbers.",
+   "Largest: 9,999 × 99 = 989,901. It has 6 digits.",
+   "Smallest: 1,000 × 10. The 1 moves 1 column to the left.",
    "So 1,000 × 10 = 10,000. It has 5 digits. Circle False."
   ],
   "why": "One answer with 5 digits shows that “always” is wrong.",
@@ -1160,119 +425,21 @@
   "pic": {
    "fp": "dz7w77",
    "make": [
-    [
-     "“Always” means every time. Take cards for the smallest numbers: 1,000 has 4 digits, 10 has 2 digits.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "1,000",
-        "4 digits"
-       ],
-       [
-        "10",
-        "2 digits"
-       ]
-      ]
-     }
-    ],
-    [
-     "Put 1,000 on the chart: 1 counter in the thousands.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 1
-       }
-      ]
-     }
-    ],
-    [
-     "× 10: move the counter 1 column to the left. How many digits does the new number have?",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "cnt": [
-       {
-        "Th": 1
-       }
-      ],
-      "hl": [
-       "TTh"
-      ]
-     }
-    ]
+    ["“Always” means every time. Take cards for the smallest numbers: 1,000 has 4 digits, 10 has 2 digits.", {"k": "cards", "items": [["1,000", "4 digits"], ["10", "2 digits"]]}],
+    ["Put 1,000 on the chart: 1 counter in the thousands.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 1}]}],
+    ["× 10: move the counter 1 column to the left. How many digits does the new number have?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 1}], "hl": ["TTh"]}]
    ],
    "see": [
-    [
-     "Look at the smallest and the largest numbers we can use.",
-     {
-      "k": "tab",
-      "head": [
-       "",
-       "smallest",
-       "largest"
-      ],
-      "rows": [
-       [
-        "4-digit",
-        "1,000",
-        "9,999"
-       ],
-       [
-        "2-digit",
-        "10",
-        "99"
-       ]
-      ],
-      "first": true
-     }
-    ],
-    [
-     "Try the largest: 9,999 × 99 = 989,901. It has 6 digits. Dhiyab's idea works here.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "989,901"
-      ]
-     }
-    ],
-    [
-     "Now try the smallest: 1,000 × 10. The 1 moves 1 column to the left.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "1,000"
-      ],
-      "hl": [
-       "TTh"
-      ]
-     }
-    ],
-    [
-     "So write 1,000 × 10 and count the digits. Is it always 6? Circle.",
-     [
-      {
-       "k": "pv",
-       "cols": "HTh TTh Th H T O",
-       "rows": [
-        "1,000"
-       ],
-       "hl": [
-        "TTh"
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "1,000 × 10 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Look at the smallest and the largest numbers we can use.", {"k": "tab", "head": ["", "smallest", "largest"], "rows": [["4-digit", "1,000", "9,999"], ["2-digit", "10", "99"]], "first": true}],
+    ["Try the largest: 9,999 × 99 = 989,901. It has 6 digits. Dhiyab's idea works here.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["989,901"]}],
+    ["Now try the smallest: 1,000 × 10. The 1 moves 1 column to the left.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]}],
+    ["So write 1,000 × 10 and count the digits. Is it always 6? Circle.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,000"], "hl": ["TTh"]}, {"k": "eq", "rows": ["1,000 × 10 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  }

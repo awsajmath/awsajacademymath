@@ -371,5 +371,58 @@
    "The denominator stays 6."
   ],
   "answer": "3/6"
+ },
+ "pre-0": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The rectangle is 4 cm long and 3 cm wide.",
+   "1 row has 4 squares. There are 3 rows.",
+   "Multiply the squares in 1 row by the rows.",
+   "So 4 × 3 = 12. The area is 12 cm²."
+  ],
+  "why": "Area tells how many 1 cm squares cover the rectangle.",
+  "say": [
+   "3 rows of 4 squares.",
+   "Length times width.",
+   "The unit is square cm."
+  ],
+  "answer": "The area is 12 cm².",
+  "pic": {
+   "fp": "ui4ejn",
+   "see": [
+    ["Look at the rectangle. It is 4 cm long and 3 cm wide.", {"k": "own", "marks": [["path", "M154,130 H334", "r"], ["path", "M154,10 V130", "b"]]}],
+    ["Cut it into 1 cm squares. 1 row has 4 squares. There are 3 rows.", [{"k": "own", "marks": [], "h": 130}, {"k": "arr", "r": 3, "c": 4, "as": "sq", "on": 4, "top": "4 cm", "side": "3 cm"}]],
+    ["So multiply the squares in 1 row by the rows. Write cm².", [{"k": "own", "marks": [], "h": 130}, {"k": "eq", "rows": ["4 × 3 = ?"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: which area is bigger, A or B, or are they the same?",
+  "steps": [
+   "Area of A: 1/2 × 1/2 = 1/4. A is 1/4 m².",
+   "Area of B: multiply 1/4 by 1.",
+   "So 1/4 × 1 = 1/4. B is 1/4 m² too. Circle the same."
+  ],
+  "why": "Rectangles with different shapes can have the same area.",
+  "say": [
+   "A is 1 fourth square m.",
+   "B is 1 fourth square m.",
+   "The areas are the same."
+  ],
+  "answer": "The same. Both areas are 1/4 m².",
+  "pic": {
+   "fp": "168qzeh",
+   "make": [
+    ["Take 2 paper squares. Each is 1 m by 1 m. Fold each into 4 by 4 small squares.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": []}], ["grid", 4, 4, {"f": []}]]]}],
+    ["Each small square is 1/4 m by 1/4 m. Color A on the first: 1/2 m by 1/2 m.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "g"], [0, 1, "g"], [1, 0, "g"], [1, 1, "g"]]}], ["grid", 4, 4, {"f": []}]]]}],
+    ["Color B on the second: 1/4 m by 1 m. Count the small squares in A and in B.", {"k": "gk", "p": [["row", ["grid", 4, 4, {"f": [[0, 0, "g"], [0, 1, "g"], [1, 0, "g"], [1, 1, "g"]]}], ["grid", 4, 4, {"f": [[0, 0, "b"]]}]]]}]
+   ],
+   "see": [
+    ["Look at A and B. A is 1/2 m by 1/2 m. B is 1/4 m by 1 m. The shapes are different.", {"k": "own", "marks": []}],
+    ["Cut A into small squares. 1/2 m is 2 fourths, 2/4 m. Each small square is 1/4 m by 1/4 m.", {"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"]]}],
+    ["Cut B into the same small squares. 1 m is 4 fourths, 4/4 m.", {"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"], ["line", 547, 10, 547, 75, "r"], ["line", 677, 10, 677, 75, "r"], ["line", 612, 10, 612, 24, "r"], ["line", 612, 65, 612, 75, "r"]]}],
+    ["So count the small squares in A and in B. Circle A, B or the same.", [{"k": "own", "marks": [["line", 219, 10, 219, 54, "r"], ["line", 219, 98, 219, 140, "r"], ["line", 154, 75, 198, 75, "r"], ["line", 240, 75, 284, 75, "r"], ["line", 547, 10, 547, 75, "r"], ["line", 677, 10, 677, 75, "r"], ["line", 612, 10, 612, 24, "r"], ["line", 612, 65, 612, 75, "r"]]}, {"k": "cards", "items": ["A", "B", "the same"]}]]
+   ]
+  }
  }
 }

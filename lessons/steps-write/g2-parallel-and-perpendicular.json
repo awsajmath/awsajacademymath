@@ -343,5 +343,81 @@
    "36 + 25 = 61."
   ],
   "answer": "36 + 25 = 61."
+ },
+ "warm-2": {
+  "goal": "We find: the vertical line.",
+  "steps": [
+   "Vertical means straight up and down, like a flag pole.",
+   "Line A goes across.",
+   "Line C leans.",
+   "So circle B. It goes straight up and down."
+  ],
+  "why": "A vertical line goes the same way as a string that hangs down.",
+  "say": [
+   "Vertical is up and down.",
+   "Like a flag pole.",
+   "Line B is vertical."
+  ],
+  "answer": "Line B is vertical.",
+  "pic": {
+   "fp": "2ankte",
+   "see": [
+    ["Look at the 3 lines: A, B and C.", {"k": "own"}],
+    ["This is a flag pole. It goes straight up and down. It is vertical.", [{"k": "own", "h": 130}, {"k": "own", "marks": [["fill", -9, -9, 430, 200, "w"], ["line", 204, 16, 204, 150, "g"], ["path", "M204,18 L254,34 L204,50 Z", "r"], ["line", 130, 150, 278, 150, "n"]], "h": 200}]],
+    ["Hold a string next to line A. The string hangs straight down. Does A go the same way?", {"k": "own", "marks": [["line", 60, 2, 60, 118, "g"], ["dot", 60, 118, "g"]]}],
+    ["Now hold the string next to line C. Does C go the same way?", {"k": "own", "marks": [["line", 348, 2, 348, 118, "g"], ["dot", 348, 118, "g"]]}],
+    ["So hold the string next to B too. Circle the line that goes the same way.", {"k": "own", "marks": [["line", 182, 2, 182, 118, "g"], ["dot", 182, 118, "g"]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the right angle.",
+  "steps": [
+   "A right angle is a square corner, like the corner of paper.",
+   "Angle A is smaller than the paper corner.",
+   "Angle C is bigger than the paper corner.",
+   "So circle B. The paper corner fits exactly."
+  ],
+  "why": "A paper corner fits exactly on a right angle.",
+  "say": [
+   "A right angle is a square corner.",
+   "The paper corner fits.",
+   "B is a right angle."
+  ],
+  "answer": "Angle B is a right angle.",
+  "pic": {
+   "fp": "roomvc",
+   "see": [
+    ["Look at the 3 angles: A, B and C. Point to each corner.", {"k": "own", "marks": [["dot", 25, 120.4, "r"], ["dot", 229, 138, "r"], ["dot", 63.6, 333.9, "r"]]}],
+    ["Take a paper square. Its corner is a right angle. We test with this corner.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 4], [0, 4]], "right": [0], "t": "paper corner", "c": "g"}]}],
+    ["Put the paper corner on angle A. Do the 2 lines go along the 2 paper edges?", {"k": "own", "marks": [["fill", 25, 35.400000000000006, 85, 85, "g"], ["path", "M25,35.400000000000006 H110 V120.4 H25 Z", "g"]]}],
+    ["Put the paper corner on angle C. Do the 2 lines go along the 2 paper edges?", {"k": "own", "marks": [["fill", 63.6, 248.89999999999998, 85, 85, "g"], ["path", "M63.6,248.89999999999998 H148.6 V333.9 H63.6 Z", "g"]]}],
+    ["So test angle B too. Circle the angle that fits the paper corner exactly.", {"k": "own", "marks": [["fill", 245, 245, 85, 85, "g"], ["path", "M245,245 H330 V330 H245 Z", "g"], ["t", 287, 287, "paper", "n", 20]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is the line horizontal or vertical?",
+  "steps": [
+   "Horizontal lines go across, like the floor.",
+   "Vertical lines go up and down, like a flag pole.",
+   "Trace the line. Your finger goes across.",
+   "So circle horizontal."
+  ],
+  "why": "A line that goes across, like the floor, is horizontal.",
+  "say": [
+   "The line goes across.",
+   "Like the floor.",
+   "It is horizontal."
+  ],
+  "answer": "The line is horizontal.",
+  "pic": {
+   "fp": "1a4bjs3",
+   "see": [
+    ["Look at the line. Trace it with a finger. Which way does your finger go?", {"k": "own"}],
+    ["Look at the 2 words. The floor is horizontal. A flag pole is vertical.", [{"k": "own", "h": 70}, {"k": "own", "marks": [["fill", -5, -5, 235, 120, "w"], ["line", 15, 62, 100, 62, "g"], ["t", 57, 80, "floor", "g", 26], ["line", 165, 4, 165, 62, "o"], ["t", 165, 80, "flag pole", "o", 26]], "crop": [0, 0, 220, 92], "h": 220}]],
+    ["So does the line go like the floor or like the flag pole? Circle the word.", [{"k": "own", "h": 110}, {"k": "cards", "items": [["horizontal", "like the floor"], ["vertical", "like a flag pole"]]}]]
+   ]
+  }
  }
 }

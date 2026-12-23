@@ -343,5 +343,89 @@
    "Say each number."
   ],
   "answer": "The missing numbers are 4/5, 2/5 and 0."
+ },
+ "pre-1": {
+  "goal": "We find: the whole number for 4 fourths.",
+  "steps": [
+   "The whole has 4 equal parts.",
+   "We have all 4 parts.",
+   "So the whole bar is full. 4 fourths = 1."
+  ],
+  "why": "When we have all the equal parts, we have 1 whole.",
+  "say": [
+   "4 equal parts.",
+   "We have all 4 parts.",
+   "4 fourths is 1 whole."
+  ],
+  "answer": "4 fourths = 1.",
+  "pic": {
+   "fp": "1rhwtt4",
+   "see": [
+    ["Look at 4/4. The bottom 4 means 4 equal parts. The top 4 means we have 4 parts.", {"k": "own"}],
+    ["Draw a bar with 4 equal parts. Color 3 fourths. 1 part is still empty.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 3}]}]],
+    ["So color the last fourth. How many whole bars are full? Write the number.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"n": [4, 1, "1/4", "o"], "shade": 4, "top": "?"}]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Maha's count in sixths right?",
+  "steps": [
+   "1 4/6 and 1 sixth more is 1 5/6. This is right.",
+   "1 5/6 and 1 sixth more is 1 6/6.",
+   "6 sixths make 1 whole.",
+   "So 1 6/6 = 2. Maha missed 2. Circle No."
+  ],
+  "why": "When the parts fill a whole, say the next whole number.",
+  "say": [
+   "1 and 5 sixths, add 1 sixth.",
+   "6 sixths make 1 whole.",
+   "The next number is 2."
+  ],
+  "answer": "No. Maha missed 2.",
+  "pic": {
+   "fp": "c85dk8",
+   "make": [
+    ["Make Maha's first number, 1 4/6, with strips of sixths.", {"k": "frac", "items": [[10, 6, "1 4/6"]]}],
+    ["Add 1 sixth. How many now?", {"k": "frac", "items": [[11, 6, "?"]]}],
+    ["Now you have 1 5/6. This is Maha's second number.", {"k": "frac", "items": [[11, 6, "1 5/6"]]}],
+    ["Add 1 more sixth. Look at the strips. Is this Maha's next number, 2 1/6?", {"k": "frac", "items": [[12, 6, "?"]]}]
+   ],
+   "see": [
+    ["Read Maha's 3 numbers. Maha counts on in sixths.", {"k": "own"}],
+    ["Find 1 4/6 on the line. Jump 1 sixth to get to 1 5/6.", [{"k": "own", "marks": [["ring", 3, 2, 204, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"]]}]],
+    ["Now go to 2 1/6. How many jumps of 1 sixth do you need?", [{"k": "own", "marks": [["ring", 109, 2, 206, 88]], "crop": [-4, -4, 324, 102], "h": 120}, {"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]]}]],
+    ["So did Maha make 1 jump each time? Circle Yes or No. Write the missed number.", [{"k": "line", "lo": 1, "hi": 2.3333333333333335, "step": 0.16666666666666666, "fmt": "f6", "lab": [1, 1.6666666666666667, 1.8333333333333333, 2.1666666666666665], "ask": [2], "jumps": [[1.6666666666666665, 1.8333333333333333, "1/6"], [1.8333333333333333, 2.0, "1/6"], [2.0, 2.1666666666666665, "1/6"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the number that comes after 1 when we count in fourths.",
+  "steps": [
+   "Jaber adds 1 fourth each time.",
+   "1/4 is less than 1. It comes before 1.",
+   "2 is 4 fourths more than 1. That is too far.",
+   "So add 1 fourth to 1. The next number is 1 1/4."
+  ],
+  "why": "After 1, keep the 1 whole and add 1 fourth.",
+  "say": [
+   "2 fourths, 3 fourths, 1.",
+   "Keep the 1 whole.",
+   "Next is 1 and 1 fourth."
+  ],
+  "answer": "1 1/4 comes after 1.",
+  "pic": {
+   "fp": "roo3qj",
+   "make": [
+    ["Put out 2 fourths, then 3 fourths. Look at the strip.", {"k": "frac", "items": [[2, 4, "2/4"], [3, 4, "3/4"]]}],
+    ["Add 1 more fourth. The strip is full. This is 1.", {"k": "frac", "items": [[4, 4, "1"]]}],
+    ["Take 1 more fourth. Keep the full strip and put the new part under it. Say the number.", {"k": "frac", "items": [[4, 4, "1", "o"], [1, 4, "1/4 more", "g"]]}]
+   ],
+   "see": [
+    ["Look at Jaber's numbers: 2/4, 3/4, 1. We need the next one.", {"k": "own", "marks": [["ring", 296, -4, 106, 100]], "crop": [-4, -8, 412, 110]}],
+    ["Find 2/4, 3/4 and 1 on the line. Each jump is 1 fourth more.", [{"k": "own", "h": 100}, {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"]], "fmt": "f4"}]],
+    ["Jump 1 fourth more from 1. Do you land before 1 or after 1?", [{"k": "own", "h": 100}, {"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1.0, 1.25, "1/4"]], "ask": [1.25], "fmt": "f4"}]],
+    ["So find the number for this place. Circle it.", [{"k": "line", "lo": 0, "hi": 2, "step": 0.25, "lab": [0, 0.5, 0.75, 1, 2], "jumps": [[0.5, 0.75, "1/4"], [0.75, 1.0, "1/4"], [1.0, 1.25, "1/4"]], "ask": [1.25], "fmt": "f4"}, {"k": "cards", "items": ["1/4", "1 1/4", "2"]}]]
+   ]
+  }
  }
 }

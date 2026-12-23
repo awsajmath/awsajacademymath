@@ -233,5 +233,263 @@
    "6 parts, 5 lines."
   ],
   "answer": "6 equal parts need 5 lines inside."
+ },
+ "pre-0": {
+  "goal": "We find: how many equal parts are in the bar.",
+  "steps": [
+   "Touch each part one time.",
+   "Count from left to right.",
+   "So there are 5 equal parts: 1, 2, 3, 4, 5."
+  ],
+  "why": "Each part counts one time. All the parts are the same size.",
+  "say": [
+   "Touch and count.",
+   "The parts are equal.",
+   "There are 5 equal parts."
+  ],
+  "answer": "There are 5 equal parts in the bar.",
+  "pic": {
+   "fp": "1mphj6n",
+   "see": [
+    ["Look at the bar. All the parts are the same size.", {"k": "own"}],
+    ["Put 1 dot in each part. Count as you go.", {"k": "own", "marks": [["dot", 33, 38, "b"], ["dot", 79, 38, "b"], ["dot", 125, 38, "b"], ["dot", 171, 38, "b"], ["dot", 217, 38, "b"]]}],
+    ["So write how many equal parts you counted.", {"k": "own", "marks": [["dot", 33, 38, "b"], ["dot", 79, 38, "b"], ["dot", 125, 38, "b"], ["dot", 171, 38, "b"], ["dot", 217, 38, "b"]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 1 whole.",
+  "steps": [
+   "1 whole = 8/8.",
+   "One part is 3/8. Find 3 + ? = 8.",
+   "So 3 + 5 = 8. The missing part is 5/8."
+  ],
+  "why": "8 eighths make 1 whole. The two parts must make 8 eighths.",
+  "say": [
+   "1 whole is 8 eighths.",
+   "I have 3 eighths.",
+   "I need 5 eighths more."
+  ],
+  "answer": "1 whole = 3/8 + 5/8. The missing part is 5/8.",
+  "pic": {
+   "fp": "1oqf5bj",
+   "see": [
+    ["The top is 1 whole. One part is 3 eighths. The other part is empty.", {"k": "own"}],
+    ["1 whole is 8 eighths. Draw a bar with 8 equal parts. Color 3 eighths.", [{"k": "own", "h": 170}, {"k": "frac", "items": [[3, 8, "3/8"]]}]],
+    ["So count the white parts. Write that many eighths.", [{"k": "own", "h": 170}, {"k": "frac", "items": [[3, 8, "3/8 + ?/8"]]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how many lines Jaber draws inside 0 and 1 for 4 equal parts.",
+  "steps": [
+   "Draw 4 equal parts from 0 to 1.",
+   "The lines at 0 and 1 are there already.",
+   "Count only the lines between the parts.",
+   "So Jaber needs 3 lines. Circle 3 lines."
+  ],
+  "why": "The 0 and the 1 already make the two ends. The new lines go between the parts.",
+  "say": [
+   "4 equal parts.",
+   "0 and 1 are the ends.",
+   "3 lines go inside."
+  ],
+  "answer": "Jaber needs 3 lines inside 0 and 1.",
+  "pic": {
+   "fp": "119l18",
+   "make": [
+    ["Take a paper strip. One end is 0. The other end is 1.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "sides": ["", "1", "", "0"]}]}],
+    ["Fold it in half. Fold it in half again.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "cut": [[3.0, 0, 3.0, 2], [6.0, 0, 6.0, 2], [9.0, 0, 9.0, 2]], "t": ""}]}],
+    ["Open it. You see 4 equal parts. Touch each fold. Do not count the ends.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "cut": [[3.0, 0, 3.0, 2], [6.0, 0, 6.0, 2], [9.0, 0, 9.0, 2]], "t": "4 equal parts"}]}]
+   ],
+   "see": [
+    ["Look at the line. It starts at 0 and ends at 1.", {"k": "own", "crop": [0, -44, 388, 142]}],
+    ["Jaber wants 4 equal parts. Draw 4 equal jumps from 0 to 1.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22]], "crop": [0, -44, 388, 142]}],
+    ["Draw a blue line where one jump ends and the next jump starts.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22], ["line", 114, 18, 114, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 274, 18, 274, 50, "b"]], "crop": [0, -44, 388, 142]}],
+    ["0 and 1 are the ends. Count only the lines inside, at the gold rings.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22], ["line", 114, 18, 114, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 274, 18, 274, 50, "b"], ["ring", 101, 14, 26, 42], ["ring", 181, 14, 26, 42], ["ring", 261, 14, 26, 42]], "crop": [0, -44, 388, 142]}],
+    ["So circle how many lines go inside 0 and 1.", [{"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22], ["line", 114, 18, 114, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 274, 18, 274, 50, "b"], ["ring", 101, 14, 26, 42], ["ring", 181, 14, 26, 42], ["ring", 261, 14, 26, 42]], "crop": [0, -44, 388, 142], "h": 170}, {"k": "cards", "items": ["3 lines", "4 lines", "5 lines"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the letter at 1/6.",
+  "steps": [
+   "The line has 6 equal gaps. Each gap is 1/6.",
+   "1/6 is 1 gap from 0.",
+   "Start at 0. Jump 1 gap.",
+   "So the letter at 1/6 is A."
+  ],
+  "why": "1/6 is 1 of 6 equal parts. Count gaps from 0.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 sixth.",
+   "It is letter A."
+  ],
+  "answer": "A shows 1/6.",
+  "pic": {
+   "fp": "tn9hdc",
+   "make": [
+    ["Fold a paper strip into 6 equal parts. Color 1 part. It is 1/6.", {"k": "frac", "items": [[1, 6, "1/6"]]}],
+    ["Lay the strip over the line, from 0 to 1. The folds match the marks.", {"k": "own", "marks": [["fill", 34.0, 4, 53.3, 20, "o"], ["fill", 87.3, 4, 53.39999999999999, 20, "y"], ["fill", 140.7, 4, 53.30000000000001, 20, "y"], ["fill", 194.0, 4, 53.30000000000001, 20, "y"], ["fill", 247.3, 4, 53.39999999999998, 20, "y"], ["fill", 300.7, 4, 53.30000000000001, 20, "y"], ["line", 34.0, 4, 34.0, 24, "n"], ["line", 87.3, 4, 87.3, 24, "n"], ["line", 140.7, 4, 140.7, 24, "n"], ["line", 194.0, 4, 194.0, 24, "n"], ["line", 247.3, 4, 247.3, 24, "n"], ["line", 300.7, 4, 300.7, 24, "n"], ["line", 354.0, 4, 354.0, 24, "n"]]}],
+    ["Put a finger on 0. Move it to the end of the colored part. Look for the letter.", {"k": "own", "marks": [["fill", 34.0, 4, 53.3, 20, "o"], ["fill", 87.3, 4, 53.39999999999999, 20, "y"], ["fill", 140.7, 4, 53.30000000000001, 20, "y"], ["fill", 194.0, 4, 53.30000000000001, 20, "y"], ["fill", 247.3, 4, 53.39999999999998, 20, "y"], ["fill", 300.7, 4, 53.30000000000001, 20, "y"], ["line", 34.0, 4, 34.0, 24, "n"], ["line", 87.3, 4, 87.3, 24, "n"], ["line", 140.7, 4, 140.7, 24, "n"], ["line", 194.0, 4, 194.0, 24, "n"], ["line", 247.3, 4, 247.3, 24, "n"], ["line", 300.7, 4, 300.7, 24, "n"], ["line", 354.0, 4, 354.0, 24, "n"], ["dot", 34.0, 82, "r"]]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. The gaps are equal.", {"k": "own"}],
+    ["Number the gaps. 6 equal gaps make 1 whole. Each gap is 1/6.", {"k": "own", "marks": [["t", 60.6, 126, "1", "o", 32], ["t", 114.0, 126, "2", "o", 32], ["t", 167.3, 126, "3", "o", 32], ["t", 220.7, 126, "4", "o", 32], ["t", 274.0, 126, "5", "o", 32], ["t", 327.4, 126, "6", "o", 32]]}],
+    ["Start at 0. Jump 1 gap. This jump is 1/6.", {"k": "own", "marks": [["path", "M34.0,100 Q60.65,128 87.3,100", "r"]]}],
+    ["So write the letter where the jump ends.", {"k": "own", "marks": [["path", "M34.0,100 Q60.65,128 87.3,100", "r"]]}]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the letter at 1/5.",
+  "steps": [
+   "The line has 5 equal gaps. Each gap is 1/5.",
+   "1/5 is 1 gap from 0.",
+   "Start at 0. Jump 1 gap.",
+   "So the letter at 1/5 is B."
+  ],
+  "why": "1/5 is 1 of 5 equal parts. Count gaps from 0.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 fifth.",
+   "It is letter B."
+  ],
+  "answer": "B shows 1/5.",
+  "pic": {
+   "fp": "lujox1",
+   "make": [
+    ["Fold a paper strip into 5 equal parts. Color 1 part. It is 1/5.", {"k": "frac", "items": [[1, 5, "1/5"]]}],
+    ["Lay the strip over the line, from 0 to 1. The folds match the marks.", {"k": "own", "marks": [["fill", 34.0, 4, 64.0, 20, "o"], ["fill", 98.0, 4, 64.0, 20, "y"], ["fill", 162.0, 4, 64.0, 20, "y"], ["fill", 226.0, 4, 64.0, 20, "y"], ["fill", 290.0, 4, 64.0, 20, "y"], ["line", 34.0, 4, 34.0, 24, "n"], ["line", 98.0, 4, 98.0, 24, "n"], ["line", 162.0, 4, 162.0, 24, "n"], ["line", 226.0, 4, 226.0, 24, "n"], ["line", 290.0, 4, 290.0, 24, "n"], ["line", 354.0, 4, 354.0, 24, "n"]]}],
+    ["Put a finger on 0. Move it to the end of the colored part. Look for the letter.", {"k": "own", "marks": [["fill", 34.0, 4, 64.0, 20, "o"], ["fill", 98.0, 4, 64.0, 20, "y"], ["fill", 162.0, 4, 64.0, 20, "y"], ["fill", 226.0, 4, 64.0, 20, "y"], ["fill", 290.0, 4, 64.0, 20, "y"], ["line", 34.0, 4, 34.0, 24, "n"], ["line", 98.0, 4, 98.0, 24, "n"], ["line", 162.0, 4, 162.0, 24, "n"], ["line", 226.0, 4, 226.0, 24, "n"], ["line", 290.0, 4, 290.0, 24, "n"], ["line", 354.0, 4, 354.0, 24, "n"], ["dot", 34.0, 82, "r"]]}]
+   ],
+   "see": [
+    ["Look at the line. It goes from 0 to 1. The gaps are equal.", {"k": "own"}],
+    ["Number the gaps. 5 equal gaps make 1 whole. Each gap is 1/5.", {"k": "own", "marks": [["t", 66.0, 126, "1", "o", 32], ["t", 130.0, 126, "2", "o", 32], ["t", 194.0, 126, "3", "o", 32], ["t", 258.0, 126, "4", "o", 32], ["t", 322.0, 126, "5", "o", 32]]}],
+    ["Start at 0. Jump 1 gap. This jump is 1/5.", {"k": "own", "marks": [["path", "M34.0,100 Q66.0,128 98.0,100", "r"]]}],
+    ["So write the letter where the jump ends.", {"k": "own", "marks": [["path", "M34.0,100 Q66.0,128 98.0,100", "r"]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is each interval 1/4?",
+  "steps": [
+   "The line has 4 gaps.",
+   "1/4 needs 4 equal gaps.",
+   "Gap 1 is short. Gap 3 is long.",
+   "So the gaps are not equal. Circle No."
+  ],
+  "why": "Fourths are 4 equal parts. Four parts that are not equal are not fourths.",
+  "say": [
+   "Look at each gap.",
+   "The gaps are not equal.",
+   "They are not fourths."
+  ],
+  "answer": "No. The parts are not equal.",
+  "pic": {
+   "fp": "5b2smm",
+   "make": [
+    ["Fold a paper strip into 4 equal parts. Each part is 1/4.", {"k": "bar", "rows": [{"n": [4, 80, "1/4", "y"]}]}],
+    ["Lay the strip over the line, from 0 to 1.", {"k": "own", "marks": [["fill", 34.0, 1, 80.0, 14, "y"], ["fill", 114.0, 1, 80.0, 14, "y"], ["fill", 194.0, 1, 80.0, 14, "y"], ["fill", 274.0, 1, 80.0, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 114.0, 1, 114.0, 15, "n"], ["line", 194.0, 1, 194.0, 15, "n"], ["line", 274.0, 1, 274.0, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"]]}],
+    ["Look at each fold. Is there a mark under it?", {"k": "own", "marks": [["fill", 34.0, 1, 80.0, 14, "y"], ["fill", 114.0, 1, 80.0, 14, "y"], ["fill", 194.0, 1, 80.0, 14, "y"], ["fill", 274.0, 1, 80.0, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 114.0, 1, 114.0, 15, "n"], ["line", 194.0, 1, 194.0, 15, "n"], ["line", 274.0, 1, 274.0, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"], ["line", 114.0, 1, 114.0, 58, "r"], ["line", 194.0, 1, 194.0, 58, "r"], ["line", 274.0, 1, 274.0, 58, "r"]]}]
+   ],
+   "see": [
+    ["Look at the line from 0 to 1. Number the gaps. There are 4 gaps.", {"k": "own", "marks": [["t", 62.8, 78, "1", "o", 30], ["t", 134.8, 78, "2", "o", 30], ["t", 234.0, 78, "3", "o", 30], ["t", 322.0, 78, "4", "o", 30]], "crop": [0, -54, 388, 152]}],
+    ["1/4 means 1 of 4 equal parts. Draw a bar with 4 equal parts above the line.", {"k": "own", "marks": [["t", 62.8, 78, "1", "o", 30], ["t", 134.8, 78, "2", "o", 30], ["t", 234.0, 78, "3", "o", 30], ["t", 322.0, 78, "4", "o", 30], ["fill", 34, -44, 80, 40, "o"], ["path", "M34,-44 H114 V-4 H34 Z", "o"], ["t", 74, -24, "1/4", "n", 22], ["fill", 114, -44, 80, 40, "o"], ["path", "M114,-44 H194 V-4 H114 Z", "o"], ["t", 154, -24, "1/4", "n", 22], ["fill", 194, -44, 80, 40, "o"], ["path", "M194,-44 H274 V-4 H194 Z", "o"], ["t", 234, -24, "1/4", "n", 22], ["fill", 274, -44, 80, 40, "o"], ["path", "M274,-44 H354 V-4 H274 Z", "o"], ["t", 314, -24, "1/4", "n", 22]], "crop": [0, -54, 388, 152]}],
+    ["Draw red lines down from the bar. Do the marks on the line match them?", {"k": "own", "marks": [["t", 62.8, 78, "1", "o", 30], ["t", 134.8, 78, "2", "o", 30], ["t", 234.0, 78, "3", "o", 30], ["t", 322.0, 78, "4", "o", 30], ["fill", 34, -44, 80, 40, "o"], ["path", "M34,-44 H114 V-4 H34 Z", "o"], ["t", 74, -24, "1/4", "n", 22], ["fill", 114, -44, 80, 40, "o"], ["path", "M114,-44 H194 V-4 H114 Z", "o"], ["t", 154, -24, "1/4", "n", 22], ["fill", 194, -44, 80, 40, "o"], ["path", "M194,-44 H274 V-4 H194 Z", "o"], ["t", 234, -24, "1/4", "n", 22], ["fill", 274, -44, 80, 40, "o"], ["path", "M274,-44 H354 V-4 H274 Z", "o"], ["t", 314, -24, "1/4", "n", 22], ["line", 114, -4, 114, 50, "r"], ["line", 194, -4, 194, 50, "r"], ["line", 274, -4, 274, 50, "r"]], "crop": [0, -54, 388, 152]}],
+    ["So circle Yes if every gap is as long as 1/4. Circle No if not.", [{"k": "own", "h": 170, "marks": [["t", 62.8, 78, "1", "o", 30], ["t", 134.8, 78, "2", "o", 30], ["t", 234.0, 78, "3", "o", 30], ["t", 322.0, 78, "4", "o", 30], ["fill", 34, -44, 80, 40, "o"], ["path", "M34,-44 H114 V-4 H34 Z", "o"], ["t", 74, -24, "1/4", "n", 22], ["fill", 114, -44, 80, 40, "o"], ["path", "M114,-44 H194 V-4 H114 Z", "o"], ["t", 154, -24, "1/4", "n", 22], ["fill", 194, -44, 80, 40, "o"], ["path", "M194,-44 H274 V-4 H194 Z", "o"], ["t", 234, -24, "1/4", "n", 22], ["fill", 274, -44, 80, 40, "o"], ["path", "M274,-44 H354 V-4 H274 Z", "o"], ["t", 314, -24, "1/4", "n", 22], ["line", 114, -4, 114, 50, "r"], ["line", 194, -4, 194, 50, "r"], ["line", 274, -4, 274, 50, "r"]], "crop": [0, -54, 388, 152]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: 6 equal parts on the line, and point A at 5/6.",
+  "steps": [
+   "Draw a line at each dot. That makes 6 equal parts.",
+   "Each gap is 1/6.",
+   "Start at 0. Jump 5 gaps for 5/6.",
+   "So write A on the 5th line after 0. A is 5/6."
+  ],
+  "why": "5/6 is 5 gaps of 1/6 from 0.",
+  "say": [
+   "6 equal gaps.",
+   "Jump 5 gaps from 0.",
+   "A is at 5 sixths."
+  ],
+  "answer": "Draw 5 lines at the dots. A is on the 5th line from 0.",
+  "pic": {
+   "fp": "1689q36",
+   "make": [
+    ["Fold a paper strip into 6 equal parts.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "cut": [[2.0, 0, 2.0, 2], [4.0, 0, 4.0, 2], [6.0, 0, 6.0, 2], [8.0, 0, 8.0, 2], [10.0, 0, 10.0, 2]], "t": "6 equal parts"}]}],
+    ["Lay the strip over the line. Each fold is over a dot.", {"k": "own", "marks": [["fill", 34.0, 1, 53.3, 14, "y"], ["fill", 87.3, 1, 53.39999999999999, 14, "y"], ["fill", 140.7, 1, 53.30000000000001, 14, "y"], ["fill", 194.0, 1, 53.30000000000001, 14, "y"], ["fill", 247.3, 1, 53.39999999999998, 14, "y"], ["fill", 300.7, 1, 53.30000000000001, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 87.3, 1, 87.3, 15, "n"], ["line", 140.7, 1, 140.7, 15, "n"], ["line", 194.0, 1, 194.0, 15, "n"], ["line", 247.3, 1, 247.3, 15, "n"], ["line", 300.7, 1, 300.7, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"]]}],
+    ["Start at 0. Color 5 parts. Point to the end of the color.", {"k": "own", "marks": [["fill", 34.0, 1, 53.3, 14, "o"], ["fill", 87.3, 1, 53.39999999999999, 14, "o"], ["fill", 140.7, 1, 53.30000000000001, 14, "o"], ["fill", 194.0, 1, 53.30000000000001, 14, "o"], ["fill", 247.3, 1, 53.39999999999998, 14, "o"], ["fill", 300.7, 1, 53.30000000000001, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 87.3, 1, 87.3, 15, "n"], ["line", 140.7, 1, 140.7, 15, "n"], ["line", 194.0, 1, 194.0, 15, "n"], ["line", 247.3, 1, 247.3, 15, "n"], ["line", 300.7, 1, 300.7, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"]]}]
+   ],
+   "see": [
+    ["Look at the line. The dots show where the new lines go.", {"k": "own", "crop": [0, -44, 388, 142]}],
+    ["Draw a line at each dot. Count the gaps: 6 equal parts.", {"k": "own", "marks": [["line", 87.3, 18, 87.3, 50, "b"], ["line", 140.7, 18, 140.7, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 247.3, 18, 247.3, 50, "b"], ["line", 300.7, 18, 300.7, 50, "b"], ["t", 60.65, 78, "1", "o", 28], ["t", 114.0, 78, "2", "o", 28], ["t", 167.35, 78, "3", "o", 28], ["t", 220.65, 78, "4", "o", 28], ["t", 274.0, 78, "5", "o", 28], ["t", 327.35, 78, "6", "o", 28]], "crop": [0, -44, 388, 142]}],
+    ["Each gap is 1/6. 5/6 is 5 gaps. Start at 0 and jump 5 gaps.", {"k": "own", "marks": [["line", 87.3, 18, 87.3, 50, "b"], ["line", 140.7, 18, 140.7, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 247.3, 18, 247.3, 50, "b"], ["line", 300.7, 18, 300.7, 50, "b"], ["path", "M34 14 Q60.65 -34 87.3 14", "g"], ["t", 60.65, -26, "1", "g", 22], ["path", "M87.3 14 Q114.0 -34 140.7 14", "g"], ["t", 114.0, -26, "2", "g", 22], ["path", "M140.7 14 Q167.35 -34 194 14", "g"], ["t", 167.35, -26, "3", "g", 22], ["path", "M194 14 Q220.65 -34 247.3 14", "g"], ["t", 220.65, -26, "4", "g", 22], ["path", "M247.3 14 Q274.0 -34 300.7 14", "g"], ["t", 274.0, -26, "5", "g", 22]], "crop": [0, -44, 388, 142]}],
+    ["So write A on the line where the last jump ends, at the gold ring.", {"k": "own", "marks": [["line", 87.3, 18, 87.3, 50, "b"], ["line", 140.7, 18, 140.7, 50, "b"], ["line", 194, 18, 194, 50, "b"], ["line", 247.3, 18, 247.3, 50, "b"], ["line", 300.7, 18, 300.7, 50, "b"], ["path", "M34 14 Q60.65 -34 87.3 14", "g"], ["t", 60.65, -26, "1", "g", 22], ["path", "M87.3 14 Q114.0 -34 140.7 14", "g"], ["t", 114.0, -26, "2", "g", 22], ["path", "M140.7 14 Q167.35 -34 194 14", "g"], ["t", 167.35, -26, "3", "g", 22], ["path", "M194 14 Q220.65 -34 247.3 14", "g"], ["t", 220.65, -26, "4", "g", 22], ["path", "M247.3 14 Q274.0 -34 300.7 14", "g"], ["t", 274.0, -26, "5", "g", 22], ["ring", 287.7, 14, 26, 42]], "crop": [0, -44, 388, 142]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: where to draw the lines for 4 equal parts.",
+  "steps": [
+   "The dots cut the line into 4 equal gaps.",
+   "0 and 1 are the ends. They have lines already.",
+   "Draw one line at each dot.",
+   "So draw 3 lines, one at each dot. Now there are 4 equal parts."
+  ],
+  "why": "0 and 1 are the ends. The new lines go between the parts.",
+  "say": [
+   "Draw a line at each dot.",
+   "3 lines inside.",
+   "4 equal parts."
+  ],
+  "answer": "Draw 3 lines, one at each dot.",
+  "pic": {
+   "fp": "fin551",
+   "make": [
+    ["Take a paper strip. Fold it in half. Fold it in half again.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "cut": [[3.0, 0, 3.0, 2], [6.0, 0, 6.0, 2], [9.0, 0, 9.0, 2]], "t": ""}]}],
+    ["Open it. Count the parts: 4 equal parts.", {"k": "shape", "shapes": [{"p": [[0, 0], [12, 0], [12, 2], [0, 2]], "c": "y", "cut": [[3.0, 0, 3.0, 2], [6.0, 0, 6.0, 2], [9.0, 0, 9.0, 2]], "t": "4 equal parts"}]}],
+    ["Lay the strip over the line, from 0 to 1. Each fold is over a dot.", {"k": "own", "marks": [["fill", 34.0, 1, 80.0, 14, "y"], ["fill", 114.0, 1, 80.0, 14, "y"], ["fill", 194.0, 1, 80.0, 14, "y"], ["fill", 274.0, 1, 80.0, 14, "y"], ["line", 34.0, 1, 34.0, 15, "n"], ["line", 114.0, 1, 114.0, 15, "n"], ["line", 194.0, 1, 194.0, 15, "n"], ["line", 274.0, 1, 274.0, 15, "n"], ["line", 354.0, 1, 354.0, 15, "n"]]}]
+   ],
+   "see": [
+    ["Look at the line. There are dots between 0 and 1.", {"k": "own", "crop": [0, -44, 388, 142]}],
+    ["We want 4 equal parts. Draw 4 equal jumps from 0 to 1.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22]], "crop": [0, -44, 388, 142]}],
+    ["The first jump ends at the first dot. Draw a line there.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22], ["line", 114, 18, 114, 50, "b"]], "crop": [0, -44, 388, 142]}],
+    ["So draw a line at every dot. Check that you have 4 equal parts.", {"k": "own", "marks": [["path", "M34 14 Q74.0 -34 114 14", "o"], ["t", 74.0, -26, "1", "o", 22], ["path", "M114 14 Q154.0 -34 194 14", "o"], ["t", 154.0, -26, "2", "o", 22], ["path", "M194 14 Q234.0 -34 274 14", "o"], ["t", 234.0, -26, "3", "o", 22], ["path", "M274 14 Q314.0 -34 354 14", "o"], ["t", 314.0, -26, "4", "o", 22], ["line", 114, 18, 114, 50, "b"]], "crop": [0, -44, 388, 142]}]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is each interval 1/6?",
+  "steps": [
+   "Count the marks, with 0 and 1: 6 marks.",
+   "Count the gaps: 5 equal gaps.",
+   "An interval is a gap, not a mark.",
+   "So each interval is 1/5, not 1/6. Circle No. Tariq counted the marks."
+  ],
+  "why": "The gaps are the equal parts, not the marks.",
+  "say": [
+   "Count the gaps, not the marks.",
+   "There are 5 equal gaps.",
+   "Each gap is 1 fifth."
+  ],
+  "answer": "No. There are 5 equal gaps, so each interval is 1/5. Tariq counted the 6 marks.",
+  "pic": {
+   "fp": "qql2v6",
+   "make": [
+    ["Put a counter on each mark. Start at 0 and end at 1. Count them.", {"k": "own", "marks": [["dot", 34.0, 34, "b"], ["dot", 98.0, 34, "b"], ["dot", 162.0, 34, "b"], ["dot", 226.0, 34, "b"], ["dot", 290.0, 34, "b"], ["dot", 354.0, 34, "b"]]}],
+    ["Take them off. Put a counter in each gap. Count them.", {"k": "own", "marks": [["dot", 66.0, 34, "o"], ["dot", 130.0, 34, "o"], ["dot", 194.0, 34, "o"], ["dot", 258.0, 34, "o"], ["dot", 322.0, 34, "o"]]}],
+    ["An interval is a gap. Which counters tell how many equal parts: blue or orange?", {"k": "own", "marks": [["dot", 34.0, 34, "b"], ["dot", 98.0, 34, "b"], ["dot", 162.0, 34, "b"], ["dot", 226.0, 34, "b"], ["dot", 290.0, 34, "b"], ["dot", 354.0, 34, "b"], ["dot", 66.0, 34, "o"], ["dot", 130.0, 34, "o"], ["dot", 194.0, 34, "o"], ["dot", 258.0, 34, "o"], ["dot", 322.0, 34, "o"]]}]
+   ],
+   "see": [
+    ["Look at the line. Tariq says each interval is 1/6.", {"k": "own"}],
+    ["Number the marks above the line. Count 0 and 1 too.", {"k": "own", "marks": [["t", 34.0, 12, "1", "b", 24], ["t", 98.0, 12, "2", "b", 24], ["t", 162.0, 12, "3", "b", 24], ["t", 226.0, 12, "4", "b", 24], ["t", 290.0, 12, "5", "b", 24], ["t", 354.0, 12, "6", "b", 24]]}],
+    ["Number the gaps under the line. The gaps are the equal parts.", {"k": "own", "marks": [["t", 34.0, 12, "1", "b", 24], ["t", 98.0, 12, "2", "b", 24], ["t", 162.0, 12, "3", "b", 24], ["t", 226.0, 12, "4", "b", 24], ["t", 290.0, 12, "5", "b", 24], ["t", 354.0, 12, "6", "b", 24], ["t", 66.0, 76, "1", "o", 30], ["t", 130.0, 76, "2", "o", 30], ["t", 194.0, 76, "3", "o", 30], ["t", 258.0, 76, "4", "o", 30], ["t", 322.0, 76, "5", "o", 30]]}],
+    ["Draw a bar with the same equal parts. 1 part is 1 out of how many?", [{"k": "own", "h": 150, "marks": [["t", 34.0, 12, "1", "b", 24], ["t", 98.0, 12, "2", "b", 24], ["t", 162.0, 12, "3", "b", 24], ["t", 226.0, 12, "4", "b", 24], ["t", 290.0, 12, "5", "b", 24], ["t", 354.0, 12, "6", "b", 24], ["t", 66.0, 76, "1", "o", 30], ["t", 130.0, 76, "2", "o", 30], ["t", 194.0, 76, "3", "o", 30], ["t", 258.0, 76, "4", "o", 30], ["t", 322.0, 76, "5", "o", 30]]}, {"k": "frac", "items": [[1, 5, "1/?"]]}]],
+    ["So circle Yes or No. Then circle what Tariq counted.", [{"k": "own", "h": 150, "marks": [["t", 34.0, 12, "1", "b", 24], ["t", 98.0, 12, "2", "b", 24], ["t", 162.0, 12, "3", "b", 24], ["t", 226.0, 12, "4", "b", 24], ["t", 290.0, 12, "5", "b", 24], ["t", 354.0, 12, "6", "b", 24], ["t", 66.0, 76, "1", "o", 30], ["t", 130.0, 76, "2", "o", 30], ["t", 194.0, 76, "3", "o", 30], ["t", 258.0, 76, "4", "o", 30], ["t", 322.0, 76, "5", "o", 30]]}, {"k": "cards", "items": ["Yes", "No", "Tariq counted the marks.", "Tariq counted the gaps."], "w": 2}]]
+   ]
+  }
  }
 }

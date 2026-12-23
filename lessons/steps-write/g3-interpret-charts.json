@@ -383,5 +383,68 @@
    "It is 15:00."
   ],
   "answer": "3:00 p.m. is 15:00."
+ },
+ "wedo-0": {
+  "goal": "We decide: does 1 circle stand for 1 child?",
+  "steps": [
+   "Find the key under the graph.",
+   "The key says 1 circle = 2 children.",
+   "Hamad says 1 child. Look at the number in the key again.",
+   "So 1 circle stands for 2 children. Circle False."
+  ],
+  "why": "The key tells how many children 1 circle stands for.",
+  "say": [
+   "I read the key first.",
+   "1 circle is 2 children.",
+   "Hamad is not right."
+  ],
+  "answer": "False. The key says 1 circle = 2 children.",
+  "pic": {
+   "fp": "1a3blla",
+   "make": [
+    ["Take 3 paper circles for Class A.", {"k": "gk", "p": [["cu", [[3, "o"]], {"per": 11}]]}],
+    ["The key says 1 circle = 2 children. Put 2 counters on each circle.", {"k": "grp", "n": 3, "each": 2}],
+    ["Count the counters. Is it the same as the number of circles?", {"k": "grp", "n": 3, "each": 2, "names": ["1 circle", "1 circle", "1 circle"]}]
+   ],
+   "see": [
+    ["Look at the picture graph. It has 2 classes and a key.", {"k": "own"}],
+    ["Find the key. The key tells what 1 circle means.", {"k": "own", "marks": [["path", "M74 170H484V244H74Z", "r"]], "crop": [0, 0, 554, 250]}],
+    ["Now use the key for Class A. Write 2 in each circle. 2 + 2 + 2 = ?", {"k": "own", "marks": [["path", "M74 170H484V244H74Z", "r"], ["path", "M170 6H396V86H170Z", "r"], ["t", 214, 46, "2", "n", 30], ["t", 286, 46, "2", "n", 30], ["t", 358, 46, "2", "n", 30], ["t", 470, 46, "?", "r", 34]], "crop": [0, 0, 554, 250]}],
+    ["2 + 2 + 2 = 6. Class A has 3 circles, but 6 children.", {"k": "own", "marks": [["path", "M74 170H484V244H74Z", "r"], ["path", "M170 6H396V86H170Z", "r"], ["t", 214, 46, "2", "n", 30], ["t", 286, 46, "2", "n", 30], ["t", 358, 46, "2", "n", 30], ["t", 476, 46, "6 children", "r", 24]], "crop": [0, 0, 554, 250]}],
+    ["So read the key again. Does 1 circle stand for 1 child? Circle True or False.", [{"k": "own", "marks": [["path", "M74 170H484V244H74Z", "r"]], "h": 200, "crop": [0, 0, 554, 250]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cars 1 circle stands for.",
+  "steps": [
+   "Red has 30 cars.",
+   "Red has 3 circles.",
+   "Share 30 cars equally on 3 circles.",
+   "So 30 ÷ 3 = 10. 1 circle stands for 10 cars. Circle c)."
+  ],
+  "why": "All circles stand for the same number of cars.",
+  "say": [
+   "3 circles are 30 cars.",
+   "30 ÷ 3 = 10.",
+   "1 circle is 10 cars."
+  ],
+  "answer": "c) 1 circle stands for 10 cars.",
+  "pic": {
+   "fp": "18e2o1v",
+   "make": [
+    ["Take 3 paper circles for Red. We need 30 cars in all.", {"k": "gk", "p": [["cu", [[3, "o"]], {"per": 11}]]}],
+    ["Try a) 1 car on each circle. 1 + 1 + 1 = ? Is it 30?", {"k": "grp", "n": 3, "each": 1}],
+    ["1 + 1 + 1 = 3. Not 30. Try b) 5 cars on each circle. 5 + 5 + 5 = ?", {"k": "grp", "n": 3, "each": 5}],
+    ["5 + 5 + 5 = 15. Not 30. Try c) 10 cars on each circle. Is it 30?", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "10"}]
+   ],
+   "see": [
+    ["Look at the picture graph. Find the key. The number in the key is missing.", {"k": "own", "marks": [["path", "M74 170H414V244H74Z", "r"]], "crop": [0, 0, 482, 250]}],
+    ["Red has 30 cars. Count the circles for Red. How many are there?", {"k": "own", "marks": [["path", "M170 6H396V86H170Z", "r"], ["t", 438, 46, "?", "r", 34]], "crop": [0, 0, 482, 250]}],
+    ["Red has 3 circles. The 3 circles are 30 cars.", {"k": "own", "marks": [["path", "M170 6H396V86H170Z", "r"], ["t", 438, 46, "3", "r", 34]], "crop": [0, 0, 482, 250]}],
+    ["Draw a bar for 30 cars. Cut it into 3 equal parts, 1 part for each circle.", [{"k": "own", "marks": [["path", "M170 6H396V86H170Z", "r"]], "h": 150, "crop": [0, 0, 482, 250]}, {"k": "bar", "rows": [{"n": [3, 10, "?", "o"], "top": "30 cars"}]}]],
+    ["So how many cars are in 1 part? Circle a), b) or c).", [{"k": "bar", "rows": [{"n": [3, 10, "?", "o"], "top": "30 cars"}]}, {"k": "cards", "items": ["a) 1 car", "b) 5 cars", "c) 10 cars"]}]]
+   ]
+  }
  }
 }

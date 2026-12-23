@@ -331,5 +331,185 @@
    "94 is less than 100."
   ],
   "answer": "No, Dana is not right. 315 − 221 = 94."
+ },
+ "ido-1": {
+  "goal": "We decide: 1 exchange or 2 exchanges?",
+  "steps": [
+   "537 − 252: 7 ones are enough. 3 tens are not enough. Exchange 1 hundred.",
+   "That is 1 exchange. 537 − 252 = 285.",
+   "531 − 252: 1 one is not enough. Exchange 1 ten.",
+   "Now 2 tens are not enough. Exchange 1 hundred, too.",
+   "So 531 − 252 has 2 exchanges. 531 − 252 = 279."
+  ],
+  "why": "We check every column. Each time there is not enough, we exchange.",
+  "say": [
+   "Check the ones. Check the tens.",
+   "537 − 252 has 1 exchange.",
+   "531 − 252 has 2 exchanges."
+  ],
+  "answer": "537 − 252 has 1 exchange: 285. 531 − 252 has 2 exchanges: 279.",
+  "pic": {
+   "fp": "5hctuc",
+   "make": [
+    ["Build 537. We take 252. First take 2 ones. Are 7 ones enough?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 3, "O": 7}], "gone": {"O": 2}}],
+    ["Next, take 5 tens. Are 3 tens enough?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 3, "O": 5}]}],
+    ["Not enough. Exchange 1 hundred for 10 tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 13, "O": 5}], "add": {"T": 10}}],
+    ["13 tens are enough. Now build 531. Take 2 ones. Is 1 one enough?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 3, "O": 1}]}],
+    ["Not enough. Exchange 1 ten for 10 ones. Now look: are 2 tens enough to take 5?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2, "O": 11}], "add": {"O": 10}}]
+   ],
+   "see": [
+    ["Look at the 2 subtractions. Check every column: ones first, then tens.", {"k": "own"}],
+    ["First chart, ones: 7 take away 2. Are 7 ones enough?", {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"]]}],
+    ["First chart, tens: 3 take away 5. Are 3 tens enough?", {"k": "own", "marks": [["path", "M96,34 h50 v189 h-50 Z", "o"]]}],
+    ["Second chart, ones: 1 take away 2. Is 1 one enough?", {"k": "own", "marks": [["path", "M420,34 h50 v189 h-50 Z", "o"]]}],
+    ["Not enough. Exchange 1 ten for 10 ones. How many ones now?", {"k": "own", "marks": [["line", 378, 106, 404, 80, "r"], ["t", 391, 52, "2", "r", 24], ["line", 432, 106, 458, 80, "r"], ["t", 445, 52, "?", "r", 24]]}],
+    ["11 ones are enough. Tens: 2 take away 5. Are 2 tens enough?", {"k": "own", "marks": [["line", 378, 106, 404, 80, "r"], ["t", 391, 52, "2", "r", 24], ["line", 432, 106, 458, 80, "r"], ["t", 445, 52, "11", "r", 24], ["path", "M366,34 h50 v189 h-50 Z", "o"]]}],
+    ["So count the exchanges for each chart. Circle 1 or 2.", [{"k": "own", "marks": [["line", 378, 106, 404, 80, "r"], ["t", 391, 52, "2", "r", 24], ["line", 432, 106, 458, 80, "r"], ["t", 445, 52, "11", "r", 24]]}, {"k": "cards", "items": ["1 exchange", "2 exchanges"]}]]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We decide: is Tamim right that 627 − 354 is 373?",
+  "steps": [
+   "Ones: 7 − 4 = 3.",
+   "Tens: 2 is less than 5. Exchange 1 hundred for 10 tens.",
+   "Tens: 12 − 5 = 7.",
+   "Now there are 5 hundreds, not 6. 5 − 3 = 2.",
+   "So Tamim is not right. Circle No. 627 − 354 = 273."
+  ],
+  "why": "When we exchange 1 hundred, there is 1 hundred less.",
+  "say": [
+   "Exchange 1 hundred.",
+   "5 hundreds are left, not 6.",
+   "627 − 354 = 273."
+  ],
+  "answer": "No. Tamim did not change the 6 to 5. 627 − 354 = 273.",
+  "pic": {
+   "fp": "da88bu",
+   "make": [
+    ["Build 627. Take 354. First take 4 ones. How many ones are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 2, "O": 7}], "gone": {"O": 4}}],
+    ["3 ones are left. Now take 5 tens. Are 2 tens enough?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 2, "O": 3}]}],
+    ["Not enough. Exchange 1 hundred for 10 tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 12, "O": 3}], "add": {"T": 10}}],
+    ["12 tens. Take 5 tens away. How many tens are left?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 12, "O": 3}], "gone": {"T": 5}}],
+    ["7 tens are left. Now take 3 hundreds. Is it Tamim's 373?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 7, "O": 3}]}]
+   ],
+   "see": [
+    ["Read Tamim's work. Tamim takes 354 from 627 and writes 373.", {"k": "own"}],
+    ["Ones: 7 − 4 = ? Are Tamim's 3 ones right?", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "7 − 4 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["7 − 4 = 3. Yes. Tens: are 2 tens enough to take 5?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "2 − 5 ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Not enough. Exchange 1 hundred for 10 tens. How many hundreds are left?", {"k": "own", "marks": [["ring", 47, 40, 40, 40], ["t", 292, 60, "6 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["5 hundreds are left, and there are 12 tens. 12 − 5 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "5", "r", 18], ["line", 109, 73, 129, 51, "r"], ["t", 134, 42, "12", "r", 18], ["t", 292, 60, "12 − 5 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["12 − 5 = 7. Tamim's tens are right. Look at the hundreds: Tamim did 6 − 3.", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "5", "r", 18], ["line", 109, 73, 129, 51, "r"], ["t", 134, 42, "12", "r", 18], ["t", 292, 60, "12 − 5 = 7", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["So is Tamim right? Work out 5 − 3. Circle Yes or No.", {"k": "own", "marks": [["ring", 47, 148, 40, 40], ["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "5", "r", 18], ["line", 109, 73, 129, 51, "r"], ["t", 134, 42, "12", "r", 18], ["t", 292, 60, "5 − 3 = ?", "n", 34], ["path", "M224,110 h66 v40 h-66 Z", "n"], ["t", 257, 130, "Yes", "n", 24], ["path", "M302,110 h66 v40 h-66 Z", "n"], ["t", 335, 130, "No", "n", 24]], "crop": [0, -4, 380, 207]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: which exchanges does each subtraction need?",
+  "steps": [
+   "563 − 213: enough ones and enough tens. No exchange.",
+   "480 − 112: not enough ones. Exchange a 10. 7 tens are still enough.",
+   "628 − 377: enough ones, not enough tens. Exchange a 100.",
+   "752 − 168: not enough ones and not enough tens. Both.",
+   "So write each card in the row for its exchange."
+  ],
+  "why": "Not enough ones: exchange a ten. Not enough tens: exchange a hundred.",
+  "say": [
+   "Check the ones.",
+   "Then check the tens.",
+   "Not enough means exchange."
+  ],
+  "answer": "No exchange: 563 − 213. Exchange a 10: 480 − 112. Exchange a 100: 628 − 377. Both: 752 − 168.",
+  "pic": {
+   "fp": "42gle9",
+   "make": [
+    ["Build 563. Take 213. Are 3 ones enough to take 3? Are 6 tens enough to take 1?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 6, "O": 3}]}],
+    ["Build 480. Take 112. Can you take 2 ones from 0 ones?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}]}],
+    ["Build 628. Take 377. Take 7 ones. Then are 2 tens enough to take 7?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 2, "O": 8}], "gone": {"O": 7}}],
+    ["Build 752. Take 168. Can you take 8 ones? Can you take 6 tens?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 7, "T": 5, "O": 2}]}],
+    ["Write each subtraction on a card. Put each card in its row.", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the 4 cards and the 4 rows. Check the ones, then the tens.", {"k": "own"}],
+    ["563 − 213. Ones: 3 take away 3. Tens: 6 take away 1. Are there enough?", [{"k": "own", "marks": [["path", "M3,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["563", "213"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["480 − 112. Ones: 0 take away 2. Tens: 8 take away 1. Are there enough?", [{"k": "own", "marks": [["path", "M153,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["480", "112"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["628 − 377. Ones: 8 take away 7. Tens: 2 take away 7. Are there enough?", [{"k": "own", "marks": [["path", "M303,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["628", "377"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["752 − 168. Ones: 2 take away 8. Are 2 ones enough?", [{"k": "own", "marks": [["path", "M453,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["752", "168"], "ans": "", "heads": true, "hi": [0]}]],
+    ["Not enough. Exchange 1 ten. Tens now: 4 take away 6. Enough?", [{"k": "own", "marks": [["path", "M453,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["752", "168"], "ans": "", "heads": true, "hi": [1], "ex": {"1": "4", "0": "12"}}]],
+    ["So write each card in its row.", {"k": "own", "marks": [["t", 363, 99, "?", "n", 26], ["t", 363, 157, "?", "n", 26], ["t", 363, 215, "?", "n", 26], ["t", 363, 273, "?", "n", 26]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which exchanges does each subtraction need?",
+  "steps": [
+   "452 − 124: not enough ones. Exchange a 10. 4 tens are still enough.",
+   "672 − 301: enough ones and enough tens. No exchange.",
+   "835 − 261: enough ones, not enough tens. Exchange a 100.",
+   "532 − 247: not enough ones and not enough tens. Both.",
+   "So write each card in the row for its exchange."
+  ],
+  "why": "Not enough ones: exchange a ten. Not enough tens: exchange a hundred.",
+  "say": [
+   "Check the ones.",
+   "Then check the tens.",
+   "Not enough means exchange."
+  ],
+  "answer": "No exchange: 672 − 301. Exchange a 10: 452 − 124. Exchange a 100: 835 − 261. Both: 532 − 247.",
+  "pic": {
+   "fp": "42gle9",
+   "make": [
+    ["Build 452. Take 124. Can you take 4 ones from 2 ones?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 5, "O": 2}]}],
+    ["Build 672. Take 301. Can you take 1 one? Can you take 0 tens?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 6, "T": 7, "O": 2}]}],
+    ["Build 835. Take 261. Take 1 one. Then are 3 tens enough to take 6?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 8, "T": 3, "O": 5}], "gone": {"O": 1}}],
+    ["Build 532. Take 247. Can you take 7 ones? Can you take 4 tens?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 3, "O": 2}]}],
+    ["Write each subtraction on a card. Put each card in its row.", {"k": "own"}]
+   ],
+   "see": [
+    ["Look at the 4 cards and the 4 rows. Check the ones, then the tens.", {"k": "own"}],
+    ["452 − 124. Ones: 2 take away 4. Tens: 5 take away 2. Are there enough?", [{"k": "own", "marks": [["path", "M3,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["452", "124"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["672 − 301. Ones: 2 take away 1. Tens: 7 take away 0. Are there enough?", [{"k": "own", "marks": [["path", "M153,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["672", "301"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["835 − 261. Ones: 5 take away 1. Tens: 3 take away 6. Are there enough?", [{"k": "own", "marks": [["path", "M303,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["835", "261"], "ans": "", "heads": true, "hi": [0, 1]}]],
+    ["532 − 247. Ones: 2 take away 7. Are 2 ones enough?", [{"k": "own", "marks": [["path", "M453,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["532", "247"], "ans": "", "heads": true, "hi": [0]}]],
+    ["Not enough. Exchange 1 ten. Tens now: 2 take away 4. Enough?", [{"k": "own", "marks": [["path", "M453,3 h138 v48 h-138 Z", "r"]], "crop": [-3, -3, 600, 60], "h": 60}, {"k": "col", "op": "−", "rows": ["532", "247"], "ans": "", "heads": true, "hi": [1], "ex": {"1": "2", "0": "12"}}]],
+    ["So write each card in its row.", {"k": "own", "marks": [["t", 363, 99, "?", "n", 26], ["t", 363, 157, "?", "n", 26], ["t", 363, 215, "?", "n", 26], ["t", 363, 273, "?", "n", 26]]}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Ones: 6 − 3 = 3. No exchange.",
+   "Tens: 6 + 8 = 14. The top tens digit is 4. 1 hundred was exchanged.",
+   "Hundreds: 5 − 1 = 4.",
+   "4 − 2 = 2. The bottom hundreds digit is 2.",
+   "So the digits are 4 and 2: 546 − 283 = 263."
+  ],
+  "why": "14 tens means 1 hundred was exchanged for 10 tens.",
+  "say": [
+   "14 − 8 = 6.",
+   "1 hundred was exchanged.",
+   "4 − 2 = 2.",
+   "The digits are 4 and 2."
+  ],
+  "answer": "The missing digits are 4 and 2: 546 − 283 = 263.",
+  "pic": {
+   "fp": "39wv4m",
+   "make": [
+    ["Look at the tens. 6 rods are left. Put down 6 rods.", [{"k": "own", "marks": [["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 0, {"lab": "6 tens left"}]]}]],
+    ["Put back the 8 rods that were taken. How many tens were there?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "left"}], ["b10", 0, 8, 0, {"lab": "put back"}]]]}]],
+    ["14 rods. Exchange 10 of them back for 1 hundred. How many rods are left over?", [{"k": "own", "marks": [["ring", 101, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "left"}], ["b10", 0, 8, 0, {"lab": "put back"}]], ["t", "6 + 8 = 14", "n", 26]]}]],
+    ["Now the hundreds. There were 5 flats. 1 was exchanged. How many are left?", [{"k": "own", "marks": [["ring", 47, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 5, 0, 0, {"x": [1, 0, 0], "lab": "5 − 1 = ?"}]]}]],
+    ["4 flats. Take flats until 2 are left. How many did you take?", [{"k": "own", "marks": [["ring", 47, 94, 40, 40], ["ring", 47, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "4 − ? = 2"}]]}]]
+   ],
+   "see": [
+    ["Look at the chart. The ones are done: 6 − 3 = 3. 2 digits are missing.", {"k": "own", "marks": [["ring", 101, 40, 40, 40], ["ring", 47, 94, 40, 40]], "crop": [0, -4, 380, 207]}],
+    ["Tens: something take away 8 leaves 6. 6 + 8 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 8 = 6", "n", 34], ["t", 292, 114, "6 + 8 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["6 + 8 = 14. There were 14 tens. 1 hundred was exchanged.", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["Hundreds: there were 5. 1 hundred was exchanged. 5 − 1 = ?", {"k": "own", "marks": [["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34], ["t", 292, 114, "5 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["5 − 1 = 4. Think: 4 take away what leaves 2?", {"k": "own", "marks": [["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "4", "r", 18], ["path", "M42,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "14 − 8 = 6", "n", 34], ["t", 292, 114, "4 − ? = 2", "n", 34]], "crop": [0, -4, 380, 207]}],
+    ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 67, 114, "?", "r", 26], ["line", 55, 73, 75, 51, "r"], ["t", 85, 42, "4", "r", 18]], "h": 180}, {"k": "eq", "rows": ["263 + ?83 = 5?6"]}]]
+   ]
+  }
  }
 }

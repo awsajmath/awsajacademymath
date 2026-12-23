@@ -126,7 +126,21 @@
    "11 a.m. or 11 p.m.",
    "We cannot tell."
   ],
-  "answer": "We cannot tell."
+  "answer": "We cannot tell.",
+  "pic": {
+   "fp": "150tlrh",
+   "make": [
+    ["Set a clock to 11 o’clock. Say it is morning. This is 11 a.m.", {"k": "gk", "p": [["clk", 11, 0, {"lab": "11 a.m., morning"}]]}],
+    ["Turn the hour hand all the way round. 12 hours go by.", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning", "a": [0, 59.9]}], ["t", "+ 12 hours", "o", 26]]]}],
+    ["The clock shows 11 o’clock again. Now it is night. Do the 2 clocks look the same?", {"k": "gk", "p": [["row", ["clk", 11, 0, {"lab": "11 a.m., morning"}], ["clk", 11, 0, {"lab": "11 p.m., night"}]]]}]
+   ],
+   "see": [
+    ["Look at the clock. Huda gets home at 11 o’clock.", {"k": "own"}],
+    ["Find 11 in the morning on the day line. This is 11 a.m.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"]], "jumps": []}]],
+    ["Find 11 at night on the day line. This is 11 p.m. The clock looks the same.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [], "pts": [[0, "midnight", "n"], [11, "11 a.m.", "o"], [23, "11 p.m.", "p"]], "jumps": [[11, 23, "12 hours"]]}]],
+    ["So ask: does the story say a.m. or p.m.? Circle one.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Omar is right", "Omar is wrong", "We cannot tell"]}]]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the hours in 1 day.",

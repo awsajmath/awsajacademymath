@@ -254,58 +254,9 @@
   "pic": {
    "fp": "50dnxr",
    "see": [
-    [
-     "The top number tells how many parts are colored. Draw 1/4 and 3/4.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "1/4"
-       ],
-       [
-        3,
-        4,
-        "3/4"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw 1/7 and 2/5. Count the colored parts in each bar.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        4,
-        "1/4"
-       ],
-       [
-        3,
-        4,
-        "3/4"
-       ],
-       [
-        1,
-        7,
-        "1/7"
-       ],
-       [
-        2,
-        5,
-        "2/5"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the fractions with only 1 part colored.",
-     {
-      "+": 1
-     }
-    ]
+    ["The top number tells how many parts are colored. Draw 1/4 and 3/4.", {"k": "frac", "items": [[1, 4, "1/4"], [3, 4, "3/4"]]}],
+    ["Draw 1/7 and 2/5. Count the colored parts in each bar.", {"k": "frac", "items": [[1, 4, "1/4"], [3, 4, "3/4"], [1, 7, "1/7"], [2, 5, "2/5"]]}],
+    ["So circle the fractions with only 1 part colored.", {"+": 1}]
    ]
   }
  },
@@ -326,64 +277,9 @@
   "pic": {
    "fp": "1bk9nio",
    "see": [
-    [
-     "Read the story two times. Circle 6 eggs and 5 boxes.",
-     {
-      "k": "story",
-      "nums": [
-       "6 eggs",
-       "5 boxes"
-      ],
-      "q": "How many eggs are in 5 boxes?"
-     }
-    ],
-    [
-     "Draw 5 boxes with 6 eggs in each. This is 5 groups of 6.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 6
-     }
-    ],
-    [
-     "So count in 6s, one jump for each box. Write the number of eggs.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 30,
-      "step": 6,
-      "ask": [
-       30
-      ],
-      "jumps": [
-       [
-        0,
-        6,
-        "6"
-       ],
-       [
-        6,
-        12,
-        "6"
-       ],
-       [
-        12,
-        18,
-        "6"
-       ],
-       [
-        18,
-        24,
-        "6"
-       ],
-       [
-        24,
-        30,
-        "6"
-       ]
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 6 eggs and 5 boxes.", {"k": "story", "nums": ["6 eggs", "5 boxes"], "q": "How many eggs are in 5 boxes?"}],
+    ["Draw 5 boxes with 6 eggs in each. This is 5 groups of 6.", {"k": "grp", "n": 5, "each": 6}],
+    ["So count in 6s, one jump for each box. Write the number of eggs.", {"k": "line", "lo": 0, "hi": 30, "step": 6, "ask": [30], "jumps": [[0, 6, "6"], [6, 12, "6"], [12, 18, "6"], [18, 24, "6"], [24, 30, "6"]]}]
    ]
   }
  },
@@ -403,45 +299,212 @@
   "pic": {
    "fp": "12yo5jc",
    "see": [
-    [
-     "Draw a bar. Cut it into 3 equal parts. Color 1 part: 1 third.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        3,
-        "1/3"
-       ]
-      ]
-     }
-    ],
-    [
-     "Draw a bar of the same length. Cut it into 5 equal parts. Color 1 part: 1 fifth.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        3,
-        "1/3"
-       ],
-       [
-        1,
-        5,
-        "1/5",
-        "g"
-       ]
-      ]
-     }
-    ],
-    [
-     "So circle the fraction with the longer colored part.",
-     {
-      "+": 1
-     }
-    ]
+    ["Draw a bar. Cut it into 3 equal parts. Color 1 part: 1 third.", {"k": "frac", "items": [[1, 3, "1/3"]]}],
+    ["Draw a bar of the same length. Cut it into 5 equal parts. Color 1 part: 1 fifth.", {"k": "frac", "items": [[1, 3, "1/3"], [1, 5, "1/5", "g"]]}],
+    ["So circle the fraction with the longer colored part.", {"+": 1}]
    ]
   }
+ },
+ "pre-1": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "1 part is shaded. Write 1 on top.",
+   "Count all the parts: 6. Write 6 on the bottom.",
+   "So 1/6 is shaded."
+  ],
+  "why": "The bottom counts all the equal parts. The top counts the shaded parts.",
+  "say": [
+   "1 part is shaded.",
+   "There are 6 equal parts.",
+   "1 sixth is shaded."
+  ],
+  "answer": "1/6 is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. It has equal parts. Some of it is shaded.", {"k": "own", "marks": [["ring", 4, 14, 43.3, 56]]}],
+    ["Count all the parts, shaded and white. Go on to the last one.", {"k": "own", "marks": [["t", 25.7, 42, "1", "b", 30], ["t", 69.03, 42, "2", "b", 30], ["t", 112.36, 42, "3", "b", 30], ["t", 155.69, 42, "?", "r", 30], ["t", 199.01999999999998, 42, "?", "r", 30], ["t", 242.34999999999997, 42, "?", "r", 30]]}],
+    ["So write the shaded parts on top. Write all the parts on the bottom.", {"k": "own", "marks": [["t", 305, 21, "?", "r", 28], ["t", 305, 63, "?", "r", 28]]}]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We decide: is 1/2 the same amount as 2/4?",
+  "steps": [
+   "1/2 ends at the middle of the bar.",
+   "2/4 ends at the middle of the bar.",
+   "So the answer is Yes. 1/2 = 2/4."
+  ],
+  "why": "Equivalent fractions cover the same length.",
+  "say": [
+   "Look where the shading ends.",
+   "1 half is 2 fourths."
+  ],
+  "answer": "Yes. 1/2 is the same amount as 2/4.",
+  "pic": {
+   "fp": "1jdwq58",
+   "see": [
+    ["Look at the 2 bars. The top bar shows 1/2. The bottom bar shows 2/4.", {"k": "own", "marks": [["t", 49, 19, "1/2", "b", 26], ["t", 26.5, 57, "1/4", "b", 26], ["t", 71.5, 57, "1/4", "b", 26]], "crop": [-6, -8, 200, 92]}],
+    ["Draw a line down from the end of 1/2. Look where 2/4 ends.", {"k": "own", "marks": [["line", 94, -5, 94, 81, "r"]], "crop": [-6, -8, 200, 92]}],
+    ["So decide: is the shaded length the same? Circle Yes or No.", [{"k": "own", "marks": [], "crop": [-6, -8, 200, 92], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: a fraction equivalent to 1/3.",
+  "steps": [
+   "The bottom bar has 9 small parts.",
+   "1 third is as long as 3 small parts. Shade them.",
+   "So 3 of the 9 parts are shaded. 1/3 = 3/9."
+  ],
+  "why": "The shaded length is the same. Only the size of the parts changes.",
+  "say": [
+   "1 third is 3 small parts.",
+   "There are 9 small parts.",
+   "1 third is 3 ninths."
+  ],
+  "answer": "Shade 3 small parts. 1/3 = 3/9.",
+  "pic": {
+   "fp": "y3442",
+   "make": [
+    ["Fold a paper strip into 3 equal parts. Color 1 part. This is 1/3.", {"k": "frac", "items": [[1, 3]]}],
+    ["Fold each part into 3 small parts. The colored length does not change.", {"k": "frac", "items": [[1, 3, "", "o", 3]]}],
+    ["Count all the small parts in the strip. Then count the colored small parts.", {"k": "frac", "items": [[1, 3, "", "o", 3]]}]
+   ],
+   "see": [
+    ["Look at the top bar. It shows 1/3. The bottom bar has the same length.", {"k": "own", "marks": []}],
+    ["Draw a line down from the end of 1/3. The bottom shading must end here too.", {"k": "own", "marks": [["line", 126, 2, 126, 117, "r"]]}],
+    ["Shade the first small part. It is not long enough yet.", {"k": "own", "marks": [["line", 126, 2, 126, 117, "r"], ["fill", 6, 66, 40, 46, "o"]]}],
+    ["So shade up to the line. Count the shaded parts and all the parts. Write the fraction.", {"k": "own", "marks": [["line", 126, 2, 126, 117, "r"], ["fill", 6, 66, 40, 46, "o"], ["t", 240, 156.5, "?", "r", 30], ["t", 240, 209, "?", "r", 30]]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the missing numbers in 1/5 = 5/?.",
+  "steps": [
+   "Top: 1 × 5 = 5. The top arrow is × 5.",
+   "The bottom arrow must be × 5 too.",
+   "So 5 × 5 = 25. 1/5 = 5/25."
+  ],
+  "why": "In every fraction equivalent to 1/5, the bottom is 5 times the top.",
+  "say": [
+   "1 times 5 is 5.",
+   "5 times 5 is 25.",
+   "1 fifth is 5 twenty-fifths."
+  ],
+  "answer": "Both arrows are × 5. 1/5 = 5/25.",
+  "pic": {
+   "fp": "vc200c",
+   "make": [
+    ["Fold a strip into 5 equal parts. Color 1 part. This is 1/5.", {"k": "frac", "items": [[1, 5, "1/5"]]}],
+    ["Cut each part into 5 small parts. Count the colored small parts: 5.", {"k": "frac", "items": [[1, 5, "", "o", 5]]}],
+    ["Count all the small parts in the strip. There are 5 groups of 5.", {"k": "frac", "items": [[1, 5, "", "o", 5]]}]
+   ],
+   "see": [
+    ["Look at 1/5. The bottom is 5 times the top. The other fraction must be like this too.", {"k": "own", "marks": []}],
+    ["Look at the tops: 1 and 5. 1 × 5 = 5. Write 5 in the top arrow.", {"k": "own", "marks": [["ring", 222, 68, 56, 46], ["t", 182, 27, "5", "b", 34]]}],
+    ["The bottom arrow must have the same number. Write 5 there too.", {"k": "own", "marks": [["ring", 117, 186, 96, 51], ["t", 182, 27, "5", "b", 34], ["t", 182, 213, "5", "b", 34]]}],
+    ["So count 5 jumps of 5 for the bottom number. Write it in the empty box.", [{"k": "own", "marks": [["t", 182, 27, "5", "b", 34], ["t", 182, 213, "5", "b", 34], ["t", 250, 146, "?", "r", 34]], "h": 170}, {"k": "line", "lo": 0, "hi": 27, "step": 1, "jumps": [[0, 5, "+ 5"], [5, 10, "+ 5"], [10, 15, "+ 5"], [15, 20, "+ 5"], [20, 25, "+ 5"]], "lab": [0, 5, 10, 15], "ask": [25]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the mistake that Ebtisam made.",
+  "steps": [
+   "Tops: 1 + 2 = 3. Bottoms: 5 + 2 = 7.",
+   "3/7 is longer than 1/5. They are not equivalent.",
+   "Multiply the top and the bottom by the same number: 1 × 3 = 3.",
+   "So Ebtisam added 2 to both. We must multiply: 5 × 3 = 15. 1/5 = 3/15."
+  ],
+  "why": "Adding changes the size of the fraction. Multiplying both by the same number keeps it.",
+  "say": [
+   "Ebtisam added 2.",
+   "We must multiply.",
+   "1 fifth is 3 fifteenths."
+  ],
+  "answer": "Ebtisam added 2 to the top and the bottom. We must multiply: 1/5 = 3/15.",
+  "pic": {
+   "fp": "1liqcf",
+   "make": [
+    ["Fold a strip into 5 equal parts. Color 1 part. This is 1/5.", {"k": "frac", "items": [[1, 5, "1/5"]]}],
+    ["Put a strip in 7 parts under it. Color 3 parts. Do the ends line up?", {"k": "frac", "items": [[1, 5, "1/5"], [3, 7, "3/7", "g"]]}],
+    ["Now fold each fifth into 3. Count the colored small parts and all the small parts.", {"k": "frac", "items": [[1, 5, "1/5"], [1, 5, "?/?", "o", 3]]}]
+   ],
+   "see": [
+    ["Look at what Ebtisam wrote: 1/5 = 3/7.", {"k": "own", "marks": []}],
+    ["Look at the tops: 1 and 3. Look at the bottoms: 5 and 7. What did Ebtisam do?", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["1 + ? = 3", "5 + ? = 7"], "size": 30}]],
+    ["Draw 1/5 and 3/7. Look at the ends of the color parts.", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[1, 5, "1/5"], [3, 7, "3/7", "g"]]}]],
+    ["Cut each fifth into 3 small parts. Now the color length stays the same.", [{"k": "own", "marks": [], "h": 130}, {"k": "frac", "items": [[1, 5, "1/5"], [1, 5, "3/?", "o", 3]]}]],
+    ["So write what Ebtisam did wrong. Then write the correct fraction.", [{"k": "own", "marks": [], "h": 130}, {"k": "eq", "rows": ["1/5 = 3/?"], "size": 36}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: which fractions are equivalent to 1/8.",
+  "steps": [
+   "2/16: 2 × 8 = 16. Yes.",
+   "3/10: 3 × 8 = 24, not 10. No.",
+   "5/40: 5 × 8 = 40. Yes.",
+   "4/12: 4 × 8 = 32, not 12. No.",
+   "10/80: 10 × 8 = 80. Yes.",
+   "So circle 2/16, 5/40 and 10/80."
+  ],
+  "why": "In every fraction equivalent to 1/8, the bottom is 8 times the top.",
+  "say": [
+   "Multiply the top by 8.",
+   "Is it the bottom number?",
+   "Then it is 1 eighth."
+  ],
+  "answer": "2/16, 5/40 and 10/80 are equivalent to 1/8.",
+  "pic": {
+   "fp": "y8n7no",
+   "make": [
+    ["Fold a strip into 8 equal parts. Color 1 part. This is 1/8.", {"k": "frac", "items": [[1, 8, "1/8"]]}],
+    ["Fold each part into 2. How many small parts are colored? How many are there in all?", {"k": "frac", "items": [[1, 8, "1/8"], [2, 16, "?/?"]]}],
+    ["2 of the 16 small parts are colored. This is 2/16.", {"k": "frac", "items": [[1, 8, "1/8"], [2, 16, "2/16"]]}],
+    ["Put a strip in 10 parts under it. Color 3 parts. Do the ends line up?", {"k": "frac", "items": [[1, 8, "1/8"], [3, 10, "3/10", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 5 cards. In 1/8, the bottom is 8 times the top.", {"k": "own", "marks": [], "crop": [-6, -6, 552, 124]}],
+    ["Try 2/16: 2 × 8 = ?", [{"k": "own", "marks": [["ring", 2, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "?", "16"]]}]],
+    ["2 × 8 = 16. Is it the same as the bottom?", [{"k": "own", "marks": [["ring", 2, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"]]}]],
+    ["Try 3/10 and 5/40. 3 × 8 = ? and 5 × 8 = ?", [{"k": "own", "marks": [["ring", 112, 2, 96, 108], ["ring", 222, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "?", "10"], ["5", "?", "40"]]}]],
+    ["3 × 8 = 24 and 5 × 8 = 40. Are they the same as the bottoms?", [{"k": "own", "marks": [["ring", 112, 2, 96, 108], ["ring", 222, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"]]}]],
+    ["Try 4/12 and 10/80. 4 × 8 = ? and 10 × 8 = ?", [{"k": "own", "marks": [["ring", 332, 2, 96, 108], ["ring", 442, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "?", "12"], ["10", "?", "80"]]}]],
+    ["4 × 8 = 32. Is it the same as the bottom? Now you find 10 × 8.", [{"k": "own", "marks": [["ring", 332, 2, 96, 108], ["ring", 442, 2, 96, 108]], "crop": [-6, -6, 552, 124], "h": 120}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "32", "12"], ["10", "?", "80"]]}]],
+    ["So circle every card where the top × 8 makes the bottom.", [{"k": "own", "marks": [], "crop": [-6, -6, 552, 124], "h": 130}, {"k": "tab", "head": ["Top", "Top × 8", "Bottom"], "rows": [["2", "16", "16"], ["3", "24", "10"], ["5", "40", "40"], ["4", "32", "12"], ["10", "?", "80"]]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: a fraction equivalent to 1/3.",
+  "steps": [
+   "The 2 shaded lengths are the same.",
+   "4 small parts are shaded.",
+   "There are 3 groups of 4 small parts: 12.",
+   "So 4 of the 12 parts are shaded. 1/3 = 4/12."
+  ],
+  "why": "The shaded length is the same. Only the size of the parts changes.",
+  "say": [
+   "4 small parts are shaded.",
+   "There are 12 small parts.",
+   "1 third is 4 twelfths."
+  ],
+  "answer": "1/3 = 4/12.",
+  "pic": {
+   "fp": "qz5wlq",
+   "make": [
+    ["Fold a paper strip into 3 equal parts. Color 1 part. This is 1/3.", {"k": "frac", "items": [[1, 3]]}],
+    ["Fold each part into 4 small parts. The colored length does not change.", {"k": "frac", "items": [[1, 3, "", "o", 4]]}],
+    ["Count all the small parts in the strip. Then count the colored small parts.", {"k": "frac", "items": [[1, 3, "", "o", 4]]}]
+   ],
+   "see": [
+    ["Look at the top bar. It shows 1/3. Look at the shaded part of the bottom bar.", {"k": "own", "marks": []}],
+    ["Draw a line down from the end of 1/3. The bottom shading ends here too.", {"k": "own", "marks": [["line", 119.3, 2, 119.3, 117, "r"]]}],
+    ["Count the shaded small parts. Then count on to find all the small parts.", {"k": "own", "marks": [["t", 20.0, 89, "1", "b", 18], ["t", 48.3, 89, "2", "b", 18], ["t", 76.6, 89, "3", "b", 18]]}],
+    ["So write the shaded parts on top. Write all the parts on the bottom.", {"k": "own", "marks": [["t", 229, 154, "?", "r", 30], ["t", 229, 204, "?", "r", 30]]}]
+   ]
+  },
+  "note": "Any equivalent fraction is correct, such as 2/6 or 3/9. The bars show 4/12."
  }
 }

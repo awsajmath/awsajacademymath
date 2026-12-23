@@ -295,68 +295,9 @@
   "pic": {
    "fp": "1fhf991",
    "see": [
-    [
-     "Start at 5. Do + 9. We land on 14.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 16,
-      "step": 1,
-      "lab": [
-       0,
-       5,
-       14
-      ],
-      "jumps": [
-       [
-        5,
-        14,
-        "+ 9"
-       ]
-      ]
-     }
-    ],
-    [
-     "Go back from 14 to 5. The jump back is the same size.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 16,
-      "step": 1,
-      "lab": [
-       0,
-       5,
-       14
-      ],
-      "jumps": [
-       [
-        5,
-        14,
-        "+ 9"
-       ],
-       [
-        14,
-        5,
-        "?",
-        "b"
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the operation that takes us back to the start.",
-     {
-      "k": "mach",
-      "in": "5",
-      "ops": [
-       "+ 9"
-      ],
-      "out": "14",
-      "back": [
-       "?"
-      ]
-     }
-    ]
+    ["Start at 5. Do + 9. We land on 14.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 14], "jumps": [[5, 14, "+ 9"]]}],
+    ["Go back from 14 to 5. The jump back is the same size.", {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 14], "jumps": [[5, 14, "+ 9"], [14, 5, "?", "b"]]}],
+    ["So write the operation that takes us back to the start.", {"k": "mach", "in": "5", "ops": ["+ 9"], "out": "14", "back": ["?"]}]
    ]
   }
  },
@@ -377,114 +318,9 @@
   "pic": {
    "fp": "yjbbjt",
    "see": [
-    [
-     "12 × ? = 84 asks: how many 12s make 84? Draw a line from 0 to 84.",
-     {
-      "k": "line",
-      "lo": 0,
-      "hi": 84,
-      "step": 12,
-      "lab": 12
-     }
-    ],
-    [
-     "Count in 12s. Draw one jump for each 12 until you land on 84.",
-     {
-      "+": 1,
-      "jumps": [
-       [
-        0,
-        12,
-        "12"
-       ],
-       [
-        12,
-        24,
-        "12"
-       ],
-       [
-        24,
-        36,
-        "12"
-       ],
-       [
-        36,
-        48,
-        "12"
-       ],
-       [
-        48,
-        60,
-        "12"
-       ],
-       [
-        60,
-        72,
-        "12"
-       ],
-       [
-        72,
-        84,
-        "12"
-       ]
-      ]
-     }
-    ],
-    [
-     "So count the jumps. Write how many 12s make 84.",
-     [
-      {
-       "k": "line",
-       "lo": 0,
-       "hi": 84,
-       "step": 12,
-       "lab": 12,
-       "jumps": [
-        [
-         0,
-         12,
-         "12"
-        ],
-        [
-         12,
-         24,
-         "12"
-        ],
-        [
-         24,
-         36,
-         "12"
-        ],
-        [
-         36,
-         48,
-         "12"
-        ],
-        [
-         48,
-         60,
-         "12"
-        ],
-        [
-         60,
-         72,
-         "12"
-        ],
-        [
-         72,
-         84,
-         "12"
-        ]
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "12 × ? = 84"
-       ]
-      }
-     ]
-    ]
+    ["12 × ? = 84 asks: how many 12s make 84? Draw a line from 0 to 84.", {"k": "line", "lo": 0, "hi": 84, "step": 12, "lab": 12}],
+    ["Count in 12s. Draw one jump for each 12 until you land on 84.", {"+": 1, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"], [48, 60, "12"], [60, 72, "12"], [72, 84, "12"]]}],
+    ["So count the jumps. Write how many 12s make 84.", [{"k": "line", "lo": 0, "hi": 84, "step": 12, "lab": 12, "jumps": [[0, 12, "12"], [12, 24, "12"], [24, 36, "12"], [36, 48, "12"], [48, 60, "12"], [60, 72, "12"], [72, 84, "12"]]}, {"k": "eq", "rows": ["12 × ? = 84"]}]]
    ]
   }
  },
@@ -507,70 +343,9 @@
   "pic": {
    "fp": "1j22jci",
    "see": [
-    [
-     "Make rows of dots. 9 makes 3 rows of 3. 21 makes 3 rows of 7. Nothing is left over.",
-     [
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 3,
-       "top": "9"
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 7,
-       "top": "21"
-      }
-     ]
-    ],
-    [
-     "Try 13 and 29. Rows of 2, 3 or 5 always leave some over. Only 1 long row works.",
-     [
-      {
-       "k": "tab",
-       "head": [
-        "Dots",
-        "rows of 2",
-        "rows of 3",
-        "rows of 5"
-       ],
-       "rows": [
-        [
-         "13",
-         "1 left",
-         "1 left",
-         "3 left"
-        ],
-        [
-         "29",
-         "1 left",
-         "2 left",
-         "4 left"
-        ]
-       ],
-       "first": true
-      },
-      {
-       "k": "arr",
-       "r": 1,
-       "c": 13,
-       "top": "13 in 1 row"
-      }
-     ]
-    ],
-    [
-     "So circle each number of dots that makes only 1 row.",
-     {
-      "k": "cards",
-      "items": [
-       "9",
-       "13",
-       "21",
-       "29"
-      ]
-     }
-    ]
+    ["Make rows of dots. 9 makes 3 rows of 3. 21 makes 3 rows of 7. Nothing is left over.", [{"k": "arr", "r": 3, "c": 3, "top": "9"}, {"k": "arr", "r": 3, "c": 7, "top": "21"}]],
+    ["Try 13 and 29. Rows of 2, 3 or 5 always leave some over. Only 1 long row works.", [{"k": "tab", "head": ["Dots", "rows of 2", "rows of 3", "rows of 5"], "rows": [["13", "1 left", "1 left", "3 left"], ["29", "1 left", "2 left", "4 left"]], "first": true}, {"k": "arr", "r": 1, "c": 13, "top": "13 in 1 row"}]],
+    ["So circle each number of dots that makes only 1 row.", {"k": "cards", "items": ["9", "13", "21", "29"]}]
    ]
   }
  },
@@ -592,83 +367,101 @@
   "pic": {
    "fp": "n6cnwv",
    "see": [
-    [
-     "12 dots make 1 × 12, 2 × 6 and 3 × 4. The factors of 12 are 1, 2, 3, 4, 6, 12.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 6,
-       "side": "2",
-       "top": "6"
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 4,
-       "side": "3",
-       "top": "4"
-      }
-     ]
-    ],
-    [
-     "18 dots make 1 × 18, 2 × 9 and 3 × 6. The factors of 18 are 1, 2, 3, 6, 9, 18.",
-     [
-      {
-       "k": "arr",
-       "r": 2,
-       "c": 9,
-       "side": "2",
-       "top": "9"
-      },
-      {
-       "k": "arr",
-       "r": 3,
-       "c": 6,
-       "side": "3",
-       "top": "6"
-      }
-     ]
-    ],
-    [
-     "So circle each number that is in both lists.",
-     [
-      {
-       "k": "tab",
-       "head": null,
-       "rows": [
-        [
-         "12",
-         "1",
-         "2",
-         "3",
-         "4",
-         "6",
-         "12"
-        ],
-        [
-         "18",
-         "1",
-         "2",
-         "3",
-         "6",
-         "9",
-         "18"
-        ]
-       ],
-       "first": true
-      },
-      {
-       "k": "cards",
-       "items": [
-        "2",
-        "4",
-        "6",
-        "9"
-       ]
-      }
-     ]
-    ]
+    ["12 dots make 1 × 12, 2 × 6 and 3 × 4. The factors of 12 are 1, 2, 3, 4, 6, 12.", [{"k": "arr", "r": 2, "c": 6, "side": "2", "top": "6"}, {"k": "arr", "r": 3, "c": 4, "side": "3", "top": "4"}]],
+    ["18 dots make 1 × 18, 2 × 9 and 3 × 6. The factors of 18 are 1, 2, 3, 6, 9, 18.", [{"k": "arr", "r": 2, "c": 9, "side": "2", "top": "9"}, {"k": "arr", "r": 3, "c": 6, "side": "3", "top": "6"}]],
+    ["So circle each number that is in both lists.", [{"k": "tab", "head": null, "rows": [["12", "1", "2", "3", "4", "6", "12"], ["18", "1", "2", "3", "6", "9", "18"]], "first": true}, {"k": "cards", "items": ["2", "4", "6", "9"]}]]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the legs for 3, 5 and 10 dogs, and the rule.",
+  "steps": [
+   "Each dog has 4 legs. Legs = groups of 4.",
+   "3 dogs: 3 × 4 = 12.",
+   "5 dogs: 5 × 4 = 20.",
+   "10 dogs: 10 × 4 = 40.",
+   "So the legs are 12, 20 and 40. The rule is × 4."
+  ],
+  "why": "The rule must work for every number of dogs. Each new dog brings 4 more legs.",
+  "say": [
+   "Each dog has 4 legs.",
+   "We multiply the dogs by 4.",
+   "The rule is times 4."
+  ],
+  "answer": "The missing numbers are 12, 20 and 40. The rule is × 4.",
+  "pic": {
+   "fp": "19dbtzi",
+   "make": [
+    ["Take 1 dog card. Put 4 cubes on it for the legs.", {"k": "grp", "n": 1, "each": 4, "as": "cube", "names": ["1 dog"]}],
+    ["Take 2 dog cards. Put 4 cubes on each card. Count: 4, 8.", {"k": "grp", "n": 2, "each": 4, "as": "cube", "names": "dog"}],
+    ["Take 3 dog cards. Put 4 cubes on the last card too. How many legs now?", {"k": "grp", "n": 3, "each": 4, "as": "cube", "names": "dog", "done": 2}]
+   ],
+   "see": [
+    ["Look at the table. 1 dog has 4 legs. 2 dogs have 8 legs.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
+    ["Go down from dogs to legs. Find × ? that works for 1 and for 2.", {"k": "own", "marks": [["path", "M114,6 H246 V118 H114 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}],
+    ["3 dogs is 3 groups of 4 legs. Count in fours.", [{"k": "own", "h": 150, "marks": [["path", "M250,6 H314 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"]], "top": "?", "lab": "3 dogs"}]}]],
+    ["Do the same for 5 dogs and 10 dogs.", [{"k": "own", "h": 150, "marks": [["path", "M318,6 H450 V118 H318 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}, {"k": "bar", "rows": [{"lab": "5 dogs", "n": [5, 4, "4"]}, {"lab": "10 dogs", "n": [10, 4, "4"]}]}]],
+    ["So fill the 3 empty boxes. Then write the rule.", {"k": "own", "marks": [["path", "M250,6 H450 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: another rule that turns 5 into 15.",
+  "steps": [
+   "Lulwa's rule works: 5 + 10 = 15.",
+   "Try multiplying: 5 × ? = 15.",
+   "Count in fives to 15: 5, 10, 15.",
+   "So 5 × 3 = 15. Another rule is × 3."
+  ],
+  "why": "One pair of numbers can fit more than one rule.",
+  "say": [
+   "5 plus 10 is 15.",
+   "5 times 3 is 15.",
+   "Two rules can fit."
+  ],
+  "answer": "Another rule is × 3, because 5 × 3 = 15.",
+  "pic": {
+   "fp": "ljgfxx",
+   "make": [
+    ["Put out 5 counters. Add 10 more counters. Count them all: 15.", {"k": "arr", "r": 1, "c": 15, "as": "dot", "cuts": [5]}],
+    ["Start again. Put out 1 row of 5 counters.", {"k": "arr", "r": 1, "c": 5, "as": "dot", "side": "5"}],
+    ["Put more rows of 5 under it. Stop at 15 counters. Count your rows.", {"k": "arr", "r": 2, "c": 5, "as": "dot", "side": "? rows"}]
+   ],
+   "see": [
+    ["Look at the machine. 5 goes in. 15 comes out.", {"k": "own", "marks": [["ring", 2, 22, 88, 76], ["ring", 250, 22, 88, 76]]}],
+    ["Check Lulwa's rule. Start at 5. Jump + 10. It lands on 15.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 10", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[5, 15, "+ 10"]], "ring": [15]}]],
+    ["Try groups of 5. Start at 0. Jump 5 each time until you reach 15.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× ?", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0, 5, "5"], [5, 10, "5"]], "ring": [15]}]],
+    ["So count the jumps of 5. Write the new rule: × ?", [{"k": "own", "marks": [["t", 170, 60, "× ?", "r", 30]]}, {"k": "eq", "rows": ["5 × ? = 15"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: whose rule turns 6 into 15?",
+  "steps": [
+   "Test Dana: 6 + 9 = 15. This rule works.",
+   "Test Dhiyab: 6 × 2 = 12. Half of 6 is 3.",
+   "12 + 3 = 15. This rule works too.",
+   "So circle Both."
+  ],
+  "why": "One pair of numbers can fit an adding rule and a multiplying rule.",
+  "say": [
+   "6 plus 9 is 15.",
+   "6 times 2.5 is 15.",
+   "Both rules work."
+  ],
+  "answer": "Both are correct: 6 + 9 = 15 and 6 × 2.5 = 15.",
+  "pic": {
+   "fp": "c4ryn3",
+   "make": [
+    ["Dana: put out 6 counters. Add 9 more. Count them all.", {"k": "arr", "r": 1, "c": 15, "as": "dot", "cuts": [6]}],
+    ["Dhiyab: 6 × 2.5 is 6 groups of 2 and a half. First make 6 groups of 2.", {"k": "grp", "n": 6, "each": 2}],
+    ["Each group needs 1 half too. That is 6 halves. Put the halves together. Count everything.", [{"k": "grp", "n": 6, "each": 2}, {"k": "frac", "items": [[6, 2, "6 halves"]], "as": "circle"}]]
+   ],
+   "see": [
+    ["Look at the machine. 6 goes in. 15 must come out.", {"k": "own", "marks": [["ring", 2, 22, 88, 76], ["ring", 250, 22, 88, 76]]}],
+    ["Test Dana's rule. Start at 6. Jump + 9. Look where it lands.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "+ 9", "r", 28]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 6, 10, 15], "jumps": [[6, 15, "+ 9"]]}]],
+    ["Test Dhiyab's rule. Make 6 jumps of 2.5. Look where they land.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "× 2.5", "r", 26]]}, {"k": "line", "lo": 0, "hi": 16, "step": 1, "lab": [0, 5, 10, 15], "jumps": [[0.0, 2.5, "2.5"], [2.5, 5.0, "2.5"], [5.0, 7.5, "2.5"], [7.5, 10.0, "2.5"], [10.0, 12.5, "2.5"], [12.5, 15.0, "2.5"]]}]],
+    ["So look at both tests. Circle Dana, Dhiyab or Both.", [{"k": "own", "h": 130, "marks": [["t", 170, 60, "?", "r", 30]]}, {"k": "cards", "items": [["Dana", "6 + 9"], ["Dhiyab", "6 × 2.5"], "Both"]}]]
    ]
   }
  }

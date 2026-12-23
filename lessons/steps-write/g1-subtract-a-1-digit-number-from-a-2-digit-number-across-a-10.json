@@ -83,20 +83,38 @@
  "ido-1": {
   "goal": "We find: 23 − 7 = ?",
   "steps": [
-   "23 is 2 tens and 3 ones.",
-   "3 ones: not enough to take 7.",
-   "Exchange 1 ten for 10 ones: 1 ten and 13 ones.",
-   "13 − 7 = 6. 1 ten and 6 ones is 16.",
-   "So 23 − 7 = 16."
+   "23 is 2 tens and 3 ones. 3 ones are not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "Now there are 1 ten and 13 ones.",
+   "13 − 7 = 6. 6 ones are left.",
+   "So 1 ten and 6 ones is 16. 23 − 7 = 16."
   ],
-  "why": "The number is still 23 after the exchange. Check on the number line: 23 − 3 = 20, 20 − 4 = 16.",
+  "why": "The number is still 23 after the exchange. 1 ten and 13 ones make 23.",
   "say": [
    "Not enough ones.",
    "Exchange 1 ten for 10 ones.",
    "13 − 7 = 6.",
    "23 − 7 = 16."
   ],
-  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."
+  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6. Then 23 − 7 = 16.",
+  "pic": {
+   "fp": "1abo6rm",
+   "make": [
+    ["Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
+    ["We need to take 7 cubes. Do we have 7?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["t", "take 7?", "r", 28], {"gap": 60}]]}],
+    ["No, only 3. Exchange 1 rod for 10 cubes. How many cubes now?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 32], {"gap": 50}]]}],
+    ["Now there are 1 rod and 13 cubes. It is still 23.", {"k": "gk", "p": [["b10", 0, 1, 13, {"lab": "1 ten and 13 ones"}]]}],
+    ["Take 7 cubes away. Count the cubes that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 13, {}], ["eq", "13 − 7 = [?]", 32], {"gap": 50}]]}]
+   ],
+   "see": [
+    ["Talal has 23. Point to the 2 tens. Point to the 3 ones.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
+    ["Look at the ones. Can Talal take 7 from 3?", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}], ["t", "take away 7?", "r", 30]]}],
+    ["Not enough ones. Exchange 1 ten for 10 ones. How many ones now?", {"k": "gk", "p": [["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 36]]}],
+    ["Now there are 1 ten and 13 ones.", {"k": "gk", "p": [["b10", 0, 1, 13, {}], ["eq", "3 + 10 = 13", 36]]}],
+    ["Look at Talal's drawing. 7 ones are crossed out. How many are left?", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["13 − 7 = ?"]}]],
+    ["So write 1 ten and the ones that are left.", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["23 − 7 = ?"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We decide: is Amna correct that 34 − 7 = 33?",
@@ -244,5 +262,62 @@
    "22 − 7 = 15."
   ],
   "answer": "22 − 2 = 20 and 22 − 7 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 8 is 6 and ?",
+  "steps": [
+   "The whole is 8. One part is 6.",
+   "Count on from 6 to 8: 7, 8.",
+   "So that is 2 jumps. 8 is 6 and 2."
+  ],
+  "why": "The 2 parts make the whole: 6 + 2 = 8.",
+  "say": [
+   "The whole is 8.",
+   "One part is 6.",
+   "8 is 6 and 2."
+  ],
+  "answer": "8 is 6 and 2.",
+  "pic": {
+   "fp": "1nuef7a",
+   "see": [
+    ["8 is the whole. 6 is one part.", {"k": "own"}],
+    ["Draw a bar for 8. One part is 6. How big is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "8", "parts": [[6, "6", "r"], [2, "?", "w"]]}]}]],
+    ["Start at 6. Jump 1 to 7. Are you at 8?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 1]], "m": {"6": "r", "8": "b"}}]]}]],
+    ["So keep going to 8. Write how many jumps.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[6, 7, "1", 0], [7, 8, "?", 1]], "m": {"6": "r", "8": "b"}}]]}]]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 12 − 9 = ?",
+  "steps": [
+   "Split 9 into 2 and 7.",
+   "12 − 2 = 10.",
+   "Now take away the other part, 7.",
+   "So 10 − 7 = 3. 12 − 9 = 3."
+  ],
+  "why": "We take away 2 to land on 10. Then we take away the rest.",
+  "say": [
+   "9 is 2 and 7.",
+   "12 − 2 = 10.",
+   "10 − 7 = 3."
+  ],
+  "answer": "9 is 2 and 7. 12 − 2 = 10 and 10 − 7 = 3, so 12 − 9 = 3.",
+  "pic": {
+   "fp": "1dmgbyc",
+   "make": [
+    ["Put 12 counters on ten frames.", {"k": "gk", "p": [["tf", 12, 0]]}],
+    ["Make a tower of 9 cubes. Break off 2. How many are in the other part?", {"k": "arr", "r": 1, "c": 9, "as": "cube", "cuts": [2]}],
+    ["9 is 2 and 7. Take away the 2 first.", {"k": "gk", "p": [["tf", 12, 0, {"x": 2}]]}],
+    ["10 counters are left. Now take away 7 more. Count what is left.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 − 7 = [?]", 36]]}]
+   ],
+   "see": [
+    ["Look at 9. One part is 2.", {"k": "own"}],
+    ["Draw a bar for 9. How long is the other part?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "9", "parts": [[2, "2", "r"], [7, "?", "w"]]}]}]],
+    ["9 is 2 and 7. Write 7.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "bar", "rows": [{"top": "9", "parts": [[2, "2", "r"], [7, "7", "b"]]}]}]],
+    ["Start at 12. Jump back 2 to 10.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "gk", "p": [["nl", 0, 13, 1, {"j": [[12, 10, "−2", 1]], "m": {"12": "r", "10": "b"}}]]}]],
+    ["Now jump back the other part, 7. Where do you land?", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "jumps": [[12, 10, "−2"], [10, 3, "−7"]], "ask": [3]}]],
+    ["So write the 2 missing numbers.", [{"k": "own", "marks": [["t", 128, 126, "7", "b", 22]], "h": 150}, {"k": "eq", "rows": ["12 − 2 = 10", "10 − ? = ?"], "size": 32}]]
+   ]
+  }
  }
 }

@@ -13,7 +13,15 @@
    "Equal parts are the same size.",
    "The bottom bar has 4 equal parts."
   ],
-  "answer": "The bottom bar has 4 equal parts."
+  "answer": "The bottom bar has 4 equal parts.",
+  "pic": {
+   "fp": "iqapn6",
+   "see": [
+    ["Look at the 2 bars. Count the parts. Each bar has 4 parts.", {"k": "own"}],
+    ["Top bar: put the small first part on each other part. Does it fill the part?", {"k": "own", "marks": [["fill", 6, 6, 29, 46, "r"], ["fill", 35, 6, 29, 46, "r"], ["fill", 116, 6, 29, 46, "r"], ["fill", 160, 6, 29, 46, "r"]]}],
+    ["So test the bottom bar the same way. Circle the bar with equal parts.", {"k": "own", "marks": [["fill", 6, 78, 55, 46, "g"], ["fill", 61, 78, 55, 46, "g"], ["t", 143.5, 101, "?", "r", 24], ["t", 198.5, 101, "?", "r", 24]]}]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 4 × 5 = ?",
@@ -241,5 +249,272 @@
    "60 dirhams."
   ],
   "answer": "60 dirhams"
+ },
+ "pre-0": {
+  "goal": "We find: the fraction that is shaded.",
+  "steps": [
+   "Count all the equal parts: 4. This is the bottom number.",
+   "Count the shaded parts: 1. This is the top number.",
+   "So the shaded fraction is 1/4."
+  ],
+  "why": "The bottom number counts all the equal parts. The top number counts the shaded parts.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "1 fourth is shaded."
+  ],
+  "answer": "1/4 is shaded.",
+  "pic": {
+   "fp": "1bp7f2m",
+   "see": [
+    ["Look at the bar. All the parts are equal. Find the blue part.", {"k": "own"}],
+    ["Count all the parts: 1, 2, 3, 4. Write 4 at the bottom.", {"k": "own", "marks": [["t", 98.2, 46, "1", "n", 26], ["t", 148.2, 46, "2", "n", 26], ["t", 198.2, 46, "3", "n", 26], ["t", 248.2, 46, "4", "n", 26], ["t", 139.4, 228, "4", "r", 40]]}],
+    ["So count the blue parts. Write this number at the top.", {"k": "own", "marks": [["ring", 70, 12, 56, 68], ["t", 139.4, 228, "4", "r", 40], ["t", 139.4, 151, "?", "r", 36]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many eighths are in 1 whole.",
+  "steps": [
+   "The whole bar is 1 whole.",
+   "Each equal part is 1 eighth. Count every part.",
+   "So there are 8 eighths in 1 whole. 8/8 = 1."
+  ],
+  "why": "Eighths means the whole is cut into 8 equal parts.",
+  "say": [
+   "Count the eighths.",
+   "8 eighths make 1 whole."
+  ],
+  "answer": "There are 8 eighths in 1 whole.",
+  "pic": {
+   "fp": "1lxzbnz",
+   "see": [
+    ["Look at the bar. The whole bar is 1 whole. All the parts are equal.", {"k": "own", "marks": [["path", "M73,14 L73,6 L303,6 L303,14", "r"], ["t", 188, -6, "1 whole", "r", 20]], "crop": [56, -20, 264, 130]}],
+    ["Each part is 1 eighth. Count them: 1, 2, 3.", {"k": "own", "marks": [["fill", 73.2, 23, 28.75, 46, "o"], ["fill", 101.95, 23, 28.75, 46, "o"], ["fill", 130.7, 23, 28.75, 46, "o"], ["t", 87.60000000000001, 85, "1", "r", 20], ["t", 116.35000000000001, 85, "2", "r", 20], ["t", 145.1, 85, "3", "r", 20]], "crop": [56, -20, 264, 130]}],
+    ["So count on to the end of the bar. Write how many eighths.", {"k": "own", "marks": [["fill", 73.2, 23, 28.75, 46, "o"], ["fill", 101.95, 23, 28.75, 46, "o"], ["fill", 130.7, 23, 28.75, 46, "o"], ["t", 87.60000000000001, 85, "1", "r", 20], ["t", 116.35000000000001, 85, "2", "r", 20], ["t", 145.1, 85, "3", "r", 20], ["t", 288.84999999999997, 85, "?", "r", 20]], "crop": [56, -20, 264, 130]}]
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: is the same amount shaded?",
+  "steps": [
+   "The 2 bars are the same length.",
+   "1/2 is 1 of 2 equal parts.",
+   "The bottom bar has 2 of 4 equal parts shaded.",
+   "The shading ends at the same place on the 2 bars.",
+   "So the same amount is shaded: 1/2 = 2/4."
+  ],
+  "why": "Equivalent fractions show the same amount of the same whole.",
+  "say": [
+   "The bars are the same length.",
+   "The shading ends in the same place.",
+   "1 half is equal to 2 fourths."
+  ],
+  "answer": "Yes, the same amount is shaded. 1/2 = 2/4.",
+  "pic": {
+   "fp": "77wesf",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 2 equal parts. Color 1.", {"k": "frac", "items": [[1, 2], [0, 1]]}],
+    ["Fold strip 2 into 4 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 2], [1, 4, "", "g"]]}],
+    ["Color 1 more part. Look at the end of each color. Is it the same place?", {"k": "frac", "items": [[1, 2], [2, 4, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The top bar shows 1/2. The bottom bar is in fourths.", {"k": "own"}],
+    ["Check the green lines. The 2 bars start and end at the same place.", {"k": "own", "marks": [["line", 66, 2, 66, 184, "g"], ["line", 316, 2, 316, 184, "g"]], "crop": [0, 0, 322, 186]}],
+    ["Draw a line down from the end of the blue part.", {"k": "own", "marks": [["line", 191, 2, 191, 96, "r"], ["dot", 191, 18, "r"]], "crop": [0, 0, 322, 186]}],
+    ["Make the line longer. Where does the orange part end?", {"k": "own", "marks": [["line", 191, 2, 191, 184, "r"], ["ring", 176, 100, 30, 80]], "crop": [0, 0, 322, 186]}],
+    ["So count the orange parts. Write the top number.", {"k": "own", "marks": [["line", 191, 2, 191, 184, "r"], ["ring", 193, 212, 82, 71]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is 2/4 the same amount as 1/2?",
+  "steps": [
+   "Shade 2 of the 4 parts on the bottom bar.",
+   "1/2 ends in the middle of the bar.",
+   "2/4 ends in the middle of the bar too.",
+   "So it is the same amount: 1/2 = 2/4. Circle Yes."
+  ],
+  "why": "2 fourths fill the same space as 1 half.",
+  "say": [
+   "I shade 2 fourths.",
+   "It ends under 1 half.",
+   "It is the same amount."
+  ],
+  "answer": "Yes. 2/4 is the same amount as 1/2.",
+  "pic": {
+   "fp": "1bhn59o",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 2 equal parts. Color 1.", {"k": "frac", "items": [[1, 2], [0, 1]]}],
+    ["Fold strip 2 into 4 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 2], [1, 4, "", "g"]]}],
+    ["Now color 1 more part. Do the 2 colors end at the same place?", {"k": "frac", "items": [[1, 2], [1, 4, "", "g"]], "ring": [1]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The top bar shows 1/2. The bottom bar is empty.", {"k": "own"}],
+    ["Check the green lines. The 2 bars are the same length.", {"k": "own", "marks": [["line", 66, 2, 66, 184, "g"], ["line", 316, 2, 316, 184, "g"]]}],
+    ["The bottom bar has 4 equal parts. Shade 1 fourth.", {"k": "own", "marks": [["fill", 66, 112, 62.5, 56, "o"]]}],
+    ["Draw a line down from the end of 1/2.", {"k": "own", "marks": [["fill", 66, 112, 62.5, 56, "o"], ["line", 191, 2, 191, 184, "r"]]}],
+    ["So shade 1 more fourth. Does it end on the line? Circle Yes or No.", [{"k": "own", "marks": [["fill", 66, 112, 62.5, 56, "o"], ["line", 191, 2, 191, 184, "r"], ["t", 159.7, 140, "?", "r", 28]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 1/2 equivalent to 3/5?",
+  "steps": [
+   "Find the end of 1/2 on the wall.",
+   "Find the end of 3/5 on the wall.",
+   "3/5 ends to the right of 1/2. It is more.",
+   "So 1/2 is not equivalent to 3/5. Circle \"is not\"."
+  ],
+  "why": "Equivalent fractions end at the same place. These do not.",
+  "say": [
+   "Find 1 half.",
+   "3 fifths goes past 1 half.",
+   "They are not equivalent."
+  ],
+  "answer": "1/2 is not equivalent to 3/5.",
+  "pic": {
+   "fp": "wqgvhs",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 2 equal parts. Color 1.", {"k": "frac", "items": [[1, 2], [0, 1]]}],
+    ["Fold strip 2 into 5 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 2], [1, 5, "", "g"]]}],
+    ["Color 2 more parts. Do the 2 colors end at the same place?", {"k": "frac", "items": [[1, 2], [3, 5, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the fraction wall. Find 1/2. Then find 3 fifths. They are blue.", {"k": "own", "marks": [["ring", 2, 46, 164, 48], ["ring", 2, 134, 196, 48]]}],
+    ["Draw a red line down from the end of 1/2.", {"k": "own", "marks": [["line", 164, 46, 164, 140, "r"], ["line", 164, 177, 164, 226, "r"]]}],
+    ["Find the end of 3/5. Is it on the red line?", {"k": "own", "marks": [["line", 164, 46, 164, 140, "r"], ["line", 164, 177, 164, 226, "r"], ["line", 196, 136, 196, 180, "g"], ["ring", 186, 137, 20, 42]]}],
+    ["So look at the 2 ends. Circle \"is\" or \"is not\".", [{"k": "own", "marks": [["line", 164, 46, 164, 140, "r"], ["line", 164, 177, 164, 226, "r"], ["line", 196, 136, 196, 180, "g"]], "h": 240}, {"k": "cards", "items": ["is", "is not"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is 1/4 equivalent to 2/10?",
+  "steps": [
+   "Find the end of 1/4 on the wall.",
+   "Find the end of 2/10 on the wall.",
+   "2/10 ends to the left of 1/4. It is less.",
+   "So 1/4 is not equivalent to 2/10. Circle \"is not\"."
+  ],
+  "why": "Equivalent fractions end at the same place. These do not.",
+  "say": [
+   "Find 1 fourth.",
+   "2 tenths stops before 1 fourth.",
+   "They are not equivalent."
+  ],
+  "answer": "1/4 is not equivalent to 2/10.",
+  "pic": {
+   "fp": "zp56b0",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 4 equal parts. Color 1.", {"k": "frac", "items": [[1, 4], [0, 1]]}],
+    ["Fold strip 2 into 10 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 4], [1, 10, "", "g"]]}],
+    ["Color 1 more part. Do the 2 colors end at the same place?", {"k": "frac", "items": [[1, 4], [2, 10, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the fraction wall. Find 1/4. Then find 2 tenths. They are blue.", {"k": "own", "marks": [["ring", 2, 90, 84, 48], ["ring", 2, 178, 68, 48]]}],
+    ["Draw a red line down from the end of 1/4.", {"k": "own", "marks": [["line", 84, 90, 84, 184, "r"], ["line", 84, 221, 84, 227, "r"]]}],
+    ["Find the end of 2/10. Is it on the red line?", {"k": "own", "marks": [["line", 84, 90, 84, 184, "r"], ["line", 84, 221, 84, 227, "r"], ["line", 68, 180, 68, 225, "g"], ["ring", 61, 181, 14, 43]]}],
+    ["So look at the 2 ends. Circle \"is\" or \"is not\".", [{"k": "own", "marks": [["line", 84, 90, 84, 184, "r"], ["line", 84, 221, 84, 227, "r"], ["line", 68, 180, 68, 225, "g"]], "h": 240}, {"k": "cards", "items": ["is", "is not"]}]]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: do we agree with Fatima?",
+  "steps": [
+   "The 2 bars are the same length. Each has 2 shaded parts.",
+   "Fifths are smaller than fourths.",
+   "2/5 ends before 2/4. The shaded amounts are different.",
+   "So 2/5 is not equivalent to 2/4. I do not agree."
+  ],
+  "why": "The same number of parts is not the same amount when the parts are different sizes.",
+  "say": [
+   "Fifths are smaller than fourths.",
+   "2 fifths is less than 2 fourths.",
+   "I do not agree."
+  ],
+  "answer": "I do not agree. The shaded amounts are different.",
+  "pic": {
+   "fp": "1866qzm",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 5 equal parts. Color 2.", {"k": "frac", "items": [[2, 5], [0, 1]]}],
+    ["Fold strip 2 into 4 equal parts. Color 1 part.", {"k": "frac", "items": [[2, 5], [1, 4, "", "g"]]}],
+    ["Color 1 more part. Do the 2 colors end at the same place?", {"k": "frac", "items": [[2, 5], [2, 4, "", "g"]]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. Fatima says 2/5 and 2/4 are equivalent.", {"k": "own"}],
+    ["Check the green lines. The 2 bars are the same length.", {"k": "own", "marks": [["line", 66, 2, 66, 184, "g"], ["line", 316, 2, 316, 184, "g"]]}],
+    ["Each bar has 2 colored parts. Look at 1 fifth and 1 fourth. Which part is bigger?", {"k": "own", "marks": [["ring", 64, 14, 54, 64], ["ring", 64, 108, 66.5, 64]]}],
+    ["Draw a line down from the end of 2/5. Does 2/4 end on the line?", {"k": "own", "marks": [["line", 166, 2, 166, 184, "r"]]}],
+    ["So decide: is Fatima right? Circle one.", [{"k": "own", "marks": [["line", 166, 2, 166, 184, "r"]], "h": 230}, {"k": "cards", "items": ["I agree", "I do not agree"]}]]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We decide: is 1/3 equivalent to 2/6?",
+  "steps": [
+   "The 2 bars are the same length.",
+   "Look where the shading ends on each bar.",
+   "1/3 and 2/6 end at the same place.",
+   "So the same amount is shaded: 1/3 = 2/6. Circle Yes."
+  ],
+  "why": "1 third is cut into 2 sixths. The amount stays the same.",
+  "say": [
+   "Look where the shading ends.",
+   "It is the same place.",
+   "1 third is equal to 2 sixths."
+  ],
+  "answer": "Yes. 1/3 is equivalent to 2/6.",
+  "pic": {
+   "fp": "1m4clqf",
+   "make": [
+    ["Take 2 paper strips. They are the same length.", {"k": "frac", "items": [[0, 1], [0, 1]]}],
+    ["Fold strip 1 into 3 equal parts. Color 1.", {"k": "frac", "items": [[1, 3], [0, 1]]}],
+    ["Fold strip 2 into 6 equal parts. Color 1 part.", {"k": "frac", "items": [[1, 3], [1, 6, "", "g"]]}],
+    ["Now color 1 more part. Do the 2 colors end at the same place?", {"k": "frac", "items": [[1, 3], [1, 6, "", "g"]], "ring": [1]}]
+   ],
+   "see": [
+    ["Look at the 2 bars. The top bar shows 1/3. The bottom bar shows 2/6.", {"k": "own"}],
+    ["Check the green lines. The 2 bars are the same length.", {"k": "own", "marks": [["line", 66, 2, 66, 184, "g"], ["line", 316, 2, 316, 184, "g"]]}],
+    ["Draw a line down from the end of the blue part.", {"k": "own", "marks": [["line", 149.3, 2, 149.3, 96, "r"], ["dot", 149.3, 23, "r"]]}],
+    ["So make the line longer. Does the orange part end on it? Circle Yes or No.", [{"k": "own", "marks": [["line", 149.3, 2, 149.3, 96, "r"], ["t", 149.3, 184, "?", "r", 22]], "crop": [0, 0, 322, 200], "h": 240}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: which bars can show a fraction equivalent to 3/4.",
+  "steps": [
+   "Bar A has 8 parts. 3/4 ends on a line. 6 parts: 6/8. Yes.",
+   "Bar B has 6 parts. 3/4 ends inside a part. No.",
+   "Bar C has 12 parts. 3/4 ends on a line. 9 parts: 9/12. Yes.",
+   "So circle A and C."
+  ],
+  "why": "A bar works when 3/4 ends on one of its lines.",
+  "say": [
+   "3 fourths is 6 eighths.",
+   "3 fourths is 9 twelfths.",
+   "Sixths do not work."
+  ],
+  "answer": "Bars A and C work: 3/4 = 6/8 = 9/12.",
+  "pic": {
+   "fp": "3udg83",
+   "make": [
+    ["Fold a strip into 4 equal parts. Color 3 parts. This is 3/4.", {"k": "frac", "items": [[3, 4]]}],
+    ["Fold strip A into 8 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"]]}],
+    ["Fold strip B into 6 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"], [0, 6, "B"]]}],
+    ["Fold strip C into 12 equal parts. Is there a fold under the end of 3/4?", {"k": "frac", "items": [[3, 4], [0, 8, "A"], [0, 6, "B"], [0, 12, "C"]]}]
+   ],
+   "see": [
+    ["Look at the top bar. It shows 3/4. All the bars are the same length.", {"k": "own", "marks": [["ring", 64, 17, 229, 58]]}],
+    ["Move the 3/4 onto bar A. Look at the red end. Is it on a line?", {"k": "own", "marks": [["fill", 55, 114, 225, 46, "b"], ["line", 280, 108, 280, 166, "r"]]}],
+    ["Move the 3/4 onto bar B. Is the red end on a line or inside a part?", {"k": "own", "marks": [["fill", 55, 176, 225, 46, "b"], ["line", 280, 170, 280, 228, "r"]]}],
+    ["Move the 3/4 onto bar C. Is the red end on a line?", {"k": "own", "marks": [["fill", 55, 238, 225, 46, "b"], ["line", 280, 232, 280, 290, "r"]]}],
+    ["So circle each bar where 3/4 ends on a line.", {"k": "own", "marks": [["line", 280, 108, 280, 166, "r"], ["line", 280, 170, 280, 228, "r"], ["line", 280, 232, 280, 290, "r"]]}]
+   ]
+  }
  }
 }

@@ -373,5 +373,36 @@
    "550 ÷ 2 = 275."
   ],
   "answer": "Each gets QR 2 and 75 dh."
+ },
+ "ido-0": {
+  "goal": "We find: how much the book costs.",
+  "steps": [
+   "The book costs QR 3 more than the pen. Add QR 3.",
+   "Add the riyals: 2 + 3 = 5.",
+   "No more dirhams come. The dirhams stay the same.",
+   "So the book costs QR 5 and 40 dh."
+  ],
+  "why": "The book is the pen's price and QR 3 more.",
+  "say": [
+   "QR 3 more: we add.",
+   "2 and 3 is 5 riyals.",
+   "QR 5 and 40 dh."
+  ],
+  "answer": "The book costs QR 5 and 40 dh.",
+  "pic": {
+   "fp": "qc8r50",
+   "make": [
+    ["Make the price of the pen: QR 2 and 40 dh.", {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}],
+    ["The book costs the same as the pen, and QR 3 more. Make the pen's price again.", [{"k": "gk", "p": [["bar", [["Pen", [[240, "QR 2 and 40 dh", "g"]]], ["Book", [[240, "QR 2 and 40 dh", "g"], [300, "QR 3 more", "y"]]]]]]}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}]],
+    ["Now put QR 3 more with it. Count the riyals first, then the dirhams.", [{"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1"]}]]
+   ],
+   "see": [
+    ["Read the story two times. Circle QR 2 and 40 dh, and QR 3 more. The ? is the book.", {"k": "own", "marks": [["t", 234, 33, "?", "r", 24]]}],
+    ["This part is the same as the pen: QR 2 and 40 dh.", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh"]}]],
+    ["This part is QR 3 more. The book is both parts. Do we add or subtract?", [{"k": "own", "marks": [["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "25 dh", "10 dh", "5 dh", "QR 1", "QR 1", "QR 1"]}]],
+    ["We add. Count the riyals: 2 + 3 = ?", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "money", "items": ["QR 1", "QR 1", "QR 1", "QR 1", "QR 1"]}]],
+    ["So write the riyals. Then look at the coins. Are there more dirhams? Write the price.", [{"k": "own", "marks": [["path", "M4 62 h322 v58 h-322 Z", "r"], ["path", "M326 62 h138 v58 h-138 Z", "r"], ["t", 234, 33, "?", "r", 24]], "h": 140}, {"k": "eq", "rows": ["QR 2 and 40 dh + QR 3", "= QR ? and ? dh"]}]]
+   ]
+  }
  }
 }

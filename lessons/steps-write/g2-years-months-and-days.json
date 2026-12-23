@@ -294,5 +294,102 @@
    "January is longer than 4 weeks."
   ],
   "answer": "4 weeks is 28 days, but January has 31 days."
+ },
+ "ido-1": {
+  "goal": "We find: the days in April.",
+  "steps": [
+   "Look at the months chart.",
+   "Find the box for April.",
+   "Read the number in the April box.",
+   "So April has 30 days."
+  ],
+  "why": "Each month has its own number of days. The chart tells us.",
+  "say": [
+   "Find April.",
+   "Read the number.",
+   "April has 30 days."
+  ],
+  "answer": "April has 30 days.",
+  "pic": {
+   "fp": "1gnicj5",
+   "make": [
+    ["Put 12 month cards in order. Start with January.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4}],
+    ["Say the months. Point to each card. Which card is April?", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [0]}],
+    ["April is the 4th card.", {"k": "cards", "items": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "w": 4, "now": [3]}],
+    ["Put the April card on the April box of the chart. What number is in this box?", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "cards", "items": ["April"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Each box has a month. The small number tells the days.", {"k": "own"}],
+    ["Practice with January. How many days does January have?", {"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}],
+    ["January has 31 days.", [{"k": "own", "marks": [["path", "M4,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["January: 31 days"]}]],
+    ["Now find April. Read across the top row: January, February, March, ...", {"k": "own", "marks": [["ring", 534, 10, 70, 32]]}],
+    ["So read the number in the April box. Write the days.", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["April has ? days."]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many Mondays are in June.",
+  "steps": [
+   "Find the Mon column.",
+   "Do not count the empty box.",
+   "Read the dates down the column: 7, 14, 21, 28.",
+   "So count the dates. There are 4 Mondays in June."
+  ],
+  "why": "Every date in the Mon column is a Monday.",
+  "say": [
+   "Look down the Mon column.",
+   "7, 14, 21, 28.",
+   "There are 4 Mondays."
+  ],
+  "answer": "There are 4 Mondays in June.",
+  "pic": {
+   "fp": "11eutao",
+   "make": [
+    ["Put a finger on Mon at the top. Mon means Monday.", {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"]]}],
+    ["Slide your finger down. What is the first date in the Mon column?", {"k": "own", "marks": [["arrow", 176, 104, 176, 196, "r"]]}],
+    ["The first Monday is June 7. Put a counter on it.", {"k": "own", "marks": [["dot", 172, 166, "r"], ["path", "M96,150 h92 v54 h-92 Z", "r"]]}],
+    ["Put a counter on each Monday. Go down to the end of June. How many counters?", {"k": "own", "marks": [["dot", 172, 166, "r"], ["arrow", 176, 212, 176, 300, "r"]]}]
+   ],
+   "see": [
+    ["Look at the calendar for June. Each column is 1 day of the week.", {"k": "own"}],
+    ["Find Mon. Look at the first box in the column. Is there a date in it?", {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"], ["path", "M96,96 h92 v54 h-92 Z", "r"]]}],
+    ["This box is empty. Do not count it. The first Monday is 7.", {"k": "own", "marks": [["x", 112, 106, 60, 34], ["path", "M96,150 h92 v54 h-92 Z", "r"], ["t", 173, 166, "1st", "b", 15]]}],
+    ["Go down 1 box. What date is the next Monday?", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["arrow", 108, 182, 108, 226, "r"]]}],
+    ["The next Monday is 14. This is the 2nd Monday.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["path", "M96,204 h92 v54 h-92 Z", "r"]]}],
+    ["So go on down the Mon column. Count all the Mondays. Write how many.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["arrow", 108, 236, 108, 350, "r"]]}]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the day for June 15.",
+  "steps": [
+   "Find 15 on the calendar.",
+   "Go up the column to the top.",
+   "Read the short day name there.",
+   "So Tue means Tuesday. June 15 is a Tuesday."
+  ],
+  "why": "All the dates in one column are the same day of the week.",
+  "say": [
+   "Find 15.",
+   "Go up to the day name.",
+   "June 15 is a Tuesday."
+  ],
+  "answer": "June 15 is a Tuesday.",
+  "pic": {
+   "fp": "16fkt91",
+   "make": [
+    ["Find 15 on the calendar. Put a finger on it.", {"k": "own"}],
+    ["Slide a finger to the start of the row. This is 13. What day is June 13?", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["arrow", 84, 206, 84, 102, "r"]]}],
+    ["June 13 is in the Sun column. It is a Sunday.", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["path", "M4,54 h92 v42 h-92 Z", "r"]]}],
+    ["Count on from Sunday, June 13. Say a day for each date. Stop at 15.", {"k": "own", "marks": [["ring", 22, 212, 56, 38], ["arrow", 80, 251, 205, 251, "r"]]}]
+   ],
+   "see": [
+    ["Look at the calendar. June 15 has a red circle.", {"k": "own"}],
+    ["Go up 1 box from 15. What date is there?", {"k": "own", "marks": [["arrow", 273, 226, 273, 182, "r"]]}],
+    ["8 is there. June 8 and June 15 are the same day of the week.", {"k": "own", "marks": [["path", "M188,150 h92 v54 h-92 Z", "r"]]}],
+    ["Draw a line up from 15 to the top of the column. Go past 8 and 1.", {"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}],
+    ["So read the day name at the top. Write the full name of the day.", [{"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}, {"k": "eq", "rows": ["June 15 is a ? ."]}]]
+   ]
+  }
  }
 }

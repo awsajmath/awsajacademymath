@@ -129,7 +129,21 @@
    "A fourth of 8 is 2.",
    "I circle False."
   ],
-  "answer": "False: a fourth of 8 is 2, not 4."
+  "answer": "False: a fourth of 8 is 2, not 4.",
+  "pic": {
+   "fp": "yzbcku",
+   "make": [
+    ["Take 8 counters and 4 plates.", {"k": "grp", "n": 4, "each": 0, "left": 8}],
+    ["Put 1 counter on each plate.", {"k": "grp", "n": 4, "each": 1, "left": 4}],
+    ["Go on until all 8 are shared. Count 1 plate.", {"k": "grp", "n": 4, "each": 2}]
+   ],
+   "see": [
+    ["Count the 8 counters. Is a fourth of 8 the same as 4?", [{"k": "own"}, {"k": "eq", "rows": ["1/4 of 8 = 4"]}]],
+    ["Cut the 8 counters into 4 equal groups.", {"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"]]}],
+    ["Point to 1 group. This is a fourth. Count it.", {"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"], ["path", "M9 7H85V49H9Z", "o"]]}],
+    ["So is it 4? Circle True or False.", [{"k": "own", "marks": [["line", 88, 4, 88, 52, "b"], ["line", 168, 4, 168, 52, "b"], ["line", 248, 4, 248, 52, "b"], ["path", "M9 7H85V49H9Z", "o"]], "h": 100}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We find: a fourth of 20, and the number in each part.",
@@ -227,7 +241,23 @@
    "Half of 16 is 8.",
    "A fourth of 16 is 4."
   ],
-  "answer": "For 8, half is 4 and a fourth is 2; for 16, half is 8 and a fourth is 4."
+  "answer": "For 8, half is 4 and a fourth is 2; for 16, half is 8 and a fourth is 4.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Share 8 counters onto 2 plates. Half of 8 is 4.", {"k": "grp", "n": 2, "each": 4}],
+    ["Now share 8 onto 4 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 4, "each": 1, "left": 4}],
+    ["Share 16 onto 2 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 2, "each": 5, "left": 6}],
+    ["Share 16 onto 4 plates. Finish it. Count 1 plate.", {"k": "grp", "n": 4, "each": 2, "left": 8}]
+   ],
+   "see": [
+    ["Read row 8 of the table. Half of 8 is 4.", {"k": "own", "marks": [["ring", 4, 56, 256, 48]]}],
+    ["A fourth is half of a half. Cut each 4 in half.", [{"k": "own", "marks": [["ring", 264, 56, 136, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "Half", "parts": [[4, "4", "o"], [4, "4", "o"]]}, {"lab": "Fourth", "parts": [[2, "?", "g"], [2, "", "w"], [2, "", "w"], [2, "", "w"]]}]}]],
+    ["Now read row 16. Cut 16 into 2 equal parts.", [{"k": "own", "marks": [["ring", 144, 108, 116, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "16", "parts": [[16, "16", "y"]]}, {"lab": "Half", "parts": [[8, "?", "o"], [8, "", "w"]]}]}]],
+    ["Cut each half in half again.", [{"k": "own", "marks": [["ring", 264, 108, 136, 48]], "h": 150}, {"k": "bar", "rows": [{"lab": "16", "parts": [[16, "16", "y"]]}, {"lab": "Half", "parts": [[8, "?", "o"], [8, "", "w"]]}, {"lab": "Fourth", "parts": [[4, "?", "g"], [4, "", "w"], [4, "", "w"], [4, "", "w"]]}]}]],
+    ["So write the 3 missing numbers in the table.", {"k": "own", "marks": [["t", 332, 80, "?", "b", 30], ["t", 202, 132, "?", "b", 30], ["t", 332, 132, "?", "b", 30]]}]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: how much of the shape is shaded.",
@@ -276,7 +306,21 @@
    "A fourth of 20 is 5.",
    "Mona is right."
   ],
-  "answer": "Mona is right: 5 + 5 + 5 + 5 = 20, so a fourth of 20 is 5."
+  "answer": "Mona is right: 5 + 5 + 5 + 5 = 20, so a fourth of 20 is 5.",
+  "pic": {
+   "fp": "17sn19n",
+   "make": [
+    ["Take 20 counters and 4 plates.", {"k": "grp", "n": 4, "each": 0, "left": 20}],
+    ["Try Ali's 4. Put 4 on each plate. Are some left?", {"k": "grp", "n": 4, "each": 4, "left": 4}],
+    ["Try Mona's 5. Put 5 on each plate. Are some left?", {"k": "grp", "n": 4, "each": 5}]
+   ],
+   "see": [
+    ["Read what Ali and Mona say. Count the 20 counters.", {"k": "own"}],
+    ["Try Ali: make 4 groups of 4. Are some left over?", {"k": "own", "marks": [["path", "M9.5 9H68.5V69H9.5Z", "b"], ["path", "M71.5 9H130.5V69H71.5Z", "b"], ["path", "M133.5 9H192.5V69H133.5Z", "b"], ["path", "M195.5 9H254.5V69H195.5Z", "b"]]}],
+    ["Try Mona: make 4 groups of 5. Are some left over?", {"k": "own", "marks": [["path", "M9.5 9.5H161.5V37.5H9.5Z", "g"], ["path", "M9.5 40.5H161.5V68.5H9.5Z", "g"], ["path", "M164.5 9.5H316.5V37.5H164.5Z", "g"], ["path", "M164.5 40.5H316.5V68.5H164.5Z", "g"]]}],
+    ["So add the 5s. Then circle who is right.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Ali", "Mona"], {}], ["eq", "5 + 5 + 5 + 5 = [?]", 34]]}]]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 7 + 7 = ?",

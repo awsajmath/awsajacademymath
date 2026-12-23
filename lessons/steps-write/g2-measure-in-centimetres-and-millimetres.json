@@ -331,5 +331,129 @@
    "40 + 5 = 45."
   ],
   "answer": "4 cm and 5 mm is the same as 45 mm."
+ },
+ "ido-2": {
+  "goal": "We find: the right length of the straw.",
+  "steps": [
+   "The ruler shows mm. The straw ends at 95 mm, not 95 cm.",
+   "10 mm = 1 cm. 90 mm = 9 cm.",
+   "There are 5 mm more.",
+   "So 95 mm = 9 cm and 5 mm."
+  ],
+  "why": "The numbers on this ruler count mm. A straw of 95 cm would be almost 1 meter long.",
+  "say": [
+   "The ruler shows mm.",
+   "90 mm is 9 cm.",
+   "It is 9 cm and 5 mm."
+  ],
+  "answer": "The straw is 95 mm long. That is 9 cm and 5 mm, not 95 cm.",
+  "pic": {
+   "fp": "up0s36",
+   "make": [
+    ["Lay a straw on a ruler. Start at 0.", {"k": "own", "marks": [["dot", 46, 23, "r"]]}],
+    ["Look at the first 10 small marks. 10 mm is the same as 1 cm.", {"k": "own", "marks": [["fill", 46, 54, 40, 64, "o"], ["t", 66, 44, "1 cm", "r", 18]]}],
+    ["Compare with a meter stick. A real straw is much shorter than 95 cm.", {"k": "bar", "rows": [{"lab": "meter stick", "parts": [[100, "100 cm", "y"]]}, {"lab": "95 cm", "parts": [[95, "95 cm", "o"]]}, {"lab": "straw", "parts": [[9.5, "", "b"]]}]}]
+   ],
+   "see": [
+    ["Look at the ruler. The numbers go 10, 20, 30. They count millimeters, not centimeters.", {"k": "own", "marks": [["ring", 70, 87, 112, 27]]}],
+    ["Every 10 mm is 1 cm. 20 mm is 2 cm.", {"k": "own", "marks": [["fill", 46, 54, 40, 64, "o"], ["fill", 86, 54, 40, 64, "g"], ["t", 66, 44, "1 cm", "r", 18], ["t", 106, 44, "2 cm", "r", 18]]}],
+    ["Look at the end of the straw. It is past 90. Count the small marks after 90.", {"k": "own", "marks": [["path", "M426,10 V84", "r"]], "crop": [342, 0, 130, 120]}],
+    ["So write 90 mm as cm. Then write the extra mm.", {"k": "own", "marks": [["path", "M426,10 V84", "r"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the length of A and the length of B.",
+  "steps": [
+   "A starts at 0. It goes past 6 cm.",
+   "Count the small marks after 6: 4 mm.",
+   "B starts at 0. It goes past 2 cm.",
+   "Count the small marks after 2: 3 mm.",
+   "So A is 6 cm and 4 mm. B is 2 cm and 3 mm."
+  ],
+  "why": "Read the full cm first. The small marks after it are the mm.",
+  "say": [
+   "Start at 0.",
+   "Read the cm.",
+   "Then count the mm."
+  ],
+  "answer": "A is 6 cm and 4 mm long. B is 2 cm and 3 mm long.",
+  "pic": {
+   "fp": "x18kiy",
+   "make": [
+    ["Cut a paper strip as long as A. Put one end at 0. Read the other end.", {"k": "own", "marks": [["ring", 2, 1, 28, 40], ["fill", 72, 75, 320, 14, "o"]]}],
+    ["Cut a paper strip as long as B. Put one end at 0. Read the other end.", {"k": "own", "marks": [["ring", 2, 43, 28, 40], ["fill", 72, 75, 115, 14, "o"]]}],
+    ["Read the cm first. Then count the small marks. 10 small marks are 1 cm.", {"k": "own", "marks": [["fill", 72, 90, 50, 64, "o"], ["t", 97, 80, "10 mm", "n", 18]]}]
+   ],
+   "see": [
+    ["Look at A and B. Both start at 0. Follow the red line from each end to the ruler.", {"k": "own"}],
+    ["Look at the end of A. It is past 6 cm.", {"k": "own", "marks": [["ring", 360, 125, 24, 27]]}],
+    ["Count the small marks after 6. Each small mark is 1 mm.", {"k": "own", "crop": [356, 42, 84, 114]}],
+    ["Look at the end of B. It is past 2 cm. Count the small marks after 2.", {"k": "own", "crop": [156, 50, 84, 106]}],
+    ["So write the cm and the mm for A. Then write the cm and the mm for B.", {"k": "own"}]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is the glue stick 6 cm and 4 mm long?",
+  "steps": [
+   "The glue stick starts at 6 mm, not at 0. It ends at 6 cm and 4 mm.",
+   "6 cm and 4 mm = 64 mm.",
+   "Take away the 6 mm before the start.",
+   "So 64 − 6 = 58 mm. Circle No. It is 5 cm and 8 mm long."
+  ],
+  "why": "The length is the space from the start to the end. We do not count the space before the start.",
+  "say": [
+   "It does not start at 0.",
+   "64 − 6 = 58 mm.",
+   "It is 5 cm and 8 mm."
+  ],
+  "answer": "No. The glue stick starts at 6 mm, not at 0. It is 5 cm and 8 mm long.",
+  "pic": {
+   "fp": "7rdtke",
+   "make": [
+    ["Lay a glue stick on the ruler, as in the picture. Look at the start. It is not at 0.", {"k": "own", "marks": [["dot", 74.8, 50, "r"]]}],
+    ["Count the small marks from 0 to the start. This space is not part of the glue stick.", {"k": "own", "marks": [["fill", 46, 54, 28.8, 24, "o"]]}],
+    ["Cut a paper strip as long as the glue stick. Slide it to 0. Read the cm, then the mm.", {"k": "own", "marks": [["fill", 74.8, 45.5, 278.4, 8.5, "o"], ["arrow", 74.8, -10, 46, -10, "r"], ["t", 60, -28, "slide", "r", 18]], "crop": [0, -44, 456, 164]}]
+   ],
+   "see": [
+    ["Look at the glue stick. Find where it starts and where it ends.", {"k": "own", "marks": [["dot", 74.8, 50, "r"], ["dot", 353.2, 50, "r"]]}],
+    ["Bilal read only the end: 6 cm and 4 mm. The start is at 6 mm, not at 0.", {"k": "own", "marks": [["dot", 74.8, 50, "r"], ["fill", 46, 54, 28.8, 24, "o"]]}],
+    ["Jump from the start to 1 cm. This is 4 mm.", {"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}],
+    ["Jump from 1 cm to 6 cm. This is 5 cm. Then jump 4 mm to the end.", {"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20], ["path", "M94,0 Q214.0,-24 334,0", "r"], ["t", 214.0, -26.0, "5 cm", "r", 20], ["path", "M334,0 Q343.6,-24 353.2,0", "r"], ["t", 343.6, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}],
+    ["So put the 3 jumps together. Write the length. Circle Yes or No.", [{"k": "own", "marks": [["path", "M74.8,0 Q84.4,-24 94,0", "r"], ["t", 84.4, -26.0, "4 mm", "r", 20], ["path", "M94,0 Q214.0,-24 334,0", "r"], ["t", 214.0, -26.0, "5 cm", "r", 20], ["path", "M334,0 Q343.6,-24 353.2,0", "r"], ["t", 343.6, -26.0, "4 mm", "r", 20]], "crop": [0, -44, 456, 164]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the length of Omar's line.",
+  "steps": [
+   "Sara: 5 cm and 4 mm = 54 mm.",
+   "Omar's line is 5 mm shorter. Take 4 mm away: 54 − 4 = 50.",
+   "Take 1 mm more away.",
+   "So 50 − 1 = 49 mm. Omar's line is 4 cm and 9 mm."
+  ],
+  "why": "Shorter means less. We change to mm first, then take 5 mm away.",
+  "say": [
+   "Sara has 54 mm.",
+   "5 mm shorter: 54 − 5.",
+   "49 mm is 4 cm 9 mm."
+  ],
+  "answer": "Omar's line is 4 cm and 9 mm long. That is 49 mm.",
+  "pic": {
+   "fp": "ndk7h8",
+   "make": [
+    ["Draw Sara's line with a ruler. It is 5 cm and 4 mm.", {"k": "own", "marks": [["dot", 46, 12, "r"], ["dot", 348.4, 12, "r"]]}],
+    ["Omar's line is 5 mm shorter. Start at the end of Sara's line. Go back 5 small marks.", {"k": "own", "marks": [["arrow", 348.4, 2, 322, 2, "r"], ["t", 400, 12, "5 mm back", "r", 22]], "crop": [284, -12, 180, 110]}],
+    ["Rub out this part. Read where Omar's line ends.", {"k": "own", "marks": [["fill", 320.4, 3, 31, 18, "w"], ["t", 400, 12, "5 mm gone", "r", 22]], "crop": [284, -12, 180, 110]}]
+   ],
+   "see": [
+    ["Look at Sara's line. It is 5 cm and 4 mm. Omar's line is 5 mm shorter.", {"k": "own"}],
+    ["5 cm is 50 mm. 50 mm and 4 mm is 54 mm.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"top": "54 mm", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [4, "4", "o"]]}]}]],
+    ["Start at 54. Jump back 4 mm to 50 mm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"]]}]],
+    ["4 and 1 make 5. Jump back 1 mm more.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]],
+    ["So write how many mm. Then write it as cm and mm. 10 mm = 1 cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 44, "hi": 56, "step": 1, "lab": [44, 46, 50, 54, 56], "jumps": [[54, 50, "− 4"], [50, 49, "− 1"]], "pts": [[49, "?", "r"]]}]]
+   ]
+  }
  }
 }

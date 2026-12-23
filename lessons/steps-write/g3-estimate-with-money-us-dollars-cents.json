@@ -348,5 +348,70 @@
    "About QR 11 change."
   ],
   "answer": "Huda gets about QR 11 change."
+ },
+ "ido-2": {
+  "goal": "We find: about how much the 2 things cost in all.",
+  "steps": [
+   "QR 4 and 85 dh is nearer to QR 5.",
+   "QR 2 and 70 dh is nearer to QR 3.",
+   "Add the rounded prices.",
+   "So QR 5 + QR 3 = QR 8. The total is about QR 8."
+  ],
+  "why": "50 dh or more rounds up to the next riyal. Whole riyals are easy to add.",
+  "say": [
+   "The juice is about 5 riyals.",
+   "The notebook is about 3 riyals.",
+   "The total is about 8 riyals."
+  ],
+  "answer": "QR 5 + QR 3 = QR 8. The total cost is about QR 8.",
+  "pic": {
+   "fp": "1dr5y56",
+   "make": [
+    ["Make the price of the juice with play money: QR 4 and 85 dh.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"]], ["mon", ["c50", "c25", "c10"], {"lab": "85 dh"}]]}],
+    ["85 dh is more than 50 dh. Put a QR 1 note in place of the coins.", {"k": "gk", "p": [["mon", ["n1", "n1", "n1", "n1"]], ["mon", ["c50", "c25", "c10"], {"x": [0, 1, 2]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Do the same for the notebook, QR 2 and 70 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["mon", ["c50", "c10", "c10"], {"x": [0, 1, 2]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Put the rounded amounts together. About how many riyals is it?", {"k": "gk", "p": [["row", ["mon", ["n5"], {"lab": "juice"}], ["mon", ["n1", "n1", "n1"], {"lab": "notebook"}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. Read the riyals and the dirhams.", {"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189]}],
+    ["The juice is QR 4 and 85 dh. 85 dh is more than half a riyal. It is nearer to QR 5.", [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 5], "pts": [[4.85, "juice", "o"]], "half": 4.5}]],
+    ["The notebook is QR 2 and 70 dh. It is nearer to QR 3.", [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.7, "notebook", "b"]], "half": 2.5}]],
+    ["Draw a bar with the 2 rounded prices.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"parts": [[5, "QR 5", "o"], [3, "QR 3", "b"]], "top": "?"}]}]],
+    ["So write the 2 rounded prices. Add them to estimate the total.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is QR 10 enough for the 2 things?",
+  "steps": [
+   "QR 6 and 95 dh is about QR 7.",
+   "QR 2 and 80 dh is about QR 3.",
+   "We rounded both prices up. The real cost is a little less than the estimate.",
+   "So QR 7 + QR 3 = QR 10. The real cost is less. Yes, QR 10 is enough."
+  ],
+  "why": "When we round both prices up, the real cost is less than the estimate.",
+  "say": [
+   "About 7 riyals and 3 riyals.",
+   "The estimate is 10 riyals.",
+   "The real cost is less.",
+   "10 riyals is enough."
+  ],
+  "answer": "About QR 7 + QR 3 = QR 10. Yes, QR 10 is enough.",
+  "pic": {
+   "fp": "1shtckw",
+   "make": [
+    ["Make the price of the cap with play money: QR 6 and 95 dh.", {"k": "gk", "p": [["mon", ["n5", "n1"]], ["mon", ["c50", "c25", "c10", "c10"], {"lab": "95 dh"}]]}],
+    ["95 dh is almost 1 riyal. Put a QR 1 note in place of the coins.", {"k": "gk", "p": [["mon", ["n5", "n1"]], ["mon", ["c50", "c25", "c10", "c10"], {"x": [0, 1, 2, 3]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Do the same for the pencil, QR 2 and 80 dh.", {"k": "gk", "p": [["mon", ["n1", "n1"]], ["mon", ["c50", "c10", "c10", "c10"], {"x": [0, 1, 2, 3]}], ["mon", ["n1"], {"lab": "one more QR 1"}]]}],
+    ["Put the rounded amounts next to Sara's QR 10. Is it enough?", {"k": "gk", "p": [["mon", ["n10"], {"lab": "Sara"}], ["row", ["mon", ["n5", "n1", "n1"], {"lab": "cap"}], ["mon", ["n1", "n1", "n1"], {"lab": "pencil"}], {"gap": 40}]]}]
+   ],
+   "see": [
+    ["Look at the 2 prices. Sara has QR 10. Read the riyals and the dirhams.", {"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"], ["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189]}],
+    ["The cap is QR 6 and 95 dh. It is nearer to QR 7.", [{"k": "own", "marks": [["path", "M2,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 6, "hi": 7, "step": 0.1, "lab": [6, 7], "pts": [[6.95, "cap", "r"]], "half": 6.5}]],
+    ["The pencil is QR 2 and 80 dh. It is nearer to QR 3.", [{"k": "own", "marks": [["path", "M177,100 h157 v82 h-157 Z", "r"]], "crop": [-2, -2, 341, 189], "h": 170}, {"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": [2, 3], "pts": [[2.8, "pencil", "o"]], "half": 2.5}]],
+    ["Put Sara's QR 10 under the estimate. We rounded both prices up. The real cost is a little less.", [{"k": "own", "crop": [-2, -2, 341, 189], "h": 170}, {"k": "bar", "rows": [{"lab": "estimate", "parts": [[7, "QR 7", "o"], [3, "QR 3", "b"]]}, {"lab": "Sara", "parts": [[10, "QR 10", "p"]]}]}]],
+    ["So write the 2 rounded prices and add. Then circle yes or no.", [{"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}, {"k": "cards", "items": ["yes", "no"]}]]
+   ]
+  }
  }
 }

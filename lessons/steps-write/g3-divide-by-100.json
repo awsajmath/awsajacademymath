@@ -48,20 +48,34 @@
   "answer": "700 ÷ 100 = 7."
  },
  "ido-1": {
-  "goal": "We find: 2,100 ÷ 100.",
+  "goal": "We find: how many hundreds are in 2,100.",
   "steps": [
-   "Write 2,100 in a place value chart: 2 thousands and 1 hundred.",
-   "÷ 100: every digit moves 2 places to the right.",
-   "2 thousands become 2 tens. 1 hundred becomes 1 one.",
-   "So 2,100 ÷ 100 = 21."
+   "1 thousand = 10 hundreds.",
+   "2 thousands = 20 hundreds.",
+   "2,100 is 20 hundreds and 1 more hundred.",
+   "So 20 + 1 = 21 hundreds. 2,100 ÷ 100 = 21."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 21 × 100 = 2,100.",
+  "why": "÷ 100 asks how many hundreds. Check: 21 × 100 = 2,100.",
   "say": [
-   "÷ 100: 2 places right.",
-   "The digits move.",
+   "1 thousand is 10 hundreds.",
+   "2 thousands are 20 hundreds.",
    "2,100 ÷ 100 = 21."
   ],
-  "answer": "2,100 ÷ 100 = 21."
+  "answer": "2 thousands = 20 hundreds. 2,100 ÷ 100 = 21.",
+  "pic": {
+   "fp": "18mff77",
+   "make": [
+    ["Build 2,100 with counters: 2 thousands and 1 hundred.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 1}]}],
+    ["Exchange 1 thousand for 10 hundreds. Put them with the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 11}], "add": {"H": 10}}],
+    ["Exchange the other thousand too. Now count all the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 21}], "add": {"H": 10}}]
+   ],
+   "see": [
+    ["Look at the counters. 2 thousands and 1 hundred make 2,100.", {"k": "own"}],
+    ["2,100 ÷ 100 asks: how many hundreds are in 2,100? 1 thousand is 10 hundreds.", [{"k": "own", "h": 120, "marks": [["ring", 97, 6, 76, 76]]}, {"k": "bar", "rows": [{"top": "2,100", "parts": [[1000, "1,000", "p"], [1000, "1,000", "p"], [100, "", "g"]]}, {"parts": [[100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [1000, "1,000", "p"], [100, "", "g"]], "under": [[0, 9, "10 hundreds"]]}]}]],
+    ["Cut the other thousand too. How many hundreds are in 2 thousands?", [{"k": "own", "h": 120, "marks": [["ring", 97, 6, 76, 76], ["ring", 177, 6, 76, 76]]}, {"k": "bar", "rows": [{"top": "2,100", "parts": [[1000, "1,000", "p"], [1000, "1,000", "p"], [100, "", "g"]]}, {"parts": [[100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"]], "under": [[0, 19, "? hundreds"]]}]}]],
+    ["So add the 1 hundred at the end. Write 2,100 ÷ 100.", [{"k": "own", "h": 120, "marks": [["ring", 257, 6, 76, 76]]}, {"k": "bar", "rows": [{"top": "2,100", "parts": [[1000, "1,000", "p"], [1000, "1,000", "p"], [100, "", "g"]]}, {"parts": [[100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"], [100, "", "g"]], "under": [[0, 20, "? hundreds"]]}]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: 4,300 ÷ 100.",
@@ -112,20 +126,34 @@
   "answer": "600 ÷ 100 = 6."
  },
  "wedo-2": {
-  "goal": "We find: 1,600 ÷ 100.",
+  "goal": "We decide: do we multiply 1,600 by 100?",
   "steps": [
-   "Write 1,600 in a place value chart: 1 thousand and 6 hundreds.",
-   "÷ 100: every digit moves 2 places to the right.",
+   "We know 100 × the missing number = 1,600.",
+   "The inverse of × 100 is ÷ 100. We divide.",
    "1 thousand becomes 1 ten. 6 hundreds become 6 ones.",
-   "So 1,600 ÷ 100 = 16."
+   "So 1,600 ÷ 100 = 16. No, Jassim is not right."
   ],
-  "why": "Every digit moves 2 places right, so the number is 100 times smaller. Check: 16 × 100 = 1,600.",
+  "why": "To find a missing number in a ×, use ÷. Check: 100 × 16 = 1,600.",
   "say": [
-   "÷ 100: 2 places right.",
-   "The digits move.",
+   "The inverse is ÷ 100.",
+   "The digits move 2 places right.",
    "1,600 ÷ 100 = 16."
   ],
-  "answer": "1,600 ÷ 100 = 16."
+  "answer": "No. Use the inverse: 1,600 ÷ 100 = 16.",
+  "pic": {
+   "fp": "ir523g",
+   "make": [
+    ["Build 1,600 with counters: 1 thousand and 6 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 6}]}],
+    ["How many hundreds make 1,600? Exchange the thousand for 10 hundreds. Count all the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 16}], "add": {"H": 10}}]
+   ],
+   "see": [
+    ["Read what Jassim says. We need the missing number in 100 × ? = 1,600.", {"k": "own"}],
+    ["Draw it as a machine: a number × 100 makes 1,600. Go back with the inverse: ÷ 100.", {"k": "mach", "in": "?", "ops": ["× 100"], "out": "1,600", "back": ["÷ 100"]}],
+    ["Jassim multiplies 1,600 by 100. That is 160,000. The missing number must be less than 1,600.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,600", ["Jassim", "160,000"]]}],
+    ["Divide: every digit moves 2 places right. The 1 moves from the thousands to the tens.", {"k": "pv", "cols": "Th H T O", "rows": ["1,600", ["÷ 100", "1 "]], "hl": ["T"], "move": [0, 1]}],
+    ["So move the 6 too. Write 1,600 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "Th H T O", "rows": ["1,600", ["÷ 100", "1?"]], "hl": ["O"]}]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: 500 ÷ 100.",

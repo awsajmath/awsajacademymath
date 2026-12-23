@@ -238,8 +238,8 @@
  "ido-0": {
   "goal": "We find: the 3 numbers in order from smallest to greatest.",
   "steps": [
-   "Hundreds: 3, 2 and 2.",
-   "241 and 216: tens 4 and 1.",
+   "241 has 2 hundreds, 315 has 3 and 216 has 2. 315 is the greatest.",
+   "241 has 4 tens. 216 has 1 ten. 216 is less than 241.",
    "So smallest first: 216, 241, 315."
   ],
   "why": "The greatest place decides first. Same digit? The next place decides.",
@@ -249,13 +249,29 @@
    "Smallest first."
   ],
   "answer": "From smallest to greatest: 216, 241, 315.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "pic": {
+   "fp": "vo6qhi",
+   "make": [
+    ["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 2, 4, 1, {"lab": "241"}], {"gap": 10}], ["row", ["b10", 3, 1, 5, {"lab": "315"}], {"gap": 10}], ["row", ["b10", 2, 1, 6, {"lab": "216"}], {"gap": 10}]]}],
+    ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 2, 4, 1, {"lab": "241"}], {"gap": 10}], ["row", ["b10", 3, 1, 5, {"lab": "315"}], {"gap": 10}], ["row", ["b10", 2, 1, 6, {"lab": "216"}], {"gap": 10}]]}],
+    ["241 and 216 have the same flats. Put them together. Which one has fewer rods?", {"k": "gk", "p": [["row", ["b10", 2, 4, 1, {"lab": "241"}], {"gap": 10}], ["row", ["b10", 2, 1, 6, {"lab": "216"}], {"gap": 10}]]}],
+    ["Now write each number on a card. Put the smallest number first.", [{"k": "cards", "items": ["241", "315", "216"]}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Point to each number: 241, 315, 216.", {"k": "own"}],
+    ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V189 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["241", "???"], ["315", "???"], ["216", "???"]], "hl": ["H"]}]],
+    ["The hundreds are 2, 3 and 2. 241 and 216 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V189 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["241", "2??"], ["315", "3??"], ["216", "2??"]], "hl": ["H"]}]],
+    ["Now compare 241 and 216. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V189 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["241", "2??"], ["216", "2??"]], "hl": ["T"]}]],
+    ["241 has 4 tens. 216 has 1 ten.", [{"k": "own", "marks": [["path", "M206,33 H378 V189 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["241", "24?"], ["216", "21?"]], "hl": ["T"]}]],
+    ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: the 3 numbers in order from greatest to smallest.",
   "steps": [
-   "Hundreds: 7, 6 and 7.",
-   "726 and 762: tens 2 and 6.",
+   "762 has 7 hundreds, 726 has 7 and 627 has 6. 627 is the smallest.",
+   "762 has 6 tens. 726 has 2 tens. 762 is greater than 726.",
    "So greatest first: 762, 726, 627."
   ],
   "why": "The greatest place decides first. Same digit? The next place decides.",
@@ -265,7 +281,23 @@
    "Greatest first."
   ],
   "answer": "From greatest to smallest: 762, 726, 627.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "pic": {
+   "fp": "1bynk2a",
+   "make": [
+    ["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 7, 6, 2, {"lab": "762"}], {"gap": 10}], ["row", ["b10", 7, 2, 6, {"lab": "726"}], {"gap": 10}], ["row", ["b10", 6, 2, 7, {"lab": "627"}], {"gap": 10}]]}],
+    ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 7, 6, 2, {"lab": "762"}], {"gap": 10}], ["row", ["b10", 7, 2, 6, {"lab": "726"}], {"gap": 10}], ["row", ["b10", 6, 2, 7, {"lab": "627"}], {"gap": 10}]]}],
+    ["762 and 726 have the same flats. Put them together. Which one has more rods?", {"k": "gk", "p": [["row", ["b10", 7, 6, 2, {"lab": "762"}], {"gap": 10}], ["row", ["b10", 7, 2, 6, {"lab": "726"}], {"gap": 10}]]}],
+    ["Now write each number on a card. Put the greatest number first.", [{"k": "cards", "items": ["762", "726", "627"]}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Point to each number: 762, 726, 627.", {"k": "own"}],
+    ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V249 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["762", "???"], ["726", "???"], ["627", "???"]], "hl": ["H"]}]],
+    ["The hundreds are 7, 7 and 6. 762 and 726 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V249 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["762", "7??"], ["726", "7??"], ["627", "6??"]], "hl": ["H"]}]],
+    ["Now compare 762 and 726. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V249 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["762", "7??"], ["726", "7??"]], "hl": ["T"]}]],
+    ["762 has 6 tens. 726 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V249 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["762", "76?"], ["726", "72?"]], "hl": ["T"]}]],
+    ["So write the greatest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ]
+  }
  },
  "wedo-0": {
   "goal": "We find: 341, 431 and 413 in order from smallest to greatest.",
@@ -281,7 +313,24 @@
    "Smallest first."
   ],
   "answer": "From smallest to greatest: 341, 413, 431.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {
+   "fp": "1rk9j1d",
+   "make": [
+    ["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 4, 3, 1, {"lab": "431"}], {"gap": 10}], ["row", ["b10", 4, 1, 3, {"lab": "413"}], {"gap": 10}], ["row", ["b10", 3, 4, 1, {"lab": "341"}], {"gap": 10}]]}],
+    ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 4, 3, 1, {"lab": "431"}], {"gap": 10}], ["row", ["b10", 4, 1, 3, {"lab": "413"}], {"gap": 10}], ["row", ["b10", 3, 4, 1, {"lab": "341"}], {"gap": 10}]]}],
+    ["431 and 413 have the same flats. Put them together. Which one has fewer rods?", {"k": "gk", "p": [["row", ["b10", 4, 3, 1, {"lab": "431"}], {"gap": 10}], ["row", ["b10", 4, 1, 3, {"lab": "413"}], {"gap": 10}]]}],
+    ["341 has the fewest flats. It is on the first line. Now put the other 2 cards in order.", [{"k": "cards", "items": ["431", "413"]}, {"k": "cards", "items": ["341", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Point to each number: 431, 413, 341.", {"k": "own"}],
+    ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["431", "???"], ["413", "???"], ["341", "???"]], "hl": ["H"]}]],
+    ["The hundreds are 4, 4 and 3. 431 and 413 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["431", "4??"], ["413", "4??"], ["341", "3??"]], "hl": ["H"]}]],
+    ["Now compare 431 and 413. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["431", "4??"], ["413", "4??"]], "hl": ["T"]}]],
+    ["431 has 3 tens. 413 has 1 ten.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["431", "43?"], ["413", "41?"]], "hl": ["T"]}]],
+    ["So 341 is first. Write the other two numbers in order.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["341", "?", "?"]}]]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is Badr right that 84 is the greatest?",
@@ -321,8 +370,8 @@
  "youdo-0": {
   "goal": "We find: the 3 numbers in order from smallest to greatest.",
   "steps": [
-   "Hundreds: 2, 1 and 1.",
-   "152 and 125: tens 5 and 2.",
+   "152 has 1 hundred, 125 has 1 and 215 has 2. 215 is the greatest.",
+   "152 has 5 tens. 125 has 2 tens. 125 is less than 152.",
    "So smallest first: 125, 152, 215."
   ],
   "why": "The greatest place decides first. Same digit? The next place decides.",
@@ -332,7 +381,23 @@
    "Smallest first."
   ],
   "answer": "From smallest to greatest: 125, 152, 215.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide."
+  "pic": {
+   "fp": "vo6qhi",
+   "make": [
+    ["Build the 3 numbers with flats, rods and cubes.", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}],
+    ["Look at the flats. Flats are hundreds. Which 2 numbers have the same flats?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}], ["row", ["b10", 2, 1, 5, {"lab": "215"}], {"gap": 10}]]}],
+    ["152 and 125 have the same flats. Put them together. Which one has fewer rods?", {"k": "gk", "p": [["row", ["b10", 1, 5, 2, {"lab": "152"}], {"gap": 10}], ["row", ["b10", 1, 2, 5, {"lab": "125"}], {"gap": 10}]]}],
+    ["Now write each number on a card. Put the smallest number first.", [{"k": "cards", "items": ["152", "125", "215"]}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ],
+   "see": [
+    ["Look at the chart. Point to each number: 152, 125, 215.", {"k": "own"}],
+    ["Look at the hundreds first. How many hundreds does each number have?", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "???"], ["125", "???"], ["215", "???"]], "hl": ["H"]}]],
+    ["The hundreds are 1, 1 and 2. 152 and 125 have the same hundreds.", [{"k": "own", "marks": [["path", "M34,33 H206 V159 H34 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"], ["215", "2??"]], "hl": ["H"]}]],
+    ["Now compare 152 and 125. How many tens does each one have?", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "1??"], ["125", "1??"]], "hl": ["T"]}]],
+    ["152 has 5 tens. 125 has 2 tens.", [{"k": "own", "marks": [["path", "M206,33 H378 V159 H206 Z", "r"]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": [["152", "15?"], ["125", "12?"]], "hl": ["T"]}]],
+    ["So write the smallest number first. Then write the next two.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["?", "?", "?"]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: the prices in order from most to least.",

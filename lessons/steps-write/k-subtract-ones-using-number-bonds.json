@@ -341,5 +341,89 @@
    "13 − 3 = 10. True."
   ],
   "answer": "True. 13 − 3 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: what makes 10 with 4.",
+  "steps": [
+   "A ten frame has 10 boxes.",
+   "4 boxes have a counter.",
+   "Count the empty boxes.",
+   "So 4 + 6 = 10. Write 6."
+  ],
+  "why": "The counters and the empty boxes make 10 together.",
+  "say": [
+   "4 boxes are full.",
+   "6 boxes are empty.",
+   "4 and 6 make 10."
+  ],
+  "answer": "4 and 6 make 10.",
+  "pic": {
+   "fp": "1is6cvl",
+   "see": [
+    ["Look at the ten frame. Count the red counters.", {"k": "own", "crop": [-4, -4, 216, 96], "marks": [["path", "M4,4 h160 v40 h-160 Z", "b"]]}],
+    ["There are 4 red counters.", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["path", "M4,4 h160 v40 h-160 Z", "b"]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]],
+    ["Count the empty boxes: 1, 2 ...", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170, "marks": [["t", 184, 24, "1", "b", 26], ["t", 24, 64, "2", "b", 26], ["t", 64, 64, "?", "b", 26], ["t", 104, 64, "?", "b", 26], ["t", 144, 64, "?", "b", 26], ["t", 184, 64, "?", "b", 26]]}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]],
+    ["So write how many empty boxes.", [{"k": "own", "crop": [-4, -4, 216, 96], "h": 170}, {"k": "gk", "p": [["eq", "{r:4} + [?] = 10", 44]]}]]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 1 less than 16.",
+  "steps": [
+   "Find 16.",
+   "1 less is the number just before.",
+   "Go back 1 from 16.",
+   "So 1 less than 16 is 15. Write 15."
+  ],
+  "why": "When we count back, each number is 1 less.",
+  "say": [
+   "Start at 16.",
+   "Go back 1.",
+   "1 less than 16 is 15."
+  ],
+  "answer": "1 less than 16 is 15.",
+  "pic": {
+   "fp": "1ki8hpt",
+   "see": [
+    ["Point to 16. Say it.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M74,4 h70 v62 h-70 Z", "b"]]}],
+    ["1 less is 1 jump back.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}],
+    ["Look at 16: 1 ten and 6 ones.", [{"k": "own", "h": 110}, {"k": "gk", "p": [["b10", 0, 1, 6]]}]],
+    ["Take 1 one away. How many now?", [{"k": "own", "h": 110, "marks": [["t", 39, 35, "?", "b", 34]]}, {"k": "gk", "p": [["b10", 0, 1, 6, {"x": [0, 0, 1]}]]}]],
+    ["So write the number just before 16.", {"k": "own", "crop": [-6, -46, 160, 118], "marks": [["path", "M106,2 Q74,-40 42,0 M42,0 l12,-2 M42,0 l0,-13", "g"], ["t", 74, -34, "1 less", "g", 18], ["t", 39, 35, "?", "b", 34]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: Khawla says 19 − 8 = 1. True or False?",
+  "steps": [
+   "Look at the ones: 9 − 8 = 1.",
+   "We did not take the ten away.",
+   "1 ten and 1 one are left.",
+   "So 19 − 8 = 11, not 1. Circle False."
+  ],
+  "why": "We take 8 from the ones. The ten stays.",
+  "say": [
+   "9 − 8 = 1.",
+   "The ten stays.",
+   "19 − 8 = 11."
+  ],
+  "answer": "It is False. 9 − 8 = 1, and the ten stays. 19 − 8 = 11.",
+  "pic": {
+   "fp": "153czih",
+   "make": [
+    ["Fill 1 ten frame. Put 9 counters in the next one.", {"k": "gk", "p": [["tf", 19, 0]]}],
+    ["Take 8 away from the 9 ones. How many ones are left?", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}]]}],
+    ["1 one is left. Is the full ten still there?", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}], ["t", "9 − 8 = 1", "k", 32]]}],
+    ["The ten is still there. Put the ten and the 1 together.", {"k": "gk", "p": [["tf", 19, 0, {"x": 8}], ["eq", "10 + 1 = [?]", 44]]}]
+   ],
+   "see": [
+    ["Khawla says 19 − 8 = 1. Look: 8 counters are crossed out.", {"k": "own", "crop": [-6, -6, 300, 210]}],
+    ["Look at the ones. 9 − 8 = ?", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,103 h226 v94 h-226 Z", "b"], ["t", 260, 150, "?", "b", 36]]}],
+    ["9 − 8 = 1. There is 1 one left.", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,103 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36]]}],
+    ["Look at the top frame. Did we take any away?", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,1 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36], ["t", 260, 48, "?", "b", 36]]}],
+    ["No. The ten stays: 10.", {"k": "own", "crop": [-6, -6, 300, 210], "marks": [["path", "M1,1 h226 v94 h-226 Z", "b"], ["t", 260, 150, "1", "b", 36], ["t", 260, 48, "10", "b", 36]]}],
+    ["So put 10 and 1 together. Circle True or False.", [{"k": "own", "crop": [-6, -6, 300, 210], "h": 170, "marks": [["t", 260, 150, "1", "b", 36], ["t", 260, 48, "10", "b", 36]]}, {"k": "gk", "p": [["eq", "19 − 8 = 1", 38], ["opt", ["True", "False"]]]}]]
+   ]
+  }
  }
 }

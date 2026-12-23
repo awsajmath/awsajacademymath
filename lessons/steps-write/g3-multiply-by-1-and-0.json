@@ -144,7 +144,23 @@
    "Nothing to count.",
    "4 × 0 = 0."
   ],
-  "answer": "4 × 0 = 0."
+  "answer": "4 × 0 = 0.",
+  "pic": {
+   "fp": "4x17e6",
+   "make": [
+    ["Take 4 paper plates. Put them on the table.", {"k": "gk", "p": [["grp", 4, 0, {"k": "ring"}]]}],
+    ["Put 0 strawberries on each plate. Leave every plate empty.", {"k": "gk", "p": [["grp", 4, 0, {"k": "ring", "lab": "0"}]]}],
+    ["Look on every plate. Count all the strawberries.", {"k": "gk", "p": [["grp", 4, 0, {"k": "ring", "lab": "0"}], ["t", "strawberries in all: ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the plates.", {"k": "own"}],
+    ["Count the plates. How many groups are there?", {"k": "own", "marks": [["ring", 2, 4, 148, 148]]}],
+    ["There are 4 plates. That is 4 groups.", {"k": "own", "marks": [["t", 76, 78, "1", "r", 34], ["t", 240, 78, "2", "r", 34], ["t", 76, 202, "3", "r", 34], ["t", 240, 202, "4", "r", 34]]}],
+    ["Read the story again. There are 0 strawberries on each plate.", {"k": "own", "marks": [["t", 76, 78, "0", "b", 34], ["t", 240, 78, "0", "b", 34], ["t", 76, 202, "0", "b", 34], ["t", 240, 202, "0", "b", 34]]}],
+    ["4 groups of 0 is 0 + 0 + 0 + 0. Is there anything to add?", [{"k": "own", "marks": [["t", 76, 78, "0", "b", 34], ["t", 240, 78, "0", "b", 34], ["t", 76, 202, "0", "b", 34], ["t", 240, 202, "0", "b", 34]], "h": 170}, {"k": "eq", "rows": ["0 + 0 + 0 + 0 = ?"]}]],
+    ["So write how many strawberries there are in all.", [{"k": "own", "marks": [["t", 76, 78, "0", "b", 34], ["t", 240, 78, "0", "b", 34], ["t", 76, 202, "0", "b", 34], ["t", 240, 202, "0", "b", 34]], "h": 170}, {"k": "eq", "rows": ["4 × 0 = ?"]}]]
+   ]
+  }
  },
  "ido-2": {
   "goal": "We find: 5 × 1 × 3 = ?",
@@ -165,34 +181,66 @@
  "wedo-0": {
   "goal": "We find: a multiplication for the strawberries.",
   "steps": [
-   "Count the plates: 6.",
+   "Count the plates. There are 6 groups.",
    "There is 1 strawberry on each plate.",
-   "6 groups of 1 is 6.",
+   "This is 6 groups of 1. We write 6 × 1.",
    "So 6 × 1 = 6."
   ],
-  "why": "6 plates with 1 on each is 6 strawberries.",
+  "why": "6 plates with 1 on each is 6 strawberries. × 1 does not change the number.",
   "say": [
    "6 plates, 1 on each.",
    "6 groups of 1.",
    "6 × 1 = 6."
   ],
-  "answer": "6 × 1 = 6."
+  "answer": "6 × 1 = 6.",
+  "pic": {
+   "fp": "69hvo5",
+   "make": [
+    ["Take 6 paper plates.", {"k": "gk", "p": [["grp", 6, 0, {"k": "ring"}]]}],
+    ["Put 1 strawberry on each plate. Use a red counter.", {"k": "gk", "p": [["grp", 6, 1, {"k": "ring", "c": ["r"], "lab": "1"}]]}],
+    ["Say it as groups: 6 groups of 1. How many strawberries in all?", {"k": "gk", "p": [["grp", 6, 1, {"k": "ring", "c": ["r"], "lab": "1"}], ["t", "6 groups of 1 = ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at the plates. Each plate has the same number of strawberries.", {"k": "own"}],
+    ["Count the plates. How many groups are there?", {"k": "own", "marks": [["ring", 2, 4, 148, 148]]}],
+    ["There are 6 plates. That is 6 groups.", {"k": "own", "marks": [["t", 76, 130, "1", "b", 32], ["t", 240, 130, "2", "b", 32], ["t", 404, 130, "3", "b", 32], ["t", 568, 130, "4", "b", 32], ["t", 76, 254, "5", "b", 32], ["t", 240, 254, "6", "b", 32]]}],
+    ["Look at 1 plate. How many strawberries are on it?", {"k": "own", "marks": [["ring", 46, 40, 60, 56]]}],
+    ["There is 1 on each plate. 6 groups of 1: we write 6 × 1.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["6 × 1 = ?"]}]],
+    ["So count all the strawberries. Write the multiplication with its product.", "="]
+   ]
+  }
  },
  "wedo-1": {
   "goal": "We find: a multiplication for the flowers.",
   "steps": [
-   "There are 8 vases.",
+   "Count the vases. There are 8 groups.",
    "There are 0 flowers in each vase.",
-   "8 groups of 0 is 0.",
+   "This is 8 groups of 0. We write 8 × 0.",
    "So 8 × 0 = 0."
   ],
-  "why": "8 empty vases hold 0 flowers.",
+  "why": "8 empty vases hold 0 flowers. Any number × 0 is 0.",
   "say": [
    "8 vases, 0 in each.",
    "8 groups of 0.",
    "8 × 0 = 0."
   ],
-  "answer": "8 × 0 = 0."
+  "answer": "8 × 0 = 0.",
+  "pic": {
+   "fp": "1fqn7fp",
+   "make": [
+    ["Take 8 cups. Each cup is a vase.", {"k": "gk", "p": [["grp", 8, 0, {"k": "box"}]]}],
+    ["Put 0 flowers in each cup. Leave every cup empty.", {"k": "gk", "p": [["grp", 8, 0, {"k": "box", "lab": "0"}]]}],
+    ["Say it as groups: 8 groups of 0. Look in every cup. Count the flowers.", {"k": "gk", "p": [["grp", 8, 0, {"k": "box", "lab": "0"}], ["t", "8 groups of 0 = ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the vases. Is there a flower in any vase?", {"k": "own"}],
+    ["Count the vases. How many groups are there?", {"k": "own", "marks": [["ring", 0, -17, 58, 92]], "crop": [-6, -24, 490, 108]}],
+    ["There are 8 vases. That is 8 groups.", {"k": "own", "marks": [["t", 29, 46, "1", "n", 26], ["t", 89, 46, "2", "n", 26], ["t", 149, 46, "3", "n", 26], ["t", 209, 46, "4", "n", 26], ["t", 269, 46, "5", "n", 26], ["t", 329, 46, "6", "n", 26], ["t", 389, 46, "7", "n", 26], ["t", 449, 46, "8", "n", 26]]}],
+    ["Read the story again. There are 0 flowers in each vase.", {"k": "own", "marks": [["t", 29, 46, "0", "n", 26], ["t", 89, 46, "0", "n", 26], ["t", 149, 46, "0", "n", 26], ["t", 209, 46, "0", "n", 26], ["t", 269, 46, "0", "n", 26], ["t", 329, 46, "0", "n", 26], ["t", 389, 46, "0", "n", 26], ["t", 449, 46, "0", "n", 26]]}],
+    ["8 groups of 0: we write 8 × 0. What is the product?", [{"k": "own", "marks": [["t", 29, 46, "0", "n", 26], ["t", 89, 46, "0", "n", 26], ["t", 149, 46, "0", "n", 26], ["t", 209, 46, "0", "n", 26], ["t", 269, 46, "0", "n", 26], ["t", 329, 46, "0", "n", 26], ["t", 389, 46, "0", "n", 26], ["t", 449, 46, "0", "n", 26]], "h": 120}, {"k": "eq", "rows": ["8 × 0 = ?"]}]],
+    ["So count all the flowers. Write the multiplication with its product.", "="]
+   ]
+  }
  },
  "wedo-2": {
   "goal": "We decide: is 9 × 0 = 9 true or false?",
@@ -230,18 +278,34 @@
  "youdo-0": {
   "goal": "We find: a multiplication for the strawberries.",
   "steps": [
-   "Count the plates: 5.",
-   "Count on 1 plate: 1 strawberry.",
-   "5 groups of 1 is 5.",
+   "Count the plates. There are 5 groups.",
+   "There is 1 strawberry on each plate.",
+   "This is 5 groups of 1. We write 5 × 1.",
    "So 5 × 1 = 5."
   ],
-  "why": "5 plates with 1 on each is 5 strawberries.",
+  "why": "5 plates with 1 on each is 5 strawberries. × 1 does not change the number.",
   "say": [
    "5 plates, 1 on each.",
    "5 groups of 1.",
    "5 × 1 = 5."
   ],
-  "answer": "5 × 1 = 5."
+  "answer": "5 × 1 = 5.",
+  "pic": {
+   "fp": "69hvo5",
+   "make": [
+    ["Take 5 paper plates.", {"k": "gk", "p": [["grp", 5, 0, {"k": "ring"}]]}],
+    ["Put 1 strawberry on each plate. Use a red counter.", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring", "c": ["r"], "lab": "1"}]]}],
+    ["Say it as groups: 5 groups of 1. How many strawberries in all?", {"k": "gk", "p": [["grp", 5, 1, {"k": "ring", "c": ["r"], "lab": "1"}], ["t", "5 groups of 1 = ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Look at the plates. Each plate has the same number of strawberries.", {"k": "own"}],
+    ["Count the plates. How many groups are there?", {"k": "own", "marks": [["ring", 2, 4, 148, 148]]}],
+    ["There are 5 plates. That is 5 groups.", {"k": "own", "marks": [["t", 76, 130, "1", "b", 32], ["t", 240, 130, "2", "b", 32], ["t", 404, 130, "3", "b", 32], ["t", 568, 130, "4", "b", 32], ["t", 732, 130, "5", "b", 32]]}],
+    ["Look at 1 plate. How many strawberries are on it?", {"k": "own", "marks": [["ring", 46, 40, 60, 56]]}],
+    ["There is 1 on each plate. 5 groups of 1: we write 5 × 1.", [{"k": "own", "h": 130}, {"k": "eq", "rows": ["5 × 1 = ?"]}]],
+    ["So count all the strawberries. Write the multiplication with its product.", "="]
+   ]
+  }
  },
  "youdo-1": {
   "goal": "We find: 3 × 1 = ?, 1 × 9 = ? and 7 × 0 = ?",
@@ -348,18 +412,34 @@
  "youdo-7": {
   "goal": "We find: the product of all the cards.",
   "steps": [
-   "Look at the cards. Find the 0.",
-   "One factor is 0.",
-   "Any number × 0 is 0.",
+   "Look at the cards. Is there a 0?",
+   "Yes. One factor is 0.",
+   "Groups of 0 have nothing in them. The other cards do not change this.",
    "So the product is 0, because one card is 0."
   ],
-  "why": "One factor is 0, so the whole product is 0.",
+  "why": "When one factor is 0, the product is 0.",
   "say": [
    "Find the 0.",
-   "Any number × 0 is 0.",
+   "One factor is 0.",
    "The product is 0."
   ],
-  "answer": "The product is 0, because one card is 0."
+  "answer": "The product is 0, because one factor is 0.",
+  "pic": {
+   "fp": "6isuel",
+   "make": [
+    ["Put the 6 number cards on the table. Is one card special when we multiply?", {"k": "cards", "items": ["3", "4", "0", "9", "1", "2"], "w": 3}],
+    ["The 0 card is special. Put it next to the 3 card. Make 3 × 0 with cups.", [{"k": "cards", "items": ["3", "0"], "now": [1]}, {"k": "grp", "n": 3, "each": 0}]],
+    ["Now put it next to the 9 card. Make 9 × 0. Are there any counters?", [{"k": "cards", "items": ["9", "0"], "now": [1]}, {"k": "grp", "n": 9, "each": 0}]]
+   ],
+   "see": [
+    ["Look at all 6 cards. Is one of them special when we multiply?", {"k": "own"}],
+    ["One card is 0. Stop here. Do not multiply yet.", {"k": "own", "marks": [["path", "M182 2H264V102H182Z", "o"]]}],
+    ["Think of 3 × 0. That is 3 groups of 0. How many dots are there?", [{"k": "own", "marks": [["path", "M182 2H264V102H182Z", "o"]], "h": 170}, {"k": "grp", "n": 3, "each": 0}]],
+    ["Think of 4 × 0. That is 4 groups of 0. How many dots are there now?", [{"k": "own", "marks": [["path", "M182 2H264V102H182Z", "o"]], "h": 170}, {"k": "grp", "n": 4, "each": 0}]],
+    ["Do the other cards change this? Think about 0 as a factor.", [{"k": "own", "marks": [["path", "M182 2H264V102H182Z", "o"]], "h": 170}, {"k": "eq", "rows": ["3 × 4 × 0 × 9 × 1 × 2 = ?"]}]],
+    ["So write the product. Use the 0 card to explain how you know.", {"k": "own", "marks": [["path", "M182 2H264V102H182Z", "o"]]}]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 11 × 1 = ? and 11 × 0 = ?",
@@ -441,5 +521,70 @@
    "250 × 1 is greater."
   ],
   "answer": "250 × 1 is greater. Circle a)."
+ },
+ "youdo-8": {
+  "goal": "We find: a multiplication for the flowers.",
+  "steps": [
+   "Count the vases. There are 6 groups.",
+   "There are 0 flowers in each vase.",
+   "This is 6 groups of 0. We write 6 × 0.",
+   "So 6 × 0 = 0."
+  ],
+  "why": "6 empty vases hold 0 flowers. Any number × 0 is 0.",
+  "say": [
+   "6 vases, 0 in each.",
+   "6 groups of 0.",
+   "6 × 0 = 0."
+  ],
+  "answer": "6 × 0 = 0.",
+  "pic": {
+   "fp": "d0ux8x",
+   "make": [
+    ["Take 6 cups. Each cup is a vase.", {"k": "gk", "p": [["grp", 6, 0, {"k": "box"}]]}],
+    ["Put 0 flowers in each cup. Leave every cup empty.", {"k": "gk", "p": [["grp", 6, 0, {"k": "box", "lab": "0"}]]}],
+    ["Say it as groups: 6 groups of 0. Look in every cup. Count the flowers.", {"k": "gk", "p": [["grp", 6, 0, {"k": "box", "lab": "0"}], ["t", "6 groups of 0 = ?", "n", 26]]}]
+   ],
+   "see": [
+    ["Read the story two times. Look at the vases. Is there a flower in any vase?", {"k": "own"}],
+    ["Count the vases. How many groups are there?", {"k": "own", "marks": [["ring", 0, -16, 46, 76]], "crop": [-6, -24, 278, 92]}],
+    ["There are 6 vases. That is 6 groups.", {"k": "own", "marks": [["t", 23, 35, "1", "n", 20], ["t", 67, 35, "2", "n", 20], ["t", 111, 35, "3", "n", 20], ["t", 155, 35, "4", "n", 20], ["t", 199, 35, "5", "n", 20], ["t", 243, 35, "6", "n", 20]]}],
+    ["Read the story again. There are 0 flowers in each vase.", {"k": "own", "marks": [["t", 23, 35, "0", "n", 20], ["t", 67, 35, "0", "n", 20], ["t", 111, 35, "0", "n", 20], ["t", 155, 35, "0", "n", 20], ["t", 199, 35, "0", "n", 20], ["t", 243, 35, "0", "n", 20]]}],
+    ["6 groups of 0: we write 6 × 0. What is the product?", [{"k": "own", "marks": [["t", 23, 35, "0", "n", 20], ["t", 67, 35, "0", "n", 20], ["t", 111, 35, "0", "n", 20], ["t", 155, 35, "0", "n", 20], ["t", 199, 35, "0", "n", 20], ["t", 243, 35, "0", "n", 20]], "h": 120}, {"k": "eq", "rows": ["6 × 0 = ?"]}]],
+    ["So count all the flowers. Write the multiplication with its product.", "="]
+   ]
+  }
+ },
+ "youdo-12": {
+  "goal": "We find: the product of all the cards.",
+  "steps": [
+   "The cards are 5, 1, 1 and 6. No card is 0.",
+   "5 × 1 × 1 = 5. The 1s do not change the number.",
+   "Now multiply 5 by 6.",
+   "So 5 × 6 = 30. The product is 30."
+  ],
+  "why": "× 1 does not change a number, so we only need 5 × 6.",
+  "say": [
+   "The 1s change nothing.",
+   "5 × 6 is left.",
+   "The product is 30."
+  ],
+  "answer": "The product is 30. The 1s do not change the number, so 5 × 6 = 30.",
+  "pic": {
+   "fp": "6isuel",
+   "make": [
+    ["Put the 4 number cards on the table. Take 5 cubes for the 5 card.", [{"k": "cards", "items": ["5", "1", "1", "6"], "now": [0]}, {"k": "arr", "r": 5, "c": 1, "as": "cube"}]],
+    ["5 × 1 is 5 groups of 1. How many is that in all?", [{"k": "cards", "items": ["5", "1", "1", "6"], "now": [0, 1]}, {"k": "gk", "p": [["grp", 5, 1, {"k": "ring", "lab": "1"}]]}]],
+    ["It is still 5. A 1 card does not change the number. Put both 1 cards away.", [{"k": "cards", "items": ["5", "1", "1", "6"], "dim": [1, 2]}, {"k": "arr", "r": 5, "c": 1, "as": "cube"}]],
+    ["Now use the 6 card. Make 5 rows of 6. Here are 2 rows. How many cubes will there be?", [{"k": "cards", "items": ["5", "6"]}, {"k": "arr", "r": 2, "c": 6, "as": "cube", "side": "2 rows", "top": "6"}]]
+   ],
+   "see": [
+    ["Look at the 4 cards. Is there a 0? No. We can multiply.", {"k": "own"}],
+    ["Start with 5 × 1. That is 5 groups of 1. 5 × 1 = ?", [{"k": "own", "marks": [["path", "M2 2H134V80H2Z", "o"]], "h": 150}, {"k": "gk", "p": [["grp", 5, 1, {"k": "ring", "lab": "1"}]]}]],
+    ["5 × 1 = 5. The 1 does not change the 5. Cross it out.", [{"k": "own", "marks": [["x", 80, 14, 44, 54]], "h": 150}, {"k": "eq", "rows": ["5 × 1 = 5"]}]],
+    ["The other card is also 1. Cross it out. Now 5 and 6 are left.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 150}, {"k": "eq", "rows": ["5 × 6 = ?"]}]],
+    ["5 × 6 is 5 rows of 6. Here are the first 2 rows. Count in 6s: 6, 12.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 130}, {"k": "arr", "r": 2, "c": 6, "side": "2 rows", "top": "6"}]],
+    ["So draw the other rows. Keep counting in 6s. Write the product and explain.", [{"k": "own", "marks": [["x", 80, 14, 44, 54], ["x", 148, 14, 44, 54]], "h": 130}, {"k": "arr", "r": 2, "c": 6, "side": "2 rows", "top": "6"}]]
+   ]
+  }
  }
 }

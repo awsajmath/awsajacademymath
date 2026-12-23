@@ -149,5 +149,430 @@
    "It is a cube."
   ],
   "answer": "The shape is a) cube."
+ },
+ "warm-1": {
+  "goal": "We find: the next number after 12.",
+  "steps": [
+   "8 is 4 more than 4. 12 is 4 more than 8.",
+   "We count in 4s. Add 4 more to 12.",
+   "So 12 + 4 = 16. The next number is 16."
+  ],
+  "why": "Each number is 4 more than the one before.",
+  "say": [
+   "We count in 4s.",
+   "4, 8, 12, 16.",
+   "The next number is 16."
+  ],
+  "answer": "The next number is 16.",
+  "pic": {
+   "fp": "1mvwqvq",
+   "see": [
+    ["Look at 4, 8, 12. How much more is it each time?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "?", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "?", "g", 30]], "crop": [0, -62, 288, 136]}],
+    ["It is 4 more each time.", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30]], "crop": [0, -62, 288, 136]}],
+    ["Do one more jump of 4 from 12. 12 + 4 = ?", {"k": "own", "marks": [["path", "M39,0 Q74.0,-52 109,0", "g"], ["path", "M98.0,-9 L109,0 L111.0,-13", "g"], ["t", 74, -44, "+4", "g", 30], ["path", "M109,0 Q144.0,-52 179,0", "g"], ["path", "M168.0,-9 L179,0 L181.0,-13", "g"], ["t", 144, -44, "+4", "g", 30], ["path", "M179,0 Q214.0,-52 249,0", "r"], ["path", "M238.0,-9 L249,0 L251.0,-13", "r"], ["t", 214, -44, "+4", "r", 30], ["t", 249, 35, "?", "n", 36]], "crop": [0, -62, 288, 136]}],
+    ["So write the next number in the empty box.", "="]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many sides a hexagon has.",
+  "steps": [
+   "Put a dot on one vertex to start.",
+   "Trace each side once. Stop at the dot.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "Every shape with 6 straight sides is a hexagon.",
+  "say": [
+   "I start at the dot.",
+   "I count each side once.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides.",
+  "pic": {
+   "fp": "1kw8s5e",
+   "see": [
+    ["Look at the hexagon. A side is a straight line.", {"k": "own", "marks": [["line", 48, 18, 108, 18, "r"]]}],
+    ["Put a dot on one vertex. This is the start.", {"k": "own", "marks": [["dot", 48, 18, "b"]]}],
+    ["Trace each side once. Count: 1, 2, ... Stop at the dot.", {"k": "own", "marks": [["line", 48, 18, 108, 18, "r"], ["line", 108, 18, 138, 70, "r"], ["t", 78.0, 32.0, "1", "r", 32], ["t", 110.9, 51.0, "2", "r", 32], ["dot", 48, 18, "b"], ["t", 78.0, 70.0, "?", "n", 36]]}],
+    ["So write how many sides a hexagon has.", {"k": "own", "marks": [["dot", 48, 18, "b"], ["t", 78.0, 70.0, "?", "n", 36]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We decide: which shape is 3D?",
+  "steps": [
+   "A is a square. It is flat: 2D.",
+   "C is a circle. It is flat: 2D.",
+   "B is a cube. It is solid, and we can hold it.",
+   "So B is 3D. Circle b) B."
+  ],
+  "why": "A 3D shape is solid. A 2D shape is flat.",
+  "say": [
+   "A and C are flat.",
+   "B is solid.",
+   "B is 3D."
+  ],
+  "answer": "b) B, the cube, is 3D.",
+  "pic": {
+   "fp": "1gj0wza",
+   "see": [
+    ["Look at A, B and C. A 2D shape is flat. A 3D shape is solid: you can hold it.", {"k": "own"}],
+    ["Look at A. Is it flat like paper, or solid like a box?", {"k": "own", "marks": [["path", "M8,6 H180 V176 H8 Z", "y"]]}],
+    ["Look at B. Is it flat like paper, or solid like a box?", {"k": "own", "marks": [["ring", 216, 2, 168, 178]]}],
+    ["Look at C. Is it flat like paper, or solid like a box?", {"k": "own", "marks": [["ring", 417, 24, 154, 154]]}],
+    ["So circle the shape that is 3D.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    3,
+    2,
+    4
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what shape the face is.",
+  "steps": [
+   "Count the sides. There are 4 straight sides.",
+   "The 4 sides are equal, and there are 4 right angles.",
+   "So the face is a square."
+  ],
+  "why": "A square has 4 equal sides and 4 right angles.",
+  "say": [
+   "It has 4 equal sides.",
+   "It has 4 right angles.",
+   "It is a square."
+  ],
+  "answer": "The face is a square.",
+  "pic": {
+   "fp": "1no53r5",
+   "see": [
+    ["Look at the face. Trace each side once. How many sides?", {"k": "own", "marks": [["line", 18, 18, 114, 18, "r"], ["line", 114, 18, 114, 114, "r"], ["t", 66.0, 32.0, "1", "r", 32], ["t", 100.0, 66.0, "2", "r", 32], ["dot", 18, 18, "b"], ["t", 66.0, 66.0, "?", "n", 36]]}],
+    ["There are 4 straight sides.", {"k": "own", "marks": [["line", 18, 18, 114, 18, "r"], ["line", 114, 18, 114, 114, "r"], ["line", 114, 114, 18, 114, "r"], ["line", 18, 114, 18, 18, "r"], ["t", 66.0, 32.0, "1", "r", 32], ["t", 100.0, 66.0, "2", "r", 32], ["t", 66.0, 100.0, "3", "r", 32], ["t", 32.0, 66.0, "4", "r", 32]]}],
+    ["Cut a paper strip as long as the top side. Hold it beside each side. Does it fit?", {"k": "own", "marks": [["path", "M18,8 L114,8", "o"], ["path", "M124,18 L124,114", "o"], ["t", 66, 66, "?", "n", 36]], "crop": [0, -2, 134, 134]}],
+    ["All 4 sides are equal, with 4 right angles.", {"k": "own", "marks": [["path", "M66,12 L66,24 M108,66 L120,66 M66,108 L66,120 M12,66 L24,66", "r"], ["fill", 20, 20, 14, 14, "y"], ["fill", 98, 20, 14, 14, "y"], ["fill", 98, 98, 14, 14, "y"], ["fill", 20, 98, 14, 14, "y"]]}],
+    ["So choose the name of this face.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["circle", "rectangle", "square", "triangle"]}]]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: how many sides a rectangle has.",
+  "steps": [
+   "Put a dot on one vertex to start.",
+   "Trace each side once. Stop at the dot.",
+   "So a rectangle has 4 sides."
+  ],
+  "why": "Start at a dot, then no side is counted two times.",
+  "say": [
+   "I start at the dot.",
+   "I count each side once.",
+   "A rectangle has 4 sides."
+  ],
+  "answer": "A rectangle has 4 sides.",
+  "pic": {
+   "fp": "v0bppl",
+   "see": [
+    ["Look at the rectangle. A side is a straight line.", {"k": "own", "marks": [["line", 18, 18, 132, 18, "r"]]}],
+    ["Put a dot on one vertex. This is the start.", {"k": "own", "marks": [["dot", 18, 18, "b"]]}],
+    ["Trace each side once. Count: 1, 2, ... Stop at the dot.", {"k": "own", "marks": [["line", 18, 18, 132, 18, "r"], ["line", 132, 18, 132, 78, "r"], ["t", 75.0, 30.0, "1", "r", 32], ["t", 120.0, 48.0, "2", "r", 32], ["dot", 18, 18, "b"], ["t", 75.0, 48.0, "?", "n", 36]]}],
+    ["So write how many sides a rectangle has.", {"k": "own", "marks": [["dot", 18, 18, "b"], ["t", 75.0, 48.0, "?", "n", 36]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the name of each shape.",
+  "steps": [
+   "A has 6 square faces. A is a cube.",
+   "B is round all over, with no flat face. B is a sphere.",
+   "C has 2 circle faces and a curved surface.",
+   "So A is a cube, B is a sphere and C is a cylinder."
+  ],
+  "why": "Look at the faces: squares, circles or none.",
+  "say": [
+   "A is a cube.",
+   "B is a sphere.",
+   "C is a cylinder."
+  ],
+  "answer": "A is a cube, B is a sphere and C is a cylinder.",
+  "pic": {
+   "fp": "1h1maww",
+   "make": [
+    ["Take the 3 solids. Touch A all over. Is each part flat?", {"k": "own", "marks": [["ring", 16, 42, 142, 140]]}],
+    ["Yes. A has only flat faces. Now touch B. Is any part flat?", {"k": "own", "marks": [["ring", 194, 42, 134, 136]]}],
+    ["No. B is round all over. Now touch C. Is any part flat?", {"k": "own", "marks": [["ring", 382, 38, 107, 144]]}],
+    ["The 2 ends of C are flat. Its side is curved. Put a word card with each solid.", [{"k": "own", "marks": [["path", "M395.5,61.5 A39.6,13.5 0 1 0 474.70000000000005,61.5 A39.6,13.5 0 1 0 395.5,61.5", "r"], ["path", "M395.5,151.7 A39.6,13.5 0 1 0 474.70000000000005,151.7 A39.6,13.5 0 1 0 395.5,151.7", "r"]]}, {"k": "cards", "items": ["sphere", "cylinder", "cube"]}]]
+   ],
+   "see": [
+    ["Look at the 3 shapes. Trace a face of A. What shape is it?", {"k": "own", "marks": [["path", "M34.5,149.9 L99.1,165 L99.1,94.3 L34.5,79.2 Z", "r"]]}],
+    ["It is a square. All the faces of A are squares.", {"k": "own", "marks": [["path", "M34.5,149.9 L99.1,165 L99.1,94.3 L34.5,79.2 Z", "r"], ["path", "M74.9,55 L139.5,70.1 L99.1,94.3 L34.5,79.2 Z", "r"], ["path", "M139.5,140.8 L139.5,70.1 L99.1,94.3 L99.1,165 Z", "r"]]}],
+    ["Look at B. Does it have a flat face?", {"k": "own", "marks": [["ring", 194, 42, 134, 136]]}],
+    ["No. B is round all over, like a ball.", {"k": "own", "marks": [["path", "M206,110 A55,16 0 0 0 316,110", "r"], ["path", "M307,111 L316,109 L318,119", "r"]]}],
+    ["Look at C. Trace the 2 ends. What shape are they?", {"k": "own", "marks": [["path", "M395.5,61.5 A39.6,13.5 0 1 0 474.70000000000005,61.5 A39.6,13.5 0 1 0 395.5,61.5", "r"], ["path", "M395.5,151.7 A39.6,13.5 0 1 0 474.70000000000005,151.7 A39.6,13.5 0 1 0 395.5,151.7", "r"]]}],
+    ["The 2 ends are circles. The side of C is curved.", {"k": "own", "marks": [["path", "M395.5,61.5 A39.6,13.5 0 1 0 474.70000000000005,61.5 A39.6,13.5 0 1 0 395.5,61.5", "r"], ["path", "M395.5,151.7 A39.6,13.5 0 1 0 474.70000000000005,151.7 A39.6,13.5 0 1 0 395.5,151.7", "r"], ["path", "M395.5,106 A39.6,13.5 0 0 0 474.70000000000005,106", "b"], ["path", "M465.70000000000005,107 L474.70000000000005,105 L476.70000000000005,115", "b"]]}],
+    ["So write the name of each shape.", [{"k": "own"}, {"k": "cards", "items": ["sphere", "cylinder", "cube"]}]]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: which shapes have a curved surface?",
+  "steps": [
+   "A, the cube, has only flat faces: no.",
+   "B, the cone, has a curved side: yes.",
+   "C, the sphere, is curved all over: yes.",
+   "D, the pyramid, has only flat faces: no.",
+   "E, the cylinder, has a curved side: yes.",
+   "So circle B, C and E."
+  ],
+  "why": "A shape with a curved surface can roll.",
+  "say": [
+   "A curved surface bends.",
+   "B, C and E can roll.",
+   "I circle B, C and E."
+  ],
+  "answer": "B, C and E have a curved surface.",
+  "pic": {
+   "fp": "p0tzp5",
+   "make": [
+    ["Take the 5 solids. Push A along the desk. Does it slide or roll?", [{"k": "own", "marks": [["ring", 26, 46, 102, 106]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["", ""]]}]],
+    ["A slides. It has only flat faces. Put it in the first box.", [{"k": "own", "marks": [["ring", 26, 46, 102, 106]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["A", ""]]}]],
+    ["Now push B, C, D and E. Try each side. Put each one in the right box.", [{"k": "own", "marks": [["ring", 182, 46, 560, 112]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["A", "?"]]}]]
+   ],
+   "see": [
+    ["Look at the 5 shapes. A flat face does not bend. A curved surface bends.", {"k": "own"}],
+    ["Look at A. Its faces are squares. Does any part bend?", {"k": "own", "marks": [["path", "M34,131.6 L86.9,144 L86.9,86.2 L34,73.8 Z", "r"], ["path", "M67,54 L119.9,66.4 L86.9,86.2 L34,73.8 Z", "r"], ["path", "M119.9,124.2 L119.9,66.4 L86.9,86.2 L86.9,144 Z", "r"]]}],
+    ["Look at B. It has 1 circle face. Move a finger around its side. Does it bend?", {"k": "own", "marks": [["path", "M193.0,131.5 A37.8,12.1 0 1 0 268.6,131.5 A37.8,12.1 0 1 0 193.0,131.5", "r"], ["path", "M208.8,101 A22,8 0 0 0 252.8,101", "b"], ["path", "M243.8,102 L252.8,100 L254.8,110", "b"]]}],
+    ["Look at C. Move a finger around it. Does it bend?", {"k": "own", "marks": [["path", "M340,102 A45,14 0 0 0 430,102", "b"], ["path", "M421,103 L430,101 L432,111", "b"]]}],
+    ["Look at D. Trace its triangle faces. Does any part bend?", {"k": "own", "marks": [["path", "M584,125.9 L558.1,143.5 L539,63 Z", "r"], ["path", "M558.1,143.5 L494,136.4 L539,63 Z", "r"]]}],
+    ["Look at E. It has 2 circle faces. Move a finger around its side. Does it bend?", {"k": "own", "marks": [["path", "M660.5,59 A32.4,11 0 1 0 725.3,59 A32.4,11 0 1 0 660.5,59", "r"], ["path", "M660.5,132.8 A32.4,11 0 1 0 725.3,132.8 A32.4,11 0 1 0 660.5,132.8", "r"], ["path", "M660.5,98 A32.4,11 0 0 0 725.3,98", "b"], ["path", "M716.3,99 L725.3,97 L727.3,107", "b"]]}],
+    ["So circle all the shapes with a part that bends.", {"k": "own"}]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is Eman right about the cube?",
+  "steps": [
+   "Faces: 2 + 2 + 2 = 6. This is right.",
+   "Vertices: 4 + 4 = 8. This is right.",
+   "Edges: 4 on top, 4 standing up, 4 at the bottom.",
+   "So 4 + 4 + 4 = 12. A cube has 12 edges, not 9. Circle False."
+  ],
+  "why": "Count the edges in 3 groups of 4. Then no edge is missed.",
+  "say": [
+   "6 faces is right.",
+   "8 vertices is right.",
+   "A cube has 12 edges, not 9.",
+   "It is false."
+  ],
+  "answer": "False. A cube has 12 edges, not 9.",
+  "pic": {
+   "fp": "65i2do",
+   "make": [
+    ["Build a cube. Take 4 straws and 4 clay balls. Make a square for the bottom.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["dot", 65.4, 103.9, "o"], ["dot", 147.7, 123.2, "o"], ["dot", 96.3, 154, "o"], ["dot", 14, 134.7, "o"]], "crop": [-50, 0, 262, 168]}],
+    ["Stand 4 straws up, one on each ball.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["line", 65.4, 14, 65.4, 103.9, "b"], ["line", 147.7, 33.3, 147.7, 123.2, "b"], ["line", 96.3, 64.1, 96.3, 154, "b"], ["line", 14, 44.8, 14, 134.7, "b"], ["dot", 65.4, 103.9, "o"], ["dot", 147.7, 123.2, "o"], ["dot", 96.3, 154, "o"], ["dot", 14, 134.7, "o"]], "crop": [-50, 0, 262, 168]}],
+    ["Join the top with 4 more straws and 4 balls. Each straw is an edge.", {"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["line", 65.4, 14, 65.4, 103.9, "b"], ["line", 147.7, 33.3, 147.7, 123.2, "b"], ["line", 96.3, 64.1, 96.3, 154, "b"], ["line", 14, 44.8, 14, 134.7, "b"], ["line", 65.4, 14, 147.7, 33.3, "r"], ["line", 147.7, 33.3, 96.3, 64.1, "r"], ["line", 96.3, 64.1, 14, 44.8, "r"], ["line", 14, 44.8, 65.4, 14, "r"], ["dot", 65.4, 103.9, "o"], ["dot", 147.7, 123.2, "o"], ["dot", 96.3, 154, "o"], ["dot", 14, 134.7, "o"], ["dot", 65.4, 14, "o"], ["dot", 147.7, 33.3, "o"], ["dot", 96.3, 64.1, "o"], ["dot", 14, 44.8, "o"]], "crop": [-50, 0, 262, 168]}],
+    ["Count the straws: 4 and 4 and 4. Does Eman's number of edges match?", [{"k": "own", "marks": [["fill", -60, -60, 400, 400, "w"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["line", 65.4, 14, 65.4, 103.9, "b"], ["line", 147.7, 33.3, 147.7, 123.2, "b"], ["line", 96.3, 64.1, 96.3, 154, "b"], ["line", 14, 44.8, 14, 134.7, "b"], ["line", 65.4, 14, 147.7, 33.3, "r"], ["line", 147.7, 33.3, 96.3, 64.1, "r"], ["line", 96.3, 64.1, 14, 44.8, "r"], ["line", 14, 44.8, 65.4, 14, "r"], ["dot", 65.4, 103.9, "o"], ["dot", 147.7, 123.2, "o"], ["dot", 96.3, 154, "o"], ["dot", 14, 134.7, "o"], ["dot", 65.4, 14, "o"], ["dot", 147.7, 33.3, "o"], ["dot", 96.3, 64.1, "o"], ["dot", 14, 44.8, "o"], ["t", 188, 38, "4", "r", 30], ["t", 188, 80, "4", "b", 30], ["t", 188, 136, "4", "g", 30]], "crop": [-50, 0, 262, 168], "h": 250}, {"k": "cards", "items": [["9 edges", "Eman says"]]}]]
+   ],
+   "see": [
+    ["Look at the cube. Check the faces: top and bottom, front and back, 2 sides. 2 + 2 + 2 = ?", [{"k": "own", "marks": [["t", 80, 39, "top", "k", 24], ["t", 55, 99, "front", "k", 24], ["t", 122, 94, "side", "k", 24]], "h": 230}, {"k": "cards", "items": ["6 faces", "9 edges", "8 vertices"], "now": [0]}]],
+    ["2 + 2 + 2 = 6. The number of faces is right.", [{"k": "own", "marks": [["t", 80, 39, "top", "k", 24], ["t", 55, 99, "front", "k", 24], ["t", 122, 94, "side", "k", 24]], "h": 230}, {"k": "cards", "items": [["6 faces", "right"], "9 edges", "8 vertices"], "now": [0]}]],
+    ["Check the vertices: 4 on top and 4 at the bottom. 4 + 4 = ?", [{"k": "own", "marks": [["dot", 65.4, 14, "r"], ["dot", 147.7, 33.3, "r"], ["dot", 96.3, 64.1, "r"], ["dot", 14, 44.8, "r"], ["dot", 65.4, 103.9, "g"], ["dot", 147.7, 123.2, "g"], ["dot", 96.3, 154, "g"], ["dot", 14, 134.7, "g"]], "h": 230}, {"k": "cards", "items": [["6 faces", "right"], "9 edges", "8 vertices"], "now": [2]}]],
+    ["4 + 4 = 8. The number of vertices is right.", [{"k": "own", "marks": [["dot", 65.4, 14, "r"], ["dot", 147.7, 33.3, "r"], ["dot", 96.3, 64.1, "r"], ["dot", 14, 44.8, "r"], ["dot", 65.4, 103.9, "g"], ["dot", 147.7, 123.2, "g"], ["dot", 96.3, 154, "g"], ["dot", 14, 134.7, "g"]], "h": 230}, {"k": "cards", "items": [["6 faces", "right"], "9 edges", ["8 vertices", "right"]], "now": [2]}]],
+    ["Check the edges: 4 on top, 4 standing up, 4 at the bottom. 4 + 4 + 4 = ?", [{"k": "own", "marks": [["line", 65.4, 14, 147.7, 33.3, "r"], ["line", 147.7, 33.3, 96.3, 64.1, "r"], ["line", 96.3, 64.1, 14, 44.8, "r"], ["line", 14, 44.8, 65.4, 14, "r"], ["line", 65.4, 14, 65.4, 103.9, "b"], ["line", 147.7, 33.3, 147.7, 123.2, "b"], ["line", 96.3, 64.1, 96.3, 154, "b"], ["line", 14, 44.8, 14, 134.7, "b"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["t", 190, 38, "4", "r", 28], ["t", 190, 80, "4", "b", 28], ["t", 190, 136, "4", "g", 28]], "h": 230, "crop": [-50, 0, 262, 168]}, {"k": "cards", "items": [["6 faces", "right"], "9 edges", ["8 vertices", "right"]], "now": [1]}]],
+    ["So add the edges. Is it 9? Circle True or False.", [{"k": "own", "marks": [["line", 65.4, 14, 147.7, 33.3, "r"], ["line", 147.7, 33.3, 96.3, 64.1, "r"], ["line", 96.3, 64.1, 14, 44.8, "r"], ["line", 14, 44.8, 65.4, 14, "r"], ["line", 65.4, 14, 65.4, 103.9, "b"], ["line", 147.7, 33.3, 147.7, 123.2, "b"], ["line", 96.3, 64.1, 96.3, 154, "b"], ["line", 14, 44.8, 14, 134.7, "b"], ["line", 65.4, 103.9, 147.7, 123.2, "g"], ["line", 147.7, 123.2, 96.3, 154, "g"], ["line", 96.3, 154, 14, 134.7, "g"], ["line", 14, 134.7, 65.4, 103.9, "g"], ["t", 190, 38, "4", "r", 28], ["t", 190, 80, "4", "b", 28], ["t", 190, 136, "4", "g", 28]], "h": 230, "crop": [-50, 0, 262, 168]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "It is a solid shape, not a flat circle.",
+   "It is round all over. It has no flat faces.",
+   "So the shape is a sphere."
+  ],
+  "why": "A sphere is round all over, like a ball.",
+  "say": [
+   "It is round all over.",
+   "It has no flat faces.",
+   "It is a sphere."
+  ],
+  "answer": "It is a sphere.",
+  "pic": {
+   "fp": "1spspn2",
+   "make": [
+    ["Take a ball. Push it on the desk. Does it slide or roll?", {"k": "own", "marks": [["arrow", 100, 84, 166, 84, "b"]], "crop": [-40, 0, 260, 168]}],
+    ["It rolls every way. Now touch it all over. Is any part flat?", {"k": "own", "marks": [["path", "M14,88 A70,22 0 0 0 154,88", "r"], ["path", "M145,89 L154,87 L156,97", "r"]], "crop": [-40, 0, 260, 168]}],
+    ["No part is flat. Find the word card for a round solid.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["cube", "sphere", "cylinder", "cone"]}]]
+   ],
+   "see": [
+    ["Look at the shape. Can you see a flat face?", {"k": "own"}],
+    ["No. It is round all over.", {"k": "own", "marks": [["path", "M14,88 A70,22 0 0 0 154,88", "r"], ["path", "M145,89 L154,87 L156,97", "r"]]}],
+    ["Is it a flat circle, or a solid like a ball?", [{"k": "own", "h": 220}, {"k": "gk", "p": [["row", ["col", ["sh", "circle", {"z": 100}], ["t", "flat circle", "n", 20]], {"gap": 10}]]}]],
+    ["It is a solid. The light spot shows it is round like a ball.", {"k": "own", "marks": [["arrow", 92, 96, 68, 70, "k"], ["t", 96, 108, "light spot", "k", 26]]}],
+    ["So write the name of the round solid.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["cube", "sphere", "cylinder", "cone"]}]]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is a cube a square?",
+  "steps": [
+   "A square is flat. It is a 2D shape.",
+   "A cube is solid. We can hold it. It is a 3D shape.",
+   "Each face of the cube has 4 equal sides and 4 right angles.",
+   "So circle False and 3D. The faces of a cube are squares."
+  ],
+  "why": "A square is only one face of a cube, not the whole cube.",
+  "say": [
+   "A square is flat: 2D.",
+   "A cube is solid: 3D.",
+   "Its faces are squares."
+  ],
+  "answer": "False. A cube is a 3D shape. Its faces are squares.",
+  "pic": {
+   "fp": "psa00q",
+   "make": [
+    ["Take a cube and a square card. Hold each one. Which one is flat?", {"k": "own", "marks": [["fill", 200, 32, 88, 88, "g"], ["path", "M200,32 H288 V120 H200 Z", "k"], ["t", 244, 140, "square card", "k", 24]], "crop": [-10, 0, 330, 158]}],
+    ["The card is flat. The cube is not. Put the cube on the card. Does its face fit?", {"k": "own", "marks": [["fill", 200, 32, 88, 88, "g"], ["path", "M200,32 H288 V120 H200 Z", "k"], ["t", 244, 140, "square card", "k", 24], ["path", "M14,126.1 L90.4,144 L138.1,115.4 L61.7,97.5 Z", "r"]], "crop": [-10, 0, 330, 158]}],
+    ["It fits. Turn the cube and try each face. How many faces fit the card?", {"k": "own", "marks": [["fill", 200, 32, 88, 88, "g"], ["path", "M200,32 H288 V120 H200 Z", "k"], ["t", 244, 140, "square card", "k", 24], ["path", "M14,126.1 L90.4,144 L90.4,60.5 L14,42.6 Z", "r"], ["path", "M61.7,14 L138.1,31.9 L90.4,60.5 L14,42.6 Z", "r"], ["path", "M138.1,115.4 L138.1,31.9 L90.4,60.5 L90.4,144 Z", "r"]], "crop": [-10, 0, 330, 158]}]
+   ],
+   "see": [
+    ["Look at the cube. Trace the front face. What shape is this face?", {"k": "own", "marks": [["path", "M14,126.1 L90.4,144 L90.4,60.5 L14,42.6 Z", "r"]]}],
+    ["The cube has more faces like this one: on the top, on the side, and at the back.", {"k": "own", "marks": [["path", "M14,126.1 L90.4,144 L90.4,60.5 L14,42.6 Z", "r"], ["path", "M61.7,14 L138.1,31.9 L90.4,60.5 L14,42.6 Z", "r"], ["path", "M138.1,115.4 L138.1,31.9 L90.4,60.5 L90.4,144 Z", "r"]]}],
+    ["A 2D shape is flat, like a drawing on paper. The square is 2D.", {"k": "own", "marks": [["fill", 200, 32, 88, 88, "g"], ["path", "M200,32 H288 V120 H200 Z", "k"], ["t", 244, 140, "square card", "k", 24], ["path", "M194,26 H294 V126 H194 Z", "y"]], "crop": [-10, 0, 330, 158]}],
+    ["Is the cube flat, or is it solid like a box?", {"k": "own", "marks": [["fill", 200, 32, 88, 88, "g"], ["path", "M200,32 H288 V120 H200 Z", "k"], ["t", 244, 140, "square card", "k", 24], ["ring", 4, 2, 144, 153]], "crop": [-10, 0, 330, 158]}],
+    ["So circle True or False. Circle 2D or 3D. Then write the shape of the faces.", [{"k": "own", "marks": [["path", "M14,126.1 L90.4,144 L90.4,60.5 L14,42.6 Z", "r"]], "h": 200}, {"k": "cards", "items": ["True", "False", "2D", "3D"]}]]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: which shape is the cylinder?",
+  "steps": [
+   "A has 1 circle face and a point. It is a cone.",
+   "C is round all over. It is a sphere.",
+   "B has 2 circle faces and a curved side.",
+   "So B is the cylinder. Circle b) B."
+  ],
+  "why": "A cylinder has 2 circle faces and a curved surface, like a can.",
+  "say": [
+   "A has 1 circle face.",
+   "C has no flat face.",
+   "B is the cylinder."
+  ],
+  "answer": "b) B is the cylinder.",
+  "pic": {
+   "fp": "no8u7u",
+   "make": [
+    ["Take the 3 solids. Put a sticker on each circle face of A. How many stickers?", {"k": "own", "marks": [["ring", 32, 48, 100, 116]]}],
+    ["A needs 1 sticker. Do the same with B. How many stickers?", {"k": "own", "marks": [["ring", 203, 38, 86, 126], ["dot", 82, 143, "r"]]}],
+    ["Now look at C. Is there a circle face? Which solid needs 2 stickers?", {"k": "own", "marks": [["ring", 354, 48, 112, 112], ["dot", 82, 143, "r"]]}]
+   ],
+   "see": [
+    ["Look at A, B and C. A cylinder has 2 circle faces and a curved side.", {"k": "own"}],
+    ["Look at A. Trace the circle face at the bottom. Is there one at the top too?", {"k": "own", "marks": [["path", "M40,141 A42,13.4 0 1 0 124,141 A42,13.4 0 1 0 40,141", "r"], ["ring", 70, 48, 24, 20]]}],
+    ["A has a point at the top. Look at B. Trace the top and the bottom.", {"k": "own", "marks": [["path", "M210,60.2 A36,12.2 0 1 0 282,60.2 A36,12.2 0 1 0 210,60.2", "r"], ["path", "M210,142.2 A36,12.2 0 1 0 282,142.2 A36,12.2 0 1 0 210,142.2", "r"]]}],
+    ["Look at C. It is round all over. Is there any circle face?", {"k": "own", "marks": [["path", "M360,106 A50,15 0 0 0 460,106", "b"], ["path", "M451,107 L460,105 L462,115", "b"]]}],
+    ["So circle the shape with 2 circle faces.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["a) A", "b) B", "c) C"]}]]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the faces, edges and vertices of each shape.",
+  "steps": [
+   "Prism faces: 2 + 2 + 2 = 6.",
+   "Prism edges: 4 + 4 + 4 = 12.",
+   "Prism vertices: 4 + 4 = 8.",
+   "Pyramid faces: 1 + 4 = 5.",
+   "Pyramid edges: 4 + 4 = 8.",
+   "So the pyramid has 4 + 1 = 5 vertices. The rows are 6, 12, 8 and 5, 8, 5."
+  ],
+  "why": "Count in groups, then nothing is missed. This pyramid has a square at the bottom.",
+  "say": [
+   "Prism: 6 faces, 12 edges, 8 vertices.",
+   "Pyramid: 5 faces, 8 edges, 5 vertices."
+  ],
+  "answer": "Rectangular prism: 6 faces, 12 edges, 8 vertices. Pyramid: 5 faces, 8 edges, 5 vertices.",
+  "pic": {
+   "fp": "1tylnj",
+   "make": [
+    ["Take a box. Put a sticker on each face as you count. How many faces?", {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "k"], ["line", 270.0, 112.8, 270.0, 106.1, "k"], ["line", 270.0, 100.6, 270.0, 93.8, "k"], ["line", 270.0, 88.3, 270.0, 81.6, "k"], ["line", 270.0, 76.1, 270.0, 69.4, "k"], ["line", 270.0, 63.9, 270.0, 57.2, "k"], ["line", 270.0, 51.7, 270.0, 44.9, "k"], ["line", 270.0, 39.4, 270.0, 32.7, "k"], ["line", 270.0, 27.2, 270.0, 20.5, "k"], ["line", 270.0, 125.0, 282.2, 125.0, "k"], ["line", 292.2, 125.0, 304.4, 125.0, "k"], ["line", 314.4, 125.0, 326.7, 125.0, "k"], ["line", 336.7, 125.0, 348.9, 125.0, "k"], ["line", 358.9, 125.0, 371.1, 125.0, "k"], ["line", 381.1, 125.0, 393.3, 125.0, "k"], ["line", 403.3, 125.0, 415.6, 125.0, "k"], ["line", 425.6, 125.0, 437.8, 125.0, "k"], ["line", 447.8, 125.0, 460.0, 125.0, "k"], ["line", 270.0, 125.0, 265.7, 127.8, "k"], ["line", 262.2, 130.0, 257.9, 132.8, "k"], ["line", 254.4, 135.0, 250.2, 137.8, "k"], ["line", 246.7, 140.0, 242.4, 142.8, "k"], ["line", 238.9, 145.0, 234.6, 147.8, "k"], ["line", 231.1, 150.0, 226.8, 152.8, "k"], ["line", 223.3, 155.0, 219.1, 157.8, "k"], ["line", 215.6, 160.0, 211.3, 162.8, "k"], ["line", 207.8, 165.0, 203.5, 167.8, "k"], ["line", 200, 60, 400, 60, "k"], ["line", 270, 15, 470, 15, "k"], ["line", 200, 60, 270, 15, "k"], ["line", 400, 60, 470, 15, "k"], ["line", 200, 60, 200, 170, "k"], ["line", 400, 60, 400, 170, "k"], ["line", 470, 15, 470, 125, "k"], ["line", 200, 170, 400, 170, "k"], ["line", 400, 170, 470, 125, "k"], ["dot", 300, 115, "r"], ["dot", 335, 38, "r"]], "crop": [60, 2, 514, 180]}],
+    ["Move a finger along each edge. Count each edge once. How many edges?", {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "k"], ["line", 270.0, 112.8, 270.0, 106.1, "k"], ["line", 270.0, 100.6, 270.0, 93.8, "k"], ["line", 270.0, 88.3, 270.0, 81.6, "k"], ["line", 270.0, 76.1, 270.0, 69.4, "k"], ["line", 270.0, 63.9, 270.0, 57.2, "k"], ["line", 270.0, 51.7, 270.0, 44.9, "k"], ["line", 270.0, 39.4, 270.0, 32.7, "k"], ["line", 270.0, 27.2, 270.0, 20.5, "k"], ["line", 270.0, 125.0, 282.2, 125.0, "k"], ["line", 292.2, 125.0, 304.4, 125.0, "k"], ["line", 314.4, 125.0, 326.7, 125.0, "k"], ["line", 336.7, 125.0, 348.9, 125.0, "k"], ["line", 358.9, 125.0, 371.1, 125.0, "k"], ["line", 381.1, 125.0, 393.3, 125.0, "k"], ["line", 403.3, 125.0, 415.6, 125.0, "k"], ["line", 425.6, 125.0, 437.8, 125.0, "k"], ["line", 447.8, 125.0, 460.0, 125.0, "k"], ["line", 270.0, 125.0, 265.7, 127.8, "k"], ["line", 262.2, 130.0, 257.9, 132.8, "k"], ["line", 254.4, 135.0, 250.2, 137.8, "k"], ["line", 246.7, 140.0, 242.4, 142.8, "k"], ["line", 238.9, 145.0, 234.6, 147.8, "k"], ["line", 231.1, 150.0, 226.8, 152.8, "k"], ["line", 223.3, 155.0, 219.1, 157.8, "k"], ["line", 215.6, 160.0, 211.3, 162.8, "k"], ["line", 207.8, 165.0, 203.5, 167.8, "k"], ["line", 200, 60, 400, 60, "k"], ["line", 270, 15, 470, 15, "k"], ["line", 200, 60, 270, 15, "k"], ["line", 400, 60, 470, 15, "k"], ["line", 200, 60, 200, 170, "k"], ["line", 400, 60, 400, 170, "k"], ["line", 470, 15, 470, 125, "k"], ["line", 200, 170, 400, 170, "k"], ["line", 400, 170, 470, 125, "k"], ["line", 200, 60, 400, 60, "r"], ["line", 400, 60, 400, 170, "r"]], "crop": [60, 2, 514, 180]}],
+    ["Put a clay ball on each vertex. How many balls?", {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "k"], ["line", 270.0, 112.8, 270.0, 106.1, "k"], ["line", 270.0, 100.6, 270.0, 93.8, "k"], ["line", 270.0, 88.3, 270.0, 81.6, "k"], ["line", 270.0, 76.1, 270.0, 69.4, "k"], ["line", 270.0, 63.9, 270.0, 57.2, "k"], ["line", 270.0, 51.7, 270.0, 44.9, "k"], ["line", 270.0, 39.4, 270.0, 32.7, "k"], ["line", 270.0, 27.2, 270.0, 20.5, "k"], ["line", 270.0, 125.0, 282.2, 125.0, "k"], ["line", 292.2, 125.0, 304.4, 125.0, "k"], ["line", 314.4, 125.0, 326.7, 125.0, "k"], ["line", 336.7, 125.0, 348.9, 125.0, "k"], ["line", 358.9, 125.0, 371.1, 125.0, "k"], ["line", 381.1, 125.0, 393.3, 125.0, "k"], ["line", 403.3, 125.0, 415.6, 125.0, "k"], ["line", 425.6, 125.0, 437.8, 125.0, "k"], ["line", 447.8, 125.0, 460.0, 125.0, "k"], ["line", 270.0, 125.0, 265.7, 127.8, "k"], ["line", 262.2, 130.0, 257.9, 132.8, "k"], ["line", 254.4, 135.0, 250.2, 137.8, "k"], ["line", 246.7, 140.0, 242.4, 142.8, "k"], ["line", 238.9, 145.0, 234.6, 147.8, "k"], ["line", 231.1, 150.0, 226.8, 152.8, "k"], ["line", 223.3, 155.0, 219.1, 157.8, "k"], ["line", 215.6, 160.0, 211.3, 162.8, "k"], ["line", 207.8, 165.0, 203.5, 167.8, "k"], ["line", 200, 60, 400, 60, "k"], ["line", 270, 15, 470, 15, "k"], ["line", 200, 60, 270, 15, "k"], ["line", 400, 60, 470, 15, "k"], ["line", 200, 60, 200, 170, "k"], ["line", 400, 60, 400, 170, "k"], ["line", 470, 15, 470, 125, "k"], ["line", 200, 170, 400, 170, "k"], ["line", 400, 170, 470, 125, "k"], ["dot", 200, 60, "r"], ["dot", 400, 60, "r"]], "crop": [60, 2, 514, 180]}],
+    ["Take a pyramid. Count its faces, its edges and its vertices the same way.", {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 290.0, 92.0, 291.8, 87.2, "k"], ["line", 293.3, 83.3, 295.2, 78.6, "k"], ["line", 296.7, 74.7, 298.5, 69.9, "k"], ["line", 300.0, 66.0, 301.8, 61.2, "k"], ["line", 303.3, 57.3, 305.2, 52.6, "k"], ["line", 306.7, 48.7, 308.5, 43.9, "k"], ["line", 310.0, 40.0, 311.8, 35.2, "k"], ["line", 313.3, 31.3, 315.2, 26.6, "k"], ["line", 316.7, 22.7, 318.5, 17.9, "k"], ["line", 290.0, 92.0, 283.9, 94.3, "k"], ["line", 278.9, 96.2, 272.8, 98.5, "k"], ["line", 267.8, 100.4, 261.7, 102.8, "k"], ["line", 256.7, 104.7, 250.6, 107.0, "k"], ["line", 245.6, 108.9, 239.4, 111.2, "k"], ["line", 234.4, 113.1, 228.3, 115.4, "k"], ["line", 223.3, 117.3, 217.2, 119.7, "k"], ["line", 212.2, 121.6, 206.1, 123.9, "k"], ["line", 201.1, 125.8, 195.0, 128.1, "k"], ["line", 290.0, 92.0, 299.8, 94.2, "k"], ["line", 307.8, 96.0, 317.6, 98.2, "k"], ["line", 325.6, 100.0, 335.3, 102.2, "k"], ["line", 343.3, 104.0, 353.1, 106.2, "k"], ["line", 361.1, 108.0, 370.9, 110.2, "k"], ["line", 378.9, 112.0, 388.7, 114.2, "k"], ["line", 396.7, 116.0, 406.4, 118.2, "k"], ["line", 414.4, 120.0, 424.2, 122.2, "k"], ["line", 432.2, 124.0, 442.0, 126.2, "k"], ["line", 190, 130, 320, 14, "k"], ["line", 350, 172, 320, 14, "k"], ["line", 450, 128, 320, 14, "k"], ["line", 190, 130, 350, 172, "k"], ["line", 350, 172, 450, 128, "k"], ["dot", 300, 118, "r"], ["line", 190, 130, 350, 172, "b"], ["dot", 320, 14, "g"], ["t", 212, 60, "face", "r", 26], ["t", 250, 166, "edge", "b", 26], ["t", 380, 16, "vertex", "g", 26]], "crop": [60, 2, 514, 180]}]
+   ],
+   "see": [
+    ["Look at the table. Do one row at a time. There are 6 boxes to fill.", {"k": "own"}],
+    ["Prism faces: top and bottom, front and back, 2 sides. 2 + 2 + 2 = ?", [{"k": "own", "marks": [["ring", 255.0, 67, 114, 56], ["t", 312, 95, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "k"], ["line", 270.0, 112.8, 270.0, 106.1, "k"], ["line", 270.0, 100.6, 270.0, 93.8, "k"], ["line", 270.0, 88.3, 270.0, 81.6, "k"], ["line", 270.0, 76.1, 270.0, 69.4, "k"], ["line", 270.0, 63.9, 270.0, 57.2, "k"], ["line", 270.0, 51.7, 270.0, 44.9, "k"], ["line", 270.0, 39.4, 270.0, 32.7, "k"], ["line", 270.0, 27.2, 270.0, 20.5, "k"], ["line", 270.0, 125.0, 282.2, 125.0, "k"], ["line", 292.2, 125.0, 304.4, 125.0, "k"], ["line", 314.4, 125.0, 326.7, 125.0, "k"], ["line", 336.7, 125.0, 348.9, 125.0, "k"], ["line", 358.9, 125.0, 371.1, 125.0, "k"], ["line", 381.1, 125.0, 393.3, 125.0, "k"], ["line", 403.3, 125.0, 415.6, 125.0, "k"], ["line", 425.6, 125.0, 437.8, 125.0, "k"], ["line", 447.8, 125.0, 460.0, 125.0, "k"], ["line", 270.0, 125.0, 265.7, 127.8, "k"], ["line", 262.2, 130.0, 257.9, 132.8, "k"], ["line", 254.4, 135.0, 250.2, 137.8, "k"], ["line", 246.7, 140.0, 242.4, 142.8, "k"], ["line", 238.9, 145.0, 234.6, 147.8, "k"], ["line", 231.1, 150.0, 226.8, 152.8, "k"], ["line", 223.3, 155.0, 219.1, 157.8, "k"], ["line", 215.6, 160.0, 211.3, 162.8, "k"], ["line", 207.8, 165.0, 203.5, 167.8, "k"], ["line", 200, 60, 400, 60, "k"], ["line", 270, 15, 470, 15, "k"], ["line", 200, 60, 270, 15, "k"], ["line", 400, 60, 470, 15, "k"], ["line", 200, 60, 200, 170, "k"], ["line", 400, 60, 400, 170, "k"], ["line", 470, 15, 470, 125, "k"], ["line", 200, 170, 400, 170, "k"], ["line", 400, 170, 470, 125, "k"], ["t", 335, 38, "top", "k", 24], ["t", 330, 149, "front", "k", 24], ["t", 435, 92, "side", "k", 24]], "crop": [60, 2, 514, 180]}]],
+    ["Prism edges: 4 on top, 4 standing up, 4 at the bottom. 4 + 4 + 4 = ?", [{"k": "own", "marks": [["ring", 375.0, 67, 114, 56], ["t", 432, 95, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "b"], ["line", 270.0, 112.8, 270.0, 106.1, "b"], ["line", 270.0, 100.6, 270.0, 93.8, "b"], ["line", 270.0, 88.3, 270.0, 81.6, "b"], ["line", 270.0, 76.1, 270.0, 69.4, "b"], ["line", 270.0, 63.9, 270.0, 57.2, "b"], ["line", 270.0, 51.7, 270.0, 44.9, "b"], ["line", 270.0, 39.4, 270.0, 32.7, "b"], ["line", 270.0, 27.2, 270.0, 20.5, "b"], ["line", 270.0, 125.0, 282.2, 125.0, "g"], ["line", 292.2, 125.0, 304.4, 125.0, "g"], ["line", 314.4, 125.0, 326.7, 125.0, "g"], ["line", 336.7, 125.0, 348.9, 125.0, "g"], ["line", 358.9, 125.0, 371.1, 125.0, "g"], ["line", 381.1, 125.0, 393.3, 125.0, "g"], ["line", 403.3, 125.0, 415.6, 125.0, "g"], ["line", 425.6, 125.0, 437.8, 125.0, "g"], ["line", 447.8, 125.0, 460.0, 125.0, "g"], ["line", 270.0, 125.0, 265.7, 127.8, "g"], ["line", 262.2, 130.0, 257.9, 132.8, "g"], ["line", 254.4, 135.0, 250.2, 137.8, "g"], ["line", 246.7, 140.0, 242.4, 142.8, "g"], ["line", 238.9, 145.0, 234.6, 147.8, "g"], ["line", 231.1, 150.0, 226.8, 152.8, "g"], ["line", 223.3, 155.0, 219.1, 157.8, "g"], ["line", 215.6, 160.0, 211.3, 162.8, "g"], ["line", 207.8, 165.0, 203.5, 167.8, "g"], ["line", 200, 60, 400, 60, "r"], ["line", 270, 15, 470, 15, "r"], ["line", 200, 60, 270, 15, "r"], ["line", 400, 60, 470, 15, "r"], ["line", 200, 60, 200, 170, "b"], ["line", 400, 60, 400, 170, "b"], ["line", 470, 15, 470, 125, "b"], ["line", 200, 170, 400, 170, "g"], ["line", 400, 170, 470, 125, "g"], ["t", 520, 20, "4", "r", 28], ["t", 520, 75, "4", "b", 28], ["t", 520, 130, "4", "g", 28]], "crop": [60, 2, 514, 180]}]],
+    ["Prism vertices: 4 on top and 4 at the bottom. 4 + 4 = ?", [{"k": "own", "marks": [["ring", 495.0, 67, 134, 56], ["t", 562, 95, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 270.0, 125.0, 270.0, 118.3, "k"], ["line", 270.0, 112.8, 270.0, 106.1, "k"], ["line", 270.0, 100.6, 270.0, 93.8, "k"], ["line", 270.0, 88.3, 270.0, 81.6, "k"], ["line", 270.0, 76.1, 270.0, 69.4, "k"], ["line", 270.0, 63.9, 270.0, 57.2, "k"], ["line", 270.0, 51.7, 270.0, 44.9, "k"], ["line", 270.0, 39.4, 270.0, 32.7, "k"], ["line", 270.0, 27.2, 270.0, 20.5, "k"], ["line", 270.0, 125.0, 282.2, 125.0, "k"], ["line", 292.2, 125.0, 304.4, 125.0, "k"], ["line", 314.4, 125.0, 326.7, 125.0, "k"], ["line", 336.7, 125.0, 348.9, 125.0, "k"], ["line", 358.9, 125.0, 371.1, 125.0, "k"], ["line", 381.1, 125.0, 393.3, 125.0, "k"], ["line", 403.3, 125.0, 415.6, 125.0, "k"], ["line", 425.6, 125.0, 437.8, 125.0, "k"], ["line", 447.8, 125.0, 460.0, 125.0, "k"], ["line", 270.0, 125.0, 265.7, 127.8, "k"], ["line", 262.2, 130.0, 257.9, 132.8, "k"], ["line", 254.4, 135.0, 250.2, 137.8, "k"], ["line", 246.7, 140.0, 242.4, 142.8, "k"], ["line", 238.9, 145.0, 234.6, 147.8, "k"], ["line", 231.1, 150.0, 226.8, 152.8, "k"], ["line", 223.3, 155.0, 219.1, 157.8, "k"], ["line", 215.6, 160.0, 211.3, 162.8, "k"], ["line", 207.8, 165.0, 203.5, 167.8, "k"], ["line", 200, 60, 400, 60, "k"], ["line", 270, 15, 470, 15, "k"], ["line", 200, 60, 270, 15, "k"], ["line", 400, 60, 470, 15, "k"], ["line", 200, 60, 200, 170, "k"], ["line", 400, 60, 400, 170, "k"], ["line", 470, 15, 470, 125, "k"], ["line", 200, 170, 400, 170, "k"], ["line", 400, 170, 470, 125, "k"], ["dot", 200, 60, "r"], ["dot", 400, 60, "r"], ["dot", 270, 15, "r"], ["dot", 470, 15, "r"], ["dot", 400, 170, "g"], ["dot", 200, 170, "g"], ["dot", 470, 125, "g"], ["dot", 270, 125, "g"], ["t", 520, 30, "4", "r", 28], ["t", 520, 130, "4", "g", 28]], "crop": [60, 2, 514, 180]}]],
+    ["Pyramid faces: 1 square at the bottom and 4 triangles. 1 + 4 = ?", [{"k": "own", "marks": [["ring", 255.0, 129, 114, 56], ["t", 312, 157, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 290.0, 92.0, 291.8, 87.2, "k"], ["line", 293.3, 83.3, 295.2, 78.6, "k"], ["line", 296.7, 74.7, 298.5, 69.9, "k"], ["line", 300.0, 66.0, 301.8, 61.2, "k"], ["line", 303.3, 57.3, 305.2, 52.6, "k"], ["line", 306.7, 48.7, 308.5, 43.9, "k"], ["line", 310.0, 40.0, 311.8, 35.2, "k"], ["line", 313.3, 31.3, 315.2, 26.6, "k"], ["line", 316.7, 22.7, 318.5, 17.9, "k"], ["line", 290.0, 92.0, 283.9, 94.3, "k"], ["line", 278.9, 96.2, 272.8, 98.5, "k"], ["line", 267.8, 100.4, 261.7, 102.8, "k"], ["line", 256.7, 104.7, 250.6, 107.0, "k"], ["line", 245.6, 108.9, 239.4, 111.2, "k"], ["line", 234.4, 113.1, 228.3, 115.4, "k"], ["line", 223.3, 117.3, 217.2, 119.7, "k"], ["line", 212.2, 121.6, 206.1, 123.9, "k"], ["line", 201.1, 125.8, 195.0, 128.1, "k"], ["line", 290.0, 92.0, 299.8, 94.2, "k"], ["line", 307.8, 96.0, 317.6, 98.2, "k"], ["line", 325.6, 100.0, 335.3, 102.2, "k"], ["line", 343.3, 104.0, 353.1, 106.2, "k"], ["line", 361.1, 108.0, 370.9, 110.2, "k"], ["line", 378.9, 112.0, 388.7, 114.2, "k"], ["line", 396.7, 116.0, 406.4, 118.2, "k"], ["line", 414.4, 120.0, 424.2, 122.2, "k"], ["line", 432.2, 124.0, 442.0, 126.2, "k"], ["line", 190, 130, 320, 14, "k"], ["line", 350, 172, 320, 14, "k"], ["line", 450, 128, 320, 14, "k"], ["line", 190, 130, 350, 172, "k"], ["line", 350, 172, 450, 128, "k"], ["path", "M190,130 L350,172 L320,14 Z", "r"], ["t", 490, 60, "4 triangles", "r", 24], ["t", 515, 152, "1 square", "g", 24], ["path", "M190,130 L350,172 L450,128 L290,92 Z", "g"]], "crop": [60, 2, 514, 180]}]],
+    ["Pyramid edges: 4 around the bottom and 4 going up. 4 + 4 = ?", [{"k": "own", "marks": [["ring", 375.0, 129, 114, 56], ["t", 432, 157, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 290.0, 92.0, 291.8, 87.2, "b"], ["line", 293.3, 83.3, 295.2, 78.6, "b"], ["line", 296.7, 74.7, 298.5, 69.9, "b"], ["line", 300.0, 66.0, 301.8, 61.2, "b"], ["line", 303.3, 57.3, 305.2, 52.6, "b"], ["line", 306.7, 48.7, 308.5, 43.9, "b"], ["line", 310.0, 40.0, 311.8, 35.2, "b"], ["line", 313.3, 31.3, 315.2, 26.6, "b"], ["line", 316.7, 22.7, 318.5, 17.9, "b"], ["line", 290.0, 92.0, 283.9, 94.3, "g"], ["line", 278.9, 96.2, 272.8, 98.5, "g"], ["line", 267.8, 100.4, 261.7, 102.8, "g"], ["line", 256.7, 104.7, 250.6, 107.0, "g"], ["line", 245.6, 108.9, 239.4, 111.2, "g"], ["line", 234.4, 113.1, 228.3, 115.4, "g"], ["line", 223.3, 117.3, 217.2, 119.7, "g"], ["line", 212.2, 121.6, 206.1, 123.9, "g"], ["line", 201.1, 125.8, 195.0, 128.1, "g"], ["line", 290.0, 92.0, 299.8, 94.2, "g"], ["line", 307.8, 96.0, 317.6, 98.2, "g"], ["line", 325.6, 100.0, 335.3, 102.2, "g"], ["line", 343.3, 104.0, 353.1, 106.2, "g"], ["line", 361.1, 108.0, 370.9, 110.2, "g"], ["line", 378.9, 112.0, 388.7, 114.2, "g"], ["line", 396.7, 116.0, 406.4, 118.2, "g"], ["line", 414.4, 120.0, 424.2, 122.2, "g"], ["line", 432.2, 124.0, 442.0, 126.2, "g"], ["line", 190, 130, 320, 14, "b"], ["line", 350, 172, 320, 14, "b"], ["line", 450, 128, 320, 14, "b"], ["line", 190, 130, 350, 172, "g"], ["line", 350, 172, 450, 128, "g"], ["t", 490, 60, "4", "b", 28], ["t", 490, 140, "4", "g", 28]], "crop": [60, 2, 514, 180]}]],
+    ["So count the vertices: 4 at the bottom and 1 on top. Fill in the table.", [{"k": "own", "marks": [["ring", 495.0, 129, 134, 56], ["t", 562, 157, "?", "n", 26]], "h": 150}, {"k": "own", "marks": [["fill", -10, -10, 700, 260, "w"], ["line", 290.0, 92.0, 291.8, 87.2, "k"], ["line", 293.3, 83.3, 295.2, 78.6, "k"], ["line", 296.7, 74.7, 298.5, 69.9, "k"], ["line", 300.0, 66.0, 301.8, 61.2, "k"], ["line", 303.3, 57.3, 305.2, 52.6, "k"], ["line", 306.7, 48.7, 308.5, 43.9, "k"], ["line", 310.0, 40.0, 311.8, 35.2, "k"], ["line", 313.3, 31.3, 315.2, 26.6, "k"], ["line", 316.7, 22.7, 318.5, 17.9, "k"], ["line", 290.0, 92.0, 283.9, 94.3, "k"], ["line", 278.9, 96.2, 272.8, 98.5, "k"], ["line", 267.8, 100.4, 261.7, 102.8, "k"], ["line", 256.7, 104.7, 250.6, 107.0, "k"], ["line", 245.6, 108.9, 239.4, 111.2, "k"], ["line", 234.4, 113.1, 228.3, 115.4, "k"], ["line", 223.3, 117.3, 217.2, 119.7, "k"], ["line", 212.2, 121.6, 206.1, 123.9, "k"], ["line", 201.1, 125.8, 195.0, 128.1, "k"], ["line", 290.0, 92.0, 299.8, 94.2, "k"], ["line", 307.8, 96.0, 317.6, 98.2, "k"], ["line", 325.6, 100.0, 335.3, 102.2, "k"], ["line", 343.3, 104.0, 353.1, 106.2, "k"], ["line", 361.1, 108.0, 370.9, 110.2, "k"], ["line", 378.9, 112.0, 388.7, 114.2, "k"], ["line", 396.7, 116.0, 406.4, 118.2, "k"], ["line", 414.4, 120.0, 424.2, 122.2, "k"], ["line", 432.2, 124.0, 442.0, 126.2, "k"], ["line", 190, 130, 320, 14, "k"], ["line", 350, 172, 320, 14, "k"], ["line", 450, 128, 320, 14, "k"], ["line", 190, 130, 350, 172, "k"], ["line", 350, 172, 450, 128, "k"], ["dot", 190, 130, "g"], ["dot", 350, 172, "g"], ["dot", 450, 128, "g"], ["dot", 290, 92, "g"], ["dot", 320, 14, "r"], ["t", 490, 40, "1", "r", 28], ["t", 490, 140, "4", "g", 28]], "crop": [60, 2, 514, 180]}]]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which shapes have only flat faces?",
+  "steps": [
+   "A, the cube, has only flat faces: yes.",
+   "B, the cone, has a curved side: no.",
+   "C, the pyramid, has only flat faces: yes.",
+   "D, the sphere, is curved all over: no.",
+   "E, the rectangular prism, has only flat faces: yes.",
+   "So circle A, C and E."
+  ],
+  "why": "A shape with only flat faces does not roll.",
+  "say": [
+   "Flat faces do not bend.",
+   "B and D are curved.",
+   "I circle A, C and E."
+  ],
+  "answer": "A, C and E have only flat faces.",
+  "pic": {
+   "fp": "pr93iy",
+   "make": [
+    ["Take the 5 solids. Push B on its side. Does it slide or roll?", [{"k": "own", "marks": [["ring", 186, 42, 90, 106]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["", ""]]}]],
+    ["B rolls. It has a curved surface. Put it in the second box.", [{"k": "own", "marks": [["ring", 186, 42, 90, 106]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["", "B"]]}]],
+    ["Now push A, C, D and E. Put each one in the right box.", [{"k": "own", "marks": [["ring", 26, 40, 102, 106], ["ring", 332, 40, 426, 108]]}, {"k": "tab", "head": ["Slides only", "Can roll"], "rows": [["?", "B"]]}]]
+   ],
+   "see": [
+    ["Look at the 5 shapes. A flat face does not bend. A curved surface bends.", {"k": "own"}],
+    ["Look at A. Trace its faces. Are they all flat?", {"k": "own", "marks": [["path", "M34,125.6 L86.9,138 L86.9,80.2 L34,67.8 Z", "r"], ["path", "M67,48 L119.9,60.4 L86.9,80.2 L34,67.8 Z", "r"], ["path", "M119.9,118.2 L119.9,60.4 L86.9,80.2 L86.9,138 Z", "r"]]}],
+    ["Look at B. Move a finger around its side. Is it flat, or does it bend?", {"k": "own", "marks": [["path", "M193.0,125.5 A37.8,12.1 0 1 0 268.6,125.5 A37.8,12.1 0 1 0 193.0,125.5", "r"], ["path", "M208.8,95 A22,8 0 0 0 252.8,95", "b"], ["path", "M243.8,96 L252.8,94 L254.8,104", "b"]]}],
+    ["Look at C. Trace its triangle faces. Are they all flat?", {"k": "own", "marks": [["path", "M430,119.9 L404.1,137.5 L385,57 Z", "r"], ["path", "M404.1,137.5 L340,130.4 L385,57 Z", "r"]]}],
+    ["Look at D. Move a finger around it. Is it flat, or does it bend?", {"k": "own", "marks": [["path", "M494,96 A45,14 0 0 0 584,96", "b"], ["path", "M575,97 L584,95 L586,105", "b"]]}],
+    ["Look at E. Trace its faces. Are they all flat?", {"k": "own", "marks": [["path", "M648,123.8 L717.4,137.6 L717.4,103.3 L648,89.5 Z", "r"], ["path", "M668.6,75 L738,88.8 L717.4,103.3 L648,89.5 Z", "r"], ["path", "M738,123.1 L738,88.8 L717.4,103.3 L717.4,137.6 Z", "r"]]}],
+    ["So circle all the shapes with no part that bends.", {"k": "own"}]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the name of the shape.",
+  "steps": [
+   "It has 1 circle face at the bottom.",
+   "Its side is curved.",
+   "It has 1 point at the top.",
+   "So the shape is a cone."
+  ],
+  "why": "A cone has 1 circle face, a curved surface and a point.",
+  "say": [
+   "It has 1 circle face.",
+   "It has a point at the top.",
+   "It is a cone."
+  ],
+  "answer": "It is a cone.",
+  "pic": {
+   "fp": "1spspn2",
+   "make": [
+    ["Take the solid. Stand it on the desk. Touch the part on the desk. What shape is it?", {"k": "own", "marks": [["path", "M13.999999999999993,124.5 A54.6,17.5 0 1 0 123.19999999999999,124.5 A54.6,17.5 0 1 0 13.999999999999993,124.5", "r"]], "crop": [-40, 0, 217, 156]}],
+    ["It is a circle. Now lay it on its side and push it. Does it roll?", {"k": "own", "marks": [["path", "M34.599999999999994,85 A34,12 0 0 0 102.6,85", "b"], ["path", "M93.6,86 L102.6,84 L104.6,94", "b"]], "crop": [-40, 0, 217, 156]}],
+    ["It rolls, because the side is curved. Find its word card.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["cube", "sphere", "cylinder", "cone"]}]]
+   ],
+   "see": [
+    ["Look at the shape. How many circle faces does it have?", {"k": "own", "marks": [["path", "M13.999999999999993,124.5 A54.6,17.5 0 1 0 123.19999999999999,124.5 A54.6,17.5 0 1 0 13.999999999999993,124.5", "r"]]}],
+    ["It has 1 circle face, at the bottom.", {"k": "own", "marks": [["path", "M13.999999999999993,124.5 A54.6,17.5 0 1 0 123.19999999999999,124.5 A54.6,17.5 0 1 0 13.999999999999993,124.5", "r"], ["t", 68.6, 124.5, "1 circle face", "k", 24]]}],
+    ["Move a finger up its side to the top. What is at the top?", {"k": "own", "marks": [["arrow", 52, 112, 65, 30, "b"]]}],
+    ["There is 1 point at the top. The side is curved.", {"k": "own", "marks": [["dot", 68.6, 14, "r"], ["t", 92, 14, "point", "r", 24], ["path", "M34.599999999999994,85 A34,12 0 0 0 102.6,85", "b"], ["path", "M93.6,86 L102.6,84 L104.6,94", "b"]], "crop": [-40, 0, 217, 156]}],
+    ["So write the name: 1 circle face, a curved side and a point.", [{"k": "own", "h": 220}, {"k": "cards", "items": ["cube", "sphere", "cylinder", "cone"]}]]
+   ]
+  }
  }
 }

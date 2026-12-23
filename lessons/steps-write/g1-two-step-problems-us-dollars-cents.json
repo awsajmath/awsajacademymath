@@ -320,5 +320,95 @@
    "QR 9 more."
   ],
   "answer": "The book and the game cost QR 9 more than the cap."
+ },
+ "pre-2": {
+  "goal": "We find: the other part of QR 10.",
+  "steps": [
+   "The whole is QR 10.",
+   "Take away the part we know, QR 6.",
+   "So 10 − 6 = 4. The other part is QR 4."
+  ],
+  "why": "Whole take away one part gives the other part.",
+  "say": [
+   "The whole is 10.",
+   "6 and 4 make 10.",
+   "The other part is QR 4."
+  ],
+  "answer": "The other part is QR 4.",
+  "pic": {
+   "fp": "1h6lzah",
+   "see": [
+    ["Look at the bar. The whole is QR 10.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}],
+    ["One part is QR 6. We do not know the other part.", {"k": "own", "marks": [["ring", 8, 68, 212, 56]]}],
+    ["Put QR 6 on the line. Look at 10, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"]], "ring": [10]}]],
+    ["So count on from 6 to 10. Write the other part.", [{"k": "own", "marks": [["ring", 224, 68, 140, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 6, "QR 6"], [6, 10, "?"]]}]]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is Dhiyab right that the change is 75 dh?",
+  "steps": [
+   "45 + 30 = 75.",
+   "75 dh is the cost, not the change.",
+   "Dhiyab pays QR 1. That is 100 dh.",
+   "So 100 − 75 = 25. The change is 25 dh. Circle False."
+  ],
+  "why": "The cost is what you pay. The change is what comes back.",
+  "say": [
+   "The cost is 75 dh.",
+   "Dhiyab pays 100 dh.",
+   "The change is 25 dh.",
+   "It is false."
+  ],
+  "answer": "False. 75 dh is the cost. The change is 25 dh.",
+  "pic": {
+   "fp": "1bktxku",
+   "make": [
+    ["Put out coins for the juice, 45 dh, and the apple, 30 dh.", {"k": "gk", "p": [["row", ["mon", ["c25", "c10", "c10"], {"lab": "juice 45 dh"}], ["mon", ["c25", "c5"], {"lab": "apple 30 dh"}], {"gap": 40}]]}],
+    ["Put the coins together. 45 + 30 = ?", {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "? dh"}]]}],
+    ["45 + 30 = 75. The cost is 75 dh.", {"k": "gk", "p": [["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "75 dh"}]]}],
+    ["Pay with QR 1. QR 1 is the same as 100 dh.", {"k": "gk", "p": [["row", ["mon", ["n1"], {"lab": "Dhiyab pays 100 dh"}], ["mon", ["c25", "c10", "c10", "c25", "c5"], {"lab": "cost 75 dh"}], {"gap": 40}]]}],
+    ["Count on from 75 to 100. What change comes back?", {"k": "line", "lo": 0, "hi": 100, "step": 25, "jumps": [[0, 75, "cost 75 dh"], [75, 100, "?"]]}]
+   ],
+   "see": [
+    ["Read it two times. Teacher reads, class says it back. Point to 45 dh and 30 dh.", {"k": "own", "marks": [["ring", 3, 91, 96, 44], ["ring", 119, 91, 96, 44]]}],
+    ["Step 1. Put the prices together. 45 + 30 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cost", "parts": [[45, "45 dh", "o"], [30, "30 dh", "r"]], "under": [[0, 1, "?"]]}]}]],
+    ["45 + 30 = 75. The cost is 75 dh.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "cost", "parts": [[45, "45 dh", "o"], [30, "30 dh", "r"]], "under": [[0, 1, "75 dh"]]}]}]],
+    ["Step 2. Dhiyab pays QR 1. That is 100 dh.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "pays", "parts": [[100, "QR 1 = 100 dh", "y"]]}, {"lab": "", "parts": [[75, "75 dh", "g"], [25, "?", "w", "d"]], "under": [[0, 0, "cost"], [1, 1, "change"]]}]}]],
+    ["Dhiyab says the change is 75 dh. Which part is 75 dh?", "="],
+    ["So circle True or False. Then find the change.", [{"k": "bar", "rows": [{"lab": "pays", "parts": [[100, "QR 1 = 100 dh", "y"]]}, {"lab": "", "parts": [[75, "75 dh", "g"], [25, "?", "w", "d"]], "under": [[0, 0, "cost"], [1, 1, "change"]]}]}, {"k": "cards", "items": ["True", "False"]}]]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the missing part of QR 50.",
+  "steps": [
+   "20 + 20 = 40.",
+   "The whole is QR 50. Take away the 2 parts we know.",
+   "So 50 − 40 = 10. The missing part is QR 10."
+  ],
+  "why": "All the parts together make the whole.",
+  "say": [
+   "20 and 20 make 40.",
+   "40 and 10 make 50.",
+   "The missing part is QR 10."
+  ],
+  "answer": "The missing part is QR 10.",
+  "pic": {
+   "fp": "aw3xkc",
+   "make": [
+    ["Put out 2 notes of QR 10 for each QR 20.", {"k": "gk", "p": [["row", ["mon", ["n10", "n10"], {"lab": "QR 20"}], ["mon", ["n10", "n10"], {"lab": "QR 20"}], {"gap": 40}]]}],
+    ["Put them together. 20 + 20 = ?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR ?"}]]}],
+    ["20 + 20 = 40. We have QR 40.", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"lab": "QR 40"}]]}],
+    ["We need QR 50. What is missing?", {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10"], {"q": 1, "lab": "QR 50"}]]}]
+   ],
+   "see": [
+    ["Look at the bar. The whole is QR 50.", {"k": "own", "marks": [["ring", 8, 8, 356, 56]]}],
+    ["Point to the 2 parts we know. 20 + 20 = ?", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "?", "b", 24]], "crop": [0, 0, 372, 166]}],
+    ["20 + 20 = 40.", {"k": "own", "marks": [["path", "M8 68H292V124H8Z", "o"], ["t", 150, 146, "QR 40", "b", 24]], "crop": [0, 0, 372, 166]}],
+    ["Put QR 40 on the line. Look at 50, the whole.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"]], "ring": [50]}]],
+    ["So count on from 40 to 50. Write the missing part.", [{"k": "own", "marks": [["ring", 296, 68, 68, 56]], "h": 150}, {"k": "line", "lo": 0, "hi": 50, "step": 10, "jumps": [[0, 40, "QR 40"], [40, 50, "?"]]}]]
+   ]
+  }
  }
 }

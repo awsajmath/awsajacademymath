@@ -350,5 +350,171 @@
    "9 is equal to 9."
   ],
   "answer": "0 < 2 or 1 < 2. 9 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: the number the arrow is on.",
+  "steps": [
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "Count on: 11, 12 ...",
+   "So the arrow is on 13. Write 13."
+  ],
+  "why": "Each mark on the line is 1 more.",
+  "say": [
+   "Start at 10.",
+   "Each jump is 1 more.",
+   "The arrow is on 13."
+  ],
+  "answer": "The arrow is on 13.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Point to 10. This is the start.", {"k": "own", "marks": [["ring", 4, 74, 36, 30]]}],
+    ["Jump to the arrow. Each jump is 1 more.", {"k": "own", "marks": [["ring", 4, 74, 36, 30], ["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["fill", 132, 74, 32, 30, "w"], ["t", 148, 88, "?", "b", 30]]}],
+    ["So count on from 10. Write the number.", {"k": "own", "marks": [["path", "M24,46 Q43,14 62,46", "b"], ["path", "M66,46 Q85,14 104,46", "b"], ["path", "M108,46 Q127,14 146,46", "b"], ["fill", 132, 74, 32, 30, "w"], ["t", 148, 88, "?", "b", 30]]}]
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many cubes are in the tower.",
+  "steps": [
+   "Start at the bottom cube. Say 1.",
+   "Go up. Count each cube once.",
+   "The last number tells how many.",
+   "So the tower has 6 cubes. Write 6."
+  ],
+  "why": "The last number we say is how many cubes there are.",
+  "say": [
+   "Count each cube once.",
+   "The last number is 6.",
+   "There are 6 cubes."
+  ],
+  "answer": "There are 6 cubes.",
+  "pic": {
+   "fp": "1p6o5tk",
+   "see": [
+    ["Touch the bottom cube. Say 1.", {"k": "own", "crop": [-60, -4, 166, 200], "marks": [["t", 23.0, 171.0, "1", "w", 39]]}],
+    ["Go up. Count each cube once.", {"k": "own", "crop": [-60, -4, 166, 200], "marks": [["t", 23.0, 171.0, "1", "w", 39], ["t", 23.0, 141.0, "2", "w", 39], ["t", 23.0, 111.0, "3", "w", 39], ["t", 23.0, 81.0, "4", "w", 39], ["t", 23.0, 51.0, "5", "w", 39]]}],
+    ["So count the top cube. Write that number.", {"k": "own", "crop": [-60, -4, 166, 200], "marks": [["t", 23.0, 171.0, "1", "w", 39], ["t", 23.0, 141.0, "2", "w", 39], ["t", 23.0, 111.0, "3", "w", 39], ["t", 23.0, 81.0, "4", "w", 39], ["t", 23.0, 51.0, "5", "w", 39], ["t", 23.0, 21.0, "?", "w", 39]]}]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the tower with more cubes.",
+  "steps": [
+   "The first tower has 3 cubes.",
+   "The second tower has 7 cubes.",
+   "Match the cubes. The second tower has some left.",
+   "So 7 is more than 3. Circle the second tower."
+  ],
+  "why": "The tower with cubes left over has more.",
+  "say": [
+   "3 cubes.",
+   "7 cubes.",
+   "7 is more than 3."
+  ],
+  "answer": "The second tower has more cubes. 7 is more than 3.",
+  "pic": {
+   "fp": "p3x989",
+   "see": [
+    ["Count the cubes in each tower.", {"k": "own", "crop": [-40, 0, 206, 222], "marks": [["t", 23.0, 201.0, "1", "w", 35], ["t", 23.0, 171.0, "2", "w", 35], ["t", 23.0, 141.0, "3", "w", 35], ["t", 103.0, 201.0, "1", "k", 35], ["t", 103.0, 171.0, "2", "k", 35], ["t", 103.0, 141.0, "3", "k", 35], ["t", 103.0, 111.0, "4", "k", 35], ["t", 103.0, 81.0, "5", "k", 35], ["t", 103.0, 51.0, "6", "k", 35], ["t", 103.0, 21.0, "7", "k", 35]]}],
+    ["Match the cubes. Which tower has some left?", {"k": "own", "crop": [-40, 0, 206, 222], "marks": [["line", 39, 201.0, 87, 201.0, "b"], ["line", 39, 171.0, 87, 171.0, "b"], ["line", 39, 141.0, 87, 141.0, "b"]]}],
+    ["So circle the tower with more cubes.", {"k": "own", "crop": [-40, 0, 206, 222]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the card that is false.",
+  "steps": [
+   "8 is greater than 4. 8 > 4 is true.",
+   "7 is less than 10. 7 < 10 is true.",
+   "The card 3 > 6 says 3 is greater than 6. Check it.",
+   "So 3 is less than 6. Circle 3 > 6."
+  ],
+  "why": "The sign must match the towers.",
+  "say": [
+   "> says greater than.",
+   "< says less than.",
+   "3 is not greater than 6."
+  ],
+  "answer": "3 > 6 is false. 3 is less than 6.",
+  "pic": {
+   "fp": "111qyyj",
+   "make": [
+    ["Build 8 and 4. Is 8 greater?", {"k": "own", "crop": [-4, -4, 412, 286], "marks": [["path", "M3,3 h122 v62 h-122 Z", "b"], ["fill", 26, 233, 17, 17, "g"], ["path", "M26,233 h17 v17 h-17 Z", "k"], ["fill", 26, 216, 17, 17, "g"], ["path", "M26,216 h17 v17 h-17 Z", "k"], ["fill", 26, 199, 17, 17, "g"], ["path", "M26,199 h17 v17 h-17 Z", "k"], ["fill", 26, 182, 17, 17, "g"], ["path", "M26,182 h17 v17 h-17 Z", "k"], ["fill", 26, 165, 17, 17, "g"], ["path", "M26,165 h17 v17 h-17 Z", "k"], ["fill", 26, 148, 17, 17, "g"], ["path", "M26,148 h17 v17 h-17 Z", "k"], ["fill", 26, 131, 17, 17, "g"], ["path", "M26,131 h17 v17 h-17 Z", "k"], ["fill", 26, 114, 17, 17, "g"], ["path", "M26,114 h17 v17 h-17 Z", "k"], ["fill", 82, 233, 17, 17, "y"], ["path", "M82,233 h17 v17 h-17 Z", "k"], ["fill", 82, 216, 17, 17, "y"], ["path", "M82,216 h17 v17 h-17 Z", "k"], ["fill", 82, 199, 17, 17, "y"], ["path", "M82,199 h17 v17 h-17 Z", "k"], ["fill", 82, 182, 17, 17, "y"], ["path", "M82,182 h17 v17 h-17 Z", "k"], ["t", 34, 268, "8", "k", 29], ["t", 90, 268, "4", "k", 29]]}],
+    ["Build 3 and 6. Is 3 greater?", {"k": "own", "crop": [-4, -4, 412, 286], "marks": [["path", "M141,3 h122 v62 h-122 Z", "b"], ["fill", 164, 233, 17, 17, "g"], ["path", "M164,233 h17 v17 h-17 Z", "k"], ["fill", 164, 216, 17, 17, "g"], ["path", "M164,216 h17 v17 h-17 Z", "k"], ["fill", 164, 199, 17, 17, "g"], ["path", "M164,199 h17 v17 h-17 Z", "k"], ["fill", 220, 233, 17, 17, "y"], ["path", "M220,233 h17 v17 h-17 Z", "k"], ["fill", 220, 216, 17, 17, "y"], ["path", "M220,216 h17 v17 h-17 Z", "k"], ["fill", 220, 199, 17, 17, "y"], ["path", "M220,199 h17 v17 h-17 Z", "k"], ["fill", 220, 182, 17, 17, "y"], ["path", "M220,182 h17 v17 h-17 Z", "k"], ["fill", 220, 165, 17, 17, "y"], ["path", "M220,165 h17 v17 h-17 Z", "k"], ["fill", 220, 148, 17, 17, "y"], ["path", "M220,148 h17 v17 h-17 Z", "k"], ["t", 172, 268, "3", "k", 29], ["t", 228, 268, "6", "k", 29]]}],
+    ["Build 7 and 10. Is 7 less?", {"k": "own", "crop": [-4, -4, 412, 286], "marks": [["path", "M279,3 h122 v62 h-122 Z", "b"], ["fill", 302, 233, 17, 17, "g"], ["path", "M302,233 h17 v17 h-17 Z", "k"], ["fill", 302, 216, 17, 17, "g"], ["path", "M302,216 h17 v17 h-17 Z", "k"], ["fill", 302, 199, 17, 17, "g"], ["path", "M302,199 h17 v17 h-17 Z", "k"], ["fill", 302, 182, 17, 17, "g"], ["path", "M302,182 h17 v17 h-17 Z", "k"], ["fill", 302, 165, 17, 17, "g"], ["path", "M302,165 h17 v17 h-17 Z", "k"], ["fill", 302, 148, 17, 17, "g"], ["path", "M302,148 h17 v17 h-17 Z", "k"], ["fill", 302, 131, 17, 17, "g"], ["path", "M302,131 h17 v17 h-17 Z", "k"], ["fill", 358, 233, 17, 17, "y"], ["path", "M358,233 h17 v17 h-17 Z", "k"], ["fill", 358, 216, 17, 17, "y"], ["path", "M358,216 h17 v17 h-17 Z", "k"], ["fill", 358, 199, 17, 17, "y"], ["path", "M358,199 h17 v17 h-17 Z", "k"], ["fill", 358, 182, 17, 17, "y"], ["path", "M358,182 h17 v17 h-17 Z", "k"], ["fill", 358, 165, 17, 17, "y"], ["path", "M358,165 h17 v17 h-17 Z", "k"], ["fill", 358, 148, 17, 17, "y"], ["path", "M358,148 h17 v17 h-17 Z", "k"], ["fill", 358, 131, 17, 17, "y"], ["path", "M358,131 h17 v17 h-17 Z", "k"], ["fill", 358, 114, 17, 17, "y"], ["path", "M358,114 h17 v17 h-17 Z", "k"], ["fill", 358, 97, 17, 17, "y"], ["path", "M358,97 h17 v17 h-17 Z", "k"], ["fill", 358, 80, 17, 17, "y"], ["path", "M358,80 h17 v17 h-17 Z", "k"], ["t", 310, 268, "7", "k", 29], ["t", 366, 268, "10", "k", 29]]}]
+   ],
+   "see": [
+    ["Read card 1: 8 is greater than 4. Check.", [{"k": "own", "crop": [-4, -4, 412, 76], "marks": [["path", "M3,3 h122 v62 h-122 Z", "b"]]}, {"k": "gk", "p": [["col", ["cu", [[8, "g"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]]}]],
+    ["Read card 2: 3 is greater than 6. Check.", [{"k": "own", "crop": [-4, -4, 412, 76], "marks": [["path", "M141,3 h122 v62 h-122 Z", "b"]]}, {"k": "gk", "p": [["col", ["cu", [[3, "g"]], {"per": 11}], ["cu", [[6, "y"]], {"per": 11}]]]}]],
+    ["Read card 3: 7 is less than 10. Check.", [{"k": "own", "crop": [-4, -4, 412, 76], "marks": [["path", "M279,3 h122 v62 h-122 Z", "b"]]}, {"k": "gk", "p": [["col", ["cu", [[7, "g"]], {"per": 11}], ["cu", [[10, "y"]], {"per": 11}]]]}]],
+    ["So circle the card that is not true.", {"k": "own", "crop": [-4, -4, 412, 76]}]
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: a number that is less than 4.",
+  "steps": [
+   "The sign says 4 is greater than my number.",
+   "My number must be less than 4.",
+   "Numbers before 4 on the track are less than 4.",
+   "So 4 > 3 is true. 2, 1 or 0 is right too."
+  ],
+  "why": "4 is greater than every number before it.",
+  "say": [
+   "4 is greater than my number.",
+   "My number is before 4.",
+   "4 is greater than 3."
+  ],
+  "answer": "4 > 3. You can also write 2, 1 or 0.",
+  "pic": {
+   "fp": "18ji4kg",
+   "make": [
+    ["Build a tower of 4.", {"k": "own", "crop": [-60, -4, 226, 140]}],
+    ["Build a shorter tower next to it. You choose.", {"k": "own", "crop": [-60, -4, 226, 140], "marks": [["t", 80, 111, "?", "b", 46]]}],
+    ["Say: 4 is greater than my number.", [{"k": "own", "crop": [-60, -4, 226, 140], "marks": [["t", 80, 111, "?", "b", 46]]}, {"k": "gk", "p": [["eq", "4 > [?]", 44]]}]]
+   ],
+   "see": [
+    ["The tower is 4. Read: 4 is greater than my number.", [{"k": "own", "h": 190, "crop": [-60, -4, 166, 140]}, {"k": "gk", "p": [["eq", "4 > [?]", 56]]}]],
+    ["Find 4 on the track.", [{"k": "own", "h": 130, "crop": [-60, -4, 166, 140]}, {"k": "own", "crop": [-4, -4, 632, 100], "marks": [["fill", -200, -200, 1024, 532, "w"], ["path", "M4,4 h56 v56 h-56 Z", "k"], ["t", 32, 32, "0", "k", 28], ["path", "M60,4 h56 v56 h-56 Z", "k"], ["t", 88, 32, "1", "k", 28], ["path", "M116,4 h56 v56 h-56 Z", "k"], ["t", 144, 32, "2", "k", 28], ["path", "M172,4 h56 v56 h-56 Z", "k"], ["t", 200, 32, "3", "k", 28], ["path", "M228,4 h56 v56 h-56 Z", "k"], ["t", 256, 32, "4", "k", 28], ["path", "M284,4 h56 v56 h-56 Z", "k"], ["t", 312, 32, "5", "k", 28], ["path", "M340,4 h56 v56 h-56 Z", "k"], ["t", 368, 32, "6", "k", 28], ["path", "M396,4 h56 v56 h-56 Z", "k"], ["t", 424, 32, "7", "k", 28], ["path", "M452,4 h56 v56 h-56 Z", "k"], ["t", 480, 32, "8", "k", 28], ["path", "M508,4 h56 v56 h-56 Z", "k"], ["t", 536, 32, "9", "k", 28], ["path", "M564,4 h56 v56 h-56 Z", "k"], ["t", 592, 32, "10", "k", 28], ["path", "M229,5 h54 v54 h-54 Z", "b"], ["fill", 230, 6, 52, 52, "y"], ["t", 256, 32, "4", "k", 28]]}]],
+    ["Try 6. Is 4 greater than 6?", [{"k": "own", "h": 130, "crop": [-60, -4, 166, 140]}, {"k": "own", "crop": [-4, -4, 632, 100], "marks": [["fill", -200, -200, 1024, 532, "w"], ["path", "M4,4 h56 v56 h-56 Z", "k"], ["t", 32, 32, "0", "k", 28], ["path", "M60,4 h56 v56 h-56 Z", "k"], ["t", 88, 32, "1", "k", 28], ["path", "M116,4 h56 v56 h-56 Z", "k"], ["t", 144, 32, "2", "k", 28], ["path", "M172,4 h56 v56 h-56 Z", "k"], ["t", 200, 32, "3", "k", 28], ["path", "M228,4 h56 v56 h-56 Z", "k"], ["t", 256, 32, "4", "k", 28], ["path", "M284,4 h56 v56 h-56 Z", "k"], ["t", 312, 32, "5", "k", 28], ["path", "M340,4 h56 v56 h-56 Z", "k"], ["t", 368, 32, "6", "k", 28], ["path", "M396,4 h56 v56 h-56 Z", "k"], ["t", 424, 32, "7", "k", 28], ["path", "M452,4 h56 v56 h-56 Z", "k"], ["t", 480, 32, "8", "k", 28], ["path", "M508,4 h56 v56 h-56 Z", "k"], ["t", 536, 32, "9", "k", 28], ["path", "M564,4 h56 v56 h-56 Z", "k"], ["t", 592, 32, "10", "k", 28], ["fill", 230, 6, 52, 52, "y"], ["t", 256, 32, "4", "k", 28], ["path", "M341,5 h54 v54 h-54 Z", "b"], ["t", 312, 84, "4 > 6 ?", "k", 30]]}]],
+    ["Now look on the other side of 4.", [{"k": "own", "h": 130, "crop": [-60, -4, 166, 140]}, {"k": "own", "crop": [-4, -4, 632, 100], "marks": [["fill", -200, -200, 1024, 532, "w"], ["path", "M4,4 h56 v56 h-56 Z", "k"], ["t", 32, 32, "0", "k", 28], ["path", "M60,4 h56 v56 h-56 Z", "k"], ["t", 88, 32, "1", "k", 28], ["path", "M116,4 h56 v56 h-56 Z", "k"], ["t", 144, 32, "2", "k", 28], ["path", "M172,4 h56 v56 h-56 Z", "k"], ["t", 200, 32, "3", "k", 28], ["path", "M228,4 h56 v56 h-56 Z", "k"], ["t", 256, 32, "4", "k", 28], ["path", "M284,4 h56 v56 h-56 Z", "k"], ["t", 312, 32, "5", "k", 28], ["path", "M340,4 h56 v56 h-56 Z", "k"], ["t", 368, 32, "6", "k", 28], ["path", "M396,4 h56 v56 h-56 Z", "k"], ["t", 424, 32, "7", "k", 28], ["path", "M452,4 h56 v56 h-56 Z", "k"], ["t", 480, 32, "8", "k", 28], ["path", "M508,4 h56 v56 h-56 Z", "k"], ["t", 536, 32, "9", "k", 28], ["path", "M564,4 h56 v56 h-56 Z", "k"], ["t", 592, 32, "10", "k", 28], ["fill", 230, 6, 52, 52, "y"], ["t", 256, 32, "4", "k", 28], ["arrow", 222, 80, 20, 80, "b"]]}]],
+    ["So choose 1 number. Write it.", [{"k": "own", "h": 130, "crop": [-60, -4, 166, 140]}, {"k": "gk", "p": [["eq", "4 > [?]", 60]]}]]
+   ]
+  },
+  "note": "Many answers are right: 3, 2, 1 or 0."
+ },
+ "youdo-8": {
+  "goal": "We find: all the numbers Nouf could have.",
+  "steps": [
+   "Nouf says 5 is greater than the number.",
+   "The number is less than 5.",
+   "Numbers before 5 on the track are less than 5.",
+   "So color 0, 1, 2, 3 and 4."
+  ],
+  "why": "5 is greater than every number before it.",
+  "say": [
+   "Find 5 on the track.",
+   "Look before 5.",
+   "Color 0, 1, 2, 3 and 4."
+  ],
+  "answer": "Nouf could have 0, 1, 2, 3 or 4.",
+  "pic": {
+   "fp": "15xgpg2",
+   "make": [
+    ["Build a tower of 5.", {"k": "own", "crop": [60, 46, 480, 256], "marks": [["fill", -200, -200, 1024, 700, "w"], ["fill", 200, 222, 40, 40, "g"], ["path", "M200,222 h40 v40 h-40 Z", "k"], ["fill", 200, 182, 40, 40, "g"], ["path", "M200,182 h40 v40 h-40 Z", "k"], ["fill", 200, 142, 40, 40, "g"], ["path", "M200,142 h40 v40 h-40 Z", "k"], ["fill", 200, 102, 40, 40, "g"], ["path", "M200,102 h40 v40 h-40 Z", "k"], ["fill", 200, 62, 40, 40, "g"], ["path", "M200,62 h40 v40 h-40 Z", "k"], ["t", 220, 284, "5", "k", 34]]}],
+    ["Build a tower of 6. Is 5 greater than 6?", {"k": "own", "crop": [60, 46, 480, 256], "marks": [["fill", -200, -200, 1024, 700, "w"], ["fill", 200, 228, 34, 34, "g"], ["path", "M200,228 h34 v34 h-34 Z", "k"], ["fill", 200, 194, 34, 34, "g"], ["path", "M200,194 h34 v34 h-34 Z", "k"], ["fill", 200, 160, 34, 34, "g"], ["path", "M200,160 h34 v34 h-34 Z", "k"], ["fill", 200, 126, 34, 34, "g"], ["path", "M200,126 h34 v34 h-34 Z", "k"], ["fill", 200, 92, 34, 34, "g"], ["path", "M200,92 h34 v34 h-34 Z", "k"], ["t", 217, 284, "5", "k", 34], ["fill", 340, 228, 34, 34, "y"], ["path", "M340,228 h34 v34 h-34 Z", "k"], ["fill", 340, 194, 34, 34, "y"], ["path", "M340,194 h34 v34 h-34 Z", "k"], ["fill", 340, 160, 34, 34, "y"], ["path", "M340,160 h34 v34 h-34 Z", "k"], ["fill", 340, 126, 34, 34, "y"], ["path", "M340,126 h34 v34 h-34 Z", "k"], ["fill", 340, 92, 34, 34, "y"], ["path", "M340,92 h34 v34 h-34 Z", "k"], ["fill", 340, 58, 34, 34, "y"], ["path", "M340,58 h34 v34 h-34 Z", "k"], ["t", 357, 284, "6", "k", 34]]}],
+    ["Take the 6 away. Build shorter towers next to 5.", {"k": "own", "crop": [60, 46, 480, 256], "marks": [["fill", -200, -200, 1024, 700, "w"], ["fill", 200, 228, 34, 34, "g"], ["path", "M200,228 h34 v34 h-34 Z", "k"], ["fill", 200, 194, 34, 34, "g"], ["path", "M200,194 h34 v34 h-34 Z", "k"], ["fill", 200, 160, 34, 34, "g"], ["path", "M200,160 h34 v34 h-34 Z", "k"], ["fill", 200, 126, 34, 34, "g"], ["path", "M200,126 h34 v34 h-34 Z", "k"], ["fill", 200, 92, 34, 34, "g"], ["path", "M200,92 h34 v34 h-34 Z", "k"], ["t", 217, 284, "5", "k", 34], ["t", 357, 240, "?", "b", 39], ["t", 427, 240, "?", "b", 39]]}],
+    ["Empty hands is 0. Is 5 greater than 0?", {"k": "own", "crop": [60, 46, 480, 256], "marks": [["fill", -200, -200, 1024, 700, "w"], ["fill", 200, 228, 34, 34, "g"], ["path", "M200,228 h34 v34 h-34 Z", "k"], ["fill", 200, 194, 34, 34, "g"], ["path", "M200,194 h34 v34 h-34 Z", "k"], ["fill", 200, 160, 34, 34, "g"], ["path", "M200,160 h34 v34 h-34 Z", "k"], ["fill", 200, 126, 34, 34, "g"], ["path", "M200,126 h34 v34 h-34 Z", "k"], ["fill", 200, 92, 34, 34, "g"], ["path", "M200,92 h34 v34 h-34 Z", "k"], ["t", 217, 284, "5", "k", 34], ["t", 357, 284, "0", "k", 34], ["line", 335, 262, 380, 262, "k"]]}]
+   ],
+   "see": [
+    ["Read what Nouf says. Look at the numbers.", {"k": "own"}],
+    ["Find 5 on the track.", {"k": "own", "crop": [-4, -10, 632, 110], "marks": [["fill", 286, 6, 52, 52, "y"], ["t", 312, 32, "5", "k", 28], ["path", "M285,5 h54 v54 h-54 Z", "b"]]}],
+    ["Go right from 5. Is 5 greater than these?", {"k": "own", "crop": [-4, -10, 632, 110], "marks": [["fill", 286, 6, 52, 52, "y"], ["t", 312, 32, "5", "k", 28], ["arrow", 346, 80, 604, 80, "b"]]}],
+    ["Go left from 5. Is 5 greater than these?", {"k": "own", "crop": [-4, -10, 632, 110], "marks": [["fill", 286, 6, 52, 52, "y"], ["t", 312, 32, "5", "k", 28], ["arrow", 278, 80, 20, 80, "b"]]}],
+    ["So color every number that fits. Check 0 too.", {"k": "own", "crop": [-4, -10, 632, 110], "marks": [["fill", 286, 6, 52, 52, "y"], ["t", 312, 32, "5", "k", 28]]}]
+   ]
+  }
  }
 }

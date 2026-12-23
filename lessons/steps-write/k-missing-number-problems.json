@@ -45,19 +45,29 @@
   "answer": "The next number is 70."
  },
  "warm-3": {
-  "goal": "We find: what number is the arrow on?",
+  "goal": "We find: the number the arrow is on.",
   "steps": [
    "Each big step on the line is 10.",
-   "Count the tens: 10, 20, 30, 40, 50.",
-   "Keep counting to the arrow: 60, 70, 80, 90.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "Keep counting to the arrow: 60, 70, 80 ...",
    "So the arrow is on 90."
   ],
   "why": "The arrow is 9 tens along the line. 9 tens is 90.",
   "say": [
    "Each big step is 10.",
+   "I count in 10s to the arrow.",
    "The arrow is on 90."
   ],
-  "answer": "The arrow is on 90."
+  "answer": "The arrow is on 90.",
+  "pic": {
+   "fp": "146x681",
+   "see": [
+    ["Look at the number line. Point to the red arrow.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["ring", 346, 0, 40, 52], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["Each big step is 10. Jump from 0. Count in 10s to 50.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["path", "M27,44 Q43.0,18 58,42 M50,41.5 L58,42.5 L56.5,34", "g"], ["path", "M65,44 Q81.0,18 96,42 M88,41.5 L96,42.5 L94.5,34", "g"], ["path", "M103,44 Q119.0,18 134,42 M126,41.5 L134,42.5 L132.5,34", "g"], ["path", "M141,44 Q157.0,18 172,42 M164,41.5 L172,42.5 L170.5,34", "g"], ["path", "M179,44 Q195.0,18 210,42 M202,41.5 L210,42.5 L208.5,34", "g"], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["Keep jumping in 10s to the arrow.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["path", "M27,44 Q43.0,18 58,42 M50,41.5 L58,42.5 L56.5,34", "g"], ["path", "M65,44 Q81.0,18 96,42 M88,41.5 L96,42.5 L94.5,34", "g"], ["path", "M103,44 Q119.0,18 134,42 M126,41.5 L134,42.5 L132.5,34", "g"], ["path", "M141,44 Q157.0,18 172,42 M164,41.5 L172,42.5 L170.5,34", "g"], ["path", "M179,44 Q195.0,18 210,42 M202,41.5 L210,42.5 L208.5,34", "g"], ["path", "M217,44 Q233.0,18 248,42 M240,41.5 L248,42.5 L246.5,34", "g"], ["path", "M255,44 Q271.0,18 286,42 M278,41.5 L286,42.5 L284.5,34", "g"], ["path", "M293,44 Q309.0,18 324,42 M316,41.5 L324,42.5 L322.5,34", "g"], ["path", "M331,44 Q347.0,18 362,42 M354,41.5 L362,42.5 L360.5,34", "g"], ["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}],
+    ["So write the number the arrow is on.", {"k": "own", "crop": [0, -2, 428, 108], "marks": [["fill", 348, 72, 36, 34, "w"], ["t", 366, 89, "?", "b", 28]]}]
+   ]
+  }
  },
  "pre-0": {
   "goal": "We find: 1 less than 6",
@@ -251,12 +261,12 @@
   "answer": "The missing number is 6."
  },
  "youdo-3": {
-  "goal": "We find: ? − 2 = 5 on the number line",
+  "goal": "We find: the missing number.",
   "steps": [
    "The box is the start. It is the whole.",
    "The parts are 2 and 5.",
-   "Start on 5. Jump 2: 6, 7.",
-   "So 7 − 2 = 5."
+   "Start on 5. Jump on 2.",
+   "So 7 − 2 = 5. Write 7."
   ],
   "why": "2 and 5 make 7. Check: 7 − 2 = 5.",
   "say": [
@@ -264,7 +274,22 @@
    "The parts are 2 and 5.",
    "2 and 5 make 7."
   ],
-  "answer": "The missing number is 7."
+  "answer": "The missing number is 7.",
+  "pic": {
+   "fp": "1a2uflp",
+   "make": [
+    ["Put down 5 blue counters. This many are left.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}]]}],
+    ["Put down 2 red counters. We took these away.", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11, "lab": "5 left"}], ["cu", [[2, "r"]], {"per": 11, "lab": "2 taken away"}]]}],
+    ["Push them together. Count them all from the start.", {"k": "gk", "p": [["cu", [[5, "b"], [2, "r"]], {"per": 11, "lab": "?"}], ["eq", "[?] − 2 = 5", 44]]}]
+   ],
+   "see": [
+    ["Read the number sentence. Point to the empty box. It is the start.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]],
+    ["The box is the whole. The parts are 2 and 5.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["pw", "?", ["2", "5"]]]}]],
+    ["Put your finger on 5. Jump on 2.", [{"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 306, 86, "b"], ["path", "M309,64 Q334.0,38 358,62 M350,61.5 L358,62.5 L356.5,54", "g"], ["path", "M365,64 Q390.0,38 414,62 M406,61.5 L414,62.5 L412.5,54", "g"], ["t", 362, 32, "jump on 2", "g", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}]],
+    ["Check. Start at the box. Jump back 2. Do you land on 5?", {"k": "own", "crop": [0, 10, 612, 136], "marks": [["dot", 418, 86, "b"], ["path", "M415,64 Q390.0,38 366,62 M374,61.5 L366,62.5 L367.5,54", "r"], ["path", "M359,64 Q334.0,38 310,62 M318,61.5 L310,62.5 L311.5,54", "r"], ["t", 362, 32, "jump back 2", "r", 22], ["fill", 400, 103, 36, 40, "w"], ["t", 418, 122, "?", "b", 30]]}],
+    ["So write the missing number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "[?] − 2 = 5", 44]]}]]
+   ]
+  }
  },
  "youdo-4": {
   "goal": "We find: Khadija's number. 8 more than it is 10.",

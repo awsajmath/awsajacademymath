@@ -328,5 +328,127 @@
    "1,225. Both are correct."
   ],
   "answer": "Both are correct. 245 × 5 = 1,225."
+ },
+ "ido-2": {
+  "goal": "We decide: is 150 × 3 = 45 right?",
+  "steps": [
+   "Split 150 into 100 and 50. 100 × 3 = 300.",
+   "50 × 3 = 150.",
+   "Both parts are ready: 300 and 150.",
+   "Saad's 45 is too small. One part is 300 already.",
+   "So 300 + 150 = 450. 150 × 3 = 450, not 45. Circle No."
+  ],
+  "why": "The 0 holds the ones place. Saad left it out.",
+  "say": [
+   "Split 150 into 100 and 50.",
+   "The parts are 300 and 150.",
+   "150 × 3 = 450, not 45."
+  ],
+  "answer": "No. 150 × 3 = 450.",
+  "pic": {
+   "fp": "1dj3gh3",
+   "make": [
+    ["Make 150 with 1 hundred and 5 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5}]}],
+    ["Make 150 3 times. How many hundreds? How many tens?", {"k": "own"}],
+    ["There are 3 hundreds and 15 tens. Take 10 tens to exchange.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"]]}],
+    ["Exchange the 10 tens for 1 hundred. Now count the hundreds and the tens.", {"k": "own", "marks": [["path", "M190 38 H354 V112 H190 Z", "r"], ["arrow", 190, 75, 112, 75, "r"], ["t", 42, 75, "?", "n", 24]]}]
+   ],
+   "see": [
+    ["Look at the chart. It shows 150 made 3 times. Saad says it is 45.", {"k": "own"}],
+    ["Split 150 into 100 and 50. First, 100 × 3 = ?", [{"k": "own", "marks": [["path", "M4 38 H180 V154 H4 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["?", ""]]}]],
+    ["100 × 3 = 300. Now 50 × 3 = ?", [{"k": "own", "marks": [["path", "M184 38 H360 V154 H184 Z", "r"]], "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "?"]]}]],
+    ["50 × 3 = 150. Both parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}]],
+    ["Look at Saad's 45. One part is 300 already. Can the answer be 45?", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": [["45", "Saad's answer"]]}]],
+    ["So add the 2 parts. Circle Yes or No. Write the right answer.", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is 152 × 5 = 550 right?",
+  "steps": [
+   "Moe wrote the exchanges 2 and 1, but did not add them.",
+   "Check with parts. 100 × 5 = 500. 50 × 5 = 250.",
+   "2 × 5 = 10.",
+   "Add the 3 parts: 500 + 250 + 10.",
+   "So 500 + 250 + 10 = 760. 152 × 5 = 760, not 550. Circle No."
+  ],
+  "why": "Moe wrote the exchanges but did not add them.",
+  "say": [
+   "Split 152 into 3 parts.",
+   "The parts are 500, 250 and 10.",
+   "152 × 5 = 760, not 550."
+  ],
+  "answer": "No. 152 × 5 = 760, because we must add the exchanges.",
+  "pic": {
+   "fp": "18muijx",
+   "make": [
+    ["Make 152 with 1 hundred, 5 tens and 2 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 5, "O": 2}]}],
+    ["Make 152 5 times. This is 5 hundreds, 25 tens and 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 25, "O": 10}]}],
+    ["Exchange the 10 ones for 1 ten. How many tens are there now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 26, "O": 10}], "add": {"T": 1}, "gone": {"O": 10}}],
+    ["There are 26 tens. Exchange 20 tens for these 2 hundreds. Put them in the chart. Count.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 26}], "gone": {"T": 20}}, {"k": "gk", "p": [["pvc", [100], [2]]]}]]
+   ],
+   "see": [
+    ["Look at Moe's work. Moe's answer is 550.", {"k": "own"}],
+    ["Look at the small 1 and 2. They are exchanges. Did Moe add them?", {"k": "own", "marks": [["path", "M56 152 H144 V194 H56 Z", "r"]]}],
+    ["Check it with parts. Split 152. 100 × 5 = ? and 50 × 5 = ?", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50, 2], "h": [5], "cells": [["?", "?", ""]]}]],
+    ["100 × 5 = 500. 50 × 5 = 250. Now 2 × 5 = ?", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50, 2], "h": [5], "cells": [["500", "250", "?"]]}]],
+    ["2 × 5 = 10. All 3 parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50, 2], "h": [5], "cells": [["500", "250", "10"]]}]],
+    ["Add the 3 parts. Is the total the same as Moe's 550?", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["500 + 250 + 10 = ?"]}]],
+    ["So circle Yes or No. Write the right answer.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is 301 × 3 = 933 right?",
+  "steps": [
+   "Tens: 0 × 3 = 0. Amal wrote 3 tens.",
+   "Check with parts: 300 × 3 = 900.",
+   "1 × 3 = 3.",
+   "So 900 + 3 = 903, not 933. Circle No."
+  ],
+  "why": "0 tens × 3 is still 0 tens.",
+  "say": [
+   "0 times 3 is 0.",
+   "Write 0 in the tens place."
+  ],
+  "answer": "No. 301 × 3 = 903.",
+  "pic": {
+   "fp": "1dh34lu",
+   "make": [
+    ["Make 301 with 3 hundreds and 1 one. There are no tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "O": 1}]}],
+    ["Make 301 again in row 2. Row 3 is still empty.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "O": 1}, {"H": 3, "O": 1}, {}]}],
+    ["Look at the tens place. Rows 1 and 2 have no tens. Will row 3 have tens?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "O": 1}, {"H": 3, "O": 1}, {}], "hl": ["T"]}],
+    ["Put 301 in row 3 too. Count all the hundreds, tens and ones. Is it 933?", "="]
+   ],
+   "see": [
+    ["Look at Amal's work. Amal's answer is 933.", {"k": "own"}],
+    ["Look at the tens. 0 × 3 = ?", {"k": "own", "marks": [["path", "M102 6 H146 V146 H102 Z", "r"]]}],
+    ["0 × 3 = 0. Look at what Amal wrote in the tens place.", {"k": "own", "marks": [["ring", 105, 105, 38, 38]]}],
+    ["Check it with parts. Split 301 into 300 and 1. 300 × 3 = ?", [{"k": "own", "h": 150}, {"k": "area", "w": [300, 1], "h": [3], "cells": [["?", ""]]}]],
+    ["300 × 3 = 900. Now 1 × 3 = ?", [{"k": "own", "h": 150}, {"k": "area", "w": [300, 1], "h": [3], "cells": [["900", "?"]]}]],
+    ["1 × 3 = 3. Add the parts. Is the total 933?", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["900 + 3 = ?"]}]],
+    ["So circle Yes or No. Write the right answer.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    6
+   ]
+  }
  }
 }
