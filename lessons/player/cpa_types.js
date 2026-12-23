@@ -30006,14 +30006,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const texts = [], lines = [], polys = []; let bad = false;
     const walk = node => { for (const e of node.children) { const tg = e.tagName.toLowerCase(), tf = e.getAttribute('transform') || '';
       if (tg === 'text') { const rot = /^rotate\(\s*-?90\b/.test(tf); if (tf && !rot) { bad = true; return; }
-        const s = e.textContent.replace(/\s+/g, ' ').trim(); if (s) texts.push({ s, x: A(e, 'x'), y: A(e, 'y'), rot, an: low(e, 'text-anchor') || 'start', f: low(e, 'fill') }); continue; }
+        const s = e.textContent.replace(/\s+/g, ' ').trim(); if (s) texts.push({ fs: A(e, 'font-size') || 18, s, x: A(e, 'x'), y: A(e, 'y'), rot, an: low(e, 'text-anchor') || 'start', f: low(e, 'fill') }); continue; }
       if (tf) { bad = true; return; }
       if (tg === 'g') { walk(e); continue; }
       if (tg === 'rect' || tg === 'circle' || tg === 'title' || tg === 'desc') continue;
-      if (tg === 'line') { lines.push({ x1: A(e, 'x1'), y1: A(e, 'y1'), x2: A(e, 'x2'), y2: A(e, 'y2'), c: low(e, 'stroke') }); continue; }
+      if (tg === 'line') { lines.push({ x1: A(e, 'x1'), y1: A(e, 'y1'), x2: A(e, 'x2'), y2: A(e, 'y2'), c: low(e, 'stroke'), el: e, dash: e.hasAttribute('stroke-dasharray') }); continue; }
       if (tg === 'path' || tg === 'polyline') { const raw = tg === 'path' ? String(e.getAttribute('d') || '').trim() : 'M' + String(e.getAttribute('points') || '').trim().replace(/\s+(?=[\d.]+,)/g, ' L');
         if (!/^M\s*[\d.]+[ ,]+[\d.]+(?:\s*L\s*[\d.]+[ ,]+[\d.]+)+$/.test(raw)) { bad = true; return; }
-        polys.push({ pts: [...raw.matchAll(/([\d.]+)[ ,]+([\d.]+)/g)].map(m => [+m[1], +m[2]]), c: low(e, 'stroke') }); continue; }
+        polys.push({ pts: [...raw.matchAll(/([\d.]+)[ ,]+([\d.]+)/g)].map(m => [+m[1], +m[2]]), c: low(e, 'stroke'), el: e }); continue; }
       bad = true; return; } };
     walk(tops[0]);
     if (bad) return null;
@@ -30058,7 +30058,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         if (Math.abs(raw - v) * pp > 1.5 || v < 0 || v > top || v !== Math.round(v)) return null;
         pts[ks[i]] = v; }
       if (series.some(s => s.col === P.c)) return null;
-      series.push({ col: P.c, pts, name: null });
+      series.push({ col: P.c, pts, name: null }); P.data = true;
     }
     if (!series.length || series.length > 2) return null;
     // the other words: the 2 axis names, a title, and a name for each line (in its color, or in a key with a short line)
@@ -30072,12 +30072,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       let nm = texts.filter(t => !used.has(t) && t.f === s.col && !isNum(t.s));
       if (!nm.length) { const key = lines.filter(l => Math.abs(l.y1 - l.y2) < .5 && l.c === s.col && Math.abs(l.x2 - l.x1) < 60 && l.y1 < topP);
         nm = texts.filter(t => !used.has(t) && t.an === 'start' && key.some(l => t.x - Math.max(l.x1, l.x2) > 2 && t.x - Math.max(l.x1, l.x2) < 22 && Math.abs(t.y - l.y1) < 16)); }
-      if (nm.length === 1) { s.name = nm[0].s; used.add(nm[0]); } }
+      if (nm.length === 1) { s.name = nm[0].s; used.add(nm[0]); const w = gkW(nm[0].s, nm[0].fs); s.nm = { x: nm[0].x - (nm[0].an === 'middle' ? w / 2 : nm[0].an === 'end' ? w : 0), y: nm[0].y, w }; } }
     for (const t of texts) { if (used.has(t)) continue;
       if (t.an === 'middle' && t.y < topP - 4) continue;   // a title
       return null; }
     if (series.length > 1 && (series.some(s => !s.name) || series[0].name.toLowerCase() === series[1].name.toLowerCase())) return null;
-    return { xs: xl.map(t => ({ lab: t.s })), d, g, top, series, xt, yt, mon: allMon };
+    const yT = texts.find(t => t.rot), xT = texts.find(t => t.s === xt && !t.rot), wide = hz.filter(l => Math.abs(l.x2 - l.x1) > sp * 2);
+    return { pic: { S: tops[0], skip: polys.filter(P => !P.data).map(P => P.el).concat(lines.filter(l => l.dash && !gray(l.c)).map(l => l.el)), px: xl.map(t => t.x), ax: Math.min(...wide.map(l => Math.min(l.x1, l.x2))), nx: ys[0].x, ly: ry, base, pp, topP, fs: xl[0].fs, tx: yT.x, ty: Math.min(...texts.filter(t => !t.rot).map(t => t.y - t.fs * .95)), by: xT.y }, xs: xl.map(t => ({ lab: t.s })), d, g, top, series, xt, yt, mon: allMon };
   }
   // the value of a line at x (a whole index, or halfway between 2): null if there is no point there and no point on both sides
   const lgAt = (S, x) => { const f = Math.floor(x); if (x === f) { if (S.pts[f] != null) return S.pts[f]; } else if (S.pts[f] != null && S.pts[f + 1] != null) return (S.pts[f] + S.pts[f + 1]) / 2;
@@ -30139,6 +30140,73 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (u > 1) s += txt(W / 2, base + 50, `1 cube = ${fmt(u)}`, { size: 17, w: 600, fill: '#5F6B7A' });
     return svg(W, H, s);
   }
+  // ---- the line graph steps (23 Dec): the card's own graph stays in every step (without its finished reading lines); up, across, the numbers and the cubes come on it, the readings beside it
+  const lgqOwn = P => { const C = P.S.cloneNode(true), a = [...P.S.querySelectorAll('*')], b = [...C.querySelectorAll('*')]; a.forEach((e, i) => { if (P.skip.includes(e)) b[i].remove(); }); return ptOwn(C); };
+  function lgqRun(G, D) {
+    const P = G.pic, fs = P.fs, nmR = Math.max(0, ...G.series.map(S => S.nm ? S.nm.x + S.nm.w : 0)), bx = [P.tx - fs * .75, Math.max(0, Math.min(P.topP - fs * 1.35, P.ty)), Math.max(P.px[P.px.length - 1] + fs * (D.kind === 'difference' && !D.two && Math.max(D.refs.A.x, D.refs.B.x) === G.xs.length - 1 ? 3 : 1.1), nmR + 8), P.by + 8], k = 370 / (bx[3] - bx[1]), GW = (bx[2] - bx[0]) * k, GH = 370, own = lgqOwn(P), F = fs * k, zP = 29;
+    const X = x => (P.px[0] + x * (P.px[1] - P.px[0]) - bx[0]) * k, Y = v => (P.base - v * P.pp - bx[1]) * k, AX = (P.ax - bx[0]) * k, LX = (P.nx - bx[0]) * k, YB = Y(0), sp = X(1) - X(0), two = D.two, R = D.refs || {}, hv = v => fmt(v), ut = D.unit ? ' ' + D.unit : '';
+    const tws = D.tw || [], u = tws.length ? tws[0].u : 1, c = u * P.pp * k, tw = c >= 24 && c <= sp * .9 ? c : Math.min(sp * .74, c < 24 ? 36 : c);
+    const cap = s => s.charAt(0).toUpperCase() + s.slice(1), rowsAll = [];
+    if (D.kind === 'difference') rowsAll.push({ k: 'A', l: cap(R.A.nm) + ':', w: hv(R.A.v) }, { k: 'B', l: cap(R.B.nm) + ':', w: hv(R.B.v) }, { k: 'E', l: `${hv(D.big)} − ${hv(D.small)} =`, w: hv(D.big - D.small) });
+    else if (D.kind === 'when') rowsAll.push({ k: 'A', l: `${hv(D.v)}${ut}:`, w: D.ans }); else { if (D.kind === 'estimate') rowsAll.push({ k: 'lo', l: cap(D.lo.nm) + ':', w: hv(D.lo.v) }, { k: 'hi', l: cap(D.hi.nm) + ':', w: hv(D.hi.v) }); rowsAll.push({ k: 'A', l: cap(R.A.nm) + ':', w: (D.kind === 'estimate' ? 'about ' : '') + hv(R.A.v) + ut }); }
+    const cubeTx = u > 1 ? `1 cube = ${hv(u)}` : '1 cube = 1', wd = r => gkW(r.l + ' ' + r.w, zP) + 8, inW = rowsAll.reduce((a, r) => a + wd(r) + 34, -20), rightW = Math.max(gkW(cubeTx, 26), gkW('Extra: ?', zP), ...rowsAll.map(wd)) + 8, f = (a, b) => Math.min(790 / a, 430 / b), lines = inW > GW && f(inW, GH + 60) < f(Math.max(GW, inW / 2 + 60), GH + 106) ? 2 : 1, side = f(GW + 22 + rightW, GH) >= f(Math.max(GW, lines > 1 ? inW / 2 + 60 : inW), GH + 14 + lines * 46), W = side ? GW + 22 + rightW : Math.max(GW, lines > 1 ? inW / 2 + 60 : inW), H = side ? GH : GH + 14 + lines * 46;
+    const lo = v => Math.floor(v / G.d) * G.d, offN = v => v % G.d !== 0;
+    const say = (z, t, last, WW, st) => { const m = Object.assign({ cur: 'A', r: {}, val: {}, cubes: [] }, z, { tour: [], cntS: null, now: null }), mk = st === 'make', wr = st === 'write', T = x => m.tour.push(x), low = t.toLowerCase(); m.r = Object.assign({}, m.r); m.val = Object.assign({}, m.val);
+      const set = (q, o) => { m.r[q] = Object.assign({}, m.r[q], o); };
+      if (mk) { m.names = null;
+        if (/cube towers? for|^Make |Stack cubes/.test(t)) { m.cubes = tws.flatMap((q, j) => q.at.map(x => ({ x, si: q.si, j }))); T('tow'); if (/string/.test(t)) { m.str = true; T('str'); } }
+        if (/^Take the tower|side by side/.test(t)) { m.cubes = D.need; m.str = false; if (/side by side/.test(t)) { m.side = true; } T('need'); }
+        if (/Count its cubes/.test(t)) { m.cnt = 'all'; m.val.A = '?'; } if (/extra cubes/.test(t)) { m.cnt = 'extra'; m.val.X = '?'; }
+        if (/ruler/.test(t)) { m.ruler = true; T('find'); m.val.A = '?'; } if (/pencil/.test(t) && /^Stand/.test(t)) { m.pencil = true; T('pen'); } if (/crosses the pencil/.test(t)) { m.dot = true; m.acr = true; m.val.A = '?'; T('dot'); } return m; }
+      if (last) { m.fin = true; m.names = null; rowsAll.forEach(r => { if (!/^(lo|hi)$/.test(r.k) || m.val[r.k]) m.val[r.k] = r.w; }); if (D.kind === 'when') { m.r.A = { on: 1, across: 1, down: 1, x: 1 }; } else if (D.kind === 'difference') { m.r.A = { x: 1 }; m.r.B = { x: 1 }; m.gap = true; } else m.r.A = Object.assign({ x: 1, up: 1, across: 1 }, { val: 1 }); m.mark = null; return m; }
+      const nl = G.series.map((S, i) => i).filter(i => G.series[i].name && low.includes(`the ${G.series[i].name.toLowerCase()} line`)); if (nl.length && (/^Find the|line is/.test(t)) && !/up to|gap/.test(t)) { m.names = nl; T('nm'); return m; } m.names = null;
+      const gapS = /\bgap\b|how far it|^Subtract|bigger number first/.test(t); let q = m.cur;
+      if (!gapS) { if (two) { const u2 = /up to the ([A-Za-z]+) line/.exec(t); if (u2) q = u2[1].toLowerCase() === R.A.nm.toLowerCase() ? 'A' : 'B'; } else if (D.kind === 'difference') { if (low.includes(R.B.ph.toLowerCase()) && !low.includes(R.A.ph.toLowerCase())) q = 'B'; else if (low.includes(R.A.ph.toLowerCase())) q = 'A'; } }
+      const V = D.kind === 'when' ? D.v : (R[q] || {}).v; if (q !== m.cur) { if (m.val[m.cur] === '?') m.val[m.cur] = hv(R[m.cur].v); m.r = {}; m.mark = null; m.step = null; } m.cur = q;
+      if (/^Write the 2 numbers/.test(t)) { ['A', 'B'].forEach(a => { m.val[a] = hv(R[a].v); m.r[a] = { x: 1, up: 1 }; }); m.val.E = ' '; m.mark = null; T('rows'); return m; }
+      if (gapS) { m.gap = true; m.r = { A: { x: 1 }, B: { x: 1 } }; m.mark = null; m.step = null; ['A', 'B'].forEach(a => { m.val[a] = hv(R[a].v); }); if (/−|^Subtract/.test(t)) { m.val.E = '?'; T('E'); } T('gap'); return m; }
+      if (D.kind === 'when') { if (/on the side/.test(t)) { set('A', { on: 1 }); T('side'); } if (/across/.test(t)) { set('A', { on: 1, across: 1 }); T('acr'); } if (/down to/.test(t)) { set('A', { on: 1, across: 1, down: 1 }); m.val.A = '?'; T('dn'); } }
+      else { if (/at the bottom|^Find (?!the |\d+ (?:−))|^Do the same/.test(t)) { set(q, { x: 1 }); T('x'); } if (/no point/.test(t)) { set(q, { x: 1, no: 1 }); T('no'); } if (/halfway/.test(t)) T('hw');
+        if (/up to|^Do the same/.test(t)) { set(q, { x: 1, up: 1, no: 0 }); T('up'); } if (/across|^Do the same/.test(t)) { set(q, { x: 1, up: 1, across: 1 }); T('acr'); if (!m.val[q]) m.val[q] = '?'; } }
+      if (D.kind === 'estimate') { if (pcqHas(t, hv(D.lo.v)) && pcqHas(t, hv(D.hi.v)) && /\bis \d+.* is \d|points at/.test(t)) { m.lh = true; m.val.lo = hv(D.lo.v); m.val.hi = hv(D.hi.v); T('lh'); } }
+      else { if (/between [\d,]+ and [\d,]+/.test(t) && offN(V)) { m.mark = [lo(V), lo(V) + G.d]; T('mark'); } if (/small step/.test(t) && offN(V)) { m.mark = m.mark || [lo(V), lo(V) + G.d]; m.step = true; T('step'); } if (/right on|It is [\d,]+(?!.*between)/.test(t) && !offN(V)) { m.mark = [V]; T('mark'); } }
+      if (wr && D.kind === 'difference' && new RegExp(`(?:right on|It is|:|, )\\s*${hv(V)}(?![\\d,]*\\d)`).test(t)) { m.val[q] = hv(V); T('row' + q); }
+      if (/^So write/.test(t)) { T('ask'); if (D.kind === 'difference') T('E'); } return m; };
+    const draw = (z, WW, j0, last, st) => { const G2 = gkTour(), tr = x => z.tour.includes(x), mk = st === 'make'; let s = `<g transform="translate(${(-bx[0] * k).toFixed(2)} ${(-bx[1] * k).toFixed(2)}) scale(${k.toFixed(4)})">${own}</g>`, late = '', lb = '';
+      const f1 = n => (+n).toFixed(1), hal = (x, y, t, sz, o) => spT(x, y, t, sz, o).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" '), ln = (d, col, w, ex) => `<path d="${d}" fill="none" stroke="${col}" stroke-width="${w}"${ex || ''}/>`, ptR = (x, y, col, r) => `<path d="M${f1(x - r)} ${f1(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z" fill="#fff" fill-opacity=".25" stroke="${col}" stroke-width="4.5"/>`;
+      const xB = (i, m) => { const w = Math.max(F * 1.15, G.xs[i].lab.length * F * .6 + 12); return [X(i) - w / 2 - (m || 0), YB + (P.ly - P.base) * k - F * .36 - F * .66, w + 2 * (m || 0), F * 1.32]; }, nB = v => { const w = hv(v).length * F * .6 + 14, h = F < 20 ? F * 1.42 : F * 1.24; return [LX - w + 7, Y(v) - h / 2, w, h]; }, rg = (b, col) => `<rect x="${f1(b[0])}" y="${f1(b[1])}" width="${f1(b[2])}" height="${f1(b[3])}" rx="${F < 20 ? 5 : 9}" fill="none" stroke="${col || GOLD}" stroke-width="${F < 20 ? 3 : 4.5}"/>`, bB = b => [+f1(b[0]), +f1(b[1]), +f1(b[2]), +f1(b[3])];
+      const pth = si => { const L = G.series[si].pts.map((v, i) => v == null ? null : `${f1(X(i))} ${f1(Y(v))}`).filter(Boolean); return 'M' + L.join('L'); };
+      if (z.names) z.names.forEach(i => { s += ln(pth(i), G.series[i].col, 13, ' stroke-opacity=".3" stroke-linejoin="round"'); const N = G.series[i].nm; if (N) { const b = [(N.x - bx[0]) * k - 7, (N.y - fs * .36 - bx[1]) * k - F * .7, N.w * k + 14, F * 1.4]; s += rg(b); late += G2(bB(b)); } });
+      // cubes: every tower on the graph, then only the ones asked, side by side
+      const col = si => lgSoft(G.series[si].col), H0 = v => YB - Y(v); let tall = null, short = null, dir = 1; if (z.side || (two && mk)) { const [a, b] = D.need; const va = G.series[a.si].pts[a.x], vb = G.series[b.si].pts[b.x]; tall = va > vb ? a : b; short = tall === a ? b : a; dir = two ? (tall === a ? 1 : -1) : short.x === 0 && tall.x === 1 ? 1 : Math.sign(short.x - tall.x); }
+      const txC = q => two ? X(q.x) + (q === tall ? -dir : dir) * (tw / 2 + (z.side ? 1 : 12)) : z.side && q === short ? X(tall.x) + dir * (tw + 2) : X(q.x);
+      z.cubes.forEach(q0 => { const q = (D.need || []).find(n => n.x === q0.x && n.si === q0.si) || q0, v = G.series[q.si].pts[q.x]; if (v == null) return; const x = txC(q); for (let i = 0; i < v / u; i++) { const h = Math.min(1, v / u - i) * c; s += `<rect x="${f1(x - tw / 2)}" y="${f1(YB - i * c - h)}" width="${f1(tw)}" height="${f1(h)}" fill="${col(q.si)}" stroke="${INK}" stroke-width="1.6"/>`; } if ((tr('tow') || tr('need')) && !z.cnt && !tr('find')) late += G2(bB([x - tw / 2 - 4, Y(v) - 4, tw + 8, H0(v) + 6])); });
+      if (z.str) { const L = (tws[0] ? G.series[tws[0].si].pts : []).map((v, i) => v == null ? null : `${f1(X(i))} ${f1(Y(v))}`).filter(Boolean); s += ln('M' + L.join('L'), '#7B5E57', 6, ' stroke-linejoin="round"'); }
+      if (z.side) { const nm = q => two ? G.series[q.si].name : (R.A.x === q.x ? R.A.nm : R.B.nm), vt = G.series[tall.si].pts[tall.x], vs = G.series[short.si].pts[short.x], xt = txC(tall), xs = txC(short); lb += hal(xt, Math.max(14, Math.min(Y(vt) - 17, Y(vs) - 49)), cap(nm(tall)), 25) + hal(xs - dir * (tw / 2 - 4), Y(vs) - 17, cap(nm(short)), 25, { anchor: dir > 0 ? 'start' : 'end' });
+        s += `<rect x="${f1(xt - tw / 2 - 4)}" y="${f1(Y(vt) - 4)}" width="${f1(tw + 8)}" height="${f1(Y(vs) - Y(vt) + 4)}" rx="4" fill="none" stroke="${GK_ASK}" stroke-width="4" stroke-dasharray="8 5"/>`; }
+      if (z.cnt) { const q = z.cnt === 'all' ? D.need[0] : tall, v = G.series[q.si].pts[q.x], a = z.cnt === 'all' ? 0 : G.series[short.si].pts[short.x], x = txC(q), dd = z.cnt === 'all' ? (q.x > G.xs.length - 2 ? -1 : 1) : -dir, zc = Math.min(26, c * .95); let i = a; while (i < v - 1e-9) { const n = Math.min(u - (i % u || 0), v - i), y1 = Y(i + n), y0 = Y(i), end = i + n >= v - 1e-9; late += G2(bB([x - tw / 2, y1, tw, y0 - y1]), hal(x + dd * (tw / 2 + 9), (y0 + y1) / 2 + 1, end ? '?' : hv(i + n - a), Math.max(17, zc), { anchor: dd > 0 ? 'start' : 'end' })); i += n; } }
+      if (z.ruler) { s += `<rect x="${f1(AX - 6)}" y="${f1(Y(D.v) - 7)}" width="${f1(X(G.xs.length - 1) - AX + 22)}" height="13" rx="3" fill="#FFE08A" fill-opacity=".7" stroke="${GOLD}" stroke-width="2.4"/>`; if (tr('find')) { for (let i = 0; i <= D.x; i++) if (G.series[D.si].pts[i]) late += G2(bB([X(i) - tw / 2 - 4, Y(G.series[D.si].pts[i]) - 13, tw + 8, 26])); late += G2(bB(xB(D.x))); } }
+      if (z.pencil) s += ln(`M${f1(X(R.A.x))} ${f1(YB)}V${f1(Y(G.top))}`, '#C98A2B', 8, ' stroke-linecap="round"'); if (mk && tr('pen')) late += G2(bB(R.A.x % 1 ? [X(R.A.x) - 15, YB - 16, 30, 32] : xB(R.A.x)));
+      if (mk && z.dot) { const x = X(R.A.x), y = Y(R.A.v); s += ptR(x, y, RED, 11) + ln(`M${f1(x - 12)} ${f1(y)}H${f1(AX + 4)}`, GOLD, 5.5, ' marker-end="url(#cpaAh)"'); late += G2([x - 16, y - 16, 32, 32]) + G2(bB([AX - 18, y - 17, 34, 34])); }
+      // up, across, down
+      const colN = v => (offN(v) ? hal(LX, Y(v) + 1, hv(v), F * .95, { anchor: 'end' }) : '');
+      if (!mk) { (z.lh ? [D.lo, D.hi] : []).forEach(q => { s += ptR(X(q.x), Y(q.v), GK_ASK, 11); lb += hal(X(q.x) - 14, Y(q.v) - 20, hv(q.v), 26, { anchor: 'end' }); if (tr('lh')) late += G2(bB(xB(q.x))) + G2([X(q.x) - 16, Y(q.v) - 16, 32, 32]); });
+        if (D.kind === 'when') { const r = z.r.A || {}, y = Y(D.v), x = X(D.x); if (r.on) { if (offN(D.v)) { s += ln(`M${f1(AX - 10)} ${f1(y)}H${f1(AX + 10)}`, GOLD, 6); lb += colN(D.v); } else s += rg(nB(D.v)); if (tr('side') && !tr('mark')) late += G2(bB(nB(D.v))); } if (r.across) s += ln(`M${f1(AX + 2)} ${f1(y)}H${f1(x - 9)}`, GOLD, 5.5, ' marker-end="url(#cpaAh)"'); if (r.across && tr('acr')) late += G2([x - 16, y - 16, 32, 32]); if (r.down) s += ln(`M${f1(x)} ${f1(y + 4)}V${f1(YB - 6)}`, GOLD, 5.5, ' marker-end="url(#cpaAh)"'); if (r.down && tr('dn')) late += G2(bB(xB(D.x))); if (z.fin) s += rg(xB(D.x), BLUE); }
+        else ['A', 'B'].forEach(q => { const r = z.r[q], o = R[q]; if (!r || !o) return; const x = X(o.x), y = Y(o.v), hf = o.x % 1;
+          if (r.x) { if (hf) { s += ln(`M${f1(x)} ${f1(YB - 13)}V${f1(YB + 13)}`, GOLD, 7, ' stroke-linecap="round"'); if (tr('hw')) late += G2(bB(xB(Math.floor(o.x)))) + G2(bB(xB(Math.ceil(o.x)))); if (tr('x')) late += G2([x - 17, YB - 17, 34, 34]); } else { s += rg(xB(o.x)); if (tr('x') && z.cur === q) late += G2(bB(xB(o.x))); } }
+          if (r.no) late += G2([x - 20, y - 20, 40, 40]); if (r.up) s += ln(`M${f1(x)} ${f1(YB - 2)}V${f1(y + 15)}`, GOLD, 5.5, ' marker-end="url(#cpaAh)"') + ptR(x, y, z.fin ? BLUE : GK_ASK, 10); if (r.across) s += ln(`M${f1(x - 12)} ${f1(y)}H${f1(AX + 5)}`, GOLD, 5.5, ' marker-end="url(#cpaAh)"');
+          if (r.across && offN(o.v) && !z.step && z.val[q] !== undefined && (z.val[q] !== '?' || D.kind !== 'x')) lb += z.val[q] === '?' ? hal(LX, y + 1, '?', F, { anchor: 'end' }) : hal(LX, y + 1, hv(o.v), F * .95, { anchor: 'end', fill: z.fin ? BLUE : INK }); if (z.fin && r.across && !offN(o.v)) s += rg(nB(o.v), BLUE); if (r.across && tr('acr') && z.cur === q && !tr('mark')) late += G2(bB([AX - 17, y - 17, 34, 34])); });
+        if (z.mark) z.mark.forEach(v => { s += rg(nB(v)); if (tr('mark')) late += G2(bB(nB(v))); });
+        if (z.step) { const V = D.kind === 'when' ? D.v : R[z.cur].v, kn = D.kind === 'when' || (z.val[z.cur] && z.val[z.cur] !== '?'); let v = lo(V); while (v < V - 1e-9) { v = Math.min(v + G.g, V); const e = v >= V - 1e-9, T0 = hal(LX, Y(v) + 1, e && !kn ? '?' : hv(v), F * .95, { anchor: 'end' }); if (D.kind === 'when' && e) { late += tr('step') ? G2(bB(nB(v))) : ''; } else late += tr('step') ? G2(bB(nB(v)), T0) : T0; } }
+        if (z.gap) { const a = D.big === R.A.v ? R.A : R.B, b = a === R.A ? R.B : R.A, xa = X(a.x), ya = Y(a.v), yb = Y(b.v), rt = a.x < G.xs.length - 1; s += ptR(X(a.x), ya, GK_ASK, 10) + ptR(X(b.x), yb, GK_ASK, 10); if (!two) s += ln(`M${f1(X(b.x))} ${f1(yb)}H${f1(xa)}`, MUTE, 4, ' stroke-dasharray="8 6"'); s += ln(`M${f1(xa)} ${f1(yb - (two ? 11 : 0))}V${f1(ya + 15)}`, RED, 6, ' marker-end="url(#gkAr)"'); const yy = (ya + yb) / 2 + 2, g = z.fin ? hv(D.big - D.small) : '?'; lb += hal(xa + (rt ? 14 : -14), yy, g, 32, { anchor: rt ? 'start' : 'end', fill: z.fin ? BLUE : GK_ASK }); if (tr('gap')) late += G2(bB([xa - 14, ya, 28, yb - ya])); [[a, ya], [b, yb]].forEach(([q, y]) => { const z0 = !q.x, up = z0 && G.series[q.si].pts[1] > q.v; lb += hal(X(q.x) + (z0 ? 16 : two ? -16 : 0), z0 ? y + (up ? 24 : -22) : y - (two ? 16 : 26), hv(q.v), 25, z0 ? { anchor: 'start' } : two ? { anchor: 'end' } : {}); }); } }
+      s += lb;
+      // the readings beside (or under) the graph
+      const show = []; if (mk && z.cubes.length) show.push({ l: cubeTx, k: 'c', w: '' }); if (mk && z.val.X) show.push({ k: 'X', l: 'Extra:', w: '?', v: '?' }); rowsAll.forEach(r => { if (z.val[r.k]) show.push(Object.assign({ v: z.val[r.k] }, r)); });
+      let yy = side ? 70 : GH + 32, xx = side ? GW + 22 : 6; show.forEach(r => { let l = r.l; if (r.v === ' ') { l = l.replace(/ =$/, ''); } const w = r.k === 'c' ? gkW(l, 26) : wd(r), lw = gkW(l + ' ', zP); if (!side && xx > 6 && xx + w > W) { xx = 6; yy += 46; } const pre = r.v && r.v !== '?' && /^about /.test(r.v) ? 'about ' : '';
+        s += txt(f1(xx), yy, l, { size: r.k === 'c' ? 26 : zP, anchor: 'start', w: r.k === 'c' ? 600 : 700, fill: INK }); if (r.v && r.v !== ' ') s += (pre ? txt(f1(xx + lw), yy, 'about', { size: zP, w: 700, anchor: 'start' }) : '') + txt(f1(xx + lw + (pre ? gkW('about ', zP) : 0)), yy, r.v.replace('about ', ''), { size: zP, w: 800, anchor: 'start', fill: r.v === '?' ? GK_ASK : z.fin && (r.k === 'E' || (r.k === 'A' && D.kind !== 'difference')) ? BLUE : INK });
+        const hit = tr('row' + r.k) || (tr('rows') && /[AB]/.test(r.k)) || (r.k === 'E' && tr('E')) || (tr('ask') && r.v === '?'); if (hit) late += G2(bB([xx + lw - 7, yy - 21, Math.max(32, gkW(r.v, zP) + 14), 42])); if (side) yy += r.k === 'B' || r.k === 'hi' ? 62 : 48; else xx += w + 34; });
+      return svg(Math.ceil(W), Math.ceil(H), gkDefs + s + late); };
+    return { say, draw }; }
   T.push({ id: 'line-graph', match(t, ctx) {
     ctx = ctx || {};
     const G0 = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
@@ -30147,7 +30215,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     if (/\b(True|False|Circle|circle|Explain|explain|Which|choose|Choose|Yes|No|wrong|mistake|right\?|best|Plot|plot|Draw|draw|Graph|Join|Complete|scale|Count|count|Order|exact)\b|\bsays?\b|(?:^|[.?:]\s+)1\.\s|[a-d]\)/.test(w)) return null;
-    const ret = (kind, make, see) => ({ type: 'line-graph', kind, make: quick ? [] : gdFill(make), see: quick ? [see.qk] : gdFill(see.steps) });
+    const ret = (kind, make, see, D) => gkDress({ type: 'line-graph', kind, make: quick ? [] : gdFill(make), see: quick ? [see.qk] : gdFill(see.steps) }, lgqRun(G, Object.assign({ kind, unit: (/\((°C|cm|m|km|liters)\)/.exec(G.yt) || [])[1] }, D)));
     // the question: up to the first sentence that ends in . or ?, plus "Go up ..." help
     const q = w.replace(/\s*(?:−\s*=|=)\s*/g, ' ').replace(/\s+(?:about)?\s*(?:°C|cm|m|km|liters|cars|year|months)?\s*$/, '').trim();
     const ql = q.toLowerCase();
@@ -30214,7 +30282,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const s1 = { text: `Find ${vph} on the side.${off(v) ? ` ${readHow(v)}` : ''}`, pic: () => lgChart(G, off(v) ? { mark: arM(v), tickV: v } : { mark: [v] }) }, mk = off(v) ? { mark: arM(v), tickV: v } : { mark: [v] };
       const s2 = { text: `Go across from ${vph} to ${SN(si)}.`, pic: () => lgChart(G, Object.assign({ from: { v, x } }, mk)) }, s3 = { text: 'Then go down to the bottom.', pic: () => lgChart(G, Object.assign({ from: { v, x }, down: true }, mk)) };
       return ret('when', [mk1(tw), { text: `Lay a ruler across at ${vph}. Find the tower that stops right at the ruler. Look under it.`, pic: () => lgChart(G, { cubes: [tw], string: true, ruler: v }) }],
-        { steps: nameStep([si]).concat([s1, s2, s3, { text: `So write the ${xName}.` }]), qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s3.pic } });
+        { steps: nameStep([si]).concat([s1, s2, s3, { text: `So write the ${xName}.` }]), qk: { text: `Find ${vph} on the side. Go across to ${SN(si)}, then down to the bottom.`, pic: s3.pic } }, { v, x, si, tw: [tw], ans: xLab(x) });
     }
     /* ---- the difference: 2 times on one line, or 2 lines at one time */
     if (diffM || grewM) {
@@ -30248,7 +30316,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const go = first ? `Find ${P.ph} at the bottom. Go up to ${L}, then across.` : two ? `Now go up to ${L}, then across.` : `Do the same for ${P.ph}.`;
         return off(v) ? [{ text: go, pic: () => lgChart(G, R) }, { text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [{ text: `${go} ${readHow(v)}`, pic: () => lgChart(G, R) }]; };
       const steps = nameStep([A.si, B.si].filter((z, i, a) => a.indexOf(z) === i)).concat(at(A, true, va, rA), at(B, false, vb, rB), [{ text: 'Write the 2 numbers, the bigger one first.', pic: () => lgChart(G, rB) }, { text: 'Subtract.' }, { text: 'So write the number.' }]);
-      return ret('difference', make, { steps, qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: () => lgChart(G, rB) } });
+      return ret('difference', make, { steps, qk: { text: two ? `Find ${A.ph}. Read the ${G.series[A.si].name} line and the ${G.series[B.si].name} line. Then subtract.` : `Read the line at ${A.ph} and at ${B.ph}. Then subtract.`, pic: () => lgChart(G, rB) } }, { two, refs: { A: { x: A.x, si: A.si, v: va, ph: A.ph, nm: nmOf(A) }, B: { x: B.x, si: B.si, v: vb, ph: B.ph, nm: nmOf(B) } }, big: vBig, small: vSmall, tw: two ? [{ si: A.si, u, at: [A.x] }, { si: B.si, u, at: [B.x] }] : [tA], need: [{ x: A.x, si: A.si }, { x: B.x, si: B.si }] });
     }
     /* ---- one reading (or an estimate between 2 points) */
     if (refs.length !== 1) return null;
@@ -30266,7 +30334,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const s2 = { text: 'Then go across to the side.', pic: () => lgChart(G, Object.assign({ up: [{ x: r.x, si }], across: true }, rx)) };
       const pen = () => lgChart(G, { cubes: [tw], string: true, pencil: r.x });
       return ret('estimate', [mk1(tw), { text: `Stand a pencil at ${r.ph}, between the towers.`, pic: pen }, { text: 'Mark where the string crosses the pencil. Go across to the side. Read the number.', pic: () => lgChart(G, { cubes: [tw], string: true, pencil: r.x, dot: { x: r.x, si } }) }],
-        { steps: [s1, s2a, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } });
+        { steps: [s1, s2a, s2, { text: `So write about how much the ${yName} is.` }], qk: { text: `Find ${r.ph}. Go up to the line, then across.`, pic: s2.pic } }, { si, refs: { A: { x: r.x, si, v, ph: r.ph, nm: r.ph } }, lo: { x: lo, v: S.pts[lo], nm: xLab(lo) }, hi: { x: hi, v: S.pts[hi], nm: xLab(hi) }, tw: [tw] });
     }
     if (!have) return null;
     if (!/^(?:find (?:the |how )|go up from\b)/.test(ql)) return null;
@@ -30283,7 +30351,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const R = { ringX: [r.x], up: [{ x: r.x, si }], across: true };
     const s2 = { text: `Go across to the numbers on the side.${off(v) ? '' : ` ${readHow(v)}`}`, pic: () => lgChart(G, R) }, s3 = off(v) ? [{ text: readHow(v), pic: () => lgChart(G, Object.assign({ mark: arM(v) }, R)) }] : [];
     return ret('read', [mk1(tw, [r.x]), { text: `Take the tower at ${r.ph}. Count its cubes${inU(tw.u, [v])}`, pic: () => lgTowers([{ lab: r.ph, v, col: S.col }], tw.u) }],
-      { steps: nameStep([si]).concat([s1, s2], s3, [{ text: so }]), qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } });
+      { steps: nameStep([si]).concat([s1, s2], s3, [{ text: so }]), qk: { text: `Find ${r.ph} at the bottom. Go up to ${SN(si)}, then across to the side.`, pic: s2.pic } }, { si, refs: { A: { x: r.x, si, v, ph: r.ph, nm: r.ph } }, tw: [tw], need: [{ x: r.x, si }] });
   } });
 
   /* ---------------------------------------------------------------- times-as-many: times as many, scaling, multiplicative comparison (G1-G5)
