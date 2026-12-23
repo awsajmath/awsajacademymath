@@ -3599,6 +3599,10 @@
     return WRITE[slug].then(m => (m && m[q]) || null); }
   async function resolve(it) {
     if (it.data) return it.data;
+    // the problem types load beside the page (cpa.js): a problem worked out before them would keep plain words in place of its own steps
+    for (let t = 0; !window.AwsajCPA && t < 60 && document.querySelector('script[src*="player/cpa.js"]'); t++) await new Promise(ok => setTimeout(ok, 50));
+    if (window.AwsajTypesReady && !window.AwsajCPATypes) await window.AwsajTypesReady;
+    if (it.data) return it.data;
     try { it.el.awsajQ = it.q; } catch (e) { }   // the type gaps-g4-g5 finds the problem's own pictures by it
     const ask = it.ask, from = ask ? ask.el : it.el, tpl = ask ? ask.tpl : it.tpl;   // an assessment question is read as its lesson shows it
     const tnode = tpl ? (() => { const d = document.createElement('div'); d.appendChild(tpl.content.cloneNode(true)); return d; })() : from;

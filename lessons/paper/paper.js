@@ -1665,9 +1665,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     function open(S) {
       const i = all.indexOf(S), g = (L.guideProblems || {})[S.dataset.q]; if (i < 0 || !g) return;
       S.classList.remove('pp-wait'); S.classList.add('pp-shown'); if (g.html) L.guideSlides[i] = g.html;
-      const b = S.querySelector('.pp-show'); if (b) b.remove();
+      const b = S.querySelector('.pp-show'); if (b) { b.disabled = true; b.lastChild.data = 'Opening…'; }   // the first one can wait for the steps' files
       if (P()) P().go(i);
-      let t = 0; (function steps() { const A = window.AwsajSteps; if (A && A.ready !== false && A._item && A._item(S.dataset.q)) { A.open(S.dataset.q); return; } if (t++ < 100) setTimeout(steps, 100); })();
+      let t = 0; (function steps() { const A = window.AwsajSteps; if (A && A.ready !== false && A._item && A._item(S.dataset.q)) { Promise.resolve(A.open(S.dataset.q)).catch(() => {}).then(() => { if (b) b.remove(); }); return; } if (t++ < 100) setTimeout(steps, 100); })();
     }
     all.filter(S => S.classList.contains('pp-wait')).forEach(S => {
       const bar = S.querySelector(':scope > .bar'); if (!bar) return;
