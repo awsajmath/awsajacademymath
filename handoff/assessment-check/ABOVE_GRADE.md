@@ -1,6 +1,7 @@
 # Questions above the grade: swapped on 23 December (Tim: "Swap them all")
 
 Every grade assessment, weekly quiz and step check place below now has a question at the right grade. The list shows what was there before.
+14 listed places were left because the question is at the right grade there (for example "Count in 5s" on a Grade 2 assessment).
 The new questions are in `lessons/_kit/tests/test_swaps.json`. Strand assessment places cover many grades, so they were left.
 
 148 questions in the grade assessments (389 places, 274 assessments). Each is asked after its own lesson, so students have met it; the lesson itself is above the grade in the Common Core.
