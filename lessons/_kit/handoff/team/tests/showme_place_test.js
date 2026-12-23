@@ -174,7 +174,7 @@ function sums(t) {
 (async () => {
   const b = await chromium.launch(), ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
   await ctx.addInitScript(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* */ } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
-  const p = await ctx.newPage(); p.setDefaultTimeout(20000); let errs = [], cur = '';
+  const p = await ctx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.setDefaultTimeout(20000); let errs = [], cur = '';
   p.on('pageerror', e => errs.push(String(e).slice(0, 200))); p.on('console', m => { if (m.type() === 'error' && !/Failed to load resource|net::/.test(m.text())) errs.push(m.text().slice(0, 200)); });
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   const list = CASES.filter(c => !ONLY || c[0] === ONLY || c[1] === ONLY || (ONLY === 'h2' && c[1].startsWith('h2'))).sort((x, y) => x[2] < y[2] ? -1 : x[2] > y[2] ? 1 : 0);

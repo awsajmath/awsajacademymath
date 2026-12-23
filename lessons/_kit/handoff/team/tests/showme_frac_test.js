@@ -215,7 +215,7 @@ function sums(text) { const out = []; text = text.replace(/ of (?=\d+ = )/g, ' Ã
   const L = S.filter(x => !ONLY || x.kind === ONLY || x.c.k === ONLY), by = {}; L.forEach(x => (by[x.l] = by[x.l] || []).push(x));
   const b = await chromium.launch(); let n = 0;
   for (const l in by) {
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
     await ctx.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); localStorage.setItem('awsajPlayer:tk:mode', '"show"'); });
     await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${l}/index.html?layout=aplus&bar=simple`, { waitUntil: 'domcontentloaded' });
