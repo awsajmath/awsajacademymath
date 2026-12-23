@@ -111,7 +111,7 @@ async function site(b, W, H) {
   ok(!!open1 && open1.h >= 44, `${L}: tap 2 is a Slides button on the grade page ${JSON.stringify(open1)}`);
   if (open1) ok(fs.existsSync(path.join(ROOT, open1.href.split('#')[0], 'index.html')), `${L}: Open goes to a real lesson (${open1.href})`);
   // week by week (option 2b): the domain buttons sit in a row above the lesson list
-  const panes = await p.evaluate(() => { const u = document.querySelector('#maUnits > nav').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { above: u.bottom <= l.top + 1, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
+  const panes = await p.evaluate(() => { const u = document.querySelector('.pc-rw.do').getBoundingClientRect(), l = document.querySelector('#maLessonList').getBoundingClientRect(); return { above: u.bottom <= l.top + 1, units: document.querySelectorAll('#maUnits [data-unit]').length }; });
   ok(panes.above && panes.units >= 3, `${L}: domain buttons above the lesson list ${JSON.stringify(panes)}`);
   await inv(p, `${L} grade 5`);
   await shot(p, `site-grade5-lessons-${W}`);

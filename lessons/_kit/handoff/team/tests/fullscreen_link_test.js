@@ -191,12 +191,12 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
     await p.goto(`${B}/lessons/intervention/counting-place-value/`); await p.waitForSelector('.pw-rung', { timeout: 20000 }); await p.waitForTimeout(500);
     await p.click('[data-view=full]'); const g = await p.evaluate(() => document.querySelectorAll('.pw-rung')[1].dataset.grade);
-    await p.click(`[data-pw-step="${g}"]`); await p.waitForTimeout(300); await p.click(`.pw-rung[data-grade="${g}"] .pw-rh`); /* wave 2: the grade step shows that grade, then open its lessons */ await p.waitForTimeout(300);
+    await p.click(`[data-pw-step="${g}"]`); await p.waitForTimeout(300);
     await icon(p, 'pathway');
     if (SHOT) await p.screenshot({ path: SHOT + '/pathway.png' });
     const u = await clickLink(p);
     const f = await fresh(u); await f.n.waitForSelector('.pw-rung', { timeout: 20000 }); await f.n.waitForTimeout(500);
-    const s = await f.n.evaluate(g => ({ view: document.getElementById('pw').dataset.view, open: (document.querySelector(`.pw-rung[data-grade="${g}"]`) || {}).dataset.open }), g);
+    const s = await f.n.evaluate(g => ({ view: document.getElementById('pw').dataset.view, open: document.querySelector(`.pw-rung[data-grade="${g}"]`).offsetParent ? '1' : '0' }), g);
     ok(s.view === 'full' && s.open === '1', `pathway: the new tab shows the full chain with rung ${g} open (${JSON.stringify(s)})`);
     await f.c.close(); await ctx.close();
   }

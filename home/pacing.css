@@ -57,19 +57,19 @@
 .pc-uh.s>b{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:24px;letter-spacing:0}.pc-uh.s>span{flex:1 1 300px;line-height:1.35}.pc-uh.s small{display:block;font-size:14px;margin-top:4px}
 .pc-note{margin:0;padding:10px 18px;font-size:15px;line-height:1.4;color:var(--p2);background:#FBF7EF;border-bottom:1px solid var(--pl)}
 /* ---- one lesson, one line */
-.pc-row{display:grid;grid-template-columns:42px 82px minmax(0,1fr) auto auto;gap:0 10px;align-items:center;min-height:54px;padding:6px 14px;background:#fff;color:var(--pk);border-bottom:1px solid var(--pl)}
+.pc-row{display:grid;grid-template-columns:42px 82px minmax(0,1fr) auto auto;gap:0 10px;align-items:center;min-height:56px;padding:3px 14px;background:#fff;color:var(--pk);border-bottom:1px solid var(--pl)}
 .pc-in>.pc-row:last-child{border-bottom:0}.pc-row.now{background:#FFFCF3;box-shadow:inset 5px 0 0 var(--pg)}
 .pc-w{font:700 14px "JetBrains Mono",ui-monospace,monospace}.pc-d{font-size:14.5px;font-weight:600;white-space:nowrap}
 .pc-t{display:flex;align-items:center;gap:9px;min-width:0;white-space:nowrap;line-height:1.25}.pc-t>b{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;font-size:16.5px;font-weight:700}
 .pc-why{flex:none;font-size:12.5px;font-weight:600;color:var(--p3);border:1px solid var(--pl2);border-radius:6px;padding:1px 7px;background:#FBF7EF}
-.pc-cd{all:unset;box-sizing:border-box;flex:none;cursor:pointer;display:inline-flex;align-items:center;min-height:36px;font-size:13.5px;font-weight:600;color:#0D55A5;text-decoration:underline;text-underline-offset:2px}.pc-cd:hover{background:#EAF2FC}.pc .pc-cd:focus-visible{outline:3px solid #1565C0;outline-offset:1px}
+.pc-cd{all:unset;box-sizing:border-box;flex:none;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-size:13.5px;font-weight:600;color:#0D55A5;text-decoration:underline;text-underline-offset:2px}.pc-cd:hover{background:#EAF2FC}.pc .pc-cd:focus-visible{outline:3px solid #1565C0;outline-offset:1px}
 .pc-lh{min-height:28px;padding-top:0;padding-bottom:0;background:#FBF7EF;font:700 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--p3)}
 .pc-lh .pc-w,.pc-lh .pc-d,.pc-lh .pc-t{font:inherit}
 /* the buttons: three joined bars, each in its own column, so they line up from row to row */
 .pc-row .pc-b.ll-lb{display:grid;grid-template-columns:208px 336px 306px;gap:8px;align-items:center;width:auto;flex:none}
 .pc-row .ll-g{display:block;padding:0;border:0;margin:0;min-width:0}.pc-row .ll-gl{display:none}
 .pc-row .ll-gb{display:inline-flex;flex-wrap:nowrap;gap:0;border:1.5px solid var(--pk);border-radius:9px;overflow:hidden;background:#fff;max-width:100%}
-.pc-row .ll-gb>.ll-b,.pc-row .ll-gb>.ll-mr,.pc-row .ll-sup .ll-sc{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:4px;min-height:38px;height:38px;padding:0 9px;border-right:1px solid var(--pl2);background:#fff;color:var(--pk);font:700 13.5px/1 Archivo,system-ui,sans-serif;white-space:nowrap}
+.pc-row .ll-gb>.ll-b,.pc-row .ll-gb>.ll-mr,.pc-row .ll-sup .ll-sc{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:4px;min-height:49px;height:49px;padding:0 9px;border-right:1px solid var(--pl2);background:#fff;color:var(--pk);font:700 13.5px/1 Archivo,system-ui,sans-serif;white-space:nowrap}
 .pc-row .ll-gb>:last-child{border-right:0}.pc-row .ll-gb svg,.pc-row .ll-mr span[aria-hidden]{display:none}.pc-row .ll-gb>.ll-nf svg{display:inline;width:14px;height:14px;color:#B8860B}
 .pc-row .ll-gb>.ll-b.ll-pdf{background:#2E7D32;color:#fff;padding:0 13px}.pc-row .ll-gb>.ll-b.pri{background:var(--pk);color:#fff;padding:0 13px}
 .pc-row .ll-gb>.ll-mr{color:#0D55A5;background:#EAF2FC}.pc-row .ll-gb>.ll-mr.on{background:var(--pg);color:var(--pk)}
@@ -81,14 +81,14 @@
 .pc-more{display:none}
 .pc-row .ll-none{font-size:14px;color:var(--p3);grid-column:1/3}
 /* ---- an assessment */
-.pc-test{display:grid;grid-template-columns:112px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:56px;padding:6px 14px;background:#FFF9EA;border-bottom:1px solid var(--pl)}
+.pc-test{display:grid;grid-template-columns:112px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:58px;padding:4px 14px;background:#FFF9EA;border-bottom:1px solid var(--pl)}
 .pc-in>.pc-test:last-child{border-bottom:0}.pc-test.now{box-shadow:inset 5px 0 0 var(--pg)}
 .pc-tag{font:700 11.5px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;padding:5px 0 4px;text-align:center;border-radius:5px;border:1.5px solid #B3261E;background:#B3261E;color:#fff}.pc-tag.s{background:#fff;color:var(--p2);border-color:#6B6158}
 .pc-tt{min-width:0}.pc-tt b{font-size:16.5px}.pc-tt small{font-size:14.5px;color:var(--p2);margin-left:9px}.pc-tt small.nt{color:var(--p3)}
 .pc .ab3{margin:0;gap:10px;flex-wrap:nowrap}.pc .ab3-sw{flex:none;width:auto;min-height:0}.pc .ab3-sw.ab3-one,.pc .ab3-sw:empty{display:none}.pc .ab3-sw:not(:empty){border-width:1.5px}
-.pc .ab3-f{min-height:34px;padding:2px 9px;font-size:13px;white-space:nowrap}.pc .ab3-f+.ab3-f{border-left-width:1.5px}
+.pc .ab3-f{min-height:44px;padding:2px 9px;font-size:13px;white-space:nowrap}.pc .ab3-f+.ab3-f{border-left-width:1.5px}
 .pc .ab3-in{flex-wrap:nowrap;gap:0}.pc .ab3-x,.pc .ab3-p small,.pc .ab3-p svg{display:none}
-.pc .ab3-blk{display:inline-flex;border-width:2px;border-radius:8px;box-shadow:none}.pc .ab3-p{min-height:36px;padding:0 13px}.pc .ab3-p b{font-size:14.5px;font-weight:700}
+.pc .ab3-blk{display:inline-flex;border-width:2px;border-radius:8px;box-shadow:none}.pc .ab3-p{min-height:45px;padding:0 13px}.pc .ab3-p b{font-size:14.5px;font-weight:700}
 /* ---- standards */
 .pc-sc{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));background:var(--pt);margin:0 -1.5px -1.5px 0;min-width:0}
 .pc-sc .pc-cell{border-right:1.5px solid var(--pk);border-bottom:1.5px solid var(--pk);padding:11px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-content:center;min-height:70px}
@@ -123,7 +123,7 @@
 /* ---- less room: PDF, Slides and More on the line; More opens the rest under it */
 .pc-mid .pc-row,.pc-nar .pc-row{grid-template-columns:42px 82px minmax(0,1fr) auto auto}
 .pc-mid .pc-row .pc-b.ll-lb,.pc-nar .pc-row .pc-b.ll-lb{display:contents}
-.pc-mid .pc-more,.pc-nar .pc-more{display:inline-flex;align-items:center;justify-content:center;gap:6px;grid-row:1;grid-column:5;min-width:78px;height:41px;border:1.5px solid var(--pk);border-radius:9px;background:#fff;color:var(--pk);font-weight:700;font-size:14px;padding:0 11px;cursor:pointer}
+.pc-mid .pc-more,.pc-nar .pc-more{display:inline-flex;align-items:center;justify-content:center;gap:6px;grid-row:1;grid-column:5;min-width:78px;height:49px;border:1.5px solid var(--pk);border-radius:9px;background:#fff;color:var(--pk);font-weight:700;font-size:14px;padding:0 11px;cursor:pointer}
 .pc-more i{font-style:normal}.pc-more[aria-expanded="true"]{background:var(--pg)!important}.pc-more[aria-expanded="true"] i{transform:rotate(180deg)}
 :is(.pc-mid,.pc-nar) .pc-row .ll-g-teach{grid-row:1;grid-column:4}
 :is(.pc-mid,.pc-nar) .pc-row:not(.open) :is(.ll-g-practice,.ll-g-help,.ll-nf){display:none}
@@ -161,7 +161,7 @@
 .pw-rung .u-off{display:none!important}.pwl[data-view="crit"] .pw-rung .pc-cell.nocrit{display:none}
 .pw-rung .un .pc-cell .n{font-size:17px}
 .pc .pc-row.pc-iv{grid-template-columns:42px 0 minmax(0,1fr) auto auto}
-.pc-lk{flex:none;min-height:32px;border:1px solid var(--pl2);border-radius:7px;background:#FBF7EF;color:var(--p2);font-weight:600;font-size:12.5px;padding:0 9px;cursor:pointer}.pc-lk:hover{border-color:var(--pk)}
+.pc-lk{flex:none;min-height:44px;border:1px solid var(--pl2);border-radius:7px;background:#FBF7EF;color:var(--p2);font-weight:600;font-size:12.5px;padding:0 9px;cursor:pointer}.pc-lk:hover{border-color:var(--pk)}
 .pc-t .pwl-tag{flex:none}.pw-links{display:grid;gap:10px;padding-top:10px}.pw-links small{font-size:15px;line-height:1.5}.pw-links a{color:#0D55A5}
 .pw-step:target .pc-row{background:#FFF1C9}
 .pw-stop{border-top:0}.pw-rung .as-more{margin:0;padding:10px 18px}
