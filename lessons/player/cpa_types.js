@@ -13826,71 +13826,133 @@
     const unit = k > 1 ? (units.has('kg') ? 'g' : 'mL') : [...units][0] || S.unit || '';
     return { v: out, unit, k };
   }
-  // draw the scale: the marks, the card's labels, the pointer (o.hide: no pointer); o.jumps [a, b]: gold jumps from mark a to mark b (b may be x.5;
-  // o.back: the jumps go back from b to a); o.ring: marks to circle in gold; o.half [a, b]: a gold bracket from mark a to mark b with a tick at its middle.
-  // Small jumps (under 34 px, or under 15 degrees on a dial) are plain gold arcs with a dot on each mark they land on and 1, 2, 3 ... beside them.
-  function rsPic(S, o) {
-    o = o || {}; const n = S.n, L = S.labs, jumps = o.jumps, ring = new Set(o.ring || []), lab = k => { const l = L[k]; return l && !l.virt ? `${l.v < 0 ? '−' : ''}${fmt(Math.abs(l.v))}${l.u ? ' ' + l.u : ''}` : l && l.virt ? '0' : ''; };
-    const big = k => L[k] != null, hops = () => { const out = []; if (!jumps) return out; const [a, b] = jumps; let i = 0; for (let k = a; k < b; k += Math.min(1, b - k)) { const e = Math.min(b, k + 1); out.push({ k, e, num: e - k === 1 ? ++i : 0 }); } return out; };
-    const arc = (d, dots) => `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="3.5"${dots ? '' : ' marker-end="url(#cpaAh)"'}/>`;
-    const dot = (x, y) => `<circle cx="${(+x).toFixed(1)}" cy="${(+y).toFixed(1)}" r="4.5" fill="${GOLD}"/>`, num = (x, y, i) => txt((+x).toFixed(1), (+y).toFixed(1), String(i), { size: 15, fill: GOLD });
-    const gold = `stroke="${GOLD}" stroke-width="4" stroke-linecap="round" fill="none"`;
+  // One frame for every step (Make it, See it, Write it), so only the step's own change moves: the scale; the gold steps on it; for a dial, or
+  // marks too close to write on, the part between 2 labels drawn bigger under it (the gold band shows which part).
+  // o.ring: labels ringed · o.hop {a, b, lab, go, back}: one gold arc a step (go: the steps to the reading) · o.half {k, w, lab}: half a step (or
+  // half the way) at mark k · o.sum [a, b, text]: a bracket for the whole · o.one: the line under it (o.oneA: blue) · o.flag: the reading (? or
+  // blue with o.ans) · o.vals [[mark, text]]: the count, written on the marks · o.box: this label is the reading · o.find: look at the pointer ·
+  // o.tour: 'hop' | 'vals' · o.f: another place for the pointer · o.zoom [a, b]
+  function rsScene(S, F, o) {
+    o = o || {}; const n = S.n, L = S.labs, f = o.f != null ? o.f : S.f, ring = new Set(o.ring || []), big = k => L[k] != null, W0 = t => String(t).replace(/<[^>]*>/g, '').length;
+    const lab = k => { const l = L[k]; return l && !l.virt ? `${l.v < 0 ? '−' : ''}${fmt(Math.abs(l.v))}${l.u ? ' ' + l.u : ''}` : l && l.virt ? '0' : ''; }, labU = k => { const l = L[k]; return lab(k) + (l && !l.u && !l.virt && S.unit ? ' ' + S.unit : ''); };
+    const zoom = F.zoom, R4 = v => +(+v).toFixed(1), pill = (x, y, w, h, col) => `<rect x="${R4(x)}" y="${R4(y)}" width="${R4(w)}" height="${R4(h)}" rx="8" fill="${col === 'ans' ? '#fff' : '#FFE08A'}" stroke="${col === 'ans' ? BLUE : GOLD}" stroke-width="3"/>`;
+    const arc = (d, wide) => `<path d="${d}" fill="none" stroke="${GOLD}" stroke-width="3.5"${wide ? ' marker-end="url(#cpaAh)"' : ''}/>`, gold = `stroke="${GOLD}" stroke-width="3.5" fill="none"`;
+    const at = (i, x, y, w, h, s) => o.tour ? fdpG(i, R4(x), R4(y), R4(w), R4(h)) + fdpAt(i, s) : s, red = S.acol || RED;
+    const hops = o.hop ? Array.from({ length: Math.round(Math.abs(o.hop.b - o.hop.a)) }, (_, i) => { const k = o.hop.back ? o.hop.b - i : o.hop.a + i; return { p: k, q: o.hop.back ? k - 1 : k + 1, lab: (o.hop.lab || [])[i] }; }) : [];
+    const flagBox = (x, y, anchor) => { const t = String(o.flag), w = Math.max(44, W0(t) * 14.5 + 20), x0 = anchor === 'start' ? x : anchor === 'end' ? x - w : x - w / 2; return { x: x0, y: y - 20, w, h: 40, s: `<rect x="${R4(x0)}" y="${R4(y - 20)}" width="${R4(w)}" height="40" rx="8" fill="#fff" stroke="${o.ans ? BLUE : INK}" stroke-width="3"/>` + txt(R4(x0 + w / 2), R4(y + 1), t, { size: 25, fill: o.ans ? BLUE : INK }) + (o.tour === 'flag' ? fdpG(0, R4(x0 + 3), R4(y - 17), R4(w - 6), 34) : '') }; };
+    // marks on a level line: X(k), the line at y; up: how far above it the arcs start
+    const flat = (X, y, up, lo, hi, ptr) => { let s = ''; const sp = X(lo + 1) - X(lo), top = y - up, Lk = Object.keys(L).map(Number).filter(k => k >= lo && k <= hi);
+      if (o.sum) { const [a, b, t] = o.sum, by = y + 88; s += `<path d="M${R4(X(a))} ${by - 9}V${by}H${R4(X(b))}V${by - 9}" ${gold}/>` + txt(R4((X(a) + X(b)) / 2), by + 20, t, { size: 23 }); }
+      hops.forEach((h, i) => { const x1 = X(h.p) + (o.hop.go ? 0 : h.q > h.p ? 5 : -5), x2 = X(h.q) - (o.hop.go ? 0 : h.q > h.p ? 5 : -5), wide = sp >= 26, qy = top - Math.min(44, sp * .9);
+        s += arc(`M${R4(x1)} ${top}Q${R4((x1 + x2) / 2)} ${R4(qy)} ${R4(x2)} ${top}`, wide);
+        if (h.lab != null) { const m = (x1 + x2) / 2, fs = Math.min(21, (sp - 6) / Math.max(1, W0(h.lab)) / .66), t = txt(R4(m), R4((top + qy) / 2 - 13), h.lab, { size: R4(fs), fill: GOLD }); s += o.tour === 'hop' ? at(i, Math.min(x1, x2) + 3, qy - 12, sp - 6, top - qy + 14, t) : t; } });
+      if (o.half) { const h = o.half, x1 = X(h.k), xm = X(h.k + h.w), x2 = X(h.k + 2 * h.w), qy = top - Math.min(44, (xm - x1) * .9), fs = t => Math.min(21, Math.max(15, (xm - x1 + 8) / Math.max(1, W0(t)) / .6));
+        [[x1, xm, h.lab], [xm, x2, h.lab2]].forEach(([a, b, t], i) => { if (i && !h.two) return; s += `<path d="M${R4(a)} ${top}Q${R4((a + b) / 2)} ${R4(qy)} ${R4(b)} ${top}" ${gold} marker-end="url(#cpaAh)"/>`; if (t) s += txt(R4((a + b) / 2), R4((top + qy) / 2 - 14), t, { size: R4(fs(t)), fill: GOLD }); }); }
+      const fx = ptr && f != null ? X(f) : null, arcsOn = hops.length || o.half;
+      if (fx != null && ptr === 'arrow') s += `<path d="M${R4(fx)} ${top - 74}V${top - 24}" stroke="${red}" stroke-width="4.5" fill="none"/><path d="M${R4(fx)} ${top - 6}l-10 -19h20z" fill="${red}"/>`;
+      else if (fx != null && o.flag != null) s += `<path d="M${R4(fx)} ${top - 74}V${top - 8}" stroke="${red}" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>`;
+      void arcsOn;
+      const V = (o.vals || []).slice(); V.forEach(([k, t], i) => { const lastV = i === V.length - 1 && o.flag != null, own = big(k), fs = Math.min(22, (sp * (Number.isInteger(k) ? 1 : 1.2) - 4) / W0(t) / .6), w = W0(t) * fs * .62 + 8; let z = own ? '' : txt(R4(X(k)), y + 33, t, { size: R4(fs), fill: lastV && o.ans ? BLUE : INK }); let bx = own ? [X(k) - W0(labU(k)) * 7, y + 46, W0(labU(k)) * 14, 34] : [X(k) - w / 2, y + 18, w, 28];
+        if (lastV) { const fb = flagBox(Math.max(F.x0 + 24, Math.min(F.w - 40, X(k))), top - 94); z += fb.s; } s += o.tour === 'vals' ? at(i, bx[0], bx[1], bx[2], bx[3], z) : z; });
+      if (o.flag != null && !V.length && fx != null) s += flagBox(Math.max(F.x0 + 24, Math.min(F.w - 40, fx)), top - 94).s;
+      return s; };
+    const labelsFlat = (X, y, lo, hi, u) => { let s = ''; for (let k = lo; k <= hi; k++) s += `<line x1="${R4(X(k))}" x2="${R4(X(k))}" y1="${y - (F.th ? 0 : big(k) ? 15 : 10)}" y2="${y + (big(k) ? 48 : 13)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
+      for (let k = lo; k <= hi; k++) if (big(k)) { const t = u ? labU(k) : lab(k), w = W0(t) * 14 + 14; if (ring.has(k) || o.box === k) s += pill(X(k) - w / 2, y + 48, w, 34, o.box === k ? 'ans' : ''); s += txt(R4(X(k)), y + 66, t, { size: 23, fill: o.box === k ? BLUE : INK }); } return s; };
+    const halo = z => z.replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="5" '); const cap = (x, y) => o.one ? txt(x, y, o.one, { size: 25, fill: o.oneA ? BLUE : INK }) : '';
     let s = defs;
     if (S.orient === 'dial') {
-      const R = 150, cx = 230, cy = 250, step = S.d, A = k => k * step * Math.PI / 180, P = (k, r) => [cx + r * Math.sin(A(k)), cy - r * Math.cos(A(k))], dots = step < 15;
-      s += `<rect x="${cx - 95}" y="38" width="190" height="16" rx="8" fill="#c9d3de" stroke="${INK}" stroke-width="2.5"/><rect x="${cx - 12}" y="54" width="24" height="34" fill="#c9d3de" stroke="${INK}" stroke-width="2"/>`;
+      const R = 138, cx = zoom ? 168 : F.w / 2, cy = 40 + R + 46, A = k => k * S.d * Math.PI / 180, P = (k, r) => [cx + r * Math.sin(A(k)), cy - r * Math.cos(A(k))];
+      s += `<rect x="${cx - 95}" y="6" width="190" height="16" rx="8" fill="#c9d3de" stroke="${INK}" stroke-width="2.5"/><rect x="${cx - 12}" y="22" width="24" height="54" fill="#c9d3de" stroke="${INK}" stroke-width="2"/>`;
       s += `<circle cx="${cx}" cy="${cy}" r="${R + 14}" fill="#dfe6ee" stroke="${INK}" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-      for (let k = 0; k <= n; k++) { const [x1, y1] = P(k, R), [x2, y2] = P(k, big(k) ? R - 20 : R - 11); s += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 1.6}"/>`;
-        if (big(k)) { const t = lab(k), [tx, ty] = P(k, t.length >= 3 ? R - 50 : R - 42); if (ring.has(k)) s += `<circle cx="${tx.toFixed(1)}" cy="${ty.toFixed(1)}" r="${t.length >= 3 ? 26 : 21}" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(tx.toFixed(1), ty.toFixed(1), t, { size: t.length > 4 ? 16 : t.length >= 3 ? 19 : 22 }); } }
-      if (S.unit) s += txt(cx, cy + 62, S.unit, { size: 24, fill: '#555' });
-      if (o.half) { const [a, b] = o.half, r = R + 24, [x1, y1] = P(a, r), [x2, y2] = P(b, r), [m1, n1] = P((a + b) / 2, r - 8), [m2, n2] = P((a + b) / 2, r + 8), [e1, f1] = P(a, r - 8), [e2, f2] = P(b, r - 8);
-        s += `<path d="M${e1.toFixed(1)} ${f1.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}L${e2.toFixed(1)} ${f2.toFixed(1)}M${m1.toFixed(1)} ${n1.toFixed(1)}L${m2.toFixed(1)} ${n2.toFixed(1)}" ${gold}/>`; }
-      for (const h of hops()) { const [x1, y1] = P(h.k, R + 20), [x2, y2] = P(h.e, R + 20), [qx, qy] = P((h.k + h.e) / 2, R + 20 + Math.min(22, 4 + (h.e - h.k) * step * 1.1));
-        s += arc(`M${x1.toFixed(1)} ${y1.toFixed(1)}Q${qx.toFixed(1)} ${qy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`, dots);
-        if (dots) { s += dot(x2, y2); if (h.num) { const [nx, ny] = P((h.k + h.e) / 2, R + 46); s += num(nx, ny, h.num); } } }
-      if (!o.hide && S.f != null) { const [px, py] = P(S.f, R - 16); s += `<line x1="${cx}" y1="${cy}" x2="${px.toFixed(1)}" y2="${py.toFixed(1)}" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`; }
+      if (o.zoom) { const [a, b] = o.zoom, [x1, y1] = P(a, R - 5), [x2, y2] = P(b, R - 5); s += `<path d="M${R4(x1)} ${R4(y1)}A${R - 5} ${R - 5} 0 ${(b - a) * S.d > 180 ? 1 : 0} 1 ${R4(x2)} ${R4(y2)}" fill="none" stroke="#FFD75E" stroke-width="13"/>`; }
+      for (let k = 0; k <= n; k++) { const [x1, y1] = P(k, R), [x2, y2] = P(k, big(k) ? R - 20 : R - 11); s += `<line x1="${R4(x1)}" y1="${R4(y1)}" x2="${R4(x2)}" y2="${R4(y2)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 1.6}"/>`;
+        if (big(k)) { const t = lab(k), l3 = W0(t) >= 3, [tx, ty] = P(k, l3 ? R - 46 : R - 38); if (ring.has(k) || o.box === k) s += pill(tx - (W0(t) * 6.6 + 7), ty - 16, W0(t) * 13.2 + 14, 32, o.box === k ? 'ans' : ''); s += txt(R4(tx), R4(ty), t, { size: W0(t) > 4 ? 16 : l3 ? 19 : 22, fill: o.box === k ? BLUE : INK }); } }
+      if (S.unit) s += txt(cx, cy + 50, S.unit, { size: 24, fill: '#555' });
+      if (!o.hide && f != null) { const [px, py] = P(f, R - 16); s += `<line x1="${cx}" y1="${cy}" x2="${R4(px)}" y2="${R4(py)}" stroke="${RED}" stroke-width="5" stroke-linecap="round"/>`; if (o.find) { const [ax, ay] = P(f, R - 6); s += fdpG(0, R4(ax - 17), R4(ay - 17), 34, 34); } }
       s += `<circle cx="${cx}" cy="${cy}" r="8" fill="${INK}"/>`;
-      return svg(460, 480, s);
+      if (!zoom) return svg(F.w, cy + R + 66, s + cap(cx, cy + R + 44));
+      const yb = 208, z0 = 368;
+      if (o.zoom) { const [a, b] = o.zoom, X = k => z0 + 34 + (k - a) * (F.w - z0 - 74) / (b - a); s += `<rect x="${z0}" y="${yb - 14}" width="${F.w - z0 - 8}" height="28" rx="8" fill="#FFF1C2" stroke="none"/><line x1="${X(a)}" x2="${X(b)}" y1="${yb}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>` + labelsFlat(X, yb, a, b, true) + flat(X, yb, 16, a, b, o.ptr ? 'arrow' : ''); }
+      return svg(F.w, cy + R + 30, s + cap((z0 + F.w) / 2, yb + 148));
     }
     if (S.orient === 'v') {
-      if (S.thermo) {
-        const sp = Math.max(16, Math.min(40, 300 / n)), tx = 150, Yt = k => 70 + (n - k) * sp, yB = Yt(0) + 44, dots = sp < 34; let b = `<rect x="${tx - 17}" y="${Yt(n) - 24}" width="34" height="${yB - Yt(n) + 4}" rx="17" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${tx}" cy="${yB}" r="28" fill="${o.hide ? '#fff' : RED}" stroke="${INK}" stroke-width="3"/>`;
-        if (!o.hide && S.f != null) b += `<rect x="${tx - 8}" y="${Yt(S.f)}" width="16" height="${yB - Yt(S.f)}" fill="${RED}"/><circle cx="${tx}" cy="${yB}" r="20" fill="${RED}"/>`;
-        for (let k = 0; k <= n; k++) b += `<line x1="${tx + 17}" x2="${tx + 17 + (big(k) ? 30 : 18)}" y1="${Yt(k)}" y2="${Yt(k)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
-        for (const k in L) { const t = lab(k); if (ring.has(+k)) b += `<rect x="${tx + 52}" y="${Yt(k) - 17}" width="${t.length * 14 + 14}" height="34" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; b += txt(tx + 58, Yt(k), t, { size: 22, anchor: 'start' }); }
-        if (o.half) { const [a, c] = o.half, bx = tx - 28; b += `<path d="M${bx + 8} ${Yt(a)}H${bx}V${Yt(c)}H${bx + 8}M${bx - 8} ${(Yt(a) + Yt(c)) / 2}H${bx + 8}" ${gold}/>`; }
-        for (const h of hops()) { const ya = Yt(h.k), yb = Yt(h.e), bx = tx - 22 - Math.min(30, (ya - yb) * .9); b += arc(`M${tx - 22} ${ya - 2}Q${bx} ${(ya + yb) / 2} ${tx - 22} ${yb + 3}`, dots);
-          if (dots) { b += dot(tx - 22, yb); if (h.num) b += num(bx - 12, (ya + yb) / 2, h.num); } }
-        if (S.unit) b += txt(tx, Yt(n) - 44, S.unit, { size: 22, fill: '#555' });
-        return svg(300, yB + 40, defs + b);
-      }
-      const sp = Math.max(24, Math.min(48, 400 / n)), H = n * sp, x0 = 160, y0 = 34 + H, W = 220, Y = k => y0 - k * sp, dots = sp < 34 || !!jumps && jumps[1] - jumps[0] >= 6;
-      if (S.f != null && !o.hide) s += `<rect x="${x0}" y="${Y(S.f)}" width="${W}" height="${S.f * sp}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${Y(S.f)}" y2="${Y(S.f)}" stroke="#2f7fc0" stroke-width="3"/>`;
-      s += `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
-      for (let k = S.zero ? 1 : 0; k <= n; k++) s += `<line x1="${x0}" x2="${x0 + (big(k) ? 40 : 22)}" y1="${Y(k)}" y2="${Y(k)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
-      for (const k in L) { const t = lab(k); if (ring.has(+k)) s += `<rect x="${x0 - 20 - t.length * 15}" y="${Y(k) - 19}" width="${t.length * 15 + 14}" height="38" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(x0 - 12, Y(k), t, { size: 26, anchor: 'end' }); }
-      if (S.unit && !Object.values(L).some(l => l.u)) s += txt(x0 + W - 12, y0 - 24, S.unit, { size: 24, fill: '#555', anchor: 'end' });
-      if (o.half) { const [a, b] = o.half, bx = x0 + 56; s += `<path d="M${bx - 8} ${Y(a)}H${bx}V${Y(b)}H${bx - 8}M${bx} ${(Y(a) + Y(b)) / 2}H${bx + 16}" ${gold}/>`; }
-      for (const h of hops()) { const ya = Y(h.k), yb = Y(h.e), bx = x0 + 48 + Math.min(30, (ya - yb) * .9);
-        s += arc(`M${x0 + 44} ${ya - 2}Q${bx} ${(ya + yb) / 2} ${x0 + 44} ${yb + 3}`, dots);
-        if (dots) { s += dot(x0 + 44, yb); if (h.num) s += num(bx + 12, (ya + yb) / 2, h.num); } }
-      return svg(x0 + W + 30, y0 + 34, s);
+      const th = S.thermo, sp = F.sp, x0 = F.x0, W = th ? 0 : 200, y0 = 34 + n * sp, Y = k => y0 - k * sp, dir = th ? -1 : 1, ax = th ? x0 - 24 : x0 + 44, out = th ? x0 + 118 : x0 + W + 16;
+      if (th) { const yB = y0 + 44; s += `<rect x="${x0 - 17}" y="${Y(n) - 24}" width="34" height="${yB - Y(n) + 4}" rx="17" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="${x0}" cy="${yB}" r="28" fill="${RED}" stroke="${INK}" stroke-width="3"/>`;
+        if (!o.hide && f != null) s += `<rect x="${x0 - 8}" y="${R4(Y(f))}" width="16" height="${R4(yB - Y(f))}" fill="${RED}"/>`;
+        for (let k = 0; k <= n; k++) s += `<line x1="${x0 + 17}" x2="${x0 + 17 + (big(k) ? 28 : 16)}" y1="${R4(Y(k))}" y2="${R4(Y(k))}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
+        if (S.unit) s += txt(x0 + 66, 12, S.unit, { size: 22, fill: '#555' }); }
+      else { if (f != null && !o.hide) s += `<rect x="${x0}" y="${R4(Y(f))}" width="${W}" height="${R4(f * sp)}" fill="#9fd0f2"/><line x1="${x0}" x2="${x0 + W}" y1="${R4(Y(f))}" y2="${R4(Y(f))}" stroke="#2f7fc0" stroke-width="3"/>`;
+        s += `<path d="M${x0 - 8} ${Y(n) - 22}L${x0} ${Y(n) - 8}L${x0} ${y0}L${x0 + W} ${y0}L${x0 + W} ${Y(n) - 14}" fill="none" stroke="${INK}" stroke-width="4"/>`;
+        for (let k = S.zero ? 1 : 0; k <= n; k++) s += `<line x1="${x0}" x2="${x0 + (big(k) ? 40 : 22)}" y1="${R4(Y(k))}" y2="${R4(Y(k))}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
+        if (S.unit && !Object.values(L).some(l => l.u)) s += txt(x0 + W - 12, y0 - 20, S.unit, { size: 24, fill: '#555', anchor: 'end' }); }
+      for (const k in L) { const t = lab(k), w = W0(t) * 14.5 + 14, X1 = th ? x0 + 50 : x0 - 12; if (ring.has(+k) || o.box === +k) s += pill(th ? X1 - 7 : X1 - w + 7, Y(k) - 17, w, 34, o.box === +k ? 'ans' : ''); s += txt(X1, R4(Y(k) + 1), t, { size: 24, anchor: th ? 'start' : 'end', fill: o.box === +k ? BLUE : INK }); }
+      if (o.find && f != null) s += th ? fdpG(0, x0 - 15, R4(Y(f) - 15), 30, 30) : fdpG(0, x0 + 4, R4(Y(f) - 9), W - 8, 18);
+      if (o.sum) { const [a, b, t] = o.sum, bx = out + (F.wide ? 130 : 0); s += `<path d="M${bx - 9} ${R4(Y(a))}H${bx}V${R4(Y(b))}H${bx - 9}" ${gold}/>` + txt(bx + 12, R4((Y(a) + Y(b)) / 2 + 1), t, { size: 23, anchor: 'start' }); }
+      const nx = th ? -46 : 46, fz = Math.min(21, sp * .72);
+      hops.forEach((h, i) => { const xs = ax + (o.hop.go ? 6 * dir : 0), up = h.q > h.p, ya = Y(h.p) + (up ? -3 : 3), yb = Y(h.q) + (up ? 4 : -4);
+        s += arc(`M${xs} ${R4(ya)}Q${xs + dir * 30} ${R4((ya + yb) / 2)} ${xs} ${R4(yb)}`, sp >= 26); if (h.lab != null) { const t = halo(txt(xs + nx - dir * 14, R4((ya + yb) / 2 + 1), h.lab, { size: R4(fz), fill: GOLD, anchor: th ? 'end' : 'start' })), w = Math.max(26, W0(h.lab) * fz * .62) + 26; s += o.tour === 'hop' ? at(i, th ? xs - w - 12 : xs - 2, Math.min(ya, yb) + 1, w + 14, Math.abs(ya - yb) - 2, t) : t; } });
+      if (o.half) { const h = o.half; [[h.k, h.k + h.w, h.lab], [h.k + h.w, h.k + 2 * h.w, h.lab2]].forEach(([a, b, t], i) => { if (i && !h.two) return; const xs = ax + 6 * dir, ya = Y(a) - 2, yb = Y(b) + 3; s += `<path d="M${xs} ${R4(ya)}Q${xs + dir * 26} ${R4((ya + yb) / 2)} ${xs} ${R4(yb)}" ${gold}${h.w * sp < 26 ? '' : ' marker-end="url(#cpaAh)"'}/>`; if (t && !(i && h.w * sp < 26)) s += halo(txt(xs + dir * 22, R4((ya + yb) / 2 + 1), t, { size: R4(Math.max(17, Math.min(21, h.w * sp * .8))), fill: GOLD, anchor: th ? 'end' : 'start' })); }); }
+      const fl = () => { const fb = flagBox(out + 14, Y(f), 'start'); return { fb, s: `<line x1="${th ? x0 + 48 + (big(f) ? W0(lab(f)) * 15 : 0) : x0 + W}" x2="${out + 12}" y1="${R4(Y(f))}" y2="${R4(Y(f))}" stroke="${th ? RED : '#2f7fc0'}" stroke-width="2.5" stroke-dasharray="5 5"/>` + fb.s }; };
+      const V = o.vals || []; V.forEach(([k, t], i) => { const lastV = i === V.length - 1 && o.flag != null, own = big(k), X1 = th ? ax - 62 : x0 + W - 12, w = W0(t) * fz * .64 + 10; let z = own || lastV ? '' : txt(X1, R4(Y(k) + 1), t, { size: R4(fz), anchor: 'end' }), bx = own ? (th ? [x0 + 44, Y(k) - 16, W0(lab(k)) * 15 + 10, 32] : [x0 - 14 - W0(lab(k)) * 15, Y(k) - 16, W0(lab(k)) * 15 + 8, 32]) : [X1 - w + 4, Y(k) - sp / 2 + 1, w, sp - 2];
+        if (lastV) { const g = fl(); z = g.s; bx = [g.fb.x, g.fb.y, g.fb.w, g.fb.h]; } s += o.tour === 'vals' ? at(i, bx[0], bx[1], bx[2], bx[3], z) : z; });
+      if (o.flag != null && !V.length) s += fl().s;
+      return svg(F.w, y0 + (th ? 130 : 66), s + cap(F.w / 2, y0 + (th ? 106 : 42)));
     }
-    const sp = Math.max(22, Math.min(60, 560 / n)), x0 = S.thermo ? 90 : 40, X = k => x0 + k * sp, W = X(n) + (S.thermo ? 90 : 60), yl = jumps && S.ptr === 'arrow' ? 150 : 110, tip = jumps ? 64 : 24, dots = sp < 34;
-    if (S.thermo) { s += `<rect x="40" y="${yl - 30}" width="${X(n) + 20 - 40}" height="30" rx="15" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="40" cy="${yl - 15}" r="28" fill="${S.ptr === 'bar' && !o.hide ? RED : '#fff'}" stroke="${INK}" stroke-width="3"/>`;
-      if (S.ptr === 'bar' && !o.hide && S.f != null) s += `<rect x="40" y="${yl - 22}" width="${X(S.f) - 40}" height="14" fill="${RED}"/><circle cx="40" cy="${yl - 15}" r="20" fill="${RED}"/>`; }
-    else s += `<line x1="${x0}" x2="${X(n)}" y1="${yl}" y2="${yl}" stroke="${INK}" stroke-width="3.4"/>`;
-    for (let k = 0; k <= n; k++) s += `<line x1="${X(k)}" x2="${X(k)}" y1="${S.thermo ? yl : yl - (big(k) ? 20 : 14)}" y2="${yl + (big(k) ? 24 : 14)}" stroke="${INK}" stroke-width="${big(k) ? 3 : 2}"/>`;
-    for (const k in L) { const t = lab(k); if (ring.has(+k)) s += `<rect x="${X(k) - t.length * 8 - 8}" y="${yl + 32}" width="${t.length * 16 + 16}" height="36" rx="8" fill="#FFE08A" stroke="${GOLD}" stroke-width="3"/>`; s += txt(X(k), yl + 51, t, { size: t.length > 5 ? 20 : 24 }); }
-    if (S.unit && !Object.values(L).some(l => l.u)) s += S.thermo ? txt(X(n) + 30, yl - 15, S.unit, { size: 24, fill: '#555', anchor: 'start' }) : txt(W - 8, yl - 50, S.unit, { size: 24, fill: '#555', anchor: 'end' });
-    const ac = S.acol || RED;
-    if (S.ptr === 'arrow' && !o.hide && S.f != null) s += `<line x1="${X(S.f)}" x2="${X(S.f)}" y1="${yl - tip - 48}" y2="${yl - tip - 14}" stroke="${ac}" stroke-width="4.5"/><path d="M${X(S.f)} ${yl - tip}l-10 -16h20z" fill="${ac}"/>`;
-    const top = S.thermo ? yl - 34 : yl - 24;
-    if (o.half) { const [a, b] = o.half, by = top - 18; s += `<path d="M${X(a)} ${by + 8}V${by}H${X(b)}V${by + 8}M${(X(a) + X(b)) / 2} ${by - 8}V${by + 8}" ${gold}/>`; }
-    for (const h of hops()) { const [xa, xb] = o.back ? [X(h.e), X(h.k)] : [X(h.k), X(h.e)], qy = top - Math.min(34, Math.abs(xb - xa) * .8);
-      s += arc(`M${xa + (o.back ? -2 : 2)} ${top}Q${(xa + xb) / 2} ${qy} ${xb + (o.back ? 2 : -2)} ${top}`, dots);
-      if (dots) { s += dot(xb, top); if (h.num) s += num((xa + xb) / 2, qy - 4, h.num); } }
-    return svg(W, yl + 80, s);
+    // a level scale: an arrow over a line, or a thermometer lying down
+    const th = S.thermo, x0 = F.x0, X = k => x0 + k * F.sp, yl = !F.plain ? (th ? 172 : 150) : 110, y0 = zoom ? 84 : yl, up = th ? 38 : 18;
+    if (th) { s += `<rect x="36" y="${y0 - 30}" width="${X(n) + 20 - 36}" height="30" rx="15" fill="#fff" stroke="${INK}" stroke-width="3"/><circle cx="40" cy="${y0 - 15}" r="28" fill="${S.ptr === 'bar' && !o.hide ? RED : '#fff'}" stroke="${INK}" stroke-width="3"/>`;
+      if (S.ptr === 'bar' && !o.hide && f != null) s += `<rect x="40" y="${y0 - 22}" width="${R4(X(f) - 40)}" height="14" fill="${RED}"/>`; if (S.unit && !Object.values(L).some(l => l.u)) s += txt(X(n) + 28, y0 - 14, S.unit, { size: 24, fill: '#555', anchor: 'start' }); }
+    else { if (zoom && o.zoom) s += `<rect x="${R4(X(o.zoom[0]))}" y="${y0 - 7}" width="${R4(X(o.zoom[1]) - X(o.zoom[0]))}" height="14" fill="#FFD75E"/>`; s += `<line x1="${x0}" x2="${X(n)}" y1="${y0}" y2="${y0}" stroke="${INK}" stroke-width="3.4"/>`; if (S.unit && !Object.values(L).some(l => l.u)) s += txt(F.w - 8, y0 - 40, S.unit, { size: 24, fill: '#555', anchor: 'end' }); }
+    if (o.find && f != null) s += th ? fdpG(0, R4(X(f) - 16), y0 - 33, 32, 36) : fdpG(0, R4(X(f) - 16), y0 - up - 32, 32, 38);
+    if (!zoom) return svg(F.w, y0 + (F.plain ? 130 : 160), s + labelsFlat(X, y0, 0, n) + flat(X, y0, up, 0, n, S.ptr === 'arrow' && !o.hide ? 'arrow' : !o.hide ? 'bar' : '') + cap(F.w / 2, y0 + (F.plain ? 108 : 138)));
+    const keep = o; if (S.ptr === 'arrow' && !o.hide && f != null) s += `<path d="M${R4(X(f))} ${y0 - 62}V${y0 - 32}" stroke="${red}" stroke-width="4.5" fill="none"/><path d="M${R4(X(f))} ${y0 - 14}l-10 -19h20z" fill="${red}"/>`;
+    s += labelsFlat(X, y0, 0, n); const yb = y0 + 236;
+    if (keep.zoom) { const [a, b] = keep.zoom, Z = k => 60 + (k - a) * (F.w - 120) / (b - a), t0 = F.th; s += `<rect x="14" y="${yb - 14}" width="${F.w - 28}" height="28" rx="8" fill="#FFF1C2" stroke="none"/><line x1="${Z(a)}" x2="${Z(b)}" y1="${yb}" y2="${yb}" stroke="${INK}" stroke-width="3.4"/>`; F.th = false; s += labelsFlat(Z, yb, a, b, true) + flat(Z, yb, 16, a, b, keep.ptr ? 'arrow' : ''); F.th = t0; }
+    return svg(F.w, yb + 160, s + cap(F.w / 2, yb + 140));
+  }
+  // the pictures of a reading, by the words of the step (See it and Write it say the same things in the same order)
+  // q: the marks (ka, kb: 2 labels; k0: the start; nx: the next label) and the words of the problem
+  function rsWrite(S, q) {
+    const n = S.n, { ka, kb, k0, nx, gap, st, uu, F, cnt, back, formA, onLab, askInt, blankInt, iw, tot, past, what } = q, whole = Math.floor(cnt || 0), hs = !!cnt && cnt % 1 !== 0, L = S.labs;
+    const zA = [ka, kb], zB = askInt || onLab ? zA : k0 >= ka && S.f <= kb && !back ? zA : back ? [Math.min(ka, Math.floor(S.f)), k0] : [k0, nx != null ? nx : Math.min(n, Math.ceil(S.f) + 1)];
+    const G = { th: S.thermo && S.orient === 'h', plain: onLab && !blankInt, zoom: false, x0: 0, w: 600, sp: 0, wide: formA };
+    if (S.orient === 'dial') { G.zoom = !G.plain; if (G.zoom) { G.w = 830; G.x0 = 368; } }
+    else if (S.orient === 'v') { G.sp = S.thermo ? Math.max(22, Math.min(40, 340 / n)) : Math.max(24, Math.min(formA || hs ? 90 : 60, 400 / n)); const lw = Math.max(...Object.values(L).map(l => (fmt(Math.abs(l.v)) + (l.u ? ' ' + l.u : '') + (l.v < 0 ? '-' : '')).length)) * 15; G.x0 = S.thermo ? 170 : Math.max(70, lw + 26); G.w = S.thermo ? G.x0 + 300 : G.x0 + 200 + (G.plain ? 40 : 170) + (formA ? 130 : 0); }
+    else { G.x0 = S.thermo ? 92 : 44; G.sp = Math.max(S.thermo ? 22 : 20, Math.min(110, 530 / n)); G.w = G.x0 + n * G.sp + (S.thermo ? 84 : 56);
+      const wide = Math.max(1, ...(!askInt && !onLab && !formA ? Array.from({ length: Math.ceil(cnt) }, (_, i) => F((past ? 0 : q.val(k0)) + (back ? -1 : 1) * (i + 1) * st).length) : [F(st).length])); G.zoom = !G.plain && G.sp < Math.max(30, wide * 11 + 4); if (G.zoom) G.w = Math.max(G.w, 600); }
+    const Z = z => G.zoom ? { zoom: z } : {}, pic = o => rsScene(S, G, o), rng = m => Array.from({ length: m }, (_, i) => i + 1), one = v => `1 ${blankInt || askInt ? iw : 'step'} = ${v}`, half = F(formA ? cnt * st : st / 2);
+    const steps = (o, z) => pic(Object.assign({ hop: { a: ka, b: kb, lab: rng(gap) }, ring: [ka, kb], hide: askInt }, Z(z || zA), o)), known = !blankInt && !askInt;
+    const go = (o, m) => pic(Object.assign({ hop: { a: back ? k0 - m : k0, b: back ? k0 : k0 + m, lab: rng(m), go: true, back }, ring: [k0], ptr: true, one: known ? one(uu(F(st))) : one('?') }, Z(zB), o));
+    const lastK = back ? S.f : S.f, val = k => q.val(k), rd = q.reading, Q = '?';
+    return (said, now, o) => {
+      const t = String(now || '').replace(/\u00a0/g, ' '), last = o && o.last;
+      if (last) {
+        if (askInt) return steps({ sum: [ka, kb, uu(F(tot))], hop: { a: ka, b: kb, lab: rng(gap).map(() => F(st)) }, tour: 'hop', one: one(uu(F(st))), oneA: true });
+        if (onLab) return pic(Object.assign({ box: S.f }, blankInt ? { one: one(uu(F(st))), oneA: true, hop: { a: ka, b: kb, lab: [F(st)] } } : { one: `${what} = ${rd}`, oneA: true }));
+        const V = past ? k => F(val(k) - val(k0)) : k => F(val(k)), ks = rng(whole).map(i => back ? k0 - i : k0 + i), vals = (formA ? [S.f] : hs ? ks.concat([S.f]) : ks).map(k => [k, V(k)]), end = { flag: rd, ans: true, vals, tour: 'vals' };
+        if (formA) return pic(Object.assign({ ring: [k0, nx], half: { k: k0, w: cnt, lab: `+${half}`, lab2: half, two: true }, sum: [k0, nx, uu(F(val(nx) - val(k0)))], ptr: true }, Z(zB), end, { tour: null }));
+        if (hs && !whole) return pic(Object.assign({ ring: [k0], half: { k: k0, w: .5, lab: `+${half}`, lab2: half, two: true }, ptr: true, one: one(uu(F(st))) }, Z(zB), end, { tour: null }));
+        return go(Object.assign(blankInt ? { one: one(uu(F(st))), oneA: true } : {}, hs ? { half: { k: k0 + whole, w: .5, lab: `+${half}` } } : whole === 1 && /\d [+] \d/.test(t) ? { hop: { a: k0, b: k0 + 1, lab: [`+${F(st)}`], go: true } } : past && S.orient === 'v' ? { hop: { a: k0, b: k0 + whole, lab: ks.map(V), go: true } } : {}, end, past && S.orient === 'v' ? { vals: vals.slice(-1), tour: null } : {}), whole);
+      }
+      if (/^(Find|Look at a thermometer\. Find) the (pointer|top|end)|Is it on a mark with a number/.test(t) || (/^Look at a therm/.test(t) && !askInt)) return pic({ find: true, hide: false });
+      if (formA && /halfway between|on each side/.test(t)) return pic(Object.assign({ ring: [k0, nx] }, /^Find/.test(t) ? {} : Object.assign({ half: { k: k0, w: cnt, two: true }, ptr: true, flag: Q }, Z(zB))));
+      if (formA && (/Find half/.test(t) || /^Write/.test(t))) return pic(Object.assign({ ring: [k0, nx], half: { k: k0, w: cnt, two: true, lab: Q, lab2: Q }, ptr: true, flag: Q, tour: /^Write/.test(t) ? 'flag' : null, sum: [k0, nx, uu(F(val(nx) - val(k0)))] }, Z(zB)));
+      if (hs && !whole && /is halfway between|Find half of|^Write/.test(t)) return pic(Object.assign({ ring: [k0], half: { k: k0, w: .5, two: true, lab: /is halfway/.test(t) ? '' : Q, lab2: /is halfway/.test(t) ? '' : Q }, ptr: true, flag: Q, tour: /^Write/.test(t) ? 'flag' : null, one: one(uu(F(st))) }, Z(zB)));
+      if (onLab && /right on a labeled mark/.test(t)) return pic(blankInt ? { ring: [S.f], one: one(Q) } : { ring: [S.f] });
+      if (onLab && /^Write|^Find the .* list/.test(t)) return pic(blankInt ? { ring: [S.f], one: one(Q), hop: { a: ka, b: kb, lab: [Q] } } : { ring: [S.f], one: `${what} = ?` });
+      if (askInt && /^Put a finger/.test(t)) return steps({});
+      if (/^(Find 2 labeled|Find 0 at|Look at|Make the scale)/.test(t) && !/small steps|1 step goes|a counter where/.test(t)) return pic(Object.assign({ ring: [ka, kb], hide: askInt }, Z(zA)));
+      if (/small steps|1 step goes|\bis 1 (line|mark|interval)\b|what 1 (line|mark|interval) is worth\.$/.test(t) && !/^Write|Share|Count/.test(t)) return steps(gap === 1 && !/small steps/.test(t) ? { hop: { a: ka, b: kb, lab: [/worth|is 1/.test(t) ? Q : 1] }, one: /worth|is 1/.test(t) ? one(Q) : '' } : {});
+      if (/^Start at|^Find the labeled mark just|^Find 0\. Touch|^Add small weights/.test(t)) return go(/^Start/.test(t) ? { flag: Q, tour: S.orient === 'v' ? 'hop' : null } : { one: '', tour: S.orient === 'v' ? 'hop' : null }, whole);
+      if (/halfway to the next mark/.test(t)) return go({ flag: Q, half: { k: k0 + whole, w: .5, lab: 'half' } }, whole);
+      if (/^Put 1 kg bags/.test(t)) return pic({ f: k0, find: true });
+      if (/^(Write|Find the .* in the list)/.test(t) && cnt) return go(Object.assign({ flag: Q, tour: 'flag' }, hs ? { half: { k: k0 + whole, w: .5, lab: 'half' } } : {}), whole);
+      if (/steps make|÷|Share|same size|Each step is|equal jumps|^Divide|^Write/.test(t)) {
+        const list = (/Count in [\d,]+s: ([\d, .]+)/.exec(t) || [])[1], sum = [ka, kb, uu(F(tot))], say = known && /Each step is|÷/.test(t);
+        const lab = list ? rng(gap).map(i => F(i * st)) : known ? rng(gap).map(() => F(st)) : /same size/.test(t) ? rng(gap) : rng(gap).map(() => Q);
+        return steps({ sum, hop: { a: ka, b: kb, lab }, tour: known ? 'hop' : null, one: say ? one(uu(F(st))) : one(Q) }); }
+      return pic({});
+    };
   }
   T.push({ id: 'read-scales', match(t, ctx) {
     ctx = ctx || {};
@@ -13963,20 +14025,21 @@
     const ptrW = { pointer: 'the pointer', water: 'the top of the water', bar: 'the end of the red bar', arrow: 'the arrow' }[S.ptr], PtrW = ptrW.charAt(0).toUpperCase() + ptrW.slice(1);
     const virt = !!S.labs[ka].virt, pairTxt = virt ? (ks.some(k => k > ka && k < kb) ? `Find 0 at the bottom of the jug and the labeled mark ${lab(kb)}.` : `Find 0 at the bottom of the jug and the first labeled mark, ${lab(kb)}.`) : `Find 2 labeled marks: ${lab(ka)} and ${lab(kb)}.`;
     const stepTxt = gap === 1 ? `Every mark has a label. 1 step goes from ${lab(ka)} to ${lab(kb)}.` : `From ${lab(ka)} to ${lab(kb)} there are ${gap} small steps.`;
-    const pairPic = hide => () => rsPic(S, { hide, ring: [ka, kb] }), stepPic = hide => () => rsPic(S, { hide, ring: [ka, kb], jumps: [ka, kb] });
     // step 1: the 2 labeled marks, then the small steps between them (2 steps in full mode)
-    const first = hide => full && gap > 1 ? [{ text: pairTxt, pic: pairPic(hide) }, { text: stepTxt, pic: stepPic(hide) }] : [{ text: `${pairTxt} ${stepTxt}`, pic: stepPic(hide) }];
+    const first = () => full && gap > 1 ? [{ text: pairTxt }, { text: stepTxt }] : [{ text: `${pairTxt} ${stepTxt}` }];
     const seq = (x, m) => Array.from({ length: m }, (_, i) => F(x * (i + 1))).join(', ');
     let make, see, kind = kindOf;
+    const draw = q => { const w = rsWrite(S, Object.assign({ ka, kb, k0, gap, st, uu, F, tot, iw, val: k => V.v[k0] + (k - k0) * st }, q)), on = L => L.map(x => ({ text: x.text, pic: () => w('', x.text, {}) })); return { w, on }; };
     if (askInt) {
       kind = 'interval'; if (st % 1) return null;
-      make = [{ text: `${S.orient === 'h' && !S.thermo && !massS ? 'Make the scale on a paper strip, with the labeled marks and the small marks.' : `Look at a ${thing}.`} Find ${virt ? `0 and ${lab(kb)}` : `${lab(ka)} and ${lab(kb)}`}.`, pic: () => rsPic(S, { hide: true, ring: [ka, kb] }) },
+      make = [{ text: `${S.orient === 'h' && !S.thermo && !massS ? 'Make the scale on a paper strip, with the labeled marks and the small marks.' : `Look at a ${thing}.`} Find ${virt ? `0 and ${lab(kb)}` : `${lab(ka)} and ${lab(kb)}`}.` },
         { text: `Put a finger on ${lab(ka)}. Move it to ${lab(kb)}, one small mark at a time. Count the steps.` }];
-      see = [...first(true),
+      see = [...first(),
         { text: `From ${lab(ka)} to ${lab(kb)} is ${uu(F(tot))}. The ${gap} steps are all the same size.` },
         { text: divOK ? `Divide ${F(tot)} by ${gap}. Write what each interval is worth.` : `Count in equal jumps until you land on ${F(tot)}. Write what each interval is worth.` }];
-      if (quick) return { type: 'read-scales', kind, make: [], see: [{ text: `${stepTxt} Share ${uu(F(tot))} into ${gap} equal steps.`, pic: stepPic(true) }] };
-      return { type: 'read-scales', kind, make, see };
+      const d = draw({ askInt, blankInt, val: k => V.v[ka] + (k - ka) * st });
+      if (quick) return cuMark({ type: 'read-scales', kind, make: [], see: d.on([{ text: `${stepTxt} Share ${uu(F(tot))} into ${gap} equal steps.` }]) }, d.w);
+      return cuMark({ type: 'read-scales', kind, make: d.on(make), see: d.on(see) }, d.w);
     }
     const cnt = back ? k0 - S.f : S.f - k0, whole = Math.floor(cnt), halfStep = cnt % 1 !== 0, onLab = cnt === 0;
     // the skip count, unless it would say the reading (a count from 0, or the grams past a kilogram): then "up to 20"
@@ -13998,39 +14061,40 @@
     const stW = blankInt ? '1 step' : uu(F(st)), startW = S.labs[k0].virt ? '0, the bottom of the jug' : back ? (S.orient === 'h' ? `${lab(k0)}. ${PtrW} is to the left of ${lab(k0)}` : `${lab(k0)}, the labeled mark above ${ptrW}`) : `${lab(k0)}, the last labeled mark before ${ptrW}`;
     const after = !back && cnt > 0 && !ks.some(k => k > k0) ? ` The steps after ${lab(k0)} are the same size.` : '';
     const by = blankInt ? 'one step at a time' : `in steps of ${uu(F(st))}`;
-    const ringW = onLab ? [] : [k0];
     let cntSteps;
-    if (onLab) cntSteps = [{ text: `${PtrW} is right on a labeled mark. Read the label.`, pic: () => rsPic(S, {}) }];
-    else if (formA) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and ${lab(nx0)}.`, pic: () => rsPic(S, { ring: [k0, nx0], half: [k0, nx0] }) },
+    if (onLab) cntSteps = [{ text: `${PtrW} is right on a labeled mark. Read the label.` }];
+    else if (formA) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and ${lab(nx0)}.` },
       { text: `From ${lab(k0)} to ${lab(nx0)} is ${uu(F(V.v[nx0] - V.v[k0]))}. Find half of ${uu(F(V.v[nx0] - V.v[k0]))}. Add it to ${lab(k0)}.` }];
-    else if (halfStep && !whole) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and the next mark.`, pic: () => rsPic(S, { ring: [k0], half: [k0, k0 + 1] }) },
+    else if (halfStep && !whole) cntSteps = [{ text: `${PtrW} is halfway between ${lab(k0)} and the next mark.` },
       { text: `Find half of ${stW}. Add it to ${lab(k0)}.` }];
-    else if (halfStep) cntSteps = [{ text: `Start at ${startW}. Count on ${by} to the last mark before ${ptrW}.${after}`, pic: () => rsPic(S, { ring: ringW, jumps: [k0, k0 + whole] }) },
-      { text: `${PtrW} stops halfway to the next mark. Add half of ${stW}.`, pic: () => rsPic(S, { ring: ringW, jumps: [k0, k0 + whole], half: [k0 + whole, k0 + whole + 1] }) }];
-    else cntSteps = [{ text: `Start at ${startW}. Count ${back ? 'back' : 'on'} ${by} to ${ptrW}.${after}`, pic: () => rsPic(S, { ring: ringW, jumps: back ? (S.orient === 'h' ? [S.f, k0] : null) : [k0, S.f], back }) }];
+    else if (halfStep) cntSteps = [{ text: `Start at ${startW}. Count on ${by} to the last mark before ${ptrW}.${after}` },
+      { text: `${PtrW} stops halfway to the next mark. Add half of ${stW}.` }];
+    else cntSteps = [{ text: `Start at ${startW}. Count ${back ? 'back' : 'on'} ${by} to ${ptrW}.${after}` }];
     const obj = (/(?:mass of|How heavy is) the ([a-z]+(?: [a-z]+)?)/i.exec(w) || [])[1];
     const look = S.orient === 'dial' || (thing === 'kitchen scale') ? 'Look where the pointer stops.' : S.orient === 'v' ? 'Look at the top of the water.' : S.thermo ? `Look at ${ptrW}.` : 'Look at the counter.';
     const onQ = `${look} Is it on a mark with a number?`;
-    if (S.orient === 'dial') make = [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a toy'} on ${kgS ? 'a scale' : 'a kitchen scale'}. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) },
+    if (S.orient === 'dial') make = [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a toy'} on ${kgS ? 'a scale' : 'a kitchen scale'}. Wait for the pointer to stop.` },
       { text: onLab ? onQ : 'Find the labeled mark just before the pointer. Touch each small mark after it, up to the pointer, and count.' }];
-    else if (S.orient === 'v') make = [{ text: `Pour water into a ${thing}. Look at the top of the water with your eyes level with it.`, pic: () => rsPic(S, {}) },
+    else if (S.orient === 'v') make = [{ text: `Pour water into a ${thing}. Look at the top of the water with your eyes level with it.` },
       { text: onLab ? onQ : 'Find the labeled mark just below the water. Touch each small mark up to the top of the water, and count.' }];
-    else if (S.thermo) make = [{ text: `Look at a thermometer. Find ${ptrW}.`, pic: () => rsPic(S, {}) },
+    else if (S.thermo) make = [{ text: `Look at a thermometer. Find ${ptrW}.` },
       { text: onLab ? onQ : back ? `Find 0. Touch each small mark back from 0 to ${ptrW}, and count.` : `Find the labeled mark just before it. Touch each small mark on to ${ptrW}, and count.` }];
-    else if (massS) make = onLab ? [{ text: `Put ${obj ? 'the ' + obj : 'a bag'} on a kitchen scale. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) }, { text: onQ }]
-      : kgS && V.k > 1 ? [{ text: 'Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram.', pic: () => rsPic(S, {}) }, { text: 'Add small weights one at a time. Watch the pointer move one mark each time.' }]
-      : [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a bag of rice'} on a kitchen scale. Wait for the pointer to stop.`, pic: () => rsPic(S, {}) }, { text: 'Find the labeled mark just before the pointer. Touch each small mark up to the pointer, and count.' }];
-    else make = [{ text: 'Make the scale on a paper strip: the labeled marks and the small marks. Put a counter where the arrow points.', pic: () => rsPic(S, {}) },
+    else if (massS) make = onLab ? [{ text: `Put ${obj ? 'the ' + obj : 'a bag'} on a kitchen scale. Wait for the pointer to stop.` }, { text: onQ }]
+      : kgS && V.k > 1 ? [{ text: 'Put 1 kg bags on a kitchen scale. Stop at the last whole kilogram.' }, { text: 'Add small weights one at a time. Watch the pointer move one mark each time.' }]
+      : [{ text: `Put ${obj ? 'the ' + obj : kgS ? 'a heavy bag' : 'a bag of rice'} on a kitchen scale. Wait for the pointer to stop.` }, { text: 'Find the labeled mark just before the pointer. Touch each small mark up to the pointer, and count.' }];
+    else make = [{ text: 'Make the scale on a paper strip: the labeled marks and the small marks. Put a counter where the arrow points.' },
       { text: onLab ? onQ : 'Find the labeled mark just before the counter. Touch each small mark up to the counter, and count.' }];
     if (formA) make[1] = { text: `Find the 2 labeled marks on each side of ${S.orient === 'h' && !S.thermo && !massS ? 'the counter' : ptrW}. Is it halfway between them?` };
     if (onLab && !blankInt) see = [...cntSteps, { text: soTxt }];
     else if (formA) see = [...cntSteps, { text: soTxt }];
-    else see = [...first(false), { text: valTxt }, ...cntSteps, { text: soTxt }];
+    else see = [...first(), { text: valTxt }, ...cntSteps, { text: soTxt }];
+    const past = !!blanks && V.k > 1 && !onLab, rv = V.v[k0] + (back ? -1 : 1) * cnt * st, reading = onLab ? lab(S.f) : past ? `${F(Math.floor(rv / 1000))}\u00a0${/kg/.test(blanks) ? 'kg' : 'L'} ${uu(F(rv % 1000))}` : uu(F(rv));
+    const d = draw({ nx: nx0, cnt, back, formA, onLab, blankInt, past, what, reading });
     if (quick) {
       const qc = onLab || formA ? cntSteps.map(x => x.text).join(' ') : `${blankInt ? `${stepTxt} Find what 1 step is worth.` : `Each step is ${uu(F(st))}.`} ${cntSteps.map(x => x.text).join(' ')}`;
-      return { type: 'read-scales', kind, make: [], see: [{ text: qc, pic: cntSteps[cntSteps.length - 1].pic || cntSteps[0].pic }] };
+      return cuMark({ type: 'read-scales', kind, make: [], see: [{ text: qc, pic: d.on(cntSteps)[cntSteps.length - 1].pic }] }, d.w);
     }
-    return { type: 'read-scales', kind, make, see };
+    return cuMark({ type: 'read-scales', kind, make: d.on(make), see: d.on(see) }, d.w);
   } });
 
   /* ---------------------------------------------------------------- bar-model-word-problem: add and subtract stories, one or two steps (K-G5)
