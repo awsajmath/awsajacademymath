@@ -165,7 +165,7 @@
           w.push(j);
           step({ text: `Exchange 10 ${NAME[j]} for 1 ${NAME[j + 1].replace(/s$/, '')}. Write ${sum - 10}.`, say: `${sum} ${NAME[j]} make 1 ${NAME[j + 1].replace(/s$/, '')} and ${sum - 10} ${NAME[j]}. We write ${sum - 10} in the ${NAME[j]} column.`, ask: `How many ${NAME[j]} are left after we make a ten?`, look: { right: `Write ${sum - 10}, not ${sum}.`, mistake: `Writing ${sum} in one column.` }, lit: [sum - 10] }, { now: [j] });
           c.push(j);
-          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j] });
+          step({ text: `Write the new 1 above the ${NAME[j + 1]}.`, say: `The new ${NAME[j + 1].replace(/s$/, '')} goes to the ${NAME[j + 1]} column: a small 1 on top.`, ask: `Where does the 1 go?`, lit: [] }, { now: [j + 1] });
           done.push(j); carry = 1;
         } else {
           w.push(j);
@@ -186,7 +186,7 @@
           exch++;
           step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y}. Not enough ${NAME[j]}.`, say: `${A2[j]} take away ${y}: there are not enough ${NAME[j]}.`, ask: `Can we take ${y} from ${A2[j]}?`, look: { right: 'Exchange first.', mistake: `Taking ${A2[j]} from ${y} instead (${y - A2[j]}).` }, lit: [] }, { now: [j] });
           A2[j + 1]--; A2[j] += 10; ex.push(j);
-          step({ text: `Exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. Now ${A2[j]} ${NAME[j]}.`, say: `We exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. ${A2[j + 1] + 1} ${NAME[j + 1]} become ${A2[j + 1]}; we have ${A2[j]} ${NAME[j]}.`, ask: `How many ${NAME[j]} now?`, lit: [A2[j]] }, { now: [j] });
+          step({ text: `Exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. Now ${A2[j]} ${NAME[j]}.`, say: `We exchange 1 ${NAME[j + 1].replace(/s$/, '')} for 10 ${NAME[j]}. ${A2[j + 1] + 1} ${NAME[j + 1]} become ${A2[j + 1]}; we have ${A2[j]} ${NAME[j]}.`, ask: `How many ${NAME[j]} now?`, lit: [A2[j]] }, { now: [j + 1, j] });
         }
         w.push(j);
         step({ text: `${Cap(NAME[j])}: ${A2[j]} − ${y} = ${A2[j] - y}. Write ${A2[j] - y}.`, say: `Take away the ${NAME[j]}: ${A2[j]} − ${y} is ${A2[j] - y}.`, lit: [A2[j] - y] }, { now: [j] });
@@ -2147,7 +2147,7 @@
     // L5 Q2: a Write it skip count ("Count in 8s, 6 times: 8, 16, ... 48."): each jump on the step that names where it lands
     parts.forEach((p, pi) => { if (!p || p.vis !== 'hops' || !p.wskip) return; const c0 = ms.findIndex(m => /\bcount (?:up )?in \d+s\b/.test(m.t)); if (c0 < 0) return;
       evs.forEach(e => { if (e.part !== pi || e.what !== 'hop') return; const h = p.hops[e.hop]; let k = c0; while (k < M && !ms[k].n.some(x => near(x, h.to))) k++; e.step = k < M ? k : c0; }); });
-    return { model, parts, evs, ms, M };
+    return { model, parts, evs, ms, M, steps };
   }
 
   /* ---------------------------------------------------------------- drawing (SVG, viewBox 1000 wide) */
@@ -2311,64 +2311,135 @@
     if (fin) s += `<rect x="${(x0 + sgw - 10).toFixed(1)}" y="${yL + 12}" width="${(W - sgw + 20).toFixed(1)}" height="66" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
   }
-  function drawColumn(p, st) {
+  /* The column plan read from the written steps (23 Dec): each sum ("Ones: 13 - 8 = 5.", "Tens: 4 x 6 + 1 = 25.") lights its own
+     column and writes its own digit, each exchange or carry is marked on the step that says it, and nothing is written before its
+     words. colFacts = what is true in each column; colEvents = where the words say it; colView = what the picture holds at a step. */
+  let COLAT = null;   // while a step asks: how far into its words the question is; 'end': the last question of the step was just answered
+  function colFacts(p) {
+    let { a, b, r, op } = p; if (![a, b, r].every(x => Number.isInteger(x) && x >= 0)) return null;
+    if (op === '*' && a < 10 && b >= 10) [a, b] = [b, a];
+    if (op === '*' && (a < 10 || b > 9 || b < 2) || op === '-' && a < b || !/^[-+*]$/.test(op)) return null;
+    const dg = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : 0; }, n = String(op === '+' ? Math.max(a, b) : a).length, cols = [], EX = [], T = Array.from({ length: n }, (_, j) => dg(a, j)); let cin = 0;
+    for (let j = 0; j < n; j++) { const y = op === '*' ? b : dg(b, j);
+      if (op === '-') { if (T[j] < y) { let q = j + 1; while (q < n && !T[q]) q++; if (q >= n) return null; for (; q > j; q--) { EX.push({ q, j }); T[q]--; T[q - 1] += 10; } } cols.push({ x: T[j], y, v: T[j] - y, cin: 0, c: 0 }); }
+      else { const raw = op === '+' ? T[j] + y : T[j] * y, v = raw + cin; cols.push({ x: T[j], y, raw, v, cin, c: Math.floor(v / 10) }); cin = Math.floor(v / 10); } }
+    return { a, b, r, op, n, cols, EX };
+  }
+  const COLPL = '(hundred thousand|ten thousand|million|thousand|hundred|ten|one)s?', COLIX = { one: 0, ten: 1, hundred: 2, thousand: 3, 'ten thousand': 4, 'hundred thousand': 5, million: 6 };
+  function colEvents(p, steps) {
+    const tx = steps.map(x => String(x.text || '').replace(/[\u00a0\u202f]/g, ' ').replace(/[\u2212\u2013]/g, '-').replace(/\u00d7/g, '*')), key = tx.join('\n');
+    if (p._col && p._col.key === key) return p._col.E;
+    p._col = { key, E: null }; const F = p.blank || /\b(?:tenths|hundredths|thousandths)\b/i.test(key) ? null : colFacts(p); if (!F) return null;
+    const E = [], w = new Set(), n1 = x => +x.replace(/,/g, ''), OP = p.op; let ex = 0, cur = -1, rows = false, bad = 0, tot = -1; const cs = new Set();
+    const NUMR = '\\d[\\d,]*', EQ = new RegExp(`(?<![\\d.,/])(${NUMR})((?: ?[-+*] ?(?:the (?:exchanged|new|small) )?${NUMR})+) = (${NUMR})(?![\\d/]|[.,]\\d)`, 'g');
+    // parts added on their own rows: "20 × 4 = 80", "40 + 30 = 70" in some step
+    const part = F.cols.some((c, i) => i && c.raw && tx.some(t => [OP === '*' ? [c.x * Math.pow(10, i), F.b] : [c.x * Math.pow(10, i), c.y * Math.pow(10, i)], OP === '*' ? [F.b, c.x * Math.pow(10, i)] : [NaN, 0]].some(([u, v]) => new RegExp(`(?<![\\d,])${u} ?[-+*] ?${v} = ${c.raw * Math.pow(10, i)}(?!\\d)`).test(t.replace(/(\d),(?=\d{3})/g, '$1')))));
+    tx.forEach((t, k) => { const L = [], put = (s, e, o) => L.push(Object.assign({ k, s, e }, o)); let m;
+      EQ.lastIndex = 0; while ((m = EQ.exec(t))) put(m.index, m.index + m[0].length, { t: 'eq?', x: n1(m[1]), ops: [...m[2].matchAll(/([-+*]) ?(?:the \w+ )?(\d[\d,]*)/g)].map(z => [z[1], n1(z[2])]), v: n1(m[3]), at: (new RegExp(`\\b${COLPL.replace(/\?$/, '')}:? $`, 'i').exec(t.slice(0, m.index)) || [])[1] });
+      const PL = new RegExp(`(^|[.:?,] )${COLPL}\\b(?=:| \\d)`, 'gi'); while ((m = PL.exec(t))) put(m.index + m[1].length, m.index + m[0].length, { t: 'look', j: COLIX[m[2].toLowerCase()] });
+      const BR = new RegExp(`(^|[.] )${COLPL.replace(/\?$/, '')}: (\\d)(?=[.,]|$| (?:are|is) left| stays?\\b)`, 'gi'); while ((m = BR.exec(t))) put(m.index, m.index + m[0].length, { t: 'bring', j: COLIX[m[2].toLowerCase()], v: +m[3] });   // "Hundreds: 2, nothing to take away."
+      const WR = /\bwrite (\d)\b(?! ?\d)|(?<=\. )(\d) stays\b/gi; while ((m = WR.exec(t))) put(m.index, m.index + m[0].length, { t: 'bring', j: -1, v: +(m[1] || m[2]) });   // "Millions: only 1,245,630 has a digit. Write 1."
+      const LT = /(\d+) (?:is less than|- (\d+)[.?]|is smaller than)/g; while ((m = LT.exec(t))) put(m.index, m.index + m[0].length, { t: 'less' });
+      if (OP === '-') { const X = new RegExp(`\\b1 ${COLPL}\\b( for 10\\b)?`, 'gi'); while ((m = X.exec(t))) if (m[2] || /\bexchange\b[^.?:]*$/i.test(t.slice(0, m.index))) put(m.index, m.index + m[0].length, { t: 'ex', q: COLIX[m[1].toLowerCase()] });
+        const now = [...t.matchAll(new RegExp(`(?<![\\d,])(\\d+) ${COLPL}\\b`, 'gi'))].map(z => [COLIX[z[2].toLowerCase()], +z[1]]); if (now.length > 1 && !L.some(e => e.t === 'ex') && /\b(?:now|is)\b/i.test(t)) put(0, 0, { t: 'now', now }); }   // "Now 9 hundreds, 9 tens, 10 ones."
+      else { const X = /\bexchange (?:\d+ \w+(?: \w+)? for )?(\d)\b(?! ?\d)/gi; while ((m = X.exec(t))) if (!/\bwrite the new 1\b/i.test(tx[k + 1] || '')) put(m.index, m.index + m[0].length, { t: 'c' });   // "Write the new 1 above the tens." has its own step
+        const X2 = /\b(?:new|small|exchanged) 1\b (?:above|on|under|goes)|\b1 (?:ten|hundred|thousand) goes\b/gi; while ((m = X2.exec(t))) put(m.index, m.index + m[0].length, { t: 'c' });
+        if (OP === '*') { const A = /\badd (?:the )?(\d)\b[^:.]*: (\d+)/gi; while ((m = A.exec(t))) put(m.index, m.index + m[0].length, { t: 'add', v: +m[2] }); } }
+      L.sort((x, y) => x.s - y.s);
+      for (const e of L) {
+        const next = () => { let j = 0; while (w.has(j)) j++; return j; }, named = e.at ? COLIX[e.at.toLowerCase()] : -1;
+        if (e.t === 'look') { if (e.j < F.n) { cur = e.j; E.push(e); } }
+        else if (e.t === 'bring' && e.j < 0 && tot >= 0) { if (e.v === F.cols[tot].v % 10) { w.add(tot); cur = tot; E.push(Object.assign(e, { t: 'eq', j: tot, wrote: true })); tot = -1; } }
+        else if (e.t === 'bring') { if (e.j < 0) e.j = cur; if (e.j >= 0 && e.j < F.n && !w.has(e.j) && !F.cols[e.j].c && F.cols[e.j].v === e.v && F.cols[e.j].y === 0) { w.add(e.j); cur = e.j; E.push(Object.assign(e, { t: 'eq' })); } }
+        else if (e.t === 'now') { const V = Array.from({ length: F.n }, (_, j) => Math.floor(F.a / Math.pow(10, j)) % 10); let hit = -1; for (let i = 0; i < F.EX.length; i++) { V[F.EX[i].q]--; V[F.EX[i].q - 1] += 10; if (i >= ex && e.now.every(([j, v]) => V[j] === v)) { hit = i; break; } }
+          if (hit >= 0) { const cols = [...new Set(F.EX.slice(ex, hit + 1).flatMap(x => [x.q, x.q - 1]))]; ex = hit + 1; E.push(Object.assign(e, { t: 'ex', n: ex, cols })); } }
+        else if (e.t === 'less') { const j = next(); if (cur < 0 || w.has(cur)) { cur = j; } E.push(Object.assign(e, { t: 'look', j: cur })); }
+        else if (e.t === 'ex') { let i = ex; while (i < F.EX.length && F.EX[i].q !== e.q) i++; if (i < F.EX.length && F.EX[i].j === F.EX[ex].j) { ex = i + 1; E.push(Object.assign(e, { n: ex, cols: [e.q, e.q - 1] })); } }
+        else if (e.t === 'c') { const j = cur; if (j >= 0 && (w.has(j) || tot === j) && F.cols[j].c && !cs.has(j)) { cs.add(j); E.push(Object.assign(e, { j })); } }
+        else if (e.t === 'add') { if (cur >= 0 && !w.has(cur) && F.cols[cur].v === e.v) { w.add(cur); E.push(Object.assign(e, { t: 'eq', j: cur })); } }
+        else {
+          const y = e.ops[0][1], fits = j => { const c = F.cols[j]; if (!c || w.has(j)) return 0; const plus = e.ops.slice(1), two = e.ops[0][0] === OP && c.x === e.x && c.y === y;
+            if (two && !plus.length && c.cin === 0 && e.v === c.v) return 2; if (two && plus.length === 1 && plus[0][0] === '+' && plus[0][1] === c.cin && e.v === c.v) return 2;
+            if (OP === '+' && c.cin && c.y === 0 && !plus.length && e.x + y === c.v && e.v === c.v) return 2;
+            if (OP === '*' && two && !plus.length && c.cin && e.v === c.raw) return 1;
+            if (OP === '*' && !plus.length && e.ops[0][0] === '+' && e.x === c.raw && y === c.cin && e.v === c.v && j === cur) return 2; return 0; };
+          let j = named >= 0 && fits(named) ? named : -1; for (let i = 0; j < 0 && named < 0 && i < F.n; i++) if (fits(i)) j = i;
+          if (!e.ops[1] && e.ops[0][0] === OP && OP !== '-') { const i = F.cols.findIndex((c, i) => !w.has(i) && (i || rows || part) && c.raw && (OP === '*' ? y === F.b && e.x === c.x * Math.pow(10, i) || e.x === F.b && y === c.x * Math.pow(10, i) : e.x === c.x * Math.pow(10, i) && y === c.y * Math.pow(10, i)) && e.v === c.raw * Math.pow(10, i)); if (i >= 0) { rows = true; w.add(i); cur = i; E.push(Object.assign(e, { t: 'eq', j: i })); continue; } }
+          if (j < 0 && rows && e.v === F.r && e.ops.every(o => o[0] === '+')) { E.push(Object.assign(e, { t: 'sum', j: -1 })); continue; }
+          if (j < 0) { if (named >= 0 && named < F.n && !w.has(named) && e.ops[0][0] === OP) bad++; continue; }
+          cur = j; const f = fits(j);
+          if (f === 2 && F.cols[j].c && j < F.n - 1 && !/\b(?:write|exchange)\b/i.test(t.slice(e.e)) && tx.slice(k + 1).some(z => new RegExp(`\\bwrite ${F.cols[j].v % 10}\\b`, 'i').test(z))) { tot = j; E.push(Object.assign(e, { t: 'tot', j })); continue; }
+          if (f === 2) { w.add(j); let last = -1; F.EX.forEach((x, i) => { if (x.j <= j) last = i + 1; }); ex = Math.max(ex, last); }
+          E.push(Object.assign(e, { t: f === 2 ? 'eq' : 'raw', j })); } } });
+    // a carry no words name goes up with its own sum; the last column writes all of its sum
+    F.cols.forEach((c, j) => { if (c.c && j < F.n - 1 && !cs.has(j) && !rows) { const i = E.findIndex(e => e.t === 'eq' && e.j === j); if (i >= 0) E.splice(i + 1, 0, { k: E[i].k, s: E[i].e, e: E[i].e, t: 'c', j }); } });
+    if (bad) return null;   // the words work with other numbers (5,900 − 1,652 as 5,899 − 1,651)
+    if (rows ? w.size < F.cols.filter(c => c.raw).length || !E.some(e => e.t === 'sum') : w.size < Math.max(cs.size || ex ? 1 : 2, F.n - 1)) return null;
+    return (p._col.E = { F, E, rows });
+  }
+  // the picture's state at step k: at = null the whole step, a number = the question that ends there, 'end' = its last question answered
+  function colView(p, steps, k, M, at) {
+    const C0 = colEvents(p, steps); if (!C0) return null; const { F, E, rows } = C0, fin = k >= M - 1;
+    const D = String(Math.max(p.a, p.b, p.r)).length, all = Array.from({ length: D }, (_, j) => j), mine = E.filter(e => e.k === k), sums = mine.filter(e => /^(eq|raw|sum|tot)$/.test(e.t));
+    const order = E.filter(e => e.t === 'eq').map(e => e.j);
+    if (fin) return { F, rows, order, now: [], done: all, w: all, c: all, exn: F.EX.length, final: true, total: true };
+    const q = typeof at === 'number' ? sums.find(e => e.e === at) : null, upto = q ? mine.slice(0, mine.indexOf(q)) : typeof at === 'number' ? mine.filter(e => e.e <= at) : mine, D0 = E.filter(e => e.k < k).concat(upto);
+    const w = [], c = []; let exn = 0, total = false, sum = null; const wr = j => { w.push(j); if (!rows && F.op !== '-' && j === F.n - 1) for (let i = j + 1; i < D; i++) w.push(i); };
+    D0.forEach(e => { if (e.t === 'tot') sum = [e.j, F.cols[e.j].v]; else if (e.t === 'eq') { if (sum && sum[0] === e.j) sum = null; wr(e.j); F.EX.forEach((x, i) => { if (x.j === e.j) exn = Math.max(exn, i + 1); }); } else if (e.t === 'c') c.push(e.j); else if (e.t === 'ex') exn = Math.max(exn, e.n); else if (e.t === 'sum') total = true; });
+    let e0 = 0; E.forEach(e => { if (e.k < k) { if (e.t === 'ex') e0 = Math.max(e0, e.n); else if (e.t === 'eq') F.EX.forEach((x, i) => { if (x.j === e.j) e0 = Math.max(e0, i + 1); }); } });   // the exchanges made before this step
+    if (q && q.j >= 0) F.EX.forEach((x, i) => { if (x.j === q.j) exn = Math.max(exn, i + 1); });   // "Exchange 1 ten: 16 - 8 = ?"
+    const of = e => e.t === 'ex' ? e.cols : e.t === 'c' ? [e.j + 1] : e.j >= 0 ? [e.j] : [], last = upto.filter(e => e.t !== 'c').pop() || upto[upto.length - 1];
+    let now = q ? of(q) : at === 'end' ? (last ? of(last) : []) : sums.length ? sums.flatMap(of) : mine.some(e => e.t === 'ex') ? mine.filter(e => e.t === 'ex').flatMap(e => e.cols) : mine.flatMap(of);
+    if (!mine.length && k) { const pv = E.filter(e => e.k < k).pop(); if (pv) now = of(pv); }   // a step that only talks: the last change stays lit
+    now = [...new Set(now)];
+    return { F, rows, order, now, done: w.filter(j => !now.includes(j)), w, c, exn, total, sum: q ? null : sum, wait: q && F.op === '-' && !new RegExp(`(?<!\\d)${q.v}(?!\\d)`).test(steps[k].text.slice(0, q.s)) ? [e0, q.v] : null, ask: q ? (q.t === 'sum' ? 'sum' : q.j) : null };
+  }
+  function drawColumn(p, st, steps, M) {
     if (p.dec) return drawDecColumn(p, st);
+    const wv = !p.views && steps ? colView(p, steps, st.k, M, COLAT) : null;
     if (p.views) { const v = p.views[Math.min(st.k, p.views.length - 1)]; st = Object.assign({}, st, { now: v.now || [], done: v.done || [], final: !!v.final, w: v.w, c: v.c, ex: v.ex, sum: v.sum }); }
+    else if (wv) st = Object.assign({}, st, { now: wv.now, done: wv.done, final: !!wv.final, w: wv.w, c: wv.c, exn: wv.exn, sum: wv.sum });
     const wOn = j => st.w ? st.w.includes(j) : (st.done.includes(j) || st.now.includes(j)), cOn = j => st.c ? st.c.includes(j) : (st.done.includes(j) || st.now.includes(j)), exOn = j => st.ex ? st.ex.includes(j) : (st.done.includes(j) || st.now.includes(j));
-    const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
-    const rest = ASKEND && !st.final ? Array.from({ length: Math.min(D, String(p.r).length) }, (_, j) => j).filter(j => !wOn(j)) : [], asks = j => (ASKING || rest.length) && st.now.includes(j);
-    if (rest.length) st = Object.assign({}, st, { now: rest, done: Array.from({ length: D }, (_, j) => j).filter(j => wOn(j)), w: Array.from({ length: D }, (_, j) => j), c: st.c || st.done.concat(st.now), ex: st.ex || st.done.concat(st.now), sum: null });
-    const H = 380; let s = svgOpen(H, 'ps-col', 'column method');
-    const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
-    const X = j => x0 + (D - 1 - j) * cw + cw / 2;
-    // place headers
+    if (p.op === '*' && p.a < 10 && p.b >= 10) p = Object.assign({}, p, { a: p.b, b: p.a });   // 6 × 28 is written 28 over 6
+    const D = String(Math.max(p.a, p.b, p.r)).length, cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw, F = wv ? wv.F : colFacts(p), rows = !!(wv && wv.rows);
+    const rest = ASKEND && !st.final && !rows ? Array.from({ length: Math.min(D, String(p.r).length) }, (_, j) => j).filter(j => !wOn(j)) : [], asks = j => rest.length ? rest.includes(j) : wv ? wv.ask === j : ASKING && st.now.includes(j) && wOn(j);
+    if (rest.length) st = Object.assign({}, st, { now: rest, done: Array.from({ length: D }, (_, j) => j).filter(j => wOn(j)), c: st.c || st.done.concat(st.now), ex: st.ex || st.done.concat(st.now), sum: null });
+    const RO = rows ? wv.order : [], RL = rows ? F.cols.map((c, j) => [j, c.raw * Math.pow(10, j)]).filter(x => x[1]).sort((x, y) => RO.indexOf(x[0]) - RO.indexOf(y[0])) : [], yR = 326, H = 380 + (rows ? RL.length * 66 : 0), dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
+    let s = svgOpen(H, 'ps-col' + (wv && (wv.ask != null || rest.length) ? ' ps-colw' : ''), 'column method'); const X = j => x0 + (D - 1 - j) * cw + cw / 2;
+    // place headers; the columns of this step gold, the worked ones gray
     for (let j = 0; j < D; j++) { const lit = st.now.includes(j);
       if (lit) s += `<rect x="${X(j) - cw / 2 + 4}" y="20" width="${cw - 8}" height="${H - 40}" rx="12" fill="${C.nowFill}" stroke="${C.now}" stroke-width="4"/>`;
       else if (st.done.includes(j)) s += `<rect x="${X(j) - cw / 2 + 4}" y="20" width="${cw - 8}" height="${H - 40}" rx="12" fill="${C.soft}"/>`;
       s += T(X(j), 58, PLACE_SHORT[j], ` text-anchor="middle" font-size="28"` + roleTxt(lit ? 'now' : 'done')); }
-    // carries / exchanges for the columns done so far
-    let carry = 0; const top = String(p.a).split('').map(Number), A = [], out = [];
-    for (let j = 0; j < D; j++) A[j] = dig(p.a, j) || 0;
-    const ex = {};   // subtraction: exchanged columns
-    if (p.op === '-') { const a = A.slice(); for (let j = 0; j < D; j++) { const bj = dig(p.b, j) || 0; if (a[j] < bj) { let k = j + 1; while (k < D && a[k] === 0) k++; if (k < D) { a[k]--; for (let q = k - 1; q > j; q--) a[q] = 9 + (q === j ? 1 : 0); a[j] += 10; ex[j] = { from: k, a: a.slice() }; } } } }
-    for (let j = 0; j < D; j++) {
-      const shown = wOn(j);
-      const aj = dig(p.a, j), bj = dig(p.b, j);
-      let res = null, c = 0;
-      if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
-      else { res = dig(p.r, j); }
-      const askJ = asks(j) && shown; if (askJ && res != null) res = '?';
-      const crossed = p.op === '-' && Object.entries(ex).some(([k, e]) => e.from === j && exOn(+k));   // only once its own exchange is done   // the exchanged digit is crossed out on the exchange step
-      // an exchange across a zero (4,503 − 2,178: 5 hundreds → 4, the 0 tens → 10 → 9, the ones 13): the zero is crossed
-      // out and 9 written above it (random check, 12 Dec)
-      if (p.op === '-' && Object.entries(ex).some(([k, e]) => exOn(+k) && e.from > j && +k < j))
-        s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j), 108, '9', ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
-      if (shown || (p.op === '-' && exOn(j)) || crossed) {
-        if (p.op === '+' && c && !askJ && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
-        // Tim, 11 Dec: an exchange crosses out the digit and writes the new amount above it (the 5 ones crossed out, 15
-        // written), not a small circled 1 beside it
-        const recv = p.op === '-' && ex[j] && exOn(j);
-        if (crossed) {
-          s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j) - (recv ? 22 : 0), 108, String((aj || 0) - 1), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
-          if (recv) s += `<line x1="${X(j) - 34}" y1="112" x2="${X(j) - 10}" y2="86" stroke="${C.carry}" stroke-width="3"/>`;
-        }
-        if (recv) {
-          if (!crossed) s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>`;
-          s += T(X(j) + (crossed ? 20 : 0), 108, String(ex[j].a[j]), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
-        }
-        if (shown && res != null && !(j >= String(p.r).length && res === 0)) out.push([j, res]);
-      }
-      carry = c;
-    }
+    // a sum's 1 (or the tens of a product) in a small ring over the next column
+    if (F && !rows && (p.op === '+' || wv)) F.cols.forEach((c, j) => { if (c.c && j + 1 < (wv ? F.n : D) && cOn(j) && (wv || wOn(j)) && !asks(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, String(c.c), ` text-anchor="middle" font-size="26"` + roleTxt('carry')); });
+    // the exchanges done so far (Tim, 11 Dec: the digit crossed out, the new amount above it); a place that gets 10 and then gives 1: 10 crossed out, 9
+    if (F && p.op === '-') { const V = F.EX.length ? Array.from({ length: D }, (_, j) => dig(p.a, j) || 0) : [], hist = V.map(() => []), W0 = wv && wv.wait, wait = [];   // wait: 6 hundreds become 5 while the step asks 12 − 7 = ?: the small 5 comes with the answer
+      F.EX.forEach((e, i) => { V[e.q]--; V[e.q - 1] += 10; if (st.exn != null ? i < st.exn : exOn(e.j)) { if (W0 && i >= W0[0] && V[e.q] === W0[1]) wait[e.q] = 1; hist[e.q].push(V[e.q]); hist[e.q - 1].push(V[e.q - 1]); } });
+      hist.forEach((h, j) => { if (!h.length) return; s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>`;
+        h.forEach((v, i) => { if (wait[j] && i === h.length - 1) return; const x = X(j) + (h.length > 1 ? (i ? 21 : -21) : 0), hw = String(v).length > 1 ? 19 : 12; s += T(x, 108, String(v), ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
+          if (i < h.length - 1) s += `<line x1="${x - hw}" y1="112" x2="${x + hw}" y2="86" stroke="${C.carry}" stroke-width="3"/>`; }); }); }
     for (let j = 0; j < D; j++) { const aj = dig(p.a, j), bj = dig(p.b, j);
       if (aj != null) s += T(X(j), 160, aj, ` text-anchor="middle" font-size="48"` + roleTxt('given'));
       if (bj != null) s += T(X(j), 236, bj, ` text-anchor="middle" font-size="48"` + roleTxt('given')); }
     s += T(x0 - cw / 2, 236, OPS[p.op], ` text-anchor="middle" font-size="48" fill="${C.line}"`);
     s += `<line x1="${x0 - cw}" y1="262" x2="${x0 + D * cw}" y2="262" stroke="${C.line}" stroke-width="4"/>`;
-    out.forEach(([j, d]) => { const now = st.now.includes(j); s += T(X(j) - (String(d).length > 1 ? 20 : 0), 326, d, ` text-anchor="middle" font-size="48"` + roleTxt(st.final ? 'res' : now ? 'now' : 'res')); });
-    if (st.sum) s += tag(X(st.sum[0]), 316, ASKING ? '?' : String(st.sum[1]), 'now', 44);   // the whole sum inside its column (the 1 of 13 hung off the edge)
-    if (st.final) s += `<rect x="${x0 - 8}" y="280" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
+    const put = (j, d, y, role) => { s += T(X(j), y, String(d), ` text-anchor="middle" font-size="48"` + roleTxt(role)); };
+    // each part's own row, then the rows added (22 × 4: 8, 80, 88)
+    let yA = yR;
+    if (rows) { yA = yR + RL.length * 66; RL.forEach(([j, v], i) => { const y = yR + i * 62; if (wv.ask === j) put(j, '?', y, 'now'); else if (st.w.includes(j)) String(v).split('').reverse().forEach((d, z) => put(z, d, y, st.now.includes(j) ? 'now' : 'given')); });
+      s += `<line x1="${x0 - cw}" y1="${yA - 48}" x2="${x0 + D * cw}" y2="${yA - 48}" stroke="${C.line}" stroke-width="4"/>`; }
+    const top = st.now.length && wv && !rows ? F.n - 1 : -1;   // the last column writes both of its digits (20: 2 thousands, 0 hundreds)
+    for (let j = 0; j < String(p.r).length; j++) { if (asks(j) && !rows || rows && wv.ask === 'sum') put(j, '?', yA, 'now'); else if (rows ? wv.total : wOn(j) && !rest.includes(j)) put(j, dig(p.r, j), yA, st.final ? 'res' : st.now.includes(j) || j > top && top >= 0 && st.now.includes(top) ? 'now' : 'res'); }
+    if (st.sum) s += tag(X(st.sum[0]), 316, ASKING && !wv ? '?' : String(st.sum[1]), 'now', 44);   // the whole sum inside its column (the 1 of 13 hung off the edge)
+    if (st.final) s += `<rect x="${x0 - 8}" y="${yA - 46}" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
+  }
+  // the same picture for a problem type that draws its own Write it steps (cpa_types.js): {a, b, r, op}, the steps' words, the step; '' when the words do not work in columns
+  let COLQ = { end: false, at: null };
+  function colPic(p, all, k) {
+    const steps = all.map(text => ({ text })), M = all.length; if (!colEvents(p, steps)) return ''; const was = [ASKEND, COLAT];
+    try { ASKEND = COLQ.end; COLAT = COLQ.at; return drawColumn(p, { k, now: [], done: [] }, steps, M); } finally { [ASKEND, COLAT] = was; }
   }
   // equal groups: dots in circles; each group circled at its step, the running count under it
   function drawGroups(p, st) {
@@ -2919,7 +2990,7 @@
     evs.forEach(e => { if (e.step === k || e.step === last) now.push(key(e)); else if (e.step < k) done.push(key(e)); });
     const reached = w => evs.some(e => e.what === w && e.step <= k) || k === pl.M - 1, isNow = w => evs.some(e => e.what === w && e.step === k);
     const startEv = evs.find(e => e.what === 'start');
-    return { k, done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n, text: pl.ms[k].t,
+    return { k, done, now, reached, isNow, steps: pl.parts.length === 1 && !pl.model.check ? pl.steps : null, M: pl.M, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n, text: pl.ms[k].t,
       showStart: true, startRole: startEv && startEv.step === k ? 'now' : pi > 0 ? 'res' : 'given' };   // a later part starts from the result carried down
   }
   function partOfStep(pl, k) {
@@ -2951,7 +3022,7 @@
   function drawPart(p, st, color) {
     const v = p.vis || p.kind;
     if (v === 'hops') return drawHops(p, st, color);
-    if (v === 'column') return drawColumn(p, st);
+    if (v === 'column') return drawColumn(p, st, st.steps, st.M);
     if (v === 'pwb') return drawPwb(p, st);
     if (v === 'groups') return drawGroups(p, st);
     if (v === 'arr') return drawArr(p, st);
@@ -4521,7 +4592,7 @@
     const wrap = box.querySelector('.ps-parts');
     GIVEN = st.given || [];
     { const pa = box.querySelector('.ps-part.ps-cur .ps-vis') || box.querySelector('.ps-parts'), r = pa ? pa.getBoundingClientRect() : null; if (r && r.width > 50 && r.height > 50) AREA_R = r.width / r.height; }
-    ASKING = !!ask && kp === k; ASKEND = !!ask && kp !== k; let now, prev; try { now = picsAt(pl, kp, M); ASKING = ASKEND = false; prev = kp > 0 ? picsAt(pl, kp - 1, M) : null; } finally { ASKING = ASKEND = false; }
+    ASKING = !!ask && kp === k; ASKEND = !!ask && kp !== k; COLAT = ASKING ? ask.at : ASKEND || (wasAsk && st.shown === k) ? 'end' : null; COLQ = { end: ASKEND, at: COLAT }; let now, prev; try { now = picsAt(pl, kp, M); ASKING = ASKEND = false; COLAT = null; prev = kp > 0 ? picsAt(pl, kp - 1, M) : null; } finally { ASKING = ASKEND = false; COLAT = null; }
     // every step changes the picture (Tim, 5 Dec, night): a step whose drawing is the same as the step before shows what it
     // does in the picture itself (its number or words in a gold label under the drawing)
     if (prev && prev.map(x => x.svg).join('') === now.map(x => x.svg).join('')) {
@@ -4588,7 +4659,7 @@
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
     if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
     if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
-    if (ask && kp === k) try { askMask(wrap, ask, st.picTx); } catch (e) { }
+    if (ask && kp === k && !wrap.querySelector('.ps-colw')) try { askMask(wrap, ask, st.picTx); } catch (e) { }
     if (!ask) st.picTx = picTexts(wrap);
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
@@ -5021,7 +5092,7 @@
 
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
-    _ask: askOf, _askMask: askMask, _picTexts: picTexts, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
+    _ask: askOf, _askMask: askMask, _col: colPic, _picTexts: picTexts, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),

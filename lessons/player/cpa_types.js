@@ -14797,6 +14797,9 @@
     s += txt(x0 - 26, r1 + 124, '−', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
+  // Write it in columns: the column drawing of the Steps (probsteps.js drawColumn), planned from the written steps, so each sum lights its own
+  // column and writes its own digit; the card's own empty column steps aside
+  const csWrite = (a, b, op) => { const p = { a, b, op, r: op === '+' ? a + b : op === '-' ? a - b : a * b }; return (said, now, z) => { const S = window.AwsajSteps; return (S && S._col && S._col(p, z.all, z.k)) || ''; }; };
   T.push({ id: 'column-subtract', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -14860,7 +14863,8 @@
       else { const cc = cnt.slice(); make.push({ text: `${first}Take away ${pw(k, c.m)}.`, pic: () => pvPic(cc, { gone: { k, m: c.m } }) }); }
       cnt[k] -= c.m; });
     const rest = busy.filter(c => !detail.includes(c));
-    if (rest.length) make.push({ text: `Do the ${andL(rest.map(c => PLC[c.k]))} the same way.${rest.some(c => c.chain.length) ? ' Exchange first when there are not enough.' : ''}` });
+    if (rest.length) { rest.forEach(c => { c.chain.forEach(g => { cnt[g] -= 1; cnt[g - 1] += 10; }); cnt[c.k] -= c.m; });   // the counters left when every column is done
+      make.push({ text: `Do the ${andL(rest.map(c => PLC[c.k]))} the same way.${rest.some(c => c.chain.length) ? ' Exchange first when there are not enough.' : ''}`, pic: () => pvPic(cnt.slice()) }); }
     // See it
     const exSay = c => { const k = c.k, x = exW(c), af = c.after, ks = [...c.chain, k];
       const lead = `${cap(PLC[k])}: ${c.top} is less than ${c.m}${x.none.length ? `, and there are no ${orL(x.none)}` : ''}.`;
@@ -14876,9 +14880,9 @@
     see.push({ text: `So take away in each column: ${andL(fin)}. Write the answer in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) });
     if (quick) { const c0 = exs[0], x = exW(c0);
       const s0 = `In the ${PLC[c0.k]}, ${c0.top} is less than ${c0.m}${x.none.length ? ` and there are no ${orL(x.none)}` : ''}, so ${x.links.join(', then ')}.`;
-      return { type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] };
+      return cuMark({ type: 'column-subtract', kind, make: [], see: [{ text: `Write ${A} over ${B}, ones under ones. Start with the ones. ${s0}${exs.length > 1 ? ' Exchange again when the top digit is too small.' : ''} Take away in each column.`, pic: () => csChart(e.a, e.b, n, { mk: allMk, ask: true }) }] }, csWrite(e.a, e.b, '-'));
     }
-    return { type: 'column-subtract', kind, make, see };
+    return cuMark({ type: 'column-subtract', kind, make, see }, csWrite(e.a, e.b, '-'));
   } });
 
   /* ---------------------------------------------------------------- add-2-digit-exchange: add within 1,000 with an exchange across 10 or 100 (G1-G5)
