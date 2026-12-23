@@ -35,3 +35,5 @@
 
 ## The hand on a problem (23 Dec)
 - With the Pointer on, a click anywhere in a problem's box (or on its number) opens that problem: in the tool that is open when it is one of the problem's own tools, else in Steps (`tap`, `load` in `steps.js`). A tool tab opened again later also gets the problem picked now (`fresh`). A pen, the magic pens and a drag do not pick.
+- The click also zooms in, with the player's own camera (the gold frame is its focus frame, `.sfocus`). **Whole page** or Focus goes back.
+- The big Back and Next, and the left and right keys, go from problem to problem and its parts, then to the next page (`AwsajSheetNav` in `steps.js`). What is open stays open and a zoom moves along. The Page buttons and Page Up, Page Down turn the pages. A sheet with no numbered problems turns pages with Back and Next.

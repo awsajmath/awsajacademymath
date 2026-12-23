@@ -387,6 +387,7 @@
     { id: 'back', sel: '#apBack', t: 'Back', d: 'Back to the page you came from.', at: 'below' },
     { id: 'view', sel: '#aphdr .ly-view', t: 'View', d: 'Slides, the PDF sheet, or Both side by side.', at: 'below' },
     { id: 'tools', sel: '#aphdr .ly-tools', t: 'Tools', d: 'Number Fluency, Resources, Print, this map. More has every other button, Settings and Feedback.', at: 'below' },
+    { id: 'nf', sel: '#nfRoot', t: 'Number Fluency', d: 'Tap the problem to pause and change the seconds or the level. Tap Lesson at the top to go back to your slide.', at: 'center' },
     { id: 'parts', sel: '#coachRow .pb-track', t: 'Lesson parts', d: 'Tap a part or a dot to go there. Paper opens the paper version.', at: 'below' },
     { id: 'clock', sel: '#coachChip', t: 'Lesson clock', d: 'Time for this part. Tap it for Pause and Plan.', at: 'below' },
     { id: 'rail', sel: '#apPen', t: 'Pens', d: 'Pointer, Pen, Magic pen, Board, zoom and undo.', at: 'right' },
@@ -399,7 +400,8 @@
   ];
   let map;
   function rect(it) {
-    const e = $(it.sel); if (!e) return null;
+    if (root.classList.contains('nf-over') && !['back', 'view', 'tools', 'nf'].includes(it.id)) return null;   // under Number Fluency: only what shows
+    let e = $(it.sel); if (it.id === 'nf' && e && e.shadowRoot) e = e.shadowRoot.querySelector('.nf'); if (!e) return null;
     const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return null;
     const r = e.getBoundingClientRect(); if (r.width < 4 || r.height < 4) return null;
     const x = Math.max(0, r.left), y = Math.max(0, r.top);
