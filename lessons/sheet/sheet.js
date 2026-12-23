@@ -23,7 +23,7 @@
   // The site's Google key (Tim, 23 Dec). It is a browser key, so it is meant to be seen: in Google Cloud it is limited to
   // this site's addresses and to the Google Drive API. It reads only files shared "Anyone with the link: Viewer".
   // Empty: the start screen (download the sheet, pick the file) is used.
-  const DRIVE_KEY = '';
+  const DRIVE_KEY = 'AIzaSyDHtTGuCDUST7AB7sCmKNhdk9S9xG3NqCM';
   // each: async id => ArrayBuffer, or null when it cannot give the sheet
   const SOURCES = [
     async i => {
