@@ -569,9 +569,11 @@
       R.forEach(r => { let x = whole ? (R.length > 1 ? 300 - cw * per / 2 : 300 - r.reduce((t, c) => t + vw(c), 0) * cw / 2) : 300 - cw / 2;
         if (showG && !showO) { const w0 = r.reduce((t, c) => t + vw(c), 0) * cw; g += `<g data-bar="1">${bx(x, yy + h, w0, h, 'g')}${R.length === 1 && D.cap ? tx(D.cap, x + w0 / 2, yy + h * 1.5, fit(D.cap, w0 - 10, 40)) : ''}</g>`; }
         r.forEach(c => { const w = cw * vw(c), lab = (t, y0) => { const p = /^(QR )?([\d.,]+) (.+)$/.exec(t); if (w < 92 && p && t.length > 7) { const f1 = Math.min(h * 0.4, fit(p[2], w - 6, 26)); return tx(p[2], x + w / 2, y0 + h * 0.3, f1) + tx(p[3], x + w / 2, y0 + h * 0.72, fit(p[3], w - 4, h * 0.36)); } return tx(t, x + w / 2, y0 + h / 2, fit(t, w - 8, 32)); };
-          if (showO && c.o) g += `<g data-o="${i}">${bx(x, yy, w, h, 'o')}${lab(c.o, yy)}</g>`;
-          if (showG && showO || showG && c.r && showO) g += `<g data-g="${i}">${bx(x, yy + h, w, h, 'g')}${lab(c.g, yy + h)}</g>`;
-          if (D.st >= 2) { const last = i === C.length - 1, t = D.up ? F(c.r ? D.tot : c.c * D.q) : c.r ? '+ ' + F(D.rem) : F(c.c * D.p); if (D.st === 3 || !last || whole > 1 || c.f < 1 || C.length === 1) g += tx(t, x + w / 2, yy + 2 * h + tH / 2, Math.min(30, fit(t, w, 30)), { c: last && D.st === 3 ? CO.b[1] : INK, d: ` data-n="${i}"` }); }
+          const Q0 = D.trs, dn = Q0 && !D.up && i >= Q0, tr = !Q0 || (D.up ? D.trs.includes(String(i)) : i < Q0);      // Try it: only the blocks that were traded so far
+          if (dn && i === Q0) g += `<g data-bar="1">${bx(x, yy + h, r.slice(r.indexOf(c)).reduce((z, k) => z + vw(k), 0) * cw, h, 'g')}</g>`;
+          if (showO && c.o && !dn) g += `<g data-o="${i}">${bx(x, yy, w, h, 'o')}${lab(c.o, yy)}</g>`;
+          if (tr && (showG && showO || showG && c.r && showO)) g += `<g data-g="${i}">${bx(x, yy + h, w, h, 'g')}${lab(c.g, yy + h)}</g>`;
+          if (D.st >= 2 && tr) { const last = i === C.length - 1, t = Q0 && D.up ? F((D.trs.indexOf(String(i)) + 1) * D.q) : D.up ? F(c.r ? D.tot : c.c * D.q) : c.r ? '+ ' + F(D.rem) : F(c.c * D.p); if (D.st === 3 || !last || whole > 1 || c.f < 1 || C.length === 1) g += tx(t, x + w / 2, yy + 2 * h + tH / 2, Math.min(30, fit(t, w, 30)), { c: last && D.st === 3 ? CO.b[1] : INK, d: ` data-n="${i}"` }); }
           x += w; i++; }); yy += 2 * h + (D.st >= 2 || R.length > 1 ? tH : tH) + 6; });
       if (D.tag) { g += `<g data-tag="1">${bx(30, yy + 4, 540, 58, D.good ? 'b' : 'w')}${tx(D.tag, 50, yy + 33, 30, { a: 'start' })}${tx(D.good ? 'True' : 'False', 550, yy + 33, 32, { a: 'end', c: CO.b[1] })}</g>`; yy += 70; }
       if (D.done) { D.done.forEach((t, j) => { const L = j === D.done.length - 1, c2 = D.done.length > 1, x = c2 ? 152 + (j % 2) * 296 : 300, f = fit(t, 270, 27); g += `<g${L ? ' data-ans="1"' : ''}>${bx(x - 142, yy + 2 + Math.floor(j / 2) * 52, 284, 46, L ? 'b' : 'w')}${tx(t, x, yy + 25 + Math.floor(j / 2) * 52, f, { c: CO.b[1] })}</g>`; }); yy += Math.ceil(D.done.length / 2) * 52 + 4; }
@@ -737,12 +739,32 @@
     let H = 6 + n * rh; if (n < 2) { if (Z.ans) g += pill(Z.ans, 300, 236, 'b', ' data-ans="1"', 36); H = 272; } return [g, H];
   }
   function moveLn(Z) { return (q, svg) => { const A = s => [...svg.querySelectorAll(s)]; if (Z.mv === 'bar') q.grow(A('[data-th]'), { ms: 1000, gap: 300 }).fade(A('[data-bg], [data-sm]')); else if (Z.mv === 'big') q.appear(A('[data-bg="1"]'), { gap: 420 }).fade(A('[data-cp]')); else if (Z.mv === 'small') q.grow(A('[data-sm="1"]'), { ms: 900 }); else if (Z.mv === 'cut') { q.appear(A('[data-bg="1"]'), { gap: 380 }); if (A('[data-sm="1"]').length) q.grow(A('[data-sm="1"]'), { ms: 700 }); } else if (Z.mv === 'gone') q.move(A('[data-gone]'), { dy: -46, ms: 800 }); else if (Z.mv === 'draw') q.grow(A('[data-th]'), { ms: 1400 }).fade(A('[data-ans]')); else q.light(A('[data-bg] rect, [data-sm] rect')).fade(A('[data-ans]')); return q; }; }
+  /* Try it: tap each block to trade it (3 weeks: 7, 14, 21), cut the long bar, tap the bar or the unit that fits, tap the
+     bars in order. A sign is picked; the other steps keep their boxes */
+  function tryOf(p, Y) {
+    const S = p.steps, bare = x => x.replace(/<[^>]+>/g, ''), first = x => bare(x).split(/(?<=[.:]) /)[0].replace(/:$/, '.');
+    return S.map((x, i) => { const B = x.D, A = i && S[i - 1].D, say = window.AwsajCount.ends(x.say); if (!A) return undefined;
+      if (B.t === 'blk' && B.st === 2 && A.t === 'blk' && A.st === 1 && !B.done && Number.isInteger(B.k) && B.k > 1 && B.k <= 10) {
+        if (B.up) return Y.pick({ ask: `${first(x.say)} Tap each block.`, at: '[data-o]', want: Array.from({ length: B.k }, (_, k) => k), D: on => ({ ...B, st: 2, trs: on }), none: 'Tap a block to trade it.' });
+        return Y.step({ ask: `${first(x.say)} Tap + to cut.`, D: v => ({ ...B, st: 2, trs: v }), want: B.k, max: B.k, low: 'There is more to cut.', plusL: 'Cut 1 more', minusL: 'Put it back' }); }
+      // which size fits: tapped before the others are crossed out
+      const Z = S[S.length - 1].D, ref = B.t === 'ref' && Z.t === 'ref' && Z.win != null && A.t === 'ref' && A.rows.length === B.rows.length && A.rows.length === Z.rows.length && !A.put;
+      if (ref && !A.tag && !A.off && (B.tag || B.win != null)) return Y.pick({ ask: `Which one fits? Tap it.`, at: '[data-row]', want: [Z.win], D: A, hint: 'Think of the size of each one.' });
+      if (ref && A.tag && B.win != null) return false;
+      if (B.t === 'bars' && A.t === 'bars' && B.num && B.rows.length > 1 && A.rows.length === B.rows.length) return Y.pick({ ask: `${/(.*?first)/.test(bare(say)) ? bare(say).match(/(.*?first)/)[1] : 'Put them in order'}. Tap them in order.`, at: '[data-row]', seq: 1, want: B.rows.map(r => r.id), D: A, hint: 'Look at the bars again.' });
+      if (B.t === 'bars' && A.t === 'bars' && B.win && B.win.length && !B.sign && !B.tag && /^Find/.test(bare(say))) { const w = B.win.filter(z => z !== B.base); if (w.length) return Y.pick({ ask: `${bare(say).split(/[:.]/)[0]}. Tap ${w.length > 1 ? 'them' : 'it'}.`, at: '[data-row]', want: w, skip: [B.base], D: A, hint: 'Look for the same length.' }); }
+      const sg = say.match(/^([^.<]*?\d[\d,.]*[^.<>=]*?) ([<>=]|&lt;|&gt;) (\d[\d,.]*(?: [A-Za-z]+)?)\. So /); const tf = (say.match(/class="dm-a">(True|False)</) || [])[1]; if (B.t === 'tf') { const w = Y.words({ steps: S.map((z, k) => k === i ? { ...z, say: z.say.replace(/^(Yes|No)[,.] /, '') } : z) }, i); if (w) return w; }
+      if (sg && (B.sign || tf)) { const z = sg[2].replace('&lt;', '<').replace('&gt;', '>'); return { ask: `${sg[1]} [[<|=|>:${z}]] ${sg[3]}.${tf ? ` True or false? [[True|False:${tf}]]` : ''}`, hint: 'The open side goes to the bigger number.' }; }
+      return undefined; });
+  }
   function demo(ctx, P) {
     if (!ctx.start || !SM) return null;
     const s = JSON.parse(ctx.start), c = s.raw || {}, u = w => w === 'in' ? WU.inch : WU[SM.lower(w || '')], A = u(c.from), B = u(c.to); let p = null;
     if (c.from) c.ratio = !A || !B || A.fam !== B.fam && !{ 'CL,L': 1, 'CW,M': 1, 'L,CL': 1, 'M,CW': 1 }[A.fam + ',' + B.fam];
     try { const I0 = SM.info(P); if (s.q) Object.assign(I0, { text: s.q, low: SM.lower(s.q), claim: null, gives: TK.numsIn(s.q) }); p = s.job ? jobOf(s.job, I0) : planOf(s, I0, c); const m = /more than (\d+) days ?less than \1 days/.exec(I0.low), z = m && p && /= <[^>]*>[^<]*?(\d+) days/.exec(p.steps[p.steps.length - 1].say); if (z && +z[1] !== +m[1]) p.steps[p.steps.length - 1].say = p.steps[p.steps.length - 1].say.replace('<span class="dm-whyl"', ` ${z[1]} is ${SM.a(`${+z[1] > +m[1] ? 'more' : 'less'} than ${m[1]}`)}.<span class="dm-whyl"`); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.t === 'ln' ? moveLn(x.D) : moveDm(x.D) })) });
+    if (p) p.steps = p.steps.filter(Boolean);
+    const pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.t === 'ln' ? moveLn(x.D) : moveDm(x.D) })) }), Y = window.AwsajTry;
+    return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }
   const def = {
     demo,
@@ -801,6 +823,7 @@
     summary: ctx => { const s = ctx.s; return { pair: s.pair, big: s.big, small: s.small, factor: s.f, rows: s.rows.slice(), shown: s.rows.map((x, i) => ctx.shown('r' + i)), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     geoH: s => Y0 + (s.rows.length + 1) * RH + 8,
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, sel = ctx.sel || {}, H = this.geoH(s), fOn = ctx.shown('f');
       const fs = t => t.length > 9 ? 30 : t.length > 7 ? 36 : 44;

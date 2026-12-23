@@ -1,3 +1,100 @@
+/* Try it with a hand on the picture (Tim, 23 Dec: "one step at a time"), for the measure, time and money tools whose Show me
+   is a list of pictures (S.dm). A tool gives AwsajTry.on(ctx, pl, p, tries, o): pl = its Show me plan, p.steps = [{ say, D }],
+   tries[i] = a task for step i (below), or undefined: its words with better questions (words()). In its draw:
+     if (window.AwsajTry && AwsajTry.draw(ctx, drawDm)) return;     // the student's turn: the picture, then the places to touch
+     AwsajTry.pick({ ask, D, at, want, one, hint })    tap the right thing. D: the picture, or on => the picture for what is picked;
+                                                       at: css of the things (data-try or an id names each one), or svg => [{ a, x, y, w, h, l }]
+     AwsajTry.step({ ask, D: v => the picture, from, want, max, min, plus, minus, low, high })   + and − under the picture
+   S.cm says where the student is: { t: 'pick', on, want } or { t: 'step', v, want, max }. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK; if (!TK || window.AwsajTry) return; const { size, esc } = TK.util, C = () => window.AwsajCount, cl = x => JSON.parse(JSON.stringify(x));
+  const spec = ctx => { const st = ctx.dplan && ctx.tr && ctx.dplan.steps[ctx.tr.k]; return st && st.try && st.try.pic ? st.try : null; };
+  const base = t => Object.assign({ move: true, hand: 1 }, t, { start: S => { S.cm = cl(t.cm); S.dm = t.pic(S.cm); } });
+  const pick = t => base(Object.assign({ cm: { t: 'pick', on: [], want: t.want.map(String), one: t.one || t.want.length === 1 ? 1 : 0, seq: t.seq ? 1 : 0 }, pic: m => cl(typeof t.D === 'function' ? t.D(m.on) : t.D), check: S => {
+    const m = S.cm; if (!m.on.length) return t.none || 'Tap one on the picture.'; const no = m.on.filter(a => !m.want.includes(a));
+    if (m.seq) return m.on.length < m.want.length ? 'Tap all of them, in order.' : m.on.join() === m.want.join() || t.hint || 'Look again.';
+    return no.length ? (typeof t.hint === 'function' ? t.hint(m.on) : t.hint) || 'Look again.' : m.on.length < m.want.length ? 'Good. Find more.' : true; } }, t, { hint: undefined }));
+  const step = t => base(Object.assign({ cm: { t: 'step', v: t.from || 0, want: t.want, from: t.from || 0, max: t.max == null ? t.want + 2 : t.max, min: t.min == null ? t.from || 0 : t.min }, pic: m => cl(t.D(m.v)), check: S => {
+    const m = S.cm; return m.v === m.want || (m.v === m.from ? t.none || 'Tap + to start.' : m.v < m.want ? t.low || 'Not enough yet.' : t.high || 'Too many. Tap −.'); } }, t));
+  // the things to touch: where they are on the picture, at least 50 px each way on the screen
+  function places(svg, t, m) {
+    const V = svg.viewBox.baseVal, M = svg.getScreenCTM(), k = (M && M.a) || 1, min = 50 / k;
+    let L = typeof t.at === 'function' ? t.at(svg, m) : [...svg.querySelectorAll(t.at)].map(e => {
+      const b = e.getBBox(), q = M.inverse().multiply(e.getScreenCTM()), P = [[b.x, b.y], [b.x + b.width, b.y], [b.x, b.y + b.height], [b.x + b.width, b.y + b.height]].map(([x, y]) => [q.a * x + q.c * y + q.e, q.b * x + q.d * y + q.f]), X = P.map(p => p[0]), Y = P.map(p => p[1]), a = t.key ? e.dataset[t.key] : e.dataset.try || e.dataset.id || e.dataset.row || e.dataset.o || e.dataset.m || e.dataset.hit;
+      return { a, x: Math.min(...X) - 7, y: Math.min(...Y) - 7, w: Math.max(...X) - Math.min(...X) + 14, h: Math.max(...Y) - Math.min(...Y) + 14, l: e.dataset.l }; });
+    const G = {}; L.forEach(r => { const g = G[r.a]; if (!g) { G[r.a] = r; return; } const x1 = Math.max(g.x + g.w, r.x + r.w), y1 = Math.max(g.y + g.h, r.y + r.h); g.x = Math.min(g.x, r.x); g.y = Math.min(g.y, r.y); g.w = x1 - g.x; g.h = y1 - g.y; }); L = Object.values(G).filter(r => !(t.skip || []).map(String).includes(String(r.a)));
+    L.forEach(r => { if (r.path) return; if (r.w < min) { r.x -= (min - r.w) / 2; r.w = min; } if (r.h < min) { r.y -= (min - r.h) / 2; r.h = min; }
+      if (!r.free) { const x0 = Math.max(V.x + 3, r.x), y0 = Math.max(V.y + 3, r.y); r.w = Math.min(r.x + r.w, V.x + V.width - 3) - x0; r.h = Math.min(r.y + r.h, V.y + V.height - 3) - y0; r.x = x0; r.y = y0; } });
+    return L;
+  }
+  function draw(ctx, drawDm) {
+    const c = C(), s = ctx.s, t = c && s.cm && c.moving(ctx) && spec(ctx); if (!t) return false; const m = s.cm;
+    s.dm = t.pic(m); ctx._dmp = null; drawDm(ctx, s.dm); const svg = ctx.v.box.querySelector('svg'); if (!svg) return true; const V = svg.viewBox.baseVal; let g = '';
+    if (m.t === 'pick') {
+      if (t.halo) g += t.halo(m);
+      places(svg, t, m).forEach(r => { const on = m.on.includes(String(r.a)); if (r.path) { g += `<g data-mv="${on ? 'back' : 'go'}" data-a="${r.a}" tabindex="0" role="button" aria-label="${r.l || 'Touch'}" style="cursor:pointer"><path d="${r.path}" fill="transparent"/><rect x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" fill="none" pointer-events="none"/></g>`; return; } g += c.hit(r.a, r.x, r.y, r.w, r.h, { r: r.r == null ? Math.min(16, r.w / 2) : r.r, back: on, l: r.l || 'Touch this' }).replace(/<rect /, on ? '<rect data-on="1" ' : '<rect '); });
+      g = g.replace(/fill="rgba\(24,87,184,.1\)"/g, 'fill="rgba(24,87,184,.03)"');
+      if (m.seq) places(svg, t, m).forEach(r => { const n = m.on.indexOf(String(r.a)) + 1; if (n) g += `<g pointer-events="none"><circle cx="${r.x + r.w - 30}" cy="${r.y + r.h / 2}" r="25" fill="#1857b8"/><text x="${r.x + r.w - 30}" y="${r.y + r.h / 2 + 2}" font-size="32" font-weight="800" fill="#fff" text-anchor="middle" dominant-baseline="middle">${n}</text></g>`; });
+      if (g) g = g.replace(/(<rect data-on="1"[^>]*?) fill="[^"]*" stroke="[^"]*" stroke-width="5" stroke-dasharray="[^"]*"/g, '$1 fill="rgba(24,87,184,.08)" stroke="#1857b8" stroke-width="8"');
+      svg.insertAdjacentHTML('beforeend', g);
+      c.taps(ctx, a => { a = String(a); if (m.on.includes(a)) m.on = m.on.filter(x => x !== a); else m.on = m.one ? [a] : m.on.concat(a); });
+    } else {
+      // the buttons stand beside the picture, or under it: where the picture stays bigger. At least 60 px high
+      const w = V.width, h = V.height, rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, rw = rm.w > 0 ? rm.w : 420, rh = rm.h > 0 ? rm.h : 300, ks = Math.min((rw - 150) / w, rh / h), ku = Math.min(rw / w, (rh - 74) / h), side = ks > ku, k = Math.max(0.12, Math.max(ks, ku)), long = (t.plus || '+').length > 2;
+      const bw = side ? 66 / k : Math.min(150 / k, w * 0.45), bh = side ? 84 / k : 62 / k, W1 = side ? w + 2 * (bw + 8 / k) : w, H1 = side ? h : h + bh + 12 / k, X = side ? V.x - bw - 8 / k : V.x, y = side ? V.y + (h - bh) / 2 : V.y + h + 6 / k, fs = (long ? 24 : 50) / k, xl = side ? X + 3 / k : V.x + w * 0.03, xr = side ? X + W1 - bw - 3 / k : V.x + w * 0.97 - bw;
+      g = (m.v < m.max ? c.hit('+', xr, y, bw, bh, { t: esc(t.plus || '+'), fs, r: 14 / k, l: t.plusL || 'Put 1 more' }) : '') + (m.v > m.min ? c.hit('-', xl, y, bw, bh, { t: esc(t.minus || '−'), fs, r: 14 / k, back: 1, l: t.minusL || 'Take 1 away' }) : '');
+      g = g.replace(/stroke-width="5" stroke-dasharray="13 9"/g, `stroke-width="${(3 / k).toFixed(1)}" stroke-dasharray="${(8 / k).toFixed(1)} ${(6 / k).toFixed(1)}"`);
+      svg.setAttribute('viewBox', `${X} ${V.y} ${W1} ${H1}`); svg.insertAdjacentHTML('beforeend', g); size(ctx, W1, H1);
+      c.taps(ctx, a => { if (a === '+') m.v++; else m.v--; });
+    }
+    ctx._dmp = null; return true;
+  }
+  /* a step's words as a better question: a word answer is a choice, a count that says every number asks for the last one.
+     o.names: the things in the problem (a choice of things). null: the words are good as they are */
+  const POOL = [['empty', 'nearly empty', 'half full', 'nearly full', 'full'], ['not full', 'full'], ['less water', 'more water'], ['the most water', 'the least water'], ['the most', 'the least'], ['large', 'small'], ['heavy', 'light'], ['heavy and large', 'heavy and small', 'light and large', 'light and small'], ['taller', 'shorter'], ['tallest', 'shortest'], ['longest', 'shortest'], ['greatest', 'smallest'],
+    ['longer', 'shorter'], ['higher', 'lower'], ['bigger', 'smaller'], ['heavier', 'lighter'], ['heaviest', 'lightest'], ['more', 'less'], ['more', 'fewer'], ['right', 'wrong'], ['correct', 'wrong'], ['the same', 'not the same'], ['the same as', 'more than', 'less than'], ['earlier', 'later'], ['before', 'after'], ['a.m.', 'p.m.'], ['noon', 'midnight'], ['acute', 'right', 'obtuse'], ['clockwise', 'counterclockwise'], ['long', 'short'],
+    ['close to the top', 'in the middle', 'close to the bottom'], ['halfway up', 'to the top', 'near the bottom'], ['the bottom', 'the middle', 'the top'], ['pour one into the other', 'only look at them'], ['equal', 'not equal'], ['always true', 'sometimes true', 'never true'],
+    ['ruler', 'meter stick'], ['inches', 'feet', 'yards'], ['feet', 'miles'], ['inch', 'foot', 'yard'], ['millimeters', 'centimeters', 'meters', 'kilometers'], ['mm', 'cm', 'm', 'km'], ['grams', 'kilograms'], ['g', 'kg'], ['milliliters', 'liters'], ['mL', 'L'], ['ounces', 'pounds'], ['seconds', 'minutes', 'hours', 'days'], ['weeks', 'months', 'years'], ['north', 'east', 'south', 'west'], ['up', 'right', 'down', 'left'], ['a quarter turn', 'a half turn', 'a three-quarter turn', 'a full turn'], ['True', 'False'], ['Yes', 'No'], ['Right', 'Wrong']];
+  const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const bar = L => L.join('|');
+  function opts(w, all, names) {
+    w = w.trim(); if (!w || /[|:\]\[]/.test(w)) return null; const near = (L, i) => [L[(i + L.length - 1) % L.length], L[i], L[(i + 1) % L.length]], lw = w.toLowerCase();
+    const P = POOL.find(p => p.some(x => x.toLowerCase() === lw)); if (P) { const cap = w[0] !== w[0].toLowerCase(); let L = P.map(x => cap ? x[0].toUpperCase() + x.slice(1) : x), i = L.findIndex(x => x.toLowerCase() === lw); if (L.length > 4) L = L.filter((x, j) => j === i || j % 2 === 0); return `${bar(L)}:${L.find(x => x.toLowerCase() === lw)}`; }
+    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) return `${bar(near(L, i))}:${w}`; }
+    const letters = [...new Set((all.match(/\b[A-F]\b(?!')/g) || []))].sort(); 
+    if (/^[A-F]$/.test(w)) { const L = letters.length > 1 ? letters : 'ABC'.split(''); return L.includes(w) && L.length < 6 ? `${bar(L)}:${w}` : null; }
+    let m = w.match(/^([A-F])( and |, )([A-F])$/); if (m) { const L = letters.length > 2 ? letters : 'ABC'.split(''), Z = []; L.forEach((a, i) => L.slice(i + 1).forEach(b => Z.push(a + m[2] + b))); const me = [m[1], m[3]].sort().join(m[2]); if (m[2] === ', ' && L.length === 2) return `${bar(['A, B', 'B, A'])}:${w}`; if (!Z.includes(w) || me !== w) return null; const rest = Z.filter(x => x !== w).slice(0, 2); return `${bar(rest.concat(w).sort())}:${w}`; }
+    const T = w.split(/, /); if (T.length > 2 && T.length < 6 && T.every(x => x.length < 14)) { const r = T.slice().reverse(), q = T.slice(1).concat(T[0]); return `${bar([...new Set([w, r.join(', '), q.join(', ')])].sort())}:${w}`; }
+    if (names && names.length > 1) { const n = names.find(x => x.toLowerCase() === lw.replace(/^the /, '')); if (n) { const cap = /^The /.test(w) ? 'The ' : /^the /.test(w) ? 'the ' : '', L = names.slice(0, 5); if (!L.includes(n)) return null; return `${bar(L.map(x => cap + x))}:${cap + n}`; } }
+    return null;
+  }
+  const NUM = /^−?\d[\d,]*(?:\.\d+)?$/, LIST = /([:,.]?)\s*(?:<span class="dm-[a-z]+">)?((?:\d+(?:,\d{3})*(?:<\/span>)?, (?:<span class="dm-[a-z]+">)?)+)(?:(?:\d+(?:,\d{3})*(?:<\/span>)? )?(?:\.\.\.|…),? )?(?:<span class="dm-[a-z]+">)?(\d+(?:,\d{3})*)(?:<\/span>)?(?=[.\s])/;
+  function words(p, i, o) {
+    const c = C(), say = p.steps[i].say, last = i === p.steps.length - 1; if (!c || !say) return null; o = o || {}; let h = c.ends(say).trim(), ch = 0; const all = p.steps.map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ');
+    // a count: "Count the spaces: 1, 2, 3 ... 17." asks for the last number
+    if (!o.keep && /count/i.test(h)) { const m = h.match(LIST); if (m) { const n = m[3], t = h.replace(LIST, ''), rest = t.slice(m.index); h = t; ch = 1; const re = new RegExp('(^|[^\\d.,>])' + n.replace(/,/g, ',') + '(?![\\d]|[.,:]\\d)'); if (!new RegExp('class="dm-a">' + n + '\\b').test(rest)) { if (/^[^A-Z]*(?:That is |[A-Z]?)[^A-Z]*$/.test(rest.split(/(?<=\.) (?=[A-Z])/).slice(0, 2).join(' ').replace(/^\W*That is/, '').replace(/\b(?:mL|L|QR)\b/g, '')) && re.test(rest)) h = t.slice(0, m.index) + rest.replace(re, `$1[[${n}]]`); else h = `${t.slice(0, m.index)}${/^[.]/.test(rest) ? '' : '.'}${rest.replace(/^\./, '.')} How many? [[${n}]]`; } h = h.replace(/count(?: on)?(<\/span>)?\s*\.\s+How many/i, 'Count$1. How many'); } }
+    h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => { const u = w.trim(); if (NUM.test(u)) return ch ? `[[${u}]]` : z; const sg = u.match(/^(\S+) ([<>=]) (\S+)$/); if (sg) { ch = 1; return `${sg[1]} [[<|=|>:${sg[2]}]] ${sg[3]}`; } if (/^[<>=]$/.test(u)) { ch = 1; return `[[<|=|>:${u}]]`; } const q = opts(u, all, o.names); if (q) { ch = 1; return `[[${q}]]`; } return z; });
+    if (!ch) return null; h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => /\d/.test(w) && !/\d:\d/.test(w) ? w.replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, v => `[[${v}]]`) : (ch = -1, z)); if (ch < 0) return null;
+    // the same number said in plain words is a box too
+    const S = [...h.matchAll(/\[\[(\d[\d,.]*)\]\]/g)].map(m => m[1]), before = p.steps.slice(0, i).map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ') + ' ' + ((TK.probInfo && TK.probInfo().text) || '');
+    [...new Set(S)].forEach(n => { if (new RegExp('(^|\\D)' + n + '(\\D|$)').test(before)) return; h = h.split(/(\[\[[^\]]*\]\]|<[^>]+>)/).map(x => /^(\[\[|<)/.test(x) ? x : x.replace(new RegExp('(^|[^\\d.,])' + n + '(?![\\d]|[.,:]\\d)', 'g'), `$1[[${n}]]`)).join(''); });
+    // a number of the problem that these words say too is not a question here
+    if (/\[\[[^\]]*\|/.test(h)) [...new Set(S)].forEach(n => { const q = `[[${n}]]`; if (new RegExp('(^|\\D)' + n + '(\\D|$)').test((TK.probInfo && TK.probInfo().text) || '') && new RegExp('(^|[^\\d.,[])' + n + '(?![\\d\\]]|[.,:]\\d)').test(h)) h = h.split(q).join(n); });
+    // True or False at the end gets its question
+    h = h.replace(/\.? *(\[\[True\|False:\w+\]\])\.?$/, '. True or false? $1').replace(/^\. /, ''); void last;
+    return (h.match(/\[\[/g) || []).length ? { ask: h } : null;
+  }
+  function on(ctx, pl, p, tries, o) {
+    if (!pl) return pl; let n = 0; const S = p.steps, asked = [], last = S.length - 1;
+    pl.steps.forEach((x, i) => { let t = tries && tries[i]; if (t && t.move) { if (n >= 2) t = undefined; else n++; } if (t === undefined || t === null) { try { t = words(p, i, o); } catch (e) { t = null; } } if (t == null) return;
+      // the last step says the words that were picked before once more: it is there to read
+      const A = t.ask ? (t.ask.match(/\[\[[^\]]*\]\]/g) || []) : []; if (i === last && !t.move && A.length && A.every(a => /\|/.test(a) && asked.includes(a))) t = false; asked.push(...A);
+      x.try = t; if (t.move) { const an = x.anim; x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an && an(c); } });
+    return pl;
+  }
+  window.AwsajTry = { on, pick, step, draw, words, opts, spec };
+})();
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
    { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,
    from (a sum of 2 masses: the needle starts here, value is the sum, a "?" until shown) } or
@@ -703,7 +800,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     // take cubes off the side that is down until it is level
     for (let i = 1; i < n - 1 && !used; i++) { const A = Z[i - 1], B = Z[i]; if (A.s !== 'bal' || B.s !== 'bal' || !A.R || !B.R || !B.R.off || A.R.off || B.d || !A.d || !(A.L && A.L.c)) continue; const k = B.R.off;
       put(i, { ask: `${p.steps[i].say.replace(/ Count:.*$/, '')} Tap a cube.`, start: S => { S.dm = { task: 1, Z: Object.assign(cl(A), { R: Object.assign(cl(B.R), { off: 0 }) }) }; S.cm = { t: 'off', n: k, d: A.d }; }, check: S => { const c = S.dm.Z.R.off; return c === k || (!c ? 'Tap a cube to take it off.' : c < k ? 'It is not level yet.' : 'Too many are off. Put 1 back.'); } }); }
-    pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; });
+    pl.steps.forEach((x, i) => { const w = x.try === undefined ? window.AwsajWordAsk(p.steps[i].say) : null; if (w) x.try = w; }); const Y = window.AwsajTry; if (Y) Y.on(null, pl, p, pl.steps.map(x => x.try));
   }
   function drawTask(ctx) {
     const C = window.AwsajCount, s = ctx.s, m = s.cm, Z = s.dm.Z; const set = () => { const c = Z.R ? Z.R.c : 0; Z.d = m.t === 'off' ? m.d * Math.sign(m.n - Z.R.off) : m.t === 'cube' ? (m.lv ? Math.sign(c - m.n) : c === m.n ? m.end : -1) : Z.L && Z.R ? m.end : Z.L ? -1 : Z.R ? 1 : 0; };
