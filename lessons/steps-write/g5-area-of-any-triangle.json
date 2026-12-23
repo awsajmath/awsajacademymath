@@ -28,7 +28,8 @@
    "Count in 7s, 4 jumps.",
    "The area is 28 square cm."
   ],
-  "answer": "The area is 28 square cm."
+  "answer": "The area is 28 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 7, "as": "sq", "top": "7 cm", "side": "4 cm"}, {"k": "eq", "rows": ["7 × 4 = 28", "Area = 28 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 8 × 12 = ?",
@@ -546,5 +547,22 @@
     ["So find half of 24. Write the area of 1 triangle.", [{"k": "own", "marks": [["path", "M78,198 L182,198 L260,42 Z", "r"], ["fill", 266, 130, 90, 34, "w"], ["t", 320, 144, "6 cm", "n", 26]], "h": 170, "crop": [30, 24, 330, 226]}, {"k": "eq", "rows": ["4 × 6 ÷ 2 = ? square cm"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The base is 8 cm. The height is 6 cm. The dashed line is the height.",
+   "Draw the rectangle around it: 8 × 6 = 48.",
+   "The triangle is half of the rectangle: 48 ÷ 2.",
+   "So 8 × 6 ÷ 2 = 24. The area is 24 square cm."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "8 × 6 is the rectangle.",
+   "Half of it is the triangle.",
+   "The area is 24 square cm."
+  ],
+  "answer": "8 × 6 ÷ 2 = 24. Area = 24 square cm.",
+  "keep": [{"k": "own"}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "", ""], "cut": [[0, 0, 3, 6], [3, 6, 8, 0], [3, 6, 3, 0]], "c": "o"}]}, {"k": "eq", "rows": ["8 × 6 = 48"]}], [{"k": "own"}, {"k": "eq", "rows": ["48 ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 × 6 ÷ 2 = 24"]}]]
  }
 }

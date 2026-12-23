@@ -616,7 +616,8 @@
    "47, 48, 49, 50.",
    "50 comes after 49."
   ],
-  "answer": "50 comes after 49."
+  "answer": "50 comes after 49.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 9, {"lab": "49"}]]}, 1, {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}]
  },
  "pre-2": {
   "goal": "We decide: which one is the ten?",

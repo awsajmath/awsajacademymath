@@ -31,7 +31,9 @@
    "I stop when a pair repeats.",
    "24 has 4 factor pairs."
   ],
-  "answer": "The factor pairs of 24 are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
+  "answer": "The factor pairs of 24 are 1 × 24, 2 × 12, 3 × 8 and 4 × 6.",
+  "keep": [{"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × ? = 24", ""], ["3 × ? = 24", ""], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [0]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × ? = 24", ""], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [1]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [2]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × 6 = 24", "yes"]], "head": ["pair", "works?"], "hr": [3]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × 6 = 24", "yes"], ["5 × ☐ = 24", "no"]], "head": ["pair", "works?"], "hr": [4]}, {"k": "open", "stops": ["1", "2", "3", "4", "6", "8", "12", "24"], "jumps": [[0, 7, null], [1, 6, null], [2, 5, null], [3, 4, null]]}],
+  "makePics": [-1, {"k": "arr", "r": 1, "c": 24}, -1, [{"k": "arr", "r": 3, "c": 8}, {"k": "arr", "r": 4, "c": 6}], [{"k": "arr", "r": 4, "c": 6}, {"k": "arr", "r": 6, "c": 4}]]
  },
  "ido-2": {
   "goal": "We find: how many factor pairs and factors 18 has.",
@@ -109,16 +111,17 @@
   "steps": [
    "A factor leaves none over.",
    "Count in 3s: 3, 6, 9, 12, 15, 18, 21.",
-   "3 rows of 6 is 18. 2 are left over.",
+   "6 rows of 3 is 18. 2 are left over.",
    "So circle False. 3 is not a factor of 20."
   ],
   "why": "20 ÷ 3 = 6 r 2. A factor leaves no remainder.",
   "say": [
    "A factor leaves none over.",
-   "3 rows of 6 is 18.",
+   "6 rows of 3 is 18.",
    "2 are left over."
   ],
-  "answer": "False. 3 rows of 6 is 18, and 2 are left over."
+  "answer": "False. 3 rows of 6 is 18, and 2 are left over.",
+  "keep": [-1, 0, {"k": "gk", "p": [["nl", 0, 21, 1, {"j": [[0, 3, "", 1], [3, 6, "", 1], [6, 9, "", 1], [9, 12, "", 1], [12, 15, "", 1], [15, 18, "", 1], [18, 21, "", 1]], "l": 3, "m": {"20": "r"}}]]}, {"k": "gk", "p": [["cu", [[18, "b"], [2, "r"]], {"per": 3}], ["t", "6 rows of 3 is 18. 2 left over.", "r"]]}, {"k": "gk", "p": [["opt", [["True", "dim"], ["False", "now"]]], ["eq", "20 = 6 × 3 + {r:2}"], ["t", "2 left over: 3 is not a factor of 20"]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 2 and a half a factor of 5?",
@@ -173,18 +176,19 @@
  "youdo-2": {
   "goal": "We find: the missing number in 3 × ☐ = 18.",
   "steps": [
-   "3 groups of what make 18?",
+   "How many 3s make 18?",
    "Count in 3s: 3, 6, 9, 12, 15, 18.",
    "Count the jumps.",
    "So 3 × 6 = 18."
   ],
   "why": "6 jumps of 3 land on 18. Check: 18 ÷ 3 = 6.",
   "say": [
-   "3 groups of what make 18?",
+   "How many 3s make 18?",
    "3, 6, 9, 12, 15, 18.",
    "3 × 6 = 18."
   ],
-  "answer": "The missing number is 6."
+  "answer": "The missing number is 6.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 18, 1, {"l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, 0, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 1], [3, 6, "2", 1], [6, 9, "3", 1], [9, 12, "4", 1], [12, 15, "5", 1], [15, 18, "?", 1]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × [?] = 18"]]}, {"k": "gk", "p": [["nl", 0, 18, 1, {"j": [[0, 3, "1", 0], [3, 6, "2", 0], [6, 9, "3", 0], [9, 12, "4", 0], [12, 15, "5", 0], [15, 18, "6", 0]], "l": 3, "m": {"18": "b"}}], ["eq", "3 × {r:6} = 18"]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers in ☐ ÷ 7 = 10 and ☐ ÷ 9 = 5.",
@@ -268,7 +272,8 @@
    "32 ÷ 4 = 8."
   ],
   "answer": "The missing numbers are 7 and 32.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 5, "1", "b"], [5, 10, "2", "b"], [10, 15, "3", "b"], [15, 20, "4", "b"], [20, 25, "5", "b"], [25, 30, "6", "b"], [30, 35, "7", "b"]]}, {"k": "arr", "r": 8, "c": 4, "as": "dot", "top": "8 rows of 4"}, {"k": "eq", "rows": ["5 × 7 = 35", "32 ÷ 4 = 8"]}]
  },
  "exit-1": {
   "goal": "We find: the factor pairs of 20 for the rainbow.",

@@ -18,19 +18,18 @@
  "pre-2": {
   "goal": "We find: 4 × 100.",
   "steps": [
-   "Write 4 in a place value chart: 4 ones.",
-   "× 100: every digit moves 2 places to the left.",
-   "4 ones become 4 hundreds.",
-   "Write 0 in each empty place up to the ones.",
+   "100 is 1 hundred. Think 4 × 1 hundred.",
+   "4 × 1 hundred: how many hundreds?",
    "So 4 × 100 = 400."
   ],
-  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 400 ÷ 100 = 4.",
+  "why": "4 × 1 = 4, so 4 × 1 hundred = 4 hundreds.",
   "say": [
-   "× 100: 2 places left.",
-   "Write 0 in the ones.",
+   "4 × 1 = 4.",
+   "4 × 1 hundred is 4 hundreds.",
    "4 × 100 = 400."
   ],
-  "answer": "4 × 100 = 400."
+  "answer": "4 × 100 = 400.",
+  "keep": [0, {"k": "gk", "p": [["b10", 4, 0, 0], ["t", "4 × 1 hundred"]]}, {"k": "gk", "p": [["b10", 4, 0, 0], ["eq", "4 × 100 = [400]", 34]]}]
  },
  "warm-1": {
   "goal": "We find: 1 cm = ? mm.",
@@ -334,7 +333,9 @@
    "3 m = 300 cm.",
    "180 cm are left."
   ],
-  "answer": "180 cm are left."
+  "answer": "180 cm are left.",
+  "keep": [{"k": "cards", "items": ["3 m", "120 cm"]}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 2, "300 cm"]]}], "fit": true}, {"k": "col", "op": "−", "rows": ["300", "120"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "2"}}, {"k": "bar", "rows": [{"parts": [[120, "120 cm", "b"], [180, "180 cm", "y"]], "top": "300 cm"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 2, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[120, "120 cm", "b"], [180, "?", "y", "d"]], "top": "300 cm"}]}, {"k": "col", "op": "−", "rows": ["300", "120"], "ans": "???", "heads": true, "ex": {"1": "10", "2": "2"}}, {"k": "eq", "rows": ["300 cm − 120 cm = ? cm"]}]
  },
  "warm-2": {
   "goal": "We find: 45 + 30 = ?",

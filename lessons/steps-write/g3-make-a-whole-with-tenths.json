@@ -288,7 +288,8 @@
    "10 tenths is 1 whole."
   ],
   "answer": "0.3 + 0.7 and 0.8 + 0.2 make 1 whole.",
-  "note": "The card's choice list runs together in the lesson text (\"0.3 + 0.70.4 + 0.5...\"); read with the guide and key."
+  "note": "The card's choice list runs together in the lesson text (\"0.3 + 0.70.4 + 0.5...\"); read with the guide and key.",
+  "keep": [0, 1, 2, 3, {"k": "cards", "items": ["0.3 + 0.7", "0.4 + 0.5", "0.8 + 0.2", "0.6 + 0.6"], "now": [0, 2], "dim": [1, 3], "w": 2}]
  },
  "youdo-7": {
   "goal": "We find: 0.2 + 0.2 + ? = 1.",
@@ -318,7 +319,8 @@
    "9 tenths and 1 tenth.",
    "10 tenths is 1 whole."
   ],
-  "answer": "No. 10 tenths = 1 whole, so 0.9 + 0.1 = 1."
+  "answer": "No. 10 tenths = 1 whole, so 0.9 + 0.1 = 1.",
+  "keep": [{"k": "gk", "p": [["fr", [[9, 10, "0.9", "o"], [1, 10, "0.1", "g"]]]]}, {"k": "gk", "p": [["fr", [[9, 10, "", "o"]], {"g": [1]}], ["eq", "9 tenths + 1 tenth = 10 tenths", 30]]}, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["fr", [[9, 10, "", "o"]], {"g": [1]}], ["eq", "0.9 + 0.1 = {r:1}"]]}]
  },
  "pre-2": {
   "goal": "We find: how many tenths make 1 whole.",
@@ -369,8 +371,8 @@
  "pre-0": {
   "goal": "We find: 7 + ? = 10",
   "steps": [
-   "Start at 7. Count up to 10.",
-   "7, 8, 9, 10. That is 3 jumps.",
+   "Draw a ten frame with 7 dots.",
+   "Count the empty squares.",
    "So 7 + 3 = 10."
   ],
   "why": "7 and 3 are the 2 parts of 10.",
@@ -378,7 +380,8 @@
    "The missing number is 3.",
    "7 + 3 = 10."
   ],
-  "answer": "7 + 3 = 10."
+  "answer": "7 + 3 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 7, 0]]}, 0, {"k": "gk", "p": [["tf", 7, 3], ["eq", "7 + {b:3} = 10"]]}]
  },
  "pre-1": {
   "goal": "We find: 80 + ? = 100",

@@ -89,7 +89,9 @@
    "A right angle is 90°.",
    "90° − 60° = 30°."
   ],
-  "answer": "The missing angle is 30°."
+  "answer": "The missing angle is 30°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["90° − 60° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "30°", "y"]]}, {"k": "eq", "rows": ["90° − 60° = 30°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["90° − 60° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[60, "60°", "b"], [30, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
  },
  "ido-2": {
   "goal": "We find: the missing angle.",
@@ -104,7 +106,8 @@
    "The whole angle is 120°.",
    "120° − 85° = 35°."
   ],
-  "answer": "The missing angle is 35°."
+  "answer": "The missing angle is 35°.",
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[120, "120°", "y"]]}, {"k": "eq", "rows": ["the whole angle = 120°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[85, "85°", "b"], [35, "?", "y"]]}, {"k": "eq", "rows": ["120° − 85° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[85, "85°", "b"], [35, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
  },
  "wedo-0": {
   "goal": "We find: the whole angle made by 50° and 40°.",
@@ -149,7 +152,10 @@
    "The whole angle is 140°.",
    "140° − 70° = 70°."
   ],
-  "answer": "The missing angle is 70°."
+  "answer": "The missing angle is 70°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[140, "140°", "y"]]}, {"k": "eq", "rows": ["the whole angle = 140°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["140° − 70° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "70°", "y"]]}, {"k": "eq", "rows": ["140° − 70° = 70°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["140° − 70° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[70, "70°", "b"], [70, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[140, "140°", "y"]]}, {"k": "angle", "parts": [[70, "70°", "b"]]}, {"k": "angle", "parts": [[70, "70°", "b"], [70, "", "w"]]}, {"k": "angle", "parts": [[70, "70°", "b"], [70, "?", "y"]]}]
  },
  "youdo-0": {
   "goal": "We find: the whole angle made by 20° and 60°.",
@@ -223,7 +229,10 @@
    "The whole angle is 110°.",
    "110° − 45° = 65°."
   ],
-  "answer": "110° − 45° = 65°."
+  "answer": "110° − 45° = 65°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["110° − 45° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "65°", "y"]]}, {"k": "eq", "rows": ["110° − 45° = 65°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["110° − 45° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[45, "45°", "b"], [65, "?", "y"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]],
+  "makePics": [{"k": "angle", "parts": [[110, "110°", "y"]]}, {"k": "angle", "parts": [[45, "45°", "b"]]}, {"k": "angle", "parts": [[45, "45°", "b"], [65, "", "w"]]}, {"k": "angle", "parts": [[45, "45°", "b"], [65, "?", "y"]]}]
  },
  "youdo-5": {
   "goal": "We find: the whole angle.",
@@ -255,7 +264,9 @@
    "25° + 40° = 65°.",
    "90° − 65° = 25°."
   ],
-  "answer": "The missing angle is 25°."
+  "answer": "The missing angle is 25°.",
+  "keep": [0, [{"k": "angle", "from": 0, "parts": [[90, "90°", "y"]]}, {"k": "eq", "rows": ["a right angle = 90°"], "size": 32}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "25°", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["90° − 65° = 25°"], "size": 32}]],
+  "seePics": [-1, [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "w"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = ?"], "size": 36}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["25° + 40° = 65°", "90° − 65° = ?"], "size": 34}], [{"k": "angle", "from": 0, "parts": [[25, "25°", "b"], [25, "?", "y"], [40, "40°", "g"]]}, {"k": "eq", "rows": ["missing angle = ?"], "size": 36}]]
  },
  "youdo-7": {
   "goal": "We find: the total turn of the fan.",

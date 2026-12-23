@@ -181,7 +181,8 @@
    "I multiply 0.18 by 7.",
    "The mass is 1.26 kg."
   ],
-  "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg."
+  "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg.",
+  "keep": [1, 2, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "", "5", ""], ["answer", "?", "?", "6"]], "hc": [3]}, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "1", "5", ""], ["answer", "?", "2", "6"]], "hc": [2]}, {"k": "tab", "head": ["", "O", "t", "h"], "rows": [["", "0 .", "1", "8"], ["×", "", "", "7"], ["small digits", "1", "5", ""], ["answer", "1 .", "2", "6"]], "hc": [1]}, -1]
  },
  "ido-1": {
   "goal": "We find: how much Rashid got each time.",

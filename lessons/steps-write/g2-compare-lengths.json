@@ -327,7 +327,9 @@
    "Same unit first.",
    "Then compare the numbers."
   ],
-  "answer": "The red ribbon is 55 cm longer."
+  "answer": "The red ribbon is 55 cm longer.",
+  "keep": [{"k": "cards", "items": [["2 m", "red ribbon"], ["145 cm", "blue ribbon"]]}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"]], "lab": "cm"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "200 cm"]]}], "fit": true}, 1, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "5"], [1, 2, "50"]]}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "55 cm", "y"]], "lab": "blue ribbon"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]], "lab": "m"}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "lab": "cm", "under": [[0, 1, "?"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[200, "200 cm", "r"]], "lab": "red ribbon"}, {"parts": [[145, "145 cm", "b"], [55, "?", "y", "d"]], "lab": "blue ribbon"}]}, {"k": "open", "stops": ["145 cm", "150 cm", "200 cm"], "jumps": [[0, 1, "?"], [1, 2, "?"]]}, {"k": "eq", "rows": ["200 cm − 145 cm = ? cm"]}]
  },
  "warm-2": {
   "goal": "We find: < or > for 405 and 450.",

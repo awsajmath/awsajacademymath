@@ -307,10 +307,10 @@
  "youdo-4": {
   "goal": "We find: 50 more than 150, 50 more than 350, 50 less than 600.",
   "steps": [
-   "50 more is jump +50. 50 less is jump −50.",
-   "Start at 150. Jump +50: 200.",
-   "Start at 350. Jump +50: 400.",
-   "Start at 600. Jump −50: 550.",
+   "50 more is a jump on. 50 less is a jump back.",
+   "Start at 150. Jump on 50.",
+   "Start at 350. Jump on 50.",
+   "Start at 600. Jump back 50.",
    "So 150 + 50 = 200, 350 + 50 = 400, 600 − 50 = 550."
   ],
   "why": "Each answer is one jump of 50 on the line.",
@@ -319,7 +319,8 @@
    "50 less means take away 50.",
    "200, 400 and 550."
   ],
-  "answer": "50 more than 150 is 200. 50 more than 350 is 400. 50 less than 600 is 550."
+  "answer": "50 more than 150 is 200. 50 more than 350 is 400. 50 less than 600 is 550.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["t", "50 more"], ["t", "+50 →", "r", 36]], ["col", ["t", "50 less"], ["t", "← −50", "b", 36]]]]}, 0, 1, 2, {"k": "gk", "p": [["eq", "150 + 50 = [200]", 34], ["eq", "350 + 50 = [400]", 34], ["eq", "600 − 50 = [550]", 34]]}]
  },
  "youdo-5": {
   "goal": "We find: the missing numbers when we count back in 50s.",
@@ -440,9 +441,9 @@
  "exit-1": {
   "goal": "We find: 50 less than 200 and 50 more than 950.",
   "steps": [
-   "50 less is jump −50. 50 more is jump +50.",
-   "Start at 200. Jump −50: 150.",
-   "Start at 950. Jump +50: 1,000.",
+   "50 less is a jump back. 50 more is a jump on.",
+   "Start at 200. Jump back 50.",
+   "Start at 950. Jump on 50.",
    "So 50 less than 200 is 150. 50 more than 950 is 1,000."
   ],
   "why": "One jump back from 200 is 150. One jump on from 950 is 1,000.",
@@ -451,7 +452,8 @@
    "50 more means add 50.",
    "150 and 1,000."
   ],
-  "answer": "50 less than 200 is 150. 50 more than 950 is 1,000."
+  "answer": "50 less than 200 is 150. 50 more than 950 is 1,000.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["t", "50 less"], ["t", "← −50", "b", 36]], ["col", ["t", "50 more"], ["t", "+50 →", "r", 36]]]]}, 0, 1, {"k": "gk", "p": [["tbl", [["50 less than 200", "150"], ["50 more than 950", "1,000"]], {"hl": []}]]}]
  },
  "warm-0": {
   "goal": "We find: 6 + 9 = ?",
@@ -521,15 +523,16 @@
  "warm-3": {
   "goal": "We find: 10 more than 295.",
   "steps": [
-   "10 more: add 10.",
-   "295 + 10 = 305.",
+   "10 more is 1 more ten. 9 tens and 1 more ten is 10 tens.",
+   "Exchange 10 tens for 1 hundred.",
    "So 10 more than 295 is 305."
   ],
-  "why": "305 is 10 more than 295.",
+  "why": "10 tens make 1 new hundred, so 295 + 10 = 305.",
   "say": [
    "10 more: 295 + 10.",
    "10 more than 295 is 305."
   ],
-  "answer": "10 more than 295 is 305."
+  "answer": "10 more than 295 is 305.",
+  "keep": [{"k": "gk", "p": [["b10", 2, 9, 5, {"a": [0, 1, 0]}], ["t", "295 and 1 more ten"]]}, {"k": "gk", "p": [["b10", 2, 10, 5, {"x": [0, 10, 0]}], ["t", "10 tens = 1 hundred"]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["2", "9", "5"], ["3", "0", "5"]], {"names": ["295", "10 more"], "hl": [0, 1]}]]}]
  }
 }

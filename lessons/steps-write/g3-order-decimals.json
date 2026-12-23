@@ -175,7 +175,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.82, 0.8, 0.28.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.8"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.80"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.28", "0.80"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.82", "0.80"], "hl": ["h"]}, {"k": "cards", "items": ["0.82", "0.8", "0.28"], "w": 3}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",

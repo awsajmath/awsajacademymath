@@ -211,21 +211,22 @@
   "answer": "58 × 100 = 5,800."
  },
  "exit-0": {
-  "goal": "We find: one-tenth the size of 5,241.",
+  "goal": "We find: 5,241 × 100, and the number that is one-tenth the size of 52,410.",
   "steps": [
-   "One-tenth the size means ÷ 10.",
    "Write 5,241 in a place value chart.",
    "× 100: every digit moves 2 places to the left.",
    "Write 0 in each empty place up to the ones.",
-   "So one-tenth the size of 5,241 is 524,100."
+   "One-tenth the size of 52,410 means 52,410 ÷ 10. Every digit moves 1 place to the right.",
+   "So 5,241 × 100 = 524,100, and 5,241 is one-tenth the size of 52,410."
   ],
-  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 524,100 ÷ 100 = 5,241.",
+  "why": "× 100 moves every digit 2 places left. ÷ 10 moves every digit 1 place right.",
   "say": [
    "× 100: 2 places left.",
-   "Write 0 in the ones.",
-   "5,241 × 100 = 524,100."
+   "÷ 10: 1 place right.",
+   "5,241 is one-tenth of 52,410."
   ],
-  "answer": "One-tenth the size of 5,241 is 524,100."
+  "answer": "5,241 × 100 = 524,100. 5,241 is one-tenth the size of 52,410.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241"]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "5241??"]], "move": [0, 1]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["5,241", ["× 100", "524,100"]], "ring": [[1, "T"], [1, "O"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "????"]]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["52,410", ["÷ 10", "5,241"]], "move": [0, 1]}, {"k": "eq", "rows": ["5,241 × 100 = 524,100"]}]]
  },
  "exit-1": {
   "goal": "We find: 10 × 10.",

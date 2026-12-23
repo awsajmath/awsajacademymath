@@ -326,7 +326,8 @@
    "1/4 is QR 0.25.",
    "QR 0.75 is left."
   ],
-  "answer": "Omar spends QR 0.25, and QR 0.75 is left."
+  "answer": "Omar spends QR 0.25, and QR 0.75 is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[100, "100 dh", "r"]], "top": "QR 1"}]}, {"k": "bar", "rows": [{"parts": [[25, "25 dh", "r"], [25, "25 dh", "w"], [25, "25 dh", "w"], [25, "25 dh", "w"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "spent", "r"], [75, "left: ?", "y", "d"]], "top": "QR 1 = 100 dh"}]}, {"k": "bar", "rows": [{"parts": [[25, "QR 0.25", "r"], [75, "left: QR 0.75", "g"]], "top": "QR 1"}]}]
  },
  "warm-0": {
   "goal": "We find: 7 × 6 = ?",

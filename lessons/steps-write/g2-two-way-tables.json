@@ -75,7 +75,8 @@
    "Count in 10s to 100.",
    "60 dh."
   ],
-  "answer": "60 dh"
+  "answer": "60 dh",
+  "keep": [{"k": "open", "stops": ["40 dh", "100 dh"], "jumps": []}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"]]}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"], [0, 6, "60 dh", "b"]]}]
  },
  "exit-0": {
   "goal": "We find: how many more children chose Football than Rugby.",
@@ -112,7 +113,9 @@
    "Run and Girls: 6."
   ],
   "answer": "6 girls chose Run.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
  },
  "ido-1": {
   "goal": "We find: the total for Swim.",
@@ -164,7 +167,9 @@
    "Football and Boys: 12."
   ],
   "answer": "12 boys chose Football.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"], ["path", "M165.0 4.0L259.0 4.0L259.0 162.0L165.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M4.0 59.0L360.0 59.0L360.0 107.0L4.0 107.0z", "o"], ["path", "M165.0 4.0L259.0 4.0L259.0 162.0L165.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 166.0, 60.0, 92.0, 46.0, "w"], ["t", 212.0, 83.0, "?", "r", 26], ["path", "M167.0 61.0L257.0 61.0L257.0 105.0L167.0 105.0z", "o"]]}]
  },
  "wedo-1": {
   "goal": "We find: the Football total and the Tennis total.",
@@ -200,7 +205,9 @@
    "6 more chose Football."
   ],
   "answer": "20 − 14 = 6. 6 more chose Football.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"], ["path", "M365.0 59.0L459.0 59.0L459.0 107.0L365.0 107.0z", "o"], ["path", "M365.0 113.0L459.0 113.0L459.0 161.0L365.0 161.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "6", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = 6"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["path", "M5.0 59.0L159.0 59.0L159.0 107.0L5.0 107.0z", "o"], ["path", "M5.0 113.0L159.0 113.0L159.0 161.0L5.0 161.0z", "o"], ["path", "M365.0 59.0L459.0 59.0L459.0 107.0L365.0 107.0z", "o"], ["path", "M365.0 113.0L459.0 113.0L459.0 161.0L365.0 161.0z", "o"]]}, {"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}], [{"k": "bar", "rows": [{"lab": "Football", "parts": [[20, "20", "r"]]}, {"lab": "Tennis", "parts": [[14, "14", "b"], [6, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["20 − 14 = ?"]}]]
  },
  "youdo-0": {
   "goal": "We find: how many girls chose Blue.",
@@ -218,7 +225,9 @@
    "Blue and Girls: 6."
   ],
   "answer": "6 girls chose Blue.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L386.0 113.0L386.0 161.0L4.0 161.0z", "o"], ["path", "M273.0 4.0L385.0 4.0L385.0 162.0L273.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 274.0, 114.0, 110.0, 46.0, "w"], ["t", 329.0, 137.0, "?", "r", 26], ["path", "M275.0 115.0L383.0 115.0L383.0 159.0L275.0 159.0z", "o"]]}]
  },
  "youdo-1": {
   "goal": "We find: how many children in Class 2 chose Banana.",
@@ -236,7 +245,9 @@
    "Banana and Class 2: 8."
   ],
   "answer": "8 children in Class 2 chose Banana.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"], ["path", "M275.0 4.0L389.0 4.0L389.0 162.0L275.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}],
+  "seePics": [{"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M4.0 113.0L390.0 113.0L390.0 161.0L4.0 161.0z", "o"], ["path", "M275.0 4.0L389.0 4.0L389.0 162.0L275.0 162.0z", "b"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}, {"k": "own", "h": 320, "marks": [["fill", 276.0, 114.0, 112.0, 46.0, "w"], ["t", 332.0, 137.0, "?", "r", 26], ["path", "M277.0 115.0L387.0 115.0L387.0 159.0L277.0 159.0z", "o"]]}]
  },
  "youdo-2": {
   "goal": "We find: the total for Apple.",

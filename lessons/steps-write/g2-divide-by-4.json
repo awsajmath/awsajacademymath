@@ -354,12 +354,11 @@
  "youdo-7": {
   "goal": "We find: how many stickers are in each row?",
   "steps": [
-   "Sara has 20 stickers. She buys 12 more.",
+   "Sara has 20 stickers and buys 12 more. There are 4 equal rows.",
    "First find all the stickers: 20 + 12 = 32.",
    "4 equal rows: share 32 into 4.",
-   "Deal 1 sticker to each row, round and round.",
-   "Count 1 row: 8. 32 ÷ 4 = 8.",
-   "So there are 8 stickers in each row."
+   "Put 1 sticker in each row, round and round. Stop at 32.",
+   "So 32 ÷ 4 = 8. There are 8 stickers in each row."
   ],
   "why": "4 rows of 8 make 32. 8 × 4 = 32.",
   "say": [
@@ -368,15 +367,16 @@
    "32 ÷ 4 = 8.",
    "8 stickers in each row."
   ],
-  "answer": "There are 8 stickers in each row."
+  "answer": "There are 8 stickers in each row.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["", [[20, "20", "r"], [12, "12", "b"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "?", "e"], [8, "?", "e"], [8, "?", "e"], [8, "?", "e"]]]], {"top": "32"}]]}, {"k": "gk", "p": [["arr", 4, 3], ["t", "12 so far. Go on to 32."]]}, {"k": "gk", "p": [["arr", 4, 8], ["eq", "32 ÷ 4 = [8]", 34]]}]
  },
  "exit-0": {
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
   "steps": [
    "44 is 4 tens and 4 ones.",
-   "Share into 4: each group gets 1 ten and 1 one. That is 11.",
+   "Share into 4 groups: each group gets 1 ten and 1 one.",
    "Count up in 4s to 44: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44.",
-   "That is 11 jumps of 4.",
+   "Each jump is 1 group of 4. Count the jumps.",
    "So 44 shared into 4 equal groups is 11. There are 11 groups of 4 in 44."
   ],
   "why": "11 × 4 = 44, so both answers are 11.",
@@ -385,7 +385,8 @@
    "11 in each group.",
    "11 groups of 4."
   ],
-  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44."
+  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], {"gap": 36}]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"], [4, 8, "2", "b"], [8, 12, "3", "b"], [12, 16, "4", "b"], [16, 20, "5", "b"], [20, 24, "6", "b"], [24, 28, "7", "b"], [28, 32, "8", "b"], [32, 36, "9", "b"], [36, 40, "10", "b"], [40, 44, "11", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: use halving to find 32 ÷ 4.",

@@ -46,7 +46,9 @@
    "6 + 3 = 9.",
    "There are 9 apples now."
   ],
-  "answer": "There are 9 apples now."
+  "answer": "There are 9 apples now.",
+  "keep": [{"k": "gk", "p": ["t", "Find how many apples there are now.", "k", 26]}, {"k": "story", "nums": ["6", "3"], "q": "Find how many apples there are now."}, 0, [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["6 + 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "9"}]}, {"k": "eq", "rows": ["6 + 3 = 9"]}]],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[6, "6", "r"], [3, "3", "b"]], "top": "?"}]}]
  },
  "warm-3": {
   "goal": "We find: 78, 79, ?",

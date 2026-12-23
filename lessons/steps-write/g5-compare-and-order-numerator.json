@@ -145,7 +145,8 @@
    "More parts is greater.",
    "3/7 is less than 5/7."
   ],
-  "answer": "3/7 < 5/7 (3/7 is less than 5/7)."
+  "answer": "3/7 < 5/7 (3/7 is less than 5/7).",
+  "keep": [{"k": "frac", "items": [[0, 7, "3/7"], [0, 7, "5/7", "g"]]}, {"k": "frac", "items": [[3, 7, "3/7"], [5, 7, "5/7", "g"]]}, {"k": "frac", "items": [[3, 7, "3/7"], [5, 7, "5/7", "g"]]}, {"k": "frac", "items": [[3, 7, "3/7"], [5, 7, "5/7", "g"]]}, [{"k": "frac", "items": [[3, 7, "3/7"], [5, 7, "5/7", "g"]]}, {"k": "eq", "rows": ["3/7 < 5/7"]}]]
  },
  "wedo-0": {
   "goal": "We decide: <, > or = to compare 3/5 and 3/8.",

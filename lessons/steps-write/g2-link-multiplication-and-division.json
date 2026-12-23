@@ -335,5 +335,36 @@
     ["So write the two answers. The same picture shows both facts.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["3 × 40 = ?", "120 ÷ 3 = ?"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: is 120 ÷ 4 = 3 true or false?",
+  "steps": [
+   "Use a fact you know: 12 ÷ 4 = 3.",
+   "120 is 12 tens. 12 tens ÷ 4 = 3 tens.",
+   "3 tens is 30, not 3.",
+   "So 120 ÷ 4 = 30. Circle False."
+  ],
+  "why": "We share 12 tens, not 12 ones. Each group gets 3 tens, not 3 ones.",
+  "say": [
+   "12 ÷ 4 = 3.",
+   "12 tens ÷ 4 = 3 tens.",
+   "3 tens is 30. False."
+  ],
+  "answer": "False. 120 ÷ 4 = 30.",
+  "pic": {
+   "fp": "6cbdgg",
+   "first": true,
+   "make": [
+    ["Take 12 ten rods. 12 tens is 120.", {"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "120"}]]}],
+    ["Share the rods into 4 equal groups. Put 1 rod in each group.", {"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 1, 0, {"lab": "group 1"}], ["b10", 0, 1, 0, {"lab": "group 2"}], ["b10", 0, 1, 0, {"lab": "group 3"}], ["b10", 0, 1, 0, {"lab": "group 4"}]]]}],
+    ["Put 1 more rod in each group. Go on until all the rods are gone. How much is in 1 group?", {"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "rods to share"}], ["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], ["b10", 0, 2, 0, {"lab": "group 4"}]]]}]
+   ],
+   "see": [
+    ["Use a fact you know: 12 ÷ 4 = 3.", {"k": "gk", "p": [["row", ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}], ["cu", [[3, "r"]], {"per": 3, "lab": "3"}]], ["eq", "12 ÷ 4 = 3", 36]]}],
+    ["Now each counter is a ten. 12 tens ÷ 4 = 3 tens. How much is 3 tens?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 3, 0, {"lab": "?"}]], ["eq", "12 tens ÷ 4 = 3 tens", 32]]}],
+    ["So look at the number after =. Is it the same as 1 group of rods?", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 group"}], ["eq", "120 ÷ 4 = 3", 40]]}]
+   ],
+   "w": [0, 1, 2, 2]
+  }
  }
 }

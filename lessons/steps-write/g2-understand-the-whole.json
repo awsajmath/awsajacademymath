@@ -99,12 +99,12 @@
  "ido-2": {
   "goal": "We find: all the ones that are 1 whole.",
   "steps": [
-   "2 halves: 2 of 2 parts. 1 whole.",
-   "1 third: 1 of 3 parts. Not 1 whole.",
-   "4 fourths: 4 of 4 parts. 1 whole.",
-   "3 thirds: 3 of 3 parts. 1 whole.",
-   "2 fourths: 2 of 4 parts. Not 1 whole.",
-   "So circle 2 halves, 4 fourths and 3 thirds."
+   "2 halves: 2 of 2 parts. The bar is full.",
+   "1 third: 1 of 3 parts. The bar is not full.",
+   "4 fourths: 4 of 4 parts. The bar is full.",
+   "3 thirds: 3 of 3 parts. The bar is full.",
+   "2 fourths: 2 of 4 parts. The bar is not full.",
+   "So circle 2 halves, 4 fourths and 3 thirds. Each one is 1 whole."
   ],
   "why": "2 halves, 4 fourths and 3 thirds have all their equal parts, so each one is 1 whole.",
   "say": [
@@ -113,7 +113,8 @@
    "I circle 2 halves,",
    "4 fourths and 3 thirds."
   ],
-  "answer": "2 halves, 4 fourths and 3 thirds are 1 whole."
+  "answer": "2 halves, 4 fourths and 3 thirds are 1 whole.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["fr", [[3, 3, "3 thirds"]]]]}, {"k": "gk", "p": [["fr", [[2, 4, "2 fourths"]]]]}, {"k": "gk", "p": [["fr", [[2, 2, "2 halves"], [4, 4, "4 fourths"], [3, 3, "3 thirds"]]], ["t", "full bars: 1 whole", "k", 24]]}]
  },
  "pre-1": {
   "goal": "We find: how many equal parts the bar has.",
@@ -292,12 +293,12 @@
  "youdo-2": {
   "goal": "We find: all the ones that are 1 whole.",
   "steps": [
-   "3 thirds: 3 of 3 parts. 1 whole.",
-   "1 half: 1 of 2 parts. Not 1 whole.",
-   "2 halves: 2 of 2 parts. 1 whole.",
-   "3 fourths: 3 of 4 parts. Not 1 whole.",
-   "4 fourths: 4 of 4 parts. 1 whole.",
-   "So circle 3 thirds, 2 halves and 4 fourths."
+   "3 thirds: 3 of 3 parts. The bar is full.",
+   "1 half: 1 of 2 parts. The bar is not full.",
+   "2 halves: 2 of 2 parts. The bar is full.",
+   "3 fourths: 3 of 4 parts. The bar is not full.",
+   "4 fourths: 4 of 4 parts. The bar is full.",
+   "So circle 3 thirds, 2 halves and 4 fourths. Each one is 1 whole."
   ],
   "why": "3 thirds, 2 halves and 4 fourths have all their equal parts, so each one is 1 whole.",
   "say": [
@@ -306,7 +307,8 @@
    "I circle 3 thirds,",
    "2 halves and 4 fourths."
   ],
-  "answer": "3 thirds, 2 halves and 4 fourths are 1 whole."
+  "answer": "3 thirds, 2 halves and 4 fourths are 1 whole.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["fr", [[3, 4, "3 fourths"]]]]}, {"k": "gk", "p": [["fr", [[4, 4, "4 fourths"]]]]}, {"k": "gk", "p": [["fr", [[3, 3, "3 thirds"], [2, 2, "2 halves"], [4, 4, "4 fourths"]]], ["t", "full bars: 1 whole", "k", 24]]}]
  },
  "youdo-3": {
   "goal": "We find: what completes each one to make 1 whole.",

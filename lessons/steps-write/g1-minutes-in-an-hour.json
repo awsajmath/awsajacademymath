@@ -99,7 +99,7 @@
   "goal": "We find: 1 hour and 20 minutes in minutes.",
   "steps": [
    "1 hour is 60 minutes.",
-   "Add the 20 minutes: 60 + 20 = 80.",
+   "Add the 20 minutes: 60 + 20.",
    "So 1 hour and 20 minutes is 80 minutes."
   ],
   "why": "1 hour is 60 minutes, and 60 + 20 = 80.",
@@ -108,7 +108,8 @@
    "60 + 20 = 80.",
    "It is 80 minutes."
   ],
-  "answer": "1 hour and 20 minutes is 80 minutes."
+  "answer": "1 hour and 20 minutes is 80 minutes.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 hour = 60 minutes", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [20, "20", "g"]], "top": "80 minutes"}]}]
  },
  "wedo-0": {
   "goal": "We find: the minutes in a quarter of an hour.",
@@ -144,7 +145,7 @@
   "goal": "We find: 1 hour and 30 minutes in minutes.",
   "steps": [
    "1 hour is 60 minutes.",
-   "Add the 30 minutes: 60 + 30 = 90.",
+   "Add the 30 minutes: 60 + 30.",
    "So 1 hour and 30 minutes is 90 minutes."
   ],
   "why": "1 hour is 60 minutes, and 60 + 30 = 90.",
@@ -153,7 +154,8 @@
    "60 + 30 = 90.",
    "It is 90 minutes."
   ],
-  "answer": "1 hour and 30 minutes is 90 minutes."
+  "answer": "1 hour and 30 minutes is 90 minutes.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 hour = 60 minutes", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [30, "30", "g"]], "top": "90 minutes"}]}]
  },
  "wedo-3": {
   "goal": "We decide: are there 100 minutes in an hour?",
@@ -221,7 +223,7 @@
   "goal": "We find: 1 hour and 10 minutes in minutes.",
   "steps": [
    "1 hour is 60 minutes.",
-   "Add the 10 minutes: 60 + 10 = 70.",
+   "Add the 10 minutes: 60 + 10.",
    "So 1 hour and 10 minutes is 70 minutes."
   ],
   "why": "1 hour is 60 minutes, and 60 + 10 = 70.",
@@ -230,7 +232,8 @@
    "60 + 10 = 70.",
    "It is 70 minutes."
   ],
-  "answer": "1 hour and 10 minutes is 70 minutes."
+  "answer": "1 hour and 10 minutes is 70 minutes.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 hour = 60 minutes", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [10, "10", "g"]], "top": "70 minutes"}]}]
  },
  "youdo-4": {
   "goal": "We find: 85 minutes as 1 hour and some minutes.",
@@ -346,7 +349,7 @@
   "goal": "We find: 1 hour and 15 minutes in minutes.",
   "steps": [
    "1 hour is 60 minutes.",
-   "Add the 15 minutes: 60 + 15 = 75.",
+   "Add the 15 minutes: 60 + 15.",
    "So 1 hour and 15 minutes is 75 minutes."
   ],
   "why": "1 hour is 60 minutes, and 60 + 15 = 75.",
@@ -355,7 +358,8 @@
    "60 + 15 = 75.",
    "It is 75 minutes."
   ],
-  "answer": "1 hour and 15 minutes is 75 minutes."
+  "answer": "1 hour and 15 minutes is 75 minutes.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 hour = 60 minutes", "k", 30]]]}, 0, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [15, "15", "g"]], "top": "75 minutes"}]}]
  },
  "warm-1": {
   "goal": "We find: what time the clock shows.",

@@ -83,7 +83,8 @@
    "3/10 > 3/23."
   ],
   "answer": "3/10 > 3/23",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[0, 10], [0, 23]]}, {"k": "frac", "items": [[3, 10, "3/10", "r"], [3, 23, "3/23", "b"]]}, {"k": "frac", "items": [[1, 10, "1/10", "r"], [1, 23, "1/23", "b"]]}, {"k": "frac", "items": [[3, 10, "3/10", "r"], [3, 23, "3/23", "b"]], "ring": [0]}, [{"k": "frac", "items": [[3, 10, "3/10", "r"], [3, 23, "3/23", "b"]]}, {"k": "eq", "rows": ["3/10 > 3/23"]}]]
  },
  "ido-0": {
   "goal": "We find: the sign between 2/5 and 4/5.",

@@ -124,7 +124,8 @@
    "It is 6 cm long."
   ],
   "answer": "The pencil is 6 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "wedo-0": {
   "goal": "We find: how long the paintbrush is in cm.",
@@ -141,7 +142,8 @@
    "It is 12 cm long."
   ],
   "answer": "The paintbrush is 12 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [0], "hide": []}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""], [11, 12, ""]]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"], [11, 12, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12, "paintbrush"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"], [11, 12, "12"]]}]]
  },
  "youdo-0": {
   "goal": "We find: how long the red line is in cm.",
@@ -175,7 +177,8 @@
    "It is 8 cm long."
   ],
   "answer": "The crayon is 8 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""]]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "?"]]}], [{"k": "rule", "hi": 10, "unit": "cm", "obj": [0, 8, "crayon"]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"]]}]]
  },
  "youdo-3": {
   "goal": "We find: how long the marker is in cm.",
@@ -192,7 +195,8 @@
    "It is 11 cm long."
   ],
   "answer": "The marker is 11 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "ring": [0], "hide": []}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, ""], [1, 2, ""], [2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""], [6, 7, ""], [7, 8, ""], [8, 9, ""], [9, 10, ""], [10, 11, ""]]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 14, "unit": "cm", "obj": [0, 11, "marker"]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"], [7, 8, "8"], [8, 9, "9"], [9, 10, "10"], [10, 11, "11"]]}]]
  },
  "youdo-7": {
   "goal": "We find: how long the straw is in cm.",
@@ -209,7 +213,8 @@
    "It is 9 cm long."
   ],
   "answer": "The straw is 9 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4], "hide": []}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, ""]]}, {"k": "eq", "rows": ["? jumps"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "ring": [4, 13], "hide": [12, 14]}, {"k": "eq", "rows": ["13 − 4 = ?"]}], [{"k": "rule", "hi": 15, "unit": "cm", "obj": [4, 13, "straw"]}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 1, "jumps": [[4, 5, "1"], [5, 6, "2"], [6, 7, "3"], [7, 8, "4"], [8, 9, "5"], [9, 10, "6"], [10, 11, "7"], [11, 12, "8"], [12, 13, "9"]]}, {"k": "eq", "rows": ["13 − 4 = 9"]}]]
  },
  "warm-3": {
   "goal": "We find: 54 − 27.",

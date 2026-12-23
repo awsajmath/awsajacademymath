@@ -221,7 +221,7 @@
   "goal": "We find: the number 1 less than 699, and the digit that changes.",
   "steps": [
    "1 less: take away 1 one.",
-   "9 ones − 1 one = 8 ones.",
+   "Only the ones change: 9 ones − 1 one.",
    "The hundreds and tens stay.",
    "So 698 is 1 less than 699. Circle ones."
   ],
@@ -232,7 +232,8 @@
    "The ones digit changes."
   ],
   "answer": "698 is 1 less than 699. The ones digit changes.",
-  "note": "Exit answer key is empty; 698 and ones are from the guide."
+  "note": "Exit answer key is empty; 698 and ones are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 6, 9, 9, {"x": [0, 0, 1]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["", "", "?"]], {"hl": 2, "names": ["699", "1 less"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["6", "9", "?"]], {"hl": [0, 1], "names": ["699", "1 less"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["6", "9", "9"], ["6", "9", "8"]], {"hl": 2, "names": ["699", "1 less"]}]]}]
  },
  "youdo-2": {
   "goal": "We find: 100 more than 362.",

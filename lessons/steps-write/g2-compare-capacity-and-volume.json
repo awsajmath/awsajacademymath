@@ -206,7 +206,8 @@
    "Same units first.",
    "1 L is 1,000 mL."
   ],
-  "answer": "False. 1 L = 1,000 mL, so 1 L is more."
+  "answer": "False. 1 L = 1,000 mL, so 1 L is more.",
+  "keep": [-1, 0, 1, {"k": "gk", "p": [["bar", [["500 mL", [[500, "500 mL", "r"]]], ["1 L", [[1000, "1,000 mL", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["500 mL", [[500, "500 mL", "r"]]], ["1 L", [[1000, "1,000 mL", "b"]]]]], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We find: the volume of water.",

@@ -61,7 +61,8 @@
    "Only the count changes."
   ],
   "answer": "3/4",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/4", "2/4", "3/4", "4/4"], "jumps": [[1, 2], [2, 3], [3, 4]]}]
  },
  "youdo-2": {
   "goal": "We find: the missing fraction in the count.",
@@ -78,7 +79,8 @@
    "Only the count changes."
   ],
   "answer": "4/5",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 0, 1, {"k": "open", "stops": ["0", "1/5", "2/5", "3/5", "4/5", "5/5"], "jumps": [[1, 2], [2, 3], [3, 4], [4, 5]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers on the line.",

@@ -81,7 +81,7 @@
   "goal": "We find: double 6.",
   "steps": [
    "Double 6 is 6 + 6.",
-   "Count 6 dots. Count on 6 more: 7, 8, 9, 10, 11, 12.",
+   "Count 6 dots. Then count on 6 more.",
    "So double 6 is 12."
   ],
   "why": "2 groups of 6 make 12.",
@@ -90,7 +90,8 @@
    "6 and 6 more.",
    "Double 6 is 12."
   ],
-  "answer": "Double 6 is 12."
+  "answer": "Double 6 is 12.",
+  "keep": [{"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6}", 44]]}, 0, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["eq", "{r:6} + {b:6} = [12]", 44]]}]
  },
  "pre-2": {
   "goal": "We find: how many groups of 4?",
@@ -361,7 +362,8 @@
    "4 × 5 = 20.",
    "5 × 4 = 20."
   ],
-  "answer": "4 × 5 = 20 and 5 × 4 = 20."
+  "answer": "4 × 5 = 20 and 5 × 4 = 20.",
+  "keep": [{"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 rows of 5"}, {"k": "gk", "p": [["arr", 4, 5, {"lab": 1}]]}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 5"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "cuts": [1, 2, 3, 4], "top": "5 columns of 4"}, [{"k": "arr", "r": 4, "c": 5, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 5 = 20", "5 × 4 = 20"], "h": 90}]]
  },
  "exit-1": {
   "goal": "We find: 6 × 4 by doubling twice.",

@@ -182,7 +182,7 @@
    "× 100: every digit moves 2 places to the left.",
    "4 ones become 4 hundreds. 7 tenths become 7 tens.",
    "Write 0 in the empty ones place.",
-   "So 4.7 × 100 = 470."
+   "So 4.7 × 100 = 470. The digits move 2 places to the left."
   ],
   "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 470 ÷ 100 = 4.7.",
   "say": [
@@ -190,14 +190,15 @@
    "Write 0 in the ones.",
    "4.7 × 100 = 470."
   ],
-  "answer": "4.7 × 100 = 470."
+  "answer": "4.7 × 100 = 470.",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": ["4.7"]}, {"k": "pv", "cols": "H T O . t", "rows": ["4.7", ["× 100", "47?"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O . t", "rows": ["4.7", ["× 100", "47?"]], "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O . t", "rows": ["4.7", ["× 100", "470"]], "ring": [[1, "O"]]}, [{"k": "pv", "cols": "H T O . t", "rows": ["4.7", ["× 100", "470"]]}, {"k": "eq", "rows": ["4.7 × 100 = 470"]}]]
  },
  "exit-1": {
   "goal": "We find: 0.629 × 1,000.",
   "steps": [
-   "Write 0.629 in a place value chart: 6 tenths and 2 hundredths and 9 thousandths.",
+   "Write 0.629 in a place value chart: 6 tenths, 2 hundredths and 9 thousandths.",
    "× 1,000: every digit moves 3 places to the left.",
-   "So 0.629 × 1,000 = 629."
+   "So 0.629 × 1,000 = 629, and the digits do not change: No."
   ],
   "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 629 ÷ 1,000 = 0.629.",
   "say": [
@@ -205,7 +206,8 @@
    "The digits move.",
    "0.629 × 1,000 = 629."
   ],
-  "answer": "0.629 × 1,000 = 629."
+  "answer": "0.629 × 1,000 = 629.",
+  "keep": [{"k": "pv", "cols": "H T O . t h th", "rows": ["0.629"]}, {"k": "pv", "cols": "H T O . t h th", "rows": ["0.629", ["× 1,000", "???"]]}, {"k": "pv", "cols": "H T O . t h th", "rows": ["0.629", ["× 1,000", "629"]], "move": [0, 1]}]
  },
  "youdo-4": {
   "goal": "We find: the 3 missing numbers.",

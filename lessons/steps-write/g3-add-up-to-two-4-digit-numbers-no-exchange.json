@@ -45,7 +45,9 @@
    "1,550 + 1,302 = 2,852.",
    "The school has 2,852 books now."
   ],
-  "answer": "1,550 + 1,302 = 2,852 books."
+  "answer": "1,550 + 1,302 = 2,852 books.",
+  "keep": [0, 1, 2, 3, 4, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "2,852"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = 2,852"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the school has now.", "k", 26]}, {"k": "story", "nums": ["1,550", "1,302"], "q": "Find how many books the school has now."}, {"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}], {"k": "col", "op": "+", "rows": ["1,550", "1,302"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[1550, "1,550", "r"], [1302, "1,302", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["1,550 + 1,302 = ?"]}]]
  },
  "youdo-6": {
   "goal": "We find: how many points Yusuf scores, then how many points they score altogether.",
@@ -62,7 +64,9 @@
    "Step 1: 1,323 + 230 = 1,553.",
    "Step 2: 1,323 + 1,553 = 2,876."
   ],
-  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points."
+  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points.",
+  "keep": [0, 1, 2, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = 1,553"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "1,553", "b"]]]], {"right": "2,876"}]]}, {"k": "eq", "rows": ["1,323 + 1,553 = 2,876"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many points Yusuf scores, then how many points they score altogether.", "k", 26]}, {"k": "story", "nums": ["1,323", "230"], "q": "Find how many points Yusuf scores, then how many points they score altogether."}, {"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "col", "op": "+", "rows": ["1,323", "230"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1553, "Step 1", "y"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + _ = ?"]}], [{"k": "gk", "p": [["bar", [["Mariam", [[1323, "1,323", "r"]]], ["Yusuf", [[1323, "1,323", "r"], [230, "230", "b"]]]], {"right": "?"}]]}, {"k": "eq", "rows": ["1,323 + 230 = ?", "1,323 + _ = ?"]}]]
  },
  "ido-2": {
   "goal": "We find: how far Omar runs in total.",

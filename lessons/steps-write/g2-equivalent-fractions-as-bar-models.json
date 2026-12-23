@@ -52,14 +52,15 @@
    "It is 7 cm long."
   ],
   "answer": "The crayon is 7 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 9, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 9, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "?"]]}], [{"k": "rule", "hi": 9, "unit": "cm", "obj": [0, 7, "crayon"]}, {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"], [6, 7, "7"]]}]]
  },
  "exit-0": {
   "goal": "We find: how many eighths are the same as 1/4.",
   "steps": [
    "Split the top bar into 4 equal parts. Shade 1.",
    "Split each part of the bottom bar into 2: 8 parts.",
-   "Count the parts up to the gold line: 2 eighths.",
+   "Shade the same length in the bottom bar. Count the parts.",
    "So 1/4 = 2/8."
   ],
   "why": "Each fourth splits into 2 equal parts, so the shaded length stays the same.",
@@ -69,7 +70,8 @@
    "1/4 = 2/8."
   ],
   "answer": "1/4 = 2/8.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[1, 4, "1/4", "b"]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [0, 8, ""]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "?/8", "b"]]}, {"k": "frac", "items": [[1, 4, "1/4", "b"], [2, 8, "2/8", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: how many eighths are the same as 1/2.",

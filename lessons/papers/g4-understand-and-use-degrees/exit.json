@@ -21,21 +21,21 @@
   {
    "id": "G4_Understand_and_use_degrees-exit-1",
    "n": 1,
-   "prompt": "Circle acute, obtuse or right for each angle.",
+   "prompt": "Write the degrees.",
    "kind": "text",
-   "answer_line": "89°  acute right obtuse\n91°  acute right obtuse\n174°  acute right obtuse\n90°  acute right obtuse",
-   "read_aloud": "Say: \"Circle acute, obtuse or right for each angle.\"",
+   "answer_line": "A half turn = ___°\nA three-quarter turn = ___°",
+   "read_aloud": "Say: \"Write the degrees.\"",
    "ccss": "4.MD.C.5",
    "source_lesson": {
     "title": "Understand and use degrees",
     "url": "lessons/g4-understand-and-use-degrees/",
     "problem": "Exit 1"
    },
-   "answer": "89° acute, 91° obtuse, 174° obtuse, 90° right",
-   "answer_full": "89° acute, 91° obtuse, 174° obtuse, 90° right",
-   "work": "<p class=\"frame\">89°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">91°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">174°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p><p class=\"frame\">90°&nbsp; <span class=\"pick\">acute</span> <span class=\"pick\">right</span> <span class=\"pick\">obtuse</span></p>",
+   "answer": "180°; 270°",
+   "answer_full": "180°; 270°",
+   "work": "<p class=\"frame\">A half turn = <span class=\"box\"></span>°</p><p class=\"frame\">A three-quarter turn = <span class=\"box\"></span>°</p>",
    "teacher": {
-    "introduce": "In this problem we name angles from degrees.",
+    "introduce": "In this problem we write 2 turns in degrees.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

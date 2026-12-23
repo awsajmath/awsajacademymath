@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "How many marbles does each person get?",
+   "ask": "How many 4s are in 23 tens?",
    "look_for": {
-    "right": "59 marbles each (236 ÷ 4)",
-    "mistake": "Divides by 3: forgets to count Ali."
+    "right": "236 ÷ 4 = 59",
+    "mistake": "Loses the 3 tens left: does not put them with the 6 ones."
    }
   },
   {

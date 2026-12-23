@@ -171,7 +171,8 @@
    "4 − 2 = 2 tens.",
    "47 − 25 = 22."
   ],
-  "answer": "47 − 25 = 22."
+  "answer": "47 − 25 = 22.",
+  "keep": [{"k": "col", "op": "−", "rows": ["47", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "?2", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "?2", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["47", "25"], "ans": "22", "heads": true}]
  },
  "youdo-5": {
   "goal": "We find: the mass, then circle it in the list.",

@@ -127,7 +127,9 @@
    "8 − 6 = 2.",
    "2 birds flew away."
   ],
-  "answer": "2 birds flew away."
+  "answer": "2 birds flew away.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["8", "6"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [6, "6", "r"]], "top": "8"}]}, {"k": "eq", "rows": ["8 − 6 = ?"]}]]
  },
  "ido-1": {
   "goal": "We find: 3 + ? = 9 on the number line",
@@ -243,7 +245,9 @@
    "6 − 4 = 2.",
    "2 apples were eaten."
   ],
-  "answer": "2 apples were eaten."
+  "answer": "2 apples were eaten.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many apples were eaten.", "k", 26]}, {"k": "story", "nums": ["6", "4"], "q": "Find how many apples were eaten."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [4, "4", "r"]], "top": "6"}]}, {"k": "eq", "rows": ["6 − 4 = ?"]}]]
  },
  "youdo-2": {
   "goal": "We find: 4 + ? = 10 on the number line",
@@ -338,6 +342,8 @@
    "9 − 7 = 2.",
    "2 birds flew away."
   ],
-  "answer": "2 birds flew away."
+  "answer": "2 birds flew away.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "g"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = 2"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many birds flew away.", "k", 26]}, {"k": "story", "nums": ["9", "7"], "q": "Find how many birds flew away."}, {"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "?", "o", "d"], [7, "7", "r"]], "top": "9"}]}, {"k": "eq", "rows": ["9 − 7 = ?"]}]]
  }
 }

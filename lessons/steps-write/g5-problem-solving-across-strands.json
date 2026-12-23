@@ -75,7 +75,9 @@
    "Add each side once.",
    "The perimeter is 28 cm."
   ],
-  "answer": "The perimeter is 28 cm."
+  "answer": "The perimeter is 28 cm.",
+  "keep": [0, [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"], [24, 32, "+8"], [32, 40, "+8"], [40, 48, "+8"]]}, {"k": "eq", "rows": ["8 × ? = 48"], "size": 36}], [{"k": "line", "lo": 0, "hi": 48, "step": 8, "lab": 8, "jumps": [[0, 8, "1"], [8, 16, "2"], [16, 24, "3"], [24, 32, "4"], [32, 40, "5"], [40, 48, "6"]]}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2], "in": "48 cm²"}]}, {"k": "eq", "rows": ["8 + 6 = 14      14 + 8 = 22"], "size": 32}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "8 cm", "6 cm"], "trace": [0, 1, 2, 3], "in": "48 cm²"}]}, {"k": "eq", "rows": ["22 + 6 = 28      Perimeter = 28 cm"], "size": 30}]],
+  "makePics": [{"k": "arr", "r": 6, "c": 8, "as": "sq"}, {"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "?"}, {"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "?", "8 cm", "?"], "trace": [0, 1, 2, 3]}]}]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",

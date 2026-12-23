@@ -192,8 +192,8 @@
  "youdo-0": {
   "goal": "We find: how many straws.",
   "steps": [
-   "Count the bundles in tens: 10, 20.",
-   "Count on the 7 loose straws: 21, 22, 23, 24, 25, 26, 27.",
+   "Draw 1 rod for each bundle. Count in tens: 10, 20.",
+   "Draw 1 cube for each loose straw. Count on 7.",
    "So 2 groups of 10 and 7 more is 27."
   ],
   "why": "2 bundles is 20. 20 and 7 more is 27.",
@@ -202,13 +202,14 @@
    "2 groups of 10 and 7 more",
    "is 27."
   ],
-  "answer": "2 groups of 10 and 7 more. The number is 27."
+  "answer": "2 groups of 10 and 7 more. The number is 27.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 7], "lab": "27"}]]}]
  },
  "youdo-1": {
   "goal": "We find: how many straws.",
   "steps": [
-   "Count the bundles in tens: 10, 20, 30, 40, 50, 60.",
-   "Count on the 1 loose straw: 61.",
+   "Draw 1 rod for each bundle. Count in tens: 10, 20, 30, 40, 50, 60.",
+   "Draw 1 cube for the loose straw. Count on 1.",
    "So 6 groups of 10 and 1 more is 61."
   ],
   "why": "6 bundles is 60. 60 and 1 more is 61.",
@@ -217,14 +218,14 @@
    "6 groups of 10 and 1 more",
    "is 61."
   ],
-  "answer": "6 groups of 10 and 1 more. The number is 61."
+  "answer": "6 groups of 10 and 1 more. The number is 61.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 1], "lab": "61"}]]}]
  },
  "youdo-2": {
   "goal": "We find: how many stars.",
   "steps": [
-   "Each loop is a group of 10.",
-   "Count the loops in tens: 10, 20, 30, 40, 50.",
-   "Count on the 1 star left: 51.",
+   "Draw 1 rod for each loop. Count in tens: 10, 20, 30, 40, 50.",
+   "Draw 1 cube for the star left. Count on 1.",
    "So 5 groups of 10 and 1 more is 51."
   ],
   "why": "5 groups of 10 is 50. 50 and 1 more is 51.",
@@ -233,7 +234,8 @@
    "5 groups of 10 and 1 more",
    "is 51."
   ],
-  "answer": "5 groups of 10 and 1 more. The number is 51."
+  "answer": "5 groups of 10 and 1 more. The number is 51.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 1], "lab": "51"}]]}]
  },
  "exit-0": {
   "goal": "We find: how many straws. ? groups of 10 and ? more.",
@@ -366,8 +368,8 @@
   "goal": "We find: how many dates in all.",
   "steps": [
    "Each bag has 10 dates. 1 bag is a group of 10.",
-   "There are 6 bags. Count in tens: 10, 20, 30, 40, 50, 60.",
-   "There are 4 more dates. Count on: 61, 62, 63, 64.",
+   "Draw 6 rods for the 6 bags. Count in tens: 10, 20, 30, 40, 50, 60.",
+   "Draw 4 cubes for the 4 more dates. Count on 4.",
    "So 6 groups of 10 and 4 more is 64. There are 64 dates."
   ],
   "why": "6 bags of 10 is 60 dates. 60 and 4 more is 64.",
@@ -376,15 +378,15 @@
    "6 groups of 10 and 4 more",
    "is 64 dates."
   ],
-  "answer": "6 groups of 10 and 4 more. There are 64 dates."
+  "answer": "6 groups of 10 and 4 more. There are 64 dates.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 6, 0]]}, 2, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 4], "lab": "64"}]]}]
  },
  "youdo-8": {
   "goal": "We decide: Ali says 9 groups of 10 and 10 more is 910. Is Ali right?",
   "steps": [
    "9 groups of 10: count in tens to 90.",
-   "10 more is 1 more group of 10.",
-   "9 groups and 1 group make 10 groups.",
-   "Count on 1 ten: 90, 100. 10 groups of 10 is 100.",
+   "10 more is 1 more group. Now there are 10 groups.",
+   "Count on 1 ten from 90. What number is it?",
    "So circle No. The number is 100, not 910."
   ],
   "why": "10 more makes 1 more group of 10. 10 groups of 10 is 100.",
@@ -394,7 +396,8 @@
    "10 groups of 10 is 100.",
    "I circle No."
   ],
-  "answer": "No. 10 groups of 10 is 100, not 910."
+  "answer": "No. 10 groups of 10 is 100, not 910.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}, 2, 3, {"k": "gk", "p": [["b10", 0, 9, 0, {"a": [0, 1, 0], "lab": "10 groups of 10 = 100"}], ["opt", [["Yes", "dim"], ["No", "now"]]]]}]
  },
  "exit-1": {
   "goal": "We find: how many cubes.",
@@ -506,8 +509,8 @@
  "warm-2": {
   "goal": "We find: 6 + ? = 10",
   "steps": [
-   "Start at 6. Count up to 10.",
-   "6, 7, 8, 9, 10. That is 4 jumps.",
+   "Draw 6 dots on a ten frame.",
+   "A full frame is 10. Count the empty squares.",
    "So 6 + 4 = 10."
   ],
   "why": "6 and 4 are the 2 parts of 10.",
@@ -515,7 +518,8 @@
    "The missing number is 4.",
    "6 + 4 = 10."
   ],
-  "answer": "6 + 4 = 10."
+  "answer": "6 + 4 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 0]]}, 0, {"k": "gk", "p": [["tf", 6, 4], ["eq", "6 + [4] = 10"]]}]
  },
  "pre-0": {
   "goal": "We find: 10, 20, 30, 40, ?",

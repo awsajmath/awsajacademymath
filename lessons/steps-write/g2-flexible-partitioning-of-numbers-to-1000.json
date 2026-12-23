@@ -193,7 +193,8 @@
    "The whole stays 345."
   ],
   "answer": "The missing part is 240. 345 = 100 + 240 + 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["b10", 3, 4, 5, {"lab": "345"}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 2, 4, 0, {"lab": "?"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}, {"k": "gk", "p": [["row", ["b10", 2, 0, 0, {"lab": "2 hundreds"}], ["t", "=", "k", 40], ["b10", 0, 20, 0, {"lab": "20 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 0, 20, 0, {"a": [0, 4, 0]}]]}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["b10", 0, 24, 0, {"lab": "240"}], ["b10", 0, 0, 5, {"lab": "5"}], {"gap": 36}]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing part in 243 = 100 + ? + 3.",
@@ -381,8 +382,8 @@
   "goal": "We find: 2 new ways to partition 352.",
   "steps": [
    "Start: 352 = 300 + 50 + 2.",
-   "Exchange 1 hundred for 10 tens: 200 + 150 + 2.",
-   "Or exchange 1 ten for 10 ones: 300 + 40 + 12.",
+   "Exchange 1 hundred for 10 tens. How much is each part?",
+   "Start again. Exchange 1 ten for 10 ones. How much is each part?",
    "So 352 = 200 + 150 + 2 and 352 = 300 + 40 + 12."
   ],
   "why": "An exchange moves value to a smaller place; the whole stays 352.",
@@ -391,7 +392,8 @@
    "Or exchange 1 ten.",
    "Both still make 352."
   ],
-  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12"
+  "answer": "For example 200 + 150 + 2 · 300 + 40 + 12",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "352 = 200 + 150 + 2", 34], ["eq", "352 = 300 + 40 + 12", 34]]}]
  },
  "warm-3": {
   "goal": "We find: 75 − 40 = ?",

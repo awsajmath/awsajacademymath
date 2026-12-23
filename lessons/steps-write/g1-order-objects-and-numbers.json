@@ -124,7 +124,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 73, 70, 37.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "T O", "rows": ["73", "37", "70"]}, {"k": "pv", "cols": "T O", "rows": ["73", "37", "70"], "hl": ["T"]}, {"k": "pv", "cols": "T O", "rows": ["73", "37", "70"], "ring": [[0, "O"], [2, "O"]]}, {"k": "cards", "items": ["73", "70", "37"]}]
  },
  "exit-1": {
   "goal": "We find: 58, 85 and 8 in order, smallest first.",
@@ -140,7 +141,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 8, 58, 85.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["8", "5"], ["", "8"]], {}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["5", "8"], ["8", "5"], ["", "8"]], {"hl": 0}]]}, {"k": "cards", "items": ["8", "58", "85"]}]
  },
  "youdo-4": {
   "goal": "We find: 50, 15 and 35 in order, greatest first.",
@@ -581,8 +583,8 @@
  "warm-2": {
   "goal": "We find: 8 + ? = 10",
   "steps": [
-   "Start at 8. Count up to 10.",
-   "8, 9, 10. That is 2 jumps.",
+   "Draw 8 dots in a ten frame.",
+   "Count the empty squares.",
    "So 8 + 2 = 10."
   ],
   "why": "8 and 2 are the 2 parts of 10.",
@@ -590,7 +592,8 @@
    "The missing number is 2.",
    "8 + 2 = 10."
   ],
-  "answer": "8 + 2 = 10."
+  "answer": "8 + 2 = 10.",
+  "keep": [{"k": "gk", "p": [["tf", 8]]}, 0, {"k": "gk", "p": [["tf", 8, 2], ["eq", "8 + [2] = 10", 40]]}]
  },
  "warm-3": {
   "goal": "We find: the number under the arrow.",

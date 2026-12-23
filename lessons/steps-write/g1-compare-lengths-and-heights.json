@@ -259,7 +259,8 @@
    "A meter is longer than a centimeter.",
    "2 m is longer than 15 cm."
   ],
-  "answer": "False. 2 m is longer than 15 cm."
+  "answer": "False. 2 m is longer than 15 cm.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "bar", "rows": [{"lab": "tree 2 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "gk", "p": [["bar", [["tree 2 m", [[200, "200 cm", "g"]]], ["pencil", [[15, "15", "r"]]]]], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We decide: which word fits?",
@@ -339,7 +340,8 @@
    "It is 6 cm long."
   ],
   "answer": "The pencil is 6 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "pencil"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
  },
  "pre-1": {
   "goal": "We decide: which is more, 9 or 6?",

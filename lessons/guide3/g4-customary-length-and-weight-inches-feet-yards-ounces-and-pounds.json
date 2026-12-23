@@ -193,10 +193,10 @@
   {
    "n": 22,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is the best estimate for the height of a door?",
+   "ask": "How many inches are in 5 feet?",
    "look_for": {
-    "right": "b) 7 feet",
-    "mistake": "Picks a) 7 inches: does not picture the size of the unit."
+    "right": "60 inches · 48 ounces",
+    "mistake": "Writes 17 for 5 feet: adds 5 + 12, not 5 × 12."
    }
   },
   {

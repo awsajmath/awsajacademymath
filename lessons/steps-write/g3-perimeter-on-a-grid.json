@@ -246,7 +246,8 @@
    "Then jump to 500 dh.",
    "350 dh."
   ],
-  "answer": "350 dh"
+  "answer": "350 dh",
+  "keep": [{"k": "open", "stops": ["150 dh", "500 dh"], "jumps": []}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"]]}, {"k": "open", "stops": ["150 dh", "200 dh", "500 dh"], "jumps": [[0, 1, "50 dh"], [1, 2, "300 dh"], [0, 2, "350 dh", "b"]]}]
  },
  "warm-3": {
   "goal": "We find: 356 + 128 = .",

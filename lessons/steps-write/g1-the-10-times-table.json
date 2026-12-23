@@ -61,7 +61,8 @@
    "4 × 10 = 40."
   ],
   "answer": "There are 40 cookies. 4 × 10 = 40.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [-1, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 30, "+10"], [30, 40, "+10"]]}, {"k": "line", "lo": 0, "hi": 40, "step": 10, "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"]]}, {"k": "eq", "rows": ["4 × 10 = 40"]}]
  },
  "exit-1": {
   "goal": "We find: how old is Gran? Khadija is 6. Gran is 10 times as old.",

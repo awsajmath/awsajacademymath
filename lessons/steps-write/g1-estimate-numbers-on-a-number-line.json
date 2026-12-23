@@ -268,7 +268,8 @@
    "Draw the arrow there."
   ],
   "answer": "Draw the arrow halfway between 60 and 70.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 100, "step": 10, "ring": [60, 70]}, {"k": "line", "lo": 60, "hi": 70, "step": 1, "lab": "ends", "jumps": [[60, 65, "+5"]], "half": 65}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[65, "65 ↓"]]}]
  },
  "youdo-3": {
   "goal": "We decide: where 15, 55 and 95 go on the number line.",

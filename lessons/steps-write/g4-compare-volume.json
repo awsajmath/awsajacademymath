@@ -228,10 +228,10 @@
   "goal": "We find: the volume of the shape.",
   "steps": [
    "Take the solid apart into layers. Put them side by side.",
-   "Bottom layer: 3 in a row. That is 3 cubes.",
-   "Top layer: 1 and 2 more. That is 3 cubes.",
-   "Add the layers: 3 + 3.",
-   "So 3 + 3 = 6. The volume is 6 cm³."
+   "Bottom layer: 3 cubes in a row.",
+   "Middle layer: 2 cubes. Top layer: 1 cube.",
+   "Add the layers: 3 + 2 + 1.",
+   "So 3 + 2 + 1 = 6. The volume is 6 cm³."
   ],
   "why": "Each cube is counted once, layer by layer.",
   "say": [
@@ -240,7 +240,8 @@
    "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
-  "note": "The numbers are only in the picture; they are taken from the guide and key."
+  "note": "The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["3 + 2 + 1 = ?"]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 168.0, 165.0], "h": 250}, {"k": "eq", "rows": ["3 + 2 + 1 = 6"]}]]
  },
  "youdo-3": {
   "goal": "We find: the cubes in 1 layer and the volume.",
@@ -308,7 +309,8 @@
    "The volume is 12 cm³."
   ],
   "answer": "The volume is 12 cm³.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 1, "t": "1 layer: 4 cubes"}, {"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3, "t": "3 layers of 4"}, [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3}, {"k": "eq", "rows": ["4 × 3 = ?"]}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "fill": 3}, {"k": "eq", "rows": ["4 × 3 = 12"]}]]
  },
  "youdo-4": {
   "goal": "We find: the volume in cubic inches.",
@@ -374,7 +376,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 cm²."
   ],
-  "answer": "The area is 24 cm²."
+  "answer": "The area is 24 cm².",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 cm²"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 6 × 4 = ?",
@@ -455,7 +458,8 @@
    "−3 is further right.",
    "Circle −3."
   ],
-  "answer": "−3"
+  "answer": "−3",
+  "keep": [-1, 0, [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]]}, {"k": "gk", "p": [["t", "further right is greater →", "b", 26]]}], [{"k": "line", "lo": -8, "hi": 1, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [-7, "−7", "b"]], "ring": [-3]}, {"k": "gk", "p": [["opt", [["−3", "now"], "−7"], {"per": 2}]]}]]
  },
  "pre-0": {
   "goal": "We decide: how 8 and 12 compare.",

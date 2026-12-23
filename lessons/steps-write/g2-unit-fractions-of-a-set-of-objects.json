@@ -286,9 +286,9 @@
  "youdo-7": {
   "goal": "We find: how many counters Reem and Amir have in total.",
   "steps": [
-   "Reem: 1 third of 24. 24 ÷ 3 = 8.",
-   "Amir: 1 fourth of 24. 24 ÷ 4 = 6.",
-   "Add: 8 + 6 = 14.",
+   "Reem has 1 third of 24. 24 ÷ 3 = 8.",
+   "Amir has 1 fourth of 24. 24 ÷ 4 = 6.",
+   "Put the 2 parts together: 8 + 6.",
    "So they have 14 counters in total."
   ],
   "why": "Reem has 8 and Amir has 6, and 8 + 6 = 14.",
@@ -297,7 +297,8 @@
    "Amir has 6.",
    "14 counters in total."
   ],
-  "answer": "They have 14 counters in total."
+  "answer": "They have 14 counters in total.",
+  "keep": [{"k": "gk", "p": [["bar", [["Reem", [[8, "8", "r"], [8, "8", "e"], [8, "8", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 3 = [8]", 34]]}, {"k": "gk", "p": [["bar", [["Amir", [[6, "6", "b"], [6, "6", "e"], [6, "6", "e"], [6, "6", "e"]]]], {"top": "24"}], ["eq", "24 ÷ 4 = [6]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "?"}], ["eq", "8 + 6 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[8, "Reem 8", "r"], [6, "Amir 6", "b"]]]], {"top": "14"}], ["eq", "8 + 6 = [14]", 34]]}]
  },
  "exit-1": {
   "goal": "We find: the whole when 1/3 is 6.",

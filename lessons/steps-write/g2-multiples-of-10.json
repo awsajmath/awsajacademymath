@@ -90,18 +90,18 @@
  "youdo-6": {
   "goal": "We find: the missing numbers.",
   "steps": [
-   "? × 10 = 230. Undo × 10 with ÷ 10.",
-   "÷ 10: each digit moves 1 place right. 23.",
-   "10 × ? = 580. Undo with ÷ 10: 58.",
+   "230 is how many tens? 2 hundreds is 20 tens. Add 3 tens.",
+   "580 is how many tens? 5 hundreds is 50 tens. Add 8 tens.",
    "So 23 × 10 = 230 and 10 × 58 = 580."
   ],
   "why": "Check: 23 × 10 = 230 and 58 × 10 = 580.",
   "say": [
-   "Undo × 10 with ÷ 10.",
-   "230 ÷ 10 = 23.",
-   "580 ÷ 10 = 58."
+   "1 hundred is 10 tens.",
+   "230 is 23 tens.",
+   "580 is 58 tens."
   ],
-  "answer": "23 and 58."
+  "answer": "23 and 58.",
+  "keep": [0, 1, {"k": "gk", "p": [["eq", "[23] × 10 = 230", 40], ["eq", "10 × [58] = 580", 40]]}]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers.",

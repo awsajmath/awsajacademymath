@@ -209,7 +209,8 @@
    "Find the first different column."
   ],
   "answer": "93 > 39 and 62 < 69.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {"hl": 0}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["9", "3"], ["3", "9"]], {}], ["pv", ["Tens", "Ones"], [["6", "2"], ["6", "9"]], {"hl": 1}], {"gap": 60}]]}, {"k": "eq", "rows": ["93 > 39", "62 < 69"]}]
  },
  "youdo-4": {
   "goal": "We decide: the words that make each one true.",
@@ -339,25 +340,25 @@
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "19 and 90: 1 ten is less than 9 tens.",
-   "8 tens is 80. 9 ones is 9.",
-   "80 and 9: 8 tens is more than 0 tens.",
-   "30 ones is 3 tens. 3 tens and 3 tens are the same.",
+   "8 tens and 9 ones: 8 tens is more than 0 tens.",
+   "30 ones and 3 tens: 30 ones make 3 tens.",
    "So 19 < 90, 8 tens > 9 ones and 30 ones = 3 tens."
   ],
   "why": "Write each part as a number, then the tens decide.",
   "say": [
-   "Write each part as a number.",
+   "Look at the tens first.",
    "Then compare the tens.",
    "Write the signs."
   ],
-  "answer": "19 < 90, 80 > 9 and 30 = 30."
+  "answer": "19 < 90, 80 > 9 and 30 = 30.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["eq", "{r:19} < {b:90}"], ["eq", "{r:8 tens} > {b:9 ones}"], ["eq", "{r:30 ones} = {b:3 tens}"]]}]
  },
  "youdo-6": {
   "goal": "We find: a number that makes each one true.",
   "steps": [
    "forty-eight is 48. Any number less than 48 fits.",
    "Any number less than 15 fits the second one.",
-   "6 tens is 60.",
+   "6 tens: count the rods in tens.",
    "So for example 48 > 20, 10 < 15 and 6 tens = 60."
   ],
   "why": "20 is less than 48, 10 is less than 15, and 6 tens is 60.",
@@ -366,7 +367,8 @@
    "Pick numbers that are less.",
    "6 tens is 60."
   ],
-  "answer": "Any number less than 48, any number less than 15, and 60."
+  "answer": "Any number less than 48, any number less than 15, and 60.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["eq", "forty-eight > [20]"], ["eq", "[10] < 15"], ["eq", "6 tens = [60]"]]}]
  },
  "youdo-7": {
   "goal": "We find: <, > or = for each pair.",
@@ -463,7 +465,8 @@
    "20 has dots left over.",
    "20 is greater than 14."
   ],
-  "answer": "20 is greater than 14. Circle 20."
+  "answer": "20 is greater than 14. Circle 20.",
+  "keep": [{"k": "gk", "p": [["col", ["row", ["cu", [[14, "r"]], {"per": 20}], ["t", "14", "r", 30]], ["row", ["cu", [[20, "b"]], {"per": 20}], ["t", "20", "b", 30]]]]}, 0, 0, 0, {"k": "cards", "items": ["14", "20"], "now": [1]}]
  },
  "warm-2": {
   "goal": "We find: the ten that 38 is closer to.",

@@ -133,7 +133,7 @@
   "steps": [
    "Squared means times itself.",
    "2² means 2 × 2.",
-   "7² means 7 × 7. Count in 7s: 7, 14, 21, 28, 35, 42, 49.",
+   "7² means 7 × 7. Count in 7s: 7, 14, 21 ...",
    "So 2² = 4 and 7² = 49."
   ],
   "why": "2 × 2 = 4 and 7 × 7 = 49.",
@@ -142,7 +142,10 @@
    "2 × 2 = 4.",
    "7 × 7 = 49."
   ],
-  "answer": "2² = 4 and 7² = 49."
+  "answer": "2² = 4 and 7² = 49.",
+  "keep": [{"k": "eq", "rows": ["2² = 2 × 2", "7² = 7 × 7"]}, {"k": "arr", "r": 2, "c": 2, "as": "sq", "side": "2", "top": "2"}, {"k": "arr", "r": 7, "c": 7, "as": "sq", "side": "7", "top": "7"}, {"k": "eq", "rows": ["2² = 2 × 2 = 4", "7² = 7 × 7 = 49"]}],
+  "seePics": [-1, {"k": "arr", "r": 2, "c": 2, "as": "sq", "side": "2", "top": "2"}, [{"k": "arr", "r": 2, "c": 2, "as": "sq", "hr": [0]}, {"k": "eq", "rows": ["2, ?"]}], {"k": "arr", "r": 7, "c": 7, "as": "sq", "side": "7", "top": "7"}],
+  "makePics": [-1, [{"k": "arr", "r": 2, "c": 2, "as": "sq", "hr": [0]}, {"k": "eq", "rows": ["2, ?"]}], {"k": "arr", "r": 7, "c": 7, "as": "sq", "side": "7", "top": "7"}]
  },
  "youdo-2": {
   "goal": "We find: the missing square numbers in 1, 4, 9, ☐, ☐, 36.",
