@@ -310,6 +310,8 @@ Warm-up answers: "= " now comes only before a number or an amount (`aval_eq` in 
 - Write it keeps the checked See it pictures. `ghNear` pairs each written step with the See it step whose words are nearest (never going
   back; the last written step takes the last picture). To choose by hand, add `"w": [0, 1, 1, 3]` to `<q>.pic`: one See it picture number per
   written step (counted from 0, only steps that have a picture).
+- When the written method is another one than See it (long multiplication), `"write": [spec, ...]` gives each written step its own picture
+  ("=" keeps the one before). Better: make Write it use the same method as See it.
 - probsteps.js shows the written steps word for word for this type (`gp`): no general model and no steps scripted from one. The Part 1 / Part 2
   tabs are off (`.cpa-gaps`).
 - The card is found by its words (`fp`) AND its key: probsteps.js sets `el.awsajQ = q`. 360 cards share their words with another card of the
