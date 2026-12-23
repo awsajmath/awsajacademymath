@@ -123,7 +123,7 @@
         const r = Math.min(16 / k, w / 4, h / 4), cx = x + w / 2, cy = y + h / 2, a = Math.min(w, h, 60 / k) * 0.27, st = `fill:none;stroke:var(--dm-blue,#1857b8);stroke-width:${5 / k};stroke-linecap:round;stroke-linejoin:round`;
         const ar = t.k === 'left' ? -1 : t.k === 'right' ? 1 : 0;
         return `<g data-hd="${i}" ${t.k === 'hit' ? '' : 'tabindex="0" role="button"'} aria-label="${esc(t.l || '')}" style="cursor:pointer;outline-offset:3px"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" style="${t.k === 'hit' ? 'fill:transparent;stroke:none' : `fill:rgba(24,87,184,${t.k === 'ring' ? 0 : 0.13});stroke:var(--dm-blue,#1857b8);stroke-width:${3 / k};stroke-dasharray:${9 / k} ${6 / k}`}"/>` +
-          (t.k === 'plus' ? `<path d="M${cx - a} ${cy}H${cx + a}M${cx} ${cy - a}V${cy + a}" style="${st}"/>` : ar ? `<path d="M${cx - ar * a * 1.6} ${cy}H${cx + ar * a * 1.6}M${cx + ar * a * 0.6} ${cy - a}L${cx + ar * a * 1.6} ${cy}L${cx + ar * a * 0.6} ${cy + a}" style="${st}"/>` : '') + '</g>';
+          (t.k === 'plus' || t.k === 'minus' ? `<path d="M${cx - a} ${cy}H${cx + a}${t.k === 'plus' ? `M${cx} ${cy - a}V${cy + a}` : ''}" style="${st}"/>` : ar ? `<path d="M${cx - ar * a * 1.6} ${cy}H${cx + ar * a * 1.6}M${cx + ar * a * 0.6} ${cy - a}L${cx + ar * a * 1.6} ${cy}L${cx + ar * a * 0.6} ${cy + a}" style="${st}"/>` : '') + '</g>';
       }).join('');
       svg.appendChild(g);
       if (ctx._handF != null) { const e = g.querySelector(`[data-hd="${ctx._handF}"]`); ctx._handF = null; if (e && e.focus) try { e.focus({ preventScroll: true }); } catch (x) { /* */ } }

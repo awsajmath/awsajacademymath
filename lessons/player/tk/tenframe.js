@@ -165,7 +165,7 @@
     M.forEach(m => { if (!('try' in d.steps[m.k])) d.steps[m.k].try = keep.includes(m) ? tryOf(m) : /dm-a"/.test(d.steps[m.k].say) ? undefined : false; if (d.steps[m.k].try === undefined) delete d.steps[m.k].try; });
     d.steps.forEach(x => { if ('try' in x) return; const h = String(x.say).replace(/<span class="dm-(whyl|echo)">[\s\S]*$/, ''), bx = (z, c) => z.replace(new RegExp(`<span class="dm-[${c}]">(\\d+)</span>`, 'g'), '[[$1]]');
       if (/Split /.test(h)) x.try = { ask: bx(h.replace(/<span class="dm-o">(\d+)<\/span> needs/, '$1 needs'), 'opg') };
-      else if (/^Count (the|what)[^:]*: 1, .*dm-a/.test(h)) x.try = { ask: bx(h.replace(/: 1, (\d+, )*/, ': '), 'a') }; });
+      else if (/^Count (the|what)[^:]*: 1, .*dm-a/.test(h)) x.try = { ask: bx(h.replace(/: 1, (\d+, )*/, ': '), 'a').replace(/\]\]\.(<br>|$)/, ']]$1') }; });
     d.steps.forEach(x => { if (!('try' in x)) { const a = HD().ask(x.say); if (a && a.includes('[[')) x.try = { ask: a }; } });
     return d;
   }
