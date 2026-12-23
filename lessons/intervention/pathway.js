@@ -248,27 +248,25 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function mrHtml(c, slug, grade) {
     const secs0 = (c && c.secs) || [], secs1 = secs0.some(s => /IXL/.test(s.h)) || !window.AwsajStd ? secs0 : secs0.concat([{ h: 'PRACTICE · IXL', links: [] }]), secs = secs1.some(s => s.chips) || !window.AwsajStd ? secs1 : secs1.concat([{ h: 'STANDARDS · CC + EE', chips: [] }]), grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F', ixl = /IXL/.test(s.h);
       // the standards: CCSS and EE chips from home/std_index.json, each opens the list of its lessons (home/stdpop.js, Q1, Q2)
-      // IXL (Q5): this skill and prerequisite skills from home/ixl_links.json (home/stdpop.js)
+      // IXL: this skill, related and prerequisite skills as picture tiles, from home/ixl_links.json (home/stdpop.js)
       if (ixl && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-ixl-for="${esc(slug)}" data-ixl-grade="${esc(grade || '')}" hidden></div>`;
       if (s.chips && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-std-group><div class="mr-l" style="color:${tone}">STANDARDS</div><div class="mr-cs" data-std-chips="${esc(slug)}" data-std-grade="${esc(grade || '')}">${window.AwsajStd.chips(slug, grade)}</div></div>`;
       const body = s.links ? s.links.map(l => ixl && !/ixl\.com\/search/.test(l.u) ? `<a class="mr-c ixl" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">◆ ${esc(ixlName(l))}</a>`
         : `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
         : (s.chips || []).map(t => `<span class="mr-c std">${esc(t)}</span>`).join('');
       return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}"><div class="mr-l" style="color:${tone}">${esc(MR_LAB[s.h] || s.h)}</div><div class="mr-cs">${body}</div></div>`; };
-    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest = secs.filter(s => !s.ws && wr.indexOf(s) < 0),
+    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest0 = secs.filter(s => !s.ws && wr.indexOf(s) < 0),
+      // the IXL and MW4K picture tiles go across the whole panel, under the two columns (Tim, 23 Dec)
+      ixls = window.AwsajStd ? rest0.filter(s => /IXL/.test(s.h)) : [], rest = rest0.filter(s => ixls.indexOf(s) < 0),
       ws = secs.find(s => s.ws) || (window.AwsajWs && window.AwsajWs.extra && window.AwsajWs.extra(slug) ? { ws: { c: [], p: [], r: [] } } : null);
-    const wsBox = (lists, left) => `<div class="mr-g mr-ws"${left ? ' hidden' : ''}><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS${left ? ' · MORE' : ''}</div><div ${left ? 'data-ws-left ' : ''}data-ws-lists>${lists}</div></div>`;
+    const wsBox = lists => `<div class="mr-g mr-ws"><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS</div><div data-ws-lists>${lists}</div></div>`;
     return `<div class="mr-c1"><div class="mr-h">${CLIP_SVG}MORE RESOURCES<button type="button" class="mr-x" data-mr-close aria-label="Close More resources">×</button></div>` +
-      (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + (ws ? wsBox('', 1) : '') + `</div>` +
-      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1, slug }) : '') : ''}</div>`;
+      (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + `</div><div class="mr-c2"></div>` +
+      `<div class="mr-c3">${ixls.map(s => grp(s)).join('')}${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1, slug }) : '') : ''}</div>`;
   }
-  // even columns: a sheet list moves left while the right is taller, a small group moves right while the left is taller
+  // even columns: a small group moves right while the left is taller
   function mrEven(P) {
     const c1 = P.querySelector('.mr-c1'), c2 = P.querySelector('.mr-c2'); if (!c1 || !c2) return;
-    const to = c1.querySelector('[data-ws-left]'), from = c2.querySelector('[data-ws-lists]');
-    for (let i = 0; i < 4 && to && from; i++) { const ls = from.querySelectorAll(':scope > .ws-list'); if (ls.length < 2) break; const last = ls[ls.length - 1], d = c2.offsetHeight - c1.offsetHeight;
-      if (d <= 0 || last.offsetHeight > d) break; to.insertBefore(last, to.firstChild); }
-    if (to) to.parentNode.hidden = !to.children.length;
     for (let i = 0; i < 4; i++) { const g = c1.querySelectorAll(':scope > [data-mr-tail]'), lg = g[g.length - 1], d = c1.offsetHeight - c2.offsetHeight;
       if (!lg || d <= 0 || lg.offsetHeight + 10 > d) break; c2.appendChild(lg); }
   }

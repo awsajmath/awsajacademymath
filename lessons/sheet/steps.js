@@ -225,7 +225,7 @@
     root.AwsajSheetShow = (k, cfg, before) => { if (before && !(M && M.slide)) return null;
       const o = M && M.only && M.own.length && M.tools.some(t => (t.k === k || t.k === (cfg || {}).k) && Object.keys(t).every(f => f === 'k' || JSON.stringify(t[f]) === JSON.stringify((cfg || {})[f]))) ? M : null; if (!o) return null;
       const n = o.own.length, chip = (h, z) => `<span class="dm-own${z ? ' z' : ''}">${h}</span>`; let pic = '';
-      return { own: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1;
+      return { sheetOwn: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1;
         return { say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
     };
     function pick(p, j, part = 0) { pg = p; cur = j; pt = part; k = 0; drop(); const P = partsOf(p, j); M = j < 0 ? null : make(P ? P[pt].x : D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}${P ? `, ${P[pt].n}` : ''}` : ''); }
@@ -241,7 +241,7 @@
       const TK = root.AwsajTK; if (!TK || !TK.embed || !M.mine) return false;
       drop(); pane.classList.add('has-tool'); pane.innerHTML = nums + '<div class="tool"></div>'; const at = pane.querySelector('.tool');
       // a question about a graph: only the graph of the sheet's own kind, else our own steps, which draw that kind
-      for (let i = 0; i < (M.graph ? 1 : M.tools.length) && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan && !c.dplan.own) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
+      for (let i = 0; i < (M.graph ? 1 : M.tools.length) && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan && !c.dplan.sheetOwn) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
       if (!tool) { drop(); return false; }
       // the problem's other tools are in the Tools tab, so the picture gets the room here
       pane.insertAdjacentHTML('beforeend', `<div class="go">${goTo()}</div>`);

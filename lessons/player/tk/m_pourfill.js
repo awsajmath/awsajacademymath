@@ -167,6 +167,18 @@
     if (D.ring) return q.draw(F('[data-ring]'), { ms: 900 }); if (D.tops) return q.draw(F('[data-top]'), { gap: 200, ms: 450 }); if (D.win != null) return q.light(F(`[data-col="${D.win}"]`)); if (D.line) return q.draw(F('[data-ln]'), { ms: 900 }); return q.light(F('[data-cup]'));
   };
 
+  /* Try it: pour 1 cup at a time until it is full, tap the one that holds more, tap the rows that are full */
+  function drawDm(ctx, D) { const { g, H: H1, y = 0 } = dmPic(D), H = Math.round(H1 - y); ctx.v.box.innerHTML = `<svg viewBox="0 ${Math.round(y)} 640 ${H}" xmlns="${NS}" role="img" aria-label="Containers and cups">${g}</svg>`; ctx._lv = null; return size(ctx, 640, H); }
+  function tryOf(p, Y, s0) {
+    const S = p.steps, U = s0.unit; let filled = 0;
+    return S.map((x, i) => { const B = x.D, A = i ? S[i - 1].D : null, last = i === S.length - 1;
+      if (B.cols && B.mv != null && /^(count|compare)$/.test(p.kind)) { const k = B.mv, c = B.cols[k], n = c.k || c.n, w = B.was || 0;
+        if (p.kind === 'compare' && (filled || c.n < 2)) return { ask: `${x.say.replace(/<[^>]+>/g, '').split(/\. /)[0].replace(/\.$/, '')}. Count the ${pl(s0, 2)}. How many? [[${c.n}]]` }; if (filled) return undefined;
+        filled = 1; const f = w, tail = last ? ` How many ${pl(s0, 2)} fill it? [[${c.n}]]` : ''; if (c.n > 1 && c.n <= 10) return Y.step({ ask: `${p.kind === 'compare' ? `Fill ${/^[A-D]$/.test(c.t || '') ? c.t : 'the ' + c.name}. ` : n < c.n ? `Pour in ${n} ${pl(s0, 2)}. ` : `Fill the ${c.name}. `}Tap + for each ${U}.${tail}`, want: n, from: f, max: Math.min(c.n, n + 1), low: n < c.n ? 'Pour in more.' : 'It is not full yet.', plusL: `Pour in 1 ${U}`, minusL: `Take 1 ${U} back`, D: v => ({ ...B, win: null, mv: null, cols: B.cols.map((q, j) => j === k ? { ...q, on: v ? 1 : 0, k: v } : q) }) }); }
+      if (last && A && B.cols && B.cols.length > 1 && B.win != null && A.win == null && p.kind === 'compare') { const q = Y.which(x.say, 1); if (q) return Y.pick({ ask: q, at: '[data-col]', key: 'col', want: [B.win], D: A, hint: `Look at how many ${pl(s0, 2)} go in.` }); }
+      if (last && A && B.rows && B.win && B.win.length < B.rows.length) return Y.pick({ ask: 'Which rows are full? Tap them.', at: '[data-row]', key: 'row', many: 1, want: B.win, D: A, hint: 'Look at the top of each cup.' });
+      return undefined; });
+  }
   const def = {
     key: 'pourfill', title: 'Fill with cups', icon: '🥛', place: 'tab', kit: 'Dial', headH: 0, winId: 'p-pourfill', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.55, 860),
@@ -187,7 +199,7 @@
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
     demo(ctx, Pb) {
       const s0 = JSON.parse(ctx.start || 'null'); if (!s0) return null;
-      if (SM && SM.demo && Pb && (Pb.text || Pb.answer || Pb.note)) { let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } return p && SM.demo(ctx, Object.assign(p, { steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: dmMo(x.D) })) })); }
+      if (SM && SM.demo && Pb && (Pb.text || Pb.answer || Pb.note)) { let p = null; try { p = fitPlan(s0, SM.info(Pb)); } catch (e) { p = null; } if (!p) return p; p.steps = p.steps.filter(Boolean); const q = { kind: p.kind, steps: p.steps.slice() }, Y = window.AwsajTry, pl = SM.demo(ctx, Object.assign(p, { steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: dmMo(x.D) })) })); return pl && Y ? Y.on(ctx, pl, q, tryOf(q, Y, s0), { names: s0.cmp ? [s0.name, s0.cmp.name] : [] }) : pl; }
       const ans = ansOf(s0); if (ans == null) return null;
       const C = s0.cups, N = s0.name, U = s0.unit, full = c => Array.from({ length: c }, () => 2), count = c => Array.from({ length: c }, (_, k) => k + 1).join(', ');
       const steps = [];
@@ -218,6 +230,7 @@
       return { eq: d => `<span class="eq-op">The ${esc(N)} holds</span>${EQ.a(C, d)}<span class="eq-op">${esc(pl(s0, C))}.</span>`, steps, hint: s0.rep > 1 ? 'Tap the cup to pour. Full: tap the container to empty it.' : 'Tap the cup to pour it in.', hidden: true };
     },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') { const { g, H: H1, y = 0 } = dmPic(ctx.s.dm), H = Math.round(H1 - y); ctx.v.box.innerHTML = `<svg viewBox="0 ${Math.round(y)} 640 ${H}" xmlns="${NS}" role="img" aria-label="Containers and cups">${g}</svg>`; ctx._lv = null; return size(ctx, 640, H); }
       const s = ctx.s, Ls = layout(s), prev = ctx._lv || null, lvNow = [], show = ctx.mode === 'show';
       const ans = ansOf(s), done = !!s.all;

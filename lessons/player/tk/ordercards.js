@@ -529,6 +529,44 @@
     return null;
   }
 
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the card that comes first, tap the cards of a group, tap the day */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n } = c, C = D.cards || [], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), last = i === n - 1, low = x => String(x).toLowerCase().trim(), cand = L => L.map(j => ({ id: j, q: `[data-k="${j}"]` })), Q = AT.prob().replace(/\s+/g, ' '), all = C.map((_, j) => j), clear = o => Object.assign({}, P, { hi: [], now: [], hop: null, ans: [] }, o || {});
+    if (D.k === 'o') {
+      const nw = (D.at || []).map((a, j) => a >= 0 && !((P.at || [])[j] >= 0) ? j : -1).filter(j => j >= 0), left = all.filter(j => !((P.at || [])[j] >= 0));
+      if (!i) return false;
+      if (nw.length === 1 && left.length > 1) { const lab = String((D.slots || [])[D.at[nw[0]]] || ''), num = C.every(w => /^[\d,]+$/.test(w)); return { ask: num ? 'Which number is next? Start with the smallest. Tap it.' : /^first$/i.test(lab) ? 'Which one comes first? Tap it.' : /^\w/.test(lab) ? `${lab.charAt(0).toUpperCase() + lab.slice(1)}: which one is it? Tap it.` : 'Which one comes next? Tap it.', cand: cand(left), ans: nw, hint: num ? 'Look for the smallest number that is left.' : /[ap]\.m\./.test(C.join()) ? 'The a.m. times come before the p.m. times.' : 'Think of your day. What do you do before the others?' }; }
+      if (nw.length === 2 && !last && c.m < 2) { const f = nw.slice().sort((a, b) => D.at[a] - D.at[b])[0]; return { ask: `Which one comes ${D.at[f] ? 'next' : 'first'}? Tap it.`, cand: cand(left), ans: [f], hint: 'Think of the day from start to end.' }; }
+      if (nw.length === 1 && !last) return false;
+      if (last && W.length === 1 && C.some(w => low(w) === low(W[0]))) return { ask: `${AT.blank(c.html).t} Tap the card.`, cand: cand(all), ans: [C.findIndex(w => low(w) === low(W[0]))], hint: 'Read the cards from left to right.', dm: clear(), alt: null };
+      if (last && /^(They are in order|The order is|Write the numbers)/.test(say) && c.m > 0) return false;
+    }
+    if (D.k === 'g') {
+      if (!i) return false; const G = D.groups, m = /^Which (?:go|goes) with (.*?)\?/.exec(say), nw = (D.at || []).map((a, j) => a >= 0 && !((P.at || [])[j] >= 0) ? j : -1).filter(j => j >= 0), left = all.filter(j => !((P.at || [])[j] >= 0)); if (m && nw.length && left.length > nw.length) return { ask: `Which ${nw.length > 1 ? 'ones go' : 'one goes'} with ${m[1]}? Tap ${nw.length > 1 ? 'them' : 'it'}.`, cand: cand(left), ans: nw, hint: `Think of ${m[1]}.` }; if (m && nw.length) return false;
+      if (last && W.length === 1 && G.some(g => low(g) === low(W[0])) && G.length > 1) { const q = AT.words(c.html, w => G.some(g => low(g) === low(w)) ? G.map(g => low(g) === low(w) ? w : low(g)) : null); if (q) return { ask: q }; }
+      if (last && c.m > 0) return false;
+    }
+    if (D.k === 's') {
+      const Y = /week|day/.test(c.all[0]) ? 'day' : 'month', fh = (D.hi || []).filter(j => !(P.hi || []).includes(j)), f = T.findIndex(t => /^Find /.test(t)), sm = C.length > 7 ? 24 : 0; void sm;
+      if (/^Say the/.test(say) && !last) return false;
+      if (f >= 0 && fh.length === 1 && !W.length) return { ask: `Find ${C[fh[0]]}. Tap it.${T[f + 1] ? ' ' + S[f + 1] : ''}`, cand: cand(all), ans: fh, hint: 'Read the names in order.', dm: clear() };
+      if (/^Stop at the gap\. Just before it is/.test(say)) return { ask: `Stop at the gap. Which ${Y} is just before it? Tap it.`, cand: cand(all.filter(j => !(D.q || []).includes(j))), ans: D.hi, hint: 'Go 1 back from the gap.', dm: clear() };
+      { const m = /^(\w+) means 1 (day|month) (on|back)\./.exec(say); if (m) return { ask: `${m[1]} means 1 ${m[2]} [[on|back:${m[3]}]].`, hint: 'Think: does it come later or earlier?' }; }
+      if (/^Stop at/.test(say) && W.length === 1 && last) { const j = C.findIndex(z => low(z) === low(W[0])); if (j >= 0) return { ask: `Stop at ${C[j]}. Tap it.`, cand: cand(all), ans: [j], hint: 'Say the names in order again.', dm: clear() }; }
+      if (last && W.length && W.every(w => C.some(z => low(z) === low(w)))) { const A = W.map(w => C.findIndex(z => low(z) === low(w))), O = [...new Set(W)]; if ((P.q || D.q || []).some(j => A.includes(j)) && O.length === 1) { const alt = AT.rnd([W[0]].concat(C.filter(z => low(z) !== low(W[0])).filter((_, j) => j % 3 === 1).slice(0, 2))); return { ask: `${AT.blank(c.html).t.replace(/<span class="dm-a">\?<\/span>/, `[[${alt.map(AT.esc).join('|')}:${AT.esc(W[0])}]]`)}`, hint: 'Say the names in order again.' }; } return { ask: `${AT.blank(c.html).t} Tap ${O.length > 1 ? 'them' : 'it'}.`, cand: cand(all), ans: [...new Set(A)], hint: 'Say the names in order again.', dm: clear() }; }
+      { const m = /^Count (.*?): (?:the blue days: )?1, 2, 3/.exec(say); if (m && !W.length) return false; }
+      if (/^Count the blue days: [\d, ]+\.$/.test(say)) { const N = /(\d+)\.$/.exec(say)[1]; return { ask: `Count the blue days. How many? [[${N}]]` }; }
+    }
+    if (D.k === 'l') {
+      const cnt = say.match(/^Count from the front: (.*?)\.$/), one = (D.ans || []).length === 1 ? D.ans[0] : null, F = [...Array(D.items.length).keys()], P2 = clear({ num: P.num || 0 });
+      if (/^Find the flag\./.test(say)) return { ask: 'Find the flag. It shows the front. Which one is first? Tap it.', cand: cand(F.filter(j => D.gone !== j)), ans: D.hi, hint: 'The first one is next to the flag.', dm: Object.assign({}, D, { hi: [], num: 0 }) };
+      if (cnt && one == null) return null;
+      if (last && one != null && !/is only|no\b|false/i.test(say) && /^(Circle|Color)/.test(say) && c.m < 2) { const o = /the (\d(?:st|nd|rd|th))/.exec(Q.toLowerCase()), z = /the last/i.test(Q); if (o || z) return { ask: `Which one is ${o ? o[1] : 'last'}? Tap it.`, cand: cand(F), ans: [one], hint: 'Count from the flag.', dm: clear({ num: 0 }) }; }
+    }
+    void Q; const q = AT.count(c.html) || AT.words(c.html, (w, a) => { if (!a) return null; if (/^\d(st|nd|rd|th)$/.test(w)) { const v = +w[0], O = [v, v > 1 ? v - 1 : v + 1, v + 2]; return O.sort((x, y) => x - y).map(x => x + (x === 1 ? 'st' : x === 2 ? 'nd' : x === 3 ? 'rd' : 'th')); } const o = C.find(z => low(z) === low(w)); return o ? AT.rnd([w].concat(C.filter(z => low(z) !== low(w)).slice(0, 2).map(z => /^[A-Z]/.test(w) ? z : low(z)))) : null; }); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
   const open = c => TK.open('ordercards', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, {

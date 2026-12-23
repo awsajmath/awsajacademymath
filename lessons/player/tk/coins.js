@@ -137,7 +137,42 @@
       return q;
     };
   }
-  const plan = (kind, eq, L, P0) => { L = L.filter(Boolean); return { kind, eq, steps: L.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(i ? L[i - 1].D : P0 || null, x.D) })) }; };
+  const plan = (kind, eq, L, P0) => { L = L.filter(Boolean); return { kind, eq, steps: L.map((x, i) => ({ say: x.say, D: x.D, run: S => { S.dm = x.D; }, mo: moveDm(i ? L[i - 1].D : P0 || null, x.D) })) }; };
+
+  /* Try it: put down the money that is still needed (coins under the picture), tap the coins to take away, tap the coin or the
+     row that is asked for, tap the notes in order. Read from what changes between two steps' pictures */
+  function tryOf(p, Y, s) {
+    const S = p.steps, bare = x => x.replace(/<[^>]+>/g, ''), T = [], items = D => D.rows.flatMap((r, i) => r.it.map(x => ({ ...x, r: i }))), ids = L => L.map(x => `[data-id="${x.id}"]`).join(), end = x => window.AwsajCount.ends(x), dec = S.some(x => /QR \d+\.\d/.test(x.say)), money = v => dec ? 'QR ' + (v / 100).toFixed(2) : v % 100 ? (v > 100 ? `QR ${Math.floor(v / 100)} and ${v % 100} dh` : v + ' dh') : 'QR ' + v / 100;
+    const face = (ctx, v, x, y, w, h) => { const nt = isNote(v), k = nt ? Math.min(w / NW, h / NH) : Math.min(w, h) / (2 * (CR[v] || 40)); return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${k.toFixed(3)})">${coinSVG(ctx, v, 0, 0, '', null)}</g>`; };
+    const lbl = () => bare(p.eq(false)).replace(/[=:]/g, '').trim().replace(/^(This|Circle) /, '').replace(/^[A-Z](?=[a-z])/, q => q.toLowerCase()) || 'the one we need';
+    S.forEach((x, i) => {
+      const B = x.D, A = i && S[i - 1].D; if (!A || !B) return; const a = items(A), b = items(B), has = id => a.find(z => z.id === id), say = bare(end(x.say)), nw = b.filter(z => z.v && !has(z.id)), ok = b.filter(z => z.ok && !(has(z.id) || {}).ok), xs = b.filter(z => z.v && z.x && has(z.id) && !has(z.id).x);
+      // choose the money: the biggest one that fits, then what is still needed
+      if (p.kind === 'make' && ok.length && ok.every(z => z.v && has(z.id))) { const can = a.filter(z => z.v && !z.ok), want = sum(ok.map(z => z.v)), big = say.match(/(biggest (?:note|coin)) that fits/), nd = ((S[i - 1].say.replace(/<[^>]+>/g, '').match(/We need ([^.]*? more)\./) || [])[1]), v = id => can.find(z => z.id === id).v;
+        if (can.length > ok.length) T[i] = Y.pick({ ask: big ? `Which is the ${big[1]} that fits? Tap it.` : nd ? `We need ${nd}. Tap the money.` : 'Tap the money we need.', at: ids(can), want: ok.map(z => z.id), many: big && ok.length === 1 ? 0 : 1, D: A, no: (can.find(z => z.v !== want) || {}).id, fit: on => sum(on.map(v)) === want, hint: big ? 'Is there a bigger one that fits? Is this one too big?' : 'Add them again.' }); return; }
+      // count with one kind of coin
+      if (p.kind === 'many' && nw.length > 1 && nw.length <= 10 && nw.every(z => z.v === nw[0].v) && new Set(nw.map(z => z.r)).size === 1) { const u = nw[0].v, r = nw[0].r, D0 = { ...A, rows: B.rows.map((q, j) => j === r ? { ...q, it: q.it.filter(z => !z.v), tot: undefined } : q) }; T[i] = Y.bank({ ask: `${say.split(/\. |: /)[0].replace(/\.$/, '')}. ${(say.match(/Stop at [^:.]*/) || ['Stop at ' + money(u * nw.length)])[0]}. Tap the ${isNote(u) ? 'note' : 'coin'}.`, vals: [u], want: u * nw.length, sol: nw.map(z => z.v), face, name: q => word(q), max: nw.length + 2, tell: n => `You have ${n.toLocaleString('en-US')}${isNote(u) ? '' : ' dh'}.`.replace(/You have (\d+)00\.$/, 'You have QR $1.'), D: on => { const D = JSON.parse(JSON.stringify(D0)); on.forEach((v, j) => D.rows[r].it.push({ id: 'q' + j, v })); return D; } }); return; }
+      // put the money down
+      if (/^(make|up|upTo)$/.test(p.kind) && nw.length && nw.length <= 6 && new Set(nw.map(z => z.r)).size === 1 && nw.length === b.filter(z => !has(z.id)).length && !(p.kind === 'make' && S.slice(i + 1).some(q => /^Add|^Put/.test(bare(q.say))))) {
+        const r = nw[0].r, want = sum(nw.map(z => z.v)), sol = nw.map(z => z.v), all = items(S[0].D).concat(b).filter(z => z.v).map(z => z.v), vals = [...new Set(sol)], F = FACE.slice().reverse();
+        for (const v of [...all, ...F.filter(v => v < Math.max(...sol) * 3 && isNote(v) === isNote(sol[0]))]) if (vals.length < 4 && !vals.includes(v)) vals.push(v); vals.sort((q, z) => q - z);
+        const to = (say.match(/(?:until we get to|to make|Count on:) ((?:QR )?\d[\d.]*(?: and \d+ dh| dh)?)\b/) || [])[1];
+        T[i] = Y.bank({ ask: p.kind === 'make' ? `Now put down what we still need. Tap the money.` : `${/until/.test(say) ? say.split(':')[0] : `Put down ${isNote(sol[0]) ? 'notes' : 'coins'}. Go up to ${money(target(S, i, want))}`}. Tap the money.`, vals, want, sol, face, name: v => word(v), max: Math.max(8, sol.length + 3), tell: n => `You put down ${money(n)}.`,
+          D: on => { const D = JSON.parse(JSON.stringify(A)); while (D.rows.length <= r) D.rows.push({ ...B.rows[D.rows.length], it: [], tot: undefined, hit: 0 }); on.forEach((v, j) => D.rows[r].it.push({ id: 'q' + j, v })); return D; } }); void to; return; }
+      // take money away
+      if (xs.length && xs.length <= 8 && /^Take away|^We still take/.test(say)) { const want = sum(xs.map(z => z.v)), can = a.filter(z => z.v && !z.x), V = id => can.find(z => z.id === id).v; T[i] = Y.pick({ ask: `${say.split(/(?<=[a-z0-9])\. /)[0].replace(/\.$/, '')}. Tap ${xs.length > 1 ? 'the money' : 'it'}.`, at: ids(can), want: xs.map(z => z.id), many: 1, D: A, no: (can.find(z => z.v !== want) || {}).id, fit: on => sum(on.map(V)) === want, hint: `Tap ${money(want)} in all.` }); return; }
+      // the coin or the note that is asked for
+      if (/^(find|same value|greatest|pick)$/.test(p.kind) && ok.length && ok.length <= 6 && b.length > ok.length && ok.every(z => has(z.id)) && !items(S[S.length - 1].D).every(z => z.ok)) { const can = a.filter(z => !z.x); if (can.length > ok.length) { const rest = /True|False|Yes|No\b/.test((x.say.match(/class="dm-a">(True|False|Yes|No)</) || [])[1] || ''); if (!rest) { T[i] = Y.pick({ ask: `Find: ${lbl()}. Tap ${ok.length > 1 ? 'them' : 'it'}.`, at: ids(can), want: ok.map(z => z.id), D: A, hint: 'Read each one again.' }); return; } } }
+      // the notes in order
+      if (p.kind === 'order' && i === S.length - 1) { const L = B.rows.flatMap(r => r.it).filter(z => z.v), D0 = S[0].D; if (L.length > 1 && L.length < 7 && L.every(z => items(D0).some(q => q.id === z.id))) { T[i] = Y.pick({ ask: `Tap them in order. ${/bigger/.test(say) ? 'The least goes first.' : 'The greatest goes first.'}`, at: ids(L), seq: 1, want: L.map(z => z.id), D: D0, hint: 'Read the numbers again.' }); return; } }
+      // the row that is more
+      const h = B.rows.map((r, j) => r.hit && !(A.rows[j] || {}).hit ? j : -1).filter(j => j >= 0), m = say.match(/is (more|less) than/); if (p.kind === 'compare' && h.length === 1 && m && B.rows.length > 1) { const D0 = JSON.parse(JSON.stringify(A)), tf = (x.say.match(/class="dm-a">(True|False)</) || [])[1], w = /least|less|smallest/.test(say) ? 'less' : 'more';
+        T[i] = Y.pick({ ask: `Which one is ${w}? Tap it.${tf ? ` True or false? [[True|False:${tf}]]` : ''}`, want: h, D: D0, hint: 'Look at the 2 totals.', at: () => { const L = layDm(D0); return L.R.map((o, j) => ({ a: j, x: 5, y: o.y0, w: L.W - 10, h: o.y1 - o.y0, l: 'This one' })); } }); }
+    });
+    return T;
+  }
+  // where a count up ends: the amount that is named with "until we get to" or "up to", else what is put down
+  const target = (S, i, want) => { for (let k = i; k >= 0; k--) { const m = S[k].say.replace(/<[^>]+>/g, '').match(/(?:up to|get to|need) QR ([\d.]+)(?: and (\d+) dh)?/); if (m) return Math.round(+m[1] * 100) + (+m[2] || 0); } return want; };
 
   function planOf(s, I) {
     if (!I) return null;
@@ -157,14 +192,19 @@
 
     /* find: "Circle the 10 dh coin", the note worth the most, "What is this note?" */
     { const m = T.match(/circle the (?:QR (\d+) note|(\d+) dh coin)/i), most = /(note|coin) (?:is )?(?:worth|with|has) (?:the )?(most|more|greater|greatest)|greater value|which (note|coin) (is worth more|has the greater)/i.test(T), one = cfgIt.length === 1 && /what is this (note|coin)|how much is this/i.test(T);
-      const lo = /(?:smallest|least) value|worth (?:the )?least/i.test(T), t = m ? (m[1] ? +m[1] * 100 : +m[2]) : lo ? Math.min(...cfgIt) : most ? Math.max(...cfgIt) : one ? cfgIt[0] : 0;
+      const lo = /(?:smallest|least) value|worth (?:the )?least/i.test(T), t = m ? (m[1] ? +m[1] * 100 : +m[2]) : /circle the riyal note/i.test(T) && cfgIt.filter(isNote).length === 1 ? cfgIt.find(isNote) : lo ? Math.min(...cfgIt) : most ? Math.max(...cfgIt) : one ? cfgIt[0] : 0;
       if (t && cfgIt.includes(t) && cfgIt.length <= 6 && !same(cfgIt) && !asksTF) {
         const mix = most && cfgIt.some(isNote) && cfgIt.some(v => !isNote(v)), it = mk(cfgIt, 'c'), k = cfgIt.indexOf(t); if (one ? !ok(t) : most && !ok(t)) return null;
-        return plan('find', d => `${EQ0(lo ? 'Worth the least' : most ? 'Worth the most' : one ? 'This ' + word(t) : 'Find ' + nm(t))}${TK.EQ.a(nm(t), d)}`, [
+        return plan('find', d => `${EQ0(lo ? 'Worth the least' : most ? 'Worth the most' : one ? 'This ' + word(t) : /riyal note/i.test(T) ? 'The riyal note' : 'Find ' + nm(t))}${TK.EQ.a(nm(t), d)}`, [
           { say: one ? `Look at the ${word(t)}. Find the number on it.` : `Look at the money. Read the number on each one.`, D: { rows: [{ it }] } },
-          !one && { say: mix ? `Change riyals to dirhams: ${o(cfgIt.filter(isNote).map(v => `${nm(v)} = ${v} dh`).join(', '))}.` : `Read them: ${o(cfgIt.map(nm).join(', '))}.`, D: { rows: [{ it: it.map(x => Object.assign({}, x, { run: mix ? x.v + ' dh' : nm(x.v) })) }] } },
-          { say: `${mix ? `${t} is more than ${Math.min(...cfgIt)}. ` : lo ? `${S5(t)} is the smallest number. ` : most ? `${S5(t)} is the greatest number. ` : one ? `The number is ${o(S5(t))}. ` : ''}${one ? `It is a ${a(nm(t) + ' ' + word(t))}` : `Circle the ${a(nm(t) + ' ' + word(t))}`}.` + SM.end(`The number tells how much the ${word(t)} is worth.`, `This ${word(t)} is <b>${nm(t)}</b>.`), D: { rows: [{ it: it.map((x, i) => Object.assign({}, x, { run: mix ? x.v + ' dh' : nm(x.v), ok: i === k })) }] } }]);
+          !one && { say: /riyal note/i.test(T) ? `QR means riyals. Riyals are ${o('notes')}. dh means dirhams. Dirhams are ${g('coins')}.` : mix ? `Change riyals to dirhams: ${o(cfgIt.filter(isNote).map(v => `${nm(v)} = ${v} dh`).join(', '))}.` : `Read them: ${o(cfgIt.map(nm).join(', '))}.`, D: { rows: [{ it: it.map(x => Object.assign({}, x, { run: mix ? x.v + ' dh' : nm(x.v) })) }] } },
+          { say: `${mix ? `${t} is more than ${Math.min(...cfgIt)}. ` : lo ? `${S5(t)} is the smallest number. ` : most ? `${S5(t)} is the greatest number. ` : one ? `The number is ${o(S5(t))}. ` : ''}${one ? `It is a ${a(nm(t) + ' ' + word(t))}` : `Circle the ${a(nm(t) + ' ' + word(t))}`}.` + (/riyal note/i.test(T) ? SM.end('Riyals are notes. Dirhams are coins.', `<b>${nm(t)}</b> is a note.`) : SM.end(`The number tells how much the ${word(t)} is worth.`, `This ${word(t)} is <b>${nm(t)}</b>.`)), D: { rows: [{ it: it.map((x, i) => Object.assign({}, x, { run: mix ? x.v + ' dh' : nm(x.v), ok: i === k })) }] } }]);
       } }
+
+    // "Circle the coin with the same value as the counter": the counter's number on 1 coin
+    if (/coin with the same value as the counter/i.test(T)) { const am = amts(ansT), t = am.length === 1 ? am[0].v : 0, it = mk(cfgIt, 'c'), k = cfgIt.indexOf(t); if (!t || k < 0 || cfgIt.some(isNote) || same(cfgIt) || cfgIt.length > 4) return null;
+      const top = { lab: 'Counter', it: [{ id: 't', t: `${t} dot${t === 1 ? '' : 's'}`, c: 'y' }] }, R = it.map(x => Object.assign({}, x, { run: String(x.v), rc: 'o' }));
+      return plan('same value', d => `${EQ0('The same value')}${TK.EQ.a(nm(t), d)}`, [{ say: `Count the dots on the counter: ${y(t)}. The counter is worth ${y(t)}.`, D: { rows: [top, { it }] } }, { say: `Read the number on each coin: ${o(cfgIt.join(', '))}.`, D: { rows: [top, { it: R }] } }, { say: `The counter is ${t} and this coin is ${t}. Circle the ${a(nm(t) + ' coin')}.` + SM.end('The number tells how much the coin is worth.', `<b>${t}</b> and <b>${nm(t)}</b>: the same value.`), D: { rows: [top, { it: R.map((x, i) => Object.assign({}, x, i === k ? { ok: 1 } : { dim: 1 })) }] } }]); }
 
     { const m = T.match(/(how many|circle all the|count the) (?:QR (\d+) notes|(\d+) dh coins)(?=\?|\.)/i), t = m ? (m[2] ? +m[2] * 100 : +m[3]) : 0, n = cfgIt.filter(v => v === t).length;
       if (n > 1 && n < cfgIt.length && !/worth|make/i.test(T)) { if (!bare.includes(n)) return null; let k = 0; const it = mk(cfgIt, 'c'); return plan('find', d => `${EQ0(nm(t) + ' ' + word(t) + 's')}${TK.EQ.a(n, d)}`, [
@@ -184,9 +224,12 @@
     let grp = sets; if (!grp && /who has more|which is more|more money/i.test(T)) { const P = T.split(/(?<=\.)\s/).map(z => ({ lab: (z.match(/([A-Z][a-z]+) has/) || [])[1], vs: inWords(z) })).filter(z => z.lab && z.vs); if (P.length === 2) grp = P; }
     if (!grp && /which is more|bigger total/i.test(T)) { const u = [...new Set(cfgIt)]; if (u.length === 2) grp = u.map((v, i) => ({ lab: 'AB'[i], anon: 1, vs: cfgIt.filter(x => x === v) })); }
     if (!grp && /<, >/.test(T) && L.length === 2) grp = L.map((x, i) => ({ lab: 'AB'[i], anon: 1, amt: 1, vs: split(x.v) }));
+    // "Sara has 30 dh. Ali has QR 3.": each amount as real money
+    if (!grp && /who has more/i.test(T) && L.length === 2) { const P = T.split(/(?<=\.)\s/).map(z => ({ lab: (z.match(/([A-Z][a-z]+) has/) || [])[1], am: amts(z) })).filter(z => z.lab && z.am.length === 1); if (P.length === 2) grp = P.map(z => ({ lab: z.lab, amt: 1, vs: split(z.am[0].v) })); }
+    const top1 = /greatest amount/i.test(T); if (!grp && top1 && I.opts.length > 2 && I.opts.length <= 4) { const G2 = I.opts.map(z => ({ lab: z.id, amt: 1, am: amts(tidy(z.t)) })); if (G2.every(r => r.am.length === 1)) grp = G2.map(r => ({ lab: r.lab, amt: 1, vs: split(r.am[0].v) })); }
     const not = /not (?:QR )?\d/i.test(T); if (!grp && I.opts.length >= 2 && I.opts.length <= 4) { const G1 = I.opts.map(z => ({ lab: z.id, vs: /\+/.test(z.t) && !/dh|QR/.test(z.t) ? TK.numsIn(z.t) : amts(tidy(z.t)).map(x => x.v) })); if (G1.every(r => r.vs.length > 1 && r.vs.every(v => FACE.includes(v)))) grp = G1; }
     if (grp && grp.some(r => r.vs.length > 13)) return null;
-    if (grp && /more|greater|less|<|worth|same|who|makes?|which shows|equal/i.test(T) && !/how many|how much more|altogether/i.test(T)) {
+    if (grp && /more|greate|less|<|worth|same|who|makes?|which shows|equal/i.test(T) && !/how many|how much more|altogether/i.test(T)) {
       const tot = grp.map(r => sum(r.vs)), tg = (T.match(/(?:worth(?: the same as)?|shows?|makes?|not) (QR \d+(?: and \d+ dh)?|\d+ (?:dh|dirhams|riyals)(?: and \d+ dirhams)?)/i) || [])[1], tv = tg ? amts(tidy(tg))[0].v : null;
       const row = (r, i, on, hit) => ({ lab: r.anon ? null : r.lab, it: on ? runs(mk(srt(r.vs), 'r' + i + '_')) : mk(srt(r.vs), 'r' + i + '_'), tot: on ? { t: M(tot[i]), c: 'n' } : null, hit });
       const say = (r, i) => { const it = runs(mk(srt(r.vs), 'q')), n = nums(it), c = i ? g : o; return `${r.amt ? (i ? 'Look at the second amount' : 'Look at the first amount') : 'Count ' + (r.anon ? 'the ' + nm(r.vs[0]) + ' coins' : r.lab)}: ${n.length < 2 ? '' : r.vs.some(isNote) && r.vs.some(v => !isNote(v)) ? c('QR ' + sum(r.vs.filter(isNote)) / 100) + ' and ' + c(sum(r.vs.filter(v => !isNote(v))) + ' dh') + '. That is ' : c(lst(n)) + '. That is '}${M(tot[i])}.`; };
@@ -198,7 +241,9 @@
         else if (h < 0) { if (!/same|equal|true|yes|=/i.test(near)) return null; res = 'the same'; end = `${M(p)} and ${M(q)} are ${a('the same')}.`; }
         else { if (!asksTF && !new RegExp('(^|[^A-Za-z])' + nmR(h) + '\\b').test(ansT || near) && !(grp[h].anon && new RegExp('(^|\\D)' + tot[h] + '( dirhams|$)').test((ansT || near).trim()))) return null; res = nmR(h); end = `${M(tot[h])} is ${less ? 'less' : 'more'} than ${M(tot[1 - h])}. ${grp[h].anon ? 'Circle' : 'It is'} ${a(res)}.`; }
         why = 'We compare how much it is worth, not how many coins.'; echo = h < 0 ? 'They are <b>the same</b>.' : `<b>${M(tot[h < 0 ? 0 : h])}</b> is ${less ? 'less' : 'more'}.`;
-        if (asksTF) { const c = I.claim ? I.claim.say.toLowerCase() : Q, ps = grp.map(r => { const k = c.search(new RegExp('(^|[^a-z0-9])' + r.lab.toLowerCase() + '(?![a-z])')); return k < 0 ? 1e9 : k; }), t = /same|equal/.test(c) ? h < 0 : /more/.test(c) && Math.min(...ps) < 1e9 ? h === (ps[0] < ps[1] ? 0 : 1) : null; if (t == null || t !== isT) return null; end += ` ${a(YN)}.`; res = YN; } }
+        if (asksTF) { const c = I.claim ? I.claim.say.toLowerCase() : Q, ps = grp.map(r => { const k = c.search(new RegExp('(^|[^a-z0-9])' + r.lab.toLowerCase() + '(?![a-z])')); return k < 0 ? 1e9 : k; }), al = c.match(/(\d+) coins are always more (?:money )?than (\d+) coins/), t = al ? h >= 0 && grp[h].vs.length === +al[1] : /same|equal/.test(c) ? h < 0 : /more/.test(c) && Math.min(...ps) < 1e9 ? h === (ps[0] < ps[1] ? 0 : 1) : null; if (t == null || t !== isT) return null; end += ` ${a(YN)}.`; res = YN; } }
+      else if (top1 && tv == null) { const mx = Math.max(...tot), h = tot.indexOf(mx); if (tot.filter(v => v === mx).length > 1 || !new RegExp('^\\W*' + grp[h].lab + '\\b').test((ansT || near).trim())) return null; const r = Math.floor(mx / 100), n = tot.filter(v => Math.floor(v / 100) === r).length, S = [{ say: `Read each amount. Look at the riyals first.`, D: { box: 1, rows: grp.map((q, j) => row(q, j, false)) } }, { say: `The most riyals: ${o('QR ' + r)}. ${n > 1 ? `${n} amounts have QR ${r}. Now look at their dirhams.` : 'Only 1 amount has this.'}`, D: { box: 1, rows: grp.map((q, j) => row(q, j, true)) } }];
+        return plan('greatest', d => `${EQ0('The greatest')}${TK.EQ.a(M(mx), d)}`, S.concat({ say: `${n > 1 ? `The most dirhams: ${g(mx % 100 + ' dh')}. ` : ''}Circle ${a(`${grp[h].lab}) ${M(mx)}`)}.` + SM.end('Riyals are worth more than dirhams.', `Riyals first. <b>Then dirhams.</b>`), D: { box: 1, rows: grp.map((q, j) => row(q, j, true, j === h)) } })); }
       else return null;
       st.push({ say: end + SM.end(why, echo), D: { box: 1, rows: grp.map((q, j) => row(q, j, true, hit[j])) } });
       return plan('compare', d => asksTF ? `${EQ0('Is it true?').replace('<span class="eq-op">=</span>', '')}${TK.EQ.a(res, d)}` : tot.length === 2 && tv == null ? `${TK.EQ.g(grp[0].anon ? M(tot[0]) : grp[0].lab)}${EQ1('or')}${TK.EQ.g(grp[1].anon ? M(tot[1]) : grp[1].lab)}${EQ1(':')}${TK.EQ.a(res, d)}` : `${EQ0('Makes ' + M(tv))}${TK.EQ.a(res, d)}`, st);
@@ -544,8 +589,9 @@
     },
     summary: ctx => { const s = ctx.s; return { n: s.it.length, total: total(s), price: priceDh(s), values: s.it.map(x => x.v), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     note(ctx) { const s = ctx.s; return s.it.length ? '' : '<span>Tap a coin or note in the bank to put it on the mat.</span>'; },
-    demo(ctx, P) { if (!SM) return null; const s = JSON.parse(ctx.start || JSON.stringify(ctx.s)); return (I => SM.demo(ctx, planOf(s, I) || planB(s, I)))((window.AwsajDataQ || SM).info(P)); },
+    demo(ctx, P) { if (!SM) return null; const s = JSON.parse(ctx.start || JSON.stringify(ctx.s)); return (I => { const p = planOf(s, I) || planB(s, I), pl = SM.demo(ctx, p), Y = window.AwsajTry; return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y, s)) : pl; })((window.AwsajDataQ || SM).info(P)); },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, g = G(ctx), BP = bankPos(g), sel = new Set(ctx.sel && ctx.sel.ids || []), hh = H(s);
       let o = `<rect class="w2-tray${ctx.sel && ctx.sel.tray ? ' hi' : ''}" data-tray="1" x="6" y="6" width="${W - 12}" height="${TRAY - 12}" rx="18"/>` +
