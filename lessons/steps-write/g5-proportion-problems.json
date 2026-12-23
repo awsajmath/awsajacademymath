@@ -487,5 +487,41 @@
   },
   "fill": ["100", "300", "300"],
   "mid": {"3": ["100", null, null]}
+ },
+ "youdo-8": {
+  "goal": "We find: the crayons in 7 boxes.",
+  "steps": [
+   "4 boxes go with 56 crayons. Find them on the 2 lines.",
+   "4 boxes to 1 box: ÷ 4.",
+   "Do the same to the crayons: 56 ÷ 4 = 14.",
+   "1 box to 7 boxes: × 7.",
+   "So 7 boxes hold 14 × 7 = 98 crayons."
+  ],
+  "why": "No easy jump: find the middle mark first. Both lines change in the same way.",
+  "say": [
+   "Find 1 box first.",
+   "1 box: 14 crayons.",
+   "7 boxes: 98 crayons."
+  ],
+  "answer": "98 crayons",
+  "ask": "4 boxes hold 56 crayons. Find the crayons in 7 boxes. // [98] crayons",
+  "pic": {"fp": "134frxg", "first": true, "make": [["Lay 4 box cards in a row. Put a strip for 56 crayons under them.", {"k": "bar", "rows": [{"lab": "boxes", "n": [4, 14, "box", "y"]}, {"lab": "crayons", "parts": [[56, "56", "b"]]}]}], ["Fold the strip into 4 equal parts: 1 part for each box. How many crayons are in 1 part?", {"k": "bar", "rows": [{"lab": "boxes", "n": [4, 14, "box", "y"]}, {"lab": "crayons", "n": [4, 14, "?", "b"]}]}], ["Now lay 7 boxes. Lay 1 part under each box. How many crayons are there?", {"k": "bar", "rows": [{"lab": "boxes", "n": [7, 14, "box", "y"]}, {"lab": "crayons", "n": [7, 14, "?", "b"]}]}]], "see": [["Look at the 2 lines. 4 boxes go with 56 crayons.", {"k": "own", "marks": [["ring", 475, 2, 72, 204]], "crop": [40, -6, 734, 220]}], ["Go from 4 boxes to 1 box: ÷ 4.", {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "?", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[2, 1, "÷ 4"]]}], ["Do the same to the crayons: 56 ÷ 4 = ?", {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "?", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[2, 1, "÷ 4"], [2, 1, "÷ 4", "b"]]}], ["1 box has 14 crayons. Go from 1 box to 7 boxes: × 7.", {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "14", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[1, 3, "× 7"]]}], ["So do × 7 to the crayons too. Write the number of crayons.", {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "14", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[1, 3, "× 7"], [1, 3, "× 7", "b"]]}]], "write": [{"k": "own", "marks": [["ring", 475, 2, 72, 204]], "crop": [40, -6, 734, 220]}, {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "?", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[2, 1, "÷ 4"]]}, {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "14", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[2, 1, "÷ 4"], [2, 1, "÷ 4", "b"]]}, {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "14", "56", "?"], "at": [0, 1, 4, 7], "jumps": [[1, 3, "× 7"]]}, {"k": "dline", "top": ["boxes", "0", "1", "4", "7"], "bot": ["crayons", "0", "14", "56", "98"], "at": [0, 1, 4, 7], "jumps": [[1, 3, "× 7"], [1, 3, "× 7", "b"]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: the cost of 4 erasers, then circle it.",
+  "steps": [
+   "Double number line: erasers on top, QR below. Mark 12 erasers over QR 6.",
+   "12 erasers to 4 erasers: 12 ÷ 3 = 4. Write ÷ 3 over the jump.",
+   "Do the same to the cost: ÷ 3.",
+   "So 4 erasers cost QR 6 ÷ 3 = QR 2. Circle d)."
+  ],
+  "why": "The two lines change in the same way. 0 lines up with 0.",
+  "say": [
+   "12 to 4 is ÷ 3.",
+   "Do ÷ 3 to the cost.",
+   "QR 2: circle d)."
+  ],
+  "answer": "d) QR 2",
+  "keep": [1, 2, 3, [{"k": "dline", "top": ["erasers", 0, 4, 12], "bot": ["QR", 0, 2, 6], "at": [0, 4, 12], "jumps": [[2, 1, "÷ 3"], [2, 1, "÷ 3", "b"]]}, {"k": "cards", "items": ["a) QR 3", "b) QR 0.50", "c) QR 18", "d) QR 2"], "now": [3]}]]
  }
 }

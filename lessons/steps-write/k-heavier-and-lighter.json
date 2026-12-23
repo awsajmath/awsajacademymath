@@ -526,5 +526,21 @@
     ["So circle the row with counters left over.", {"k": "own", "crop": [-4, -4, 212, 100], "marks": [["line", 22, 40, 22, 52, "k"], ["line", 62, 40, 62, 52, "k"], ["line", 102, 40, 102, 52, "k"]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: all the words for the camel.",
+  "steps": [
+   "Think of a real camel.",
+   "Is it heavy? Yes.",
+   "Is it large? Yes.",
+   "So circle heavy and large."
+  ],
+  "why": "A real camel is heavy and large. We can circle 2 words.",
+  "say": [
+   "I can circle 2 words.",
+   "The camel is heavy and large."
+  ],
+  "answer": "The camel is heavy and large.",
+  "pic": {"fp": "e82ygi", "make": [["Look at a toy camel. Think of a real camel.", {"k": "own"}], ["Stand next to a real camel. Could you lift it?", {"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}], ["Hold up the word cards that fit.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["heavy", "light", "large", "small"]}]]], "see": [["Look at the camel. Think of a real camel.", {"k": "own"}], ["Think: a real camel and you on a big scale. Which side goes down?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["bal", "camel", "you", -1], ["opt", ["heavy", "light"]]]}]], ["Look at you next to a real camel. Is the camel large or small?", [{"k": "own", "marks": [["path", "M180,98 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0", "k"], ["line", 188, 106, 188, 128, "k"], ["line", 188, 128, 181, 146, "k"], ["line", 188, 128, 195, 146, "k"], ["line", 188, 112, 177, 121, "k"], ["line", 188, 112, 199, 121, "k"], ["t", 188, 161, "you", "k", 24]], "crop": [0, 22, 222, 154]}, {"k": "gk", "p": [["opt", ["large", "small"]]]}]], ["So circle all the words for the camel.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["heavy", "light", "large", "small"]]]}]]]}
  }
 }

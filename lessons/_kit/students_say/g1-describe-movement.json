@@ -25,6 +25,7 @@
   "170191caee": "*Backwards* is / the other way. | It faces left. / 2 squares backwards / is 2 squares [right].",
   "f0913c079c": "A route can have / *2 moves*. | [3] squares up, / then [2] squares right.",
   "6a75f9778f": "I do *1 move* / at a time. | Up: 1. Right: 1, 2, 3. / The dot is / [1 up and 3 right].",
-  "adc33ec9a9": "*Forwards* is / the way it faces. | It faces [down]. / I circle [b]."
+  "adc33ec9a9": "*Forwards* is / the way it faces. | It faces [down]. / I circle [b].",
+  "11ad871033": "A route can have / *2 moves*. | [4] squares left, / then [2] squares down."
  }
 }

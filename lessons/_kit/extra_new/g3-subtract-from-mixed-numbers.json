@@ -1,0 +1,526 @@
+{
+ "id": "G3_Subtract_from_mixed_numbers",
+ "module": "g3_subtract_from_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"3 2/7 − 6/7 on a number line. Partition 6/7 into 2/7 and 4/7.\",\n             svg=row(fnl(7, 2, lo=2, start=9, jump=-6, w=460, fs=24, marks={9: M(3, 2, 7)}), E(M(3, 2, 7), MINUS, (6, 7), \"=\", M(None, None, 7)), gap=24),\n             work=f'<p class=\"frame\">3 2/7 − 2/7 = {BOX} · then − 4/7 = {BOX}</p>', a=\"3 2/7 − 2/7 = 3, 3 − 4/7 = 2 3/7\",\n             notes=\"SAY: 'Jump back 2/7 to reach 3. That is part of 6/7. 4/7 more to go.' Jump back 4/7: 2 3/7. Students say: 'I partitioned 6/7 into 2/7 and 4/7.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 4, &quot;den&quot;: 7}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 2, &quot;den&quot;: 7}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 4, &quot;den&quot;: 7}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 3, &quot;num&quot;: 2, &quot;den&quot;: 7}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 7, &quot;shaded&quot;: 23, &quot;bars&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we subtract 6 sevenths from 3 and 2 sevenths on a number line.</p><h4>Teaching point</h4><p>Partition 6 sevenths into 2 sevenths and 4 sevenths to count back across 3.</p><h4>How to do it</h4><ol><li>Jump back 2 sevenths to reach 3.</li><li>6 sevenths is 2 sevenths and 4 sevenths.</li><li>Jump back 4 sevenths more.</li><li>Land on 2 and 3 sevenths.</li></ol><h4>Teacher words</h4><p>“Jump back to 3 first.”</p><h4>Students say</h4><p>“I partition 6 sevenths into 2 sevenths and 4 sevenths. Jump back 2 sevenths to 3. Then back 4 sevenths to 2 and 3 sevenths.”</p><h4>ELL access</h4><p>Students say: “I *partition* 6 sevenths / into 2 sevenths and 4 sevenths. | Jump back 2 sevenths to [3]. / Then back 4 sevenths / to [2 and 3 sevenths].”</p><h4>Tier 2-3 access</h4><p>Give the split: 6 sevenths is 2 sevenths and 4 sevenths is written. Student jumps back twice.</p><h4>Watch for</h4><p>One big jump that miscounts. Response: “Stop at 3. How many sevenths are left to take?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 2, &quot;to&quot;: 4, &quot;den&quot;: 7, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [&quot;3 2/7&quot;, &quot;3&quot;, &quot;2 3/7&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 3 and 2 sevenths on your desk number line.</li><li>Move it back 2 sevenths.</li><li>Move it back 4 more sevenths.</li><li>Read the number under the counter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 2, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [2, 3, 4], &quot;step&quot;: &quot;1/7&quot;, &quot;to&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to the number line on the slide.</li><li>Count the first 2 jumps back.</li><li>Count 4 more jumps back: 6 sevenths in all.</li><li>Read the mark where you land.</li></ol><h5>Teacher words</h5><p>“Jump back to the whole number first.”</p></details>",
+   "steps": {
+    "goal": "We find: 3 2/7 − 6/7.",
+    "steps": [
+     "Partition 6/7. 6/7 = 2/7 + 4/7.",
+     "Take away the first part. 3 2/7 − 2/7 = 3.",
+     "Take away the other part, 4/7, from 3. Count back 4 sevenths.",
+     "So 3 2/7 − 6/7 = 2 3/7. It is the same as 17/7."
+    ],
+    "why": "Stop at the whole number first. Then it is easy to go on.",
+    "say": [
+     "6 sevenths is 2 and 4 sevenths.",
+     "Back 2 sevenths to 3.",
+     "Then back 4 sevenths more."
+    ],
+    "answer": "3 2/7 − 6/7 = 2 3/7. We land on 3 first.",
+    "pic": {
+     "fp": "z82tew",
+     "make": [
+      [
+       "Make 3 2/7 with strips: 3 whole strips and 2 sevenths. We need to take 6/7 away.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          3,
+          1,
+          "3"
+         ],
+         [
+          2,
+          7,
+          "2/7",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "There are only 2 loose sevenths. Take those 2 first. How many sevenths must you still take?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "6/7",
+          "parts": [
+           [
+            2,
+            "2/7",
+            "g"
+           ],
+           [
+            4,
+            "?",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "6/7 is 2/7 and 4/7. Now 3 whole strips are left. Cut one strip into sevenths.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          7,
+          7,
+          "7/7",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 4 of these sevenths away. How many whole strips are left? How many sevenths?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          2,
+          1,
+          "2"
+         ],
+         [
+          7,
+          7,
+          "7/7",
+          "g"
+         ],
+         [
+          4,
+          7,
+          "take",
+          "y"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the number line. The blue dot is at 3 2/7. Each small jump is 1/7.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "6/7 is 2/7 and 4/7. First jump back 2/7. 3 2/7 − 2/7 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          260,
+          40,
+          325.7,
+          40,
+          "r"
+         ],
+         [
+          "t",
+          293,
+          8,
+          "2/7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          260,
+          140,
+          "?",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         520,
+         190
+        ]
+       }
+      ],
+      [
+       "We land on 3. That is a whole number.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          260,
+          40,
+          325.7,
+          40,
+          "r"
+         ],
+         [
+          "t",
+          293,
+          8,
+          "2/7",
+          "r",
+          26
+         ],
+         [
+          "path",
+          "M246 122 h28 v28 h-28 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         520,
+         190
+        ]
+       }
+      ],
+      [
+       "Now jump back 4/7 more. 3 − 4/7 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          260,
+          40,
+          325.7,
+          40,
+          "r"
+         ],
+         [
+          "t",
+          293,
+          8,
+          "2/7",
+          "r",
+          26
+         ],
+         [
+          "line",
+          128.6,
+          40,
+          250,
+          40,
+          "p"
+         ],
+         [
+          "t",
+          194,
+          8,
+          "4/7",
+          "p",
+          26
+         ],
+         [
+          "t",
+          128.6,
+          132,
+          "?",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         520,
+         190
+        ]
+       }
+      ],
+      [
+       "So count the sevenths after 2 to find where you land. Write the 2 answers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          128.6,
+          40,
+          250,
+          40,
+          "p"
+         ],
+         [
+          "t",
+          194,
+          8,
+          "4/7",
+          "p",
+          26
+         ],
+         [
+          "t",
+          128.6,
+          132,
+          "?",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         520,
+         190
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [],
+        "h": 90
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "6/7",
+          "parts": [
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "o"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ],
+           [
+            1,
+            "1/7",
+            "p"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            1,
+            "2/7"
+           ],
+           [
+            2,
+            5,
+            "4/7"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         260,
+         40,
+         325.7,
+         40,
+         "r"
+        ],
+        [
+         "t",
+         293,
+         8,
+         "2/7",
+         "r",
+         26
+        ],
+        [
+         "path",
+         "M246 122 h28 v28 h-28 Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        -24,
+        520,
+        190
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         260,
+         40,
+         325.7,
+         40,
+         "r"
+        ],
+        [
+         "t",
+         293,
+         8,
+         "2/7",
+         "r",
+         26
+        ],
+        [
+         "line",
+         128.6,
+         40,
+         250,
+         40,
+         "p"
+        ],
+        [
+         "t",
+         194,
+         8,
+         "4/7",
+         "p",
+         26
+        ],
+        [
+         "t",
+         128.6,
+         132,
+         "?",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -24,
+        520,
+        190
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          805.2,
+          83.2,
+          "2",
+          "b",
+          38
+         ],
+         [
+          "t",
+          860.5,
+          60.4,
+          "3",
+          "b",
+          27
+         ]
+        ],
+        "h": 85,
+        "crop": [
+         540,
+         28,
+         354,
+         112
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          260,
+          40,
+          325.7,
+          40,
+          "r"
+         ],
+         [
+          "t",
+          293,
+          8,
+          "2/7",
+          "r",
+          26
+         ],
+         [
+          "line",
+          128.6,
+          40,
+          250,
+          40,
+          "p"
+         ],
+         [
+          "t",
+          194,
+          8,
+          "4/7",
+          "p",
+          26
+         ],
+         [
+          "t",
+          128.6,
+          134,
+          "2 3/7",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         520,
+         190
+        ],
+        "h": 190
+       }
+      ]
+     ]
+    },
+    "ask": "3 2/7 − 6/7 on a number line. Partition 6/7 into 2/7 and 4/7. // 3 2/7 − 2/7 = [3] then 3 − 4/7 = [2 3/7]"
+   },
+   "g3": {
+    "say": "Let's split 6/7 into 2/7 and 4/7 on the number line.",
+    "ask": "What is 3 − 4/7?",
+    "right": "3 2/7 − 2/7 = 3, 3 − 4/7 = 2 3/7",
+    "mistake": "Writes 3 4/7: counts forward from 3."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

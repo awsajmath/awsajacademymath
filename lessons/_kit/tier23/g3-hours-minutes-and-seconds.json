@@ -29,6 +29,8 @@
   "33e7c05f11": "Pattern first: 1 minute = 60, 2 minutes = 120. Then 3 minutes.",
   "672f9274dd": "Pattern first: 1 hour = 60, 2 hours = 120. Then 4 hours.",
   "6364a8e379": "Prerequisite first: 1 minute = 60 seconds. Then 60 + 60 for 2 minutes.",
-  "3b674d0c46": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "3b674d0c46": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5bd7079401": "Give the first step: 8:47 + 49 minutes = 9:36 is written. Student draws only the hands.",
+  "8019257de6": "Choice of 2: 1 hour is 60 minutes or 100 minutes? Count the minute marks on a clock first."
  }
 }

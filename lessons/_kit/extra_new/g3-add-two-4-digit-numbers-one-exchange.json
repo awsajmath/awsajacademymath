@@ -1,0 +1,421 @@
+{
+ "id": "G3_Add_two_4digit_numbers_one_exchange",
+ "module": "g3_add_two_4digit_one_exchange",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Khalid runs 381 m. Dana runs 254 m. How far do they run altogether?\", svg=\"\", work=fr(\"381 + 254 = {B} m\"), a=\"635 m\", calc=False,\n             notes=\"ASK: 'Put together: add.' Line up in columns. Tens: 8 + 5 = 13: exchange. Hundreds: 3 + 2 + 1 = 6. 635 m.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 381, &quot;b&quot;: 254, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [381, 254]}]\"></div><h4>Introduce</h4><p>In this problem Khalid and Dana run.</p><h4>Teaching point</h4><p>Put together: add the two parts to find the whole.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 381 and 254.</li><li>Draw a Put together bar.</li><li>Write 381 + 254 = ?</li><li>Solve: 381 + 254 = 635.</li><li>Check: 635 − 254 = 381.</li><li>Why? Point to the whole.</li></ol><h4>Students say</h4><p>“Altogether means add the parts. 8 + 5 = 13 tens: exchange. 381 + 254 = 635. They run 635 m.”</p><h4>ELL access</h4><p>Students say: “*Altogether* means / add the parts. | 8 + 5 = 13 tens: exchange. / 381 + 254 = [635]. / They run [635] m.”</p><h4>Tier 2-3 access</h4><p>Smaller: 81 + 54 first. Then 381 + 254.</p><h4>Watch for</h4><p>Misaligned digits. Response: “Ones under ones.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 381, &quot;b&quot;: 254, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 635}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 381 and 254 with base 10 flats, rods and cubes.</li><li>Put the blocks for both numbers together.</li><li>Exchange 10 for 1 in any place with 10 or more.</li><li>Read the total.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 381, &quot;b&quot;: 254, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw dots for 381 and 254 on an H T O chart.</li><li>Circle 10 dots in each column that has 10 or more.</li><li>Draw 1 dot in the next column for each circle.</li><li>Count the dots in each column.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 381, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 254, &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Teacher words</h5><p>“10 in a column? Exchange it for 1 in the next column.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [381, 254]}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Khalid runs 381 m. Dana runs 254 m. How far do they run altogether?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [381, 254]}}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 381, &quot;b&quot;: 254, &quot;op&quot;: &quot;+&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 381 m + 254 m = ? m",
+    "steps": [
+     "Draw a bar model. The parts are 381 m and 254 m.",
+     "Ones: 1 + 4 = 5.",
+     "Tens: 8 + 5 = 13. Exchange 10 tens for 1 hundred.",
+     "Hundreds: 3 + 2 + 1 = 6.",
+     "So 381 m + 254 m = 635 m."
+    ],
+    "why": "Altogether means put the 2 parts together, so we add.",
+    "say": [
+     "Altogether means add.",
+     "8 + 5 = 13 tens: exchange.",
+     "381 + 254 = 635 m."
+    ],
+    "answer": "381 + 254 = 635 m.",
+    "seePics": [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          381,
+          "381 m",
+          "r"
+         ],
+         [
+          254,
+          "254 m",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "381",
+       "254"
+      ],
+      "ans": "???",
+      "heads": true
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "381 m + 254 m = ? m"
+      ]
+     }
+    ],
+    "makePics": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        8,
+        1,
+        {
+         "lab": "381"
+        }
+       ],
+       [
+        "b10",
+        2,
+        5,
+        4,
+        {
+         "lab": "254"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        3,
+        8,
+        1,
+        {
+         "a": [
+          2,
+          5,
+          4
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        6,
+        3,
+        5,
+        {
+         "lab": "?"
+        }
+       ],
+       [
+        "t",
+        "10 tens → 1 hundred",
+        "g",
+        26
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Khalid runs 381 m and Dana runs 254 m.",
+    "ask": "How far do they run in all?",
+    "right": "635 m",
+    "mistake": "Writes 5,135 m: puts 13 tens in one column."
+   },
+   "materials": "6 base 10 flats, 13 base 10 rods, 5 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Find the missing digit.\", svg=colm(\"?36\", \"228\", \"+\", ans=\"764\"), work=\"\", a=\"5 (536 + 228 = 764)\",\n             notes=\"Work from the ones: 6 + 8 = 14, write 4, exchange. Tens: 3 + 2 + 1 = 6. Hundreds: ? + 2 = 7, so ? is 5. Check: 536 + 228 = 764.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 536, &quot;b&quot;: 228, &quot;op&quot;: &quot;+&quot;}]\"></div><h4>Introduce</h4><p>In this problem a digit is missing.</p><h4>Teaching point</h4><p>Work from the ones so you know if an exchange went into the next column.</p><h4>How to do it</h4><ol><li>Start with the ones: 6 + 8 = 14. Exchange.</li><li>Tens: 3 + 2 + 1 = 6.</li><li>Hundreds: ? + 2 = 7.</li><li>The digit is 5.</li></ol><h4>Students say</h4><p>“I start with the ones. 6 + 8 = 14: exchange. 5 + 2 = 7. The missing digit is 5. 536 + 228 = 764.”</p><h4>ELL access</h4><p>Students say: “I start with the *ones*. / 6 + 8 = 14: exchange. | [5] + 2 = 7. / The missing digit is [5]. / 536 + 228 = 764.”</p><h4>Tier 2-3 access</h4><p>Give the first step: ones 14 and tens 6 are written. Student finds ? + 2 = 7.</p><h4>Watch for</h4><p>Writing 4 (thinks an exchange went into the hundreds). Response: “Was there a small 1 under the hundreds?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 536, &quot;b&quot;: 228, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 228 with base 10 flats, rods and cubes.</li><li>Add 3 rods and 6 cubes.</li><li>Make the exchange.</li><li>Add flats one at a time until the total is 764.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 228, &quot;b&quot;: 36, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the ones: 6 + 8 = 14, so 1 ten is exchanged.</li><li>Point to the tens: 3 + 2 + 1 = 6.</li><li>Point to the hundreds.</li><li>Find the digit that adds to 2 to make 7.</li></ol><h5>Teacher words</h5><p>“Work from the ones. Use the total.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 536, &quot;b&quot;: 228, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 536, &quot;b&quot;: 228, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 536}]\"></div>",
+   "steps": {
+    "goal": "We find: the missing digit.",
+    "steps": [
+     "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten.",
+     "Tens: 3 + 2 + 1 = 6. There is no exchange.",
+     "Hundreds: the digit + 2 = 7.",
+     "So 7 − 2 = 5. The missing digit is 5: 536 + 228 = 764."
+    ],
+    "why": "We start with the ones. Then we know each exchange.",
+    "say": [
+     "14 ones: exchange.",
+     "6 tens: no exchange.",
+     "The missing digit is 5."
+    ],
+    "answer": "The missing digit is 5: 536 + 228 = 764.",
+    "pic": {
+     "make": [
+      [
+       "Build 228. Build 3 tens and 6 ones above it. The hundreds are missing.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "T": 3,
+          "O": 6
+         },
+         {
+          "H": 2,
+          "T": 2,
+          "O": 8
+         }
+        ]
+       }
+      ],
+      [
+       "Push the counters together. Ones: 6 + 8 = ?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 5,
+          "O": 14
+         }
+        ]
+       }
+      ],
+      [
+       "6 + 8 = 14. Exchange 10 ones for 1 ten.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 5,
+          "O": 14
+         }
+        ],
+        "gone": {
+         "O": 10
+        }
+       }
+      ],
+      [
+       "Put the new ten with the tens. How many tens now?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 5,
+          "O": 4
+         }
+        ],
+        "add": {
+         "T": 1
+        }
+       }
+      ],
+      [
+       "There are 6 tens. The total has 7 hundreds. How many more hundreds do you need?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 2,
+          "T": 5,
+          "O": 4
+         }
+        ],
+        "add": {
+         "T": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Start with the ones: 6 + 8 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          151,
+          37,
+          52,
+          164
+         ]
+        ]
+       }
+      ],
+      [
+       "6 + 8 = 14. The 4 is there. Exchange 10 ones: a small 1 in the tens.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          151,
+          37,
+          52,
+          164
+         ],
+         [
+          "t",
+          139,
+          50,
+          "1",
+          "g",
+          19
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the tens. 3 + 2 + 1 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          139,
+          50,
+          "1",
+          "g",
+          19
+         ],
+         [
+          "ring",
+          97,
+          37,
+          52,
+          164
+         ]
+        ]
+       }
+      ],
+      [
+       "3 + 2 + 1 = 6. The 6 is there. There is no exchange.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          139,
+          50,
+          "1",
+          "g",
+          19
+         ],
+         [
+          "ring",
+          97,
+          37,
+          52,
+          164
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the hundreds. The missing digit + 2 must make 7.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          139,
+          50,
+          "1",
+          "g",
+          19
+         ],
+         [
+          "ring",
+          43,
+          37,
+          52,
+          164
+         ]
+        ]
+       }
+      ],
+      [
+       "Think of the 7 hundreds. 2 hundreds are here. What is missing?",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "marks": [
+          [
+           "t",
+           139,
+           50,
+           "1",
+           "g",
+           19
+          ],
+          [
+           "ring",
+           43,
+           37,
+           52,
+           164
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pw",
+           "700",
+           [
+            "?",
+            "200"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the missing digit in the box. Add again to check.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          139,
+          50,
+          "1",
+          "g",
+          19
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "pxfk7b"
+    },
+    "box": [
+     "5"
+    ]
+   },
+   "g3": {
+    "say": "Find the missing hundreds digit.",
+    "ask": "Was there a small 1 under the hundreds?",
+    "right": "5",
+    "mistake": "Writes 9: adds 7 + 2 instead of finding what plus 2 makes 7."
+   },
+   "materials": "7 base 10 flats, 6 base 10 rods, 14 base 10 unit cubes"
+  }
+ ]
+}

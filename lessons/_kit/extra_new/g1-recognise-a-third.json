@@ -1,0 +1,307 @@
+{
+ "id": "G1_Recognise_a_third",
+ "module": "g1_recognise_a_third",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"How much is shaded? Circle.\", svg=pie(3, shaded=(1,), r=66), work=mc(\"one fourth\", \"one half\", \"one third\"), a=\"C. one third\", notes=\"Assessment format: read all 3 choices aloud. Count the equal parts (3) and the shaded parts (1): one third.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3], &quot;shade&quot;: {&quot;3&quot;: 1}}]\"></div><h4>Introduce</h4><p>In this problem we choose the words for the shaded part.</p><h4>Teaching point</h4><p>3 equal parts and 1 is shaded: one third.</p><h4>How to do it</h4><ol><li>Count the equal parts: 3.</li><li>Count the shaded parts: 1.</li><li>Read the 3 choices.</li><li>Circle C, one third.</li></ol><h4>ELL access</h4><p>Students say: “A *third* is 1 / of 3 equal parts. | I circle [C], / [one third].” Read each choice aloud and point.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only one third and one fourth. Ask, how many equal parts?</p><h4>Watch for</h4><p>Circling one fourth. Response: “How many equal parts? 3 or 4?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut a paper circle into 3 equal parts like the picture.</li><li>Take the 3 parts apart.</li><li>Lay the parts on each other. Check they are the same size.</li><li>Color the part that is blue on the slide.</li></ol><h5>Visual</h5><ol><li>Point to the 3 lines in the circle.</li><li>Number the parts.</li><li>Point to the 1 blue part.</li></ol><h5>Teacher words</h5><p>“3 equal parts. 1 part is a third, because 3 of them make the whole.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fraction that is shaded.&quot;, &quot;choices&quot;: [&quot;1 half&quot;, &quot;1 third&quot;, &quot;1 quarter&quot;], &quot;answer&quot;: &quot;1 third&quot;, &quot;correct_when&quot;: &quot;Points to or taps 1 third: C. one third&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 1}, &quot;pics&quot;: {&quot;1 half&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;45.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;50.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;45.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;1&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;2&lt;/text&gt;&lt;/svg&gt;&quot;, &quot;1 third&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;30.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;35.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;30.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;65.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;30.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;1&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;3&lt;/text&gt;&lt;/svg&gt;&quot;, &quot;1 quarter&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;27.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;50.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;72.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;1&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;4&lt;/text&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much is shaded.",
+    "steps": [
+     "Count the equal parts: 3.",
+     "Count the shaded parts: 1.",
+     "1 of 3 equal parts is shaded.",
+     "So circle C, one third."
+    ],
+    "why": "1 of the 3 equal parts is shaded, so it is one third.",
+    "say": [
+     "3 equal parts.",
+     "1 part is shaded.",
+     "It is one third."
+    ],
+    "answer": "C, one third, is shaded.",
+    "ask": "How much is shaded? {A. one fourth|B. one half|*C. one third}",
+    "pic": {
+     "fp": "1tj49l1",
+     "first": true,
+     "make": [
+      [
+       "Cut a paper circle into 3 equal parts.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "path",
+          "M70,70 L70,4 M70,70 L127.2,103 M70,70 L12.8,103",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Lay the parts on each other. Are they the same size?",
+       {
+        "k": "own",
+        "h": 290
+       }
+      ],
+      [
+       "How many parts are blue?",
+       [
+        {
+         "k": "own",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? of 3 parts"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the circle. Count the equal parts.",
+       {
+        "k": "own",
+        "h": 290
+       }
+      ],
+      [
+       "There are 3 equal parts.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "t",
+          98,
+          52,
+          "1",
+          "n",
+          42
+         ],
+         [
+          "t",
+          70,
+          104,
+          "2",
+          "n",
+          42
+         ],
+         [
+          "t",
+          42,
+          52,
+          "3",
+          "n",
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count the blue parts.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ]
+        ]
+       }
+      ],
+      [
+       "1 of the 3 equal parts is blue.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ],
+         [
+          "t",
+          70,
+          104,
+          "1",
+          "n",
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "So read A, B and C. Circle the words for 1 of 3 equal parts.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ],
+         [
+          "t",
+          70,
+          104,
+          "1",
+          "n",
+          42
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "t",
+          98,
+          52,
+          "1",
+          "n",
+          42
+         ],
+         [
+          "t",
+          70,
+          104,
+          "2",
+          "n",
+          42
+         ],
+         [
+          "t",
+          42,
+          52,
+          "3",
+          "n",
+          42
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "3 equal parts"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ],
+         [
+          "t",
+          70,
+          104,
+          "1",
+          "n",
+          42
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 part is shaded"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ],
+         [
+          "t",
+          98,
+          52,
+          "1",
+          "n",
+          42
+         ],
+         [
+          "t",
+          70,
+          104,
+          "2",
+          "n",
+          42
+         ],
+         [
+          "t",
+          42,
+          52,
+          "3",
+          "n",
+          42
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 of 3 equal parts"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M70,70 L127.2,103 A66,66 0 0 1 12.8,103 Z",
+          "y"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "C. one third"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the parts, then name them.",
+    "ask": "How many equal parts are there?",
+    "right": "C. one third",
+    "mistake": "Circles one fourth."
+   },
+   "materials": "1 paper circle (to cut)"
+  }
+ ]
+}

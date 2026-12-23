@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Use the percent bar on your own.",
-   "ask": "What is 36 ÷ 4?",
+   "ask": "What is 48 ÷ 4?",
    "look_for": {
-    "right": "9",
-    "mistake": "Writes 3.6: finds 10%, not 25%."
+    "right": "12",
+    "mistake": "Writes 4.8: finds 10%, not 25%."
    }
   },
   {

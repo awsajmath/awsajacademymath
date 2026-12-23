@@ -442,5 +442,24 @@
     [{"k": "own", "marks": [["path", "M261.6 156.8 Q241.6 120.8 221.6 156.8", "r"], ["path", "M221.6 156.8 Q201.6 120.8 181.6 156.8", "r"], ["dot", 181.6, 164.8, "b"], ["t", 172, 102, "(3, 1)", "b", 36]], "h": 270}, {"k": "cards", "items": ["a) (7, 1)", "b) (3, 1)", "c) (5, 3)", "d) (3, 3)"], "w": 4, "now": [1]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Hamad right?",
+  "steps": [
+   "The blue rectangle is 2 squares wide. The yellow shape is 3 squares wide.",
+   "The left vertices move 4 squares, from 1 to 5.",
+   "The right vertices move 5 squares, from 3 to 8.",
+   "A translation keeps the size. Every vertex must move 4 squares.",
+   "So this is not a translation. Circle False."
+  ],
+  "why": "In a translation every vertex moves the same way, and the shape stays the same size.",
+  "say": [
+   "The yellow shape is wider.",
+   "The right side moved too far.",
+   "It is not a translation."
+  ],
+  "answer": "False. The yellow shape is wider.",
+  "pic": {"fp": "abk9va", "make": [["Cut out a paper rectangle. It covers the blue rectangle.", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v114 h-76 Z", "g"]]}], ["Slide it 4 squares right. Which number does its left side stop on?", {"k": "own", "marks": [["path", "M97.4 81.2 h76 v114 h-76 Z", "g"], ["arrow", 97.4, 214.2, 245.6, 214.2, "r"], ["t", 249.4, 233.2, "?", "r", 24]]}], ["Its left side stops at 5. Look at your paper rectangle on the yellow shape.", {"k": "own", "marks": [["path", "M249.4 81.2 h76 v114 h-76 Z", "g"]]}], ["Does your paper rectangle cover all of the yellow shape?", {"k": "own", "marks": [["path", "M249.4 81.2 h76 v114 h-76 Z", "g"], ["t", 344.4, 138.2, "?", "r", 24]]}]], "see": [["Look at the 2 shapes. Blue is the start. Yellow is after the move.", {"k": "own"}], ["Count the squares along the top. How wide is each shape?", {"k": "own", "marks": [["line", 97.4, 71.7, 173.4, 71.7, "r"], ["t", 135.4, 52.7, "?", "r", 24], ["line", 249.4, 71.7, 363.4, 71.7, "r"], ["t", 306.4, 52.7, "?", "r", 24]]}], ["Blue is 2 squares wide. Yellow is 3 squares wide.", {"k": "own", "marks": [["line", 97.4, 71.7, 173.4, 71.7, "r"], ["t", 135.4, 52.7, "2", "r", 26], ["line", 249.4, 71.7, 363.4, 71.7, "r"], ["t", 306.4, 52.7, "3", "r", 26]]}], ["Now look at the bottom left vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 97.4, 195.2, "r"], ["arrow", 97.4, 195.2, 243.70000000000002, 195.2, "r"], ["dot", 249.4, 195.2, "r"], ["t", 173.4, 218.0, "?", "r", 24]]}], ["It moves 4 squares. Look at the top right vertex. How many squares does it move?", {"k": "own", "marks": [["dot", 173.4, 81.2, "r"], ["arrow", 173.4, 81.2, 357.7, 81.2, "r"], ["dot", 363.4, 81.2, "r"], ["t", 268.4, 54.6, "?", "r", 24]]}], ["So did every vertex move the same? Circle True or False. Say why.", [{"k": "own", "marks": [["dot", 97.4, 195.2, "r"], ["arrow", 97.4, 195.2, 243.70000000000002, 195.2, "r"], ["dot", 249.4, 195.2, "r"], ["t", 173.4, 218.0, "4", "r", 26], ["dot", 173.4, 81.2, "r"], ["arrow", 173.4, 81.2, 357.7, 81.2, "r"], ["dot", 363.4, 81.2, "r"], ["t", 268.4, 54.6, "?", "r", 24]], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["line", 97.4, 71.7, 173.4, 71.7, "r"], ["t", 135.4, 52.7, "2", "r", 26], ["line", 249.4, 71.7, 363.4, 71.7, "r"], ["t", 306.4, 52.7, "3", "r", 26]]}, {"k": "own", "marks": [["dot", 97.4, 195.2, "r"], ["arrow", 97.4, 195.2, 243.7, 195.2, "r"], ["dot", 249.4, 195.2, "r"], ["t", 173.4, 220, "4", "r", 26]]}, {"k": "own", "marks": [["dot", 173.4, 81.2, "b"], ["arrow", 173.4, 81.2, 357.7, 81.2, "b"], ["dot", 363.4, 81.2, "b"], ["t", 268.4, 56, "5", "b", 26]]}, {"k": "own", "marks": [["dot", 97.4, 195.2, "r"], ["arrow", 97.4, 195.2, 243.7, 195.2, "r"], ["dot", 249.4, 195.2, "r"], ["t", 173.4, 220, "4", "r", 26], ["dot", 173.4, 81.2, "b"], ["arrow", 173.4, 81.2, 357.7, 81.2, "b"], ["dot", 363.4, 81.2, "b"], ["t", 268.4, 56, "5", "b", 26]]}, {"k": "own", "marks": [["dot", 97.4, 195.2, "r"], ["arrow", 97.4, 195.2, 243.7, 195.2, "r"], ["dot", 249.4, 195.2, "r"], ["t", 173.4, 220, "4", "r", 26], ["dot", 173.4, 81.2, "b"], ["arrow", 173.4, 81.2, 357.7, 81.2, "b"], ["dot", 363.4, 81.2, "b"], ["t", 268.4, 56, "5", "b", 26]]}]},
+  "ask": "Hamad says: “I translated the rectangle 4 squares right.” // True or False? {True|*False} Every vertex must move [4] squares."
  }
 }

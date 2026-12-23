@@ -1,0 +1,779 @@
+{
+ "id": "G1_Compare_numbers",
+ "module": "g1_compare_numbers",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 5,
+   "item": "dict(prompt=SYM, work=eq(\"30 + 8 {S} 78\") + eq(\"6 tens 2 ones {S} 4 tens 9 ones\"), a=\"38 < 78 · 62 > 49\", extra=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 62, &quot;b&quot;: 49}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we work out each number. Then we compare.</p><h4>Teaching point</h4><p>Work out the number, then compare.</p><h4>How to do it</h4><ol><li>I work out each number.</li><li>Then I compare.</li><li>30 + 8 = 38.</li><li>38 &lt; 78.</li><li>62 &gt; 49.</li></ol><h4>Teacher words</h4><p>“30 + 8 is? 6 tens 2 ones is?”</p><h4>Students say</h4><p>“I work out each number. Then I compare. 30 + 8 = 38. 38 &lt; 78. 62 &gt; 49.”</p><h4>ELL access</h4><p>Students say: “I work out each number. / Then I *compare*. | 30 + 8 = [38]. / 38 [&lt;] 78. / 62 [&gt;] 49.” Read each part aloud with a partner.</p><h4>Tier 2-3 access</h4><p>Fewer: do 30 + 8 and 78 only. Give the first step: 30 + 8 = 38.</p><h4>Watch for</h4><p>Writing 4 tens 9 ones as greater because 9 &gt; 2. Response: “Tens first.”</p><h4>If stuck</h4><p>Reteach the prerequisite: write the number first. 3 tens and 8 ones is 38: build it with rods and cubes.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 62, &quot;b&quot;: 49}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 30 + 8 with 3 rods and 8 cubes.</li><li>Build 78 next to it.</li><li>Build 6 tens 2 ones and 4 tens 9 ones.</li><li>Compare the rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 38 and 78: a line for each ten, a dot for each one.</li><li>Draw 62 and 49 the same way.</li><li>Compare the tens lines first.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 62, &quot;b&quot;: 49, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“Work out the number first. Then compare.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say greater than, less than or equal to for each one.&quot;, &quot;frame&quot;: &quot;60 + 7 is ___ 87.&quot;, &quot;correct_when&quot;: &quot;Says it (or shows the sign cards): 38 &lt; 78 \\u00b7 62 &gt; 49&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 38, &quot;b&quot;: 78}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "Work out each number first.",
+     "30 + 8 = 38. 38 and 78: 3 tens is less than 7 tens.",
+     "6 tens 2 ones is 62. 4 tens 9 ones is 49.",
+     "62 and 49: 6 tens is more than 4 tens.",
+     "So 38 < 78 and 62 > 49."
+    ],
+    "why": "After working out each number, the tens decide each pair.",
+    "say": [
+     "Work out each number.",
+     "Then compare the tens."
+    ],
+    "answer": "38 < 78 and 62 > 49.",
+    "pic": {
+     "fp": "7thum",
+     "first": true,
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cmp",
+         "30 + 8",
+         "78",
+         34
+        ],
+        [
+         "cmp",
+         "6 tens 2 ones",
+         "4 tens 9 ones",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "3",
+           "8"
+          ],
+          [
+           "7",
+           "8"
+          ]
+         ],
+         {
+          "names": [
+           "38",
+           "78"
+          ],
+          "hl": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "6",
+           "2"
+          ],
+          [
+           "4",
+           "9"
+          ]
+         ],
+         {
+          "names": [
+           "62",
+           "49"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "6",
+           "2"
+          ],
+          [
+           "4",
+           "9"
+          ]
+         ],
+         {
+          "names": [
+           "62",
+           "49"
+          ],
+          "hl": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "eq",
+         "38 {b:<} 78",
+         44
+        ],
+        [
+         "eq",
+         "62 {b:>} 49",
+         44
+        ]
+       ]
+      }
+     ],
+     "see": [
+      [
+       "Read the 2 pairs.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cmp",
+          "30 + 8",
+          "78",
+          34
+         ],
+         [
+          "cmp",
+          "6 tens 2 ones",
+          "4 tens 9 ones",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 30 + 8 and 78 in a chart. Compare the tens: 3 and 7.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "3",
+            "8"
+           ],
+           [
+            "7",
+            "8"
+           ]
+          ],
+          {
+           "names": [
+            "30 + 8",
+            "78"
+           ],
+           "hl": 0
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Write the next pair. Compare the tens: 6 and 4.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "6",
+            "2"
+           ],
+           [
+            "4",
+            "9"
+           ]
+          ],
+          {
+           "names": [
+            "6 tens 2 ones",
+            "4 tens 9 ones"
+           ],
+           "hl": 0
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So write <, > or =. The open side faces the greater number.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cmp",
+          "30 + 8",
+          "78",
+          34
+         ],
+         [
+          "cmp",
+          "6 tens 2 ones",
+          "4 tens 9 ones",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Make 30 + 8: 3 rods and 8 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {
+            "lab": "30 + 8"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 78. Which has more rods?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           3,
+           8,
+           {
+            "lab": "30 + 8"
+           }
+          ],
+          [
+           "b10",
+           0,
+           7,
+           8,
+           {
+            "lab": "78"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 6 tens 2 ones and 4 tens 9 ones. Which has more rods?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           2,
+           {
+            "lab": "6 tens 2 ones"
+           }
+          ],
+          [
+           "b10",
+           0,
+           4,
+           9,
+           {
+            "lab": "4 tens 9 ones"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Write <, > or =. // 30 + 8 [<] 78 // 6 tens 2 ones [>] 4 tens 9 ones"
+   },
+   "g3": {
+    "say": "Work out each number first.",
+    "ask": "What is 30 + 8?",
+    "right": "38 < 78 · 62 > 49",
+    "mistake": "Writes 6 tens 2 ones < 4 tens 9 ones because 9 is more than 2."
+   },
+   "materials": "20 base 10 rods, 27 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=SYM, svg=tabs(83, 87), work=eq(\"83 {S} 87\"), a=\"83 < 87\", extra=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 83}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 87}]\"></div><h4>Introduce</h4><p>In this problem we compare 83 and 87. The tens are the same.</p><h4>Teaching point</h4><p>Same tens: compare the ones.</p><h4>Teacher words</h4><p>“The tens are the same. Look at the ones.”</p><h4>Students say</h4><p>“The tens are the same. I compare the ones. 3 is less than 7. 83 &lt; 87.”</p><h4>ELL access</h4><p>Students say: “The tens are the same. / I compare / the *ones*. | 3 is less than 7. / 83 [&lt;] 87.” Point to the ones column.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: compare 3 and 7. Then 83 and 87.</p><h4>Watch for</h4><p>Writing =. Response: “Are the ones the same?”</p><h4>If stuck</h4><p>Reteach the prerequisite: same tens, then compare the ones. Build both with rods and cubes and count the cubes.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 80, &quot;to&quot;: 90, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [83, 87]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 83 and 87 with rods and cubes.</li><li>Count the rods in each.</li><li>Same rods: count the cubes.</li><li>More cubes is greater.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Mark 83 and 87 on a number line 80 to 90.</li><li>The one further right is greater.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 80, &quot;to&quot;: 90, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [83, 87]}]\"></div><h5>Teacher words</h5><p>“83 is less than 87.” The tens are the same, so we compare the ones.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the sign card: greater than, less than or equal to.&quot;, &quot;choices&quot;: [&quot;&lt;&quot;, &quot;=&quot;, &quot;&gt;&quot;], &quot;answer&quot;: &quot;&lt;&quot;, &quot;correct_when&quot;: &quot;Shows &lt;: 83 &lt; 87&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 83, &quot;b&quot;: 87}, &quot;pics&quot;: {&quot;&lt;&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&lt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;=&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;=&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;&gt;&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&gt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: <, > or = for 83 and 87.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "The tens are the same.",
+     "Compare the ones: 3 and 7.",
+     "3 is less than 7.",
+     "So write <: 83 < 87."
+    ],
+    "why": "The first different column decides: 7 ones is more than 3 ones.",
+    "say": [
+     "Start at the left.",
+     "First different column: the ones.",
+     "83 is less than 87."
+    ],
+    "answer": "83 < 87.",
+    "ask": "Write <, > or =. // 83 [<] 87"
+   },
+   "g3": {
+    "say": "The tens are the same, so look at the ones.",
+    "ask": "Which has more ones?",
+    "right": "83 < 87",
+    "mistake": "Writes = because both have 8 tens."
+   },
+   "materials": "16 base 10 rods, 10 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=SYM, work=eq(\"64 {S} 82\") + eq(\"64 {S} 58\") + eq(\"64 {S} 69\"), a=\"64 < 82 · 64 > 58 · 64 < 69\", extra=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 58}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 69}]\"></div><h4>Introduce</h4><p>In this problem we compare 64 with 3 numbers.</p><h4>Teaching point</h4><p>Compare one number with three others.</p><h4>Teacher words</h4><p>“Tens first. Same tens? Then the ones.”</p><h4>Students say</h4><p>“I compare the tens first. If the same, the ones. 64 &lt; 82. 64 &gt; 58. 64 &lt; 69.”</p><h4>ELL access</h4><p>Students say: “I compare / the *tens* first. / If the same, the ones. | 64 [&lt;] 82. / 64 [&gt;] 58. / 64 [&lt;] 69.” Say each sentence aloud before writing.</p><h4>Tier 2-3 access</h4><p>Fewer: do 64 and 82 only. Then 64 and 58.</p><h4>Watch for</h4><p>Writing &gt; for 64 and 69. Response: “Same tens. Compare 4 and 9.”</p><h4>If stuck</h4><p>Reteach the prerequisite: same tens, then compare the ones. Build both with rods and cubes and count the cubes.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 58}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 69}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [58, 64, 69, 82]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 64 with rods and cubes.</li><li>Build 82, 58 and 69 one at a time next to it.</li><li>Compare the rods first, then the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Mark 58, 64, 69 and 82 on a 0 to 100 line.</li><li>Further right is greater.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [58, 64, 69, 82]}]\"></div><h5>Teacher words</h5><p>“Tens first. Same tens? Then the ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say greater than, less than or equal to for each one.&quot;, &quot;frame&quot;: &quot;47 is ___ 91.&quot;, &quot;correct_when&quot;: &quot;Says it (or shows the sign cards): 64 &lt; 82 \\u00b7 64 &gt; 58 \\u00b7 64 &lt; 69&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 64, &quot;b&quot;: 82}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "64 and 82: the tens are 6 and 8. 64 is less.",
+     "64 and 58: the tens are 6 and 5. 64 is greater.",
+     "64 and 69: same tens. Ones: 4 and 9. 64 is less.",
+     "So 64 < 82, 64 > 58 and 64 < 69."
+    ],
+    "why": "In each pair, the first different column decides.",
+    "say": [
+     "Line up the digits.",
+     "Start at the left.",
+     "Find the first different column."
+    ],
+    "answer": "64 < 82, 64 > 58 and 64 < 69.",
+    "ask": "Write <, > or =. // 64 [<] 82  64 [>] 58  64 [<] 69"
+   },
+   "g3": {
+    "say": "Tens first, and if they match, the ones.",
+    "ask": "Which is greater, 64 or 69?",
+    "right": "64 < 82 · 64 > 58 · 64 < 69",
+    "mistake": "Writes 64 > 82 because 4 is more than 2."
+   },
+   "materials": "14 base 10 rods, 13 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-1",
+   "k": 8,
+   "item": "dict(prompt=\"Find 62 and 57 on the number line. Compare them.\", svg=nl(55, 65, 10, labels=\"all\", dots=[62, 57], W=520, fs=30), work=ph(62, 57),\n a=\"62 is greater than 57. 62 > 57\",\n notes=\"ASK: 'Which is further along?' Partners point, then say: '62 is greater than 57.' Then write it.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 65, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [57, 62]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 62, &quot;b&quot;: 57}]\"></div><h4>Introduce</h4><p>In this problem we compare 62 and 57 on a number line.</p><h4>Teaching point</h4><p>Compare across a ten on a line.</p><h4>How to do it</h4><ol><li>Further along the line is greater.</li><li>62 is after 57.</li><li>62 is greater than 57.</li></ol><h4>Teacher words</h4><p>“Which is further along?”</p><h4>Students say</h4><p>“Further along the line is greater. 62 is after 57. 62 is greater than 57.”</p><h4>ELL access</h4><p>Students say: “Further along the line / is *greater*. | 62 is after 57. / 62 is [greater than] 57.”</p><h4>Tier 2-3 access</h4><p>Smaller: 58 and 57 first. Ask, which is further along? Then 62 and 57.</p><h4>Watch for</h4><p>Choosing 57 because 7 &gt; 2. Response: “Which is further along?”</p><h4>If stuck</h4><p>Reteach the prerequisite: further right on a number line is greater. Walk along a floor number line.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 62, &quot;b&quot;: 57}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 2}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [62, 57]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 62 and 57 with rods and cubes.</li><li>Count the rods in each.</li><li>More rods is greater.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 62, &quot;b&quot;: 57, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the dots on 57 and 62 on the number line.</li><li>The one further right is greater.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 65, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [62, 57]}]\"></div><h5>Teacher words</h5><p>“62 is greater than 57.” We compare the tens first.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 65, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [57, 62]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 62, &quot;b&quot;: 57}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 62, &quot;b&quot;: 57, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the right word card.&quot;, &quot;choices&quot;: [&quot;less than&quot;, &quot;greater than&quot;, &quot;equal to&quot;], &quot;answer&quot;: &quot;greater than&quot;, &quot;correct_when&quot;: &quot;Shows greater than: 62 is greater than 57. 62 &gt; 57&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 55, &quot;to&quot;: 65, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [57, 62]}, &quot;pics&quot;: {&quot;less than&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&lt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;greater than&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;64\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;&gt;&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;equal to&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;23\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;9\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;40\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;=&lt;/text&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;91\\&quot; cy=\\&quot;36\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;77\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: is 62 less than, greater than or equal to 57?",
+    "steps": [
+     "Find 57 on the number line.",
+     "Find 62. It is further right.",
+     "Further along the line is greater.",
+     "So 62 is greater than 57."
+    ],
+    "why": "62 comes after 57 on the line, so 62 > 57.",
+    "say": [
+     "Further along is greater.",
+     "62 is after 57.",
+     "62 is greater than 57."
+    ],
+    "answer": "62 is greater than 57: 62 > 57.",
+    "pic": {
+     "fp": "9ti9qw",
+     "make": [
+      [
+       "Build 62: 6 rods and 2 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           2,
+           {
+            "lab": "62"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 57: 5 rods and 7 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           2,
+           {
+            "lab": "62"
+           }
+          ],
+          [
+           "b10",
+           0,
+           5,
+           7,
+           {
+            "lab": "57"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods first. Which number has more rods?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Find 57 on the number line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          103.4,
+          42,
+          42,
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         520,
+         94
+        ]
+       }
+      ],
+      [
+       "Find 62 on the number line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          103.4,
+          42,
+          42,
+          34
+         ],
+         [
+          "ring",
+          329.4,
+          42,
+          42,
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         520,
+         94
+        ]
+       }
+      ],
+      [
+       "Go right on the line. The numbers get greater.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          103.4,
+          42,
+          42,
+          34
+         ],
+         [
+          "ring",
+          329.4,
+          42,
+          42,
+          34
+         ],
+         [
+          "arrow",
+          60,
+          -14,
+          460,
+          -14,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -28,
+         520,
+         112
+        ]
+       }
+      ],
+      [
+       "So look at 62. Circle the right words.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           103.4,
+           42,
+           42,
+           34
+          ],
+          [
+           "ring",
+           329.4,
+           42,
+           42,
+           34
+          ],
+          [
+           "arrow",
+           60,
+           -14,
+           460,
+           -14,
+           "b"
+          ]
+         ],
+         "crop": [
+          0,
+          -28,
+          520,
+          112
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "less than",
+            "greater than",
+            "equal to"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         103.4,
+         42,
+         42,
+         34
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        520,
+        94
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         103.4,
+         42,
+         42,
+         34
+        ],
+        [
+         "ring",
+         329.4,
+         42,
+         42,
+         34
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        520,
+        94
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         103.4,
+         42,
+         42,
+         34
+        ],
+        [
+         "ring",
+         329.4,
+         42,
+         42,
+         34
+        ],
+        [
+         "arrow",
+         60,
+         -14,
+         460,
+         -14,
+         "b"
+        ]
+       ],
+       "crop": [
+        0,
+        -28,
+        520,
+        112
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          103.4,
+          42,
+          42,
+          34
+         ],
+         [
+          "ring",
+          329.4,
+          42,
+          42,
+          34
+         ],
+         [
+          "arrow",
+          60,
+          -14,
+          460,
+          -14,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -28,
+         520,
+         112
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "less than",
+           [
+            "greater than",
+            "now"
+           ],
+           "equal to"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
+   },
+   "g3": {
+    "say": "The one further along the line is greater.",
+    "ask": "Which is further along, 62 or 57?",
+    "right": "62 is greater than 57. 62 > 57",
+    "mistake": "Says 57 is greater because 7 is more than 2."
+   },
+   "materials": "11 base 10 rods, 9 base 10 unit cubes"
+  }
+ ]
+}

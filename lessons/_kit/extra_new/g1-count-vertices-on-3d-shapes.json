@@ -1,0 +1,1099 @@
+{
+ "id": "G1_Count_vertices_on_3D_shapes",
+ "module": "g1_count_vertices_on_3d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Aisha says: “A triangular prism has 8 vertices, like a cube.” Is Aisha right?\", svg=mh(vsolid(\"prism\", 180, \"blue\", dots=True), 26),\n             work=yes_no() + verts(\"prism\"), a=\"No. A triangular prism has 6 vertices: 3 on the front and 3 on the back. A cube has 8.\",\n             notes=\"Partners: A touches each vertex of a prism, B counts. ASK: 'Is Aisha right?' The 2 ends are triangles: 3 vertices on the front and 3 on the back. 3 + 3 = 6. A cube has 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;, &quot;show&quot;: [&quot;vertices&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Aisha: does a triangular prism have 8 vertices like a cube?</p><h4>Teaching point</h4><p>A triangular prism has 6 vertices. A cube has 8. They are not the same.</p><h4>How to do it</h4><ol><li>Count the front vertices: 3.</li><li>Count the back vertices: 3.</li><li>3 and 3 make 6.</li><li>Say: “Aisha is not right.”</li></ol><h4>Teacher words</h4><p>“How can we check Aisha?”</p><h4>Students say</h4><p>“3 on the front, 3 on the back. 3 + 3 = 6. Aisha is not right.”</p><h4>ELL access</h4><p>Students say: “3 on the front, / 3 on the *back*. | 3 + 3 = [6]. / Aisha is [not right].”</p><h4>Tier 2-3 access</h4><p>Pair it: count a cube's vertices (8), then the prism's. Ask, same or different?</p><h4>Watch for</h4><p>Saying yes because both shapes have flat faces. Response: “Count the vertices. The ends are triangles: 3 and 3.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;, &quot;show&quot;: [&quot;vertices&quot;]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6, &quot;rows&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a sticky dot on each corner of a real triangular prism.</li><li>Count the dots on the front triangle.</li><li>Turn it round.</li><li>Count on the dots on the back triangle.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the orange dots on the prism.</li><li>Count the dots on the front triangle.</li><li>Count on the dots on the back triangle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;}]\"></div><h5>Teacher words</h5><p>“A vertex is a corner point where edges meet. 6 vertices.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;, &quot;show&quot;: [&quot;vertices&quot;]}, {&quot;k&quot;: &quot;nets&quot;, &quot;shape&quot;: &quot;triangular prism&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 3], &quot;answer&quot;: 6}]\" data-meta=\"{&quot;nets&quot;: {&quot;name&quot;: &quot;Nets (fold and unfold)&quot;, &quot;why&quot;: &quot;Fold a net into a 3D shape and unfold it again; test which nets make a cube.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Aisha right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. A triangular prism has 6 vertices: 3 on the front and 3 on the back. A cube has 8.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shape&quot;: &quot;triangular prism&quot;, &quot;show&quot;: [&quot;vertices&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Aisha right that a triangular prism has 8 vertices?",
+    "steps": [
+     "Count the front vertices: 3.",
+     "Count the back vertices: 3.",
+     "A cube has 4 on the top and 4 on the bottom: 8.",
+     "So 3 + 3 = 6. Aisha is not right. Circle No. A triangular prism has 6 vertices."
+    ],
+    "why": "The 2 ends are triangles. Each triangle has 3 vertices.",
+    "say": [
+     "3 on the front.",
+     "3 on the back.",
+     "3 and 3 make 6."
+    ],
+    "answer": "No. A triangular prism has 6 vertices, not 8.",
+    "pic": {
+     "fp": "uugvng",
+     "make": [
+      [
+       "Hold a triangular prism. Put a sticker on each front vertex.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M16.0 134.4L103.9 171.3L59.9 70.9Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -28,
+         -26,
+         268,
+         239
+        ]
+       }
+      ],
+      [
+       "Turn it round. Put a sticker on each back vertex.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108.1 79.5L196.0 116.4L152.1 16.0Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -28,
+         -26,
+         268,
+         239
+        ]
+       }
+      ],
+      [
+       "Do the same with a cube. Do you use the same number of stickers?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -28,
+          -26,
+          268,
+          239
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cube",
+            "cube"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read what Aisha says. Look at the prism.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -28,
+          -26,
+          268,
+          239
+         ],
+         "h": 280
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "“A triangular prism has 8 vertices.”"
+         ],
+         "size": 30
+        }
+       ]
+      ],
+      [
+       "Look at the front triangle. Count its vertices.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M16.0 134.4L103.9 171.3L59.9 70.9Z",
+          "b"
+         ],
+         [
+          "t",
+          -6.3,
+          143.4,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          103.2,
+          195.3,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          39.2,
+          58.7,
+          "3",
+          "b",
+          28
+         ]
+        ],
+        "crop": [
+         -28,
+         -26,
+         268,
+         239
+        ]
+       }
+      ],
+      [
+       "Look at the back triangle. Count its vertices. 1 is hidden.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108.1 79.5L196.0 116.4L152.1 16.0Z",
+          "r"
+         ],
+         [
+          "t",
+          219.5,
+          121.2,
+          "1",
+          "r",
+          28
+         ],
+         [
+          "t",
+          163.9,
+          -4.9,
+          "2",
+          "r",
+          28
+         ]
+        ],
+        "crop": [
+         -28,
+         -26,
+         268,
+         239
+        ]
+       }
+      ],
+      [
+       "Look at a cube. Its top and bottom have 4 vertices each.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -28,
+          -26,
+          268,
+          239
+         ],
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sol",
+            "cube",
+            "cube"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the front and the back. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M16.0 134.4L103.9 171.3L59.9 70.9Z",
+           "b"
+          ],
+          [
+           "path",
+           "M108.1 79.5L196.0 116.4L152.1 16.0Z",
+           "r"
+          ]
+         ],
+         "crop": [
+          -28,
+          -26,
+          268,
+          239
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ],
+          [
+           "eq",
+           "3 + [] = [] vertices",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "box": [
+     "3",
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "Count the vertices on the front, then on the back.",
+    "ask": "How many vertices does a triangular prism have?",
+    "right": "No. A triangular prism has 6 vertices, 3 on the front and 3 on the back.",
+    "mistake": "Says Yes because both shapes have flat faces."
+   },
+   "materials": "1 triangular prism, 6 sticky dots"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"These shapes are in order, fewest vertices first. Circle the shape in the wrong place.\", wide=True,\n             svg=mh(vsolids([\"pyramid\", \"prism\", \"cuboid\", \"cone\"], 120, [\"purple\", \"orange\", \"blue\", \"green\"]), 26),\n             work=choices([\"A\", \"B\", \"C\", \"D\"]), a=\"D, the cone. Pyramid 5, prism 6, cuboid 8, cone 1. The cone (1) goes first.\",\n             notes=\"Count each shape's vertices and write the number under it: 5, 6, 8, 1. ASK: 'Which number is out of order?' 1 is the fewest, so the cone goes at the start.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;square pyramid&quot;, &quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cone&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find the shape in the wrong place.</p><h4>Teaching point</h4><p>Order by vertices: count each shape, then compare the numbers.</p><h4>How to do it</h4><ol><li>Count each shape's vertices.</li><li>Write the number under it: 5, 6, 8, 1.</li><li>Look for the number that is out of order.</li><li>Circle D.</li></ol><h4>Teacher words</h4><p>“Which number is out of order?”</p><h4>Students say</h4><p>“Vertices should go up in order. The cone has 1. It goes first. I circle D.”</p><h4>ELL access</h4><p>Students say: “Vertices should / *go up* in order. | The cone has [1]. / It goes first. / I circle [D].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the counts 5, 6, 8, 1 are written. Student finds the one out of order.</p><h4>Watch for</h4><p>Choosing by size or look. Response: “Count the vertices first. Then order the numbers.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;square pyramid&quot;, &quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cone&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [1, 5, 6, 8]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put stickers on the vertices of each real solid.</li><li>Write each number on a card.</li><li>Move the cards into order.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;square pyramid&quot;, &quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cone&quot;]}]\"></div><h5>Visual</h5><ol><li>Write the number of vertices under each shape.</li><li>Mark them on a number line.</li><li>Circle the number out of order.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 8}]\"></div><h5>Teacher words</h5><p>“1 is the fewest, so the cone goes first.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;square pyramid&quot;, &quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cone&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [1, 5, 6, 8]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;A pyramid&quot;, &quot;B prism&quot;, &quot;C cuboid&quot;, &quot;D cone&quot;], &quot;vals&quot;: [5, 6, 8, 1], &quot;step&quot;: 2, &quot;max&quot;: 10, &quot;work&quot;: {&quot;do&quot;: &quot;bars&quot;, &quot;bars&quot;: [[&quot;A pyramid&quot;, [[5, &quot;o&quot;, 0, 5]]], [&quot;B prism&quot;, [[6, &quot;o&quot;, 0, 6]]], [&quot;C cuboid&quot;, [[8, &quot;o&quot;, 0, 8]]], [&quot;D cone&quot;, [[1, &quot;o&quot;, 0, 1]]]], &quot;max&quot;: 10, &quot;step&quot;: 2, &quot;say&quot;: [&quot;Make 1 bar for each shape: {the number of vertices}.&quot;, &quot;Fewest first means the bars go up: |1, 5, 6, 8|.&quot;, &quot;The bar of 1 is too late. [D], the cone, is in the wrong place. // 1 is the fewest, so the cone goes first. // The order is *1*, 5, 6, 8.&quot;], &quot;eq&quot;: [&quot;In the wrong place:&quot;, &quot;D&quot;], &quot;ring&quot;: [3, 2]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the shape in the wrong place.&quot;, &quot;at&quot;: 2, &quot;correct_when&quot;: &quot;Points to D, the cone. Pyramid 5, prism 6, cuboid 8, cone 1. The cone (1) goes first.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;square pyramid&quot;, &quot;triangular prism&quot;, &quot;cuboid&quot;, &quot;cone&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the shape in the wrong place.",
+    "steps": [
+     "A has 1 + 4 = 5 vertices.",
+     "B has 3 + 3 = 6.",
+     "C has 4 + 4 = 8. D has 1.",
+     "The numbers are 5, 6, 8, 1. They must get bigger each time.",
+     "So the cone is in the wrong place. Circle D. It goes first."
+    ],
+    "why": "1 is the fewest, so the cone goes first.",
+    "say": [
+     "I count the vertices.",
+     "1 is the fewest.",
+     "The cone goes first."
+    ],
+    "answer": "D, the cone, is in the wrong place. It has 1 vertex, so it goes first.",
+    "pic": {
+     "fp": "1bh7o8k",
+     "make": [
+      [
+       "Hold each shape. Put a sticker on each vertex.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          94,
+          61,
+          "r"
+         ],
+         [
+          "dot",
+          34,
+          158.8,
+          "r"
+         ],
+         [
+          "dot",
+          119.5,
+          168.4,
+          "r"
+         ],
+         [
+          "dot",
+          154,
+          144.8,
+          "r"
+         ],
+         [
+          "dot",
+          68.5,
+          135.3,
+          "r"
+         ],
+         [
+          "dot",
+          222,
+          142.9,
+          "r"
+         ],
+         [
+          "dot",
+          280.6,
+          167.5,
+          "r"
+         ],
+         [
+          "dot",
+          251.3,
+          100.6,
+          "r"
+         ],
+         [
+          "dot",
+          312.7,
+          64,
+          "r"
+         ],
+         [
+          "dot",
+          342,
+          130.9,
+          "r"
+         ],
+         [
+          "dot",
+          283.4,
+          106.3,
+          "r"
+         ],
+         [
+          "dot",
+          410,
+          103.4,
+          "r"
+         ],
+         [
+          "dot",
+          437.5,
+          84,
+          "r"
+         ],
+         [
+          "dot",
+          530,
+          102.4,
+          "r"
+         ],
+         [
+          "dot",
+          502.5,
+          121.8,
+          "r"
+         ],
+         [
+          "dot",
+          410,
+          149.1,
+          "r"
+         ],
+         [
+          "dot",
+          502.5,
+          167.5,
+          "r"
+         ],
+         [
+          "dot",
+          530,
+          148.1,
+          "r"
+         ],
+         [
+          "dot",
+          437.5,
+          129.7,
+          "r"
+         ],
+         [
+          "dot",
+          657.9,
+          50,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the stickers. Write each number on a card.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "?",
+           "A"
+          ],
+          [
+           "?",
+           "B"
+          ],
+          [
+           "?",
+           "C"
+          ],
+          [
+           "?",
+           "D"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the cards under the shapes. Do the numbers get bigger each time?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "?",
+           "A"
+          ],
+          [
+           "?",
+           "B"
+          ],
+          [
+           "?",
+           "C"
+          ],
+          [
+           "?",
+           "D"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4 shapes. The one with the fewest vertices goes first.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "A has 1 vertex at the top. Count the bottom ones too.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          94.0,
+          61.0,
+          "r"
+         ],
+         [
+          "dot",
+          34.0,
+          158.8,
+          "r"
+         ],
+         [
+          "t",
+          94.0,
+          48.0,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "t",
+          22.0,
+          163.8,
+          "2",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         196,
+         204
+        ]
+       }
+      ],
+      [
+       "B has 3 vertices at each end. Count them all.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M222.0 142.9L280.6 167.5L251.3 100.6Z",
+          "b"
+         ],
+         [
+          "dot",
+          222.0,
+          142.9,
+          "r"
+         ],
+         [
+          "dot",
+          280.6,
+          167.5,
+          "r"
+         ],
+         [
+          "dot",
+          251.3,
+          100.6,
+          "r"
+         ],
+         [
+          "t",
+          209.9,
+          147.8,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "t",
+          280.2,
+          180.5,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          240.1,
+          94.0,
+          "3",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         184,
+         -2,
+         196,
+         204
+        ]
+       }
+      ],
+      [
+       "Look at C. Count the top, then the bottom. Then look at D. It has a point at the top.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          410,
+          103.4,
+          "r"
+         ],
+         [
+          "dot",
+          437.5,
+          84,
+          "r"
+         ],
+         [
+          "dot",
+          530,
+          102.4,
+          "r"
+         ],
+         [
+          "dot",
+          502.5,
+          121.8,
+          "r"
+         ],
+         [
+          "t",
+          397,
+          99.4,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "t",
+          431.5,
+          71,
+          "2",
+          "r",
+          26
+         ],
+         [
+          "t",
+          543,
+          98.4,
+          "3",
+          "r",
+          26
+         ],
+         [
+          "t",
+          492.5,
+          134.8,
+          "4",
+          "r",
+          26
+         ],
+         [
+          "dot",
+          657.9,
+          50,
+          "r"
+         ]
+        ],
+        "crop": [
+         372,
+         -2,
+         384,
+         204
+        ]
+       }
+      ],
+      [
+       "So write the numbers. Circle the shape that is in the wrong place.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "tab",
+         "head": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ],
+         "rows": [
+          [
+           "?",
+           "?",
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         94,
+         61,
+         "r"
+        ],
+        [
+         "dot",
+         34,
+         158.8,
+         "r"
+        ],
+        [
+         "dot",
+         119.5,
+         168.4,
+         "r"
+        ],
+        [
+         "dot",
+         154,
+         144.8,
+         "r"
+        ],
+        [
+         "dot",
+         68.5,
+         135.3,
+         "r"
+        ],
+        [
+         "t",
+         94,
+         47,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         21,
+         162.8,
+         "2",
+         "r",
+         26
+        ],
+        [
+         "t",
+         119.5,
+         183.4,
+         "3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         168,
+         146.8,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "t",
+         78.5,
+         122.30000000000001,
+         "5",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        -4,
+        -2,
+        196,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         222,
+         142.9,
+         "r"
+        ],
+        [
+         "dot",
+         280.6,
+         167.5,
+         "r"
+        ],
+        [
+         "dot",
+         251.3,
+         100.6,
+         "r"
+        ],
+        [
+         "dot",
+         312.7,
+         64,
+         "r"
+        ],
+        [
+         "dot",
+         342,
+         130.9,
+         "r"
+        ],
+        [
+         "dot",
+         283.4,
+         106.3,
+         "r"
+        ],
+        [
+         "t",
+         209,
+         146.9,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         280.6,
+         181.5,
+         "2",
+         "r",
+         26
+        ],
+        [
+         "t",
+         241.3,
+         91.6,
+         "3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         314.7,
+         50,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "t",
+         355,
+         136.9,
+         "5",
+         "r",
+         26
+        ],
+        [
+         "t",
+         295.4,
+         96.3,
+         "6",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        184,
+        -2,
+        196,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         410,
+         103.4,
+         "r"
+        ],
+        [
+         "dot",
+         437.5,
+         84,
+         "r"
+        ],
+        [
+         "dot",
+         530,
+         102.4,
+         "r"
+        ],
+        [
+         "dot",
+         502.5,
+         121.8,
+         "r"
+        ],
+        [
+         "dot",
+         410,
+         149.1,
+         "r"
+        ],
+        [
+         "dot",
+         502.5,
+         167.5,
+         "r"
+        ],
+        [
+         "dot",
+         530,
+         148.1,
+         "r"
+        ],
+        [
+         "dot",
+         437.5,
+         129.7,
+         "r"
+        ],
+        [
+         "t",
+         397,
+         99.4,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         431.5,
+         71,
+         "2",
+         "r",
+         26
+        ],
+        [
+         "t",
+         543,
+         98.4,
+         "3",
+         "r",
+         26
+        ],
+        [
+         "t",
+         492.5,
+         134.8,
+         "4",
+         "r",
+         26
+        ],
+        [
+         "t",
+         397,
+         154.1,
+         "5",
+         "r",
+         26
+        ],
+        [
+         "t",
+         502.5,
+         182.5,
+         "6",
+         "r",
+         26
+        ],
+        [
+         "t",
+         544,
+         154.1,
+         "7",
+         "r",
+         26
+        ],
+        [
+         "t",
+         448.5,
+         118.69999999999999,
+         "8",
+         "r",
+         26
+        ],
+        [
+         "dot",
+         657.9,
+         50,
+         "r"
+        ],
+        [
+         "t",
+         672,
+         42,
+         "1",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        372,
+        -2,
+        384,
+        204
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "tab",
+        "head": [
+         "A",
+         "B",
+         "C",
+         "D"
+        ],
+        "rows": [
+         [
+          "5",
+          "6",
+          "8",
+          "1"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          582,
+          -6,
+          150,
+          196,
+          "b"
+         ]
+        ],
+        "h": 170,
+        "crop": [
+         0,
+         -8,
+         752,
+         202
+        ]
+       },
+       {
+        "k": "tab",
+        "head": [
+         "A",
+         "B",
+         "C",
+         "D"
+        ],
+        "rows": [
+         [
+          "5",
+          "6",
+          "8",
+          "1"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "These shapes are in order, fewest vertices first. Circle the shape in the wrong place. {A|B|C|*D}"
+   },
+   "g3": {
+    "say": "Count the vertices on each shape, then find the one out of order.",
+    "ask": "How many vertices does a cone have?",
+    "right": "D, the cone. Pyramid 5, prism 6, cuboid 8, cone 1. The cone (1) goes first.",
+    "mistake": "Circles the cuboid because it has the most."
+   },
+   "materials": "4 3D shapes per group, 20 stickers, 4 cards"
+  }
+ ]
+}

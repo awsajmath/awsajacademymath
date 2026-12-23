@@ -177,8 +177,8 @@
    "say": "Look at which column each digit is in.",
    "ask": "How many counters go in each column?",
    "look_for": {
-    "right": "5 counters of 0.1, 0 counters of 0.01, 8 counters of 0.001",
-    "mistake": "Draws 8 hundredths, not 8 thousandths."
+    "right": "4 counters of 0.1, 0 counters of 0.01, 9 counters of 0.001",
+    "mistake": "Draws 9 hundredths, not 9 thousandths."
    }
   },
   {

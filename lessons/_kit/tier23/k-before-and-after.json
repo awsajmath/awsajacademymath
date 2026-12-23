@@ -24,6 +24,8 @@
   "cc2dcac27b": "Fewer: sort only 2 cards first, wake up and bed. Ask, morning or evening?",
   "20f1874255": "Fewer: order 2 cards first, wake up and bed. Then add play in the middle.",
   "4bfbb23f5e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "29e5e2f769": "Choice of 2: show play and wake up. Ask, which do I do after school? Then draw it."
+  "29e5e2f769": "Choice of 2: show play and wake up. Ask, which do I do after school? Then draw it.",
+  "67d2e6a98b": "Act it out: sit at school, then lie down. Ask, is bed before or after school?",
+  "448fc61d6a": "Choice of 2: show a sun sky and a dark sky. Ask, when do we wake up?"
  }
 }

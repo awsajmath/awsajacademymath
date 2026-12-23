@@ -1,0 +1,666 @@
+{
+ "id": "K_Count_on_from_any_number",
+ "module": "k_count_on_from_any_number",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Khalid counts on from 5: “5, 6, 7, 9.” Circle True or False.\", svg=TRK([5, 6, 7, 9]), work=TF, a=\"False. Khalid skips 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>After 7 comes 8, but Khalid says 9. Khalid skips 8. False.</p><h4>How to do it</h4><ol><li>Count on from 5: 5, 6, 7, 8.</li><li>Khalid says 9.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Count with me: 5, 6, 7 ... Is Khalid right?”</p><h4>ELL access</h4><p>Students say: “After 7 / comes *8*. | 5, 6, 7, [8]. / Khalid skips 8. / Khalid is [not right].”</p><h4>Tier 2-3 access</h4><p>Say it first: count 5, 6, 7, 8, 9 together. Then ask, did Khalid say 8?</p><h4>Watch for</h4><p>Circling True. Response: “Count with me: 5, 6, 7, ...?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the number after. Build towers of 7 and 8 cubes: 1 more cube is the next number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a cube tower of 5.</li><li>Build the next towers, 1 more cube each time, up to 9.</li><li>Point to each tower Khalid says.</li><li>Look for a tower Khalid does not say.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Point to each box on the slide: 5, 6, 7, 9.</li><li>Count on from 5 on a number track.</li><li>Check that each number you say is on the slide track.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9}]\"></div><h5>Teacher words</h5><p>“After 7 comes 8. Khalid skips 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6, 7, 8, 9]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. Khalid skips 8.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 5, &quot;to&quot;: 9}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid right? True or False.",
+    "steps": [
+     "Count on from 5: 5, 6, 7, 8.",
+     "After 7 comes 8.",
+     "Khalid says 9 after 7. Khalid skips 8.",
+     "So it is False. Circle False."
+    ],
+    "why": "8 comes after 7, and Khalid did not say 8.",
+    "say": [
+     "After 7 comes 8.",
+     "Khalid skips 8.",
+     "It is False."
+    ],
+    "answer": "False. Khalid skips 8."
+   },
+   "g3": {
+    "say": "Let's check Khalid.",
+    "ask": "Is it true or false?",
+    "right": "False. Khalid skips 8.",
+    "mistake": "Circles True: does not notice that 8 is missing."
+   },
+   "materials": "35 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Start at 4. Count on 4. Where do you end?\", svg=T10(ring=(4,)), work=fr(\"I end at {B}.\"), a=\"8\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we start at 4 and count on 4.</p><h4>Teaching point</h4><p>4 jumps from 4: 5, 6, 7, 8. We end at 8.</p><h4>How to do it</h4><ol><li>Put your finger on 4.</li><li>Jump 4 times: 5, 6, 7, 8.</li><li>You end at 8.</li></ol><h4>Teacher words</h4><p>“Finger on 4. Jump 4 times.”</p><h4>ELL access</h4><p>Students say: “I *start* at 4. / I count on 4. | 5, 6, 7, [8]. / I end at [8].”</p><h4>Tier 2-3 access</h4><p>Smaller: start at 4, count on 1: 5. Then count on 4.</p><h4>Watch for</h4><p>Ending at 7. Response: “The first jump lands on 5.”</p><h4>If stuck</h4><p>Reteach the prerequisite: jump on a floor number track. Stand on the start, jump and say each number you land on.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 4}, {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 4 on a number track.</li><li>Jump it 1 box at a time: 1, 2, 3, 4.</li><li>Say the number you land on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to 4 on the slide's track.</li><li>Jump a finger 4 times.</li><li>Count the jumps: 1, 2, 3, 4.</li><li>Say the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 4}]\"></div><h5>Teacher words</h5><p>“The first jump lands on 5. 4 jumps from 4 is 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;hide&quot;: [8], &quot;marker&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4], &quot;jumps&quot;: [[4, 5, &quot;+1&quot;], [5, 6, &quot;+1&quot;], [6, 7, &quot;+1&quot;], [7, 8, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [4, 4]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;hide&quot;: [8], &quot;marker&quot;: 4}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where we end. Start at 4. Count on 4.",
+    "steps": [
+     "Put your finger on 4.",
+     "Jump 4 times. Count the jumps.",
+     "5, 6, 7, 8.",
+     "So I end at 8."
+    ],
+    "why": "The first jump lands on 5. 4 jumps from 4 land on 8.",
+    "say": [
+     "I start at 4.",
+     "I count on 4.",
+     "5, 6, 7, 8.",
+     "I end at 8."
+    ],
+    "answer": "I end at 8."
+   },
+   "g3": {
+    "say": "Let's count on 4.",
+    "ask": "Where do you end?",
+    "right": "8",
+    "mistake": "Ends at 7: counts 4 as the first jump."
+   },
+   "materials": "1 counter, 1 number track"
+  },
+  {
+   "for": "wedo-2",
+   "k": 9,
+   "item": "dict(wide=True, prompt=\"Complete the number track.\", svg=TRK([3, 4, None, None, None, 8, None, None]), a=\"5, 6, 7, 9, 10\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}]\"></div><h4>Introduce</h4><p>In this problem we fill the gaps.</p><h4>Teaching point</h4><p>3, 4, 5, 6, 7, 8, 9, 10: say every number, write the missing ones.</p><h4>How to do it</h4><ol><li>Read 3, 4.</li><li>Say and write 5, 6, 7.</li><li>Read 8. Write 9, 10.</li></ol><h4>Teacher words</h4><p>“Say every number. Write the missing ones.”</p><h4>ELL access</h4><p>Students say: “I say *every number*. | 3, 4, [5], [6], [7], / 8, [9], [10].” Partners say each number aloud.</p><h4>Tier 2-3 access</h4><p>Fewer: fill 5, 6, 7 only. Then 9, 10.</p><h4>Watch for</h4><p>Writing 8 again. Response: “8 is there. What comes after 8?”</p><h4>If stuck</h4><p>Reteach the prerequisite: say 0 to 10 in order on a number track, finger on each box.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay number cards in a row like the slide's track.</li><li>Turn the cards for the empty boxes face down.</li><li>Say each number.</li><li>Turn each card up to check.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}]\"></div><h5>Visual</h5><ol><li>Point to the track on the slide.</li><li>Touch each box and say the number.</li><li>Write the missing numbers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}]\"></div><h5>Teacher words</h5><p>“Say every number. Write the ones that are missing.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 5, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 5}, {&quot;at&quot;: 6, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 6}, {&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 7}, {&quot;at&quot;: 9, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 9}, {&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 10}]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the numbers.&quot;, &quot;frame&quot;: &quot;4, 5, 6, 8, ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 5, 6, 7, 9, 10&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 3, &quot;to&quot;: 10, &quot;hide&quot;: [5, 6, 7, 9, 10]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers on the track.",
+    "steps": [
+     "Read 3, 4.",
+     "Each step is 1 more. Say 3 numbers after 4.",
+     "Read 8. It is on the track.",
+     "Say 2 numbers after 8.",
+     "So we write 5, 6, 7 and then 9, 10."
+    ],
+    "why": "We say every number: 3, 4, 5, 6, 7, 8, 9, 10.",
+    "say": [
+     "I say every number.",
+     "3, 4, 5, 6, 7.",
+     "8, 9, 10."
+    ],
+    "answer": "The missing numbers are 5, 6, 7, 9, 10.",
+    "pic": {
+     "make": [
+      [
+       "Lay number cards 3 to 10 in order. Turn 5 cards over.",
+       {
+        "k": "cards",
+        "items": [
+         "3",
+         "4",
+         "?",
+         "?",
+         "?",
+         "8",
+         "?",
+         "?"
+        ],
+        "w": 8
+       }
+      ],
+      [
+       "Touch each card. Read the first 2: 3, 4.",
+       {
+        "k": "cards",
+        "items": [
+         "3",
+         "4",
+         "?",
+         "?",
+         "?",
+         "8",
+         "?",
+         "?"
+        ],
+        "w": 8,
+        "now": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "Say 1 more each time. Say the 3 cards after 4.",
+       {
+        "k": "cards",
+        "items": [
+         "3",
+         "4",
+         "?",
+         "?",
+         "?",
+         "8",
+         "?",
+         "?"
+        ],
+        "w": 8,
+        "now": [
+         2,
+         3,
+         4
+        ]
+       }
+      ],
+      [
+       "Read 8. Say the last 2 cards. Turn all the cards to check.",
+       {
+        "k": "cards",
+        "items": [
+         "3",
+         "4",
+         "?",
+         "?",
+         "?",
+         "8",
+         "?",
+         "?"
+        ],
+        "w": 8,
+        "now": [
+         6,
+         7
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the numbers you see: 3, 4, 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          6,
+          136,
+          62
+         ],
+         [
+          "ring",
+          356,
+          6,
+          66,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Each step is 1 more. Start at 4. Say the 3 missing numbers.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -42,
+         568,
+         120
+        ],
+        "marks": [
+         [
+          "path",
+          "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          144.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "path",
+          "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          214.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "path",
+          "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          284.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "path",
+          "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          354.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "t",
+          179,
+          37,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          249,
+          37,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          319,
+          37,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 8. Say the 2 missing numbers.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -42,
+         568,
+         120
+        ],
+        "marks": [
+         [
+          "path",
+          "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          424.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "path",
+          "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10",
+          "g"
+         ],
+         [
+          "t",
+          494.0,
+          -26,
+          "1 more",
+          "g",
+          16
+         ],
+         [
+          "t",
+          459,
+          37,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          529,
+          37,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the missing numbers in the boxes. Read the track to check.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         6,
+         6,
+         136,
+         62
+        ],
+        [
+         "ring",
+         356,
+         6,
+         66,
+         62
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -42,
+        568,
+        120
+       ],
+       "marks": [
+        [
+         "path",
+         "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         144.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         214.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         284.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         354.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "t",
+         179,
+         37,
+         "?",
+         "b",
+         28
+        ],
+        [
+         "t",
+         249,
+         37,
+         "?",
+         "b",
+         28
+        ],
+        [
+         "t",
+         319,
+         37,
+         "?",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         6,
+         6,
+         136,
+         62
+        ],
+        [
+         "ring",
+         356,
+         6,
+         66,
+         62
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -42,
+        568,
+        120
+       ],
+       "marks": [
+        [
+         "path",
+         "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         424.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         494.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "t",
+         459,
+         37,
+         "?",
+         "b",
+         28
+        ],
+        [
+         "t",
+         529,
+         37,
+         "?",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -42,
+        568,
+        120
+       ],
+       "marks": [
+        [
+         "path",
+         "M112,0 Q144.0,-26 175,-2 M167,-2.5 L175,-1.5 L173.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         144.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M182,0 Q214.0,-26 245,-2 M237,-2.5 L245,-1.5 L243.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         214.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M252,0 Q284.0,-26 315,-2 M307,-2.5 L315,-1.5 L313.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         284.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M322,0 Q354.0,-26 385,-2 M377,-2.5 L385,-1.5 L383.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         354.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "t",
+         179,
+         37,
+         "5",
+         "b",
+         44
+        ],
+        [
+         "t",
+         249,
+         37,
+         "6",
+         "b",
+         44
+        ],
+        [
+         "t",
+         319,
+         37,
+         "7",
+         "b",
+         44
+        ],
+        [
+         "path",
+         "M392,0 Q424.0,-26 455,-2 M447,-2.5 L455,-1.5 L453.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         424.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "path",
+         "M462,0 Q494.0,-26 525,-2 M517,-2.5 L525,-1.5 L523.5,-10",
+         "g"
+        ],
+        [
+         "t",
+         494.0,
+         -26,
+         "1 more",
+         "g",
+         16
+        ],
+        [
+         "t",
+         459,
+         37,
+         "9",
+         "b",
+         44
+        ],
+        [
+         "t",
+         529,
+         37,
+         "10",
+         "b",
+         44
+        ]
+       ]
+      }
+     ],
+     "fp": "10szyas"
+    }
+   },
+   "g3": {
+    "say": "Let's complete a track from 3.",
+    "ask": "What numbers are missing?",
+    "right": "5, 6, 7, 9, 10",
+    "mistake": "Writes 5, 6, 7, 8, 9: does not see that 8 is there."
+   },
+   "materials": "1 set of number cards"
+  }
+ ]
+}

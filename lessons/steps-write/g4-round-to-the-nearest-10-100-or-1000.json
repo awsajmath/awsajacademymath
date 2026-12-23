@@ -520,5 +520,55 @@
     2
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers that round to 830.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "835 → 840, 828 → 830, 725 → 730.",
+   "825 → 830, 831 → 830, 823 → 820.",
+   "So circle 828, 825 and 831."
+  ],
+  "why": "Only the numbers whose nearer ten is 830 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 830?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 830: 828, 825, 831.",
+  "pic": {"fp": "7owimg", "make": [["Lay a paper strip from 820 to 840. Put a card on 830.", {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "ring": [830]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[825, "fold"], [835, "fold"]]}], ["Halfway rounds up. Color from 825 to just before 835. These numbers round to 830.", {"+": 1, "shade": [[825, 834.4]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["835", "828", "725", "825", "831", "823"]}, {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "shade": [[825, 834.4]]}]]], "see": [["Mark halfway on each side of 830. Halfway rounds up.", {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "ring": [830], "pts": [[825, "825"], [835, "835"]]}], ["825 rounds up to 830. Shade from 825 to just before 835, because 835 rounds up to 840.", {"+": 1, "shade": [[825, 834.4]]}], ["Mark 823, 828 and 831. Which ones are inside the shaded part?", {"+": 1, "pts": [[823, "823"], [828, "828"], [831, "831"]]}], ["725 has only 7 hundreds. Is it near 830?", {"k": "line", "lo": 700, "hi": 900, "step": 10, "lab": 50, "shade": [[825, 834.4]], "pts": [[725, "725"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["835", "828", "725", "825", "831", "823"]}, {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "shade": [[825, 834.4]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We decide: is Khalid right that 7,638 rounds to 8,038?",
+  "steps": [
+   "To the nearest 1,000, the answer ends in 000.",
+   "7,638 is between 7,000 and 8,000.",
+   "Mark halfway: 7,500. 7,638 is after halfway.",
+   "So circle False. 7,638 rounds to 8,000."
+  ],
+  "why": "A multiple of 1,000 ends in 000, and 7,638 is nearer 8,000.",
+  "say": [
+   "7,638 is after halfway.",
+   "It rounds to 8,000.",
+   "8,038 is not a thousand."
+  ],
+  "answer": "False. 7,638 rounds to 8,000.",
+  "pic": {"fp": "1w8g17w", "make": [["Make 7,638 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 6, "T": 3, "O": 8}]}], ["Lay a paper strip from 7,000 to 8,000. Fold it in half: 7,500.", {"k": "line", "lo": 7000, "hi": 8000, "step": 100, "lab": [7000, 7500, 8000], "half": 7500}], ["Put a counter on 7,638. Which end is closer?", {"+": 1, "pts": [[7638, "7,638"]]}]], "see": [["7,638 is between two thousands. Mark it on a line.", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "pts": [[7638, "7,638"]]}], ["Mark halfway: 7,500. Is 7,638 before or after halfway?", {"+": 1, "half": 7500}], ["Mark Khalid's 8,038. Multiples of 1,000 end in 000. Is 8,038 a multiple of 1,000?", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "pts": [[7638, "7,638"], [8038, "8,038", "p"]]}], ["So circle True or False. Write the closer thousand.", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "half": 7500, "pts": [[7638, "7,638"]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: 326,482 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 326,482 is between 326,480 and 326,490, before 326,485. It is nearer 326,480.",
+   "Nearest 100: 326,482 is between 326,400 and 326,500, after 326,450. It is nearer 326,500.",
+   "Nearest 1,000: 326,482 is between 326,000 and 327,000, before 326,500. It is nearer 326,000.",
+   "So 326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
+  ],
+  "why": "326,482 is before halfway for the nearest 10 and 1,000; after halfway for the nearest 100.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
  }
 }

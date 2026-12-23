@@ -703,5 +703,27 @@
   ],
   "answer": "5/5 and 7/4",
   "keep": [{"k": "own"}, {"k": "frac", "items": [[3, 5, "3/5", "o"], [2, 9, "2/9", "o"]]}, {"k": "frac", "items": [[5, 5, "5/5", "g"], [7, 4, "7/4", "g"]]}, {"k": "own", "marks": [["ring", 98, 1, 85, 110], ["ring", 195, 1, 85, 110]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: is Yousef right about 2 improper fractions?",
+  "steps": [
+   "7/12: 7 is less than 12. Not improper.",
+   "6/6: the numbers are the same. It is 1 whole. Improper.",
+   "1/8: 1 is less than 8. Not improper.",
+   "17/5: 17 is bigger than 5. Improper.",
+   "7/3: 7 is bigger than 3. Improper.",
+   "So there are 3 improper fractions. Circle No: Yousef is not right."
+  ],
+  "why": "An improper fraction is 1 whole or more. 6/6 is 1 whole, so it counts too.",
+  "say": [
+   "Same or bigger on top: improper.",
+   "6 sixths, 17 fifths, 7 thirds.",
+   "There are 3."
+  ],
+  "answer": "No. There are 3 improper fractions: 6/6, 17/5 and 7/3.",
+  "pic": {"fp": "1hrvv42", "make": [["Put 6 sixth pieces under a whole strip. Do they fill it?", {"k": "bar", "rows": [{"parts": [[6, "1 whole", "w"]]}, {"parts": [[1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"], [1, "1/6", "o"]]}]}], ["Put 7 third pieces under a whole strip. Do they fill it?", {"k": "bar", "rows": [{"parts": [[3, "1 whole", "w"]]}, {"parts": [[1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"], [1, "1/3", "o"]]}]}], ["Put 1 eighth piece under a whole strip. Does it fill it?", {"k": "bar", "rows": [{"parts": [[8, "1 whole", "w"]]}, {"parts": [[1, "1/8", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["Now try 7/12 and 17/5. Which pieces fill 1 whole or more?", {"k": "bar", "rows": [{"parts": [[60, "1 whole", "w"]]}, {"parts": [[35, "7/12", "o"]]}, {"parts": [[204, "17/5", "g"]]}]}]], "see": [["Look at the cards. Improper means the top number is the same as the bottom number, or bigger.", {"k": "own", "crop": [-6, -6, 483, 120]}], ["Look at 7/12. Do 7 parts fill 1 whole of 12 parts?", [{"k": "own", "marks": [["ring", 1, 1, 86.8, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[7, 12]]}]], ["Look at 6/6. Do 6 parts fill 1 whole of 6 parts?", [{"k": "own", "marks": [["ring", 99.8, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[6, 6]]}]], ["Look at 1/8. Does 1 part fill 1 whole of 8 parts?", [{"k": "own", "marks": [["ring", 194.3, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[1, 8]]}]], ["Look at 17/5. Do 17 parts fill 1 whole of 5 parts?", [{"k": "own", "marks": [["ring", 288.8, 1, 86.8, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[17, 5]]}]], ["Look at 7/3. Do 7 parts fill 1 whole of 3 parts?", [{"k": "own", "marks": [["ring", 387.6, 1, 82.5, 106]], "crop": [-6, -6, 483, 120], "h": 150}, {"k": "frac", "items": [[7, 3]]}]], ["So count the improper fractions. Circle Yes or No. Then write the number.", [{"k": "own", "crop": [-6, -6, 483, 120]}, {"k": "cards", "items": ["Yes", "No", "? improper fractions"]}]]]},
+  "fill": [
+   "3"
+  ]
  }
 }

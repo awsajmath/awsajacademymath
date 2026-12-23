@@ -1,0 +1,856 @@
+{
+ "id": "K_Understand_10",
+ "module": "k_understand_10",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Draw counters to fill the ten frame.\", svg=tf1(3, cell=64, col=BLU, empty_write=True), work=fr(\"3 and {B} make 10.\"), a=\"7\",\n             notes=\"7 spaces are empty. Draw 7. 3 and 7 make 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we fill the frame.</p><h4>Teaching point</h4><p>3 and the empty spaces make 10.</p><h4>How to do it</h4><ol><li>Count the empty spaces: 7.</li><li>Draw 7.</li><li>Write 7.</li></ol><h4>Teacher words</h4><p>“How many spaces are empty? Draw 1 in each.”</p><h4>ELL access</h4><p>Students say: “3 needs 7 / to *make 10*. | I draw [7]. / 3 and 7 make 10.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 9 and 1 make 10, 8 and 2 make 10. Then 3 and 7.</p><h4>Watch for</h4><p>Drawing extra outside the frame. Response: “1 in each space.”</p><h4>If stuck</h4><p>Reteach the prerequisite: make 10 on a ten frame. Put 6 red cubes on it, fill the gaps with yellow and count all: 10.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 3 cubes on a ten frame, 1 in each space.</li><li>Fill the empty spaces with cubes of a new color.</li><li>Count the new cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the 3 counters on the slide's ten frame.</li><li>Draw a dot in each empty space.</li><li>Count the dots you drew.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}]\"></div><h5>Teacher words</h5><p>“3 and 7 make 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 10, &quot;parts&quot;: [3, &quot;?&quot;], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put counters to fill the ten frame.&quot;, &quot;correct_when&quot;: &quot;Builds it: 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;frames&quot;: 1}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 3 and ? make 10.",
+    "steps": [
+     "The whole is 10. 3 counters are on the frame.",
+     "Count the empty spaces: 1, 2, 3, 4, 5, 6, 7.",
+     "Draw 7 counters. Now the frame is full.",
+     "So 3 and 7 make 10."
+    ],
+    "why": "3 counters and 7 empty spaces fill the ten frame.",
+    "say": [
+     "The whole is 10.",
+     "One part is 3.",
+     "3 and 7 make 10."
+    ],
+    "answer": "3 and 7 make 10."
+   },
+   "g3": {
+    "say": "Let's fill the frame.",
+    "ask": "How many more make 10?",
+    "right": "7",
+    "mistake": "Draws extra outside the frame."
+   },
+   "materials": "10 linking cubes, 1 ten frame"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Salma says: “A full ten frame is 1 one.” Circle True or False.\", svg=tf1(10, cell=56, col=BLU),\n             work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + fr(\"There are {B} ones in 1 ten.\"), a=\"False. There are 10 ones in 1 ten.\",\n             notes=\"Each counter is 1 one. 10 ones fill the frame: that is 1 ten, not 1 one.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we check Salma's idea.</p><h4>Teaching point</h4><p>Each counter is 1 one; 10 ones are 1 ten, not 1 one.</p><h4>How to do it</h4><ol><li>Each counter is 1 one.</li><li>10 ones fill it.</li><li>Circle False. Write 10.</li></ol><h4>Teacher words</h4><p>“How many ones are in the frame?”</p><h4>ELL access</h4><p>Students say: “Each counter / is *1 one*. | Salma is [not right]. / There are [10] ones / in 1 ten.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: say each counter is 1 one. Then ask, 1 one or 10 ones?</p><h4>Watch for</h4><p>Circling True. Response: “How many counters are there?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make 1 ten. Snap 10 cubes into 1 rod and count the cubes: 10.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill a ten frame with cubes, 1 in each space.</li><li>Snap them into 1 rod.</li><li>Count the cubes in the rod.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Point to the blue counters in the frame on the slide.</li><li>Touch each counter as you count.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 10, &quot;kind&quot;: &quot;counter&quot;, &quot;layout&quot;: &quot;array&quot;}]\"></div><h5>Teacher words</h5><p>“10 ones make 1 ten, not 1 one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Salma right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. There are 10 ones in 1 ten.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is a full ten frame 1 one?",
+    "steps": [
+     "Each counter is 1 one.",
+     "A full frame is 1 ten.",
+     "1 ten is much more than 1 one.",
+     "So circle False. There are 10 ones in 1 ten."
+    ],
+    "why": "10 ones make 1 ten. Only 1 counter is 1 one.",
+    "say": [
+     "Each counter is 1 one.",
+     "10 ones make 1 ten.",
+     "It is not 1 one."
+    ],
+    "answer": "False. There are 10 ones in 1 ten.",
+    "pic": {
+     "fp": "4evd68",
+     "make": [
+      [
+       "Fill a ten frame with counters. Each one is 1 one.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Now snap the same number of cubes in a rod. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0
+         ],
+         [
+          "b10",
+          0,
+          1,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "It is 1 ten.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0
+         ],
+         [
+          "b10",
+          0,
+          1,
+          0,
+          {
+           "lab": "1 ten"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the full ten frame.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Each counter is 1 one. Count: 1, 2, 3 ...",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          32,
+          32,
+          "1",
+          "w",
+          28
+         ],
+         [
+          "t",
+          88,
+          32,
+          "2",
+          "w",
+          28
+         ],
+         [
+          "t",
+          144,
+          32,
+          "3",
+          "w",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Snap the ones in a rod. How many tens in the frame?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           1,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "It is 1 ten.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "1 ten"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now look at 1 one. Is it the same as the frame?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           0,
+           1,
+           {
+            "lab": "1 one"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False. Write how many ones.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ],
+          [
+           "eq",
+           "[?] ones in 1 ten",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "10"
+    ]
+   },
+   "g3": {
+    "say": "Let's check Salma's idea.",
+    "ask": "Is Salma right?",
+    "right": "False. There are 10 ones in 1 ten.",
+    "mistake": "Circles True: mixes up ones and tens."
+   },
+   "materials": "10 linking cubes, 1 ten frame"
+  },
+  {
+   "for": "wedo-2",
+   "k": 9,
+   "item": "dict(prompt=\"Count the counters.\", svg=tf1(8, cell=64, col=BLU, col2=YEL, n2=2), work=fr(\"8 and 2 make {B}.\"), a=\"10\",\n             notes=\"8 blue and 2 yellow. No empty spaces: the frame is full. Full: 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem 8 and 2 fill the frame.</p><h4>Teaching point</h4><p>8 and 2 is another way to make 10.</p><h4>How to do it</h4><ol><li>Blue: 8.</li><li>Yellow: 2.</li><li>Full: 10.</li></ol><h4>Teacher words</h4><p>“8 blue, 2 yellow. How many?”</p><h4>ELL access</h4><p>Students say: “8 and 2 / fill the frame. / *Full* is 10. | 8 and 2 / make [10].” Partner says the stem.</p><h4>Tier 2-3 access</h4><p>Give the first step: blue is 8 is written. Student counts on to 10.</p><h4>Watch for</h4><p>Writing 8. Response: “Count the yellow counters too.”</p><h4>If stuck</h4><p>Reteach the prerequisite: make 10 on a ten frame. Put 6 red cubes on it, fill the gaps with yellow and count all: 10.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 1}, {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Show 8 fingers and 2 fingers.</li><li>Put 8 blue and 2 yellow on a ten frame.</li><li>Count all the counters.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;hide&quot;: true, &quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 10}, {&quot;count&quot;: 8, &quot;frames&quot;: 1, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 8 blue counters and 2 yellow counters on the slide.</li><li>Count all the counters.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;count&quot;: 8, &quot;frames&quot;: 1, &quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Teacher words</h5><p>“8 and 2 make 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 1, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 10}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [8, 2]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many counters with your fingers or a card.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;correct_when&quot;: &quot;Shows 10 (fingers or the 10 card): 10&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8, &quot;frames&quot;: 1, &quot;count2&quot;: 2}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many 8 and 2 make.",
+    "steps": [
+     "Count the blue counters: 1, 2, 3, 4, 5, 6, 7, 8.",
+     "Count on the yellow counters: 9, 10.",
+     "There are no empty spaces.",
+     "So 8 and 2 make 10."
+    ],
+    "why": "8 and 2 fill the frame, and a full ten frame is 10.",
+    "say": [
+     "8 and 2",
+     "fill the frame.",
+     "8 and 2 make 10."
+    ],
+    "answer": "8 and 2 make 10.",
+    "pic": {
+     "fp": "1tumul8",
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         36,
+         36,
+         "1",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         36,
+         "2",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         36,
+         "3",
+         "w",
+         28
+        ],
+        [
+         "t",
+         228,
+         36,
+         "4",
+         "w",
+         28
+        ],
+        [
+         "t",
+         292,
+         36,
+         "5",
+         "w",
+         28
+        ],
+        [
+         "t",
+         36,
+         100,
+         "6",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         100,
+         "7",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         100,
+         "8",
+         "w",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         36,
+         36,
+         "1",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         36,
+         "2",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         36,
+         "3",
+         "w",
+         28
+        ],
+        [
+         "t",
+         228,
+         36,
+         "4",
+         "w",
+         28
+        ],
+        [
+         "t",
+         292,
+         36,
+         "5",
+         "w",
+         28
+        ],
+        [
+         "t",
+         36,
+         100,
+         "6",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         100,
+         "7",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         100,
+         "8",
+         "w",
+         28
+        ],
+        [
+         "t",
+         228,
+         100,
+         "9",
+         "k",
+         28
+        ],
+        [
+         "t",
+         292,
+         100,
+         "10",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         36,
+         36,
+         "1",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         36,
+         "2",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         36,
+         "3",
+         "w",
+         28
+        ],
+        [
+         "t",
+         228,
+         36,
+         "4",
+         "w",
+         28
+        ],
+        [
+         "t",
+         292,
+         36,
+         "5",
+         "w",
+         28
+        ],
+        [
+         "t",
+         36,
+         100,
+         "6",
+         "w",
+         28
+        ],
+        [
+         "t",
+         100,
+         100,
+         "7",
+         "w",
+         28
+        ],
+        [
+         "t",
+         164,
+         100,
+         "8",
+         "w",
+         28
+        ],
+        [
+         "t",
+         228,
+         100,
+         "9",
+         "k",
+         28
+        ],
+        [
+         "t",
+         292,
+         100,
+         "10",
+         "k",
+         28
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 260,
+        "marks": [
+         [
+          "t",
+          36,
+          36,
+          "1",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          36,
+          "2",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          36,
+          "3",
+          "w",
+          28
+         ],
+         [
+          "t",
+          228,
+          36,
+          "4",
+          "w",
+          28
+         ],
+         [
+          "t",
+          292,
+          36,
+          "5",
+          "w",
+          28
+         ],
+         [
+          "t",
+          36,
+          100,
+          "6",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          100,
+          "7",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          100,
+          "8",
+          "w",
+          28
+         ],
+         [
+          "t",
+          228,
+          100,
+          "9",
+          "k",
+          28
+         ],
+         [
+          "t",
+          292,
+          100,
+          "10",
+          "k",
+          28
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "8 and 2 make {b:10}.",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the frame. 8 are blue. 2 are yellow.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the blue counters: 1, 2, 3 ... 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          36,
+          36,
+          "1",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          36,
+          "2",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          36,
+          "3",
+          "w",
+          28
+         ],
+         [
+          "t",
+          228,
+          36,
+          "4",
+          "w",
+          28
+         ],
+         [
+          "t",
+          292,
+          36,
+          "5",
+          "w",
+          28
+         ],
+         [
+          "t",
+          36,
+          100,
+          "6",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          100,
+          "7",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          100,
+          "8",
+          "w",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Count on the yellow counters: 9 ...",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          36,
+          36,
+          "1",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          36,
+          "2",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          36,
+          "3",
+          "w",
+          28
+         ],
+         [
+          "t",
+          228,
+          36,
+          "4",
+          "w",
+          28
+         ],
+         [
+          "t",
+          292,
+          36,
+          "5",
+          "w",
+          28
+         ],
+         [
+          "t",
+          36,
+          100,
+          "6",
+          "w",
+          28
+         ],
+         [
+          "t",
+          100,
+          100,
+          "7",
+          "w",
+          28
+         ],
+         [
+          "t",
+          164,
+          100,
+          "8",
+          "w",
+          28
+         ],
+         [
+          "t",
+          228,
+          100,
+          "9",
+          "k",
+          28
+         ],
+         [
+          "t",
+          292,
+          100,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many 8 and 2 make.",
+       [
+        {
+         "k": "own",
+         "h": 260
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "8 and 2 make [?].",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "make": [
+      [
+       "Put 8 blue counters on a ten frame.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          199,
+          71,
+          58,
+          58,
+          "w"
+         ],
+         [
+          "fill",
+          263,
+          71,
+          58,
+          58,
+          "w"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 2 yellow counters in the empty spaces.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Is any space empty?",
+       {
+        "k": "own"
+       }
+      ]
+     ]
+    },
+    "ask": "Count the counters. 8 and 2 make [10]."
+   },
+   "g3": {
+    "say": "8 and 2 fill the frame.",
+    "ask": "How many counters are there?",
+    "right": "10",
+    "mistake": "Writes 8: counts only the blue counters."
+   },
+   "materials": "10 counters, 1 ten frame"
+  }
+ ]
+}

@@ -222,17 +222,17 @@
    "say": "1 hundredth was exchanged for 10 thousandths.",
    "ask": "What is the missing part?",
    "look_for": {
-    "right": "15/1000",
-    "mistake": "Writes 5: forgets the 10 from the exchange."
+    "right": "17/1000",
+    "mistake": "Writes 7: forgets the 10 from the exchange."
    }
   },
   {
    "n": 26,
-   "say": "Change 1/100 into thousandths.",
-   "ask": "Do you agree with Saad?",
+   "say": "Change 2/100 into thousandths.",
+   "ask": "Do you agree with Ali?",
    "look_for": {
-    "right": "Disagree. 1/100 = 10/1000, and 10/1000 > 9/1000.",
-    "mistake": "Agrees with Saad: compares only the top numbers."
+    "right": "Disagree. 2/100 = 20/1000, and 20/1000 > 16/1000.",
+    "mistake": "Agrees with Ali: compares only the top numbers."
    }
   },
   {

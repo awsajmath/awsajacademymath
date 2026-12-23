@@ -1,0 +1,929 @@
+{
+ "id": "G3_Tenths_as_decimals",
+ "module": "g3_tenths_as_decimals",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Lulwa says 20 tenths = 0.20. True or false?\", svg=__import__('defs._yb24', fromlist=['W']).W(dpv(0, 20, 0, hund=False, cw=230, r=17)), work=TF, a=\"False. 20 tenths = 2 wholes = 2\",\n             notes=\"ASK: 'Count the counters: 0.1 ... 2.0. 10 tenths fill 1 whole. 20 tenths fill 2 wholes.' SAY: 'Exchange each 10 tenths for 1 one. 20 tenths is 2, not 0.20.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 2.0}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 10, &quot;shaded&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we check Lulwa's idea.</p><h4>Teaching point</h4><p>10 tenths are exchanged for 1 one, so 20 tenths is 2, not 0.20.</p><h4>How to do it</h4><ol><li>Count 20 tenths.</li><li>They fill 2 wholes.</li><li>20 tenths = 2: circle False.</li></ol><h4>Students say</h4><p>“10 tenths make 1 whole. I exchange each 10 tenths for 1 one. 20 tenths = 2, not 0.20. It is false.”</p><h4>ELL access</h4><p>Students say: “*10 tenths* make 1 whole. / I exchange each 10 tenths for 1 one. | 20 tenths = [2], not 0.20. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Smaller first: 9 tenths, 10 tenths on a bar. Ask, is the bar full? Then 20 tenths: how many full bars?</p><h4>Watch for</h4><p>Agreeing with Lulwa. Response: “How many full bars do 20 tenths make?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 10, &quot;shaded&quot;: 10}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;2&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 2 printed tenths strips.</li><li>Shade all 10 parts of each strip.</li><li>Count the strips that are full.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 10], &quot;shade&quot;: {&quot;10&quot;: 10}}]\"></div><h5>Visual</h5><ol><li>Point to the 20 tenths counters in the chart.</li><li>Circle each group of 10 tenths counters.</li><li>Draw what the 20 tenths make in the ones column.</li><li>Write the number you have now.</li></ol><h5>Teacher words</h5><p>“10 tenths make 1 whole. 20 tenths make 2 wholes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;], &quot;digits&quot;: 2.0}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 10, &quot;shaded&quot;: 10}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 2.0, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;2.0&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is it true that 20 tenths = 0.20?",
+    "steps": [
+     "10 tenths make 1 one.",
+     "20 tenths make 2 ones.",
+     "0.20 has only 2 tenths.",
+     "So circle False. 20 tenths = 2, not 0.20."
+    ],
+    "why": "10 tenths are exchanged for 1 one, so 20 tenths is 2, not 0.20.",
+    "say": [
+     "20 tenths is 2 wholes.",
+     "Not 0.20."
+    ],
+    "answer": "False. 20 tenths = 2 wholes = 2.",
+    "ask": "Lulwa says 20 tenths = 0.20. True or false? {True|*False}",
+    "pic": {
+     "fp": "1lhxnvt",
+     "first": true,
+     "make": [
+      [
+       "Take 1 tenths strip. Color all 10 tenths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take 1 more strip. Color 10 more tenths. Now you have 20 tenths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "",
+          "parts": [
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "How many strips are full? How many ones is that?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            9,
+            "1 whole"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ],
+           [
+            1,
+            "0.1",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            9,
+            "1 whole"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. It has 20 tenths counters.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Ring 10 tenths. 10 tenths make 1 one.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          249,
+          53,
+          200,
+          79
+         ]
+        ]
+       }
+      ],
+      [
+       "Ring 10 more tenths. How many groups of 10 tenths?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          249,
+          53,
+          200,
+          79
+         ],
+         [
+          "ring",
+          249,
+          134,
+          200,
+          79
+         ]
+        ]
+       }
+      ],
+      [
+       "Now look at 0.20. How many tenths does it have?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           249,
+           53,
+           200,
+           79
+          ],
+          [
+           "ring",
+           249,
+           134,
+           200,
+           79
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "pv",
+         "cols": "O . t h",
+         "rows": [
+          "0.20"
+         ],
+         "hl": [
+          "t"
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare 20 tenths with 0.20. Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           249,
+           53,
+           200,
+           79
+          ],
+          [
+           "ring",
+           249,
+           134,
+           200,
+           79
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         249,
+         53,
+         200,
+         79
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          249,
+          53,
+          200,
+          79
+         ],
+         [
+          "ring",
+          249,
+          134,
+          200,
+          79
+         ]
+        ],
+        "h": 200
+       },
+       {
+        "k": "pv",
+        "cols": "O . t",
+        "cnt": [
+         {
+          "O": 2
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          249,
+          53,
+          200,
+          79
+         ],
+         [
+          "ring",
+          249,
+          134,
+          200,
+          79
+         ]
+        ],
+        "h": 200
+       },
+       {
+        "k": "pv",
+        "cols": "O . t h",
+        "rows": [
+         "0.20"
+        ],
+        "hl": [
+         "t"
+        ]
+       }
+      ],
+      {
+       "k": "pv",
+       "cols": "O . t h",
+       "rows": [
+        [
+         "20 tenths",
+         "2.00"
+        ],
+        [
+         "Lulwa",
+         "0.20"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Lulwa says 20 tenths = 0.20.",
+    "ask": "What do 20 tenths make?",
+    "right": "False: 20 tenths = 2 wholes = 2.",
+    "mistake": "Says true: writes 20 after the decimal point."
+   },
+   "materials": "2 paper strips"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Draw arrows to 0.8 and 0.3.\", svg=__import__('defs._yb24', fromlist=['W']).W(NLT(labels={0: \"0\", 5: \"0.5\", 10: \"1\"})), work=\"\", a=\"Arrows at the 8th mark and the 3rd mark after 0.\",\n             notes=\"ASK: 'Where is 0.5?' (Halfway.) 'Is 0.8 before or after 0.5?' (After: 3 more.) 'And 0.3?' (3 marks after 0.) Partners check each other's arrows.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.8&quot;, &quot;0.3&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we place 2 decimals.</p><h4>Teaching point</h4><p>Use 0.5 as a landmark: count on or back from halfway.</p><h4>How to do it</h4><ol><li>0.5 is halfway.</li><li>0.8: 3 marks after 0.5.</li><li>0.3: 3 marks after 0.</li><li>Draw the arrows.</li></ol><h4>Students say</h4><p>“0.5 is halfway. I count on or back. 0.8 is at the 8th mark. 0.3 is at the 3rd mark.”</p><h4>ELL access</h4><p>Students say: “0.5 is *halfway*. / I count on or back. | 0.8 is at the [8th] mark. / 0.3 is at the [3rd] mark.”</p><h4>Tier 2-3 access</h4><p>Fewer: draw the arrow to 0.3 only, counting from 0. Then 0.8.</p><h4>Watch for</h4><p>Arrow at 8 marks from 1. Response: “Start at 0.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [0.8, 0.3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 0 on your desk number line, 0 to 1 in tenths.</li><li>Move it 1 jump at a time as you count 0.1, 0.2, 0.3.</li><li>Stop when you say 0.8.</li><li>Do it again for 0.3.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: []}]\"></div><h5>Visual</h5><ol><li>Point to 0, 0.5 and 1 on the slide line.</li><li>Count the marks from 0 in tenths: 0.1, 0.2, 0.3.</li><li>Draw an arrow when you say 0.8.</li><li>Draw an arrow when you say 0.3.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: []}]\"></div><h5>Teacher words</h5><p>“Count the jumps from 0.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;0.8&quot;, &quot;0.3&quot;]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 0.8, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;levels&quot;: 1}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 10, &quot;shaded&quot;: 8}]\"></div>",
+   "steps": {
+    "goal": "We find: where to draw arrows to 0.8 and 0.3.",
+    "steps": [
+     "The line goes from 0 to 1 in tenths.",
+     "0.5 is halfway.",
+     "0.8 is 3 marks after 0.5. 0.3 is 2 marks before 0.5.",
+     "So draw arrows at the 8th mark and the 3rd mark after 0."
+    ],
+    "why": "0.8 is 8 tenths and 0.3 is 3 tenths from 0.",
+    "say": [
+     "Halfway is 0.5.",
+     "Count on or back in tenths."
+    ],
+    "answer": "The arrows go at the 8th mark (0.8) and the 3rd mark (0.3) after 0.",
+    "pic": {
+     "fp": "zrue6c",
+     "make": [
+      [
+       "Make a floor number line from 0 to 1. Make 10 equal steps. Halfway is 0.5.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1,
+        "step": 0.1,
+        "lab": [
+         0,
+         0.5,
+         1
+        ]
+       }
+      ],
+      [
+       "Find 0.8. Stand on 0.5. Step on 0.1. Keep stepping to 0.8. Put a counter there.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1,
+        "step": 0.1,
+        "lab": [
+         0,
+         0.5,
+         1
+        ],
+        "jumps": [
+         [
+          0.5,
+          0.6,
+          "0.1"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now find 0.3. Stand on 0. Step on 0.1. Keep stepping to 0.3. Put a counter there.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1,
+        "step": 0.1,
+        "lab": [
+         0,
+         0.5,
+         1
+        ],
+        "jumps": [
+         [
+          0,
+          0.1,
+          "0.1"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. Read the 3 numbers: 0, 0.5 and 1.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "There are 10 equal steps from 0 to 1. How much is 1 step?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          40,
+          56,
+          96,
+          56,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "1 step is 0.1. We count in tenths.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          40,
+          56,
+          96,
+          56,
+          "r"
+         ],
+         [
+          "t",
+          96,
+          102,
+          "0.1",
+          "b",
+          25
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 0.8. Start at 0.5. Which number is 1 step after 0.5?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M320 54 Q348.0 14 376 54",
+          "o"
+         ],
+         [
+          "t",
+          96,
+          102,
+          "0.1",
+          "b",
+          25
+         ],
+         [
+          "t",
+          390,
+          106,
+          "?",
+          "k",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "0.6 is 1 step after 0.5. Then come 0.7 and 0.8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M320 54 Q348.0 14 376 54",
+          "o"
+         ],
+         [
+          "t",
+          96,
+          102,
+          "0.1",
+          "b",
+          25
+         ],
+         [
+          "t",
+          376,
+          102,
+          "0.6",
+          "b",
+          25
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 0.3. Start at 0. 0.1 is 1 step. Then come 0.2 and 0.3.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40 54 Q68.0 14 96 54",
+          "o"
+         ],
+         [
+          "t",
+          96,
+          102,
+          "0.1",
+          "b",
+          25
+         ],
+         [
+          "t",
+          376,
+          102,
+          "0.6",
+          "b",
+          25
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw 2 arrows on the line. Write 0.8 and 0.3 on them.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          96,
+          102,
+          "0.1",
+          "b",
+          25
+         ],
+         [
+          "t",
+          376,
+          102,
+          "0.6",
+          "b",
+          25
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        0,
+        -34,
+        640,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         290,
+         76,
+         60,
+         36
+        ]
+       ],
+       "crop": [
+        0,
+        -34,
+        640,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M320,38 Q348.0,4 376,38",
+         "r"
+        ],
+        [
+         "path",
+         "M376,38 Q404.0,4 432,38",
+         "r"
+        ],
+        [
+         "path",
+         "M432,38 Q460.0,4 488,38",
+         "r"
+        ],
+        [
+         "path",
+         "M320,38 Q292.0,4 264,38",
+         "r"
+        ],
+        [
+         "path",
+         "M264,38 Q236.0,4 208,38",
+         "r"
+        ],
+        [
+         "t",
+         404,
+         -8,
+         "3 marks",
+         "r",
+         22
+        ],
+        [
+         "t",
+         264,
+         -8,
+         "2 marks",
+         "r",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -34,
+        640,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         208,
+         -26,
+         208,
+         40,
+         "r"
+        ],
+        [
+         "arrow",
+         488,
+         -26,
+         488,
+         40,
+         "r"
+        ],
+        [
+         "t",
+         208,
+         93,
+         "0.3",
+         "b",
+         26
+        ],
+        [
+         "t",
+         488,
+         93,
+         "0.8",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -34,
+        640,
+        164
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's count the tenth marks from 0.",
+    "ask": "Which mark is 0.8?",
+    "right": "Arrows at the 8th and 3rd marks after 0.",
+    "mistake": "Counts the 0 mark as the first tenth."
+   },
+   "materials": "1 desk number line, 2 counters"
+  }
+ ]
+}

@@ -497,5 +497,23 @@
     [{"k": "line", "lo": 300, "hi": 500, "step": 50, "pts": [[455, "Huda: 455", "r"], [355, "real: 355", "b"]], "ring": [350]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: does Hamad's answer make sense?",
+  "steps": [
+   "523 is about 500.",
+   "384 is about 400.",
+   "500 + 400 = 900.",
+   "The real whole must be near 900. Look at 807.",
+   "So 807 does not make sense. 523 + 384 = 907."
+  ],
+  "why": "Round first. The real answer must be near the round answer.",
+  "say": [
+   "About 500 and about 400.",
+   "That is about 900.",
+   "807 does not make sense."
+  ],
+  "answer": "About 900. 807 does not make sense. 523 + 384 = 907.",
+  "pic": {"fp": "7tvg3o", "make": [["Make 523 with blocks. Is it nearer to 5 flats or 6 flats?", {"k": "gk", "p": [["b10", 5, 2, 3, {"lab": "523"}]]}], ["It is nearer to 5 flats. 523 is about 500.", {"k": "gk", "p": [["b10", 5, 0, 0, {"lab": "about 500"}]]}], ["Make 384 with blocks. Is it nearer to 3 flats or 4 flats?", {"k": "gk", "p": [["b10", 3, 8, 4, {"lab": "384"}]]}], ["It is nearer to 4 flats. 384 is about 400.", {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}], ["Put the 5 flats and the 4 flats together. About how much is it? Is it near 807?", [{"k": "gk", "p": [["b10", 5, 0, 0, {"lab": "about 500"}]]}, {"k": "gk", "p": [["b10", 4, 0, 0, {"lab": "about 400"}]]}]]], "see": [["Look at the bar model. The parts are 523 and 384. Hamad says the whole is 807.", {"k": "own"}], ["Round 523 to the nearest 100. Is it nearer to 500 or 600?", [{"k": "own", "marks": [["path", "M10 54 h184.5 v62 h-184.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 500, "hi": 600, "step": 10, "lab": [500, 550, 600], "half": 550, "pts": [[523, "523", "r"]]}]], ["523 is nearer to 500. Now round 384. Is it nearer to 300 or 400?", [{"k": "own", "marks": [["path", "M194.5 54 h135.5 v62 h-135.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 350, 400], "half": 350, "pts": [[384, "384", "r"]]}]], ["384 is nearer to 400. Now add the 2 round numbers. 500 + 400 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[500, "about 500", "b"], [400, "about 400", "o"]], "top": "about ?"}]}]], ["So write about how much it is. Is 807 near it? Circle your answer.", [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}]]], "write": [[{"k": "own", "marks": [["path", "M10 54 h184.5 v62 h-184.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 500, "hi": 600, "step": 10, "lab": [500, 550, 600], "half": 550, "pts": [[523, "523", "r"]]}], [{"k": "own", "marks": [["path", "M194.5 54 h135.5 v62 h-135.5 Z", "r"]], "h": 150}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 350, 400], "half": 350, "pts": [[384, "384", "r"]]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"parts": [[500, "about 500", "b"], [400, "about 400", "o"]], "top": "about ?"}]}], [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"]]}, {"k": "cards", "items": ["makes sense", "does not make sense"]}], [{"k": "line", "lo": 600, "hi": 1000, "step": 100, "pts": [[807, "Hamad: 807", "r"], [907, "real: 907", "b"]], "ring": [900]}, {"k": "cards", "items": ["makes sense", "does not make sense"], "now": [1]}]]}
  }
 }

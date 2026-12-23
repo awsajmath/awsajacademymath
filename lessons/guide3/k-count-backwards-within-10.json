@@ -19,7 +19,7 @@
   {"n": 17, "say": "Let's count the cubes.", "ask": "What are the numbers?", "look_for": {"right": "3, 2", "mistake": "Writes 6, 7: counts up, not back."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2, 1 · 2: 5, 4 · 3: 3, 2", "mistake": "Writes 4, 5: counts up, not back."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "What comes before 8?", "look_for": {"right": "1: 4, 3, 2, 1, 0 · 2: 7", "mistake": "Stops at 1."}},
-  {"n": 20, "say": "Let's check Majid.", "ask": "Is Majid right?", "look_for": {"right": "False. Majid missed 4.", "mistake": "Circles True: does not see that 4 is missing."}},
+  {"n": 20, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "No. Hamad missed 7.", "mistake": "Circles Yes: does not see that 7 is missing."}},
   {"n": 21, "say": "Let's fill in the track.", "ask": "What are the missing numbers?", "look_for": {"right": "3, 1", "mistake": "Writes 0 after 2: skips 1."}},
   {"n": 22, "say": "Let's find the number before.", "ask": "What comes before 4?", "look_for": {"right": "3", "mistake": "Writes 5: says the number after 4, not before."}},
   {"n": 23, "say": "Let's fill in the track from 9.", "ask": "What are the missing numbers?", "look_for": {"right": "7, 5, 4", "mistake": "Counts up after 6 and writes 7, 8."}},

@@ -1,0 +1,65 @@
+{
+ "id": "G3_What_is_area",
+ "module": "g3_what_is_area",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Which shape has an area of 7 square units? Circle.\",\n             svg=shapes([\"#####\"], [\"####\", \"####\"], [\"####\", \" ###\"], [\"## \", \"## \", \"## \"], labels=[\"a\", \"b\", \"c\", \"d\"], cell=30, gap=34),\n             work=f'<p class=\"frame\">{pick(\"a\", \"b\", \"c\", \"d\")}</p>', a=\"c (a is 5, b is 8, d is 6)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we find the shape with an area of 7.</p><h4>Teaching point</h4><p>Only shape c covers 7 squares; a covers 5, b covers 8, d covers 6.</p><h4>How to do it</h4><ol><li>Count the squares in each shape.</li><li>a is 5, b is 8, c is 7, d is 6.</li><li>Circle c.</li></ol><h4>Teacher words</h4><p>“Count each shape. Which one is 7?”</p><h4>ELL access</h4><p>Students say: “I count the *squares* / in each shape. | Shape [c] has an area / of 7 square units.”</p><h4>Tier 2-3 access</h4><p>Fewer: count b and c only. Ask, which is 7? Then a and d.</p><h4>Watch for</h4><p>Picking the widest shape. Response: “Count, do not guess by looks.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each shape with tiles.</li><li>Count the tiles in each shape.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Number the squares in each shape.</li><li>Circle the shape whose last number is 7.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count every square once.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}, {&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 3}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 11, &quot;shapes&quot;: [[[0, 0], [7, 0], [7, 1], [0, 1]]], &quot;show&quot;: [&quot;area&quot;, &quot;perimeter&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: the shape with an area of 7 square units.",
+    "steps": [
+     "a: count the squares: 5 square units. No.",
+     "b: 2 rows of 4. Count in 4s: 4, 8 square units. No.",
+     "c: count each row: 4 + 3 = 7 square units. Yes.",
+     "d: 3 rows of 2. Count in 2s: 2, 4, 6 square units. No.",
+     "So circle c."
+    ],
+    "why": "We count the squares in each shape and check if it is 7.",
+    "say": [
+     "Count each shape.",
+     "Is it 7?",
+     "I circle c."
+    ],
+    "answer": "c has an area of 7 square units."
+   },
+   "g3": {
+    "say": "Count the squares in each shape.",
+    "ask": "Which shape has an area of 7?",
+    "right": "c",
+    "mistake": "Picks a, the widest shape, not the one with 7 squares."
+   },
+   "materials": "26 square tiles"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Find each area. Then write &lt;, &gt; or =.\", svg=shapes([\"pppp\", \"pppp\", \"pppp\"], [\"ggggg\", \"ggggg\"], cell=40),\n             work=frs(\"A = {B} square units\", \"B = {B} square units\", \"A {B} B\"), a=\"12 and 10. A &gt; B.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we compare 2 areas.</p><h4>Teaching point</h4><p>A covers 12 squares and B covers 10 squares. 12 &gt; 10, so A has the greater area.</p><h4>How to do it</h4><ol><li>Count the squares in A: 12.</li><li>Count the squares in B: 10.</li><li>12 &gt; 10.</li><li>A &gt; B.</li></ol><h4>Teacher words</h4><p>“Count A. Count B. Which is more?”</p><h4>ELL access</h4><p>Students say: “I count the *squares* / in A, then B. | A = [12], B = [10]. / A [&gt;] B.”</p><h4>Tier 2-3 access</h4><p>Fewer: count A only and write 12. Then count B and compare.</p><h4>Watch for</h4><p>Writing &lt;. Response: “The open side faces the greater area: A.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cover each shape with square tiles.</li><li>Count the tiles on each shape.</li><li>Compare the 2 counts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Number the squares in each shape.</li><li>Compare the last numbers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}]\"></div><h5>Teacher words</h5><p>“Count the squares, then compare.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}, {&quot;k&quot;: &quot;areatiles&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 3}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 10, &quot;shapes&quot;: [[[0, 0], [9, 0], [9, 3], [0, 3]]], &quot;show&quot;: [&quot;area&quot;, &quot;perimeter&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: each area, then <, > or =.",
+    "steps": [
+     "Shape A: 3 rows of 4. Count in 4s: 4, 8, 12. A is 12 square units.",
+     "Shape B: 2 rows of 5. Count in 5s: 5, 10. B is 10 square units.",
+     "So 12 > 10. Write A > B."
+    ],
+    "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
+    "say": [
+     "Find each area.",
+     "Compare the 2 numbers.",
+     "A > B."
+    ],
+    "answer": "A > B (12 > 10).",
+    "ask": "Find each area. Then write <, > or =. // A = [12] square units. B = [10] square units. A [>] B"
+   },
+   "g3": {
+    "say": "Count shape A, then shape B.",
+    "ask": "Which shape has the greater area?",
+    "right": "12 and 10, so A > B",
+    "mistake": "Writes A < B: the sign faces the wrong way."
+   },
+   "materials": "22 square tiles"
+  }
+ ]
+}

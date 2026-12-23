@@ -41,7 +41,7 @@ L = dict(
         stem="___ ones × ___ = ___. ___ tens × ___ = ___ tens. ___ + ___ = ___.",
     ),
     ido=[
-        dict(prompt="3 classes have 30 pupils each. Find 3 × 30.", svg=CH(3, 0, 3), work=fr("3 × 30 = {B}"), a="90",
+        dict(prompt="3 classes have 30 students each. Find 3 × 30.", svg=CH(3, 0, 3), work=fr("3 × 30 = {B}"), a="90",
              notes="3 rows of 3 tens. 3 × 3 tens = 9 tens = 90."),
         dict(prompt="Find 24 × 2. Use the chart.", svg=CH(2, 4, 2), work=fr(SP.join(["2 × 4 = {B}", "2 × 20 = {B}", "24 × 2 = {B}"])),
              a="8; 40; 48", notes="Ones: 2 × 4 = 8. Tens: 2 × 2 tens = 4 tens = 40. Add the parts: 40 + 8 = 48."),
@@ -115,7 +115,7 @@ attach(L, {
     ],
     "ido": [
         N("In this problem we multiply a multiple of 10.", "3 groups of 3 tens is 9 tens: 90. The fact 3 × 3 = 9 helps.",
-          ["Build 3 rows of 3 tens.", "3 × 3 = 9.", "9 tens = 90."], "Pre-teach “class”, “pupils”. Frame: “3 × 3 tens = 9 tens.”",
+          ["Build 3 rows of 3 tens.", "3 × 3 = 9.", "9 tens = 90."], "Pre-teach “class”, “students”. Frame: “3 × 3 tens = 9 tens.”",
           "Tens rods.", "Writing 9. Response: “9 tens. What number is 9 tens?”", say="“3 groups of 30.”", tools=[EQG_T(3, 30)]),
         N("In this problem we find 24 × 2.", "2 groups of 24: 2 × 4 ones = 8 ones and 2 × 2 tens = 4 tens. 40 + 8 = 48.",
           ["Ones: 2 × 4 = 8.", "Tens: 2 × 20 = 40.", "Add: 40 + 8 = 48."], "Point to each column as you say it.", "Real counters on a chart.",

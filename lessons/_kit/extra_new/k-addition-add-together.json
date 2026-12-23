@@ -1,0 +1,369 @@
+{
+ "id": "K_Addition_add_together",
+ "module": "k_addition_add_together",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says the whole is 12. Find the whole.\", svg=pw(None, [3, 3], r=30, fs=30),\n             work=f'<p class=\"frame\">3 + 3 = {BOX}</p>', a=\"6. Noor is wrong. The parts are 3 and 3. The whole is 6. 3 + 3 = 6\",\n             notes=\"ASK: 'Which are the parts? Which is the whole?' Noor counted 3, 3 AND 6. SAY: 'The whole is made from the parts. Do not count it twice.' 3 + 3 = 6.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 3]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem Noor says the whole is 12. We find the whole.</p><h4>Teaching point</h4><p>Do not count the whole as a part. The whole is made from the parts.</p><h4>How to do it</h4><ol><li>Point to the parts: 3 and 3.</li><li>Put the parts together: 6.</li><li>Write 6 in the top circle and in the box.</li><li>Say: “Noor is wrong. The whole is 6.”</li></ol><h4>Teacher words</h4><p>“Which are the parts? Which is the whole?”</p><h4>Students say</h4><p>“The whole is made from the parts. 3 + 3 = 6. Noor is not right.”</p><h4>ELL access</h4><p>Students say: “The whole is made / from the *parts*. | 3 + 3 = [6]. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is the whole 6 or 12? Put 3 and 3 together first.</p><h4>Watch for</h4><p>Adding 3 + 3 + 6 = 12. Response: “The whole is made from the parts. Do not count it twice.”</p><h4>This shows</h4><p>Knows the whole is the total of the parts.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 3]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 6, &quot;layout&quot;: &quot;frame&quot;, &quot;parts&quot;: [3, 3]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 3 cubes and 3 cubes in the part circles.</li><li>Push them into the whole circle.</li><li>Count the cubes.</li><li>Compare with what Noor says.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;hide&quot;: &quot;whole&quot;, &quot;k&quot;: &quot;partmat&quot;, &quot;parts&quot;: [3, 3], &quot;start&quot;: &quot;parts&quot;, &quot;whole&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Point to the 3 and 3 in the parts on the slide.</li><li>Say 3.</li><li>Count on 3.</li><li>Write the whole in the top circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;answer&quot;: 6, &quot;k&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [3, 3], &quot;whole&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“The whole is made of the parts. We count each cube once: 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 3]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3, &quot;count2&quot;: 3}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [3, 3]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6. Noor is wrong. The parts are 3 and 3. The whole is 6. 3 + 3 = 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [3, 3]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the whole. Is Noor right?",
+    "steps": [
+     "The parts are 3 and 3.",
+     "Put the parts together. Start at 3. Count on 3.",
+     "Noor says 12. That is too many.",
+     "So the whole is 6. 3 + 3 = 6. Noor is wrong."
+    ],
+    "why": "The whole is only the parts together. Count each part once.",
+    "say": [
+     "The parts are 3 and 3.",
+     "3 add 3 is 6.",
+     "The whole is 6."
+    ],
+    "answer": "Noor is wrong. The whole is 6. 3 + 3 = 6.",
+    "pic": {
+     "make": [
+      [
+       "Take 3 red counters and 3 blue counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            3,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "These are the parts. Push them together.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            3,
+            "b"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count each counter once. Is it 12?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            3,
+            "b"
+           ]
+          ],
+          {
+           "lab": "?",
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the parts: 3 and 3.",
+       {
+        "k": "own",
+        "crop": [
+         -22,
+         -4,
+         196,
+         176
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          80,
+          64,
+          64
+         ],
+         [
+          "ring",
+          86,
+          80,
+          64,
+          64
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 3 dots and 3 dots.",
+       {
+        "k": "own",
+        "crop": [
+         -22,
+         -4,
+         196,
+         176
+        ],
+        "marks": [
+         [
+          "dot",
+          14,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M8,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          34,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M28,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          54,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M48,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          98,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M92,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ],
+         [
+          "dot",
+          118,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M112,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ],
+         [
+          "dot",
+          138,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M132,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count all the dots once.",
+       {
+        "k": "own",
+        "crop": [
+         -22,
+         -4,
+         196,
+         176
+        ],
+        "marks": [
+         [
+          "dot",
+          14,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M8,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          34,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M28,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          54,
+          158,
+          "r"
+         ],
+         [
+          "path",
+          "M48,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "r"
+         ],
+         [
+          "dot",
+          98,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M92,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ],
+         [
+          "dot",
+          118,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M112,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ],
+         [
+          "dot",
+          138,
+          158,
+          "b"
+         ],
+         [
+          "path",
+          "M132,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0",
+          "b"
+         ],
+         [
+          "t",
+          76,
+          34,
+          "?",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "12 is more than a full ten frame. Is this frame full?",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "crop": [
+          -22,
+          -4,
+          196,
+          150
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           3,
+           3
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the whole in the top circle.",
+       {
+        "k": "own",
+        "crop": [
+         -22,
+         -4,
+         196,
+         176
+        ],
+        "marks": [
+         [
+          "t",
+          76,
+          34,
+          "?",
+          "b",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1uhf7ac"
+    },
+    "fill": [
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "Noor says the whole is 12, so let's check.",
+    "ask": "What is 3 + 3?",
+    "right": "6. Noor is wrong.",
+    "mistake": "Agrees with Noor and says 12 without counting."
+   },
+   "materials": "6 linking cubes, 1 part-whole mat"
+  }
+ ]
+}

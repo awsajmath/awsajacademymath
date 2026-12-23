@@ -1,0 +1,1311 @@
+{
+ "id": "K_Near_doubles",
+ "module": "k_near_doubles",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Circle the near double.\", svg=None, work=choices([\"5 + 5\", \"5 + 2\", \"5 + 6\"]), a=\"5 + 6\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 11, &quot;layout&quot;: &quot;domino&quot;, &quot;parts&quot;: [5, 6]}]\"></div><h4>Introduce</h4><p>In this problem we find the near double.</p><h4>Teaching point</h4><p>A near double has 2 numbers that are 1 apart. 5 + 5 is a double; 5 + 2 is not near.</p><h4>How to do it</h4><ol><li>Look at each pair.</li><li>Find 2 numbers 1 apart.</li><li>5 and 6: circle 5 + 6.</li></ol><h4>ELL access</h4><p>Students say: “A *near double* has / 2 numbers 1 apart. | 5 and 6 are 1 apart. / I circle [5 + 6].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 5 + 6 and 5 + 2. Ask, which numbers are 1 apart?</p><h4>Watch for</h4><p>Circling 5 + 5. Response: “That is a double. A near double is 1 apart.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 11, &quot;layout&quot;: &quot;domino&quot;, &quot;parts&quot;: [5, 6]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each pair with 2 cube towers: 5 and 5, 5 and 2, 5 and 6.</li><li>Stand the towers side by side.</li><li>Find the pair that differs by 1 cube.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 5]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 2]}]\"></div><h5>Visual</h5><ol><li>Draw dot rows for each pair.</li><li>Line up the rows.</li><li>Circle the pair with 1 extra dot.</li></ol><h5>Teacher words</h5><p>“A near double has 2 numbers 1 apart.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6]}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 11, &quot;layout&quot;: &quot;domino&quot;, &quot;parts&quot;: [5, 6]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the near double.&quot;, &quot;correct_when&quot;: &quot;Points to 5 + 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the near double.",
+    "steps": [
+     "A near double has 2 numbers that are 1 apart, like 3 and 4.",
+     "5 and 5 are the same. It is a double.",
+     "5 and 2 are 3 apart. No.",
+     "5 and 6 are 1 apart. Yes.",
+     "So circle 5 + 6. It is the near double."
+    ],
+    "why": "6 is just 1 more than 5.",
+    "say": [
+     "A double has the same numbers.",
+     "A near double is 1 apart.",
+     "5 and 6 are 1 apart."
+    ],
+    "answer": "The near double is 5 + 6.",
+    "pic": {
+     "fp": "y2d684",
+     "first": true,
+     "make": [
+      [
+       "Put 5 red counters in a row. Put 5 blue under them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now put 2 blue under 5 red. How many are extra?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "2",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              2,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now put 6 blue under 5 red. How many are extra?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "6",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A near double: the 2 numbers are 1 apart, like 3 and 4.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "3",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              3,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "4",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              3,
+              "b"
+             ],
+             [
+              1,
+              "y"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ],
+         [
+          "t",
+          "1 apart",
+          "k",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 5 + 5. Are the 2 rows the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "5 + 5",
+            "now"
+           ],
+           [
+            "5 + 2",
+            ""
+           ],
+           [
+            "5 + 6",
+            ""
+           ]
+          ]
+         ],
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 5 + 2. How many apart?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "5 + 5",
+            ""
+           ],
+           [
+            "5 + 2",
+            "now"
+           ],
+           [
+            "5 + 6",
+            ""
+           ]
+          ]
+         ],
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "2",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              2,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 5 + 6. How many apart?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "5 + 5",
+            ""
+           ],
+           [
+            "5 + 2",
+            ""
+           ],
+           [
+            "5 + 6",
+            "now"
+           ]
+          ]
+         ],
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "5",
+            "r",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "6",
+            "b",
+            28
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the pair that is 1 apart.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "5 + 5",
+            ""
+           ],
+           [
+            "5 + 2",
+            ""
+           ],
+           [
+            "5 + 6",
+            ""
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "row",
+          [
+           "t",
+           "3",
+           "r",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "4",
+           "b",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             3,
+             "b"
+            ],
+            [
+             1,
+             "y"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ],
+        [
+         "t",
+         "1 apart",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 + 5",
+           "now"
+          ],
+          [
+           "5 + 2",
+           ""
+          ],
+          [
+           "5 + 6",
+           ""
+          ]
+         ]
+        ],
+        [
+         "col",
+         [
+          "row",
+          [
+           "t",
+           "5",
+           "r",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "5",
+           "b",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "b"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ],
+        [
+         "t",
+         "the same",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 + 5",
+           ""
+          ],
+          [
+           "5 + 2",
+           "now"
+          ],
+          [
+           "5 + 6",
+           ""
+          ]
+         ]
+        ],
+        [
+         "col",
+         [
+          "row",
+          [
+           "t",
+           "5",
+           "r",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "r"
+            ],
+            [
+             3,
+             "y"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "2",
+           "b",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             2,
+             "b"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ],
+        [
+         "t",
+         "3 apart",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 + 5",
+           ""
+          ],
+          [
+           "5 + 2",
+           ""
+          ],
+          [
+           "5 + 6",
+           "now"
+          ]
+         ]
+        ],
+        [
+         "col",
+         [
+          "row",
+          [
+           "t",
+           "5",
+           "r",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "6",
+           "b",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "b"
+            ],
+            [
+             1,
+             "y"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ],
+        [
+         "t",
+         "1 apart",
+         "k",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "5 + 5",
+           ""
+          ],
+          [
+           "5 + 2",
+           ""
+          ],
+          [
+           "5 + 6",
+           ""
+          ]
+         ]
+        ],
+        [
+         "col",
+         [
+          "row",
+          [
+           "t",
+           "5",
+           "r",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "6",
+           "b",
+           28
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "b"
+            ],
+            [
+             1,
+             "y"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Circle the near double. // {5 + 5|5 + 2|*5 + 6}"
+   },
+   "g3": {
+    "say": "Let's find the near double.",
+    "ask": "Which one is the near double?",
+    "right": "5 + 6",
+    "mistake": "Circles 5 + 5: picks the double."
+   },
+   "materials": "28 linking cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Sara says 8 + 9 = 16. Circle True or False.\", svg=nd_rows(8, 9), work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + AS(8, 9), a=\"False. Double 8 is 16. 1 more is 17. 8 + 9 = 17.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 17, &quot;rows&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem Sara says 8 + 9 = 16.</p><h4>Teaching point</h4><p>Sara found the double but forgot the extra counter: 8 + 9 is double 8 and 1 more, 17.</p><h4>How to do it</h4><ol><li>Double 8 is 16.</li><li>9 is 1 more than 8.</li><li>1 more than 16 is 17.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “8 + 9 is / *double 8* / and 1 more. | Double 8 is 16. / 8 + 9 = [17], not 16. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Give the first step: double 8 is 16 is written. Student adds 1 more, then says true or false.</p><h4>Watch for</h4><p>Agreeing with Sara. Response: “Count the ringed counter too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 17, &quot;rows&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make towers of 8 and 9 cubes side by side.</li><li>Snap 1 cube off the 9.</li><li>Count the 2 towers of 8.</li><li>Count on the 1 extra cube.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [8, 9]}]\"></div><h5>Visual</h5><ol><li>Point to the yellow counter in the blue dashed circle: the extra 1.</li><li>Count the other counters: double 8.</li><li>Count on 1 more.</li><li>Circle True or False.</li></ol><h5>Teacher words</h5><p>“Sara found the double but forgot the 1 more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [8, 9]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 17, &quot;rows&quot;: 9}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 18, &quot;jumps&quot;: [[0, 16, &quot;double 8&quot;], [16, 17, &quot;+1&quot;]], &quot;marks&quot;: [{&quot;at&quot;: 17, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 17}]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Sara right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. Double 8 is 16. 1 more is 17. 8 + 9 = 17.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [8, 9]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 8 + 9 = 16 true or false?",
+    "steps": [
+     "Double 8 is 8 + 8 = 16.",
+     "9 is 1 more than 8.",
+     "8 + 9 is double 8 and 1 more.",
+     "Count on 1 from 16.",
+     "So 8 + 9 = 17, not 16. Circle False."
+    ],
+    "why": "Sara found double 8 but did not count 1 more.",
+    "say": [
+     "Double 8 is 16.",
+     "1 more is 17.",
+     "Sara is not right."
+    ],
+    "answer": "False. 8 + 9 = 17.",
+    "pic": {
+     "fp": "1w9q4ql",
+     "make": [
+      [
+       "Put 8 red counters in a row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -20,
+          54,
+          578,
+          136,
+          "w"
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         530,
+         148
+        ]
+       }
+      ],
+      [
+       "Put 8 yellow counters under them. How many in all?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          448.4,
+          54,
+          79.2,
+          80,
+          "w"
+         ],
+         [
+          "path",
+          "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+          "b"
+         ],
+         [
+          "t",
+          226.0,
+          138,
+          "?",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         -10,
+         -10,
+         538,
+         180
+        ]
+       }
+      ],
+      [
+       "Double 8 is 16. Put 1 more yellow counter.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+          "b"
+         ],
+         [
+          "t",
+          226.0,
+          138,
+          "16",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         -10,
+         -10,
+         538,
+         180
+        ]
+       }
+      ],
+      [
+       "Now count all. Is it still 16?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+          "b"
+         ],
+         [
+          "t",
+          226.0,
+          138,
+          "16",
+          "b",
+          30
+         ],
+         [
+          "t",
+          478,
+          138,
+          "1 more",
+          "g",
+          26
+         ]
+        ],
+        "crop": [
+         -10,
+         -10,
+         538,
+         180
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Sara says. Point to the 8 red dots and the 9 yellow dots.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Sara: 8 + 9 = 16",
+           "k",
+           30
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Match red and yellow. This is double 8. 8 + 8 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          30,
+          52,
+          30,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          86,
+          52,
+          86,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          142,
+          52,
+          142,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          198,
+          52,
+          198,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          254,
+          52,
+          254,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          310,
+          52,
+          310,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          366,
+          52,
+          366,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          422,
+          52,
+          422,
+          74,
+          "k"
+         ],
+         [
+          "path",
+          "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+          "b"
+         ],
+         [
+          "t",
+          226.0,
+          138,
+          "?",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         -10,
+         -10,
+         538,
+         180
+        ]
+       }
+      ],
+      [
+       "8 + 8 = 16. Now look at the dot in the ring. It is 1 more.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          30,
+          52,
+          30,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          86,
+          52,
+          86,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          142,
+          52,
+          142,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          198,
+          52,
+          198,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          254,
+          52,
+          254,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          310,
+          52,
+          310,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          366,
+          52,
+          366,
+          74,
+          "k"
+         ],
+         [
+          "line",
+          422,
+          52,
+          422,
+          74,
+          "k"
+         ],
+         [
+          "path",
+          "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+          "b"
+         ],
+         [
+          "t",
+          226.0,
+          138,
+          "16",
+          "b",
+          30
+         ],
+         [
+          "t",
+          478,
+          138,
+          "1 more",
+          "g",
+          26
+         ]
+        ],
+        "crop": [
+         -10,
+         -10,
+         538,
+         180
+        ]
+       }
+      ],
+      [
+       "Start at 16. Count on 1. Is it the same as Sara says?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4.0,4.0 h444.0 v118.0 h-444.0 Z",
+           "b"
+          ],
+          [
+           "t",
+           226.0,
+           138,
+           "16",
+           "b",
+           30
+          ],
+          [
+           "t",
+           478,
+           138,
+           "?",
+           "b",
+           30
+          ]
+         ],
+         "crop": [
+          -10,
+          -10,
+          538,
+          180
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Sara: 8 + 9 = 16",
+           "k",
+           30
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False. Write the number.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Sara: 8 + 9 = 16",
+           "k",
+           30
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ],
+          [
+           "eq",
+           "8 + 9 = [?]",
+           40
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "17"
+    ]
+   },
+   "g3": {
+    "say": "Sara says 8 + 9 = 16.",
+    "ask": "Is Sara right?",
+    "right": "False. Double 8 is 16. 1 more is 17. 8 + 9 = 17.",
+    "mistake": "Circles True: finds double 8 and forgets the 1 more."
+   },
+   "materials": "17 linking cubes"
+  }
+ ]
+}

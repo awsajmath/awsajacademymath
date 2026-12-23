@@ -25,6 +25,9 @@
   "97915948f1": "*Minutes past* / the hour. / The hour is still 10. | 60 − 10 = [50]. / 10 to 11 is [10:50].",
   "812329ee6f": "Each number is / *5 more minutes*. / 25 minutes: long hand on [5]. | Long hand on [5]. / Short hand between [4 and 5].",
   "5f88669a00": "It is *not 6* yet. / The hour is still 5. | 60 − 5 = [55]. / It is [5:55], [not 6:05].",
-  "626f572530": "Each number is / *5 more minutes*. / 40 minutes: long hand on [8]. | Long hand on [8]. / Short hand between [10 and 11]."
+  "626f572530": "Each number is / *5 more minutes*. / 40 minutes: long hand on [8]. | Long hand on [8]. / Short hand between [10 and 11].",
+  "2499c8831d": "Each number is / *5 more minutes*. / 50 minutes: long hand on [10]. | Long hand on [10]. / Short hand between [1 and 2].",
+  "80797089b1": "The *hour* comes first, / then the minutes. | 25:7 is [false]. / 25 past 7 is [7:25].",
+  "870f781d7b": "Each number is / *5 more minutes*. / 20 minutes: long hand on [4]. | Long hand on [4]. / Short hand between [8 and 9]."
  }
 }

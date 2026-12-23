@@ -1,0 +1,385 @@
+{
+ "id": "G3_Divide_by_10",
+ "module": "g3_divide_by_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam says 460 ÷ 10 = 406. Is Maryam correct?\", svg=pv_digits([{\"H\": \"4\", \"T\": \"6\", \"O\": \"0\"}, {\"H\": \"4\", \"T\": \"0\", \"O\": \"6\"}],\n                                                                                 labels=[\"460\", \"Maryam\"]),\n             work=choices([\"Yes\", \"No\"]) + fr(f\"460 ÷ 10 = {BOX}\"), a=\"No. Maryam only moved the tens. Every digit moves: 46.\",\n             notes=\"ASK: 'Which digit did Maryam move?' (Only the 6.) 'The 4 hundreds must move too.' Move both: 4 tens, 6 ones = 46.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 460}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 460}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 460, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 460, &quot;split&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Maryam: 460 ÷ 10 = 406.</p><h4>Teaching point</h4><p>Maryam moved only the tens. Every digit moves one place to the right: 46.</p><h4>How to do it</h4><ol><li>Look at Maryam's chart.</li><li>Which digit moved? Only the 6.</li><li>Move the 4 hundreds too.</li><li>Write 46.</li></ol><h4>ELL access</h4><p>Students say: “*Every digit* moves / 1 place right. | 460 ÷ 10 = [46], / not 406. / Maryam is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 46 and 406. Ask, which has every digit moved 1 place right?</p><h4>Watch for</h4><p>Agreeing with Maryam. Response: “Where did the 4 hundreds go?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 46, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 460}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 460 with 4 hundred flats and 6 ten rods.</li><li>Exchange each flat for 10 rods.</li><li>Count all the rods.</li></ol><h5>Visual</h5><ol><li>Point to 460 in the chart.</li><li>Point to Maryam's row: 4, 0, 6.</li><li>Move every digit of 460 one place right.</li><li>Read the new number.</li></ol><h5>Teacher words</h5><p>“How many tens in 460? Every digit moves one place to the right.”</p><h5>More ideas</h5><p>Put Maryam's 406 next to 46: which shows 46 tens?</p></details>",
+   "steps": {
+    "goal": "We decide: is 460 ÷ 10 = 406?",
+    "steps": [
+     "Maryam moved only the 6. The 4 is still in the hundreds.",
+     "÷ 10: every digit moves 1 place to the right.",
+     "4 hundreds become 4 tens. 6 tens become 6 ones.",
+     "So 460 ÷ 10 = 46. No, Maryam is not correct."
+    ],
+    "why": "Every digit moves, not only the 6. Check: 46 × 10 = 460.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "Every digit moves.",
+     "460 ÷ 10 = 46."
+    ],
+    "answer": "No. Maryam moved only the tens. 460 ÷ 10 = 46.",
+    "pic": {
+     "make": [
+      [
+       "Make 460 with 4 hundred flats and 6 ten rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          6,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "460 ÷ 10: how many tens are in 460? Exchange 1 hundred for 10 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          3,
+          16,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange the other 3 hundreds too. Now count all the tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          46,
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. Maryam writes 406 under 460.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          134,
+          110,
+          328,
+          66
+         ]
+        ]
+       }
+      ],
+      [
+       "The 6 moved 1 place right. Look at the 4. Did it move?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          312,
+          92,
+          392,
+          136,
+          "o"
+         ],
+         [
+          "ring",
+          150,
+          46,
+          74,
+          124
+         ]
+        ]
+       }
+      ],
+      [
+       "÷ 10: every digit moves 1 place right. The 4 moves from the hundreds to the tens.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "460",
+         [
+          "÷ 10",
+          "4 "
+         ]
+        ],
+        "hl": [
+         "T"
+        ],
+        "move": [
+         0,
+         1
+        ]
+       }
+      ],
+      [
+       "So move the 6 too. Write 460 ÷ 10. Circle Yes or No.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "460",
+         [
+          "÷ 10",
+          "4?"
+         ]
+        ],
+        "hl": [
+         "O"
+        ]
+       }
+      ]
+     ],
+     "fp": "1pky8mw"
+    },
+    "fill": [
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "Maryam says 460 ÷ 10 = 406.",
+    "ask": "Where did the 4 hundreds go?",
+    "right": "No, every digit moves: 46.",
+    "mistake": "Says yes: moves only the tens digit."
+   },
+   "materials": "4 base 10 flats, 46 base 10 rods"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Pencils come in boxes of 10. Dana has 180 pencils. How many boxes does Dana have?\", svg=None,\n             work=fr(f\"180 ÷ 10 = {BOX} boxes\"), a=\"18 boxes\",\n             notes=\"ASK: 'How many pencils in 1 box?' (10.) 'So we find the tens in 180.' 1 hundred = 10 tens, and 8 tens: 18 tens. 18 boxes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 18, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 18, &quot;each&quot;: 10}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 18, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 18, &quot;each&quot;: 10}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 180, &quot;op&quot;: &quot;show&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find how many boxes of 10 pencils are in 180.</p><h4>Teaching point</h4><p>Boxes of 10: count the tens in 180. 18 tens, so 18 boxes.</p><h4>How to do it</h4><ol><li>Exchange 1 hundred for 10 tens.</li><li>Add 8 tens: 18 tens.</li><li>Write 18 boxes.</li></ol><h4>ELL access</h4><p>Students say: “Boxes of 10: / I count the *tens*. | 180 is [18] tens. / 180 ÷ 10 = [18]. / [18] boxes.”</p><h4>Tier 2-3 access</h4><p>Smaller: 80 pencils in boxes of 10 first, then 180.</p><h4>Watch for</h4><p>Answering 8 boxes. Response: “The hundred makes 10 more boxes.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 18, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 18, &quot;each&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 180 with 1 flat and 8 rods.</li><li>Exchange the flat for 10 rods.</li><li>Each rod is 1 box of 10.</li><li>Count the rods.</li></ol><h5>Visual</h5><ol><li>Count in 10s to 180.</li><li>Draw 1 box for each 10 you count.</li><li>Count the boxes.</li></ol><h5>Teacher words</h5><p>“Boxes of 10: count the tens in 180.”</p><h5>More ideas</h5><p>Start with 80 pencils: 8 boxes.</p></details>",
+   "steps": {
+    "goal": "We find: 180 ÷ 10.",
+    "steps": [
+     "Write 180 in a place value chart: 1 hundred and 8 tens.",
+     "÷ 10: every digit moves 1 place to the right.",
+     "1 hundred becomes 1 ten. 8 tens become 8 ones.",
+     "So 180 ÷ 10 = 18."
+    ],
+    "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 18 × 10 = 180.",
+    "say": [
+     "÷ 10: 1 place right.",
+     "The digits move.",
+     "180 ÷ 10 = 18."
+    ],
+    "answer": "180 ÷ 10 = 18.",
+    "keep": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        "??"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        "18"
+       ]
+      ],
+      "hl": [
+       "O",
+       "T"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        "18"
+       ]
+      ],
+      "ring": [
+       [
+        1,
+        "T"
+       ],
+       [
+        1,
+        "O"
+       ]
+      ]
+     }
+    ],
+    "seePics": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        ""
+       ]
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        "??"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       [
+        "",
+        "180"
+       ],
+       [
+        "÷ 10",
+        "1?"
+       ]
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    "makePics": [
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 8
+       },
+       {}
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 8
+       },
+       {
+        "T": 1,
+        "O": 1
+       }
+      ],
+      "gone": {
+       "H": 1,
+       "T": 1
+      }
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 8
+       },
+       {
+        "T": 1,
+        "O": 8
+       }
+      ],
+      "gone": {
+       "H": 1,
+       "T": 8
+      },
+      "hl": [
+       "T",
+       "O"
+      ]
+     },
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 1,
+        "O": 8
+       }
+      ],
+      "rows": [
+       "??"
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Dana has 180 pencils in boxes of 10.",
+    "ask": "How many tens are in 180?",
+    "right": "18 boxes",
+    "mistake": "Says 8 boxes: forgets the hundred makes 10 boxes."
+   },
+   "materials": "1 base 10 flat, 18 base 10 rods"
+  }
+ ]
+}

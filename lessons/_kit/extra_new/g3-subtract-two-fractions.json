@@ -1,0 +1,987 @@
+{
+ "id": "G3_Subtract_two_fractions",
+ "module": "g3_subtract_two_fractions",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Complete the part-whole model. Then subtract.\", svg=pic(PW((7, 8), [(2, 8), (None, 8)], fs=32), EQ((7, 8), MINUS, (2, 8), \"=\", (None, 8), fs=40)),\n             work=\"\", a=\"5 eighths\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 7}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 7}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;7/8&quot;, &quot;parts&quot;: [&quot;2/8&quot;, &quot;?&quot;], &quot;answer&quot;: &quot;5/8&quot;}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 8], &quot;shade&quot;: {&quot;8&quot;: 7}}]\"></div><h4>Introduce</h4><p>In this problem we find a missing part.</p><h4>Teaching point</h4><p>Part-whole: the whole is 7 eighths, one part is 2 eighths, so the other part is 5 eighths. A part-whole model is a subtraction.</p><h4>How to do it</h4><ol><li>The whole is 7 eighths. One part is 2 eighths.</li><li>Whole − part = the other part.</li><li>7 − 2 = 5.</li><li>7 eighths − 2 eighths = 5 eighths.</li></ol><h4>Teacher words</h4><p>“The whole is 7 eighths. What is the missing part?”</p><h4>ELL access</h4><p>Students say: “Whole − part / = the *other part*. | 7 eighths − 2 eighths / = [5] eighths.”</p><h4>Tier 2-3 access</h4><p>Give the fact: 7 − 2 = 5 is written. Student says it in eighths.</p><h4>Watch for</h4><p>Writing 9 eighths (adding). Response: “The parts are smaller than the whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Color 7 parts of an eighths strip.</li><li>Cover 2 parts.</li><li>Count the colored parts left.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 8 parts.</li><li>Shade 7.</li><li>Cross out 2.</li><li>Count the shaded parts left.</li></ol><h5>Teacher words</h5><p>“Whole subtract a part gives the other part.”</p><h5>More ideas</h5><p>Point to whole, part, part.</p></details>",
+   "steps": {
+    "goal": "We find: the missing part.",
+    "steps": [
+     "The whole is 7/8. One part is 2/8.",
+     "Whole − part = the other part. We do 7/8 − 2/8.",
+     "The parts are eighths. The denominator stays 8.",
+     "So 7 − 2 = 5. The other part is 5/8."
+    ],
+    "why": "The 2 parts make the whole. Take away one part to find the other.",
+    "say": [
+     "The whole is 7 eighths.",
+     "Take away 2 eighths.",
+     "This gives the other part."
+    ],
+    "answer": "The missing part is 5/8. 7/8 − 2/8 = 5/8.",
+    "pic": {
+     "make": [
+      [
+       "Take 7 pieces. Each piece is 1/8. This is the whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ]
+          ],
+          "top": "whole: 7/8"
+         }
+        ]
+       }
+      ],
+      [
+       "Turn over 2 pieces. This is the part we know: 2/8.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "g"
+           ],
+           [
+            1,
+            "1/8",
+            "g"
+           ]
+          ],
+          "top": "whole: 7/8"
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the other pieces. They are the other part. How many eighths?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "1/8",
+            "g"
+           ],
+           [
+            1,
+            "1/8",
+            "g"
+           ]
+          ],
+          "top": "whole: 7/8",
+          "under": [
+           [
+            0,
+            4,
+            "?"
+           ],
+           [
+            5,
+            6,
+            "2/8"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the part-whole model. The whole is 7/8. One part is 2/8.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Draw a bar with 8 equal parts. Color 7 parts for the whole.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           96,
+           3,
+           102,
+           101
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          294,
+          240
+         ],
+         "h": 190
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Now take away the part we know, 2/8. Cross out 2 parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           30,
+           131,
+           102,
+           101
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          294,
+          240
+         ],
+         "h": 190
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "1/8",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "The parts that are left are the other part. Whole − part = other part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           162,
+           131,
+           102,
+           101
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          294,
+          240
+         ],
+         "h": 190
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o"
+            ],
+            [
+             1,
+             "1/8",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "1/8",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             4,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the same top number in the 2 boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          188,
+          144,
+          50,
+          36
+         ],
+         [
+          "ring",
+          218,
+          261,
+          64,
+          43
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "12lozc0"
+    },
+    "box": [
+     "5",
+     "5"
+    ]
+   },
+   "g3": {
+    "say": "The whole is 7 eighths and one part is 2 eighths.",
+    "ask": "What is the missing part?",
+    "right": "5 eighths",
+    "mistake": "Adds the parts and writes 9 eighths."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Noor subtracts. Is Noor right? Explain why.\",\n             svg=side(SAYS(\"Noor\", [(8, 9), MINUS, (2, 9), \"=\", (6, 0)]), EQ((8, 9), MINUS, (2, 9), \"=\", (None, None), fs=40)),\n             work=yes_no() + fr(\"I know because\") + lines(1),\n             a=\"No. The answer is 6 ninths. Noor subtracted the denominators too. The parts are still ninths.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 9], &quot;shade&quot;: {&quot;9&quot;: 8}}]\"></div><h4>Introduce</h4><p>In this problem we check Noor's answer and explain why.</p><h4>Teaching point</h4><p>Explain why: Noor subtracted the denominators. The parts are still ninths, so 8 ninths − 2 ninths = 6 ninths.</p><h4>How to do it</h4><ol><li>The parts are still ninths.</li><li>I do not subtract the denominators.</li><li>Noor is not right.</li><li>8 ninths − 2 ninths = 6 ninths.</li></ol><h4>Students say</h4><p>“The parts are still ninths. I do not subtract the denominators. Noor is not right. 8 ninths − 2 ninths = 6 ninths.”</p><h4>ELL access</h4><p>Students say: “The parts are / still *ninths*. / I do not subtract the denominators. | Noor is [not right]. / 8 ninths − 2 ninths / = [6] ninths.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is it 6 ninths or 6 over 0? Ask, are the parts still ninths?</p><h4>Watch for</h4><p>Agreeing with Noor. Response: “Can a whole have 0 parts? The parts are still ninths.”</p><h4>This shows</h4><p>Knows the denominator names the part size.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Color 8 parts of a ninths strip.</li><li>Cross out 2.</li><li>Count the parts left.</li><li>Say what size the parts are.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 9 parts.</li><li>Shade 8.</li><li>Cross out 2.</li><li>Count the parts left.</li></ol><h5>Teacher words</h5><p>“The parts do not change size. The denominator stays 9.”</p><h5>More ideas</h5><p>Ask: can a whole have 0 parts?</p></details>",
+   "steps": {
+    "goal": "We decide: is Noor right?",
+    "steps": [
+     "Start with 8 ninths. Cross out 2 ninths.",
+     "Subtract only the numerators: 8 − 2 = 6.",
+     "Each part is still 1/9. The denominator stays 9, not 0.",
+     "So 8/9 − 2/9 = 6/9. Noor is not right. Circle No."
+    ],
+    "why": "The denominator tells the size of the parts. We do not subtract it.",
+    "say": [
+     "The parts are ninths.",
+     "They are still ninths.",
+     "We subtract only the numerators."
+    ],
+    "answer": "No, Noor is not right because the parts are still ninths. 8/9 − 2/9 = 6/9.",
+    "pic": {
+     "make": [
+      [
+       "Take 8 pieces. Each piece is 1/9.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take away 2 pieces.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o"
+           ],
+           [
+            1,
+            "1/9",
+            "o",
+            "x"
+           ],
+           [
+            1,
+            "1/9",
+            "o",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Pick up 1 piece that is left. Is it still 1/9? Did it change size?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           209.4,
+           56,
+           48,
+           80
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          281.4,
+          163
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "1/9",
+             "o",
+             "x"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read Noor's work. Look at Noor's answer: 6 over 0.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          209.4,
+          56,
+          48,
+          80
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar with 9 equal parts. Color 8 parts for 8/9.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Cross out 2 parts for 2/9.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the parts that are left. What is the size of each part?",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             0,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Each part is still 1/9. Now look at the bottom number of Noor's answer.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           213.4,
+           95,
+           40,
+           40
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "1/9",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "",
+             "o",
+             "x"
+            ],
+            [
+             1,
+             "1/9",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Write why. Then write the right answer.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "w": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "fp": "u0atw3"
+    },
+    "box": [
+     "6",
+     "9"
+    ]
+   },
+   "g3": {
+    "say": "Noor says 8 ninths − 2 ninths = 6 over 0.",
+    "ask": "Is Noor right?",
+    "right": "No: the answer is 6 ninths.",
+    "mistake": "Agrees with Noor and subtracts the denominators."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

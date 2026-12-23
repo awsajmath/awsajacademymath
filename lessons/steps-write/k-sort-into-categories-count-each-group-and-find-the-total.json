@@ -518,5 +518,22 @@
     4
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: the one in the wrong group.",
+  "steps": [
+   "This hoop is for balls.",
+   "Say the name of each thing in the hoop.",
+   "Find the one thing that is not a ball.",
+   "So circle the apple in the balls hoop."
+  ],
+  "why": "An apple is not a ball, so it does not belong in the balls hoop.",
+  "say": [
+   "This hoop is for balls.",
+   "An apple is not a ball.",
+   "Circle the apple."
+  ],
+  "answer": "Circle the apple in the balls hoop.",
+  "pic": {"fp": "1lilzzz", "make": [["Make 2 hoops of real things like this.", {"k": "own", "crop": [0, 0, 456, 215]}], ["Pick up this one. Is it a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "?", "b", 30]]}], ["Yes. It is a ball. It stays.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 271, 56, 44, 46], ["t", 293, 115, "ball", "k", 24]]}], ["Pick up the others here. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46], ["ring", 375, 56, 44, 46], ["ring", 323, 108, 44, 46], ["t", 345, 198, "?", "b", 30]]}]], "see": [["Read the name on each hoop.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 76, 2, 70, 35], ["ring", 306, 2, 78, 35]]}], ["Look in this hoop. Is each one a cat?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "?", "b", 30]]}], ["Yes. Each one is a cat.", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26]]}], ["Look in this hoop. Is each one a ball?", {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 111, 198, "yes", "k", 26], ["t", 345, 198, "?", "b", 30]]}], ["So circle the one that is not a ball.", {"k": "own"}]], "first": true, "write": [{"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["path", "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0", "y"], ["t", 345, 198, "?", "b", 30]]}, {"k": "own", "crop": [0, 0, 456, 215], "marks": [["ring", 323, 56, 44, 46, "b"]]}]}
  }
 }

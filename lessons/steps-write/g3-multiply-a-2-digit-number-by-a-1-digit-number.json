@@ -424,5 +424,40 @@
     [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "gk", "p": [["eq", "320 + 16 = {b:336}", 34], ["eq", "8 × 42 = {b:336}", 34]]}, {"k": "cards", "items": ["Agree", "Disagree"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is 6 × 43 = 248 right?",
+  "steps": [
+   "Split 43 into 40 and 3. 3 × 6 = 18.",
+   "40 × 6 = 240.",
+   "Both parts are ready: 240 and 18.",
+   "Add the parts to check Omar's answer: 240 + 18.",
+   "So 240 + 18 = 258. 6 × 43 = 258, not 248. Circle Disagree."
+  ],
+  "why": "18 has 1 ten in it. Omar did not add this ten.",
+  "say": [
+   "Split 43 into 40 and 3.",
+   "The parts are 240 and 18.",
+   "6 × 43 = 258, not 248."
+  ],
+  "answer": "Disagree. 240 + 18 = 258, so 6 × 43 = 258, not 248.",
+  "pic": {"fp": "1vzlz55", "make": [["Make 43 with 4 tens and 3 ones. We need 6 groups of 43.", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 3}]}], ["Put the ones together: 6 groups of 3. How many ones?", {"k": "grp", "n": 6, "each": 3, "as": "dot"}], ["There are 18 ones. Take the 10 yellow ones. Exchange them for 1 ten.", {"k": "gk", "p": [["cu", [[10, "y"], [8, "r"]], {"per": 10}], ["t", "10 ones = 1 ten"]]}], ["Put the tens together: 6 groups of 4 tens. How many tens?", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "10 10 10 10"}], ["There are 24 tens. Add the 1 exchanged ten. How many tens now?", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["24 tens + 1 ten = ? tens"]}]]], "see": [["Look at 43 × 6. Omar's answer is 248.", {"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]]}], ["Split 43 into 40 and 3. First, 3 × 6 = ?", [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["", "?"]]}]], ["3 × 6 = 18. Now 40 × 6 = ?", [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["?", "18"]]}]], ["40 × 6 = 240. Both parts are ready.", [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["240", "18"]]}]], ["Add the parts. Is the total the same as Omar's answer?", [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "eq", "rows": ["240 + 18 = ?"]}]], ["So circle Agree or Disagree.", [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 170}, {"k": "cards", "items": ["Agree", "Disagree"]}]]], "w": [1, 2, 3, 4, 5], "write": [[{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["", "?"]]}], [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["?", "18"]]}], [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "area", "w": [40, 3], "h": [6], "cells": [["240", "18"]]}], [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "eq", "rows": ["240 + 18 = ?"]}], [{"k": "own", "marks": [["t", 76, 182, "2", "r", 26], ["t", 132, 182, "4", "r", 26], ["t", 188, 182, "8", "r", 26]], "h": 150}, {"k": "gk", "p": [["eq", "240 + 18 = {b:258}", 34], ["eq", "6 × 43 = {b:258}", 34]]}, {"k": "cards", "items": ["Agree", "Disagree"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: how much money 67 pens at QR 4 make.",
+  "steps": [
+   "The story is 67 × 4.",
+   "Partition 67: 60 + 7.",
+   "7 × 4 = 28. 60 × 4 = 240.",
+   "28 + 240 = 268.",
+   "So the pens make QR 268."
+  ],
+  "why": "Multiplying each part by 4 and adding gives the same as multiplying all of 67.",
+  "say": [
+   "Partition 67: 60 + 7.",
+   "Multiply each part by 4.",
+   "Add the parts: 268."
+  ],
+  "answer": "67 × 4 = 268. The money is QR 268."
  }
 }

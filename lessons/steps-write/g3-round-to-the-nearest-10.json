@@ -421,5 +421,58 @@
   ],
   "answer": "40 and 300 are multiples of 10.",
   "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "35"], ["", "40"], ["", "300"], ["", "304"]], "hl": ["O"]}, {"k": "cards", "items": [["35", "ends in 5"], "40", "300", ["304", "ends in 4"]], "dim": [0, 3]}, {"k": "cards", "items": ["35", "40", "300", "304"], "now": [1, 2], "dim": [0, 3]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 703 rounded to the nearest 10.",
+  "steps": [
+   "703 is between 700 and 710.",
+   "Mark halfway: 705.",
+   "703 is before halfway.",
+   "703 is closer to 700 than 710.",
+   "So 703 is between 700 and 710. It rounds to 700."
+  ],
+  "why": "703 is before halfway, 705, so it is closer to 700.",
+  "say": [
+   "703 is between 700 and 710.",
+   "It is before halfway.",
+   "703 rounds to 700."
+  ],
+  "answer": "703 is between 700 and 710. It rounds to 700.",
+  "ask": "Round 703 to the nearest 10. // 703 is between [700] and [710]. 703 rounds to [700]."
+ },
+ "youdo-9": {
+  "goal": "We find: 252 rounded to the nearest 10.",
+  "steps": [
+   "252 is between 250 and 260.",
+   "Mark halfway: 255.",
+   "252 is before halfway.",
+   "252 is closer to 250 than 260.",
+   "So 252 rounds to 250."
+  ],
+  "why": "252 is before halfway, 255, so it is closer to 250.",
+  "say": [
+   "252 is between 250 and 260.",
+   "It is before halfway.",
+   "252 rounds to 250."
+  ],
+  "answer": "252 rounds to 250."
+ },
+ "youdo-10": {
+  "goal": "We find: the numbers that round to 620 to the nearest 10.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "611 → 610, 615 → 620, 617 → 620.",
+   "623 → 620, 625 → 630, 628 → 630.",
+   "So circle 615, 617 and 623."
+  ],
+  "why": "Only the numbers whose nearer ten is 620 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 620?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 620: 615, 617, 623.",
+  "ask": "Which numbers round to 620 to the nearest 10? Circle all of them. // {611|*615|*617|*623|625|628}",
+  "pic": {"fp": "1t5rl4h", "first": true, "make": [["Write the 6 numbers on cards.", {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}], ["Make a paper strip from 610 to 630. Mark 610, 620 and 630.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Put a counter on each number.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Look at each counter. Which ten is it nearest to?", "="]], "see": [["Draw a line from 610 to 630. Mark the tens.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": []}], ["Mark halfway in red: 615 and 625.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[615, "615", "r"], [625, "625", "r"]]}], ["Mark the other numbers in blue.", {"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}], ["Halfway rounds up. Which ten does 615 go to? Which ten does 625 go to?", "="], ["So circle each number that rounds to 620.", [{"k": "line", "lo": 610, "hi": 630, "step": 1, "lab": [610, 620, 630], "pts": [[611, "611", "b"], [615, "615", "r"], [617, "617", "b"], [623, "623", "b"], [625, "625", "r"], [628, "628", "b"]]}, {"k": "cards", "items": ["611", "615", "617", "623", "625", "628"], "w": 6}]]], "write": [{"k": "gk", "p": [["opt", [["611 → ?"], ["615 → ?"], ["617 → ?"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610", "now"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → ?"], ["625 → ?"], ["628 → ?"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620"], ["617 → 620"], ["623 → 620", "now"], ["625 → 630", "now"], ["628 → 630", "now"]], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["611 → 610"], ["615 → 620", "now"], ["617 → 620", "now"], ["623 → 620", "now"], ["625 → 630"], ["628 → 630"]], {"per": 3}]]}]}
  }
 }

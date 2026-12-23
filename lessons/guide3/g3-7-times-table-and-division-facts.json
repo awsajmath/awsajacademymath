@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we solve a 2-step problem.", "ask": "How many pencils are left?", "look_for": {"right": "63; 63 − 6 = 57 pencils", "mistake": "Stops at 63."}},
   {"n": 17, "say": "Let's check your answers.", "ask": "Why do we take away 6 from 63?", "look_for": {"right": "1: 21; 63 · 2: 10; 6; 7 · 3: 57 pencils", "mistake": "Stops at 63 pencils: forgets that 6 break."}},
   {"n": 18, "say": "Do the exit ticket on your own.", "ask": "What times 7 makes 77?", "look_for": {"right": "1: 42; 42; 6; 7 · 2: 11; 3", "mistake": "Writes 192 for 24 ÷ ___ = 8: multiplies."}},
-  {"n": 19, "say": "Count in 7s to check each number.", "ask": "Is 27 in the 7s count?", "look_for": {"right": "a) 21, c) 49 and d) 63", "mistake": "Circles 27: it ends in 7, but 7s go 21, 28."}},
+  {"n": 19, "say": "Count in 7s to check each number.", "ask": "Is 47 in the 7s count?", "look_for": {"right": "a) 28, b) 42 and d) 56", "mistake": "Circles 47: it ends in 7, but 7s go 42, 49."}},
   {"n": 20, "say": "Write the 4 facts from the 3 number cards.", "ask": "How many 7s make 35?", "look_for": {"right": "35; 5; 5; 5", "mistake": "Writes 35 ÷ 7 = 7: copies the divisor."}},
   {"n": 21, "say": "Think of the 7s fact for each one.", "ask": "What times 7 makes 63?", "look_for": {"right": "2; 9", "mistake": "Writes 8 for 63 ÷ 7: mixes it up with 56."}},
   {"n": 22, "say": "Use 7 × 4 = 28 to make it 10 times bigger.", "ask": "What is 70 × 4?", "look_for": {"right": "280; 40", "mistake": "Writes 4 for 280 ÷ 7: says ones, not tens."}},

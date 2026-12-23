@@ -25,6 +25,7 @@
   "2254ce41c4": "Give the first step: 4 + 3 = 7 is written. Student does 7 × 5.",
   "40070daf44": "Give the first step: 2 × 6 = 12 is written. Student does 18 − 12, then says true or false.",
   "0a298ec25b": "Prerequisite first: say what is in 1 row (1 + 2 = 3). Then count the rows: 4.",
-  "1268285286": "Smaller: QR 100 − 2 × 5 first. Then the full story with + 25."
+  "1268285286": "Smaller: QR 100 − 2 × 5 first. Then the full story with + 25.",
+  "22f3b3ad1e": "Smaller: 5 − 1 + 2 first, left to right. Then 12 − 5 + 3."
  }
 }

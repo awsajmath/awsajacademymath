@@ -1,0 +1,540 @@
+{
+ "id": "G2_Represent_numbers_to_1000",
+ "module": "g2_represent_numbers_to_1000",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Complete the part-whole model.\", svg=svg.part_whole(None, [400, 60, 3]), work=\"\", a=\"463\", notes=\"ASK: 'What are the parts?' (400, 60 and 3.) SAY: '4 hundreds, 6 tens, 3 ones make 463.' Write 463 in the whole.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [400, 60, 3], &quot;answer&quot;: 463}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 463}]\"></div><h4>Introduce</h4><p>In this problem we find the whole from the parts.</p><h4>Teaching point</h4><p>The parts are the values of the digits; together they make the whole.</p><h4>How to do it</h4><ol><li>Read the parts: 400, 60, 3.</li><li>4 hundreds, 6 tens, 3 ones.</li><li>Write 463 in the whole.</li></ol><h4>Teacher words</h4><p>“What number do the parts make?”</p><h4>Students say</h4><p>“The parts together make the whole. 400, 60 and 3 make 463.”</p><h4>ELL access</h4><p>Students say: “The *parts* together / make the whole. | 400, 60 and 3 / make [463].”</p><h4>Tier 2-3 access</h4><p>Smaller: 400 and 3 first (403). Then 400, 60 and 3.</p><h4>Watch for</h4><p>Writing 4063. Response: “400 is 4 hundreds. How many digits in 463?”</p><h4>If stuck</h4><p>Reteach the prerequisite: add the parts. Build each part with base 10 and put them together.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [400, 60, 3], &quot;answer&quot;: 463}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 463}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 400, 60 and 3 with base 10.</li><li>Push them together.</li><li>Count the blocks: 100s, then 10s, then 1s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;?&quot;, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the parts 400, 60 and 3 on the slide.</li><li>Write the whole in the top circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [400, 60, 3], &quot;answer&quot;: 463}]\"></div><h5>Teacher words</h5><p>“The parts make the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [400, 60, 3], &quot;answer&quot;: 463}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 463, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 463}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [462, 463, 464], &quot;answer&quot;: 463, &quot;correct_when&quot;: &quot;Shows 463 (number cards, arrow cards or base ten): 463&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [400, 60, 3], &quot;answer&quot;: 463}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the whole for 400 + 60 + 3.",
+    "steps": [
+     "400 is 4 hundreds. 60 is 6 tens. 3 is 3 ones.",
+     "Read the digits from the left.",
+     "So the whole is 463."
+    ],
+    "why": "Each part is one column's value. Together they make 463.",
+    "say": [
+     "Each part in its column.",
+     "400 + 60 + 3 = 463."
+    ],
+    "answer": "The whole is 463.",
+    "note": "The parts are only in the card's part-whole model.",
+    "ask": "Complete the part-whole model.",
+    "pic": {
+     "fp": "rmpc3",
+     "first": true,
+     "make": [
+      [
+       "Build each part: 4 hundreds, 6 tens and 3 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           4,
+           0,
+           0,
+           {
+            "lab": "400"
+           }
+          ],
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "60"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "lab": "3"
+           }
+          ],
+          {
+           "gap": 34
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the parts together. What number do you make?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          6,
+          3,
+          {
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the model. The 3 parts are 400, 60 and 3.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         224,
+         146
+        ]
+       }
+      ],
+      [
+       "The empty circle is the whole. Add the parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           112,
+           34,
+           "?",
+           "b",
+           28
+          ]
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "400 + 60 + 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Write each part in the chart. Start each one in its own column.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "400",
+         "60",
+         "3"
+        ]
+       }
+      ],
+      [
+       "So read the hundreds, the tens and the ones. Write the whole.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           112,
+           34,
+           "?",
+           "b",
+           28
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "???"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         28,
+         160,
+         "4 hundreds",
+         "p",
+         22
+        ],
+        [
+         "t",
+         116,
+         160,
+         "6 tens",
+         "p",
+         22
+        ],
+        [
+         "t",
+         192,
+         160,
+         "3 ones",
+         "p",
+         22
+        ]
+       ],
+       "h": 230,
+       "crop": [
+        -34,
+        0,
+        292,
+        172
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          112,
+          34,
+          "?",
+          "b",
+          28
+         ]
+        ],
+        "h": 170
+       },
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "463"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          112,
+          34,
+          "463",
+          "b",
+          34
+         ]
+        ],
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "400 + 60 + 3 = 463"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Put the parts together: hundreds, tens, then ones.",
+    "ask": "What is the whole?",
+    "right": "463",
+    "mistake": "Writes 400603: writes the parts side by side."
+   },
+   "materials": "4 base 10 flats, 6 base 10 rods, 3 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"The number is 436. Some pieces are hidden. Find the hidden pieces.\", svg=B10(3, 1, 4), work=eqs(\"{B} hundred\", \"{B} tens\", \"{B} ones\"), a=\"1 hundred, 2 tens, 2 ones are hidden\", notes=\"SAY: '436 is 4 hundreds, 3 tens, 6 ones. I can see 3 hundreds. How many are hidden?' (1.) Then tens, then ones.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 314}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 436}]\"></div><h4>Introduce</h4><p>In this problem we find the hidden pieces. The number is 436.</p><h4>Teaching point</h4><p>Compare place by place: what we need take away what we see.</p><h4>How to do it</h4><ol><li>436 is 4 hundreds, 3 tens, 6 ones.</li><li>I see 3 hundreds: 1 is hidden.</li><li>I see 1 ten: 2 are hidden.</li><li>I see 4 ones: 2 are hidden.</li></ol><h4>Teacher words</h4><p>“How many hundreds do we need? How many can we see?”</p><h4>Students say</h4><p>“436 is 4 hundreds, 3 tens, 6 ones. I take away what I see. 1 hundred, 2 tens, 2 ones are hidden.”</p><h4>ELL access</h4><p>Students say: “436 is 4 hundreds, / 3 tens, 6 ones. / I take away what I *see*. | [1] hundred, [2] tens, / [2] ones are hidden.”</p><h4>Tier 2-3 access</h4><p>Fewer: find only the hidden hundreds first (4 − 3 = 1). Then tens, then ones.</p><h4>Watch for</h4><p>Writing 3 hundreds hidden. Response: “We need 4. We see 3. How many more?”</p><h4>If stuck</h4><p>Reteach the prerequisite: whole take away a part. Build the whole, cover the pieces you see, count what is left.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 436, &quot;parts&quot;: [314, &quot;?&quot;], &quot;answer&quot;: 122}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 122}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 314 with 3 flats, 1 rod and 4 cubes: the pieces you see.</li><li>Add flats, rods and cubes until you have 436.</li><li>Count the pieces you added.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 314, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model with 436 as the whole.</li><li>Write 314 in one part.</li><li>Find the missing part.</li><li>Write how many hundreds, tens and ones it has.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 436, &quot;parts&quot;: [314, &quot;?&quot;], &quot;answer&quot;: 122}]\"></div><h5>Teacher words</h5><p>“The whole is the seen part and the hidden part.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;a&quot;: 314, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 314}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 436, &quot;parts&quot;: [314, &quot;?&quot;], &quot;answer&quot;: 122}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the hidden pieces.&quot;, &quot;correct_when&quot;: &quot;Points to 1 hundred, 2 tens, 2 ones are hidden&quot;, &quot;tool&quot;: {&quot;a&quot;: 314, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the hidden pieces of 436.",
+    "steps": [
+     "436 is 4 hundreds, 3 tens and 6 ones.",
+     "I see 3 hundreds, 1 ten and 4 ones.",
+     "Hundreds: 4 − 3 = 1.",
+     "Tens: 3 − 1 = 2.",
+     "So the ones are 6 − 4 = 2. 1 hundred, 2 tens and 2 ones are hidden."
+    ],
+    "why": "Hidden pieces are the pieces we need take away the pieces we see.",
+    "say": [
+     "What do we need?",
+     "What do we see?",
+     "Take away in each place."
+    ],
+    "answer": "1 hundred, 2 tens and 2 ones are hidden.",
+    "pic": {
+     "fp": "18ej6lo",
+     "make": [
+      [
+       "Build 436: 4 hundreds, 3 tens, 6 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          3,
+          6,
+          {
+           "lab": "436"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the card. These are the pieces you can see.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Take the same pieces away from your 436. First take away 3 hundreds.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          4,
+          3,
+          6,
+          {
+           "x": [
+            3,
+            0,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Do the same with the tens and the ones. The pieces that stay are the hidden pieces.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           4,
+           3,
+           6,
+           {
+            "x": [
+             3,
+             0,
+             0
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. These pieces are not hidden.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "The number is 436. Count the pieces you see: hundreds, tens, ones.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "hundreds",
+          "tens",
+          "ones"
+         ],
+         "rows": [
+          [
+           "436",
+           "4",
+           "3",
+           "6"
+          ],
+          [
+           "I see",
+           "?",
+           "?",
+           "?"
+          ],
+          [
+           "hidden",
+           "",
+           "",
+           ""
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "We see 3 hundreds, 1 ten and 4 ones.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "hundreds",
+          "tens",
+          "ones"
+         ],
+         "rows": [
+          [
+           "436",
+           "4",
+           "3",
+           "6"
+          ],
+          [
+           "I see",
+           "3",
+           "1",
+           "4"
+          ],
+          [
+           "hidden",
+           "",
+           "",
+           ""
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the hundreds. We need 4. We see 3. How many are hidden?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M1,1 H293 V97 H1 Z",
+           "o"
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "hundreds",
+          "tens",
+          "ones"
+         ],
+         "rows": [
+          [
+           "436",
+           "4",
+           "3",
+           "6"
+          ],
+          [
+           "I see",
+           "3",
+           "1",
+           "4"
+          ],
+          [
+           "hidden",
+           "?",
+           "",
+           ""
+          ]
+         ],
+         "hc": [
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "So do the same with the tens and the ones. Write how many are hidden.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "tab",
+         "head": [
+          "",
+          "hundreds",
+          "tens",
+          "ones"
+         ],
+         "rows": [
+          [
+           "436",
+           "4",
+           "3",
+           "6"
+          ],
+          [
+           "I see",
+           "3",
+           "1",
+           "4"
+          ],
+          [
+           "hidden",
+           "?",
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "1",
+     "2",
+     "2"
+    ]
+   },
+   "g3": {
+    "say": "Take what you can see away from 436.",
+    "ask": "Which pieces are hidden?",
+    "right": "1 hundred, 2 tens, 2 ones are hidden",
+    "mistake": "Writes 3 hundreds hidden: copies the hundreds it can see."
+   },
+   "materials": "4 base 10 flats, 3 base 10 rods, 6 base 10 unit cubes"
+  }
+ ]
+}

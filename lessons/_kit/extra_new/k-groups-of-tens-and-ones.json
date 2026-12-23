@@ -1,0 +1,65 @@
+{
+ "id": "K_Groups_of_tens_and_ones",
+ "module": "k_groups_of_tens_and_ones",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Draw tens and ones to show 34.\", svg=DRAW, work=TO, a=\"3 tens (rods) and 4 ones (cubes). 3 tens and 4 ones.\", notes=\"34: 3 tens and 4 ones. Draw 3 long rods, then 4 small squares.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 34}]\"></div><h4>Introduce</h4><p>In this problem we draw 34 with tens and ones.</p><h4>Teaching point</h4><p>Draw a rod for each ten and a square for each one.</p><h4>How to do it</h4><ol><li>34 is 3 tens and 4 ones.</li><li>Draw 3 long rods.</li><li>Draw 4 small squares.</li><li>Write 3 and 4.</li></ol><h4>Teacher words</h4><p>“How many tens in 34? How many ones?”</p><h4>ELL access</h4><p>Students say: “A rod for each *ten*, / a square for each *one*. | 34 is [3] tens / and [4] ones.”</p><h4>Tier 2-3 access</h4><p>Smaller: draw 12 first (1 rod, 2 squares). Then 34.</p><h4>Watch for</h4><p>Drawing 34 squares. Response: “Draw a rod for each 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: tens first. Build the number with rods and cubes, then write the rods' number first.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 34}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 34 with rods and cubes.</li><li>Put them in your drawing box.</li><li>Trace around each rod and cube.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;?&quot;, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the tens digit in 34.</li><li>Draw that many long rods.</li><li>Point to the ones digit.</li><li>Draw that many small squares.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;?&quot;, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“34 is 3 tens and 4 ones. A rod for each ten, a square for each one.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 34, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 34, &quot;frames&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use straw bundles to show 34.&quot;, &quot;correct_when&quot;: &quot;Builds it: 3 tens (rods) and 4 ones (cubes). 3 tens and 4 ones.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 4}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how to draw 34 in tens and ones.",
+    "steps": [
+     "Say 34. The first digit tells the tens.",
+     "The last digit tells the ones.",
+     "Draw a rod for each ten. Draw a cube for each one.",
+     "So draw 3 rods and 4 cubes: 3 tens and 4 ones."
+    ],
+    "why": "34 is 3 tens and 4 ones.",
+    "say": [
+     "A rod for each ten.",
+     "A cube for each one.",
+     "3 rods and 4 cubes."
+    ],
+    "answer": "Draw 3 rods and 4 cubes: 3 tens and 4 ones."
+   },
+   "g3": {
+    "say": "Let's draw 34 with tens and ones.",
+    "ask": "How many tens and ones make 34?",
+    "right": "3 tens (rods) and 4 ones (cubes). 3 tens and 4 ones.",
+    "mistake": "Draws 34 single cubes: does not make tens."
+   },
+   "materials": "3 base 10 rods, 4 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Count the tens and ones. Write how many.\", svg=tens_ones(1, 7), work=TO1, a=\"1 ten and 7 ones (17)\", notes=\"1 rod is 1 ten. Count the cubes: 7 ones. 1 ten is 10. Count on 7 ones: 11 … 17.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 17}]\"></div><h4>Introduce</h4><p>In this problem we see 1 ten rod and 7 cubes. This is an assessment question.</p><h4>Teaching point</h4><p>A teen number is 1 ten and some ones. The rod is 10 cubes stuck together, so it counts as 1 ten.</p><h4>How to do it</h4><ol><li>Count the rods: 1 ten.</li><li>Count the cubes: 7 ones.</li><li>Write 1 and 7.</li><li>Say: “1 ten and 7 ones is 17.”</li></ol><h4>Teacher words</h4><p>“How many tens? How many ones? How do you know the rod is 10?”</p><h4>Students say</h4><p>“A rod is 1 ten. 10 and some ones is a teen number. 1 ten and 7 ones is 17.”</p><h4>ELL access</h4><p>Students say: “A rod is *1 ten*. / 10 and some ones / is a teen number. | [1] ten and [7] ones / is [17].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the rod as 10 cubes once, then say 1 ten. Then 1 ten and 7 ones.</p><h4>Watch for</h4><p>Writing 8 (the rod as 1). Response: “Count the cubes in the rod. It is 1 ten, and 1 ten is 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count on from 10. Say 10 for a full frame, then 11, 12, 13.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 17}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make bundles of 10 straws and single straws to match the slide.</li><li>Count the bundles.</li><li>Count the single straws.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 0, &quot;ones&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Point to the rods and cubes on the slide.</li><li>Count the rods.</li><li>Count the cubes.</li><li>Write each number in its box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;?&quot;, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“A bundle is 10 ones in one group, so we say 10. 1 ten and 7 ones is 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 17, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 17, &quot;frames&quot;: 2}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the answer.&quot;, &quot;frame&quot;: &quot;1 ten and ___ ones&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 1 ten and 7 ones (17)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 7}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many tens and ones?",
+    "steps": [
+     "Each rod is 1 ten. Count the rods.",
+     "Each cube is 1 one. Count the cubes.",
+     "1 rod is 10. Count on the cubes from 10.",
+     "So there are 1 ten and 7 ones: 17."
+    ],
+    "why": "The rods are the tens. The cubes are the ones.",
+    "say": [
+     "Count the tens.",
+     "Then count the ones.",
+     "1 ten and 7 ones is 17."
+    ],
+    "answer": "There are 1 ten and 7 ones: 17.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+   },
+   "g3": {
+    "say": "Let's count the rod and the cubes.",
+    "ask": "What goes in the boxes?",
+    "right": "1 ten and 7 ones (17)",
+    "mistake": "Writes 8 (the rod as 1)."
+   },
+   "materials": "17 straws (1 bundle of 10 and 7)"
+  }
+ ]
+}

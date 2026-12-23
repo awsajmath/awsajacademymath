@@ -413,5 +413,76 @@
   ],
   "answer": "2,478 is between 2,000 and 3,000.",
   "keep": [0, 1, {"k": "gk", "p": [["nl", 2000, 3000, 100, {"l": [], "m": {"2000": "b", "2478": "r", "3000": "b"}}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 4,735 rounded to the nearest 100.",
+  "steps": [
+   "4,735 is between 4,700 and 4,800.",
+   "Mark halfway: 4,750.",
+   "4,735 is before halfway.",
+   "4,735 is closer to 4,700 than 4,800.",
+   "So 4,735 is between 4,700 and 4,800. It rounds to 4,700."
+  ],
+  "why": "4,735 is before halfway, 4,750, so it is closer to 4,700.",
+  "say": [
+   "4,735 is between 4,700 and 4,800.",
+   "It is before halfway.",
+   "4,735 rounds to 4,700."
+  ],
+  "answer": "4,735 is between 4,700 and 4,800. It rounds to 4,700.",
+  "ask": "Round 4,735 to the nearest 100. // 4,735 is between [4,700] and [4,800]. 4,735 rounds to [4,700]."
+ },
+ "youdo-9": {
+  "goal": "We find: 6,573 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 6,573 is between 6,570 and 6,580, before 6,575. It is nearer 6,570.",
+   "Nearest 100: 6,573 is between 6,500 and 6,600, after 6,550. It is nearer 6,600.",
+   "Nearest 1,000: 6,573 is between 6,000 and 7,000, after 6,500. It is nearer 7,000.",
+   "So 6,573 rounds to 6,570, 6,600 and 7,000."
+  ],
+  "why": "6,573 is before halfway for the nearest 10; after halfway for the nearest 100 and 1,000.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "6,570, 6,600 and 7,000.",
+  "keep": [-1, -1, -1, {"k": "eq", "rows": ["nearest 10: 6,570", "nearest 100: 6,600", "nearest 1,000: 7,000"]}],
+  "ask": "Round 6,573 to the nearest 10, 100 and 1,000. // nearest 10: [6,570] , nearest 100: [6,600] , nearest 1,000: [7,000]"
+ },
+ "youdo-10": {
+  "goal": "We find: 9,540 rounded to the nearest 1,000.",
+  "steps": [
+   "9,540 is between 9,000 and 10,000.",
+   "Mark halfway: 9,500.",
+   "9,540 is after halfway.",
+   "9,540 is nearer 10,000 than 9,000.",
+   "So 9,540 rounds to 10,000."
+  ],
+  "why": "9,540 is after halfway, 9,500, so it is nearer 10,000.",
+  "say": [
+   "9,540 is between 9,000 and 10,000.",
+   "It is after halfway.",
+   "9,540 rounds to 10,000."
+  ],
+  "answer": "9,540 rounds to 10,000."
+ },
+ "youdo-11": {
+  "goal": "We find: 6,285 rounded to the nearest 10.",
+  "steps": [
+   "6,285 is between 6,280 and 6,290.",
+   "Mark halfway: 6,285.",
+   "6,285 is exactly halfway.",
+   "Halfway rounds up to 6,290.",
+   "So 6,285 rounds to 6,290."
+  ],
+  "why": "6,285 is exactly halfway between 6,280 and 6,290, and halfway rounds up.",
+  "say": [
+   "6,285 is between 6,280 and 6,290.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "6,285 rounds to 6,290."
+  ],
+  "answer": "6,285 rounds to 6,290."
  }
 }

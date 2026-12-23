@@ -24,6 +24,7 @@
   "7ea6185145": "I *name* each shape. / 3 in each hoop. | Cylinders: [A], [C], [F]. / Spheres: [B], [D], [E].",
   "92a18064d1": "Left hoop: [curved surface]. / Right hoop: only [flat faces]. | I circle [curved or flat].",
   "a7b9f5bc75": "One shape can fit / *two rules*. | It has [2] flat faces. / It can stack: [Yes].",
-  "20aabd328b": "Curved surface: rolls. / *Only flat faces*: / does not roll. | Rolls: [A], [C], [E]. / Does not roll: [B], [D], [F]."
+  "20aabd328b": "Curved surface: rolls. / *Only flat faces*: / does not roll. | Rolls: [A], [C], [E]. / Does not roll: [B], [D], [F].",
+  "041e450508": "I check each shape / against the *rule*. | The [cone] is / in the cylinders hoop."
  }
 }

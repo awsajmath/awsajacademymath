@@ -24,6 +24,7 @@
   "38dc1c7654": "Choice of 2: 3 or 8? Make pairs with counters. Then look at the last digit of the rest.",
   "ea0a7fb0f7": "Smaller: 4 children in 2 lines first (2 + 2). Then 10.",
   "2d3c9e3a6b": "Choice of 2: 13 or 14? Ask, which one is even?",
-  "ba794f8c86": "Prerequisite first: double 9 is 18. Say: 9 + 9 = 18."
+  "ba794f8c86": "Prerequisite first: double 9 is 18. Say: 9 + 9 = 18.",
+  "9667e395f1": "Choice of 2: show 2 rows of 9 and 2 rows with 1 sticking out. Ask, which end is flat?"
  }
 }

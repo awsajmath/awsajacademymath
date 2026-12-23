@@ -556,5 +556,39 @@
   ],
   "answer": "Tuesday",
   "keep": [{"k": "own", "marks": [["ring", 106, 6, 96, 62]], "crop": [0, -56, 408, 166]}, {"k": "own", "marks": [["ring", 106, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, [{"k": "own", "marks": [["ring", 206, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, {"k": "gk", "p": [["opt", ["Sunday", ["Tuesday", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many days are in 1 week.",
+  "steps": [
+   "Touch the first day, Wednesday. Say 1.",
+   "Touch each day once and count: Thursday 2 ... Tuesday 7.",
+   "So there are 7 days in 1 week."
+  ],
+  "why": "Wednesday to Tuesday is 7 days. We count each day once.",
+  "say": [
+   "I start on Wednesday.",
+   "I count each day once.",
+   "1 week has 7 days."
+  ],
+  "answer": "There are 7 days in 1 week.",
+  "pic": {"fp": "lmhkku", "first": true, "make": [["Put out the day cards. Start with Wednesday.", {"k": "own", "crop": [-4, -6, 604, 124]}], ["Touch each card once and count.", {"k": "own", "crop": [-4, -6, 604, 124], "marks": [["t", 46, 96, "1", "b", 30], ["t", 130, 96, "2", "b", 30], ["t", 214, 96, "3", "b", 30]]}]], "see": [["Look at the week. Find Wednesday.", {"k": "own", "crop": [-4, -6, 604, 124], "marks": [["ring", 2, 2, 88, 70]]}], ["Touch Wednesday. Say 1.", {"k": "own", "crop": [-4, -6, 604, 124], "marks": [["ring", 2, 2, 88, 70], ["t", 46, 96, "1", "b", 30]]}], ["Touch each day once. Keep counting to Tuesday.", {"k": "own", "crop": [-4, -6, 604, 124], "marks": [["t", 46, 96, "1", "b", 30], ["t", 130, 96, "2", "b", 30], ["t", 214, 96, "3", "b", 30], ["t", 298, 96, "4", "b", 30], ["t", 382, 96, "5", "b", 30], ["t", 466, 96, "6", "b", 30], ["t", 550, 96, "?", "b", 30]]}], ["So write how many days.", [{"k": "own", "crop": [-4, -6, 604, 124], "marks": [["t", 46, 96, "1", "b", 30], ["t", 130, 96, "2", "b", 30], ["t", 214, 96, "3", "b", 30], ["t", 298, 96, "4", "b", 30], ["t", 382, 96, "5", "b", 30], ["t", 466, 96, "6", "b", 30], ["t", 550, 96, "?", "b", 30]]}, {"k": "gk", "p": [["eq", "[?] days", 40]]}]]], "write": [{"k": "own", "crop": [-4, -6, 604, 124], "marks": [["ring", 2, 2, 88, 70], ["t", 46, 96, "1", "b", 30]]}, {"k": "own", "crop": [-4, -6, 604, 124], "marks": [["t", 46, 96, "1", "b", 30], ["t", 130, 96, "2", "b", 30], ["t", 214, 96, "3", "b", 30], ["t", 298, 96, "4", "b", 30], ["t", 382, 96, "5", "b", 30], ["t", 466, 96, "6", "b", 30], ["t", 550, 96, "7", "b", 30]]}, [{"k": "own", "crop": [-4, -6, 604, 124], "marks": [["t", 46, 96, "1", "b", 30], ["t", 130, 96, "2", "b", 30], ["t", 214, 96, "3", "b", 30], ["t", 298, 96, "4", "b", 30], ["t", 382, 96, "5", "b", 30], ["t", 466, 96, "6", "b", 30], ["t", 550, 96, "7", "b", 30]]}, {"k": "gk", "p": [["eq", "{b:7} days", 40]]}]]},
+  "ask": "Start on Wednesday. How many days are in 1 week? Count. // [7] days"
+ },
+ "youdo-9": {
+  "goal": "We decide: is Badr right that no day comes before Sunday?",
+  "steps": [
+   "Find Sunday.",
+   "Move back 1 day.",
+   "There is a day before Sunday: Saturday.",
+   "So Badr is not right. Circle False."
+  ],
+  "why": "The days go around and around. Saturday comes before Sunday.",
+  "say": [
+   "Find Sunday.",
+   "Saturday comes before Sunday.",
+   "Badr is not right."
+  ],
+  "answer": "False. Saturday comes before Sunday.",
+  "pic": {"fp": "iy4elc", "make": [["Lay the 7 day cards in a line. Say the days.", {"k": "gk", "p": [["trk", ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], {"per": 7}]]}], ["Now lay the cards in a circle. Start at Sunday.", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"]]}], ["Move a counter back from Sunday. Is there a day?", {"k": "own", "crop": [0, 0, 488, 300], "marks": [["fill", -2, -2, 492, 80, "w"], ["path", "M206,18 h76 v40 h-76 Z", "r"], ["t", 244, 38, "Sun", "k", 26], ["path", "M333,60 h76 v40 h-76 Z", "k"], ["t", 371, 80, "Mon", "k", 26], ["path", "M364,155 h76 v40 h-76 Z", "k"], ["t", 402, 175, "Tue", "k", 26], ["path", "M276,231 h76 v40 h-76 Z", "k"], ["t", 314, 251, "Wed", "k", 26], ["path", "M136,231 h76 v40 h-76 Z", "k"], ["t", 174, 251, "Thu", "k", 26], ["path", "M48,155 h76 v40 h-76 Z", "k"], ["t", 86, 175, "Fri", "k", 26], ["path", "M79,60 h76 v40 h-76 Z", "k"], ["t", 117, 80, "Sat", "k", 26], ["arrow", 291, 43, 330, 55, "g"], ["arrow", 397, 112, 406, 141, "g"], ["arrow", 383, 208, 355, 232, "g"], ["arrow", 264, 261, 221, 261, "g"], ["arrow", 131, 230, 104, 207, "g"], ["arrow", 82, 139, 92, 110, "g"], ["arrow", 197, 43, 161, 54, "b"], ["t", 244, 150, "Before Sun?", "b", 28]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each day.", {"k": "own"}], ["Find Sunday.", {"k": "own", "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"]]}], ["Move back 1 day. Is there a day before Sunday?", {"k": "own", "crop": [0, -46, 488, 124], "marks": [["path", "M196,4 h96 v66 h-96 Z", "r"], ["path", "M244,0 Q196.0,-30 151,-3 M161,-6 L151,-3 L151,-14", "g"], ["t", 196.0, -30, "1 day back", "g", 22]]}], ["So is Badr right? Circle True or False.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]]}
  }
 }

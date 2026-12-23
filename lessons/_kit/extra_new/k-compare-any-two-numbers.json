@@ -1,0 +1,35 @@
+{
+ "id": "K_Compare_any_two_numbers",
+ "module": "k_compare_any_two_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Which is true? Circle it.\", work=mc([\"29 &gt; 73\", \"29 = 73\", \"29 &lt; 73\"]), a=\"c) 29 < 73\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73, &quot;towers&quot;: false}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we choose the true sentence.</p><h4>Teaching point</h4><p>29 has 2 tens, 73 has 7 tens, so 29 is less: 29 &lt; 73.</p><h4>How to do it</h4><ol><li>Compare the tens.</li><li>Read each card.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “Fewer *tens* / is less. | 2 tens, 7 tens. / 29 [&lt;] 73. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only c and one wrong card. Say the tens first.</p><h4>Watch for</h4><p>Circling a). Response: “Read it: is 29 greater than 73?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73, &quot;towers&quot;: false}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 29 and 73 with base 10: rods are tens, cubes are ones.</li><li>Line up the rods side by side.</li><li>Compare the rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 29 and 73 with sticks for tens and dots for ones.</li><li>Count the sticks first.</li><li>Circle the sentence that is true.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“A ten is worth more than any ones. 29 has fewer tens, so 29 is less.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 10, &quot;marks&quot;: [29, 73]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the sentence that is true.&quot;, &quot;correct_when&quot;: &quot;Points to c) 29 &lt; 73&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 29, &quot;b&quot;: 73}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which one is true?",
+    "steps": [
+     "Line up the digits. Start at the left.",
+     "Compare the tens: 2 and 7.",
+     "2 is less than 7.",
+     "So 29 < 73 is true. Circle it."
+    ],
+    "why": "The first different column decides: 2 tens is less than 7 tens.",
+    "say": [
+     "Start at the left.",
+     "First different column: the tens.",
+     "29 is less than 73."
+    ],
+    "answer": "29 < 73 is true."
+   },
+   "g3": {
+    "say": "Let's choose the true sentence.",
+    "ask": "Which is true?",
+    "right": "c) 29 < 73",
+    "mistake": "Circles a): sees that 9 is greater than 3."
+   },
+   "materials": "9 base 10 rods, 12 base 10 unit cubes"
+  }
+ ]
+}

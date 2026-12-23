@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "5/14 is more than 4/14, so keep the whole and subtract the fractions.",
-   "ask": "Can you take 4/14 from 5/14?",
+   "say": "7/12 is more than 2/12, so keep the whole and subtract the fractions.",
+   "ask": "Can you take 2/12 from 7/12?",
    "look_for": {
-    "right": "No. Keep the whole: 5/14 − 4/14 = 1/14 , so 2 1/14 .",
-    "mistake": "Says Yes: changes 2 5/14 to 33/14 when there is no need."
+    "right": "No. Keep the whole: 7/12 − 2/12 = 5/12, so 3 5/12.",
+    "mistake": "Says Yes: changes 3 7/12 to 43/12 when there is no need."
    }
   },
   {

@@ -1,0 +1,638 @@
+{
+ "id": "G1_Add_two_2digit_not_across_10",
+ "module": "g1_add_two_2digit_not_across_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Work out both totals. Is the total the same? Circle Yes or No.\", svg=svg.part_whole(None, [13, 45]),\n work=ns(\"+\", 13, 45) + ns(\"+\", 45, 13) + __import__(\"lessons\").yes_no(), a=\"58 · 58. Yes. The order does not matter.\",\n notes=\"SAY: 'Yousef started with 13 and added 45. Huda started with 45 and added 13.' Work out both. ASK: 'Which way do you prefer? Why?' (start with the larger number).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 13, &quot;b&quot;: 45}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 58, &quot;parts&quot;: [13, 45]}]\"></div><h4>Introduce</h4><p>In this problem we add in two orders.</p><h4>Teaching point</h4><p>Addition can be done in any order.</p><h4>How to do it</h4><ol><li>The parts change places.</li><li>The whole stays the same.</li><li>13 + 45 = 58.</li><li>45 + 13 = 58.</li></ol><h4>Teacher words</h4><p>“Does the order matter? Which number will you start with?”</p><h4>Students say</h4><p>“The parts change places. The whole stays the same. 13 + 45 = 58. 45 + 13 = 58.”</p><h4>ELL access</h4><p>Students say: “The parts change places. / The *whole stays* the same. | 13 + 45 = [58]. / 45 + 13 = [58].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 + 4 and 4 + 1 first. Ask, same total? Then 13 + 45.</p><h4>Watch for</h4><p>Thinking a different order gives a different answer. Response: “Count both. Same rods, same cubes?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 13, &quot;b&quot;: 45}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 58, &quot;parts&quot;: [13, 45]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 13 and 45 with rods and cubes.</li><li>Count all.</li><li>Move the 2 groups. Change their places.</li><li>Count again.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 13, &quot;b&quot;: 45, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 13 then 45 as sticks and dots.</li><li>Count the sticks, then the dots.</li><li>Draw 45 then 13. Count again.</li><li>Compare the two totals.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 5}]\"></div><h5>Teacher words</h5><p>“The order does not matter. Same total.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 13, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 13, &quot;b&quot;: 45}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;11 + 36 = ___.&quot;, &quot;choices&quot;: [46, 47, 48], &quot;answer&quot;: 47, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;36 + 11 = ___.&quot;, &quot;choices&quot;: [46, 47, 48], &quot;answer&quot;: 47, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 58 and 58 (or holds up the cards): 58 \\u00b7 58. Yes. The order does not matter.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 13, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, &quot;choices&quot;: [57, 58, 59], &quot;answer&quot;: 58, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 13 + 45 = ? and 45 + 13 = ?",
+    "steps": [
+     "Ones: 3 + 5 = 8.",
+     "Tens: add 1 ten and 4 tens.",
+     "45 + 13 has the same 2 parts.",
+     "So 13 + 45 = 58 and 45 + 13 = 58. The order does not matter."
+    ],
+    "why": "The parts change places. The whole stays the same.",
+    "say": [
+     "The parts change places.",
+     "The whole stays the same.",
+     "Both totals are 58."
+    ],
+    "answer": "Both totals are 58. The order does not matter.",
+    "pic": {
+     "make": [
+      [
+       "Build 13. Then build 45.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           3,
+           {
+            "lab": "13"
+           }
+          ],
+          [
+           "b10",
+           0,
+           4,
+           5,
+           {
+            "lab": "45"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn them around: 45 first, then 13.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           5,
+           {
+            "lab": "45"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           3,
+           {
+            "lab": "13"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at both ways. Are the rods and cubes the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           3,
+           {
+            "lab": "13"
+           }
+          ],
+          [
+           "b10",
+           0,
+           4,
+           5,
+           {
+            "lab": "45"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           5,
+           {
+            "lab": "45"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           3,
+           {
+            "lab": "13"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the 2 parts: 13 and 45.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          80,
+          64,
+          64
+         ],
+         [
+          "ring",
+          80,
+          80,
+          64,
+          64
+         ]
+        ],
+        "crop": [
+         -6,
+         0,
+         158,
+         150
+        ]
+       }
+      ],
+      [
+       "Draw a bar: 13, then 45.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            13,
+            "13",
+            "r"
+           ],
+           [
+            45,
+            "45",
+            "b"
+           ]
+          ],
+          "top": "?"
+         }
+        ]
+       }
+      ],
+      [
+       "Turn it around: 45, then 13. Is the bar the same length?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            13,
+            "13",
+            "r"
+           ],
+           [
+            45,
+            "45",
+            "b"
+           ]
+          ],
+          "top": "?"
+         },
+         {
+          "lab": "",
+          "parts": [
+           [
+            45,
+            "45",
+            "b"
+           ],
+           [
+            13,
+            "13",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Add the ones: 3 and 5. Then add the tens: 1 and 4.",
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "13",
+         "45"
+        ],
+        "ans": "?",
+        "heads": true
+       }
+      ],
+      [
+       "So write both totals. Is the total the same?",
+       {
+        "k": "eq",
+        "rows": [
+         "13 + 45 = ?",
+         "45 + 13 = ?"
+        ]
+       }
+      ]
+     ],
+     "fp": "b69gf4"
+    }
+   },
+   "g3": {
+    "say": "Add both ways and compare.",
+    "ask": "What is 13 + 45?",
+    "right": "58 · 58. Yes. The order does not matter.",
+    "mistake": "Says the order changes the answer."
+   },
+   "materials": "5 base 10 rods, 8 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Sara has 21 marbles. Yousef has 15 more than Sara. How many does Yousef have? How many altogether?\",\n svg=fit(named([(\"Sara\", svg.packs(2, 1, \"ball\")), (\"Yousef: 15 more\", svg.packs(1, 5, \"ball\"))], lw=175), 330),\n work=eq(\"Yousef: 21 + 15 = {B}\") + eq(\"Altogether: 21 + {B} = {B}\"), a=\"Yousef has 36 · altogether 21 + 36 = 57\",\n notes=\"ASK: 'Does Yousef have 15?' (no, 15 MORE than Sara). Work out Yousef first: 21 + 15 = 36. Then altogether: 21 + 36 = 57. Joud said 36 altogether: that is only Yousef.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: 36}, {&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: 15}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 36}]\"></div><h4>Introduce</h4><p>In this problem we find how many Yousef has, then how many altogether.</p><h4>Teaching point</h4><p>“15 more than” is not the total.</p><h4>How to do it</h4><ol><li>Yousef has 15 more than Sara: 21 + 15.</li><li>21 + 15 = 36. Yousef has 36.</li><li>Altogether: 21 + 36.</li><li>21 + 36 = 57 marbles altogether.</li></ol><h4>Teacher words</h4><p>“Does Yousef have 15? 15 more than Sara.”</p><h4>ELL access</h4><p>Students say: “*15 more than* 21 / is 21 + 15. / Then add both. | Yousef has [36]. / 21 + [36] = [57] / altogether.”</p><h4>Tier 2-3 access</h4><p>Fewer: find Yousef only (21 + 15). Then altogether.</p><h4>Watch for</h4><p>Stopping at 36 for altogether: “36 is Yousef's amount. Now add Sara's 21.”</p><h4>If stuck</h4><p>Draw two bars: Sara 21, Yousef 21 and 15 more.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: 36}, {&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: 15}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 36}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 21 with 2 rods and 1 cube. It is Sara.</li><li>Build 21 again. Add 15 more. Count. It is Yousef.</li><li>Put both piles together. Count.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 2 bars: Sara 21, Yousef 21 and 15 more.</li><li>Add the bars.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Yousef&quot;, &quot;value&quot;: &quot;?&quot;}, {&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: 15}]\"></div><h5>Teacher words</h5><p>“15 more than 21 is 36. Then add both.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 1}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;Khalid: 12 + 13 = ___.&quot;, &quot;choices&quot;: [24, 25, 26], &quot;answer&quot;: 25, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Altogether: 12 + ___ = ...&quot;, &quot;choices&quot;: [24, 25, 26], &quot;answer&quot;: 25, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Altogether: 12 + 25 = ___.&quot;, &quot;choices&quot;: [36, 37, 38], &quot;answer&quot;: 37, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 36, 21, 36 and 57 (or holds up the cards): Yousef has 36 \\u00b7 altogether 21 + 36 = 57&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 21, &quot;b&quot;: 15, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, &quot;choices&quot;: [35, 36, 37], &quot;answer&quot;: 36, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many marbles Yousef has, then how many altogether.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 21 and 15.",
+     "Draw a Compare bar. Sara’s bar is 21. Yousef’s bar is the same and 15 more. Both bars together are the ? box.",
+     "Step 1: Yousef has 15 more than Sara: 21 + 15 = 36.",
+     "Step 2: add Sara’s 21 and 36.",
+     "So 21 + 36 = 57. Yousef has 36 marbles. They have 57 marbles altogether."
+    ],
+    "why": "Step 1 finds the second bar. Both bars together make the whole.",
+    "say": [
+     "Step 1: 21 + 15 = 36.",
+     "Step 2: 21 + 36 = 57."
+    ],
+    "answer": "Yousef has 36. Altogether 21 + 36 = 57.",
+    "keep": [
+     0,
+     1,
+     2,
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             36,
+             "36",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "?"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 15 = 36"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             36,
+             "36",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "?"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 36 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             36,
+             "36",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "57"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 36 = 57"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many marbles Yousef has, then how many altogether.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "21",
+       "15"
+      ],
+      "q": "Find how many marbles Yousef has, then how many altogether."
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "bar",
+        [
+         [
+          "Sara",
+          [
+           [
+            21,
+            "21",
+            "r"
+           ]
+          ]
+         ],
+         [
+          "Yousef",
+          [
+           [
+            21,
+            "21",
+            "r"
+           ],
+           [
+            15,
+            "15",
+            "b"
+           ]
+          ]
+         ]
+        ],
+        {
+         "right": "?"
+        }
+       ]
+      ]
+     },
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "21",
+       "15"
+      ],
+      "ans": "?",
+      "heads": true,
+      "hi": [
+       0
+      ]
+     },
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ],
+            [
+             15,
+             "15",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "?"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 15 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             36,
+             "Step 1",
+             "y"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "?"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + _ = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "Sara",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "Yousef",
+           [
+            [
+             21,
+             "21",
+             "r"
+            ],
+            [
+             15,
+             "15",
+             "b"
+            ]
+           ]
+          ]
+         ],
+         {
+          "right": "?"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 + 15 = ?",
+        "21 + _ = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Yousef has 15 more than Sara, not 15.",
+    "ask": "How many does Yousef have?",
+    "right": "Yousef has 36 · altogether 21 + 36 = 57",
+    "mistake": "Says Yousef has 15."
+   },
+   "materials": "5 base 10 rods, 7 base 10 unit cubes"
+  }
+ ]
+}

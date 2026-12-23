@@ -1,0 +1,165 @@
+{
+ "id": "G1_Count_in_fractions_up_to_a_whole",
+ "module": "g1_count_in_fractions_up_to_a_whole",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"True or false? 5/5 is 1 whole.\", svg=rect_parts([1, 1, 1, 1, 1], shaded=(0, 1, 2, 3, 4), w=220, h=70), work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>', a=\"True. All 5 parts are shaded.\",\n notes=\"All 5 of the 5 equal parts are shaded: the whole bar. 5/5 = 1.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 5], &quot;shade&quot;: {&quot;5&quot;: 5}}]\"></div><h4>Introduce</h4><p>In this problem we check <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">5</span></span>.</p><h4>Teaching point</h4><p>All 5 equal parts are shaded, so it is 1 whole: true.</p><h4>How to do it</h4><ol><li>Count shaded: 5.</li><li>Count parts: 5.</li><li>All shaded: true.</li></ol><h4>ELL access</h4><p>Students say: “All 5 parts shaded / is *1 whole*. | 5 fifths make 1 whole. / It is [true].” Thumbs up for true.</p><h4>Tier 2-3 access</h4><p>Smaller: 2 halves shaded is 1 whole first. Then 5 fifths.</p><h4>Watch for</h4><p>Circling false (5 is not 1). Response: “Is any part white?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a strip into 5.</li><li>Color all 5 parts.</li><li>Check if any part is not colored.</li></ol><h5>Visual</h5><ol><li>Point to the bar.</li><li>Count the 5 equal parts.</li><li>Count the blue parts.</li></ol><h5>Teacher words</h5><p>“5 fifths is 1 whole. True.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;true&quot;, &quot;correct_when&quot;: &quot;Shows true: True. All 5 parts are shaded.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 5, &quot;shaded&quot;: 5, &quot;bars&quot;: 1}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 5/5 the same as 1 whole?",
+    "steps": [
+     "The bar has 5 equal parts.",
+     "5 parts are shaded.",
+     "There is no white part.",
+     "So the whole bar is shaded. 5/5 is 1 whole. Circle True."
+    ],
+    "why": "All 5 of the 5 equal parts make the whole bar.",
+    "say": [
+     "5 equal parts.",
+     "5 parts are shaded.",
+     "5 fifths is 1 whole."
+    ],
+    "answer": "True. All 5 parts are shaded.",
+    "pic": {
+     "make": [
+      [
+       "Fold a paper strip into 5 equal parts.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          0,
+          5
+         ]
+        ]
+       }
+      ],
+      [
+       "Color 1 part, then 1 more. Keep going to 4 parts.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          4,
+          5,
+          "4/5"
+         ]
+        ]
+       }
+      ],
+      [
+       "Color the last part. Is any part white?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          5,
+          5,
+          "5/5"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. Count the equal parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          26,
+          39,
+          "1",
+          "n",
+          34
+         ],
+         [
+          "t",
+          70,
+          39,
+          "2",
+          "n",
+          34
+         ],
+         [
+          "t",
+          114,
+          39,
+          "3",
+          "n",
+          34
+         ],
+         [
+          "t",
+          158,
+          39,
+          "4",
+          "n",
+          34
+         ],
+         [
+          "t",
+          202,
+          39,
+          "5",
+          "n",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the shaded parts. How many are shaded?",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Read 5/5. The top is shaded parts. The bottom is all parts.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5/5"
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True if the whole bar is shaded. Circle False if not.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1t6tqr5"
+    }
+   },
+   "g3": {
+    "say": "All the parts shaded makes 1 whole.",
+    "ask": "Are all 5 parts shaded?",
+    "right": "True. All 5 parts are shaded.",
+    "mistake": "Says False because 5/5 looks like a fraction, not 1."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

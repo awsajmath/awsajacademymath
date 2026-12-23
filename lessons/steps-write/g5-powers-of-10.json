@@ -575,5 +575,60 @@
    ]
   },
   "fill": ["30"]
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "7 × ? = 7,000: the 7 moved 3 places left. × 1,000.",
+   "8,400 ÷ ? = 84: the digits moved 2 places right. ÷ 100.",
+   "So 7 × 1,000 = 7,000 and 8,400 ÷ 100 = 84."
+  ],
+  "why": "1 place is 10, 2 places is 100, 3 places is 1,000.",
+  "say": [
+   "Count the places.",
+   "3 places: 1,000.",
+   "2 places: 100."
+  ],
+  "answer": "1,000; 100.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7", ["× ?", "7,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["8,400", ["÷ ?", "84"]], "move": [0, 1]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7", ["× 1,000", "7,000"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["8,400", ["÷ 100", "84"]]}]],
+  "seePics": [-1, {"k": "pv", "cols": "Th H T O", "rows": ["7", ["× ?", "7,000"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["8,400", ["÷ ?", "84"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["8,400", ["÷ ?", "84"]], "move": [0, 1]}],
+  "makePics": [-1, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}, {"T": 7}], "gone": {"O": 7}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 7}, {"H": 7}, {"Th": 7}], "gone": {"T": 7}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"O": 7}, {"T": 7}, {"H": 7}, {"Th": 7}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8, "H": 4}, {"T": 8, "O": 4}]}, {"k": "pv", "cols": "Th H T O", "rows": ["8,400", ["÷ ?", "84"]], "move": [0, 1]}]
+ },
+ "youdo-10": {
+  "goal": "We find: 43 × 1,000, then that number ÷ 100.",
+  "steps": [
+   "Write 43 in a place value chart: 4 tens and 3 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "Write 0 in each empty place: 43 × 1,000 = 43,000.",
+   "Now ÷ 100: every digit moves 2 places to the right.",
+   "So 43 × 1,000 = 43,000, and 43,000 ÷ 100 = 430."
+  ],
+  "why": "× 1,000 moves every digit 3 places left. ÷ 100 moves every digit 2 places right.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "÷ 100: 2 places right.",
+   "The output is 430."
+  ],
+  "answer": "43 × 1,000 = 43,000. 43,000 ÷ 100 = 430.",
+  "ask": "Start with 43. Do × 1,000, then ÷ 100. Find the output. // 43 × 1,000 = [43,000], [43,000] ÷ 100 = [430]",
+  "pic": {"fp": "qecdxg", "first": true, "make": [["Make 43 with counters: 4 tens and 3 ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 3}]}], ["× 1,000: each counter moves 3 places left. What number is it now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 3}, {"TTh": 4, "Th": 3}]}], ["Now ÷ 100: each counter moves 2 places right. What number is it now?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 3}, {"H": 4, "T": 3}]}]], "see": [["Write 43 in a place value chart.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"]]}], ["× 1,000: each digit moves 3 places left. Which places are empty?", {"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"], ["× 1,000", "43???"]], "move": [0, 1]}], ["Write 0 in each empty place. Read the number: 43,000.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"], ["× 1,000", "43,000"]], "move": [0, 1]}], ["Now ÷ 100: each digit moves 2 places right. What is the number?", {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 1,000", "43,000"], ["÷ 100", "???"]], "move": [0, 1]}], ["So write the 2 numbers. The output is the last number.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 1,000", "43,000"], ["÷ 100", "???"]], "move": [0, 1]}]], "write": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"], ["× 1,000", "43___"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["start", "43"], ["× 1,000", "43,000"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 1,000", "43,000"], ["÷ 100", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["× 1,000", "43,000"], ["÷ 100", "430"]], "move": [0, 1]}]}
+ },
+ "youdo-11": {
+  "goal": "We decide: is × 10, then × 10 the same as × 20?",
+  "steps": [
+   "10 × 10 = 100. This means × 10 twice is × 100.",
+   "26 × 10 = 260. Then × 10 again moves the digits 1 more place left.",
+   "Hamad's way is 26 × 20 = 520. It is not the same.",
+   "So circle False. 26 × 10 × 10 = 2,600."
+  ],
+  "why": "× 10 twice multiplies by 100. It does not add to 20.",
+  "say": [
+   "10 times 10 is 100.",
+   "× 10 twice: 2 places left.",
+   "It is not × 20."
+  ],
+  "answer": "False. 26 × 10 × 10 = 2,600, the same as 26 × 100.",
+  "pic": {"fp": "10tnnc", "make": [["Build 26: 2 tens and 6 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}]}], ["× 10: exchange each counter for one worth 10 times as much. It moves 1 place left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6}]}], ["× 10 again: move the counters to the yellow columns. Read your number.", {"+": 1, "hl": ["Th", "H"]}], ["Now build Hamad's 26 × 20 = 520. Is it the same as your number?", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 5, "T": 2}]}]], "see": [["Hamad adds 10 + 10 = 20. But × 10, then × 10 is 10 × 10 = 100.", {"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}], ["26 × 10: every digit moves 1 place left.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "260"], "move": [0, 1]}], ["× 10 again: every digit moves 1 more place left. That is 2 places in all.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "260", "????"], "move": [1, 2]}], ["Hamad's way: 26 × 2 = 52, then 52 × 10 = 520. The digits of 52 move only 1 place.", {"k": "pv", "cols": "Th H T O", "rows": ["26", "52", "520"], "move": [1, 2]}], ["So compare the 2 ways. Circle True or False, then write 26 × 10 × 10.", {"k": "eq", "rows": ["26 × 20 = 520", "26 × 10 × 10 = ?"]}]], "write": [{"k": "sq100", "n": [100, 20], "names": ["10 × 10", "10 + 10"]}, {"k": "pv", "cols": "Th H T O", "rows": ["26", "260", "2,600"], "move": [1, 2]}, {"k": "pv", "cols": "Th H T O", "rows": ["26", "52", "520"], "move": [1, 2]}, [{"k": "eq", "rows": ["26 × 20 = 520", "26 × 10 × 10 = 2,600"]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]]},
+  "ask": "Hamad says: “× 10, then × 10 is × 20.” Circle True or False. {True|*False} // 26 × 10 × 10 = [2,600]"
  }
 }

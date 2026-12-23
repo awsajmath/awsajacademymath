@@ -1,0 +1,289 @@
+{
+ "id": "G4_Inverse_operations_add_sub",
+ "module": "g4_inverse_operations_add_sub",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Ali says, “I subtract 1,430 from my number. I get 2,150.” What is Ali's number?\", svg=pw(None, [\"1,430\", \"2,150\"], r=46, fs=24),\n work=frame(f'{BOX}'), a=\"3,580\",\n notes=\"ASK: 'What is the whole?' (Ali's number: unknown.) The parts are 1,430 and 2,150. 'To undo subtract 1,430, add 1,430.' 1,430 + 2,150 = 3,580.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [1430, 2150]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [1430, 2150]}]\"></div><h4>Introduce</h4><p>In this problem we find Ali's number.</p><h4>Teaching point</h4><p>To undo subtract, add.</p><h4>How to do it</h4><ol><li>Ali's number is the whole.</li><li>The parts are 1,430 and 2,150.</li><li>Add the parts: 3,580.</li></ol><h4>Teacher words</h4><p>“What is the whole?”</p><h4>Students say</h4><p>“Add undoes subtract. Ali's number is the whole. 1,430 + 2,150 = 3,580.”</p><h4>ELL access</h4><p>Students say: “*Add undoes subtract*. / Ali's number is the whole. | 1,430 + 2,150 = [3,580].”</p><h4>Tier 2-3 access</h4><p>Smaller: I subtract 14 and get 21 first (14 + 21 = 35). Then 1,430.</p><h4>Watch for</h4><p>Writing 720 (2,150 − 1,430). Response: “Ali's number is the whole. Add the parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3580, &quot;parts&quot;: [1430, 2150]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;3,580&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut a paper strip for the whole: 3,580. Cut it into the parts: 1,430 and 2,150.</li><li>Put the parts back together: they make the whole again.</li><li>Take one part away: the other part is left.</li><li>Build 3,580 with place value counters and take the known part away: 3,580 − 1,430 = 2,150.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;3,580&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a bar. Write 3,580 on top and 1,430 and 2,150 below.</li><li>Parts + parts = whole. Whole − part = the other part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 3580, &quot;parts&quot;: [1430, 2150]}]\"></div><h5>Teacher words</h5><p>“Ali's number is the whole. To undo subtract, add.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [1430, 2150]}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Ali says, \\u201cI subtract 1,430 from my number. I get 2,150.\\u201d What is Ali&#x27;s number?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [1430, 2150]}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3000, &quot;to&quot;: 4000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [3580]}]\"></div>",
+   "steps": {
+    "goal": "We find: Ali's number.",
+    "steps": [
+     "Ali's number − 1,430 = 2,150. Ali's number is the whole.",
+     "To undo subtract, add the 2 parts.",
+     "So 1,430 + 2,150 = 3,580. Ali's number is 3,580."
+    ],
+    "why": "Adding undoes subtracting. Put the part back to get the whole.",
+    "say": [
+     "Ali took away 1,430.",
+     "Put it back.",
+     "Add the 2 parts."
+    ],
+    "answer": "Ali's number is 3,580.",
+    "pic": {
+     "make": [
+      [
+       "Build 2,150 with counters. Ali has this at the end.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 1,
+          "T": 5,
+          "O": 0
+         }
+        ]
+       }
+      ],
+      [
+       "Ali took away 1,430. Put it back under the first counters. Start with 1 thousand.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 1,
+          "T": 5,
+          "O": 0
+         },
+         {
+          "Th": 1,
+          "H": 0,
+          "T": 0,
+          "O": 0
+         }
+        ]
+       }
+      ],
+      [
+       "Put back 4 hundreds. The 3 tens are still missing. Put them back too. Count each column.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 1,
+          "T": 5,
+          "O": 0
+         },
+         {
+          "Th": 1,
+          "H": 4,
+          "T": 0,
+          "O": 0
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Point to 1,430 and 2,150 in the picture.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M50,117 A48,48 0 1 0 50.1,117",
+          "r"
+         ],
+         [
+          "path",
+          "M182,117 A48,48 0 1 0 182.1,117",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Ali's number is the whole. Ali takes away 1,430, and 2,150 is left.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M116,2 A48,48 0 1 0 116.1,2",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Ali",
+           "parts": [
+            [
+             1430,
+             "1,430",
+             "b",
+             "x"
+            ],
+            [
+             2150,
+             "2,150",
+             "o"
+            ]
+           ],
+           "top": "?"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Undo the subtraction. Put the part back. Add the 2 parts.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M116,2 A48,48 0 1 0 116.1,2",
+           "r"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "col",
+         "op": "+",
+         "rows": [
+          "1,430",
+          "2,150"
+         ],
+         "ans": "?"
+        }
+       ]
+      ],
+      [
+       "So write Ali's number in the top circle. Check: subtract 1,430. Do you get 2,150?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M116,2 A48,48 0 1 0 116.1,2",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? − 1,430 = 2,150"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M116,2 A48,48 0 1 0 116.1,2",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Ali",
+          "parts": [
+           [
+            1430,
+            "1,430",
+            "b",
+            "x"
+           ],
+           [
+            2150,
+            "2,150",
+            "o"
+           ]
+          ],
+          "top": "?"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M116,2 A48,48 0 1 0 116.1,2",
+          "r"
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "1,430",
+         "2,150"
+        ],
+        "ans": "?"
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M116,2 A48,48 0 1 0 116.1,2",
+          "r"
+         ],
+         [
+          "t",
+          116,
+          50,
+          "3,580",
+          "b",
+          35
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "1,430 + 2,150 = {b:3,580}",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "ygesbi"
+    }
+   },
+   "g3": {
+    "say": "Draw the bar and decide if the whole or a part is missing.",
+    "ask": "What is Ali's number?",
+    "right": "3,580",
+    "mistake": "Writes 720: subtracts 2,150 − 1,430."
+   },
+   "materials": "1 paper strip, 16 place value counters"
+  }
+ ]
+}

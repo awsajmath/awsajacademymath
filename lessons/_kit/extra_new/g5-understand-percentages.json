@@ -1,0 +1,272 @@
+{
+ "id": "G5_Understand_percentages",
+ "module": "g5_understand_percentages",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False for each one.\", wide=True, work=tf_rows(\"60% = 50% + 10%\", \"60% = 100% − 30%\", \"60% = 3 × 20%\"),\n a=\"True. False (100% − 40% = 60%). True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we check 3 ways to make 60%.</p><h4>Teaching point</h4><p>60% can be made many ways: 50% + 10%, 3 × 20%, 100% − 40%. 100% − 30% is 70%.</p><h4>How to do it</h4><ol><li>Work out each side.</li><li>Is it 60%?</li><li>Circle True or False.</li></ol><h4>ELL access</h4><p>Students say: “I work out *each side*. / Is it 60%? | [True], [false], [true]. / 100 − 30 is [70], not 60.” Teach True = right, False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: do the first one only, 50% + 10%. Then 3 × 20%.</p><h4>Watch for</h4><p>Calling line 2 true. Response: “100 − 30 = ?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 6}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 60}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a 100% strip cut into 10 parts of 10%.</li><li>60% = 6 parts: 50% + 10% and 3 × 20% work.</li><li>100% − 30% = 70%, not 60%.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;3&quot;, &quot;cols&quot;: [&quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Bar of 100% in tenths; shade 6.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Check each one on the bar.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 60}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;grid&quot;: 100, &quot;shaded&quot;: 60}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 6}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is each one true or false?",
+    "steps": [
+     "50% + 10% = 60%. True.",
+     "100% − 30% = 70%, not 60%. False.",
+     "3 × 20% = 60%. True.",
+     "So circle True, False, True."
+    ],
+    "why": "50% + 10% and 3 × 20% make 60%; 100% − 30% is 70%.",
+    "say": [
+     "60% is 50% and 10%.",
+     "60% is 3 × 20%."
+    ],
+    "answer": "60% = 50% + 10% is true; 60% = 100% − 30% is false; 60% = 3 × 20% is true.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper strip. It is 100%. Fold it into 10 equal parts. Each part is 10%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           10,
+           10,
+           "10%",
+           "o"
+          ],
+          "top": "100%",
+          "shade": 0
+         }
+        ]
+       }
+      ],
+      [
+       "Color 6 parts: 10%, 20%, 30%, 40%, 50%, 60%. This is 60%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           10,
+           10,
+           "10%",
+           "o"
+          ],
+          "top": "100%",
+          "shade": 6,
+          "under": [
+           [
+            0,
+            5,
+            "60%"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Take a new strip of 100%. Cut off 30%. Put it under the 60%. Is it the same length?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "60%"
+           ]
+          ],
+          "lab": "60%"
+         },
+         {
+          "parts": [
+           [
+            70,
+            "",
+            "g"
+           ],
+           [
+            30,
+            "30%",
+            "w",
+            "x"
+           ]
+          ],
+          "lab": "new"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 60% of a bar. We compare every sentence with this bar.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "60%"
+           ],
+           [
+            40,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         }
+        ]
+       }
+      ],
+      [
+       "Look at 50% + 10%. Draw 50%, then 10% more. Compare it with 60%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "60%"
+           ],
+           [
+            40,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         },
+         {
+          "parts": [
+           [
+            50,
+            "50%",
+            "g"
+           ],
+           [
+            10,
+            "10%",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at 100% − 30%. Cross out 30%. The part left is 70%. Compare it with 60%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "60%"
+           ],
+           [
+            40,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         },
+         {
+          "parts": [
+           [
+            70,
+            "70%",
+            "g"
+           ],
+           [
+            30,
+            "30%",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at 3 × 20%. Draw 3 parts of 20%. Compare it with 60%.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "60%"
+           ],
+           [
+            40,
+            "",
+            "w"
+           ]
+          ],
+          "top": "100%"
+         },
+         {
+          "n": [
+           3,
+           20,
+           "20%",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So circle True or False for each sentence.",
+       {
+        "k": "tab",
+        "head": [
+         "",
+         "True or false?"
+        ],
+        "rows": [
+         [
+          "60% = 50% + 10%",
+          "?"
+         ],
+         [
+          "60% = 100% − 30%",
+          "?"
+         ],
+         [
+          "60% = 3 × 20%",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "gb5n8g"
+    },
+    "fill": [
+     null,
+     "True",
+     "False",
+     "True"
+    ]
+   },
+   "g3": {
+    "say": "Check each way to make 60%.",
+    "ask": "What is 100% − 30%?",
+    "right": "True. False (100% − 40% = 60%). True.",
+    "mistake": "Says true for 100% − 30%: does not see it makes 70%, not 60%."
+   },
+   "materials": "1 paper strip (100 cm)"
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "id": "K_Recognise_coins",
+ "module": "k_recognise_coins",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Circle the coin with the greatest value.\", svg=kcoins(25, 5, 10), a=\"the 25 dh coin\", notes=\"SAY: “Value is the number on the coin.” ASK: “Which number is the greatest?” 25. “It is worth the most.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 5, 10], &quot;bills&quot;: []}]\"></div><h4>Introduce</h4><p>In this problem we find the greatest value.</p><h4>Teaching point</h4><p>Value is the number on the coin: 25 is the greatest.</p><h4>How to do it</h4><ol><li>Read the number on each coin: 25, 5, 10.</li><li>25 is the greatest number.</li><li>Circle the 25 dh coin.</li></ol><h4>Teacher words</h4><p>“Which number is the greatest?”</p><h4>ELL access</h4><p>Students say: “*Value* is the number / on the coin. | 25 is the greatest. / I circle [the 25 dh coin].” Teach greatest = worth the most.</p><h4>Tier 2-3 access</h4><p>Pair it: compare 25 and 5 first. Ask, which is greater? Then add the 10 dh coin.</p><h4>Watch for</h4><p>Choosing by size. Response: “Read the number. Size does not tell value.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 5, 10], &quot;bills&quot;: []}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 5, &quot;marks&quot;: [25, 5, 10]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out paper coins: 25, 5, 10 dh.</li><li>Put matching number cards under them in order.</li><li>Pick up the coin with the biggest number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 5, 10], &quot;bills&quot;: []}]\"></div><h5>Visual</h5><ol><li>Point to the 3 coins on the slide.</li><li>Find 5, 10 and 25 on a number line.</li><li>Circle the coin that is farthest along the line.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 5, &quot;marks&quot;: [25, 5, 10]}]\"></div><h5>Teacher words</h5><p>“Value is the number, not the size. 25 dh is worth the most.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 5, 10], &quot;bills&quot;: []}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 5, &quot;marks&quot;: [25, 5, 10]}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;5 dh&quot;, &quot;10 dh&quot;, &quot;25 dh&quot;], &quot;groups&quot;: [&quot;greatest value&quot;, &quot;less&quot;], &quot;answers&quot;: [1, 1, 0], &quot;work&quot;: {&quot;do&quot;: &quot;boxes&quot;, &quot;items&quot;: [[&quot;word 5 dh&quot;, 1, &quot;5 dh: 5 ones&quot;], [&quot;word 10 dh&quot;, 1, &quot;10 dh: more than 5&quot;], [&quot;word 25 dh&quot;, 0, &quot;25 dh: 2 tens and 5. That is the most&quot;]], &quot;boxes&quot;: [&quot;greatest value&quot;, &quot;less&quot;], &quot;ask&quot;: &quot;Read the number on each coin: 25, 5, 10. Go from the smallest up.&quot;, &quot;fin&quot;: &quot;Circle [the 25 dh coin].&quot;, &quot;why&quot;: &quot;25 is greater than 10 and 5.&quot;, &quot;echo&quot;: &quot;The &lt;b&gt;25 dh&lt;/b&gt; coin has the greatest value.&quot;, &quot;eq&quot;: [&quot;Greatest:&quot;, &quot;25 dh&quot;], &quot;hot&quot;: 0}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the coin with the greatest value.&quot;, &quot;correct_when&quot;: &quot;Points to the 25 dh coin&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 5, 10], &quot;bills&quot;: []}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the coin with the greatest value.",
+    "steps": [
+     "Read each number: 25, 5, 10.",
+     "The number on the coin is its value.",
+     "So 25 is the greatest number. Circle the 25 dh coin."
+    ],
+    "why": "The value is the number on the coin, not the size of the coin.",
+    "say": [
+     "Read each number.",
+     "25 is the greatest.",
+     "Circle the 25 dh coin."
+    ],
+    "answer": "The 25 dh coin has the greatest value.",
+    "pic": {
+     "fp": "k066gd",
+     "make": [
+      [
+       "Lay out these coins.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         234,
+         86
+        ]
+       }
+      ],
+      [
+       "Put a number card under each coin.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         234,
+         120
+        ],
+        "marks": [
+         [
+          "path",
+          "M16,76 h40 v30 h-40 Z",
+          "k"
+         ],
+         [
+          "t",
+          36,
+          91,
+          "25",
+          "k",
+          34
+         ],
+         [
+          "path",
+          "M91,76 h40 v30 h-40 Z",
+          "k"
+         ],
+         [
+          "t",
+          111,
+          91,
+          "5",
+          "k",
+          34
+         ],
+         [
+          "path",
+          "M164,76 h40 v30 h-40 Z",
+          "k"
+         ],
+         [
+          "t",
+          184,
+          91,
+          "10",
+          "k",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the cards in order. Which number is the smallest?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          120
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M16,76 h40 v30 h-40 Z",
+           "k"
+          ],
+          [
+           "t",
+           36,
+           91,
+           "25",
+           "k",
+           26
+          ],
+          [
+           "path",
+           "M91,76 h40 v30 h-40 Z",
+           "k"
+          ],
+          [
+           "t",
+           111,
+           91,
+           "5",
+           "k",
+           26
+          ],
+          [
+           "path",
+           "M164,76 h40 v30 h-40 Z",
+           "k"
+          ],
+          [
+           "t",
+           184,
+           91,
+           "10",
+           "k",
+           26
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "?",
+            "?",
+            "?"
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 is the smallest. Put it first. Now put the others in order.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          120
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M16,76 h40 v30 h-40 Z",
+           "k"
+          ],
+          [
+           "t",
+           36,
+           91,
+           "25",
+           "k",
+           26
+          ],
+          [
+           "path",
+           "M164,76 h40 v30 h-40 Z",
+           "k"
+          ],
+          [
+           "t",
+           184,
+           91,
+           "10",
+           "k",
+           26
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "5",
+            "?",
+            "?"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Point to each coin. Read its number.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         234,
+         86
+        ]
+       }
+      ],
+      [
+       "The value is the number on the coin. Find 25 on the line.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          86
+         ],
+         "h": 130,
+         "marks": [
+          [
+           "path",
+           "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 5,
+         "lab": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+         ]
+        }
+       ]
+      ],
+      [
+       "25 is here. Now find 5 on the line.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          86
+         ],
+         "h": 130,
+         "marks": [
+          [
+           "path",
+           "M79,35 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 5,
+         "lab": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+         ],
+         "pts": [
+          [
+           25,
+           "25 dh",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 is here. Now find 10 on the line.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          86
+         ],
+         "h": 130,
+         "marks": [
+          [
+           "path",
+           "M151,35 a33,33 0 1,0 66,0 a33,33 0 1,0 -66,0",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 5,
+         "lab": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+         ],
+         "pts": [
+          [
+           25,
+           "25 dh",
+           "r"
+          ],
+          [
+           5,
+           "5 dh",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "10 is here. Numbers to the right are greater. Which is the greatest?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          234,
+          86
+         ],
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 30,
+         "step": 5,
+         "lab": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+         ],
+         "pts": [
+          [
+           25,
+           "25 dh",
+           "r"
+          ],
+          [
+           5,
+           "5 dh",
+           "r"
+          ],
+          [
+           10,
+           "10 dh",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the coin with the greatest value.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         234,
+         86
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -8,
+        234,
+        86
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         234,
+         86
+        ],
+        "h": 130
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 30,
+        "step": 5,
+        "lab": [
+         0,
+         5,
+         10,
+         15,
+         20,
+         25,
+         30
+        ],
+        "pts": [
+         [
+          25,
+          "25 dh",
+          "r"
+         ],
+         [
+          5,
+          "5 dh",
+          "r"
+         ],
+         [
+          10,
+          "10 dh",
+          "r"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -8,
+        234,
+        86
+       ],
+       "marks": [
+        [
+         "path",
+         "M1,35 a35,35 0 1,0 70,0 a35,35 0 1,0 -70,0",
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find the coin with the greatest value.",
+    "ask": "Which coin has the greatest value?",
+    "right": "the 25 dh coin",
+    "mistake": "Circles the biggest coin: picks by size, not value."
+   },
+   "materials": "3 coins (25, 5, 10 dh), 1 set of number cards"
+  }
+ ]
+}

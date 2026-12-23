@@ -522,5 +522,24 @@
    ]
   },
   "fill": ["15.5", "15.5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
+  "steps": [
+   "We know 326 × 3 = 978.",
+   "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
+   "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
+   "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
+  ],
+  "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
+  "say": [
+   "32.6 is 10 times smaller.",
+   "32.6 × 3 = 97.8.",
+   "3.26 is 100 times smaller.",
+   "3.26 × 3 = 9.78."
+  ],
+  "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
+  "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["326 × 3 = 978", "32.6 × 3 = 97.8", "3.26 × 3 = 9.78"]}]
  }
 }

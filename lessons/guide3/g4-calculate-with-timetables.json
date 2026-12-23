@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Read the School row and find the first time after 08:00.",
-   "ask": "Which bus leaves School next after 08:00?",
+   "say": "Read the School row and find the first time after 08:20.",
+   "ask": "Which bus leaves School next after 08:20?",
    "look_for": {
-    "right": "Bus B; 08:55",
-    "mistake": "Picks Bus A: it left at 07:45, before Laila got there."
+    "right": "Bus C; 09:20",
+    "mistake": "Picks Bus B: it left at 08:10, before Yousef got there."
    }
   },
   {
    "n": 21,
-   "say": "Count on to 09:00, then add the extra minutes.",
-   "ask": "How long is it from 08:40 to 09:20?",
+   "say": "Count on to 08:00, then add the extra minutes.",
+   "ask": "How long is it from 07:45 to 08:20?",
    "look_for": {
-    "right": "False. 08:40 to 09:00 is 20 min, then 20 min: 40 minutes.",
-    "mistake": "Agrees with Omar: subtracts like whole numbers."
+    "right": "False. 07:45 to 08:00 is 15 min, then 20 min: 35 minutes.",
+    "mistake": "Agrees with Sara: subtracts like whole numbers."
    }
   },
   {

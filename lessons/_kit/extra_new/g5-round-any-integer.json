@@ -1,0 +1,998 @@
+{
+ "id": "G5_Round_any_integer",
+ "module": "g5_round_any_integer",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Round 362,874 to the nearest:\", svg=ans_table([\"100\", \"1,000\", \"10,000\", \"100,000\"]), work=\"\",\n a=\"362,900; 363,000; 360,000; 400,000\", notes=\"This is an assessment question. One number, 4 places. Each time: find the 2 multiples, then look at the next digit down.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;362874&quot;}]\"></div><h4>Introduce</h4><p>In this problem we round one number 4 ways. This is an assessment question.</p><h4>Teaching point</h4><p>Each place has its own 2 multiples: 362,900; 363,000; 360,000; 400,000.</p><h4>How to do it</h4><ol><li>Hundred: look at the tens (7): 362,900.</li><li>Thousand: hundreds (8): 363,000.</li><li>Ten thousand: thousands (2): 360,000.</li><li>Hundred thousand: TTh (6): 400,000.</li></ol><h4>Teacher words</h4><p>“Each time, find the 2 multiples. Look at the next digit down.”</p><h4>ELL access</h4><p>Students say: “Each place has / its own *multiples*. / I look at the next digit. | [362,900], [363,000], / [360,000], / [400,000].”</p><h4>Tier 2-3 access</h4><p>Fewer: round to the nearest 100 and 1,000 only. Circle the next digit each time.</p><h4>Watch for</h4><p>Writing 370,000 for ten thousand. Response: “Look at the thousands: 2.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the next digit down. Underline the rounding place in a chart, then circle the digit to its right.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;362874&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 362000, &quot;to&quot;: 363000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 362,874 on a place value chart with counters.</li><li>For each place, cover the digits to its right and look at the next digit down.</li><li>362,900; 363,000; 360,000; 400,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;362874&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 4 short number lines, one for each place.</li><li>Mark the 2 multiples, the midpoint and 362,874 on each.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 362000, &quot;to&quot;: 363000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Each time: 2 multiples, then the next digit down.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 362000, &quot;to&quot;: 363000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;362874&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;362874&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: 362,874 rounded to the nearest 100, 1,000, 10,000 and 100,000.",
+    "steps": [
+     "Nearest 100: 362,874 is between 362,800 and 362,900, after 362,850. It is nearer 362,900.",
+     "Nearest 1,000: 362,874 is between 362,000 and 363,000, after 362,500. It is nearer 363,000.",
+     "Nearest 10,000: 362,874 is between 360,000 and 370,000, before 365,000. It is nearer 360,000.",
+     "Nearest 100,000: 362,874 is between 300,000 and 400,000, after 350,000. It is nearer 400,000.",
+     "362,874 rounds to 362,900 (nearest 100) and 363,000 (nearest 1,000).",
+     "So it rounds to 360,000 (nearest 10,000) and 400,000 (nearest 100,000)."
+    ],
+    "why": "362,874 is after halfway for the nearest 100, 1,000 and 100,000; before halfway for the nearest 10,000.",
+    "say": [
+     "Find the numbers before and after.",
+     "Mark halfway.",
+     "Go to the nearer one."
+    ],
+    "answer": "362,874 rounds to 362,900 (nearest 100), 363,000 (nearest 1,000), 360,000 (nearest 10,000) and 400,000 (nearest 100,000).",
+    "pic": {
+     "make": [
+      [
+       "Put 362,874 on a place value chart with counters.",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 3,
+          "TTh": 6,
+          "Th": 2,
+          "H": 8,
+          "T": 7,
+          "O": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Nearest 100: look at the tens. The digit is 7. Is it 5 or more, or 4 or less?",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 3,
+          "TTh": 6,
+          "Th": 2,
+          "H": 8,
+          "T": 7,
+          "O": 4
+         }
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ],
+      [
+       "Nearest 1,000: look at the hundreds. The digit is 8. Is it 5 or more, or 4 or less?",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 3,
+          "TTh": 6,
+          "Th": 2,
+          "H": 8,
+          "T": 7,
+          "O": 4
+         }
+        ],
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       "Nearest 10,000: look at the thousands. The digit is 2. Is it 5 or more, or 4 or less?",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 3,
+          "TTh": 6,
+          "Th": 2,
+          "H": 8,
+          "T": 7,
+          "O": 4
+         }
+        ],
+        "hl": [
+         "Th"
+        ]
+       }
+      ],
+      [
+       "Nearest 100,000: look at the ten thousands. The digit is 6. Is it 5 or more, or 4 or less?",
+       {
+        "k": "pv",
+        "cols": "HTh TTh Th H T O",
+        "cnt": [
+         {
+          "HTh": 3,
+          "TTh": 6,
+          "Th": 2,
+          "H": 8,
+          "T": 7,
+          "O": 4
+         }
+        ],
+        "hl": [
+         "TTh"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4 rows. We round 362,874 four times.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -52,
+         588,
+         348
+        ],
+        "marks": [
+         [
+          "t",
+          294,
+          -24,
+          "362,874",
+          "r",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Nearest 100: find 362,874 between 362,800 and 362,900. Halfway is 362,850. Which end is closer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           6,
+           576,
+           68
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 362800,
+         "hi": 362900,
+         "step": 10,
+         "lab": [
+          362800,
+          362850,
+          362900
+         ],
+         "pts": [
+          [
+           362874,
+           "362,874",
+           "r"
+          ]
+         ],
+         "ring": [
+          362850
+         ]
+        }
+       ]
+      ],
+      [
+       "Nearest 1,000: find 362,874 between 362,000 and 363,000. Halfway is 362,500. Which end is closer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           78,
+           576,
+           68
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 362000,
+         "hi": 363000,
+         "step": 100,
+         "lab": [
+          362000,
+          362500,
+          363000
+         ],
+         "pts": [
+          [
+           362874,
+           "362,874",
+           "r"
+          ]
+         ],
+         "ring": [
+          362500
+         ]
+        }
+       ]
+      ],
+      [
+       "Nearest 10,000: find 362,874 between 360,000 and 370,000. Halfway is 365,000. Which end is closer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           150,
+           576,
+           68
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 360000,
+         "hi": 370000,
+         "step": 1000,
+         "lab": [
+          360000,
+          365000,
+          370000
+         ],
+         "pts": [
+          [
+           362874,
+           "362,874",
+           "r"
+          ]
+         ],
+         "ring": [
+          365000
+         ]
+        }
+       ]
+      ],
+      [
+       "Nearest 100,000: find 362,874 between 300,000 and 400,000. Halfway is 350,000. Which end is closer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           6,
+           222,
+           576,
+           68
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 300000,
+         "hi": 400000,
+         "step": 10000,
+         "lab": [
+          300000,
+          350000,
+          400000
+         ],
+         "pts": [
+          [
+           362874,
+           "362,874",
+           "r"
+          ]
+         ],
+         "ring": [
+          350000
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the closer number in each box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          434,
+          40,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          434,
+          112,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          434,
+          184,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          434,
+          256,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          6,
+          576,
+          68
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 362800,
+        "hi": 362900,
+        "step": 10,
+        "lab": [
+         362800,
+         362850,
+         362900
+        ],
+        "pts": [
+         [
+          362874,
+          "362,874",
+          "r"
+         ]
+        ],
+        "ring": [
+         362850
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          78,
+          576,
+          68
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 362000,
+        "hi": 363000,
+        "step": 100,
+        "lab": [
+         362000,
+         362500,
+         363000
+        ],
+        "pts": [
+         [
+          362874,
+          "362,874",
+          "r"
+         ]
+        ],
+        "ring": [
+         362500
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          150,
+          576,
+          68
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 360000,
+        "hi": 370000,
+        "step": 1000,
+        "lab": [
+         360000,
+         365000,
+         370000
+        ],
+        "pts": [
+         [
+          362874,
+          "362,874",
+          "r"
+         ]
+        ],
+        "ring": [
+         365000
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          222,
+          576,
+          68
+         ]
+        ],
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 300000,
+        "hi": 400000,
+        "step": 10000,
+        "lab": [
+         300000,
+         350000,
+         400000
+        ],
+        "pts": [
+         [
+          362874,
+          "362,874",
+          "r"
+         ]
+        ],
+        "ring": [
+         350000
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         434,
+         40,
+         "362,900",
+         "b",
+         34
+        ],
+        [
+         "t",
+         434,
+         112,
+         "363,000",
+         "b",
+         34
+        ],
+        [
+         "t",
+         434,
+         184,
+         "?",
+         "r",
+         34
+        ],
+        [
+         "t",
+         434,
+         256,
+         "?",
+         "r",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         434,
+         40,
+         "362,900",
+         "b",
+         34
+        ],
+        [
+         "t",
+         434,
+         112,
+         "363,000",
+         "b",
+         34
+        ],
+        [
+         "t",
+         434,
+         184,
+         "360,000",
+         "b",
+         34
+        ],
+        [
+         "t",
+         434,
+         256,
+         "400,000",
+         "b",
+         34
+        ]
+       ]
+      }
+     ],
+     "fp": "iosb3g"
+    }
+   },
+   "g3": {
+    "say": "Round one number to four different places.",
+    "ask": "What is 362,874 to the nearest 1,000?",
+    "right": "362,900; 363,000; 360,000; 400,000",
+    "mistake": "Writing 362,000 for the nearest 1,000."
+   },
+   "materials": "30 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Circle all the numbers that round to 64,000 (nearest 1,000).\", work=choices([\"64,500\", \"63,500\", \"63,780\", \"63,499\", \"64,499\"]),\n a=\"63,500, 63,780 and 64,499\", notes=\"Between 63,500 and 64,499. 63,500 is exactly halfway: it rounds up to 64,000. 64,500 rounds up to 65,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we circle all that round to 64,000.</p><h4>Teaching point</h4><p>From 63,500 up to 64,499 round to 64,000: 63,500, 63,780, 64,499.</p><h4>How to do it</h4><ol><li>Find the range: 63,500 to 64,499.</li><li>Check each.</li><li>Circle 3.</li></ol><h4>Teacher words</h4><p>“Which numbers are closer to 64,000? Halfway rounds up.”</p><h4>ELL access</h4><p>Students say: “*Halfway* rounds up. / 63,500 to 64,499 / round to 64,000. | I circle [63,500], / [63,780] and [64,499].”</p><h4>Tier 2-3 access</h4><p>Fewer: test 63,500 and 63,499 only. Ask, past the midpoint?</p><h4>Watch for</h4><p>Leaving out 63,500. Response: “Halfway rounds up.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway rounds up. On a 60 to 70 line, 65 is halfway: it rounds up to 70.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [63499, 63500, 63780, 64499, 64500]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Floor line from 63,000 to 65,000 with 63,500 and 64,500 marked.</li><li>Put each number card on the line. Which are between 63,500 and 64,499?</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [63499, 63500, 63780, 64499, 64500]}]\"></div><h5>Visual</h5><ol><li>Shade the part of the line that rounds to 64,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Halfway rounds up.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [63499, 63500, 63780, 64499, 64500]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 63500, &quot;from&quot;: 63000, &quot;to&quot;: 65000, &quot;round&quot;: &quot;1000&quot;, &quot;showHalf&quot;: true, &quot;answer&quot;: 64000}]\"></div>",
+   "steps": {
+    "goal": "We find: the numbers that round to 64,000.",
+    "steps": [
+     "Round each number to the nearest 1,000.",
+     "64,500 → 65,000, 63,500 → 64,000, 64,499 → 64,000.",
+     "63,499 → 63,000, 63,780 → 64,000.",
+     "So circle 63,500, 63,780 and 64,499."
+    ],
+    "why": "Only the numbers whose nearer thousand is 64,000 round to it.",
+    "say": [
+     "Round each number.",
+     "Is it 64,000?",
+     "Circle the ones that are."
+    ],
+    "answer": "The numbers that round to 64,000: 63,500, 63,780, 64,499.",
+    "pic": {
+     "make": [
+      [
+       "Lay tape on the floor from 63,000 to 65,000. Put a card on 64,000.",
+       {
+        "k": "line",
+        "lo": 63000,
+        "hi": 65000,
+        "step": 100,
+        "lab": [
+         63000,
+         64000,
+         65000
+        ],
+        "ring": [
+         64000
+        ]
+       }
+      ],
+      [
+       "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+       {
+        "+": 1,
+        "pts": [
+         [
+          63500,
+          "fold"
+         ],
+         [
+          64500,
+          "fold"
+         ]
+        ]
+       }
+      ],
+      [
+       "Halfway rounds up. Color from 63,500 to just before 64,500. Everything here rounds to 64,000.",
+       {
+        "+": 1,
+        "shade": [
+         [
+          63500,
+          64490
+         ]
+        ]
+       }
+      ],
+      [
+       "Place each number card. Is it in the colored part?",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "64,500",
+          "63,500",
+          "63,780",
+          "63,499",
+          "64,499"
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 63000,
+         "hi": 65000,
+         "step": 100,
+         "lab": [
+          63000,
+          64000,
+          65000
+         ],
+         "shade": [
+          [
+           63500,
+           64490
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "64,000 is between 63,000 and 65,000. Mark halfway on each side.",
+       {
+        "k": "line",
+        "lo": 63000,
+        "hi": 65000,
+        "step": 100,
+        "lab": [
+         63000,
+         64000,
+         65000
+        ],
+        "ring": [
+         64000
+        ],
+        "pts": [
+         [
+          63500,
+          "63,500"
+         ],
+         [
+          64500,
+          "64,500"
+         ]
+        ]
+       }
+      ],
+      [
+       "63,500 is halfway and rounds up. Shade from there to just before 64,500.",
+       {
+        "+": 1,
+        "shade": [
+         [
+          63500,
+          64490
+         ]
+        ]
+       }
+      ],
+      [
+       "Look closely at the start of the shading. Then look at the end. Which numbers are inside?",
+       [
+        {
+         "k": "line",
+         "lo": 63495,
+         "hi": 63505,
+         "step": 1,
+         "lab": [
+          63495,
+          63500,
+          63505
+         ],
+         "shade": [
+          [
+           63500,
+           63505
+          ]
+         ],
+         "pts": [
+          [
+           63499,
+           "63,499"
+          ],
+          [
+           63500,
+           "63,500"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 64495,
+         "hi": 64505,
+         "step": 1,
+         "lab": [
+          64495,
+          64500,
+          64505
+         ],
+         "shade": [
+          [
+           64495,
+           64499.5
+          ]
+         ],
+         "pts": [
+          [
+           64499,
+           "64,499"
+          ],
+          [
+           64500,
+           "64,500"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now find 63,780 on the line. Is it inside the shaded part?",
+       {
+        "k": "line",
+        "lo": 63000,
+        "hi": 65000,
+        "step": 100,
+        "lab": [
+         63000,
+         64000,
+         65000
+        ],
+        "ring": [
+         64000
+        ],
+        "shade": [
+         [
+          63500,
+          64490
+         ]
+        ],
+        "pts": [
+         [
+          63780,
+          "63,780"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle every number that is in the shaded part.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "64,500",
+          "63,500",
+          "63,780",
+          "63,499",
+          "64,499"
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 63000,
+         "hi": 65000,
+         "step": 100,
+         "lab": [
+          63000,
+          64000,
+          65000
+         ],
+         "shade": [
+          [
+           63500,
+           64490
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "line",
+       "lo": 63000,
+       "hi": 65000,
+       "step": 100,
+       "lab": [
+        63000,
+        64000,
+        65000
+       ],
+       "ring": [
+        64000
+       ],
+       "pts": [
+        [
+         63500,
+         "63,500"
+        ],
+        [
+         64500,
+         "64,500"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 63000,
+       "hi": 65000,
+       "step": 100,
+       "lab": [
+        63000,
+        64000,
+        65000
+       ],
+       "ring": [
+        64000
+       ],
+       "pts": [
+        [
+         63500,
+         "63,500"
+        ],
+        [
+         64500,
+         "64,500"
+        ]
+       ],
+       "shade": [
+        [
+         63500,
+         64490
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 63000,
+       "hi": 65000,
+       "step": 100,
+       "lab": [
+        63000,
+        64000,
+        65000
+       ],
+       "ring": [
+        64000
+       ],
+       "shade": [
+        [
+         63500,
+         64490
+        ]
+       ],
+       "pts": [
+        [
+         63780,
+         "63,780"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "cards",
+        "items": [
+         "64,500",
+         "63,500",
+         "63,780",
+         "63,499",
+         "64,499"
+        ],
+        "now": [
+         1,
+         2,
+         4
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 63000,
+        "hi": 65000,
+        "step": 100,
+        "lab": [
+         63000,
+         64000,
+         65000
+        ],
+        "shade": [
+         [
+          63500,
+          64490
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1tf1x9o"
+    }
+   },
+   "g3": {
+    "say": "Find the midpoints below and above 64,000.",
+    "ask": "Does 64,500 round to 64,000?",
+    "right": "63,500, 63,780 and 64,499",
+    "mistake": "Circles 64,500: forgets a midpoint rounds up, to 65,000."
+   },
+   "materials": "1 floor number line for the class, 1 set of number cards"
+  },
+  {
+   "for": "wedo-4",
+   "k": 2,
+   "item": "dict(wide=True, prompt=\"Round 45,000 to the nearest 10,000. Circle it.\", work=mc([\"45,000\", \"40,000\", \"50,000\"]), a=\"c) 50,000\",\n notes=\"45,000 is exactly halfway between 40,000 and 50,000. Halfway rounds up.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40000, &quot;to&quot;: 50000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem the number is exactly halfway.</p><h4>Teaching point</h4><p>45,000 is halfway between 40,000 and 50,000: halfway rounds up to 50,000.</p><h4>How to do it</h4><ol><li>Multiples: 40,000 and 50,000.</li><li>Halfway.</li><li>Round up: c).</li></ol><h4>Teacher words</h4><p>“45,000 is exactly halfway. Up or down?”</p><h4>ELL access</h4><p>Students say: “45,000 is *halfway*. / Halfway rounds up. | It rounds to [50,000]. / I circle [c)].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 45 to the nearest 10 is 50. Then 45,000.</p><h4>Watch for</h4><p>Circling 45,000. Response: “Is 45,000 a multiple of 10,000?”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway rounds up. On a 40 to 50 line, 45 is halfway: it rounds up to 50.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40000, &quot;to&quot;: 50000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [45000, 45000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a floor number line with tape. Put a card at each end: 40,000 and 50,000.</li><li>Put a card at the midpoint: 45,000.</li><li>Stand on 45,000. Which end is closer? Walk to it: 50,000 (halfway rounds up).</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;45,000&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a line from 40,000 to 50,000. Mark the midpoint 45,000.</li><li>Mark 45,000 with an arrow.</li><li>Circle the closer end: 50,000 (halfway rounds up).</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40000, &quot;to&quot;: 50000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [45000, 45000]}]\"></div><h5>Teacher words</h5><p>“45,000 is closer to 50,000 (halfway rounds up) than to the other multiple of 10,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40000, &quot;to&quot;: 50000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: &quot;45,000&quot;, &quot;round&quot;: &quot;10000&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;45,000&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: 45,000 rounded to the nearest 10,000.",
+    "steps": [
+     "45,000 is between 40,000 and 50,000.",
+     "Mark halfway: 45,000.",
+     "45,000 is exactly halfway.",
+     "Halfway rounds up to 50,000.",
+     "So 45,000 rounds to 50,000. Circle c) 50,000."
+    ],
+    "why": "45,000 is exactly halfway between 40,000 and 50,000, and halfway rounds up.",
+    "say": [
+     "45,000 is between 40,000 and 50,000.",
+     "It is exactly halfway.",
+     "Halfway rounds up.",
+     "45,000 rounds to 50,000."
+    ],
+    "answer": "45,000 rounds to 50,000. Circle c) 50,000."
+   },
+   "g3": {
+    "say": "45,000 is right on the midpoint.",
+    "ask": "Which way does a midpoint round?",
+    "right": "c) 50,000",
+    "mistake": "Circles a) 45,000: leaves the number as it is."
+   },
+   "materials": "1 floor number line (tape) for the class, 3 number cards"
+  }
+ ]
+}

@@ -28,6 +28,8 @@
   "00fdc856e5": "[Vertical] means / straight up and down. | The line is [vertical].",
   "927a2ce2e3": "The halves [match] / like a mirror. | The two halves / are the same: [Yes].",
   "55987add97": "A [rectangle] has 4 sides, / 2 long and 2 short. | The shape is / a [rectangle].",
-  "2ea5e7327a": "I *fold* on the line. / Do the halves match? | [No]. The two sides / [do not match]."
+  "2ea5e7327a": "I *fold* on the line. / Do the halves match? | [No]. The two sides / [do not match].",
+  "5c8af6f4db": "I *count the squares* / on each side. | [Yes]. Both lines are vertical. / Both sides are equal.",
+  "0feabd1ba8": "The *dots* / must match too. | [No]. The shape matches. / The dots do [not] match."
  }
 }

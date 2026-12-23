@@ -23,6 +23,6 @@
   {"n": 21, "say": "Let's sort triangles and not triangles.", "ask": "Which letters go in each group?", "look_for": {"right": "triangles: A, D · not triangles: B, C", "mistake": "Puts B with triangles: sees the triangle roof."}},
   {"n": 22, "say": "Let's check Majid's groups.", "ask": "Is Majid correct?", "look_for": {"right": "No. All the shapes have 3 sides. They are all triangles.", "mistake": "Says yes because the shapes look different."}},
   {"n": 23, "say": "Now try this one on your own.", "ask": "Which label fits this group?", "look_for": {"right": "squares (some are turned: 4 sides, all the same)", "mistake": "Guesses without looking at the picture."}},
-  {"n": 24, "say": "Let's see a new way to sort.", "ask": "How are the shapes sorted?", "look_for": {"right": "by color (red and blue)", "mistake": "Circles by shape: thinks we only sort by shape."}},
+  {"n": 24, "say": "Let's see a new way to sort.", "ask": "How are the shapes sorted?", "look_for": {"right": "by color (green and yellow)", "mistake": "Circles by shape: thinks we only sort by shape."}},
   {"n": 25, "say": "Let's draw a shape that is not a triangle.", "ask": "What shape will you draw?", "look_for": {"right": "any shape without 3 sides, for example a square", "mistake": "Draws a triangle: misses the word not."}}
  ]}

@@ -24,6 +24,8 @@
   "5a0d3fadb0": "Fewer: check 2 rows only, yellow (6) and blue (2). Ask, is it more than 4?",
   "958b4b9a97": "Give the first step: yellow 6 and purple 5 are written. Student adds 6 + 5.",
   "f3d9bb235c": "Give the first step: rice 6 and fish 3 are written. Student rings the extra.",
-  "cc54ddf4ec": "Give the first step: yellow 6 and green 1 are written. Student finds 6 − 1, then says yes or no."
+  "cc54ddf4ec": "Give the first step: yellow 6 and green 1 are written. Student finds 6 − 1, then says yes or no.",
+  "1a98c6f842": "Give the first step: butterfly 4, bee 0, ant 5 are written. Student adds.",
+  "88c73b4f50": "Give the first step: cheese 7 and chicken 3 are written. Student adds 7 + 3."
  }
 }

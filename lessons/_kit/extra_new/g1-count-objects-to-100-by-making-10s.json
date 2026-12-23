@@ -1,0 +1,1254 @@
+{
+ "id": "G1_Count_objects_to_100_by_making_10s",
+ "module": "g1_count_objects_to_100_by_making_10s",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Dana says: “There are 73 straws.” Is Dana right? Circle Yes or No.\", svg=straws(3, 7, h=120), work=yes_no() + fr(LONG[1]),\n             a=\"No. 3 groups of 10 is 30, and 7 more: 37.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we check Dana.</p><h4>Teaching point</h4><p>Dana counted the loose straws first as tens. 3 bundles is 30, and 7 more: 37.</p><h4>How to do it</h4><ol><li>Count the bundles in tens: 30.</li><li>Count on the 7 loose: 37.</li><li>Circle No.</li></ol><h4>ELL access</h4><p>Students say: “Count the *bundles* first, / then the ones. | 30 and 7 more / is [37], not 73. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the 3 bundles in tens: 30. Then ask, is it 73 or 37?</p><h4>Watch for</h4><p>Agreeing with Dana. Response: “Which are the groups of 10?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in tens to 100. Point to each bundle and say 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 37}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put down 1 bundle of 10 straws for each 10 straws shown.</li><li>Put down 1 straw for each straw left.</li><li>Count the bundles in tens.</li><li>Count on the loose ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;ones&quot;: 0, &quot;tens&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Draw a long stick for each 10 straws.</li><li>Draw a dot for each straw left.</li><li>Write the tens and the ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;a&quot;: &quot;?&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Teacher words</h5><p>“3 groups of 10 and 7 more. The number is 37.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 37, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [37]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 3 groups of 10 is 30, and 7 more: 37.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: Dana says there are 73 straws. Is Dana right?",
+    "steps": [
+     "Count the bundles first: 10, 20, 30.",
+     "73 has 7 tens. Here are only 3 tens.",
+     "Count on the 7 loose straws from 30.",
+     "So we say 31, 32, 33, 34, 35, 36, 37. The number is 37, not 73. Circle No."
+    ],
+    "why": "Dana put the tens and ones in the wrong places.",
+    "say": [
+     "Count the bundles first.",
+     "30 and 7 more",
+     "is 37, not 73.",
+     "I circle No."
+    ],
+    "answer": "No. 3 groups of 10 and 7 more is 37.",
+    "pic": {
+     "fp": "1um4a4u",
+     "make": [
+      [
+       "Count 10 straws. Put a band on them.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -4,
+         158,
+         140
+        ],
+        "h": 230
+       }
+      ],
+      [
+       "Make all the bundles of 10.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         468,
+         140
+        ]
+       }
+      ],
+      [
+       "Put the loose straws next to the bundles.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Build Dana's number, 73: 7 rods and 3 cubes. Is it the same?",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           7,
+           3,
+           {
+            "lab": "73"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the straws. Point to a bundle. Point to a loose straw.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M-2 0H140V132H-2Z",
+          "b"
+         ],
+         [
+          "path",
+          "M481 0H500V132H481Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -6,
+         -5,
+         661,
+         142
+        ]
+       }
+      ],
+      [
+       "Each bundle is 10. Count in tens: 10, 20, 30.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          69,
+          148,
+          "10",
+          "r",
+          26
+         ],
+         [
+          "t",
+          229,
+          148,
+          "20",
+          "r",
+          26
+         ],
+         [
+          "t",
+          389,
+          148,
+          "30",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         689,
+         170
+        ]
+       }
+      ],
+      [
+       "Count on the loose straws from 30.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          69,
+          148,
+          "10",
+          "r",
+          26
+         ],
+         [
+          "t",
+          229,
+          148,
+          "20",
+          "r",
+          26
+         ],
+         [
+          "t",
+          389,
+          148,
+          "30",
+          "r",
+          26
+         ],
+         [
+          "t",
+          484,
+          148,
+          "31",
+          "b",
+          20
+         ],
+         [
+          "t",
+          518,
+          148,
+          "32",
+          "b",
+          20
+         ],
+         [
+          "t",
+          628,
+          148,
+          "?",
+          "o",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         689,
+         170
+        ]
+       }
+      ],
+      [
+       "Dana's 73 has 7 tens and 3 ones. Look at the straws. Same?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           7,
+           3,
+           {
+            "lab": "73"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So is 73 right? Circle Yes or No. Write the number.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "eq",
+           "The number is [?]"
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "37"
+    ]
+   },
+   "g3": {
+    "say": "Count the bundles first, then the single straws.",
+    "ask": "How many groups of 10 are there?",
+    "right": "No. 3 groups of 10 is 30, and 7 more: 37.",
+    "mistake": "Agrees with Dana, mixing up tens and ones."
+   },
+   "materials": "37 straws (3 bundles of 10 and 7)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Count the cubes. Write how many.\", svg=cube_rows(56), work=fr(CUBES), a=\"56\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we count rows of 10 cubes.</p><h4>Teaching point</h4><p>Each full row is 10. 5 rows is 50; the part row has 6: 56.</p><h4>How to do it</h4><ol><li>Check: is the row full? 10.</li><li>Count full rows in tens: 10, 20, 30, 40, 50.</li><li>Count the part row: 51 ... 56.</li></ol><h4>ELL access</h4><p>Students say: “A full row / is *1 ten*. | 5 full rows / and 6 more / is [56].”</p><h4>Tier 2-3 access</h4><p>Fewer: count only the 5 full rows: 50. Then add the part row of 6.</p><h4>Watch for</h4><p>Counting the part row as 10. Response: “Is this row full?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a full row is 10. Cover the part row, count the full rows in tens, then uncover it.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 56}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put down 1 bundle of 10 straws for each 10 cubes.</li><li>Put down 1 straw for each cube left.</li><li>Count the bundles in tens.</li><li>Count on the loose ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;ones&quot;: 0, &quot;tens&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Draw a long stick for each 10 cubes.</li><li>Draw a dot for each cube left.</li><li>Write the tens and the ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;a&quot;: &quot;?&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Teacher words</h5><p>“5 groups of 10 and 6 more. The number is 56.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 56, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [56]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [55, 56, 57], &quot;answer&quot;: 56, &quot;correct_when&quot;: &quot;Shows 56 (the number cards): 56&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 6}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many cubes.",
+    "steps": [
+     "A full row is 10 cubes.",
+     "Count the 5 full rows in tens: 10, 20, 30, 40, 50.",
+     "The last row has 6. Count on 6 from 50.",
+     "So we say 51, 52, 53, 54, 55, 56. There are 56 cubes."
+    ],
+    "why": "5 full rows is 50. 50 and 6 more is 56.",
+    "say": [
+     "A full row is 1 ten.",
+     "5 full rows and 6 more",
+     "is 56."
+    ],
+    "answer": "There are 56 cubes.",
+    "pic": {
+     "fp": "gcgi0s",
+     "make": [
+      [
+       "Snap 10 cubes together. This is 1 full row.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M1 1H393V41H1Z",
+           "r"
+          ]
+         ],
+         "crop": [
+          -3,
+          -3,
+          404,
+          268
+         ],
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            1,
+            0,
+            {
+             "lab": "1 ten"
+            }
+           ],
+           [
+            "t",
+            "10 cubes",
+            "n",
+            26
+           ],
+           {
+            "gap": 60
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Make a rod of 10 for each full row.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the cubes from the last row next to them.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           5,
+           6,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Touch the rods. Count in tens. Then count the cubes.",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the cubes. Point to 1 full row. It has 10.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1 1H393V41H1Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -3,
+         -3,
+         404,
+         268
+        ]
+       }
+      ],
+      [
+       "Count the full rows in tens: 10, 20, 30, 40, 50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          420,
+          21.0,
+          "10",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          65.0,
+          "20",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          109.0,
+          "30",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          153.0,
+          "40",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          197.0,
+          "50",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -2,
+         446,
+         264
+        ]
+       }
+      ],
+      [
+       "The last row is not full. Count on from 50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          420,
+          21.0,
+          "10",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          65.0,
+          "20",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          109.0,
+          "30",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          153.0,
+          "40",
+          "r",
+          22
+         ],
+         [
+          "t",
+          420,
+          197.0,
+          "50",
+          "r",
+          22
+         ],
+         [
+          "t",
+          21.0,
+          241.0,
+          "51",
+          "w",
+          18
+         ],
+         [
+          "t",
+          59.0,
+          241.0,
+          "52",
+          "w",
+          18
+         ],
+         [
+          "t",
+          97.0,
+          241.0,
+          "53",
+          "w",
+          18
+         ],
+         [
+          "t",
+          135.0,
+          241.0,
+          "54",
+          "w",
+          18
+         ],
+         [
+          "t",
+          173.0,
+          241.0,
+          "55",
+          "w",
+          18
+         ],
+         [
+          "fill",
+          207,
+          227,
+          28,
+          28,
+          "w"
+         ],
+         [
+          "t",
+          221.0,
+          241.0,
+          "?",
+          "o",
+          18
+         ]
+        ],
+        "crop": [
+         0,
+         -2,
+         446,
+         264
+        ]
+       }
+      ],
+      [
+       "So write how many cubes.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "There are ? cubes"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "56"
+    ]
+   },
+   "g3": {
+    "say": "Check if the last row is full.",
+    "ask": "How many full rows of 10 are there?",
+    "right": "56",
+    "mistake": "Counts the last row as 10."
+   },
+   "materials": "56 straws (5 bundles of 10 and 6)"
+  },
+  {
+   "for": "wedo-1",
+   "k": 6,
+   "item": "dict(prompt=\"Count the stars.\", svg=loops(\"star\", 5, 8, s=40, gpr=2), work=frs(TO, NUM), a=\"5 groups of 10 and 8 more. 58.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we count circled groups.</p><h4>Teaching point</h4><p>5 groups of 10 is 50; 8 more is 58.</p><h4>How to do it</h4><ol><li>Count the groups of 10: 5 groups.</li><li>5 groups of 10 is 50.</li><li>Count the stars left over: 8.</li><li>50 + 8 = 58.</li><li>5 groups of 10 and 8 more: 58 in all.</li></ol><h4>ELL access</h4><p>Students say: “Count the groups / in *tens*. | [5] groups of 10 / and [8] more / is [58].” Partners count: one the groups, one the ones.</p><h4>Tier 2-3 access</h4><p>Give the first step: count the loops together, 10, 20, 30, 40, 50. Student counts on 8.</p><h4>Watch for</h4><p>Writing 13 (5 + 8). Response: “Each loop is 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in tens to 100. Point to each bundle and say 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 58}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put down 1 bundle of 10 straws for each 10 stars.</li><li>Put down 1 straw for each star left.</li><li>Count the bundles in tens.</li><li>Count on the loose ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;ones&quot;: 0, &quot;tens&quot;: 0}]\"></div><h5>Visual</h5><ol><li>Draw a long stick for each 10 stars.</li><li>Draw a dot for each star left.</li><li>Write the tens and the ones.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;a&quot;: &quot;?&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Teacher words</h5><p>“5 groups of 10 and 8 more. The number is 58.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 58, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [58]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the answers, then show each number with your cards.&quot;, &quot;frame&quot;: &quot;___ groups of 10, ___ in all&quot;, &quot;correct_when&quot;: &quot;Says 5, 10, 8 and 58 (or holds up the cards): 5 groups of 10 and 8 more. 58.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 8}, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many stars there are.",
+    "steps": [
+     "Each loop is a group of 10.",
+     "Count the loops in tens: 10, 20, 30, 40, 50.",
+     "8 stars have no loop. Count on 8 from 50.",
+     "So count on: 51, 52, 53, 54, 55, 56, 57, 58. 5 groups of 10 and 8 more is 58."
+    ],
+    "why": "5 groups of 10 is 50. 50 + 8 = 58.",
+    "say": [
+     "Count the groups in tens.",
+     "5 groups of 10 and 8 more",
+     "is 58."
+    ],
+    "answer": "5 groups of 10 and 8 more. There are 58 stars in all.",
+    "pic": {
+     "fp": "6wb2k",
+     "make": [
+      [
+       "Take 10 counters for 1 loop. Fill a ten frame.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "path",
+           "M-2 -2H242V104H-2Z",
+           "r"
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          508,
+          348
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           10,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Fill a ten frame for each loop.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ],
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ],
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put 1 counter for each star with no loop.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ],
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ],
+          [
+           "row",
+           [
+            "tf",
+            10,
+            0
+           ],
+           {
+            "gap": 60
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             8,
+             "b"
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the full frames in tens. Then count the counters left.",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the stars. Point to 1 loop. It has 10 stars.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M-2 -2H242V104H-2Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         508,
+         348
+        ]
+       }
+      ],
+      [
+       "Count the loops in tens: 10, 20, 30, 40, 50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -26,
+          51,
+          "10",
+          "r",
+          34
+         ],
+         [
+          "t",
+          520,
+          51,
+          "20",
+          "r",
+          34
+         ],
+         [
+          "t",
+          -26,
+          167,
+          "30",
+          "r",
+          34
+         ],
+         [
+          "t",
+          520,
+          167,
+          "40",
+          "r",
+          34
+         ],
+         [
+          "t",
+          -26,
+          283,
+          "50",
+          "r",
+          34
+         ]
+        ],
+        "crop": [
+         -52,
+         0,
+         600,
+         342
+        ]
+       }
+      ],
+      [
+       "Point to the stars with no loop. Count on from 50.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           -52,
+           51,
+           "10",
+           "r",
+           34
+          ],
+          [
+           "t",
+           546,
+           51,
+           "20",
+           "r",
+           34
+          ],
+          [
+           "t",
+           -52,
+           167,
+           "30",
+           "r",
+           34
+          ],
+          [
+           "t",
+           546,
+           167,
+           "40",
+           "r",
+           34
+          ],
+          [
+           "t",
+           -52,
+           283,
+           "50",
+           "r",
+           34
+          ],
+          [
+           "path",
+           "M262 236H448V336H262Z",
+           "b"
+          ]
+         ],
+         "h": 150,
+         "crop": [
+          -110,
+          0,
+          716,
+          342
+         ]
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           286,
+           262,
+           "51",
+           "k",
+           27
+          ],
+          [
+           "t",
+           332,
+           262,
+           "52",
+           "k",
+           27
+          ],
+          [
+           "t",
+           378,
+           262,
+           "53",
+           "k",
+           27
+          ],
+          [
+           "t",
+           424,
+           262,
+           "54",
+           "k",
+           27
+          ],
+          [
+           "t",
+           286,
+           308,
+           "55",
+           "k",
+           27
+          ],
+          [
+           "t",
+           332,
+           308,
+           "56",
+           "k",
+           27
+          ],
+          [
+           "t",
+           378,
+           308,
+           "57",
+           "k",
+           27
+          ],
+          [
+           "t",
+           424,
+           308,
+           "?",
+           "o",
+           20
+          ]
+         ],
+         "h": 210,
+         "crop": [
+          258,
+          232,
+          194,
+          102
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the groups of 10 and how many in all.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? groups of 10",
+          "? in all"
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M-2 -2H242V104H-2Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        -6,
+        -6,
+        508,
+        348
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         -26,
+         51,
+         "10",
+         "r",
+         34
+        ],
+        [
+         "t",
+         520,
+         51,
+         "20",
+         "r",
+         34
+        ],
+        [
+         "t",
+         -26,
+         167,
+         "30",
+         "r",
+         34
+        ],
+        [
+         "t",
+         520,
+         167,
+         "40",
+         "r",
+         34
+        ],
+        [
+         "t",
+         -26,
+         283,
+         "50",
+         "r",
+         34
+        ]
+       ],
+       "crop": [
+        -52,
+        0,
+        600,
+        342
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          -52,
+          51,
+          "10",
+          "r",
+          34
+         ],
+         [
+          "t",
+          546,
+          51,
+          "20",
+          "r",
+          34
+         ],
+         [
+          "t",
+          -52,
+          167,
+          "30",
+          "r",
+          34
+         ],
+         [
+          "t",
+          546,
+          167,
+          "40",
+          "r",
+          34
+         ],
+         [
+          "t",
+          -52,
+          283,
+          "50",
+          "r",
+          34
+         ],
+         [
+          "path",
+          "M262 236H448V336H262Z",
+          "b"
+         ]
+        ],
+        "h": 150,
+        "crop": [
+         -110,
+         0,
+         716,
+         342
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          286,
+          262,
+          "51",
+          "k",
+          27
+         ],
+         [
+          "t",
+          332,
+          262,
+          "52",
+          "k",
+          27
+         ],
+         [
+          "t",
+          378,
+          262,
+          "53",
+          "k",
+          27
+         ],
+         [
+          "t",
+          424,
+          262,
+          "54",
+          "k",
+          27
+         ],
+         [
+          "t",
+          286,
+          308,
+          "55",
+          "k",
+          27
+         ],
+         [
+          "t",
+          332,
+          308,
+          "56",
+          "k",
+          27
+         ],
+         [
+          "t",
+          378,
+          308,
+          "57",
+          "k",
+          27
+         ],
+         [
+          "t",
+          424,
+          308,
+          "?",
+          "o",
+          20
+         ]
+        ],
+        "h": 210,
+        "crop": [
+         258,
+         232,
+         194,
+         102
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "{b:5} groups of 10",
+          36
+         ],
+         [
+          "eq",
+          "{b:58} in all",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Count the stars. // [5] groups of 10. [58] in all."
+   },
+   "g3": {
+    "say": "Count the groups in tens.",
+    "ask": "How many groups of 10 are there?",
+    "right": "5 groups of 10 and 8 more. 58.",
+    "mistake": "Writes 13, adding 5 and 8."
+   },
+   "materials": "58 straws (5 bundles of 10 and 8)"
+  }
+ ]
+}

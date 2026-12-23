@@ -1,0 +1,1685 @@
+{
+ "id": "G4_Add_two_mixed_numbers",
+ "module": "g4_add_two_mixed_numbers",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "pmix(M(3, 5, 8), M(1, 7, 8), a=\"3 + 1 = 4; 5/8 + 7/8 = 12/8 = 1 4/8; 5 4/8\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 4, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 12}]\"></div><h4>Introduce</h4><p>We find <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span> + <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span>.</p><h4>Teaching point</h4><p>Partition both. Wholes: 3 + 1 = 4. Parts: <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span> + <span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span> = <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span>. Recombine: <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span>. <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span> is more than 1: <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>, so the total is <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>.</p><h4>How to do it</h4><ol><li>Add the wholes: 3 + 1 = 4.</li><li>Add the parts: 5 + 7 = 12. Keep 8.</li><li><span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>. Write <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>.</li></ol><h4>ELL access</h4><p>Students say: “I *add the wholes*, then the parts. / 5 + 7 = 12 eighths, / that is *1 and 4 eighths*. | 3 + 1 = [4] wholes. / 4 + 1 and 4 eighths / = [5 and 4 eighths].”</p><h4>Tier 2-3 access</h4><p>Fewer: add the parts only first: 5 eighths + 7 eighths = 12 eighths = 1 and 4 eighths. Then the wholes.</p><h4>Watch for</h4><p>Leaving <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span>. Response: “<span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span> is more than 1. Make 1 more whole.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 4, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 12, &quot;bars&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span> and <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span> with fraction strips.</li><li>Put the whole strips together: 3 + 1 = 4.</li><li>Put the parts together: 5 + 7 = 12 eighths.</li><li>8 eighths fill 1 whole strip: exchange them. Total <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 8]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 12}]\"></div><h5>Visual</h5><ol><li>Draw <span class=\"mixw\">3</span><span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">8</span></span> and <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">7</span><span class=\"fd\">8</span></span> as full bars and part bars.</li><li>Count the full bars: 4.</li><li>Cut the part bars into eighths. Shade 5, then 7 more: <span class=\"sfrac\"><span class=\"fn\">12</span><span class=\"fd\">8</span></span>.</li><li>8 parts make 1 more full bar. Total <span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">8</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 12, &quot;bars&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Wholes with wholes, parts with parts. Same size parts first: eighths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 5, &quot;num&quot;: 4, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3, &quot;to&quot;: 6, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;3 5/8&quot;}], &quot;jumps&quot;: [[&quot;3 5/8&quot;, &quot;5 4/8&quot;, &quot;+1 7/8&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 12}]\"></div>",
+   "steps": {
+    "goal": "We find: 3 5/8 + 1 7/8.",
+    "steps": [
+     "Wholes: 3 + 1 = 4.",
+     "Parts: 5/8 + 7/8 = 12/8.",
+     "A full bar is 8/8. 12/8 is 1 whole and 4/8.",
+     "4 wholes and 1 more whole make 5 wholes.",
+     "So 3 5/8 + 1 7/8 = 5 4/8. It is the same as 44/8."
+    ],
+    "why": "8 eighths make 1 whole, so 12/8 gives 1 more whole and 4/8.",
+    "say": [
+     "Add the wholes first.",
+     "5 + 7 = 12 eighths.",
+     "12 eighths is 1 and 4 eighths."
+    ],
+    "answer": "3 5/8 + 1 7/8 = 5 4/8. The 12 eighths make 1 more whole.",
+    "ask": "Find 3 5/8 + 1 7/8. // 3 + 1 = [4]. 5/8 + 7/8 = [12/8] = [1 4/8]. Total: [5 4/8]",
+    "pic": {
+     "fp": "1rtfw5f",
+     "first": true,
+     "make": [
+      [
+       "Make 3 5/8 and 1 7/8 with strips: whole strips and eighths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3 5/8",
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "1 7/8",
+          "parts": [
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put the whole strips together. Put the eighths together.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ],
+          "under": []
+         }
+        ]
+       }
+      ],
+      [
+       "8 eighths make 1 whole. Exchange them. How many wholes? How many eighths?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ],
+          "under": [
+           [
+            4,
+            11,
+            "1 whole"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 3 5/8: 3 wholes and 5 eighths. Draw 1 7/8: 1 whole and 7 eighths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3 5/8",
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "1 7/8",
+          "parts": [
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put the wholes together: 3 + 1 = ? Put the eighths together: 5 + 7 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            3,
+            "3 + 1"
+           ],
+           [
+            4,
+            15,
+            "5/8 + 7/8"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "8 eighths make 1 whole. Mark them. How many eighths are left over?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "o"
+           ],
+           [
+            8,
+            "1",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ],
+          "under": [
+           [
+            4,
+            11,
+            "1 whole"
+           ],
+           [
+            12,
+            15,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So count all the wholes and the eighths left over. Write the total.",
+       "="
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "4 wholes"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "4 wholes"
+          ],
+          [
+           4,
+           15,
+           "12/8"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           3,
+           "4 wholes"
+          ],
+          [
+           4,
+           11,
+           "1 whole"
+          ],
+          [
+           12,
+           15,
+           "4/8"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "o"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           11,
+           "5 wholes"
+          ],
+          [
+           12,
+           15,
+           "4/8"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "5 4/8",
+         "parts": [
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "o"
+          ],
+          [
+           8,
+           "1",
+           "g"
+          ],
+          [
+           8,
+           "1",
+           "y"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ],
+          [
+           1,
+           "",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           4,
+           "5 wholes"
+          ],
+          [
+           5,
+           8,
+           "4/8"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Add the eighths, then check if they make a whole.",
+    "ask": "What is 3 5/8 + 1 7/8?",
+    "right": "3 + 1 = 4; 5/8 + 7/8 = 12/8 = 1 4/8; 5 4/8",
+    "mistake": "Writes 4 12/8: does not make the extra whole."
+   },
+   "materials": "5 whole fraction strips, 2 sets of fraction strips"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Dana says 1 3/4 + 2 5/8 = 3 11/8. Is Dana finished?\", svg=E(M(3, 11, 8), \"=\", (\"m\", None, None, 8), fs=44),\n             work=choices([\"Yes\", \"No\"]), a=\"No. 11/8 = 1 3/8, so 3 11/8 = 4 3/8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;num&quot;: 11, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 3, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}]\"></div><h4>Introduce</h4><p>We check Dana's answer.</p><h4>Teaching point</h4><p><span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span> is more than 1: <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>. 3 + <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span> = <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>. Dana is not finished.</p><h4>How to do it</h4><ol><li>Look at <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span>: is it more than 1?</li><li><span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>.</li><li>3 + 1 = 4: write <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>.</li><li>Circle No.</li></ol><h4>ELL access</h4><p>Students say: “11 eighths is more than 1. / 11 eighths = *1 and 3 eighths*. | 3 + 1 and 3 eighths / = [4 and 3 eighths]. / Dana is not finished. I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 8 eighths make 1 whole. Ask, is 11 eighths more than 1? Then fix Dana's answer.</p><h4>Watch for</h4><p>Saying Yes because the sum is right. Response: “Is <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span> less than 1 whole?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;num&quot;: 11, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;whole&quot;: 4, &quot;num&quot;: 3, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 3 whole strips and 11 eighth strips.</li><li>Lay 8 eighths on a whole strip: 1 more whole.</li><li>Now 4 whole strips and 3 eighths: <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 4, 8]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 11, &quot;bars&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw 3 full bars, then 2 bars of 8 with 11 eighths shaded.</li><li>The first bar of 8 is full: 1 more whole.</li><li>Total <span class=\"mixw\">4</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 11, &quot;bars&quot;: 2}]\"></div><h5>Teacher words</h5><p>“<span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">8</span></span> is more than 1 whole, so Dana must make a new whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;mixedfrac&quot;, &quot;num&quot;: 11, &quot;den&quot;: 8, &quot;shape&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 5, &quot;den&quot;: 8, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;1 6/8&quot;}], &quot;jumps&quot;: [[&quot;1 6/8&quot;, &quot;4 3/8&quot;, &quot;+2 5/8&quot;]]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 8, &quot;shaded&quot;: 11, &quot;bars&quot;: 2}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Dana finished?",
+    "steps": [
+     "Look at 11/8. It is more than 1 whole.",
+     "8/8 = 1, and 3/8 is left: 11/8 = 1 3/8.",
+     "Put this 1 whole with the 3 wholes.",
+     "So circle No. 3 11/8 = 4 3/8. It is the same as 35/8."
+    ],
+    "why": "The fraction in a mixed number must be less than 1 whole.",
+    "say": [
+     "8 eighths make 1 whole.",
+     "3 wholes and 1 more is 4.",
+     "The total is 4 and 3 eighths."
+    ],
+    "answer": "No. 3 11/8 = 4 3/8.",
+    "pic": {
+     "fp": "1mxh3z9",
+     "make": [
+      [
+       "Put down 3 whole strips and 11 eighths. This is Dana's answer, 3 11/8.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "11/8",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put 1 whole strip over the eighths. How many eighths are as long as 1 whole?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "1 whole",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "11/8",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange 8 eighths for 1 whole strip. Look at what you have now.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "11/8",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Dana's sum: 3 wholes and 11/8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 H114 V120 H4 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 3 11/8: 3 full bars, then 11 eighths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "11/8",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Count 8 eighths. 8 eighths make 1 whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "3",
+          "parts": [
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "11/8",
+          "parts": [
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ],
+           [
+            1,
+            "",
+            "g"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            7,
+            "1 whole"
+           ],
+           [
+            8,
+            10,
+            "3/8"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Is Dana finished? Look for a whole in 11/8. Circle Yes or No.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "3",
+           "parts": [
+            [
+             8,
+             "1",
+             "y"
+            ],
+            [
+             8,
+             "1",
+             "y"
+            ],
+            [
+             8,
+             "1",
+             "y"
+            ]
+           ]
+          },
+          {
+           "lab": "11/8",
+           "parts": [
+            [
+             8,
+             "1",
+             "y"
+            ],
+            [
+             3,
+             "3/8",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ],
+      [
+       "So put the wholes together. Write the wholes and the eighths.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            24,
+            "3",
+            "y"
+           ],
+           [
+            8,
+            "1",
+            "y"
+           ],
+           [
+            3,
+            "?",
+            "g"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            1,
+            "? wholes"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "3/8",
+     "4"
+    ],
+    "ask": "Dana says 1 3/4 + 2 5/8 = 3 11/8. Is Dana finished? {Yes|*No} // 3 11/8 = [4 3/8]"
+   },
+   "g3": {
+    "say": "Look at the fraction in Dana's answer before you choose Yes or No.",
+    "ask": "Is Dana finished?",
+    "right": "No. 11/8 = 1 3/8, so 3 11/8 = 4 3/8.",
+    "mistake": "Agrees with Dana: leaves 11/8 in the answer."
+   },
+   "materials": "4 whole fraction strips, 2 sets of fraction strips"
+  }
+ ]
+}

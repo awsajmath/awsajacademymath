@@ -657,5 +657,42 @@
   ],
   "answer": "45 ÷ 10³ = 0.045. The digits moved 3 places to the right.",
   "keep": [[{"k": "eq", "rows": ["10³ = 10 × 10 × 10 = 1,000"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", ""]], "same": true}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "?.???"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["3 places to the right"]}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "0.045"]], "same": true, "move": [0, 1]}, {"k": "eq", "rows": ["4 tens → 4 hundredths", "5 ones → 5 thousandths"]}], [{"k": "pv", "cols": "T O . t h th", "rows": [["start", "45"], ["÷ 1,000", "0.045"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "45 ÷ 10³ = {b:0.045}", 36], ["eq", "{b:3} places to the right", 36]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: 920 ÷ 10². We draw the arrows.",
+  "steps": [
+   "10² = 100.",
+   "÷ 100: every digit moves 2 places to the right.",
+   "9 hundreds become 9 ones. 2 tens become 2 tenths.",
+   "So 920 ÷ 10² = 9.2."
+  ],
+  "why": "Each ÷ 10 moves the digits 1 place right. We divide by 10 two times.",
+  "say": [
+   "10 squared is 100.",
+   "Digits move 2 places right.",
+   "920 divided by 100 is 9.2."
+  ],
+  "answer": "920 ÷ 10² = 9.2.",
+  "pic": {"fp": "rbksfd", "make": [["Show 920 with counters: 9 hundreds and 2 tens.", {"k": "pv", "cols": "H T O . t", "cnt": [{"H": 9, "T": 2}]}], ["÷ 10: each counter moves 1 column right. What number is it now?", [{"k": "pv", "cols": "H T O . t", "cnt": [{"H": 9, "T": 2}]}, {"k": "eq", "rows": ["920 ÷ 10 = ?"]}]], ["It is 92 now. 10² is 10 × 10, so ÷ 10 one more time. Read the number.", [{"k": "pv", "cols": "H T O . t", "cnt": [{"T": 9, "O": 2}]}, {"k": "eq", "rows": ["92 ÷ 10 = ?"]}]]], "see": [["Look at the chart. 920 is in the top row. The bottom row is empty.", {"k": "own", "marks": []}], ["10² is 10 × 10. ÷ 10 two times. How many places does each digit move?", {"k": "own", "marks": [["ring", 6, 116, 100, 46]]}], ["Each digit moves 2 places right. Draw an arrow from the 9. Where does it land?", {"k": "own", "marks": [["ring", 120, 54, 50, 46], ["arrow", 147, 110, 277, 172, "o"], ["t", 277, 206, "?", "b", 30]]}], ["The 9 lands in the ones. Draw an arrow from the 2. Where does it land?", {"k": "own", "marks": [["ring", 186, 54, 50, 46], ["arrow", 147, 110, 277, 172, "o"], ["arrow", 213, 110, 343, 172, "o"], ["t", 277, 206, "9", "b", 46], ["t", 343, 206, "?", "b", 30]]}], ["So write the 2. The 0 moves off the chart: we do not need it. Read the number.", {"k": "own", "marks": [["arrow", 147, 110, 277, 172, "o"], ["arrow", 213, 110, 343, 172, "o"], ["t", 277, 206, "9", "b", 46], ["t", 343, 206, "?", "b", 30]]}]]},
+  "fill": [
+   "2"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: 620 ÷ 10¹, ÷ 10² and ÷ 10³, and the pattern.",
+  "steps": [
+   "10¹ = 10. The digits move 1 place: 620 ÷ 10 = 62.",
+   "10² = 100. The digits move 2 places: 620 ÷ 100 = 6.2.",
+   "10³ = 1,000. The digits move 3 places. Write 0 in the ones: 620 ÷ 1,000 = 0.62.",
+   "So the digits move 1 more place each time. Circle right."
+  ],
+  "why": "Each time we divide by one more 10, the digits move one more place right.",
+  "say": [
+   "The exponent goes up by 1.",
+   "Digits move 1 more place right."
+  ],
+  "answer": "62, 6.2 and 0.62; right",
+  "pic": {"fp": "kck70u", "make": [["Show 620 with counters: 6 hundreds and 2 tens.", {"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}], ["÷ 10¹ is ÷ 10 one time. Every counter moves 1 column right. What number is it now?", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^1 = ?"]}]], ["Start again. ÷ 10²: how many columns do you move the counters? Read the number.", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^2 = ?"]}]], ["Start again. ÷ 10³: how many columns now? Look at the pattern.", [{"k": "pv", "cols": "H T O . t h", "cnt": [{"H": 6, "T": 2}]}, {"k": "eq", "rows": ["620 ÷ 10^3 = ?"]}]]], "see": [["Look at the 3 lines. The start is 620. The small number goes 1, 2, 3.", {"k": "own", "marks": []}], ["÷ 10¹ is ÷ 10 one time. The 6 moves 1 place. Where does it land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "?_"]], "ring": [[0, "H"]]}], ["The 6 lands in the tens. ÷ 10² is 2 places. Where does the 6 land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "?._"]], "ring": [[0, "H"]]}], ["The 6 lands in the ones. ÷ 10³ is 3 places. Where does the 6 land?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "_.?"]], "ring": [[0, "H"]]}], ["The 6 lands in the tenths. Follow the 6 from row to row. Which way does it move?", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "?.6?"]], "ring": [[0, "H"], [1, "T"], [2, "O"], [3, "t"]]}], ["So move the 2 like the 6. Write the 3 numbers. Circle left or right.", {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "6?"], ["÷ 10^2", "6.?"], ["÷ 10^3", "?.6?"]]}]], "write": [{"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"], ["÷ 10^3", "0.62"]]}, {"k": "pv", "cols": "H T O . t h", "rows": [["620", "620"], ["÷ 10^1", "62"], ["÷ 10^2", "6.2"], ["÷ 10^3", "0.62"]]}]},
+  "ask": "Complete. // 620 ÷ 10¹ = [62], 620 ÷ 10² = [6.2], 620 ÷ 10³ = [0.62] // The exponent goes up by 1. The digits move 1 more place: {left|*right}"
  }
 }

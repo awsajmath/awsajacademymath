@@ -514,5 +514,59 @@
     ["So count on 2 more. Is it 10? Circle True or False.", [{"k": "own", "crop": [-4, -4, 390, 200], "h": 170, "marks": [["t", 55, 130, "5", "b", 30], ["t", 191, 130, "3", "b", 30], ["t", 327, 130, "2", "b", 30], ["path", "M55,146 v8 H191 v-8", "g"], ["t", 123, 174, "8", "g", 26]]}, {"k": "gk", "p": [["eq", "8 + 2 = [?]", 40], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: 3 and ? make 10.",
+  "steps": [
+   "The whole is 10. 3 counters are on the frame.",
+   "Count the empty spaces: 1, 2, 3, 4, 5, 6, 7.",
+   "Draw 7 counters. Now the frame is full.",
+   "So 3 and 7 make 10."
+  ],
+  "why": "3 counters and 7 empty spaces fill the ten frame.",
+  "say": [
+   "The whole is 10.",
+   "One part is 3.",
+   "3 and 7 make 10."
+  ],
+  "answer": "3 and 7 make 10."
+ },
+ "youdo-11": {
+  "goal": "We decide: is a full ten frame 1 one?",
+  "steps": [
+   "Each counter is 1 one.",
+   "A full frame is 1 ten.",
+   "1 ten is much more than 1 one.",
+   "So circle False. There are 10 ones in 1 ten."
+  ],
+  "why": "10 ones make 1 ten. Only 1 counter is 1 one.",
+  "say": [
+   "Each counter is 1 one.",
+   "10 ones make 1 ten.",
+   "It is not 1 one."
+  ],
+  "answer": "False. There are 10 ones in 1 ten.",
+  "pic": {"fp": "4evd68", "make": [["Fill a ten frame with counters. Each one is 1 one.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Now snap the same number of cubes in a rod. How many tens?", {"k": "gk", "p": [["tf", 10, 0], ["b10", 0, 1, 0]]}], ["It is 1 ten.", {"k": "gk", "p": [["tf", 10, 0], ["b10", 0, 1, 0, {"lab": "1 ten"}]]}]], "see": [["Look at the full ten frame.", {"k": "own"}], ["Each counter is 1 one. Count: 1, 2, 3 ...", {"k": "own", "marks": [["t", 32, 32, "1", "w", 28], ["t", 88, 32, "2", "w", 28], ["t", 144, 32, "3", "w", 28]]}], ["Snap the ones in a rod. How many tens in the frame?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 1, 0]]}]], ["It is 1 ten.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 1, 0, {"lab": "1 ten"}]]}]], ["Now look at 1 one. Is it the same as the frame?", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 0, 0, 1, {"lab": "1 one"}]]}]], ["So circle True or False. Write how many ones.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] ones in 1 ten", 34]]}]]]},
+  "fill": [
+   "10"
+  ]
+ },
+ "youdo-12": {
+  "goal": "We find: how many 8 and 2 make.",
+  "steps": [
+   "Count the blue counters: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "Count on the yellow counters: 9, 10.",
+   "There are no empty spaces.",
+   "So 8 and 2 make 10."
+  ],
+  "why": "8 and 2 fill the frame, and a full ten frame is 10.",
+  "say": [
+   "8 and 2",
+   "fill the frame.",
+   "8 and 2 make 10."
+  ],
+  "answer": "8 and 2 make 10.",
+  "pic": {"fp": "1tumul8", "first": true, "write": [{"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28]]}, {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, [{"k": "own", "h": 260, "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "10", "k", 28]]}, {"k": "gk", "p": [["eq", "8 and 2 make {b:10}.", 36]]}]], "see": [["Look at the frame. 8 are blue. 2 are yellow.", {"k": "own"}], ["Count the blue counters: 1, 2, 3 ... 8.", {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28]]}], ["Count on the yellow counters: 9 ...", {"k": "own", "marks": [["t", 36, 36, "1", "w", 28], ["t", 100, 36, "2", "w", 28], ["t", 164, 36, "3", "w", 28], ["t", 228, 36, "4", "w", 28], ["t", 292, 36, "5", "w", 28], ["t", 36, 100, "6", "w", 28], ["t", 100, 100, "7", "w", 28], ["t", 164, 100, "8", "w", 28], ["t", 228, 100, "9", "k", 28], ["t", 292, 100, "?", "b", 28]]}], ["So write how many 8 and 2 make.", [{"k": "own", "h": 260}, {"k": "gk", "p": [["eq", "8 and 2 make [?].", 36]]}]]], "make": [["Put 8 blue counters on a ten frame.", {"k": "own", "marks": [["fill", 199, 71, 58, 58, "w"], ["fill", 263, 71, 58, 58, "w"]]}], ["Put 2 yellow counters in the empty spaces.", {"k": "own"}], ["Is any space empty?", {"k": "own"}]]},
+  "ask": "Count the counters. 8 and 2 make [10]."
  }
 }

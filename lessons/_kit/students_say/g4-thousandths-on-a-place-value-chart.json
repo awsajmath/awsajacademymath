@@ -25,6 +25,7 @@
   "f2aa943600": "Thousandths is the / *third place* after the point. | I circle [0.004], / [1.024] and [3.104].",
   "886a5b5886": "The digit's *place* / gives its value. | In 0.006 it is [0.006]. / In 2.165 it is [0.06]. / In 6.34 it is [6].",
   "55cd42bdf2": "4 tenths = / *400 thousandths*. | 0.4 = 0.400 is [True]. / 0.4 = 0.004 is [False]. / 0.004 is only [4 thousandths].",
-  "f26fc5da83": "*One digit* / for each column. | [4] tenths, [2] hundredths / is [0.42]."
+  "f26fc5da83": "*One digit* / for each column. | [4] tenths, [2] hundredths / is [0.42].",
+  "d52064052b": "The digit's *place* / gives its value. | [4] tenths counters, / [0] hundredths counters, / [9] thousandths counters."
  }
 }

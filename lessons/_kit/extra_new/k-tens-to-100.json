@@ -1,0 +1,1498 @@
+{
+ "id": "K_Tens_to_100",
+ "module": "k_tens_to_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Complete the table.\", svg=tens_tab([(5, False, True), (7, False, True), (8, True, False)], s=6, cw=(130, 90, 170)), a=\"50 · 70 · 8 tens\", notes=\"Partners: A touches each rod and counts in tens, B fills the box. ASK: 'How many tens in 80?' (8).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we match base 10, the number and how many tens.</p><h4>Teaching point</h4><p>Tens and the number match: 8 tens = 80.</p><h4>How to do it</h4><ol><li>The tens and the number match.</li><li>5 tens is 50.</li><li>7 tens is 70.</li><li>80 is 8 tens.</li></ol><h4>Teacher words</h4><p>“How many tens in 80?”</p><h4>Students say</h4><p>“The tens and the number match. 5 tens is 50. 7 tens is 70. 80 is 8 tens.”</p><h4>ELL access</h4><p>Students say: “The tens and the number / *match*. | 5 tens is [50]. / 7 tens is [70]. / 80 is [8] tens.”</p><h4>Tier 2-3 access</h4><p>Fewer: do the 5 tens row only. Then 7 tens.</p><h4>Watch for</h4><p>Writing 5 for the number in the first row. Response: “Count the rods in tens: 10, 20 ... 50.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 10s to 100. Point to each ten and chant 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count 5 rods in tens.</li><li>Count 7 rods in tens.</li><li>Count out rods in tens until you say 80.</li><li>Count the rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 5}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 7}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Count the yellow rods in row 1 in tens.</li><li>Count the rods in row 2 in tens.</li><li>Count the rods in row 3.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 8}]\"></div><h5>Teacher words</h5><p>“5 tens is 50. 7 tens is 70. 80 is 8 tens.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;tens&quot;, &quot;number&quot;], &quot;rows&quot;: [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;], &quot;data&quot;: [[5, &quot;?&quot;], [7, &quot;?&quot;], [&quot;?&quot;, 80]], &quot;answers&quot;: [50, 70, 8]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the answer.&quot;, &quot;frame&quot;: &quot;60 \\u00b7 80 \\u00b7 ___ tens&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 50 \\u00b7 70 \\u00b7 8 tens&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers and tens in the table.",
+    "steps": [
+     "Each rod is 1 ten. Count the rods in each row in 10s.",
+     "Row 1: 5 tens. Count in 10s to find the number.",
+     "Row 2: 7 tens. Count in 10s to find the number.",
+     "Row 3: 80. Count the tens to 80.",
+     "So the table shows 50, 70 and 8 tens."
+    ],
+    "why": "The tens and the number match: 5 tens is 50, 7 tens is 70, 8 tens is 80.",
+    "say": [
+     "Each rod is 1 ten.",
+     "Count in 10s.",
+     "8 tens is 80."
+    ],
+    "answer": "The missing parts are 50, 70 and 8 tens.",
+    "note": "Card text shows only 'Complete the table'; the rows (5 rods, 7 rods, 80) are taken from the guide and key.",
+    "pic": {
+     "fp": "1tylnj",
+     "make": [
+      [
+       "Take 1 ten rod, then 1 more. Count in tens. How many?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0
+         ],
+         [
+          "t",
+          "10, ?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 20. Now take 5 rods. Count in tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0
+         ],
+         [
+          "t",
+          "10, 20, ?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 7 rods. Count in tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0
+         ],
+         [
+          "t",
+          "10, 20, ?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 80. Put down rods and count in tens. Stop at 80.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          0
+         ],
+         [
+          "t",
+          "10, 20, 30, ... 80",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. Each yellow rod is 1 ten.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at 2 rods: 10 and 10 more. How many?",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          0,
+          2,
+          398,
+          94
+         ],
+         "marks": [
+          [
+           "path",
+           "M9,45 h120 v11 h-120 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ]
+         ],
+         "ask": [
+          20
+         ]
+        }
+       ]
+      ],
+      [
+       "10 and 10 more is 20.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          0,
+          2,
+          398,
+          94
+         ],
+         "marks": [
+          [
+           "path",
+           "M9,45 h120 v11 h-120 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Row 1: 5 tens. Count 5 jumps of 10. Where do you stop?",
+       [
+        {
+         "k": "own",
+         "h": 200,
+         "marks": [
+          [
+           "path",
+           "M5,43 h388 v50 h-388 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ],
+          [
+           20,
+           30,
+           "10"
+          ],
+          [
+           30,
+           40,
+           "10"
+          ],
+          [
+           40,
+           50,
+           "10"
+          ]
+         ],
+         "ask": [
+          50
+         ]
+        }
+       ]
+      ],
+      [
+       "Row 2: 7 tens. Count 7 jumps of 10. Where do you stop?",
+       [
+        {
+         "k": "own",
+         "h": 200,
+         "marks": [
+          [
+           "path",
+           "M5,95 h388 v50 h-388 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ],
+          [
+           20,
+           30,
+           "10"
+          ],
+          [
+           30,
+           40,
+           "10"
+          ],
+          [
+           40,
+           50,
+           "10"
+          ],
+          [
+           50,
+           60,
+           "10"
+          ],
+          [
+           60,
+           70,
+           "10"
+          ]
+         ],
+         "ask": [
+          70
+         ]
+        }
+       ]
+      ],
+      [
+       "Row 3: the number is 80. Count the tens up to 80.",
+       [
+        {
+         "k": "own",
+         "h": 200,
+         "marks": [
+          [
+           "path",
+           "M5,147 h388 v50 h-388 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ],
+          [
+           20,
+           30,
+           "10"
+          ],
+          [
+           30,
+           40,
+           "10"
+          ],
+          [
+           40,
+           50,
+           "10"
+          ],
+          [
+           50,
+           60,
+           "10"
+          ],
+          [
+           60,
+           70,
+           "10"
+          ],
+          [
+           70,
+           80,
+           "10"
+          ]
+         ],
+         "ring": [
+          80
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the 3 missing numbers in the boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          179,
+          68,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          179,
+          120,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          281,
+          172,
+          "?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own"
+      },
+      [
+       {
+        "k": "own",
+        "h": 200,
+        "marks": [
+         [
+          "path",
+          "M5,43 h388 v50 h-388 Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ]
+        ],
+        "ask": [
+         50
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 200,
+        "marks": [
+         [
+          "path",
+          "M5,95 h388 v50 h-388 Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ]
+        ],
+        "ask": [
+         70
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 200,
+        "marks": [
+         [
+          "path",
+          "M5,147 h388 v50 h-388 Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ],
+         [
+          70,
+          80,
+          "10"
+         ]
+        ],
+        "ring": [
+         80
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         179,
+         68,
+         "50",
+         "b",
+         30
+        ],
+        [
+         "t",
+         179,
+         120,
+         "70",
+         "b",
+         30
+        ],
+        [
+         "t",
+         281,
+         172,
+         "8",
+         "b",
+         30
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's fill in the table.",
+    "ask": "What goes in the empty boxes?",
+    "right": "50 · 70 · 8 tens",
+    "mistake": "Writes 5, not 50, for 5 tens."
+   },
+   "materials": "8 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Count in tens to 90.\", svg=rods(9, s=16, gap=5), work=fr(\"9 tens = {B}\").replace('class=\"box\"', 'class=\"box\" data-an=\"90\"'), a=\"9 tens = 90\", notes=\"Choral: touch each rod, '10, 20, 30 ... 80, 90.' SAY: '9 tens is equal to 90.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;multiples&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we count 9 tens to 90.</p><h4>Teaching point</h4><p>9 tens = 90.</p><h4>How to do it</h4><ol><li>Count in tens to 90.</li><li>9 tens = 90.</li></ol><h4>Teacher words</h4><p>“10, 20, 30 ... 90.”</p><h4>Students say</h4><p>“Count in tens to 90. 9 tens = 90.”</p><h4>ELL access</h4><p>Students say: “Count in *tens* / to 90. | 9 tens = [90].”</p><h4>Tier 2-3 access</h4><p>Pattern first: count 1 to 9 on fingers, then 10 to 90 in tens on fingers.</p><h4>Watch for</h4><p>Saying 10. Response: “9 rods. Each is 10.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 10s to 100. Point to each ten and chant 10, 20, 30.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;&quot;], [10, 20, &quot;&quot;], [20, 30, &quot;&quot;], [30, 40, &quot;&quot;], [40, 50, &quot;&quot;], [50, 60, &quot;&quot;], [60, 70, &quot;&quot;], [70, 80, &quot;&quot;], [80, 90, &quot;&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 9 ten rods.</li><li>Touch each one and count in tens: 10, 20, 30 ...</li><li>Say the number for the last rod.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Point to the 9 tens on the slide, 1 for each ten.</li><li>Say 10, 20 ... as you point.</li><li>Write the last number you say.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 9}]\"></div><h5>Teacher words</h5><p>“9 tens is equal to 90.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;], [40, 50, &quot;+10&quot;], [50, 60, &quot;+10&quot;], [60, 70, &quot;+10&quot;], [70, 80, &quot;+10&quot;], [80, 90, &quot;+10&quot;]], &quot;marks&quot;: [{&quot;at&quot;: 90, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 90}]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;multiples&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Count out loud.&quot;, &quot;frame&quot;: &quot;10 tens = ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 9 tens = 90&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 0}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 9 tens = ?",
+    "steps": [
+     "Count in 10s, 1 ten at a time.",
+     "10, 20, 30, 40, 50.",
+     "Keep going: 60, 70, 80.",
+     "So 9 tens = 90."
+    ],
+    "why": "9 tens is 1 ten less than 100: 90.",
+    "say": [
+     "Count in 10s.",
+     "9 tens.",
+     "9 tens is 90."
+    ],
+    "answer": "9 tens = 90.",
+    "pic": {
+     "fp": "1h0o5t0",
+     "make": [
+      [
+       "Take 1 ten rod. How many cubes long is it?",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "fill",
+          0,
+          24,
+          168,
+          171,
+          "w"
+         ],
+         [
+          "t",
+          184,
+          12,
+          "?",
+          "r",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "It is 10 cubes long. It is 1 ten.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "fill",
+          0,
+          24,
+          168,
+          171,
+          "w"
+         ],
+         [
+          "t",
+          184,
+          12,
+          "10",
+          "b",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 1 more rod. Count in tens. How many now?",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "fill",
+          0,
+          45,
+          168,
+          150,
+          "w"
+         ],
+         [
+          "t",
+          184,
+          12,
+          "10",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          33,
+          "?",
+          "r",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 20. Put down all 9 rods. Count in tens.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "t",
+          184,
+          12,
+          "10",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          33,
+          "20",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          180,
+          "?",
+          "r",
+          17
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the rods.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ]
+       }
+      ],
+      [
+       "Look at 1 rod. How many in it?",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "path",
+          "M1,1.5 h166 v21 h-166 Z",
+          "b"
+         ],
+         [
+          "t",
+          184,
+          12,
+          "?",
+          "r",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 10. 1 rod is 1 ten.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "path",
+          "M1,1.5 h166 v21 h-166 Z",
+          "b"
+         ],
+         [
+          "t",
+          184,
+          12,
+          "10",
+          "b",
+          17
+         ]
+        ]
+       }
+      ],
+      [
+       "2 rods: 10 and 10 more. How many?",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "crop": [
+          -4,
+          -2,
+          220,
+          196
+         ],
+         "marks": [
+          [
+           "path",
+           "M1,1.5 h166 v21 h-166 Z",
+           "b"
+          ],
+          [
+           "path",
+           "M1,22.5 h166 v21 h-166 Z",
+           "b"
+          ],
+          [
+           "t",
+           184,
+           12,
+           "10",
+           "b",
+           17
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ]
+         ],
+         "ask": [
+          20
+         ]
+        }
+       ]
+      ],
+      [
+       "10 and 10 more is 20.",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "crop": [
+          -4,
+          -2,
+          220,
+          196
+         ],
+         "marks": [
+          [
+           "path",
+           "M1,1.5 h166 v21 h-166 Z",
+           "b"
+          ],
+          [
+           "path",
+           "M1,22.5 h166 v21 h-166 Z",
+           "b"
+          ],
+          [
+           "t",
+           184,
+           12,
+           "10",
+           "b",
+           17
+          ],
+          [
+           "t",
+           184,
+           33,
+           "20",
+           "b",
+           17
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Keep counting in tens. Touch each one.",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "crop": [
+          -4,
+          -2,
+          220,
+          196
+         ],
+         "marks": [
+          [
+           "t",
+           184,
+           12,
+           "10",
+           "b",
+           17
+          ],
+          [
+           "t",
+           184,
+           33,
+           "20",
+           "b",
+           17
+          ],
+          [
+           "t",
+           184,
+           54,
+           "30",
+           "b",
+           17
+          ],
+          [
+           "t",
+           184,
+           180,
+           "?",
+           "r",
+           17
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "10"
+          ],
+          [
+           10,
+           20,
+           "10"
+          ],
+          [
+           20,
+           30,
+           "10"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So count all 9 tens. Write the number.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "marks": [
+         [
+          "t",
+          184,
+          12,
+          "10",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          33,
+          "20",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          54,
+          "30",
+          "b",
+          17
+         ],
+         [
+          "t",
+          184,
+          180,
+          "?",
+          "r",
+          17
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -2,
+        220,
+        196
+       ],
+       "marks": [
+        [
+         "path",
+         "M1,1.5 h166 v21 h-166 Z",
+         "b"
+        ],
+        [
+         "t",
+         184,
+         12,
+         "10",
+         "b",
+         17
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          188,
+          12,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          33,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          54,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          75,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          96,
+          "50",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "h": 250
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ]
+        ],
+        "ask": [
+         90
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          188,
+          12,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          33,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          54,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          75,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          96,
+          "50",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          117,
+          "60",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          138,
+          "70",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          159,
+          "80",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          180,
+          "?",
+          "r",
+          18
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "h": 250
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ],
+         [
+          70,
+          80,
+          "10"
+         ]
+        ],
+        "ask": [
+         90
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          188,
+          12,
+          "10",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          33,
+          "20",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          54,
+          "30",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          75,
+          "40",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          96,
+          "50",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          117,
+          "60",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          138,
+          "70",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          159,
+          "80",
+          "b",
+          18
+         ],
+         [
+          "t",
+          188,
+          180,
+          "90",
+          "b",
+          18
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         220,
+         196
+        ],
+        "h": 250
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ],
+         [
+          40,
+          50,
+          "10"
+         ],
+         [
+          50,
+          60,
+          "10"
+         ],
+         [
+          60,
+          70,
+          "10"
+         ],
+         [
+          70,
+          80,
+          "10"
+         ],
+         [
+          80,
+          90,
+          "10"
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "What is the answer?",
+    "right": "9 tens = 90",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "9 base 10 rods"
+  }
+ ]
+}

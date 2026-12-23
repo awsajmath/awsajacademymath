@@ -23,6 +23,6 @@
   {"n": 21, "say": "Check both sides, because the = sign can be first.", "ask": "Does 3 + 6 make 10?", "look_for": {"right": "True, False, True", "mistake": "Says True for 3 + 6, guessing it is a bond."}},
   {"n": 22, "say": "10 is the whole, so find the missing part.", "ask": "What goes with 3 to make 10?", "look_for": {"right": "7. 7 and 3 make 10.", "mistake": "Writes 13, adding 10 and 3."}},
   {"n": 23, "say": "Use the bond to 10 to help.", "ask": "What is the answer to each one?", "look_for": {"right": "10, 4", "mistake": "Writes 16 for 10 − 6: adds when the sign says take away."}},
-  {"n": 24, "say": "Use the bond to 10 to help.", "ask": "What is the answer to each one?", "look_for": {"right": "10, 7", "mistake": "Writes 13 for 10 − 3: adds when the sign says take away."}},
+  {"n": 24, "say": "Use the bond to 10 to help.", "ask": "What is the answer to each one?", "look_for": {"right": "10, 6", "mistake": "Writes 14 for 10 − 4: adds when the sign says take away."}},
   {"n": 25, "say": "Check every card, because more than one is right.", "ask": "Does 1 + 9 make 10?", "look_for": {"right": "3 + 7, 8 + 2 and 1 + 9", "mistake": "Circles only one card and stops."}}
  ]}

@@ -1,0 +1,318 @@
+{
+ "id": "G2_Minutes_and_seconds",
+ "module": "g2_minutes_and_seconds",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Order the race times. Write the names, fastest first.\", wide=True,\n             svg=table([\"Name\", \"minutes\", \"seconds\"], [[\"Maryam\", 2, 25], [\"Khalid\", 2, 50], [\"Noor\", 2, 8]], cw=[150, 160, 160], fs=34, rh=58),\n             work=fr(\"1st {B} &nbsp; 2nd {B} &nbsp; 3rd {B}\"), a=\"Noor, Maryam, Khalid\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;minutes&quot;, &quot;seconds&quot;], &quot;rows&quot;: [&quot;Maryam&quot;, &quot;Khalid&quot;, &quot;Noor&quot;], &quot;data&quot;: [[2, 25], [2, 50], [2, 8]], &quot;corner&quot;: &quot;Name&quot;}]\"></div><h4>Introduce</h4><p>In this problem we order race times.</p><h4>Teaching point</h4><p>All are 2 minutes, so compare the seconds: 8, 25, 50. Fewest is fastest.</p><h4>How to do it</h4><ol><li>All have 2 minutes.</li><li>Compare the seconds: 8, 25, 50.</li><li>Fastest is Noor (8).</li></ol><h4>ELL access</h4><p>Students say: “All are 2 minutes, / so I *compare the seconds*. / Fewest seconds is fastest. | [Noor], [Maryam], [Khalid].”</p><h4>Tier 2-3 access</h4><p>Fewer: compare Noor and Khalid only, 8 and 50. Then place Maryam.</p><h4>Watch for</h4><p>Putting Khalid first (most). Response: “The fastest takes the least time.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;minutes&quot;, &quot;seconds&quot;], &quot;rows&quot;: [&quot;Maryam&quot;, &quot;Khalid&quot;, &quot;Noor&quot;], &quot;data&quot;: [[2, 25], [2, 50], [2, 8]], &quot;corner&quot;: &quot;Name&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Point to the 2 minutes in every time.</li><li>Build 8, 25 and 50 seconds with rods and cubes.</li><li>Line them up side by side.</li><li>Order the names from the shortest time.</li></ol><h5>Visual</h5><ol><li>Point to the 2 minutes in every time.</li><li>Draw bars for the seconds: 8, 25, 50.</li><li>Order the names from the shortest bar.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Maryam&quot;, &quot;value&quot;: 25}, {&quot;label&quot;: &quot;Khalid&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Noor&quot;, &quot;value&quot;: 8}], &quot;unit&quot;: &quot;seconds&quot;}]\"></div><h5>Teacher words</h5><p>“Fastest means the shortest time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;minutes&quot;, &quot;seconds&quot;], &quot;rows&quot;: [&quot;Maryam&quot;, &quot;Khalid&quot;, &quot;Noor&quot;], &quot;data&quot;: [[2, 25], [2, 50], [2, 8]], &quot;corner&quot;: &quot;Name&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 120, &quot;to&quot;: 180, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [128, 145, 170], &quot;label&quot;: &quot;seconds&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;min-s&quot;, &quot;rows&quot;: [1, 2, 3], &quot;job&quot;: {&quot;t&quot;: &quot;bars&quot;, &quot;ask&quot;: &quot;order&quot;, &quot;eq&quot;: &quot;Fastest first&quot;, &quot;rows&quot;: [[&quot;Maryam: 2 min 25 s&quot;, 145, &quot;Maryam: 120 + 25 = 145 s&quot;], [&quot;Khalid: 2 min 50 s&quot;, 170, &quot;Khalid: 120 + 50 = 170 s&quot;], [&quot;Noor: 2 min 8 s&quot;, 128, &quot;Noor: 120 + 8 = 128 s&quot;]], &quot;say&quot;: &quot;Change every time to seconds. 2 minutes = 120 seconds.&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the order, from the start.&quot;, &quot;frame&quot;: &quot;___, then ___, then ___.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): Noor, Maryam, Khalid&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;minutes&quot;, &quot;seconds&quot;], &quot;rows&quot;: [&quot;Maryam&quot;, &quot;Khalid&quot;, &quot;Noor&quot;], &quot;data&quot;: [[2, 25], [2, 50], [2, 8]], &quot;corner&quot;: &quot;Name&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the race order, fastest first.",
+    "steps": [
+     "All 3 times have 2 minutes.",
+     "Look at the seconds: Maryam 25, Khalid 50, Noor 8.",
+     "The fastest runner has the fewest seconds.",
+     "So 1st is Noor, 2nd is Maryam and 3rd is Khalid."
+    ],
+    "why": "The fastest runner takes the least time. 8 is less than 25, and 25 is less than 50.",
+    "say": [
+     "All have 2 minutes.",
+     "Compare the seconds.",
+     "Noor, Maryam, Khalid."
+    ],
+    "answer": "1st Noor, 2nd Maryam, 3rd Khalid.",
+    "pic": {
+     "fp": "1dbhvko",
+     "make": [
+      [
+       "Write each time on a card. All 3 runners have 2 minutes.",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "Maryam",
+          "2 min 25 s"
+         ],
+         [
+          "Khalid",
+          "2 min 50 s"
+         ],
+         [
+          "Noor",
+          "2 min 8 s"
+         ]
+        ]
+       }
+      ],
+      [
+       "Make a row of cubes for the seconds. 1 cube is 1 second. Who has the shortest row?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Maryam",
+          "parts": [
+           [
+            25,
+            "25",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "Khalid",
+          "parts": [
+           [
+            50,
+            "50",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "Noor",
+          "parts": [
+           [
+            8,
+            "8",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The fastest runner needs the least time. Put the cards in order, fewest seconds first.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          [
+           "Maryam",
+           "2 min 25 s"
+          ],
+          [
+           "Khalid",
+           "2 min 50 s"
+          ],
+          [
+           "Noor",
+           "2 min 8 s"
+          ]
+         ]
+        },
+        {
+         "k": "tab",
+         "head": [
+          "1st",
+          "2nd",
+          "3rd"
+         ],
+         "rows": [
+          [
+           "?",
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. It shows the time for each runner.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the minutes. Are they the same or different?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M156,64 H312 V234 H156 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "They are the same. All have 2 minutes. Now look at the seconds.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M316,64 H472 V234 H316 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar for the seconds of each runner. Compare the bars.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "chart",
+         "as": "bar",
+         "cats": [
+          "Maryam",
+          "Khalid",
+          "Noor"
+         ],
+         "vals": [
+          25,
+          50,
+          8
+         ],
+         "max": 60,
+         "step": 10,
+         "yl": "seconds"
+        }
+       ]
+      ],
+      [
+       "A fast runner needs less time. Does the fastest runner have the shortest or the longest bar?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "chart",
+         "as": "bar",
+         "cats": [
+          "Maryam",
+          "Khalid",
+          "Noor"
+         ],
+         "vals": [
+          25,
+          50,
+          8
+         ],
+         "max": 60,
+         "step": 10,
+         "yl": "seconds"
+        }
+       ]
+      ],
+      [
+       "So write the names. Start with the runner who needs the least time.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "tab",
+         "head": [
+          "1st",
+          "2nd",
+          "3rd"
+         ],
+         "rows": [
+          [
+           "?",
+           "?",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M156,64 H312 V234 H156 Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M316,64 H472 V234 H316 Z",
+         "r"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "chart",
+        "as": "bar",
+        "cats": [
+         "Maryam",
+         "Khalid",
+         "Noor"
+        ],
+        "vals": [
+         25,
+         50,
+         8
+        ],
+        "max": 60,
+        "step": 10,
+        "yl": "seconds"
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "tab",
+        "head": [
+         "1st",
+         "2nd",
+         "3rd"
+        ],
+        "rows": [
+         [
+          "?",
+          "?",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "Noor",
+     "Maryam",
+     "Khalid"
+    ],
+    "ask": "Order the race times. Write the names, fastest first. // 1st [Noor] 2nd [Maryam] 3rd [Khalid]"
+   },
+   "g3": {
+    "say": "The fastest time is the fewest seconds.",
+    "ask": "Who was fastest?",
+    "right": "Noor, Maryam, Khalid",
+    "mistake": "Putting Khalid first: the most seconds."
+   },
+   "materials": "7 base 10 rods, 13 base 10 unit cubes"
+  }
+ ]
+}

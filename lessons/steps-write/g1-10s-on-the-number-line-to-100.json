@@ -492,5 +492,73 @@
    ]
   },
   "fill": ["4", "5"]
+ },
+ "youdo-10": {
+  "goal": "We decide: where 60 and 90 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "Count on in 10s from 0 to 60: 6 intervals.",
+   "Count on in 10s from 0 to 90: 9 intervals.",
+   "So draw arrows on the 6th and 9th marks after 0."
+  ],
+  "why": "Each interval is 10, so 60 is 6 intervals after 0.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 0.",
+   "Draw the arrows."
+  ],
+  "answer": "Draw arrows on the 6th and 9th marks after 0.",
+  "pic": {"fp": "13etc8a", "first": true, "write": [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100, 60], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100, 60, 90], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]]}, {"k": "own", "crop": [0, -22, 700, 150], "marks": [["arrow", 413.20000000000005, 14, 413.20000000000005, 56, "b"], ["t", 413.20000000000005, 0, "60", "b", 26], ["arrow", 602.8000000000001, 14, 602.8000000000001, 56, "b"], ["t", 602.8000000000001, 0, "90", "b", 26]]}], "see": [["Look at the line. It goes from 0 to 100.", {"k": "own", "crop": [0, -22, 700, 150]}], ["Each jump is 10. Count on from 0 to 60.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]], "ask": [60]}], ["Now count on from 0 to 90.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]], "ask": [90]}], ["So draw 2 arrows, 1 on each mark.", {"k": "own", "crop": [0, -22, 700, 150]}]], "make": [["Hold a counting stick. One end is 0. The other end is 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100]}], ["Start at 0. Count on in 10s to 60.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]]}], ["Put a counter there.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"]], "pts": [[60]]}], ["Now start at 0 again. Count on in 10s to 90.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 100], "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We decide: is the arrow on 50?",
+  "steps": [
+   "The line starts at 30. It ends at 90.",
+   "There are 6 intervals from 30 to 90. Each interval is 10.",
+   "The arrow is 3 jumps of 10 after 30.",
+   "So count on: 40, 50, 60. Circle False. The arrow is on 60."
+  ],
+  "why": "The line starts at 30, not 0, so 3 jumps of 10 land on 60.",
+  "say": [
+   "The line starts at 30.",
+   "Count on 3 tens.",
+   "Circle False."
+  ],
+  "answer": "Circle False. The arrow is on 60.",
+  "pic": {"fp": "1q5y05b", "make": [["Make this line on the floor. The ends are 30 and 90.", {"k": "own", "marks": [["ring", 10, 110, 48, 30], ["ring", 642, 110, 48, 30]]}], ["Put 1 rod in each gap. Each rod is 10.", {"k": "own", "marks": [["fill", 37.0, 93, 99.33333333333331, 20, "b"], ["fill", 37.0, 93, 99.33333333333331, 20, "b"], ["t", 86.66666666666666, 103.0, "10", "n", 15], ["fill", 142.33333333333331, 93, 99.33333333333331, 20, "b"], ["fill", 142.33333333333331, 93, 99.33333333333331, 20, "b"], ["t", 192.0, 103.0, "10", "n", 15], ["fill", 247.66666666666666, 93, 99.33333333333331, 20, "b"], ["fill", 247.66666666666666, 93, 99.33333333333331, 20, "b"], ["t", 297.3333333333333, 103.0, "10", "n", 15], ["fill", 353.0, 93, 99.33333333333331, 20, "b"], ["fill", 353.0, 93, 99.33333333333331, 20, "b"], ["t", 402.66666666666663, 103.0, "10", "n", 15], ["fill", 458.3333333333333, 93, 99.33333333333331, 20, "b"], ["fill", 458.3333333333333, 93, 99.33333333333331, 20, "b"], ["t", 508.0, 103.0, "10", "n", 15], ["fill", 563.6666666666666, 93, 99.33333333333331, 20, "b"], ["fill", 563.6666666666666, 93, 99.33333333333331, 20, "b"], ["t", 613.3333333333333, 103.0, "10", "n", 15]]}], ["Start at 30. Touch each rod and count in 10s. Stop at the arrow.", {"k": "own", "marks": [["fill", 37.0, 93, 99.33333333333331, 20, "b"], ["fill", 37.0, 93, 99.33333333333331, 20, "b"], ["t", 86.66666666666666, 103.0, "10", "n", 15], ["fill", 142.33333333333331, 93, 99.33333333333331, 20, "b"], ["fill", 142.33333333333331, 93, 99.33333333333331, 20, "b"], ["t", 192.0, 103.0, "10", "n", 15], ["fill", 247.66666666666666, 93, 99.33333333333331, 20, "b"], ["fill", 247.66666666666666, 93, 99.33333333333331, 20, "b"], ["t", 297.3333333333333, 103.0, "10", "n", 15], ["path", "M34.0 72Q86.65 32 139.3 72", "r"], ["t", 86.66666666666666, 40, "+10", "r", 17], ["path", "M139.3 72Q192.0 32 244.7 72", "r"], ["t", 192.0, 40, "+10", "r", 17], ["path", "M244.7 72Q297.35 32 350.0 72", "r"], ["t", 297.3333333333333, 40, "+10", "r", 17]]}]], "see": [["Read the ends: 30 and 90.", {"k": "own", "marks": [["ring", 10, 110, 48, 30], ["ring", 642, 110, 48, 30]]}], ["50 is the middle of a line from 0 to 100. Is our line the same?", [{"k": "own", "marks": [["ring", 334, 6, 32, 76]], "h": 135}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "pts": [[50, "middle", "o"]], "ring": [50], "lab": [0, 50, 100]}]], ["Now start at 30. Draw a jump of 10 over each gap to the arrow.", {"k": "own", "marks": [["path", "M34.0 72Q86.65 32 139.3 72", "r"], ["t", 86.66666666666666, 40, "+10", "r", 17], ["path", "M139.3 72Q192.0 32 244.7 72", "r"], ["t", 192.0, 40, "+10", "r", 17], ["path", "M244.7 72Q297.35 32 350.0 72", "r"], ["t", 297.3333333333333, 40, "+10", "r", 17]]}], ["So write the number at the arrow. Circle True or False.", [{"k": "own", "marks": [["path", "M34.0 72Q86.65 32 139.3 72", "r"], ["t", 86.66666666666666, 40, "+10", "r", 17], ["path", "M139.3 72Q192.0 32 244.7 72", "r"], ["t", 192.0, 40, "+10", "r", 17], ["path", "M244.7 72Q297.35 32 350.0 72", "r"], ["t", 297.3333333333333, 40, "+10", "r", 17], ["t", 350.0, 118, "?", "r", 28]]}, {"k": "cards", "items": ["True", "False"]}]]]},
+  "fill": [
+   "60"
+  ]
+ },
+ "youdo-12": {
+  "goal": "We find: the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "First arrow: count on from 0: 10, 20.",
+   "Second arrow: count on from 50: 60, 70.",
+   "So the arrows point to 20 and 70."
+  ],
+  "why": "Each interval is 10, so count on to each arrow.",
+  "say": [
+   "Each interval is 10.",
+   "Count on to each arrow.",
+   "20 and 70."
+  ],
+  "answer": "The arrows point to 20 and 70."
+ },
+ "youdo-13": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 20: 30, 40, 50, 60, 70, 80, 90.",
+   "So the missing numbers are 30, 40, 50, 70, 80 and 90."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 20.",
+   "30, 40, 50, 70, 80 and 90."
+  ],
+  "answer": "The missing numbers are 30, 40, 50, 70, 80 and 90."
  }
 }

@@ -1,0 +1,833 @@
+{
+ "id": "G2_Equivalent_capacities_and_volumes_litres_and_millilitres",
+ "module": "g2_equivalent_capacities_and_volumes_litres_and_millilitres",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle all that make 1 L.\", svg=None, work=mc([\"700 mL + 200 mL\", \"400 mL + 600 mL\", \"350 mL + 550 mL\", \"650 mL + 350 mL\"]),\n a=\"b) and d)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 2], &quot;job&quot;: {&quot;t&quot;: &quot;cards&quot;, &quot;eq&quot;: &quot;Makes 1 L&quot;, &quot;res&quot;: &quot;b) and d)&quot;, &quot;c&quot;: [[&quot;a) 700 + 200&quot;, &quot;700 + 200 = 900&quot;, &quot;no&quot;], [&quot;b) 400 + 600&quot;, &quot;400 + 600 = 1,000&quot;, &quot;yes&quot;], [&quot;c) 350 + 550&quot;, &quot;350 + 550 = 900&quot;, &quot;no&quot;], [&quot;d) 650 + 350&quot;, &quot;650 + 350 = 1,000&quot;, &quot;yes&quot;]], &quot;say&quot;: [&quot;1 L = [y|1,000 mL]. Add each pair.&quot;, &quot;a) 700 + 200 = 900. That is less than 1,000. It is not 1 L.&quot;, &quot;b) 400 + 600 = 1,000. That is [a|1 L].&quot;, &quot;c) 350 + 550 = 900. That is less than 1,000. It is not 1 L.&quot;, &quot;d) 650 + 350 = 1,000. That is [a|1 L]. Circle [a|b) and d)].&quot;], &quot;why&quot;: &quot;1,000 mL is the same as 1 L.&quot;, &quot;echo&quot;: &quot;Look for &lt;b&gt;1,000 mL&lt;/b&gt;.&quot;, &quot;need&quot;: &quot;b) and d)&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Total mL&quot;], &quot;rows&quot;: [&quot;a) 700 + 200&quot;, &quot;b) 400 + 600&quot;, &quot;c) 350 + 550&quot;, &quot;d) 650 + 350&quot;], &quot;data&quot;: [[&quot;900&quot;], [&quot;1,000&quot;], [&quot;900&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Pair&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Pair&quot;, &quot;Total mL&quot;], &quot;rows&quot;: [[&quot;a) 700 + 200&quot;, &quot;900&quot;], [&quot;b) 400 + 600&quot;, &quot;1,000@1&quot;], [&quot;c) 350 + 550&quot;, &quot;900@2&quot;], [&quot;d) 650 + 350&quot;, &quot;1,000@3&quot;]], &quot;hl&quot;: [0, 1, 2, 3], &quot;say&quot;: [&quot;700 + 200 = 900. That is less than 1,000. Not 1 L.&quot;, &quot;400 + 600 = {1,000}. That is 1 L.&quot;, &quot;350 + 550 = 900. That is less than 1,000. Not 1 L.&quot;, &quot;650 + 350 = 1,000. That is 1 L. Circle [b) and d)]. // 1 L = 1,000 mL. // Look for *1,000 mL*.&quot;], &quot;eq&quot;: [&quot;Makes 1 L:&quot;, &quot;b) and d)&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we circle all that fit.</p><h4>Teaching point</h4><p>400 + 600 and 650 + 350 make 1,000; 900 and 900 do not.</p><h4>How to do it</h4><ol><li>Add each pair.</li><li>Is it 1,000?</li><li>Circle b) and d).</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. | 400 + 600 = [1,000]. / 650 + 350 = [1,000]. / I circle [b] and [d].”</p><h4>Tier 2-3 access</h4><p>Fewer: check a) and b) only. Ask, does each pair make 1,000?</p><h4>Watch for</h4><p>Circling one only. Response: “Check every one.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [400, 600], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [650, 350], &quot;unit&quot;: &quot;mL&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use place value counters: 100s and 10s.</li><li>Make each pair with the counters.</li><li>Keep the pairs that make 10 hundreds. Exchange ten 10s for 1 hundred.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 1,000.</li><li>Jump each pair from 0.</li><li>Circle the pairs that land on 1,000.</li></ol><h5>Teacher words</h5><p>“1 L is 1,000 mL: the pair must make 1,000.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to all that make 1 L.&quot;, &quot;choices&quot;: [&quot;700 mL + 200 mL&quot;, &quot;400 mL + 600 mL&quot;, &quot;350 mL + 550 mL&quot;, &quot;650 mL + 350 mL&quot;], &quot;answers&quot;: [&quot;500 mL + 500 mL&quot;, &quot;200 mL + 800 mL&quot;], &quot;correct_when&quot;: &quot;Points to b) and d)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100}, &quot;answer&quot;: &quot;400 mL + 600 mL&quot;, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which make 1 L?",
+    "steps": [
+     "a) 700 + 200 = 900. Not 1 L.",
+     "b) 400 + 600 = 1,000. This is 1 L.",
+     "c) 350 + 550 = 900. Not 1 L.",
+     "d) 650 + 350 = 1,000. This is 1 L.",
+     "So circle b) and d)."
+    ],
+    "why": "Only b) and d) make 1,000 mL, and 1,000 mL = 1 L.",
+    "say": [
+     "1 L = 1,000 mL.",
+     "Add each pair."
+    ],
+    "answer": "b) and d) make 1 L.",
+    "ask": "Circle all that make 1 L. {a) 700 mL + 200 mL|*b) 400 mL + 600 mL} // {c) 350 mL + 550 mL|*d) 650 mL + 350 mL}",
+    "pic": {
+     "fp": "1g7qn37",
+     "first": true,
+     "make": [
+      [
+       "a) Pour 700 mL into a 1 L jug.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          100,
+          700,
+          {
+           "u": "mL",
+           "l": 200,
+           "lab": "700 mL"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 200 mL more. Is the jug full?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          100,
+          900,
+          {
+           "u": "mL",
+           "l": 200,
+           "lab": "700 mL + 200 mL"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Do the same for b), c) and d). Which ones fill the 1 L jug?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "jug",
+           1000,
+           100,
+           0,
+           {
+            "u": "mL",
+            "l": 200,
+            "lab": "b) ?"
+           }
+          ],
+          [
+           "jug",
+           1000,
+           100,
+           0,
+           {
+            "u": "mL",
+            "l": 200,
+            "lab": "c) ?"
+           }
+          ],
+          [
+           "jug",
+           1000,
+           100,
+           0,
+           {
+            "u": "mL",
+            "l": 200,
+            "lab": "d) ?"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "1 L is 1,000 mL. Find 1,000 on the line.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            800
+           ],
+           "m": {
+            "1000": "g"
+           },
+           "j": [],
+           "n": {
+            "1000": "1 L"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "a) Jump 700, then 200. Do you land on 1,000?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            800
+           ],
+           "m": {
+            "1000": "g",
+            "900": "r"
+           },
+           "j": [
+            [
+             0,
+             700,
+             "+700",
+             0
+            ],
+            [
+             700,
+             900,
+             "+200",
+             1
+            ]
+           ],
+           "n": {
+            "1000": "1 L"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "b) Jump 400, then 600. Do you land on 1,000?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            800
+           ],
+           "m": {
+            "1000": "g"
+           },
+           "j": [
+            [
+             0,
+             400,
+             "+400",
+             0
+            ],
+            [
+             400,
+             1000,
+             "+600",
+             1
+            ]
+           ],
+           "n": {
+            "1000": "1 L"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "c) Jump 350, then 550. Do you land on 1,000?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            800
+           ],
+           "m": {
+            "1000": "g",
+            "900": "r"
+           },
+           "j": [
+            [
+             0,
+             350,
+             "+350",
+             0
+            ],
+            [
+             350,
+             900,
+             "+550",
+             1
+            ]
+           ],
+           "n": {
+            "1000": "1 L"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So try d) too. Circle every pair that lands on 1,000.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            800
+           ],
+           "m": {
+            "1000": "g"
+           },
+           "j": [
+            [
+             0,
+             650,
+             "+650",
+             0
+            ],
+            [
+             650,
+             1000,
+             "+350",
+             1
+            ]
+           ],
+           "n": {
+            "1000": "1 L"
+           }
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         1000,
+         100,
+         {
+          "l": [
+           0,
+           200,
+           400,
+           600,
+           800
+          ],
+          "m": {
+           "1000": "g",
+           "900": "r"
+          },
+          "j": [
+           [
+            0,
+            700,
+            "+700",
+            0
+           ],
+           [
+            700,
+            900,
+            "+200",
+            1
+           ]
+          ],
+          "n": {
+           "1000": "1 L"
+          }
+         }
+        ],
+        [
+         "eq",
+         "700 + 200 = 900",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         1000,
+         100,
+         {
+          "l": [
+           0,
+           200,
+           400,
+           600,
+           800
+          ],
+          "m": {
+           "1000": "g"
+          },
+          "j": [
+           [
+            0,
+            400,
+            "+400",
+            0
+           ],
+           [
+            400,
+            1000,
+            "+600",
+            1
+           ]
+          ],
+          "n": {
+           "1000": "1 L"
+          }
+         }
+        ],
+        [
+         "eq",
+         "400 + 600 = 1,000",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         1000,
+         100,
+         {
+          "l": [
+           0,
+           200,
+           400,
+           600,
+           800
+          ],
+          "m": {
+           "1000": "g",
+           "900": "r"
+          },
+          "j": [
+           [
+            0,
+            350,
+            "+350",
+            0
+           ],
+           [
+            350,
+            900,
+            "+550",
+            1
+           ]
+          ],
+          "n": {
+           "1000": "1 L"
+          }
+         }
+        ],
+        [
+         "eq",
+         "350 + 550 = 900",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         1000,
+         100,
+         {
+          "l": [
+           0,
+           200,
+           400,
+           600,
+           800
+          ],
+          "m": {
+           "1000": "g"
+          },
+          "j": [
+           [
+            0,
+            650,
+            "+650",
+            0
+           ],
+           [
+            650,
+            1000,
+            "+350",
+            1
+           ]
+          ],
+          "n": {
+           "1000": "1 L"
+          }
+         }
+        ],
+        [
+         "eq",
+         "650 + 350 = 1,000",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "a) 900 mL",
+        "b) 1,000 mL = 1 L",
+        "c) 900 mL",
+        "d) 1,000 mL = 1 L"
+       ],
+       "hi": [
+        1,
+        3
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Add each pair and check if it makes 1,000 mL.",
+    "ask": "Which pairs make 1 L?",
+    "right": "b) and d)",
+    "mistake": "Circles c): thinks 350 + 550 makes 1,000."
+   },
+   "materials": "20 place value counters (10 hundreds, 10 tens)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Sara says: “200 mL = 1 L.” Circle True or False.\", svg=None, work=TF + fr(\"1 L = {B} mL\"), a=\"False; 1,000\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;mL&quot;}, &quot;pairs&quot;: [[1, &quot;?&quot;]], &quot;answers&quot;: [1000]}, {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;unit&quot;: &quot;ml&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Sara's idea.</p><h4>Teaching point</h4><p>1 L is 1,000 mL; 200 mL is only a cup.</p><h4>How to do it</h4><ol><li>Remember 1 L = 1,000 mL.</li><li>Circle False.</li><li>Write 1,000.</li></ol><h4>ELL access</h4><p>Students say: “1 L is *1,000 mL*. / 200 mL is only a cup. | 1 L = [1,000] mL. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 L is 200 mL or 1,000 mL? Point to the jug and the cup.</p><h4>Watch for</h4><p>Circling True. Response: “Does 1 cup fill the jug?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 200, &quot;max&quot;: 1000, &quot;step&quot;: 200, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;ml&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour one 200 mL cup into a 1 L jug.</li><li>Look at how full the jug is.</li><li>Pour more cups until the jug is full.</li><li>Count the cups in 200s.</li></ol><h5>Visual</h5><ol><li>Draw a tall 1 L jug with 5 equal parts.</li><li>Shade 1 part for one 200 mL cup.</li><li>Shade the other parts one at a time.</li><li>Count the parts in 200s.</li></ol><h5>Teacher words</h5><p>“5 cups of 200 mL make 1 L.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 1,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 200 mL = 1 L true?",
+    "steps": [
+     "1 L = 1,000 mL.",
+     "Compare 200 mL and 1,000 mL. 200 mL is less.",
+     "So circle False. 1 L = 1,000 mL."
+    ],
+    "why": "1,000 mL fill 1 L. 200 mL is only part of it.",
+    "say": [
+     "1 L = 1,000 mL.",
+     "200 mL is not 1 L.",
+     "Circle False."
+    ],
+    "answer": "Circle False. 1 L = 1,000 mL.",
+    "ask": "Sara says: “200 mL = 1 L.” {True|*False} // 1 L = [1,000] mL",
+    "pic": {
+     "fp": "xtxzub",
+     "first": true,
+     "make": [
+      [
+       "Pour 1 cup of 200 mL into a 1 L jug. Is it full?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          200,
+          200,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "1 cup"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Pour more cups of 200 mL. Count: 200, 400, 600.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          200,
+          600,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "3 cups"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Pour until the jug is full. How many mL now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          200,
+          1000,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "? mL"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "This is 200 mL in a 1 L jug.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "jug",
+          1000,
+          200,
+          200,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "200 mL"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "This is a full 1 L jug.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "jug",
+           1000,
+           200,
+           200,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "200 mL"
+           }
+          ],
+          [
+           "jug",
+           1000,
+           200,
+           1000,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "1 L"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Sara says they are equal. Look at the water.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "jug",
+           1000,
+           200,
+           200,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "200 mL"
+           }
+          ],
+          [
+           "t",
+           "= ?",
+           "k",
+           44
+          ],
+          [
+           "jug",
+           1000,
+           200,
+           1000,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "1 L"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many mL make 1 L.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "jug",
+           1000,
+           200,
+           200,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "200 mL"
+           }
+          ],
+          [
+           "jug",
+           1000,
+           200,
+           1000,
+           {
+            "u": "mL",
+            "l": 1,
+            "lab": "1 L"
+           }
+          ]
+         ],
+         [
+          "eq",
+          "1 L = [?] mL",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "jug",
+         1000,
+         200,
+         1000,
+         {
+          "u": "mL",
+          "l": 1,
+          "lab": "1 L = 1,000 mL"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "jug",
+          1000,
+          200,
+          200,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "200 mL"
+          }
+         ],
+         [
+          "jug",
+          1000,
+          200,
+          1000,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "1,000 mL"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "jug",
+          1000,
+          200,
+          200,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "200 mL"
+          }
+         ],
+         [
+          "jug",
+          1000,
+          200,
+          1000,
+          {
+           "u": "mL",
+           "l": 1,
+           "lab": "1 L"
+          }
+         ]
+        ],
+        [
+         "eq",
+         "1 L = [1,000] mL",
+         34
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "1 L is 1,000 mL.",
+    "ask": "Is Sara right?",
+    "right": "False; 1,000",
+    "mistake": "Circles True: thinks 200 mL makes 1 L."
+   },
+   "materials": "1 measuring jug (1 L) per group, 1 cup (200 mL)"
+  }
+ ]
+}

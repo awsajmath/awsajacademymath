@@ -168,8 +168,8 @@
    "say": "Change each one to a percent first.",
    "ask": "What is the order from smallest?",
    "look_for": {
-    "right": "35%, 4/10 (40%), 42/100 (42%), 43%.",
-    "mistake": "Puts 4/10 first: thinks 4 is the smallest."
+    "right": "58%, 6/10 (60%), 64/100 (64%), 67%.",
+    "mistake": "Puts 6/10 first: thinks 6 is the smallest."
    }
   },
   {

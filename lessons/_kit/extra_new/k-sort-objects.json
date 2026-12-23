@@ -1,0 +1,376 @@
+{
+ "id": "K_Sort_objects",
+ "module": "k_sort_objects",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the rule.\", svg=side(hoops([[(\"btn_heart2\", RED), (\"btn_heart4\", BLU), (\"btn_heart2\", GRN)], [(\"btn_square4\", BLU), (\"btn_square2\", GRN), (\"btn_square4\", RED)]], w=230, h=230, s=76, per=2), rules([\"color\", \"holes\", \"shape\"], cw=160, ch=110, vertical=True), gap=36), a=\"shape (hearts and squares)\", notes=\"Find the sorting rule. ASK: “Is it color? Look: red and blue in one hoop.” “Is it holes? Count the holes in each button.” Then: “Look at the shape of each button.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we find a secret rule.</p><h4>Teaching point</h4><p>A rule can be hidden: check each rule, one at a time.</p><h4>How to do it</h4><ol><li>Is it color? No: 3 colors in 1 hoop.</li><li>Is it holes? No: 2 holes and 4 holes in 1 hoop.</li><li>Look at the shapes: hearts and squares.</li><li>Circle shape.</li></ol><h4>Teacher words</h4><p>“Is it color? Is it holes? What is the same?”</p><h4>Students say</h4><p>“I check one rule at a time. Not color, not holes. Hearts and squares. The rule is shape.”</p><h4>ELL access</h4><p>Students say: “I check *one rule* / at a time. | Not color, not holes. / Hearts and squares. / The rule is [shape].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: ask, same color? Then ask, same shape?</p><h4>Watch for</h4><p>Guessing color. Response: “Is every button in this hoop the same color?”</p><h4>If stuck</h4><p>Reteach the prerequisite: name a heart and a square. Trace the edge of a real button.</p><h4>This shows</h4><p>Finds a rule they were not told.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give real buttons like the ones on the slide. Put them in the same 2 groups.</li><li>Look at the colors in each group. Are they all the same?</li><li>Count the holes in each button. Are they the same in each group?</li><li>Look at the shapes in each group. Are they all the same?</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;groups&quot;: [&quot;group 1&quot;, &quot;group 2&quot;], &quot;items&quot;: [&quot;red heart 2 holes&quot;, &quot;blue heart 4 holes&quot;, &quot;green heart 2 holes&quot;, &quot;blue square 4 holes&quot;, &quot;green square 2 holes&quot;, &quot;red square 4 holes&quot;], &quot;k&quot;: &quot;sorter&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the buttons in one circle.</li><li>Check the color, the holes and the shape.</li><li>Find what is the same for every button in that circle.</li><li>Check the other circle. Circle the rule that fits.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;groups&quot;: [&quot;group 1&quot;, &quot;group 2&quot;], &quot;items&quot;: [&quot;red heart 2 holes&quot;, &quot;blue heart 4 holes&quot;, &quot;green heart 2 holes&quot;, &quot;blue square 4 holes&quot;, &quot;green square 2 holes&quot;, &quot;red square 4 holes&quot;], &quot;k&quot;: &quot;sorter&quot;}]\"></div><h5>Teacher words</h5><p>“The colors and holes are mixed. The shapes are the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;heart&quot;, &quot;square&quot;, &quot;heart&quot;, &quot;square&quot;, &quot;heart&quot;, &quot;square&quot;], &quot;groups&quot;: [&quot;hearts&quot;, &quot;squares&quot;]}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Color&quot;, &quot;Holes&quot;, &quot;Shape&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;], &quot;data&quot;: [[&quot;different&quot;, &quot;different&quot;, &quot;hearts&quot;], [&quot;different&quot;, &quot;different&quot;, &quot;squares&quot;]], &quot;corner&quot;: &quot;Group&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Group&quot;, &quot;Color&quot;, &quot;Holes&quot;, &quot;Shape&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;different@1&quot;, &quot;different@1&quot;, &quot;hearts@2&quot;], [&quot;B&quot;, &quot;different@1&quot;, &quot;different@1&quot;, &quot;squares@2&quot;]], &quot;say&quot;: [&quot;Look in each group: A and B. Check {color}, {holes} and {shape}.&quot;, &quot;Color: |not the same| in a group. Holes: |not the same| too.&quot;, &quot;Shape: all hearts in A, all squares in B. The rule is [shape]. // The rule is the thing that is the same in each group. // The rule is *shape*.&quot;], &quot;eq&quot;: [&quot;The rule:&quot;, &quot;shape&quot;], &quot;hl&quot;: [-1, -1, -1]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the rule.&quot;, &quot;correct_when&quot;: &quot;Points to shape (hearts and squares)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;heart&quot;, &quot;square&quot;, &quot;heart&quot;, &quot;square&quot;, &quot;heart&quot;, &quot;square&quot;], &quot;groups&quot;: [&quot;hearts&quot;, &quot;squares&quot;]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the rule for the 2 hoops.",
+    "steps": [
+     "Is it color? No. Each hoop has 3 colors.",
+     "Is it holes? No. Each hoop has 2 holes and 4 holes.",
+     "Look at the shapes: hearts here, squares here.",
+     "So the rule is shape. Circle shape."
+    ],
+    "why": "Check each rule. The rule must fit every button in the hoop.",
+    "say": [
+     "Not color.",
+     "Not holes.",
+     "Hearts and squares."
+    ],
+    "answer": "The rule is shape: hearts and squares.",
+    "pic": {
+     "fp": "fsy0xz",
+     "make": [
+      [
+       "Make 2 hoops of real buttons like this.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at this button. What shape is it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          295,
+          112.5,
+          74,
+          74
+         ],
+         [
+          "t",
+          375,
+          332,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "It is a square.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          295,
+          112.5,
+          74,
+          74
+         ],
+         [
+          "t",
+          375,
+          332,
+          "square",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the others here. Do the shapes match?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          381,
+          112.5,
+          74,
+          74
+         ],
+         [
+          "ring",
+          338,
+          198.5,
+          74,
+          74
+         ],
+         [
+          "t",
+          375,
+          332,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 hoops and the 3 rules.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look in this hoop. Are the colors the same?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+          "y"
+         ],
+         [
+          "t",
+          121,
+          332,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "No. They are red, blue and green.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+          "y"
+         ],
+         [
+          "t",
+          121,
+          332,
+          "red, blue, green",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the holes in each button here. Are they the same?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+          "y"
+         ],
+         [
+          "t",
+          121,
+          332,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "No. 2 holes, 4 holes and 2 holes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+          "y"
+         ],
+         [
+          "t",
+          121,
+          332,
+          "2, 4, 2 holes",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the shape of each button here. What is it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+          "y"
+         ],
+         [
+          "t",
+          121,
+          332,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So what is the same in each hoop? Circle it.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "path",
+         "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "t",
+         121,
+         332,
+         "red, blue, green",
+         "k",
+         24
+        ],
+        [
+         "t",
+         375,
+         332,
+         "blue, green, red",
+         "k",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "path",
+         "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "t",
+         121,
+         332,
+         "2, 4, 2 holes",
+         "k",
+         24
+        ],
+        [
+         "t",
+         375,
+         332,
+         "4, 2, 4 holes",
+         "k",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "path",
+         "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "t",
+         121,
+         332,
+         "hearts",
+         "k",
+         24
+        ],
+        [
+         "t",
+         375,
+         332,
+         "squares",
+         "k",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M8,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "path",
+         "M262,192.5 a113,113 0 1,0 226,0 a113,113 0 1,0 -226,0",
+         "y"
+        ],
+        [
+         "t",
+         121,
+         332,
+         "hearts",
+         "k",
+         24
+        ],
+        [
+         "t",
+         375,
+         332,
+         "squares",
+         "k",
+         24
+        ],
+        [
+         "ring",
+         536,
+         269,
+         164,
+         114,
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find a secret rule.",
+    "ask": "What is the rule?",
+    "right": "shape (hearts and squares)",
+    "mistake": "Circles color: does not check every button in the hoop."
+   },
+   "materials": "1 set of buttons (2 and 4 holes)"
+  }
+ ]
+}

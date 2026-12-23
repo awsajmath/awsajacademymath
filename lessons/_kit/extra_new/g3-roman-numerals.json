@@ -1,0 +1,449 @@
+{
+ "id": "G3_Roman_numerals",
+ "module": "g3_roman_numerals",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Lulwa says XI + IX = XX. Is Lulwa correct?\", svg=roman_cards(\"XI+IX=XX\", w=50, h=64, gap=6),\n             work=yes_no() + f'<p class=\"frame\">11 + 9 = {BOX}</p>', a=\"Yes. XI = 11, IX = 9, 11 + 9 = 20 = XX.\",\n             notes=\"ASK: 'What is XI? IX?' Students say why they are different: 'In XI the I is after, so add. In IX the I is before, so subtract.' 11 + 9 = 20 = XX. Lulwa is correct.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [9, 11, 20]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [9, 11, 20]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [11, 9], &quot;answer&quot;: 20}, {&quot;k&quot;: &quot;equationbalance&quot;, &quot;left&quot;: &quot;11 + 9&quot;, &quot;right&quot;: &quot;20&quot;}]\" data-meta=\"{&quot;equationbalance&quot;: {&quot;name&quot;: &quot;Number balance (equations)&quot;, &quot;why&quot;: &quot;A balance with numbers (or cubes) on each side: = means \\&quot;the same as\\&quot;; find the missing number.&quot;, &quot;planned&quot;: true}}\"></div><h4>Introduce</h4><p>In this problem we check Lulwa. Lulwa says XI + IX = XX.</p><h4>Teaching point</h4><p>XI and IX use the same letters but different values.</p><h4>How to do it</h4><ol><li>XI is 11. IX is 9.</li><li>11 + 9 = 20.</li><li>XX is 20. Lulwa is correct.</li></ol><h4>Teacher words</h4><p>“In XI the I is after: add. In IX it is before: subtract.”</p><h4>Students say</h4><p>“Same letters, different values. XI is 11. IX is 9. 11 + 9 = 20 = XX. Lulwa is correct.”</p><h4>ELL access</h4><p>Students say: “Same letters, / *different values*. | XI is [11]. IX is [9]. / [11] + [9] = [20] = XX. / Lulwa is [correct].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: XI and IX on cards, read each one. Then add.</p><h4>Watch for</h4><p>Thinking XI and IX are both 11. Response: “Before or after?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 11}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out letter cards: X I and I X.</li><li>Turn each card over: X = 10, I = 1.</li><li>Find each number: X I = 11, I X = 9.</li><li>Add 11 + 9 and check it against XX.</li></ol><h5>Visual</h5><ol><li>Point to X I and I X on the slide.</li><li>Look at I X. The small letter comes first, so subtract.</li><li>Add 11 + 9.</li><li>Compare your total with XX.</li></ol><h5>Teacher words</h5><p>“Smaller after bigger: add. Smaller before bigger: subtract.”</p><h5>More ideas</h5><p>Make XI and IX with cards side by side. Then 11 + 9 = 20 = XX.</p></details>",
+   "steps": {
+    "goal": "We decide: is Lulwa correct?",
+    "steps": [
+     "In XI, I comes after X. 10 + 1 = 11.",
+     "In IX, I comes before X. 10 − 1 = 9.",
+     "XX is 20. Now add XI and IX.",
+     "So 11 + 9 = 20. XI + IX = XX. Circle Yes."
+    ],
+    "why": "The place of the I tells us to add 1 or to take 1 away.",
+    "say": [
+     "XI is 11. IX is 9.",
+     "11 and 9 is 20.",
+     "XX is 20. Lulwa is correct."
+    ],
+    "answer": "Yes. XI = 11 and IX = 9. 11 + 9 = 20, and 20 is XX.",
+    "pic": {
+     "make": [
+      [
+       "Make XI with cards. I comes after X. Do we add 1 or take 1 away?",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "X",
+          "10"
+         ],
+         [
+          "I",
+          "1"
+         ]
+        ]
+       }
+      ],
+      [
+       "I comes after X: add. 10 + 1 = 11. Take 11 red counters.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          [
+           "X",
+           "10"
+          ],
+          [
+           "I",
+           "1"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              11,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now make IX. I comes before X. How many counters do you take?",
+       [
+        {
+         "k": "cards",
+         "items": [
+          [
+           "I",
+           "1"
+          ],
+          [
+           "X",
+           "10"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              11,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "I comes before X: take away. 10 − 1 = 9. Take 9 blue counters.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          [
+           "I",
+           "1"
+          ],
+          [
+           "X",
+           "10"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              11,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              9,
+              "b"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the counters together. How many are there? Is it the same as XX?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "cu",
+            [
+             [
+              11,
+              "r"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ],
+           [
+            "cu",
+            [
+             [
+              9,
+              "b"
+             ]
+            ],
+            {
+             "per": 11
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "XI",
+           "11"
+          ],
+          [
+           "IX",
+           "9"
+          ],
+          [
+           "XX",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the letter cards. Lulwa says XI + IX = XX.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at XI. X is 10. I comes after X. 10 + 1 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0 h110 v68 h-110 Z",
+           "r"
+          ]
+         ],
+         "h": 130,
+         "crop": [
+          -3,
+          -3,
+          452,
+          74
+         ]
+        },
+        {
+         "k": "rom",
+         "s": "XI",
+         "grp": [
+          [
+           "XI",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "10 + 1 = 11. XI is 11.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0 h110 v68 h-110 Z",
+           "r"
+          ]
+         ],
+         "h": 130,
+         "crop": [
+          -3,
+          -3,
+          452,
+          74
+         ]
+        },
+        {
+         "k": "rom",
+         "s": "XI",
+         "grp": [
+          [
+           "XI",
+           "11"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at IX. X is 10. I comes before X. 10 − 1 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M168 0 h110 v68 h-110 Z",
+           "r"
+          ]
+         ],
+         "h": 130,
+         "crop": [
+          -3,
+          -3,
+          452,
+          74
+         ]
+        },
+        {
+         "k": "rom",
+         "s": "IX",
+         "grp": [
+          [
+           "IX",
+           "?"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "10 − 1 = 9. IX is 9.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M168 0 h110 v68 h-110 Z",
+           "r"
+          ]
+         ],
+         "h": 130,
+         "crop": [
+          -3,
+          -3,
+          452,
+          74
+         ]
+        },
+        {
+         "k": "rom",
+         "s": "IX",
+         "grp": [
+          [
+           "IX",
+           "9"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So add 11 and 9. What is XX? Are they the same? Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0 h110 v68 h-110 Z",
+           "r"
+          ],
+          [
+           "path",
+           "M168 0 h110 v68 h-110 Z",
+           "r"
+          ],
+          [
+           "t",
+           55,
+           90,
+           "11",
+           "r",
+           26
+          ],
+          [
+           "t",
+           139,
+           90,
+           "+",
+           "r",
+           26
+          ],
+          [
+           "t",
+           223,
+           90,
+           "9",
+           "r",
+           26
+          ],
+          [
+           "t",
+           307,
+           90,
+           "=",
+           "r",
+           26
+          ],
+          [
+           "t",
+           391,
+           90,
+           "?",
+           "r",
+           20
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          -3,
+          -3,
+          452,
+          112
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "37ie3t"
+    },
+    "fill": [
+     "20"
+    ]
+   },
+   "g3": {
+    "say": "Lulwa says XI + IX = XX.",
+    "ask": "Is Lulwa correct?",
+    "right": "Yes: XI = 11, IX = 9, and 11 + 9 = 20 = XX.",
+    "mistake": "Says no: reads IX as 11."
+   },
+   "materials": "4 letter cards (2 X, 2 I)"
+  }
+ ]
+}

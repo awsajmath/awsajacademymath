@@ -1,0 +1,190 @@
+{
+ "id": "K_Sort_3_D_shapes",
+ "module": "k_sort_3_d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Khalid says: “The hat is on its side, so it is not a cone.” Circle True or False.\", svg=(lambda c: __import__(\"svg\")._svg(142, 116, '<g transform=\"translate(142,0) rotate(90)\">' + c[c.index(\">\") + 1:c.rindex(\"</svg>\")] + \"</g>\"))(thing3d(\"hat\", 130)), work=TF, a=\"False. A turned cone is still a cone.\", notes=\"Turn a real paper cone. It has the same flat face, the same curved surface and the same point.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>A cone on its side is still a cone: same flat face, same curved surface.</p><h4>How to do it</h4><ol><li>Turn a real cone.</li><li>Still a cone.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “A turned cone / is still a *cone*. | Same flat face, same curved surface. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Act it out: turn a real paper cone on its side. Ask, is it still a cone?</p><h4>Watch for</h4><p>Circling True. Response: “Did the shape change?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Stand a paper cone up.</li><li>Feel its flat face and its point.</li><li>Lay it on its side.</li><li>Feel its flat face and its point again.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;], &quot;show&quot;: [&quot;faces&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the purple hat on its side on the slide.</li><li>Trace the flat circle face at its end.</li><li>Trace its curved surface.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}]\"></div><h5>Teacher words</h5><p>“Turning a shape does not change it. It is still a cone.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;], &quot;show&quot;: [&quot;faces&quot;]}, {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;], &quot;show&quot;: [&quot;faces2d&quot;]}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cup&quot;, &quot;n&quot;: 1}]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. A turned cone is still a cone.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes3d&quot;, &quot;shapes&quot;: [&quot;cone&quot;], &quot;show&quot;: [&quot;faces&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid right?",
+    "steps": [
+     "The hat has 1 flat circle face.",
+     "It has a curved surface and a point.",
+     "Turning does not change a shape.",
+     "So a hat on its side is still a cone. Circle False."
+    ],
+    "why": "Turning a cone does not change its face, its curved surface or its point.",
+    "say": [
+     "Turning does not change a shape.",
+     "It is still a cone.",
+     "Khalid is not right."
+    ],
+    "answer": "False. A turned cone is still a cone.",
+    "pic": {
+     "make": [
+      [
+       "Stand a cone up. What shape is its bottom?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "sol",
+          "cone"
+         ]
+        ]
+       }
+      ],
+      [
+       "The bottom is a flat circle. The top is a point.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sol",
+           "cone"
+          ],
+          [
+           "sh",
+           "circle",
+           {
+            "c": "y",
+            "z": 90,
+            "lab": "bottom"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Lay the cone on its side. Did its face change?",
+       {
+        "k": "own",
+        "h": 260
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Khalid says. Look at the hat.",
+       {
+        "k": "own",
+        "h": 300
+       }
+      ],
+      [
+       "Find the flat face. How many are there?",
+       {
+        "k": "own",
+        "h": 300
+       }
+      ],
+      [
+       "There is 1: the circle at the end.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -4,
+         158,
+         124
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M8.6,58 a10.4,52 0 1,0 20.8,0 a10.4,52 0 1,0 -20.8,0",
+          "r"
+         ],
+         [
+          "t",
+          19,
+          58,
+          "1",
+          "w",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Run a finger over the side. Flat or curved?",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "arrow",
+          52,
+          36,
+          52,
+          82,
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "It is curved, the same as a cone that stands.",
+       [
+        {
+         "k": "own",
+         "h": 200,
+         "marks": [
+          [
+           "path",
+           "M60,28 Q48,58 60,88",
+           "g"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "sol",
+           "cone"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So is Khalid right? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 220
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1rgtuvy"
+    }
+   },
+   "g3": {
+    "say": "Let's check Khalid.",
+    "ask": "Is Khalid right?",
+    "right": "False. A turned cone is still a cone.",
+    "mistake": "Says true: thinks turning a shape changes its name."
+   },
+   "materials": "1 paper cone"
+  }
+ ]
+}

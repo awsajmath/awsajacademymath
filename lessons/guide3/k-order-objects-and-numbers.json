@@ -25,5 +25,5 @@
   {"n": 23, "say": "Let's find numbers between 2 and 8.", "ask": "Which numbers fit between 2 and 8?", "look_for": {"right": "5 and 7", "mistake": "Circles 9: goes past 8."}},
   {"n": 24, "say": "Let's draw a cube train.", "ask": "How many cubes are in your train?", "look_for": {"right": "4 or 5 cubes", "mistake": "Draws 3 or 6 cubes: thinks between takes the ends."}},
   {"n": 25, "say": "Let's find the smallest number.", "ask": "Which number is the smallest?", "look_for": {"right": "4", "mistake": "Circles 9: mixes up smallest and greatest."}},
-  {"n": 26, "say": "Let's check Luay.", "ask": "Is Luay right?", "look_for": {"right": "False. Smallest to greatest is 1, 4, 9.", "mistake": "Circles True: mixes up smallest and greatest."}}
+  {"n": 26, "say": "Let's check Ali.", "ask": "Is Ali right?", "look_for": {"right": "False. Smallest to greatest is 2, 6, 8.", "mistake": "Circles True: mixes up smallest and greatest."}}
  ]}

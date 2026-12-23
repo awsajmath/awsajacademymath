@@ -471,5 +471,39 @@
    "700 − 250 = 450."
   ],
   "answer": "700 − 250 = 450."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Khalid right that 8,612 is greater than 27,430?",
+  "steps": [
+   "Line up the ones, not the first digits.",
+   "Ten thousands: 0 and 2.",
+   "8,612 has 4 digits. 27,430 has 5 digits.",
+   "So circle False. 27,430 is greater."
+  ],
+  "why": "Khalid compared the first digits, not the columns. 27,430 has more digits.",
+  "say": [
+   "Line up the ones.",
+   "27,430 has 5 digits.",
+   "It is False."
+  ],
+  "answer": "False. 27,430 has 5 digits and 8,612 has 4, so 27,430 is greater.",
+  "pic": {"fp": "uivpgg", "make": [["Build 8,612 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 1, "O": 2}]}], ["Build 27,430 under it. Put ones under ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 1, "O": 2}, {"TTh": 2, "Th": 7, "H": 4, "T": 3, "O": 0}]}], ["Look at the ten thousands. 1 ten thousand counter is worth more than 8 thousands. Which row has them?", {"+": 1, "hl": ["TTh"]}]], "see": [["Khalid lined up the first digits, 8 and 2. That is the mistake: these columns do not match.", {"k": "tab", "rows": [["8", "6", "1", "2", ""], ["2", "7", "4", "3", "0"]], "ring": [[0, 0], [1, 0]]}], ["Line up the ones. Now the 8 is in the thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["8,612", "27,430"], "ring": [[0, "Th"]]}], ["Start at the greatest place. 27,430 has 2 ten thousands. 8,612 has none.", {"+": 1, "ring": [], "hl": ["TTh"]}], ["Check on a number line. Which number is further right?", {"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[8612, "8,612"], [27430, "27,430", "b"]]}], ["So circle True or False. Write how many digits each number has.", [{"k": "line", "lo": 0, "hi": 40000, "step": 5000, "lab": 10000, "pts": [[8612, "8,612"], [27430, "27,430", "b"]]}, {"k": "cards", "items": ["True", "False"]}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the greater number, 68,400 or 61,950.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The ten thousands are the same.",
+   "Compare the thousands: 8 and 1.",
+   "8 is greater than 1.",
+   "So 68,400 is greater. Circle A: 68,400."
+  ],
+  "why": "The first different column decides: 8 thousands is more than 1 thousand.",
+  "say": [
+   "Start at the left.",
+   "First different column: the thousands.",
+   "68,400 is greater."
+  ],
+  "answer": "68,400 is the greater number."
  }
 }

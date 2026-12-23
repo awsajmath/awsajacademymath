@@ -675,5 +675,22 @@
     ["So is it a square? Circle True or False.", [{"k": "own", "marks": [["path", "M10 80L80 10L150 80Z", "r"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: 1 line that makes 2 triangles.",
+  "steps": [
+   "Pick 1 corner.",
+   "Find the corner across from it.",
+   "So draw 1 straight line between them. You see 2 triangles."
+  ],
+  "why": "Each part has 3 sides, so each part is a triangle.",
+  "say": [
+   "Corner to corner.",
+   "1 line.",
+   "2 triangles."
+  ],
+  "answer": "1 line from corner to corner makes 2 triangles.",
+  "pic": {"fp": "zf0mir", "make": [["Take a paper square and a straw.", {"k": "own", "marks": [["line", 2, 134, 118, 134, "o"]], "crop": [-4, 0, 128, 144]}], ["Find 2 corners across from each other.", {"k": "own", "marks": [["line", 2, 134, 118, 134, "o"], ["dot", 10, 10, "b"], ["dot", 110, 110, "b"]], "crop": [-4, 0, 128, 144]}], ["Put the straw on the 2 dots. What parts do you see?", "="]], "see": [["Look at the 4 corners.", {"k": "own", "marks": [["dot", 10, 10, "n"], ["dot", 110, 10, "n"], ["dot", 110, 110, "n"], ["dot", 10, 110, "n"]]}], ["Pick 1 corner. Put a dot on it.", {"k": "own", "marks": [["dot", 10, 10, "r"]]}], ["Put a dot on the corner across from it.", {"k": "own", "marks": [["dot", 10, 10, "r"], ["dot", 110, 110, "r"]]}], ["So draw 1 line between the dots. Count the triangles.", "="]], "write": [{"k": "own", "marks": [["dot", 10, 10, "r"]]}, {"k": "own", "marks": [["dot", 10, 10, "r"], ["dot", 110, 110, "r"]]}, {"k": "own", "marks": [["dot", 10, 10, "r"], ["dot", 110, 110, "r"], ["line", 10, 10, 110, 110, "r"], ["t", 40, 80, "1", "b", 44], ["t", 80, 42, "2", "b", 44]]}]},
+  "note": "The line can go between the other 2 corners too."
  }
 }

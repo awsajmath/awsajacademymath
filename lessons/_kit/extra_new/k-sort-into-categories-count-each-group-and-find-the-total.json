@@ -1,0 +1,364 @@
+{
+ "id": "K_Sort_count_find_total",
+ "module": "k_sort_count_find_total",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Circle the one in the wrong group.\", svg=hoops([[(\"cat\", None)] * 3, [(\"ball\", YEL), A, (\"ball\", YEL), (\"ball\", YEL)]], labels=[\"cats\", \"balls\"], w=210, h=150, s=42), a=\"the apple in the balls hoop\", notes=\"ASK: “Is every thing in this hoop a ball?” Point to each one and say its name.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cat&quot;, &quot;n&quot;: 3}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we check how the things are sorted.</p><h4>Teaching point</h4><p>Check a sort.</p><h4>How to do it</h4><ol><li>Say the name of each thing in the balls hoop.</li><li>Find the apple.</li><li>Circle the apple.</li></ol><h4>Teacher words</h4><p>“Is every one a ball?”</p><h4>Students say</h4><p>“Every thing in a hoop must match the label. The apple is in the balls hoop.”</p><h4>ELL access</h4><p>Students say: “Every thing in a hoop / must *match the label*. | The [apple] is / in the balls hoop.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: a ball and the apple. Ask, which is not a ball?</p><h4>Watch for</h4><p>Circling a ball. Response: “Say its name. Is it a ball?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cat&quot;, &quot;n&quot;: 3}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Copy the balls hoop with picture cards.</li><li>Say the name of each one.</li><li>Take out the one that is not a ball.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h5>Visual</h5><ol><li>Point to each thing in the balls circle on the slide.</li><li>Circle the one that is not a ball.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h5>Teacher words</h5><p>“Every thing in this hoop must be a ball. The apple is not.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cat&quot;, &quot;n&quot;: 3}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [&quot;ball&quot;, &quot;apple&quot;, &quot;ball&quot;, &quot;ball&quot;], &quot;groups&quot;: [&quot;balls&quot;, &quot;not balls&quot;]}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 4, &quot;b&quot;: 1, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;odd&quot;, &quot;of&quot;: [&quot;yellow ball&quot;, &quot;apple&quot;, &quot;yellow ball&quot;, &quot;yellow ball&quot;], &quot;i&quot;: 1, &quot;same&quot;: &quot;balls&quot;, &quot;names&quot;: [&quot;ball&quot;, &quot;apple&quot;, &quot;ball&quot;, &quot;ball&quot;], &quot;ask&quot;: &quot;The other group is all cats. Look in the group [balls]. Check each one.&quot;, &quot;fin&quot;: &quot;It is [not a ball]. It is in the [wrong group].&quot;, &quot;echo&quot;: &quot;The &lt;b&gt;apple&lt;/b&gt; is in the wrong group.&quot;, &quot;eq&quot;: &quot;Wrong group:&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the one in the wrong group.&quot;, &quot;correct_when&quot;: &quot;Points to the apple in the balls hoop&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cat&quot;, &quot;n&quot;: 3}, {&quot;kind&quot;: &quot;ball&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;yellow&quot;}, {&quot;kind&quot;: &quot;apple&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;red&quot;}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the one in the wrong group.",
+    "steps": [
+     "This hoop is for balls.",
+     "Say the name of each thing in the hoop.",
+     "Find the one thing that is not a ball.",
+     "So circle the apple in the balls hoop."
+    ],
+    "why": "An apple is not a ball, so it does not belong in the balls hoop.",
+    "say": [
+     "This hoop is for balls.",
+     "An apple is not a ball.",
+     "Circle the apple."
+    ],
+    "answer": "Circle the apple in the balls hoop.",
+    "pic": {
+     "fp": "1lilzzz",
+     "make": [
+      [
+       "Make 2 hoops of real things like this.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ]
+       }
+      ],
+      [
+       "Pick up this one. Is it a ball?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "ring",
+          271,
+          56,
+          44,
+          46
+         ],
+         [
+          "t",
+          293,
+          115,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Yes. It is a ball. It stays.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "ring",
+          271,
+          56,
+          44,
+          46
+         ],
+         [
+          "t",
+          293,
+          115,
+          "ball",
+          "k",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Pick up the others here. Is each one a ball?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "ring",
+          323,
+          56,
+          44,
+          46
+         ],
+         [
+          "ring",
+          375,
+          56,
+          44,
+          46
+         ],
+         [
+          "ring",
+          323,
+          108,
+          44,
+          46
+         ],
+         [
+          "t",
+          345,
+          198,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the name on each hoop.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "ring",
+          76,
+          2,
+          70,
+          35
+         ],
+         [
+          "ring",
+          306,
+          2,
+          78,
+          35
+         ]
+        ]
+       }
+      ],
+      [
+       "Look in this hoop. Is each one a cat?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+          "y"
+         ],
+         [
+          "t",
+          111,
+          198,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Yes. Each one is a cat.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "path",
+          "M8,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+          "y"
+         ],
+         [
+          "t",
+          111,
+          198,
+          "yes",
+          "k",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Look in this hoop. Is each one a ball?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         456,
+         215
+        ],
+        "marks": [
+         [
+          "path",
+          "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+          "y"
+         ],
+         [
+          "t",
+          111,
+          198,
+          "yes",
+          "k",
+          26
+         ],
+         [
+          "t",
+          345,
+          198,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the one that is not a ball.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        456,
+        215
+       ],
+       "marks": [
+        [
+         "path",
+         "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        456,
+        215
+       ],
+       "marks": [
+        [
+         "path",
+         "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+         "y"
+        ],
+        [
+         "t",
+         345,
+         198,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        456,
+        215
+       ],
+       "marks": [
+        [
+         "path",
+         "M242,105 a103,73 0 1,0 206,0 a103,73 0 1,0 -206,0",
+         "y"
+        ],
+        [
+         "t",
+         345,
+         198,
+         "?",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        456,
+        215
+       ],
+       "marks": [
+        [
+         "ring",
+         323,
+         56,
+         44,
+         46,
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find the one in the wrong group.",
+    "ask": "Which one is in the wrong group?",
+    "right": "the apple in the balls hoop",
+    "mistake": "Circles a ball: does not see the apple is not a ball."
+   },
+   "materials": "1 hoop, 4 picture cards (3 balls, 1 apple)"
+  }
+ ]
+}

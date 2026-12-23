@@ -544,5 +544,25 @@
    ]
   },
   "note": "Many answers are possible: any 2 parts that make 6."
+ },
+ "youdo-8": {
+  "goal": "We find: the whole. Is Noor right?",
+  "steps": [
+   "The parts are 3 and 3.",
+   "Put the parts together. Start at 3. Count on 3.",
+   "Noor says 12. That is too many.",
+   "So the whole is 6. 3 + 3 = 6. Noor is wrong."
+  ],
+  "why": "The whole is only the parts together. Count each part once.",
+  "say": [
+   "The parts are 3 and 3.",
+   "3 add 3 is 6.",
+   "The whole is 6."
+  ],
+  "answer": "Noor is wrong. The whole is 6. 3 + 3 = 6.",
+  "pic": {"fp": "1uhf7ac", "make": [["Take 3 red counters and 3 blue counters.", {"k": "gk", "p": [["cu", [[3, "r"]], {"per": 11}], ["cu", [[3, "b"]], {"per": 11}]]}], ["These are the parts. Push them together.", {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 11}]]}], ["Count each counter once. Is it 12?", {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"lab": "?", "per": 11}]]}]], "see": [["Point to the parts: 3 and 3.", {"k": "own", "crop": [-22, -4, 196, 176], "marks": [["ring", 2, 80, 64, 64], ["ring", 86, 80, 64, 64]]}], ["Draw 3 dots and 3 dots.", {"k": "own", "crop": [-22, -4, 196, 176], "marks": [["dot", 14, 158, "r"], ["path", "M8,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 34, 158, "r"], ["path", "M28,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 54, 158, "r"], ["path", "M48,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 98, 158, "b"], ["path", "M92,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"], ["dot", 118, 158, "b"], ["path", "M112,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"], ["dot", 138, 158, "b"], ["path", "M132,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"]]}], ["Count all the dots once.", {"k": "own", "crop": [-22, -4, 196, 176], "marks": [["dot", 14, 158, "r"], ["path", "M8,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 34, 158, "r"], ["path", "M28,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 54, 158, "r"], ["path", "M48,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "r"], ["dot", 98, 158, "b"], ["path", "M92,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"], ["dot", 118, 158, "b"], ["path", "M112,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"], ["dot", 138, 158, "b"], ["path", "M132,158 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0", "b"], ["t", 76, 34, "?", "b", 34]]}], ["12 is more than a full ten frame. Is this frame full?", [{"k": "own", "h": 150, "crop": [-22, -4, 196, 150]}, {"k": "gk", "p": [["tf", 3, 3]]}]], ["So write the whole in the top circle.", {"k": "own", "crop": [-22, -4, 196, 176], "marks": [["t", 76, 34, "?", "b", 34]]}]]},
+  "fill": [
+   "6"
+  ]
  }
 }

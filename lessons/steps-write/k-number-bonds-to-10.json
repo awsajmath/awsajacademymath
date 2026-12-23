@@ -544,5 +544,45 @@
     ["So do 8 and 2 make 10? Circle True or False.", [{"k": "own", "crop": [-6, -6, 190, 88], "h": 170}, {"k": "gk", "p": [["eq", "{r:8} + 2 = [?]", 40], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many seats are empty.",
+  "steps": [
+   "There are 10 seats. That is the whole.",
+   "7 children sit. That is one part.",
+   "Count the empty seats.",
+   "So 7 + 3 = 10. 3 seats are empty."
+  ],
+  "why": "7 and 3 make 10.",
+  "say": [
+   "10 is the whole.",
+   "7 children sit.",
+   "7 and 3 make 10."
+  ],
+  "answer": "3 seats are empty.",
+  "pic": {"fp": "19e0dls", "make": [["Draw 10 boxes in a row. They are the 10 seats.", {"k": "own", "crop": [-6, -6, 320, 90], "marks": [["fill", 5.5, 45.5, 297, 27, "w"], ["path", "M34,45 v28", "k"], ["path", "M64,45 v28", "k"], ["path", "M94,45 v28", "k"], ["path", "M124,45 v28", "k"], ["path", "M154,45 v28", "k"], ["path", "M184,45 v28", "k"], ["path", "M214,45 v28", "k"], ["path", "M244,45 v28", "k"], ["path", "M274,45 v28", "k"]]}], ["Put 7 counters in for the 7 children.", {"k": "own", "crop": [-6, -6, 320, 90]}], ["Point to the seats with no child. How many?", {"k": "own", "marks": [["path", "M216,76 v7 H302 v-7", "g"], ["t", 259.0, 98, "?", "g", 32]], "crop": [-6, -6, 320, 124]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the 7 children.", {"k": "own", "crop": [-6, -6, 320, 124]}], ["The whole is 10 seats.", {"k": "own", "marks": [["path", "M4,4 h300 v40 h-300 Z", "g"]], "crop": [-6, -6, 320, 124]}], ["One part is 7 children. They sit on 7 seats.", {"k": "own", "marks": [["path", "M6,76 v7 H212 v-7", "r"], ["t", 109.0, 98, "7", "r", 32]], "crop": [-6, -6, 320, 124]}], ["The other part is the empty seats. How many?", [{"k": "own", "marks": [["path", "M6,76 v7 H212 v-7", "r"], ["t", 109.0, 98, "7", "r", 32], ["path", "M216,76 v7 H302 v-7", "g"], ["t", 259.0, 98, "?", "g", 32]], "crop": [-6, -6, 320, 124], "h": 170}, {"k": "gk", "p": [["pw", "10", ["7", "?"]]]}]], ["So write how many seats are empty.", [{"k": "own", "crop": [-6, -6, 320, 124], "h": 170}, {"k": "gk", "p": [["eq", "7 + [?] = 10", 44]]}]]]},
+  "ask": "10 seats. 7 children sit on them. How many seats are empty? // [3] seats are empty."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 0 and 10 a bond to 10?",
+  "steps": [
+   "Count the red: 0.",
+   "Count the yellow: 10.",
+   "The frame is full.",
+   "So circle Yes. 0 + 10 = 10."
+  ],
+  "why": "0 and 10 fill the frame. 0 is a part too.",
+  "say": [
+   "0 is a part too.",
+   "The frame is full.",
+   "0 + 10 = 10."
+  ],
+  "answer": "Yes. 0 + 10 = 10.",
+  "pic": {"fp": "ocyidv", "make": [["Put 10 yellow counters on a ten frame.", {"k": "own", "crop": [-6, -6, 170, 80]}], ["Hold a red counter. Is there an empty square for it?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["cu", [[1, "r"]], {"per": 11, "lab": "red"}]]}]], ["Do 0 red and 10 yellow fill the frame?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 170}, {"k": "gk", "p": [["eq", "0 red + 10 yellow", 38]]}]]], "see": [["Look at the ten frame. Point to the 10 yellow.", {"k": "own", "crop": [-6, -6, 170, 80]}], ["Look for empty squares. How many are empty?", {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: ?", "k", 22]], "crop": [-6, -6, 290, 80]}], ["0 squares are empty.", {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: 0", "k", 22]], "crop": [-6, -6, 290, 80]}], ["One part is 0. One part is 10. What is the whole?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["pw", "?", ["0", "10"]]]}]], ["So circle Yes or No. Write the bond.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "[?] + [?] = 10", 38]]}]]], "first": true, "write": [{"k": "own", "crop": [-6, -6, 170, 80]}, {"k": "own", "crop": [-6, -6, 170, 80]}, {"k": "own", "marks": [["path", "M4,4 h150 v60 h-150 Z", "g"], ["t", 218, 34, "empty: 0", "k", 22]], "crop": [-6, -6, 290, 80]}, [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"]], ["eq", "[?] + [?] = 10", 38]]}]]},
+  "fill": [
+   "0",
+   "10"
+  ],
+  "ask": "0 red. 10 yellow. Is it a bond to 10? {*Yes|No} // [0] + [10] = 10"
  }
 }

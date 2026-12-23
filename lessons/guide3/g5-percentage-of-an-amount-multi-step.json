@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Each way must make 90% of 400.",
-   "ask": "Which ways find 90% of 400?",
+   "say": "Each way must make 80% of 300.",
+   "ask": "Which ways find 80% of 300?",
    "look_for": {
-    "right": "100% − 10%, 9 × 10%, 50% + 40% (all give 360)",
-    "mistake": "Circles 90 × 400: thinks 90% means times 90."
+    "right": "100% − 20%, 8 × 10%, 50% + 30% (all give 240)",
+    "mistake": "Circles 80 × 300: thinks 80% means times 80."
    }
   },
   {

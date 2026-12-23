@@ -25,6 +25,8 @@
   "033a02539e": "*Divide undoes multiply*. | [8] × 3 = 24. / 24 ÷ 3 = [8] groups.",
   "70a525e1e4": "*Divide undoes multiply*. | [6] × 3 = 18. / 18 ÷ 3 = [6]. / I circle [b].",
   "81ce2fd17f": "First find / *all the children*. / Then make teams of 3. | 15 + 12 = [27]. / [27] ÷ 3 = [9]. / There are [9] teams.",
-  "dd92e3c6ed": "Each jump is 3. / I count the *jumps*. | [9] jumps to 27. / 27 ÷ 3 = [9] boxes."
+  "dd92e3c6ed": "Each jump is 3. / I count the *jumps*. | [9] jumps to 27. / 27 ÷ 3 = [9] boxes.",
+  "790a9be014": "33 shared into / 3 *equal parts*. | 3 × [11] = 33. / Each part is [11].",
+  "7a095c573d": "*Divide undoes multiply*. / I check with 3 times facts. | [False], [true], [true]. / 21 ÷ 3 = [7], not 6."
  }
 }

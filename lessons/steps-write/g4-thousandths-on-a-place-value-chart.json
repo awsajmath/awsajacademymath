@@ -450,5 +450,22 @@
    ]
   },
   "fill": ["4", "2", "0", "2", "4", "7"]
+ },
+ "youdo-8": {
+  "goal": "We find: the counters that show 0.409.",
+  "steps": [
+   "Write 0.409 in a place value chart.",
+   "Tenths digit: draw that many counters. Write 0.1 on each.",
+   "The hundredths digit is 0: no counters there.",
+   "Thousandths digit: draw that many counters. Write 0.001 on each.",
+   "So draw 4 counters of 0.1, none of 0.01 and 9 counters of 0.001."
+  ],
+  "why": "Each digit tells how many counters go in its column: 4 tenths and 9 thousandths.",
+  "say": [
+   "The digit tells how many.",
+   "Write the value on each.",
+   "4 tenths and 9 thousandths."
+  ],
+  "answer": "0.409 is 4 tenths, 0 hundredths and 9 thousandths: 4 counters of 0.1 and 9 counters of 0.001."
  }
 }

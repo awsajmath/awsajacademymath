@@ -1,0 +1,323 @@
+{
+ "id": "K_Subtract_ones_using_number_bonds",
+ "module": "k_subtract_ones_using_number_bonds",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Complete.\", work=S(9, 3) + S(19, 3), a=\"6. 16.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [3, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we do a pair of facts.</p><h4>Teaching point</h4><p>9 − 3 = 6, so 19 − 3 = 16.</p><h4>How to do it</h4><ol><li>9 − 3 = 6.</li><li>Add the ten: 16.</li></ol><h4>ELL access</h4><p>Students say: “19 is 1 ten, 9 ones. / The *ten stays*. | 9 − 3 = [6]. / So 19 − 3 = [16].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 9 − 3 alone. Then 19 − 3.</p><h4>Watch for</h4><p>Writing 6 for 19 − 3. Response: “The ten stays.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 9}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 9}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 19: a full ten frame and 9 counters in a second frame.</li><li>Take 3 counters from the frame with 9.</li><li>Count the counters left in that frame.</li><li>Count all the counters left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Draw a full ten frame and a frame with 9 dots.</li><li>Cross out 3 dots in the ones frame only.</li><li>Count the dots left in the ones frame.</li><li>Count all the dots that are left.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 9}]\"></div><h5>Teacher words</h5><p>“I know 9 − 3 = 6, so 19 − 3 = 16. The ten stays.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 9}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 19, &quot;parts&quot;: [3, &quot;?&quot;], &quot;answer&quot;: 16}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;jumps&quot;: [[9, 6, &quot;-3&quot;], [19, 16, &quot;-3&quot;]], &quot;marks&quot;: [{&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 16}]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6. 16.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 9}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 9 − 3 and 19 − 3.",
+    "steps": [
+     "9 − 3: draw 9 dots. Cross out 3.",
+     "Count the dots that are not crossed out.",
+     "19 is 1 ten and 9 ones. The ten stays.",
+     "19 − 3: put the ten with the ones left.",
+     "So 9 − 3 = 6 and 19 − 3 = 16."
+    ],
+    "why": "Both take 3 from the same 9 ones. 19 has a ten that stays.",
+    "say": [
+     "19 is 1 ten, 9 ones.",
+     "9 − 3 = 6.",
+     "The ten stays.",
+     "19 − 3 = 16."
+    ],
+    "answer": "9 − 3 = 6. 19 − 3 = 16.",
+    "pic": {
+     "fp": "qwnwb",
+     "first": true,
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         9,
+         0,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "9 − 3 = [?]",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         9,
+         0,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "9 − 3 = [?]",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         10,
+         9
+        ],
+        [
+         "eq",
+         "19 = 10 + 9",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         9,
+         0,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "9 − 3 = [?]",
+         36
+        ],
+        [
+         "tf",
+         10,
+         9,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "19 − 3 = [?]",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         9,
+         0,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "9 − 3 = {b:6}",
+         36
+        ],
+        [
+         "tf",
+         10,
+         9,
+         {
+          "x": 3
+         }
+        ],
+        [
+         "eq",
+         "19 − 3 = {b:16}",
+         36
+        ]
+       ]
+      }
+     ],
+     "see": [
+      [
+       "9 − 3: cross out 3 of the 9 dots. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          0,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "9 − 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "19 is 1 ten and 9 ones. The ten stays.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          9
+         ],
+         [
+          "eq",
+          "19 = 10 + 9",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "19 − 3: cross out 3 of the 9 ones. How many are left now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          9,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "19 − 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So write both answers.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          0,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "9 − 3 = [?]",
+          36
+         ],
+         [
+          "tf",
+          10,
+          9,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "19 − 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Put 9 counters on a ten frame.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away 3. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          0,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "9 − 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a full ten frame next to 9. This is 19.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          9
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away 3 from the 9. How many now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          9,
+          {
+           "x": 3
+          }
+         ],
+         [
+          "eq",
+          "19 − 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Complete. // 9 − 3 = [6]  19 − 3 = [16]"
+   },
+   "g3": {
+    "say": "Let's find 9 − 3, then 19 − 3.",
+    "ask": "What goes in the boxes?",
+    "right": "6. 16.",
+    "mistake": "Writes 6 for 19 − 3: forgets the ten."
+   },
+   "materials": "19 counters, 2 ten frames"
+  }
+ ]
+}

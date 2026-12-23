@@ -476,5 +476,45 @@
   ],
   "answer": "3,450 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "youdo-8": {
+  "goal": "We find: 83 ÷ 10, one part at a time.",
+  "steps": [
+   "83 = 80 + 3.",
+   "80 ÷ 10 = 8.",
+   "3 ÷ 10 = 0.3.",
+   "So 83 ÷ 10 = 8 + 0.3 = 8.3."
+  ],
+  "why": "Check: 8.3 × 10 = 83.",
+  "say": [
+   "80 ÷ 10 = 8.",
+   "3 ÷ 10 = 0.3.",
+   "83 ÷ 10 = 8.3."
+  ],
+  "answer": "83 ÷ 10 = 8 + 0.3 = 8.3.",
+  "pic": {"fp": "1ltxrit", "make": [["Build 83 with counters: 8 tens and 3 ones.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 3}]}], ["Divide the tens by 10. What do 8 tens become?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 3}, {}], "hl": ["T"]}], ["8 tens become 8 ones. Put them in the next row.", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 3}, {"O": 8}]}], ["Now divide the 3 ones by 10. Which column do these counters go in?", {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 3}, {"O": 8}], "hl": ["O"]}]], "see": [["Look at the model. Split 83 into 80 and 3.", {"k": "own", "marks": [["ring", 48, 75, 70, 70], ["ring", 168, 75, 70, 70]]}], ["80 is 8 tens. 8 tens ÷ 10 = ? ones", {"k": "own", "marks": [["t", 83, 196, "?", "b", 30], ["ring", 48, 75, 70, 70]]}], ["8 tens ÷ 10 = 8 ones. Write 8.", {"k": "own", "marks": [["t", 83, 196, "8", "b", 30], ["ring", 48, 75, 70, 70]]}], ["Now the 3. 3 ones ÷ 10 = ? tenths", {"k": "own", "marks": [["t", 83, 196, "8", "b", 30], ["t", 203, 196, "?", "b", 30], ["ring", 168, 75, 70, 70]]}], ["3 ones ÷ 10 = 3 tenths. Write 0.3.", {"k": "own", "marks": [["t", 83, 196, "8", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["ring", 168, 75, 70, 70]]}], ["So put the two parts together. Write the total in the last box.", {"k": "own", "marks": [["t", 83, 196, "8", "b", 30], ["t", 203, 196, "0.3", "b", 30], ["t", 33, 261, "8", "b", 30], ["t", 125, 261, "0.3", "b", 30], ["ring", 187, 231, 96, 58]]}]]},
+  "box": [
+   "8.3"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: is 62 ÷ 10 = 620?",
+  "steps": [
+   "620 is greater than 62. Hamad moved the digits left: that is × 10.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "6 tens become 6 ones. 2 ones become 2 tenths.",
+   "So 62 ÷ 10 = 6.2. No, Hamad is not right."
+  ],
+  "why": "÷ 10 makes the number 10 times smaller. Check: 6.2 × 10 = 62.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The number gets smaller.",
+   "62 ÷ 10 = 6.2."
+  ],
+  "answer": "No. Hamad moved the digits left. 62 ÷ 10 = 6.2.",
+  "pic": {"fp": "o0ku8q", "make": [["Build 62 with counters: 6 tens and 2 ones.", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}]}], ["Hamad moved the counters left: 6 hundreds and 2 tens. Is 620 smaller than 62?", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"H": 6, "T": 2}]}], ["Try again. ÷ 10 makes a number smaller. Move the 6 tens right. They are 6 ones now.", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"O": 6}]}], ["Now move the 2 ones right too. Which column do they go in?", {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"O": 6}], "hl": ["O"]}]], "see": [["Read what Hamad says: 620. Look at the chart. 62 is 6 tens and 2 ones.", {"k": "own", "marks": [["ring", 12, 46, 170, 34], ["ring", 293, 152, 166, 62]]}], ["Draw a bar for 62. Cut it into 10 equal parts. One part is less than 62. Is 620 less than 62?", {"k": "bar", "rows": [{"top": "62", "n": [10, 6.2, "?"], "shade": 1}]}], ["÷ 10: every digit moves 1 place right. The 6 moves from the tens to the ones.", {"k": "own", "marks": [["t", 416, 251, "6", "b", 32]]}], ["So move the 2 in the same way. Write 62 ÷ 10. Circle Yes or No.", {"k": "own", "marks": [["t", 416, 251, "6", "b", 32], ["arrow", 432, 204, 482, 232, "o"], ["ring", 462, 229, 68, 44]]}]]},
+  "box": [
+   "2"
+  ]
  }
 }

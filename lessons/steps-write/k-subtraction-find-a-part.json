@@ -460,5 +460,24 @@
    "5 − 3 = 2."
   ],
   "answer": "5 − 3 = 2."
+ },
+ "youdo-8": {
+  "goal": "We find: how many cars are not blue.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 7 and 2.",
+   "Draw a Put together bar. The whole is 7. One part is 2. The other part is the ? box.",
+   "Take the part from the whole: 7 − 2.",
+   "So 7 − 2 = 5. 5 cars are not blue."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 2 + 5 = 7.",
+  "say": [
+   "A part is missing.",
+   "7 − 2 = 5.",
+   "5 cars are not blue."
+  ],
+  "answer": "5 cars are not blue.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "5", "g"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = 5"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many cars are not blue.", "k", 26]}, {"k": "story", "nums": ["7", "2"], "q": "Find how many cars are not blue."}, {"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2, "2", "b"], [5, "?", "o", "d"]], "top": "7"}]}, {"k": "eq", "rows": ["7 − 2 = ?"]}]]
  }
 }

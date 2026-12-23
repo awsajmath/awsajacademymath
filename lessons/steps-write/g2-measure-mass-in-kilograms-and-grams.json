@@ -457,5 +457,19 @@
     ["So read the number at each arrow. Write A and B. Write which box is heavier.", [{"k": "own", "h": 280}, {"k": "cards", "items": ["A", "B"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: which is heavier: 1 kg or 750 g?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "1,000 has more digits than 750, so 1,000 is greater.",
+   "So circle 1 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "1,000 is greater than 750."
+  ],
+  "answer": "1 kg is heavier than 750 g."
  }
 }

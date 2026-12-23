@@ -26,6 +26,8 @@
   "d42d3cf2e2": "Fewer: do 20 = 19 + ? only. Say: = means is the same as.",
   "8e3faa8d07": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "5a61bccd23": "Say it first: 1 ten and 1 ten make 2 tens. Then 10 + ? = 20.",
-  "b0606fe4ce": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "b0606fe4ce": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4feb640605": "Prerequisite first: 3 + 7 = 10, so 13 + 7 = 20. Then ask, is 13 + 17 = 20?",
+  "ea9b73a86e": "Pattern first: say 14 + 6, 13 + 7, 12 + 8. Ask, what changed? Then 11 + ?"
  }
 }

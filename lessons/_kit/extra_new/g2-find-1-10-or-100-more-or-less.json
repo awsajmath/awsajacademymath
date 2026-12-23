@@ -1,0 +1,35 @@
+{
+ "id": "G2_Find_1_10_or_100_more_or_less",
+ "module": "g2_find_1_10_or_100_more_or_less",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 0,
+   "item": "dict(prompt=\"What is 1 less than 600?\", work=fr(f'1 less: {BOX}'), a=\"599\",\n notes=\"Partners: “No ones, no tens. Exchange 1 hundred for 9 tens and 10 ones, then take 1 one.” Or count back: 600, 599.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 595, &quot;to&quot;: 601, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find 1 less than 600.</p><h4>Teaching point</h4><p>1 less across a hundred.</p><h4>How to do it</h4><ol><li>600 has no ones and no tens.</li><li>Start at 600.</li><li>Count back 1 to 599.</li><li>1 less than 600 is 599.</li></ol><h4>Teacher words</h4><p>“What comes just before 600?”</p><h4>Students say</h4><p>“0 ones, 0 tens. I count back 1. 1 less than 600 is 599.”</p><h4>ELL access</h4><p>Students say: “0 ones, 0 tens. / I *count back* 1. | 1 less than 600 / is [599].” Count back together.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 less than 100 is 99, 1 less than 200 is 199. Then 600.</p><h4>Watch for</h4><p>Writing 500 or 590. Response: “1 less: count back 1.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make 1 ten (and 10 tens make 1 hundred). Make 49 with counters, add 1, exchange.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 600, &quot;show&quot;: &quot;number&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 598, &quot;to&quot;: 601, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[600, 599, &quot;\\u22121&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 600 with 6 flats.</li><li>Exchange 1 flat for 10 rods.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 1 cube.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 600, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line in 1s.</li><li>Jump back 1 from 600.</li><li>Write the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 598, &quot;to&quot;: 601, &quot;step&quot;: 1, &quot;labels&quot;: [600], &quot;marks&quot;: [{&quot;at&quot;: 599, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 599}]}]\"></div><h5>Teacher words</h5><p>“1 less changes the ones: we take away 1 cube.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 600, &quot;show&quot;: &quot;number&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 600, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 595, &quot;to&quot;: 601, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [598, 599, 600], &quot;answer&quot;: 599, &quot;correct_when&quot;: &quot;Shows 599 (number cards, arrow cards or base ten): 599&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 600, &quot;show&quot;: &quot;number&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 1 less than 600.",
+    "steps": [
+     "600 has 0 ones and 0 tens.",
+     "Start at 600. Count back 1.",
+     "We go back past a hundred: 5 hundreds, 9 tens, 9 ones.",
+     "So 1 less than 600 is 599."
+    ],
+    "why": "Just before 600 comes 599, so all three digits change.",
+    "say": [
+     "0 ones, 0 tens.",
+     "I count back 1.",
+     "1 less than 600 is 599."
+    ],
+    "answer": "1 less than 600 is 599."
+   },
+   "g3": {
+    "say": "There are 0 ones and 0 tens, so we exchange.",
+    "ask": "What is 1 less than 600?",
+    "right": "599",
+    "mistake": "Writes 500: takes away 1 hundred, not 1 one."
+   },
+   "materials": "6 base 10 flats, 10 base 10 rods, 10 base 10 unit cubes"
+  }
+ ]
+}

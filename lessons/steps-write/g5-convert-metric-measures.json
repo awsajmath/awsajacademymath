@@ -561,5 +561,26 @@
     ["So circle the unit for a few liters of water. A paper clip is too light. A car is too heavy.", {"k": "cards", "items": [["g", "paper clip"], ["kg", "liter of water"], ["t", "small car"]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: L to mL, divide by 1,000?",
+  "steps": [
+   "1 L = 1,000 mL. A mL is the smaller unit.",
+   "4 L = 4,000 mL. The number of mL is bigger.",
+   "So circle No. Multiply by 1,000: 4 × 1,000 = 4,000, so 4 L = 4,000 mL."
+  ],
+  "why": "There are more mL than L, so the number gets bigger.",
+  "say": [
+   "mL is the smaller unit.",
+   "Big to small: multiply.",
+   "Circle No."
+  ],
+  "answer": "No. L to mL is big to small, so multiply by 1,000 (4 L = 4,000 mL).",
+  "pic": {"fp": "14p33id", "make": [["Pour 100 mL into a bottle 10 times. You poured 1,000 mL. That is 1 L.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100 mL"}], ["Put 4 cards of 1 L on the table.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1 L"}], ["Each 1 L is 1,000 mL. Write 1,000 mL under each card. Count the mL.", {"+": 1, "names": "1,000 mL"}]], "see": [["1 L is as much as 1,000 mL. Draw L on top and mL under.", {"k": "dline", "top": ["L", 0, 1, 2, 3, 4], "bot": ["mL", 0, "1,000", "", "", ""]}], ["Count on: 2 L is 2,000 mL, 3 L is 3,000 mL and 4 L is 4,000 mL.", {"+": 1, "bot": ["mL", 0, "1,000", "2,000", "3,000", "4,000"]}], ["Try Yousef's way: 4 ÷ 1,000 = 0.004. Can 4 L be 0.004 mL?", [{"k": "dline", "top": ["L", 0, 1, 2, 3, 4], "bot": ["mL", 0, "1,000", "2,000", "3,000", "4,000"]}, {"k": "eq", "rows": ["Yousef: 4 L = 0.004 mL"]}]], ["Go from L down to mL. Is the number of mL bigger or smaller?", {"k": "tab", "head": ["L", "1", "2", "3", "4"], "rows": [["mL", "1,000", "2,000", "3,000", "4,000"]], "first": true, "hc": [4]}], ["So circle Yes or No. Write × or ÷.", {"k": "eq", "rows": ["4 ? 1,000 = 4,000", "L to mL: ? by 1,000"]}]], "w": [0, 3, 4]},
+  "fill": [
+   "×",
+   "×"
+  ],
+  "ask": "Yousef says: “To change liters to milliliters, I divide by 1,000.” Is Yousef right? Explain why. {Yes|*No}"
  }
 }

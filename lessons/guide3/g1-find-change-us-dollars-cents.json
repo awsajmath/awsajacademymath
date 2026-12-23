@@ -23,6 +23,6 @@
   {"n": 21, "say": "Start with the ones.", "ask": "What is 100 − 64?", "look_for": {"right": "36 dh", "mistake": "Writes 164: takes the smaller digit from the bigger in each column."}},
   {"n": 22, "say": "Add first, then find the change.", "ask": "What is 36 + 18?", "look_for": {"right": "Total 54 dh. Change 46 dh.", "mistake": "Finds the change for the apple only."}},
   {"n": 23, "say": "Count on from 65 to 100.", "ask": "What goes with 65 to make 100?", "look_for": {"right": "35 dh", "mistake": "Writes 30 dh: forgets the first jump of 5 to 70."}},
-  {"n": 24, "say": "Check by adding the change to the cost.", "ask": "What is 35 + 65?", "look_for": {"right": "False. 35 + 65 = 100, so the change is 65 dh.", "mistake": "Agrees with Nouf that the change is 75 dh."}},
+  {"n": 24, "say": "Check by adding the change to the cost.", "ask": "What is 15 + 85?", "look_for": {"right": "False. 15 + 85 = 100, so the change is 85 dh.", "mistake": "Agrees with Lulwa that the change is 95 dh."}},
   {"n": 25, "say": "Use 5 − 4 to help.", "ask": "What is QR 50 − QR 40?", "look_for": {"right": "QR 10", "mistake": "Writes QR 1, using ones not tens."}}
  ]}

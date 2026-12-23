@@ -1,0 +1,571 @@
+{
+ "id": "G5_Solve_problems_with_two_unknowns",
+ "module": "g5_solve_problems_with_two_unknowns",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"x + y = 48. x is 3 times y. Circle the value of y.\", svg=sm(\"y\", \"x\", \"48\", 3),\n work=mc([\"y = 16\", \"y = 24\", \"y = 12\", \"y = 36\"]), a=\"c) y = 12 (4 equal parts, 48 ÷ 4)\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we choose the value of y.</p><h4>Teaching point</h4><p>x is 3 parts, y is 1 part: 4 equal parts make 48. 48 ÷ 4 = 12.</p><h4>How to do it</h4><ol><li>Count the parts: 4.</li><li>48 ÷ 4 = 12.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “x is 3 parts. / y is 1 part. / 4 *equal parts* make 48. | 48 ÷ 4 = [12]. / y = [12]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Point: student counts the equal parts (4), then shares 48 into 4.</p><h4>Watch for</h4><p>Circling 16 (48 ÷ 3). Response: “Count y's part too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 12, &quot;total&quot;: 48}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 12}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 48 cubes. y is 1 tower; x is 3 towers the same size.</li><li>Share the cubes into 4 equal towers: 12 each.</li></ol><h5>Visual</h5><ol><li>Draw 1 box for y and 3 boxes for x, brace 48.</li><li>48 ÷ 4 = 12.</li></ol><h5>Teacher words</h5><p>“Count every equal part: 4. Divide the sum by 4.”</p></details>",
+   "steps": {
+    "goal": "We decide: which value of y is right?",
+    "steps": [
+     "y is 1 part and x is 3 parts.",
+     "1 + 3 = 4. 4 equal parts make 48.",
+     "y is 1 of these parts.",
+     "So 48 ÷ 4 = 12. y = 12. Circle c)."
+    ],
+    "why": "x and y are made of equal parts. Share 48 equally between all the parts.",
+    "say": [
+     "y is 1 part.",
+     "x is 3 parts.",
+     "4 equal parts make 48."
+    ],
+    "answer": "c) y = 12. Then x = 36, and 36 + 12 = 48.",
+    "pic": {
+     "fp": "vjcm9c",
+     "make": [
+      [
+       "Take 48 cubes. They are x and y together.",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 12,
+        "as": "cube"
+       }
+      ],
+      [
+       "y is 1 tower. x is 3 towers of the same size. How many towers do we need?",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "tower",
+          "y"
+         ],
+         [
+          "tower",
+          "x"
+         ],
+         [
+          "tower",
+          "x"
+         ],
+         [
+          "tower",
+          "x"
+         ]
+        ],
+        "w": 4
+       }
+      ],
+      [
+       "4 towers. Put 1 cube in each tower. Go on until no cubes are left. How many in 1 tower?",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 1,
+        "as": "cube",
+        "left": 44,
+        "names": [
+         "y",
+         "in x",
+         "in x",
+         "in x"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bars. y is 1 part. x is 3 parts of the same size. Together they make 48.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Count all the parts. 1 + 3 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          103.8,
+          35,
+          "part",
+          "n",
+          24
+         ],
+         [
+          "t",
+          103.8,
+          117,
+          "part",
+          "n",
+          24
+         ],
+         [
+          "t",
+          223.8,
+          117,
+          "part",
+          "n",
+          24
+         ],
+         [
+          "t",
+          343.8,
+          117,
+          "part",
+          "n",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "1 + 3 = 4. 4 equal parts make 48. What is 1 part? 48 ÷ 4 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          103.8,
+          35,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          103.8,
+          117,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          223.8,
+          117,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          343.8,
+          117,
+          "?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So find y: y is 1 part. Circle the value of y.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           103.8,
+           35,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           103.8,
+           117,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           223.8,
+           117,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           343.8,
+           117,
+           "?",
+           "r",
+           30
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "cards",
+         "items": [
+          "a) y = 16",
+          "b) y = 24",
+          "c) y = 12",
+          "d) y = 36"
+         ],
+         "w": 4
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "12",
+     "12",
+     "12",
+     "12"
+    ]
+   },
+   "g3": {
+    "say": "x is 3 parts and y is 1 part.",
+    "ask": "How many equal parts make 48?",
+    "right": "c) y = 12",
+    "mistake": "Chooses a) y = 16: divides 48 by 3 and forgets to count y's part."
+   },
+   "materials": "48 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"a + b = 50. a is 8 more than b. Yousef says: “a = 25 and b = 25.” Circle True or False. Explain.\",\n work=TF + frs(\"b = {B}\", \"a = {B}\"), a=\"False. The bars are not equal. 50 − 8 = 42, 42 ÷ 2 = 21: b = 21, a = 29.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;a&quot;, &quot;value&quot;: 29}, {&quot;label&quot;: &quot;b&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: &quot;?&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;a&quot;, &quot;value&quot;: 29}, {&quot;label&quot;: &quot;b&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 29, &quot;b&quot;: 21, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 15, &quot;to&quot;: 29, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[21, 29, &quot;+8&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef's answer.</p><h4>Teaching point</h4><p>25 and 25 have no difference, but a must be 8 more. Take 8 off: 42 ÷ 2 = 21. b = 21, a = 29.</p><h4>How to do it</h4><ol><li>Is 25 eight more than 25? No.</li><li>Circle False.</li><li>50 − 8 = 42, 42 ÷ 2 = 21.</li><li>21 + 8 = 29.</li></ol><h4>ELL access</h4><p>Students say: “a is *8 more*. | 50 − 8 = [42]. / b = [21], a = [29]. / Yousef is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: is 25 eight more than 25, yes or no? Then 50 − 8 = 42.</p><h4>Watch for</h4><p>Circling True. Response: “What is the difference between 25 and 25?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;a&quot;, &quot;value&quot;: 29}, {&quot;label&quot;: &quot;b&quot;, &quot;value&quot;: 21}], &quot;diff&quot;: &quot;?&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 50, &quot;parts&quot;: [29, 21]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 50 cubes. Build 2 towers of 25: is one 8 taller? No.</li><li>Take 8 off and share 42: 21 each. Put 8 back: 29.</li></ol><h5>Visual</h5><ol><li>Draw 2 bars, a longer by 8, brace 50.</li></ol><h5>Teacher words</h5><p>“Equal towers have no difference. a must be 8 more.”</p></details>",
+   "steps": {
+    "goal": "We decide: do a = 25 and b = 25 fit?",
+    "steps": [
+     "25 + 25 = 50, but 25 is not 8 more than 25.",
+     "Take away the 8 extra: 50 − 8 = 42.",
+     "Share 42 into 2 equal parts for b. Add 8 for a.",
+     "So b = 42 ÷ 2 = 21 and a = 21 + 8 = 29. Circle False."
+    ],
+    "why": "Both facts must fit: the total is 50 and the difference is 8.",
+    "say": [
+     "The bars are not equal.",
+     "Take away the extra 8."
+    ],
+    "answer": "False. b = 21 and a = 29.",
+    "pic": {
+     "fp": "1gj47di",
+     "make": [
+      [
+       "Take 50 cubes. Make Yousef's 2 rows of 25. Is one row 8 longer?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 25,
+        "as": "cube",
+        "rcuts": [
+         1
+        ],
+        "top": "25 and 25"
+       }
+      ],
+      [
+       "a has 8 more. Put 8 cubes to one side. 42 cubes are left.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 10,
+        "as": "cube",
+        "xo": 8,
+        "top": "50 − 8"
+       }
+      ],
+      [
+       "Share the 42 cubes into 2 equal rows. How many are in each row?",
+       {
+        "k": "grp",
+        "n": 2,
+        "as": "txt",
+        "t": "?",
+        "names": [
+         "b",
+         "a"
+        ],
+        "each": 1
+       }
+      ],
+      [
+       "Put the 8 cubes back on a. Now a is 8 more than b.",
+       {
+        "k": "grp",
+        "n": 2,
+        "as": "txt",
+        "t": [
+         "?",
+         "? + 8"
+        ],
+        "names": [
+         "b",
+         "a"
+        ],
+        "ring": [
+         1
+        ],
+        "each": 1
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw Yousef's bars: 25 and 25. Look for the 8 more.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            25,
+            "25"
+           ]
+          ],
+          "lab": "b"
+         },
+         {
+          "parts": [
+           [
+            25,
+            "25"
+           ]
+          ],
+          "lab": "a"
+         }
+        ]
+       }
+      ],
+      [
+       "Now draw the bars the way the problem says. a is 8 longer than b.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            ""
+           ]
+          ],
+          "lab": "b"
+         },
+         {
+          "parts": [
+           [
+            21,
+            ""
+           ],
+           [
+            8,
+            "8",
+            "g"
+           ]
+          ],
+          "lab": "a"
+         }
+        ]
+       }
+      ],
+      [
+       "Put the bars end to end. Take away the 8: 50 − 8 = 42. Two equal parts make 42.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            ""
+           ],
+           [
+            21,
+            ""
+           ],
+           [
+            8,
+            "8",
+            "g"
+           ]
+          ],
+          "top": "50",
+          "under": [
+           [
+            0,
+            1,
+            "42"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Then share 42 to find b, and add 8 to find a.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            21,
+            "?"
+           ]
+          ],
+          "lab": "b"
+         },
+         {
+          "parts": [
+           [
+            21,
+            "?"
+           ],
+           [
+            8,
+            "8",
+            "g"
+           ]
+          ],
+          "lab": "a"
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           25,
+           "25"
+          ]
+         ],
+         "lab": "b"
+        },
+        {
+         "parts": [
+          [
+           25,
+           "25"
+          ]
+         ],
+         "lab": "a"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           21,
+           ""
+          ],
+          [
+           21,
+           ""
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ],
+         "top": "50",
+         "under": [
+          [
+           0,
+           1,
+           "42"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           21,
+           "?"
+          ]
+         ],
+         "lab": "b"
+        },
+        {
+         "parts": [
+          [
+           21,
+           "?"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ],
+         "lab": "a"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           21,
+           "21"
+          ]
+         ],
+         "lab": "b"
+        },
+        {
+         "parts": [
+          [
+           21,
+           "21"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ]
+         ],
+         "lab": "a",
+         "under": [
+          [
+           0,
+           1,
+           "29"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "ask": "a + b = 50. a is 8 more than b. Yousef says: “a = 25 and b = 25.” Circle True or False. Explain. {True|*False} // b = [21], a = [29]"
+   },
+   "g3": {
+    "say": "a must be 8 more than b. Check 25 and 25.",
+    "ask": "Is Yousef right?",
+    "right": "False. The bars are not equal. 50 − 8 = 42, 42 ÷ 2 = 21: b = 21, a = 29.",
+    "mistake": "Says true: 25 + 25 = 50, but does not check that a is 8 more than b."
+   },
+   "materials": "50 linking cubes"
+  }
+ ]
+}

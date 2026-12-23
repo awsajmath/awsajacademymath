@@ -19,7 +19,7 @@
   {"n": 17, "say": "Find the two missing parts.", "ask": "What do you do first?", "look_for": {"right": "8 and 0.05", "mistake": "Writes 0.5 for the hundredths."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Why is the hundredths part 0.05?", "look_for": {"right": "1: 1.42 · 2: 0 tenths: 2.04 · 3: 8 and 0.05", "mistake": "Writes 0.5 for the hundredths: puts the 5 in the tenths."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is the 4 worth in 3.45?", "look_for": {"right": "3.45 = 3 + 0.4 + 0.05", "mistake": "Writes 3 + 4 + 5: forgets the value of each digit."}},
-  {"n": 20, "say": "Let's find what each digit of 8.75 is worth.", "ask": "What is the 7 worth?", "look_for": {"right": "8.75 = 8 + 0.7 + 0.05", "mistake": "Writes 8 + 7 + 5: forgets the value of each digit."}},
+  {"n": 20, "say": "Let's find what each digit of 7.26 is worth.", "ask": "What is the 2 worth?", "look_for": {"right": "7.26 = 7 + 0.2 + 0.06", "mistake": "Writes 7 + 2 + 6: forgets the value of each digit."}},
   {"n": 21, "say": "Count the counters in each column.", "ask": "What do we write in the ones place?", "look_for": {"right": "0.53", "mistake": "Writes 53: forgets the 0 and the point."}},
   {"n": 22, "say": "Find the column the 3 is in.", "ask": "Is the 3 in the ones column?", "look_for": {"right": "0.3 (3 tenths)", "mistake": "Writes 3: forgets the 3 is after the point."}},
   {"n": 23, "say": "Tenths and hundredths are different columns.", "ask": "What number do the parts make?", "look_for": {"right": "0.37", "mistake": "Writes 0.10: adds 3 + 7."}},

@@ -1,0 +1,295 @@
+{
+ "id": "G3_Perimeter_of_regular_polygons",
+ "module": "g3_perimeter_of_regular_polygons",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says: “This shape has 4 equal sides, so it is a regular polygon.” Circle True or False.\",\n             svg=poly([(4, 0), (9, 0), (5, 3), (0, 3)], [7, None, None, None], \"cm\", 34, 30, ticks=[1, 1, 1, 1]), work=TF,\n             a=\"False. The sides are equal but the angles are not.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;angles&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Noor's idea.</p><h4>Teaching point</h4><p>A rhombus has 4 equal sides, but its angles are not all equal, so it is not regular.</p><h4>How to do it</h4><ol><li>Check the sides: equal.</li><li>Check the angles: not equal.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “*Regular* means equal sides / and equal angles. | The angles are [not equal]. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: a square and this rhombus. Ask, which has equal angles?</p><h4>Watch for</h4><p>Circling True. Response: “Regular needs equal sides AND equal angles.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;angles&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a square with 4 equal straws.</li><li>Push it to lean over: the sides stay equal.</li><li>Compare a corner with a square corner.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the 4 equal sides of the shape.</li><li>Point to each corner.</li><li>Compare a corner with a square corner.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;angles&quot;]}]\"></div><h5>Teacher words</h5><p>“Equal sides are not enough. The angles must be equal too.”</p><h5>More ideas</h5><p>Use a geoboard to push a square into a rhombus.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rhombus&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;angles&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 9, &quot;shapes&quot;: [[[2, 0], [4, 2], [2, 4], [0, 2]], [[5, 0], [8, 0], [8, 3], [5, 3]]], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}, {&quot;k&quot;: &quot;patternblocks&quot;, &quot;pieces&quot;: [&quot;rhombus&quot;, &quot;square&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right?",
+    "steps": [
+     "A regular polygon needs equal sides and equal angles.",
+     "The sides are all 7 cm. They are equal.",
+     "2 angles are small and 2 angles are big. They are not equal.",
+     "So the shape is not regular. Circle False."
+    ],
+    "why": "Equal sides are not enough. The angles must be equal too.",
+    "say": [
+     "The 4 sides are equal.",
+     "The angles are not equal.",
+     "It is not regular."
+    ],
+    "answer": "False. The sides are equal but the angles are not.",
+    "pic": {
+     "make": [
+      [
+       "Take 4 straws of 7 cm. Make a square.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            5
+           ],
+           [
+            5,
+            5
+           ],
+           [
+            5,
+            0
+           ],
+           [
+            0,
+            0
+           ]
+          ],
+          "sides": [
+           "7 cm",
+           "7 cm",
+           "7 cm",
+           "7 cm"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Push the top to one side. The straws are still 7 cm.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            3
+           ],
+           [
+            5,
+            3
+           ],
+           [
+            9,
+            0
+           ],
+           [
+            4,
+            0
+           ]
+          ],
+          "sides": [
+           "7 cm",
+           "7 cm",
+           "7 cm",
+           "7 cm"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold a paper corner. Put it in a corner of the shape. Does it fit?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M278 52.5 L318 52.5 L318 92.5 L278 92.5 Z",
+          "g"
+         ],
+         [
+          "t",
+          268,
+          110,
+          "?",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -8,
+         0,
+         346,
+         178
+        ]
+       }
+      ],
+      [
+       "The paper corner is too big here. Try the corner next to it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M278 52.5 L318 52.5 L318 92.5 L278 92.5 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M148 52.5 L188 52.5 L188 92.5 L148 92.5 Z",
+          "g"
+         ],
+         [
+          "t",
+          202,
+          108,
+          "?",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -8,
+         0,
+         346,
+         178
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the shape. The small lines mean that the 4 sides are equal.",
+       {
+        "k": "own",
+        "crop": [
+         -8,
+         0,
+         346,
+         178
+        ]
+       }
+      ],
+      [
+       "Regular needs 2 things: equal sides and equal angles. Now check the angles.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M290 52.5 A28 28 0 0 0 295.6 69.3",
+          "p"
+         ],
+         [
+          "path",
+          "M176 52.5 A28 28 0 0 1 125.6 69.3",
+          "p"
+         ],
+         [
+          "t",
+          272,
+          72,
+          "?",
+          "r",
+          24
+         ],
+         [
+          "t",
+          152,
+          98,
+          "?",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         -8,
+         0,
+         346,
+         178
+        ]
+       }
+      ],
+      [
+       "Compare these 2 angles. One is small. One is big.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M290 52.5 A28 28 0 0 0 295.6 69.3",
+          "p"
+         ],
+         [
+          "path",
+          "M176 52.5 A28 28 0 0 1 125.6 69.3",
+          "p"
+         ],
+         [
+          "t",
+          246,
+          74,
+          "small",
+          "p",
+          26
+         ],
+         [
+          "t",
+          150,
+          100,
+          "big",
+          "p",
+          26
+         ]
+        ],
+        "crop": [
+         -8,
+         0,
+         346,
+         178
+        ]
+       }
+      ],
+      [
+       "So ask: is it regular? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M290 52.5 A28 28 0 0 0 295.6 69.3",
+           "p"
+          ],
+          [
+           "path",
+           "M176 52.5 A28 28 0 0 1 125.6 69.3",
+           "p"
+          ]
+         ],
+         "crop": [
+          -8,
+          0,
+          346,
+          178
+         ],
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "tlv19g"
+    }
+   },
+   "g3": {
+    "say": "Noor says 4 equal sides make a regular polygon.",
+    "ask": "Are the angles equal?",
+    "right": "False: the sides are equal, but the angles are not.",
+    "mistake": "Says true: checks only the sides."
+   },
+   "materials": "4 straws, 1 right-angle checker"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "K_Count_in_5s",
+ "module": "k_count_in_5s",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Jassim counts in 5s: 10, 15, 20, 24. Circle True or False: Jassim is right.\", work=TF,\n a=\"False. After 20 comes 25. 5s end in 5 or 0.\", notes=\"Show the hundred square with the 5s shaded. 24 is not shaded.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30], &quot;multiples&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we check Jassim.</p><h4>Teaching point</h4><p>Numbers in the 5s end in 5 or 0, so 24 is wrong. After 20 comes 25.</p><h4>How to do it</h4><ol><li>Say 10, 15, 20.</li><li>Next is 25.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “The 5s / *end in 5 or 0*. | After 20 comes [25]. / Jassim is [not right].”</p><h4>Tier 2-3 access</h4><p>Pattern first: say 10, 15, 20, 25 together. Ask, does 24 belong?</p><h4>Watch for</h4><p>Circling True. Response: “Is 24 shaded?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30], &quot;multiples&quot;: 5}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 5, &quot;total&quot;: 25, &quot;item&quot;: &quot;cubes&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 5 cube sticks of 5.</li><li>Count the cubes in 5s.</li><li>Compare with what Jassim says.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [5, 5, 5, 5, 5]}]\"></div><h5>Visual</h5><ol><li>Shade the 5s on a hundred square 1 to 30.</li><li>Find 24 on the square.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30]}]\"></div><h5>Teacher words</h5><p>“The 5s end in 5 or 0. 24 ends in 4, so Jassim is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30], &quot;multiples&quot;: 5}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 5, &quot;from&quot;: 0, &quot;ask&quot;: [5]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;step&quot;: 5, &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. After 20 comes 25. 5s end in 5 or 0.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 30], &quot;multiples&quot;: 5}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Jassim right?",
+    "steps": [
+     "Count in 5s: 10, 15, 20.",
+     "Jump 5 more. After 20 comes 25.",
+     "Jassim says 24, not 25.",
+     "So Jassim is not right. Circle False."
+    ],
+    "why": "After 20 comes 25. The 5s end in 5 or 0, and 24 ends in 4.",
+    "say": [
+     "The 5s end in 5 or 0.",
+     "After 20 comes 25.",
+     "Jassim is not right."
+    ],
+    "answer": "False. After 20 comes 25.",
+    "pic": {
+     "fp": "1fx7nf4",
+     "first": true,
+     "make": [
+      [
+       "Make 2 groups of 5 cubes. This is 10.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": 5,
+        "as": "cube",
+        "names": [
+         "5",
+         "10"
+        ]
+       }
+      ],
+      [
+       "Put 5 more each time. Count on: 15, 20.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 5,
+        "as": "cube",
+        "names": [
+         "5",
+         "10",
+         "15",
+         "20"
+        ]
+       }
+      ],
+      [
+       "Put 5 more. Is it 24?",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 5,
+        "as": "cube",
+        "names": [
+         "5",
+         "10",
+         "15",
+         "20",
+         "?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read Jassim's numbers.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Jassim",
+           "k",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "24"
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 10. Jump 5 each time.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Jassim",
+           "k",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "24"
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "Count",
+           "b",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "?"
+           ],
+           {
+            "j": "+5"
+           }
+          ],
+          {
+           "gap": 28
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "What is 5 more than 20? Is it 24?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Jassim",
+           "k",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "24"
+           ],
+           {
+            "now": [
+             3
+            ]
+           }
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "Count",
+           "b",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "?"
+           ],
+           {
+            "j": "+5"
+           }
+          ],
+          {
+           "gap": 28
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Jassim",
+           "k",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "24"
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "Count",
+           "b",
+           26
+          ],
+          [
+           "trk",
+           [
+            "10",
+            "15",
+            "20",
+            "?"
+           ],
+           {
+            "j": "+5"
+           }
+          ],
+          {
+           "gap": 28
+          }
+         ],
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            ""
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "Jassim",
+          "k",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "24"
+          ]
+         ],
+         {
+          "gap": 20
+         }
+        ],
+        [
+         "row",
+         [
+          "t",
+          "Count",
+          "b",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "?"
+          ],
+          {
+           "j": "+5"
+          }
+         ],
+         {
+          "gap": 28
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "Jassim",
+          "k",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "24"
+          ]
+         ],
+         {
+          "gap": 20
+         }
+        ],
+        [
+         "row",
+         [
+          "t",
+          "Count",
+          "b",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "25"
+          ],
+          {
+           "j": "+5"
+          }
+         ],
+         {
+          "gap": 28
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "Jassim",
+          "k",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "24"
+          ],
+          {
+           "now": [
+            3
+           ]
+          }
+         ],
+         {
+          "gap": 20
+         }
+        ],
+        [
+         "row",
+         [
+          "t",
+          "Count",
+          "b",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "25"
+          ],
+          {
+           "j": "+5",
+           "now": 3
+          }
+         ],
+         {
+          "gap": 28
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "t",
+          "Jassim",
+          "k",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "24"
+          ],
+          {
+           "now": [
+            3
+           ]
+          }
+         ],
+         {
+          "gap": 20
+         }
+        ],
+        [
+         "row",
+         [
+          "t",
+          "Count",
+          "b",
+          26
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "15",
+           "20",
+           "25"
+          ],
+          {
+           "j": "+5",
+           "now": 3
+          }
+         ],
+         {
+          "gap": 28
+         }
+        ],
+        [
+         "opt",
+         [
+          "True",
+          [
+           "False",
+           "now"
+          ]
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Jassim counts in 5s: 10, 15, 20, 24. Circle True or False: Jassim is right. // {True|*False}"
+   },
+   "g3": {
+    "say": "Let's check Jassim.",
+    "ask": "Is Jassim right?",
+    "right": "False. After 20 comes 25. 5s end in 5 or 0.",
+    "mistake": "Circles True: thinks 24 comes after 20."
+   },
+   "materials": "25 linking cubes"
+  }
+ ]
+}

@@ -583,5 +583,22 @@
     ["So circle the letter of the empty glass.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: where to draw the water to make the cup nearly full.",
+  "steps": [
+   "Find the top of the cup.",
+   "Go down a little.",
+   "Draw a line there. Color under it.",
+   "So the cup is nearly full: close to the top, with a small gap."
+  ],
+  "why": "Nearly full is close to the top, with a small gap.",
+  "say": [
+   "Nearly full is close to the top,",
+   "with a small gap."
+  ],
+  "answer": "Draw water close to the top, but not to the top.",
+  "note": "Any water line close to the top, but not at the top, is right.",
+  "pic": {"fp": "3dhqux", "make": [["Take a clear cup and a jug of water.", {"k": "own", "marks": [["fill", -192, 8, 160, 152, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"]], "crop": [-240, -30, 476, 206]}], ["Pour some water. Is it close to the top yet?", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"]], "crop": [-240, -30, 476, 206]}], ["Pour more, slowly. Leave a small gap at the top.", {"k": "own", "marks": [["fill", -192, 64.4, 160, 95.6, "b"], ["path", "M-194,-18 V162 H-30 V-2 L-16,-18", "n"], ["path", "M-194,22 q-36,0 -36,36 t36,36", "n"], ["fill", 12, 97, 148, 63, "b"], ["line", 4, 12, 168, 12, "r"], ["arrow", 86, 90, 86, 56, "b"], ["t", 86, 34, "?", "r", 34]], "crop": [-240, -30, 476, 206]}]], "see": [["Look at the cup. It has no water.", {"k": "own"}], ["Point to the top of the cup.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}], ["Go down a little. Leave a small gap.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}], ["So draw a line there. Color the water under it.", {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}]], "write": [{"k": "own", "marks": [["line", 4, 12, 168, 12, "r"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 4, 12, 168, 12, "r"], ["arrow", 86, 12, 86, 40, "b"]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["line", 12, 40, 160, 40, "b"], ["t", 86, 104, "?", "b", 50]], "crop": [-4, -8, 240, 184]}, {"k": "own", "marks": [["fill", 12, 40, 148, 120, "b"], ["line", 12, 40, 160, 40, "b"]], "crop": [-4, -8, 240, 184]}]}
  }
 }

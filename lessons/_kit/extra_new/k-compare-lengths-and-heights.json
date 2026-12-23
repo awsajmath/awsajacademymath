@@ -1,0 +1,325 @@
+{
+ "id": "K_Compare_lengths_and_heights",
+ "module": "k_compare_lengths_and_heights",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the word.\", svg=lens([(\"A\", 5), (\"B\", 8)], kind=\"cubes\", fs=34, h=40),\n             work=fr(\"B is ___ than A.\") + choices([\"shorter\", \"longer\"]),\n             a=\"B is longer than A. (A is shorter than B.)\",\n             notes=\"Partner A says the first sentence, partner B says it the other way round. “B is longer than A. So A is shorter than B.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;A&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;B&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we say it both ways.</p><h4>Teaching point</h4><p>If B is longer than A, then A is shorter than B.</p><h4>How to do it</h4><ol><li>B goes further: B is longer than A.</li><li>So A is shorter than B.</li></ol><h4>ELL access</h4><p>Students say: “If B is *longer*, / then A is *shorter*. | B is [longer] than A. / A is [shorter] than B.” Partners say one sentence each.</p><h4>Tier 2-3 access</h4><p>Say it first: teacher says B is longer than A. Student says only the A sentence.</p><h4>Watch for</h4><p>Circling longer twice. Response: “Is A longer than B?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;A&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;B&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build trains of 5 and 8 cubes.</li><li>Line them up at one end.</li><li>Find the train that goes further.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 8]}]\"></div><h5>Visual</h5><ol><li>Point to trains A and B on the slide.</li><li>Run a finger along each train.</li><li>Circle the word.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;A&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;B&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}]\"></div><h5>Teacher words</h5><p>“One compare, two sentences.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;A&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;B&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 5, &quot;b&quot;: 8, &quot;kind_a&quot;: &quot;apple&quot;, &quot;kind_b&quot;: &quot;apple&quot;, &quot;mode&quot;: &quot;lengths&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 8]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the longer card or the shorter card.&quot;, &quot;choices&quot;: [&quot;longer&quot;, &quot;shorter&quot;], &quot;answer&quot;: &quot;longer&quot;, &quot;correct_when&quot;: &quot;Shows longer: B is longer than A. (A is shorter than B.)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;A&quot;, &quot;len&quot;: 5, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;B&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;blue&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true}, &quot;pics&quot;: {&quot;longer&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;10\\&quot; y=\\&quot;26\\&quot; width=\\&quot;80\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;10\\&quot; y=\\&quot;60\\&quot; width=\\&quot;40\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;shorter&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;10\\&quot; y=\\&quot;26\\&quot; width=\\&quot;30\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;rect x=\\&quot;10\\&quot; y=\\&quot;60\\&quot; width=\\&quot;70\\&quot; height=\\&quot;16\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is B longer or shorter than A?",
+    "steps": [
+     "They start at the same line.",
+     "Put your finger on the end of each one.",
+     "B goes further.",
+     "So circle longer. B is longer than A."
+    ],
+    "why": "If B is longer than A, then A is shorter than B.",
+    "say": [
+     "If B is longer,",
+     "then A is shorter."
+    ],
+    "answer": "B is longer than A.",
+    "pic": {
+     "fp": "1os0yxu",
+     "first": true,
+     "make": [
+      [
+       "Make a row of 5 cubes. This is A.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ],
+        "marks": [
+         [
+          "fill",
+          0,
+          60,
+          384,
+          70,
+          "w"
+         ]
+        ]
+       }
+      ],
+      [
+       "Make a row of 8 cubes under it. This is B.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ]
+       }
+      ],
+      [
+       "Look at the other ends. Which one goes further?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ],
+        "marks": [
+         [
+          "line",
+          247,
+          2,
+          247,
+          50,
+          "r"
+         ],
+         [
+          "line",
+          367,
+          68,
+          367,
+          116,
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the card. They start at the same line.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ]
+       }
+      ],
+      [
+       "Point to the end of A. Point to the end of B.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ],
+        "marks": [
+         [
+          "line",
+          247,
+          2,
+          247,
+          50,
+          "r"
+         ],
+         [
+          "line",
+          367,
+          68,
+          367,
+          116,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Which one goes further?",
+       "="
+      ],
+      [
+       "So circle shorter or longer.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -4,
+          384,
+          132
+         ],
+         "marks": [
+          [
+           "line",
+           247,
+           2,
+           247,
+           50,
+           "r"
+          ],
+          [
+           "line",
+           367,
+           68,
+           367,
+           116,
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "shorter",
+            [
+             "longer",
+             ""
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -4,
+        384,
+        132
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -4,
+        384,
+        132
+       ],
+       "marks": [
+        [
+         "line",
+         247,
+         2,
+         247,
+         50,
+         "r"
+        ],
+        [
+         "line",
+         367,
+         68,
+         367,
+         116,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -4,
+        384,
+        132
+       ],
+       "marks": [
+        [
+         "line",
+         247,
+         2,
+         247,
+         50,
+         "r"
+        ],
+        [
+         "line",
+         367,
+         68,
+         367,
+         116,
+         "r"
+        ],
+        [
+         "arrow",
+         250,
+         60,
+         364,
+         60,
+         "b"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -4,
+         384,
+         132
+        ],
+        "marks": [
+         [
+          "line",
+          247,
+          2,
+          247,
+          50,
+          "r"
+         ],
+         [
+          "line",
+          367,
+          68,
+          367,
+          116,
+          "r"
+         ],
+         [
+          "arrow",
+          250,
+          60,
+          364,
+          60,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "shorter",
+           [
+            "longer",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Circle the word. // B is [longer] than A. {shorter|*longer}"
+   },
+   "g3": {
+    "say": "Let's say it both ways.",
+    "ask": "Is B longer or shorter than A?",
+    "right": "B is longer than A. (A is shorter than B.)",
+    "mistake": "Circles shorter: mixes up longer and shorter."
+   },
+   "materials": "13 linking cubes"
+  }
+ ]
+}

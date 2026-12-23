@@ -1,0 +1,704 @@
+{
+ "id": "G2_Hours_and_minutes_use_durations",
+ "module": "g2_hours_and_minutes_use_durations",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Change 85 minutes to hours and minutes.\", svg=None, work=fr(\"85 minutes = {B} hour and {B} minutes\"), a=\"1 hour and 25 minutes\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [60, &quot;?&quot;], &quot;answer&quot;: 25}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [60, &quot;?&quot;], &quot;answer&quot;: 25}]\"></div><h4>Introduce</h4><p>In this problem we change minutes to hours.</p><h4>Teaching point</h4><p>85 = 60 + 25, and 60 minutes is 1 hour.</p><h4>How to do it</h4><ol><li>Take 60 out of 85.</li><li>60 minutes = 1 hour.</li><li>25 left: 1 hour and 25 minutes.</li></ol><h4>ELL access</h4><p>Students say: “60 minutes / make *1 hour*. | 85 = 60 + 25. / 85 minutes is [1] hour / and [25] minutes.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 60 minutes is 1 hour. Then ask, 85 is 60 and how many more?</p><h4>Watch for</h4><p>Writing 8 hours 5 minutes. Response: “1 hour is 60, not 10.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [60, 25]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 85 minutes: 8 rods and 5 cubes.</li><li>Put 6 rods together: 60 minutes is 1 hour.</li><li>Count the rods and cubes that are left.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 85.</li><li>Split off 60: 60 minutes is 1 hour.</li><li>Find the other part.</li></ol><h5>Teacher words</h5><p>“60 minutes make 1 hour. What is left stays minutes.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ hour and ... minutes.&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;1 hour and ___ minutes.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 1 hour and 25 minutes (or holds up the number cards): 1 hour and 25 minutes&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 85 minutes in hours and minutes.",
+    "steps": [
+     "1 hour is 60 minutes.",
+     "Draw a bar of 85. Cut off 60 minutes: 1 hour.",
+     "85 − 60 = 25 minutes are left.",
+     "So 85 minutes = 1 hour and 25 minutes."
+    ],
+    "why": "1 hour is 60 minutes, and 60 + 25 = 85.",
+    "say": [
+     "1 hour is 60 minutes.",
+     "Cut off 60: 1 hour.",
+     "25 minutes are left."
+    ],
+    "answer": "85 minutes = 1 hour and 25 minutes.",
+    "mid": {
+     "3": [
+      "25"
+     ]
+    },
+    "ask": "Change 85 minutes to hours and minutes. // 85 minutes = [1] hour and [25] minutes",
+    "pic": {
+     "fp": "w7im6k",
+     "first": true,
+     "make": [
+      [
+       "Cut a paper strip for 85 minutes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            85,
+            "85",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "1 hour is 60 minutes. Cut 60 off the strip.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            25,
+            "",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Can you cut off one more 60? How many minutes are left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            25,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 85 minutes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            85,
+            "85",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "1 hour is 60 minutes. Draw a part of 60.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            25,
+            "",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The rest is 85 − 60 = ?",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "85 minutes",
+           "parts": [
+            [
+             60,
+             "60",
+             "g"
+            ],
+            [
+             25,
+             "?",
+             "y"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "85 − 60 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the hours and the minutes that are left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "85 minutes",
+          "parts": [
+           [
+            60,
+            "60",
+            "g"
+           ],
+           [
+            25,
+            "?",
+            "y"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "1 hour"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           60,
+           "60 minutes",
+           "g"
+          ]
+         ],
+         "top": "1 hour"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "85 minutes",
+         "parts": [
+          [
+           60,
+           "60",
+           "g"
+          ],
+          [
+           25,
+           "",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "1 hour"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "85 minutes",
+         "parts": [
+          [
+           60,
+           "60",
+           "g"
+          ],
+          [
+           25,
+           "?",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "1 hour"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "85 minutes",
+         "parts": [
+          [
+           60,
+           "60",
+           "g"
+          ],
+          [
+           25,
+           "25",
+           "y"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "1 hour"
+          ],
+          [
+           1,
+           1,
+           "25 minutes"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Take 60 minutes out for 1 hour, then see what is left.",
+    "ask": "What is 85 minutes in hours and minutes?",
+    "right": "1 hour and 25 minutes",
+    "mistake": "Writes 8 hours 5 minutes: splits the digits of 85."
+   },
+   "materials": "8 base 10 rods, 5 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"A show starts at 4:00 p.m. It lasts 80 minutes. Amna says: “It ends at 4:80.” Circle True or False. Explain why.\", wide=True,\n svg=None, work=TF + fr(\"It ends at {B} p.m.\"), a=\"False: 80 minutes = 1 hour and 20 minutes, so 5:20 p.m.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:00&quot;, &quot;to&quot;: &quot;5:20&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:00&quot;, &quot;to&quot;: &quot;5:20&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 80, &quot;parts&quot;: [60, &quot;?&quot;], &quot;answer&quot;: 20}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1]}]\"></div><h4>Introduce</h4><p>In this problem we check Amna’s idea.</p><h4>Teaching point</h4><p>4:80 is not a time: 80 minutes is 1 hour and 20 minutes, so 5:20.</p><h4>How to do it</h4><ol><li>80 = 60 + 20.</li><li>4:00 + 1 hour = 5:00.</li><li>+ 20 = 5:20.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “60 minutes / make *1 hour*. | 80 minutes is 1 hour 20. / It ends at [5:20]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 80 minutes = 1 hour and 20 minutes is written. Student counts on from 4:00.</p><h4>Watch for</h4><p>Agreeing with 4:80. Response: “Can a clock show 80 minutes?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:00&quot;, &quot;to&quot;: &quot;5:20&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;h-min&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set the clock to 4:00.</li><li>Turn the minute hand once around: 60 minutes.</li><li>Turn it forward the rest of the 80 minutes.</li><li>Read the clock.</li></ol><h5>Visual</h5><ol><li>Draw a time line from 4:00.</li><li>Draw a jump of 60 minutes.</li><li>Draw a jump for the rest of the 80 minutes.</li><li>Write the end time.</li></ol><h5>Teacher words</h5><p>“80 minutes is 1 hour and 20 minutes.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False: 80 minutes = 1 hour and 20 minutes, so 5:20 p.m.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;4:00&quot;, &quot;to&quot;: &quot;5:20&quot;}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does the show end at 4:80?",
+    "steps": [
+     "A clock has no 4:80. An hour has 60 minutes.",
+     "80 minutes is 60 + 20: 1 hour and 20 minutes.",
+     "Start at 4:00 p.m. Jump on 1 hour to 5:00.",
+     "Jump on 20 minutes. Where do you land?",
+     "So circle False. It ends at 5:20 p.m."
+    ],
+    "why": "After 60 minutes a new hour starts, so 80 minutes after 4:00 is 5:20.",
+    "say": [
+     "An hour has 60 minutes.",
+     "80 minutes is 1 hour and 20.",
+     "It ends at 5:20 p.m."
+    ],
+    "answer": "False. It ends at 5:20 p.m.",
+    "ask": "A show starts at 4:00 p.m. It lasts 80 minutes. Amna says: “It ends at 4:80.” Circle True or False. Explain why. {True|*False} It ends at [5:20] p.m.",
+    "pic": {
+     "fp": "2ti9gx",
+     "first": true,
+     "make": [
+      [
+       "Set a clock to 4:00.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 88,
+           "lab": "4:00"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the minute hand all the way around: 60 minutes. Now it is 5:00.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           4,
+           0,
+           {
+            "r": 88,
+            "lab": "4:00"
+           }
+          ],
+          [
+           "clk",
+           5,
+           0,
+           {
+            "r": 88,
+            "lab": "5:00"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "The show lasts 80 minutes. How many more minutes must you turn?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "80 minutes",
+          "parts": [
+           [
+            60,
+            "60 = 1 hour",
+            "r"
+           ],
+           [
+            20,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Turn the minute hand 20 more minutes. What time is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           5,
+           0,
+           {
+            "r": 88,
+            "lab": "5:00"
+           }
+          ],
+          [
+           "clk",
+           5,
+           0,
+           {
+            "r": 88,
+            "a": [
+             0,
+             20
+            ],
+            "lab": "?"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a time line. Start at 4:00.",
+       {
+        "k": "open",
+        "stops": [
+         "4:00",
+         "",
+         ""
+        ],
+        "at": [
+         0,
+         60,
+         80
+        ],
+        "jumps": []
+       }
+      ],
+      [
+       "Jump 60 minutes. That is 1 hour. You land on 5:00.",
+       {
+        "k": "open",
+        "stops": [
+         "4:00",
+         "5:00",
+         ""
+        ],
+        "at": [
+         0,
+         60,
+         80
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "60 min"
+         ]
+        ]
+       }
+      ],
+      [
+       "80 is 60 and 20. Jump 20 more minutes.",
+       {
+        "k": "open",
+        "stops": [
+         "4:00",
+         "5:00",
+         "?"
+        ],
+        "at": [
+         0,
+         60,
+         80
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "60 min"
+         ],
+         [
+          1,
+          2,
+          "20 min"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the time you land on. Is it 4:80? Circle True or False.",
+       [
+        {
+         "k": "open",
+         "stops": [
+          "4:00",
+          "5:00",
+          "?"
+         ],
+         "at": [
+          0,
+          60,
+          80
+         ],
+         "jumps": [
+          [
+           0,
+           1,
+           "60 min"
+          ],
+          [
+           1,
+           2,
+           "20 min"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 88,
+           "lab": "4:00"
+          }
+         ],
+         [
+          "t",
+          "1 hour = 60 minutes",
+          "k",
+          26
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "80 minutes",
+         "parts": [
+          [
+           60,
+           "60 = 1 hour",
+           "r"
+          ],
+          [
+           20,
+           "20",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "open",
+       "stops": [
+        "4:00",
+        "5:00",
+        ""
+       ],
+       "at": [
+        0,
+        60,
+        80
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "60 min"
+        ]
+       ]
+      },
+      {
+       "k": "open",
+       "stops": [
+        "4:00",
+        "5:00",
+        "?"
+       ],
+       "at": [
+        0,
+        60,
+        80
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "60 min"
+        ],
+        [
+         1,
+         2,
+         "20 min"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "open",
+        "stops": [
+         "4:00",
+         "5:00",
+         "5:20"
+        ],
+        "at": [
+         0,
+         60,
+         80
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          "60 min"
+         ],
+         [
+          1,
+          2,
+          "20 min"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Change 80 minutes into hours and minutes first.",
+    "ask": "When does the show end?",
+    "right": "False: 80 minutes = 1 hour and 20 minutes, so 5:20 p.m.",
+    "mistake": "Circles True: adds 80 to the minutes like a number."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

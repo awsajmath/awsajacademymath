@@ -1,0 +1,826 @@
+{
+ "id": "G1_Calculate_with_money",
+ "module": "g1_calculate_with_money",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Dana has 70 dh. She buys a ruler. How much money is left?\", svg=__import__(\"svg\").side_by_side(money_svg(coins=[50, 10, 10]), shop([(\"ruler\", \"30 dh\")]), gap=30),\n work=fr(\"70 dh − 30 dh = {B} dh\"), a=\"40 dh\", notes=\"Take away: find the part left. 70 take away 30 is 40 dh. Count back in 10s: 60, 50, 40.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 5, &quot;labels&quot;: [0, 70], &quot;jumps&quot;: [[70, 40, &quot;\\u221230&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 5, &quot;labels&quot;: [0, 70], &quot;jumps&quot;: [[70, 40, &quot;\\u221230&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 70, &quot;b&quot;: 30, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [30, &quot;?&quot;], &quot;answer&quot;: 40}]\"></div><h4>Introduce</h4><p>In this problem Dana spends some money.</p><h4>Teaching point</h4><p>Take away: find the part left. 70 − 30 = 40.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 70 dh and the ruler price.</li><li>Draw a Take away bar.</li><li>Write 70 − 30 = ?</li><li>Solve: 70 − 30 = 40.</li><li>Check: 40 + 30 = 70.</li><li>Why? Point to the part left.</li></ol><h4>ELL access</h4><p>Students say: “*Left* means / take away. | 70 − 30 = [40]. / Dana has [40 dh] left.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 7 − 3 = 4. Then 7 tens − 3 tens: 70 − 30.</p><h4>Watch for</h4><p>Adding (100). Response: “Did she get or spend?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [10, 10, 10, 10, 10, 10, 10]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 10, &quot;jumps&quot;: [[70, 40, &quot;\\u221230&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 70 dh with 7 coins of 10 dh.</li><li>Take away 3 coins for the ruler.</li><li>Count what is left in 10s.</li></ol><h5>Visual</h5><ol><li>Draw 7 coins of 10 dh.</li><li>Cross out 3 coins for the ruler.</li><li>Count the coins left in 10s.</li></ol><h5>Teacher words</h5><p>“Take away: find the part left.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right amount.&quot;, &quot;choices&quot;: [&quot;39 dh&quot;, &quot;40 dh&quot;, &quot;41 dh&quot;], &quot;answer&quot;: &quot;40 dh&quot;, &quot;correct_when&quot;: &quot;Points to or taps 40 dh: 40 dh&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 70, &quot;step&quot;: 5, &quot;labels&quot;: [0, 70], &quot;jumps&quot;: [[70, 40, &quot;\\u221230&quot;]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 70 dh − 30 dh = ?",
+    "steps": [
+     "Dana has 70 dh. The ruler is 30 dh. Take away 30 dh.",
+     "Start at 70 on the number line.",
+     "Jump back 30 in 10s: 60, 50 ...",
+     "So 70 dh − 30 dh = 40 dh. Dana has 40 dh left."
+    ],
+    "why": "Spending takes money away. We take the money spent away.",
+    "say": [
+     "Start at 70 dh.",
+     "Jump back 30 dh.",
+     "40 dh is left."
+    ],
+    "answer": "40 dh",
+    "pic": {
+     "fp": "11llk17",
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         250,
+         82,
+         84,
+         42
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 70,
+       "step": 10,
+       "pts": [
+        [
+         70
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 70,
+       "step": 10,
+       "pts": [
+        [
+         70
+        ]
+       ],
+       "jumps": [
+        [
+         70,
+         60,
+         "−10"
+        ],
+        [
+         60,
+         50,
+         "−10"
+        ],
+        [
+         50,
+         40,
+         "−10"
+        ]
+       ],
+       "ask": [
+        40
+       ]
+      },
+      [
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 70,
+        "step": 10,
+        "pts": [
+         [
+          70
+         ]
+        ],
+        "jumps": [
+         [
+          70,
+          60,
+          "−10"
+         ],
+         [
+          60,
+          50,
+          "−10"
+         ],
+         [
+          50,
+          40,
+          "−10"
+         ]
+        ],
+        "ring": [
+         40
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "70 dh − 30 dh = {b:40} dh",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Dana has 70 dh. The ruler is 30 dh.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          250,
+          82,
+          84,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 70 on the number line.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 70,
+        "step": 10,
+        "pts": [
+         [
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump back 30 in 10s: 60, 50 ... Where do you stop?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 70,
+        "step": 10,
+        "pts": [
+         [
+          70
+         ]
+        ],
+        "jumps": [
+         [
+          70,
+          60,
+          "−10"
+         ],
+         [
+          60,
+          50,
+          "−10"
+         ],
+         [
+          50,
+          40,
+          "−10"
+         ]
+        ],
+        "ask": [
+         40
+        ]
+       }
+      ],
+      [
+       "So write how much money is left.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 70,
+         "step": 10,
+         "pts": [
+          [
+           70
+          ]
+         ],
+         "jumps": [
+          [
+           70,
+           60,
+           "−10"
+          ],
+          [
+           60,
+           50,
+           "−10"
+          ],
+          [
+           50,
+           40,
+           "−10"
+          ]
+         ],
+         "ask": [
+          40
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "70 dh − 30 dh = [?] dh",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "make": [
+      [
+       "Put down 70 dh: seven 10 dh coins.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "The ruler is 30 dh. Take away three 10 dh coins.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10"
+          ],
+          {
+           "x": [
+            4,
+            5,
+            6
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the money left in 10s. How much is it?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "mon",
+           [
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10"
+           ],
+           {
+            "x": [
+             4,
+             5,
+             6
+            ]
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "70 dh − 30 dh = [?] dh",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "ask": "Dana has 70 dh. Dana buys a ruler. How much money is left? // 70 dh − 30 dh = [40] dh"
+   },
+   "g3": {
+    "say": "Take the ruler price away from 70 dh.",
+    "ask": "What is 70 dh − 30 dh?",
+    "right": "40 dh",
+    "mistake": "Writes 100 dh, adding the prices instead of subtracting."
+   },
+   "materials": "7 10 dh coins"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Lulwa has QR 8. Find 2 things Lulwa can buy together. Circle them.\", svg=shop([(\"ball\", \"QR 3\"), (\"bag\", \"QR 7\"), (\"pencil\", \"QR 1\"), (\"book\", \"QR 5\")]),\n a=\"Any 2 that make QR 8 or less: ball and pencil (QR 4), ball and book (QR 8), bag and pencil (QR 8), pencil and book (QR 6).\",\n notes=\"Try 2 prices. Add them. Is the total QR 8 or less? Ball and bag is QR 10: too much.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 1, 1, 1]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 1, 1, 1]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8, 10]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;She buys&quot;, &quot;cols&quot;: [&quot;Cost&quot;], &quot;rows&quot;: [&quot;ball&quot;, &quot;pencil&quot;, &quot;total&quot;], &quot;data&quot;: [[&quot;QR 3&quot;], [&quot;QR 1&quot;], [&quot;QR 4&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;She buys&quot;, &quot;Cost&quot;], &quot;rows&quot;: [[&quot;ball&quot;, &quot;QR 3@1&quot;], [&quot;pencil&quot;, &quot;QR 1@2&quot;], [&quot;total&quot;, &quot;QR 4@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 2], &quot;say&quot;: [&quot;Lulwa has {QR 8}. This is one way to pick 2 things.&quot;, &quot;Pick the ball: |QR 3|.&quot;, &quot;Pick the pencil: ~QR 1~.&quot;, &quot;3 + 1 = 4. 4 is less than 8. She can buy [the ball and the pencil]. // The total must be 8 or less. // *QR 4* is less than *QR 8*.&quot;], &quot;eq&quot;: [&quot;One way:&quot;, &quot;ball and pencil, QR 4&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem Lulwa chooses 2 things.</p><h4>Teaching point</h4><p>Add 2 prices. The total must be QR 8 or less.</p><h4>How to do it</h4><ol><li>Pick 2 tags.</li><li>Add them.</li><li>8 or less? Circle them.</li><li>Too much? Try again.</li></ol><h4>ELL access</h4><p>Students say: “I add 2 prices. / The total is / *8 or less*. | Ball and pencil: / 3 + 1 = [4]. / [QR 4] is 8 or less.”</p><h4>Tier 2-3 access</h4><p>Give the first step: ball QR 3 is chosen. Student adds one more price and checks, 8 or less?</p><h4>Watch for</h4><p>Picking ball and bag (QR 10). Response: “Is 10 less than 8?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 1, 1, 1]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out QR 8 in play bills.</li><li>Pick 2 things.</li><li>Pay for them.</li><li>If it costs more than QR 8, try again.</li></ol><h5>Visual</h5><ol><li>Draw a strip of 8 squares: QR 8.</li><li>Color the price of each thing you pick. All must fit in the 8 squares.</li></ol><h5>Teacher words</h5><p>“Add the 2 prices. Is it QR 8 or less?”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to 2 things she can buy.&quot;, &quot;correct_when&quot;: &quot;Points to Any 2 that make QR 8 or less: ball and pencil (QR 4), ball and book (QR 8), bag and pencil (QR 8) ...&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5, 1, 1, 1]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 2 things Lulwa can buy with QR 8.",
+    "steps": [
+     "Try the ball and the bag: 3 + 7 = 10.",
+     "10 is more than 8. It is too much.",
+     "Keep the ball. Try the book for QR 5.",
+     "So 3 + 5 = 8. Lulwa can buy the ball and the book."
+    ],
+    "why": "The 2 prices together must be 8 or less.",
+    "say": [
+     "Add the 2 prices.",
+     "Is it 8 or less?",
+     "Then Lulwa can buy them."
+    ],
+    "answer": "Lulwa can buy the ball and the book: QR 8.",
+    "pic": {
+     "fp": "hlpwq9",
+     "make": [
+      [
+       "Put out QR 8 for Lulwa.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "n1",
+           "n1"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Pick 2 things. Try the ball and the bag.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122
+         ],
+         [
+          "ring",
+          108,
+          2,
+          88,
+          122
+         ]
+        ]
+       }
+      ],
+      [
+       "Use counters: 3 for the ball, 7 for the bag. Compare with 8.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            3,
+            "r"
+           ],
+           [
+            7,
+            "g"
+           ]
+          ],
+          {
+           "per": 10,
+           "lab": "ball and bag"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            8,
+            "b"
+           ],
+           [
+            2,
+            "e"
+           ]
+          ],
+          {
+           "per": 10,
+           "lab": "Lulwa: 8"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "It is too much. Put the bag back. Pick another thing.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122
+         ],
+         [
+          "x",
+          112,
+          4,
+          80,
+          118
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to each price.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Lulwa has QR 8. Draw a bar for QR 8.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Lulwa",
+           "parts": [
+            [
+             8,
+             "QR 8",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Try the ball and the bag. Is the bar too long?",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "ring",
+           4,
+           2,
+           86,
+           122
+          ],
+          [
+           "ring",
+           110,
+           2,
+           84,
+           122
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Lulwa",
+           "parts": [
+            [
+             8,
+             "QR 8",
+             "g"
+            ]
+           ]
+          },
+          {
+           "lab": "Buy",
+           "parts": [
+            [
+             3,
+             "ball 3"
+            ],
+            [
+             7,
+             "bag 7",
+             "p"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Too long. Keep the ball. Find a price that fits the gap.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           4,
+           2,
+           86,
+           122
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Lulwa",
+           "parts": [
+            [
+             8,
+             "QR 8",
+             "g"
+            ]
+           ]
+          },
+          {
+           "lab": "Buy",
+           "parts": [
+            [
+             3,
+             "ball 3"
+            ],
+            [
+             5,
+             "?",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle 2 things that make QR 8 or less.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122
+         ],
+         [
+          "ring",
+          110,
+          2,
+          84,
+          122
+         ]
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Lulwa",
+          "parts": [
+           [
+            8,
+            "QR 8",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Buy",
+          "parts": [
+           [
+            3,
+            "ball 3"
+           ],
+           [
+            7,
+            "bag 7",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122
+         ],
+         [
+          "ring",
+          110,
+          2,
+          84,
+          122
+         ]
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Lulwa",
+          "parts": [
+           [
+            8,
+            "QR 8",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Buy",
+          "parts": [
+           [
+            3,
+            "ball 3"
+           ],
+           [
+            7,
+            "bag 7",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122
+         ],
+         [
+          "ring",
+          322,
+          2,
+          86,
+          122
+         ]
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Lulwa",
+          "parts": [
+           [
+            8,
+            "QR 8",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Buy",
+          "parts": [
+           [
+            3,
+            "ball 3"
+           ],
+           [
+            5,
+            "book 5",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "ring",
+          4,
+          2,
+          86,
+          122,
+          "b"
+         ],
+         [
+          "ring",
+          322,
+          2,
+          86,
+          122,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Lulwa",
+          "parts": [
+           [
+            8,
+            "QR 8",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "Buy",
+          "parts": [
+           [
+            3,
+            "ball 3"
+           ],
+           [
+            5,
+            "book 5",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    "note": "Many answers: ball and pencil (QR 4), ball and book (QR 8), bag and pencil (QR 8), pencil and book (QR 6).",
+    "ask": "Lulwa has QR 8. Find 2 things Lulwa can buy together. Circle them."
+   },
+   "g3": {
+    "say": "Add 2 prices and check they are not more than QR 8.",
+    "ask": "What do the ball and pencil cost in all?",
+    "right": "Any 2 that make QR 8 or less, like ball and pencil (QR 4).",
+    "mistake": "Picks bag and book, which cost QR 12, more than QR 8."
+   },
+   "materials": "1 QR 5 note, 3 QR 1 notes"
+  }
+ ]
+}

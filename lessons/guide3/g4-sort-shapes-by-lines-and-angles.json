@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Sara says a triangle can have parallel sides, so check it again.",
+   "say": "Omar says a right triangle can have parallel sides, so check each side.",
    "ask": "Do lines that meet stay the same distance apart?",
    "look_for": {
     "right": "False. Each side meets the other 2 sides.",
-    "mistake": "Says True: does not make the sides longer."
+    "mistake": "Says True: sees the right angle and mixes up perpendicular and parallel."
    }
   },
   {

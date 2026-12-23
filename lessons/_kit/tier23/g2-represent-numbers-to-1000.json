@@ -25,6 +25,8 @@
   "bd3219d019": "Fewer: find only the hidden hundreds first (5 − 3 = 2). Then tens, then ones.",
   "d15de10543": "Prerequisite first: exchange 10 rods for 1 flat. Then show 12 tens is 1 hundred and 2 tens.",
   "4bdab6cc40": "Pattern first: 500 and 10 make 510, 500 and 20 make 520. Then 500 and ? make 540.",
-  "0e3015feaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "0e3015feaf": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4939690084": "Smaller: 400 and 3 first (403). Then 400, 60 and 3.",
+  "e392c31b58": "Fewer: find only the hidden hundreds first (4 − 3 = 1). Then tens, then ones."
  }
 }

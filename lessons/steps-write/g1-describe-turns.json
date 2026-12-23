@@ -442,5 +442,22 @@
   ],
   "answer": "True",
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["turn", 0, 90, "start: up"]]}, {"k": "gk", "p": [["turn", 0, 360, "full turn"]]}, {"k": "gk", "p": [["turn", 0, 360, "back at the start"], ["opt", [["True", "now"], "False"], {"per": 2}]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: do the 2 quarter turns end the same?",
+  "steps": [
+   "Start at the top. A quarter turn clockwise stops at the right.",
+   "Start at the top again. Go counterclockwise.",
+   "A quarter turn stops at the left this time.",
+   "So the turns do not end the same. Circle False."
+  ],
+  "why": "A quarter turn goes to one side. The other way goes to the other side.",
+  "say": [
+   "One stops right. One stops left.",
+   "They do not end the same."
+  ],
+  "answer": "False. One faces right and one faces left.",
+  "pic": {"fp": "z8kbdy", "make": [["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090 12L1114.8 47.2L1098.8 47.2L1098.8 92L1081.2 92L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 1 a quarter turn clockwise. It points right.", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 2 a quarter turn counterclockwise. Where does it point?", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]], "see": [["Look at the 2 circles. Both turns start at the top.", {"k": "own", "marks": [["ring", 61, 5, 26, 24], ["ring", 251, 5, 26, 24]], "crop": [0, -14, 338, 190]}], ["Clockwise: go round 1 fourth of the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}], ["Counterclockwise: go the other way from the top. Finish the quarter turn.", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}], ["So do both turns stop at the same place? Circle True or False.", [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190]}, [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190], "h": 190}, {"k": "cards", "items": ["True", "False"]}]], "first": true},
+  "ask": "True or false? A quarter turn clockwise ends the same as a quarter turn counterclockwise. Explain. {True|*False} // I know because [one faces right and one faces left]."
  }
 }

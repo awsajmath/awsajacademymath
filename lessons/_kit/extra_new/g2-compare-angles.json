@@ -1,0 +1,34 @@
+{
+ "id": "G2_Compare_angles",
+ "module": "g2_compare_angles",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Is the angle between the hands acute or obtuse?\", svg=BIG(clock(11, 0)), work=AO, a=\"acute\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;11:00&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;11:00&quot;}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 30, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;angle&quot;, &quot;deg&quot;: 30, &quot;base&quot;: 90, &quot;ask&quot;: &quot;kind&quot;}]\"></div><h4>Introduce</h4><p>In this problem we look at clock hands.</p><h4>Teaching point</h4><p>At 11 o’clock the hands are closer than a right angle: acute.</p><h4>How to do it</h4><ol><li>Put the checker on the hands.</li><li>Smaller: acute.</li></ol><h4>ELL access</h4><p>Students say: “*Acute* is smaller / than a right angle. | The hands are closer / than a right angle. / It is [acute].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 11 o'clock and 8 o'clock. Ask, which hands are closer?</p><h4>Watch for</h4><p>Saying obtuse. Response: “Hold the checker on the hands.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;11:00&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 11:00.</li><li>Hold the checker on the hands.</li><li>Check if the hands fit inside the corner.</li></ol><h5>Visual</h5><ol><li>Point to the 2 hands on the clock.</li><li>Trace a square corner from 9 to 12.</li><li>Look where the blue hand is.</li></ol><h5>Teacher words</h5><p>“The hands make an angle.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the card: acute or obtuse?&quot;, &quot;choices&quot;: [&quot;acute&quot;, &quot;obtuse&quot;], &quot;answer&quot;: &quot;acute&quot;, &quot;correct_when&quot;: &quot;Shows acute: acute&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;11:00&quot;}, &quot;pics&quot;: {&quot;acute&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M14 80 L88 80 M14 80 L70 30\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;obtuse&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M40 80 L90 80 M40 80 L10 30\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: the name of the angle between the hands at 11 o'clock.",
+    "steps": [
+     "Put a paper corner at the middle of the clock, one side on the minute hand.",
+     "The hour hand is inside the paper corner. The angle is smaller.",
+     "So the angle is acute. Circle acute."
+    ],
+    "why": "The angle between the hands is smaller than a square corner.",
+    "say": [
+     "Check with a paper corner.",
+     "It is smaller than a right angle.",
+     "It is acute."
+    ],
+    "answer": "The angle is acute."
+   },
+   "g3": {
+    "say": "I hold the right-angle checker on the angle.",
+    "ask": "Is the angle acute or obtuse?",
+    "right": "acute",
+    "mistake": "Circles obtuse: thinks longer arms make a bigger angle."
+   },
+   "materials": "1 clock, 1 right-angle checker"
+  }
+ ]
+}

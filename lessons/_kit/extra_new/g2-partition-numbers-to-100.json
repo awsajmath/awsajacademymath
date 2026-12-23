@@ -1,0 +1,422 @@
+{
+ "id": "G2_Partition_numbers_to_100",
+ "module": "g2_partition_numbers_to_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 5,
+   "item": "dict(prompt=\"Sara says: “64 = 6 + 4.” Is Sara right? Circle Yes or No.\", svg=B(6, 4, 15), work=yes_no(), a=\"No. 64 = 60 + 4. The 6 is worth 60.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we check Sara.</p><h4>Teaching point</h4><p>6 + 4 = 10, not 64. 64 = 60 + 4. Sara is not right.</p><h4>How to do it</h4><ol><li>What is 6 worth? 60.</li><li>Circle No.</li></ol><h4>Teacher words</h4><p>“What is the 6 worth? Is Sara right?”</p><h4>ELL access</h4><p>Students say: “*6 tens* is 60. | 6 + 4 = 10, not 64. / 64 = [60] + [4]. / Sara is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: say 64 is 6 tens and 4 ones. Ask, what is 6 tens worth?</p><h4>Watch for</h4><p>Circling Yes. Response: “Add 6 + 4. Is it 64?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the value of the tens digit. Count rods in 10s and say what they are worth.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 64 with 6 rods and 4 cubes.</li><li>Build 6 + 4 with 10 cubes.</li><li>Put them side by side.</li><li>Compare them.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 64, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 6 rods.</li><li>Count them in 10s.</li><li>Point to the 4 cubes.</li><li>Draw a part-whole model for 64.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 64, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div><h5>Teacher words</h5><p>“The 6 is worth 60.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 4], &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 64, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Sara right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 64 = 60 + 4. The 6 is worth 60.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 4], &quot;answer&quot;: 10}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Sara right that 64 = 6 + 4?",
+    "steps": [
+     "Add Sara's numbers. 6 + 4 = 10.",
+     "10 is not 64.",
+     "The 6 in 64 is 6 tens. It is worth 60.",
+     "So Sara is not right. 64 = 60 + 4. Circle No."
+    ],
+    "why": "The 6 is in the tens place, so it is worth 60, not 6.",
+    "say": [
+     "The 6 in 64 is 60.",
+     "6 + 4 = 10, not 64.",
+     "64 = 60 + 4."
+    ],
+    "answer": "No. 64 = 60 + 4. The 6 is worth 60.",
+    "pic": {
+     "make": [
+      [
+       "Build 64. Take 6 rods and 4 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          4,
+          {
+           "lab": "64"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now do what Sara says. Take 6 counters and 4 counters. 6 + 4 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           4,
+           {
+            "lab": "64"
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             6,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "6 + 4 = ?",
+            "per": 11
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "6 + 4 = 10. Look at 64 and 10. Do they show the same number?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           4,
+           {
+            "lab": "64"
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             6,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "6 + 4 = 10",
+            "per": 11
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the card. This is 64. Sara says it is 6 + 4.",
+       {
+        "k": "own",
+        "crop": [
+         -50,
+         -6,
+         292,
+         196
+        ]
+       }
+      ],
+      [
+       "The 6 in 64 is the 6 rods. What are 6 tens worth?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M0,0 h133 v158 h-133 Z",
+          "r"
+         ],
+         [
+          "t",
+          66,
+          175,
+          "6 tens = ?",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         -50,
+         -6,
+         292,
+         196
+        ]
+       }
+      ],
+      [
+       "6 tens are worth 60. The 4 in 64 is the 4 cubes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M0,0 h133 v158 h-133 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M142,114 h44 v44 h-44 Z",
+          "r"
+         ],
+         [
+          "t",
+          66,
+          175,
+          "60",
+          "b",
+          24
+         ],
+         [
+          "t",
+          164,
+          175,
+          "4",
+          "b",
+          24
+         ]
+        ],
+        "crop": [
+         -50,
+         -6,
+         292,
+         196
+        ]
+       }
+      ],
+      [
+       "Sara adds only 6 and 4. 6 + 4 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           66,
+           175,
+           "60",
+           "b",
+           24
+          ],
+          [
+           "t",
+           164,
+           175,
+           "4",
+           "b",
+           24
+          ]
+         ],
+         "crop": [
+          -50,
+          -6,
+          292,
+          196
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             6,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "6 + 4 = ?",
+            "per": 11
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "6 + 4 = 10.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           66,
+           175,
+           "60",
+           "b",
+           24
+          ],
+          [
+           "t",
+           164,
+           175,
+           "4",
+           "b",
+           24
+          ]
+         ],
+         "crop": [
+          -50,
+          -6,
+          292,
+          196
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             6,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "6 + 4 = 10",
+            "per": 11
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare 64 on the card with 10. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           66,
+           175,
+           "60",
+           "b",
+           24
+          ],
+          [
+           "t",
+           164,
+           175,
+           "4",
+           "b",
+           24
+          ]
+         ],
+         "crop": [
+          -50,
+          -6,
+          292,
+          196
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             6,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "10",
+            "per": 11
+           }
+          ],
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "wkwopv"
+    }
+   },
+   "g3": {
+    "say": "Let's add 6 + 4 and check.",
+    "ask": "Is Sara right?",
+    "right": "No. 64 = 60 + 4. The 6 is worth 60.",
+    "mistake": "Circles Yes: reads the digits 6 and 4, not 60 and 4."
+   },
+   "materials": "6 base 10 rods, 14 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Partition 52 a different way.\", svg=BPW(4, 12, 52, [40, None]), work=fr(\"52 = 40 + {B}\"), a=\"12\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we partition 52 a new way.</p><h4>Teaching point</h4><p>4 tens 12 ones: 52 = 40 + 12.</p><h4>How to do it</h4><ol><li>Count the rods: 40.</li><li>Count the cubes: 12.</li></ol><h4>Teacher words</h4><p>“Break 1 ten. How many tens now? How many ones now?”</p><h4>ELL access</h4><p>Students say: “I *exchange* 1 ten / for 10 ones. | 4 tens and [12] ones. / 52 = 40 + [12].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 ten and 2 ones is 12. Then 52 = 40 + 12.</p><h4>Watch for</h4><p>Writing 2. Response: “Count every cube.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make 1 ten. Exchange a real rod for 10 cubes and count the ones.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 52, &quot;parts&quot;: [40, 12]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 52: 5 rods, 2 cubes.</li><li>Exchange 1 rod for 10 cubes.</li><li>Count the rods.</li><li>Count the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 52, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 52 at the top and 40 in one part.</li><li>Find the other part.</li><li>Write it in the empty part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 52, &quot;parts&quot;: [40, &quot;?&quot;], &quot;answer&quot;: 12}]\"></div><h5>Teacher words</h5><p>“I broke 1 ten into 10 ones. The whole is the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 52, &quot;parts&quot;: [40, 12]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 2}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 52, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the part-whole model to partition 52 a different way.&quot;, &quot;correct_when&quot;: &quot;Builds it: 12&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 52, &quot;parts&quot;: [40, 12]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 52 = 40 + ?",
+    "steps": [
+     "52 is 5 tens and 2 ones.",
+     "Break 1 ten into 10 ones.",
+     "Now there are 4 tens and 12 ones.",
+     "So 52 = 40 + 12."
+    ],
+    "why": "We exchanged 1 ten for 10 ones. 40 + 12 is still 52.",
+    "say": [
+     "I exchange 1 ten for 10 ones.",
+     "4 tens and 12 ones.",
+     "52 = 40 + 12."
+    ],
+    "answer": "The missing part is 12."
+   },
+   "g3": {
+    "say": "Break 1 ten into 10 ones, then count the cubes.",
+    "ask": "What is 52 = 40 + what?",
+    "right": "12",
+    "mistake": "Writes 2: forgets the 10 ones from the broken ten."
+   },
+   "materials": "5 base 10 rods, 12 base 10 unit cubes"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "id": "G3_6_times_table_and_division_facts",
+ "module": "g3_6_times_table_and_division_facts",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Sort the numbers. Write each one in the table.\", svg=__import__(\"svg\").stack(cards([27, 12, 26, 42, 51, 30], w=72, h=54), sort_rows([\"Multiple of 6\", \"Not a multiple of 6\"], w=520, lw=200, h=70), gap=18), work=\"\", a=\"Multiple of 6: 12, 42, 30. Not: 27, 26, 51.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we sort multiples of 6.</p><h4>Teaching point</h4><p>A multiple of 6 is in the 6s count; it is always even. 27 and 51 are odd, 26 is not in the count.</p><h4>How to do it</h4><ol><li>Read a card.</li><li>Is it in the 6s? Check the track.</li><li>Write it in the right row.</li></ol><h4>ELL access</h4><p>Students say: “A *multiple* of 6 / is in the 6s count. / It is always even. | [12], [42] and [30] are. / [27], [26] and [51] are not.”</p><h4>Tier 2-3 access</h4><p>Fewer: sort 12, 27 and 30 only. Count in 6s to 30.</p><h4>Watch for</h4><p>Putting 26 with the multiples (it is even). Response: “Even, but is 26 in the 6s count?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a stick of 6 cubes.</li><li>Jump it along a printed number track in 6s to 66.</li><li>Put a counter on each number you land on.</li><li>Check each card number for a counter.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;n&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Shade the 6s on a hundred square.</li><li>Find each card number on the square.</li><li>Write it in the table: shaded or not shaded.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;}]\"></div><h5>Teacher words</h5><p>“A multiple of 6 makes rows of 6 with none left over.”</p><h5>More ideas</h5><p>Sort only 12, 27 and 30 first.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 6}, {&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 6}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div>",
+   "steps": {
+    "goal": "We decide: which numbers are multiples of 6?",
+    "steps": [
+     "Count in 6s: 6, 12, 18, 24, 30, 36, 42.",
+     "12, 30 and 42 are in the count. Multiples of 6.",
+     "27 and 51 are odd. Not multiples of 6.",
+     "26 is between 24 and 30. Not a multiple of 6.",
+     "So multiples of 6: 12, 42, 30. Not: 27, 26, 51."
+    ],
+    "why": "12, 42 and 30 are in the 6s count. 27, 26 and 51 are not.",
+    "say": [
+     "Count in 6s to 42.",
+     "12, 30 and 42 are multiples.",
+     "27, 26 and 51 are not."
+    ],
+    "answer": "The multiples of 6 are 12, 42 and 30, and 27, 26 and 51 are not.",
+    "pic": {
+     "make": [
+      [
+       "Take 12 counters. Make rows of 6. No counters are left over.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 6
+       }
+      ],
+      [
+       "Make groups of 6 with 27 counters. Then with 26 counters. Some are left over.",
+       [
+        {
+         "k": "grp",
+         "n": 4,
+         "each": 6,
+         "left": 3
+        },
+        {
+         "k": "grp",
+         "n": 4,
+         "each": 6,
+         "left": 2
+        }
+       ]
+      ],
+      [
+       "Take 51 counters. Make groups of 6. 3 are left over.",
+       {
+        "k": "grp",
+        "n": 8,
+        "each": 6,
+        "left": 3
+       }
+      ],
+      [
+       "Take 42 counters. Make rows of 6. Then take 30 counters. Are any left over?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 6
+        },
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 6
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the 6 cards. A multiple of 6 is a number in the 6s count.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         540,
+         72
+        ]
+       }
+      ],
+      [
+       "Look at the 6s on the line. Find 12, 42 and 30. Are they on a mark?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           84,
+           0,
+           78,
+           60
+          ],
+          [
+           "ring",
+           252,
+           0,
+           78,
+           60
+          ],
+          [
+           "ring",
+           420,
+           0,
+           78,
+           60
+          ]
+         ],
+         "h": 100,
+         "crop": [
+          -4,
+          -4,
+          540,
+          72
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 66,
+         "step": 6,
+         "pts": [
+          [
+           12,
+           "12",
+           "o"
+          ],
+          [
+           30,
+           "30",
+           "o"
+          ],
+          [
+           42,
+           "42",
+           "o"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Find 27 and 26. Are they on a mark or between 2 marks?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           0,
+           0,
+           78,
+           60
+          ],
+          [
+           "ring",
+           168,
+           0,
+           78,
+           60
+          ]
+         ],
+         "h": 100,
+         "crop": [
+          -4,
+          -4,
+          540,
+          72
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 66,
+         "step": 6,
+         "pts": [
+          [
+           26,
+           "26",
+           "p"
+          ],
+          [
+           27,
+           "27",
+           "p"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Find 51. Is it on a mark or between 2 marks?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           336,
+           0,
+           78,
+           60
+          ]
+         ],
+         "h": 100,
+         "crop": [
+          -4,
+          -4,
+          540,
+          72
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 66,
+         "step": 6,
+         "pts": [
+          [
+           51,
+           "51",
+           "p"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write each number in the correct row of the table.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          84,
+          0,
+          78,
+          60
+         ],
+         [
+          "ring",
+          252,
+          0,
+          78,
+          60
+         ],
+         [
+          "ring",
+          420,
+          0,
+          78,
+          60
+         ]
+        ],
+        "h": 100,
+        "crop": [
+         -4,
+         -4,
+         540,
+         72
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 66,
+        "step": 6,
+        "pts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          30,
+          "30",
+          "o"
+         ],
+         [
+          42,
+          "42",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          84,
+          0,
+          78,
+          60
+         ],
+         [
+          "ring",
+          252,
+          0,
+          78,
+          60
+         ],
+         [
+          "ring",
+          420,
+          0,
+          78,
+          60
+         ]
+        ],
+        "h": 100,
+        "crop": [
+         -4,
+         -4,
+         540,
+         72
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 66,
+        "step": 6,
+        "pts": [
+         [
+          12,
+          "12",
+          "o"
+         ],
+         [
+          30,
+          "30",
+          "o"
+         ],
+         [
+          42,
+          "42",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          0,
+          0,
+          78,
+          60
+         ],
+         [
+          "ring",
+          336,
+          0,
+          78,
+          60
+         ]
+        ],
+        "h": 100,
+        "crop": [
+         -4,
+         -4,
+         540,
+         72
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 66,
+        "step": 6,
+        "pts": [
+         [
+          27,
+          "27",
+          "p"
+         ],
+         [
+          51,
+          "51",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          168,
+          0,
+          78,
+          60
+         ]
+        ],
+        "h": 100,
+        "crop": [
+         -4,
+         -4,
+         540,
+         72
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 66,
+        "step": 6,
+        "pts": [
+         [
+          26,
+          "26",
+          "p"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         263,
+         116,
+         "12",
+         "b",
+         34
+        ],
+        [
+         "t",
+         363,
+         116,
+         "42",
+         "b",
+         34
+        ],
+        [
+         "t",
+         463,
+         116,
+         "30",
+         "b",
+         34
+        ],
+        [
+         "t",
+         263,
+         186,
+         "27",
+         "b",
+         34
+        ],
+        [
+         "t",
+         363,
+         186,
+         "26",
+         "b",
+         34
+        ],
+        [
+         "t",
+         463,
+         186,
+         "51",
+         "b",
+         34
+        ]
+       ]
+      }
+     ],
+     "fp": "167il6l"
+    }
+   },
+   "g3": {
+    "say": "Sort each number: a multiple of 6 or not.",
+    "ask": "Is 26 in the 6s count?",
+    "right": "Multiple of 6: 12, 42, 30. Not: 27, 26, 51.",
+    "mistake": "Puts 26 with the multiples because it is even."
+   },
+   "materials": "6 linking cubes, 11 counters, 1 number track"
+  }
+ ]
+}

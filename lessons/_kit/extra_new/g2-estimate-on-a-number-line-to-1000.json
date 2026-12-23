@@ -1,0 +1,1675 @@
+{
+ "id": "G2_Estimate_on_a_number_line_to_1000",
+ "module": "g2_estimate_number_line_to_1000",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Halfway is 500. Circle left or right.\", svg=nl(0, 1000, 2, labels=\"all\", red=[500], **H),\n work=frame(f'200 is to the {pick(\"left\", \"right\")}') + frame(f'600 is to the {pick(\"left\", \"right\")}'), a=\"200 is to the left · 600 is to the right\",\n notes=\"SAY: 'Left means less than halfway. Right means more than halfway.' ASK: 'Is 200 more or less than 500?' (Less, so left.) Partners circle and say: '600 is more than 500, so it is to the right.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200, 500, 600]}]\"></div><h4>Introduce</h4><p>In this problem we say if 200 and 600 are left or right of halfway.</p><h4>Teaching point</h4><p>Left of halfway = less than 500; right = more than 500, because numbers get bigger to the right.</p><h4>How to do it</h4><ol><li>Halfway is 500.</li><li>200 is less than 500: left.</li><li>600 is more than 500: right.</li></ol><h4>Teacher words</h4><p>“Is 200 more or less than 500?”</p><h4>Students say</h4><p>“Halfway is 500. Less is left, more is right. 200 is to the left. 600 is to the right.”</p><h4>ELL access</h4><p>Students say: “*Halfway* is 500. / Less is left, / more is right. | 200 is to the [left]. / 600 is to the [right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: point to the left and right of 500. Ask, is 200 less or more than 500?</p><h4>Watch for</h4><p>Mixing up left and right. Response: “Numbers get bigger to the right.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. Half of 10 is 5, half of 100 is 50. Fold a paper strip in half.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200, 500, 600]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 500 on your desk number line, 0 to 1,000.</li><li>Put a counter on 200.</li><li>Put a counter on 600.</li><li>Look which side of 500 each counter is on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [500]}]\"></div><h5>Visual</h5><ol><li>Point to the red 500 in the middle.</li><li>Point to where 200 goes.</li><li>Point to where 600 goes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [500]}]\"></div><h5>Teacher words</h5><p>“Less than 500: left. More: right.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;n&quot;: 200, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200, 500, 600]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 100}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to left or right.&quot;, &quot;at&quot;: &quot;left&quot;, &quot;correct_when&quot;: &quot;Points to 200 is to the left \\u00b7 600 is to the right&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 500, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [200, 500, 600]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is each number left or right of halfway?",
+    "steps": [
+     "Halfway is 500.",
+     "200 is less than 500.",
+     "600 is more than 500.",
+     "So 200 is to the left. 600 is to the right."
+    ],
+    "why": "Numbers get bigger to the right, so less is left and more is right.",
+    "say": [
+     "Halfway is 500.",
+     "Less is left.",
+     "More is right."
+    ],
+    "answer": "200 is to the left. 600 is to the right.",
+    "pic": {
+     "fp": "lcqpyn",
+     "make": [
+      [
+       "Put tape on the floor. Put 0 at one end and 1,000 at the other end.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 1000,
+        "lab": [
+         0,
+         1000
+        ]
+       }
+      ],
+      [
+       "Make a mark for every 100. Fold the tape in half to find 500.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": [
+         0,
+         500,
+         1000
+        ],
+        "half": 500
+       }
+      ],
+      [
+       "Start at 0. Walk 2 marks. Stand on 200. You did not get to 500.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": [
+         0,
+         500,
+         1000
+        ],
+        "half": 500,
+        "pts": [
+         [
+          200,
+          "200",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now walk to 600. Do you pass 500?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1000,
+         "step": 100,
+         "lab": [
+          0,
+          500,
+          1000
+         ],
+         "half": 500,
+         "pts": [
+          [
+           200,
+           "200",
+           "g"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "600",
+           "put this card"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It goes from 0 to 1,000. 500 is halfway.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          170,
+          41,
+          60,
+          36
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         400,
+         114
+        ]
+       }
+      ],
+      [
+       "Put 200 on the line. 2 hundreds are less than 5 hundreds.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          109.2,
+          22,
+          "g"
+         ],
+         [
+          "t",
+          109.2,
+          -2,
+          "200",
+          "g",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         400,
+         114
+        ]
+       }
+      ],
+      [
+       "Compare 600 with 500. Look at the hundreds: 6 hundreds and 5 hundreds.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           170,
+           41,
+           60,
+           36
+          ]
+         ],
+         "crop": [
+          0,
+          -24,
+          400,
+          114
+         ],
+         "h": 130
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "500",
+          "600"
+         ],
+         "hl": [
+          "H"
+         ]
+        }
+       ]
+      ],
+      [
+       "So find the side for each number. Circle left or right for 200 and for 600.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           109.2,
+           22,
+           "g"
+          ],
+          [
+           "t",
+           109.2,
+           -2,
+           "200",
+           "g",
+           22
+          ]
+         ],
+         "crop": [
+          0,
+          -24,
+          400,
+          114
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          [
+           "200",
+           "left or right?"
+          ],
+          [
+           "600",
+           "left or right?"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         170,
+         41,
+         60,
+         36
+        ]
+       ],
+       "crop": [
+        0,
+        -24,
+        400,
+        114
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         109.2,
+         22,
+         "g"
+        ],
+        [
+         "t",
+         109.2,
+         -2,
+         "200",
+         "g",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -24,
+        400,
+        114
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          170,
+          41,
+          60,
+          36
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         400,
+         114
+        ],
+        "h": 130
+       },
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "rows": [
+         "500",
+         "600"
+        ],
+        "hl": [
+         "H"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          109.2,
+          22,
+          "g"
+         ],
+         [
+          "t",
+          109.2,
+          -2,
+          "200",
+          "g",
+          22
+         ],
+         [
+          "dot",
+          230.1,
+          22,
+          "b"
+         ],
+         [
+          "t",
+          230.1,
+          -2,
+          "600",
+          "b",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -24,
+         400,
+         114
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "200: left",
+         "600: right"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Numbers less than 500 go to the left of halfway.",
+    "ask": "Is 200 to the left or right of 500?",
+    "right": "200 is to the left · 600 is to the right",
+    "mistake": "Says 600 is to the left: thinks big numbers go on the left."
+   },
+   "materials": "1 number line (0 to 1,000), 3 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(prompt=\"Estimate the numbers the arrows point to.\", svg=nl(0, 1000, 10, labels=[0, 500, 1000], arrows=[(250, None), (550, None), (950, None)], **H),\n work=\"\", a=\"about 250 · about 550 · about 950 (each is halfway between two hundreds)\",\n notes=\"ASK: 'What is each interval worth?' (100.) For each arrow: 'Which two hundreds is it between? Is it halfway?' Accept close answers: 250, 550, 950.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [{&quot;at&quot;: 250, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 950, &quot;show&quot;: &quot;?&quot;}], &quot;answers&quot;: [250, 550, 950]}]\"></div><h4>Introduce</h4><p>In this problem we estimate 3 arrows on a line from 0 to 1,000.</p><h4>Teaching point</h4><p>Estimate arrows between hundreds: halfway between two hundreds ends in 50.</p><h4>How to do it</h4><ol><li>Each interval is worth 100.</li><li>Find the two hundreds each arrow is between.</li><li>Each arrow is halfway: about 250, 550, 950.</li></ol><h4>Teacher words</h4><p>“Which two hundreds is it between? Is it halfway?”</p><h4>Students say</h4><p>“Each step is 100. Each arrow is halfway between two hundreds. About 250, about 550, about 950.”</p><h4>ELL access</h4><p>Students say: “Each step is 100. / Each arrow is *halfway* / between two hundreds. | About [250], / about [550], / about [950].”</p><h4>Tier 2-3 access</h4><p>Fewer: do one arrow only. Find the two hundreds it is between, then halfway.</p><h4>Watch for</h4><p>Writing 5 or 600 (snapping). Response: “On a mark or between marks?”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. Half of 10 is 5, half of 100 is 50. Fold a paper strip in half.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [250, 550, 950]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take your desk number line, 0 to 1,000, marked in 100s.</li><li>Put a counter at each arrow, halfway between 2 hundreds.</li><li>Read the hundreds on each side of each counter.</li><li>Write the number halfway between them.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [{&quot;answer&quot;: 250, &quot;at&quot;: 250, &quot;show&quot;: &quot;?&quot;}, {&quot;answer&quot;: 550, &quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;answer&quot;: 950, &quot;at&quot;: 950, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 100, &quot;to&quot;: 1000}]\"></div><h5>Visual</h5><ol><li>Point to each orange arrow.</li><li>Count the marks in 100s to each arrow.</li><li>Find the middle of the 2 marks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [{&quot;answer&quot;: 250, &quot;at&quot;: 250, &quot;show&quot;: &quot;?&quot;}, {&quot;answer&quot;: 550, &quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;answer&quot;: 950, &quot;at&quot;: 950, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 100, &quot;to&quot;: 1000}]\"></div><h5>Teacher words</h5><p>“Halfway between 500 and 600 is 550.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;n&quot;: 250, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [{&quot;at&quot;: 250, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 950, &quot;show&quot;: &quot;?&quot;}], &quot;answers&quot;: [250, 550, 950]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 100}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the number the arrow shows.&quot;, &quot;choices&quot;: [240, 250, 260], &quot;answer&quot;: 250, &quot;correct_when&quot;: &quot;Points to or taps 250: 250 \\u00b7 about 550 \\u00b7 about 950 (each is halfway between two hundreds)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 500, 1000], &quot;marks&quot;: [{&quot;at&quot;: 250, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 950, &quot;show&quot;: &quot;?&quot;}], &quot;answers&quot;: [250, 550, 950]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: about what number each arrow points to.",
+    "steps": [
+     "There are 10 intervals from 0 to 1,000.",
+     "1,000 ÷ 10 = 100. Each interval is 100.",
+     "First arrow: halfway between 200 and 300. About 250.",
+     "Second arrow: halfway between 500 and 600. About 550.",
+     "Third arrow: halfway between 900 and 1,000. About 950.",
+     "So the arrows show about 250, 550 and 950."
+    ],
+    "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+    "say": [
+     "Find the 2 marks.",
+     "Is it halfway?",
+     "About 250, 550 and 950."
+    ],
+    "answer": "The arrows show about 250, 550 and 950.",
+    "ask": "Estimate the numbers the arrows point to.",
+    "pic": {
+     "fp": "e8d27y",
+     "first": true,
+     "make": [
+      [
+       "Hold a counting stick with 10 equal parts. One end is 0. The other end is 1,000.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": "ends"
+       }
+      ],
+      [
+       "Put a counter where the first arrow points. Which 2 marks is it between?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": "ends",
+        "pts": [
+         [
+          250,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put counters for the other 2 arrows. Is each one halfway between 2 marks?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": "ends",
+        "pts": [
+         [
+          250,
+          "?"
+         ],
+         [
+          550,
+          "?"
+         ],
+         [
+          950,
+          "?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 3 arrows. No arrow points to a mark.",
+       {
+        "k": "own",
+        "crop": [
+         12,
+         0,
+         384,
+         142
+        ]
+       }
+      ],
+      [
+       "Count the intervals: 10. How much is each interval? 1,000 ÷ 10 = ?",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "crop": [
+          12,
+          0,
+          384,
+          142
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1000,
+         "step": 100,
+         "lab": [
+          0,
+          500,
+          1000
+         ],
+         "jumps": [
+          [
+           0,
+           100,
+           "1"
+          ],
+          [
+           100,
+           200,
+           "2"
+          ],
+          [
+           200,
+           300,
+           "3"
+          ],
+          [
+           300,
+           400,
+           "4"
+          ],
+          [
+           400,
+           500,
+           "5"
+          ],
+          [
+           500,
+           600,
+           "6"
+          ],
+          [
+           600,
+           700,
+           "7"
+          ],
+          [
+           700,
+           800,
+           "8"
+          ],
+          [
+           800,
+           900,
+           "9"
+          ],
+          [
+           900,
+           1000,
+           "10"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Each interval is 100. Write the hundreds.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "crop": [
+          12,
+          0,
+          384,
+          142
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1000,
+         "step": 100
+        }
+       ]
+      ],
+      [
+       "The first arrow is halfway between 200 and 300. What number is halfway?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          109.1,
+          88,
+          139.4,
+          88,
+          "p"
+         ],
+         [
+          "t",
+          109.1,
+          122,
+          "200",
+          "p",
+          20
+         ],
+         [
+          "t",
+          139.4,
+          122,
+          "300",
+          "p",
+          20
+         ],
+         [
+          "t",
+          124.3,
+          23,
+          "?",
+          "b",
+          27
+         ]
+        ],
+        "crop": [
+         12,
+         0,
+         384,
+         142
+        ]
+       }
+      ],
+      [
+       "So find the 2 hundreds next to each arrow. Write the 3 numbers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          109.1,
+          88,
+          139.4,
+          88,
+          "p"
+         ],
+         [
+          "t",
+          109.1,
+          122,
+          "200",
+          "p",
+          20
+         ],
+         [
+          "t",
+          139.4,
+          122,
+          "300",
+          "p",
+          20
+         ],
+         [
+          "line",
+          200,
+          88,
+          230.3,
+          88,
+          "p"
+         ],
+         [
+          "fill",
+          176,
+          108,
+          46,
+          28,
+          "w"
+         ],
+         [
+          "t",
+          198,
+          122,
+          "500",
+          "p",
+          20
+         ],
+         [
+          "t",
+          233,
+          122,
+          "600",
+          "p",
+          20
+         ],
+         [
+          "line",
+          321.2,
+          88,
+          351.4,
+          88,
+          "p"
+         ],
+         [
+          "fill",
+          318,
+          108,
+          62,
+          28,
+          "w"
+         ],
+         [
+          "t",
+          317,
+          122,
+          "900",
+          "p",
+          20
+         ],
+         [
+          "t",
+          356,
+          122,
+          "1,000",
+          "p",
+          20
+         ],
+         [
+          "t",
+          124.3,
+          23,
+          "?",
+          "b",
+          27
+         ],
+         [
+          "t",
+          215.1,
+          23,
+          "?",
+          "b",
+          27
+         ],
+         [
+          "t",
+          336.3,
+          23,
+          "?",
+          "b",
+          27
+         ]
+        ],
+        "crop": [
+         12,
+         0,
+         384,
+         142
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "crop": [
+         12,
+         0,
+         384,
+         142
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100,
+        "lab": [
+         0,
+         500,
+         1000
+        ],
+        "jumps": [
+         [
+          0,
+          100,
+          "1"
+         ],
+         [
+          100,
+          200,
+          "2"
+         ],
+         [
+          200,
+          300,
+          "3"
+         ],
+         [
+          300,
+          400,
+          "4"
+         ],
+         [
+          400,
+          500,
+          "5"
+         ],
+         [
+          500,
+          600,
+          "6"
+         ],
+         [
+          600,
+          700,
+          "7"
+         ],
+         [
+          700,
+          800,
+          "8"
+         ],
+         [
+          800,
+          900,
+          "9"
+         ],
+         [
+          900,
+          1000,
+          "10"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "crop": [
+         12,
+         0,
+         384,
+         142
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 1000,
+        "step": 100
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         109.1,
+         88,
+         139.4,
+         88,
+         "p"
+        ],
+        [
+         "t",
+         109.1,
+         122,
+         "200",
+         "p",
+         20
+        ],
+        [
+         "t",
+         139.4,
+         122,
+         "300",
+         "p",
+         20
+        ],
+        [
+         "t",
+         124.3,
+         23,
+         "250",
+         "b",
+         27
+        ]
+       ],
+       "crop": [
+        12,
+        0,
+        384,
+        142
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         200,
+         88,
+         230.3,
+         88,
+         "p"
+        ],
+        [
+         "fill",
+         176,
+         108,
+         46,
+         28,
+         "w"
+        ],
+        [
+         "t",
+         198,
+         122,
+         "500",
+         "p",
+         20
+        ],
+        [
+         "t",
+         233,
+         122,
+         "600",
+         "p",
+         20
+        ],
+        [
+         "t",
+         124.3,
+         23,
+         "250",
+         "b",
+         27
+        ],
+        [
+         "t",
+         215.1,
+         23,
+         "550",
+         "b",
+         27
+        ]
+       ],
+       "crop": [
+        12,
+        0,
+        384,
+        142
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         321.2,
+         88,
+         351.4,
+         88,
+         "p"
+        ],
+        [
+         "fill",
+         318,
+         108,
+         62,
+         28,
+         "w"
+        ],
+        [
+         "t",
+         317,
+         122,
+         "900",
+         "p",
+         20
+        ],
+        [
+         "t",
+         356,
+         122,
+         "1,000",
+         "p",
+         20
+        ],
+        [
+         "t",
+         124.3,
+         23,
+         "250",
+         "b",
+         27
+        ],
+        [
+         "t",
+         215.1,
+         23,
+         "550",
+         "b",
+         27
+        ],
+        [
+         "t",
+         336.3,
+         23,
+         "950",
+         "b",
+         27
+        ]
+       ],
+       "crop": [
+        12,
+        0,
+        384,
+        142
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         109.1,
+         88,
+         139.4,
+         88,
+         "p"
+        ],
+        [
+         "t",
+         109.1,
+         122,
+         "200",
+         "p",
+         20
+        ],
+        [
+         "t",
+         139.4,
+         122,
+         "300",
+         "p",
+         20
+        ],
+        [
+         "line",
+         200,
+         88,
+         230.3,
+         88,
+         "p"
+        ],
+        [
+         "fill",
+         176,
+         108,
+         46,
+         28,
+         "w"
+        ],
+        [
+         "t",
+         198,
+         122,
+         "500",
+         "p",
+         20
+        ],
+        [
+         "t",
+         233,
+         122,
+         "600",
+         "p",
+         20
+        ],
+        [
+         "line",
+         321.2,
+         88,
+         351.4,
+         88,
+         "p"
+        ],
+        [
+         "fill",
+         318,
+         108,
+         62,
+         28,
+         "w"
+        ],
+        [
+         "t",
+         317,
+         122,
+         "900",
+         "p",
+         20
+        ],
+        [
+         "t",
+         356,
+         122,
+         "1,000",
+         "p",
+         20
+        ],
+        [
+         "t",
+         124.3,
+         23,
+         "250",
+         "b",
+         27
+        ],
+        [
+         "t",
+         215.1,
+         23,
+         "550",
+         "b",
+         27
+        ],
+        [
+         "t",
+         336.3,
+         23,
+         "950",
+         "b",
+         27
+        ]
+       ],
+       "crop": [
+        12,
+        0,
+        384,
+        142
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Each arrow is halfway between two hundreds.",
+    "ask": "What number does the middle arrow point to?",
+    "right": "about 250 · about 550 · about 950 (each is halfway between two hundreds)",
+    "mistake": "Writes 600 for the middle arrow: reads the next mark, not halfway."
+   },
+   "materials": "1 number line (0 to 1,000), 3 counters"
+  },
+  {
+   "for": "wedo-2",
+   "k": 10,
+   "item": "dict(wide=True, prompt=\"Estimate where 629, 690 and 648 go. Draw arrows.\", svg=nl(600, 700, 4, labels=\"all\", red=[650], draw=True, room=30),\n work=frame(f\"690 is closer to {BOX} than to 675.\"), a=\"629: just after 625 · 648: just before 650 · 690: past 675, close to 700\",\n notes=\"Partners first read the marked numbers 625, 650, 675. SAY: 'I use numbers I know to make it easier.' For each number ASK: 'Which marked number is it closest to?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}]\"></div><h4>Introduce</h4><p>In this problem we place 629, 690 and 648 on a line from 600 to 700.</p><h4>Teaching point</h4><p>Use known marks (625, 650, 675) to place numbers more accurately.</p><h4>How to do it</h4><ol><li>Read the marks: 625, 650, 675.</li><li>629 is just after 625.</li><li>648 is just before 650.</li><li>690 is past 675, close to 700.</li></ol><h4>Teacher words</h4><p>“Which marked number is it closest to?”</p><h4>Students say</h4><p>“I use the marks 625, 650, 675. 629 is just after 625. 648 is just before 650. 690 is closer to 700.”</p><h4>ELL access</h4><p>Students say: “I use the *marks* / 625, 650, 675. | 629 is just after [625]. / 648 is just before [650]. / 690 is closer to [700].” Partners say the stem together, then one alone.</p><h4>Tier 2-3 access</h4><p>Fewer: place 648 only, next to the 650 mark. Then 629.</p><h4>Watch for</h4><p>Putting 648 at 675. Response: “648 is just 2 less than 650.”</p><h4>If stuck</h4><p>Reteach the prerequisite: closer to. Walk a floor line: count the steps to each end.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [629, 648, 690]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 650 on your desk number line, 600 to 700.</li><li>Put counters on 629, 690 and 648.</li><li>Look if each one is before or after 650.</li><li>Find the mark closest to 690.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}]\"></div><h5>Visual</h5><ol><li>Point to 625, 650 and 675 on the line.</li><li>Draw an arrow for each number near the closest mark.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}]\"></div><h5>Teacher words</h5><p>“Is it before or after halfway?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;n&quot;: 650, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 10, &quot;from&quot;: 600}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the number line to show arrows.&quot;, &quot;correct_when&quot;: &quot;Builds it: 629: just after 625 \\u00b7 648: just before 650 \\u00b7 690: past 675, close to 700&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 600, &quot;to&quot;: 700, &quot;step&quot;: 25, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [650]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: where 629, 690 and 648 go.",
+    "steps": [
+     "The marks are 625, 650 and 675.",
+     "629 is 4 more than 625.",
+     "648 is 2 less than 650.",
+     "690 is 15 from 675. It is 10 from 700.",
+     "So 629 goes just after 625, 648 just before 650. 690 is closer to 700."
+    ],
+    "why": "The marks are close to each number, so we place each one next to a mark.",
+    "say": [
+     "Use the marks.",
+     "625, 650, 675.",
+     "Place each number."
+    ],
+    "answer": "629 is just after 625. 648 is just before 650. 690 is closer to 700.",
+    "ask": "Estimate where 629, 690 and 648 go. Draw arrows. // 690 is closer to [700] than to 675.",
+    "pic": {
+     "fp": "5g6nfq",
+     "first": true,
+     "make": [
+      [
+       "Make a paper strip from 600 to 700. Fold it into 4 equal parts. Mark each fold.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -62,
+         700,
+         164
+        ]
+       }
+      ],
+      [
+       "Take the card 629. Which 2 marks is it between?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           192.0,
+           44,
+           350.0,
+           44,
+           "o"
+          ]
+         ],
+         "crop": [
+          0,
+          -62,
+          700,
+          164
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "629"
+         ]
+        }
+       ]
+      ],
+      [
+       "Take the cards 648 and 690. Put each card near the closest mark.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -62,
+          700,
+          164
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "629",
+          "648",
+          "690"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Count the intervals from 600 to 700. How much is each one? 100 ÷ 4 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          113.0,
+          18,
+          "1",
+          "n",
+          26
+         ],
+         [
+          "t",
+          271.0,
+          18,
+          "2",
+          "n",
+          26
+         ],
+         [
+          "t",
+          429.0,
+          18,
+          "3",
+          "n",
+          26
+         ],
+         [
+          "t",
+          587.0,
+          18,
+          "4",
+          "n",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -62,
+         700,
+         164
+        ]
+       }
+      ],
+      [
+       "Each interval is 25. The marks are 625, 650 and 675.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          113.0,
+          18,
+          "+25",
+          "n",
+          24
+         ],
+         [
+          "t",
+          271.0,
+          18,
+          "+25",
+          "n",
+          24
+         ],
+         [
+          "t",
+          429.0,
+          18,
+          "+25",
+          "n",
+          24
+         ],
+         [
+          "t",
+          587.0,
+          18,
+          "+25",
+          "n",
+          24
+         ],
+         [
+          "ring",
+          158,
+          62,
+          68,
+          32
+         ],
+         [
+          "ring",
+          316,
+          62,
+          68,
+          32
+         ],
+         [
+          "ring",
+          474,
+          62,
+          68,
+          32
+         ]
+        ],
+        "crop": [
+         0,
+         -62,
+         700,
+         164
+        ]
+       }
+      ],
+      [
+       "629 is between 625 and 650. Which mark is closer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           192.0,
+           44,
+           350.0,
+           44,
+           "o"
+          ]
+         ],
+         "crop": [
+          0,
+          -62,
+          700,
+          164
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "629"
+         ]
+        }
+       ]
+      ],
+      [
+       "So draw an arrow for each number. Write the mark that is closer to 690.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -62,
+          700,
+          164
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "629",
+          "648",
+          "690"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         158,
+         62,
+         68,
+         32
+        ],
+        [
+         "ring",
+         316,
+         62,
+         68,
+         32
+        ],
+        [
+         "ring",
+         474,
+         62,
+         68,
+         32
+        ]
+       ],
+       "crop": [
+        0,
+        -62,
+        700,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         192.0,
+         44,
+         217.3,
+         44,
+         "o"
+        ],
+        [
+         "arrow",
+         217.3,
+         -28,
+         217.3,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         217.3,
+         -44,
+         "629",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -62,
+        700,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         337.4,
+         44,
+         350.0,
+         44,
+         "o"
+        ],
+        [
+         "arrow",
+         217.3,
+         -28,
+         217.3,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         217.3,
+         -44,
+         "629",
+         "r",
+         26
+        ],
+        [
+         "arrow",
+         337.4,
+         -28,
+         337.4,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         337.4,
+         -44,
+         "648",
+         "r",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -62,
+        700,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         508.0,
+         44,
+         666.0,
+         44,
+         "o"
+        ],
+        [
+         "arrow",
+         217.3,
+         -28,
+         217.3,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         217.3,
+         -44,
+         "629",
+         "r",
+         26
+        ],
+        [
+         "arrow",
+         337.4,
+         -28,
+         337.4,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         337.4,
+         -44,
+         "648",
+         "r",
+         26
+        ],
+        [
+         "arrow",
+         602.8,
+         -28,
+         602.8,
+         26,
+         "r"
+        ],
+        [
+         "t",
+         602.8,
+         -44,
+         "690",
+         "r",
+         26
+        ],
+        [
+         "t",
+         545.9,
+         18,
+         "15",
+         "o",
+         22
+        ],
+        [
+         "t",
+         643.9,
+         18,
+         "10",
+         "o",
+         22
+        ]
+       ],
+       "crop": [
+        0,
+        -62,
+        700,
+        164
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         217.3,
+         -28,
+         217.3,
+         26,
+         "b"
+        ],
+        [
+         "t",
+         217.3,
+         -44,
+         "629",
+         "b",
+         26
+        ],
+        [
+         "arrow",
+         337.4,
+         -28,
+         337.4,
+         26,
+         "b"
+        ],
+        [
+         "t",
+         337.4,
+         -44,
+         "648",
+         "b",
+         26
+        ],
+        [
+         "arrow",
+         602.8,
+         -28,
+         602.8,
+         26,
+         "b"
+        ],
+        [
+         "t",
+         602.8,
+         -44,
+         "690",
+         "b",
+         26
+        ],
+        [
+         "ring",
+         633,
+         62,
+         66,
+         32,
+         "b"
+        ]
+       ],
+       "crop": [
+        0,
+        -62,
+        700,
+        164
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find halfway first, then place each number.",
+    "ask": "Is 690 closer to 675 or 700?",
+    "right": "629: just after 625 · 648: just before 650 · 690: past 675, close to 700",
+    "mistake": "Writes 675: misses that 690 is 10 from 700 but 15 from 675."
+   },
+   "materials": "1 number line (600 to 700), 4 counters"
+  }
+ ]
+}

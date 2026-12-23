@@ -411,5 +411,20 @@
    ]
   },
   "fill": ["6"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "9/10 = 90/100 = 90%, not 9%. False.",
+   "1/5 = 20/100 = 20%. True.",
+   "3/20 = 15/100 = 15%. True.",
+   "So circle False, True, True."
+  ],
+  "why": "Make each fraction hundredths, then read the percent.",
+  "say": [
+   "Make the denominator 100.",
+   "Then read the percent."
+  ],
+  "answer": "9/10 = 9% is false (90%); 1/5 = 20% is true; 3/20 = 15% is true."
  }
 }

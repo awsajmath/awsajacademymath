@@ -168,8 +168,8 @@
    "say": "1 bond gives 2 facts.",
    "ask": "What goes in the boxes?",
    "look_for": {
-    "right": "19. 19.",
-    "mistake": "Writes 9 for 12 + 7: drops the ten."
+    "right": "17. 17.",
+    "mistake": "Writes 7 for 12 + 5: drops the ten."
    }
   },
   {
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Let's circle all the additions that make 16.",
-   "ask": "Which additions make 16?",
+   "say": "Let's circle all the additions that make 18.",
+   "ask": "Which additions make 18?",
    "look_for": {
-    "right": "14 + 2, 10 + 6 and 13 + 3",
-    "mistake": "Circles 15 + 2, but 15 + 2 = 17."
+    "right": "11 + 7, 10 + 8 and 14 + 4",
+    "mistake": "Circles 11 + 8, but 11 + 8 = 19."
    }
   }
  ]

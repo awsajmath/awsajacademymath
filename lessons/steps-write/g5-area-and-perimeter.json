@@ -566,5 +566,22 @@
    ]
   },
   "fill": ["39", "28"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "Sentence 1: a 5 by 1 rectangle and a 4 by 2 rectangle both have a perimeter of 12 cm.",
+   "Their areas are 5 square cm and 8 square cm. They are different: False.",
+   "Sentence 2: 6 × 6 = 36 square cm: True.",
+   "So circle False, then True."
+  ],
+  "why": "The same string can go around a thin shape or a wide shape. The number of squares inside changes.",
+  "say": [
+   "The areas are different.",
+   "6 × 6 = 36."
+  ],
+  "answer": "False, then True.",
+  "pic": {"fp": "bw9i7e", "make": [["Take 5 square tiles. Put them in 1 row.", {"k": "arr", "r": 1, "c": 5, "as": "sq"}], ["Put a string around the tiles. Measure the string: 5 + 1 + 5 + 1 = 12.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": ["5 cm", "1 cm", "5 cm", "1 cm"]}]}], ["Use the same string to go around 2 rows of 4. Is the number of tiles the same?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"]}]}], ["Now take 36 tiles. Try to make a square with 6 tiles on each side.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}]], "see": [["Draw 2 rectangles with the same perimeter: 5 by 1 and 4 by 2. Trace around each one.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": ["5 cm", "", "", "1 cm"], "t": "12 cm around"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": ["4 cm", "2 cm", "", ""], "t": "12 cm around"}]}], ["Count the squares inside. 5 × 1 = 5 and 4 × 2 = 8.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "t": "5 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "t": "8 squares"}]}], ["Look at the next sentence. Draw the 6 cm square. There are 6 rows of 6 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "b", "grid": true, "sides": ["6 cm", "6 cm", "", ""]}]}], ["So use the pictures to circle True or False for each sentence.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": [], "t": "5 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": [], "t": "8 squares"}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "b", "grid": true, "t": "6 rows of 6"}]}]]},
+  "ask": "Circle True or False. // Same perimeter means same area. {True|*False} // A 6 cm square: area 36 square cm. {*True|False}"
  }
 }

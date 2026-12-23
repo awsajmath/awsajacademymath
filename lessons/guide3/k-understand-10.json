@@ -26,9 +26,9 @@
   {"n": 24, "say": "Let's fill the frame.", "ask": "How many more make 10?", "look_for": {"right": "3", "mistake": "Writes 10: copies the 10, not the empty spaces."}},
   {"n": 25, "say": "Let's find all the sets of 10.", "ask": "Which sets show 10?", "look_for": {"right": "A and B", "mistake": "Circles only A: misses the 10 in set B."}},
   {"n": 26, "say": "Let's fill the frame.", "ask": "How many more make 10?", "look_for": {"right": "9", "mistake": "Writes 10: copies the 10, not the empty spaces."}},
-  {"n": 27, "say": "Let's fill the frame.", "ask": "How many more make 10?", "look_for": {"right": "4", "mistake": "Draws extra outside the frame."}},
-  {"n": 28, "say": "Let's check Amna's idea.", "ask": "Is Amna right?", "look_for": {"right": "False. There are 10 ones in 1 ten.", "mistake": "Circles True: mixes up ones and tens."}},
-  {"n": 29, "say": "5 and 5 fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 5: counts only one row."}},
+  {"n": 27, "say": "Let's fill the frame.", "ask": "How many more make 10?", "look_for": {"right": "7", "mistake": "Draws extra outside the frame."}},
+  {"n": 28, "say": "Let's check Salma's idea.", "ask": "Is Salma right?", "look_for": {"right": "False. There are 10 ones in 1 ten.", "mistake": "Circles True: mixes up ones and tens."}},
+  {"n": 29, "say": "8 and 2 fill the frame.", "ask": "How many counters are there?", "look_for": {"right": "10", "mistake": "Writes 8: counts only the blue counters."}},
   {"n": 30, "say": "Tariq rolls 3 dice.", "ask": "Is Tariq right?", "look_for": {"right": "True. 5, 3 and 2 make 10.", "mistake": "Says 3: counts the dice, not the dots."}},
   {"n": 31, "say": "Let's count the ones in a ten.", "ask": "How many ones are in 1 ten?", "look_for": {"right": "10", "mistake": "Writes 1: sees 1 ten, not 10 ones."}}
  ]}

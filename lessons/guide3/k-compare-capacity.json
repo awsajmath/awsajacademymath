@@ -20,7 +20,7 @@
   {"n": 18, "say": "Now try this one on your own.", "ask": "Which sign: <, > or =?", "look_for": {"right": "<", "mistake": "Guesses without looking at the picture."}},
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B · 2: A · 3: B · 4: = · 5: <", "mistake": "1: circles A: looks, but does not count the cups."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "Which container has the greater capacity?", "look_for": {"right": "A", "mistake": "Circles B: picks the one with fewer cups."}},
-  {"n": 21, "say": "A holds 6 marbles and B holds 4 cubes.", "ask": "Can we compare?", "look_for": {"right": "No. They did not use the same unit.", "mistake": "Circles Yes: compares 6 and 4, not the units."}},
+  {"n": 21, "say": "A holds 5 cubes and B holds 4 marbles.", "ask": "Can we compare?", "look_for": {"right": "No. They did not use the same unit.", "mistake": "Circles Yes: compares 5 and 4, not the units."}},
   {"n": 22, "say": "There are 3 containers.", "ask": "Which container has the greatest capacity?", "look_for": {"right": "B", "mistake": "Circles C: does not count all 3 containers."}},
   {"n": 23, "say": "Let's draw cups.", "ask": "How many cups do you draw for B?", "look_for": {"right": "4 cups under B", "mistake": "Draws 3: skips a cup when counting A."}},
   {"n": 24, "say": "Let's count the cups for A and B.", "ask": "Is it true or false?", "look_for": {"right": "False. B is shorter but holds 5 cups.", "mistake": "Circles True: looks at the height, not the cups."}},

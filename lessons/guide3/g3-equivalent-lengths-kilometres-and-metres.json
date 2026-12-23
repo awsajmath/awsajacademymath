@@ -20,7 +20,7 @@
   {"n": 18, "say": "In this problem we find a difference.", "ask": "How much farther does Noor run?", "look_for": {"right": "1,200 m; 300 m", "mistake": "Writes 1 km 200 − 900."}},
   {"n": 19, "say": "Let's check your answers.", "ask": "How many meters is 1 km 200 m?", "look_for": {"right": "1: 3,000 m · 2: 8 km · 3: False, True, True · 4: 1,200 m; 300 m farther", "mistake": "Subtracts 900 from 1 km 200 m without converting first."}},
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "How many whole km are in 6,450 m?", "look_for": {"right": "1: 7,000 m; 9 km · 2: 6 km 450 m", "mistake": "Writes 700 m for 7 km: multiplies by 100, not 1,000."}},
-  {"n": 21, "say": "Share 1,000 m into 4 equal parts.", "ask": "What is 1,000 ÷ 4?", "look_for": {"right": "250 m", "mistake": "Writes 25 m: shares 100, not 1,000."}},
+  {"n": 21, "say": "Share 2,000 m into 5 equal parts.", "ask": "What is 2,000 ÷ 5?", "look_for": {"right": "400 m", "mistake": "Writes 40 m: shares 200, not 2,000."}},
   {"n": 22, "say": "1 km is 1,000 m, then add the 600 m.", "ask": "What is 1,000 + 600?", "look_for": {"right": "1,600 m", "mistake": "Writes 1,000,600: puts the numbers side by side."}},
   {"n": 23, "say": "Find the whole thousands in 5,300 m.", "ask": "How many meters are left after 5 km?", "look_for": {"right": "c) 5 km 300 m", "mistake": "Circles a) 53 km: drops the zeros of 5,300."}},
   {"n": 24, "say": "Change both distances to meters first.", "ask": "How many meters is 2 km?", "look_for": {"right": "2,000 m; Beach", "mistake": "Circles Park: thinks 2 km is more than 2,500 m."}},

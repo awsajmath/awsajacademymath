@@ -456,5 +456,41 @@
     [{"k": "own", "marks": [["t", 224, 180, "700 mL", "b", 24], ["t", 596, 168, "1 L", "b", 24], ["t", 596, 200, "200 mL", "b", 24]]}, {"k": "cards", "items": ["A", "B"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: where the water stops for 800 mL.",
+  "steps": [
+   "1 L = 1,000 mL. There are 5 equal spaces.",
+   "1,000 ÷ 5 = 200. Each space is 200 mL.",
+   "Count up from the bottom: 200, 400, 600, 800.",
+   "So shade the jug up to the 800 mL mark. It is the 4th mark."
+  ],
+  "why": "The top of the water shows how much is in the jug.",
+  "say": [
+   "Each space is 200 mL.",
+   "200, 400, 600, 800.",
+   "Shade up to 800 mL."
+  ],
+  "answer": "The jug is shaded up to the 800 mL mark, the 4th mark.",
+  "pic": {"fp": "wsjus9", "make": [["Take a jug. Pour in 200 mL of water. It goes up to the first mark.", {"k": "own", "marks": [["fill", 138, 269.2, 150, 54.8, "b"]]}], ["Pour in 200 mL two more times. Now there are 600 mL.", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"]]}], ["Pour in 200 mL more. Which mark will the water go up to?", {"k": "own", "marks": [["fill", 138, 159.6, 150, 164.4, "b"], ["arrow", 225, 150.2, 225, 113.2, "r"], ["t", 260, 132.2, "+200", "r", 18]]}]], "see": [["Look at the jug. The top mark is 1 L. That is 1,000 mL.", {"k": "own", "marks": [["ring", 70, 34, 66, 32]]}], ["There are 5 equal spaces from the bottom to 1 L. Each space is 200 mL.", {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}], ["Start at the bottom. Count up in 200s: 200, 400, 600.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18]]}], ["So count one more space. Shade the jug from the bottom up to that mark.", {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 70, 34, 66, 32], ["t", 238, 296.6, "1", "n", 28], ["t", 238, 241.8, "2", "n", 28], ["t", 238, 187.0, "3", "n", 28], ["t", 238, 132.2, "4", "n", 28], ["t", 238, 77.4, "5", "n", 28]]}, {"k": "own", "marks": [["t", 238, 296.6, "200", "n", 28], ["t", 238, 241.8, "200", "n", 28], ["t", 238, 187.0, "200", "n", 28], ["t", 238, 132.2, "200", "n", 28], ["t", 238, 77.4, "200", "n", 28]]}, {"k": "own", "marks": [["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["t", 240, 132.2, "?", "r", 26]]}, {"k": "own", "marks": [["fill", 140, 104.8, 146, 219.2, "b"], ["line", 140, 104.8, 286, 104.8, "b"], ["arrow", 225, 321.0, 225, 273.2, "r"], ["t", 256, 296.6, "+200", "r", 18], ["arrow", 225, 266.2, 225, 218.4, "r"], ["t", 256, 241.8, "+200", "r", 18], ["arrow", 225, 211.4, 225, 163.6, "r"], ["t", 256, 187.0, "+200", "r", 18], ["arrow", 225, 156.6, 225, 108.8, "r"], ["t", 256, 132.2, "+200", "r", 18], ["t", 231, 82.8, "800 mL", "b", 28]]}]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is 900 mL more than 2 L?",
+  "steps": [
+   "1 L is 1,000 mL.",
+   "2 L: 1,000 + 1,000 = 2,000 mL.",
+   "Compare 900 and 2,000. 900 is less.",
+   "So circle False. 2 L = 2,000 mL."
+  ],
+  "why": "We compare in the same unit: 900 mL is less than 2,000 mL.",
+  "say": [
+   "1 liter is 1,000 milliliters.",
+   "2 L is 2,000 mL.",
+   "900 mL is less than 2 L."
+  ],
+  "answer": "False. 2 L = 2,000 mL.",
+  "mid": {"2": ["2,000"]},
+  "ask": "Dhiyab says: “900 mL is more than 2 L.” Circle True or False. {True|*False} // 2 L = [2,000] mL",
+  "pic": {"fp": "23h8jo", "first": true, "make": [["Fill 2 bottles of 1 L. Fill a jug to 900 mL.", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Look at the jug. Is 900 mL more or less than 1 bottle?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1 L"}, {"max": 1000, "step": 100, "lab": 500, "lev": 900, "unit": "mL", "t": "900 mL"}]}], ["Now look at the 2 bottles. How many mL are in 2 L?", {"k": "jug", "jugs": [{"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}, {"max": 1000, "step": 100, "lab": 500, "lev": 1000, "unit": "mL", "t": "1,000 mL"}]}]], "see": [["1 L is 1,000 mL. Jump 1 L.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}], ["Jump 1 L more. How many mL is 2 L?", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}], ["Mark 900 mL on the line.", {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}], ["So write the mL in 2 L. Is 900 mL more? Circle True or False.", [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]], "write": [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"]]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": [0, 1000], "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "ask": [2000]}, {"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, [{"k": "line", "lo": 0, "hi": 2000, "step": 100, "lab": 1000, "jumps": [[0, 1000, "1 L"], [1000, 2000, "1 L"]], "pts": [[900, "900 mL"]]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}]]}
  }
 }

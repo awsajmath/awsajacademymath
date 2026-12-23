@@ -1,0 +1,836 @@
+{
+ "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+ "module": "g1_fact_families_addition_and_subtraction_bonds_within_20",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"There are 7 red cars and 9 blue cars at school. How many cars?\", svg=svg.bar_model([7, 9], whole=\"?\", unit=22),\n             work=frs(\"7 + 9 = <span class=\\\"box\\\" data-an=\\\"16\\\"></span>\", \"<span class=\\\"box\\\" data-an=\\\"16\\\"></span> − 9 = <span class=\\\"box\\\" data-an=\\\"7\\\"></span>\"), a=\"16 · 16 − 9 = 7\",\n             notes=\"ASK: “What is the whole? What are the parts?” Whole missing: add, 7 + 9 = 16. Then 16 − 9 = 7: the same family.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}]\"></div><h4>Introduce</h4><p>In this problem we use a bar model for cars at a school.</p><h4>Teaching point</h4><p>A bar model shows the same whole and parts as a part-whole model.</p><h4>How to do it</h4><ol><li>Parts: 7 red cars, 9 blue cars.</li><li>The whole is missing: add 7 + 9.</li><li>Then write 16 − 9 = 7.</li></ol><h4>Teacher words</h4><p>“The top bar is the whole. The bottom bars are the parts.”</p><h4>Students say</h4><p>“The parts make the whole. 7 + 9 = 16. 16 − 9 = 7.”</p><h4>ELL access</h4><p>Students say: “The *parts* / make the whole. | 7 + 9 = [16]. / [16] − 9 = [7].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 7 + 9 = 16 is written. Student does 16 − 9.</p><h4>Watch for</h4><p>Writing 9 − 7 = 2. Response: “16 is the whole. Start with 16.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 7 red cubes for the red cars.</li><li>Make a tower of 9 blue cubes for the blue cars.</li><li>Join the towers. Count all the cubes.</li><li>Take the 9 off. Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 9]}]\"></div><h5>Visual</h5><ol><li>Point to the 7 and the 9 in the slide bar model.</li><li>Find the whole.</li><li>Write it in the top bar.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}]\"></div><h5>Teacher words</h5><p>“The whole is missing, so we add the parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7, &quot;count2&quot;: 9, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;6 + 9 = ___.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;15 \\u2212 9 = ___.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 16 and 7 (or holds up the cards): 16 \\u00b7 16 \\u2212 9 = 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [7, 9]}, &quot;choices&quot;: [15, 16, 17], &quot;answer&quot;: 16, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many cars.",
+    "steps": [
+     "The parts are 7 red cars and 9 blue cars.",
+     "The whole is missing. We add the parts.",
+     "The take away fact starts with all the cars. Take 9 blue cars away.",
+     "First find all the cars. Start at 9. Count on 7.",
+     "So 7 + 9 = 16. There are 16 cars. 16 − 9 = 7."
+    ],
+    "why": "The red cars and the blue cars are the parts. All the cars are the whole.",
+    "say": [
+     "The parts make the whole.",
+     "7 + 9 = 16.",
+     "16 − 9 = 7."
+    ],
+    "answer": "There are 16 cars. 16 − 9 = 7.",
+    "pic": {
+     "fp": "12s73ut",
+     "make": [
+      [
+       "Put 7 red counters for the 7 red cars.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "7 red"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 9 blue counters for the 9 blue cars.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "7 red"
+          }
+         ],
+         [
+          "cu",
+          [
+           [
+            9,
+            "b"
+           ]
+          ],
+          {
+           "per": 11,
+           "lab": "9 blue"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Push them together. Count all the cars.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            7,
+            "r"
+           ],
+           [
+            9,
+            "b"
+           ]
+          ],
+          {
+           "per": 16
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the red cars and the blue cars.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          132,
+          "red",
+          "n",
+          24
+         ],
+         [
+          "t",
+          259,
+          132,
+          "blue",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         364,
+         150
+        ]
+       }
+      ],
+      [
+       "Start at 9 blue cars. Count on 7 red cars.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           83,
+           132,
+           "red",
+           "n",
+           24
+          ],
+          [
+           "t",
+           259,
+           132,
+           "blue",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          364,
+          150
+         ],
+         "h": 140
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 17,
+         "step": 1,
+         "lab": [
+          0,
+          9
+         ],
+         "jumps": [
+          [
+           0,
+           9,
+           "9 blue"
+          ],
+          [
+           9,
+           16,
+           "7 red"
+          ]
+         ],
+         "ask": [
+          16
+         ]
+        }
+       ]
+      ],
+      [
+       "Now the take away fact. Start with all the cars. Take 9 blue cars away.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           83,
+           132,
+           "red",
+           "n",
+           24
+          ],
+          [
+           "path",
+           "M163 67H355V109H163Z",
+           "r"
+          ],
+          [
+           "t",
+           259,
+           132,
+           "blue: take away",
+           "r",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          364,
+          150
+         ],
+         "h": 140
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? − 9 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many cars. Then write how many red cars.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           83,
+           132,
+           "red",
+           "n",
+           24
+          ],
+          [
+           "t",
+           259,
+           132,
+           "blue",
+           "n",
+           24
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          364,
+          150
+         ],
+         "h": 140
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 + 9 = ?",
+          "? − 9 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         83,
+         132,
+         "red",
+         "n",
+         24
+        ],
+        [
+         "t",
+         259,
+         132,
+         "blue",
+         "n",
+         24
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        364,
+        150
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          132,
+          "red",
+          "n",
+          24
+         ],
+         [
+          "t",
+          259,
+          132,
+          "blue",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         364,
+         150
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "7 + 9 = [?]",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          132,
+          "red",
+          "n",
+          24
+         ],
+         [
+          "path",
+          "M163 67H355V109H163Z",
+          "r"
+         ],
+         [
+          "t",
+          259,
+          132,
+          "blue: take away",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         364,
+         150
+        ],
+        "h": 140
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "? − 9 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          132,
+          "red",
+          "n",
+          24
+         ],
+         [
+          "t",
+          259,
+          132,
+          "blue",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         364,
+         150
+        ],
+        "h": 140
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 17,
+        "step": 1,
+        "lab": [
+         0,
+         9
+        ],
+        "jumps": [
+         [
+          0,
+          9,
+          "9 blue"
+         ],
+         [
+          9,
+          16,
+          "7 red"
+         ]
+        ],
+        "ask": [
+         16
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          83,
+          132,
+          "red",
+          "n",
+          24
+         ],
+         [
+          "t",
+          259,
+          132,
+          "blue",
+          "n",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         364,
+         150
+        ],
+        "h": 140
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "7 + 9 = {b:16}",
+          40
+         ],
+         [
+          "eq",
+          "{b:16} − 9 = {b:7}",
+          40
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "There are 7 red cars and 9 blue cars at school. How many cars? // 7 + 9 = [16] // [16] − 9 = [7]"
+   },
+   "g3": {
+    "say": "The top bar is the whole.",
+    "ask": "How many cars in all?",
+    "right": "16 · 16 − 9 = 7",
+    "mistake": "Writes 16 − 9 = 9, copying a part."
+   },
+   "materials": "16 linking cubes (7 red, 9 blue)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Write the fact family.\", svg=svg.bar_model([9, 4], whole=13, unit=14), work=FAM(13, 9, 4), a=\"4 · 9 · 4 · 9\",\n             notes=\"ASK: “Which number is the whole?” (13.) Write the 2 add facts first. Then the 2 subtract facts, the whole first.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;count2&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we write all 4 facts for 13, 9 and 4.</p><h4>Teaching point</h4><p>3 numbers, 4 facts.</p><h4>How to do it</h4><ol><li>Find the whole: 13.</li><li>Write 9 + 4 and 4 + 9.</li><li>Write 13 − 4 and 13 − 9.</li></ol><h4>Teacher words</h4><p>“Which number is the whole?”</p><h4>Students say</h4><p>“3 numbers make 4 facts. The whole is 13. Add in either order. 9 + 4 = 13. 13 − 9 = 4. 13 − 4 = 9.”</p><h4>ELL access</h4><p>Students say: “3 numbers make *4 facts*. / The whole is 13. / Add in either order. | 9 + [4] = 13. / 13 − 9 = [4]. / 13 − 4 = [9].” Partners: A says the stem, B writes one fact; then change.</p><h4>Tier 2-3 access</h4><p>Fewer: write the 2 add facts only. Give the whole: 13.</p><h4>Watch for</h4><p>Writing 9 − 4 = 13. Response: “Point to the whole. The whole starts every subtract fact.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 9 red counters on 2 ten frames, then 4 yellow.</li><li>Count all the counters. That is the whole.</li><li>Take the 4 yellow away.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;count2&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to the bar model on the slide: 13 on top, 9 and 4 below.</li><li>Point: part + part = whole.</li><li>Point: whole − part = part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4]}]\"></div><h5>Teacher words</h5><p>“The parts are 9 and 4. Together they make 13. If we take one part away, the other part is left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 9, &quot;count2&quot;: 4}, {&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4], &quot;start&quot;: &quot;whole&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;7 + ___ = 12 5 + ... = 12.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;7 + 5 = 12 5 + ___ = 12.&quot;, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;12 \\u2212 7 = ___ 12 \\u2212 5 = ...&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;12 \\u2212 7 = 5 12 \\u2212 5 = ___.&quot;, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 4, 9, 4 and 9 (or holds up the cards): 4 \\u00b7 9 \\u00b7 4 \\u00b7 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [9, 4]}, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the fact family for 13, 9 and 4.",
+    "steps": [
+     "The whole is 13. The parts are 9 and 4.",
+     "Add facts: one part and the other part make 13.",
+     "Subtract facts: start with 13. Take 1 part away.",
+     "So the missing numbers are 4, 9, 4 and 9."
+    ],
+    "why": "9 and 4 make 13. Take one part away to get the other.",
+    "say": [
+     "The whole is 13.",
+     "The parts are 9 and 4."
+    ],
+    "answer": "The missing numbers are 4, 9, 4 and 9.",
+    "pic": {
+     "fp": "3887zt",
+     "make": [
+      [
+       "Put 9 red counters on ten frames.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          0,
+          {
+           "f": 2
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put on 4 blue counters. How many now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          4,
+          {
+           "f": 2
+          }
+         ],
+         [
+          "eq",
+          "9 + 4 = [?]",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Now there are 13.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          4,
+          {
+           "f": 2
+          }
+         ],
+         [
+          "eq",
+          "9 + 4 = 13",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Take the 4 blue counters away. Which part is left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          9,
+          4,
+          {
+           "f": 2,
+           "x": 4
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 13. It is the whole.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          9,
+          9,
+          176,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Point to 9 and 4. They are the parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          9,
+          67,
+          120,
+          42
+         ],
+         [
+          "ring",
+          135,
+          67,
+          50,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Point to 9. Which part goes with it to make 13?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           9,
+           67,
+           120,
+           42
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 + ? = 13"
+         ]
+        }
+       ]
+      ],
+      [
+       "Start with 13. Take 9 away. Which part is left?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M9 67H129V109H9Z",
+           "r"
+          ],
+          [
+           "t",
+           69,
+           130,
+           "take away",
+           "r",
+           20
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          194,
+          146
+         ],
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "13 − 9 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write all 4 facts.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 + ? = 13",
+          "4 + ? = 13",
+          "13 − 9 = ?",
+          "13 − 4 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         9,
+         67,
+         120,
+         42
+        ],
+        [
+         "ring",
+         135,
+         67,
+         50,
+         42
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          9,
+          67,
+          120,
+          42
+         ],
+         [
+          "ring",
+          135,
+          67,
+          50,
+          42
+         ]
+        ],
+        "h": 140
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 + ? = 13",
+         "4 + ? = 13"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          9,
+          9,
+          176,
+          42
+         ]
+        ],
+        "h": 140
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "13 − 9 = ?",
+         "13 − 4 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "9 + {b:4} = 13",
+          38
+         ],
+         [
+          "eq",
+          "4 + {b:9} = 13",
+          38
+         ],
+         [
+          "eq",
+          "13 − 9 = {b:4}",
+          38
+         ],
+         [
+          "eq",
+          "13 − 4 = {b:9}",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Write the fact family. // 9 + [4] = 13, 4 + [9] = 13 // 13 − 9 = [4], 13 − 4 = [9]"
+   },
+   "g3": {
+    "say": "Find the whole first.",
+    "ask": "Which number is the whole?",
+    "right": "4 · 9 · 4 · 9",
+    "mistake": "Writes 13 − 9 = 9, copying a number."
+   },
+   "materials": "13 counters, 2 ten frames"
+  }
+ ]
+}

@@ -159,7 +159,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Read an array both ways: 5 × 3 = 3 × 5.", say="“Rows or columns? Same total?”", student="“5 × 3 = 15 and 3 × 5 = 15.”",
         ell="Pre-teach “row” (arm sweeps across) and “column” (arm sweeps down). Partners say both facts.",
         tier2="Cover all but one row with paper, then turn the paper round to show columns.",
-        watch="“6 × 3 and 3 × 6 are different.” Response: “Turn the array. Same counters, same total.”"),
+        watch="“5 × 3 and 3 × 5 are different.” Response: “Turn the array. Same counters, same total.”"),
     _gd(point="Each jump is 3; count the jumps.", say="“How many jumps of 3 to get to 27?”",
         ell="Say “jump” with a jump of the hand. Frame: “9 jumps of 3 is ___.”",
         tier2="Students jump a finger along the line and say each number before writing.",

@@ -284,23 +284,209 @@
   "pic": {
    "fp": "wj9mg3",
    "make": [
-    ["Make 6 packs of 24 stickers.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "24", "names": "1 pack"}],
-    ["Put them together: 6 × 24 = 144. Show 144 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 4, "O": 4}]}],
-    ["Share between 3 people. Exchange the 1 hundred for 10 tens. Now there are 14 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 14, "O": 4}]}],
-    ["Give each person 4 tens. 2 tens and 4 ones are left. Share these 24 ones too.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "40 + ?", "names": "1 person"}]
+    [
+     "Make 6 packs of 24 stickers.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 1,
+      "as": "txt",
+      "t": "24",
+      "names": "1 pack"
+     }
+    ],
+    [
+     "Put them together: 6 × 24 = 144. Show 144 with counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 4,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Share between 3 people. Exchange the 1 hundred for 10 tens. Now there are 14 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 14,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Give each person 4 tens. 2 tens and 4 ones are left. Share these 24 ones too.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "40 + ?",
+      "names": "1 person"
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 6 packs, 24 stickers and 3 people.", {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"}],
-    ["Draw 6 packs of 24. The whole bar is n.", {"k": "bar", "rows": [{"lab": "packs", "top": "n", "n": [6, 24, "24", "o"]}]}],
-    ["Find n: 6 × 20 = 120 and 6 × 4 = 24. 120 + 24 = 144.", {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}]}],
-    ["Share the same 144 between 3 people. Draw 3 equal parts under the packs.", {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}, {"lab": "people", "n": [3, 48, "?", "g"]}]}],
-    ["So write how many stickers are in 1 green part: 144 ÷ 3.", {"+": 1}]
+    [
+     "Read the story two times. Circle 6 packs, 24 stickers and 3 people.",
+     {
+      "k": "story",
+      "nums": [
+       "6 packs",
+       "24 stickers",
+       "3 people"
+      ],
+      "q": "How many stickers does each person get?"
+     }
+    ],
+    [
+     "Draw 6 packs of 24. The whole bar is n.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "packs",
+        "top": "n",
+        "n": [
+         6,
+         24,
+         "24",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find n: 6 × 20 = 120 and 6 × 4 = 24. 120 + 24 = 144.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "packs",
+        "top": "n = 144",
+        "n": [
+         6,
+         24,
+         "24",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Share the same 144 between 3 people. Draw 3 equal parts under the packs.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "packs",
+        "top": "n = 144",
+        "n": [
+         6,
+         24,
+         "24",
+         "o"
+        ]
+       },
+       {
+        "lab": "people",
+        "n": [
+         3,
+         48,
+         "?",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many stickers are in 1 green part: 144 ÷ 3.",
+     {
+      "+": 1
+     }
+    ]
    ],
    "write": [
-    {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"},
-    {"k": "story", "nums": ["6 packs", "24 stickers", "3 people"], "q": "How many stickers does each person get?"},
-    {"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}]},
-    [{"k": "bar", "rows": [{"lab": "packs", "top": "n = 144", "n": [6, 24, "24", "o"]}, {"lab": "people", "n": [3, 48, "48", "g"]}]}, {"k": "gk", "p": [["eq", "144 ÷ 3 = {b:48}", 34]]}]
+    {
+     "k": "story",
+     "nums": [
+      "6 packs",
+      "24 stickers",
+      "3 people"
+     ],
+     "q": "How many stickers does each person get?"
+    },
+    {
+     "k": "story",
+     "nums": [
+      "6 packs",
+      "24 stickers",
+      "3 people"
+     ],
+     "q": "How many stickers does each person get?"
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "packs",
+       "top": "n = 144",
+       "n": [
+        6,
+        24,
+        "24",
+        "o"
+       ]
+      }
+     ]
+    },
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "packs",
+        "top": "n = 144",
+        "n": [
+         6,
+         24,
+         "24",
+         "o"
+        ]
+       },
+       {
+        "lab": "people",
+        "n": [
+         3,
+         48,
+         "48",
+         "g"
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "144 ÷ 3 = {b:48}",
+        34
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -321,9 +507,51 @@
   "pic": {
    "fp": "11o0z1",
    "see": [
-    ["Read the story two times. Circle 4 bags and 6 candies.", {"k": "story", "nums": ["4 bags", "6 candies in each"], "q": "How many candies?"}],
-    ["Draw 4 bags with 6 candies in each. The groups are equal.", {"k": "grp", "n": 4, "each": 6, "names": "1 bag"}],
-    ["So write × or ÷ to find the total of 4 equal groups.", [{"k": "bar", "rows": [{"top": "?", "n": [4, 6, "6", "o"]}]}, {"k": "eq", "rows": ["4 _ 6"]}]]
+    [
+     "Read the story two times. Circle 4 bags and 6 candies.",
+     {
+      "k": "story",
+      "nums": [
+       "4 bags",
+       "6 candies in each"
+      ],
+      "q": "How many candies?"
+     }
+    ],
+    [
+     "Draw 4 bags with 6 candies in each. The groups are equal.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 6,
+      "names": "1 bag"
+     }
+    ],
+    [
+     "So write × or ÷ to find the total of 4 equal groups.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "n": [
+          4,
+          6,
+          "6",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 _ 6"
+       ]
+      }
+     ]
+    ]
    ],
    "w": [
     1,
@@ -331,9 +559,60 @@
     2
    ],
    "write": [
-    {"k": "grp", "n": 4, "each": 6, "names": "1 bag"},
-    [{"k": "bar", "rows": [{"top": "?", "n": [4, 6, "6", "o"]}]}, {"k": "eq", "rows": ["4 _ 6"]}],
-    [{"k": "bar", "rows": [{"top": "24 candies", "n": [4, 6, "6", "o"]}]}, {"k": "gk", "p": [["eq", "4 {b:×} 6 = {b:24}", 36]]}]
+    {
+     "k": "grp",
+     "n": 4,
+     "each": 6,
+     "names": "1 bag"
+    },
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "n": [
+         4,
+         6,
+         "6",
+         "o"
+        ]
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "4 _ 6"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 candies",
+        "n": [
+         4,
+         6,
+         "6",
+         "o"
+        ]
+       }
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "4 {b:×} 6 = {b:24}",
+        36
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -355,19 +634,145 @@
   "pic": {
    "fp": "6ruyta",
    "make": [
-    ["Make 8 boxes of 25 pens.", {"k": "grp", "n": 8, "each": 1, "as": "txt", "t": "25", "names": "1 box"}],
-    ["4 boxes make 100. 8 boxes make 2 hundreds. Show 200 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2}]}],
-    ["64 are sold. Exchange 1 hundred for 9 tens and 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 10}]}],
-    ["Take away 6 tens and 4 ones. Read how many are left.", {"+": 1, "gone": {"T": 6, "O": 4}}]
+    [
+     "Make 8 boxes of 25 pens.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "25",
+      "names": "1 box"
+     }
+    ],
+    [
+     "4 boxes make 100. 8 boxes make 2 hundreds. Show 200 with counters.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2
+       }
+      ]
+     }
+    ],
+    [
+     "64 are sold. Exchange 1 hundred for 9 tens and 10 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 9,
+        "O": 10
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 6 tens and 4 ones. Read how many are left.",
+     {
+      "+": 1,
+      "gone": {
+       "T": 6,
+       "O": 4
+      }
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 8 boxes, 25 pens and 64 sold.", {"k": "story", "nums": ["8 boxes", "25 pens", "64 sold"], "q": "How many pens are left?"}],
-    ["Draw 8 boxes of 25. Find n: 8 × 25 = 200.", {"k": "bar", "rows": [{"top": "n = 200", "n": [8, 25, "25", "o"]}]}],
-    ["64 of the 200 pens are sold. Cut off 64. The other part is left.", {"k": "bar", "rows": [{"top": "n = 200", "parts": [[136, "?", "o"], [64, "", "n", "x"]], "under": [[1, 1, "64 sold"]]}]}],
-    ["So start at 200, jump back 64 and write how many are left.", {"k": "line", "lo": 120, "hi": 200, "step": 2, "lab": [120, 160, 180, 200], "ask": [136], "jumps": [[200, 136, "− 64"]]}]
+    [
+     "Read the story two times. Circle 8 boxes, 25 pens and 64 sold.",
+     {
+      "k": "story",
+      "nums": [
+       "8 boxes",
+       "25 pens",
+       "64 sold"
+      ],
+      "q": "How many pens are left?"
+     }
+    ],
+    [
+     "Draw 8 boxes of 25. Find n: 8 × 25 = 200.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "n = 200",
+        "n": [
+         8,
+         25,
+         "25",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "64 of the 200 pens are sold. Cut off 64. The other part is left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "n = 200",
+        "parts": [
+         [
+          136,
+          "?",
+          "o"
+         ],
+         [
+          64,
+          "",
+          "n",
+          "x"
+         ]
+        ],
+        "under": [
+         [
+          1,
+          1,
+          "64 sold"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So start at 200, jump back 64 and write how many are left.",
+     {
+      "k": "line",
+      "lo": 120,
+      "hi": 200,
+      "step": 2,
+      "lab": [
+       120,
+       160,
+       180,
+       200
+      ],
+      "ask": [
+       136
+      ],
+      "jumps": [
+       [
+        200,
+        136,
+        "− 64"
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["136"]
+  "fill": [
+   "136"
+  ]
  },
  "youdo-7": {
   "goal": "We find: how much Sara pays.",
@@ -387,18 +792,192 @@
   "pic": {
    "fp": "1fnsq4j",
    "make": [
-    ["Take 40 counters for 40 cakes. Make boxes of 6. 6 boxes are full. 4 cakes are left.", {"k": "grp", "n": 6, "each": 6, "left": 4, "names": "1 box"}],
-    ["Sara needs these 4 cakes too. Buy 1 more box.", {"k": "grp", "n": 7, "each": [6, 6, 6, 6, 6, 6, 4], "names": "1 box", "ring": [6]}],
-    ["Each box costs QR 4. Put QR 4 on each box. Count in 4s.", {"k": "grp", "n": 7, "each": [6, 6, 6, 6, 6, 6, 4], "names": "QR 4"}]
+    [
+     "Take 40 counters for 40 cakes. Make boxes of 6. 6 boxes are full. 4 cakes are left.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 6,
+      "left": 4,
+      "names": "1 box"
+     }
+    ],
+    [
+     "Sara needs these 4 cakes too. Buy 1 more box.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       4
+      ],
+      "names": "1 box",
+      "ring": [
+       6
+      ]
+     }
+    ],
+    [
+     "Each box costs QR 4. Put QR 4 on each box. Count in 4s.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": [
+       6,
+       6,
+       6,
+       6,
+       6,
+       6,
+       4
+      ],
+      "names": "QR 4"
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 6 cakes, QR 4 and 40 cakes.", {"k": "story", "nums": ["6 cakes", "QR 4", "40 cakes"], "q": "How much does Sara pay?"}],
-    ["The yellow part is 40 cakes. Each jump is 1 box. 6 boxes reach 36. 4 more cakes are needed.", {"k": "line", "lo": 0, "hi": 42, "step": 1, "lab": 6, "jumps": [[0, 6, "1 box"], [6, 12, "1 box"], [12, 18, "1 box"], [18, 24, "1 box"], [24, 30, "1 box"], [30, 36, "1 box"]], "shade": [[0, 40, "y"]]}],
-    ["Sara cannot buy a part of a box. 1 more jump goes past 40: 7 boxes.", {"+": 1, "jumps": [[0, 6, "1 box"], [6, 12, "1 box"], [12, 18, "1 box"], [18, 24, "1 box"], [24, 30, "1 box"], [30, 36, "1 box"], [36, 42, "1 box"]]}],
-    ["So count QR 4 for each of the 7 boxes and write the cost.", {"k": "dline", "top": ["boxes", 0, 1, 2, 3, 4, 5, 6, 7], "bot": ["QR", 0, 4, 8, 12, 16, 20, 24, "?"]}]
+    [
+     "Read the story two times. Circle 6 cakes, QR 4 and 40 cakes.",
+     {
+      "k": "story",
+      "nums": [
+       "6 cakes",
+       "QR 4",
+       "40 cakes"
+      ],
+      "q": "How much does Sara pay?"
+     }
+    ],
+    [
+     "The yellow part is 40 cakes. Each jump is 1 box. 6 boxes reach 36. 4 more cakes are needed.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 42,
+      "step": 1,
+      "lab": 6,
+      "jumps": [
+       [
+        0,
+        6,
+        "1 box"
+       ],
+       [
+        6,
+        12,
+        "1 box"
+       ],
+       [
+        12,
+        18,
+        "1 box"
+       ],
+       [
+        18,
+        24,
+        "1 box"
+       ],
+       [
+        24,
+        30,
+        "1 box"
+       ],
+       [
+        30,
+        36,
+        "1 box"
+       ]
+      ],
+      "shade": [
+       [
+        0,
+        40,
+        "y"
+       ]
+      ]
+     }
+    ],
+    [
+     "Sara cannot buy a part of a box. 1 more jump goes past 40: 7 boxes.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        6,
+        "1 box"
+       ],
+       [
+        6,
+        12,
+        "1 box"
+       ],
+       [
+        12,
+        18,
+        "1 box"
+       ],
+       [
+        18,
+        24,
+        "1 box"
+       ],
+       [
+        24,
+        30,
+        "1 box"
+       ],
+       [
+        30,
+        36,
+        "1 box"
+       ],
+       [
+        36,
+        42,
+        "1 box"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count QR 4 for each of the 7 boxes and write the cost.",
+     {
+      "k": "dline",
+      "top": [
+       "boxes",
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "bot": [
+       "QR",
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24,
+       "?"
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["28"]
+  "fill": [
+   "28"
+  ]
  },
  "ido-1": {
   "goal": "We find: how many players scored 0 points.",
@@ -417,20 +996,238 @@
   "pic": {
    "fp": "6r0d8y",
    "make": [
-    ["Use counters for the 480 players. Take 4 hundreds and 8 tens.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}]}],
-    ["Take away 378, the players with a point. We need 8 ones. How can you get ones?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 8}], "hl": ["O"]}],
-    ["Exchange 1 ten for 10 ones. Now there are 7 tens and 10 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 10}], "add": {"O": 10}}],
-    ["Take away 8 ones. Then you take 7 tens and 3 hundreds. Count the players that are left.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 10}], "gone": {"O": 8}}]
+    [
+     "Use counters for the 480 players. Take 4 hundreds and 8 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 378, the players with a point. We need 8 ones. How can you get ones?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 8
+       }
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Exchange 1 ten for 10 ones. Now there are 7 tens and 10 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 7,
+        "O": 10
+       }
+      ],
+      "add": {
+       "O": 10
+      }
+     }
+    ],
+    [
+     "Take away 8 ones. Then you take 7 tens and 3 hundreds. Count the players that are left.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 7,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "O": 8
+      }
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Look at the bar. All the players: 480. Players with a point: 378.", {"k": "own", "marks": []}],
-    ["The orange part is the players with 0 points. A part is missing, so subtract: 480 − 378.", {"k": "own", "marks": [["ring", 264, 42, 268, 58]]}],
-    ["Find the space from 378 to 480. Jump from 378 to 380. How long is this jump?", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "?", "b"]]}]],
-    ["This jump is 2. Now jump from 380 to 480. How long is it?", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "2", "b"], [380, 480, "?"]]}]],
-    ["So add the 2 jumps. Write how many players scored 0 points.", [{"k": "own", "marks": [["ring", 264, 42, 268, 58]], "h": 110}, {"k": "line", "lo": 370, "hi": 480, "step": 10, "lab": [380, 480], "pts": [[378, "378", "r"]], "jumps": [[378, 380, "2", "b"], [380, 480, "?"]]}]]
+    [
+     "Read the story two times. Look at the bar. All the players: 480. Players with a point: 378.",
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    [
+     "The orange part is the players with 0 points. A part is missing, so subtract: 480 − 378.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        264,
+        42,
+        268,
+        58
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the space from 378 to 480. Jump from 378 to 380. How long is this jump?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         264,
+         42,
+         268,
+         58
+        ]
+       ],
+       "h": 110
+      },
+      {
+       "k": "line",
+       "lo": 370,
+       "hi": 480,
+       "step": 10,
+       "lab": [
+        380,
+        480
+       ],
+       "pts": [
+        [
+         378,
+         "378",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         378,
+         380,
+         "?",
+         "b"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "This jump is 2. Now jump from 380 to 480. How long is it?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         264,
+         42,
+         268,
+         58
+        ]
+       ],
+       "h": 110
+      },
+      {
+       "k": "line",
+       "lo": 370,
+       "hi": 480,
+       "step": 10,
+       "lab": [
+        380,
+        480
+       ],
+       "pts": [
+        [
+         378,
+         "378",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         378,
+         380,
+         "2",
+         "b"
+        ],
+        [
+         380,
+         480,
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So add the 2 jumps. Write how many players scored 0 points.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         264,
+         42,
+         268,
+         58
+        ]
+       ],
+       "h": 110
+      },
+      {
+       "k": "line",
+       "lo": 370,
+       "hi": 480,
+       "step": 10,
+       "lab": [
+        380,
+        480
+       ],
+       "pts": [
+        [
+         378,
+         "378",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         378,
+         380,
+         "2",
+         "b"
+        ],
+        [
+         380,
+         480,
+         "?"
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["102", "100"]
+  "fill": [
+   "102",
+   "100"
+  ]
  },
  "wedo-3": {
   "goal": "We find: how many pots Mrs Rose needs.",
@@ -450,25 +1247,685 @@
   "pic": {
    "fp": "1bvhxo5",
    "make": [
-    ["13 packs, 5 crayons in each. Put down 13 groups of 5 counters. How many crayons?", {"k": "grp", "n": 13, "each": 5}],
-    ["13 × 5 = 65 crayons. Now use pots. Put 8 crayons in the first pot. How many crayons are not in a pot yet?", {"k": "grp", "n": 1, "each": 8, "names": "pot", "left": 57}],
-    ["65 − 8 = 57. Put 8 crayons in the next pot. Go on like this.", {"k": "grp", "n": 2, "each": 8, "names": "pot", "left": 49}],
-    ["Stop when you cannot fill a pot. Do the last crayons need a pot too? Count the pots.", {"k": "grp", "n": 3, "each": 8, "names": "pot", "left": 41}]
+    [
+     "13 packs, 5 crayons in each. Put down 13 groups of 5 counters. How many crayons?",
+     {
+      "k": "grp",
+      "n": 13,
+      "each": 5
+     }
+    ],
+    [
+     "13 × 5 = 65 crayons. Now use pots. Put 8 crayons in the first pot. How many crayons are not in a pot yet?",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 8,
+      "names": "pot",
+      "left": 57
+     }
+    ],
+    [
+     "65 − 8 = 57. Put 8 crayons in the next pot. Go on like this.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 8,
+      "names": "pot",
+      "left": 49
+     }
+    ],
+    [
+     "Stop when you cannot fill a pot. Do the last crayons need a pot too? Count the pots.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 8,
+      "names": "pot",
+      "left": 41
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Look at the bar: 13 packs, 5 crayons in each pack.", {"k": "own", "marks": []}],
-    ["How many crayons are there? 13 × 5 = ? Cut 13 into 10 and 3.", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "area", "w": [10, 3], "h": [5], "cells": [["?", "?"]]}]],
-    ["10 × 5 = 50 and 3 × 5 = 15. 50 + 15 = ?", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "area", "w": [10, 3], "h": [5], "cells": [["50", "15"]]}]],
-    ["There are 65 crayons. Put 8 in each pot. 1 jump is 1 pot. How many full pots can you make?", [{"k": "own", "marks": [["ring", 226, -4, 84, 42]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""]], "lab": [0, 8, 64]}]],
-    ["8 full pots hold 64 crayons. How many crayons are left over?", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""]], "lab": [0, 8, 64]}]],
-    ["65 − 64 = 1. 1 crayon is left over. Does it need a pot too?", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}]],
-    ["So write how many pots Mrs Rose needs for all 65 crayons.", [{"k": "own", "marks": [], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}]]
+    [
+     "Read the story two times. Look at the bar: 13 packs, 5 crayons in each pack.",
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    [
+     "How many crayons are there? 13 × 5 = ? Cut 13 into 10 and 3.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "area",
+       "w": [
+        10,
+        3
+       ],
+       "h": [
+        5
+       ],
+       "cells": [
+        [
+         "?",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "10 × 5 = 50 and 3 × 5 = 15. 50 + 15 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "area",
+       "w": [
+        10,
+        3
+       ],
+       "h": [
+        5
+       ],
+       "cells": [
+        [
+         "50",
+         "15"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 65 crayons. Put 8 in each pot. 1 jump is 1 pot. How many full pots can you make?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 8,
+       "pts": [
+        [
+         65,
+         "65",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         8,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        8,
+        64
+       ]
+      }
+     ]
+    ],
+    [
+     "8 full pots hold 64 crayons. How many crayons are left over?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 8,
+       "pts": [
+        [
+         65,
+         "65",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         8,
+         ""
+        ],
+        [
+         8,
+         16,
+         ""
+        ],
+        [
+         16,
+         24,
+         ""
+        ],
+        [
+         24,
+         32,
+         ""
+        ],
+        [
+         32,
+         40,
+         ""
+        ],
+        [
+         40,
+         48,
+         ""
+        ],
+        [
+         48,
+         56,
+         ""
+        ],
+        [
+         56,
+         64,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        8,
+        64
+       ]
+      }
+     ]
+    ],
+    [
+     "65 − 64 = 1. 1 crayon is left over. Does it need a pot too?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 8,
+       "pts": [
+        [
+         65,
+         "65",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         8,
+         ""
+        ],
+        [
+         8,
+         16,
+         ""
+        ],
+        [
+         16,
+         24,
+         ""
+        ],
+        [
+         24,
+         32,
+         ""
+        ],
+        [
+         32,
+         40,
+         ""
+        ],
+        [
+         40,
+         48,
+         ""
+        ],
+        [
+         48,
+         56,
+         ""
+        ],
+        [
+         56,
+         64,
+         ""
+        ],
+        [
+         64,
+         65,
+         "1",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        8,
+        64
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how many pots Mrs Rose needs for all 65 crayons.",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 8,
+       "pts": [
+        [
+         65,
+         "65",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         8,
+         ""
+        ],
+        [
+         8,
+         16,
+         ""
+        ],
+        [
+         16,
+         24,
+         ""
+        ],
+        [
+         24,
+         32,
+         ""
+        ],
+        [
+         32,
+         40,
+         ""
+        ],
+        [
+         40,
+         48,
+         ""
+        ],
+        [
+         48,
+         56,
+         ""
+        ],
+        [
+         56,
+         64,
+         ""
+        ],
+        [
+         64,
+         65,
+         "1",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        8,
+        64
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    {"k": "own", "marks": []},
-    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""]], "lab": [0, 8, 64]}],
-    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, ""], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 65, "1", "b"]], "lab": [0, 8, 64]}],
-    [{"k": "own", "marks": [["fill", 232, 0, 72, 34, "w"], ["t", 268, 17, "65", "b", 30]], "crop": [-8, -12, 552, 168], "h": 140}, {"k": "line", "lo": 0, "hi": 72, "step": 8, "pts": [[65, "65", "r"]], "jumps": [[0, 8, "1"], [8, 16, "2"], [16, 24, "3"], [24, 32, "4"], [32, 40, "5"], [40, 48, "6"], [48, 56, "7"], [56, 64, "8"], [64, 72, "9", "b"]], "lab": [0, 8, 64]}, {"k": "gk", "p": [["eq", "8 pots + 1 pot = {b:9} pots", 34]]}]
+    {
+     "k": "own",
+     "marks": []
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "65",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 8,
+      "pts": [
+       [
+        65,
+        "65",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        ""
+       ]
+      ],
+      "lab": [
+       0,
+       8,
+       64
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "65",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 8,
+      "pts": [
+       [
+        65,
+        "65",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        ""
+       ],
+       [
+        8,
+        16,
+        ""
+       ],
+       [
+        16,
+        24,
+        ""
+       ],
+       [
+        24,
+        32,
+        ""
+       ],
+       [
+        32,
+        40,
+        ""
+       ],
+       [
+        40,
+        48,
+        ""
+       ],
+       [
+        48,
+        56,
+        ""
+       ],
+       [
+        56,
+        64,
+        ""
+       ],
+       [
+        64,
+        65,
+        "1",
+        "b"
+       ]
+      ],
+      "lab": [
+       0,
+       8,
+       64
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "65",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 8,
+      "pts": [
+       [
+        65,
+        "65",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        8,
+        "1"
+       ],
+       [
+        8,
+        16,
+        "2"
+       ],
+       [
+        16,
+        24,
+        "3"
+       ],
+       [
+        24,
+        32,
+        "4"
+       ],
+       [
+        32,
+        40,
+        "5"
+       ],
+       [
+        40,
+        48,
+        "6"
+       ],
+       [
+        48,
+        56,
+        "7"
+       ],
+       [
+        56,
+        64,
+        "8"
+       ],
+       [
+        64,
+        72,
+        "9",
+        "b"
+       ]
+      ],
+      "lab": [
+       0,
+       8,
+       64
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "8 pots + 1 pot = {b:9} pots",
+        34
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -489,20 +1946,427 @@
   "pic": {
    "fp": "kjmvd5",
    "make": [
-    ["Put 1 cup for Amir. Put 1 cup for each friend.", {"k": "grp", "n": 4, "each": 10, "done": 0, "names": ["Amir", "friend 1", "friend 2", "friend 3"]}],
-    ["Share the 60 cards. Give 10 cards to each person. How many cards are left?", {"k": "grp", "n": 4, "each": 10, "names": ["Amir", "friend 1", "friend 2", "friend 3"]}],
-    ["10 + 10 + 10 + 10 = 40. 60 − 40 = 20. Share the 20 cards that are left. How many cards does each person have now?", {"k": "grp", "n": 4, "each": 10, "names": ["Amir", "friend 1", "friend 2", "friend 3"], "left": 20}]
+    [
+     "Put 1 cup for Amir. Put 1 cup for each friend.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 10,
+      "done": 0,
+      "names": [
+       "Amir",
+       "friend 1",
+       "friend 2",
+       "friend 3"
+      ]
+     }
+    ],
+    [
+     "Share the 60 cards. Give 10 cards to each person. How many cards are left?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 10,
+      "names": [
+       "Amir",
+       "friend 1",
+       "friend 2",
+       "friend 3"
+      ]
+     }
+    ],
+    [
+     "10 + 10 + 10 + 10 = 40. 60 − 40 = 20. Share the 20 cards that are left. How many cards does each person have now?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 10,
+      "names": [
+       "Amir",
+       "friend 1",
+       "friend 2",
+       "friend 3"
+      ],
+      "left": 20
+     }
+    ]
    ],
    "see": [
-    ["Read the problem two times. Look at Amir's work: 60 ÷ 3 = 20.", {"k": "own", "marks": []}],
-    ["This is Amir's bar. Amir cut 60 into 3 parts.", [{"k": "own", "marks": [["ring", 14, 62, 262, 58]], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]]}]}]],
-    ["The 3 friends get cards. Who does not get cards here?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}]}]],
-    ["Amir gets no cards! Amir and 3 friends: how many people is that? 1 + 3 = ?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "Amir", "o"], [45, "3 friends", "g"]]}]}]],
-    ["1 + 3 = 4 people. Cut 60 into 4 equal parts. 60 ÷ 4 = ?", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "?", "o"], [15, "?", "g"], [15, "?", "g"], [15, "?", "g"]], "under": [[0, 0, "Amir"], [1, 1, "friend 1"], [2, 2, "friend 2"], [3, 3, "friend 3"]]}]}]],
-    ["So write why Amir is wrong. Write how many cards each person gets.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"lab": "Amir's bar", "parts": [[20, "20", "g"], [20, "20", "g"], [20, "20", "g"]], "under": [[0, 0, "friend 1"], [1, 1, "friend 2"], [2, 2, "friend 3"]]}, {"lab": "all people", "parts": [[15, "?", "o"], [15, "?", "g"], [15, "?", "g"], [15, "?", "g"]], "under": [[0, 0, "Amir"], [1, 1, "friend 1"], [2, 2, "friend 2"], [3, 3, "friend 3"]]}]}]]
+    [
+     "Read the problem two times. Look at Amir's work: 60 ÷ 3 = 20.",
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    [
+     "This is Amir's bar. Amir cut 60 into 3 parts.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         14,
+         62,
+         262,
+         58
+        ]
+       ],
+       "h": 140
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Amir's bar",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "The 3 friends get cards. Who does not get cards here?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 140
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Amir's bar",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "friend 1"
+          ],
+          [
+           1,
+           1,
+           "friend 2"
+          ],
+          [
+           2,
+           2,
+           "friend 3"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Amir gets no cards! Amir and 3 friends: how many people is that? 1 + 3 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 140
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Amir's bar",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "friend 1"
+          ],
+          [
+           1,
+           1,
+           "friend 2"
+          ],
+          [
+           2,
+           2,
+           "friend 3"
+          ]
+         ]
+        },
+        {
+         "lab": "all people",
+         "parts": [
+          [
+           15,
+           "Amir",
+           "o"
+          ],
+          [
+           45,
+           "3 friends",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "1 + 3 = 4 people. Cut 60 into 4 equal parts. 60 ÷ 4 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 140
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Amir's bar",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "friend 1"
+          ],
+          [
+           1,
+           1,
+           "friend 2"
+          ],
+          [
+           2,
+           2,
+           "friend 3"
+          ]
+         ]
+        },
+        {
+         "lab": "all people",
+         "parts": [
+          [
+           15,
+           "?",
+           "o"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "Amir"
+          ],
+          [
+           1,
+           1,
+           "friend 1"
+          ],
+          [
+           2,
+           2,
+           "friend 2"
+          ],
+          [
+           3,
+           3,
+           "friend 3"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So write why Amir is wrong. Write how many cards each person gets.",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 140
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Amir's bar",
+         "parts": [
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ],
+          [
+           20,
+           "20",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "friend 1"
+          ],
+          [
+           1,
+           1,
+           "friend 2"
+          ],
+          [
+           2,
+           2,
+           "friend 3"
+          ]
+         ]
+        },
+        {
+         "lab": "all people",
+         "parts": [
+          [
+           15,
+           "?",
+           "o"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ],
+          [
+           15,
+           "?",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "Amir"
+          ],
+          [
+           1,
+           1,
+           "friend 1"
+          ],
+          [
+           2,
+           2,
+           "friend 2"
+          ],
+          [
+           3,
+           3,
+           "friend 3"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["15", "15", "15", "15"]
+  "fill": [
+   "15",
+   "15",
+   "15",
+   "15"
+  ]
  },
  "exit-0": {
   "goal": "We find: the number of tables and the empty seats on the last table.",
@@ -520,16 +2384,986 @@
    "33 tables. 5 empty seats."
   ],
   "answer": "259 ÷ 8 = 32 r 3. Tables: 33. Empty seats: 5.",
-  "keep": [{"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}, {"k": "eq", "rows": ["32 × 8 = 256", "259 − 256 = 3", "259 ÷ 8 = 32 r 3"]}, [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 3 people", "32 tables + 1 table = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["last table: 8 seats, 3 people", "8 − 3 = ?"]}], [{"k": "arr", "r": 1, "c": 8, "on": 3, "h": 210}, {"k": "eq", "rows": ["259 ÷ 8 = 32 r 3", "32 + 1 = 33 tables", "8 − 3 = 5 empty seats"]}]],
-  "pic": {"fp": "g13gv8", "make": [
-    ["10 tables seat 80 people. How many 80s can you make from 259?", {"k": "bar", "rows": [{"parts": [[80, "80", "o"], [80, "80", "o"], [80, "80", "o"], [19, "?", "y"]], "top": "259 people"}]}],
-    ["3 blocks of 80 is 30 tables. 19 people are left. Fill tables of 8.", {"k": "grp", "n": 3, "each": 8, "done": 0, "left": 19, "names": ["8 seats", "8 seats", "8 seats"]}],
-    ["2 more tables are full. That is 32 full tables. 3 people are left.", {"k": "grp", "n": 3, "each": 8, "done": 2, "left": 3, "names": ["full", "full", "1 more table"]}],
-    ["Put the 3 people at 1 more table. How many seats are empty?", {"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "8 seats"}]], "see": [
-    ["Read the problem two times. Circle 259 and 8.", {"k": "story", "nums": ["259 people", "8 at each table"], "q": "How many tables? How many empty seats?"}],
-    ["Draw a bar of 259. 30 tables seat 240 people. How many are left?", [{"k": "bar", "rows": [{"parts": [[240, "30 tables: 240 people", "o"], [19, "?", "y"]], "top": "259 people"}]}, {"k": "eq", "rows": ["30 × 8 = 240", "259 − 240 = ?"]}]],
-    ["19 are left. 2 more tables seat 16. How many are left now?", [{"k": "bar", "rows": [{"parts": [[8, "8", "g"], [8, "8", "g"], [3, "?", "y"]], "top": "19 people"}]}, {"k": "eq", "rows": ["30 + 2 = 32 full tables", "19 − 16 = ?"]}]],
-    ["3 people are left. They need a table too. Draw it: 8 seats, 3 people.", [{"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "the last table"}, {"k": "eq", "rows": ["32 full tables", "3 people left"]}]],
-    ["So count this table too. Then count its empty seats. Write all the answers.", [{"k": "arr", "r": 1, "c": 8, "on": 3, "as": "dot", "top": "the last table"}, {"k": "eq", "rows": ["259 ÷ 8 = ? r ?", "32 + 1 = ? tables", "8 − 3 = ? empty seats"]}]]]}
+  "keep": [
+   {
+    "k": "story",
+    "nums": [
+     "259 people",
+     "8 at each table"
+    ],
+    "q": "How many tables? How many empty seats?"
+   },
+   {
+    "k": "eq",
+    "rows": [
+     "32 × 8 = 256",
+     "259 − 256 = 3",
+     "259 ÷ 8 = 32 r 3"
+    ]
+   },
+   [
+    {
+     "k": "arr",
+     "r": 1,
+     "c": 8,
+     "on": 3,
+     "h": 210
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "last table: 3 people",
+      "32 tables + 1 table = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 1,
+     "c": 8,
+     "on": 3,
+     "h": 210
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "last table: 8 seats, 3 people",
+      "8 − 3 = ?"
+     ]
+    }
+   ],
+   [
+    {
+     "k": "arr",
+     "r": 1,
+     "c": 8,
+     "on": 3,
+     "h": 210
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "259 ÷ 8 = 32 r 3",
+      "32 + 1 = 33 tables",
+      "8 − 3 = 5 empty seats"
+     ]
+    }
+   ]
+  ],
+  "pic": {
+   "fp": "g13gv8",
+   "make": [
+    [
+     "10 tables seat 80 people. How many 80s can you make from 259?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          80,
+          "80",
+          "o"
+         ],
+         [
+          80,
+          "80",
+          "o"
+         ],
+         [
+          80,
+          "80",
+          "o"
+         ],
+         [
+          19,
+          "?",
+          "y"
+         ]
+        ],
+        "top": "259 people"
+       }
+      ]
+     }
+    ],
+    [
+     "3 blocks of 80 is 30 tables. 19 people are left. Fill tables of 8.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 8,
+      "done": 0,
+      "left": 19,
+      "names": [
+       "8 seats",
+       "8 seats",
+       "8 seats"
+      ]
+     }
+    ],
+    [
+     "2 more tables are full. That is 32 full tables. 3 people are left.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 8,
+      "done": 2,
+      "left": 3,
+      "names": [
+       "full",
+       "full",
+       "1 more table"
+      ]
+     }
+    ],
+    [
+     "Put the 3 people at 1 more table. How many seats are empty?",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 8,
+      "on": 3,
+      "as": "dot",
+      "top": "8 seats"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the problem two times. Circle 259 and 8.",
+     {
+      "k": "story",
+      "nums": [
+       "259 people",
+       "8 at each table"
+      ],
+      "q": "How many tables? How many empty seats?"
+     }
+    ],
+    [
+     "Draw a bar of 259. 30 tables seat 240 people. How many are left?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           240,
+           "30 tables: 240 people",
+           "o"
+          ],
+          [
+           19,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "259 people"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 × 8 = 240",
+        "259 − 240 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "19 are left. 2 more tables seat 16. How many are left now?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           8,
+           "8",
+           "g"
+          ],
+          [
+           8,
+           "8",
+           "g"
+          ],
+          [
+           3,
+           "?",
+           "y"
+          ]
+         ],
+         "top": "19 people"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + 2 = 32 full tables",
+        "19 − 16 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "3 people are left. They need a table too. Draw it: 8 seats, 3 people.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 8,
+       "on": 3,
+       "as": "dot",
+       "top": "the last table"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "32 full tables",
+        "3 people left"
+       ]
+      }
+     ]
+    ],
+    [
+     "So count this table too. Then count its empty seats. Write all the answers.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 8,
+       "on": 3,
+       "as": "dot",
+       "top": "the last table"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "259 ÷ 8 = ? r ?",
+        "32 + 1 = ? tables",
+        "8 − 3 = ? empty seats"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many pots Mrs Amal needs.",
+  "steps": [
+   "First find all the markers. 16 × 4 = 64.",
+   "Put 9 markers in each pot. 64 ÷ 9 = 7 r 1.",
+   "7 pots are full. 1 marker is left over. It needs a pot too.",
+   "So 7 + 1 = 8. Mrs Amal needs 8 pots."
+  ],
+  "why": "Every marker needs a pot, so the left over marker needs 1 more pot.",
+  "say": [
+   "16 packs of 4 is 64.",
+   "64 ÷ 9 is 7, remainder 1.",
+   "The last marker needs a pot."
+  ],
+  "answer": "8 pots",
+  "pic": {
+   "fp": "xln2zj",
+   "make": [
+    [
+     "16 packs, 4 markers in each. Put down 16 groups of 4 counters. How many markers?",
+     {
+      "k": "grp",
+      "n": 16,
+      "each": 4
+     }
+    ],
+    [
+     "16 × 4 = 64 markers. Now use pots. Put 9 markers in the first pot. How many markers are not in a pot yet?",
+     {
+      "k": "grp",
+      "n": 1,
+      "each": 9,
+      "names": "pot",
+      "left": 55
+     }
+    ],
+    [
+     "64 − 9 = 55. Put 9 markers in the next pot. Go on like this.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 9,
+      "names": "pot",
+      "left": 46
+     }
+    ],
+    [
+     "Stop when you cannot fill a pot. Does the last marker need a pot too? Count the pots.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 9,
+      "names": "pot",
+      "left": 37
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Look at the bar: 16 packs, 4 markers in each pack.",
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    [
+     "How many markers are there? 16 × 4 = ? Cut 16 into 10 and 6.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "area",
+       "w": [
+        10,
+        6
+       ],
+       "h": [
+        4
+       ],
+       "cells": [
+        [
+         "?",
+         "?"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "10 × 4 = 40 and 6 × 4 = 24. 40 + 24 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "area",
+       "w": [
+        10,
+        6
+       ],
+       "h": [
+        4
+       ],
+       "cells": [
+        [
+         "40",
+         "24"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 64 markers. Put 9 in each pot. 1 jump is 1 pot. How many full pots can you make?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         226,
+         -4,
+         84,
+         42
+        ]
+       ],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 9,
+       "pts": [
+        [
+         64,
+         "64",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        9,
+        63
+       ]
+      }
+     ]
+    ],
+    [
+     "7 full pots hold 63 markers. How many markers are left over?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 9,
+       "pts": [
+        [
+         64,
+         "64",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         ""
+        ],
+        [
+         9,
+         18,
+         ""
+        ],
+        [
+         18,
+         27,
+         ""
+        ],
+        [
+         27,
+         36,
+         ""
+        ],
+        [
+         36,
+         45,
+         ""
+        ],
+        [
+         45,
+         54,
+         ""
+        ],
+        [
+         54,
+         63,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        9,
+        63
+       ]
+      }
+     ]
+    ],
+    [
+     "64 − 63 = 1. 1 marker is left over. Does it need a pot too?",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 9,
+       "pts": [
+        [
+         64,
+         "64",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         ""
+        ],
+        [
+         9,
+         18,
+         ""
+        ],
+        [
+         18,
+         27,
+         ""
+        ],
+        [
+         27,
+         36,
+         ""
+        ],
+        [
+         36,
+         45,
+         ""
+        ],
+        [
+         45,
+         54,
+         ""
+        ],
+        [
+         54,
+         63,
+         ""
+        ],
+        [
+         63,
+         64,
+         "1",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        9,
+        63
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how many pots Mrs Amal needs for all 64 markers.",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "crop": [
+        -8,
+        -12,
+        552,
+        168
+       ],
+       "h": 140
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 72,
+       "step": 9,
+       "pts": [
+        [
+         64,
+         "64",
+         "r"
+        ]
+       ],
+       "jumps": [
+        [
+         0,
+         9,
+         ""
+        ],
+        [
+         9,
+         18,
+         ""
+        ],
+        [
+         18,
+         27,
+         ""
+        ],
+        [
+         27,
+         36,
+         ""
+        ],
+        [
+         36,
+         45,
+         ""
+        ],
+        [
+         45,
+         54,
+         ""
+        ],
+        [
+         54,
+         63,
+         ""
+        ],
+        [
+         63,
+         64,
+         "1",
+         "b"
+        ]
+       ],
+       "lab": [
+        0,
+        9,
+        63
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "own",
+      "marks": [],
+      "h": 190
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "16 × 4 = 64"
+      ],
+      "size": 34
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "64",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 9,
+      "pts": [
+       [
+        64,
+        "64",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        9,
+        ""
+       ],
+       [
+        9,
+        18,
+        ""
+       ],
+       [
+        18,
+        27,
+        ""
+       ],
+       [
+        27,
+        36,
+        ""
+       ],
+       [
+        36,
+        45,
+        ""
+       ],
+       [
+        45,
+        54,
+        ""
+       ],
+       [
+        54,
+        63,
+        ""
+       ],
+       [
+        63,
+        64,
+        "1",
+        "b"
+       ]
+      ],
+      "lab": [
+       0,
+       9,
+       63
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "64",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 9,
+      "pts": [
+       [
+        64,
+        "64",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        9,
+        ""
+       ],
+       [
+        9,
+        18,
+        ""
+       ],
+       [
+        18,
+        27,
+        ""
+       ],
+       [
+        27,
+        36,
+        ""
+       ],
+       [
+        36,
+        45,
+        ""
+       ],
+       [
+        45,
+        54,
+        ""
+       ],
+       [
+        54,
+        63,
+        ""
+       ],
+       [
+        63,
+        64,
+        "1",
+        "b"
+       ]
+      ],
+      "lab": [
+       0,
+       9,
+       63
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        232,
+        0,
+        72,
+        34,
+        "w"
+       ],
+       [
+        "t",
+        268,
+        17,
+        "64",
+        "b",
+        30
+       ]
+      ],
+      "crop": [
+       -8,
+       -12,
+       552,
+       168
+      ],
+      "h": 140
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 72,
+      "step": 9,
+      "pts": [
+       [
+        64,
+        "64",
+        "r"
+       ]
+      ],
+      "jumps": [
+       [
+        0,
+        9,
+        "1"
+       ],
+       [
+        9,
+        18,
+        "2"
+       ],
+       [
+        18,
+        27,
+        "3"
+       ],
+       [
+        27,
+        36,
+        "4"
+       ],
+       [
+        36,
+        45,
+        "5"
+       ],
+       [
+        45,
+        54,
+        "6"
+       ],
+       [
+        54,
+        63,
+        "7"
+       ],
+       [
+        63,
+        72,
+        "8",
+        "b"
+       ]
+      ],
+      "lab": [
+       0,
+       9,
+       63
+      ]
+     }
+    ]
+   ]
+  },
+  "ask": "Mrs Amal buys 16 packs of 4 markers. Mrs Amal puts 9 markers in each pot. How many pots does Mrs Amal need? // 16 × 4 = n, n = [64], n ÷ 9 = [7 r 1], [8] pots"
  }
 }

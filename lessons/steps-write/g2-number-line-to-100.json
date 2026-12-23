@@ -405,5 +405,79 @@
    "48 + 30 = 78."
   ],
   "answer": "48 + 30 = 78."
+ },
+ "youdo-8": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 30 and 40.",
+   "Halfway is 35.",
+   "The arrow is before halfway, closer to 30.",
+   "So it is between 30 and 40, closer to 30. It is about 33."
+  ],
+  "why": "The arrow is before halfway, 35, so it is a little more than 30.",
+  "say": [
+   "It is between 30 and 40.",
+   "It is before halfway.",
+   "It is about 33."
+  ],
+  "answer": "It is between 30 and 40, closer to 30. It is about 33.",
+  "ask": "Estimate the number the arrow is pointing to. // It is between [30] and [40]. It is closer to [30].",
+  "pic": {"fp": "pg0jbg", "first": true, "make": [["Put a counter where the arrow points.", {"k": "line", "lo": 0, "hi": 50, "step": 10, "pts": [[33, "?"]]}], ["Which 2 marks is the counter between?", {"k": "line", "lo": 0, "hi": 50, "step": 10, "pts": [[33, "?"]], "shade": [[30, 40, "y"]]}], ["Find halfway between the 2 marks. Is the counter before it or after it?", {"k": "line", "lo": 0, "hi": 50, "step": 10, "pts": [[33, "?"]], "shade": [[30, 40, "y"]], "half": 35}]], "see": [["Look at the arrow. Is it on a mark?", {"k": "own"}], ["Find the marks on each side of the arrow.", {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["t", 253, 23, "?", "b", 26]]}], ["Halfway between 30 and 40 is 35. Is the arrow before or after 35?", {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["line", 266.4, 62, 266.4, 112, "p"], ["t", 266.4, 124, "35", "p", 22], ["t", 253, 23, "?", "b", 26]]}], ["So write the 2 marks. Write the mark that is closer. Estimate the number.", {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["line", 266.4, 62, 266.4, 112, "p"], ["t", 266.4, 124, "35", "p", 22], ["t", 253, 23, "?", "b", 26]]}]], "write": [{"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["ring", 214, 112, 38, 28], ["ring", 280, 112, 38, 28]]}, {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["line", 266.4, 62, 266.4, 112, "p"], ["t", 266.4, 124, "35", "p", 22]]}, {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["line", 266.4, 62, 266.4, 112, "p"], ["t", 266.4, 124, "35", "p", 22], ["ring", 214, 112, 38, 28]]}, {"k": "own", "marks": [["line", 233.2, 88, 299.6, 88, "o"], ["ring", 214, 112, 38, 28], ["ring", 280, 112, 38, 28], ["t", 253, 23, "33", "b", 30]]}]}
+ },
+ "youdo-9": {
+  "goal": "We decide: where 40 and 70 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 100.",
+   "100 ÷ 10 = 10. Each interval is worth 10.",
+   "Count on in 10s from 0 to 40: 4 intervals.",
+   "Count on in 10s from 0 to 70: 7 intervals.",
+   "So each interval is worth 10. Draw arrows on the 4th and 7th marks after 0."
+  ],
+  "why": "Each interval is 10, so 40 is 4 intervals after 0.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 0.",
+   "Draw the arrows."
+  ],
+  "answer": "Each interval is worth 10. Draw arrows on the 4th and 7th marks after 0.",
+  "mid": {"2": ["10"]},
+  "ask": "Draw 2 arrows on the number line: one at 40 and one at 70. // Each interval is worth [10].",
+  "pic": {"fp": "1r4fzvq", "first": true, "make": [["Hold a counting stick with 10 equal parts. One end is 0. The other end is 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends"}], ["Point to each mark. Count in 10s from 0.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "10"], [10, 20, "20"]]}], ["Put a counter on 40 and a counter on 70. Which marks are they?", [{"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends"}, {"k": "cards", "items": ["40", "70"]}]]], "see": [["Look at the number line. Only 0 and 100 have numbers.", {"k": "own", "crop": [0, -42, 400, 152]}], ["Count the intervals. How much is each one? 100 ÷ 10 = ?", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"], [90, 100, "10"]]}]], ["Each interval is 10. Count on in 10s from 0.", [{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "10"], [10, 20, "20"], [20, 30, "30"]]}]], ["So count to 40, then to 70. Draw an arrow at each mark.", [{"k": "own", "h": 200, "crop": [0, -42, 400, 152]}, {"k": "cards", "items": ["40", "70"]}]]], "write": [[{"k": "own", "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "1"], [10, 20, "2"], [20, 30, "3"], [30, 40, "4"], [40, 50, "5"], [50, 60, "6"], [60, 70, "7"], [70, 80, "8"], [80, 90, "9"], [90, 100, "10"]]}], [{"k": "own", "h": 170, "crop": [0, -42, 400, 152]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": "ends", "jumps": [[0, 10, "?"]]}], {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "r"], ["t", 166.8, -28, "40", "r", 26]], "crop": [0, -42, 400, 152]}, {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["t", 200.0, 80, "50", "n", 19], ["t", 233.2, 80, "60", "n", 19], ["t", 266.4, 80, "70", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "r"], ["t", 166.8, -28, "40", "r", 26], ["arrow", 266.4, -16, 266.4, 38, "r"], ["t", 266.4, -28, "70", "r", 26]], "crop": [0, -42, 400, 152]}, {"k": "own", "marks": [["t", 67.2, 80, "10", "n", 19], ["t", 100.4, 80, "20", "n", 19], ["t", 133.6, 80, "30", "n", 19], ["t", 166.8, 80, "40", "n", 19], ["t", 200.0, 80, "50", "n", 19], ["t", 233.2, 80, "60", "n", 19], ["t", 266.4, 80, "70", "n", 19], ["arrow", 166.8, -16, 166.8, 38, "b"], ["t", 166.8, -28, "40", "b", 26], ["arrow", 266.4, -16, 266.4, 38, "b"], ["t", 266.4, -28, "70", "b", 26]], "crop": [0, -42, 400, 152]}]}
+ },
+ "youdo-10": {
+  "goal": "We decide: does this line count up in 5s?",
+  "steps": [
+   "The line starts at 0. It ends at 40.",
+   "Count the intervals: 8.",
+   "40 ÷ 8 = 5. Each interval is 5.",
+   "Count up in 5s: 5, 10, 15 and on to 35.",
+   "So Dana is right. It counts up in 5s."
+  ],
+  "why": "8 intervals share 40, so each interval is 5.",
+  "say": [
+   "8 intervals share 40.",
+   "40 ÷ 8 = 5.",
+   "Dana is right."
+  ],
+  "answer": "Dana is right. It counts up in 5s.",
+  "mid": {"3": ["5"]},
+  "ask": "Dana says: “This number line counts up in 5s.” Show that Dana is right. // 40 ÷ 8 = [5]. It counts up in [5]s.",
+  "pic": {"fp": "165eia2", "first": true, "make": [["Take 40 cubes and 8 cups.", [{"k": "gk", "p": [["b10", 0, 4, 0, {"lab": "40 cubes"}]]}, {"k": "grp", "n": 8, "each": 5, "done": 0}]], ["Share the cubes equally. How many cubes are in each cup?", {"k": "grp", "n": 8, "each": 5, "done": 0, "names": ["?", "?", "?", "?", "?", "?", "?", "?"]}]], "see": [["Look at the number line. It starts at 0 and ends at 40.", {"k": "own", "marks": [["ring", 14, 42, 40, 38], ["ring", 640, 42, 52, 38]], "crop": [0, -34, 700, 124]}], ["Count the intervals.", {"k": "own", "marks": [["t", 73.5, -10, "1", "p", 28], ["t", 152.5, -10, "2", "p", 28], ["t", 231.5, -10, "3", "p", 28], ["t", 310.5, -10, "4", "p", 28], ["t", 389.5, -10, "5", "p", 28], ["t", 468.5, -10, "6", "p", 28], ["t", 547.5, -10, "7", "p", 28], ["t", 626.5, -10, "8", "p", 28]], "crop": [0, -34, 700, 124]}], ["8 equal intervals share 40. 40 ÷ 8 = ?", [{"k": "own", "marks": [["t", 73.5, -10, "1", "p", 28], ["t", 152.5, -10, "2", "p", 28], ["t", 231.5, -10, "3", "p", 28], ["t", 310.5, -10, "4", "p", 28], ["t", 389.5, -10, "5", "p", 28], ["t", 468.5, -10, "6", "p", 28], ["t", 547.5, -10, "7", "p", 28], ["t", 626.5, -10, "8", "p", 28]], "crop": [0, -34, 700, 124]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}]], ["So count up in that number. Fill each box. Do you land on 40?", {"k": "own", "marks": [["t", 73.5, -10, "1", "p", 28], ["t", 152.5, -10, "2", "p", 28], ["t", 231.5, -10, "3", "p", 28], ["t", 310.5, -10, "4", "p", 28], ["t", 389.5, -10, "5", "p", 28], ["t", 468.5, -10, "6", "p", 28], ["t", 547.5, -10, "7", "p", 28], ["t", 626.5, -10, "8", "p", 28], ["t", 113, 61, "?", "b", 26], ["t", 192, 61, "?", "b", 26], ["t", 271, 61, "?", "b", 26], ["t", 350, 61, "?", "b", 26], ["t", 429, 61, "?", "b", 26], ["t", 508, 61, "?", "b", 26], ["t", 587, 61, "?", "b", 26]], "crop": [0, -34, 700, 124]}]], "write": [{"k": "own", "marks": [["ring", 14, 42, 40, 38], ["ring", 640, 42, 52, 38]], "crop": [0, -34, 700, 124]}, {"k": "own", "marks": [["t", 73.5, -10, "1", "p", 28], ["t", 152.5, -10, "2", "p", 28], ["t", 231.5, -10, "3", "p", 28], ["t", 310.5, -10, "4", "p", 28], ["t", 389.5, -10, "5", "p", 28], ["t", 468.5, -10, "6", "p", 28], ["t", 547.5, -10, "7", "p", 28], ["t", 626.5, -10, "8", "p", 28]], "crop": [0, -34, 700, 124]}, [{"k": "own", "marks": [["t", 73.5, -10, "1", "p", 28], ["t", 152.5, -10, "2", "p", 28], ["t", 231.5, -10, "3", "p", 28], ["t", 310.5, -10, "4", "p", 28], ["t", 389.5, -10, "5", "p", 28], ["t", 468.5, -10, "6", "p", 28], ["t", 547.5, -10, "7", "p", 28], ["t", 626.5, -10, "8", "p", 28]], "crop": [0, -34, 700, 124]}, {"k": "eq", "rows": ["40 ÷ 8 = ?"]}], {"k": "own", "marks": [["t", 113, 61, "5", "b", 26], ["t", 192, 61, "10", "b", 26], ["t", 271, 61, "15", "b", 26], ["t", 350, 61, "20", "b", 26], ["t", 429, 61, "25", "b", 26], ["t", 508, 61, "30", "b", 26], ["t", 587, 61, "35", "b", 26]], "crop": [0, -34, 700, 124]}, [{"k": "own", "marks": [["t", 113, 61, "5", "b", 26], ["t", 192, 61, "10", "b", 26], ["t", 271, 61, "15", "b", 26], ["t", 350, 61, "20", "b", 26], ["t", 429, 61, "25", "b", 26], ["t", 508, 61, "30", "b", 26], ["t", 587, 61, "35", "b", 26]], "crop": [0, -34, 700, 124]}, {"k": "eq", "rows": ["40 ÷ 8 = 5"]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "There are 6 intervals from 0 to 30.",
+   "30 ÷ 6 = 5. Each interval is worth 5.",
+   "Count on in 5s from 0: 5, 10, 15, 20, 25.",
+   "So the missing numbers are 5, 10, 15, 20 and 25. Each interval is worth 5."
+  ],
+  "why": "Each mark is 5 more than the mark before it.",
+  "say": [
+   "Each interval is 5.",
+   "Count on from 0.",
+   "5, 10, 15, 20 and 25."
+  ],
+  "answer": "The missing numbers are 5, 10, 15, 20 and 25. Each interval is worth 5."
  }
 }

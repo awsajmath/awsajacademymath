@@ -1,0 +1,488 @@
+{
+ "id": "K_Order_objects_and_numbers",
+ "module": "k_order_objects_and_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Ali says: “8, 6, 2 goes from smallest to greatest.” Circle True or False.\", svg=CARDS(8, 6, 2), work=TF, a=\"False. 8 is the greatest, not the smallest. Smallest to greatest is 2, 6, 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;8 cubes&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;6 cubes&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;2 cubes&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;green&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we check Ali.</p><h4>Teaching point</h4><p>8 is the greatest, so it cannot come first in smallest to greatest. The order is 2, 6, 8.</p><h4>How to do it</h4><ol><li>Find the smallest: 2.</li><li>Is 2 first? No.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Is 8 the smallest?”</p><h4>ELL access</h4><p>Students say: “8 is the *greatest*. / It goes last, / not first. | [2], [6], [8]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: order 2, 6, 8 yourself. Then compare with Ali's 8, 6, 2.</p><h4>Watch for</h4><p>Circling True. Response: “Is 8 the smallest?”</p><h4>If stuck</h4><p>Reteach the prerequisite: find the smallest and the greatest. Build 3 towers and line them up, shortest first.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;8 cubes&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;6 cubes&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;2 cubes&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;green&quot;}]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;label&quot;: &quot;Number track 0 to 10: 8, 6, 2&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a cube tower for each number: 8, 6, 2.</li><li>Stand the towers side by side, bottoms lined up.</li><li>Put them in order from shortest to tallest.</li><li>Compare with Ali's order.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [8, 6, 2]}]\"></div><h5>Visual</h5><ol><li>Find 8, 6 and 2 on a 0 to 10 number line.</li><li>Circle each one.</li><li>Read the circled numbers from left to right.</li><li>Compare with Ali's order.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [8, 6, 2]}]\"></div><h5>Teacher words</h5><p>“Smallest to greatest starts with the fewest cubes: 2. Ali started with 8, the greatest, so Ali is not right.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;8 cubes&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;6 cubes&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;2 cubes&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;green&quot;}]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marks&quot;: [8, 6, 2]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 9}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Ali right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. 8 is the greatest, not the smallest. Smallest to greatest is 2, 6, 8.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;height&quot;, &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;items&quot;: [{&quot;name&quot;: &quot;8 cubes&quot;, &quot;len&quot;: 8, &quot;color&quot;: &quot;red&quot;}, {&quot;name&quot;: &quot;6 cubes&quot;, &quot;len&quot;: 6, &quot;color&quot;: &quot;blue&quot;}, {&quot;name&quot;: &quot;2 cubes&quot;, &quot;len&quot;: 2, &quot;color&quot;: &quot;green&quot;}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does 8, 6, 2 go from smallest to greatest?",
+    "steps": [
+     "The order must start with the smallest number.",
+     "2 is the smallest, but Ali starts with 8.",
+     "8 is the greatest. It must come last.",
+     "So circle False. Smallest to greatest is 2, 6, 8."
+    ],
+    "why": "Smallest to greatest starts with the smallest number.",
+    "say": [
+     "2 is the smallest.",
+     "8 is the greatest.",
+     "2, 6, 8."
+    ],
+    "answer": "False. 8 is the greatest, not the smallest. Smallest to greatest is 2, 6, 8.",
+    "pic": {
+     "fp": "otxyhl",
+     "make": [
+      [
+       "Look at the cards 8, 6, 2. Make a cube train for each.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "8",
+           "n": [
+            8,
+            1,
+            "",
+            "r"
+           ]
+          },
+          {
+           "lab": "6",
+           "n": [
+            6,
+            1,
+            "",
+            "b"
+           ]
+          },
+          {
+           "lab": "2",
+           "n": [
+            2,
+            1,
+            "",
+            "g"
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Smallest to greatest: the first train is the shortest. Which one is shortest?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "8",
+          "n": [
+           8,
+           1,
+           "",
+           "r"
+          ]
+         },
+         {
+          "lab": "6",
+          "n": [
+           6,
+           1,
+           "",
+           "b"
+          ]
+         },
+         {
+          "lab": "2",
+          "n": [
+           2,
+           1,
+           "",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The 2 train is the shortest. Is it first on the cards?",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          -6,
+          -4,
+          376,
+          106
+         ],
+         "marks": [
+          [
+           "path",
+           "M4,4 h100 v90 h-100 Z",
+           "y"
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "8",
+           "n": [
+            8,
+            1,
+            "",
+            "r"
+           ]
+          },
+          {
+           "lab": "6",
+           "n": [
+            6,
+            1,
+            "",
+            "b"
+           ]
+          },
+          {
+           "lab": "2",
+           "n": [
+            2,
+            1,
+            "",
+            "g"
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the 3 cards. Ali starts with 8.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -4,
+         376,
+         106
+        ],
+        "marks": [
+         [
+          "path",
+          "M4,4 h100 v90 h-100 Z",
+          "y"
+         ]
+        ]
+       }
+      ],
+      [
+       "Find 8, 6 and 2 on the line. Which is the smallest?",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10,
+         "step": 1,
+         "pts": [
+          [
+           8,
+           "",
+           "r"
+          ],
+          [
+           6,
+           "",
+           "b"
+          ],
+          [
+           2,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "2 is the smallest.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          -6,
+          -4,
+          376,
+          106
+         ],
+         "marks": [
+          [
+           "path",
+           "M260,4 h100 v90 h-100 Z",
+           "y"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10,
+         "step": 1,
+         "pts": [
+          [
+           8,
+           "",
+           "r"
+          ],
+          [
+           6,
+           "",
+           "b"
+          ],
+          [
+           2,
+           "",
+           "g"
+          ]
+         ],
+         "ring": [
+          2
+         ]
+        }
+       ]
+      ],
+      [
+       "Smallest to greatest starts with the smallest. Look at the first card.",
+       [
+        {
+         "k": "own",
+         "h": 120,
+         "crop": [
+          -6,
+          -4,
+          376,
+          106
+         ],
+         "marks": [
+          [
+           "path",
+           "M4,4 h100 v90 h-100 Z",
+           "y"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10,
+         "step": 1,
+         "pts": [
+          [
+           8,
+           "",
+           "r"
+          ],
+          [
+           6,
+           "",
+           "b"
+          ],
+          [
+           2,
+           "",
+           "g"
+          ]
+         ],
+         "ring": [
+          2
+         ]
+        }
+       ]
+      ],
+      [
+       "So is Ali right? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -4,
+        376,
+        106
+       ],
+       "marks": [
+        [
+         "path",
+         "M4,4 h100 v90 h-100 Z",
+         "y"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 120,
+        "crop": [
+         -6,
+         -4,
+         376,
+         106
+        ],
+        "marks": [
+         [
+          "path",
+          "M260,4 h100 v90 h-100 Z",
+          "y"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          8,
+          "",
+          "r"
+         ],
+         [
+          6,
+          "",
+          "b"
+         ],
+         [
+          2,
+          "",
+          "g"
+         ]
+        ],
+        "ring": [
+         2
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 120,
+        "crop": [
+         -6,
+         -4,
+         376,
+         106
+        ],
+        "marks": [
+         [
+          "path",
+          "M4,4 h100 v90 h-100 Z",
+          "y"
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          8,
+          "",
+          "r"
+         ],
+         [
+          6,
+          "",
+          "b"
+         ],
+         [
+          2,
+          "",
+          "g"
+         ]
+        ],
+        "ring": [
+         8
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [],
+        "h": 100,
+        "crop": [
+         -6,
+         -4,
+         376,
+         106
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "smallest to greatest",
+          "k",
+          24
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "2",
+           "6",
+           "8"
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "True",
+         "False"
+        ]
+       }
+      ]
+     ],
+     "first": true
+    }
+   },
+   "g3": {
+    "say": "Let's check Ali.",
+    "ask": "Is Ali right?",
+    "right": "False. Smallest to greatest is 2, 6, 8.",
+    "mistake": "Circles True: mixes up smallest and greatest."
+   },
+   "materials": "16 linking cubes"
+  }
+ ]
+}

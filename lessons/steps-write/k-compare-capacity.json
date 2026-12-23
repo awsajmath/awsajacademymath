@@ -425,5 +425,21 @@
     ["So write how many cups fill the glass.", {"k": "own", "crop": [-20, 0, 211, 223]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: can we compare A and B?",
+  "steps": [
+   "A holds 5 cubes. B holds 4 marbles.",
+   "A cube and a marble are not the same size.",
+   "To compare, we need the same unit.",
+   "So circle No. They did not use the same unit."
+  ],
+  "why": "Marbles and cubes are not the same unit, so we cannot compare.",
+  "say": [
+   "To compare, I use the same unit.",
+   "Not the same unit: No."
+  ],
+  "answer": "No. They did not use the same unit.",
+  "pic": {"fp": "1nnzvxm", "make": [["Fill glass A with cubes. Take them out and count.", {"k": "own", "crop": [-10, 0, 408, 324], "marks": [["path", "M6,175 h148 v98 h-148 Z", "g"], ["t", 30, 199, "1", "k", 30], ["t", 80, 199, "2", "k", 30], ["t", 130, 199, "3", "k", 30], ["t", 55, 249, "4", "k", 30], ["t", 105, 249, "5", "k", 30]]}], ["Fill glass B with marbles. Take them out and count.", {"k": "own", "crop": [-10, 0, 408, 324], "marks": [["path", "M230,175 h148 v98 h-148 Z", "g"], ["t", 254, 199, "1", "k", 30], ["t", 304, 199, "2", "k", 30], ["t", 354, 199, "3", "k", 30], ["t", 304, 249, "4", "k", 30]]}], ["Put 1 marble next to 1 cube. Are they the same?", {"k": "own", "crop": [0, 20, 388, 140], "marks": [["fill", -50, -50, 600, 500, "w"], ["path", "M90,90 a40,40 0 1,0 80,0 a40,40 0 1,0 -80,0 M92,90 a38,38 0 1,0 76,0 a38,38 0 1,0 -76,0 M94,90 a36,36 0 1,0 72,0 a36,36 0 1,0 -72,0 M96,90 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 M98,90 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0 M100,90 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M102,90 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 M104,90 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 M106,90 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 M108,90 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 M110,90 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0 M112,90 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M114,90 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M116,90 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M118,90 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M120,90 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M122,90 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M124,90 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M126,90 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M128,90 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0", "b"], ["path", "M221,51 h78 v78 h-78 Z M223,53 h74 v74 h-74 Z M225,55 h70 v70 h-70 Z M227,57 h66 v66 h-66 Z M229,59 h62 v62 h-62 Z M231,61 h58 v58 h-58 Z M233,63 h54 v54 h-54 Z M235,65 h50 v50 h-50 Z M237,67 h46 v46 h-46 Z M239,69 h42 v42 h-42 Z M241,71 h38 v38 h-38 Z M243,73 h34 v34 h-34 Z M245,75 h30 v30 h-30 Z M247,77 h26 v26 h-26 Z M249,79 h22 v22 h-22 Z M251,81 h18 v18 h-18 Z M253,83 h14 v14 h-14 Z M255,85 h10 v10 h-10 Z M257,87 h6 v6 h-6 Z M259,89 h2 v2 h-2 Z", "r"], ["path", "M220,50 h80 v80 h-80 Z", "k"], ["t", 195, 90, "?", "b", 44]]}]], "see": [["Look at A. We used cubes.", {"k": "own", "crop": [-10, 0, 408, 324], "marks": [["path", "M6,175 h148 v98 h-148 Z", "b"], ["t", 30, 199, "1", "k", 30], ["t", 80, 199, "2", "k", 30], ["t", 130, 199, "3", "k", 30], ["t", 55, 249, "4", "k", 30], ["t", 105, 249, "5", "k", 30]]}], ["Look at B. We used marbles.", {"k": "own", "crop": [-10, 0, 408, 324], "marks": [["path", "M230,175 h148 v98 h-148 Z", "b"], ["t", 254, 199, "1", "k", 30], ["t", 304, 199, "2", "k", 30], ["t", 354, 199, "3", "k", 30], ["t", 304, 249, "4", "k", 30]]}], ["Look at 1 marble and 1 cube. Is it the same unit?", {"k": "own", "crop": [-10, 0, 408, 324], "marks": [["ring", 106, 175, 48, 48], ["ring", 230, 175, 48, 48], ["line", 158, 199, 226, 199, "g"], ["t", 192, 160, "?", "b", 38]]}], ["To compare, we use the same unit for both.", [{"k": "own", "crop": [-10, 0, 408, 324]}, {"k": "gk", "p": [["t", "A: cubes     B: marbles", "k", 26]]}]], ["So circle Yes or No.", [{"k": "own", "crop": [-10, 0, 408, 324]}, {"k": "gk", "p": [["t", "Can we compare A and B?", "k", 28], ["opt", ["Yes", "No"]]]}]]]}
  }
 }

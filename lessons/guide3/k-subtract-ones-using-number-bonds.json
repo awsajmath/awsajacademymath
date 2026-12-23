@@ -24,5 +24,5 @@
   {"n": 22, "say": "Let's find 7 − 3, then 17 − 3.", "ask": "What goes in the boxes?", "look_for": {"right": "4. 14.", "mistake": "Writes 4 for 17 − 3: forgets the ten."}},
   {"n": 23, "say": "Let's check 13 − 3 = 10.", "ask": "Is it true or false?", "look_for": {"right": "True. 3 − 3 = 0, so 13 − 3 = 10.", "mistake": "Circles False: writes 0 for 13 − 3."}},
   {"n": 24, "say": "I know 8 − 2 = 6.", "ask": "What is 18 − 2?", "look_for": {"right": "16", "mistake": "Writes 6: forgets the ten."}},
-  {"n": 25, "say": "Let's find 6 − 4, then 16 − 4.", "ask": "What goes in the boxes?", "look_for": {"right": "2. 12.", "mistake": "Writes 2 for 16 − 4: forgets the ten."}}
+  {"n": 25, "say": "Let's find 9 − 3, then 19 − 3.", "ask": "What goes in the boxes?", "look_for": {"right": "6. 16.", "mistake": "Writes 6 for 19 − 3: forgets the ten."}}
  ]}

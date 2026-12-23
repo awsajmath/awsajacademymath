@@ -387,5 +387,38 @@
    ]
   },
   "fill": ["2"]
+ },
+ "youdo-8": {
+  "goal": "We find: 8 cm 4 mm = ? mm.",
+  "steps": [
+   "Split it: 8 cm and 4 mm.",
+   "1 cm = 10 mm, so 8 cm = 80 mm.",
+   "So 8 cm 4 mm = 80 + 4 = 84 mm."
+  ],
+  "why": "8 cm is 80 mm, and 4 mm more makes 84 mm.",
+  "say": [
+   "Split it.",
+   "8 cm = 80 mm.",
+   "Join: 84 mm."
+  ],
+  "answer": "8 cm 4 mm = 84 mm."
+ },
+ "youdo-9": {
+  "goal": "We decide: is 95 mm = 90 cm 5 mm right?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "Split 95 mm: 90 mm and 5 mm.",
+   "90 mm is 9 groups of 10 mm: 9 cm.",
+   "So circle No. 95 mm = 9 cm 5 mm."
+  ],
+  "why": "90 mm is 9 cm, so 95 mm is 9 cm and 5 mm.",
+  "say": [
+   "Split 95 mm.",
+   "90 mm = 9 cm.",
+   "Circle No."
+  ],
+  "answer": "Circle No. 95 mm = 9 cm 5 mm.",
+  "ask": "Dana says 95 mm = 90 cm 5 mm. Is Dana right? {Yes|*No} // 95 mm = [9] cm [5] mm",
+  "pic": {"fp": "10dnaub", "first": true, "make": [["Build 95 mm: 9 rods and 5 cubes. 1 cube is 1 mm.", {"k": "gk", "p": [["b10", 0, 9, 5, {"lab": "95 mm"}]]}], ["1 rod is 10 mm. That is 1 cm. How many cm do the rods make?", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "? cm"}], ["b10", 0, 0, 5, {"lab": "5 mm"}]]]}], ["Dana says 90 cm and 5 mm. Compare that with your rods.", {"k": "gk", "p": [["row", ["b10", 0, 9, 0, {"lab": "? cm"}], ["b10", 0, 0, 5, {"lab": "5 mm"}]], ["t", "Dana says: 90 cm 5 mm", "p", 28]]}]], "see": [["This line is 95 mm long. Each small space is 1 mm.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 9.5, "95 mm"]}]]}], ["Split 95 mm into 90 mm and 5 mm.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "90 mm"], [9, 9.5, "5 mm"]]}]]}], ["10 mm is 1 cm. Read the ruler. How many cm is 90 mm?", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "90 mm = ? cm"], [9, 9.5, "5 mm"]]}]]}], ["So write the cm and the mm. Circle Yes or No.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "? cm"], [9, 9.5, "? mm"]]}], ["opt", ["Yes", "No"], {"per": 2}]]}]], "write": [{"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 1, "10 mm"]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "90 mm"], [9, 9.5, "5 mm"]]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "90 mm = 9 cm"], [9, 9.5, "5 mm"]]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 9, "9 cm"], [9, 9.5, "5 mm"]]}], ["opt", ["Yes", "No"], {"per": 2}]]}]}
  }
 }

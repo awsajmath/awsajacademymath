@@ -1,0 +1,1072 @@
+{
+ "id": "G1_Describe_movement_and_turns",
+ "module": "g1_describe_movement_and_turns",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Always, sometimes or never? A quarter turn right, then a quarter turn left, makes a half turn.\", svg=row_of([before_after(\"arrow\", \"up\", \"right\", s=80), before_after(\"arrow\", \"right\", \"up\", s=80)], 40),\n             work=choices([\"always\", \"sometimes\", \"never\"]), a=\"never\", notes=\"Turn right, then turn left: up, right, up. It is back at the start every time. It is never a half turn.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;, &quot;to&quot;: &quot;3:00&quot;}]\"></div><h4>Introduce</h4><p>In this problem we test an idea.</p><h4>Teaching point</h4><p>Right, then left: up, right, up. It is back at the start every time. That is not a half turn.</p><h4>How to do it</h4><ol><li>Turn right once.</li><li>Turn left once.</li><li>It faces the same way as the start: never.</li></ol><h4>ELL access</h4><p>Students say: “A *half turn* / faces the opposite way. | Right, then left / goes back to the start: / [never].”</p><h4>Tier 2-3 access</h4><p>Act it out: turn right, then turn left. Ask, which way do you face now?</p><h4>Watch for</h4><p>Saying always, because 2 quarter turns make a half turn. Response: “Do the 2 turns go the same way?”</p><h4>This shows</h4><p>Sees that a left turn undoes a right turn.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Face the board.</li><li>Turn right. Then turn left.</li><li>Turn left once.</li><li>Look which way you face now.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the first Before and After: up to right.</li><li>Point to the second: right to up.</li><li>Draw a circle. Draw an arrow from up to right, then an arrow back to up.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 0}]\"></div><h5>Teacher words</h5><p>“Right, then left goes back to the start, every time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 5, &quot;start&quot;: [2, 2], &quot;face&quot;: &quot;up&quot;, &quot;mode&quot;: &quot;turns&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;up&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show always, sometimes or never.&quot;, &quot;choices&quot;: [&quot;always&quot;, &quot;sometimes&quot;, &quot;never&quot;], &quot;answer&quot;: &quot;never&quot;, &quot;correct_when&quot;: &quot;Shows never: never&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 5, &quot;start&quot;: [2, 2], &quot;face&quot;: &quot;up&quot;, &quot;mode&quot;: &quot;turns&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does a quarter turn right, then a quarter turn left, make a half turn?",
+    "steps": [
+     "Start up. Turn right, then turn left. It points up again.",
+     "Start right. Turn right, then turn left. It points right again.",
+     "Each time it points the same way as the start.",
+     "So it never makes a half turn. Circle never."
+    ],
+    "why": "A left turn undoes a right turn. A half turn points the opposite way.",
+    "say": [
+     "Turn right. Then turn left.",
+     "It points the same way as the start.",
+     "It is never a half turn."
+    ],
+    "answer": "Never. A quarter turn right, then a quarter turn left, goes back to the start.",
+    "pic": {
+     "fp": "1mteytf",
+     "make": [
+      [
+       "Put an arrow card on the table. It points up.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         130,
+         148
+        ]
+       }
+      ],
+      [
+       "Turn it right. This is a quarter turn right.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         250,
+         148
+        ]
+       }
+      ],
+      [
+       "Now turn it left. Does it point the opposite way from the start?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         528,
+         148
+        ]
+       }
+      ],
+      [
+       "Try a new start. Point it right. Turn it right, then left.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1106 52L1070.8 76.8L1070.8 60.8L1026 60.8L1026 43.2L1070.8 43.2L1070.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1264 92L1239.2 56.8L1255.2 56.8L1255.2 12L1272.8 12L1272.8 56.8L1288.8 56.8Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "t",
+          1462,
+          52,
+          "?",
+          "o",
+          48
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -6,
+         548,
+         144
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 turns. Find Before and After.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "First turn: from up, turn right. Where does it point?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2 -2H248V144H2Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -4,
+         -8,
+         536,
+         160
+        ]
+       }
+      ],
+      [
+       "Second turn: turn left. Look at the first arrow and the last arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M282 -2H524V144H282Z",
+          "b"
+         ],
+         [
+          "ring",
+          26,
+          4,
+          76,
+          100
+         ]
+        ],
+        "crop": [
+         -4,
+         -8,
+         536,
+         160
+        ]
+       }
+      ],
+      [
+       "Try a new start: point right. Turn right, then left. Is it opposite?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M1106 52L1070.8 76.8L1070.8 60.8L1026 60.8L1026 43.2L1070.8 43.2L1070.8 27.2Z",
+           "b"
+          ],
+          [
+           "t",
+           1066,
+           122,
+           "start",
+           "n",
+           20
+          ],
+          [
+           "path",
+           "M1264 92L1239.2 56.8L1255.2 56.8L1255.2 12L1272.8 12L1272.8 56.8L1288.8 56.8Z",
+           "b"
+          ],
+          [
+           "t",
+           1264,
+           122,
+           "turn right",
+           "n",
+           20
+          ],
+          [
+           "path",
+           "M1502 52L1466.8 76.8L1466.8 60.8L1422 60.8L1422 43.2L1466.8 43.2L1466.8 27.2Z",
+           "b"
+          ],
+          [
+           "t",
+           1462,
+           122,
+           "then turn left",
+           "n",
+           20
+          ]
+         ],
+         "crop": [
+          1000,
+          -6,
+          548,
+          144
+         ]
+        }
+       ]
+      ],
+      [
+       "So does it make a half turn? Circle always, sometimes or never.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "always",
+            "sometimes",
+            "never"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 130
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1066 12L1090.8 47.2L1074.8 47.2L1074.8 92L1057.2 92L1057.2 47.2L1041.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1304 52L1268.8 76.8L1268.8 60.8L1224 60.8L1224 43.2L1268.8 43.2L1268.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1462 12L1486.8 47.2L1470.8 47.2L1470.8 92L1453.2 92L1453.2 47.2L1437.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -8,
+         528,
+         146
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1066 12L1090.8 47.2L1074.8 47.2L1074.8 92L1057.2 92L1057.2 47.2L1041.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1304 52L1268.8 76.8L1268.8 60.8L1224 60.8L1224 43.2L1268.8 43.2L1268.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1462 12L1486.8 47.2L1470.8 47.2L1470.8 92L1453.2 92L1453.2 47.2L1437.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -8,
+         528,
+         146
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1106 52L1070.8 76.8L1070.8 60.8L1026 60.8L1026 43.2L1070.8 43.2L1070.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1264 92L1239.2 56.8L1255.2 56.8L1255.2 12L1272.8 12L1272.8 56.8L1288.8 56.8Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1502 52L1466.8 76.8L1466.8 60.8L1422 60.8L1422 43.2L1466.8 43.2L1466.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ]
+        ],
+        "crop": [
+         1000,
+         -8,
+         528,
+         146
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1066 12L1090.8 47.2L1074.8 47.2L1074.8 92L1057.2 92L1057.2 47.2L1041.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1304 52L1268.8 76.8L1268.8 60.8L1224 60.8L1224 43.2L1268.8 43.2L1268.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1462 12L1486.8 47.2L1470.8 47.2L1470.8 92L1453.2 92L1453.2 47.2L1437.2 47.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ],
+         [
+          "ring",
+          1016,
+          0,
+          100,
+          104
+         ],
+         [
+          "ring",
+          1412,
+          0,
+          100,
+          104
+         ]
+        ],
+        "crop": [
+         1000,
+         -8,
+         528,
+         146
+        ]
+       },
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M1106 52L1070.8 76.8L1070.8 60.8L1026 60.8L1026 43.2L1070.8 43.2L1070.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1066,
+          122,
+          "start",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1264 92L1239.2 56.8L1255.2 56.8L1255.2 12L1272.8 12L1272.8 56.8L1288.8 56.8Z",
+          "b"
+         ],
+         [
+          "t",
+          1264,
+          122,
+          "turn right",
+          "n",
+          20
+         ],
+         [
+          "path",
+          "M1502 52L1466.8 76.8L1466.8 60.8L1422 60.8L1422 43.2L1466.8 43.2L1466.8 27.2Z",
+          "b"
+         ],
+         [
+          "t",
+          1462,
+          122,
+          "then turn left",
+          "n",
+          20
+         ],
+         [
+          "ring",
+          1016,
+          0,
+          100,
+          104
+         ],
+         [
+          "ring",
+          1412,
+          0,
+          100,
+          104
+         ]
+        ],
+        "crop": [
+         1000,
+         -8,
+         528,
+         146
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "always",
+           "sometimes",
+           "never"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Always, sometimes or never? A quarter turn right, then a quarter turn left, makes a half turn. {always|sometimes|*never}"
+   },
+   "g3": {
+    "say": "Try the 2 turns with your body.",
+    "ask": "Which way do you face after the 2 turns?",
+    "right": "never",
+    "mistake": "Says always, thinking any 2 quarter turns make a half turn."
+   },
+   "materials": ""
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Trace the route to the school. Then complete the sentences.\", wide=True, work=vis(W(route(4, 3, (0, 2, \"right\"), [(1, 2), (2, 2), (3, 2), (3, 1), (3, 0)], {(3, 0): \"school\"}, s=66))) + describe(), a=\"3 squares forwards, turn left, 2 squares forwards\",\n             notes=\"It faces right: 3 squares forwards. To face the school it turns left. Then 2 squares forwards.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]], &quot;route&quot;: &quot;3 forwards, turn left, 2 forwards&quot;}]\"></div><h4>Introduce</h4><p>In this problem we describe a route.</p><h4>Teaching point</h4><p>Along 3, turn left, up 2.</p><h4>How to do it</h4><ol><li>It faces right: 3 squares.</li><li>Turn left.</li><li>2 squares forwards.</li></ol><h4>ELL access</h4><p>Students say: “*Forwards* is / the way it faces. / A turn changes it. | [3] squares forwards, / turn [left], / [2] squares forwards.” Partner A traces, B says.</p><h4>Tier 2-3 access</h4><p>Fewer: do the first move only, 3 squares forwards. Then the turn, then 2.</p><h4>Watch for</h4><p>Writing 4 for the first move (counts the start square). Response: “Count the squares it moves into.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]], &quot;route&quot;: &quot;3 forwards, turn left, 2 forwards&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put an arrow token pointing right on the start square of your printed grid.</li><li>Slide it forwards along the route to the turn.</li><li>Turn it the way the route turns.</li><li>Slide it forwards to the school.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]]}]\"></div><h5>Visual</h5><ol><li>Trace the orange route with a finger.</li><li>Count the squares before the turn.</li><li>Say the turn.</li><li>Count the squares after the turn.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]]}]\"></div><h5>Teacher words</h5><p>“First 3 forwards. Then turn left. Then 2 forwards.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]], &quot;route&quot;: &quot;3 forwards, turn left, 2 forwards&quot;}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;walk&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;at&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;moves&quot;: [&quot;F3&quot;, &quot;L&quot;, &quot;F2&quot;], &quot;goal&quot;: [3, 2, &quot;school&quot;], &quot;ask&quot;: &quot;route&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;What to do&quot;, &quot;Faces&quot;], &quot;rows&quot;: [&quot;1&quot;, &quot;2&quot;, &quot;3&quot;], &quot;data&quot;: [[&quot;3 squares forwards&quot;, &quot;right&quot;], [&quot;turn left&quot;, &quot;up&quot;], [&quot;2 squares forwards&quot;, &quot;up&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;What to do&quot;, &quot;Faces&quot;], &quot;rows&quot;: [[&quot;1&quot;, &quot;3 squares forwards@1&quot;, &quot;right@1&quot;], [&quot;2&quot;, &quot;turn left@2&quot;, &quot;up@2&quot;], [&quot;3&quot;, &quot;2 squares forwards@3&quot;, &quot;up@3&quot;]], &quot;hl&quot;: [-1, 0, 1, 2, 2], &quot;say&quot;: [&quot;Start: it faces {right}. Write 1 step in each row.&quot;, &quot;Step 1: move |3 squares| forwards. It still faces right, so it goes right.&quot;, &quot;Step 2: ~turn left~. A turn does not move it. Now it faces up.&quot;, &quot;Step 3: move |2 squares| forwards. It still faces up, so it goes up.&quot;, &quot;The route is [3 squares, turn left, 2 squares]. // The turn changes the way it faces. // Move, *turn*, move.&quot;], &quot;eq&quot;: [&quot;The route:&quot;, &quot;3, left turn, 2&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the left word card.&quot;, &quot;choices&quot;: [&quot;left&quot;, &quot;right&quot;], &quot;answer&quot;: &quot;left&quot;, &quot;correct_when&quot;: &quot;Shows left: 3 squares forwards, turn left, 2 squares forwards&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 3, &quot;start&quot;: [0, 0], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;, &quot;char&quot;: &quot;arrow&quot;, &quot;goal&quot;: [3, 2], &quot;items&quot;: [[3, 2, &quot;school&quot;]], &quot;route&quot;: &quot;3 forwards, turn left, 2 forwards&quot;}, &quot;pics&quot;: {&quot;left&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;line x1=\\&quot;88\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;12\\&quot; y2=\\&quot;50\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;12,50 24,43 24,57\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;right&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;line x1=\\&quot;12\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;88\\&quot; y2=\\&quot;50\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;88,50 76,57 76,43\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the route to the school.",
+    "steps": [
+     "The arrow faces right. Count 3 squares forwards.",
+     "At the corner, turn left. Now face up.",
+     "Count the squares from the corner to the school.",
+     "So move 3 squares, turn left, then move 2 squares."
+    ],
+    "why": "Forwards is the way you face. A turn changes the way you face.",
+    "say": [
+     "Move 3 squares forwards.",
+     "Turn left.",
+     "Move 2 squares forwards."
+    ],
+    "answer": "Move 3 squares forwards, turn left, move 2 squares forwards.",
+    "pic": {
+     "fp": "uzemnn",
+     "make": [
+      [
+       "Make this grid on the floor. Stand at the start. Face the way the arrow shows.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M9.0 141.0H69.0V201.0H9.0Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Walk to the corner. Count each square you step on.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          8.0,
+          140.0,
+          62.0,
+          62.0,
+          "w"
+         ],
+         [
+          "fill",
+          220.4,
+          154.4,
+          33.2,
+          33.2,
+          "w"
+         ],
+         [
+          "path",
+          "M212.6 171A24.4 24.4 0 1 1 261.4 171A24.4 24.4 0 1 1 212.6 171Z",
+          "b"
+         ],
+         [
+          "arrow",
+          221.2,
+          171,
+          252.8,
+          171,
+          "b"
+         ],
+         [
+          "t",
+          85.2,
+          151.2,
+          "1",
+          "b",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn to face the school. Do you turn left or right?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           8.0,
+           140.0,
+           62.0,
+           62.0,
+           "w"
+          ],
+          [
+           "fill",
+           220.4,
+           154.4,
+           33.2,
+           33.2,
+           "w"
+          ],
+          [
+           "path",
+           "M212.6 171A24.4 24.4 0 1 1 261.4 171A24.4 24.4 0 1 1 212.6 171Z",
+           "b"
+          ],
+          [
+           "arrow",
+           237,
+           186.8,
+           237,
+           155.2,
+           "b"
+          ]
+         ],
+         "h": 270
+        },
+        {
+         "k": "cards",
+         "items": [
+          "turn left",
+          "turn right"
+         ]
+        }
+       ]
+      ],
+      [
+       "Walk to the school. Count the squares again from 1.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          8.0,
+          140.0,
+          62.0,
+          62.0,
+          "w"
+         ],
+         [
+          "fill",
+          220.4,
+          88.4,
+          33.2,
+          33.2,
+          "w"
+         ],
+         [
+          "path",
+          "M212.6 105A24.4 24.4 0 1 1 261.4 105A24.4 24.4 0 1 1 212.6 105Z",
+          "b"
+         ],
+         [
+          "arrow",
+          237,
+          120.8,
+          237,
+          89.2,
+          "b"
+         ],
+         [
+          "t",
+          211.9,
+          81.2,
+          "1",
+          "b",
+          18
+         ],
+         [
+          "t",
+          237,
+          -8.5,
+          "?",
+          "o",
+          24
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         284,
+         248
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the start. Point to the school.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M9.0 141.0H69.0V201.0H9.0Z",
+          "g"
+         ],
+         [
+          "path",
+          "M207.0 9.0H267.0V69.0H207.0Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "The arrow at the start shows forwards. Trace the route to the corner.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          65.4,
+          171,
+          237,
+          171,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the squares to the corner. Do not count the start.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          65.4,
+          171,
+          237,
+          171,
+          "r"
+         ],
+         [
+          "t",
+          85.2,
+          151.2,
+          "1",
+          "r",
+          24
+         ],
+         [
+          "t",
+          217.2,
+          151.2,
+          "?",
+          "o",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Now the route turns to the school. Is it left or right?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "arrow",
+           65.4,
+           171,
+           237,
+           171,
+           "r"
+          ],
+          [
+           "arrow",
+           237,
+           171,
+           237,
+           105,
+           "b"
+          ]
+         ],
+         "h": 270
+        },
+        {
+         "k": "cards",
+         "items": [
+          "turn left",
+          "turn right"
+         ]
+        }
+       ]
+      ],
+      [
+       "So count from the corner to the school. Write the numbers. Circle left or right.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           217.2,
+           85.2,
+           "1",
+           "b",
+           24
+          ],
+          [
+           "t",
+           237,
+           -8.5,
+           "?",
+           "o",
+           24
+          ]
+         ],
+         "crop": [
+          -4,
+          -34,
+          284,
+          248
+         ],
+         "h": 280
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "Move ? squares.",
+          "Turn left or right.",
+          "Move ? squares."
+         ],
+         "size": 26
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         65.4,
+         171,
+         237,
+         171,
+         "r"
+        ],
+        [
+         "t",
+         85.2,
+         151.2,
+         "1",
+         "r",
+         24
+        ],
+        [
+         "t",
+         151.2,
+         151.2,
+         "2",
+         "r",
+         24
+        ],
+        [
+         "t",
+         217.2,
+         151.2,
+         "3",
+         "r",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         65.4,
+         171,
+         237,
+         171,
+         "r"
+        ],
+        [
+         "arrow",
+         237,
+         171,
+         237,
+         105,
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         217.2,
+         85.2,
+         "1",
+         "b",
+         24
+        ],
+        [
+         "t",
+         237,
+         -8.5,
+         "?",
+         "o",
+         24
+        ]
+       ],
+       "crop": [
+        -4,
+        -34,
+        284,
+        248
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          85.2,
+          151.2,
+          "1",
+          "r",
+          24
+         ],
+         [
+          "t",
+          151.2,
+          151.2,
+          "2",
+          "r",
+          24
+         ],
+         [
+          "t",
+          217.2,
+          151.2,
+          "3",
+          "r",
+          24
+         ],
+         [
+          "t",
+          217.2,
+          85.2,
+          "1",
+          "b",
+          24
+         ],
+         [
+          "t",
+          237,
+          -11,
+          "2",
+          "b",
+          24
+         ]
+        ],
+        "crop": [
+         -4,
+         -34,
+         284,
+         248
+        ],
+        "h": 360
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "Move  {b:3} , turn  {b:left} , move   {b:2}",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true
+    },
+    "ask": "Trace the route to the school. Then complete the sentences. // Move [3] squares. {*left|right} turn. Move [2] squares."
+   },
+   "g3": {
+    "say": "Find which way it faces first.",
+    "ask": "Which way does the token turn?",
+    "right": "3 squares forwards, turn left, 2 squares forwards",
+    "mistake": "Writes turn right, mixing up left and right."
+   },
+   "materials": "1 printed grid, 1 arrow card"
+  }
+ ]
+}

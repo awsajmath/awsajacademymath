@@ -28,6 +28,9 @@
   "27ca4d8a61": "[350] to [449] / round to *400*. / 450 goes to 500. | The smallest is [350]. / The greatest is [449].",
   "fcd302f40f": "*0 is a multiple* of 100. / 40 is closer to [0]. | 40 rounds to [0]. / Omar is [not right].",
   "dccaaaac18": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is 2. / 50 to 76 is 26. / The desk is [28] cm longer.",
-  "8aa135d1a9": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is [2]. / 50 to 76 is [26]. / The desk is [28] cm longer."
+  "8aa135d1a9": "How much longer / is the *difference*. / I count on from 48. | 48 to 50 is [2]. / 50 to 76 is [26]. / The desk is [28] cm longer.",
+  "60764c81ac": "850 is *halfway*. / Halfway goes / to the next hundred. | 850 rounds to [900].",
+  "92a4295ad4": "27 is between 0 and 100. / It is *closer* to 0. | 27 rounds to [0].",
+  "a0419b9008": "840 does not end in 00. / 842 is *closer* to 800. | 842 rounds to [800]. / Aisha is [not right]."
  }
 }

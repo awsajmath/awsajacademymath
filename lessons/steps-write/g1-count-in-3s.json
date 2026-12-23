@@ -490,5 +490,78 @@
     ["So count the counters on 1 plate. Write how many.", {"k": "own", "marks": [["ring", 1, 1, 64, 64]], "crop": [-4, -4, 290, 74]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: the missing numbers. Count in 3s: 12, 15, ?, ... 36",
+  "steps": [
+   "Start at 12, then 15. Each jump is 3 more.",
+   "15 + 3 = 18. 18 + 3 = 21.",
+   "21 + 3 = 24. 24 + 3 = 27. 27 + 3 = 30.",
+   "So 30 + 3 = 33. The missing numbers are 18, 21, 24, 27, 30 and 33."
+  ],
+  "why": "Each number is 3 more. 33 + 3 = 36, the last number.",
+  "say": [
+   "Count in 3s: add 3 each time.",
+   "12, 15, 18, 21, 24,",
+   "27, 30, 33, 36."
+  ],
+  "answer": "The missing numbers are 18, 21, 24, 27, 30 and 33.",
+  "pic": {"fp": "1ex0i2h", "make": [["Start with 4 plates of 3. Count in 3s: 12.", {"k": "grp", "n": 4, "each": 3, "names": ["3", "6", "9", "12"]}], ["Add a plate of 3. Count on: 13, 14, 15.", {"k": "grp", "n": 5, "each": 3, "names": ["3", "6", "9", "12", "15"]}], ["Add a plate of 3. Count on from 15. How many now?", {"k": "grp", "n": 6, "each": 3, "names": ["3", "6", "9", "12", "15", "?"]}], ["Add a plate each time. Say each number. Stop at 36.", {"k": "grp", "n": 12, "each": 3, "names": ["3", "6", "9", "12", "15", "?", "?", "?", "?", "?", "?", "36"]}]], "see": [["Read the numbers you see: 12, 15 and 36.", {"k": "own"}], ["Jump from 12 to 15. The jump is 3 more.", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}], ["Jump 3 more from 15. Count on: 16, 17, ... Where do you land?", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}], ["Jump 3 more each time. Say each number.", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["path", "M355 2Q382.0 -28 409 2", "r"], ["t", 382.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}], ["So fill in all the boxes. Check: do you end at 36?", {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["path", "M355 2Q382.0 -28 409 2", "r"], ["t", 382.0, -27, "+3", "r", 26], ["path", "M409 2Q436.0 -28 463 2", "r"], ["t", 436.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}]], "write": [{"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26]], "crop": [0, -40, 494, 104]}, {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["t", 139, 32, "18", "b", 26], ["t", 193, 32, "21", "b", 26]], "crop": [0, -40, 494, 104]}, {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["t", 139, 32, "18", "b", 26], ["t", 193, 32, "21", "b", 26], ["t", 247, 32, "24", "b", 26], ["t", 301, 32, "27", "b", 26], ["t", 355, 32, "30", "b", 26]], "crop": [0, -40, 494, 104]}, {"k": "own", "marks": [["path", "M31 2Q58.0 -28 85 2", "r"], ["t", 58.0, -27, "+3", "r", 26], ["path", "M85 2Q112.0 -28 139 2", "r"], ["t", 112.0, -27, "+3", "r", 26], ["path", "M139 2Q166.0 -28 193 2", "r"], ["t", 166.0, -27, "+3", "r", 26], ["path", "M193 2Q220.0 -28 247 2", "r"], ["t", 220.0, -27, "+3", "r", 26], ["path", "M247 2Q274.0 -28 301 2", "r"], ["t", 274.0, -27, "+3", "r", 26], ["path", "M301 2Q328.0 -28 355 2", "r"], ["t", 328.0, -27, "+3", "r", 26], ["path", "M355 2Q382.0 -28 409 2", "r"], ["t", 382.0, -27, "+3", "r", 26], ["path", "M409 2Q436.0 -28 463 2", "r"], ["t", 436.0, -27, "+3", "r", 26], ["t", 139, 32, "18", "b", 26], ["t", 193, 32, "21", "b", 26], ["t", 247, 32, "24", "b", 26], ["t", 301, 32, "27", "b", 26], ["t", 355, 32, "30", "b", 26], ["t", 409, 32, "33", "b", 26]], "crop": [0, -40, 494, 104]}]}
+ },
+ "youdo-11": {
+  "goal": "We find: the wrong number in Hamad's count in 3s.",
+  "steps": [
+   "Start at 31. Each jump must be +3.",
+   "31 + 3 = 34. 34 + 3 = 37. 37 + 3 = 40. All match.",
+   "40 + 3 = 43. Hamad has 42.",
+   "43 + 3 = 46. That number matches.",
+   "So 42 is wrong. It should be 43."
+  ],
+  "why": "40 + 3 = 43. The jump from 40 to 42 is only 2.",
+  "say": [
+   "Each step must be +3.",
+   "40 + 3 = 43.",
+   "42 is wrong.",
+   "It should be 43."
+  ],
+  "answer": "42 is wrong. It should be 43.",
+  "ask": "Hamad counts in 3s. Which number is wrong? // {31|34|37|40|*42|46} It should be [43].",
+  "pic": {"fp": "1hy4ugb", "first": true, "make": [["Put a counter on 31 on a 100 square.", {"k": "gk", "p": [["hs", 31, 50, {"m": {"31": "r"}}]]}], ["Jump it 3 squares. It lands on 34.", {"k": "gk", "p": [["hs", 31, 50, {"m": {"31": "r", "34": "b"}, "a": [[31, 34]]}]]}], ["Jump 3 squares again and again: 37, 40.", {"k": "gk", "p": [["hs", 31, 50, {"m": {"31": "r", "34": "b", "37": "b", "40": "b"}, "a": [[31, 34], [34, 37], [37, 40]]}]]}], ["Jump 3 more squares. Is it the same as Hamad's number?", {"k": "gk", "p": [["hs", 31, 50, {"m": {"31": "r", "34": "b", "37": "b", "40": "b", "43": "?"}, "a": [[31, 34], [34, 37], [37, 40]]}]]}]], "see": [["Look at Hamad's numbers. Start at 31.", {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [], "m": {"31": "r"}, "l": [31]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": 0}]]}], ["Jump 3 again and again: 34, 37, 40. Do they match?", {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"]], "m": {"31": "r"}, "l": [31, 34, 37, 40]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": [1, 2, 3]}]]}], ["Jump 3 from 40. Where do we land? Look at Hamad's number.", {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"], [40, 43, "+3"]], "m": {"31": "r", "43": "?"}, "l": [31, 34, 37, 40]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": 4}]]}], ["So circle the wrong number. Write what it should be.", {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"], [40, 43, "+3"]], "m": {"31": "r", "43": "?"}, "l": [31, 34, 37, 40]}], ["trk", ["31", "34", "37", "40", "42", "46"], {}]]}]], "write": [{"k": "gk", "p": [["nl", 30, 47, 1, {"j": [], "m": {"31": "r"}, "l": [31]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": 0}]]}, {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"]], "m": {"34": "b", "37": "b", "40": "b"}, "l": [31, 34, 37, 40]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": [1, 2, 3]}]]}, {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"], [40, 43, "+3"]], "m": {"43": "b"}, "l": [31, 34, 37, 40, 43]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": 4}]]}, {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"], [40, 43, "+3"], [43, 46, "+3"]], "m": {"43": "b"}, "l": [31, 34, 37, 40, 43, 46]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"now": 5}]]}, {"k": "gk", "p": [["nl", 30, 47, 1, {"j": [[31, 34, "+3"], [34, 37, "+3"], [37, 40, "+3"], [40, 43, "+3"], [43, 46, "+3"]], "m": {"43": "b"}, "l": [31, 34, 37, 40, 43, 46]}], ["trk", ["31", "34", "37", "40", "42", "46"], {"x": 4}]]}]}
+ },
+ "youdo-12": {
+  "goal": "We find: the number Yousef misses in the 3s count.",
+  "steps": [
+   "Count in 3s. Touch each colored number.",
+   "3, 6, 9, 12, 15, 18, 21 and 24 are colored.",
+   "Count 3 more from 24. Is that number colored?",
+   "So 27 is in the 3s count, but it has no color. Yousef misses 27."
+  ],
+  "why": "Every number in the 3s count must be colored.",
+  "say": [
+   "Count in 3s.",
+   "21, 24, 27.",
+   "27 has no color.",
+   "Yousef misses 27."
+  ],
+  "answer": "Yousef misses 27.",
+  "pic": {"fp": "11y086s", "make": [["Look at Yousef's hundred square. Put a counter on 3.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"]]}], ["Count 3 more squares each time. Put counters on 6 and 9.", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"]]}], ["Keep going to 39. Which counter has no color under it?", {"k": "own", "marks": [["path", "M73 19A14 14 0 1 0 101 19A14 14 0 1 0 73 19Z", "r"], ["path", "M175 19A14 14 0 1 0 203 19A14 14 0 1 0 175 19Z", "r"], ["path", "M277 19A14 14 0 1 0 305 19A14 14 0 1 0 277 19Z", "r"], ["path", "M39 53A14 14 0 1 0 67 53A14 14 0 1 0 39 53Z", "r"], ["path", "M141 53A14 14 0 1 0 169 53A14 14 0 1 0 141 53Z", "r"]]}]], "see": [["Look at the numbers Yousef colors.", {"k": "own"}], ["Count in 3s. Touch each number: 3, 6, 9.", {"k": "own", "marks": [["path", "M70 2H104V36H70Z", "r"], ["path", "M172 2H206V36H172Z", "r"], ["path", "M274 2H308V36H274Z", "r"]]}], ["Look at the next rows. Keep counting: 12, 15, 18, 21, 24.", {"k": "own", "marks": [["path", "M36 36H70V70H36Z", "r"], ["path", "M138 36H172V70H138Z", "r"], ["path", "M240 36H274V70H240Z", "r"], ["path", "M2 70H36V104H2Z", "r"], ["path", "M104 70H138V104H104Z", "r"]]}], ["Start at 24. Count 3 more squares. Is that square colored?", {"k": "own", "marks": [["path", "M104 70H138V104H104Z", "r"]]}], ["So write the number Yousef misses.", {"k": "own"}]]}
+ },
+ "youdo-13": {
+  "goal": "We find: the missing numbers. Count back in 3s: 51, 48, ?, ... 27",
+  "steps": [
+   "Start at 51, then 48. Each jump is −3.",
+   "48 − 3 = 45. 45 − 3 = 42.",
+   "Keep jumping −3: 39, 36, 33, 30.",
+   "Check: 30 − 3 = 27.",
+   "So the missing numbers are 45, 42, 39, 36, 33 and 30."
+  ],
+  "why": "Each number is 3 less. 30 − 3 = 27, the last number.",
+  "say": [
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "51, 48, 45, 42, 39,",
+   "36, 33, 30, 27."
+  ],
+  "answer": "The missing numbers are 45, 42, 39, 36, 33 and 30."
  }
 }

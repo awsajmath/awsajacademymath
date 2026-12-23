@@ -1,0 +1,370 @@
+{
+ "id": "G3_Hours_minutes_and_seconds",
+ "module": "g3_hours_minutes_and_seconds",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"It is 8:47. Draw the hands to show the time 49 minutes later.\", svg=clock(None, r=120, write=True), work=\"\", multistep=True,\n             a=\"9:36: hour hand between 9 and 10, closer to 10. Minute hand just past 7 (36 minutes).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:47&quot;, &quot;to&quot;: &quot;9:36&quot;}]\"></div><h4>Introduce</h4><p>In this problem we draw the time 49 minutes later.</p><h4>Teaching point</h4><p>8:47 + 13 minutes = 9:00, + 36 more = 9:36; the minute hand is 1 mark past the 7.</p><h4>How to do it</h4><ol><li>Jump to 9:00: 13 minutes.</li><li>Add 36 more: 9:36.</li><li>Draw the long hand just past 7, the short hand between 9 and 10.</li></ol><h4>ELL access</h4><p>Students say: “I *jump* to 9:00 first. / Then I add the rest. | 13 + 36 = 49. / It is [9:36]. / Long hand just past [7].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 8:47 + 49 minutes = 9:36 is written. Student draws only the hands.</p><h4>Watch for</h4><p>Hour hand on 8. Response: “It is after 9:00, so the hour hand is between 9 and 10.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:47&quot;, &quot;to&quot;: &quot;9:36&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set 8:47 on a geared clock.</li><li>Turn the hands forward to 9:00: 13 minutes.</li><li>Turn the hands forward the rest of the 49 minutes.</li><li>Copy the hands onto the slide clock.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:47&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a time line from 8:47 to 9:00.</li><li>Write the minutes above that jump.</li><li>Draw a jump for the rest of the 49 minutes.</li><li>Write the time you land on.</li></ol><h5>Teacher words</h5><p>“At 9:36, the short hand is between 9 and 10, closer to 10.”</p><h5>More ideas</h5><p>Count the minute marks from 7: 35, 36.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:47&quot;, &quot;to&quot;: &quot;9:36&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;8:47&quot;, &quot;end&quot;: &quot;9:36&quot;, &quot;ticks&quot;: 5, &quot;clock&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 47, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 47}], &quot;label&quot;: &quot;Minutes past the hour&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the time 49 minutes after 8:47.",
+    "steps": [
+     "Start at 8:47.",
+     "Jump on 13 minutes to 9:00.",
+     "Jump on 36 more minutes. Where do you land?",
+     "So the time is 9:36. Draw the hands at 9:36."
+    ],
+    "why": "From 8:47 to 9:36 is 49 minutes.",
+    "say": [
+     "Start at 8:47.",
+     "Jump to the o’clock first.",
+     "It ends at 9:36."
+    ],
+    "answer": "The time is 9:36.",
+    "keep": [
+     {
+      "k": "open",
+      "stops": [
+       "8:47",
+       "",
+       "?"
+      ],
+      "at": [
+       0.0,
+       26.5,
+       100.0
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "8:47",
+       "9:00",
+       "?"
+      ],
+      "at": [
+       0.0,
+       26.5,
+       100.0
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+13 min"
+       ]
+      ]
+     },
+     {
+      "k": "open",
+      "stops": [
+       "8:47",
+       "9:00",
+       "?"
+      ],
+      "at": [
+       0.0,
+       26.5,
+       100.0
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+13 min"
+       ],
+       [
+        1,
+        2,
+        "+36 min"
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        36,
+        {
+         "lab": "9:36",
+         "r": 100
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "In this problem we draw the time 49 minutes later.",
+    "ask": "What do you do first?",
+    "right": "9:36: hour hand between 9 and 10, closer to 10. Minute hand just past 7 (36 minutes).",
+    "mistake": "Hour hand on 8."
+   },
+   "materials": "1 clock"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Hamad says: “1 hour = 100 minutes.” Circle True or False.\", svg=None, work=TF,\n             a=\"False. 1 hour = 60 minutes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;3:00&quot;, &quot;to&quot;: &quot;4:00&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad's idea.</p><h4>Teaching point</h4><p>An hour is 60 minutes, not 100; time is not base 10.</p><h4>How to do it</h4><ol><li>Recall: 1 hour = 60 minutes.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “Time is *not* / in 10s. | 1 hour = [60] minutes, / not 100. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 hour is 60 minutes or 100 minutes? Count the minute marks on a clock first.</p><h4>Watch for</h4><p>Circling True. Response: “Look at the clock: how many minutes once around?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;timer&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a geared clock to 3:00.</li><li>Turn the long hand once around. Count the minutes in 5s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;timer&quot;}]\"></div><h5>Visual</h5><ol><li>Look at a clock face.</li><li>Count the small marks once around.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;3:00&quot;, &quot;to&quot;: &quot;4:00&quot;}]\"></div><h5>Teacher words</h5><p>“60 minutes make 1 hour. Time does not use 100.”</p><h5>More ideas</h5><p>Touch each number on the clock. Count in 5s: 5, 10 ... 60.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;3:00&quot;, &quot;to&quot;: &quot;4:00&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 0, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 0}], &quot;label&quot;: &quot;Minutes past the hour&quot;}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;3:00&quot;, &quot;end&quot;: &quot;4:00&quot;, &quot;ticks&quot;: 5, &quot;clock&quot;: true, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 110, &quot;tick&quot;: 10, &quot;pts&quot;: [[0, &quot;0&quot;, &quot;start&quot;], [60, &quot;60 minutes&quot;, &quot;1 hour&quot;, &quot;g&quot;], [100, &quot;100&quot;, &quot;100 minutes&quot;, &quot;w&quot;, 1]], &quot;hops&quot;: [[0, 60, &quot;1 hour&quot;, &quot;o&quot;], [60, 100, &quot;40 more&quot;, &quot;g&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;The line shows [y:minutes]. Start at 0.&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;The long hand goes round 1 time. That is [o:1 hour]: [g:60 minutes].&quot;, &quot;p&quot;: 2, &quot;j&quot;: 1}, {&quot;say&quot;: &quot;100 minutes is 40 minutes more than 1 hour. It is [a:False]. 1 hour = [a:60 minutes].&quot;, &quot;p&quot;: 3, &quot;j&quot;: 2, &quot;why&quot;: &quot;The long hand goes round 60 small marks.&quot;, &quot;echo&quot;: &quot;1 hour is *60* minutes.&quot;}], &quot;ans&quot;: [&quot;false&quot;, &quot;60 minutes&quot;], &quot;h&quot;: &quot;1 hour = 100 minutes:&quot;, &quot;show&quot;: &quot;False&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 1 hour 100 minutes?",
+    "steps": [
+     "The minute hand goes round once in 1 hour.",
+     "Count in 5s round the clock: 5, 10 ... 60.",
+     "60 is not 100. Time does not count in 100s.",
+     "So circle False. 1 hour = 60 minutes."
+    ],
+    "why": "Once round the clock is 60 minutes, not 100.",
+    "say": [
+     "Time is not in 100s.",
+     "1 hour is 60 minutes.",
+     "It is false."
+    ],
+    "answer": "False. 1 hour = 60 minutes.",
+    "ask": "Hamad says: “1 hour = 100 minutes.” Circle True or False. {True|*False}",
+    "pic": {
+     "fp": "uqzexi",
+     "first": true,
+     "make": [
+      [
+       "Take a clock. Put the long hand on 12.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          3,
+          0,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the long hand once round, back to 12. This is 1 hour.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 120,
+           "a": [
+            0,
+            60
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at a clock. The long hand counts the minutes. It starts at 12.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          3,
+          0,
+          {
+           "r": 120
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in 5s from 12: 5, 10, 15 ... Go all the way round.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          3,
+          15,
+          {
+           "r": 120,
+           "a": [
+            0,
+            15
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "The long hand is back at 12. 1 hour is over. How many minutes did you count?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "clk",
+           4,
+           0,
+           {
+            "r": 120,
+            "a": [
+             0,
+             60
+            ]
+           }
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "1 hour = ? minutes"
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare your number with 100. Circle True or False.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "clk",
+           4,
+           0,
+           {
+            "r": 120,
+            "a": [
+             0,
+             60
+            ]
+           }
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "Hamad: 1 hour = 100 minutes"
+         ],
+         "size": 30
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         4,
+         0,
+         {
+          "r": 120,
+          "a": [
+           0,
+           60
+          ]
+         }
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 120,
+           "a": [
+            0,
+            60
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "12 × 5 = 60 minutes"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 120,
+           "a": [
+            0,
+            60
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "60 is not 100"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          4,
+          0,
+          {
+           "r": 120,
+           "a": [
+            0,
+            60
+           ]
+          }
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 hour = 60 minutes"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "In this problem we check Hamad's idea.",
+    "ask": "What do you do first?",
+    "right": "False. 1 hour = 60 minutes.",
+    "mistake": "Circles True."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

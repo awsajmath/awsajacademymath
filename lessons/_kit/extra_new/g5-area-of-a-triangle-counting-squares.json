@@ -1,0 +1,435 @@
+{
+ "id": "G5_Area_of_a_triangle_counting_squares",
+ "module": "g5_area_of_a_triangle_counting_squares",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Noor says: “The area is about 14 square cm.” Is Noor right? Explain.\", svg=GB(9, 5, [(1, 4), (8, 4), (5, 0)], \"b\"),\n             work=yes_no() + fr(\"I know because ___.\") + lines(1), a=\"Yes. The triangle is half of a 7 by 4 rectangle (28): about 14 square cm.\",\n             notes=\"Draw the rectangle around it: 7 by 4 = 28. The triangle is half of it: 14. Noor is right.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we check Noor.</p><h4>Teaching point</h4><p>A rectangle around the triangle is 7 by 4 = 28; the triangle is half: about 14. Noor is right.</p><h4>How to do it</h4><ol><li>Draw the rectangle: 7 by 4.</li><li>28.</li><li>Half: 14.</li><li>Yes.</li></ol><h4>ELL access</h4><p>Students say: “The triangle is / *half* the rectangle. | 7 × 4 = [28]. / Half of 28 is [14]. / Noor is [right].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the 7 by 4 rectangle (28) is drawn. Student halves it.</p><h4>Watch for</h4><p>Saying no (cannot count exactly). Response: “Estimate with half the rectangle.”</p><h4>This shows</h4><p>Checks an estimate.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a 7 by 4 rectangle of paper over the triangle.</li><li>Cut the rectangle on the lines of the triangle: the 2 side pieces fill the triangle.</li><li>Half of 28 = 14.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 28, &quot;rows&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Draw the 7 by 4 rectangle around the triangle.</li><li>7 × 4 = 28. Half: 14.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 5}]\"></div><h5>Teacher words</h5><p>“The triangle is half of the rectangle around it.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 8, &quot;shapes&quot;: [[[0, 0], [7, 0], [4, 4]]], &quot;show&quot;: [&quot;area&quot;]}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 9, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right?",
+    "steps": [
+     "Draw a rectangle around the triangle. It is 7 by 4.",
+     "7 × 4 = 28. The rectangle is 28 square cm.",
+     "The triangle is half of the rectangle.",
+     "So 28 ÷ 2 = 14. Yes, Noor is right."
+    ],
+    "why": "The 2 side pieces fill the triangle. The triangle and the side pieces have the same area.",
+    "say": [
+     "7 times 4 is 28.",
+     "Half of 28 is 14.",
+     "Yes, Noor is right."
+    ],
+    "answer": "Yes. The triangle is half of a 7 by 4 rectangle, and half of 28 is 14 square cm.",
+    "pic": {
+     "make": [
+      [
+       "Cut a paper rectangle, 7 cm by 4 cm. Draw the triangle in it.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         7
+        ],
+        "y": [
+         0,
+         4
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            7,
+            4
+           ],
+           [
+            0,
+            4
+           ]
+          ],
+          "c": "w"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            4,
+            4
+           ]
+          ],
+          "c": "b"
+         }
+        ],
+        "arrows": [
+         [
+          0,
+          0,
+          7,
+          0,
+          "7 cm"
+         ],
+         [
+          0,
+          0,
+          0,
+          4,
+          "4 cm"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut on the 2 slanted lines. Now you have the triangle and 2 side pieces.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         16
+        ],
+        "y": [
+         0,
+         4
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            4,
+            4
+           ]
+          ],
+          "c": "b"
+         },
+         {
+          "p": [
+           [
+            8,
+            0
+           ],
+           [
+            8,
+            4
+           ],
+           [
+            12,
+            4
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            15.5,
+            0
+           ],
+           [
+            15.5,
+            4
+           ],
+           [
+            12.5,
+            4
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       }
+      ],
+      [
+       "Turn the side pieces around. Put them on the triangle. Do they cover all of it?",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         16
+        ],
+        "y": [
+         0,
+         4
+        ],
+        "noax": true,
+        "polys": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            4,
+            4
+           ]
+          ],
+          "c": "b"
+         },
+         {
+          "p": [
+           [
+            9,
+            0
+           ],
+           [
+            13,
+            0
+           ],
+           [
+            13,
+            4
+           ]
+          ],
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            13,
+            0
+           ],
+           [
+            16,
+            0
+           ],
+           [
+            13,
+            4
+           ]
+          ],
+          "c": "g"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a rectangle around the triangle. It is 7 squares long and 4 squares high.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M42,180 L294,180 L294,36 L42,36 Z",
+          "r"
+         ],
+         [
+          "t",
+          168,
+          198.0,
+          "7",
+          "r"
+         ],
+         [
+          "t",
+          24.0,
+          108.0,
+          "4",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Find the area of the rectangle: 7 × 4 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M42,180 L294,180 L294,36 L42,36 Z",
+           "r"
+          ],
+          [
+           "t",
+           168,
+           198.0,
+           "7",
+           "r"
+          ],
+          [
+           "t",
+           24.0,
+           108.0,
+           "4",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 × 4 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "7 × 4 = 28. The rectangle is 28 square cm.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M42,180 L294,180 L294,36 L42,36 Z",
+           "r"
+          ],
+          [
+           "t",
+           168,
+           198.0,
+           "7",
+           "r"
+          ],
+          [
+           "t",
+           24.0,
+           108.0,
+           "4",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 × 4 = 28"
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw a line down from the top vertex. Each slanted side cuts a small rectangle in half.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M42,180 L294,180 L294,36 L42,36 Z",
+          "r"
+         ],
+         [
+          "line",
+          186,
+          180,
+          186,
+          36,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "The triangle is half of the big rectangle. Think: what is half of 28?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M42,180 L294,180 L294,36 L42,36 Z",
+           "r"
+          ],
+          [
+           "line",
+           186,
+           180,
+           186,
+           36,
+           "b"
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "rectangle: 28 square cm",
+           "n": [
+            2,
+            14,
+            "?",
+            "b"
+           ],
+           "shade": 1,
+           "under": [
+            [
+             0,
+             0,
+             "triangle"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare half of 28 with 14, Noor's number. Circle Yes or No. Write why.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M42,180 L294,180 L294,36 L42,36 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1bl4miy"
+    }
+   },
+   "g3": {
+    "say": "Draw a rectangle around the triangle to help you check.",
+    "ask": "Is Noor right?",
+    "right": "Yes. The triangle is half of a 7 by 4 rectangle (28): about 14 square cm.",
+    "mistake": "Saying no because Noor did not count exactly."
+   },
+   "materials": "1 paper rectangle (7 by 4)"
+  }
+ ]
+}

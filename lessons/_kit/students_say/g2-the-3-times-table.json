@@ -24,6 +24,7 @@
   "eed9991098": "Divide *undoes* multiply. / [0] groups of 3 is 0. | [15] ÷ 3 = 5. / 3 × [8] = 24. / [0] × 3 = 0.",
   "4a389dfc21": "6 equal *parts* of 3. / The whole is 6 × 3. | 6 × 3 = [18].",
   "258ec44d30": "13 × 3 is *1 more* 3. / 11 × 3 is *1 fewer* 3. | 36 + 3 = [39]. / 36 − 3 = [33]. / 3 × 15 = [45].",
-  "0ed998f63d": "14 groups is 12 groups / and *2 more groups*. | 2 × 3 = [6]. / 36 + [6] = [42]. / So 14 × 3 = [42]."
+  "0ed998f63d": "14 groups is 12 groups / and *2 more groups*. | 2 × 3 = [6]. / 36 + [6] = [42]. / So 14 × 3 = [42].",
+  "bf7b272e72": "Divide *undoes* multiply. / I count in 3s. | [7] × 3 = 21. / 24 ÷ 3 = [8]. / 3 × [12] = 36."
  }
 }

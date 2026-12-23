@@ -1,0 +1,525 @@
+{
+ "id": "K_Estimate_on_a_number_line_to_50",
+ "module": "k_estimate_on_a_number_line_to_50",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Reem puts 33 here. Reem is wrong. Where does 33 go? Circle.\", svg=labels_only(nl(30, 40, 2, labels=[30, 35, 40], red=[35], arrows=[(37, \"33\")], W=W, fs=26)),\n work=choices([\"left of 35\", \"right of 35\"]), a=\"left of 35 (33 is less than 35)\",\n notes=\"ASK: 'Halfway is 35. Is 33 more or less than 35?' SAY: 'Less than halfway goes left.' Draw the better arrow between 30 and 35.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [30, 35, 40], &quot;marks&quot;: [33]}]\"></div><h4>Introduce</h4><p>In this problem we check Reem. Where does 33 go?</p><h4>Teaching point</h4><p>Spot a halfway mistake.</p><h4>How to do it</h4><ol><li>Halfway is 35.</li><li>33 is less than 35.</li><li>33 goes left of 35.</li><li>Reem is wrong.</li></ol><h4>Teacher words</h4><p>“Is 33 more or less than 35?”</p><h4>Students say</h4><p>“Halfway is 35. 33 is less than 35. 33 goes left of 35. Reem is not right.”</p><h4>ELL access</h4><p>Students say: “*Halfway* is 35. / 33 is less than 35. | 33 goes [left of 35]. / Reem is [not right].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 35 is marked. Ask, is 33 more or less than 35?</p><h4>Watch for</h4><p>Agreeing with Reem. Response: “Which side of 35 are smaller numbers?”</p><h4>If stuck</h4><p>Reteach the prerequisite: left and right on 0 to 10. Stand on 5 on a floor number line, walk to 3: left is smaller.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [30, 35, 40], &quot;marks&quot;: [33]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 35, the middle of your desk number line, 30 to 40.</li><li>Slide the counter to 33.</li><li>See which side of 35 it is on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [35]}]\"></div><h5>Visual</h5><ol><li>Point to Reem's orange arrow. It is right of the red mark at 35.</li><li>Count back from 35 with a finger: 34, 33.</li><li>Circle where 33 goes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [30, 35, 40], &quot;marks&quot;: [35]}]\"></div><h5>Teacher words</h5><p>“Halfway is 35. 33 is less than 35, so it goes left, between 30 and 35.”</p><h5>More ideas</h5><p>Use a long skipping rope as the line; children stand at the ends and halfway.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [30, 35, 40], &quot;marks&quot;: [33]}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;, &quot;n&quot;: 33}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 33}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me: where does 33 go?&quot;, &quot;frame&quot;: &quot;___ of 25&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): left of 35 (33 is less than 35)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 40, &quot;step&quot;: 1, &quot;labels&quot;: [30, 35, 40], &quot;marks&quot;: [33]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: where 33 goes.",
+    "steps": [
+     "Halfway is 35.",
+     "33 is less than 35.",
+     "Less goes left.",
+     "So 33 goes left of 35."
+    ],
+    "why": "Reem put 33 on the right, but 33 is less than 35.",
+    "say": [
+     "Halfway is 35.",
+     "33 is less.",
+     "Less goes left."
+    ],
+    "answer": "33 goes left of 35.",
+    "pic": {
+     "fp": "wfrz1x",
+     "make": [
+      [
+       "Fold a 30 to 40 strip in half. The fold is 35.",
+       {
+        "k": "line",
+        "lo": 30,
+        "hi": 40,
+        "step": 1,
+        "lab": [
+         30,
+         35,
+         40
+        ],
+        "half": 35
+       }
+      ],
+      [
+       "Build 33 and 35. Which is less?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           3,
+           3,
+           {
+            "lab": "33"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           5,
+           {
+            "lab": "35"
+           }
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Stand on 35. Which way do you walk to 33?",
+       [
+        {
+         "k": "line",
+         "lo": 30,
+         "hi": 40,
+         "step": 1,
+         "lab": [
+          30,
+          35,
+          40
+         ],
+         "half": 35,
+         "pts": [
+          [
+           35
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "left",
+          "right"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the arrow. Reem puts 33 here.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          384.4,
+          6,
+          44,
+          78
+         ]
+        ]
+       }
+      ],
+      [
+       "Halfway is 35. Point to it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          275,
+          106,
+          50,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "33 is less than 35.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           275,
+           106,
+           50,
+           34
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "bar",
+           [
+            [
+             "33",
+             [
+              [
+               33,
+               "33",
+               "r"
+              ]
+             ]
+            ],
+            [
+             "35",
+             [
+              [
+               35,
+               "35",
+               "b"
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Point to 40, 35, 30. Which way do numbers get smaller?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          275,
+          106,
+          50,
+          34
+         ],
+         [
+          "ring",
+          9.0,
+          106,
+          50,
+          34
+         ],
+         [
+          "ring",
+          541.0,
+          106,
+          50,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle where 33 goes.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "cards",
+         "items": [
+          "left of 35",
+          "right of 35"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         275,
+         106,
+         50,
+         34
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          275,
+          106,
+          50,
+          34
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "33",
+            [
+             [
+              33,
+              "33",
+              "r"
+             ]
+            ]
+           ],
+           [
+            "35",
+            [
+             [
+              35,
+              "35",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         275,
+         106,
+         50,
+         34
+        ],
+        [
+         "ring",
+         9.0,
+         106,
+         50,
+         34
+        ],
+        [
+         "ring",
+         541.0,
+         106,
+         50,
+         34
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          362.8,
+          0,
+          87,
+          86.3,
+          "w"
+         ],
+         [
+          "fill",
+          154.6,
+          4.0,
+          78.0,
+          38.0,
+          "w"
+         ],
+         [
+          "path",
+          "M154.6,4 L232.6,4 L232.6,42 L154.6,42 Z",
+          "b"
+         ],
+         [
+          "t",
+          193.6,
+          23.5,
+          "33",
+          "b",
+          28
+         ],
+         [
+          "arrow",
+          193.6,
+          44,
+          193.6,
+          80,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "left of 35",
+         "right of 35"
+        ],
+        "now": [
+         0
+        ]
+       }
+      ]
+     ],
+     "first": true
+    }
+   },
+   "g3": {
+    "say": "Reem puts 33 in the wrong place.",
+    "ask": "Where does 33 go?",
+    "right": "left of 35 (33 is less than 35)",
+    "mistake": "Circles right of 35: thinks 33 is more than 35."
+   },
+   "materials": "1 counter, 1 number line (30 to 40)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"The arrow is close to 50. What number could it be?\", svg=nl(40, 50, 2, labels=[40, 50], arrows=[(49, \"\")], W=W, fs=26),\n work=fr(\"It could be {B}.\"), a=\"about 49 (accept 48 or 49)\",\n notes=\"ASK: 'What are the ends? Which end is it closer to?' (50). SAY: 'Just a little less than 50: about 49.' Accept 48 or 49.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 45, 50], &quot;marks&quot;: [49]}]\"></div><h4>Introduce</h4><p>In this problem the arrow is close to 50. We estimate.</p><h4>Teaching point</h4><p>Closer to an end: estimate near that end.</p><h4>Teacher words</h4><p>“Which end is it closer to?”</p><h4>Students say</h4><p>“The arrow is closer to 50. A little less than 50. It is about 49.”</p><h4>ELL access</h4><p>Students say: “The arrow is *closer to 50*. / A little less than 50. | It is about [49].”</p><h4>Tier 2-3 access</h4><p>Smaller: count back from 50: 49, 48. Then point at the arrow.</p><h4>Watch for</h4><p>Writing 50 or 41. Response: “It is not on 50. Just a little less. Accept 48 or 49.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway on 0 to 10. Fold a 0 to 10 strip in half: the fold is 5.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [49]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Find the middle of your desk number line, 40 to 50: 45.</li><li>Put a counter on the place of the arrow.</li><li>Read the number there.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [45]}]\"></div><h5>Visual</h5><ol><li>Point to 40 and 50 on the slide's line.</li><li>Point to the middle mark: 45.</li><li>Point to the arrow. It is right of 45, near 50.</li><li>Count back from 50 to estimate.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 45, 50], &quot;marks&quot;: [45]}]\"></div><h5>Teacher words</h5><p>“The arrow is near 50. It is about 49. Close answers are right.”</p><h5>More ideas</h5><p>Use a long skipping rope as the line; children stand at the ends and halfway.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 45, 50], &quot;marks&quot;: [49]}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 50}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 50}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [48, 49, 50], &quot;answer&quot;: 49, &quot;correct_when&quot;: &quot;Shows the 49 card: about 49 (accept 48 or 49)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;step&quot;: 1, &quot;labels&quot;: [40, 45, 50], &quot;marks&quot;: [49]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number the arrow could show.",
+    "steps": [
+     "The arrow is near 50.",
+     "It is just before 50.",
+     "So it could be 49."
+    ],
+    "why": "Just before 50 is a little less than 50.",
+    "say": [
+     "The arrow is near 50.",
+     "A little less."
+    ],
+    "answer": "It could be about 49 (48 or 49).",
+    "pic": {
+     "fp": "18xpdp7",
+     "make": [
+      [
+       "Lay a 40 to 50 strip on the table.",
+       {
+        "k": "line",
+        "lo": 40,
+        "hi": 50,
+        "step": 5,
+        "lab": "ends"
+       }
+      ],
+      [
+       "Put a counter where the arrow is.",
+       {
+        "k": "line",
+        "lo": 40,
+        "hi": 50,
+        "step": 5,
+        "lab": "ends",
+        "pts": [
+         [
+          49,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump from the counter to 50. Is it near?",
+       {
+        "k": "line",
+        "lo": 40,
+        "hi": 50,
+        "step": 5,
+        "lab": "ends",
+        "pts": [
+         [
+          49
+         ]
+        ],
+        "jumps": [
+         [
+          49,
+          50,
+          ""
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to the arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          496,
+          6,
+          34,
+          76
+         ]
+        ]
+       }
+      ],
+      [
+       "Is it near 40 or near 50?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          9.0,
+          106,
+          50,
+          34
+         ],
+         [
+          "ring",
+          541.0,
+          106,
+          50,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "It is near 50. Is it before or after 50?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          496,
+          6,
+          34,
+          76
+         ],
+         [
+          "ring",
+          541,
+          106,
+          50,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So write a number the arrow could show.",
+       {
+        "k": "own"
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "The arrow is close to 50, so let's estimate.",
+    "ask": "What number could it be?",
+    "right": "about 49 (accept 48 or 49)",
+    "mistake": "Writes 50: reads close to 50 as on 50."
+   },
+   "materials": "1 counter, 1 number line (40 to 50)"
+  }
+ ]
+}

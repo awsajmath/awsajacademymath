@@ -591,5 +591,23 @@
    ]
   },
   "fill": ["4"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is 2 a common factor of every pair of even numbers?",
+  "steps": [
+   "An even number makes 2 equal rows.",
+   "That means 2 divides every even number with no remainder.",
+   "2 is a factor of both numbers in any pair of even numbers.",
+   "So circle Yes. 2 is always a common factor of 2 even numbers."
+  ],
+  "why": "Every even number is 2 × a whole number, so 2 is a factor of it.",
+  "say": [
+   "2 is a factor of every even number.",
+   "8 = 2 × 4 and 10 = 2 × 5.",
+   "2 is always a common factor."
+  ],
+  "answer": "Yes. 2 is a factor of every even number, so it is a common factor of every pair of even numbers.",
+  "pic": {"fp": "1ffru25", "make": [["Take 8 counters. Put 2 counters in each group. Is any counter left over?", {"k": "grp", "n": 4, "each": 2}], ["Take 10 counters. Put 2 counters in each group. Is any counter left over?", {"k": "grp", "n": 5, "each": 2}], ["Choose your own even number of counters. Do it again. What do you see?", {"k": "grp", "n": 6, "each": 2}]], "see": [["Draw 8 as 2 rows of 4. 2 × 4 = 8.", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}], ["Draw 10 as 2 rows of 5. 2 × 5 = 10.", {"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5", "side": "2"}], ["Count in 2s on a number line. You land on every even number.", {"k": "line", "lo": 0, "hi": 12, "step": 1, "jumps": [[0, 2, ""], [2, 4, ""], [4, 6, ""], [6, 8, ""], [8, 10, ""], [10, 12, ""]], "ring": [8, 10]}], ["So decide: is 2 a factor of every even number? Circle Yes or No.", {"k": "tab", "head": ["Pair", "Does 2 divide both?"], "rows": [["8 and 10", "?"], ["20 and 60", "?"], ["any 2 even numbers", "?"]]}]]},
+  "fill": [null, "✓", "✓", "✓"]
  }
 }

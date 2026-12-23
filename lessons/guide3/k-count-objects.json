@@ -24,5 +24,5 @@
   {"n": 22, "say": "Let's find the group with 7.", "ask": "Which group has 7?", "look_for": {"right": "B", "mistake": "Circles C: picks the group that looks biggest."}},
   {"n": 23, "say": "Rami says the full frame has 10 cars.", "ask": "Is Rami right?", "look_for": {"right": "False. There are 8 cars.", "mistake": "Says true: thinks every full frame holds 10."}},
   {"n": 24, "say": "Let's count a ten frame with 1 empty space.", "ask": "How many counters are there?", "look_for": {"right": "9", "mistake": "Writes 10: does not see the empty space."}},
-  {"n": 25, "say": "Noor says there are 10 cars.", "ask": "Is Noor right?", "look_for": {"right": "False. There are 9 cars.", "mistake": "Says true: guesses 10 and does not count."}}
+  {"n": 25, "say": "Noor says there are 10 cars.", "ask": "Is Noor right?", "look_for": {"right": "False. There are 7 cars.", "mistake": "Says true: guesses 10 and does not count."}}
  ]}
