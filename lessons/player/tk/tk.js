@@ -979,7 +979,7 @@
   function storyEnd(ctx, p) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
     const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
-    return ms && ms.fin && planSays(p, ms.a) && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
   }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
@@ -1076,7 +1076,7 @@
     // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
     if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
-    // Hamad.") when the tool's own plan has the numbers but not who or what
+    // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
     const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
     if (fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };

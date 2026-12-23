@@ -171,7 +171,7 @@ def order(L, m, up, done=0):
     elif m == 'num': h = [f'Same tops: [[{j(A)}]]', f'Biggest parts: [[{min(x[2] for x in A)} parts]]']
     else: h = [f'Same parts: [[{j(A)}]]', f'Order them: [[{j(RA)}]]']
     w = 'smallest' if up else 'greatest'
-    return summed(P(f'Put in order, {w} first: ' + j(L), h + [f'Write: [[{a}]]'], a, tools(L), (SY[m].replace('compare', 'order', 1) if m in ('same',) else SY[m], f'In order: [{a}].'), cv(L), q=True, done=done), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a)
+    return summed(P(f'Put in order, {w} first: ' + j(L), h + [f'Write: [[{a}]]'], a, tools(L), (SY[m].replace('compare', 'order', 1) if m in ('same',) else SY[m], f'In order: [{a}].'), cv(L), q=True, done=done), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a, f'In order: {a}.')
 
 
 CW = [('{A} walks <b:{a} km>. {B} walks <o:{b} km>.', 'Who walks farther?', 1), ('{A} drinks <b:{a} L> of water. {B} drinks <o:{b} L>.', 'Who drinks more?', 1), ('{A} has <b:{a} kg> of dates. {B} has <o:{b} kg>.', 'Who has less?', 0),
