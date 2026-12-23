@@ -460,7 +460,7 @@ ${main}${tw}</body></html>`;
   // ELL access, Tier 2 access, Watch for ...). The player shapes them into colored blocks (.gblk.k-*); parts() reads either.
   const GKIND = [
     ['stu', /^(introduce|student line|for the class|in this (lesson|problem))/i, 'For the class'],
-    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'Point'],
+    ['pt', /^(teaching points?|this shows|key idea|big idea)/i, 'The Essential Point'],
     ['do', /^(how to do it|steps?|do|model it|if stuck)/i, 'Do'],
     ['say', /^(teacher words|say|students say|tell students|say it)/i, 'Say'],
     ['watch', /^(watch for|misconceptions?)/i, 'Watch for'],
@@ -575,7 +575,7 @@ ${main}${tw}</body></html>`;
   const STEPS_SHOWN = 3;
   function scriptHtml(P) {
     let h = '';
-    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length) h += `<div class="tws-pt"><b class="tws-pl">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     P.say.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-sayic">💬</span><span class="tws-say">${unq(s)}</span></div>`; });
     P.student.forEach(s => { h += `<div class="tws-line"><span class="tws-ic tws-stic">🙋</span><span class="tws-st">Students say: <b>${unq(s)}</b></span></div>`; });
     const fold = P.steps.length > STEPS_SHOWN + 1;
@@ -768,7 +768,7 @@ ${main}${tw}</body></html>`;
     P.stu.forEach(s => { h += `<div class="stu">${s}</div>`; });
     if (e.learn) h += keyWordsHtml();
     if (e.same) return h + `<div class="same">Same notes as ${esc(e.same)}.</div></div>`;
-    if (P.point.length) h += `<h5 class="pt">Point</h5><p>${P.point.join(' ')}</p>`;
+    if (P.point.length) h += `<h5 class="pt">The Essential Point</h5><p>${P.point.join(' ')}</p>`;
     if (P.steps.length) h += `<h5 class="do">Do</h5>${li(P.steps)}`;
     twOther(P).forEach(o => { h += (o.nw ? '<div class="tw-nowrite">' : '') + `<h5 class="do">${esc(o.label)}</h5><p>${o.html}</p>` + (o.nw ? '</div>' : ''); });
     if (P.say.length || P.student.length) h += `<h5 class="say">Say</h5><p>${P.say.map(s => `<b>${unq(s)}</b>`).join(' ')}${P.student.length ? (P.say.length ? '<br>' : '') + 'Students: ' + P.student.map(unq).join(' ') : ''}</p>`;
@@ -783,7 +783,7 @@ ${main}${tw}</body></html>`;
     const P = e.P;
     let c1 = `<b class="t">${esc(e.label)}</b>` + (e.q ? `<span class="q">${esc(e.q)}</span>` : '') + P.stu.map(s => `<div class="stu">${s}</div>`).join('');
     if (e.learn) c1 += keyWordsHtml();
-    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">Point:</b> ${P.point.join(' ')}</div>`;
+    if (P.point.length && !e.same) c1 += `<div class="ptl"><b class="pt">The Essential Point:</b> ${P.point.join(' ')}</div>`;
     if (e.same) return `<tr><td>${c1}</td><td colspan="4" class="same">Same notes as ${esc(e.same)}.</td></tr>`;
     const tn = twOn('toolnotes');
     const c2 = li(P.steps) + twOther(P).map(o => `<p${o.nw ? ' class="tw-nowrite"' : ''}><b>${esc(o.label)}:</b> ${o.html}</p>`).join('') + (tn && bestText(P) ? `<p class="tl bt tw-toolnotes"><b>Best tools:</b> ${bestText(P)}</p>` : '') + (tn && toolsText(P) ? `<p class="tl tw-toolnotes"><b>Tools:</b> ${toolsText(P)}</p>` : '');

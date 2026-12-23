@@ -317,3 +317,16 @@ Warm-up answers: "= " now comes only before a number or an amount (`aval_eq` in 
 - The card is found by its words (`fp`) AND its key: probsteps.js sets `el.awsajQ = q`. 360 cards share their words with another card of the
   same lesson (only the picture's numbers differ), and showed that other card's steps before this.
 - The last picture's ? turns into the answer only when the answer is one number.
+- `"first": true` in `<q>.pic`: this problem's own checked pictures win over the general type that would claim it (used for g4-cube-numbers,
+  where the general type drew flat arrays). It also works on exit tickets and warm-ups, which open on Write it only.
+- A problem whose only steps are in steps-write (it has `steps` and `pic` there, but the lesson gives none) now gets its Steps button too.
+
+## 23 Dec: `keep`, for one problem of any other type
+
+When the Write it picture of a typed problem is not what its written step says ("Draw a number line" beside a book), add `keep` to that problem
+in steps-write/<slug>.json, beside `steps` (not inside `pic`). It holds one entry per written step, in order:
+- a number: that See it picture (its place, from 0); `"m0"`: that Make it picture;
+- a picture spec, the same ones as in `pic.see`: `{"k": "line", "lo": 40, "hi": 50, "lab": "ends"}`;
+- `-1`: leave the type's own picture.
+The list is used only when it has as many entries as there are written steps. A type that draws its written steps itself (`always: 'all'`) always
+wins over `keep`. cpa.js `keepList` reads it.
