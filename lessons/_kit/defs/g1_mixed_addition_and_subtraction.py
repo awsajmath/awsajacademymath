@@ -187,7 +187,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Use base 10. Read the symbol first.", svg=svg.base10(4, 5),
-             work=fr("45 + 16 = {B} &nbsp;&nbsp; 45 − 16 = {B}"), a="61 · 29"),
+             work=fr("45 + 13 = {B} &nbsp;&nbsp; 45 − 13 = {B}"), a="58 · 32"),
         dict(wide=True, prompt="Fatima says: “11 more than my number is 68.” What is Fatima's number?", svg=bar(68, [None, 11], [57, 11]),
              work=fr("68 {S} 11 = {B}"), a="68 − 11 = 57"),
     ],
@@ -213,7 +213,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Builds both numbers to subtract:</b> “Build only 45, then take 23 away.”</li><li><b>“More than” word problems:</b> draw two bars and compare.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a number line on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the symbol, model with base 10 or the number line, answer. Leave the ★★★ problems until the + or − choice is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 + 16 = 61 and 45 − 16 = 29. Shows: chooses + or − and exchanges across a ten.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 + 13 = 58 and 45 − 13 = 32. Shows: reads the symbol, then adds or takes away.</li></ul>
 <h4>Show call</h4><p>Show 57 + 21 and 57 − 21 side by side (78 and 36): “Same numbers. Why are the answers different?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The symbol is ___, so I ___.”</p><h4>Support</h4><p>Base 10 (rods and cubes) and a 0 to 100 number line on the tables.</p>""",
@@ -356,12 +356,12 @@ for p, g in zip(L["youdo"], [
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we add and subtract with base 10.",
-        steps=["Read each symbol first.", "45 + 16: 11 ones, exchange: 61.", "45 − 16: exchange 1 ten: 29."],
+        steps=["Read each symbol first.", "45 + 13: 5 ones and 3 ones, 4 tens and 1 ten: 58.", "45 − 13: take 3 ones and 1 ten: 32."],
         tools=[T_B(45), T_PV(45)],
-        point="Chooses + or − and exchanges.", ell="Read each symbol aloud first.",
+        point="Read the symbol first: + means add, − means take away.", ell="Read each symbol aloud first.",
         tier2="Base 10 on the table; one at a time, the other covered.",
-        watch="Same answer for both, or 31 for 45 − 16. Note it; do not correct during the exit ticket.",
-        reveals="61 and 29. 31 means 6 − 5 was taken the wrong way."),
+        watch="Same answer for both: the − was read as +. Note it; do not correct during the exit ticket.",
+        reveals="58 and 32. 58 two times means the student did not read the − symbol."),
     _gd(intro="In this problem we find Fatima's number.",
         steps=["68 is the whole.", "11 is a part; Fatima's number is the missing part.", "68 − 11 = 57."],
         tools=[T_BAR(68, ["?", 11]), T_NL(50, 70, [(68, 58, "−10"), (58, 57, "−1")])],
@@ -583,7 +583,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Noor: 35 − 16 = ___, Huda: ___ + 28 = ___', correct_when='Says 19 and 47 (or holds up the cards): Noor 19 · Huda 47', tool={'k': 'numberline', 'from': 15, 'to': 50, 'labels': 'all', 'jumps': [[35, 19, '−16'], [19, 47, '+28']]}),
     ],
     "exit": [
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '45 + 16 = ___ 45 − 16 = ...', 'choices': [60, 61, 62], 'answer': 61, 'card': 'number'}, {'prompt': '45 + 16 = 61 45 − 16 = ___.', 'choices': [28, 29, 30], 'answer': 29, 'card': 'number'}], correct_when='Says 61 and 29 (or holds up the cards): 61 · 29', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '45 + 13 = ___ 45 − 13 = ...', 'choices': [57, 58, 59], 'answer': 58, 'card': 'number'}, {'prompt': '45 + 13 = 58 45 − 13 = ___.', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}], correct_when='Says 58 and 32 (or holds up the cards): 58 · 32', tool={'k': 'base10', 'a': 45, 'op': 'show', 'cols': ['T', 'O']}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='68 ___ 11 = ___', correct_when='Says 68, 11 and 57 (or holds up the cards): 68 − 11 = 57', tool={'k': 'numberline', 'from': 50, 'to': 70, 'labels': 'all', 'jumps': [[68, 58, '−10'], [58, 57, '−1']]}),
     ],
 })

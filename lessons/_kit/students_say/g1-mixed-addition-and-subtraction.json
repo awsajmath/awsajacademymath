@@ -18,7 +18,7 @@
   "1ac6e34043": "+ means *jump on*. / − means *jump back*. | 37 + 2 = [39]. / 44 − 3 = [41].",
   "50e7f0111b": "The whole is 56. / A *part* is missing, / so I [subtract]. | 56 [−] 23 = [33].",
   "3c73c3ce9d": "Green is 34 / and *17 more*, / so I add. | 34 + 17 = [51]. / There are [51] green.",
-  "e4fb56a2c4": "I read / the *symbol* first. / Then I exchange. | 45 + 16 = [61]. / 45 − 16 = [29].",
+  "b62944a22b": "I read / the *symbol* first. / Then I add / or take away. | 45 + 13 = [58]. / 45 − 13 = [32].",
   "7f2a030659": "I read / the *symbol* first. / Ones first, then tens. | 36 + 21 = [57]. / 36 − 21 = [15].",
   "59a4986547": "The *whole* / is missing, / so I add. | 6 + 5 = [11]. I exchange. / [6] tens and [1] one. / 26 + 35 = [61].",
   "ea284965fc": "A *part* is missing, / so I subtract. / I exchange 1 ten. | Ones: 12 − 6 = [6]. / Tens: 7 − 3 = [4]. / 82 − 36 = [46].",

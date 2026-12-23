@@ -1,22 +1,5 @@
 {
- "exit-0": {
-  "goal": "We decide: how to draw 3 different quadrilaterals and name each one.",
-  "steps": [
-   "Use a ruler. Join 4 dots with straight lines. Close it.",
-   "Make each shape different: change the sides or the angles.",
-   "Check each one: 4 sides, right angles, equal sides, parallel sides.",
-   "Write the best name under each shape.",
-   "So I drew 3 quadrilaterals, for example a square, rectangle and trapezoid."
-  ],
-  "why": "Each shape has 4 straight sides but different properties, so each has a different name.",
-  "say": [
-   "Every quadrilateral has 4 sides.",
-   "Sides and angles",
-   "give its best name."
-  ],
-  "answer": "Three different quadrilaterals, each with its best name, for example a square, a rectangle and a trapezoid.",
-  "note": "Answer key is empty; open answer (any 3 quadrilaterals with 3 different correct names)."
- },
+ "exit-0": {"goal": "We decide: are all rhombuses squares? True or False.", "steps": ["What makes a rhombus? 4 equal sides.", "What makes a square? 4 equal sides and 4 right angles.", "Look at the corners of the rhombus. They are not right angles.", "So a rhombus is not always a square. Circle False.", "So write the missing word: a square must have 4 right angles."], "why": "Both shapes have 4 equal sides. Only the square must have 4 right angles.", "say": ["Both have 4 equal sides.", "A square must have 4 right angles.", "All rhombuses are squares: false."], "answer": "False. A square must have 4 right angles.", "pic": {"fp": "483ui2", "first": true, "make": [["Make a rhombus with 4 equal straws. Push it so it leans.", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}], ["Now push the straws until the corners are right angles. Which shape is it now?", {"k": "own", "marks": [["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]], "see": [["Look at the rhombus. Trace its 4 sides. Are they equal?", {"k": "own", "marks": [["path", "M90,20 L160,78 L90,136 L20,78 Z", "b"]]}], ["Look at the square. Trace its 4 sides. Then look at its corners.", {"k": "own", "marks": [["path", "M241,20 h110 v110 h-110 Z", "b"], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}], ["Look at the corners of the rhombus. Are they right angles?", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30]]}], ["The sides are equal in both. The corners are different. So circle True or False. Then write the missing word.", {"k": "own", "marks": [["ring", 74, 10, 32, 30], ["ring", 136, 64, 32, 30], ["ring", 74, 116, 32, 30], ["ring", 12, 64, 32, 30], ["ring", 231, 10, 24, 24], ["ring", 337, 10, 24, 24], ["ring", 337, 116, 24, 24], ["ring", 231, 116, 24, 24]]}]], "w": [0, 1, 2, 3, 1]}},
  "exit-1": {
   "goal": "We decide: are all squares rhombuses? True or False.",
   "steps": [
