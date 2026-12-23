@@ -22,7 +22,7 @@
   /* ---------- page + drawing helpers ---------- */
   function page(body, o) {
     const land = o.land, W = land ? 297 : 210, H = land ? 210 : 297;
-    const how = o.how ? `<text x="${W - 10}" y="15" text-anchor="end" font-size="4" fill="#555" font-family="${F}">${o.how}</text>` : '';
+    const how = o.how ? `<text x="${W - 10}" y="15" text-anchor="end" font-size="${Math.min(4, (W - 24 - o.title.length * 3.9) / (o.how.length * .52)).toFixed(2)}" fill="#555" font-family="${F}">${o.how}</text>` : '';
     return `<svg xmlns="http://www.w3.org/2000/svg" class="pr-page${land ? ' pr-land' : ''}" viewBox="0 0 ${W} ${H}" width="${W}mm" height="${H}mm">` +
       `<text x="10" y="15" font-size="7" font-weight="700" fill="${C.head}" font-family="${F}">${o.title}</text>${how}` +
       `<text x="10" y="${H - 6}" font-size="3" fill="#888" font-family="${F}">Awsaj Math · ${o.foot || 'print at 100% (Actual size)'}</text>` +
