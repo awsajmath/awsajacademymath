@@ -840,8 +840,8 @@
      step's words, written only, no sound). A step's hi: a selector, a list of selectors, or a function (ctx) -> those or
      elements, in the tool's picture. */
   function stepHi(ctx) {
-    const st = ctx.stp; if (!st || !(st.i > 0)) return;
-    const step = st.list[st.i - 1]; if (!step || !step.hi) return;
+    const st = ctx.stp; if (!st || !(st.i > 0) || st.why) return;
+    const step = st.list[st.ask && Array.isArray((st.list[st.i] || {}).hi) ? st.i : st.i - 1]; if (!step || !step.hi) return;
     let h; try { h = typeof step.hi === 'function' ? step.hi(ctx) : step.hi; } catch (e) { return; }
     [].concat(h || []).forEach(x => { (typeof x === 'string' ? [...ctx.v.box.querySelectorAll(x)] : x && x.classList ? [x] : []).forEach(e => e.classList.add('wy-shi')); });
   }
@@ -1073,20 +1073,50 @@
     if (!ctx.stp || !ctx.stp.demo) ctx.stp = { base: ctx.start || snap(ctx.s), list: p.steps, i: 0, play: false, looped: false, t: 0, demo: true };
     if (!quiet) goDemo(ctx, i); else { ctx.stp.i = 0; goStepQuiet(ctx, i); }
   }
+  /* Ask, answer, why (Tim, 23 Dec: "dont give answers all at once"; findings: Show me and Steps audit). A step that works a
+     number out asks it first (its own words with ? for the number, over the picture of the step before); the next press plays
+     the motion and only then writes the number; after the answer one more press gives Why and Class echo, in full size.
+     st.i still counts whole steps: st.ask = step i + 1 is asked, st.wait = its motion is playing, st.why = the end is on show.
+     window.AWSAJ_ASK_OFF: one press a step (checks), as in the Steps. */
+  const askOff = () => !!window.AWSAJ_ASK_OFF;
+  function askStep(ctx, k) {
+    const p = ctx.dplan, st = p && p.steps[k]; if (!st || !k || askOff() || st.noAsk) return '';
+    const M = ctx._ask && ctx._ask.p === p ? ctx._ask.m : (ctx._ask = { p, m: {} }).m; if (k in M) return M[k];
+    const last = k === p.steps.length - 1; let t = null; try { t = taskOf(ctx, k, true); } catch (e) { t = null; }
+    if (!t || !t.slots.length || (!last && !t.eq)) return (M[k] = '');
+    // the words up to the end of the line that asks: what comes after it would say more than the question
+    let h = t.html; const i = h.indexOf('data-slot'), e = h.indexOf('<br>', i); if (e > 0) h = h.slice(0, e);
+    return (M[k] = h.replace(/<span data-slot="\d+"><\/span>/g, '<b class="dm-q">?</b>'));
+  }
+  const endOf = say => { const i = String(say).search(/<span class="dm-(?:whyl|echo)">/); return i < 0 || askOff() ? [say, ''] : [say.slice(0, i), say.slice(i)]; };
+  function clearPh(st) { st.ask = st.wait = st.why = false; clearTimeout(st.wt); }
+  // one press of Next step: the question, or the step (its motion first), or the end
+  function advance(ctx) {
+    const st = ctx.stp, n = st.list.length; if (!st) return;
+    if (st.wait) { stopAnim(ctx); st.wait = false; clearTimeout(st.wt); ctx.draw(); return; }
+    if (st.i >= n) { if (!st.why && endOf(st.list[n - 1].say)[1]) { st.why = true; ctx.draw(); } return; }
+    if (!st.ask && askStep(ctx, st.i)) { st.ask = true; stopAnim(ctx); ctx.draw(); return; }
+    goDemo(ctx, st.i + 1, st.ask);
+  }
   // goStep without drawing (mount and load draw once after)
   function goStepQuiet(ctx, i) {
     const st = ctx.stp, n = st.list.length; i = clamp(i, 0, n);
     restore(ctx, JSON.parse(st.base)); ctx.s.ink = ctx.s.ink || [];
     for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) { try { f(ctx.s); } catch (e) { /* */ } } }
     if (i === n) { ctx.s.revBefore = Object.assign({}, ctx.s.rev); ctx.s.all = true; if (ctx.def.answer) ctx.def.answer(ctx, true); } else ctx.s.all = false;
-    st.i = i; ctx.stepI = i;
+    st.i = i; ctx.stepI = i; clearPh(st);
   }
-  function goDemo(ctx, i) {
+  function goDemo(ctx, i, asked) {
     const st = ctx.stp; if (!st) return;
     stopAnim(ctx);
     const fwd = i === st.i + 1, step = st.list[i - 1];
     if (fwd && step && step.anim && !RM()) ctx._anim = ctx._animF = () => { ctx._animT = performance.now(); ctx.hop = step.anim(ctx) || null; };
+    clearPh(st); st.wait = !!(ctx._anim && (asked || i === st.list.length) && !askOff() && !ctx.tr);
     goStep(ctx, i);
+    if (st.wait) {
+      const ms = ctx.hop && ctx.hop.ms > 250 ? Math.min(ctx.hop.ms, 12000) : 0, done = () => { if (ctx.stp !== st || !st.wait) return; st.wait = false; if (ctx.root.isConnected) paintDemo(ctx); fit(ctx); };
+      if (ms) st.wt = setTimeout(done, ms + 150); else done();
+    }
   }
   // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
   // the answer, and any other tap stops it
@@ -1096,8 +1126,8 @@
     if (st.i >= st.list.length) { restore(ctx, JSON.parse(st.base)); st.i = 0; }
     const tick = () => {
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
-      goDemo(ctx, st.i + 1);
-      if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
+      advance(ctx); const end = st.i >= st.list.length;
+      if (end && (st.why || !endOf(st.list[st.i - 1].say)[1])) { st.play = false; return paintDemo(ctx); }
       const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
       st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
@@ -1131,7 +1161,9 @@
     v.mrow.classList.toggle('wy-mrow-sw', !p && !!sw);
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
-    const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
+    const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
+    let eq = p.eq ? p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all) : '';
+    if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
       `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
@@ -1153,13 +1185,13 @@
         `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
       return;
     }
-    const step = st.list[i - 1] || { say: '' }, last = i >= n;
-    v.dm.innerHTML = `<div class="dm-card${last ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${i}</span><span class="dm-t">${step.say}</span></div>` +
+    const step = st.list[i - 1] || { say: '' }, [say, end] = endOf(step.say), asks = !!askH, last = i >= n && !st.wait && (st.why || !end), num = st.ask ? i + 1 : i;
+    v.dm.innerHTML = `<div class="dm-card${asks ? ' ask' : i >= n && !st.wait ? ' ans' : ''}${st.why ? ' why' : ''}" aria-live="polite"><span class="dm-n">${st.why ? icon('check') : num}</span><span class="dm-t">${asks ? askH : st.why ? end : i >= n ? say : step.say}</span></div>` +
       (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
-      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
+      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 && !st.ask ? ' disabled' : ''}>${icon('back')}</button>` +
       // the last step: All steps sits where Play steps was (17 Dec: three buttons in one row squeezed the card and the
       // picture to a sliver in the side panel)
-      (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
+      (last ? '' : `<span class="dm-dots" aria-label="Step ${num} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       (last && nextPart(ctx) >= 0 ? nextPartBtn(ctx) : `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button>`) + '</div>' +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
@@ -1200,8 +1232,8 @@
     if (!st) return;
     if (t === 'dplay') { if (st.play) { stopLoop(ctx); return paintDemo(ctx); } return demoPlay(ctx); }
     stopLoop(ctx);
-    if (t === 'next') return goDemo(ctx, st.i + 1);
-    if (t === 'back') return goDemo(ctx, st.i - 1);
+    if (t === 'next') return askOff() ? goDemo(ctx, st.i + 1) : advance(ctx);
+    if (t === 'back') { if (st.why || st.ask) { clearPh(st); stopAnim(ctx); return ctx.draw(); } return goDemo(ctx, st.i - 1); }
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
     if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
     if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
@@ -1228,15 +1260,15 @@
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
-  function taskOf(ctx, k) {
+  function taskOf(ctx, k, plain0) {      // plain0: Show me's question, from the step's own words
     const p = ctx.dplan, st = p.steps[k], last = k === p.steps.length - 1, slots = [];
-    let t = st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
+    let t = plain0 ? null : st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
     const box = (a, o) => { const same = !(o && o.own) && slots.findIndex(s => s.a === a && !s.own); const i = same !== false && same >= 0 ? same : slots.push(Object.assign({ a, v: '' }, o)) - 1; return `<span data-slot="${i}"></span>`; };
     if (t && (t.ask || t.move)) {
       const html = String(t.ask || '').replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
       return { k, html, slots, move: !!t.move, start: t.start, check: t.check, hint: t.hint };
     }
-    const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme').forEach(x => x.remove());
+    const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme' + (plain0 ? ', .dm-fin' : '')).forEach(x => x.remove()); let eqR = false;
     if (t === false) return { k, html: st.say, slots };
     // what the class knows already: the problem's numbers and the steps before
     const plain = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.dm-whyl, .dm-echo').forEach(x => x.remove()); return d.textContent; };
@@ -1256,11 +1288,11 @@
     } else {
       // a middle step: a sum's result ("40 ÷ 10 = 4"), else a new number in one of the parts' colors
       const C = [...el.querySelectorAll('.dm-o, .dm-g, .dm-p, .dm-fb')], tx = el.textContent, r = tx.match(new RegExp('=\\s*(' + NUMT.source + ')(?!.*=)')), want = [];
-      if (r && !(tx.match(new RegExp('=\\s*' + NUMT.source + '\\s*[+−×÷]')))) want.push(r[1]);
+      if (r && !(tx.match(new RegExp('=\\s*' + NUMT.source + '\\s*[+−×÷]')))) { want.push(r[1]); eqR = true; }
       else C.forEach(c => (c.textContent.match(NUMT) || []).forEach(m => { if (!seen.has(m) && !want.includes(m) && want.length < 2) want.push(m); }));
       if (want.length) { const C2 = r && want[0] === r[1] ? null : C; if (C2) C2.forEach(c => fill(c, m => want.includes(m) ? box(m) : m)); else { const all = []; walk(el, x => all.push(x)); let eq = false; all.forEach(x => { const i = x.textContent.lastIndexOf('='); const s = document.createElement('span'); const cut = i >= 0 ? i + 1 : eq ? 0 : -1; if (i >= 0) eq = true; if (cut < 0) return; let n = 0; s.innerHTML = esc(x.textContent.slice(0, cut)) + esc(x.textContent.slice(cut)).replace(NUMT, m => m === want[0] && !n++ ? box(m) : m); x.replaceWith(...s.childNodes); }); } }
     }
-    return { k, html: slots.length ? el.innerHTML : st.say, slots };
+    return { k, html: slots.length ? el.innerHTML : st.say, slots, eq: eqR };
   }
   // step k + 1 as a task (k steps are done). A step with nothing to work out just shows, with Next
   function startTry(ctx, k, quiet) {

@@ -263,7 +263,7 @@
      the panel back to it. With the steps closed, the panel's dots step through the problem's lines only. */
   const LINK_K = 'awsajPlayer:stepsLink';
   const linked = () => LS.get(LINK_K, 'on') !== 'off';
-  const SG = { q: null, info: null, k: -1, stage: -1, cache: {} };
+  const SG = { q: null, info: null, k: -1, stage: -1, live: null, cache: {} };   // live: the step on screen (Make it, See it, Write it, Know it)
   const ICN = { link: '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
     unlink: '<path d="m18.84 12.25 1.72-1.71h-.02a5.004 5.004 0 0 0-.12-7.07 5.006 5.006 0 0 0-6.95 0l-1.72 1.71"/><path d="m5.17 11.75-1.71 1.71a5.004 5.004 0 0 0 .12 7.07 5.006 5.006 0 0 0 6.95 0l1.71-1.71"/><line x1="8" x2="8" y1="2" y2="5"/><line x1="2" x2="5" y1="8" y2="8"/><line x1="16" x2="16" y1="19" y2="22"/><line x1="19" x2="22" y1="16" y2="16"/>',
     'chevron-left': '<path d="m15 18-6-6 6-6"/>', 'chevron-right': '<path d="m9 18 6-6-6-6"/>' };
@@ -278,9 +278,9 @@
   // the problem's step lines (loaded once per problem; the engine works in a worker)
   function stepsSync() {
     const q = stepsQ();
-    if (q !== SG.q) { SG.q = q; SG.k = -1; SG.info = null; }
+    if (q !== SG.q) { SG.q = q; SG.k = -1; SG.info = null; SG.live = null; }
     const A = stepsApi(), s = A ? A.state() : { open: false };
-    SG.stage = s && s.open && s.problem === q ? s.step - 1 : -1;
+    SG.stage = s && s.open && s.problem === q && (s.stage || 'write') === 'write' ? s.step - 1 : -1;
     if (!q) return;
     if (q in SG.cache) { SG.info = SG.cache[q] || null; return; }
     SG.cache[q] = null;
@@ -289,16 +289,22 @@
   window.addEventListener('probsteps:step', e => {
     const d = e.detail || {};
     if (d.problem !== SG.q) { SG.q = d.problem; SG.k = -1; SG.info = SG.cache[d.problem] || null; }
-    SG.stage = d.step - 1;
-    if (linked()) SG.k = d.step - 1;              // linked: the panel follows the steps on screen
+    // the problem's lines (SG.info) are the Write it steps; Make it, See it and Know it take theirs from the step on screen
+    const w = !d.stage || d.stage === 'write'; SG.live = d.of ? d : null;
+    SG.stage = w ? d.step - 1 : -1;
+    if (linked()) SG.k = SG.stage;              // linked: the panel follows the steps on screen
     if (!(d.problem in SG.cache)) stepsSync();
     sched();
   });
-  window.addEventListener('probsteps:close', () => { SG.stage = -1; SG.k = -1; sched(); });     // the slide's own lines again
+  window.addEventListener('probsteps:close', () => { SG.stage = -1; SG.k = -1; SG.live = null; sched(); });     // the slide's own lines again
   window.addEventListener('probsteps:ready', () => sched());
+  // linked, with the steps open: the step on screen
+  const walk = () => linked() && SG.live && SG.live.problem === SG.q && stepsApi() && stepsApi().goAt ? SG.live : null;
+  const STG = { make: ['Make it', '#2E7D32'], see: ['See it', '#6A1B9A'], write: ['Write it', '#1565C0'], know: ['Know it', '#A66F00'] };
   // the panel's own move: linked and the steps open on this problem, the steps move too (and their event moves the panel)
   function panelGo(k) {
-    const I = SG.info; if (!I) return;
+    const I = SG.info, W = walk(); if (W) { const n = W.at - W.stAt + k + 1; if (n >= 1 && n <= W.of) stepsApi().goAt(n); return; }   // over the stages too
+    if (!I) return;
     k = Math.max(-1, Math.min(I.total - 1, k));
     const A = stepsApi();
     if (linked() && SG.stage >= 0 && A && k >= 0) { A.go(k + 1); return; }
@@ -306,33 +312,33 @@
   }
   function setLinked(on) {
     LS.set(LINK_K, on ? null : 'off');
-    if (on && SG.stage >= 0) SG.k = SG.stage;      // linking again: the panel joins the step on screen
+    if (on && (SG.stage >= 0 || SG.live)) SG.k = SG.stage;      // linking again: the panel joins the step on screen
     render();
   }
   function stepBar() {
     const I = SG.info; if (!I || !I.steps || !I.steps.length) return '';
-    const k = SG.k, lk = linked(), M = I.total;
+    const W = walk(), k = W ? W.stAt - 1 : SG.k, lk = linked(), M = W ? W.stOf : I.total, sg = W && STG[W.stage];
     let dots = '', g = -1;
-    I.steps.forEach((st, i) => {
-      if (st.part - 1 !== g) { if (g >= 0) dots += '</span>'; g = st.part - 1; dots += `<span class="g3dg" data-part="${st.part}" style="--pc:${I.colors[g] || '#1565C0'}">`; }
+    (W && W.stage !== 'write' ? Array.from({ length: M }, () => ({ part: 1 })) : I.steps).forEach((st, i) => {
+      if (st.part - 1 !== g) { if (g >= 0) dots += '</span>'; g = st.part - 1; dots += `<span class="g3dg" data-part="${st.part}" style="--pc:${(W && W.stage !== 'write' && sg[1]) || I.colors[g] || '#1565C0'}">`; }
       const cls = i === k ? ' on' : i < k ? ' done' : '';
-      dots += `<button type="button" class="g3dot${cls}" data-k="${i}" aria-label="Step ${i + 1} of ${M}${I.parts > 1 ? ', ' + esc(I.names[g]) : ''}"${i === k ? ' aria-current="step"' : ''}><i aria-hidden="true"></i></button>`;
+      dots += `<button type="button" class="g3dot${cls}" data-k="${i}" aria-label="${sg ? sg[0] + ', step' : 'Step'} ${i + 1} of ${M}${I.parts > 1 && (!W || W.stage === 'write') ? ', ' + esc(I.names[g]) : ''}"${i === k ? ' aria-current="step"' : ''}><i aria-hidden="true"></i></button>`;
     });
     dots += '</span>';
-    const prevOff = k < 0 || (k === 0 && lk && SG.stage >= 0), nextOff = k >= M - 1;
+    const prevOff = W ? W.at <= 1 : k < 0, nextOff = W ? W.at >= W.of : k >= M - 1;
     let h = `<div class="g3steps${lk ? '' : ' g3unl'}" role="group" aria-label="Steps of this problem in the Guide">` +
       `<button type="button" class="g3sb g3sprev" aria-label="Guide: back a step"${prevOff ? ' disabled' : ''}>${ico('chevron-left')}</button>` +
       `<div class="g3dots">${dots}</div>` +
       `<button type="button" class="g3sb g3snext" aria-label="Guide: next step"${nextOff ? ' disabled' : ''}>${ico('chevron-right')}</button>` +
-      `<span class="g3sof">${k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
+      `<span class="g3sof">${sg ? `${sg[0]}: ${k + 1} of ${M}` : k >= 0 ? `Step ${k + 1} of ${M}` : `${M} steps`}</span>` +
       `<button type="button" class="g3link" aria-pressed="${lk}" aria-label="${lk ? 'Linked: the Guide and the steps on screen move together. Tap to unlink' : 'Unlinked: the Guide moves on its own. Tap to link'}" title="${lk ? 'Linked: the Guide and the steps move together' : 'Unlinked: the Guide moves on its own'}">${ico(lk ? 'link' : 'unlink')}</button><!--opt--></div>`;
     if (!lk && SG.stage >= 0 && SG.k !== SG.stage) h += `<button type="button" class="g3sync">Back to the step on screen <b>(Step ${SG.stage + 1})</b></button>`;
     return h;
   }
   function wireBar(card) {
     const bar = card.querySelector('.g3steps'); if (!bar) return;
-    bar.querySelector('.g3sprev').onclick = e => { e.stopPropagation(); panelGo(SG.k - 1); };
-    bar.querySelector('.g3snext').onclick = e => { e.stopPropagation(); panelGo(SG.k + 1); };
+    bar.querySelector('.g3sprev').onclick = e => { e.stopPropagation(); panelGo((walk() ? walk().stAt - 1 : SG.k) - 1); };
+    bar.querySelector('.g3snext').onclick = e => { e.stopPropagation(); panelGo((walk() ? walk().stAt - 1 : SG.k) + 1); };
     bar.querySelectorAll('.g3dot').forEach(b => b.onclick = e => { e.stopPropagation(); panelGo(+b.dataset.k); });
     bar.querySelector('.g3link').onclick = e => { e.stopPropagation(); setLinked(!linked()); };
     const sy = card.querySelector('.g3sync'); if (sy) sy.onclick = e => { e.stopPropagation(); SG.k = SG.stage; render(); };
@@ -344,9 +350,26 @@
     if (window.ResizeObserver) { let w0 = 0; const ro = new ResizeObserver(() => { if (!bar.isConnected) { ro.disconnect(); return; } const w = (bar.parentElement || bar).clientWidth; if (w !== w0) { w0 = w; fitBar(); } }); ro.observe(bar.parentElement || bar); }
   }
   // step k's lines over the slide's lines: SAY, ASK (start of a part), LOOK FOR (once per part); none: the slide's lines
+  // a question for a Make it or See it step, from what the step does
+  const ASKS = [[/\bexchange/i, 'What do we exchange? Does the total change?'], [/not the same size|same size/i, 'Are the parts the same size?'], [/equal groups|same number in each|in each (group|row|box|plate|bag)/i, 'Is there the same number in each group?'],
+    [/\b(take away|cross out|takes? off)\b/i, 'How many do we take away?'], [/\bcount\b/i, 'How many do you count?'], [/\bjump/i, 'Where do we start? Which way do we jump?'], [/\b(shade|color)\b/i, 'What does the shaded part show?'],
+    [/\b(add|put (them|it) together|join)\b/i, 'Will we have more or less?'], [/\b(multiply|divide|subtract)\b/i, (t, m) => `Why do we ${m[0].toLowerCase()}?`], [/\b(look|read|find)\b/i, 'What do you see?']];
+  const askEq = t => { const m = /((?:[\d$][\d,.\/$]*(?: \d+\/\d+)?\s*[+−×÷-]\s*)+[\d$][\d,.\/$]*(?: \d+\/\d+)?)\s*=\s*\?/.exec(t); const f = m ? null : /(\d+\/\d+|[A-Za-z ]+)\s*=\s*\?/.exec(t); return m ? `What is ${m[1].trim()}?` : f && /\//.test(f[1]) ? `What is ${f[1]} equal to?` : 'What number goes in place of the question mark?'; };
+  function liveLines(W, L) {
+    const t = String(W.ask || W.text || '').replace(/\u00a0/g, ' ').trim(), sg = STG[W.stage], lab = `${sg[0]} · step ${W.at} of ${W.of}`;
+    const R = { ask: '', askFrom: 'step', ok: '', ok2: '', okFrom: 'step', no: '', stepLab: lab, step: true };
+    if (W.stage === 'know') return Object.assign(R, { say: 'Say it with me.', ask: 'How do you know?', ok: tidy(W.why || '') });
+    let a = ''; if (W.ask) a = askEq(t); else for (const [re, q] of ASKS) { const m = /\bnot (it |them )?count\b/i.test(t) && /count/.test(re) ? null : re.exec(t); if (m) { a = typeof q === 'string' ? q : q(t, m); break; } }
+    return Object.assign(R, { say: tidy(t), ask: a || (W.stage === 'make' ? 'What does this show in our problem?' : 'How does the picture help us?') });
+  }
   function stepLines(L) {
-    const I = SG.info, st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
-    const lab = `Step ${SG.k + 1} of ${I.total}` + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    const W = walk(); if (W && (W.stage !== 'write' || W.ask)) return liveLines(W, L);   // an asked step: the answer waits here too
+    const I = SG.info; let st = I && SG.k >= 0 ? I.steps[SG.k] : null; if (!st) return L;
+    const lab = (W ? `Write it · step ${W.at} of ${W.of}` : `Step ${SG.k + 1} of ${I.total}`) + (I.parts > 1 ? ` · ${I.names[st.part - 1] || 'Part ' + st.part}` : '');
+    // on the walk the ✓ (the part's answer) waits for the last step of its part
+    const nx = I.steps[SG.k + 1], endP = !nx || nx.part !== st.part;
+    if (W) { const f = I.steps.find(x => x.part === st.part) || {}, r = (st.look || {}).right || '', fr = (f.look || {}).right || '';
+      st = Object.assign({}, st, { look: Object.assign({}, st.look, { right: endP ? r || fr : /\d/.test(r) ? '' : r }) }); }
     if (!st.say && !st.ask && !st.look) return Object.assign({}, L, { stepLab: lab });
     const lk = st.look || {}, lastLook = I.steps.map(x => !!x.look).lastIndexOf(true) === SG.k;   // the slide's mistake: on the last LOOK FOR without its own
     const R = { say: tidy(st.say), ask: tidy(st.ask), askFrom: 'step', ok: tidy(lk.right), ok2: '', okFrom: 'step', no: tidy(lk.mistake || (st.look && lastLook ? L.no : '')), stepLab: lab, step: true };
