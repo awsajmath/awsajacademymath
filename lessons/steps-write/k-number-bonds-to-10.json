@@ -495,7 +495,7 @@
   "goal": "We find: the whole is 10. One part is 3. What is the other part?",
   "steps": [
    "The whole is 10. One part is 3.",
-   "Use the bond to 10: 3 and 7 make 10.",
+   "Draw 3 dots on a ten frame. Count the empty boxes.",
    "So the other part is 7. 3 + 7 = 10."
   ],
   "why": "3 and 7 are a bond to 10.",
@@ -504,7 +504,8 @@
    "3 is a part.",
    "3 and 7 make 10."
   ],
-  "answer": "The other part is 7."
+  "answer": "The other part is 7.",
+  "keep": [{"k": "gk", "p": [["pw", "10", ["3", "?"]]]}, {"k": "gk", "p": [["tf", 3, 0, {"e": 1}], ["eq", "3 + [?] = 10", 38]]}, {"k": "gk", "p": [["row", ["pw", "10", ["3", "7"]], ["tf", 3, 7], {"gap": 40}], ["eq", "3 + {b:7} = 10", 38]]}]
  },
  "exit-1": {
   "goal": "We decide: 8 and 2 are a bond to 10. True or false?",

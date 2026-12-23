@@ -564,5 +564,22 @@
   ],
   "answer": "8 × 6 ÷ 2 = 24. Area = 24 square cm.",
   "keep": [{"k": "own"}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 6], [0, 6]], "sides": ["8 cm", "6 cm", "", ""], "cut": [[0, 0, 3, 6], [3, 6, 8, 0], [3, 6, 3, 0]], "c": "o"}]}, {"k": "eq", "rows": ["8 × 6 = 48"]}], [{"k": "own"}, {"k": "eq", "rows": ["48 ÷ 2 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["8 × 6 ÷ 2 = 24"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the area of the triangle.",
+  "steps": [
+   "The triangle has a base of 5 cm and a height of 4 cm.",
+   "Draw a rectangle around it. The rectangle is 5 × 4 = 20 square cm.",
+   "The triangle is half of the rectangle. Work out 20 ÷ 2.",
+   "So 20 ÷ 2 = 10. The area is 10 square cm."
+  ],
+  "why": "A triangle is half of the rectangle with the same base and height.",
+  "say": [
+   "Base times height, then half.",
+   "5 × 4 = 20.",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "The area is 10 square cm.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["t", "base 5 cm, red line: height 4 cm", "k", 28]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "5 × 4 = 20 square cm", 38]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "20 ÷ 2 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["eq", "20 ÷ 2 = {b:10} square cm", 38]]}]]
  }
 }

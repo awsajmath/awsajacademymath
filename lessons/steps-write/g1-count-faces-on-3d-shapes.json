@@ -501,5 +501,21 @@
     3
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many faces each shape has.",
+  "steps": [
+   "A face is flat.",
+   "The rectangular prism: count the flat faces. Count the hidden ones too.",
+   "The cylinder: count the 2 flat faces. The curved surface is not a face.",
+   "So A has 6 faces. B has 2 faces."
+  ],
+  "why": "A face is a flat surface.",
+  "say": [
+   "A face is flat.",
+   "A curved surface is not a face."
+  ],
+  "answer": "A has 6 faces. B has 2 faces.",
+  "keep": [{"k": "own", "marks": [["ring", 392, 45, 140, 58], ["t", 462, 71, "flat", "k", 26]]}, [{"k": "own", "h": 250, "marks": [["t", 132, 199, "1", "k", 36], ["t", 227, 199, "2", "k", 36], ["t", 154, 148, "3", "k", 36], ["ring", 42, 100, 226, 172]]}, {"k": "gk", "p": [["t", "top and bottom: 2", "k", 24], ["t", "front and back: 2", "k", 24], ["t", "the 2 sides: 2", "k", 24]]}], {"k": "own", "marks": [["ring", 375, 36, 175, 238], ["t", 462, 71, "1", "k", 36], ["t", 462, 243, "2", "k", 36], ["t", 462, 165, "curved", "k", 28]]}, [{"k": "own", "marks": [["t", 154, 75, "6 faces", "b", 34], ["t", 462, 165, "2 faces", "b", 34]]}]]
  }
 }

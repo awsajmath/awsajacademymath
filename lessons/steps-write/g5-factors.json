@@ -241,7 +241,8 @@
    "32 has 6 factors."
   ],
   "answer": "The factors of 32 are 1, 2, 4, 8, 16 and 32.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 1, "c": 32, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32", "b", 30]]}], [{"k": "arr", "r": 2, "c": 16, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16", "b", 30]]}], [{"k": "arr", "r": 4, "c": 8, "as": "sq"}, {"k": "gk", "p": [["t", "1 × 32,   2 × 16,   4 × 8", "b", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"]}, {"k": "gk", "p": [["eq", "5, 6, 7 ✗", 30], ["eq", "8 × 4 = 32: in a pair already", 30]]}], [{"k": "cards", "items": ["1 × 32", "2 × 16", "4 × 8"], "h": 200}, {"k": "gk", "p": [["eq", "{b:1, 2, 4, 8, 16, 32}", 36]]}]]
  },
  "exit-1": {
   "goal": "We decide: is 0.5 a factor of 11?",
@@ -258,7 +259,8 @@
    "11 has only 1 and 11."
   ],
   "answer": "No. 0.5 is not a whole number. The factors of 11 are 1 and 11.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4, "z": 34}]]}, [{"k": "cards", "items": ["1", "2", "3", "4", "5"]}, {"k": "gk", "p": [["t", "whole numbers", "k", 28]]}], {"k": "line", "lo": 0, "hi": 3, "step": 0.5, "jumps": [], "lab": [0, 1, 2, 3], "pts": [[0.5, "0.5", "r"]]}, [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["eq", "1 × 11 = 11", 38]]}], [{"k": "arr", "r": 1, "c": 11, "as": "sq"}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]
  },
  "youdo-1": {
   "goal": "We find: the factor pairs of 12, and list the factors.",

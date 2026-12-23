@@ -283,7 +283,8 @@
    "The ball side is down."
   ],
   "answer": "The ball is heavier, because its side is down.",
-  "note": "Empty Exit key; the answer is from the guide."
+  "note": "Empty Exit key; the answer is from the guide.",
+  "keep": [{"k": "own", "marks": [["arrow", 20, 105, 20, 165, "b"], ["arrow", 345, 120, 345, 60, "b"], ["t", 40, 92, "heavier", "b", 26], ["t", 280, 30, "lighter", "b", 26]]}, {"k": "own", "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "own", "marks": [["ring", 240, 60, 90, 84], ["arrow", 345, 120, 345, 60, "b"], ["t", 285, 30, "up", "b", 28]]}, [{"k": "own", "h": 270, "marks": [["ring", 38, 107, 75, 77], ["arrow", 20, 105, 20, 165, "b"], ["t", 40, 92, "down", "b", 28]]}, {"k": "gk", "p": [["opt", [["ball", "now"], "apple"], {"per": 2}]]}]]
  },
  "youdo-2": {
   "goal": "We find: how many cubes balance the car.",

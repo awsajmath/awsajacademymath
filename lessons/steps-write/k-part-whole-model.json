@@ -292,7 +292,7 @@
   "goal": "We find: the whole. The parts are 3 and 5.",
   "steps": [
    "The parts are 3 and 5.",
-   "Count on from 5: 6, 7, 8.",
+   "Start at 5. Count on 3 more.",
    "So the whole is 8."
   ],
   "why": "3 and 5 make 8.",
@@ -301,7 +301,8 @@
    "3 + 5 = 8.",
    "The whole is 8."
   ],
-  "answer": "The whole is 8."
+  "answer": "The whole is 8.",
+  "keep": [{"k": "gk", "p": [["pw", "?", ["3", "5"]]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "ring": [5], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"]], "lab": [0, 1, 2, 3, 4, 5, 6, 7, 9, 10], "ask": [8]}, {"k": "gk", "p": [["pw", "8", ["3", "5"]], ["eq", "3 + 5 = {b:8}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: the whole is 6. 2 is a part. The other part.",

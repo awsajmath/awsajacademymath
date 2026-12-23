@@ -132,8 +132,8 @@
   "goal": "We find: <, > or = for each pair.",
   "steps": [
    "Line up the digits. Start at the left.",
-   "0.756 and 0.719: same ones and tenths. Hundredths: 5 and 1. 0.756 is greater.",
-   "0.4 and 0.40: write 0.4 as 0.40. They are equal.",
+   "0.756 and 0.719: same ones and tenths. Look at the hundredths: 5 and 1. Which is greater?",
+   "0.4 and 0.40: write 0.4 as 0.40. Now compare each digit.",
    "So 0.756 > 0.719 and 0.4 = 0.40."
   ],
   "why": "In each pair, the first different column decides. A 0 at the end does not change a decimal.",
@@ -143,7 +143,8 @@
    "Find the first different column."
   ],
   "answer": "0.756 > 0.719 and 0.4 = 0.40.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [[{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.4", "0.40"], "hl": ["O"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.756", "0.719"], "hl": ["h"]}, {"k": "eq", "rows": ["0.756 ? 0.719"]}], [{"k": "pv", "cols": "O . t h", "rows": ["0.40", "0.40"], "hl": ["h"]}, {"k": "eq", "rows": ["0.4 ? 0.40"]}], {"k": "eq", "rows": ["0.756 [>] 0.719", "0.4 [=] 0.40"]}]
  },
  "exit-1": {
   "goal": "We find: 0.379, 0.209, 0.693 and 0.172 in order, smallest first.",
@@ -159,7 +160,8 @@
    "Same digits? Go to the next column."
   ],
   "answer": "The order is 0.172, 0.209, 0.379, 0.693.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["O"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.379", "0.209", "0.693", "0.172"], "hl": ["t"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.172", "0.209", "0.379", "0.693"], "hl": ["t"]}, {"k": "eq", "rows": ["0.172 < 0.209 < 0.379 < 0.693"], "size": 30}]]
  },
  "youdo-1": {
   "goal": "We find: the greater number, 0.458 or 0.406.",

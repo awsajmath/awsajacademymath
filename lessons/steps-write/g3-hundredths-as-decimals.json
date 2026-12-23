@@ -248,7 +248,8 @@
    "82 hundredths is 0.82."
   ],
   "answer": "82 hundredths = 0.82.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": 82, "names": ["82 hundredths"]}, [{"k": "sq100", "n": 82}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.82"]], "same": true}], [{"k": "pv", "cols": "O . t h", "rows": [["", "0.82"]], "same": true}, {"k": "gk", "p": [["eq", "82 hundredths = {b:0.82}", 40]]}]]
  },
  "exit-1": {
   "goal": "We find: 0.36 as tenths and hundredths.",

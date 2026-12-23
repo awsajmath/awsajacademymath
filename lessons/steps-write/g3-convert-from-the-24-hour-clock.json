@@ -345,7 +345,8 @@
    "00:20 is 12:20 a.m."
   ],
   "answer": "00:20 is 12:20 a.m.",
-  "note": "Exit answer key is empty; 12:20 a.m. is from the guide."
+  "note": "Exit answer key is empty; 12:20 a.m. is from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [0, "00", "r"]], "jumps": []}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "pts": [[12, "noon", "g"], [0, "12 a.m.", "r"]], "jumps": []}, {"k": "gk", "p": [["row", ["dig", "00:20"], ["t", "→", "k", 40], ["dig", "?:20"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["dig", "00:20"], ["t", "=", "k", 40], ["clk", 12, 20, {"lab": "12:20 a.m."}], {"gap": 30}]]}]
  },
  "youdo-7": {
   "goal": "We decide: why ‘always subtract 12’ is wrong.",

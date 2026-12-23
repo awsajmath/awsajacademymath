@@ -89,14 +89,15 @@
    "It is worth 40,000."
   ],
   "answer": "The 4 in 245,812 is worth 40,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["245,812"]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["245,812"], "ring": [[0, "TTh"]], "hl": ["TTh"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["245,812"], "ring": [[0, "TTh"]], "hl": ["TTh"]}, {"k": "eq", "rows": ["4 ten thousands = 40,000"]}]]
  },
  "exit-1": {
   "goal": "We find: the numeral for three hundred thousand, forty-two.",
   "steps": [
-   "Three hundred thousand: 300 before the comma.",
-   "Forty-two needs 3 digits after the comma: 0, 4, 2.",
-   "So the numeral is 300,042."
+   "Three hundred thousand: write 300 before the comma.",
+   "Forty-two is 4 tens and 2 ones. There must be 3 digits after the comma. What goes in the hundreds?",
+   "So write 0 in the hundreds. The numeral is 300,042."
   ],
   "why": "After the comma there are always 3 digits; 0 holds the hundreds.",
   "say": [
@@ -105,7 +106,8 @@
    "300,042."
   ],
   "answer": "300,042",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "tab", "head": ["before the comma", "after the comma"], "rows": [["three hundred thousand", "forty-two"]]}, {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,???"], "hl": ["HTh", "TTh", "Th"]}], {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,?42"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,042"]}, {"k": "tab", "head": ["three hundred thousand", "forty-two"], "rows": [["300", "042"]]}]]
  },
  "ido-0": {
   "goal": "We find: the number shown in the chart.",

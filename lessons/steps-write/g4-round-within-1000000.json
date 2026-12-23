@@ -137,225 +137,16 @@
   "pic": {
    "fp": "1td1htw",
    "make": [
-    [
-     "Take 84 cubes. Each cube is 1 tile. Make rows of 10.",
-     {
-      "k": "arr",
-      "r": 9,
-      "c": 10,
-      "as": "cube",
-      "on": 84
-     }
-    ],
-    [
-     "Put 10 tiles in each box. Fill the 8 boxes.",
-     {
-      "k": "grp",
-      "n": 8,
-      "each": 10,
-      "left": 4
-     }
-    ],
-    [
-     "Look at the 4 tiles at the end. Do they have a box?",
-     {
-      "+": 1,
-      "names": "box"
-     }
-    ]
+    ["Take 84 cubes. Each cube is 1 tile. Make rows of 10.", {"k": "arr", "r": 9, "c": 10, "as": "cube", "on": 84}],
+    ["Put 10 tiles in each box. Fill the 8 boxes.", {"k": "grp", "n": 8, "each": 10, "left": 4}],
+    ["Look at the 4 tiles at the end. Do they have a box?", {"+": 1, "names": "box"}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle 10 tiles, 84 tiles and 8 boxes.",
-     {
-      "k": "story",
-      "nums": [
-       "10 tiles",
-       "84 tiles",
-       "8 boxes"
-      ],
-      "q": "Is 8 boxes enough?"
-     }
-    ],
-    [
-     "Draw a bar for the 84 tiles Amir needs.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Amir needs",
-        "parts": [
-         [
-          84,
-          "84 tiles",
-          "b"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 8 boxes of 10 under it. 8 × 10 = 80 tiles.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Amir needs",
-        "parts": [
-         [
-          84,
-          "84 tiles",
-          "b"
-         ]
-        ]
-       },
-       {
-        "lab": "8 boxes",
-        "parts": [
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          7,
-          "80 tiles"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "The boxes bar is shorter. 84 − 80 = 4. There are 4 tiles with no box.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "Amir needs",
-        "parts": [
-         [
-          80,
-          "80",
-          "b"
-         ],
-         [
-          4,
-          "4",
-          "y"
-         ]
-        ]
-       },
-       {
-        "lab": "8 boxes",
-        "parts": [
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          10,
-          "10",
-          "o"
-         ],
-         [
-          4,
-          "",
-          "w",
-          "d"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          7,
-          "80 tiles"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So decide: is 8 boxes enough? How many boxes does Amir need?",
-     {
-      "k": "eq",
-      "rows": [
-       "8 boxes = 80 tiles",
-       "84 tiles need ? boxes"
-      ]
-     }
-    ]
+    ["Read the story two times. Circle 10 tiles, 84 tiles and 8 boxes.", {"k": "story", "nums": ["10 tiles", "84 tiles", "8 boxes"], "q": "Is 8 boxes enough?"}],
+    ["Draw a bar for the 84 tiles Amir needs.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[84, "84 tiles", "b"]]}]}],
+    ["Draw 8 boxes of 10 under it. 8 × 10 = 80 tiles.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[84, "84 tiles", "b"]]}, {"lab": "8 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 7, "80 tiles"]]}]}],
+    ["The boxes bar is shorter. 84 − 80 = 4. There are 4 tiles with no box.", {"k": "bar", "rows": [{"lab": "Amir needs", "parts": [[80, "80", "b"], [4, "4", "y"]]}, {"lab": "8 boxes", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [4, "", "w", "d"]], "under": [[0, 7, "80 tiles"]]}]}],
+    ["So decide: is 8 boxes enough? How many boxes does Amir need?", {"k": "eq", "rows": ["8 boxes = 80 tiles", "84 tiles need ? boxes"]}]
    ]
   }
  },
@@ -424,7 +215,8 @@
    "Go to the nearer one."
   ],
   "answer": "362,815 rounds to 400,000 (nearest 100,000) and 360,000 (nearest 10,000).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [-1, -1, {"k": "tab", "rows": [["nearest 100,000", "400,000"], ["nearest 10,000", "360,000"]], "head": ["362,815", "rounds to"], "hc": [1]}]
  },
  "exit-1": {
   "goal": "We find: 765,210 rounded to the nearest 1,000.",
@@ -514,141 +306,16 @@
   "pic": {
    "fp": "13q2wkl",
    "make": [
-    [
-     "Lay a paper strip from 200,000 to 400,000. Put tape on the halfway numbers.",
-     {
-      "k": "line",
-      "lo": 200000,
-      "hi": 400000,
-      "step": 50000,
-      "ring": [
-       250000,
-       350000
-      ],
-      "lab": 50000
-     }
-    ],
-    [
-     "Put a counter on 275,600 and on 350,000. 351,000 is just after 350,000.",
-     {
-      "k": "line",
-      "lo": 200000,
-      "hi": 400000,
-      "step": 50000,
-      "pts": [
-       [
-        275600,
-        "275,600"
-       ],
-       [
-        350000
-       ]
-      ],
-      "lab": 50000
-     }
-    ],
-    [
-     "249,999 is 1 before 250,000. Look closely: is it past halfway?",
-     {
-      "k": "line",
-      "lo": 249998,
-      "hi": 250002,
-      "step": 1,
-      "half": 250000,
-      "pts": [
-       [
-        249999
-       ]
-      ],
-      "lab": 1
-     }
-    ]
+    ["Lay a paper strip from 200,000 to 400,000. Put tape on the halfway numbers.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "ring": [250000, 350000], "lab": 50000}],
+    ["Put a counter on 275,600 and on 350,000. 351,000 is just after 350,000.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "pts": [[275600, "275,600"], [350000]], "lab": 50000}],
+    ["249,999 is 1 before 250,000. Look closely: is it past halfway?", {"k": "line", "lo": 249998, "hi": 250002, "step": 1, "half": 250000, "pts": [[249999]], "lab": 1}]
    ],
    "see": [
-    [
-     "Draw 200,000, 300,000 and 400,000. We look for a number that goes to 300,000.",
-     {
-      "k": "line",
-      "lo": 200000,
-      "hi": 400000,
-      "step": 50000,
-      "ring": [
-       300000
-      ],
-      "lab": 100000
-     }
-    ],
-    [
-     "Look at a). Halfway is 250,000. 249,999 is 1 before it. It goes back to 200,000.",
-     {
-      "k": "line",
-      "lo": 249998,
-      "hi": 250002,
-      "step": 1,
-      "half": 250000,
-      "pts": [
-       [
-        249999
-       ]
-      ],
-      "lab": 1
-     }
-    ],
-    [
-     "Look at b) and d). 350,000 is halfway and 351,000 is past it. Both round up to 400,000.",
-     {
-      "k": "line",
-      "lo": 349000,
-      "hi": 352000,
-      "step": 1000,
-      "half": 350000,
-      "pts": [
-       [
-        350000,
-        "",
-        "b"
-       ],
-       [
-        351000
-       ]
-      ],
-      "lab": 1000
-     }
-    ],
-    [
-     "Look at c). 275,600 is past 250,000. Which hundred thousand is nearer?",
-     {
-      "k": "line",
-      "lo": 200000,
-      "hi": 300000,
-      "step": 10000,
-      "half": 250000,
-      "pts": [
-       [
-        275600,
-        "275,600"
-       ]
-      ],
-      "lab": [
-       200000,
-       250000,
-       300000
-      ]
-     }
-    ],
-    [
-     "So circle the number that rounds to 300,000.",
-     {
-      "k": "cards",
-      "items": [
-       "a) 249,999",
-       "b) 351,000",
-       "c) 275,600",
-       "d) 350,000"
-      ],
-      "w": 4
-     }
-    ]
+    ["Draw 200,000, 300,000 and 400,000. We look for a number that goes to 300,000.", {"k": "line", "lo": 200000, "hi": 400000, "step": 50000, "ring": [300000], "lab": 100000}],
+    ["Look at a). Halfway is 250,000. 249,999 is 1 before it. It goes back to 200,000.", {"k": "line", "lo": 249998, "hi": 250002, "step": 1, "half": 250000, "pts": [[249999]], "lab": 1}],
+    ["Look at b) and d). 350,000 is halfway and 351,000 is past it. Both round up to 400,000.", {"k": "line", "lo": 349000, "hi": 352000, "step": 1000, "half": 350000, "pts": [[350000, "", "b"], [351000]], "lab": 1000}],
+    ["Look at c). 275,600 is past 250,000. Which hundred thousand is nearer?", {"k": "line", "lo": 200000, "hi": 300000, "step": 10000, "half": 250000, "pts": [[275600, "275,600"]], "lab": [200000, 250000, 300000]}],
+    ["So circle the number that rounds to 300,000.", {"k": "cards", "items": ["a) 249,999", "b) 351,000", "c) 275,600", "d) 350,000"], "w": 4}]
    ]
   }
  },
@@ -669,159 +336,17 @@
   "pic": {
    "fp": "p2g8wi",
    "make": [
-    [
-     "Put a paper strip from 90,000 to 100,000 on the floor. Put tape on halfway: 95,000.",
-     {
-      "k": "line",
-      "lo": 90000,
-      "hi": 100000,
-      "step": 1000,
-      "half": 95000,
-      "lab": [
-       90000,
-       95000,
-       100000
-      ]
-     }
-    ],
-    [
-     "Stand on 96,000. Which end is nearer?",
-     {
-      "+": 1,
-      "pts": [
-       [
-        96000,
-        "96,000"
-       ]
-      ]
-     }
-    ],
-    [
-     "Make a new strip: 800,000 to 900,000. Put tape on halfway: 850,000.",
-     {
-      "k": "line",
-      "lo": 800000,
-      "hi": 900000,
-      "step": 10000,
-      "half": 850000,
-      "lab": [
-       800000,
-       850000,
-       900000
-      ]
-     }
-    ],
-    [
-     "849,999 is 1 before 850,000. Stand on it. Which end is nearer?",
-     {
-      "k": "line",
-      "lo": 849998,
-      "hi": 850002,
-      "step": 1,
-      "half": 850000,
-      "pts": [
-       [
-        849999
-       ]
-      ],
-      "lab": 1
-     }
-    ]
+    ["Put a paper strip from 90,000 to 100,000 on the floor. Put tape on halfway: 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}],
+    ["Stand on 96,000. Which end is nearer?", {"+": 1, "pts": [[96000, "96,000"]]}],
+    ["Make a new strip: 800,000 to 900,000. Put tape on halfway: 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}],
+    ["849,999 is 1 before 850,000. Stand on it. Which end is nearer?", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}]
    ],
    "see": [
-    [
-     "96,000 is between 90,000 and 100,000. Halfway is 95,000.",
-     {
-      "k": "line",
-      "lo": 90000,
-      "hi": 100000,
-      "step": 1000,
-      "half": 95000,
-      "lab": [
-       90000,
-       95000,
-       100000
-      ]
-     }
-    ],
-    [
-     "96,000 is 4,000 from 100,000 and 6,000 from 90,000.",
-     {
-      "k": "line",
-      "lo": 90000,
-      "hi": 100000,
-      "step": 1000,
-      "pts": [
-       [
-        96000
-       ]
-      ],
-      "jumps": [
-       [
-        96000,
-        100000,
-        "4,000"
-       ],
-       [
-        96000,
-        90000,
-        "6,000"
-       ]
-      ],
-      "lab": [
-       90000,
-       95000,
-       100000
-      ]
-     }
-    ],
-    [
-     "849,999 is between 800,000 and 900,000. Halfway is 850,000.",
-     {
-      "k": "line",
-      "lo": 800000,
-      "hi": 900000,
-      "step": 10000,
-      "half": 850000,
-      "lab": [
-       800000,
-       850000,
-       900000
-      ]
-     }
-    ],
-    [
-     "Look closely. 849,999 is 1 before halfway.",
-     {
-      "k": "line",
-      "lo": 849998,
-      "hi": 850002,
-      "step": 1,
-      "half": 850000,
-      "pts": [
-       [
-        849999
-       ]
-      ],
-      "lab": 1
-     }
-    ],
-    [
-     "So check each sentence. Does the number round to the nearer end?",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "96,000",
-        "to 100,000?"
-       ],
-       [
-        "849,999",
-        "to 900,000?"
-       ]
-      ]
-     }
-    ]
+    ["96,000 is between 90,000 and 100,000. Halfway is 95,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "half": 95000, "lab": [90000, 95000, 100000]}],
+    ["96,000 is 4,000 from 100,000 and 6,000 from 90,000.", {"k": "line", "lo": 90000, "hi": 100000, "step": 1000, "pts": [[96000]], "jumps": [[96000, 100000, "4,000"], [96000, 90000, "6,000"]], "lab": [90000, 95000, 100000]}],
+    ["849,999 is between 800,000 and 900,000. Halfway is 850,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "half": 850000, "lab": [800000, 850000, 900000]}],
+    ["Look closely. 849,999 is 1 before halfway.", {"k": "line", "lo": 849998, "hi": 850002, "step": 1, "half": 850000, "pts": [[849999]], "lab": 1}],
+    ["So check each sentence. Does the number round to the nearer end?", {"k": "cards", "items": [["96,000", "to 100,000?"], ["849,999", "to 900,000?"]]}]
    ]
   }
  },
@@ -843,218 +368,16 @@
   "pic": {
    "fp": "13v40yj",
    "make": [
-    [
-     "Put a paper line on the floor from 500,000 to 700,000. Stand on 600,000.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ring": [
-       600000
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000
-      ]
-     }
-    ],
-    [
-     "Walk left. Stop halfway to 500,000. Halfway rounds up, back to 600,000.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ask": [
-       550000
-      ],
-      "jumps": [
-       [
-        600000,
-        550000,
-        "50,000"
-       ]
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000
-      ]
-     }
-    ],
-    [
-     "Walk right from 600,000. Halfway is 650,000. It rounds up to 700,000. Stop just before it.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ask": [
-       550000
-      ],
-      "jumps": [
-       [
-        600000,
-        650000,
-        "50,000"
-       ]
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000,
-       650000
-      ]
-     }
-    ]
+    ["Put a paper line on the floor from 500,000 to 700,000. Stand on 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
+    ["Walk left. Stop halfway to 500,000. Halfway rounds up, back to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
+    ["Walk right from 600,000. Halfway is 650,000. It rounds up to 700,000. Stop just before it.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "lab": [500000, 600000, 700000, 650000]}]
    ],
    "see": [
-    [
-     "Draw the line. We want every number that rounds to 600,000.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ring": [
-       600000
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000
-      ]
-     }
-    ],
-    [
-     "Jump 50,000 from 500,000. This is halfway. Halfway rounds up: it is in.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ask": [
-       550000
-      ],
-      "jumps": [
-       [
-        500000,
-        550000,
-        "50,000"
-       ]
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000
-      ]
-     }
-    ],
-    [
-     "Jump 50,000 from 600,000. This is 650,000. It rounds up to 700,000: it is out.",
-     {
-      "k": "line",
-      "lo": 500000,
-      "hi": 700000,
-      "step": 50000,
-      "ask": [
-       550000
-      ],
-      "jumps": [
-       [
-        600000,
-        650000,
-        "50,000"
-       ]
-      ],
-      "shade": [
-       [
-        550000,
-        650000,
-        "y"
-       ]
-      ],
-      "lab": [
-       500000,
-       600000,
-       700000,
-       650000
-      ]
-     }
-    ],
-    [
-     "Look closely at 650,000. What whole number is 1 before it?",
-     {
-      "k": "line",
-      "lo": 649997,
-      "hi": 650001,
-      "step": 1,
-      "lab": [
-       649997,
-       649998,
-       650000,
-       650001
-      ],
-      "ask": [
-       649999
-      ],
-      "jumps": [
-       [
-        650000,
-        649999,
-        "1 less"
-       ]
-      ],
-      "pts": [
-       [
-        650000
-       ]
-      ]
-     }
-    ],
-    [
-     "So write the smallest and the greatest number.",
-     [
-      {
-       "k": "line",
-       "lo": 500000,
-       "hi": 700000,
-       "step": 50000,
-       "ask": [
-        550000
-       ],
-       "shade": [
-        [
-         550000,
-         650000,
-         "y"
-        ]
-       ],
-       "lab": [
-        500000,
-        600000,
-        700000
-       ]
-      },
-      {
-       "k": "line",
-       "lo": 649997,
-       "hi": 650001,
-       "step": 1,
-       "lab": [
-        649997,
-        649998,
-        650000,
-        650001
-       ],
-       "ask": [
-        649999
-       ]
-      }
-     ]
-    ]
+    ["Draw the line. We want every number that rounds to 600,000.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ring": [600000], "lab": [500000, 600000, 700000]}],
+    ["Jump 50,000 from 500,000. This is halfway. Halfway rounds up: it is in.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[500000, 550000, "50,000"]], "lab": [500000, 600000, 700000]}],
+    ["Jump 50,000 from 600,000. This is 650,000. It rounds up to 700,000: it is out.", {"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "jumps": [[600000, 650000, "50,000"]], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000, 650000]}],
+    ["Look closely at 650,000. What whole number is 1 before it?", {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999], "jumps": [[650000, 649999, "1 less"]], "pts": [[650000]]}],
+    ["So write the smallest and the greatest number.", [{"k": "line", "lo": 500000, "hi": 700000, "step": 50000, "ask": [550000], "shade": [[550000, 650000, "y"]], "lab": [500000, 600000, 700000]}, {"k": "line", "lo": 649997, "hi": 650001, "step": 1, "lab": [649997, 649998, 650000, 650001], "ask": [649999]}]]
    ]
   }
  },
@@ -1137,45 +460,9 @@
   "pic": {
    "fp": "1v3ebmz",
    "see": [
-    [
-     "Write the 2 numbers in the chart, one under the other.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "407,980",
-       "470,980"
-      ]
-     }
-    ],
-    [
-     "Start at the left. Hundred thousands: 4 and 4. They are the same.",
-     {
-      "+": 1,
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "So look at the ten thousands: 0 and 7. Circle the number with more.",
-     {
-      "+": 1,
-      "hl": [
-       "TTh"
-      ],
-      "ring": [
-       [
-        0,
-        "TTh"
-       ],
-       [
-        1,
-        "TTh"
-       ]
-      ]
-     }
-    ]
+    ["Write the 2 numbers in the chart, one under the other.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["407,980", "470,980"]}],
+    ["Start at the left. Hundred thousands: 4 and 4. They are the same.", {"+": 1, "hl": ["HTh"]}],
+    ["So look at the ten thousands: 0 and 7. Circle the number with more.", {"+": 1, "hl": ["TTh"], "ring": [[0, "TTh"], [1, "TTh"]]}]
    ]
   }
  },
@@ -1214,64 +501,9 @@
   "pic": {
    "fp": "l0cugc",
    "see": [
-    [
-     "Look at the first 2 numbers. The hundred thousands digit goes from 3 to 4.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "300,000",
-       "400,000"
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ],
-    [
-     "Each jump is 100,000 more. Make the same jump again.",
-     {
-      "k": "line",
-      "lo": 200000,
-      "hi": 600000,
-      "step": 100000,
-      "ask": [
-       500000
-      ],
-      "jumps": [
-       [
-        300000,
-        400000,
-        "100,000"
-       ],
-       [
-        400000,
-        500000,
-        "100,000"
-       ]
-      ],
-      "lab": [
-       200000,
-       300000,
-       400000
-      ]
-     }
-    ],
-    [
-     "So write the number that is 100,000 more than 400,000.",
-     {
-      "k": "pv",
-      "cols": "HTh TTh Th H T O",
-      "rows": [
-       "300,000",
-       "400,000",
-       "?00,000"
-      ],
-      "hl": [
-       "HTh"
-      ]
-     }
-    ]
+    ["Look at the first 2 numbers. The hundred thousands digit goes from 3 to 4.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "400,000"], "hl": ["HTh"]}],
+    ["Each jump is 100,000 more. Make the same jump again.", {"k": "line", "lo": 200000, "hi": 600000, "step": 100000, "ask": [500000], "jumps": [[300000, 400000, "100,000"], [400000, 500000, "100,000"]], "lab": [200000, 300000, 400000]}],
+    ["So write the number that is 100,000 more than 400,000.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "400,000", "?00,000"], "hl": ["HTh"]}]
    ]
   }
  }

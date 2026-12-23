@@ -49,7 +49,8 @@
    "Green 90 degrees."
   ],
   "answer": "360° ÷ 24 = 15°. Red 120°, blue 150°, green 90°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 124, 244, 316, 60]]}, [{"k": "own", "h": 240}, {"k": "gk", "p": [["eq", "360 ÷ 24 = {b:15}", 38], ["eq", "1 child = 15°", 38]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "8 × 15 = 120", 34], ["eq", "10 × 15 = 150", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "6 × 15 = 90", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 250}, {"k": "gk", "p": [["eq", "120 + 150 + 90 = 360", 34]]}], [{"k": "own", "marks": [["t", 364.8, 94, "120°", "b", 30], ["t", 364.8, 154, "150°", "b", 30], ["t", 364.8, 214, "90°", "b", 30]], "h": 230}, {"k": "pie", "pies": [{"parts": [[8, "120°", "r"], [10, "150°", "b"], [6, "90°", "g"]]}], "h": 230}]]
  },
  "ido-0": {
   "goal": "We find: the degrees for each fruit.",

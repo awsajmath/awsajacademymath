@@ -69,7 +69,7 @@
   "steps": [
    "Double 3 means 3 and 3 more.",
    "Draw a ten frame. Draw 3 dots on top and 3 below.",
-   "Count the top row: 3. Count on along the bottom row: 4, 5, 6.",
+   "Count the top row: 1, 2, 3. Count on along the bottom row.",
    "So double 3 is 6, and 3 + 3 = 6."
   ],
   "why": "Double means the same again: 3 and 3 more.",
@@ -79,7 +79,8 @@
    "3 + 3 = 6."
   ],
   "answer": "Double 3 is 6. 3 + 3 = 6.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 136, 44], ["ring", 2, 54, 136, 44]], "h": 270}, {"k": "grid", "x": [0, 5], "y": [0, 2], "step": 0.5, "noax": true, "polys": [{"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[-3, -12], [8, -12], [8, 6], [-3, 6]], "c": "w"}, {"p": [[0, 0], [0, 2]], "c": "k"}, {"p": [[1, 0], [1, 2]], "c": "k"}, {"p": [[2, 0], [2, 2]], "c": "k"}, {"p": [[3, 0], [3, 2]], "c": "k"}, {"p": [[4, 0], [4, 2]], "c": "k"}, {"p": [[5, 0], [5, 2]], "c": "k"}, {"p": [[0, 0], [5, 0]], "c": "k"}, {"p": [[0, 1], [5, 1]], "c": "k"}, {"p": [[0, 2], [5, 2]], "c": "k"}], "cir": [[0.5, 1.5, 0.34, "r"], [1.5, 1.5, 0.34, "r"], [2.5, 1.5, 0.34, "r"], [0.5, 0.5, 0.34, "b"], [1.5, 0.5, 0.34, "b"], [2.5, 0.5, 0.34, "b"]]}, [{"k": "own", "marks": [["t", 24, 24, "1", "k", 30], ["t", 70, 24, "2", "k", 30], ["t", 116, 24, "3", "k", 30], ["t", 24, 76, "4", "k", 30], ["t", 70, 76, "5", "k", 30], ["t", 116, 76, "?", "k", 30]], "h": 270}], [{"k": "own", "marks": [["t", 24, 24, "1", "k", 30], ["t", 70, 24, "2", "k", 30], ["t", 116, 24, "3", "k", 30], ["t", 24, 76, "4", "k", 30], ["t", 70, 76, "5", "k", 30], ["t", 116, 76, "6", "k", 30]], "h": 230}, {"k": "gk", "p": [["eq", "double 3 is {b:6}", 36], ["eq", "3 + 3 = {b:6}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the number that doubles to make 8.",

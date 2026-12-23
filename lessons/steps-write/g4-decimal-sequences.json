@@ -118,7 +118,8 @@
    "The rule is add 0.03."
   ],
   "answer": "The rule is add 0.03. The next term is 2.45.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "ask": [2.45]}, {"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"]], "ask": [2.45]}, [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"]], "ask": [2.45]}, {"k": "gk", "p": [["eq", "Same jump: + 0.03", 34]]}], [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"], [2.42, 2.45, "+ 0.03"]], "ask": [2.45]}, {"k": "gk", "p": [["eq", "2.42 + 0.03 = [?]", 34]]}], [{"k": "line", "lo": 2.35, "hi": 2.46, "step": 0.01, "lab": [2.36, 2.39, 2.42, 2.45], "fmt": "d2", "jumps": [[2.36, 2.39, "+ 0.03"], [2.39, 2.42, "+ 0.03"], [2.42, 2.45, "+ 0.03"]], "ring": [2.45]}, {"k": "gk", "p": [["eq", "rule: add 0.03", 34], ["eq", "next: {b:2.45}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: the rule and the next term.",
@@ -136,7 +137,8 @@
    "The rule is subtract 0.6."
   ],
   "answer": "The rule is subtract 0.6. The next term is 17.2.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "ask": [17.2]}, {"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"]], "ask": [17.2]}, [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"]], "ask": [17.2]}, {"k": "gk", "p": [["eq", "Same jump: − 0.6", 34]]}], [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"], [17.8, 17.2, "− 0.6"]], "ask": [17.2]}, {"k": "gk", "p": [["eq", "17.8 − 0.6 = [?]", 34]]}], [{"k": "line", "lo": 17.0, "hi": 19.2, "step": 0.2, "lab": [19.0, 18.4, 17.8, 17.2], "fmt": "d1", "jumps": [[19.0, 18.4, "− 0.6"], [18.4, 17.8, "− 0.6"], [17.8, 17.2, "− 0.6"]], "ring": [17.2]}, {"k": "gk", "p": [["eq", "rule: subtract 0.6", 34], ["eq", "next: {b:17.2}", 34]]}]]
  },
  "ido-0": {
   "goal": "We find: the rule and the next term.",

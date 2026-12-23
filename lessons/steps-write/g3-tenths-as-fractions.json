@@ -289,7 +289,13 @@
    "Shaded 7 tenths. Not shaded 3 tenths."
   ],
   "answer": "Shaded 7/10 and not shaded 3/10.",
-  "note": "Empty Exit key; the parts are only in the picture. The counts are taken from the guide (7 shaded, 3 not shaded)."
+  "note": "Empty Exit key; the parts are only in the picture. The counts are taken from the guide (7 shaded, 3 not shaded).",
+  "pic": {
+   "fp": "48ot6c",
+   "first": true,
+   "see": []
+  },
+  "keep": [[{"k": "bar", "rows": [{"n": [10, 1, ["", "", "", "", "", "", "", "", "", ""], "y"], "shade": 7}]}, {"k": "eq", "rows": ["10 equal parts → each part is 1/10"], "size": 30}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "", "", ""], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = ?/10"]}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "1", "2", "3"], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = 7/10", "not shaded = ?/10"]}], [{"k": "bar", "rows": [{"n": [10, 1, ["1", "2", "3", "4", "5", "6", "7", "1", "2", "3"], "y"], "shade": 7}]}, {"k": "eq", "rows": ["shaded = 7/10", "not shaded = 3/10"]}]]
  },
  "youdo-4": {
   "goal": "We find: the fraction at each arrow.",

@@ -240,7 +240,8 @@
    "486 = 400 + 80 + 6."
   ],
   "answer": "486 = 400 + 80 + 6.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "pv", "cols": "H T O", "rows": ["486"], "hl": ["H", "T", "O"]}, [{"k": "pv", "cols": "H T O", "rows": ["486"]}, {"k": "tab", "head": ["4 hundreds", "8 tens", "6 ones"], "rows": [["400", "80", "6"]]}], {"k": "own", "marks": [["t", 40, 100, "400", "b", 61], ["t", 164.4, 100, "80", "b", 61], ["t", 288.8, 100, "6", "b", 61]]}]
  },
  "exit-1": {
   "goal": "We find: the missing part in 250 = 200 + ? and 405 = 400 + ?",
@@ -257,7 +258,8 @@
    "A 0 gives no part."
   ],
   "answer": "250 = 200 + 50. 405 = 400 + 5.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [[{"k": "own", "h": 140, "marks": []}, {"k": "pv", "cols": "H T O", "rows": ["250"]}], [{"k": "own", "marks": [["ring", 227, 0, 80, 60]], "h": 140}, {"k": "pv", "cols": "H T O", "rows": ["250"], "hl": ["T"]}], [{"k": "own", "marks": [["ring", 227, 70, 80, 60]], "h": 140}, {"k": "pv", "cols": "H T O", "rows": ["405"], "hl": ["O"]}], {"k": "own", "marks": [["t", 267, 30, "50", "b", 65], ["t", 267, 100, "5", "b", 65]]}]
  },
  "youdo-3": {
   "goal": "We find: the parts of 491.",

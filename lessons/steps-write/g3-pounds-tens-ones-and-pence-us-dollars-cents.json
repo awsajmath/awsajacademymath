@@ -255,7 +255,8 @@
    "It is QR 3 and 20 dh."
   ],
   "answer": "The total is QR 3 and 20 dh.",
-  "note": "Exit answer key is empty; the guide says riyals 3, dirhams 20."
+  "note": "Exit answer key is empty; the guide says riyals 3, dirhams 20.",
+  "keep": [-1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: how much money in all.",
@@ -272,7 +273,8 @@
    "It is QR 4 and 5 dh."
   ],
   "answer": "The total is QR 4 and 5 dh.",
-  "note": "Exit answer key is empty; the guide says riyals 4, dirhams 5 ones."
+  "note": "Exit answer key is empty; the guide says riyals 4, dirhams 5 ones.",
+  "keep": [-1, -1, -1]
  },
  "youdo-5": {
   "goal": "We decide: is QR 1 and 10 dh the same as QR 1 and 1 dh?",

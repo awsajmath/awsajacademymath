@@ -534,5 +534,21 @@
     ["So read that day. Circle it.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["opt", ["Friday", "Sunday"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the day after Monday.",
+  "steps": [
+   "Find today on the track: Monday.",
+   "Tomorrow is 1 day after today. Step on 1 day.",
+   "So tomorrow is Tuesday. Circle Tuesday."
+  ],
+  "why": "Tuesday comes just after Monday.",
+  "say": [
+   "Today is Monday.",
+   "Step on 1 day.",
+   "Tomorrow is Tuesday."
+  ],
+  "answer": "Tuesday",
+  "keep": [{"k": "own", "marks": [["ring", 106, 6, 96, 62]], "crop": [0, -56, 408, 166]}, {"k": "own", "marks": [["ring", 106, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, [{"k": "own", "marks": [["ring", 206, 6, 96, 62], ["arrow", 154, -12, 250, -12, "b"], ["t", 204, -36, "1 day after", "b", 28]], "crop": [0, -56, 408, 166]}, {"k": "gk", "p": [["opt", ["Sunday", ["Tuesday", "now"]], {"per": 2}]]}]]
  }
 }

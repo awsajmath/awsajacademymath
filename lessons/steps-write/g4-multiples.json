@@ -272,9 +272,9 @@
  "exit-1": {
   "goal": "We decide: is 57 a multiple of 6?",
   "steps": [
-   "6 × 9 = 54. 6 × 10 = 60.",
+   "Count in 6s near 57. 6 × 9 = 54 and 6 × 10 = 60.",
    "57 is between them. We do not land on it.",
-   "Multiples of 6 are even. 57 is odd.",
+   "Check another way. Multiples of 6 are even. 57 is odd.",
    "So circle No. 57 is not a multiple of 6."
   ],
   "why": "Counting in 6s jumps from 54 to 60. It skips 57.",
@@ -284,7 +284,8 @@
    "57 is not a multiple of 6."
   ],
   "answer": "No, 57 is not a multiple of 6.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, "+ 6"], [60, 66, "+ 6"]]}, {"k": "eq", "rows": ["6 × 9 = 54", "6 × 10 = 60"], "size": 30}], {"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, ""], [60, 66, "+ 6"]], "pts": [[57, "57", "r"]]}, {"k": "tab", "head": ["number", "last digit", "even or odd"], "rows": [["48", "8", "even"], ["54", "4", "even"], ["60", "0", "even"], ["57", "7", "odd"]], "hr": [3]}, [{"k": "line", "lo": 48, "hi": 66, "step": 1, "lab": [48, 54, 60, 66], "jumps": [[48, 54, "+ 6"], [54, 60, ""], [60, 66, "+ 6"]], "pts": [[57, "57", "r"]]}, {"k": "cards", "items": ["Yes", "No"], "now": [1], "dim": [0]}]]
  },
  "youdo-1": {
   "goal": "We find: the missing numbers in the track of 7s.",

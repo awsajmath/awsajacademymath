@@ -372,7 +372,8 @@
    "The ten stays."
   ],
   "answer": "16 + 3 = 19.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["tf", 16, 0], ["eq", "16 = 10 + 6", 38]]}, {"k": "gk", "p": [["tf", 16, 3], ["eq", "6 + 3 = {b:9}", 38]]}, {"k": "gk", "p": [["tf", 16, 3], ["eq", "10 + 9 = [?]", 38]]}, {"k": "gk", "p": [["tf", 16, 3], ["eq", "16 + 3 = {b:19}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 3 + ? = 18",

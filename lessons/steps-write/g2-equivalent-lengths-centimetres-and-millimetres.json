@@ -162,7 +162,8 @@
    "7 cm = 70 mm."
   ],
   "answer": "7 cm = 70 mm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 1, "1 cm = 10 mm"]}, [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm"]}, {"k": "eq", "rows": ["7 × 10 = ?"]}], [{"k": "rule", "hi": 7, "unit": "cm", "mm": true, "obj": [0, 7, "7 cm = 70 mm"]}, {"k": "eq", "rows": ["7 × 10 = 70"]}]]
  },
  "exit-1": {
   "goal": "We find: 64 mm = ? cm ? mm.",
@@ -178,7 +179,8 @@
    "6 cm 4 mm."
   ],
   "answer": "64 mm = 6 cm 4 mm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 mm", "g"], [4, "4 mm", "y"]], "top": "64 mm"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60 mm", "g"], [4, "4 mm", "y"]], "top": "64 mm"}, {"parts": [[60, "6 cm", "g"], [4, "4 mm", "y"]]}]}, {"k": "eq", "rows": ["60 mm = 6 cm"]}], [{"k": "bar", "rows": [{"parts": [[60, "6 cm", "g"], [4, "4 mm", "y"]], "top": "64 mm"}]}, {"k": "eq", "rows": ["64 mm = 6 cm 4 mm"]}]]
  },
  "youdo-1": {
   "goal": "We find: 9 cm = ? mm.",

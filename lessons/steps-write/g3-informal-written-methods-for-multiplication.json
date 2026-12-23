@@ -19,9 +19,9 @@
   "goal": "We find: 28 × 3.",
   "steps": [
    "Partition 28: 20 + 8.",
-   "20 × 3 = 60. 8 × 3 = 24.",
-   "60 + 24 = 84.",
-   "So 28 × 3 = 84."
+   "Multiply each part by 3: 20 × 3 = 60. 8 × 3 = 24.",
+   "Add the parts: 60 + 24.",
+   "So 60 + 24 = 84. 28 × 3 = 84."
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
@@ -30,16 +30,17 @@
    "Add the parts."
   ],
   "answer": "28 × 3 = 84.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "area", "w": [20, 8], "h": [3], "cells": [["?", "?"]]}, [{"k": "area", "w": [20, 8], "h": [3], "cells": [["60", "24"]]}, {"k": "gk", "p": [["eq", "20 × 3 = 60", 36], ["eq", "8 × 3 = 24", 36]]}], [{"k": "area", "w": [20, 8], "h": [3], "cells": [["60", "24"]]}, {"k": "gk", "p": [["eq", "60 + 24 = [?]", 36]]}], [{"k": "area", "w": [20, 8], "h": [3], "cells": [["60", "24"]]}, {"k": "gk", "p": [["eq", "60 + 24 = {b:84}", 36], ["eq", "28 × 3 = {b:84}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the pens in 3 boxes of 46 pens.",
   "steps": [
-   "The story is 46 × 3.",
+   "3 boxes with 46 pens in each: 46 × 3.",
    "Partition 46: 40 + 6.",
-   "40 × 3 = 120. 6 × 3 = 18.",
-   "120 + 18 = 138.",
-   "So 46 × 3 = 138 pens."
+   "Multiply each part by 3: 40 × 3 = 120. 6 × 3 = 18.",
+   "Add the parts: 120 + 18.",
+   "So 120 + 18 = 138. 46 × 3 = 138 pens."
   ],
   "why": "Each part is multiplied by 3, so the parts add up to the whole answer.",
   "say": [
@@ -48,7 +49,8 @@
    "Add the parts."
   ],
   "answer": "46 × 3 = 138 pens.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "46", "names": ["box 1", "box 2", "box 3"]}, {"k": "gk", "p": [["eq", "46 × 3 = [?]", 36]]}], {"k": "area", "w": [40, 6], "h": [3], "cells": [["?", "?"]]}, [{"k": "area", "w": [40, 6], "h": [3], "cells": [["120", "18"]]}, {"k": "gk", "p": [["eq", "40 × 3 = 120", 36], ["eq", "6 × 3 = 18", 36]]}], [{"k": "area", "w": [40, 6], "h": [3], "cells": [["120", "18"]]}, {"k": "gk", "p": [["eq", "120 + 18 = [?]", 36]]}], [{"k": "area", "w": [40, 6], "h": [3], "cells": [["120", "18"]]}, {"k": "gk", "p": [["eq", "120 + 18 = {b:138}", 36], ["eq", "46 × 3 = {b:138} pens", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: 24 × 3.",

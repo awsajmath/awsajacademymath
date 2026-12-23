@@ -223,7 +223,8 @@
    "0.1 and 0.9 make 1."
   ],
   "answer": "0.1 + 0.9 = 1, and 1/10 + 9/10 = 1.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 4, 4, 15, 150]]}, {"k": "own", "marks": [["ring", 4, 4, 150, 150]]}, {"k": "own", "marks": [["t", 11.5, 79, "1", "k", 28], ["t", 26.5, 79, "2", "b", 28], ["t", 41.5, 79, "3", "b", 28], ["t", 56.5, 79, "4", "b", 28], ["t", 71.5, 79, "5", "b", 28], ["t", 86.5, 79, "6", "b", 28], ["t", 101.5, 79, "7", "b", 28], ["t", 116.5, 79, "8", "b", 28], ["t", 131.5, 79, "9", "b", 28], ["t", 146.5, 79, "10", "b", 28]]}, [{"k": "own", "marks": [["fill", 19, 4, 15, 150, "b"], ["fill", 34, 4, 15, 150, "b"], ["fill", 49, 4, 15, 150, "b"], ["fill", 64, 4, 15, 150, "b"], ["fill", 79, 4, 15, 150, "b"], ["fill", 94, 4, 15, 150, "b"], ["fill", 109, 4, 15, 150, "b"], ["fill", 124, 4, 15, 150, "b"], ["fill", 139, 4, 15, 150, "b"]], "h": 230}, {"k": "eq", "rows": ["0.1 + 0.9 = 1", "1/10 + 9/10 = 1"], "size": 32}]]
  },
  "youdo-1": {
   "goal": "We find: the shaded part and the white part as decimals.",

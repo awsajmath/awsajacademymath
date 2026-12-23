@@ -64,7 +64,8 @@
    "360° − 263° = 97°."
   ],
   "answer": "a = 97°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 430, 312, 122, 58], ["ring", 590, 328, 100, 58], ["ring", 82, 172, 102, 58], ["ring", 470, 54, 60, 56]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[360, "360°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[156, "156°", "b"], [64, "64°", "g"], [43, "43°", "p"], [97, "a", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["156° + 64° + 43° = 263°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[263, "263°", "b"], [97, "a", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 263° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 420, 122, "97°", "b", 44]]}, {"k": "bar", "rows": [{"parts": [[263, "263°", "b"], [97, "97°", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 263° = 97°"]}]]
  },
  "exit-1": {
   "goal": "We find: angle x in the quadrilateral.",
@@ -82,7 +83,8 @@
    "360° − 310° = 50°."
   ],
   "answer": "x = 50°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 27, 301, 76, 46], ["ring", 189, 301, 76, 46], ["ring", 33, 240, 94, 44], ["ring", 222, 62, 46, 46]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[360, "360°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[90, "90°", "b"], [90, "90°", "g"], [130, "130°", "p"], [50, "x", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["90° + 90° + 130° = 310°"]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[310, "310°", "b"], [50, "x", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 310° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 200, 130, "50°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[310, "310°", "b"], [50, "50°", "y"]], "top": "360°"}]}, {"k": "eq", "rows": ["360° − 310° = 50°"]}]]
  },
  "ido-2": {
   "goal": "We find: angle x in the quadrilateral.",

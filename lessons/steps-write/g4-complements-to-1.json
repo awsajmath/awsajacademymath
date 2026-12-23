@@ -260,7 +260,8 @@
    "0.58 and 0.42 make 1."
   ],
   "answer": "0.58 + 0.42 = 1 and 58 + 42 = 100.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
   "goal": "We find: how long the rest of the ribbon is.",
@@ -276,7 +277,8 @@
    "385 and 615 make 1,000."
   ],
   "answer": "The rest is 0.615 m.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "1 m", "parts": [[1000, "1,000 thousandths", "w"]]}]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[385, "385", "b"], [615, "?", "w", "d"]], "top": "1,000"}]}, [{"k": "open", "stops": ["385", "400", "1,000"], "jumps": [[0, 1, "+ 15"], [1, 2, "+ 600"]]}, {"k": "gk", "p": [["eq", "15 + 600 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "1 m", "parts": [[385, "0.385 m", "b"], [615, "0.615 m", "g"]], "top": "1 m"}]}, {"k": "gk", "p": [["eq", "385 + {b:615} = 1,000", 34], ["eq", "the rest: {b:0.615 m}", 34]]}]]
  },
  "youdo-1": {
   "goal": "We find: the complement of 0.25 to 1.",

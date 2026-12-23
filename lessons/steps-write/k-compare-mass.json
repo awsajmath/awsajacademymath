@@ -171,7 +171,8 @@
    "The ball is lighter than the book."
   ],
   "answer": "The ball is lighter than the book.",
-  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key."
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key.",
+  "keep": [-1, -1, -1, -1]
  },
  "ido-2": {
   "goal": "We find: how much heavier the book is.",

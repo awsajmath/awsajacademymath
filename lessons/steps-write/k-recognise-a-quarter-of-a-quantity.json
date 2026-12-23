@@ -29,7 +29,8 @@
    "A fourth of 20 is 5."
   ],
   "answer": "A fourth of 20 is 5.",
-  "note": "The answer key is empty; the answer 5 is from the guide."
+  "note": "The answer key is empty; the answer 5 is from the guide.",
+  "keep": [{"k": "own", "marks": [["t", 285, 154, "20 counters", "b", 26]], "crop": [0, 0, 570, 170]}, {"k": "own", "marks": [["t", 69, 154, "1", "b", 26], ["t", 213, 154, "2", "b", 26], ["t", 357, 154, "3", "b", 26], ["t", 501, 154, "4", "b", 26]], "crop": [0, 0, 570, 170]}, {"k": "own", "marks": [["ring", 1, 1, 136, 136], ["t", 69, 154, "?", "b", 26]], "crop": [0, 0, 570, 170]}, [{"k": "own", "marks": [["ring", 1, 1, 136, 136], ["t", 69, 154, "5", "b", 26]], "crop": [0, 0, 570, 170], "h": 170}, {"k": "gk", "p": [["eq", "A fourth of 20 is {b:5}", 34]]}]]
  },
  "exit-1": {
   "goal": "We decide: are these fourths?",

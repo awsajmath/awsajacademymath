@@ -75,9 +75,8 @@
   "steps": [
    "Write 24 in a place value chart: 2 tens and 4 ones.",
    "× 10: every digit moves 1 place to the left.",
-   "2 tens become 2 hundreds. 4 ones become 4 tens.",
-   "Write 0 in the empty ones place.",
-   "So 24 × 10 = 240."
+   "2 tens become 2 hundreds. 4 ones become 4 tens. The ones place is empty.",
+   "So write 0 in the ones place. 24 × 10 = 240."
   ],
   "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 240 ÷ 10 = 24.",
   "say": [
@@ -85,7 +84,8 @@
    "Write 0 in the ones.",
    "24 × 10 = 240."
   ],
-  "answer": "24 × 10 = 240."
+  "answer": "24 × 10 = 240.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": ["24"]}, {"k": "pv", "cols": "H T O", "rows": [["", "24"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "24"], ["× 10", "24_"]], "move": [0, 1]}, [{"k": "pv", "cols": "H T O", "rows": [["", "24"], ["× 10", "240"]], "move": [0, 1]}, {"k": "gk", "p": [["eq", "24 × 10 = {b:240}", 34]]}]]
  },
  "youdo-6": {
   "goal": "We find: the missing numbers.",

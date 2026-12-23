@@ -131,7 +131,8 @@
    "Write 0 in the ones.",
    "26 × 10 = 260."
   ],
-  "answer": "26 × 10 = 260."
+  "answer": "26 × 10 = 260.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["26", "26"], ["", ""]], "same": true}, {"k": "pv", "cols": "H T O", "rows": [["26", "26"], ["× 10", "???"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["26", "26"], ["× 10", "26?"]], "same": true, "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["26", "26"], ["× 10", "260"]], "same": true, "move": [0, 1], "hl": ["O"]}, [{"k": "pv", "cols": "H T O", "rows": [["26", "26"], ["× 10", "260"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "26 × 10 = {b:260}", 36]]}]]
  },
  "youdo-4": {
   "goal": "We find: 31 × 10.",
@@ -249,7 +250,8 @@
    "20 tens is 200."
   ],
   "answer": "50 × 4 = 200.",
-  "note": "Exit answer key is empty; 200 is worked out (5 tens × 4 = 20 tens)."
+  "note": "Exit answer key is empty; 200 is worked out (5 tens × 4 = 20 tens).",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50 = 5 tens"}]]}, [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "5 tens"}, {"k": "gk", "p": [["eq", "5 tens × 4 = 20 tens", 32]]}], {"k": "gk", "p": [["col", ["b10", 0, 20, 0, {"lab": "20 tens"}], ["b10", 2, 0, 0, {"lab": "200"}]]]}, [{"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "5 tens"}, {"k": "gk", "p": [["eq", "50 × 4 = {b:200}", 36]]}]]
  },
  "youdo-1": {
   "goal": "We find: 80 × 2 and 30 × 9.",

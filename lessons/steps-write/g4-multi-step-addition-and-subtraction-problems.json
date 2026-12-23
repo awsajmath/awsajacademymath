@@ -607,5 +607,41 @@
     ["So share 5,284 into 2 equal bars. Then add 1,200 to one. Write the 2 numbers.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["5,284 ÷ 2 = ?", "? + 1,200 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the laps on Monday and Tuesday together.",
+  "steps": [
+   "Read the story two times. Circle 45 laps and 8 more.",
+   "Draw 2 bars. Tuesday is as long as Monday, and 8 more.",
+   "Find Tuesday first: 45 + 8 = 53.",
+   "Now put Monday and Tuesday together: 45 + 53.",
+   "So 45 + 53 = 98. Huda runs 98 laps altogether."
+  ],
+  "why": "Tuesday is the hidden step. We need it before we find the total.",
+  "say": [
+   "Find Tuesday first.",
+   "45 + 8 = 53.",
+   "45 + 53 = 98."
+  ],
+  "answer": "Tuesday = 53. Altogether = 98 laps.",
+  "keep": [{"k": "story", "nums": ["45 laps", "8 more"], "q": "How many laps altogether?"}, {"k": "bar", "rows": [{"lab": "Mon", "parts": [[45, "45", "o"]]}, {"lab": "Tue", "parts": [[45, "45", "o"], [8, "8", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "Mon", "parts": [[45, "45", "o"]]}, {"lab": "Tue", "parts": [[53, "53", "g"]]}]}, {"k": "eq", "rows": ["45 + 8 = 53"]}], {"k": "bar", "rows": [{"parts": [[45, "Mon 45", "o"], [53, "Tue 53", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[45, "Mon 45", "o"], [53, "Tue 53", "g"]], "top": "98 laps"}]}, {"k": "eq", "rows": ["45 + 53 = 98"]}]]
+ },
+ "exit-1": {
+  "goal": "We find: the difference between the 2 numbers.",
+  "steps": [
+   "Read the problem two times. Circle the total 3,500 and the number 900.",
+   "Draw a bar for the total. One part is 900. The other part is the other number.",
+   "Find the other number first: 3,500 − 900 = 2,600.",
+   "Line up the 2 numbers. Find the extra part: 2,600 − 900.",
+   "So 2,600 − 900 = 1,700. The other number is 2,600 and the difference is 1,700."
+  ],
+  "why": "We need both numbers before we find the difference.",
+  "say": [
+   "Find the other number first.",
+   "3,500 − 900 = 2,600.",
+   "2,600 − 900 = 1,700."
+  ],
+  "answer": "Other number = 2,600. Difference = 1,700.",
+  "keep": [{"k": "story", "nums": ["total 3,500", "one number 900"], "q": "What is the difference between the numbers?"}, {"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "?", "g"]], "top": "3,500"}]}, [{"k": "bar", "rows": [{"parts": [[900, "900", "o"], [2600, "2,600", "g"]], "top": "3,500"}]}, {"k": "eq", "rows": ["3,500 − 900 = 2,600"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "?", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = ?"]}], [{"k": "bar", "rows": [{"parts": [[2600, "2,600", "g"]]}, {"parts": [[900, "900", "o"], [1700, "1,700", "n", "d"]]}]}, {"k": "eq", "rows": ["2,600 − 900 = 1,700"]}]]
  }
 }

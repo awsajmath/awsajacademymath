@@ -188,7 +188,8 @@
    "The digits move.",
    "52 ÷ 10 = 5.2."
   ],
-  "answer": "52 ÷ 10 = 5.2."
+  "answer": "52 ÷ 10 = 5.2.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "?.?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "5.2"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "T O . t", "rows": [["start", "52"], ["÷ 10", "5.2"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "52 ÷ 10 = {b:5.2}", 36]]}]]
  },
  "youdo-7": {
   "goal": "We find: 68 ÷ 10.",

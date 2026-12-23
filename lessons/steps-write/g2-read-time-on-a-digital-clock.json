@@ -203,7 +203,8 @@
    "It is 9:45."
   ],
   "answer": "The time is 9:45.",
-  "note": "Exit key is empty on the card; the time 9:45 is read from the card’s clock."
+  "note": "Exit key is empty on the card; the time 9:45 is read from the card’s clock.",
+  "keep": [{"k": "own", "marks": [["t", 154.0, 6.5, "5", "r", 21], ["t", 193.5, 46.0, "10", "r", 21], ["t", 208.0, 100.0, "15", "r", 21], ["t", 193.5, 154.0, "20", "r", 21], ["t", 154.0, 193.5, "25", "r", 21], ["t", 100.0, 208.0, "30", "r", 21], ["t", 46.0, 193.5, "35", "r", 21], ["t", 6.5, 154.0, "40", "r", 21], ["t", -8.0, 100.0, "45", "r", 21]], "crop": [-24, -24, 248, 248]}, {"k": "own", "marks": [["ring", 18, 50, 46, 64]], "crop": [-24, -24, 248, 248]}, [{"k": "own", "h": 230}, {"k": "gk", "p": [["eq", "9 : ? ?", 50]]}], [{"k": "own", "h": 230}, {"k": "gk", "p": [["dig", "9:45"]]}]]
  },
  "youdo-1": {
   "goal": "We find: the digital time.",

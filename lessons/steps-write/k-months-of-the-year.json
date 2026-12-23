@@ -491,5 +491,21 @@
     ["So circle the missing month.", [{"k": "own", "crop": [-4, -2, 554, 80], "marks": [["t", 273, 37, "?", "b", 34]]}, {"k": "gk", "p": [["opt", ["November", "September"]]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the month after May.",
+  "steps": [
+   "Say the months in order. Stop at May.",
+   "Which month comes next? Say the months again.",
+   "So June comes after May. Circle June."
+  ],
+  "why": "The months always go in the same order.",
+  "say": [
+   "I say the months in order.",
+   "April, May, June.",
+   "June comes after May."
+  ],
+  "answer": "June",
+  "keep": [{"k": "gk", "p": [["trk", ["January", "February", "March", "April", "May"], {"now": 4, "per": 5}]]}, {"k": "gk", "p": [["trk", ["April", "May", "?"], {"now": 2}], ["opt", [["June", ""], ["March", ""]]]]}, {"k": "gk", "p": [["trk", ["April", "May", "June"], {"now": 2}], ["opt", [["June", "now"], ["March", "dim"]]]]}]
  }
 }

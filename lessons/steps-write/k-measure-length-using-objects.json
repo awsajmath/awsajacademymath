@@ -104,7 +104,8 @@
    "It is 5 cubes long."
   ],
   "answer": "The pencil is 5 cubes long.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["line", 14, 6, 14, 126, "r"], ["arrow", 14, 150, 14, 126, "r"], ["t", 60, 146, "start", "r", 22]], "crop": [0, 0, 314, 162]}, {"k": "own", "marks": [["t", 42, 144, "1", "b", 26], ["t", 98, 144, "2", "b", 26], ["t", 154, 144, "3", "b", 26], ["t", 210, 144, "4", "b", 26], ["t", 266, 144, "?", "b", 26]], "crop": [0, 0, 314, 162]}, {"k": "own", "marks": [["t", 42, 144, "1", "b", 26], ["t", 98, 144, "2", "b", 26], ["t", 154, 144, "3", "b", 26], ["t", 210, 144, "4", "b", 26], ["t", 266, 144, "5", "b", 26], ["t", 150, 178, "5 cubes long", "b", 26]], "crop": [0, 0, 314, 196]}]
  },
  "ido-0": {
   "goal": "We find: how many cubes long the pencil is.",

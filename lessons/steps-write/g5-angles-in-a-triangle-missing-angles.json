@@ -27,7 +27,8 @@
    "180° − 137° = 43°."
   ],
   "answer": "d = 43° because angles on a straight line add to 180°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["fill", 26, 160, 340, 14, "y"]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "d", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 48, 105, "43°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "43°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = 43°"]}]]
  },
  "pre-0": {
   "goal": "We find: angle d.",

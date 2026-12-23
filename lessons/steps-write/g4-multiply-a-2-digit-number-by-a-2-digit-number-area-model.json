@@ -116,7 +116,8 @@
    "I add the 4 parts."
   ],
   "answer": "26 × 31 = 600 + 180 + 20 + 6 = 806.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["26 = 20 + 6", "31 = 30 + 1"]}, {"k": "area", "w": [20, 6], "h": [30, 10], "hl": ["30", "1"], "cells": [["?", "?"], ["?", "?"]]}, {"k": "area", "w": [20, 6], "h": [30, 10], "hl": ["30", "1"], "cells": [["600", "180"], ["?", "?"]], "hi": [[0, 0], [0, 1]]}, {"k": "area", "w": [20, 6], "h": [30, 10], "hl": ["30", "1"], "cells": [["600", "180"], ["20", "6"]], "hi": [[1, 0], [1, 1]]}, [{"k": "area", "w": [20, 6], "h": [30, 10], "hl": ["30", "1"], "cells": [["600", "180"], ["20", "6"]]}, {"k": "eq", "rows": ["600 + 180 + 20 + 6 = ?"], "size": 30}], [{"k": "area", "w": [20, 6], "h": [30, 10], "hl": ["30", "1"], "cells": [["600", "180"], ["20", "6"]]}, {"k": "eq", "rows": ["600 + 180 + 20 + 6 = 806", "26 × 31 = 806"], "size": 30}]]
  },
  "ido-1": {
   "goal": "We find: 26 × 15 with the area model.",
@@ -472,5 +473,22 @@
     ["So write the second box. Add the 2 boxes. This is the missing number.", [{"k": "own", "marks": [["t", 59, 136, "20", "b", 34], ["t", 59, 224, "?", "b", 34]]}, {"k": "eq", "rows": ["20 + ? = ?"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: what is missing in Fatima's work.",
+  "steps": [
+   "Split 34 into 30 and 4. Split 26 into 20 and 6. Draw the area model: 4 boxes.",
+   "Fatima has 30 × 20 and 4 × 6. Put them in their boxes.",
+   "2 boxes are empty. Read the numbers on the top and at the side.",
+   "So the missing parts are 4 × 20 and 30 × 6. Circle a)."
+  ],
+  "why": "34 × 26 has 4 parts. Fatima has only 2 of them.",
+  "say": [
+   "Split both numbers.",
+   "There are 4 boxes.",
+   "2 boxes are missing."
+  ],
+  "answer": "a) 30 × 6 and 4 × 20",
+  "keep": [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["", ""], ["", ""]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", ""], ["", "4 × 6"]], "hi": [[0, 0], [1, 1]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "4 × 20"], ["30 × 6", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, {"k": "cards", "items": ["a) 30 × 6 and 4 × 20", "b) Nothing", "c) 34 + 26"], "now": [0], "dim": [1, 2], "w": 1}]]
  }
 }

@@ -256,7 +256,8 @@
    "63 ÷ 3 = 21."
   ],
   "answer": "63 ÷ 3 = 21.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34]]}, [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["ring", 44, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 2, "as": "txt", "t": "10"}], [{"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["ring", 164, 166, 78, 58]], "h": 230}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1"}], {"k": "own", "marks": [["t", 83, 100, "60", "k", 34], ["t", 203, 100, "3", "k", 34], ["t", 83, 196, "20", "k", 34], ["t", 203, 196, "1", "k", 34], ["t", 33, 261, "20", "b", 34], ["t", 125, 261, "1", "b", 34], ["t", 235, 261, "21", "b", 34]]}]
  },
  "youdo-5": {
   "goal": "We find: how many beads each friend gets.",

@@ -256,7 +256,8 @@
    "The digits move.",
    "4,700 ÷ 100 = 47."
   ],
-  "answer": "4,700 ÷ 100 = 47."
+  "answer": "4,700 ÷ 100 = 47.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", ""]], "same": true}, [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "??"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "2 places right", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1], "ring": [[1, "T"], [1, "O"]]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = [?]", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [["start", "4,700"], ["÷ 100", "47"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "4,700 ÷ 100 = {b:47}", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: 4,500 ÷ 10, and why there is a 0 in the ones.",

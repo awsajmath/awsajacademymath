@@ -565,5 +565,39 @@
     ["So who divides by 8? Circle Mo, Reem or Both.", [{"k": "bar", "rows": [{"lab": "Mo", "parts": [[21, "?", "o"], [21, "", "o"], [21, "", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "g"], [21, "", "g"]]}, {"lab": "Reem", "parts": [[21, "?", "o"], [21, "", "o"], [21, "", "g"], [21, "", "g"], [21, "", "p"], [21, "", "p"], [21, "", "b"], [21, "", "b"]]}]}, {"k": "cards", "items": ["Mo", "Reem", "Both"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 396 ÷ 6, by dividing by 2, then by 3.",
+  "steps": [
+   "6 = 2 × 3. Divide by 2, then by 3.",
+   "Divide by 2: 396 ÷ 2 = 198.",
+   "Divide by 3: 198 ÷ 3 = 66.",
+   "So 396 ÷ 6 = 66."
+  ],
+  "why": "Dividing by 2 and then by 3 is the same as dividing by 6.",
+  "say": [
+   "6 is 2 × 3.",
+   "÷ 2, then ÷ 3.",
+   "396 ÷ 6 = 66."
+  ],
+  "answer": "396 ÷ 6 = 66",
+  "keep": [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["198"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, {"k": "gk", "p": [["eq", "396 ÷ 6 = {b:66}", 34]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 1,200 ÷ 4, using 12 ÷ 4 = 3.",
+  "steps": [
+   "12 ÷ 4 = 3.",
+   "1,200 is 12 hundreds.",
+   "12 hundreds ÷ 4 = 3 hundreds.",
+   "So 1,200 ÷ 4 = 300."
+  ],
+  "why": "12 ÷ 4 = 3, so 12 hundreds ÷ 4 = 3 hundreds.",
+  "say": [
+   "1,200 is 12 hundreds.",
+   "12 ÷ 4 = 3.",
+   "1,200 ÷ 4 = 300."
+  ],
+  "answer": "1,200 ÷ 4 = 300",
+  "keep": [[{"k": "grp", "n": 4, "each": 3}, {"k": "gk", "p": [["eq", "12 ÷ 4 = 3", 34]]}], [{"k": "pv", "cols": "Th H T O", "rows": [], "cnt": [{"H": 12}]}, {"k": "gk", "p": [["eq", "1,200 = 12 hundreds", 34]]}], [{"k": "grp", "n": 4, "each": 3, "names": ["3 hundreds", "3 hundreds", "3 hundreds", "3 hundreds"]}, {"k": "gk", "p": [["eq", "12 hundreds ÷ 4 = 3 hundreds", 30]]}], [{"k": "grp", "n": 4, "each": 3, "names": ["300", "300", "300", "300"]}, {"k": "gk", "p": [["eq", "1,200 ÷ 4 = {b:300}", 34]]}]]
  }
 }

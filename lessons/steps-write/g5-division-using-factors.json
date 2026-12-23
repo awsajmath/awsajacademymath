@@ -631,5 +631,22 @@
     ["So finish both machines: 120 ÷ 4 and 60 ÷ 2. Write the last numbers.", {"k": "own", "marks": [["t", 308.4, 40, "120", "r", 32], ["t", 326, 220, "60", "r", 32], ["t", 308.4, 120, "?", "r", 30], ["t", 308.4, 300, "?", "r", 30]]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 864 ÷ 24 with factors.",
+  "steps": [
+   "Pick a factor pair of 24: 4 × 6 = 24.",
+   "Divide by 4 first, then by 6. Work out 864 ÷ 4.",
+   "864 ÷ 4 = 216. Now work out 216 ÷ 6.",
+   "So 216 ÷ 6 = 36. 864 ÷ 24 = 36."
+  ],
+  "why": "4 × 6 = 24, so ÷ 4 and then ÷ 6 is the same as ÷ 24.",
+  "say": [
+   "24 = 4 × 6.",
+   "864 ÷ 4 = 216.",
+   "216 ÷ 6 = 36."
+  ],
+  "answer": "864 ÷ 24 = 36.",
+  "keep": [{"k": "tree", "t": [24, 4, 6]}, [{"k": "tree", "t": [24, 4, 6]}, {"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "?", "mid": ["?"]}], {"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "?", "mid": ["216"]}, [{"k": "mach", "in": "864", "ops": ["÷ 4", "÷ 6"], "out": "36", "mid": ["216"]}, {"k": "gk", "p": [["eq", "864 ÷ 24 = {b:36}", 38]]}]]
  }
 }

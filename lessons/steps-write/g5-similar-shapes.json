@@ -61,7 +61,8 @@
    "18 cm."
   ],
   "answer": "18 cm",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "b", "sides": ["6 cm", "4 cm", "", ""], "t": "small"}, {"p": [[0, 0], [18, 0], [18, 12], [0, 12]], "c": "g", "sides": ["?", "12 cm", "", ""], "t": "big"}]}, {"k": "tab", "head": ["", "small", "big"], "rows": [["width", "4 cm", "12 cm"], ["length", "6 cm", "?"]], "first": true, "hr": [0], "top": [[1, 2, "× 3"]]}, [{"k": "tab", "head": ["", "small", "big"], "rows": [["width", "4 cm", "12 cm"], ["length", "6 cm", "?"]], "first": true, "hr": [1], "top": [[1, 2, "× 3"]]}, {"k": "eq", "rows": ["6 × 3 = ?"], "size": 36}], [{"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "c": "b", "sides": ["6 cm", "4 cm", "", ""], "t": "small"}, {"p": [[0, 0], [18, 0], [18, 12], [0, 12]], "c": "g", "sides": ["18 cm", "12 cm", "", ""], "t": "big"}], "h": 260}, {"k": "gk", "p": [["eq", "6 × 3 = {b:18} cm", 36]]}]]
  },
  "ido-2": {
   "goal": "We find: the width of B.",
@@ -558,5 +559,22 @@
     ["So divide 8 and 10 by the same number. Write y and z.", [{"k": "own", "marks": [["ring", 562, 172, 56, 50], ["ring", 585, 70, 56, 50]], "h": 160}, {"k": "eq", "rows": ["8 ÷ 2 = y", "10 ÷ 2 = z"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: are the 2 triangles similar?",
+  "steps": [
+   "Triangle A has sides 6, 8 and 10 cm. Triangle B has sides 12, 16 and 20 cm.",
+   "Match the sides: shortest with shortest, longest with longest.",
+   "6 × 2 = 12 and 8 × 2 = 16. Now check the longest side: 10 × ? = 20.",
+   "So circle Yes, they are similar. Every side is × 2."
+  ],
+  "why": "Similar shapes change every side in the same way. Here every side is × 2.",
+  "say": [
+   "Match the sides.",
+   "6 to 12 is × 2.",
+   "Yes, every side is × 2."
+  ],
+  "answer": "Yes. Every side is × 2.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}], "h": 200}, {"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "?"], ["8", "16", "?"], ["10", "20", "?"]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [0, 6]], "sides": ["8 cm", "10 cm", "6 cm"], "right": [0], "t": "A", "c": "b"}, {"p": [[0, 0], [16, 0], [0, 12]], "sides": ["16 cm", "20 cm", "12 cm"], "right": [0], "t": "B", "c": "g"}], "h": 200}, {"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "× 2"], ["8", "16", "× 2"], ["10", "20", "?"]]}], [{"k": "tab", "head": ["A", "B", "B is"], "rows": [["6", "12", "× 2"], ["8", "16", "× 2"], ["10", "20", "× 2"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 4}]]}]]
  }
 }

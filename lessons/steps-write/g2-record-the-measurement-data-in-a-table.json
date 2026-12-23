@@ -510,5 +510,22 @@
     ["So find the shortest bar. Circle that object in the table.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "key", "parts": [[3, "3 in", "o"]]}, {"lab": "spoon", "parts": [[6, "6 in", "b"]]}, {"lab": "brush", "parts": [[7, "7 in", "g"]]}]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the length of each object.",
+  "steps": [
+   "Look at the start of each object. It is lined up with 0.",
+   "Read the end of each object to the closer inch.",
+   "Write each length in the object's own row. Start with the pencil.",
+   "So the pencil is 5 inches. The crayon is 4 inches."
+  ],
+  "why": "Each object starts at 0, so the number closest to its end is its length.",
+  "say": [
+   "Start at 0.",
+   "Read the closer inch.",
+   "The pencil is 5 inches. The crayon is 4 inches."
+  ],
+  "answer": "A pencil: 5 inches. B crayon: 4 inches.",
+  "keep": [{"k": "own", "marks": [["ring", 31, 118, 26, 30]], "crop": [-4, 0, 390, 160]}, {"k": "own", "marks": [["ring", 215, 118, 26, 30], ["ring", 261, 118, 26, 30]], "crop": [-4, 0, 390, 160]}, [{"k": "own", "marks": [["ring", 215, 118, 26, 30], ["ring", 261, 118, 26, 30]], "crop": [-4, 0, 390, 160], "h": 200}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A pencil", "5"], ["B crayon", "?"]]}], [{"k": "own", "crop": [-4, 0, 390, 160], "h": 200}, {"k": "tab", "head": ["Object", "Length (in)"], "rows": [["A pencil", "5"], ["B crayon", "4"]]}]]
  }
 }

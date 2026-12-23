@@ -495,5 +495,23 @@
     ["So look at the turn of B. Circle True or False. Then write the kind of angle.", [{"k": "own", "marks": [["path", "M211.0 152.2L299.6 136.6L284.0 47.9L195.4 63.6Z", "g"]], "h": 170}, {"k": "cards", "items": ["True", "False", ["acute", "less than right"], ["obtuse", "more than right"]], "w": 2}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: is each angle acute, right or obtuse?",
+  "steps": [
+   "Compare each angle with a right angle (a square corner).",
+   "A is less than a right angle.",
+   "B is the same as a right angle.",
+   "C is greater than a right angle.",
+   "So A is acute, B is right and C is obtuse."
+  ],
+  "why": "Acute is less than a right angle. Obtuse is greater than a right angle.",
+  "say": [
+   "A is acute.",
+   "B is a right angle.",
+   "C is obtuse."
+  ],
+  "answer": "A is acute, B is right, C is obtuse.",
+  "keep": [[{"k": "own", "marks": [["line", 312.5, 132, 312.5, 37, "r"], ["line", 312.5, 132, 407.5, 132, "r"]]}, {"k": "gk", "p": [["t", "red: a right angle", "r", 28]]}], [{"k": "own", "marks": [["line", 57.5, 112.2, 57.5, 17.200000000000003, "r"], ["line", 57.5, 112.2, 152.5, 112.2, "r"], ["ring", 10, 2, 200, 204]]}, {"k": "gk", "p": [["t", "A: smaller", "k", 28]]}], [{"k": "own", "marks": [["line", 312.5, 132, 312.5, 37, "r"], ["line", 312.5, 132, 407.5, 132, "r"], ["ring", 275, 2, 185, 204]]}, {"k": "gk", "p": [["t", "B: the same", "k", 28]]}], [{"k": "own", "marks": [["line", 602.7, 119.3, 602.7, 24.299999999999997, "r"], ["line", 602.7, 119.3, 697.7, 119.3, "r"], ["ring", 505, 2, 226, 204]]}, {"k": "gk", "p": [["t", "C: greater", "k", 28]]}], [{"k": "own"}, {"k": "gk", "p": [["row", ["t", "A", "k", 28], ["opt", [["acute", "now"], "right", "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "B", "k", 28], ["opt", ["acute", ["right", "now"], "obtuse"], {"per": 4}], {"gap": 20}], ["row", ["t", "C", "k", 28], ["opt", ["acute", "right", ["obtuse", "now"]], {"per": 4}], {"gap": 20}]]}]]
  }
 }

@@ -13,7 +13,8 @@
    "6 and 6 are equal.",
    "I circle Yes."
   ],
-  "answer": "Yes, each group of 6 is half of 12."
+  "answer": "Yes, each group of 6 is half of 12.",
+  "keep": [{"k": "own", "marks": [["t", 143, 88, "1", "b", 26], ["t", 437, 88, "2", "b", 26]], "crop": [0, 0, 580, 112]}, {"k": "own", "marks": [["t", 143, 88, "6 grapes", "b", 26], ["t", 437, 88, "6 grapes", "b", 26]], "crop": [0, 0, 580, 112]}, [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "6 = 6", 38], ["t", "equal groups", "k", 26]]}], [{"k": "own", "crop": [0, 0, 580, 70], "h": 90}, {"k": "gk", "p": [["eq", "Half of 12 is {b:6}", 38], ["opt", [["Yes", "now"], ["No", "dim"]]]]}]]
  },
  "exit-1": {
   "goal": "We decide: are the groups of 5 and 2 halves?",

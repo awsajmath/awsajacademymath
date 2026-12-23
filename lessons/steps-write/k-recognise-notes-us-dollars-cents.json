@@ -635,5 +635,22 @@
     4
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: which is worth more, A or B?",
+  "steps": [
+   "A is 1 note. It says 10. A is QR 10.",
+   "B is 3 notes of QR 1. Count: 1, 2, 3. B is QR 3.",
+   "Which is more, 10 or 3?",
+   "So A is worth more. 10 is more than 3. Circle A."
+  ],
+  "why": "3 notes can be worth less than 1 note. Look at the numbers.",
+  "say": [
+   "A is QR 10.",
+   "B is QR 3.",
+   "A is worth more."
+  ],
+  "answer": "A",
+  "keep": [{"k": "own", "marks": [["ring", -8, -8, 144, 88], ["t", 64, 100, "QR 10", "b", 26]], "crop": [-12, -12, 324, 288]}, {"k": "own", "marks": [["t", 64, 96, "QR 10", "b", 26], ["t", 168, 36, "1", "b", 26], ["t", 168, 114, "2", "b", 26], ["t", 168, 192, "3", "b", 26]]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "QR 10", "g"]]}, {"lab": "B", "parts": [[3, "QR 3", "y"]]}]}, {"k": "own", "marks": [["ring", -14, -12, 156, 290], ["t", 64, 96, "QR 10", "b", 26]], "crop": [-18, -16, 336, 298]}]
  }
 }

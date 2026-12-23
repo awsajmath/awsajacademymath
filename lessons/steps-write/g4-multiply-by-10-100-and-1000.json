@@ -237,7 +237,8 @@
    "Write 0 in the ones.",
    "45 × 100 = 4,500."
   ],
-  "answer": "45 × 100 = 4,500."
+  "answer": "45 × 100 = 4,500.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["45", ""], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "?,???"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,5??"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1], "same": true, "hl": ["T", "O"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["45", "4,500"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["45 × 100 = 4,500"]}]]
  },
  "exit-1": {
   "goal": "We find: 8 × 1,000.",

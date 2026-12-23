@@ -66,7 +66,7 @@
   "steps": [
    "Point to the parts: 4 and 5.",
    "The whole is both parts together.",
-   "Start at 5. Count on 4: 6, 7, 8, 9.",
+   "Start at 5. Count on 4.",
    "So the whole is 9. Write 9 in the top circle."
   ],
   "why": "4 and 5 make 9, so the whole is 9.",
@@ -76,7 +76,8 @@
    "The whole is 9."
   ],
   "answer": "The whole is 9.",
-  "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point."
+  "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 90.4, 72, 72], ["ring", 94, 90.4, 72, 72]], "h": 300}, {"k": "own", "marks": [["t", 84, 38, "?", "o", 44], ["ring", 2, 90.4, 72, 72], ["ring", 94, 90.4, 72, 72]], "h": 300}, [{"k": "own", "marks": [["t", 84, 38, "?", "o", 34]], "h": 190}, {"k": "gk", "p": [["nl", 0, 10, 1, {"m": {"5": "r", "9": "?"}, "j": [[5, 6, "+1", 1], [6, 7, "+1", 1], [7, 8, "+1", 1], [8, 9, "+1", 1]]}]]}], {"k": "own", "marks": [["t", 84, 38, "9", "b", 70]], "h": 300}]
  },
  "wedo-1": {
   "goal": "We find: how many cars there are in all.",

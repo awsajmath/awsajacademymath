@@ -210,7 +210,8 @@
    "Go to the nearer one."
   ],
   "answer": "4,368 rounds to 4,370 (nearest 10), 4,400 (nearest 100) and 4,000 (nearest 1,000).",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [-1, -1, -1, {"k": "tab", "rows": [["nearest 10", "4,370"], ["nearest 100", "4,400"], ["nearest 1,000", "4,000"]], "head": ["4,368", "rounds to"], "hc": [1]}]
  },
  "youdo-3": {
   "goal": "We find: 9,867 rounded to the nearest 10, 100 and 1,000.",

@@ -371,7 +371,8 @@
    "7 in each bag.",
    "21 ÷ 3 = 7."
   ],
-  "answer": "There are 7 balloons in each bag."
+  "answer": "There are 7 balloons in each bag.",
+  "keep": [[{"k": "gk", "p": [["cu", [[21, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 0}], [{"k": "gk", "p": [["cu", [[18, "r"]], {"per": 11}]]}, {"k": "grp", "n": 3, "each": 1}], {"k": "grp", "n": 3, "each": 7}, {"k": "grp", "n": 3, "each": 7, "ring": [0]}, [{"k": "grp", "n": 3, "each": 7, "ring": [0]}, {"k": "eq", "rows": ["21 ÷ 3 = 7"]}]]
  },
  "exit-1": {
   "goal": "We find: how many groups of 3 can be made from 30?",

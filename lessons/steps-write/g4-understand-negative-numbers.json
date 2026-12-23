@@ -61,7 +61,8 @@
    "The temperature is −5 °C."
   ],
   "answer": "−5 °C",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the scale.",
+  "keep": [{"k": "own", "crop": [-6, -32, 616, 212], "marks": [["ring", 223.34, 88, 48, 50], ["ring", 308.0, 88, 40, 50], ["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"]]}, [{"k": "own", "h": 200, "crop": [-6, -32, 616, 212], "marks": [["ring", 223.34, 88, 48, 50], ["ring", 308.0, 88, 40, 50], ["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"]]}, {"k": "eq", "rows": ["2 °C ÷ 2 = 1 °C"]}], {"k": "own", "crop": [-6, -32, 616, 212], "marks": [["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"], ["path", "M247 28Q227 -8 207 28", "g"], ["path", "M207 28Q187 -8 167 28", "g"], ["path", "M167 28Q147 -8 126 28", "g"], ["t", 307.83500000000004, -6, "1", "g", 22], ["t", 267.505, -6, "2", "g", 22], ["t", 227.175, -6, "3", "g", 22], ["t", 186.845, -6, "4", "g", 22], ["t", 146.51500000000001, -6, "5", "g", 22]]}, {"k": "own", "crop": [-6, -32, 616, 212], "marks": [["path", "M328 28Q308 -8 288 28", "g"], ["path", "M288 28Q268 -8 247 28", "g"], ["path", "M247 28Q227 -8 207 28", "g"], ["path", "M207 28Q187 -8 167 28", "g"], ["path", "M167 28Q147 -8 126 28", "g"], ["t", 307.83500000000004, -6, "1", "g", 22], ["t", 267.505, -6, "2", "g", 22], ["t", 227.175, -6, "3", "g", 22], ["t", 186.845, -6, "4", "g", 22], ["t", 146.51500000000001, -6, "5", "g", 22], ["line", 126.35000000000002, 80, 126.35000000000002, 136, "b"], ["t", 126.35000000000002, 158, "−5 °C", "b", 34]]}]
  },
  "ido-0": {
   "goal": "We find: the temperature on the thermometer.",
@@ -466,5 +467,22 @@
     ["So jump on to A. Count the jumps. Write the number with its minus sign.", {"k": "own", "marks": [["path", "M298.0,80 Q273.4,42 249.8,80 M244.8,80 Q220.2,42 196.60000000000002,80", "g"], ["fill", 119, 130, 43, 34, "w"], ["t", 140.4, 142, "?", "r", 18]], "crop": [-6, 14, 612, 158]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: which is colder, −1 °C or −6 °C.",
+  "steps": [
+   "Mark −1 °C and −6 °C on a number line. 0 °C is there too.",
+   "Count from 0 to −1: it is 1 step below 0.",
+   "Count from 0 to −6: it is 6 steps below 0.",
+   "So circle −6 °C. −6 is further below 0, so it is colder."
+  ],
+  "why": "The further below 0, the colder it is.",
+  "say": [
+   "−1 is 1 below 0.",
+   "−6 is 6 below 0.",
+   "−6 °C is colder."
+  ],
+  "answer": "−6 °C is colder: −6 is further below 0.",
+  "keep": [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -1, "1 step", "b"]]}, {"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]]}, [{"k": "line", "lo": -7, "hi": 2, "step": 1, "pts": [[-1, "−1 °C", "o"], [-6, "−6 °C", "b"]], "jumps": [[0, -6, "6 steps", "b"]], "h": 210}, {"k": "gk", "p": [["opt", ["−1 °C", ["−6 °C", "now"]], {"per": 2}]]}]]
  }
 }

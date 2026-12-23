@@ -366,5 +366,38 @@
     ["So write 2 × 4. Then write that many tens as a number.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["2 × 4 = ?", "2 × 40 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 4 × 2 and 4 × 20.",
+  "steps": [
+   "4 × 2 = 8. That is 4 groups of 2 ones.",
+   "20 is 2 tens. 4 groups of 2 tens is 8 tens.",
+   "So 8 tens = 80. 4 × 2 = 8 and 4 × 20 = 80."
+  ],
+  "why": "20 is 10 times 2, so the answer is 10 times 8.",
+  "say": [
+   "4 × 2 = 8.",
+   "4 × 2 tens = 8 tens.",
+   "8 tens is 80."
+  ],
+  "answer": "4 × 2 = 8. 4 × 20 = 80.",
+  "keep": [[{"k": "grp", "n": 4, "each": 2, "as": "dot"}, {"k": "gk", "p": [["eq", "4 × 2 = {b:8}", 34]]}], [{"k": "gk", "p": [["grp", 4, 2, {"t": "2 tens", "lab": "20"}]]}, {"k": "eq", "rows": ["4 × 2 tens = 8 tens"]}], [{"k": "gk", "p": [["b10", 0, 8, 0, {"lab": "80"}]]}, {"k": "gk", "p": [["eq", "4 × 2 = {b:8}", 32]]}, {"k": "gk", "p": [["eq", "4 × 20 = {b:80}", 32]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: 120 ÷ 3.",
+  "steps": [
+   "We know 12 ÷ 3 = 4. 12 ones make 3 groups of 4.",
+   "120 is 12 tens.",
+   "Share the 12 tens into 3 equal groups. Each group has 4 tens.",
+   "So 4 tens = 40. 120 ÷ 3 = 40."
+  ],
+  "why": "120 is 10 times 12, so the answer is 10 times 4.",
+  "say": [
+   "120 is 12 tens.",
+   "12 tens ÷ 3 = 4 tens.",
+   "120 ÷ 3 = 40."
+  ],
+  "answer": "120 ÷ 3 = 40, because 12 tens ÷ 3 = 4 tens.",
+  "keep": [[{"k": "grp", "n": 3, "each": 4, "as": "dot"}, {"k": "eq", "rows": ["12 ÷ 3 = 4"]}], [{"k": "gk", "p": [["b10", 0, 12, 0, {"lab": "12 tens = 120"}]]}], [{"k": "gk", "p": [["grp", 3, 4, {"t": "4 tens"}]]}, {"k": "eq", "rows": ["12 tens ÷ 3 = 4 tens"]}], [{"k": "gk", "p": [["grp", 3, 4, {"t": "4 tens", "lab": "40"}]]}, {"k": "gk", "p": [["eq", "120 ÷ 3 = {b:40}", 34]]}]]
  }
 }

@@ -78,7 +78,8 @@
    "Gran is 60 years old."
   ],
   "answer": "Gran is 60 years old.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"lab": "Khadija", "parts": [[6, "6", "r"]]}, {"lab": "Gran", "n": [10, 6, "6", "b"], "top": "?"}]}, {"k": "gk", "p": [["grp", 6, 10, {"k": "box", "t": "10"}], ["eq", "6 × 10 = ?", 38]]}, {"k": "gk", "p": [["nl", 0, 60, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0], [30, 40, "+10", 0], [40, 50, "+10", 0], [50, 60, "+10", 0]], "m": {}, "l": 10}]]}, [{"k": "gk", "p": [["nl", 0, 60, 10, {"j": [[0, 10, "+10", 0], [10, 20, "+10", 0], [20, 30, "+10", 0], [30, 40, "+10", 0], [40, 50, "+10", 0], [50, 60, "+10", 0]], "m": {"60": "b"}, "l": 10}]]}, {"k": "gk", "p": [["eq", "6 × 10 = {b:60} years old", 36]]}]]
  },
  "ido-2": {
   "goal": "We find: the missing numbers on the number line and 7 × 10.",

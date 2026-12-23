@@ -405,5 +405,22 @@
     ["So write both missing parts.", [{"k": "own", "marks": [["t", 112, 112, "?", "b", 22], ["t", 298, 112, "?", "b", 22]], "h": 170}, {"k": "eq", "rows": ["7 − 1 = ?", "70 − 10 = ?"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: 6 + 3 and 60 + 30.",
+  "steps": [
+   "6 + 3: put 6 ones and 3 ones together.",
+   "60 + 30: put 6 tens and 3 tens together.",
+   "6 + 3 helps with 6 tens + 3 tens.",
+   "So 6 + 3 = 9 and 60 + 30 = 90."
+  ],
+  "why": "6 ones and 3 ones are 9 ones. 6 tens and 3 tens are 9 tens.",
+  "say": [
+   "6 ones and 3 ones.",
+   "6 tens and 3 tens.",
+   "9 ones. 9 tens."
+  ],
+  "answer": "6 + 3 = 9 and 60 + 30 = 90.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["eq", "6 + 3 = ?", 38]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 3, 0]}], ["eq", "60 + 30 = ?", 38]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 ones + 3 ones = ? ones", 32], ["eq", "6 tens + 3 tens = ? tens", 32]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 6, {"a": [0, 0, 3]}], ["b10", 0, 6, 0, {"a": [0, 3, 0]}]], ["eq", "6 + 3 = {b:9}", 36], ["eq", "60 + 30 = {b:90}", 36]]}]
  }
 }

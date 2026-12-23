@@ -79,7 +79,8 @@
    "4 in each group."
   ],
   "answer": "12 shared into 3 groups is 4 in each group.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": []}, {"k": "grp", "n": 3, "each": 4}, [{"k": "grp", "n": 3, "each": 4, "ring": [0]}, {"k": "gk", "p": [["eq", "[?] in each group", 38]]}], [{"k": "grp", "n": 3, "each": 4, "ring": [0]}, {"k": "gk", "p": [["eq", "{b:4} in each group", 38]]}]]
  },
  "exit-1": {
   "goal": "We find: how many in each group when we share 15 into 5.",

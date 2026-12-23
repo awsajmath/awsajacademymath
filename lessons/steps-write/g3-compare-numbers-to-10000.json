@@ -176,7 +176,8 @@
    "3,876 is greater than 3,867."
   ],
   "answer": "3,867 < 3,876.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["6 tens < 7 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["3,867", "3,876"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["3,867 [<] 3,876"]}]]
  },
  "exit-1": {
   "goal": "We find: the greater number, 7,050 or 7,005.",
@@ -194,7 +195,8 @@
    "7,050 is greater."
   ],
   "answer": "7,050 is the greater number.",
-  "note": "Answer key is empty; the answer is worked out from the card numbers."
+  "note": "Answer key is empty; the answer is worked out from the card numbers.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["5 tens > 0 tens"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": [2], "h": 210}, {"k": "eq", "rows": ["7,050 [>] 7,005"]}]]
  },
  "youdo-1": {
   "goal": "We find: <, > or = for 1,490 and 2,075.",

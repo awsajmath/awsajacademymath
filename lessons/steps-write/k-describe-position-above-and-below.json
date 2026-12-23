@@ -76,7 +76,8 @@
    "the star."
   ],
   "answer": "Above.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 18, 104, 102, 94]], "crop": [-120, 0, 378, 206]}, {"k": "own", "marks": [["ring", 17, 8, 104, 86], ["arrow", -45, 95, -45, 50, "b"], ["t", -45, 30, "above", "b", 30], ["arrow", -45, 111, -45, 156, "r"], ["t", -45, 176, "below", "r", 30]], "crop": [-120, 0, 378, 206]}, {"k": "own", "marks": [["ring", 17, 8, 104, 86], ["arrow", 136, 150, 136, 52, "b"], ["t", 190, 100, "higher", "b", 28]], "crop": [-120, 0, 378, 206]}, [{"k": "own", "marks": [["ring", 17, 8, 104, 86]], "h": 270, "crop": [-120, 0, 378, 206]}, {"k": "gk", "p": [["opt", [["above", "now"], "below"], {"per": 2}]]}]]
  },
  "ido-0": {
   "goal": "We decide: is the star above or below the square.",

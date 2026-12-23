@@ -62,7 +62,8 @@
    "The Pear bar reaches 5."
   ],
   "answer": "The Pear bar goes from 0 up to 5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 262.0, 248.0, 72, 34]]}, {"k": "own", "marks": [["ring", 38, 6, 30, 246]]}, {"k": "own", "marks": [["ring", 37.0, 39.0, 30, 32]]}, {"k": "own", "marks": [["arrow", 72, 54.7, 244, 54.7, "r"], ["line", 250, 54.7, 350, 54.7, "b"]]}, {"k": "own", "marks": [["fill", 246, 54.7, 104, 183.3, "b"], ["path", "M246,238 V54.7 H350 V238 Z", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: how tall to draw the Green bar.",

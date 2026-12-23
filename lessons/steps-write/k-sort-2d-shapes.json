@@ -6,7 +6,7 @@
    "A has 3 sides: a triangle. D has 3 sides: a triangle.",
    "B has 4 sides, all the same: a square.",
    "C and E have 4 sides, all the same: squares.",
-   "So triangles: A, D. Squares: B, C, E."
+   "So the triangles are A and D. The squares are B, C and E."
   ],
   "why": "A and D have 3 sides, and B, C and E have 4 same sides, even when turned.",
   "say": [
@@ -16,7 +16,8 @@
    "Squares: B, C, E."
   ],
   "answer": "The triangles are A and D, and the squares are B, C and E.",
-  "note": "The answer key is empty; the answer here is taken from the guide (triangles A, D; squares B, C, E)."
+  "note": "The answer key is empty; the answer here is taken from the guide (triangles A, D; squares B, C, E).",
+  "keep": [{"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 16, 4, 124, 144], ["ring", 482, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 172, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 328, 4, 124, 144], ["ring", 640, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}, {"k": "own", "marks": [["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}]
  },
  "exit-1": {
   "goal": "We decide: which label fits this group, squares or triangles.",

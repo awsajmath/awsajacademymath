@@ -52,7 +52,7 @@
   "steps": [
    "There are 12 apples. 2 go on each plate.",
    "Circle groups of 2: 2, 4, 6, 8, 10, 12.",
-   "Count the groups: 6.",
+   "Count the groups. Each group is 1 plate.",
    "So 12 ÷ 2 = 6. There are 6 plates."
   ],
   "why": "6 × 2 = 12.",
@@ -62,7 +62,8 @@
    "12 ÷ 2 = 6."
   ],
   "answer": "There are 6 plates. 12 ÷ 2 = 6.",
-  "note": "Empty Exit answer key; the answer is from the guide."
+  "note": "Empty Exit answer key; the answer is from the guide.",
+  "keep": [{"k": "own", "crop": [0, 0, 256, 122]}, {"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84], ["t", 28, 107, "2", "k", 30], ["t", 68, 107, "4", "k", 30], ["t", 108, 107, "6", "k", 30], ["t", 148, 107, "8", "k", 30], ["t", 188, 107, "10", "k", 30], ["t", 228, 107, "12", "k", 30]]}, [{"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84]]}, {"k": "gk", "p": [["eq", "12 ÷ 2 = [?]", 36]]}], [{"k": "own", "crop": [0, 0, 256, 122], "marks": [["ring", 10, 6, 36, 84], ["ring", 50, 6, 36, 84], ["ring", 90, 6, 36, 84], ["ring", 130, 6, 36, 84], ["ring", 170, 6, 36, 84], ["ring", 210, 6, 36, 84], ["t", 28, 107, "1", "b", 30], ["t", 68, 107, "2", "b", 30], ["t", 108, 107, "3", "b", 30], ["t", 148, 107, "4", "b", 30], ["t", 188, 107, "5", "b", 30], ["t", 228, 107, "6", "b", 30]]}, {"k": "gk", "p": [["eq", "12 ÷ 2 = {b:6}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many plates for 10 apples, 2 on each plate.",

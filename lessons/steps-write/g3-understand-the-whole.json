@@ -12,7 +12,8 @@
    "5 equal parts make 1 whole.",
    "Each part is 1/5."
   ],
-  "answer": "Each part is 1/5."
+  "answer": "Each part is 1/5.",
+  "keep": [{"k": "bar", "rows": [{"n": [5, 1, "", "b"], "shade": 0, "top": "1 whole"}]}, [{"k": "bar", "rows": [{"n": [5, 1, ["1", "2", "3", "4", "5"], "b"], "shade": 0}]}, {"k": "tab", "rows": [["numerator", "?"], ["denominator", "5"]], "first": true}], [{"k": "bar", "rows": [{"n": [5, 1, ["1", "", "", "", ""], "b"], "shade": 1}]}, {"k": "tab", "rows": [["numerator", "1"], ["denominator", "5"]], "first": true}], {"k": "bar", "rows": [{"n": [5, 1, "1/5", "b"], "top": "1 whole"}]}]
  },
  "exit-1": {
   "goal": "We find: what fraction makes 1 whole with 6/10.",

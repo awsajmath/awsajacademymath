@@ -613,5 +613,21 @@
     ["So color the 5th star. Is it last? Circle Yes or No.", [{"k": "own", "crop": [-4, -34, 516, 156], "marks": [["t", 106, 96, "1st", "b", 26], ["t", 196, 96, "2nd", "b", 26], ["t", 286, 96, "3rd", "b", 26], ["t", 376, 96, "4th", "b", 26]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: which one is 3rd.",
+  "steps": [
+   "Start at the front. The flag shows the front.",
+   "Count from the front: 1st, 2nd, and the next one.",
+   "So the apple is 3rd. Circle the apple."
+  ],
+  "why": "3rd is number 3 when we count from the front.",
+  "say": [
+   "Start at the front.",
+   "1st, 2nd, 3rd.",
+   "The apple is 3rd."
+  ],
+  "answer": "The apple is 3rd.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 62, 120]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "?", "b", 26]]}, {"k": "own", "marks": [["t", 110, 108, "1st", "b", 26], ["t", 208, 108, "2nd", "b", 26], ["t", 306, 108, "3rd", "b", 26], ["ring", 264, 6, 84, 86]]}]
  }
 }

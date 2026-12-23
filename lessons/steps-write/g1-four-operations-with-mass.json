@@ -81,7 +81,7 @@
    "Draw a bar model. The parts are 40 g and 50 g.",
    "The whole is the total.",
    "Think in tens: 4 tens and 5 tens.",
-   "4 + 5 = 9. 9 tens is 90.",
+   "Add the tens: 4 + 5 = 9. That is 9 tens.",
    "So 40 g + 50 g = 90 g."
   ],
   "why": "Total means both together, so we add the parts.",
@@ -91,7 +91,8 @@
    "The total is 90 g."
   ],
   "answer": "40 g + 50 g = 90 g. The total mass is 90 g.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {"top": "?"}]]}, [{"k": "gk", "p": [["bar", [["", [[40, "4 tens", "r"], [50, "5 tens", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["b10", 0, 5, 0], {"gap": 60}]]}], [{"k": "gk", "p": [["bar", [["", [[40, "4 tens", "r"], [50, "5 tens", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["eq", "4 tens + 5 tens = 9 tens", 36]]}], [{"k": "gk", "p": [["bar", [["", [[40, "car 40 g", "r"], [50, "bus 50 g", "b"]]]], {"top": "90 g"}]]}, {"k": "gk", "p": [["eq", "40 g + 50 g = {b:90 g}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the total mass of the bags.",

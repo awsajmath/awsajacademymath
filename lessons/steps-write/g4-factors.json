@@ -285,7 +285,8 @@
    "54 has 8 factors."
   ],
   "answer": "The factors of 54 are 1, 2, 3, 6, 9, 18, 27 and 54.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "gk", "p": [["eq", "1 × 54 = 54", 34]]}, {"k": "gk", "p": [["eq", "1 × 54 = 54", 34], ["eq", "2 × 27 = 54", 34]]}, {"k": "gk", "p": [["eq", "1 × 54 = 54", 34], ["eq", "2 × 27 = 54", 34], ["eq", "3 × 18 = 54", 34]]}, {"k": "gk", "p": [["eq", "1 × 54 = 54", 34], ["eq", "2 × 27 = 54", 34], ["eq", "3 × 18 = 54", 34], ["eq", "6 × 9 = 54", 34]]}, [{"k": "gk", "p": [["eq", "1 × 54 = 54", 28], ["eq", "2 × 27 = 54", 28], ["eq", "3 × 18 = 54", 28], ["eq", "6 × 9 = 54", 28]]}, {"k": "gk", "p": [["eq", "7, 8: no.  9 is in 6 × 9. Stop.", 28]]}], {"k": "gk", "p": [["eq", "{b:1, 2, 3, 6, 9, 18, 27, 54}", 30]]}]
  },
  "exit-1": {
   "goal": "We decide: is Amal right that 17 has no factors?",
@@ -302,7 +303,8 @@
    "17 has 2 factors."
   ],
   "answer": "No. 17 has 2 factors: 1 and 17.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 4}]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot", "top": "1 row of 17"}, {"k": "gk", "p": [["eq", "1 × 17 = 17", 34]]}], [{"k": "arr", "r": 1, "c": 17, "as": "dot"}, {"k": "gk", "p": [["eq", "factors: {b:1} and {b:17}", 34]]}], [{"k": "gk", "p": [["eq", "17 has 2 factors: 1 and 17", 34]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
  },
  "youdo-4": {
   "goal": "We decide: is 7 a factor of 56?",

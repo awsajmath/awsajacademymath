@@ -212,7 +212,13 @@
    "Count back 2."
   ],
   "answer": "The number is 1,000 − 100 − 100 = 800.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "pic": {
+   "fp": "fisswj",
+   "first": true,
+   "see": []
+  },
+  "keep": [{"k": "own", "marks": [["t", 51.0, 54, "1", "b", 29], ["t", 73.0, 54, "2", "b", 29], ["t", 95.0, 54, "3", "b", 29], ["t", 117.0, 54, "4", "b", 29], ["t", 139.0, 54, "5", "b", 29], ["t", 161.0, 54, "6", "b", 29], ["t", 183.0, 54, "7", "b", 29], ["t", 205.0, 54, "8", "b", 29], ["t", 227.0, 54, "9", "b", 29], ["t", 249.0, 54, "10", "b", 29]]}, [{"k": "own", "marks": [["t", 51.0, 54, "100", "b", 21], ["t", 73.0, 54, "100", "b", 21], ["t", 95.0, 54, "100", "b", 21], ["t", 117.0, 54, "100", "b", 21], ["t", 139.0, 54, "100", "b", 21], ["t", 161.0, 54, "100", "b", 21], ["t", 183.0, 54, "100", "b", 21], ["t", 205.0, 54, "100", "b", 21], ["t", 227.0, 54, "100", "b", 21], ["t", 249.0, 54, "100", "b", 21]]}, {"k": "gk", "p": [["eq", "1,000 ÷ 10 = 100", 32]]}], {"k": "own", "marks": [["path", "M216,74 Q227,44 238,74", "r"], ["path", "M238,74 Q249,44 260,74", "r"], ["t", 249, 50, "1", "r", 33], ["t", 229, 50, "2", "r", 33]]}, [{"k": "own", "marks": [["path", "M216,74 Q227,44 238,74", "r"], ["path", "M238,74 Q249,44 260,74", "r"], ["t", 216, 20, "800", "b", 46]]}, {"k": "gk", "p": [["eq", "1,000 − 100 − 100 = {b:800}", 30]]}]]
  },
  "exit-1": {
   "goal": "We find: the midpoint of 800 and 900.",
@@ -228,7 +234,8 @@
    "The midpoint is 850."
   ],
   "answer": "The midpoint is 800 + 50 = 850.",
-  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
+  "keep": [-1, -1, -1]
  },
  "youdo-3": {
   "goal": "We find: the missing numbers.",

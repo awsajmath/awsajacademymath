@@ -313,7 +313,8 @@
    "It is 420 seconds."
   ],
   "answer": "7 minutes = 420 seconds.",
-  "note": "Exit answer key is empty; 420 is from the guide."
+  "note": "Exit answer key is empty; 420 is from the guide.",
+  "keep": [[{"k": "bar", "rows": [{"lab": "1 min", "parts": [[60, "60 s", "b"]]}]}, {"k": "gk", "p": [["eq", "1 minute = 60 seconds", 34]]}], [{"k": "bar", "rows": [{"lab": "7 min", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "?"}]}], [{"k": "bar", "rows": [{"lab": "7 min", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "7 × 60 = [?]", 34]]}], [{"k": "bar", "rows": [{"lab": "7 min", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "420"}]}, {"k": "gk", "p": [["eq", "7 minutes = {b:420} seconds", 34]]}]]
  },
  "exit-1": {
   "goal": "We find: 45 days in weeks and days.",
@@ -331,7 +332,8 @@
    "3 days are left."
   ],
   "answer": "45 days = 6 weeks and 3 days.",
-  "note": "Exit answer key is empty; 6 weeks and 3 days is from the guide."
+  "note": "Exit answer key is empty; 6 weeks and 3 days is from the guide.",
+  "keep": [[{"k": "bar", "rows": [{"lab": "1 week", "parts": [[7, "7 days", "b"]]}]}, {"k": "gk", "p": [["eq", "1 week = 7 days", 34]]}], {"k": "bar", "rows": [{"lab": "45 days", "parts": [[7, "7", "b"], [38, "?", "w", "d"]], "top": "45"}]}, [{"k": "bar", "rows": [{"lab": "45 days", "parts": [[7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [3, "?", "w", "d"]], "top": "45"}]}, {"k": "gk", "p": [["eq", "7, 14, 21, 28, 35, 42", 34], ["eq", "6 weeks", 34]]}], [{"k": "bar", "rows": [{"lab": "45 days", "parts": [[7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [3, "3", "w", "d"]], "top": "45"}]}, {"k": "gk", "p": [["eq", "45 − 42 = 3", 34]]}], [{"k": "bar", "rows": [{"lab": "45 days", "parts": [[7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [7, "7", "b"], [3, "3", "w", "d"]], "top": "45"}]}, {"k": "gk", "p": [["eq", "45 days = {b:6} weeks and {b:3} days", 34]]}]]
  },
  "youdo-4": {
   "goal": "We find: the weeks and days in 30 days.",

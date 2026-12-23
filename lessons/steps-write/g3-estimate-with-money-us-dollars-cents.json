@@ -417,5 +417,22 @@
     ["So write the 2 rounded prices and add. Then circle yes or no.", [{"k": "eq", "rows": ["QR ? + QR ? = QR ?"]}, {"k": "cards", "items": ["yes", "no"]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: an estimate of the total.",
+  "steps": [
+   "QR 4 and 85 dh: 85 dh is after halfway (50 dh). It is about QR 5.",
+   "QR 2 and 70 dh: 70 dh is after halfway. It is about QR 3.",
+   "Add: QR 5 + QR 3.",
+   "So the total is about QR 8."
+  ],
+  "why": "Each amount is nearer the next riyal.",
+  "say": [
+   "85 dh is more than 50 dh.",
+   "QR 5 + QR 3.",
+   "It is about QR 8."
+  ],
+  "answer": "The total is about QR 8.",
+  "keep": [[{"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": "ends", "half": 4.5, "pts": [[4.85, "85 dh", "r"]], "ring": [5]}, {"k": "gk", "p": [["eq", "QR 4 and 85 dh is about QR 5", 32]]}], [{"k": "line", "lo": 2, "hi": 3, "step": 0.1, "lab": "ends", "half": 2.5, "pts": [[2.7, "70 dh", "r"]], "ring": [3]}, {"k": "gk", "p": [["eq", "QR 2 and 70 dh is about QR 3", 32]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "5 + 3 = [?]", 36]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "QR 5", "b"], [3, "QR 3", "g"]], "top": "QR 8"}]}, {"k": "gk", "p": [["eq", "5 + 3 = {b:8}", 36], ["eq", "about {b:QR 8}", 36]]}]]
  }
 }

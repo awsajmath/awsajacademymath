@@ -84,8 +84,8 @@
    "Ones: 0 × 6 = 0. Write 0.",
    "Tens: 3 × 6 = 18. Write 8, exchange 1 hundred.",
    "Hundreds: 4 × 6 = 24. 24 + 1 = 25. Write 5, exchange 2.",
-   "Thousands: 1 × 6 = 6. 6 + 2 = 8.",
-   "So 1,430 × 6 = 8,580."
+   "Thousands: 1 × 6 = 6. Then add the 2: 6 + 2.",
+   "So the thousands are 8. 1,430 × 6 = 8,580."
   ],
   "why": "We multiply each place by 6, and 10 of one place make 1 of the next place.",
   "say": [
@@ -95,7 +95,8 @@
    "1,430 × 6 = 8,580."
   ],
   "answer": "1,430 × 6 = 8,580.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "????", "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "???0", "hi": [0], "carry": {}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "??80", "hi": [1], "carry": {"2": "1"}}, {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [2], "carry": {"2": "1", "3": "2"}}, [{"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "?580", "hi": [3], "carry": {"2": "1", "3": "2"}}, {"k": "eq", "rows": ["6 + 2 = ?"]}], {"k": "col", "op": "×", "rows": ["1,430", "6"], "heads": true, "ans": "8580", "carry": {"2": "1", "3": "2"}}]
  },
  "pre-0": {
   "goal": "We find: 243 × 3 = .",
@@ -503,5 +504,23 @@
     ["So write the thousands. Read the whole number. Is it close to 17,500?", {"k": "own", "marks": [["fill", 55.5, 175, 57, 62, "w"], ["fill", 115.5, 175, 57, 62, "w"], ["fill", 55.5, 241, 57, 27, "w"], ["t", 84, 206, "?", "r", 34], ["t", 144, 206, "?", "r", 34]]}]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We find: an estimate, then 2,607 × 4.",
+  "steps": [
+   "Estimate first. 2,607 is close to 2,600. 2,600 × 4 = 10,400.",
+   "Now multiply. Write 2,607 with 4 under the ones.",
+   "Ones: 7 × 4 = 28. Write 8, exchange 2. Tens: 0 × 4 = 0. 0 + 2 = 2.",
+   "Hundreds: 6 × 4 = 24. Write 4, exchange 2.",
+   "So the thousands are 8 + 2 = 10. 2,607 × 4 = 10,428. It is near 10,400."
+  ],
+  "why": "The answer is near the estimate, so it makes sense.",
+  "say": [
+   "Estimate first.",
+   "Multiply each place by 4.",
+   "10,428 is near 10,400."
+  ],
+  "answer": "Estimate: 10,400. 2,607 × 4 = 10,428.",
+  "keep": [[{"k": "line", "lo": 2600, "hi": 2700, "step": 10, "lab": [2600, 2700], "pts": [[2607, "2,607", "r"]]}, {"k": "eq", "rows": ["2,600 × 4 = 10,400"]}], {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "?????", "carry": {}}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "???28", "hi": [0, 1], "carry": {"1": "2"}}, {"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "??428", "hi": [2], "carry": {"1": "2", "3": "2"}}, [{"k": "col", "op": "×", "rows": ["2,607", "4"], "heads": true, "ans": "10428", "carry": {"1": "2", "3": "2"}}, {"k": "gk", "p": [["t", "near the estimate 10,400", "k", 26]]}]]
  }
 }

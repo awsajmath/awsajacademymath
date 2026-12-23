@@ -63,7 +63,8 @@
    "Counterclockwise."
   ],
   "answer": "quarter (draw the half circle turned 1 more quarter turn counterclockwise)",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104]]}, [{"k": "own", "marks": [["ring", 2, 2, 104, 104], ["ring", 120, 2, 104, 104]], "h": 150}, {"k": "gk", "p": [["turn", 0, -90, "quarter turn"]]}], [{"k": "own", "marks": [["ring", 120, 2, 104, 104], ["ring", 238, 2, 104, 104]], "h": 150}, {"k": "gk", "p": [["turn", 270, -90, "quarter turn"]]}], [{"k": "own", "marks": [["ring", 238, 2, 104, 104], ["ring", 356, 2, 104, 104], ["t", 408, 54, "?", "k", 30]], "h": 150}, {"k": "gk", "p": [["turn", 180, -90, "quarter turn"]]}], [{"k": "own", "marks": [["path", "M391.4 20.7A33.3 33.3 0 0 1 391.4 87.3Z", "b"]], "h": 150}, {"k": "gk", "p": [["eq", "a {b:quarter} turn", 38]]}]]
  },
  "ido-0": {
   "goal": "We find: the next arrow and how far it turns each time.",

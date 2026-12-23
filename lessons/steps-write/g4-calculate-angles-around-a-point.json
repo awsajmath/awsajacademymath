@@ -58,7 +58,8 @@
    "360° − 180° = 180°."
   ],
   "answer": "x = 180°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 280, "marks": [["path", "M178.47 12A166.47 166.47 0 1 1 178.37 12", "o"]]}, {"k": "eq", "rows": ["full turn = 360°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["90° + 90° = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − (90° + 90°) = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["90° + 90° = 180°", "360° − 180° = 180°"]}, {"k": "gk", "p": [["eq", "{b:x = 180°}", 40]]}]]
  },
  "exit-1": {
   "goal": "We find: angle x around the point.",
@@ -76,7 +77,8 @@
    "360° − 210° = 150°."
   ],
   "answer": "x = 150°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, [{"k": "own", "h": 280, "marks": [["path", "M178.9 12A166.9 166.9 0 1 1 178.8 12", "o"]]}, {"k": "eq", "rows": ["full turn = 360°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["95° + 115° = 210°"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − 210° = ?"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["360° − 210° = 150°"]}, {"k": "gk", "p": [["eq", "{b:x = 150°}", 40]]}]]
  },
  "ido-0": {
   "goal": "We find: angle x around the point.",

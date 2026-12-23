@@ -91,7 +91,8 @@
    "The denominator stays 8."
   ],
   "answer": "4/8",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["x", 180, 10, 38, 42], ["x", 222, 10, 38, 42]]}, [{"k": "own", "marks": [["x", 180, 10, 38, 42], ["x", 222, 10, 38, 42]]}, {"k": "eq", "rows": ["6 − 2 = ?"]}], {"k": "own", "marks": [["x", 180, 10, 38, 42], ["x", 222, 10, 38, 42], ["t", 270, 98.5, "4", "b", 28], ["t", 270, 140, "8", "b", 28]]}]
  },
  "ido-0": {
   "goal": "We find: 5/7 − 3/7.",

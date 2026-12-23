@@ -461,5 +461,22 @@
     ["So write the 2 perimeters. Circle the letter of the greater one.", [{"k": "own"}, {"k": "gk", "p": [["eq", "A: [?] cm     B: [?] cm", 30], ["opt", ["A", "B"]]]}]]
    ]
   }
+ },
+ "exit-1": {
+  "goal": "We decide: do 5 of the sides make the perimeter?",
+  "steps": [
+   "Look at the shape. Count all its sides: 6.",
+   "Lulwa adds only 5 sides.",
+   "The perimeter is all the way around. 1 side is missing.",
+   "So circle False. 5 sides are not the perimeter."
+  ],
+  "why": "The perimeter is the total of all 6 sides, not 5.",
+  "say": [
+   "The shape has 6 sides.",
+   "Lulwa adds 5 sides.",
+   "It is false."
+  ],
+  "answer": "False. The shape has 6 sides, and all 6 must be added.",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": []}]}, {"k": "gk", "p": [["opt", ["True", "False"], {"per": 4}]]}], {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": []}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4]}]}, {"k": "gk", "p": [["eq", "5 sides added", 30]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "gk", "p": [["eq", "6 sides: 1 side is missing", 28]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [7, 2], [7, 5], [0, 5]], "sides": ["4 cm", "2 cm", "3 cm", "3 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3, 4, 5]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 4}]]}]]
  }
 }

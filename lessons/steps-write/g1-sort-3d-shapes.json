@@ -598,5 +598,21 @@
     ["So circle the shape that can roll.", {"k": "own", "marks": [["t", 89, 200, "flat", "b", 20]], "crop": [0, -6, 534, 220]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the odd one out and why.",
+  "steps": [
+   "Look at A and B. They have flat faces and straight edges.",
+   "Look at C. It is round. It has a curved surface.",
+   "So circle C. It is the only one with a curved surface."
+  ],
+  "why": "A and B have only flat faces. C has a curved surface.",
+  "say": [
+   "A and B have flat faces.",
+   "C is round.",
+   "C is the odd one out."
+  ],
+  "answer": "C is the odd one out. It is the only one with a curved surface.",
+  "keep": [[{"k": "own", "marks": [["ring", 30, 2, 170, 216], ["ring", 246, 2, 204, 216]]}, {"k": "gk", "p": [["t", "flat faces", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "curved surface", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "only C has a curved surface", "b", 26], ["opt", ["A", "B", ["C", "now"]], {"per": 4}]]}]]
  }
 }

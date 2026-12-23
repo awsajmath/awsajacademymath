@@ -221,7 +221,8 @@
    "Halfway rounds up."
   ],
   "answer": "44 rounds to 0, 250 rounds to 300.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [[{"k": "line", "lo": 0, "hi": 100, "step": 10.0, "lab": [0, 100], "half": 50.0, "pts": [[44, "44", "r"]], "jumps": [[44, 0, ""]], "ring": [0]}, {"k": "gk", "p": [["eq", "halfway: 50", 28]]}], [{"k": "line", "lo": 200, "hi": 300, "step": 10.0, "lab": [200, 300], "half": 250.0, "pts": [[250, "250", "r"]], "jumps": [[250, 300, ""]], "ring": [300]}, {"k": "gk", "p": [["eq", "halfway: 250", 28]]}], [{"k": "tab", "head": ["Number", "Between", "Rounds to"], "rows": [["44", "0 and 100", "0"], ["250", "200 and 300", "300"]], "hc": [2]}, {"k": "gk", "p": [["eq", "44 → {b:0}", 34], ["eq", "250 → {b:300}", 34]]}]]
  },
  "youdo-3": {
   "goal": "We find: each number rounded to the nearest 100.",

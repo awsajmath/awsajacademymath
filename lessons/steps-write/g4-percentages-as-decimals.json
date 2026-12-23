@@ -292,9 +292,9 @@
  "exit-0": {
   "goal": "We find: 30% and 7% as decimals.",
   "steps": [
-   "Percent means out of 100.",
-   "30% is 30 hundredths: 3 tenths.",
-   "7% is 7 hundredths: no tenths.",
+   "Percent means out of 100. Each square is 1 out of 100.",
+   "30% is 30 hundredths. That is 3 full columns: 3 tenths.",
+   "7% is 7 hundredths. There is no full column: 0 tenths.",
    "So 30% = 0.3 and 7% = 0.07."
   ],
   "why": "Each percent is that many hundredths.",
@@ -304,15 +304,16 @@
    "7% is 0.07."
   ],
   "answer": "30% = 0.3 and 7% = 0.07.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": [30, 7], "names": ["30%", "7%"]}, [{"k": "sq100", "n": 30, "names": ["30%"]}, {"k": "eq", "rows": ["30/100 = 3/10"]}], [{"k": "sq100", "n": 7, "names": ["7%"]}, {"k": "eq", "rows": ["7/100"]}], [{"k": "sq100", "n": [30, 7], "names": ["30% = 0.3", "7% = 0.07"]}]]
  },
  "exit-1": {
   "goal": "We find: <, > or = for 0.6 and 60%, and 0.05 and 5%.",
   "steps": [
-   "Change each decimal to a percent.",
-   "0.6 is 60 hundredths: 60%.",
-   "0.05 is 5 hundredths: 5%.",
-   "So 0.6 = 60% and 0.05 = 5%."
+   "Shade each decimal on a hundred square.",
+   "0.6 is 6 full columns: 60 hundredths.",
+   "0.05 is 5 hundredths.",
+   "So 60 hundredths is 60% and 5 hundredths is 5%. 0.6 = 60% and 0.05 = 5%."
   ],
   "why": "Each decimal is the same number of hundredths as the percent.",
   "say": [
@@ -320,7 +321,8 @@
    "Then compare."
   ],
   "answer": "0.6 = 60% and 0.05 = 5%.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "sq100", "n": [60, 5], "names": ["0.6", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05"]}, {"k": "sq100", "n": [60, 5], "names": ["0.6 = 60/100", "0.05 = 5/100"]}, [{"k": "sq100", "n": [60, 5], "names": ["0.6 = 60%", "0.05 = 5%"]}, {"k": "eq", "rows": ["0.6 [=] 60%", "0.05 [=] 5%"], "size": 30}]]
  },
  "youdo-4": {
   "goal": "We find: the numbers in order, smallest first.",

@@ -234,7 +234,8 @@
    "24 × 2 = 48."
   ],
   "answer": "8 × 3 = 24 and 24 × 2 = 48, so 8 × 6 = 48.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [[{"k": "arr", "r": 8, "c": 6, "top": "6", "side": "8", "h": 210}, {"k": "eq", "rows": ["6 = 3 × 2"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["8 × 6 = 8 × 3 × 2"]}], [{"k": "arr", "r": 8, "c": 3, "h": 210}, {"k": "eq", "rows": ["8 × 3 = 24"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["24 × 2 = ?"]}], [{"k": "arr", "r": 8, "c": 6, "cuts": [3], "h": 210}, {"k": "eq", "rows": ["24 × 2 = 48", "8 × 6 = 48"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: the missing numbers in 3 × ☐ = 21 and ☐ ÷ 6 = 4.",

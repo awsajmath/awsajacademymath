@@ -543,5 +543,41 @@
     ["So put the 2 groups of weeks together. Write how many weeks.", [{"k": "own", "marks": [["t", 158.8, 31.6, "3 + 4 = 7", "b", 22], ["t", 158.8, 101.19999999999999, "343 ÷ 7 = ?", "r", 22]], "crop": [0, 0, 278, 132], "h": 150}, {"k": "bar", "rows": [{"parts": [[280, "280", "o"], [63, "63", "g"]], "top": "QR 343", "under": [[0, 0, "40 weeks"], [1, 1, "? weeks"]]}]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many candies are left.",
+  "steps": [
+   "Read the story. Circle 12 candies, 16 bags and 9 candies.",
+   "Step 1: find all the candies. 16 bags of 12 is 12 × 16.",
+   "12 × 10 = 120 and 12 × 6 = 72. That makes 192 candies.",
+   "Step 2: they eat 9. Take 9 away from 192.",
+   "So 192 − 9 = 183. 183 candies are left."
+  ],
+  "why": "First find all the candies. Then take away the ones they eat.",
+  "say": [
+   "12 × 16 = 192.",
+   "192 − 9 = 183.",
+   "183 candies are left."
+  ],
+  "answer": "183 candies are left.",
+  "keep": [{"k": "story", "nums": ["12 candies in a bag", "16 bags", "eat 9"], "q": "How many candies are left?"}, [{"k": "grp", "n": 16, "each": 1, "as": "txt", "t": "12"}, {"k": "eq", "rows": ["12 × 16 = ?"], "size": 36}], [{"k": "area", "w": [10, 6], "h": [12], "cells": [["120", "72"]]}, {"k": "eq", "rows": ["120 + 72 = 192"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[183, "?", "b"], [9, "9", "r", "x"]], "top": "192"}]}, {"k": "eq", "rows": ["192 − 9 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[183, "183", "b"], [9, "9", "r", "x"]], "top": "192"}]}, {"k": "gk", "p": [["eq", "192 − 9 = {b:183} candies", 36]]}]]
+ },
+ "exit-1": {
+  "goal": "We find: how many FULL boxes.",
+  "steps": [
+   "Read the story. Circle 561 books, 45 given out and boxes of 24.",
+   "Step 1: find the books left. 561 − 45 = 516.",
+   "Step 2: put 516 books in boxes of 24. Work out 516 ÷ 24.",
+   "20 boxes hold 480 books: 36 are left. 1 more box holds 24: 12 are left.",
+   "So there are 21 FULL boxes. The last 12 books do not fill a box."
+  ],
+  "why": "Only full boxes count, so the 12 books left over do not make a box.",
+  "say": [
+   "561 − 45 = 516.",
+   "516 ÷ 24 = 21 r 12.",
+   "21 full boxes."
+  ],
+  "answer": "21 full boxes",
+  "keep": [{"k": "story", "nums": ["561 textbooks", "45 given out", "boxes of 24"], "q": "How many FULL boxes?"}, {"k": "col", "op": "−", "rows": ["561", "45"], "ans": "516", "heads": true, "ex": {"1": "5", "0": "11"}}, [{"k": "bar", "rows": [{"parts": [[24, "24", "b"], [24, "24", "b"], [24, "24", "b"], [90, "...", "w", "d"]], "top": "516"}]}, {"k": "eq", "rows": ["516 ÷ 24 = ?"], "size": 36}], {"k": "tab", "head": ["boxes", "books", "books left"], "rows": [["20", "480", "36"], ["1 more", "24", "12"]]}, [{"k": "tab", "head": ["boxes", "books", "books left"], "rows": [["20", "480", "36"], ["1 more", "24", "12"]], "h": 200}, {"k": "gk", "p": [["eq", "516 ÷ 24 = 21 r 12", 36], ["eq", "{b:21} FULL boxes", 36]]}]]
  }
 }

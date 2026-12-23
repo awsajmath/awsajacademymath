@@ -460,5 +460,21 @@
     ["So circle Yes or No.", [{"k": "own", "h": 150, "crop": [-8, -6, 190, 82]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the 50 dh coin.",
+  "steps": [
+   "Read the number on each coin: 5, 50, 10.",
+   "Find the coin that says 50.",
+   "So circle the 50 dh coin."
+  ],
+  "why": "The number on the coin tells how much it is worth.",
+  "say": [
+   "I read each coin.",
+   "This one says 50.",
+   "It is the 50 dh coin."
+  ],
+  "answer": "The 50 dh coin",
+  "keep": [{"k": "own", "marks": [["t", 33, 84, "5", "k", 22], ["t", 110, 84, "50", "k", 22], ["t", 188, 84, "10", "k", 22]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["arrow", 110, 96, 110, 72, "r"]], "crop": [0, -4, 222, 104]}, {"k": "own", "marks": [["ring", 74, -1, 72, 72], ["t", 110, 86, "50 dh", "b", 22]], "crop": [0, -4, 222, 104]}]
  }
 }
