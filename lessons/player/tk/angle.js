@@ -7,6 +7,7 @@
    picture). Under the picture: Angle − / +, Part a − / + (split), Turn it − / + (the base arm picked), Protractor, Right
    angle check. Behind the gear: Split into 2 angles / Make one angle, Hide the degrees / Show the degrees. The kind of
    angle (acute, right ...) is a "?" under the picture. Show steps: measure (or add / take away the parts), then the kind.
+   job: the pictures of tk/turns.js (order, onto, facts, lines, angles, house ...): { k: 'angle', job: 'order', items: [{ l: 'A', deg: 130 }], from: 'small' }.
    The protractor reads both ways: outer scale from the left, inner scale from the right, as on a real protractor and the slides; a tick every degree. */
 (function () {
   'use strict';
