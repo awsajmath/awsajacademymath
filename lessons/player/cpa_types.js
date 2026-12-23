@@ -30287,7 +30287,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (g.pile) { for (let i = 0; i < g.pile; i++) s += cube(xR + (i % 10) * 22, yb - (Math.floor(i / 10) + 1) * 22, 20, i < (g.off || 0) ? '#fff' : BLUE, i < (g.off || 0)); s += g.off ? tamAsk(xR + 110, yb + 28, '? left', 20) : txt(xR + 110, yb + 20, fmt(g.pile), { size: 20, fill: BLUE }); }
     if (g.tw) for (let i = 0; i < o.n; i++) { const x = xR + i * gap;
       if (g.tw === 'start') s += `<rect x="${x - 3}" y="${yb - H + 6}" width="${c + 6}" height="${H - 3}" rx="5" fill="${g.ring && !i ? '#FFF8E1' : '#fff'}" stroke="${g.ring && !i ? GOLD : MUTE}" stroke-width="${g.ring && !i ? 3.5 : 1.6}" stroke-dasharray="${g.ring && !i ? '0' : '5 4'}"/>` + cube(x, yb - c, c, BLUE) + (g.ring && !i ? txt(x + c / 2, yb - H / 2 - 4, '?', { size: 26, w: 800, fill: GOLD }) : g.drop ? `<path d="M${x + c / 2} ${yb - H + 16}V${yb - c - 10}" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` : '');
-      else s += tower(x, BLUE, g.tw === 'first' && i > 0); }
+      else s += tower(x, BLUE, g.tw === 'first' && i > 0) + (g.ring && !i ? `<rect x="${x - 6}" y="${yb - h * c - 6}" width="${c + 12}" height="${h * c + 12}" rx="6" fill="none" stroke="${GOLD}" stroke-width="4.5"/>` + Array.from({ length: h }, (_, q) => bmTour(q, x, yb - (q + 1) * c, c, c)).join('') + tamAsk(x + c / 2, yb + 34, '?', 24) : ''); }
     if (g.cap) { const xe = xR + o.n * gap - (gap - c); s += `<path d="M${xR} ${yb + 8}v12H${xe}v-12" fill="none" stroke="${/\?/.test(g.cap) ? GOLD : INK}" stroke-width="2.5"/>` + (/\?/.test(g.cap) ? tamAsk(Math.max(xR + 60, (xR + xe) / 2), yb + 44, g.cap, 20) : txt((xR + xe) / 2, yb + 42, g.cap, { size: 24, w: 800, fill: BLUE })); }
     return svg(W, yb + 70, (g.drop ? defs : '') + s);
   }
@@ -30298,6 +30298,51 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return svg(W, 192, defs + s); }
   const TAM_ADJ = 'many|much|long|tall|heavy|old|far|big|wide|high|large';
   const TAM_V = 'has|have|had|is|are|was|weighs|costs|cost|ran|runs|walks|walked|read|reads|jumped|jumps|swam|scored|made|collected|picked|saved|saves|grew|drank|ate|sold|built|travels|travelled|traveled';
+  /* the pictures of times-as-many for See it and Write it (23 Dec): one bar model for all the steps: the small bar on top, the big bar under it, the
+     number sentence under them; each step puts in what its words say, the answer comes in blue on the last step */
+  const TAV_Q = '#6E4300';
+  // the number sentences of the last step as tokens (a: true is asked, then blue)
+  function tavLines(D, end) {
+    const { kind, a, n, B } = D, out = [], num = x => +x.replace(/,/g, ''); let hit = false;
+    for (const m of String(end || '').replace(/(\d),(?=\d{3})/g, '$1').matchAll(/(?:[a-z] = )?(?:\d+|[a-z])(?: [×÷] (?:\d+|[a-z]))+(?: = \d+)?|\d+ = (?:\d+|[a-z]) × (?:\d+|[a-z])|[a-z] = \d+/g)) {
+      if (!/=/.test(m[0])) continue; const T = m[0].split(' '), ans = kind === 'product' ? B : kind === 'part' ? a : n, L = T.length - 1; hit = true;
+      out.push(T.map((v, i) => ({ v: /^\d+$/.test(v) ? fmt(num(v)) : v, a: /^\d+$/.test(v) && (kind === 'equation' ? i > 1 : +v === ans && (i === L ? !(T[1] === '=' && /×/.test(m[0]) && T.length === 5) : T[i - 1] === '=' && /×/.test(T[i + 1] || ''))) }))); }
+    if (hit) return out; const t = (s, v) => [{ v: s }, { v: fmt(v), a: true }];
+    return [kind === 'product' ? t(`${n} × ${fmt(a)} =`, B) : kind === 'part' ? t(`${fmt(B)} ÷ ${n} =`, a) : t(`${fmt(B)} ÷ ${fmt(a)} =`, n)];
+  }
+  const tavLine = (T, st, y) => { const Q = T.map(t => t.a ? { v: String(t.v), st } : { v: String(t.v) }), w = Q.reduce((p, t) => p + bmTw(t.v, 36) + 11, 0); return egLineAt(Q, y, w > 660 ? 36 * 660 / w : 36); };
+  function tavBars(D, L, i, z) {
+    const { kind, a, n, B } = D, now = L[i], said = L.slice(0, i + 1).join(' '), fin = z.last && !z.see, end = z.last || z.one, st = fin ? 'f' : 'q', cl = s => { const t = String(s || '').replace(/^the /, ''); return t.charAt(0).toUpperCase() + t.slice(1); }, A = cl(D.nmA), C = cl(D.nmB), lz = 26;
+    const lw = A || C ? Math.min(180, Math.max(bmTw(A, lz), bmTw(C, lz)) * 1.12 + 18) : 0, x0 = lw + 4, BW = 680 - x0 - 6, U = BW / n, h = 68, mult = kind === 'multiplier', yA = 6, yB = yA + h + (mult ? 62 : 24), W = 680, eqn = kind === 'equation'; let s = '';
+    const lab = (t, y) => t ? txt(lw - 6, y + h / 2 + 1, t, { size: mqFit(t, lz, (lw - 14) / 1.1), w: 800, anchor: 'end' }) : '', rect = (x, y, w, f, d) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="${d ? '#6B7480' : INK}" stroke-width="2.6"${d ? ' stroke-dasharray="7 5"' : ''}/>`, num = (v, x, y, w, c) => { const t = String(v); return txt(x + w / 2, y + h / 2 + 1, t, { size: mqFit(t, 32, w - 8), w: 800, fill: c || (t === '?' ? TAV_Q : INK) }); };
+    const story = /^(?:Read |Circle )/.test(now), am = v => D.money ? `QR ${fmt(v)}` : `${fmt(v)}${D.u ? ' ' + D.u : ''}`; s += lab(A, yA) + lab(C, yB);
+    if (story) { const ring = /^Circle/.test(now), chip = (v, x, y, on) => { const w = bmTw(v, 34) + 32; s += `<rect x="${x}" y="${y + 8}" width="${w}" height="${h - 16}" rx="12" fill="#fff" stroke="${ring && on ? GOLD : '#8A94A3'}" stroke-width="${ring && on ? 5 : 2}"/>` + txt(x + w / 2, y + h / 2 + 1, v, { size: 34, w: 800, fill: v === '?' ? TAV_Q : INK }); return x + w + 20; };
+      const tw = /twice/i.test(L.join(' ')) ? 'twice' : `${n} times`; if (kind === 'part') { chip('?', x0 + 6, yA); chip(tw, chip(fmt(B), x0 + 6, yB, 1), yB, 1); } else if (mult) { chip(fmt(a), x0 + 6, yA, 1); chip(fmt(B), x0 + 6, yB, 1); } else { chip(fmt(a), x0 + 6, yA, 1); chip(tw, x0 + 6, yB, 1); } }
+    else {
+      const sm = kind === 'part' ? /1 of those|Draw a bar for it|1 part is/.test(said) : /Draw a (?:short )?bar for/.test(said) || z.one, copies = mult && (/How many bars/.test(said) || end), parts = kind === 'part' ? /Split/.test(said) : copies || /Draw \d+ bars|draw \d+ bars/.test(said), big = parts || /long bar for/.test(said), P = [RED, BLUE];
+      if (sm) s += rect(x0, yA, U, '#F9CDC9') + num(kind === 'part' ? fin ? fmt(a) : '?' : U > 74 + bmTw(am(a), 20) ? am(a) : fmt(a), x0, yA, U, kind === 'part' && fin ? BLUE : null); void P;
+      if (big && !parts) s += rect(x0, yB, BW, '#BFD9F6') + num(am(B), x0, yB, BW);
+      if (parts) for (let k = 0; k < n; k++) s += rect(x0 + U * k, yB, U, '#BFD9F6') + num(kind === 'part' && !fin ? '?' : fmt(a), x0 + U * k, yB, U);
+      const br = (y, up, T, c) => mqLn(up ? `M${x0 + 3} ${y}v-10H${x0 + BW - 3}v10` : `M${x0 + 3} ${y}v10H${x0 + BW - 3}v-10`, '#5F6B7A', 2.6) + T.map((t, k) => { const w = T.map(q => bmTw(q.v, 30)), tot = w.reduce((p, q) => p + q, 0) + 10 * (T.length - 1), x = x0 + BW / 2 - tot / 2 + w.slice(0, k).reduce((p, q) => p + q + 10, 0) + w[k] / 2; return txt(x, up ? y - 29 : y + 31, t.v, { size: 30, w: 800, fill: t.c || c || INK }); }).join('');
+      if (copies) s += br(yB - 6, true, [{ v: fin ? String(n) : '?', c: fin ? BLUE : TAV_Q }, { v: 'times' }]);
+      if (parts) s += br(yB + h + 6, false, kind === 'product' ? fin ? (D.money ? [{ v: 'QR' }, { v: fmt(B), c: BLUE }] : [{ v: fmt(B), c: BLUE }].concat(D.u ? [{ v: D.u }] : [])) : [{ v: '?', c: TAV_Q }] : [{ v: am(B) }]);
+      const y = yB + h + 82, Ls = tavLines(D, D.end), F = tavLines(D, ''); if (eqn) { if (/The big number|write the equation|equation is/.test(said)) s += txt(340, y, 'big number = times × small number', { size: 30, w: 700 }); if (end) s += Ls.map((T, k) => tavLine(T, st, y + 50 + k * 46)).join(''); else if (!z.see && /The big number/.test(now)) s += tavLine([{ v: fmt(B) }, { v: '=' }, { v: n, a: true }, { v: '×' }, { v: a, a: true }], 'q', y + 50); }
+      else if (end) s += Ls.map((T, k) => tavLine(T, st, y + k * 48)).join(''); else if (/\d [×÷] \d/.test(now) && !/= \?/.test(now)) s += tavLine(z.see ? F[0].slice(0, 1) : F[0], 'q', y); }
+    const nl = eqn ? 2 : Math.max(1, tavLines(D, D.end).length); return svg(W, yB + h + 82 + 26 + (nl - 1) * 49, s);
+  }
+  // one big number, 2 sentences: the long bar, then the bars of each small number along it
+  function tavTwo(D, L, i, z) {
+    const { B, fs } = D, fin = z.last && !z.see, x0 = 6, BW = 500, h = 62, k = Math.max(0, ...L.slice(0, i + 1).map((t, q) => /How many bars/.test(t) ? L.slice(0, q + 1).filter(u => /How many bars/.test(u)).length : 0)); let s = `<rect x="${x0}" y="6" width="${BW}" height="${h}" fill="#BFD9F6" stroke="${INK}" stroke-width="2.6"/>` + txt(x0 + BW / 2, 38, B, { size: 34, w: 800 });
+    fs.slice(0, k).forEach((a, r) => { const n = B / a, U = BW / n, y = 6 + (r + 1) * (h + 26); for (let j = 0; j < n; j++) s += `<rect x="${x0 + U * j}" y="${y}" width="${U}" height="${h}" fill="${r ? '#C6E6C5' : '#F9CDC9'}" stroke="${INK}" stroke-width="2.6"/>` + txt(x0 + U * (j + .5), y + h / 2 + 1, a, { size: Math.min(30, U * .5), w: 800 });
+      s += txt(x0 + BW + 30, y + h / 2 + 1, fin ? n : '?', { size: 34, w: 800, fill: fin ? BLUE : TAV_Q }) + txt(x0 + BW + 58, y + h / 2 + 1, `times ${a}`, { size: 30, w: 800, anchor: 'start' });
+      if (z.last) s += tavLine([{ v: B }, { v: '=' }, { v: n, a: true }, { v: '×' }, { v: a }], fin ? 'f' : 'q', 6 + 3 * (h + 26) + 22 + r * 48); });
+    return svg(680, 6 + 3 * (h + 26) + 22 + 48 + 26, s);
+  }
+  function tavDraw(r, D, el) {
+    if (!r || !D) return r; const G = window.AwsajGaps, nb = x => String(x && x.text || x).replace(/\u00a0/g, ' '), dd = () => { const d = G && G.data ? G.data(el) : null; return d && d.steps ? d.steps.map(nb) : []; }, S = r.see.map(nb), dr = D.fs ? tavTwo : tavBars, E = W => Object.assign({ end: W[W.length - 1] || '' }, D);
+    r.see.forEach((x, i) => { x.pic = () => dr(E(dd()), S, i, { see: true, last: i === S.length - 1, one: S.length === 1 }); });
+    return cuMark(r, (said, now, o) => { const L = o.all.map(nb); return dr(E(L), L, o.k, { last: o.last }); });
+  }
   T.push({ id: 'times-as-many', match(t, ctx) {
     ctx = ctx || {};
     const quick = ctx.mode === 'quick', L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -30308,7 +30353,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (!/times|twice/.test(w)) return null;
     if (!/^Link \d+ and \d+ in 2 ways\. \d+ is more than \d+\./.test(w) && /\b(True|False|Circle|Explain|Which|Shade|Match|Choose|correct|wrong|right|agree|Disagree|Yes|No|more|fewer|less|left|total|altogether|together|half|halves|farther|taller|shorter|longer|heavier|lighter|scale|greater|smaller|meters|centimeters|each|share|shared|groups?|table|pictogram|graph|sequence|next|pattern|both(?! numbers)|ratio|fraction|percent|in all)\b|\bsays?\b|\b[a-d]\)|\/|\+|−|\d\.\d|[(%]/i.test(w)) return null;
     if (/\bDraw\b/.test(w.replace(/Draw a bar model\./, ''))) return null;
-    const ret = (kind, make, see) => quick ? { type: 'times-as-many', kind, make: [], see: [see[0]] } : { type: 'times-as-many', kind, make, see };
+    const ret = (kind, make, see, D) => tavDraw(quick ? { type: 'times-as-many', kind, make: [], see: [see[0]] } : { type: 'times-as-many', kind, make, see }, D && Object.assign({ kind }, D), ctx.el);
     const NUM = /\d{1,3}(?:,\d{3})+|\d+/g, num = s => +String(s).replace(/,/g, '');
     const nums = (w.match(NUM) || []).map(num);
     const only = (...ok) => nums.every(v => ok.includes(v));
@@ -30327,7 +30372,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const A = amt(a, u, money), small = cubes(a, n), o = { a, n, B: a * n, nmA, nmB, one: !small }, o2 = { ...o, B: 99 }, fr = nmA ? ` for ${nmA}` : '', X = `${n} × ${fmt(a)}`;
       const P = g => () => tamBars(o, g), C = g => () => tamCubes(o2, g), many = small ? `Build ${n} towers of ${a}.` : `Put ${n} blue cubes, each one ${A}.`;
       const what1 = u ? `How many ${u}` : money || /weigh/.test(how || '') ? 'How much' : 'How many';
-      if (quick) return ret('product', [], [{ text: `Draw a bar for ${nmA ? `${nmA}: ${A}` : fmt(a)}. Draw ${n} bars ${nmB ? `the same size for ${nmB}` : `of ${fmt(a)}`}. ${what1} in ${n} bars?`, pic: P({ sm: 'bar', big: 'parts', cap: '?' }) }]);
+      if (quick) return ret('product', [], [{ text: `Draw a bar for ${nmA ? `${nmA}: ${A}` : fmt(a)}. Draw ${n} bars ${nmB ? `the same size for ${nmB}` : `of ${fmt(a)}`}. ${what1} in ${n} bars?`, pic: P({ sm: 'bar', big: 'parts', cap: '?' }) }], { a, n, B: a * n, nmA, nmB, u, money });
       const make = [{ text: small ? `Build a tower of ${a} cubes${fr}.` : `Let 1 cube stand for ${A}. Put 1 red cube${fr}.`, pic: C({ red: 1 }) },
         { text: (nmB ? `${cap(nmB)} ${how}. ` : '') + many, pic: C({ red: 1, tw: 'all' }) },
         { text: small ? `Count all the cubes in the ${n} towers.` : `Count in ${fmt(a)}s, 1 cube at a time.`, pic: C({ red: 1, tw: 'all', cap: '?' }) }];
@@ -30336,7 +30381,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         { text: (tw ? 'Twice is 2 times. ' : '') + `Draw ${n} bars ${nmB ? `the same size for ${nmB}` : `of ${fmt(a)}`}.`, pic: P({ sm: 'bar', big: 'parts', cap: '?' }) },
         { text: `${n} bars of ${fmt(a)} is ${X}. Find ${X}.`, pic: P({ sm: 'bar', big: 'parts', cap: `${X} = ?` }) },
         { text: `So ${eq ? 'finish the equation. Write' : 'write'} ${what}.`, pic: P({ sm: 'bar', big: 'parts', cap: `${X} = ?` }) }]);
-      return ret('product', make, see);
+      return ret('product', make, see, { a, n, B: a * n, nmA, nmB, u, money });
     }
     // part: a = B ÷ n (the small amount asked)
     function part(B, n, nmA, nmB, u, money, eq, what) {
@@ -30344,8 +30389,8 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const P = g => () => tamBars(o, g), C = g => () => tamCubes(oc, g);
       const make = small ? [{ text: `Count out ${B} cubes for ${nmB}.`, pic: C({ pile: B }) },
         { text: `Make ${n} towers, 1 for each equal part. Start with 1 cube each.`, pic: C({ tw: 'start' }) },
-        { text: `Put 1 more cube on each tower in turn. Use all ${B}.`, pic: C({ tw: 'start', drop: 1 }) },
-        { text: `${has(nmA)} 1 tower. Count the cubes in it.`, pic: C({ tw: 'start', ring: 1 }) }]
+        { text: `Put 1 more cube on each tower in turn. Use all ${B}.`, pic: C({ tw: 'all' }) },
+        { text: `${has(nmA)} 1 tower. Count the cubes in it.`, pic: C({ tw: 'all', ring: 1 }) }]
         : [{ text: `Take ${n} cups, 1 for each equal part of ${nmB}.`, pic: () => tamCups(n, BB, 0) }, { text: `Share ${BB} equally into the ${n} cups.`, pic: () => tamCups(n, BB, 1) }, { text: `${has(nmA)} 1 cup. How much is in it?`, pic: () => tamCups(n, BB, 2) }];
       const X = `${fmt(B)} ÷ ${n}`;
       return ret('part', make, open(o, `${fmt(B)} and ${n} times`, '?', fmt(B), `${n} times`).concat([
@@ -30353,13 +30398,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         { text: `Split it into ${n} equal parts.`, pic: P({ big: 'asks', cap: fmt(B) }) },
         { text: `${has(nmA)} 1 of those parts. Draw a bar for it.`, pic: P({ sm: 'ask', big: 'asks', cap: fmt(B) }) },
         { text: `1 part is ${X}. Find ${X}.`, pic: P({ sm: 'ask', big: 'asks', cap: fmt(B) }) },
-        { text: `So ${eq ? 'finish the equation. Write' : 'write'} ${what}.`, pic: P({ sm: 'ask', big: 'asks', cap: fmt(B) }) }]));
+        { text: `So ${eq ? 'finish the equation. Write' : 'write'} ${what}.`, pic: P({ sm: 'ask', big: 'asks', cap: fmt(B) }) }]), { a, n, B, nmA, nmB, u, money });
     }
     // towers of a out of B cubes (B asked as "? towers"); 1 cube stands for a when there are too many
     function build(B, a, nmA, nmB) {
       const n = B / a, small = B <= 60 && a <= 12, C = g => () => tamCubes({ a, B, n, one: !small }, g), fA = nmA ? ` for ${nmA}` : '', fB = nmB ? ` for ${nmB}` : '';
-      return small ? [{ text: `Build a tower of ${a} cubes${fA}. Count out ${B} cubes${fB}.`, pic: C({ red: 1, pile: B }) }, { text: `Use the ${B} cubes to build towers of ${a}.`, pic: C({ red: 1, tw: 'first' }) }, { text: `Count the towers of ${a}.`, pic: C({ red: 1, tw: 'first', cap: '? towers' }) }]
-        : [{ text: `Let 1 cube stand for ${fmt(a)}. Put 1 red cube${fA}.`, pic: C({ red: 1 }) }, { text: `Put blue cubes in a row. Count in ${fmt(a)}s to ${fmt(B)}.`, pic: C({ red: 1, tw: 'first' }) }, { text: 'Count the blue cubes.', pic: C({ red: 1, tw: 'first', cap: '? cubes' }) }];
+      return small ? [{ text: `Build a tower of ${a} cubes${fA}. Count out ${B} cubes${fB}.`, pic: C({ red: 1, pile: B }) }, { text: `Use the ${B} cubes to build towers of ${a}.`, pic: C({ red: 1, tw: 'all' }) }, { text: `Count the towers of ${a}.`, pic: C({ red: 1, tw: 'all', cap: '? towers' }) }]
+        : [{ text: `Let 1 cube stand for ${fmt(a)}. Put 1 red cube${fA}.`, pic: C({ red: 1 }) }, { text: `Put blue cubes in a row. Count in ${fmt(a)}s to ${fmt(B)}.`, pic: C({ red: 1, tw: 'all' }) }, { text: 'Count the blue cubes.', pic: C({ red: 1, tw: 'all', cap: '? cubes' }) }];
     }
     // multiplier: n = B ÷ a (n asked)
     function multiplier(B, a, nmA, nmB, u, money, eq, what) {
@@ -30368,14 +30413,14 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         { text: `Draw a short bar for ${nmA}: ${A}.`, pic: P({ sm: 'bar' }) },
         { text: `Draw a long bar for ${nmB}: ${BB}.`, pic: P({ sm: 'bar', big: 'whole' }) },
         { text: `How many bars of ${fmt(a)} fit in ${fmt(B)}? Find ${fmt(B)} ÷ ${fmt(a)}.`, pic: last },
-        { text: `So ${eq ? 'finish the equation. Write' : 'write'} ${what}.`, pic: last }]));
+        { text: `So ${eq ? 'finish the equation. Write' : 'write'} ${what}.`, pic: last }]), { a, n: B / a, B, nmA, nmB, u, money });
     }
     // equation: B = n × a, all known
     function equation(B, n, a, nmA, nmB, last) {
       const o = { a, n, B, nmA, nmB, one: !cubes(a, n) }, P = g => () => tamBars(o, g), C = g => () => tamCubes({ ...o, B: 99 }, g), fA = nmA ? ` for ${nmA}` : '', fB = nmB ? ` for ${nmB}` : '', end = P({ sm: 'bar', big: 'parts', cap: fmt(B) });
       return ret('equation', [{ text: o.one ? `Let 1 cube stand for ${a}. Put 1 red cube${fA}.` : `Build a tower of ${a} cubes${fA}.`, pic: C({ red: 1 }) }, { text: o.one ? `Put ${n} blue cubes in a row${fB}.` : `Build ${n} towers of ${a}${fB}.`, pic: C({ red: 1, tw: 'all' }) }, { text: `Check that the ${n} ${o.one ? 'cubes' : 'towers'} make ${B}.`, pic: C({ red: 1, tw: 'all', cap: fmt(B) }) }],
         (nmA ? open(o, `${a} and ${n} times`, fmt(a), `${n} times`) : []).concat([{ text: `Draw a bar for ${nmA ? `${nmA}: ` : ''}${a}.`, pic: P({ sm: 'bar' }) }, { text: `Draw ${n} bars of ${a}${fB}. Together they make ${B}.`, pic: end },
-          { text: 'The big number = how many times × the small number.', pic: end }, { text: last, pic: end }]));
+          { text: 'The big number = how many times × the small number.', pic: end }, { text: last, pic: end }]), { a, n, B, nmA, nmB });
     }
     // ---- 1. sentences with numbers only
     const pre = sents.slice(0, -1).join(' '), last = sents[sents.length - 1];
@@ -30400,13 +30445,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (allS.length === 2) {
         if (quick || B > 60) return null;
         const [a1, a2] = facs, nMax = Math.max(B / a1, B / a2), h = Math.max(a1, a2), C = (a, g) => () => tamCubes({ a, n: B / a, B, nMax, hMax: h, noRed: 1 }, g);
-        return ret('two-ways', [{ text: `Count out ${B} cubes.`, pic: C(h, { pile: B }) }, { text: `Build towers of ${a1}. Count the towers.`, pic: C(a1, { tw: 'first', cap: '? towers' }) }, { text: `Now break them into towers of ${a2}. Count the towers.`, pic: C(a2, { tw: 'first', cap: '? towers' }) }],
-          [{ text: `Draw a long bar for ${B}.`, pic: () => tamTwo(B, facs, 0) }, { text: `How many bars of ${a1} fit in ${B}? ${B} = ? × ${a1}.`, pic: () => tamTwo(B, facs, 1) }, { text: `How many bars of ${a2} fit in ${B}? ${B} = ? × ${a2}.`, pic: () => tamTwo(B, facs, 2) }, { text: 'So write the missing number in each sentence.', pic: () => tamTwo(B, facs, 2) }]);
+        return ret('two-ways', [{ text: `Count out ${B} cubes.`, pic: C(h, { pile: B }) }, { text: `Build towers of ${a1}. Count the towers.`, pic: C(a1, { tw: 'all', cap: '? towers' }) }, { text: `Now break them into towers of ${a2}. Count the towers.`, pic: C(a2, { tw: 'all', cap: '? towers' }) }],
+          [{ text: `Draw a long bar for ${B}.`, pic: () => tamTwo(B, facs, 0) }, { text: `How many bars of ${a1} fit in ${B}? ${B} = ? × ${a1}.`, pic: () => tamTwo(B, facs, 1) }, { text: `How many bars of ${a2} fit in ${B}? ${B} = ? × ${a2}.`, pic: () => tamTwo(B, facs, 2) }, { text: 'So write the missing number in each sentence.', pic: () => tamTwo(B, facs, 2) }], { B, fs: facs });
       }
       const a = facs[0], o = { a, B, n: B / a }, P = g => () => tamBars(o, g), end = P({ sm: 'bar', big: 'copies', cap: '? times' });
-      if (quick) return ret('multiplier', [], [{ text: `Draw a long bar for ${fmt(B)}. How many bars of ${fmt(a)} fit in it?`, pic: end }]);
+      if (quick) return ret('multiplier', [], [{ text: `Draw a long bar for ${fmt(B)}. How many bars of ${fmt(a)} fit in it?`, pic: end }], { a, n: B / a, B });
       return ret('multiplier', build(B, a), [{ text: `Draw a bar for ${fmt(a)}.`, pic: P({ sm: 'bar' }) }, { text: `Under it, draw a long bar for ${fmt(B)}.`, pic: P({ sm: 'bar', big: 'whole' }) },
-        { text: `How many bars of ${fmt(a)} fit in ${fmt(B)}? Find ${fmt(B)} ÷ ${fmt(a)}.`, pic: end }, { text: `So write how many times${divW ? ' and the division' : ''}.${eqW ? ' Then write the equation.' : ''}`, pic: end }]);
+        { text: `How many bars of ${fmt(a)} fit in ${fmt(B)}? Find ${fmt(B)} ÷ ${fmt(a)}.`, pic: end }, { text: `So write how many times${divW ? ' and the division' : ''}.${eqW ? ' Then write the equation.' : ''}`, pic: end }], { a, n: B / a, B });
     }
     // "Link 4 and 12 in 2 ways. 12 is more than 4. 12 is times the size of 4."
     if (!quick && (m = /^Link (\d+) and (\d+) in 2 ways\. (\d+) is more than (\d+)\. (\d+) is times the size of (\d+)\.$/.exec(w))) {
