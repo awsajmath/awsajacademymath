@@ -2498,7 +2498,7 @@
       pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
         SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (MS) MS.pages.forEach((pg, mi) => { const pr = pg.getBoundingClientRect();
-      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = qRect(el);
         SMAP.push({ q: el.dataset.q, p: msPage0 + mi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
@@ -2648,6 +2648,11 @@
   // HTML sheet: the problem map (L.sheetMap) is measured from the PDF, whose layout can differ from the web page
   // (fonts, pictures that load late). Measure each problem where it really is on the shown page, and again whenever
   // the page re-lays itself out (fonts, pictures, size), then move the frame to match.
+  // a problem's place on its page; a Mastery "Finish it" problem has its working space beside it, so both are in the frame
+  function qRect(el) {
+    const r = el.getBoundingClientRect(), n = el.nextElementSibling; if (!n || !n.matches('.ms-c.wk')) return r;
+    const w = n.getBoundingClientRect(); return { top: r.top, bottom: Math.max(r.bottom, w.bottom), left: r.left, right: w.right, height: r.height };
+  }
   function remapHtmlPage(i) {
     const pg = sheetPages[i], fr = pg && pg.el.querySelector('.hframe'), d = fr && fr.contentDocument;
     const page = d && d.querySelector('.page'); if (!page) return;
@@ -2658,7 +2663,7 @@
     const out = k && hr.width && hr.height;
     let moved = false;
     page.querySelectorAll('[data-q]').forEach(el => {
-      const r = el.getBoundingClientRect(); if (!r.height) return;
+      const r = qRect(el); if (!r.height) return;
       const q = el.dataset.q, v = out
         ? { t: (ir.top + r.top * k - hr.top) / hr.height, b: (ir.top + r.bottom * k - hr.top) / hr.height, l: (ir.left + r.left * k - hr.left) / hr.width, r: (ir.left + r.right * k - hr.left) / hr.width }
         : { t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width };
