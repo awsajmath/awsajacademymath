@@ -174,7 +174,18 @@ def online(it, e):
         if k in o:
             if o[k] is None: it.pop(k, None)
             else: it[k] = o[k]
-    if e.get('prompt'): it['prompt'] = e['prompt']
+    if e.get('prompt'):
+        for k in ('help', 'read_aloud'):                                # new words: read aloud too
+            t = it.get(k)
+            if not t or e['prompt'] in t: continue
+            old = next((o for o in (it.get('prompt'), e.get('q')) if o and o in t), None)
+            it[k] = t.replace(old, e['prompt']) if old else re.sub(r'^Say: "[^"]*"', lambda m: f'Say: "{e["prompt"]}"', t)
+        it['prompt'] = e['prompt']
+    if e.get('say'): it['help'] = it['read_aloud'] = e['say']
+    if 'line' in e:                                                     # the answer line on the page changed
+        it['answer_line'] = e['line'] or None
+        for k in ('help', 'read_aloud'):
+            if it.get(k): it[k] = re.sub(r' Read the answer line: "[^"]*"\.', f' Read the answer line: "{e["line"].replace("___", "blank")}".' if e['line'] else '', it[k])
     if e.get('full'): it['answer_full'] = it['paper_answer'] = e['full']
 
 
@@ -187,11 +198,22 @@ def circle_all(it):
         it.update(answer='; '.join(right), accept=right, multi=True)
 
 
-def teacher_row(h, num, e):
+def say_blanks(it):
+    """rule 3: a blank in the question is read as "blank", not left out ("The is bigger than the")."""
+    p = str(it.get('prompt') or '')
+    if '___' not in p: return
+    rx = r'\s*'.join('(?:blank)?' if w == '___' else re.escape(w) + ('?' if re.fullmatch(r'\W', w) else '') for w in re.findall(r'___+|\w+|[^\w\s]', p.replace('_' * 4, '___')))
+    for k in ('help', 'read_aloud'):
+        t = it.get(k) or ''
+        if 'blank' in t or '___' in t: continue
+        it[k] = re.sub(rx + r'\.?', lambda m: p.replace('___', 'blank'), t, count=1)
+
+
+def teacher_row(h, num, e, say=None):
     """the question's row in the key's teacher table: its answer and what counts as right."""
     o = e.get('online') or {}
     typed = [a for a in o.get('accept') or [] if o.get('form') != 'paper']
-    if not (e.get('full') or typed): return h
+    if not (e.get('full') or typed or say): return h
     i = h.find('<div class="knotes"')
     if i < 0: return h
     for t in re.finditer(r'<table class="kt">.*?</table>', h[i:], re.S):
@@ -204,6 +226,9 @@ def teacher_row(h, num, e):
             if e.get('full'): put[hd.index('Answer')] = e['full']
             c = next((k for k, x in enumerate(hd) if x.startswith(('Counts as right', 'Accepted forms'))), None)
             if c is not None and typed: put[c] = ('all of: ' if o.get('multi') else '') + ' · '.join(typed[:4])
+            if say:
+                k = hd.index('Read aloud') if 'Read aloud' in hd else -1        # new words: the teacher reads the new ones
+                if 0 <= k < len(td) and plain(td[k].group(2)) != say: row = row[:td[k].start(2)] + H.escape(say) + row[td[k].end(2):]; td = list(re.finditer(r'(<td\b[^>]*>)(.*?)(</td>)', row, re.S))
             for k in sorted(put, reverse=True):
                 if k < len(td): m = td[k]; row = row[:m.start()] + m.group(1) + H.escape(str(put[k]), quote=False) + m.group(3) + row[m.end():]
             a = i + t.start() + r.start()
@@ -238,18 +263,22 @@ def fix_dir(d, table, write=True, log=print):
         cg, ch = cells(g), cells(h)
         if len(cg) != len(ch): raise ValueError(f'{kf}: {len(ch)} questions, the student page has {len(cg)}')
         if len(cg) > len(its): its = p1 + its
-        for it in its: circle_all(it)
+        for it in its: circle_all(it); say_blanks(it)
         rows = []
         for n in range(len(cg) - 1, -1, -1):
             (a, z), (ka, kz) = cg[n], ch[n]; c = g[a:z]; e = table.get(sig(c))
-            if e is None: h = h[:ka] + points(h[ka:kz]) + h[kz:]; continue
+            if e is None:
+                h = h[:ka] + points(h[ka:kz]) + h[kz:]
+                if n < len(its) and '___' in str(its[n].get('prompt')): rows.append((number(c), {}, its[n].get('read_aloud')))
+                continue
             try:
                 g = g[:a] + student(c, e.get('student')) + g[z:]
                 h = h[:ka] + key_cell(h[ka:kz], e, sig(c) == e.get('sig_now')) + h[kz:]
             except ValueError as x: raise ValueError(f'{os.path.basename(d)}/{base} question {number(c)}: {x}')
             if n < len(its): online(its[n], e)
-            rows.append((number(c), e))
-        for num, e in rows: h = teacher_row(h, num, e)
+            new = 'line' in e or e.get('prompt') or n < len(its) and '___' in str(its[n].get('prompt'))
+            rows.append((number(c), e, its[n].get('read_aloud') if new and n < len(its) else None))
+        for num, e, say in rows: h = teacher_row(h, num, e, say)
         places = SW.get((os.path.basename(d), base))
         if places:                                                     # questions above the grade: another one in their place (swap_questions.py)
             tg = J.get('grade') or (re.search(r'-(pk|k|g\d)$', os.path.basename(d)) or re.search(r'^(pk|k|g\d)-', os.path.basename(d)) or ['', ''])[1]

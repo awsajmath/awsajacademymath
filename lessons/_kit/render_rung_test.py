@@ -23,6 +23,7 @@ lesson and the read-aloud line, and a class record. Gate: render_unit_test.gate 
 (answers recomputed, true sentences stay true, forms differ, language), the student page words, check_test_layout.py.
 Output: lessons/tests/rung-<strand>-<grade>/ (Decimals and Percents: rung-decimals-percents-<grade>/).
 """
+import collections
 import os, re, sys, json, time, glob, math, zlib, html as H
 
 B = os.path.dirname(os.path.abspath(__file__))
@@ -815,8 +816,8 @@ def same_questions(r, R):
         h = open(os.path.join(OUT, R['slug'], f'rung-{f}.html'), encoding='utf-8').read()
         b = [(x['prompt'], str(x['source_lesson']['problem'])) for x in v[f]['items']]
         if len(a) != len(b) or any(x[1] != y[1] or RU.plain(x[0]) != RU.plain(y[0]) for x, y in zip(a, b)): return False
-        texts = re.findall(r'<text [^>]*>[^<]*</text>', ''.join(x[2] for x in a))
-        if any(x not in h for x in texts): return False
+        words = lambda s: collections.Counter(re.findall(r'<text [^>]*>([^<]*)</text>', s))
+        if words(''.join(x[2] for x in a)) - words(h): return False
     return True
 
 
