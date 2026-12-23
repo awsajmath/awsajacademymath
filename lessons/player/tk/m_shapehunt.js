@@ -316,6 +316,14 @@
     return { eq: () => `<span class="eq-op">Match each thing to its shape.</span>`, steps, hint: 'Drag each thing onto its shape.', hidden: true };
   }
 
+  // Try it by hand (tk/shapes2d.js): touch the things that are the shape; matching is a choice for each thing
+  function handOf(p, X) {
+    const s = JSON.parse(X.ctx.start || 'null'), st = p.steps, last = st[st.length - 1]; if (!s) return;
+    const ask = s.ask >= 0 ? s.ask : -1, hit = s.objs.map((o, i) => i).filter(i => s.objs[i].want === ask);
+    if (ask >= 0 && s.objs.length > 1 && hit.length && hit.length < s.objs.length) { const K = US(s.shapes[ask].key); last.try = X.move({ t: 'pick', one: hit.length < 2, ask: hit.length > 1 ? `Tap all the things that are ${esc(plural(K))}.` : `Tap the thing that is ${esc(aan(K))}.`, places: c => s.objs.map((o, i) => { const e = X.els(c.v.box, `[data-o="${i}"] rect`)[0], r = e && X.boxOf(e); return r && Object.assign(r, { ok: hit.includes(i), l: o.name }); }).filter(Boolean) }); }
+    else if (ask < 0) { const K = s.shapes.map(z => aan(US(z.key))).filter((v, i, a) => a.indexOf(v) === i); if (K.length > 1 && K.length < 6) st.forEach(q => { const L = s.objs.filter(o => o.want >= 0 && new RegExp(`\\bThe ${o.name} is `).test(X.text(q.say))); if (L.length) q.try = { ask: L.map(o => `The ${esc(o.name)} is [[${K.join('|')}:${aan(US(s.shapes[o.want].key))}]].`).join(' ') }; }); }
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, handOf);
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { shapehunt: ['🔎 Shape hunt', c => TK.open('shapehunt', c)] });
 })();

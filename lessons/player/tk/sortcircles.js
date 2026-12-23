@@ -388,6 +388,25 @@
     keeps, parse, geo, plan,
   };
   if (window.AwsajShapeShow && AwsajShapeShow.hook) AwsajShapeShow.hook(def);      // a set-up with task: the slide's own picture (tk/shapes2d.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the ones that go in a circle. Dragging cards stays for a problem with no steps. */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n } = c, A = D.at, B = P.at || [], m = /^(?:Now )?[Ff]ind ([^:]*): (.*)\.$/.exec(say);
+    const H = w => c.all[0].split(/(?<=\.) /).find(z => z.toLowerCase().startsWith(w.toLowerCase())) || 'Find the ones that do not fit.';
+    if (A && m) {
+      const nw = A.map((_, j) => j).filter(j => A[j] >= 0 && !(B[j] >= 0)), left = A.map((_, j) => j).filter(j => !(B[j] >= 0)), w = AT.esc(m[1]);
+      if (!nw.length) return null; if (nw.length === left.length && left.length < 2) return false;
+      return { ask: `Which ${nw.length > 1 ? 'ones are' : 'one is'} ${w}? Tap ${nw.length > 1 ? 'them' : 'it'}.`, cand: left.map(j => ({ id: j, q: `[data-k="${j}"]` })), ans: nw, hint: H(m[1]), dm: Object.assign({}, P, { hi: [], ans: [] }), alt: `How many are ${w}? [[${nw.length}]]` };
+    }
+    if (D.it && P.it && m) {
+      const old = z => P.it.find(q => q.id === z.id), nw = D.it.filter(z => { const q = old(z); return q && (q.x !== z.x || q.y !== z.y); }).map(z => z.id), done = P.it.filter(q => c.Ds.slice(0, i).some((E, k) => k && E.it && c.Ds[k - 1].it && E.it.some(z => z.id === q.id && c.Ds[k - 1].it.some(y => y.id === z.id && (y.x !== z.x || y.y !== z.y))))).map(q => q.id), left = P.it.filter(q => !done.includes(q.id)), w = AT.esc(m[1]);
+      if (!nw.length) return null; if (nw.length === left.length && left.length < 2) return false;
+      return { ask: `Which ${nw.length > 1 ? 'ones are' : 'one is'} ${w}? Tap ${nw.length > 1 ? 'them' : 'it'}.`, cand: left.map(q => ({ id: q.id, r: [q.x - q.R - 6, q.y - q.R - 28, 2 * q.R + 12, 2 * q.R + 34] })), ans: nw, hint: H(m[1]), alt: `How many are ${w}? [[${nw.length}]]` };
+    }
+    if (i === n - 1 && c.m && /^(Circle |Horizontal: )/.test(say)) return false;
+    const q = AT.count(c.html) || AT.words(c.html); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
   const open = c => TK.open('sortcircles', c);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { sortcircles: ['⭕ Sort circles', open] });
