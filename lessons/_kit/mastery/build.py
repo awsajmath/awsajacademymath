@@ -6,7 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
-import column, fracadd, fracmul, fraccmp, decimals
+import column, fracadd, fracmul, fraccmp, decimals, percent
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -18,9 +18,10 @@ SIGN = 'Write <, > or =. ', '<span class="ms-ask">Write &lt;, &gt; or =.</span>'
 
 
 def prob(p):
-    d = dict(prompt=(SIGN[1] if re.fullmatch(r'[\d /.,]+ ___ [\d /.,]+', p['prompt']) else '') + T(keep(p['prompt'])).replace(' first: ', ' first:<br>'), q=p['q'], text=(SIGN[0] if re.fullmatch(r'[\d /.,]+ ___ [\d /.,]+', p['prompt']) else '') + plain(p['prompt']), ck=[T(x) for x in p['how']], how=[fill(x) for x in p['how']],
+    d = dict(prompt=(SIGN[1] if re.fullmatch(r'[\d /.,%]+ ___ [\d /.,%]+', p['prompt']) else '') + T(keep(p['prompt'])).replace(' first: ', ' first:<br>'), q=p['q'], text=(SIGN[0] if re.fullmatch(r'[\d /.,%]+ ___ [\d /.,%]+', p['prompt']) else '') + plain(p['prompt']), ck=[T(x) for x in p['how']], how=[fill(x) for x in p['how']],
                 done=p['done'], ans=T(p['ans']), atext=p['ans'], tools=p['tools'], say=list(p['say']), pic=p['pic'], make=p['make'], see=p['see'])
     if p.get('sum'): d['sum'] = p['sum']      # [the bare sum, its answer, a story's last line]: for a tool that cannot read the words
+    if p.get('fig'): d['fig'] = p['fig']      # [before, after]: the Steps' own picture
     return d
 
 
@@ -45,7 +46,7 @@ def page(h):
 
 def main():
     stale = []
-    for m in (column, fracadd, fracmul, fraccmp, decimals): LESSONS.update(m.lessons())
+    for m in (column, fracadd, fracmul, fraccmp, decimals, percent): LESSONS.update(m.lessons())
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'

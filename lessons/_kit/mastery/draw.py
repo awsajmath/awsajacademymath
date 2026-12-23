@@ -142,7 +142,7 @@ def cols(rows, op='×', names='HTO', x=48, y=6, s=34, lit=(), fz=25, under=None,
 
 def chart(name, example, cards, bad, say):
     """the anchor chart: 3 steps, each with its words and its picture, then Watch out and Say it"""
-    short = len(re.sub(r'<[^>]+>', '', T(example))) + len(name) < 62
+    short = len(re.sub(r'<[^>]+>', '', T(example))) + len(name) < 54
     return (f'<div class="ms-chart{" in" if short else ""}"><div class="ms-ah"><small>ANCHOR CHART</small>{name}</div>'
             f'<div class="ms-ex"><span class="ms-exl">Example</span> {T(example)}</div><div class="ms-dg">'
             + ''.join(f'<div><h4><i>{i + 1}</i>{t}</h4><p>{T(p)}</p>{v}</div>' for i, (t, p, v) in enumerate(cards))
