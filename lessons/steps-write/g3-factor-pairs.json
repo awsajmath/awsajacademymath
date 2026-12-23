@@ -270,7 +270,8 @@
    "32 ÷ 4 = 8."
   ],
   "answer": "The missing numbers are 7 and 32.",
-  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+  "note": "Exit key is empty in the lesson data; the answer follows the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"]]}, {"k": "line", "lo": 0, "hi": 35, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35], "jumps": [[0, 5, "5"], [5, 10, "5"], [10, 15, "5"], [15, 20, "5"], [20, 25, "5"], [25, 30, "5"], [30, 35, "5"], [0, 5, "1", "b"], [5, 10, "2", "b"], [10, 15, "3", "b"], [15, 20, "4", "b"], [20, 25, "5", "b"], [25, 30, "6", "b"], [30, 35, "7", "b"]]}, {"k": "arr", "r": 8, "c": 4, "as": "dot", "top": "8 rows of 4"}, {"k": "eq", "rows": ["5 × 7 = 35", "32 ÷ 4 = 8"]}]
  },
  "exit-1": {
   "goal": "We find: the factor pairs of 20 for the rainbow.",

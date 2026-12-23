@@ -13,7 +13,10 @@
    "2 places: 100.",
    "6.2 × 100 = 620."
   ],
-  "answer": "6.2 × 100 = 620."
+  "answer": "6.2 × 100 = 620.",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× 100", "620"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "6.2"], ["× ?", "620"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {}]}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}], "gone": {"O": 6, "t": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 6, "O": 2}, {"H": 6, "T": 2}], "gone": {"T": 6, "O": 2}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 6, "t": 2}, {"T": 6, "O": 2}, {"H": 6, "T": 2}]}]
  },
  "wedo-1": {
   "goal": "We find: the missing numbers.",
@@ -28,15 +31,17 @@
    "3 places: 1,000.",
    "2 places: 100."
   ],
-  "answer": "1,000. 100."
+  "answer": "1,000. 100.",
+  "keep": [{"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× 1,000", "4,300"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ 100", "0.43"]], "move": [0, 1]}, {"k": "eq", "rows": ["4.3 × [1,000] = 4,300", "43 ÷ [100] = 0.43"]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× ?", "4,300"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["", "4.3"], ["× ?", "4,300"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {}]}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {"T": 4, "O": 3}], "gone": {"O": 4, "t": 3}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"T": 4, "O": 3}, {"H": 4, "T": 3}], "gone": {"T": 4, "O": 3}}, {"k": "pv", "cols": "Th H T O . t", "cnt": [{"O": 4, "t": 3}, {"T": 4, "O": 3}, {"H": 4, "T": 3}, {"Th": 4, "H": 3}]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]]}, {"k": "pv", "cols": "T O . t h", "rows": [["", "43"], ["÷ ?", "0.43"]], "move": [0, 1]}]
  },
  "wedo-2": {
   "goal": "We find: the start number in ? ÷ 100 = 0.594.",
   "steps": [
    "Write 0.594 in a place value chart.",
    "Undo ÷ 100 with × 100: each digit moves 2 places left.",
-   "5 tenths become 5 tens. The start number is 59.4.",
-   "Check: 59.4 ÷ 100 = 0.594.",
+   "5 tenths become 5 tens. 9 hundredths become 9 ones. 4 thousandths become 4 tenths.",
    "So 59.4 ÷ 100 = 0.594."
   ],
   "why": "0.594 × 100 = 59.4, and 59.4 ÷ 100 takes it back.",
@@ -45,7 +50,10 @@
    "2 places left.",
    "The start is 59.4."
   ],
-  "answer": "59.4 ÷ 100 = 0.594."
+  "answer": "59.4 ÷ 100 = 0.594.",
+  "keep": [{"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "??.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "59.4"]], "hl": ["T", "O", "t"]}, {"k": "eq", "rows": ["[59.4] ÷ 100 = 0.594"]}],
+  "seePics": [{"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", ""]]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "??.?"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.594"], ["× 100", "59.?"]], "hl": ["t"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "59.?"], ["÷ 100", "0.594"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {}]}, {"k": "eq", "rows": ["? ÷ 100 = 0.594", "0.594 × 100 = ?"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 1, "O": 1, "t": 1}], "gone": {"t": 1, "h": 1, "th": 1}}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"t": 5, "h": 9, "th": 4}, {"T": 5, "O": 9, "t": 4}], "gone": {"t": 5, "h": 9, "th": 4}, "hl": ["T", "O", "t"]}, {"k": "pv", "cols": "T O . t h th", "cnt": [{"T": 5, "O": 9, "t": 4}], "rows": ["??.?"]}]
  },
  "youdo-0": {
   "goal": "We find: how the digits moved, and the missing number.",
@@ -61,7 +69,10 @@
    "That is × 10.",
    "8.1 × 10 = 81."
   ],
-  "answer": "1 place to the left. 8.1 × 10 = 81."
+  "answer": "1 place to the left. 8.1 × 10 = 81.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [0]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× 10", "81"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "8.1"], ["× ?", "81"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]]}],
+  "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}], "gone": {"O": 8, "t": 1}}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 8, "O": 1}], "rows": ["81"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 8, "t": 1}, {"T": 8, "O": 1}]}]
  },
  "youdo-1": {
   "goal": "We find: the missing number in 5.6 × ? = 560.",
@@ -77,7 +88,10 @@
    "2 places: 100.",
    "5.6 × 100 = 560."
   ],
-  "answer": "5.6 × 100 = 560."
+  "answer": "5.6 × 100 = 560.",
+  "keep": [{"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× 100", "560"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]]}, {"k": "pv", "cols": "H T O . t", "rows": [["", "5.6"], ["× ?", "560"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {}]}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {"T": 5, "O": 6}], "gone": {"O": 5, "t": 6}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"T": 5, "O": 6}, {"H": 5, "T": 6}], "gone": {"T": 5, "O": 6}}, {"k": "pv", "cols": "H T O . t", "cnt": [{"O": 5, "t": 6}, {"T": 5, "O": 6}, {"H": 5, "T": 6}]}]
  },
  "exit-0": {
   "goal": "We find: the missing number in 7.7 × ? = 770.",
@@ -128,7 +142,10 @@
    "1 place: 10.",
    "72 ÷ 10 = 7.2."
   ],
-  "answer": "72 ÷ 10 = 7.2."
+  "answer": "72 ÷ 10 = 7.2.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "÷ 10"], ["2 places", "÷ 100"], ["3 places", "÷ 1,000"]], "hr": [0]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ 10", "7.2"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "72"], ["÷ ?", "7.2"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {}]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {"O": 7, "t": 2}], "gone": {"T": 7, "O": 2}}, {"k": "pv", "cols": "T O . t", "cnt": [{"O": 7, "t": 2}], "rows": ["7.2"]}, {"k": "pv", "cols": "T O . t", "cnt": [{"T": 7, "O": 2}, {"O": 7, "t": 2}]}]
  },
  "warm-0": {
   "goal": "We find: 6 × 9 = ?",
@@ -173,7 +190,8 @@
    "Each digit moves 1 place left.",
    "4.3 × 10 = 43."
   ],
-  "answer": "4.3 × 10 = 43."
+  "answer": "4.3 × 10 = 43.",
+  "keep": [{"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", ""]]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "T O . t", "rows": [["", "4.3"], ["× 10", "43"]], "ring": [[1, "T"], [1, "O"]]}]
  },
  "youdo-4": {
   "goal": "We find: the start numbers. ? × 10 = 6.5 and ? ÷ 1,000 = 0.024.",
@@ -188,7 +206,10 @@
    "6.5 ÷ 10 = 0.65.",
    "0.024 × 1,000 = 24."
   ],
-  "answer": "0.65 and 24."
+  "answer": "0.65 and 24.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "0.65"]], "move": [0, 1]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024", "0.024 × 1,000 = ?"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "24"]], "move": [0, 1]}, {"k": "eq", "rows": ["[0.65] × 10 = 6.5", "[24] ÷ 1,000 = 0.024"]}],
+  "seePics": [{"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", ""]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "_.??"]], "move": [0, 1]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "_.65"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "6.5"], ["÷ 10", "?.65"]]}, {"k": "pv", "cols": "O . t h", "rows": [["", "0.6?"], ["× 10", "6.5"]], "move": [0, 1]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "??"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {}]}, {"k": "eq", "rows": ["? × 10 = 6.5", "6.5 ÷ 10 = ?"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 1, "h": 1}], "gone": {"O": 1, "t": 1}}, {"k": "pv", "cols": "O . t h", "cnt": [{"O": 6, "t": 5}, {"t": 6, "h": 5}], "gone": {"O": 6, "t": 5}, "hl": ["t", "h"]}, {"k": "pv", "cols": "O . t h", "cnt": [{"t": 6, "h": 5}], "rows": ["?.??"]}, {"k": "eq", "rows": ["? ÷ 1,000 = 0.024"]}, {"k": "pv", "cols": "T O . t h th", "rows": [["", "0.024"], ["× 1,000", "??"]], "move": [0, 1]}]
  },
  "youdo-5": {
   "goal": "We decide: true or false for each one.",

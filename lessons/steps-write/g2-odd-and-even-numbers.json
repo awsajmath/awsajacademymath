@@ -80,10 +80,10 @@
  "exit-0": {
   "goal": "We decide: is 15 odd or even.",
   "steps": [
-   "Draw 15 dots in pairs: 2 in each column.",
+   "Look at the 15 dots. They are in pairs: 2 in each column.",
    "Draw a loop around each pair.",
-   "Count the loops: 7 pairs.",
-   "1 dot is left over.",
+   "Count the loops: 7.",
+   "Look at the last dot. Does it have a partner?",
    "So 7 pairs, 1 left over. 15 is odd."
   ],
   "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
@@ -94,7 +94,8 @@
    "15 is odd."
   ],
   "answer": "7 pairs. 1 left over. 15 is odd.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["col", ["cu", [[8, "b"]], {"per": 11}], ["cu", [[7, "b"]], {"per": 11}]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"], "lab": ["1", "2", "3", "4", "5", "6", "7"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]]]]}, {"k": "gk", "p": [["grp", 7, 2, {"k": "ring", "c": ["b"]}], ["cu", [[1, "r"]], {"lab": "1 left over"}]]}]
  },
  "exit-1": {
   "goal": "We find: 18 as a doubles fact.",

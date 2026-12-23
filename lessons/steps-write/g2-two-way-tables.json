@@ -75,7 +75,8 @@
    "Count in 10s to 100.",
    "60 dh."
   ],
-  "answer": "60 dh"
+  "answer": "60 dh",
+  "keep": [{"k": "open", "stops": ["40 dh", "100 dh"], "jumps": []}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"]]}, {"k": "open", "stops": ["40 dh", "50 dh", "60 dh", "70 dh", "80 dh", "90 dh", "100 dh"], "jumps": [[0, 1, "10 dh"], [1, 2, "10 dh"], [2, 3, "10 dh"], [3, 4, "10 dh"], [4, 5, "10 dh"], [5, 6, "10 dh"], [0, 6, "60 dh", "b"]]}]
  },
  "exit-0": {
   "goal": "We find: how many more children chose Football than Rugby.",

@@ -100,7 +100,7 @@
    "Start at 348. The next ten is 350.",
    "Jump 1: 348 + 2 = 350.",
    "7 is 2 and 5, so 5 is left.",
-   "Jump 2: 350 + 5 = 355.",
+   "Jump 2: 5 more from 350.",
    "So 348 + 7 = 355."
   ],
   "why": "348 needs 2 to make 350, so we split 7 into 2 and 5.",
@@ -110,7 +110,8 @@
    "350 + 5 = 355."
   ],
   "answer": "+2 to 350, +5 to 355. 348 + 7 = 355.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "ring": [350], "pts": [[348, "start", "r"]]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "jumps": [[348, 350, "+2"]]}, {"k": "gk", "p": [["pw", "7", ["2", "5"]]]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350], "jumps": [[348, 350, "+2"], [350, 355, "+5"]], "ask": [355]}, {"k": "line", "lo": 346, "hi": 356, "step": 1, "lab": [348, 350, 355], "jumps": [[348, 350, "+2"], [350, 355, "+5"]]}]
  },
  "ido-1": {
   "goal": "We find: 418 + 7 with 2 jumps.",

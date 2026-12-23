@@ -12,14 +12,15 @@
    "Count in 4s.",
    "3 rows of 4 is 12."
   ],
-  "answer": "3 rows of 4 is 12."
+  "answer": "3 rows of 4 is 12.",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, 0, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["4, 8, [12]", "3 rows of 4 = 12"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: each area. Are they the same?",
   "steps": [
-   "Shape A: count each row: 4 + 2 = 6 square units.",
-   "Shape B: 2 rows of 3. Count in 3s: 3, 6. B is 6 square units.",
-   "So 6 and 6: they are the same. Each area is 6 square units."
+   "Shape A: add the squares in each row: 4 + 2.",
+   "Shape B has 2 rows of 3. Count in 3s. The first row ends on 3.",
+   "So 4 + 2 = 6 and 3 + 3 = 6. A and B are the same. Each area is 6 square units."
   ],
   "why": "Area is how many squares cover a shape. We count each shape, then compare the numbers.",
   "say": [
@@ -27,7 +28,8 @@
    "The areas are the same.",
    "Each is 6 square units."
   ],
-  "answer": "Each area is 6 square units. The areas are the same."
+  "answer": "Each area is 6 square units. The areas are the same.",
+  "keep": [0, 1, [{"k": "gk", "p": [["row", ["col", ["t", "A", "k", 26], ["grid", 4, 2, {"f": [[0, 0, "b"], [1, 0, "b"], [2, 0, "b"], [3, 0, "b"], [0, 1, "b"], [1, 1, "b"]]}]], ["col", ["t", "B", "k", 26], ["grid", 3, 2, {"f": [[0, 0, "b"], [0, 1, "b"], [1, 0, "b"], [1, 1, "b"], [2, 0, "b"], [2, 1, "b"]]}]], {"gap": 60}]]}, {"k": "eq", "rows": ["A: 4 + 2 = 6      B: 3 + 3 = 6", "Each area = 6 square units"], "size": 30}]]
  },
  "wedo-0": {
   "goal": "We find: how many more squares to shade to make 11.",
@@ -42,7 +44,8 @@
    "I need 11.",
    "I shade 5 more."
   ],
-  "answer": "Shade 5 more squares (6 + 5 = 11)."
+  "answer": "Shade 5 more squares (6 + 5 = 11).",
+  "keep": [[{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}]}, {"k": "eq", "rows": ["5 + 1 = 6"], "size": 36}], [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}]}, {"k": "eq", "rows": ["11 − 6 = ?"], "size": 36}], [{"k": "grid", "x": [0, 7], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 3], [2, 3], [2, 4], [1, 4]], "c": "b"}, {"p": [[2, 3], [3, 3], [3, 4], [2, 4]], "c": "b"}, {"p": [[3, 3], [4, 3], [4, 4], [3, 4]], "c": "b"}, {"p": [[4, 3], [5, 3], [5, 4], [4, 4]], "c": "b"}, {"p": [[5, 3], [6, 3], [6, 4], [5, 4]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "b"}, {"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "y"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "y"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "y"}, {"p": [[5, 2], [6, 2], [6, 3], [5, 3]], "c": "y"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "y"}]}, {"k": "eq", "rows": ["11 − 6 = 5", "5 more squares"], "size": 32}]]
  },
  "wedo-2": {
   "goal": "We find: the shapes with an area of 10 square units.",
@@ -92,7 +95,8 @@
    "I shade 5 more."
   ],
   "answer": "Shade 5 more squares (3 + 5 = 8).",
-  "note": "The answer key is empty. The answer (shade 5 more) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (shade 5 more) is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [3, 1, "b"]]}]]}, {"k": "bar", "rows": [{"parts": [[8, "8", "y"]]}, {"parts": [[3, "3", "b"], [5, "?", "g"]]}]}, {"k": "gk", "p": [["grid", 8, 4, {"f": [[1, 1, "b"], [2, 1, "b"], [3, 1, "b"], [4, 1, "g"], [1, 2, "g"], [2, 2, "g"], [3, 2, "g"], [4, 2, "g"]]}]]}]
  },
  "youdo-1": {
   "goal": "We find: how many more squares to shade to make 9.",
@@ -107,7 +111,8 @@
    "I need 9.",
    "I shade 5 more."
   ],
-  "answer": "Shade 5 more squares (4 + 5 = 9)."
+  "answer": "Shade 5 more squares (4 + 5 = 9).",
+  "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}]}, {"k": "eq", "rows": ["2 + 2 = 4"], "size": 36}], [{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}]}, {"k": "eq", "rows": ["9 − 4 = ?"], "size": 36}], [{"k": "grid", "x": [0, 6], "y": [0, 4], "noax": true, "polys": [{"p": [[1, 2], [2, 2], [2, 3], [1, 3]], "c": "b"}, {"p": [[2, 2], [3, 2], [3, 3], [2, 3]], "c": "b"}, {"p": [[1, 1], [2, 1], [2, 2], [1, 2]], "c": "b"}, {"p": [[2, 1], [3, 1], [3, 2], [2, 2]], "c": "b"}, {"p": [[3, 2], [4, 2], [4, 3], [3, 3]], "c": "y"}, {"p": [[4, 2], [5, 2], [5, 3], [4, 3]], "c": "y"}, {"p": [[3, 1], [4, 1], [4, 2], [3, 2]], "c": "y"}, {"p": [[4, 1], [5, 1], [5, 2], [4, 2]], "c": "y"}, {"p": [[1, 0], [2, 0], [2, 1], [1, 1]], "c": "y"}]}, {"k": "eq", "rows": ["9 − 4 = 5", "5 more squares"], "size": 32}]]
  },
  "youdo-2": {
   "goal": "We find: the area of the shape.",

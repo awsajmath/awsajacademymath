@@ -197,7 +197,10 @@
    "1,000: 3 places.",
    "470, 4,700, 47,000."
   ],
-  "answer": "47 × 10 = 470. 47 × 100 = 4,700. 47 × 1,000 = 47,000."
+  "answer": "47 × 10 = 470. 47 × 100 = 4,700. 47 × 1,000 = 47,000.",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", ""]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 100", "4,700"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 1,000", "47,000"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"], ["× 100", "4,700"], ["× 1,000", "47,000"]]}],
+  "seePics": [{"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", ""]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "47_"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "47?"]]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "47"], ["× 10", "470"], ["× 100", "??__"], ["× 1,000", "??___"]]}],
+  "makePics": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {}]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 4, "O": 7}, {"H": 4, "T": 7}], "gone": {"T": 4, "O": 7}, "hl": ["H", "T"]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 4, "T": 7}], "rows": ["???"]}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 4, "H": 7}, {"TTh": 4, "Th": 7}]}]
  },
  "youdo-6": {
   "goal": "We find: 13 × 100.",
@@ -214,7 +217,10 @@
    "Write 0 in the ones.",
    "13 × 100 = 1,300."
   ],
-  "answer": "13 × 100 = 1,300."
+  "answer": "13 × 100 = 1,300.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13??"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "1,300"]], "ring": [[1, "Th"], [1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "??__"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13__"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "13"], ["× 100", "13??"]]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {"Th": 1, "H": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 1, "O": 3}, {"Th": 1, "H": 3}], "gone": {"T": 1, "O": 3}, "hl": ["Th", "H"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 3}], "rows": ["????"]}]
  },
  "exit-0": {
   "goal": "We find: 45 × 100.",
@@ -264,7 +270,10 @@
    "It moved 2 places.",
    "That is × 100."
   ],
-  "answer": "100: the digits moved 2 places."
+  "answer": "100: the digits moved 2 places.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "ring": [[0, "T"], [1, "Th"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "move": [0, 1]}, {"k": "tab", "head": ["Places moved", "Number"], "rows": [["1 place", "× 10"], ["2 places", "× 100"], ["3 places", "× 1,000"]], "hr": [1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× 100", "2,600"]], "move": [0, 1]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "26"], ["× ?", "2,600"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}], "gone": {"T": 2, "O": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 2, "T": 6}, {"Th": 2, "H": 6}], "gone": {"H": 2, "T": 6}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 2, "O": 6}, {"H": 2, "T": 6}, {"Th": 2, "H": 6}]}]
  },
  "youdo-4": {
   "goal": "We decide: is 58 × 100 = 5,800?",

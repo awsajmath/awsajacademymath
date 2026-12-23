@@ -254,7 +254,8 @@
    "63 − 28 = 35."
   ],
   "answer": "63 − 28 = ?. ? = 35 fish.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["63 fish", "28 sold"], "q": "How many fish are left?"}, {"k": "story", "nums": ["63 fish", "28 sold"], "q": "How many fish are left?"}, {"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "?", "b"]]}]}, [{"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "?", "b"]]}], "h": 130}, {"k": "eq", "rows": ["63 − 28 = ?"], "h": 60}], {"k": "col", "op": "−", "rows": ["63", "28"], "ans": "?", "ex": {"1": "5", "0": "13"}, "heads": true}, [{"k": "bar", "rows": [{"parts": [[63, "63", "y"]]}, {"parts": [[28, "28", "r"], [35, "35", "b"]]}], "h": 130}, {"k": "eq", "rows": ["63 − 28 = 35"], "h": 60}]]
  },
  "youdo-2": {
   "goal": "We find: how many children are in the class.",

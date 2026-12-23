@@ -50,7 +50,7 @@
   "steps": [
    "Count the groups: 3.",
    "Count in 1 group: 5. Every group has 5.",
-   "Count in 5s: 5, 10, 15.",
+   "Count in 5s: 5, 10. Then 5 more.",
    "So there are 3 equal groups of 5. There are 15 altogether."
   ],
   "why": "Every group has 5, so we count in 5s once for each group.",
@@ -60,14 +60,17 @@
    "5, 10, 15."
   ],
   "answer": "There are 3 equal groups of 5. There are 15 altogether.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [-1, {"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "ring": [0], "names": ["5", "", ""]}, 1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", "15"]}, {"k": "eq", "rows": ["3 equal groups of 5", "15 altogether"], "size": 30}]],
+  "seePics": [-1, [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["5, 10, ?"]}], [{"k": "grp", "n": 3, "each": 5, "as": "dot", "c": "r", "names": ["5", "10", " "]}, {"k": "eq", "rows": ["3 equal groups of 5", "? altogether"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: how to describe the dice, and the addition.",
   "steps": [
    "There are 5 dice. Each die has 4 spots.",
    "That is 5 equal groups of 4.",
-   "Make 1 jump of 4 for each die: 4, 8, 12, 16, 20.",
+   "Make 1 jump of 4 for each die.",
+   "Count the jumps in 4s: 4, 8, 12, 16. Then 4 more.",
    "So 5 equal groups of 4. 4 + 4 + 4 + 4 + 4 = 20."
   ],
   "why": "Each die is a group of 4, so we write one 4 for each die.",
@@ -76,7 +79,8 @@
    "4, 8, 12, 16, 20.",
    "20 altogether."
   ],
-  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20."
+  "answer": "There are 5 equal groups of 4. 20 altogether. 4 + 4 + 4 + 4 + 4 = 20.",
+  "keep": [-1, {"k": "grp", "n": 5, "each": 4, "as": "dot", "c": "r", "ring": [0, 1, 2, 3, 4], "names": ["1", "2", "3", "4", "5"]}, 0, 1, [{"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 4, "jumps": [[0, 4, "+4"], [4, 8, "+4"], [8, 12, "+4"], [12, 16, "+4"], [16, 20, "+4"]], "ring": [20]}, {"k": "eq", "rows": ["4 + 4 + 4 + 4 + 4 = 20"], "size": 32}]]
  },
  "wedo-3": {
   "goal": "We find: how to describe the bags, and the addition.",

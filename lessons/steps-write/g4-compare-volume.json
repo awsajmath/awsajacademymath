@@ -374,7 +374,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 cm²."
   ],
-  "answer": "The area is 24 cm²."
+  "answer": "The area is 24 cm².",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 0, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 cm²"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 6 × 4 = ?",

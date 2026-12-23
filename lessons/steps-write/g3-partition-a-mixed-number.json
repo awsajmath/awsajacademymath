@@ -95,7 +95,8 @@
    "4 2/3 = 4 + 2/3."
   ],
   "answer": "Whole number 4, fraction 2/3: 4 2/3 = 4 + 2/3.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[14, 3, "4 2/3", "b"]]}, {"k": "frac", "items": [[12, 3, "?", "b"], [2, 3, "", "g"]], "ring": [0]}, {"k": "frac", "items": [[12, 3, "", "b"], [2, 3, "?", "g"]], "ring": [1]}, {"k": "frac", "items": [[12, 3, "4", "b"], [2, 3, "2/3", "g"]]}]
  },
  "youdo-5": {
   "goal": "We decide: which ways make 3 5/8?",

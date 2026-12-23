@@ -493,7 +493,8 @@
    "2 − 1 = 1.",
    "8 − 1 = 7 eighths."
   ],
-  "answer": "1 7/8"
+  "answer": "1 7/8",
+  "keep": [{"k": "bar", "rows": [{"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", "x"]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "bar", "rows": [{"parts": [[8, null, "o", "x"]], "lab": " "}, {"parts": [[8, null, "o", ""]], "lab": " "}, {"parts": [[1, null, "o", "x"], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""], [1, null, "o", ""]], "lab": " "}]}, {"k": "frac", "items": [[1, 1, "1"], [7, 8, "7/8"]]}]
  },
  "pre-2": {
   "goal": "We decide: is any left over when we share 20 into 5 equal groups?",

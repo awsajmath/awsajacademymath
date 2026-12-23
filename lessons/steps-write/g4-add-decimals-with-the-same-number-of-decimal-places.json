@@ -28,7 +28,8 @@
    "Count in 8s, 6 jumps.",
    "The area is 48 cm²."
   ],
-  "answer": "The area is 48 cm²."
+  "answer": "The area is 48 cm².",
+  "keep": [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = ?"], "size": 36}], 0, [{"k": "arr", "r": 6, "c": 8, "as": "sq", "top": "8 cm", "side": "6 cm"}, {"k": "eq", "rows": ["8 × 6 = 48", "Area = 48 cm²"], "size": 32}]]
  },
  "pre-1": {
   "goal": "We decide: what is the 4 in 1.45 worth?",

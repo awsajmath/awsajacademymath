@@ -33,8 +33,8 @@
  "exit-0": {
   "goal": "We find: how A moves to B.",
   "steps": [
-   "Start at A. Count the squares right until you reach B.",
-   "Count each jump: 1, 2. There is no move up or down.",
+   "Start at A. Go right until you reach B.",
+   "Make 1 jump for each square. Count the jumps. There is no move up or down.",
    "So the translation is 2 squares right."
   ],
   "why": "A translation slides a point: we count the squares it moves and say which way.",
@@ -43,7 +43,8 @@
    "2 squares right."
   ],
   "answer": "2 squares right",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [[{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [], "h": 190}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, ?", "k", 30]], "h": 50}], [{"k": "grid", "x": [0, 6], "y": [0, 3], "pts": [[1, 1, "A", "r"], [3, 1, "B", "b"]], "arrows": [[1, 1, 2, 1, ""], [2, 1, 3, 1, ""]], "h": 190}, {"k": "gk", "p": [["t", "jumps right: 1, 2", "k", 30]], "h": 50}]]
  },
  "exit-1": {
   "goal": "We find: how X moves to Y.",

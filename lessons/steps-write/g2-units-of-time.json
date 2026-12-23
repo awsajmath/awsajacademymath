@@ -36,7 +36,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 2 bars of 60.",
-   "Add: 60 + 60 = 120.",
+   "Add 60 + 60. Think of 6 tens + 6 tens.",
    "So 2 minutes = 120 seconds."
   ],
   "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60.",
@@ -45,7 +45,8 @@
    "60 + 60 = 120.",
    "It is 120 seconds."
   ],
-  "answer": "2 minutes = 120 seconds."
+  "answer": "2 minutes = 120 seconds.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "6 tens + 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 seconds"}]}]
  },
  "ido-0": {
   "goal": "We decide: the unit for writing your name.",
@@ -320,7 +321,8 @@
    "A quick job takes seconds."
   ],
   "answer": "It takes 10 seconds to do 5 star jumps.",
-  "note": "Exit answer key is empty; seconds is from the guide."
+  "note": "Exit answer key is empty; seconds is from the guide.",
+  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1]
  },
  "youdo-1": {
   "goal": "We decide: <, > or = for 1 day and 20 hours.",

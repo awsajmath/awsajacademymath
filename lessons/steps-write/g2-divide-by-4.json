@@ -374,9 +374,9 @@
   "goal": "We find: 44 shared into 4 equal groups is ?, and how many groups of 4 are in 44.",
   "steps": [
    "44 is 4 tens and 4 ones.",
-   "Share into 4: each group gets 1 ten and 1 one. That is 11.",
+   "Share into 4 groups: each group gets 1 ten and 1 one.",
    "Count up in 4s to 44: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44.",
-   "That is 11 jumps of 4.",
+   "Each jump is 1 group of 4. Count the jumps.",
    "So 44 shared into 4 equal groups is 11. There are 11 groups of 4 in 44."
   ],
   "why": "11 × 4 = 44, so both answers are 11.",
@@ -385,7 +385,8 @@
    "11 in each group.",
    "11 groups of 4."
   ],
-  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44."
+  "answer": "44 shared into 4 equal groups is 11, and there are 11 groups of 4 in 44.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 4, {"lab": "44"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], ["b10", 0, 1, 1], {"gap": 36}]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"]]}, {"k": "line", "lo": 0, "hi": 44, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"], [12, 16, "4"], [16, 20, "4"], [20, 24, "4"], [24, 28, "4"], [28, 32, "4"], [32, 36, "4"], [36, 40, "4"], [40, 44, "4"], [0, 4, "1", "b"], [4, 8, "2", "b"], [8, 12, "3", "b"], [12, 16, "4", "b"], [16, 20, "5", "b"], [20, 24, "6", "b"], [24, 28, "7", "b"], [28, 32, "8", "b"], [32, 36, "9", "b"], [36, 40, "10", "b"], [40, 44, "11", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: use halving to find 32 ÷ 4.",

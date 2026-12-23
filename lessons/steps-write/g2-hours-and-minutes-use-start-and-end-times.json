@@ -286,8 +286,8 @@
    "Start at 7:35. Jump to the o’clock first.",
    "Jump to 8:00: 25 minutes.",
    "Jump to 8:21: 21 minutes.",
-   "Add the jumps: 25 + 21 = 46 minutes.",
-   "So from 7:35 a.m. to 8:21 a.m. is 46 minutes."
+   "Add the jumps: 25 + 21.",
+   "So 25 + 21 = 46. From 7:35 a.m. to 8:21 a.m. is 46 minutes."
   ],
   "why": "The jumps 25 minutes + 21 minutes make 46 minutes.",
   "say": [
@@ -296,7 +296,8 @@
    "It is 46 minutes."
   ],
   "answer": "From 7:35 a.m. to 8:21 a.m. is 46 minutes.",
-  "note": "Exit answer key is empty; 46 minutes is from the guide."
+  "note": "Exit answer key is empty; 46 minutes is from the guide.",
+  "keep": [{"k": "open", "stops": ["7:35", "8:00", "8:21"], "jumps": [], "at": [0, 25, 46]}, {"k": "open", "stops": ["7:35", "8:00", "8:21"], "jumps": [[0, 1, "25 min"]], "at": [0, 25, 46]}, {"k": "open", "stops": ["7:35", "8:00", "8:21"], "jumps": [[0, 1, "25 min"], [1, 2, "21 min"]], "at": [0, 25, 46]}, [{"k": "open", "stops": ["7:35", "8:00", "8:21"], "jumps": [[0, 1, "25 min"], [1, 2, "21 min"]], "at": [0, 25, 46], "h": 150}, {"k": "eq", "rows": ["25 + 21 = ?"], "h": 60}], [{"k": "open", "stops": ["7:35", "8:00", "8:21"], "jumps": [[0, 1, "25 min"], [1, 2, "21 min"]], "at": [0, 25, 46], "h": 150}, {"k": "eq", "rows": ["25 + 21 = 46"], "h": 60}]]
  },
  "exit-1": {
   "goal": "We decide: which time is longer, A or B.",
@@ -313,7 +314,8 @@
    "A is longer."
   ],
   "answer": "A is longer.",
-  "note": "Exit answer key is empty; A is from the guide."
+  "note": "Exit answer key is empty; A is from the guide.",
+  "keep": [{"k": "open", "stops": ["3:00", "3:40"], "jumps": [[0, 1, "A: 40 min"]]}, {"k": "open", "stops": ["3:10", "3:40", "3:45"], "jumps": [[0, 1, "B: 30 min"], [1, 2, "5 min"]], "at": [0, 30, 42]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[40, "40 min", "b"]]}, {"lab": "B", "parts": [[35, "35 min", "r"]]}]}, {"k": "gk", "p": [["opt", [["A: 40 minutes", "now"], ["B: 35 minutes", "dim"]]]]}]
  },
  "youdo-2": {
   "goal": "We decide: the duration from 7:00 to 8:00.",

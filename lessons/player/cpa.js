@@ -155,7 +155,7 @@
   // a See it picture (its place, from 0), a Make it picture ("m0") or its own picture spec; -1 leaves the type's own. A type that draws its written steps itself wins
   function keepList(el, make, see) {
     const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d || see.some(x => x.always === 'all')) return;
-    const own = k => G.steps([['', k]])[0].pic;
+    const own = k => { const f = G.steps([['', k]])[0].pic; return () => { if (G.card) G.card(el); return f(); }; };
     [[make, d.makePics], [see, d.seePics]].forEach(([L, P]) => { if (P && P.length === L.length) L.forEach((x, i) => { if (P[i] !== -1) x.pic = own(P[i]); }); });   // its own pictures for the Make it / See it steps (one spec per step, -1: the type's own)
     if (!K) return;
     const last = see.filter(x => x.pic).pop(); if (!last) return;

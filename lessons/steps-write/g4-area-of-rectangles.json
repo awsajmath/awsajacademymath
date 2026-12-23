@@ -26,7 +26,8 @@
    "Count in 4s, 2 jumps.",
    "There are 8 squares."
   ],
-  "answer": "There are 8 squares."
+  "answer": "There are 8 squares.",
+  "keep": [[{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["4 × 2 = ?"], "size": 36}], 0, [{"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2"}, {"k": "eq", "rows": ["4 × 2 = 8", "8 squares"], "size": 32}]]
  },
  "pre-2": {
   "goal": "We find: 3 rows of 5 = ?",
@@ -41,7 +42,8 @@
    "Count in 5s, 3 jumps.",
    "3 rows of 5 is 15."
   ],
-  "answer": "3 rows of 5 is 15."
+  "answer": "3 rows of 5 is 15.",
+  "keep": [[{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["3 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5", "side": "3"}, {"k": "eq", "rows": ["3 × 5 = 15"], "size": 32}]]
  },
  "ido-0": {
   "goal": "We find: the area of the rectangle.",
@@ -57,7 +59,8 @@
    "Count in 6s, 3 jumps.",
    "The area is 18 square cm."
   ],
-  "answer": "The area is 18 square cm."
+  "answer": "The area is 18 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["3 × 6 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["3 × 6 = 18", "Area = 18 square cm"], "size": 32}]]
  },
  "ido-1": {
   "goal": "We find: the area of the rectangle.",
@@ -73,7 +76,8 @@
    "Count in 6s, 4 jumps.",
    "The area is 24 square cm."
   ],
-  "answer": "The area is 24 square cm."
+  "answer": "The area is 24 square cm.",
+  "keep": [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 6, "as": "sq", "top": "6 cm", "side": "4 cm"}, {"k": "eq", "rows": ["6 × 4 = 24", "Area = 24 square cm"], "size": 32}]]
  },
  "ido-2": {
   "goal": "We find: the area of the rectangle.",
@@ -89,7 +93,8 @@
    "Count in 12s, 4 jumps.",
    "The area is 48 square mm."
   ],
-  "answer": "The area is 48 square mm."
+  "answer": "The area is 48 square mm.",
+  "keep": [{"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12 mm", "side": "4 mm"}, [{"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12 mm", "side": "4 mm"}, {"k": "eq", "rows": ["12 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 12, "as": "sq", "top": "12 mm", "side": "4 mm"}, {"k": "eq", "rows": ["12 × 4 = 48", "Area = 48 square mm"], "size": 32}]]
  },
  "wedo-0": {
   "goal": "We find: the area of the rectangle.",
@@ -105,7 +110,8 @@
    "Count in 7s, 2 jumps.",
    "The area is 14 square cm."
   ],
-  "answer": "The area is 14 square cm."
+  "answer": "The area is 14 square cm.",
+  "keep": [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7", "side": "2"}, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7", "side": "2"}, {"k": "eq", "rows": ["2 × 7 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 7, "as": "sq", "top": "7", "side": "2"}, {"k": "eq", "rows": ["2 × 7 = 14", "Area = 14 square cm"], "size": 32}]]
  },
  "wedo-1": {
   "goal": "We find: the area of the rectangle.",
@@ -121,7 +127,8 @@
    "Count in 8s, 5 jumps.",
    "The area is 40 square cm."
   ],
-  "answer": "The area is 40 square cm."
+  "answer": "The area is 40 square cm.",
+  "keep": [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, {"k": "eq", "rows": ["8 × 5 = ?"], "size": 36}], 1, [{"k": "arr", "r": 5, "c": 8, "as": "sq", "top": "8 cm", "side": "5 cm"}, {"k": "eq", "rows": ["8 × 5 = 40", "Area = 40 square cm"], "size": 32}]]
  },
  "wedo-2": {
   "goal": "We find: the area and the perimeter.",
@@ -140,7 +147,8 @@
    "Add each side once.",
    "Perimeter is 24 cm."
   ],
-  "answer": "The area is 27 square cm. The perimeter is 24 cm."
+  "answer": "The area is 27 square cm. The perimeter is 24 cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 9, "as": "sq", "top": "9 cm", "side": "3 cm"}, {"k": "eq", "rows": ["9 × 3 = 27", "Area = 27 square cm"], "size": 32}], 2, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 3], [0, 3]], "sides": ["9 cm", "3 cm", "9 cm", "3 cm"], "trace": [0, 1, 2, 3], "in": "27 square cm"}]}, {"k": "eq", "rows": ["21 + 3 = 24", "Perimeter = 24 cm"], "size": 32}]]
  },
  "youdo-0": {
   "goal": "We find: the area of the rectangle.",
@@ -156,7 +164,8 @@
    "Count in 4s, 3 jumps.",
    "The area is 12 square cm."
   ],
-  "answer": "The area is 12 square cm."
+  "answer": "The area is 12 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["3 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["3 × 4 = 12", "Area = 12 square cm"], "size": 32}]]
  },
  "youdo-3": {
   "goal": "We find: the area of the rectangle.",
@@ -172,7 +181,8 @@
    "Count in 9s, 4 jumps.",
    "The area is 36 square m."
   ],
-  "answer": "The area is 36 square m."
+  "answer": "The area is 36 square m.",
+  "keep": [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, {"k": "eq", "rows": ["9 × 4 = ?"], "size": 36}], 1, [{"k": "arr", "r": 4, "c": 9, "as": "sq", "top": "9 m", "side": "4 m"}, {"k": "eq", "rows": ["9 × 4 = 36", "Area = 36 square m"], "size": 32}]]
  },
  "exit-0": {
   "goal": "We find: the area of the rectangle.",
@@ -222,7 +232,8 @@
    "Count in 5s, 2 jumps.",
    "The area is 10 square cm."
   ],
-  "answer": "The area is 10 square cm."
+  "answer": "The area is 10 square cm.",
+  "keep": [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5 cm", "side": "2 cm"}, [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5 cm", "side": "2 cm"}, {"k": "eq", "rows": ["5 × 2 = ?"], "size": 36}], 1, [{"k": "arr", "r": 2, "c": 5, "as": "sq", "top": "5 cm", "side": "2 cm"}, {"k": "eq", "rows": ["5 × 2 = 10", "Area = 10 square cm"], "size": 32}]]
  },
  "youdo-2": {
   "goal": "We find: the area of the rectangle.",
@@ -238,7 +249,8 @@
    "Count in 6s, 3 jumps.",
    "The area is 18 squares."
   ],
-  "answer": "The area is 18 squares."
+  "answer": "The area is 18 squares.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["3 × 6 = ?"], "size": 36}], 1, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3"}, {"k": "eq", "rows": ["3 × 6 = 18", "Area = 18 squares"], "size": 32}]]
  },
  "youdo-4": {
   "goal": "We find: the area and the perimeter.",
@@ -257,7 +269,8 @@
    "Add each side once.",
    "Perimeter is 24 cm."
   ],
-  "answer": "The area is 35 square cm. The perimeter is 24 cm."
+  "answer": "The area is 35 square cm. The perimeter is 24 cm.",
+  "keep": [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = ?"], "size": 36}], 1, [{"k": "arr", "r": 5, "c": 7, "as": "sq", "top": "7 cm", "side": "5 cm"}, {"k": "eq", "rows": ["7 × 5 = 35", "Area = 35 square cm"], "size": 32}], 2, [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [7, 5], [0, 5]], "sides": ["7 cm", "5 cm", "7 cm", "5 cm"], "trace": [0, 1, 2, 3], "in": "35 square cm"}]}, {"k": "eq", "rows": ["19 + 5 = 24", "Perimeter = 24 cm"], "size": 32}]]
  },
  "youdo-5": {
   "goal": "We find: the rectangles with an area of 24 square cm.",

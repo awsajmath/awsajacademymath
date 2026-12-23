@@ -171,7 +171,7 @@
    "2,339 is 2 thousands, 3 hundreds, 3 tens and 9 ones.",
    "19 needs 19 ones. There are only 9.",
    "Exchange 1 ten for 10 ones.",
-   "3 tens take away 1 ten leaves 2 tens.",
+   "3 tens take away 1 ten. How many tens are left?",
    "So 2,339 = 2,000 + 300 + 20 + 19."
   ],
   "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
@@ -181,7 +181,8 @@
    "The whole stays 2,339."
   ],
   "answer": "The missing part is 20. 2,339 = 2,000 + 300 + 20 + 19.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9]]]}, {"k": "gk", "p": [["bar", [["need", [[19, "19 ones", "y"]]], ["have", [[9, "9 ones", "r"], [10, "?", "e"]]]]]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 3, 9], {"x": [0, 0, 1, 0], "a": [0, 0, 0, 10]}]]}, {"k": "gk", "p": [["pvc", [1000, 100, 10, 1], [2, 3, 2, 19]]]}, {"k": "eq", "rows": ["2,339 = 2,000 + 300 + 20 + 19"]}]
  },
  "youdo-2": {
   "goal": "We find: 1,000 + 1,300 + 40 + 2 = ?",

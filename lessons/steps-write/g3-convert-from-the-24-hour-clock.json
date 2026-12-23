@@ -61,7 +61,8 @@
    "18 − 12 = 6.",
    "It is 6:10 p.m."
   ],
-  "answer": "18:10 is 6:10 p.m."
+  "answer": "18:10 is 6:10 p.m.",
+  "keep": [0, 1, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "18", "10", ""], ["12-hour", "6", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "18", "10", ""], ["12-hour", "6", "10", "p.m."]], "first": true}]
  },
  "ido-2": {
   "goal": "We find: 00:45 as a 12-hour time.",
@@ -93,7 +94,8 @@
    "21 − 12 = 9.",
    "It is 9:12 p.m."
   ],
-  "answer": "21:12 is 9:12 p.m."
+  "answer": "21:12 is 9:12 p.m.",
+  "keep": [0, 1, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "21", "12", ""], ["12-hour", "9", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "21", "12", ""], ["12-hour", "9", "12", "p.m."]], "first": true}]
  },
  "wedo-1": {
   "goal": "We decide: is 12:30 the same as 12:30 a.m.?",
@@ -164,7 +166,7 @@
    "Start at 16:45.",
    "Jump on 15 minutes to 17:00.",
    "Jump on 15 more minutes to 17:15.",
-   "17 is 13 or more: 17 − 12 = 5. 17:15 is 5:15 p.m.",
+   "17 is 13 or more. Take away 12 hours: 17 − 12.",
    "So the train arrives at 5:15 p.m."
   ],
   "why": "From 16:45 to 17:15 is 30 minutes.",
@@ -173,7 +175,8 @@
    "Jump to the o’clock first.",
    "It ends at 17:15."
   ],
-  "answer": "The train arrives at 5:15 p.m."
+  "answer": "The train arrives at 5:15 p.m.",
+  "keep": [{"k": "open", "stops": ["16:45", "", "?"], "at": [0.0, 50.0, 100.0]}, {"k": "open", "stops": ["16:45", "17:00", "?"], "at": [0.0, 50.0, 100.0], "jumps": [[0, 1, "+15 min"]]}, {"k": "open", "stops": ["16:45", "17:00", "17:15"], "at": [0.0, 50.0, 100.0], "jumps": [[0, 1, "+15 min"], [1, 2, "+15 min"]]}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "17", "15", ""], ["12-hour", "?", "15", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "17", "15", ""], ["12-hour", "5", "15", "p.m."]], "first": true}]
  },
  "youdo-0": {
   "goal": "We find: 15:00 as a 12-hour time.",
@@ -189,7 +192,8 @@
    "15 − 12 = 3.",
    "It is 3:00 p.m."
   ],
-  "answer": "15:00 is 3:00 p.m."
+  "answer": "15:00 is 3:00 p.m.",
+  "keep": [0, 1, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "15", "00", ""], ["12-hour", "3", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "15", "00", ""], ["12-hour", "3", "00", "p.m."]], "first": true}]
  },
  "youdo-1": {
   "goal": "We find: 07:20 as a 12-hour time.",
@@ -221,7 +225,8 @@
    "23 − 12 = 11.",
    "It is 11:05 p.m."
   ],
-  "answer": "23:05 is 11:05 p.m."
+  "answer": "23:05 is 11:05 p.m.",
+  "keep": [0, 1, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "23", "05", ""], ["12-hour", "11", "?", ""]], "first": true}, {"k": "tab", "head": ["", "hours", "minutes", ""], "rows": [["24-hour", "23", "05", ""], ["12-hour", "11", "05", "p.m."]], "first": true}]
  },
  "youdo-3": {
   "goal": "We decide: which time is the same as 20:40.",
@@ -294,7 +299,7 @@
    "Start at 11:50.",
    "Jump on 10 minutes to 12:00.",
    "Jump on 30 more minutes to 12:30.",
-   "12:30 is after 12 noon: p.m.",
+   "Is 12:30 before or after 12 noon?",
    "So lunch ends at 12:30 p.m."
   ],
   "why": "From 11:50 to 12:30 is 40 minutes.",
@@ -303,15 +308,16 @@
    "Jump to the o’clock first.",
    "It ends at 12:30."
   ],
-  "answer": "Lunch ends at 12:30 p.m."
+  "answer": "Lunch ends at 12:30 p.m.",
+  "keep": [{"k": "open", "stops": ["11:50", "", "?"], "at": [0.0, 25.0, 100.0]}, {"k": "open", "stops": ["11:50", "12:00", "?"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "+10 min"]]}, {"k": "open", "stops": ["11:50", "12:00", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "+10 min"], [1, 2, "+30 min"]]}, {"k": "open", "stops": ["11:50", "12 noon", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "a.m."], [1, 2, "?"]]}, {"k": "open", "stops": ["11:50", "12 noon", "12:30"], "at": [0.0, 25.0, 100.0], "jumps": [[0, 1, "a.m."], [1, 2, "p.m."]]}]
  },
  "exit-0": {
   "goal": "We find: 22:35 as a 12-hour time.",
   "steps": [
    "Find 22 on the day line. It is after 12 noon.",
-   "22 is 13 or more. Jump back 12 hours: 22 − 12 = 10.",
+   "22 is 13 or more. Jump back 12 hours: 22 − 12.",
    "The minutes stay 35.",
-   "So 22:35 is 10:35 p.m."
+   "So 22 − 12 = 10. 22:35 is 10:35 p.m."
   ],
   "why": "22 − 12 = 10, and a time after 12 noon is p.m.",
   "say": [
@@ -320,7 +326,8 @@
    "It is 10:35 p.m."
   ],
   "answer": "22:35 is 10:35 p.m.",
-  "note": "Exit answer key is empty; 10:35 p.m. is from the guide."
+  "note": "Exit answer key is empty; 10:35 p.m. is from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 22, 24], "pts": [[12, "noon", "g"], [22, "22", "r"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 22, 24], "pts": [[12, "noon", "g"]], "jumps": [[22, 10, "−12"]], "ask": [10]}, {"k": "gk", "p": [["row", ["dig", "22:35"], ["t", "→", "k", 40], ["dig", "?:35"], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["dig", "22:35"], ["t", "=", "k", 40], ["clk", 10, 35, {"lab": "10:35 p.m."}], {"gap": 30}]]}]
  },
  "exit-1": {
   "goal": "We find: 00:20 as a 12-hour time.",
@@ -402,7 +409,8 @@
    "Then a note to QR 5.",
    "QR 1 and 60 dh."
   ],
-  "answer": "QR 1 and 60 dh"
+  "answer": "QR 1 and 60 dh",
+  "keep": [{"k": "open", "stops": ["QR 3 and 40 dh", "QR 5"], "jumps": []}, {"k": "open", "stops": ["QR 3 and 40 dh", "QR 4", "QR 5"], "jumps": [[0, 1, "60 dh"]]}, {"k": "open", "stops": ["QR 3 and 40 dh", "QR 4", "QR 5"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 1"]]}, {"k": "open", "stops": ["QR 3 and 40 dh", "QR 4", "QR 5"], "jumps": [[0, 1, "60 dh"], [1, 2, "QR 1"], [0, 2, "QR 1 and 60 dh", "b"]]}]
  },
  "pre-2": {
   "goal": "We decide: is 8:00 p.m. in the morning or the evening?",

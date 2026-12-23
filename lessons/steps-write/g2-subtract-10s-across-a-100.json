@@ -223,8 +223,7 @@
   "steps": [
    "Split 70 into 30 and 40.",
    "Jump − 30: 436 − 30 = 406.",
-   "Jump − 40: 406 − 40 = 366.",
-   "The ones stay 6.",
+   "Jump − 40 from 406. The ones stay 6.",
    "So 436 − 70 = 366."
   ],
   "why": "30 and 40 make 70, and the jumps go 436, 406, 366.",
@@ -234,7 +233,8 @@
    "436 − 70 = 366."
   ],
   "answer": "436 − 70 = 366.",
-  "note": "Exit answer key is empty; 366 is from the guide."
+  "note": "Exit answer key is empty; 366 is from the guide.",
+  "keep": [{"k": "gk", "p": [["pw", "70", ["30", "40"]]]}, {"k": "line", "lo": 360, "hi": 440, "step": 10, "lab": [360, 400, 440], "pts": [[436, "436", "r"], [406, "406", "b"]], "jumps": [[436, 406, "−30"]]}, {"k": "line", "lo": 360, "hi": 440, "step": 10, "lab": [360, 400, 440], "pts": [[436, "436", "r"], [406, "406", "b"], [366, "?"]], "jumps": [[436, 406, "−30"], [406, 366, "−40"]]}, {"k": "line", "lo": 360, "hi": 440, "step": 10, "lab": [360, 400, 440], "pts": [[436, "436", "r"], [406, "406", "b"], [366, "366", "g"]], "jumps": [[436, 406, "−30"], [406, 366, "−40"]]}]
  },
  "youdo-1": {
   "goal": "We find: 340 − 60 on the number line.",

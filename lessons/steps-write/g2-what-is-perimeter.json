@@ -135,7 +135,8 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm.",
-  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": []}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "4 + 4 + 4 = 12", "b", 15]]}, {"k": "own", "marks": [["path", "M74.2,44.0 L194.2,44.0 L194.2,164.0 L74.2,164.0 L74.2,44.0", "r"], ["dot", 74.2, 44, "r"], ["t", 134.2, 104.0, "12 + 4 = 16", "b", 15]]}]
  },
  "youdo-1": {
   "goal": "We find: the perimeter of the shape.",

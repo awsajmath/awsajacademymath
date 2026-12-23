@@ -207,7 +207,8 @@
    "636 ÷ 6 = 106."
   ],
   "answer": "636 ÷ 6 = 106.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0], ["b10", 1, 0, 0], ["b10", 1, 0, 0], ["b10", 1, 0, 0], ["b10", 1, 0, 0], ["b10", 1, 0, 0], {"gap": 26}]]}, {"k": "line", "lo": 0, "hi": 36, "step": 6, "lab": [0, 6, 12, 18, 24, 30, 36], "jumps": [[0, 6, "+6"], [6, 12, "+6"], [12, 18, "+6"], [18, 24, "+6"], [24, 30, "+6"], [30, 36, "+6"]]}, {"k": "eq", "rows": ["600 ÷ 6 = 100", "36 ÷ 6 = 6", "100 + 6 = 106"]}]
  },
  "exit-1": {
   "goal": "We find: how long 1 piece of the string is.",
@@ -226,7 +227,8 @@
    "1 piece is 212 cm long."
   ],
   "answer": "848 ÷ 4 = 212. 1 piece is 212 cm long.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["b10", 8, 4, 8]]}, {"k": "gk", "p": [["b10", 8, 0, 0]]}, {"k": "gk", "p": [["b10", 0, 4, 0]]}, {"k": "gk", "p": [["b10", 0, 0, 8]]}, {"k": "eq", "rows": ["848 ÷ 4 = 212"]}]
  },
  "youdo-5": {
   "goal": "We find: 375 ÷ 3 = ?",

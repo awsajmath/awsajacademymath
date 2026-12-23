@@ -205,7 +205,7 @@
   "steps": [
    "Start at 3:40 p.m.",
    "Jump on 20 minutes to 4:00 p.m.",
-   "Jump on 25 more minutes to 4:25 p.m.",
+   "45 is 20 and 25. Jump on 25 more minutes.",
    "So football ends at 4:25 p.m."
   ],
   "why": "From 3:40 p.m. to 4:25 p.m. is 45 minutes.",
@@ -215,14 +215,15 @@
    "It ends at 4:25 p.m."
   ],
   "answer": "Football ends at 4:25 p.m.",
-  "note": "Exit answer key is empty; 4:25 p.m. is from the guide."
+  "note": "Exit answer key is empty; 4:25 p.m. is from the guide.",
+  "keep": [{"k": "open", "stops": ["3:40", "", "?"], "jumps": [], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "?"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}, {"k": "open", "stops": ["3:40", "4:00", "4:25"], "jumps": [[0, 1, "+20 min"], [1, 2, "+25 min"]], "at": [0, 20, 45]}]
  },
  "exit-1": {
   "goal": "We find: the start time.",
   "steps": [
    "Start at 5:50 p.m. Count back.",
    "Jump back 1 hour to 4:50 p.m.",
-   "Jump back 20 minutes to 4:30 p.m.",
+   "Jump back 20 more minutes.",
    "So the game starts at 4:30 p.m."
   ],
   "why": "From 4:30 p.m. to 5:50 p.m. is 1 hour and 20 minutes.",
@@ -232,7 +233,8 @@
    "It starts at 4:30 p.m."
   ],
   "answer": "The game starts at 4:30 p.m.",
-  "note": "Exit answer key is empty; 4:30 p.m. is from the guide."
+  "note": "Exit answer key is empty; 4:30 p.m. is from the guide.",
+  "keep": [{"k": "open", "stops": ["?", "", "5:50"], "jumps": [], "at": [0, 28, 80]}, {"k": "open", "stops": ["?", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"]], "at": [0, 28, 80]}, {"k": "open", "stops": ["?", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"], [1, 0, "−20 min"]], "at": [0, 28, 80]}, {"k": "open", "stops": ["4:30", "4:50", "5:50"], "jumps": [[2, 1, "−1 hour"], [1, 0, "−20 min"]], "at": [0, 28, 80]}]
  },
  "youdo-1": {
   "goal": "We find: the time 20 minutes after 3:10.",

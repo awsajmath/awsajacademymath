@@ -248,7 +248,8 @@
    "Yes, it is sensible."
   ],
   "answer": "Yes. 1,002 is close to 1,000.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide.",
+  "keep": [-1, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]]}, {"k": "line", "lo": 990, "hi": 1010, "step": 1, "lab": [990, 1000, 1010], "pts": [[1002, "1,002", "r"]], "jumps": [[1000, 1002, "+2", "b"]]}, {"k": "gk", "p": [["opt", [["Yes", "now"], ["No", "dim"]]]]}]
  },
  "youdo-1": {
   "goal": "We find: 682 rounded to the nearest 100.",

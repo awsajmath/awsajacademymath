@@ -58,7 +58,8 @@
    "Count in 5s, 3 jumps.",
    "The area is 15 square cm."
   ],
-  "answer": "The area is 15 square cm."
+  "answer": "The area is 15 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 5 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 5, "as": "sq", "top": "5 cm", "side": "3 cm"}, {"k": "eq", "rows": ["3 × 5 = 15", "Area = 15 square cm"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",

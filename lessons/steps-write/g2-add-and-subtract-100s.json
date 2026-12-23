@@ -218,7 +218,7 @@
    "462 + 300: 4 hundreds + 3 hundreds = 7 hundreds.",
    "The tens and ones stay: 762.",
    "845 − 800: 8 hundreds − 8 hundreds = 0 hundreds.",
-   "4 tens and 5 ones are left.",
+   "Look at the tens and ones of 845. They stay.",
    "So 462 + 300 = 762 and 845 − 800 = 45."
   ],
   "why": "Only the hundreds change. 0 hundreds is not written in front.",
@@ -228,7 +228,8 @@
    "845 − 800 = 45."
   ],
   "answer": "462 + 300 = 762 and 845 − 800 = 45.",
-  "note": "Exit answer key is empty; 762 and 45 are from the guide."
+  "note": "Exit answer key is empty; 762 and 45 are from the guide.",
+  "keep": [{"k": "gk", "p": [["b10", 4, 6, 2, {"a": [3, 0, 0]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "6", "2"], ["7", "6", "2"]], {"hl": [1, 2], "names": ["462", "+ 300"]}]]}, {"k": "gk", "p": [["b10", 8, 4, 5, {"x": [8, 0, 0]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["8", "4", "5"], ["", "?", "?"]], {"hl": [1, 2], "names": ["845", "− 800"]}]]}, {"k": "eq", "rows": ["462 + 300 = 762", "845 − 800 = 45"]}]
  },
  "youdo-1": {
   "goal": "We find: 726 − 400. Cross out 4 hundreds.",

@@ -76,7 +76,8 @@
    "2 3/5 = 13/5."
   ],
   "answer": "2 3/5 = 13/5.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[5, 5, "5", "b"]]}, {"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"]]}, {"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"], [3, 5, "+ 3", "g"]]}, [{"k": "frac", "items": [[5, 5, "5", "b"], [5, 5, "10", "b"], [3, 5, "13", "g"]], "h": 170}, {"k": "eq", "rows": ["2 3/5 = 13/5"], "h": 70}]]
  },
  "ido-0": {
   "goal": "We find: 1 2/3 as an improper fraction.",
@@ -92,7 +93,8 @@
    "Count the whole, then add the part.",
    "1 2/3 = 5/3."
   ],
-  "answer": "1 2/3 = 5/3."
+  "answer": "1 2/3 = 5/3.",
+  "keep": [1, {"k": "frac", "items": [[3, 3, "3"], [2, 3, "?"]], "ring": [0]}, {"k": "frac", "items": [[3, 3, "3"], [2, 3, "2"]], "ring": [1]}, [{"k": "frac", "items": [[3, 3, "3"], [2, 3, "2"]]}, {"k": "eq", "rows": ["1 2/3 = 5/3"]}]]
  },
  "ido-2": {
   "goal": "We find: 3 4/5 as an improper fraction.",

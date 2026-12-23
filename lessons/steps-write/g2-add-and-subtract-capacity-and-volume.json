@@ -100,8 +100,8 @@
   "steps": [
    "Write the amounts in a chart: L and mL.",
    "Milliliters: 600 + 300 = 900 mL.",
-   "Liters: 2 + 1 = 3 L.",
-   "So the total is 3 L 900 mL."
+   "Liters: add 2 and 1.",
+   "So 2 + 1 = 3. The total is 3 L 900 mL."
   ],
   "why": "We add liters with liters and milliliters with milliliters.",
   "say": [
@@ -110,7 +110,8 @@
    "It is 3 L 900 mL."
   ],
   "answer": "3 L 900 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "tab", "head": ["", "L", "mL"], "rows": [["1st", "2", "600"], ["2nd", "1", "300"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["1st", "2", "600"], ["2nd", "1", "300"], ["Total", "", "900"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["1st", "2", "600"], ["2nd", "1", "300"], ["Total", "?", "900"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "L", "mL"], "rows": [["1st", "2", "600"], ["2nd", "1", "300"], ["Total", "3", "900"]], "first": true}]
  },
  "exit-1": {
   "goal": "We find: 1 L − 450 mL = ? mL",

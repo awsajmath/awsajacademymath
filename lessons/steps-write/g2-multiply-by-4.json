@@ -362,7 +362,8 @@
    "4 × 5 = 20.",
    "5 × 4 = 20."
   ],
-  "answer": "4 × 5 = 20 and 5 × 4 = 20."
+  "answer": "4 × 5 = 20 and 5 × 4 = 20.",
+  "keep": [{"k": "arr", "r": 4, "c": 5, "as": "dot", "top": "4 rows of 5"}, {"k": "gk", "p": [["arr", 4, 5, {"lab": 1}]]}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "rcuts": [1, 2, 3], "top": "4 × 5"}, {"k": "arr", "r": 4, "c": 5, "as": "dot", "cuts": [1, 2, 3, 4], "top": "5 columns of 4"}, [{"k": "arr", "r": 4, "c": 5, "as": "dot", "h": 150}, {"k": "eq", "rows": ["4 × 5 = 20", "5 × 4 = 20"], "h": 90}]]
  },
  "exit-1": {
   "goal": "We find: 6 × 4 by doubling twice.",

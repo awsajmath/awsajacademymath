@@ -51,7 +51,7 @@
   "steps": [
    "Start at 11:49.",
    "Jump on 11 minutes to 12:00.",
-   "Jump on 41 more minutes to 12:41.",
+   "Jump on 41 more minutes. Where do you land?",
    "So 52 minutes later it is 12:41."
   ],
   "why": "From 11:49 to 12:41 is 52 minutes.",
@@ -60,7 +60,8 @@
    "Jump to the o’clock first.",
    "It ends at 12:41."
   ],
-  "answer": "52 minutes later it is 12:41."
+  "answer": "52 minutes later it is 12:41.",
+  "keep": [{"k": "open", "stops": ["11:49", "", "?"], "at": [0.0, 23.3, 100.0]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"]]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"], [1, 2, "+41 min"]]}, {"k": "open", "stops": ["11:49", "12:00", "12:41"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"], [1, 2, "+41 min"]]}]
  },
  "wedo-0": {
   "goal": "We find: 4 hours in minutes.",
@@ -100,7 +101,7 @@
   "steps": [
    "Start at 11:49.",
    "Jump on 11 minutes to 12:00.",
-   "Jump on 41 more minutes to 12:41.",
+   "Jump on 41 more minutes. Where do you land?",
    "So the time is 12:41. Draw the hands at 12:41."
   ],
   "why": "From 11:49 to 12:41 is 52 minutes.",
@@ -109,7 +110,8 @@
    "Jump to the o’clock first.",
    "It ends at 12:41."
   ],
-  "answer": "The time is 12:41."
+  "answer": "The time is 12:41.",
+  "keep": [{"k": "open", "stops": ["11:49", "", "?"], "at": [0.0, 23.3, 100.0]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"]]}, {"k": "open", "stops": ["11:49", "12:00", "?"], "at": [0.0, 23.3, 100.0], "jumps": [[0, 1, "+11 min"], [1, 2, "+41 min"]]}, {"k": "gk", "p": [["clk", 12, 41, {"lab": "12:41", "r": 100}]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 1 minute 100 seconds?",
@@ -132,7 +134,7 @@
   "steps": [
    "1 minute is 60 seconds.",
    "Draw 2 bars of 60.",
-   "2 groups of 60: 2 × 60 = 120.",
+   "2 groups of 60 is 2 × 60. Think of 2 × 6 tens.",
    "So 2 minutes = 120 seconds."
   ],
   "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60.",
@@ -141,7 +143,8 @@
    "2 × 60 = 120.",
    "It is 120 seconds."
   ],
-  "answer": "2 minutes = 120 seconds."
+  "answer": "2 minutes = 120 seconds.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 12, 0, {"a": [0, 60]}], ["t", "1 minute = 60 seconds", "k", 30]]]}, 0, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 6, 0], "lab": "2 × 6 tens = ? tens"}]]}, {"k": "bar", "rows": [{"parts": [[60, "60", "g"], [60, "60", "g"]], "top": "120 seconds"}]}]
  },
  "youdo-3": {
   "goal": "We find: 300 seconds in minutes.",
@@ -164,7 +167,7 @@
   "steps": [
    "Start at 9:45.",
    "Jump on 15 minutes to 10:00.",
-   "Jump on 35 more minutes to 10:35.",
+   "Jump on 35 more minutes. Where do you land?",
    "So the class ends at 10:35."
   ],
   "why": "From 9:45 to 10:35 is 50 minutes.",
@@ -173,7 +176,8 @@
    "Jump to the o’clock first.",
    "It ends at 10:35."
   ],
-  "answer": "The class ends at 10:35."
+  "answer": "The class ends at 10:35.",
+  "keep": [{"k": "open", "stops": ["9:45", "", "?"], "at": [0.0, 30.0, 100.0]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"]]}, {"k": "open", "stops": ["9:45", "10:00", "?"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"], [1, 2, "+35 min"]]}, {"k": "open", "stops": ["9:45", "10:00", "10:35"], "at": [0.0, 30.0, 100.0], "jumps": [[0, 1, "+15 min"], [1, 2, "+35 min"]]}]
  },
  "exit-0": {
   "goal": "We find: 4 minutes in seconds.",
@@ -214,7 +218,7 @@
   "steps": [
    "1 day is 24 hours.",
    "Draw 3 bars of 24.",
-   "3 groups of 24: 3 × 24 = 72.",
+   "Count in 24s: 24, 48. Then 24 more.",
    "So 3 days = 72 hours."
   ],
   "why": "Each day is 24 hours, so 3 days is 3 groups of 24.",
@@ -223,7 +227,8 @@
    "3 × 24 = 72.",
    "It is 72 hours."
   ],
-  "answer": "3 days = 72 hours."
+  "answer": "3 days = 72 hours.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[24, "24 hours", "r"]]]], {"top": "1 day"}]]}, 0, {"k": "open", "stops": ["0", "24", "48", "?"], "jumps": [[0, 1, "24"], [1, 2, "24"], [2, 3, "24"]]}, {"k": "bar", "rows": [{"parts": [[24, "24", "g"], [24, "24", "g"], [24, "24", "g"]], "top": "72 hours"}]}]
  },
  "youdo-2": {
   "goal": "We decide: how long it takes to brush your teeth.",

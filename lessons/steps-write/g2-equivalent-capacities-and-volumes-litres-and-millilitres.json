@@ -251,7 +251,8 @@
    "650 mL more."
   ],
   "answer": "650 mL more make 1 L.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 350, "unit": "mL", "t": "1 L = 1,000 mL", "lab": 500}]}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"]]}, {"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"], [400, 1000, "+600"]]}, [{"k": "line", "lo": 300, "hi": 1000, "step": 50, "lab": [350, 400, 1000], "jumps": [[350, 400, "+50"], [400, 1000, "+600"]], "h": 150}, {"k": "eq", "rows": ["50 + 600 = 650"], "h": 60}]]
  },
  "exit-1": {
   "goal": "We decide: which make 1 L?",
@@ -269,7 +270,8 @@
    "Circle a) and c)."
   ],
   "answer": "Circle a) and c). They make 1,000 mL.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "jug", "jugs": [{"max": 1000, "step": 100, "lev": 1000, "unit": "mL", "t": "1 L = 1,000 mL", "lab": 500}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "a)", "parts": [[300, "300", "b"], [700, "700", "r"]], "under": [[0, 1, "1,000 mL"]]}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "b)", "parts": [[550, "550", "b"], [550, "550", "r"]], "under": [[0, 1, "1,100 mL"]]}]}, {"k": "bar", "rows": [{"lab": "1 L", "parts": [[1000, "1,000 mL", "g"]]}, {"lab": "c)", "parts": [[100, "100", "b"], [900, "900", "r"]], "under": [[0, 1, "1,000 mL"]]}]}, {"k": "gk", "p": [["opt", [["a) 300 + 700", "now"], ["b) 550 + 550", "dim"], ["c) 100 + 900", "now"]], {"per": 1}]]}]
  },
  "youdo-2": {
   "goal": "We find: 2 × 500 mL = ? mL.",

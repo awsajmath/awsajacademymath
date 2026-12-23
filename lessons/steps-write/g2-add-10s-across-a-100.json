@@ -200,10 +200,10 @@
  "exit-0": {
   "goal": "We find: 376 + 50 on the number line.",
   "steps": [
-   "376 needs 3 tens to get past 400: 406.",
-   "50 is 30 and 20.",
+   "Start at 376. It needs 3 tens to get past 400.",
+   "Split 50 into 30 and 20.",
    "Jump + 30: 376 to 406.",
-   "Jump + 20: 406 to 426.",
+   "Jump + 20 from 406. Where do you land?",
    "So 376 + 50 = 426."
   ],
   "why": "The jumps 30 and 20 make 50, and they go 376, 406, 426.",
@@ -213,7 +213,8 @@
    "406 + 20 = 426."
   ],
   "answer": "376 + 50 = 426.",
-  "note": "Exit answer key is empty; 426 is from the guide."
+  "note": "Exit answer key is empty; 426 is from the guide.",
+  "keep": [{"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"]]}, {"k": "gk", "p": [["pw", "50", ["30", "20"]]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"]], "jumps": [[376, 406, "+30"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "?"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}, {"k": "line", "lo": 370, "hi": 430, "step": 10, "lab": [370, 400, 430], "pts": [[376, "376", "r"], [406, "406", "b"], [426, "426", "g"]], "jumps": [[376, 406, "+30"], [406, 426, "+20"]]}]
  },
  "youdo-1": {
   "goal": "We find: the next number after 470, 480, 490.",

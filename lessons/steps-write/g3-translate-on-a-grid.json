@@ -316,7 +316,8 @@
    "Then 5 more.",
    "85 dh."
   ],
-  "answer": "85 dh"
+  "answer": "85 dh",
+  "keep": [{"k": "bar", "rows": [{"parts": [[30, "30 dh", "r"], [50, "50 dh", "b"], [5, "", "g"]], "under": [[0, 1, "?"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "?", "under": [[1, 1, "5 dh"]]}]}, {"k": "bar", "rows": [{"parts": [[80, "80 dh", "o"], [5, "", "g"]], "top": "85 dh", "under": [[1, 1, "5 dh"]]}]}]
  },
  "pre-2": {
   "goal": "We find: the word that means slide.",

@@ -43,7 +43,8 @@
    "It is 3 inches long."
   ],
   "answer": "The crayon is 3 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "?"]]}], [{"k": "rule", "hi": 4, "unit": "in", "obj": [0, 3, "crayon"]}, {"k": "line", "lo": 0, "hi": 4, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"]]}]]
  },
  "ido-2": {
   "goal": "We find: how many children write 9 inches.",

@@ -442,7 +442,8 @@
    "Then a note to QR 2.",
    "QR 1 and 25 dh."
   ],
-  "answer": "QR 1 and 25 dh"
+  "answer": "QR 1 and 25 dh",
+  "keep": [{"k": "open", "stops": ["75 dh", "QR 2"], "jumps": []}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"]]}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 1"]]}, {"k": "open", "stops": ["75 dh", "QR 1", "QR 2"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 1"], [0, 2, "QR 1 and 25 dh", "b"]]}]
  },
  "warm-0": {
   "goal": "We find: 58 + 37 = ?",

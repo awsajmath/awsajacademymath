@@ -188,7 +188,10 @@
    "45 and 55 make 100.",
    "QR 0.55 is left."
   ],
-  "answer": "QR 0.55"
+  "answer": "QR 0.55",
+  "keep": [{"k": "eq", "rows": ["QR 0.45 = 45 dh", "QR 1 = 100 dh"]}, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"]]}, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "50 dh"], [0, 2, "55 dh", "b"]]}],
+  "seePics": [{"k": "eq", "rows": ["QR 0.45 = 45 dh"]}, -1, -1, -1, {"k": "open", "stops": ["QR 0.45", "QR 0.50", "QR 1"], "jumps": [[0, 1, "?"], [1, 2, "?"], [0, 2, "?", "b"]]}],
+  "makePics": [-1, {"k": "open", "stops": ["QR 0.45", "QR 1"], "jumps": []}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1"], {}], ["t", "QR 0.45 → QR 0.50", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "QR 0.45 → QR 1", "b", 30]]}, {"k": "gk", "p": [["mon", ["c1", "c1", "c1", "c1", "c1", "c10", "c10", "c10", "c10", "c10"], {}], ["t", "?", "r", 40]]}]
  },
  "exit-0": {
   "goal": "We find: 0.34 + ? = 1, as a decimal and as fractions.",

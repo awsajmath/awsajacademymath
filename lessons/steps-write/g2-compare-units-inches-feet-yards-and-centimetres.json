@@ -101,7 +101,8 @@
    "It is 4 cm long."
   ],
   "answer": "The crayon is 4 cm long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "?"]]}], [{"k": "rule", "hi": 5, "unit": "cm", "obj": [0, 4, "crayon"]}, {"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"]]}]]
  },
  "pre-1": {
   "goal": "We find: how long the pencil is.",
@@ -117,7 +118,8 @@
    "It is 5 inches long."
   ],
   "answer": "The pencil is 5 inches long.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "?"]]}], [{"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "pencil"]}, {"k": "line", "lo": 0, "hi": 6, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"]]}]]
  },
  "warm-3": {
   "goal": "We find: 46 + 27 = ?",

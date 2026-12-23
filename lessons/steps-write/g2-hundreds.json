@@ -205,7 +205,7 @@
   "steps": [
    "Split 1 hundred into tens. Count the tens: 100 = 10 tens.",
    "600 is 6 hundreds. Each hundred is 10 tens.",
-   "Count in 10s, 1 hundred at a time.",
+   "Count 10 tens for each hundred: 10, 20, 30, 40, 50 ...",
    "So 100 = 10 tens and 600 = 60 tens."
   ],
   "why": "Each hundred is 10 tens. 6 hundreds is 6 groups of 10 tens.",
@@ -214,7 +214,8 @@
    "600 is 60 tens."
   ],
   "answer": "100 = 10 tens. 600 = 60 tens.",
-  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "100"}], ["t", "=", "k", 40], ["b10", 0, 10, 0, {"lab": "10 tens"}], {"gap": 36}]]}, {"k": "gk", "p": [["b10", 6, 0, 0, {"lab": "600"}]]}, {"k": "gk", "p": [["trk", ["10", "20", "30", "40", "50", "?"], {"j": "+10"}], ["t", "tens", "k", 24]]}, {"k": "eq", "rows": ["100 = 10 tens", "600 = 60 tens"]}]
  },
  "youdo-2": {
   "goal": "We find: the number shown.",

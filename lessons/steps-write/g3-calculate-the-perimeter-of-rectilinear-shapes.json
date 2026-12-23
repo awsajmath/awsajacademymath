@@ -189,7 +189,8 @@
    "The perimeter is 38 cm."
   ],
   "answer": "The perimeter is 38 cm.",
-  "note": "The answer key is empty. The answer (38 cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (38 cm) is worked out from the card's numbers.",
+  "keep": [{"k": "own", "marks": [["t", 300, 260, "7 + ? = 11", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "7 + 2 + 4 = 13", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0 L512.0,348.9 L112.0,348.9", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "13 + 6 + 11 = 30", "b", 34]]}, {"k": "own", "marks": [["fill", 440, 96, 46, 50, "w"], ["t", 462, 122, "4 cm", "r", 34], ["path", "M112.0,58.0 L366.5,58.0 L366.5,158.0 L512.0,158.0 L512.0,348.9 L112.0,348.9 L112.0,58.0", "r"], ["dot", 112, 58, "r"], ["t", 300, 260, "30 + 8 = 38", "b", 34]]}]
  },
  "exit-1": {
   "goal": "We find: the perimeter of the rectangle.",
