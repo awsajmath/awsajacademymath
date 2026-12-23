@@ -168,12 +168,76 @@ const T = {
   plot(data, den = 1) { const v = data.map(x => isF(x) ? F(x).n / F(x).d : +x); return { q: 'Line plot', ans: '', tools: pick({ k: 'lineplot', from: Math.floor(Math.min(...v)), to: Math.max(Math.ceil(Math.max(...v)), Math.floor(Math.min(...v)) + 1), den, data: v }) }; },
   // mean, median, mode, range of a list
   stats(...v) { const s = [...v].sort((a, b) => a - b), t = +v.reduce((a, b) => a + b, 0).toFixed(4); return { q: v.join(', '), ans: `mean ${+(t / v.length).toFixed(3)}, range ${+(s[s.length - 1] - s[0]).toFixed(4)}`, tools: pick(v.every(Number.isInteger) && s[s.length - 1] - s[0] <= 20 && { k: 'lineplot', from: s[0], to: s[s.length - 1] === s[0] ? s[0] + 1 : s[s.length - 1], den: 1, data: v }, s[0] > 0 && s[s.length - 1] <= 20 && v.length <= 8 && { k: 'cube', towers: v }, { k: 'barmodel', mode: 'share', total: t, groups: v.length, each: '?', answer: +(t / v.length).toFixed(3) }) }; },
+  /* A question about a graph: ask(['bars', names, numbers, step], 'diff', 0, 2). The graph is [kind, ...its numbers]; bars2 is a double bar graph:
+     [names, first numbers, second numbers, first name, second name, step]. The questions and their answers: ASK below. */
+  ask(g, op, ...v) { const a = askOf(g, op, v); return { q: a.q, ans: a.ans, tools: g[0] === 'bars2' ? pick({ k: 'barchart', cats: g[1], vals: g[2], vals2: g[3], series: [g[4], g[5]], step: g[6] }, { k: 'datatable', cols: [g[4], g[5]], rows: g[1].map(String), data: g[2].map((x, i) => [x, g[3][i]]) }) : T[g[0]](...g.slice(1)).tools }; },
+  // a problem with several things to do: multi(['area', 5, 5], ['perim', 5, 5, 5, 5]); parts() below gives each one its own button
+  multi(...p) { const m = p.map(x => T[x[0]](...x.slice(1))); return { q: m.map(x => x.q).join(' '), ans: m.map(x => x.ans).join(', '), tools: m[0].tools }; },
   /* ---------- algebra and rules ---------- */
   rule(rule, inputs, hide) { return { q: hide ? 'Find the rule' : `Rule: ${rule}`, ans: hide ? rule : '', tools: pick({ k: 'ruletable', rule, inputs, ...(hide ? { hideRule: true } : {}) }, { k: 'functionmachine', input: inputs[0], rules: [rule], output: '?' }).slice(0, hide ? 1 : 2) }; },
   equation(l, r, ans) { return { q: `${l} = ${r}`, ans, tools: pick({ k: 'equationbalance', left: l, right: r, answer: ans }) }; },
   // a repeating pattern, by letters: pattern('AB') pattern('AABB', 'shapes')
   pattern(p, items = 'colors') { return { q: '', ans: '', tools: pick({ k: 'patternmaker', pattern: p, items, repeats: 2, blanks: 1 }, { k: 'actionpattern', pattern: p, actions: [...new Set(p)].map((_, i) => ['clap', 'stamp', 'tap', 'jump'][i]), repeats: 2 }) }; }
 };
+/* The questions of T.ask: C the names, V the numbers, v what the question needs. Each gives [question, answer, the places in use].
+   The words are our own, short, and in a form that the graph tools can plan their Show me from. */
+const both = L => L.length < 2 ? L.join('') : L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1], total = (V, L) => L.reduce((s, i) => fix(s + V[i], s, V[i]), 0);
+const which = (q, f) => (C, V, v, o) => { const L = o.at((x, i) => f(x, v, i, V)); return [q(v), both(L.map(i => C[i])), L]; };
+const yes = b => b ? 'Yes' : 'No', bigger = (V, i, j) => V[i] > V[j] ? i : j;
+const ASK = {
+  val: (C, V, [i], o) => [o.line ? `What is the number for ${C[i]}?` : `How many for ${C[i]}?`, N(V[i]), [i]],
+  max: which(() => 'Which has the most?', (x, v, i, V) => x === Math.max(...V)),
+  min: which(() => 'Which has the least?', (x, v, i, V) => x === Math.min(...V)),
+  top: (C, V) => ['What is the greatest number?', N(Math.max(...V)), [V.indexOf(Math.max(...V))]],
+  bot: (C, V) => ['What is the least number?', N(Math.min(...V)), [V.indexOf(Math.min(...V))]],
+  diff: (C, V, [i, j]) => [`How many more for ${C[i]} than ${C[j]}?`, N(V[i] - V[j]), [i, j]],
+  few: (C, V, [i, j]) => [`How many fewer for ${C[i]} than ${C[j]}?`, N(V[j] - V[i]), [j, i]],
+  gap: (C, V, [i, j]) => [`What is the difference between ${C[i]} and ${C[j]}?`, N(Math.abs(V[i] - V[j])), V[i] < V[j] ? [j, i] : [i, j]],
+  need: (C, V, [i, j]) => [`How many more does ${C[i]} need to match ${C[j]}?`, N(V[j] - V[i]), [j, i]],
+  more: (C, V, [i, j]) => [`Which has more, ${C[i]} or ${C[j]}?`, C[bigger(V, i, j)], [i, j]],
+  less: (C, V, [i, j]) => [`Which has less, ${C[i]} or ${C[j]}?`, C[bigger(V, i, j) === i ? j : i], [i, j]],
+  sum: (C, V, L) => [`How many for ${both(L.map(i => C[i]))} in all?`, N(total(V, L)), L],
+  all: (C, V) => ['How many in all?', N(total(V, V.map((_, i) => i))), V.map((_, i) => i)],
+  not: (C, V, L, o) => { const K = o.at((_, k) => !L.includes(k)); return [`How many did not choose ${L.map(i => C[i]).join(' or ')}?`, N(total(V, K)), K]; },
+  who: which(([n]) => `Which has ${N(n)}?`, (x, [n]) => x === n),
+  over: which(([n]) => `Which has more than ${N(n)}?`, (x, [n]) => x > n),
+  under: which(([n]) => `Which has less than ${N(n)}?`, (x, [n]) => x < n),
+  least: which(([n]) => `Which has ${N(n)} or more?`, (x, [n]) => x >= n),
+  between: which(([a, b]) => `Which is between ${N(a)} and ${N(b)}?`, (x, [a, b]) => x > a && x < b),
+  same: which(() => 'Which have the same number?', (x, v, i, V) => V.some((y, j) => j !== i && y === x)),
+  nth: (C, V, [n], o) => [`Which has the ${n === 2 ? 'second' : 'third'} most?`, C[o.down[n - 1]], [o.down[n - 1]]],
+  low2: (C, V, _, o) => { const L = o.up.slice(0, 2).sort((a, b) => a - b); return ['Which 2 have the least?', both(L.map(i => C[i])), L]; },
+  mid: (C, V, _, o) => { const i = o.down[(V.length - 1) / 2]; return ['Put them in order. Which is in the middle?', C[i], [i]]; },
+  desc: (C, V, _, o) => ['Order them from most to least.', o.down.map(i => C[i]).join(', '), o.down],
+  asc: (C, V, _, o) => ['Order them from least to most.', o.up.map(i => C[i]).join(', '), o.up],
+  isit: (C, V, [i, j]) => [`Is ${C[i]} more than ${C[j]}?`, yes(V[i] > V[j]), [i, j]],
+  isdbl: (C, V, [i, j]) => [`Is ${C[i]} 2 times ${C[j]}?`, yes(V[i] === 2 * V[j]), [i, j]],
+  twice: (C, V, [i]) => [`Which is 2 times ${C[i]}?`, C[V.indexOf(2 * V[i])], [i, V.indexOf(2 * V[i])]],
+  half: (C, V, [i]) => [`Which is half of ${C[i]}?`, C[V.indexOf(V[i] / 2)], [i, V.indexOf(V[i] / 2)]],
+  plus: (C, V, [i, n, j]) => [`${C[i]} gets ${N(n)} more. Is ${C[i]} more than ${C[j]} now?`, yes(V[i] + n > V[j]), [i, j]],
+  pw: (C, V, [i, n, j]) => [`${C[i]} gets ${N(n)} more. Which has more now, ${C[i]} or ${C[j]}?`, C[V[i] + n > V[j] ? i : j], [i, j]],
+  pair: (C, V, [n]) => { for (let i = 0; i < V.length; i++) for (let j = i + 1; j < V.length; j++) if (V[i] + V[j] === n) return [`Which 2 make ${N(n)}?`, `${C[i]} and ${C[j]}`, [i, j]]; return ['', '', []]; },
+  eqsum: (C, V, [i, j]) => { const k = V.indexOf(V[i] + V[j]); return [`Which is the same as ${C[i]} and ${C[j]} together?`, C[k], [i, j, k]]; },
+  pairs: (C, V, [a, b, c, d]) => { const p = `${C[a]} and ${C[b]}`, q = `${C[c]} and ${C[d]}`; return [`Which 2 are more, ${p}, or ${q}?`, V[a] + V[b] > V[c] + V[d] ? p : q, [a, b, c, d]]; },
+  times: (C, V, [i, m]) => [`Each one costs $${m}. How much for ${C[i]}?`, '$' + N(V[i] * m), [i]],
+  frac: (C, V, [i, n, d]) => [`What is ${n}/${d} of the number for ${C[i]}?`, N(V[i] * n / d), [i]],
+  keys: (C, V, [n], o) => [`How many pictures show ${N(n)}?`, N(n / o.step), []],
+  step: (C, V, _, o) => ['What does the scale count by?', N(o.step), []],
+  each: (C, V) => ['Write the number for each one.', C.map((c, i) => `${c} ${N(V[i])}`).join(', '), V.map((_, i) => i)],
+  rise: (C, V, [a, b]) => { const i = V.findIndex((x, k) => x === a && V[k + 1] === b); return [`Where does it go from ${N(a)} to ${N(b)}?`, `${C[i]} to ${C[i + 1]}`, [i, i + 1]]; },
+  jump: (C, V, [n]) => { const i = V.findIndex((x, k) => V[k + 1] - x === n); return [`Where does it go up by ${N(n)}?`, `${C[i]} to ${C[i + 1]}`, [i, i + 1]]; },
+  up: (C, V, [i, j], o) => [`Does it go up every time from ${C[i]} to ${C[j]}?`, yes(V.slice(i, j).every((x, k) => V[i + k + 1] > x)), o.at((_, k) => k >= i && k <= j)],
+  down: (C, V) => ['Does it ever go down?', yes(V.some((x, k) => k && x < V[k - 1])), V.map((_, i) => i)],
+  // a double graph: V the first numbers, o.B the second numbers, o.A2 and o.B2 their names
+  sumis: (C, V, [n], o) => { const L = o.at((x, i) => x + o.B[i] === n); return [`When do ${o.A2} and ${o.B2} make ${N(n)} in all?`, both(L.map(i => C[i])), L]; },
+  same2: (C, V, _, o) => { const L = o.at((x, i) => x === o.B[i]); return [`When do ${o.A2} and ${o.B2} have the same number?`, both(L.map(i => C[i])), L]; },
+  beat: (C, V, [n], o) => { const L = o.at((x, i) => x - o.B[i] > n); return [n ? `When is ${o.A2} more than ${N(n)} ahead of ${o.B2}?` : `When do ${o.A2} have more than ${o.B2}?`, both(L.map(i => C[i])), L]; }
+};
+function askOf(g, op, v) {
+  const two = g[0] === 'bars2', C = g[1], V = g[2], ix = V.map((_, i) => i);
+  const o = { at: f => ix.filter(i => f(V[i], i)), down: [...ix].sort((a, b) => V[b] - V[a]), up: [...ix].sort((a, b) => V[a] - V[b]), step: (two ? g[6] : g[3]) || 1, line: g[0] === 'lines', B: two ? g[3] : null, A2: g[4], B2: g[5] };
+  const [q, ans, on] = ASK[op](C, V, v, o); if (!ans) throw Error('no answer: ' + op); return { q, ans, on, C, V, o, kind: g[0] };
+}
 // tools that have no Show me for a kind of problem go after the ones that do (checked in a browser, 23 Dec)
 const LAST = { seq: ['numbertrack', 'hundred', 'fractionlines', 'fractionbar'], count: ['numbertrack'], num: ['numbertrack'], percent: ['doublenumberline'], stats: ['lineplot', 'cube'], simplify: ['fractionbar', 'factorpairs'], fdec: ['numberline'], pctof: ['decimalgrid'], lcm: ['multchart'], joined: ['areatiles', 'areamodel'], improper: ['numberline'], volume: ['column'], mul: ['fractionstrips', 'pvchart'], div: ['pvchart'], usd: ['pvchart', 'tenframe', 'cube'], change: ['tenframe'] };
 for (const t in LAST) { const f = T[t], late = x => LAST[t].includes(x.k) ? 1 : 0; T[t] = (...v) => { const m = f(...v); m.tools = [...m.tools].sort((a, b) => late(a) - late(b)); return m; }; }
@@ -211,10 +275,16 @@ const WORDS = { num: v => [`What number is it?`, N(String(v).replace(/,/g, ''))]
   para: (b, h) => [`Find the area of the rectangle. ${b} × ${h} = ?`, +(b * h).toFixed(4)],
   cells: (n, w, h) => n === w * h ? ['Count the squares. What is the area?', n] : ['Count the squares.', n],
   ratio: (a, b, k) => k ? [`${a} : ${b} = ${a * k} : ?`, b * k] : [`The ratio is ${a} : ${b}. Find an equal ratio. ${a * 2} : ?`, b * 2],
+  // a graph tool would show only the first one of a list, so our own steps show these
+  ask: (g, op, ...v) => { const a = askOf(g, op, v); return /^(desc|asc|low2|each)$/.test(op) ? ['Put the names in order.', a.ans] : [a.q, a.ans]; },
   evenodd: (...n) => [`Is ${n[0]} odd or even?`, n[0] % 2 ? 'odd' : 'even'],
   shapes: (...x) => ['Name the shape. How many sides and corners does it have?', x.join(', ')], solids: (...x) => x.length === 1 && FLAT[x[0]] ? [`How many ${FLAT[x[0]] < 4 ? 'flat ' : ''}faces does the ${x[0]} have?`, FLAT[x[0]]] : ['Name the solid. How many faces, edges and vertices does it have?', x.join(', ')] };
 const words = (t, v, m) => { const w = WORDS[t] ? WORDS[t](...v) : [m.w || m.q, m.ans]; return { text: String(w[0]), ans: String(w[1]) }; };
+/* The parts of a problem, each with a short name for its button: null when there is only one.
+   A list to sort or name (evenodd, solids, shapes) has one part for each thing in it. */
+const PART = { area: () => 'Area', perim: () => 'Perimeter', factors: n => `Factors of ${n}`, gcf: () => 'GCF' };
+const parts = x => { const L = x[0] === 'multi' ? x.slice(1) : /^(evenodd|solids|shapes)$/.test(x[0]) ? x.slice(1).map(v => [x[0], v]) : []; return L.length < 2 ? null : L.map((v, i) => ({ x: v, n: v[0] === 'evenodd' ? String(v[1]) : PART[v[0]] ? PART[v[0]](...v.slice(1)) : 'abcdefghij'[i] })); };
 // which of the 32 files a sheet's numbers are in
 const shard = id => [...id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7) % 32;
-if (typeof module !== 'undefined' && module.exports) module.exports = { T, F, S, N, shard, words }; else root.AwsajMwTypes = { T, F, S, N, shard, words };
+if (typeof module !== 'undefined' && module.exports) module.exports = { T, F, S, N, shard, words, parts, askOf }; else root.AwsajMwTypes = { T, F, S, N, shard, words, parts, askOf };
 })(typeof window !== 'undefined' ? window : globalThis);
