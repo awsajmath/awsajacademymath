@@ -1,0 +1,116 @@
+"""Drawing helpers for the Mastery Practice anchor charts (Tim, 23 Dec: "use color/highlighting to show HOW to do it").
+Words: {b:...} blue (first amount), {o:...} orange (second amount), {y:...} yellow (look here), {r:...} red (what changes),
+{g:...} green (a check). 3/4 is written as a stacked fraction. [[...]] is a blank with its answer (build.py)."""
+import re, math
+BL, OR, RE, YE, GR = '#1565C0', '#C2560A', '#C0392B', '#FFE45C', '#2E7D32'
+LB, LO, TT, OO, HH = '#CFE3FA', '#FFDDBD', '#FBE9A9', '#F8CFCA', '#D6ECD0'
+B5, O5 = '#5AA2E8', '#F2A45C'
+
+
+def T(s):
+    s = re.sub(r'\{([boyrg]):([^{}]*)\}', r'<span class="ms-\1">\2</span>', s)
+    return re.sub(r'(?<![\d/])(\d+)/(\d+)(?![\d/])', r'<span class="sfrac"><span class="fn">\1</span><span class="fd">\2</span></span>', s)
+
+
+def keep(s):
+    """a number stays on one line with its sign, its unit and the next number; so does "Is Ali right?"""
+    s = re.sub(r'(?<=[\d_]) (?=[×+−=÷]|[a-zA-Z])|(?<=[×+−=÷]) (?=[\d_])|(?<=QR) (?=\d)', '\u00a0', s)
+    return re.sub(r'Is (\w+) right', '\\1'.join(['Is\u00a0', '\u00a0right']), s)
+
+
+def plain(s):
+    return re.sub(r'\{[boyrg]:([^{}]*)\}', r'\1', s)
+
+
+def tx(x, y, s, z=26, c='#111', a='middle', w=700):
+    return f'<text x="{x:g}" y="{y:g}" font-family="Andika, sans-serif" font-size="{z}" font-weight="{w}" text-anchor="{a}" fill="{c}">{s}</text>'
+
+
+def hl(x, y, w, h, c=YE):
+    return f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" rx="5" fill="{c}"/>'
+
+
+def fr(x, y, a, b, z=26, c='#111', ha=None, hb=None):
+    w = z * .62 * max(len(str(a)), len(str(b))) + 8
+    o = (hl(x - w / 2, y - z * 1.12, w, z * 1.02, ha) if ha else '') + (hl(x - w / 2, y + z * .12, w, z * 1.02, hb) if hb else '')
+    return o + f'<line x1="{x - w / 2:g}" x2="{x + w / 2:g}" y1="{y}" y2="{y}" stroke="#111" stroke-width="2.4"/>' + tx(x, y - z * .26, a, z, c) + tx(x, y + z * .95, b, z, c)
+
+
+def arc(x1, x2, y, up, lab, c=RE):
+    d = -1 if up else 1
+    return (f'<path d="M{x1} {y} Q{(x1 + x2) / 2:g} {y + d * 30} {x2} {y}" fill="none" stroke="{c}" stroke-width="2.4"/>'
+            f'<path d="M{x2 + 1} {y} l-9 {d * 2} l6 {d * 8} z" fill="{c}"/>' + tx((x1 + x2) / 2, y + d * 17 + (-5 if up else 18), lab, 16, c))
+
+
+def arr(x1, y1, x2, y2, c=RE):
+    t = math.atan2(y2 - y1, x2 - x1)
+    p = lambda k: (x2 - 9 * math.cos(t + k), y2 - 9 * math.sin(t + k))
+    (a, b), (d, e) = p(.45), p(-.45)
+    return f'<line x1="{x1:g}" y1="{y1:g}" x2="{x2:g}" y2="{y2:g}" stroke="{c}" stroke-width="2.4"/><path d="M{x2:g} {y2:g} L{a:.1f} {b:.1f} L{d:.1f} {e:.1f} z" fill="{c}"/>'
+
+
+def parts(x, y, w, h, n, cols):
+    return ''.join(f'<rect x="{x + i * w / n:.2f}" y="{y}" width="{w / n:.2f}" height="{h}" fill="{cols[i] if i < len(cols) else "#fff"}" stroke="#222" stroke-width="1.5"/>' for i in range(n))
+
+
+def svg(h, b, w=220):
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" aria-hidden="true">{b}</svg>'
+
+
+def brace(x1, x2, y, lab='?'):
+    m = (x1 + x2) / 2
+    return f'<path d="M{x1} {y} v-7 h{x2 - x1} v7" fill="none" stroke="#111" stroke-width="1.8"/>' + hl(m - 11, y - 32, 22, 20) + tx(m, y - 15, lab, 19)
+
+
+def dot(x, y, n='', c=B5, r=13):
+    return f'<circle cx="{x:g}" cy="{y:g}" r="{r}" fill="{c}" stroke="#222" stroke-width="1.5"/>' + (tx(x, y + r * .42, n, r * 1.2) if n != '' else '')
+
+
+def frame(x, y, cells, s=30):
+    """a ten frame: cells = 10 colors (None: empty; 'y': empty, lit)"""
+    o = ''
+    for i in range(10):
+        cx, cy, c = x + (i % 5) * s, y + (i // 5) * s, cells[i] if i < len(cells) else None
+        o += f'<rect x="{cx}" y="{cy}" width="{s}" height="{s}" fill="{YE if c == "y" else "#fff"}" stroke="#222" stroke-width="1.6"/>'
+        if c and c != 'y': o += dot(cx + s / 2, cy + s / 2, '', c, s * .36)
+    return o
+
+
+def bond(x, y, w, a, b, cw='#111', ca=BL, cb=OR, d=34, r=17, z=20):
+    o = f'<line x1="{x}" y1="{y}" x2="{x - d}" y2="{y + 44}" stroke="#222" stroke-width="2"/><line x1="{x}" y1="{y}" x2="{x + d}" y2="{y + 44}" stroke="#222" stroke-width="2"/>'
+    for cx, cy, t, c, f in ((x, y, w, cw, '#fff'), (x - d, y + 44, a, ca, LB if ca == BL else YE), (x + d, y + 44, b, cb, LO)):
+        o += f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{f}" stroke="#222" stroke-width="1.6"/>' + tx(cx, cy + z * .36, t, z, c)
+    return o
+
+
+def cols(rows, op='×', names='HTO', x=48, y=6, s=34, lit=(), fz=25, under=None, lines=1):
+    """a column method: rows of characters (or (char, color)); the line under the second row; under = {column: small red digit}.
+    A decimal point: names like 'O.t' keep a narrow column for it."""
+    fc = {'H': HH, 'T': TT, 'O': OO, 't': LB, 'h': '#E3D7F3'}
+    w = [s * .42 if n == '.' else s for n in names]
+    at = [x + sum(w[:i]) for i in range(len(names))]
+    end = at[-1] + w[-1]
+    o = ''
+    for i, n in enumerate(names):
+        if n == '.': continue
+        o += f'<rect x="{at[i]:g}" y="{y}" width="{w[i]:g}" height="18" fill="{fc[n]}" stroke="#777" stroke-width="1"/>' + tx(at[i] + w[i] / 2, y + 14, n, 13)
+        if i in lit: o += f'<rect x="{at[i]:g}" y="{y + 18}" width="{w[i]:g}" height="{len(rows) * 27}" fill="{fc[n]}" opacity=".6"/>'
+    for r, row in enumerate(rows):
+        for i, d in enumerate(row):
+            if d == ' ' or i >= len(names): continue
+            c = '#111'
+            if isinstance(d, tuple): d, c = d
+            o += tx(at[i] + w[i] / 2, y + 18 + r * 27 + 22, d, fz, c)
+    ly = y + 18 + 54
+    o += tx(x - 12, y + 18 + 27 + 22, op, 22) + f'<line x1="{x - 20}" x2="{end:g}" y1="{ly}" y2="{ly}" stroke="#111" stroke-width="2.4"/>'
+    for i, d in (under or {}).items(): o += tx(at[i] + w[i] / 2, ly + 27 + 17, d, 16, RE)
+    return o
+
+
+def chart(name, example, cards, bad, say):
+    """the anchor chart: 3 steps, each with its words and its picture, then Watch out and Say it"""
+    short = len(re.sub(r'<[^>]+>', '', T(example))) + len(name) < 62
+    return (f'<div class="ms-chart{" in" if short else ""}"><div class="ms-ah"><small>ANCHOR CHART</small>{name}</div>'
+            f'<div class="ms-ex"><span class="ms-exl">Example</span> {T(example)}</div><div class="ms-dg">'
+            + ''.join(f'<div><h4><i>{i + 1}</i>{t}</h4><p>{T(p)}</p>{v}</div>' for i, (t, p, v) in enumerate(cards))
+            + f'</div><div class="ms-wo"><div class="x"><b>Watch out:</b> {T(bad)}</div><div class="s"><b>Say it:</b> {T(say)}</div></div></div>')

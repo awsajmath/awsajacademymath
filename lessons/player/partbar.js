@@ -30,15 +30,23 @@
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.concat(['Extra Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice' }));
+    const out = PARTS.concat(['Extra Practice', 'Mastery Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice', ms: n === 'Mastery Practice' }));
     (P.slides || []).forEach((s, i) => {
       let sec = FOLD[s.dataset.sec] || s.dataset.sec;
       if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
+      if (s.dataset.ms) sec = 'Mastery Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
       part.idx.push(i);
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
     });
     return out.filter(p => p.idx.length);
+  }
+  // the dots a part shows: one per slide; Mastery Practice (mastery.js) has about 20 slides, so one per chart (each type of
+  // problem) and one for its exit ticket. A dot stands for the slides up to the next dot.
+  function dotsOf(p) {
+    const S = P.slides || []; if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
+    const at = p.idx.filter((i, k) => S[i].dataset.ms === 'chart' || (S[i].dataset.ms === 'exit' && S[p.idx[k - 1]].dataset.ms !== 'exit'));
+    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: S[i].dataset.ms === 'exit' ? 'exit ticket' : 'type ' + (k + 1) }));
   }
   // the PDF (sheet) view follows too (Tim, 6 Dec): a sheet problem's dot is the dot of its slide (the lesson's problem map,
   // AwsajNav.toc: each problem's slide and its place on the sheet; else its data-q key)
@@ -60,7 +68,7 @@
     // an Extra Practice slide: its problem on the Extra Practice pages that follow the sheet (player.js loadHtmlSheet)
     const xi = items.find(x => x.xp && x.slide === i && x.key);
     if (xi) return (P.sheetMap || []).find(m => m.xp && m.q === xi.key) || null;
-    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && (p.slides || []).includes(i));
+    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && !p.ms && (p.slides || []).includes(i));
     const b = s && pt && s.querySelector('.badge'), n = b && (b.textContent || '').trim();
     if (!n || !/^\d+$/.test(n)) return null;
     const hit = pt.items.find(x => x.sheet && !/^Extra Practice/i.test(x.label || '') && ((x.label || '').match(/(\d+)\D*$/) || [])[1] === n);
@@ -112,10 +120,10 @@
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
-        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
-        (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
+        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : esc(p.name)}</button>` +
+        (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
-        p.idx.map(i => `<button type="button" class="pb-dot${i < c || i <= written ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"${i === c ? ' aria-current="step"' : ''}></button>`).join('') +
+        dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
         (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
         (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
         '</div></div>';
