@@ -2423,7 +2423,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "ue}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where faces meet.”</p></details>",
+   "pre": "ue}}\"></div><h5>Teacher words</h5><p>“Edges are the lines where surfaces meet.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
