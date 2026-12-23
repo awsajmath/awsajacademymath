@@ -134,7 +134,8 @@
    "Ones first, then tens.",
    "37 − 12 = 25."
   ],
-  "answer": "37 − 12 = 25."
+  "answer": "37 − 12 = 25.",
+  "keep": [{"k": "col", "op": "−", "rows": ["37", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["37", "12"], "ans": "25", "heads": true}]
  },
  "exit-0": {
   "goal": "We find: 45 cm + 30 cm = ? cm",
@@ -153,7 +154,8 @@
    "It is 75 cm."
   ],
   "answer": "45 + 30 = 75 cm.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]]}]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["45", "30"], "ans": "?5", "heads": true, "hi": [1]}, {"k": "bar", "rows": [{"parts": [[45, "45 cm", "r"], [30, "30 cm", "b"]], "top": "75 cm"}]}]
  },
  "exit-1": {
   "goal": "We find: how much taller tower A is.",

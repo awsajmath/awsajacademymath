@@ -337,9 +337,9 @@
   "goal": "We find: how many stickers each child has now.",
   "steps": [
    "We know: 25 stickers. 5 children share equally.",
-   "Deal 1 to each child, round and round.",
-   "Stop at 25. Count 1 child: 5.",
-   "Each child gives 2 away: 5 − 2 = 3.",
+   "Cut 25 into 5 equal parts. How many in each part?",
+   "25 ÷ 5 = 5. 1 child has 5 stickers.",
+   "Each child gives 2 away: 5 − 2.",
    "So each child has 3 stickers now."
   ],
   "why": "25 ÷ 5 = 5 each, and 5 − 2 = 3.",
@@ -349,7 +349,8 @@
    "Then 5 − 2 = 3.",
    "Each child has 3 stickers."
   ],
-  "answer": "Each child has 3 stickers now."
+  "answer": "Each child has 3 stickers now.",
+  "keep": [0, 2, {"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "r"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "25"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "?", "e", "d"], [2, "2 away", "w"]], "top": "1 child: 5"}]}, {"k": "bar", "rows": [{"lab": "", "parts": [[3, "3", "r"], [2, "2 away", "w"]], "top": "1 child: 5"}]}]
  },
  "youdo-7": {
   "goal": "We decide: which facts are true.",

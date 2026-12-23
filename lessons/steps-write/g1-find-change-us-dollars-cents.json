@@ -92,7 +92,8 @@
    "The change is 60 dh."
   ],
   "answer": "60 dh",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
+  "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"], [40, 100, "60 dh", "b"]]}]
  },
  "exit-1": {
   "goal": "We find: the change from QR 1 for 65 dh.",
@@ -108,7 +109,8 @@
    "Then count on to 100.",
    "The change is 35 dh."
   ],
-  "answer": "35 dh"
+  "answer": "35 dh",
+  "keep": [{"k": "open", "stops": ["65 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"]]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"]]}, {"k": "open", "stops": ["65 dh", "70 dh", "QR 1"], "jumps": [[0, 1, "5 dh"], [1, 2, "30 dh"], [0, 2, "35 dh", "b"]]}]
  },
  "ido-1": {
   "goal": "We find: 100 dh − 28 dh = ?",
@@ -124,7 +126,8 @@
    "Jump to 30, then to 100.",
    "The change is 72 dh."
   ],
-  "answer": "72 dh"
+  "answer": "72 dh",
+  "keep": [{"k": "open", "stops": ["28 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"]]}, {"k": "open", "stops": ["28 dh", "30 dh", "QR 1"], "jumps": [[0, 1, "2 dh"], [1, 2, "70 dh"], [0, 2, "72 dh", "b"]]}]
  },
  "wedo-0": {
   "goal": "We find: 100 dh − 30 dh = ?",
@@ -139,7 +142,8 @@
    "Count in 10s to 100.",
    "The change is 70 dh."
   ],
-  "answer": "70 dh"
+  "answer": "70 dh",
+  "keep": [{"k": "line", "lo": 30, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]]}, {"k": "line", "lo": 30, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 30, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"], [30, 100, "70 dh", "b"]]}]
  },
  "wedo-1": {
   "goal": "We find: QR 10 − QR 6 = ?",
@@ -171,7 +175,8 @@
    "then 1 ten.",
    "The change is 55 dh."
   ],
-  "answer": "55 dh"
+  "answer": "55 dh",
+  "keep": [{"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [2, 1], "ex": {"2": "0", "1": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_??", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_?5", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "45"], "ans": "_55", "heads": true, "ex": {"2": "0", "1": "9", "0": "10"}}]
  },
  "youdo-0": {
   "goal": "We find: 100 dh − 40 dh = ?",
@@ -186,7 +191,8 @@
    "Count in 10s to 100.",
    "The change is 60 dh."
   ],
-  "answer": "60 dh"
+  "answer": "60 dh",
+  "keep": [{"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"]]}, {"k": "line", "lo": 40, "hi": 100, "step": 10, "lab": "ends", "u": " dh", "pts": [[100, "QR 1", "b"]], "jumps": [[40, 50, "10"], [50, 60, "10"], [60, 70, "10"], [70, 80, "10"], [80, 90, "10"], [90, 100, "10"], [40, 100, "60 dh", "b"]]}]
  },
  "youdo-1": {
   "goal": "We find: QR 10 − QR 8 = ?",
@@ -217,7 +223,8 @@
    "Then count on to 100.",
    "The change is 44 dh."
   ],
-  "answer": "44 dh"
+  "answer": "44 dh",
+  "keep": [{"k": "open", "stops": ["56 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["56 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "4 dh"]]}, {"k": "open", "stops": ["56 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "4 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["56 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "4 dh"], [1, 2, "40 dh"], [0, 2, "44 dh", "b"]]}]
  },
  "youdo-4": {
   "goal": "We find: the change, by subtracting in columns.",
@@ -234,7 +241,8 @@
    "then 1 ten.",
    "The change is 36 dh."
   ],
-  "answer": "36 dh"
+  "answer": "36 dh",
+  "keep": [{"k": "col", "op": "−", "rows": ["100", "64"], "ans": "_??", "heads": true}, {"k": "col", "op": "−", "rows": ["100", "64"], "ans": "_??", "heads": true, "hi": [2, 1], "ex": {"2": "0", "1": "10"}}, {"k": "col", "op": "−", "rows": ["100", "64"], "ans": "_??", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "64"], "ans": "_?6", "heads": true, "hi": [1, 0], "ex": {"2": "0", "1": "9", "0": "10"}}, {"k": "col", "op": "−", "rows": ["100", "64"], "ans": "_36", "heads": true, "ex": {"2": "0", "1": "9", "0": "10"}}]
  },
  "youdo-5": {
   "goal": "We find: QR 50 − QR 40 = ?",
@@ -249,7 +257,8 @@
    "5 tens take 4 tens.",
    "The change is QR 10."
   ],
-  "answer": "QR 10"
+  "answer": "QR 10",
+  "keep": [{"k": "open", "stops": ["QR 40", "QR 50"], "at": [0, 1]}, {"k": "open", "stops": ["QR 40", "QR 50"], "jumps": [[0, 1, "?"]]}, {"k": "open", "stops": ["QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"]]}]
  },
  "youdo-7": {
   "goal": "We find: 36 dh + 18 dh, then the change from QR 1.",
@@ -266,7 +275,8 @@
    "Count up to QR 1.",
    "The change is 46 dh."
   ],
-  "answer": "Total 54 dh. Change 46 dh."
+  "answer": "Total 54 dh. Change 46 dh.",
+  "keep": [{"k": "bar", "rows": [{"top": "QR 1", "parts": [[36, "36 dh", "r"], [18, "18 dh", "b"], [46, "?", "y", "d"]]}]}, {"k": "bar", "rows": [{"top": "QR 1", "parts": [[36, "36 dh", "r"], [18, "18 dh", "b"], [46, "?", "y", "d"]], "under": [[0, 1, "54 dh"]]}]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"]]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"], [1, 2, "40 dh"]]}, {"k": "open", "stops": ["54 dh", "60 dh", "QR 1"], "jumps": [[0, 1, "6 dh"], [1, 2, "40 dh"], [0, 2, "46 dh", "b"]]}]
  },
  "ido-0": {
   "goal": "We find: 70 dh − 63 dh = ?",
@@ -297,7 +307,8 @@
    "Jump to 80, then to 100.",
    "Circle 28 dh."
   ],
-  "answer": "a) 28 dh"
+  "answer": "a) 28 dh",
+  "keep": [{"k": "open", "stops": ["72 dh", "QR 1"], "at": [0, 2]}, {"k": "open", "stops": ["72 dh", "80 dh", "QR 1"], "jumps": [[0, 1, "8 dh"]]}, {"k": "open", "stops": ["72 dh", "80 dh", "QR 1"], "jumps": [[0, 1, "8 dh"], [1, 2, "20 dh"]]}, {"k": "cards", "items": ["a) 28 dh", "b) 38 dh", "c) 172 dh"], "now": [0]}]
  },
  "pre-1": {
   "goal": "We find: 60 + ? = 100",

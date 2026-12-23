@@ -325,8 +325,8 @@
   "goal": "We find: 60 cm + 50 cm.",
   "steps": [
    "60 + 50 = 110. That is 110 cm.",
-   "100 cm is 1 m. 10 cm is left.",
-   "110 cm is 1 m 10 cm, not 110 m.",
+   "100 cm is 1 m. How many more centimeters are there?",
+   "Read the units in the choices: m or cm.",
    "So circle a) 1 m 10 cm."
   ],
   "why": "110 cm is 100 cm and 10 cm.",
@@ -335,7 +335,8 @@
    "100 cm is 1 m.",
    "1 m 10 cm."
   ],
-  "answer": "The total is 1 m 10 cm. Circle a)."
+  "answer": "The total is 1 m 10 cm. Circle a).",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[60, "60 cm", "r"], [50, "50 cm", "b"]]]], {"top": "110 cm"}]]}, 1, 2, {"k": "gk", "p": [["bar", [["strips", [[60, "60 cm", "r"], [50, "50 cm", "b"]]], ["1 meter", [[100, "1 m = 100 cm", "y"], [10, "10", "g"]]]]], ["opt", [["a) 1 m 10 cm", "now"], "b) 110 m", "c) 1 m 1 cm", "d) 11 cm"]]]}]
  },
  "youdo-6": {
   "goal": "We decide: is Sara right that 30 mm + 6 cm = 36 cm?",

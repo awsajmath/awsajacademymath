@@ -188,7 +188,8 @@
    "50 − 35 = 15 mL."
   ],
   "answer": "Total: 85 mL. Difference: 15 mL.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[50, "50 mL", "r"], [35, "35 mL", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[50, "50 mL", "r"], [35, "35 mL", "b"]], "top": "85 mL"}]}, {"k": "bar", "rows": [{"parts": [[50, "50 mL", "r"]], "lab": "A"}, {"parts": [[35, "35 mL", "b"]], "lab": "B"}]}, {"k": "line", "lo": 30, "hi": 50, "step": 5, "jumps": [[35, 40, "+5"], [40, 50, "+10"]]}, {"k": "bar", "rows": [{"parts": [[50, "50 mL", "r"]], "lab": "A"}, {"parts": [[35, "35 mL", "b"], [15, "15 mL", "y", "d"]], "lab": "B"}]}, {"k": "eq", "rows": ["50 + 35 = 85 mL", "50 − 35 = 15 mL"]}]
  },
  "ido-0": {
   "goal": "We find: 40 mL + 25 mL = ? mL",
@@ -335,24 +336,26 @@
  "pre-1": {
   "goal": "We find: 70 + 15 = ?",
   "steps": [
-   "Add the tens: 70 + 10 = 80.",
+   "Write 70 and 15 in a chart: tens and ones.",
    "Add the ones: 0 + 5 = 5.",
-   "Put them together: 80 + 5 = 85.",
+   "Add the tens: 7 tens + 1 ten.",
    "So 70 + 15 = 85."
   ],
   "why": "Add tens to tens and ones to ones.",
   "say": [
+   "Add the ones.",
    "Add the tens.",
    "70 + 15 = 85."
   ],
-  "answer": "70 + 15 = 85."
+  "answer": "70 + 15 = 85.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["?", "5"]], {"names": ["", "+", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["?", "5"]], {"names": ["", "+", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["7", "0"], ["1", "5"], ["8", "5"]], {"names": ["", "+", "="]}]]}]
  },
  "wedo-3": {
   "goal": "We find: 30 ÷ 2 = ?",
   "steps": [
-   "30 is 3 tens. Give each cup 1 ten: 10 and 10.",
-   "Share the last ten: 5 and 5.",
-   "Each cup has 10 + 5.",
+   "Share 30 mL of juice equally into 2 cups.",
+   "30 is 3 tens. Give each cup 1 ten.",
+   "Share the last ten: 5 and 5. Each cup has 10 + 5.",
    "So each cup has 15 mL. Circle a."
   ],
   "why": "2 equal parts of 15 make 30: 15 + 15 = 30.",
@@ -361,7 +364,8 @@
    "10 and 5 in each.",
    "30 ÷ 2 = 15."
   ],
-  "answer": "Each cup has a) 15 mL."
+  "answer": "Each cup has a) 15 mL.",
+  "keep": [0, 3, {"k": "bar", "rows": [{"lab": "cup 1", "parts": [[10, "10", "r"], [5, "5", "y"]]}, {"lab": "cup 2", "parts": [[10, "10", "b"], [5, "5", "y"]]}]}, {"k": "gk", "p": [["bar", [["cup 1", [[15, "15 mL", "r"]]], ["cup 2", [[15, "15 mL", "b"]]]]], ["opt", [["a) 15 mL", "now"], ["b) 60 mL", "dim"], ["c) 28 mL", "dim"]]]]}]
  },
  "youdo-7": {
   "goal": "We decide: is there 13 L now?",

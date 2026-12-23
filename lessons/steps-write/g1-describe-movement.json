@@ -76,7 +76,8 @@
    "The dot is 2 left, 1 up."
   ],
   "answer": "A dot 2 squares to the left and 1 square up from the counter.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5]]}]]}, {"k": "gk", "p": [["grid", 6, 4, {"d": [[3.5, 2.5, "r"], [1.5, 1.5, "b"]], "a": [[3.5, 2.5, 2.5, 2.5], [2.5, 2.5, 1.5, 2.5], [1.5, 2.5, 1.5, 1.5]]}]]}]
  },
  "ido-0": {
   "goal": "We find: how many squares, and which direction.",
@@ -312,7 +313,8 @@
    "Forwards is up here.",
    "Both are right."
   ],
-  "answer": "c) both. The counter faces up, so 2 squares up is 2 squares forwards."
+  "answer": "c) both. The counter faces up, so 2 squares up is 2 squares forwards.",
+  "keep": [1, 2, 3, 4, {"k": "gk", "p": [["grid", 4, 4, {"d": [[1.5, 1.5, "k"]], "a": [[1.5, 3.1, 1.5, 2.5], [1.5, 2.5, 1.5, 1.6]], "p": [[[[1.5, 3.1], [1.75, 3.45], [1.6, 3.45], [1.6, 3.9], [1.4, 3.9], [1.4, 3.45], [1.25, 3.45]], "r"]]}], ["opt", [["a) Saad", "dim"], ["b) Rashid", "dim"], ["c) both", "now"]]]]}]
  },
  "pre-1": {
   "goal": "We find: how many squares are on the track.",

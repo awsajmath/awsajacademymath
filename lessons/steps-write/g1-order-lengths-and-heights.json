@@ -310,7 +310,8 @@
    "1 m is 100 cm.",
    "15 cm is shorter."
   ],
-  "answer": "False. 1 m is 100 cm, so 15 cm is shorter."
+  "answer": "False. 1 m is 100 cm, so 15 cm is shorter.",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"]]]}, 1, 2, {"k": "gk", "p": [["bar", [["15 cm", [[15, "", "r"]]], ["1 m", [[100, "100 cm", "b"]]]]], ["eq", "{r:15} < {b:100}", 34]]}, {"k": "gk", "p": [["bar", [["15 cm", [[15, "", "r"]]], ["1 m", [[100, "100 cm", "b"]]]]], ["opt", ["True", ["False", "now"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: why Nouf is wrong.",
@@ -358,7 +359,8 @@
    "The 8 row is longest.",
    "8 is the greatest."
   ],
-  "answer": "8 is the greatest number. Circle 8."
+  "answer": "8 is the greatest number. Circle 8.",
+  "keep": [0, 0, 0, 0, {"k": "cards", "items": ["8", "5", "7"], "now": [0]}]
  },
  "warm-1": {
   "goal": "We find: 2, 4, 6, 8, ?",

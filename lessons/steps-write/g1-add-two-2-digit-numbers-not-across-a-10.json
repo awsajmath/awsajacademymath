@@ -111,7 +111,8 @@
    "43 + 25 = 68."
   ],
   "answer": "43 + 25 = 68.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "col", "op": "+", "rows": ["43", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "?8", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["43", "25"], "ans": "68", "heads": true}]
  },
  "ido-0": {
   "goal": "We find: 34 + 25 = .",
@@ -128,7 +129,8 @@
    "3 + 2 = 5 tens.",
    "34 + 25 = 59."
   ],
-  "answer": "34 + 25 = 59."
+  "answer": "34 + 25 = 59.",
+  "keep": [{"k": "col", "op": "+", "rows": ["34", "25"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "?9", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["34", "25"], "ans": "59", "heads": true}]
  },
  "wedo-0": {
   "goal": "We find: 41 + 35 = .",
@@ -145,7 +147,8 @@
    "4 + 3 = 7 tens.",
    "41 + 35 = 76."
   ],
-  "answer": "41 + 35 = 76."
+  "answer": "41 + 35 = 76.",
+  "keep": [{"k": "col", "op": "+", "rows": ["41", "35"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["41", "35"], "ans": "76", "heads": true}]
  },
  "youdo-0": {
   "goal": "We find: 32 + 15 = .",
@@ -162,12 +165,13 @@
    "3 + 1 = 4 tens.",
    "32 + 15 = 47."
   ],
-  "answer": "32 + 15 = 47."
+  "answer": "32 + 15 = 47.",
+  "keep": [{"k": "col", "op": "+", "rows": ["32", "15"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "?7", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["32", "15"], "ans": "47", "heads": true}]
  },
  "youdo-1": {
   "goal": "We find: 21 + 13 = ? and 17 + 32 = .",
   "steps": [
-   "Write each pair in columns, ones under ones.",
+   "Write 21 + 13 in columns, ones under ones.",
    "21 + 13: ones 1 + 3 = 4. Tens 2 + 1 = 3.",
    "17 + 32: ones 7 + 2 = 9. Tens 1 + 3 = 4.",
    "So 21 + 13 = 34 and 17 + 32 = 49."
@@ -179,7 +183,8 @@
    "21 + 13 = 34.",
    "17 + 32 = 49."
   ],
-  "answer": "21 + 13 = 34 and 17 + 32 = 49."
+  "answer": "21 + 13 = 34 and 17 + 32 = 49.",
+  "keep": [{"k": "col", "op": "+", "rows": ["21", "13"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["21", "13"], "ans": "?4", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "+", "rows": ["17", "32"], "ans": "?9", "heads": true, "hi": [0, 1]}, {"k": "eq", "rows": ["21 + 13 = 34", "17 + 32 = 49"]}]
  },
  "wedo-3": {
   "goal": "We find: how many marbles Khalid has, then how many altogether.",
@@ -218,17 +223,18 @@
  "pre-2": {
   "goal": "We find: 42 + 30 = ?",
   "steps": [
-   "Add the tens: 4 + 3 = 7 tens.",
-   "The ones stay the same: 2.",
+   "Start at 42. 30 is 3 tens.",
+   "Jump on 3 tens. The ones digit stays 2.",
    "So 42 + 30 = 72."
   ],
   "why": "We only add tens. The ones do not change.",
   "say": [
-   "Add the tens.",
-   "The ones stay the same.",
+   "Start at 42.",
+   "Jump on 3 tens.",
    "42 + 30 = 72."
   ],
-  "answer": "42 + 30 = 72."
+  "answer": "42 + 30 = 72.",
+  "keep": [{"k": "line", "lo": 32, "hi": 82, "step": 10, "lab": [42], "pts": [[42, "start", "r"]]}, 0, {"k": "line", "lo": 32, "hi": 82, "step": 10, "lab": [42, 52, 62, 72], "jumps": [[42, 52, "+10"], [52, 62, "+10"], [62, 72, "+10"]], "ring": [72]}]
  },
  "pre-1": {
   "goal": "We find: 3 tens + 4 tens = ? tens",
@@ -249,7 +255,7 @@
   "steps": [
    "Ones: 2 + 3 = 5. The ones are done.",
    "65 has 6 tens. The two boxes must make 6.",
-   "4 + 2 = 6. Write 4 and 2.",
+   "Find 2 digits that make 6. More than one way works.",
    "So 42 + 23 = 65 works. 12 + 53, 22 + 43, 32 + 33 and 52 + 13 work too."
   ],
   "why": "There is no exchange. The two tens digits make 6.",
@@ -258,7 +264,8 @@
    "The tens make 6.",
    "42 + 23 = 65."
   ],
-  "answer": "42 + 23 = 65 is one way. The tens digits make 6."
+  "answer": "42 + 23 = 65 is one way. The tens digits make 6.",
+  "keep": [1, 2, 3, {"k": "eq", "rows": ["42 + 23 = 65", "12 + 53 = 65", "22 + 43 = 65", "32 + 33 = 65", "52 + 13 = 65"]}]
  },
  "ido-1": {
   "goal": "We decide: is Bilal right that 21 + 46 = 58?",

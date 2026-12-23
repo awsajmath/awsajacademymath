@@ -42,7 +42,8 @@
    "7 tens is more.",
    "67 < 76."
   ],
-  "answer": "67 < 76: 67 is less than 76."
+  "answer": "67 < 76: 67 is less than 76.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0}]]}, 1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "7"], ["7", "6"]], {"hl": 0}], ["eq", "{r:67} < {b:76}"]]}]
  },
  "warm-2": {
   "goal": "We find: how many stickers Ali has now.",

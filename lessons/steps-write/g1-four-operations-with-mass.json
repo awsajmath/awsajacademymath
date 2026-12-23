@@ -108,7 +108,8 @@
    "The total is 12 kg."
   ],
   "answer": "6 × 2 = 12. The total mass is 12 kg.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]]}]}, {"k": "line", "lo": 0, "hi": 12, "step": 2, "jumps": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"], [10, 12, "+2"]]}, {"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]], "top": "6 × 2"}]}, {"k": "bar", "rows": [{"parts": [[2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"], [2, "2 kg", "b"]], "top": "12 kg"}]}]
  },
  "ido-0": {
   "goal": "We find: the total mass of the car and the eraser.",
@@ -300,7 +301,8 @@
    "2 + 1 = 3 tens.",
    "24 + 12 = 36."
   ],
-  "answer": "24 + 12 = 36."
+  "answer": "24 + 12 = 36.",
+  "keep": [{"k": "col", "op": "+", "rows": ["24", "12"], "ans": "??", "heads": true}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "?6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "?6", "heads": true, "hi": [1]}, {"k": "col", "op": "+", "rows": ["24", "12"], "ans": "36", "heads": true}]
  },
  "warm-1": {
   "goal": "We find: how many in each group when we share 10 into 2.",
@@ -321,7 +323,7 @@
   "goal": "We find: 12 + 5 = ?",
   "steps": [
    "The second bag is 5 kg more than 12 kg.",
-   "Start at 12. Count on 5: 13, 14, 15, 16, 17.",
+   "Start at 12. Count on 5.",
    "So the second bag is 17 kg. Circle b."
   ],
   "why": "5 kg heavier means 5 kg more, and 12 + 5 = 17.",
@@ -330,7 +332,8 @@
    "Start at 12. Count on 5.",
    "12 + 5 = 17."
   ],
-  "answer": "The second bag is b) 17 kg."
+  "answer": "The second bag is b) 17 kg.",
+  "keep": [-1, 2, 3, {"k": "gk", "p": [["nl", 10, 20, 1, {"j": [[12, 17, "+5"]], "m": {"12": "r", "17": "b"}, "l": [10, 20]}], ["opt", [["a) 7 kg", "dim"], ["b) 17 kg", "now"], ["c) 60 kg", "dim"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: the oranges, then the total.",

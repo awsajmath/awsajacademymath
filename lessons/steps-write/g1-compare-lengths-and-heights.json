@@ -259,7 +259,8 @@
    "A meter is longer than a centimeter.",
    "2 m is longer than 15 cm."
   ],
-  "answer": "False. 2 m is longer than 15 cm."
+  "answer": "False. 2 m is longer than 15 cm.",
+  "keep": [0, 1, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "bar", "rows": [{"lab": "tree 2 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pencil", "parts": [[15, "15", "r"]]}]}, {"k": "gk", "p": [["bar", [["tree 2 m", [[200, "200 cm", "g"]]], ["pencil", [[15, "15", "r"]]]]], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-0": {
   "goal": "We decide: which word fits?",

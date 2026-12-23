@@ -310,8 +310,7 @@
   "goal": "We find: the number between 46 and 48.",
   "steps": [
    "Between means after 46 and before 48.",
-   "Start at 46. Count on 1: 47.",
-   "The next number is 48.",
+   "Start at 46. Count on 1. The number after it is 48.",
    "So 47 is between 46 and 48."
   ],
   "why": "We count 46, 47, 48.",
@@ -319,7 +318,8 @@
    "46, 47, 48.",
    "47 is in the middle."
   ],
-  "answer": "The number between 46 and 48 is 47."
+  "answer": "The number between 46 and 48 is 47.",
+  "keep": [-1, 0, {"k": "line", "lo": 45, "hi": 49, "step": 1, "ask": [47]}, {"k": "gk", "p": [["hs", 41, 50, {"m": {"46": "r", "47": "g", "48": "b"}}], ["opt", [["45", "dim"], ["47", "now"], ["49", "dim"]]]]}]
  },
  "youdo-6": {
   "goal": "We find: the × sentence for 2 groups of 5.",

@@ -61,14 +61,15 @@
    "50 − 6 = 44."
   ],
   "answer": "10 − 6 = 4 and 50 − 6 = 44.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[10, 4, "−6", 1]], "m": {"4": "?"}, "l": [0, 10]}]]}, {"k": "gk", "p": [["nl", 40, 50, 1, {"j": [[50, 44, "−6", 1]], "m": {"44": "?"}, "l": [40, 50]}]]}, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[10, 4, "−6", 1]], "m": {"4": "?"}, "l": [0, 10]}], ["nl", 40, 50, 1, {"j": [[50, 44, "−6", 1]], "m": {"44": "?"}, "l": [40, 50]}]]}, {"k": "eq", "rows": ["10 − 6 = 4", "50 − 6 = 44"]}]
  },
  "ido-0": {
   "goal": "We find: 10 − 4 and 20 − 4.",
   "steps": [
    "10 − 4: start at 10. Jump back 4.",
    "20 − 4: start at 20. Jump back 4, the same jump.",
-   "The ones are the same in both answers.",
+   "Both jumps are the same: back 4.",
    "So if 10 − 4 = 6, then 20 − 4 = 16."
   ],
   "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
@@ -77,7 +78,8 @@
    "There is 1 ten fewer.",
    "20 − 4 = 16."
   ],
-  "answer": "If 10 − 4 = 6, then 20 − 4 = 16."
+  "answer": "If 10 − 4 = 6, then 20 − 4 = 16.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "10 − 4", "k", 28], ["nl", 5, 11, 1, {"j": [[10, 6, "−4", 1]], "m": {"10": "r", "6": "b"}, "w": 500}]], ["row", ["t", "20 − 4", "k", 28], ["nl", 15, 21, 1, {"j": [[20, 16, "−4", 1]], "m": {"20": "r", "16": "b"}, "w": 500}]]]]}]
  },
  "warm-3": {
   "goal": "We find: 47 + 6.",
@@ -94,7 +96,8 @@
    "6 is 3 and 3.",
    "47 + 6 = 53."
   ],
-  "answer": "47 + 6 = 53."
+  "answer": "47 + 6 = 53.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:47} + [3] = 50", 38]]}, {"k": "gk", "p": [["pw", "6", ["3", "3"]]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 1]], "m": {"47": "r", "50": "k"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "?"}}]]}, {"k": "gk", "p": [["nl", 46, 54, 1, {"j": [[47, 50, "+3", 0], [50, 53, "+3", 1]], "m": {"47": "r", "50": "k", "53": "b"}}], ["eq", "{r:47} + {b:6} = [53]", 40]]}]
  },
  "wedo-0": {
   "goal": "We find: 10 − 4 and 80 − 4.",
@@ -117,16 +120,17 @@
   "steps": [
    "20 − 2: start at 20. Jump back 2.",
    "20 − 8: start at 20. Jump back 8.",
-   "One full ten stays each time.",
+   "Look where you land each time.",
    "So 20 − 2 = 18 and 20 − 8 = 12."
   ],
-  "why": "We take from one full ten. The other ten stays full.",
+  "why": "We start at 20 each time. The bigger jump lands on the smaller number.",
   "say": [
-   "One full ten stays.",
+   "I jump back on the number line.",
    "20 − 2 = 18.",
    "20 − 8 = 12."
   ],
-  "answer": "20 − 2 = 18. 20 − 8 = 12."
+  "answer": "20 − 2 = 18. 20 − 8 = 12.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "20 − 2", "k", 28], ["nl", 11, 21, 1, {"j": [[20, 18, "−2", 1]], "m": {"20": "r", "18": "b"}, "w": 500}]], ["row", ["t", "20 − 8", "k", 28], ["nl", 11, 21, 1, {"j": [[20, 12, "−8", 1]], "m": {"20": "r", "12": "b"}, "w": 500}]]]]}]
  },
  "youdo-1": {
   "goal": "We find: 40 − 1 and 40 − 4.",
@@ -142,7 +146,8 @@
    "40 − 1 = 39.",
    "40 − 4 = 36."
   ],
-  "answer": "40 − 1 = 39. 40 − 4 = 36."
+  "answer": "40 − 1 = 39. 40 − 4 = 36.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["col", ["row", ["t", "40 − 1", "k", 28], ["nl", 35, 41, 1, {"j": [[40, 39, "−1", 1]], "m": {"40": "r", "39": "b"}, "w": 500}]], ["row", ["t", "40 − 4", "k", 28], ["nl", 35, 41, 1, {"j": [[40, 36, "−4", 1]], "m": {"40": "r", "36": "b"}, "w": 500}]]]]}]
  },
  "youdo-2": {
   "goal": "We find: 10 − 6 and 70 − 6.",
@@ -178,7 +183,7 @@
   "goal": "We find: the tens in 50.",
   "steps": [
    "Write 50 in a place value chart.",
-   "Read each column: 5 tens, 0 ones.",
+   "Look at the tens column.",
    "So 50 has 5 tens."
   ],
   "why": "The place of a digit tells its value.",
@@ -186,7 +191,8 @@
    "Find the tens column.",
    "50 has 5 tens."
   ],
-  "answer": "50 has 5 tens."
+  "answer": "50 has 5 tens.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 5, 0], ["t", "5 tens"]]}]
  },
  "exit-1": {
   "goal": "We find: which one is wrong, and 30 − 9 = ?",
@@ -241,7 +247,7 @@
    "56 is more than 50. Take away must make 50 smaller.",
    "50 is 4 tens and 10 ones.",
    "10 − 4 = 6 ones.",
-   "4 tens and 6 ones is 46.",
+   "Now we have 4 tens and 6 ones.",
    "So Amal kept 5 tens, but 1 ten was opened. 50 − 4 = 46."
   ],
   "why": "We open 1 ten, so 4 tens stay.",
@@ -250,7 +256,8 @@
    "10 − 4 = 6.",
    "50 − 4 = 46."
   ],
-  "answer": "Amal did not take away a ten. 50 − 4 = 46."
+  "answer": "Amal did not take away a ten. 50 − 4 = 46.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 4, 10], ["t", "4 tens and 10 ones"]]}, {"k": "gk", "p": [["b10", 0, 4, 10, {"x": [0, 0, 4]}], ["eq", "10 − 4 = 6", 34]]}, {"k": "gk", "p": [["b10", 0, 4, 6], ["eq", "50 − 4 = [?]", 34]]}, {"k": "gk", "p": [["b10", 0, 4, 6], ["eq", "50 − 4 = [46]", 34]]}]
  },
  "wedo-2": {
   "goal": "We find: how many candies Dana gives, and how many are left.",

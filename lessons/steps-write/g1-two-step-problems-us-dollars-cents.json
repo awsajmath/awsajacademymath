@@ -232,7 +232,7 @@
   "steps": [
    "Step 1: 83 − 22 = 61.",
    "Step 2: 61 − 37. Take away 30 first: 61 − 30 = 31.",
-   "Then take away 7: 31 − 7 = 24.",
+   "Then take away 7: 31 − 7.",
    "So QR 24 is left in the box."
   ],
   "why": "Ali and Mona both take money, so we take away two times.",
@@ -241,7 +241,8 @@
    "61 − 37 = 24.",
    "QR 24 is left."
   ],
-  "answer": "QR 24 is left in the box."
+  "answer": "QR 24 is left in the box.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[22, "22 Ali", "r"], [61, "61", "y"]]]], {"top": "QR 83"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [31, "31", "y"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [7, "7", "b"], [24, "?", "e"]]]], {"top": "QR 61"}]]}, {"k": "gk", "p": [["bar", [["", [[37, "37 Mona", "b"], [24, "24 left", "y"]]]], {"top": "QR 61"}]]}]
  },
  "wedo-0": {
   "goal": "We find: QR 10 + QR 10, then take away QR 12.",
@@ -295,7 +296,7 @@
   "steps": [
    "Step 1: the cost is 9 + 7 = 16.",
    "QR 16 is the cost. It is not the change.",
-   "Step 2: take the cost from 20: 20 − 16 = 4.",
+   "Step 2: take the cost from 20: 20 − 16.",
    "So the change is QR 4. Bilal found the cost."
   ],
   "why": "Change is the money left after you pay.",
@@ -304,7 +305,8 @@
    "20 − 16 = 4.",
    "The change is QR 4."
   ],
-  "answer": "The change is QR 4. Bilal found the total cost."
+  "answer": "The change is QR 4. Bilal found the total cost.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[9, "9 ball", "r"], [7, "7 kite", "b"]]]], {"top": "cost 16"}]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["t", "? is the change"]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "?", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["", [[16, "cost 16", "g"], [4, "4", "e"]]]], {"top": "QR 20"}], ["eq", "20 − 16 = [4]", 34]]}]
  },
  "youdo-7": {
   "goal": "We find: how much more the book and the game cost than the cap.",

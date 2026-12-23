@@ -362,7 +362,7 @@
   "steps": [
    "1 L = 1,000 mL.",
    "1,000 is 4 parts of 250.",
-   "Take away 1 part. 3 parts are left: 250, 500, 750.",
+   "Take away 1 part. Count the parts that are left in 250s.",
    "So 1 L − 250 mL = 750 mL. Circle a)."
   ],
   "why": "We need the same unit first: mL.",
@@ -371,7 +371,8 @@
    "1,000 − 250 = 750.",
    "Circle 750 mL."
   ],
-  "answer": "1 L − 250 mL = 750 mL. Circle a)."
+  "answer": "1 L − 250 mL = 750 mL. Circle a).",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 750 mL", "b) 850 mL", "c) 1,250 mL"]]]}, {"k": "gk", "p": [["bar", [["", [[1000, "1,000 mL", "b"]]]], {"top": "1 L"}]]}, 0, 2, {"k": "gk", "p": [["bar", [["", [[250, "250", "b"], [250, "250", "b"], [250, "250", "b"], [250, "− 250", "e"]]]], {"top": "1 L = 1,000 mL"}], ["eq", "1,000 − 250 = [750]", 34], ["opt", [["a) 750 mL", "now"], "b) 850 mL", "c) 1,250 mL"]]]}]
  },
  "youdo-7": {
   "goal": "We decide: which pairs make 1 L (1,000 mL)?",
@@ -388,6 +389,7 @@
    "600 + 400 = 1,000.",
    "750 + 250 = 1,000."
   ],
-  "answer": "a) and c) make 1 L."
+  "answer": "a) and c) make 1 L.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["a) 600 and 400", "now"], "b) 500 and 400", ["c) 750 and 250", "now"], "d) 300 and 800"], {"per": 2}]]}]
  }
 }

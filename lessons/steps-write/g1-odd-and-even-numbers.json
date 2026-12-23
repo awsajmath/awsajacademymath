@@ -93,7 +93,8 @@
    "18 is even."
   ],
   "answer": "18 is even.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "arr", "r": 2, "c": 9, "as": "dot"}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}, {"k": "arr", "r": 2, "c": 9, "as": "dot", "hc": [0, 1, 2, 3, 4, 5, 6, 7, 8]}]
  },
  "exit-1": {
   "goal": "We decide: is a number that ends in 5 odd or even.",
@@ -110,7 +111,8 @@
    "5 is odd.",
    "The number is odd."
   ],
-  "answer": "The number is odd."
+  "answer": "The number is odd.",
+  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "ido-0": {
   "goal": "We decide: is 12 odd or even.",
@@ -126,7 +128,8 @@
    "No dot is left over.",
    "12 is even."
   ],
-  "answer": "12 is even."
+  "answer": "12 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [6, "b"]], {"per": 6}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "ido-1": {
   "goal": "We decide: is 13 odd or even.",
@@ -142,7 +145,8 @@
    "1 dot is left over.",
    "13 is odd."
   ],
-  "answer": "13 is odd."
+  "answer": "13 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[7, "r"], [6, "b"]], {"per": 7}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "wedo-0": {
   "goal": "We decide: is 9 odd or even.",
@@ -158,7 +162,8 @@
    "1 dot is left over.",
    "9 is odd."
   ],
-  "answer": "9 is odd."
+  "answer": "9 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [4, "b"]], {"per": 5}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "wedo-1": {
   "goal": "We decide: is 16 odd or even.",
@@ -174,7 +179,8 @@
    "No dot is left over.",
    "16 is even."
   ],
-  "answer": "16 is even."
+  "answer": "16 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[8, "r"], [8, "b"]], {"per": 8}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-0": {
   "goal": "We decide: is 8 odd or even.",
@@ -190,7 +196,8 @@
    "No dot is left over.",
    "8 is even."
   ],
-  "answer": "8 is even."
+  "answer": "8 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-1": {
   "goal": "We decide: is 11 odd or even.",
@@ -206,7 +213,8 @@
    "1 dot is left over.",
    "11 is odd."
   ],
-  "answer": "11 is odd."
+  "answer": "11 is odd.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[6, "r"], [5, "b"]], {"per": 6}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "youdo-2": {
   "goal": "We decide: is 10 odd or even.",
@@ -222,7 +230,8 @@
    "No dot is left over.",
    "10 is even."
   ],
-  "answer": "10 is even."
+  "answer": "10 is even.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"]], {"per": 5}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "ido-2": {
   "goal": "We decide: is 38 odd or even.",
@@ -239,7 +248,8 @@
    "The ones digit is 8.",
    "38 is even."
   ],
-  "answer": "38 is even."
+  "answer": "38 is even.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 4, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "youdo-4": {
   "goal": "We find: the ones digit of 45. We decide: odd or even.",
@@ -256,7 +266,8 @@
    "The ones digit is 5.",
    "45 is odd."
   ],
-  "answer": "The ones digit is 5. 45 is odd."
+  "answer": "The ones digit is 5. 45 is odd.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["row", ["grp", 2, 2, {"k": "ring"}], ["cu", [[1, "b"]], {}]], ["t", "1 dot left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"]], {"per": 3}], ["t", "1 dot left over", "k", 26], ["opt", [["odd", "now"], ["even", "dim"]], {"z": 34}]]}]
  },
  "youdo-6": {
   "goal": "We decide: is the number odd or even?",
@@ -273,7 +284,8 @@
    "The ones digit is 6.",
    "The number is even."
   ],
-  "answer": "Even. The ones digit is 6."
+  "answer": "Even. The ones digit is 6.",
+  "keep": [-1, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["?", "6"]], {"hl": 1}]]}, {"k": "gk", "p": [["grp", 5, 2, {"k": "ring"}], ["t", "1 ten = 5 pairs", "k", 26]]}, 1, {"k": "gk", "p": [["grp", 3, 2, {"k": "ring"}], ["t", "0 dots left over", "k", 26]]}, {"k": "gk", "p": [["cu", [[3, "r"], [3, "b"]], {"per": 3}], ["t", "0 dots left over", "k", 26], ["opt", [["odd", "dim"], ["even", "now"]], {"z": 34}]]}]
  },
  "wedo-2": {
   "goal": "We find: the odd numbers.",
@@ -335,7 +347,8 @@
    "0 is even.",
    "70 is even."
   ],
-  "answer": "False. 70 is even."
+  "answer": "False. 70 is even.",
+  "keep": [0, 1, {"k": "gk", "p": [["tbl", [["", "ones digit"], ["even", "0, 2, 4, 6, 8"], ["odd", "1, 3, 5, 7, 9"]], {"hl": [[1, 0], [1, 1]]}], ["t", "70 ends in 0", "k"]]}, {"k": "gk", "p": [["eq", "70 is even"], ["opt", [["True", "dim"], ["False", "now"]]]]}]
  },
  "youdo-5": {
   "goal": "We find: the next 2 even numbers after 14 and 16.",

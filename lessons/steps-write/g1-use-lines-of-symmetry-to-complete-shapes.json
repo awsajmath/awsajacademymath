@@ -320,7 +320,8 @@
    "2 squares on that side.",
    "The same distance: True."
   ],
-  "answer": "True. Both halves are the same distance from the line."
+  "answer": "True. Both halves are the same distance from the line.",
+  "keep": [{"k": "gk", "p": [["opt", ["True", "False"]]]}, 0, 1, 2, {"k": "gk", "p": [["grid", 8, 4, {"m": 4, "p": [], "d": [[2, 2], [6, 2]], "a": [[4, 2, 2, 2], [4, 2, 6, 2]]}], ["opt", [["True", "now"], "False"]]]}]
  },
  "pre-0": {
   "goal": "We decide: is the line vertical?",

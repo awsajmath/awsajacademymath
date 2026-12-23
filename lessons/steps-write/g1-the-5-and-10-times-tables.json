@@ -289,26 +289,26 @@
  "youdo-5": {
   "goal": "We find: the number in the 5 and the 10 times tables.",
   "steps": [
-   "Numbers in the 5 times table end in 0 or 5.",
-   "Numbers in the 10 times table end in 0.",
-   "25 and 45 end in 5. They are only in the 5s.",
-   "40 ends in 0. It is in both.",
-   "So circle b) 40."
+   "Check 25. Jumps of 5 land on it. Jumps of 10 do not.",
+   "Check 40. Do jumps of 5 and jumps of 10 land on it?",
+   "Check 45. Jumps of 5 land on it. Jumps of 10 do not.",
+   "So circle b) 40. Both kinds of jumps land on it."
   ],
-  "why": "A number in both tables ends in 0.",
+  "why": "A number in both tables is on both kinds of jumps.",
   "say": [
    "The 10s end in 0.",
    "40 ends in 0.",
    "40 is in both tables."
   ],
-  "answer": "b) 40 is in both tables."
+  "answer": "b) 40 is in both tables.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 25", "b) 40", "c) 45"]]]}, 0, 1, 2, {"k": "gk", "p": [["opt", ["a) 25", ["b) 40", "now"], "c) 45"]], ["t", "40 is in the 5s and in the 10s"]]}]
  },
  "youdo-6": {
   "goal": "We find: how much Ali spends.",
   "steps": [
    "Pens: 3 × 5 = 15 dh.",
    "Books: 2 × 10 = 20 dh.",
-   "Add the 2 totals: 15 + 20 = 35.",
+   "Add the 2 totals: 15 + 20.",
    "So Ali spends 35 dh."
   ],
   "why": "First find each total. Then put them together.",
@@ -317,7 +317,8 @@
    "2 × 10 = 20.",
    "15 + 20 = 35 dh."
   ],
-  "answer": "Ali spends 35 dh."
+  "answer": "Ali spends 35 dh.",
+  "keep": [{"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books ?", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["pens 15", [[5, "5", "r"], [5, "5", "r"], [5, "5", "r"]]], ["books 20", [[10, "10", "b"], [10, "10", "b"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[15, "pens 15", "r"], [20, "books 20", "b"]]]], {"top": "35 dh"}]]}]
  },
  "ido-1": {
   "goal": "We find: the missing numbers, and the numbers in both tracks.",
