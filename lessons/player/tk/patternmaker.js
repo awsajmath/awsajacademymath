@@ -91,6 +91,7 @@
     (D.q || []).forEach((w, k) => { const i = D.row.length + k, [x, y] = XY(i); g.push(`<rect data-qb="${k}" x="${x - z * .43}" y="${y - z * .43}" width="${z * .86}" height="${z * .86}" rx="14" fill="#fff" stroke="${BLUE}" stroke-width="6"${w ? '' : ' stroke-dasharray="12 9"'}/>${w ? `<g data-qt="${k}">${thing(w, x, y, z * .7)}</g>` : TX(x, y + 2, '?', z * .5, BLUE)}`); if (D.num) g.push(`<g data-num="${i}">${TX(x, y + z / 2 + nl * .5, i + 1, fz * 1.15)}</g>`); });
     (D.copy || []).forEach((w, i) => g.push(item(w, i, 1)));
     if (D.res) { const t = D.res, zz = Math.min(fz * 1.5, (W - 60) / Math.max(1, tw(t, 1))), bw = Math.min(W - 16, tw(t, zz) + 56); g.push(`<g data-res="1"><rect x="${W / 2 - bw / 2}" y="${H - rh + 6}" width="${bw}" height="${rh - 14}" rx="16" fill="#fff" stroke="${BLUE}" stroke-width="5"/>${TX(W / 2, H - rh / 2 + 1, t, zz, BLUE)}</g>`); }
+    ctx._cells = { XY, z };
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Pattern">${g.join('')}</svg>`; NOW = ctx.v.box.querySelector('svg'); size(ctx, W, H);
   }
   const LST = L => L.join(', '), CAP = t => t.charAt(0).toUpperCase() + t.slice(1), EQT = (t, v, d) => `${TK.EQ.op(t)}${TK.EQ.op('=')}${TK.EQ.a(v, d)}`, ORD = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
@@ -288,6 +289,30 @@
     unitOf,
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajTap, tk/tally.js), the same for the action pattern (tk/m_actionpattern.js): tap the part
+     that repeats, tap where it starts again, tap what comes next, put the copy in by tapping, tap the one that does not fit */
+  if (window.AwsajTap) window.AwsajPattern.tryIt = c => {
+    const AT = window.AwsajTap, { D, P, say, i, n, k: kind } = c, R = D.row || [], L = D.L || 2, m = R.length, N = [...Array(m).keys()], cand = L0 => L0.map(j => ({ id: j, q: `[data-pi="${j}"]` })), last = i === n - 1, uniq = [...new Set(R.concat((D.q || []).filter(Boolean)))], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), done = c.m > 0;
+    const G = () => c.ctx._cells, run = (a, b, r) => { const p = [G().XY(a, r), G().XY(b, r)], z = G().z; return p[0][1] === p[1][1] ? [p[0][0] - z / 2, p[0][1] - z / 2, p[1][0] - p[0][0] + z, z] : [p[0][0] - z / 2, p[0][1] - z / 2, z, z]; };
+    if (/^(Find the part that repeats|Draw a loop around each part)/.test(say) && L < 6 && m >= 2 * L) { const ask = 'Which part repeats? Tap each thing in it, 1 time.'; return { ask, cand: cand(N), ans: N.slice(0, L), ok: pk => { const a = pk.map(Number).sort((x, y) => x - y); if (a.length !== L) return false; if (a.some((x, j) => j && x !== a[j - 1] + 1)) return false; return a[0] % L === 0; }, hint: pk => { const a = pk.map(Number).sort((x, y) => x - y); return a.some((x, j) => j && x !== a[j - 1] + 1) ? 'Tap things next to each other.' : a[0] % L ? 'Start with the first one.' : a.length < L ? 'The part is longer. Tap more.' : 'You have more than 1 part. Tap a thing again to take it off.'; }, dm: Object.assign({}, P, { lit: [] }) }; }
+    if (/^It starts with .*starts again\.$/.test(say) && (D.lit || []).length > 1) return { ask: `${S[0]} Where does it all start again? Tap it.`, cand: cand(N.slice(1)), ans: N.filter(j => j && j % L === 0), any: true, hint: 'Say the pattern. Listen for the first part to come again.' };
+    if (/^The last repeat is full\./.test(say)) return { ask: 'Look at the last part. Is it full? [[Yes|No:Yes]]' };
+    if (/^Say the pattern/.test(say) || /^The part that repeats is/.test(say) && !last || /^The repeat starts again/.test(say)) return false;
+    if (kind === 'next' && last && D.q && D.q.length) {
+      if (D.q.length === 1 && c.m < 2) { const a = N.slice(0, L), g = a.filter(j => R[j] === D.q[0]); if (g.length && g.length < L) return { ask: 'What comes next? Tap it in the first part.', cand: cand(a), ans: g, any: true, hint: 'Say the pattern to the end. What do you say next?', dm: Object.assign({}, P, { lit: [] }) }; }
+      const w = D.q.join(', '), U = R.slice(0, L), alt = [1, 2, 0].map(s => D.q.map((_, j) => U[(m + s + j) % L]).join(', ')).concat(D.q.slice().reverse().join(', ')), O = [...new Set([w].concat(alt))].slice(0, 3); if (O.length > 1) return { ask: `${D.q.length > 1 ? `The next ${D.q.length} are` : 'Next is'} [[${AT.rnd(O).map(AT.esc).join('|')}:${AT.esc(w)}]].`, dm: null };
+    }
+    if (D.bad != null && last) return { ask: 'Which one does not fit? Tap it.', cand: cand(N), ans: [D.bad], hint: 'Say the part that repeats. Point to each one.', dm: Object.assign({}, P, { lit: [] }) };
+    if (/^Check the next ones/.test(say)) { const x = /need (?:an? )?(.*?)\.$/.exec(say), O = uniq.filter(Boolean); if (x && O.includes(x[1]) && O.length > 1) return { ask: `${say.slice(0, say.length - x[1].length - 1)}[[${AT.rnd(O).map(AT.esc).join('|')}:${AT.esc(x[1])}]].`, hint: 'Look at the first part.' }; return false; }
+    if (/^Copy 1 repeat/.test(say) && L < 8) return { ask: 'Copy the part, 1 time. Tap to put in 1 thing at a time.', add: { to: L, max: L + 2, set: (E, q) => { E.copy = N.slice(0, q).map(j => R[j]); }, at: () => run(0, Math.min(m, L + 1) - 1, 1) }, dm: P, hint: 'Put in each thing of the part, 1 time.' };
+    if (/^Do it again/.test(say) && L < 8 && (P.row || []).length === L) return { ask: 'Do the part again. Tap to put in 1 thing at a time.', add: { to: L, max: L + 1, set: (E, q) => { E.row = P.row.concat(N.slice(0, q).map(j => P.row[j % L])); E.loops = q >= L ? [[0, L], [L, 2 * L]] : [[0, L]]; }, at: () => run(L, 2 * L - 1, 0) }, dm: Object.assign({}, P, { max: Math.max(P.max || 0, 2 * L + 1) }), hint: 'We need the part 2 times.' };
+    if (last && (/^(Copy it again|The part that repeats is|The pattern is|Yes, it is)/.test(say) && done)) return false;
+    if (/^Keep going/.test(say)) return null;
+    const q = AT.words(c.html, (w, a) => { if (!a) return null; const t = w.replace(/^(the|an?) /i, ''), p = w.slice(0, w.length - t.length), O = uniq.filter(Boolean); return O.includes(t) && O.length > 1 ? AT.rnd(O).slice(0, 4).map(z => p + z) : null; }); return q ? { ask: q } : null;
+  };
+  if (window.AwsajTap) window.AwsajTap.tool(def, c => window.AwsajPattern.tryIt(c));
+/*END TRY*/
   TK.define(def);
 })();
 
