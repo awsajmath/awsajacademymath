@@ -138,7 +138,7 @@
           if (fresh && !done) g += `<rect data-fr="1" x="${x - 6}" y="${y - fs * 0.92}" width="${w + 12}" height="${fs * 1.22}" rx="10" fill="${C_O}" opacity="${old ? 0.4 : 1}"/>`;
           if (done && line.length === 1) g += `<rect data-fr="1" x="${x - 10}" y="${y - fs * 0.95}" width="${w + 20}" height="${fs * 1.3}" rx="12" fill="#fff" stroke="${BLUE}" stroke-width="4"/>`;
           g += `<text ${fresh || (done && line.length === 1) ? 'data-fr="1" ' : ''}${p.x.t === 'o' && cur ? `data-op="${i}" ` : ''}x="${x + w / 2}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${s.bad === i && cur ? '#c0392b' : fill}" font-family="Lexend, Andika, sans-serif">${esc(p.s)}</text>`;
-          if (tm && p.x.t === 'o' && cur) g += C.hit('o' + i, x + w / 2 - fs * 0.5, y - fs * 0.98, fs, fs * 1.32, { r: 14, l: 'This part first', bare: false }).replace('stroke-width="5"', `stroke-width="${i === pk ? 5 : 3}"`).replace(/ stroke-dasharray="[^"]*"/, m => i === pk ? '' : m);
+          if (tm && p.x.t === 'o' && cur) g += C.hit('o' + i, x + w / 2 - fs * 0.5, y - fs * 0.98, fs, fs * 1.32, { r: 14, l: 'This part first', bare: false }).replace('<rect', `<rect x="${x + w / 2 - fs * 0.78}" y="${y - fs * 1.5}" width="${fs * 1.56}" height="${fs * 2.4}" fill="transparent"/><rect`).replace('stroke-width="5"', `stroke-width="${i === pk ? 5 : 3}"`).replace(/ stroke-dasharray="[^"]*"/, m => i === pk ? '' : m);
           else if (p.x.t === 'o' && cur && ctx.mode !== 'show') g += `<rect data-op="${i}" class="w2-hit" x="${x - fs * 0.35}" y="${y - fs}" width="${w + fs * 0.7}" height="${fs * 1.4}" fill="transparent"/>`;
           x += w + (i < parts.length - 1 ? gapAfter(i) * fs : 0);
         });
