@@ -115,6 +115,22 @@
       ok = n => n === a || n === b || n === w || gl(String(n), 0), is1 = (n, v) => n != null && (n === v || (n > w && String(n).startsWith(String(v)) && String(n).length > String(v).length));   // "= 52. 3 + 2 = 5": the page's text runs an answer on
     if (/\bone more\b|\bnow\?|how many on the .* now|\+ \d+ equal to|circle all|true or false\.? the whole/i.test(x)) return null;
     /* 7 + 5 is the same as 10 + ?: make 10 first */
+    /* the lesson says both parts and the whole: "5 is a part. 2 is a part. The whole is 7." (a part can be 0) */
+    const wk = String((P && P.work) || ''), pw = wk.match(/(\d+) is a part\. (\d+) is a part\. The whole is (\d+)/);
+    if (pw && !ten && +pw[3] === w && +pw[1] === a && +pw[2] === b) {
+      const z = !a || !b, no = wk.match(/^(Yes|No)\b/), cl = (x.match(/the whole is (\d+)/i) || [])[1], who = (x.match(/\b([A-Z][a-z]+) says/) || [])[1];
+      const end = no && no[1] === 'No' && cl && +cl !== w ? ` ${sA('No')}: ${cl} is only a part.` : no && no[1] === 'Yes' && z ? ` ${sA('Yes')}, 0 can be a part.` : no ? null : ''; if (end == null) return null; void who;
+      S.push(st0({ say: a ? `Count one part. ${sO(a)} is a part.` : `None here. ${sO(0)} is a part.`, loc: AT(p => p.t === 1 ? 1 : hid), box: { a } }),
+        st0({ say: b ? `Count the other part. ${sG(b)} is a part. The whole is the ?` : `None in the other part. ${sG(0)} is a part. The whole is the ?`, loc: AT(p => p.t), box: { a, b, w: '?' } }),
+        st0({ say: `Put the parts together. The whole is ${sA(w)}.${end}` + Q.end(z ? '0 means none. The whole is the same as the other part.' : 'The whole is all of it: both parts together.', `${bd(a)} and ${bd(b)} make ${bd(w)}.`), loc: AT(() => 0), box: { a, b, w }, ans: ['w'], ghost: [1, 2] }));
+      return done(d => G(a) + pl + G(b) + is + A(w, d));
+    }
+    /* "Find the bonds to 10. Start at 10 + 0": one counter moves across each time */
+    const bl = x.match(/find the bonds to (\d+)\. start at (\d+) \+ 0/i);
+    if (bl && !ten && +bl[1] === w && +bl[2] === w && a === w && !b && w > 3) {
+      const at = k => AT((p, i) => i < w - k ? 1 : 2); [0, 1, 2, 3].forEach(k => S.push(st0({ say: k === 0 ? `Start with ${sO(w)} and ${sG(0)}. The whole is ${sY(w)}.` : k < 3 ? `Move ${bd(1)}: ${sO(w - k)} and ${sG(k)}. Still ${w}.` : `Move ${bd(1)} again: ${sO(w - 3)} and ${sA(3)}. The missing numbers are ${sA(1)}, ${sA(2)}, ${sA(3)}.` + Q.end('One part goes down 1. The other part goes up 1. The whole stays the same.', `One part ${bd('down')}, the other part ${bd('up')}.`), loc: at(k), box: { w, a: w - k, b: k }, ans: k === 3 ? ['b'] : [] })));
+      return done(d => '<span class="eq-w">Missing:</span>' + [1, 2, 3].map(k => A(k, d)).join(' '));
+    }
     const mt = x.match(/(\d+) \+ (\d+) (?:=|is the same as) 10 \+/);
     if (mt && !ten && +mt[1] === a && +mt[2] === b && w > 10 && a < 10) {
       const n = 10 - a, z = w - 10, ib = S0.pc.filter(p => p.t === 2).map(p => p.id), mv = new Set(ib.slice(0, n));
@@ -233,6 +249,13 @@
       return { k: 'partwhole', whole: c.whole != null && c.hide !== 'whole' ? c.whole : '?', parts: c.parts.slice(0, 4), counters: true };
     },
     demo,
+    // "Dalal writes 1 + 0 = 10. Find the missing number: 1 + ? = 10": the mat needs the true whole
+    fromProb(cfg, P) {
+      const x = String((P && P.text) || ''), ps = (cfg.parts || []).map(Number), w = +cfg.whole; if (ps.length !== 2 || !(w > 0)) return null;
+      const m = x.match(/(\d+) \+ (\d+) = (\d+)\b/); if (!m || +m[1] !== ps[0] || +m[2] !== ps[1] || ps[0] + ps[1] !== w || +m[3] <= w || +m[3] > 20) return null;
+      const n = ((P && P.ans) || []).map(Number).concat((String((P && P.work) || '').match(/\d+/g) || []).map(Number)).find(v => v + ps[0] === +m[3]); if (!n) return null;
+      return Object.assign({}, cfg, { whole: +m[3], parts: [ps[0], n], start: 'whole' });
+    },
     init(cfg) {
       const parts = Array.isArray(cfg.parts) && cfg.parts.length >= 2 ? cfg.parts.slice(0, 2) : cfg.whole != null ? [cfg.whole, 0] : [5, 1];
       const P = W1.solvePW(cfg.whole != null ? cfg.whole : '?', parts, cfg);

@@ -64,11 +64,12 @@
   const mk = (op, a, b, o) => { a = numV(a); b = numV(b); const f = v => (String(v).split('.')[1] || '').length, I = v => String(Math.floor(v)).length;
     if (![a, b].every(v => Number.isFinite(v) && v >= 0)) return null;
     if (op === 'x' && (f(a) || f(b))) { if (f(b)) [a, b] = [b, a]; if (f(b) || b > 9 || f(a) > 3 || I(a) > 3) return null; }      // 2.83 × 3
+    else if (op === '÷' && f(a)) { const v = r => +(+r).toFixed(6); if (f(b) || b < 2 || b > 9 || f(a) > 3 || I(a) > 3 || f(v(a / b)) > 3 || !(a > 0)) return null; return Object.assign({ op, a, b, r: v(a / b) }, o || {}); }      // 8.46 ÷ 2
     else if (op === 'x' || op === '÷') { if (f(a) || f(b)) return null; if (op === 'x' && I(b) > I(a)) [a, b] = [b, a]; if (op === 'x' && (I(a) > 5 || I(b) > 3)) return null; if (op === '÷' && (!b || I(b) > 2 || I(a) > 6 || a < b)) return null; }
     else if (f(a) > 3 || f(b) > 3 || I(a) > 7 || I(b) > 7 || (op === '-' && b > a)) return null;
     return Object.assign({ op, a, b, r: +calc(op, a, b).toFixed(6) }, o || {}); };
   // the sum of this problem: the set-up's own when the problem has its numbers, else the sum in the words
-  function sumOf(c, P) {
+  function sumOf0(c, P) {
     const op = normOp(c.op), T = String(P.text || '').replace(/(\d),(?=\d{3})/g, '$1'), ex = P.ex, xa = P.exA, ans = (P.ans || []).filter(Number.isFinite); let own = null;
     const inT = v => new RegExp(String(+v).replace('.', '\\.') + '(?!\\d|\\.\\d)').test(T) || (P.gives || []).some(x => eqN(x, v)) || (own && (T.includes(String(own.a) + String(own.b)) || T.includes(run(c.a) + run(c.b))));      // "HTO10045−": the columns run together
     const run = v => String(v).replace(/[.,]/g, ''), same = (x, y) => numV(x) === numV(y);
@@ -178,8 +179,18 @@
       }
       if (big) { const parts = [...Array(IB)].map((_, j) => sh(+A * DG(B, j) * Math.pow(10, j))); k = m.steps.length - 2; L.push({ k, say: `Add the rows, ones first.<br>${parts.join(' + ')} = ${sh(z.r)}.`, slow: true }); }
     } else {
-      const d = z.b, D = A, n = D.length, rD = m.bracket.r, dv = it => it.r === rD && it.c < 0;
-      if (s0.layout === 'short') {
+      const d = z.b, D = m.DD || A, n = D.length, rD = m.bracket.r, dv = it => it.r === rD && it.c < 0;
+      if (m.DD) {
+        // a decimal shared by one digit: each place in turn, the point straight up, what is left is exchanged for the next place
+        const pt = A.split('.')[0].length, F0 = A.split('.')[1].length; L.push({ k: 0, say: `Write ${sh(A)} inside and ${d} outside.` }); k++; L.push({ k, say: 'Put the decimal point on top first.<br>It goes straight up.' });
+        let rem = 0, st = false; for (let i = 0; i < n; i++) {
+          k++; const p = pt - 1 - i, cur = rem * 10 + +D[i], q = Math.floor(cur / d), r = cur % d, more = i < n - 1, w0 = !q && !st && p > 0;
+          let say = p < -F0 ? `Write a 0 in the ${PV[p][1]}. ${sh(A)} does not change.<br>` : ''; if (q) st = true;
+          say += q ? `${cap(plN(cur, p))} ÷ ${d} = ${plN(q, p)}${r ? `, ${r} left` : ''}.<br>Write ${q} on top.` : `${cap(PV[p][1])}: ${d} does not go into ${cur}.${w0 ? '' : '<br>Write 0 on top.'}`;
+          if (r && more) say += ` Exchange ${plN(r, p)} for ${r * 10} ${PV[p - 1][1]}: ${r * 10 + +D[i + 1]} ${PV[p - 1][1]}.`;
+          L.push({ k, say, look: it => dv(it) || (it.r === rD && it.c === i) }); rem = r;
+        }
+      } else if (s0.layout === 'short') {
         L.push({ k: 0, say: `Write ${sh(A)} inside and ${d} outside.<br>Divide one digit at a time, from the left.` });
         let rem = 0, st = false;
         for (let i = 0; i < n; i++) {
@@ -216,25 +227,125 @@
     const { op, a, b, r } = z, f = x => sh(clean(x));
     if (op === '+') return `Check: ${f(r)} − ${f(b)} = ${f(a)}.`;
     if (op === '-') return `Check: ${f(r)} + ${f(b)} = ${f(a)}.`;
-    if (op === '÷') { const re = a % b; return `Check: ${b} × ${f(r)}${re ? ` + ${re}` : ''} = ${f(a)}.`; }
+    if (op === '÷') { const re = /\./.test(String(a)) ? 0 : a % b; return `Check: ${b} × ${f(r)}${re ? ` + ${re}` : ''} = ${f(a)}.`; }
     if (/\./.test(String(a))) { const F = String(a).split('.')[1].length, w = Math.round(a), p = PV[-F][1]; return a > 1 && w !== a ? `Check: ${f(a)} is close to ${w}. ${w} × ${b} = ${w * b}, close to ${f(r)}.` : `${f(Math.round(a * Math.pow(10, F)))} ${p} × ${b} = ${f(Math.round(r * Math.pow(10, F)))} ${p}.`; }
     const n = +s0.a, k = +s0.b, big = String(k).length > 1 ? k : n, sm = big === k && String(k).length > 1 ? n : k, P = [...String(big)].map((d, i, A) => +d * Math.pow(10, A.length - 1 - i)).filter(Boolean);
     return P.length > 1 ? `${andL(P.map(x => `${f(x)} × ${f(sm)}`))}: ${P.map(x => f(x * sm)).join(' + ')} = ${f(r)}.` : `Check: ${f(r)} ÷ ${f(b)} = ${f(a)}.`;
   }
+  // the page's own reading: the words with [answers] and {choices}, the answer line, the picture's words
+  function readP() { const el = TK.probEl && TK.probEl(); if (!el || !TK.FracShow) return null; const Q = TK.FracShow.read(el), t = x => String(x || '').replace(/★+/g, ' ').replace(/(\d),(?=\d{3}(?!\d))/g, '$1').replace(/[−–]/g, '-').replace(/\s+/g, ' ').trim(); return { q: t(Q.q), A: t(Q.A), pic: Q.pic.map(t) }; }
+  const sum2 = (op, a, b) => ({ op, a: clean(a), b: clean(b), r: +calc(op, a, b).toFixed(6) });
+  /* sums the first reading cannot place (22 Dec): a known fact used for 2.4 ÷ 2 or 1,515 ÷ 5, more than 2 numbers added (the
+     first sum is worked first), a whole take away 2 parts, missing angles (180 take away), the sides of a regular shape,
+     a unit changed before two amounts are compared. z.pre: sums shown worked first; z.lead / z.tail: words before / after */
+  function sumMore(c, P) {
+    const Z = readP(); if (!Z) return null; const { q, A } = Z, op = normOp(c.op), all = q + ' ' + A; let m; const own = c.a != null && c.b != null ? mk(op, c.a, c.b) : null;
+    if ((m = q.match(/^(\d+) ÷ (\d) = (\d+)\. (?:use|what)/i)) && m[1] / m[2] === +m[3]) {
+      const L = [...q.matchAll(/(\d+(?:\.\d+)?) ÷ (\d) = \[(\d+(?:\.\d+)?)\]/g)].filter(x => x[2] === m[2]); if (!L.length || L.some(x => !eqN(x[1] / x[2], +x[3]))) return null;
+      const dec = L.some(x => /\./.test(x[1])), w = dec ? L[0] : L[L.length - 1], z = mk('÷', w[1], w[2]), rest = L.filter(x => x !== w); if (!z) return null;
+      z.short = 1; z.lead = `We know ${m[1]} ÷ ${m[2]} = ${m[3]}. Work out ${sh(w[1])} ÷ ${m[2]}.`; z.tail = rest.map(x => `${sh(x[1])} ÷ ${x[2]} = ${AN(sh(x[3]))}`).join('. ') + (rest.length ? '.' : ''); z.why = `Each one uses the fact ${m[1]} ÷ ${m[2]} = ${m[3]}. The digits move places.`; return z;
+    }
+    if ((m = q.match(/(\d+(?:\.\d+)?(?: \+ \d+(?:\.\d+)?){2,4}) =(?: \[(\d+(?:\.\d+)?)\])?/))) {
+      const n = m[1].split(' + ').map(Number), t = +n.reduce((x, y) => x + y, 0).toFixed(6), a = m[2] || (A.match(/^(\d+(?:\.\d+)?)/) || [])[1]; if (a == null || !eqN(+a, t)) return null;
+      const pre = []; let s = n[0]; for (let i = 1; i < n.length - 1; i++) { const x = sum2('+', s, n[i]); pre.push(Object.assign(x, { say: `${i === 1 ? 'Add 2 numbers first' : 'Add the next number'}: ${sh(x.a)} + ${sh(x.b)} = <b>${sh(clean(x.r))}</b>.` })); s = x.r; }
+      const z = mk('+', s, n[n.length - 1]); return z && Object.assign(z, { pre, lead: `Now add ${sh(clean(n[n.length - 1]))}.`, tail: `${n.map(x => sh(clean(x))).join(' + ')} = ${AN(sh(clean(t)))}.` });
+    }
+    if (!own) return null; const nums = Z.pic.join(' ').match(/\d+(?:\.\d+)?/g) || [], G = nums.map(Number);
+    if (op === '-' && /missing part/i.test(q) && G.length === 3 && G[0] === own.a && G[1] + G[2] === own.b && A.startsWith(String(own.r))) return Object.assign(own, { pre: [Object.assign(sum2('+', G[1], G[2]), { say: `Add the 2 parts we know: ${sh(G[1])} + ${sh(G[2])} = <b>${sh(own.b)}</b>.` })], lead: `Take them away from the whole, ${sh(own.a)}.` });
+    if (op === '÷' && (m = q.match(/regular (triangle|square|pentagon|hexagon|octagon)\b.*perimeter of (\d+)/i))) { const s = { triangle: 3, square: 4, pentagon: 5, hexagon: 6, octagon: 8 }[m[1].toLowerCase()]; return s === own.b && +m[2] === own.a && own.a % own.b === 0 && all.includes(String(own.r)) ? Object.assign(own, { lead: `A regular ${m[1].toLowerCase()} has ${s} equal sides. Share ${own.a} into ${s}.`, tail: `1 side is ${AN(own.r)}.` }) : null; }
+    if (op === '÷' && (m = q.match(/(\d+(?:\.\d+)?) ÷ (\d*\.\d+)(?! \{)/)) && !/true or false/i.test(q)) { const k = own.b / +m[2]; return [10, 100, 1000].some(x => eqN(x, k)) && eqN(m[1] * k, own.a) && own.a % own.b === 0 && new RegExp(`(?<![\\d.])${own.r}(?![\\d.])`).test(all) ? Object.assign(own, { lead: `Make both numbers ${sh(clean(k))} times as large: ${m[1]} ÷ ${m[2]} is the same as ${sh(own.a)} ÷ ${own.b}.`, tail: `${m[1]} ÷ ${m[2]} = ${AN(sh(own.r))}.`, why: 'Both numbers grow the same number of times, so the answer stays the same.' }) : null; }
+    if (op === '÷' && (m = q.match(/\b(?:(twice|double)|(\d) times) as (\w+) as\b/i)) && (m[1] ? 2 : +m[2]) === own.b && (Z.A + q).includes(String(own.r)) && q.includes(String(own.a))) return Object.assign(own, { lead: `${sh(own.a)} is ${own.b} equal parts. Find 1 part: ${sh(own.a)} ÷ ${own.b}.` });
+    if (op === 'x' && (m = q.match(/(\d+) (\w+) \[[^\]]*\] (\d+) (\w+)/)) && /<, > or =/.test(q) && +m[1] === own.a) { const d = own.r - m[3], s = d > 0 ? '>' : d < 0 ? '<' : '=', one = m[2].replace(/s$/, ''); return A.trim()[0] === s && A.includes(`${own.a} ${m[2]} = ${own.r} ${m[4]}`) ? Object.assign(own, { lead: `1 ${one} is ${own.b} ${m[4]}. Change ${m[1]} ${m[2]} to ${m[4]}.`, tail: `${sh(own.r)} ${d ? `is ${d > 0 ? 'more' : 'less'} than` : 'equals'} ${sh(m[3])}: ${m[1]} ${m[2]} ${AN(s)} ${m[3]} ${m[4]}.` }) : null; }
+    /* angles: 180° on a straight line and in a triangle; opposite angles are equal */
+    if (op === '-' && own.a === 180 && /°/.test(all + Z.pic.join(' ')) && (/\bfind [a-z]\b/i.test(q) || /find the missing angle/i.test(q))) {
+      const given = (Z.pic.join(' ') + ' ' + q.replace(/\[[^\]]*\]/g, '')).match(/\d+(?=°)/g) || [], gv = [...new Set(given.map(Number))], V = [...q.matchAll(/\b([a-z]) = \[(\d+)\]/g)].map(x => x[1]), val = {}; [...A.replace(/180 - [\d -]+ = /g, '').matchAll(/\b([a-z]) = (\d+)°/g)].forEach(x => { val[x[1]] = +x[2]; });
+      const vars = V.length ? V : [(q.match(/find ([a-z])\b/i) || [])[1] || '?']; if (vars.length === 1 && val[vars[0]] == null) val[vars[0]] = +(q.match(/\[(\d+)\]/) || A.match(/(\d+)°/) || [])[1]; if (vars.some(v => !Number.isFinite(val[v]))) return null;
+      const seq = [], known = gv.slice(), pre = []; let last = null;
+      for (const v of vars) {
+        const x = val[v], tr = (() => { const cand = known.concat(/°.*\b90\b|90/.test(A) || vars.length === 2 ? [90] : []); for (let i = 0; i < cand.length; i++) for (let j = i + 1; j < cand.length; j++) if (cand[i] + cand[j] + x === 180) return [cand[i], cand[j]]; return null; })();
+        if (known.includes(x)) seq.push({ v, x, why: `${v} is opposite ${x}°. Opposite angles are equal: ${v} = ${x}°.` });
+        else if (tr && (/triangle/.test(all) || own.b === tr[0] + tr[1])) { seq.push({ v, x, tr }); }
+        else if (known.some(k => k + x === 180)) seq.push({ v, x, line: known.find(k => k + x === 180) }); else return null; known.push(x);
+      }
+      last = [...seq].reverse().find(s => (s.tr && s.tr[0] + s.tr[1] === own.b) || s.line === own.b); if (!last || last.x !== own.r) return null;
+      const li = seq.indexOf(last); let lead = '', tail = '';
+      seq.slice(0, li).forEach(s => { if (s.why) lead += s.why + ' '; else { const b = s.line || s.tr[0] + s.tr[1]; pre.push(Object.assign(sum2('-', 180, b), { say: `${s.v} and ${s.line}° make a straight line, 180°. ${s.v} = 180 − ${b} = <b>${s.x}°</b>.` })); } });
+      if (seq.slice(0, li).some(s => s.tr)) return null;
+      if (last.tr) { pre.push(Object.assign(sum2('+', last.tr[0], last.tr[1]), { say: `${lead}Add the 2 angles we know${last.tr.includes(90) && !gv.includes(90) ? ' (a square corner is 90°)' : ''}: ${last.tr[0]} + ${last.tr[1]} = <b>${own.b}°</b>.` })); lead = 'The angles in a triangle add to 180°.'; }
+      else lead += `${last.v} and ${last.line}° make a straight line, 180°.`;
+      tail = seq.map((s, i) => i > li && s.why ? s.why.replace(/= (\d+°)\.$/, (w, d) => `= ${AN(d)}.`) : `${s.v} = ${AN(s.x + '°')}.`).join(' '); return Object.assign(own, { pre, lead, tail, why: last.tr ? 'The 3 angles in a triangle make 180°.' : 'Angles on a straight line make 180°.' });
+    }
+    return null;
+  }
+  function sumOf(c, P) { const T = String((P && P.text) || '').replace(/^[^\dA-Za-z]+/, ''), z = /^\d+ ÷ \d = \d+\. (?:use|what)/i.test(T) ? null : sumOf0(c, P); if (z) return z; try { return sumMore(c, P); } catch (e) { return null; } }
+  /* more than one sum to work out, then sorted or judged: each sum worked in columns, one a step; the answer in the last step */
+  function multi(S0, P) {
+    const Z = readP(); if (!Z) return null; const { q, A } = Z, C1 = t => { const m = String(t).match(/^\s*(\d+(?:\.\d+)?) ([-+×÷]) (\d+(?:\.\d+)?)\s*$/); return m ? sum2({ '-': '-', '+': '+', '×': 'x', '÷': '÷' }[m[2]], +m[1], +m[3]) : null; }, T1 = s => `${sh(s.a)} ${SYM[s.op]} ${sh(s.b)}`, opts = [...q.matchAll(/\{([^}]*)\}/g)].map(x => x[1].trim()); let m; void P;
+    const W = (t, a) => done => `<span class="eq-w">${t}</span>${E0().a(done ? a : '', done)}`;
+    if (/sort the calculations by the exchanges/i.test(q)) {
+      const L = Z.pic.map(C1).filter(Boolean); if (L.length < 2 || L.length > 5 || L.some(s => s.op !== '-')) return null; const K = ['No exchange', 'Exchange a 10', 'Exchange a 100', 'Both'];
+      const S = L.map(s => { const a = s.a.padStart(3, '0'), b = s.b.padStart(3, '0'); if (a.length !== 3) return null; const o = +a[2] < +b[2], t = +a[1] - (o ? 1 : 0) < +b[1]; return Object.assign(s, { kd: (o ? 1 : 0) + (t ? 2 : 0), say: `${T1(s)}. Ones: ${a[2]} − ${b[2]}, ${o ? 'exchange a 10' : 'enough'}. Tens: ${+a[1] - (o ? 1 : 0)} − ${b[1]}, ${t ? 'exchange a 100' : 'enough'}.` }); });
+      if (S.some(s => !s) || S.some(s => !A.includes(`${K[s.kd]}: ${s.a} - ${s.b}`))) return null; const f = [...S].sort((x, y) => x.kd - y.kd);
+      return { L: S, fin: f.map(s => `${K[s.kd]}: ${AN(T1(s))}`).join('<br>'), why: 'Exchange when the top digit is less than the digit under it.', echo: `Top digit ${E0().b('less')}? ${E0().b('Exchange')}.`, eq: W('Both exchanges:', f.filter(s => s.kd === 3).map(T1).join(', ') || 'none') };
+    }
+    if ((m = q.match(/circle all the (?:subtractions|additions|calculations|multiplications) that are equal to (\d+(?:\.\d+)?)/i)) && opts.length > 1 && opts.length < 6) {
+      const S = opts.map(C1); if (S.some(s => !s)) return null; const g = S.filter(s => eqN(s.r, +m[1])); if (!g.length || S.some(s => A.includes(`${s.a} ${s.op === 'x' ? '×' : s.op} ${s.b}`) !== g.includes(s))) return null;
+      S.forEach(s => { s.say = `${T1(s)} = <b>${sh(clean(s.r))}</b>. ${eqN(s.r, +m[1]) ? `It is ${sh(m[1])}.` : `It is not ${sh(m[1])}.`}`; });
+      return { L: S, fin: `Equal to ${sh(m[1])}: ${g.map(s => AN(T1(s))).join(' and ')}.`, why: 'Work out every one. Different numbers can have the same answer.', echo: `${E0().b('Work out')} each one, then ${E0().b('check')}.`, eq: W(`= ${sh(m[1])}:`, g.length > 1 ? `${g.length} of them` : T1(g[0])) };
+    }
+    const TF = [...q.matchAll(/([\d.]+ [-+×÷] [\d.]+) = ([\d.]+(?: [-+×÷] [\d.]+)?) (?:; )?\{True\} \{False\}/g)];
+    // a ÷ b with its true value; 5.6 ÷ 0.7 is worked as 56 ÷ 7
+    const V1 = t => { const s = C1(t); if (!s || s.op !== '÷') return s; const a = +s.a, b = +s.b; let k = 1; while (!eqN(b * k, Math.round(b * k)) && k < 1000) k *= 10; return Object.assign(s, { a: clean(a * k), b: clean(b * k), r: +(a / b).toFixed(6), was: k > 1 ? T1(s) : '' }); };
+    if (TF.length && TF.length < 5 && /true or false/i.test(q)) {
+      const S = TF.map(x => { const a = V1(x[1]), one = /^[\d.]+$/.test(x[2]), b = one ? { r: +x[2] } : V1(x[2]); if (!a || !b) return null; const ok = eqN(a.r, b.r); if (one) return Object.assign({}, a, { ok, say: `${a.was ? `${a.was} is the same as ${T1(a)}. ` : ''}${a.was || T1(a)} = <b>${sh(clean(a.r))}</b>${ok ? '. True.' : `, not ${sh(x[2])}. False.`}` }); const s = [a, b].find(z => z.op !== '÷' && !(z.op === 'x' && z.a.length < z.b.length)) || (a.op === 'x' ? sum2('x', +a.b, +a.a) : null); return s && Object.assign({}, s, { ok, say: `${T1(a)} = <b>${sh(clean(a.r))}</b>. ${T1(b)} = <b>${sh(clean(b.r))}</b>. ${ok ? 'The same.' : 'Not the same.'}` }); });
+      if (S.some(s => !s)) return null; const w = S.map(s => s.ok ? 'True' : 'False'); if ((A.match(/\b(?:True|False)\b/g) || []).join() !== w.join()) return null;
+      return { L: S, fin: `In order: ${w.map(AN).join(', ')}.`, why: TF.every(x => /^[\d.]+$/.test(x[2])) ? 'Work out each one, then look at the answer given.' : 'Equal means both sides have the same value.', echo: `${E0().b('Same value')} on both sides: true.`, eq: W('In order:', w.join(', ')) };
+    }
+    return null;
+  }
+  // "Jaber's tens line is 2,541 × 4": only the 2 lines of the multiplication, then what is wrong
+  function tensLine(S0) {
+    const Z = readP(), m = Z && Z.q.match(/tens line is (\d+) × (\d) = (\d+)\. circle true or false/i); if (!m) return null; const a = +m[1], b = +numV(S0.b), t = Math.floor(b / 10) % 10; if (S0.op !== 'x' || numV(S0.a) !== a || b < 11 || b > 99 || t !== +m[2] || !/^False/.test(Z.A)) return null;
+    const z = mk('x', a, b), md = model({ s: Object.assign({}, S0, { mode: 'steps' }) }), L = md && moves(z, md, S0); if (!L) return null; const n = String(a).length, o = b % 10;
+    return [{ k: 0, say: `${sh(a)} × ${b}: the ${t} is ${t} tens, ${t * 10}.` }, { k: L[n].k, say: `The ones line: ${sh(a)} × ${o} = ${sh(a * o)}.` }, { k: L[n + 1].k, say: `The tens line: multiply by ${t * 10}, not ${t}.<br>Write 0 in the ones place first.` },
+      { k: L[2 * n + 1].k, fin: 1, say: `${sh(a)} × ${t * 10} = ${AN(sh(a * t * 10))}, not ${sh(m[3])}. So it is ${AN('False')}.` + E0().end(`The ${t} is in the tens place, so it is worth ${t * 10}.`, `Times ${E0().b('tens')}: write the ${E0().b('0')} first.`) }];
+  }
+  const setTo = (S, s) => { S.op = s.op; S.a = String(s.a); S.b = String(s.b); S.mode = 'steps'; S.vals = {}; S.sel = null; S.hid = {}; delete S.hold; if (s.op === '÷') S.layout = 'short'; };
+  const endOf = (S0, s) => { const m = model({ s: Object.assign({}, S0, { op: s.op, a: String(s.a), b: String(s.b), mode: 'steps' }, s.op === '÷' ? { layout: 'short' } : {}) }); return m ? m.steps.length - 2 : null; };
   function demo(ctx, P) {
+    const d = demo0(ctx, P); if (d || !ctx.start) return d;
+    try {
+      if (/missing digits?/i.test(String((P && P.text) || ''))) return null; const S0 = JSON.parse(ctx.start), t = tensLine(S0), base = s => ({ op: s.op, a: s.a, b: s.b });
+      if (t) return { eq: done => E0().g(`${sh(S0.a)} × ${numV(S0.b) - numV(S0.b) % 10}`) + '<span class="eq-op">=</span>' + E0().a(sh(numV(S0.a) * (numV(S0.b) - numV(S0.b) % 10)), done), steps: t.map((x, i) => ({ say: x.say, run: S => { setTo(S, S0); S.k = x.k; if (x.fin) S.hold = 1; }, anim: c => animate(c, i ? t[i - 1].k : -1, { k: x.k }) })) };
+      const M = multi(S0, P); if (!M) return null; const K = M.L.map(s => endOf(S0, s)); if (K.some(k => k == null)) return null; const n = M.L.length;
+      const steps = M.L.map((s, i) => ({ say: s.say, run: S => { setTo(S, base(s)); S.k = K[i]; }, anim: c => animate(c, -1, { k: K[i] }) }));
+      steps.push({ say: M.fin + E0().end(M.why, M.echo), run: S => { setTo(S, base(M.L[n - 1])); S.k = K[n - 1] + 1; }, anim: c => animate(c, K[n - 1], { k: K[n - 1] + 1, fin: true }) });
+      return { eq: M.eq, steps };
+    } catch (e) { return null; }
+  }
+  function demo0(ctx, P) {
     if (!ctx.start || /missing digits?/i.test(String((P && P.text) || ''))) return null;      // missing digits: the set-up has them filled in, so there is nothing to show
     const S0 = JSON.parse(ctx.start), z = sumOf(ctx.loaded || S0, P || {}); if (!z) return null;
     if (S0.op !== z.op || numV(S0.a) !== z.a && !(z.op === 'x' && numV(S0.a) === z.b) || (z.op !== 'x' && numV(S0.b) !== z.b)) return null;
     const c1 = { s: Object.assign({}, S0, { mode: 'steps' }) }, m = model(c1); if (!m) return null;
     const L = moves(z, m, S0); if (!L || !L.length || L.length > 22) return null;
-    const last = m.steps.length - 1, E = E0(), re = z.op === '÷' ? z.a % z.b : 0, R = sh(clean(z.r)) + (re ? ` r ${re}` : ''), a = sh(S0.a), b = sh(S0.b), sg = SYM[z.op];
+    const last = m.steps.length - 1, E = E0(), re = z.op === '÷' && !m.DD ? z.a % z.b : 0, R = sh(clean(z.r)) + (re ? ` r ${re}` : ''), a = sh(S0.a), b = sh(S0.b), sg = SYM[z.op];
     if (String(m.answer).replace(/,/g, '') !== R.replace(/,/g, '') && numV(String(m.answer).split(' ')[0]) !== +z.r) return null;
     if (z.line) L[0].say = `The missing number is ${a} ${sg} ${b}.<br>` + L[0].say.split('<br>')[0];
+    if (z.lead) L[0].say = z.lead + (L.length > 1 ? '' : '<br>' + L[0].say);
+    // a decimal × one digit: the second sum with the same digits (0.6 × 7 and 0.06 × 7), and a claim about this product
+    if (!z.tail && z.op === 'x' && m.dec !== false && /\./.test(a)) {
+      const T = String((P && P.text) || '').replace(/(\d),(?=\d{3})/g, '$1'), dg = x => String(x).replace('.', '').replace(/^0+/, ''), B = numV(S0.b), o = [...T.matchAll(/(?<![\d.])(\d+\.\d+) × (\d+)(?![\d.])/g)].find(x => +x[2] === B && +x[1] !== numV(S0.a) && dg(x[1]) === dg(clean(numV(S0.a)))),
+        w = T.match(/(?<![\d.])(\d+\.\d+) × (\d+) = (\d+(?:\.\d+)?)\.?["”]?\s*Is \w+ (correct|right)\?/);
+      if (o) z.tail = `The same way: ${sh(o[1])} × ${b} = ${AN(sh(clean(+o[1] * B)))}.`;
+      else if (w && +w[1] === numV(S0.a) && +w[2] === B) z.tail = +w[3] === +clean(z.r) ? `The answer is ${AN(w[4])}.` : `So ${sh(w[3])} is ${AN(`not ${w[4]}`)}.`;
+    }
     const ln = z.line && z.line.map(x => typeof x === 'number' ? sh(clean(x)) : x);
-    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.` + (z.adj ? `<br>${sh(z.adj[0])} × ${sh(z.adj[1])} = ${AN(R)}.` : '')) +
-      E.end(whyOf(z, S0), `${a} ${WORD[z.op]} ${b} is ${E.b(re ? `${sh(clean(z.r))}, remainder ${re}` : R)}.`);
-    const steps = L.map((st, i) => ({ say: st.say, run: S => { S.mode = 'steps'; S.k = st.k; S.vals = {}; S.sel = null; S.hid = {}; }, anim: c => animate(c, i ? L[i - 1].k : -1, st) }));
+    const fin = (re ? `${re} is left over: the remainder is ${re}.<br>` : '') + (m.dec && /0$/.test(m.answer) ? `${m.answer} is the same as ${R}.<br>` : '') + (ln ? `The missing number is ${AN(R)}.` : `So ${a} ${sg} ${b} = ${AN(R)}.` + (z.adj ? `<br>${sh(z.adj[0])} × ${sh(z.adj[1])} = ${AN(R)}.` : '') + (z.tail ? `<br>${z.tail}` : '')) +
+      E.end(z.why || whyOf(z, S0), `${a} ${WORD[z.op]} ${b} is ${E.b(re ? `${sh(clean(z.r))}, remainder ${re}` : R)}.`);
+    const steps = L.map((st, i) => ({ say: st.say, run: S => { if (z.pre) setTo(S, S0); S.mode = 'steps'; S.k = st.k; S.vals = {}; S.sel = null; S.hid = {}; }, anim: c => animate(c, i ? L[i - 1].k : -1, st) }));
     steps.push({ say: fin, run: S => { S.k = last; }, anim: c => animate(c, L[L.length - 1].k, { k: last, fin: true }) });
+    if (z.pre) { const Q = z.pre.map(s => endOf(S0, s)); if (Q.some(k => k == null)) return null; steps.unshift(...z.pre.map((s, i) => ({ say: s.say, run: S => { setTo(S, s); S.k = Q[i]; }, anim: c => animate(c, -1, { k: Q[i] }) }))); steps[z.pre.length].anim = c => animate(c, -1, L[0]); }
     const eq = done => ln ? `${ln[0] == null ? E.a(R, done) : E.g(ln[0])}${E.op(ln[1])}${ln[2] == null && ln[0] != null ? E.a(R, done) : E.g(ln[2])}<span class="eq-op">=</span>${E.g(ln[3])}`
       : `${E.g(a)}${E.op(sg)}${E.g(b)}<span class="eq-op">=</span>${E.a(R, done)}`;
     return { eq, steps };
@@ -258,6 +369,7 @@
       const host = dg.length ? dg[dg.length - 1][1] : null, cr = !host && xs.length ? m.items.findIndex(it => it.x === st.k) : -1;
       small.forEach(([it, e]) => { if (!e) return; const f = it.pre ? (cr >= 0 ? el(cr) : host) : cr >= 0 ? null : host; if (f) q.move(e, { from: f, size: false }); else q.appear(e); });
     }
+    if (!big.length && !small.length && !xs.length && !ar.length) { const pt = [...svg.querySelectorAll('.cm-pt')].pop(); if (pt) q.fade([pt]); }      // the decimal point goes in
     return q.play();
   }
 
@@ -297,7 +409,7 @@
     fromProb(c, P) {
       if (/missing digits?/i.test(String((P && P.text) || ''))) return null; const z = sumOf(c, P); if (!z) return null;
       const o = Object.assign({}, c, { op: z.op }), keep = normOp(c.op) === z.op && (numV(c.a) === z.a && numV(c.b) === z.b || (z.op === 'x' && numV(c.a) === z.b && numV(c.b) === z.a));
-      if (!keep) { o.a = clean(z.a); o.b = clean(z.b); delete o.layout; }
+      if (!keep) { o.a = clean(z.a); o.b = clean(z.b); delete o.layout; if (z.short) o.layout = 'short'; }
       if (z.op === 'x' && String(numV(o.b)).length > String(numV(o.a)).length) [o.a, o.b] = [o.b, o.a];
       if (!c.mode || c.mode === 'steps') o.mode = 'manual';
       return o;
@@ -352,7 +464,7 @@
     },
     answer(ctx, on) {
       const s = ctx.s, m = model(ctx); if (!m) return;
-      if (s.mode === 'steps') { if (on) { s.kBefore = s.k; s.k = m.steps.length - 1; } else if (s.kBefore != null) { s.k = s.kBefore; delete s.kBefore; } }
+      if (s.mode === 'steps') { if (on && s.hold) return; if (on) { s.kBefore = s.k; s.k = m.steps.length - 1; } else if (s.kBefore != null) { s.k = s.kBefore; delete s.kBefore; } }
       else s.showAns = on;
     },
     summary: ctx => { const s = ctx.s, m = model(ctx); return { op: s.op, a: s.a, b: s.b, mode: s.mode, step: s.k + 1, steps: m ? m.steps.length : 0, answer: m ? m.answer : null, typed: Object.keys(s.vals).length, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
@@ -390,7 +502,7 @@
       const sp = !manual && m.steps[K], bodyTop = Y[1], bodyBot = Y[Y.length - 1] + H[H.length - 1];
       if (sp && K > 0) { (sp.hc || []).forEach(c => { if (c >= 0 && c < m.ncol) o += `<rect class="cm-band" x="${r1(X(c))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}"/>`; }); if (sp.hr != null) o += `<rect class="cm-band" x="${r1(X(0))}" y="${r1(Y[sp.hr])}" width="${C * m.ncol}" height="${r1(H[sp.hr])}"/>`; }
       Object.keys(s.col).forEach(id => { const mm = id.match(/^c(-?\d+)$/); if (mm && +mm[1] < m.ncol) o += `<rect x="${r1(X(+mm[1]))}" y="${r1(bodyTop)}" width="${C}" height="${r1(bodyBot - bodyTop)}" style="fill:${s.col[id]};fill-opacity:.18" pointer-events="none"/>`; });
-      if (!m.dec) m.pv.forEach((p, c) => { if (p == null || !PV[p]) return; const on = s.hdr === c; o += `<g data-h="${c}"><rect class="cm-h${on ? ' on' : ''}" x="${r1(X(c) + 3)}" y="${r1(Y[0])}" width="${C - 6}" height="${r1(H[0])}" rx="8"/>${T(X(c) + C / 2, Y[0] + H[0] / 2, PV[p][0], PV[p][0].length > 3 ? C * 0.3 : C * 0.36, 'cm-ht')}</g>`; });
+      if (!m.dec || m.DD) m.pv.forEach((p, c) => { if (p == null || !PV[p]) return; const on = s.hdr === c; o += `<g data-h="${c}"><rect class="cm-h${on ? ' on' : ''}" x="${r1(X(c) + 3)}" y="${r1(Y[0])}" width="${C - 6}" height="${r1(H[0])}" rx="8"/>${T(X(c) + C / 2, Y[0] + H[0] / 2, PV[p][0], PV[p][0].length > 3 ? C * 0.3 : C * 0.36, 'cm-ht')}</g>`; });
       m.rows.forEach((row, r) => { if (row.h !== 'big') return; const [c0, c1] = row.g || [0, m.ncol - 1]; for (let c = c0; c <= c1; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[r])}" width="${C}" height="${r1(H[r])}"/>`; });
       if (m.bracket) for (let c = -m.left; c < 0; c++) o += `<rect class="cm-sq" x="${r1(X(c))}" y="${r1(Y[m.bracket.r])}" width="${C}" height="${r1(H[m.bracket.r])}"/>`;
       if (sp && K > 0) m.items.forEach(it => { if (it.s !== K && it.x !== K) return; const b = boxOf(it, g); o += `<rect class="cm-new" x="${r1(b[0])}" y="${r1(b[1])}" width="${r1(b[2])}" height="${r1(b[3])}" rx="6"/>`; });
