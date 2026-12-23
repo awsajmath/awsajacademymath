@@ -10275,7 +10275,7 @@
   function arwShape(c, ox, oy, s, q) {
     const X = i => ox + i * s, Y = j => oy + j * s, regs = c.regions || [], box = c.box; let o = '';
     const own = new Map(); (q.rows || []).forEach(r => r.cells.forEach(([i, j]) => own.set(i + ',' + j, r)));
-    const cell = (i, j, col) => q.tiles ? `<rect x="${X(i) + 2}" y="${Y(j) + 2}" width="${s - 4}" height="${s - 4}" rx="4" fill="${col}" stroke="${INK}" stroke-width="1.6"/>` : `<rect x="${X(i)}" y="${Y(j)}" width="${s}" height="${s}" fill="${col}" stroke="${q.gray ? '#C5CFDA' : '#8FA3B8'}" stroke-width="1.4"/>`;
+    const cell = (i, j, col) => q.tiles ? `<rect x="${X(i) + 2}" y="${Y(j) + 2}" width="${s - 4}" height="${s - 4}" rx="4" fill="${col}" stroke="${INK}" stroke-width="1.6"/>` : q.pth ? `<path d="M${X(i)} ${Y(j)}h${s}v${s}h${-s}Z" fill="${col}" stroke="${q.gray ? '#C5CFDA' : '#8FA3B8'}" stroke-width="1.4"/>` : `<rect x="${X(i)}" y="${Y(j)}" width="${s}" height="${s}" fill="${col}" stroke="${q.gray ? '#C5CFDA' : '#8FA3B8'}" stroke-width="1.4"/>`;   // pth (the written steps): the squares are there from the start, the motion does not lay them one by one again
     if (c.cut) o += (q.cutOn ? '' : `<rect x="${X(c.cut.i0)}" y="${Y(c.cut.j0)}" width="${c.cut.w * s}" height="${c.cut.h * s}" fill="#FFF3D6"/>`);
     const groups = new Map(); const add = (b, h) => { if (b == null) o += h; else groups.set(b, (groups.get(b) || '') + h); };
     arKeys(c.cells).concat(q.cutOn ? Array.from({ length: c.cut.w * c.cut.h }, (_, k) => [c.cut.i0 + k % c.cut.w, c.cut.j0 + Math.floor(k / c.cut.w)]) : []).forEach(([i, j]) => { if (q.hide) return;
@@ -10330,7 +10330,7 @@
     cs.forEach((c, k) => { const b = c.box, w = (b.i1 - b.i0) * s, cx = (k % cols) * cw + (cs.length === 3 && k === 2 ? cw / 2 : 0) + pL + (cw - pL - pR - w) / 2, cy = Math.floor(k / cols) * (H2 / rws) + pT, ox = cx - b.i0 * s, oy = cy - b.j0 * s, q = S.q[k] || {};
       if (C.grid && !multi) { const g = C.gridBox || { i0: b.i0, i1: b.i1, j0: b.j0, j1: b.j1 }; for (let i = g.i0; i <= g.i1; i++) o += `<line x1="${ox + i * s}" x2="${ox + i * s}" y1="${oy + g.j0 * s}" y2="${oy + g.j1 * s}" stroke="#C5CFDA" stroke-width="1.3"/>`; for (let j = g.j0; j <= g.j1; j++) o += `<line y1="${oy + j * s}" y2="${oy + j * s}" x1="${ox + g.i0 * s}" x2="${ox + g.i1 * s}" stroke="#C5CFDA" stroke-width="1.3"/>`; }
       if (S.start) o += `<circle cx="${ox}" cy="${oy}" r="8" fill="${RED}"/>`;
-      if (S.extra) q.extra = S.extra;
+      if (S.extra) q.extra = S.extra; if (S.pth) q.pth = true;
       o += arwShape(c, ox, oy, s, q);
       if (S.under && S.under[k]) { const u = S.under[k], t = txt(cx + w / 2, oy + b.j1 * s + (lb9 ? 52 : 26), u.t, { size: 23, fill: u.ans ? BLUE : ARW_N, w: 800 }); o += u.b != null ? fdpAt(u.b, t) : t; }
       if (S.ring && S.ring.includes(k)) o += `<rect x="${cx - (ll9 ? 44 : 14)}" y="${cy - pT + 3}" width="${w + (ll9 ? 62 : 28)}" height="${(b.j1 - b.j0) * s + pT + pB - 6}" rx="16" fill="none" stroke="${BLUE}" stroke-width="5"/>`; });
@@ -10353,7 +10353,7 @@
   // Write it, one kind of problem each: every written step moves the same picture on
   function arwWrite(C) {
     const c0 = C.comps[0], num = '(\\d+)', fx = t => [...t.matchAll(/(\d+) × (\d+) = (\d+)/g)].map(m => m[0]), adds = t => [...t.matchAll(/(\d+) \+ (\d+) = (\d+)/g)].map(m => [+m[1], +m[2], +m[3]]);
-    return (said, now, o) => { const all = ((o || {}).all || []).map(aswFlat), K = o.k, last = !!o.last, t = all[K], full = all.join(' '), end = all[all.length - 1]; let i9 = 0; const nx = () => i9++, S = { q: [{}] }, past = re => all.slice(0, K).some(x => re.test(x)), upto = re => all.slice(0, K + 1).some(x => re.test(x));
+    return (said, now, o) => { const all = ((o || {}).all || []).map(aswFlat), K = o.k, last = !!o.last, t = all[K], full = all.join(' '), end = all[all.length - 1]; let i9 = 0; const nx = () => i9++, S = { q: [{}], pth: true }, past = re => all.slice(0, K).some(x => re.test(x)), upto = re => all.slice(0, K + 1).some(x => re.test(x));
       const U = (/(?:area (?:of [a-z ]+ )?is|There are|takes) \d+ (square [a-z]+|(?:cm|mm|m|km)²|squares|tiles)/.exec(end) || /(?:area is|is) \d+ (square [a-z]+|(?:cm|mm|m|km)²|squares|tiles)/.exec(full) || [])[1] || C.AU || 'squares', AT = n => `${n} ${U}`;
       const k9 = C.kind;
       if (k9 === 'multi') return multi();
@@ -10372,8 +10372,8 @@
           return arwPic(C, S); }
         const cr = /^Count the rows/.test(t), crSaid = upto(/^Count the rows/), first = K === 0, rowT = first || /\d+ rows? of \d+/.test(t);
         const Q = S.q[0]; Q.labs = crSaid && !C.given ? [] : L; const o1 = {};
-        if (rowT && !cr) { o1.tour = nx; o1.at = first; }
-        if (cr) { o1.tour = nx; o1.lead = Array.from({ length: h }, (_, i) => i + 1); o1.at = true; } else if (crSaid) o1.lead = Array.from({ length: h }, (_, i) => i + 1);
+        if (rowT && !cr) { o1.tour = nx; }   // the squares of the See it picture stay: only the rows are shown again
+        if (cr) { o1.tour = nx; o1.lead = Array.from({ length: h }, (_, i) => i + 1); } else if (crSaid) o1.lead = Array.from({ length: h }, (_, i) => i + 1);
         if (!line && K >= cntAt && cntAt >= 0) { const v = arwSum(Array(h).fill(w), !last); o1.end = v; o1.ansAt = last ? h - 1 : -1; if (K === cntAt) { o1.tour = nx; o1.at = false; } }
         Q.rows = arwQ(c0, o1); if (cr) { Q.cellN = {}; for (let i = 0; i < w; i++) Q.cellN[i + ',0'] = { v: i + 1, b: nx() }; if (crSaid && C.given === false) Q.labs = []; }
         if (line && cntAt >= 0 && K >= cntAt) { S.line = { n: h, b: w, end: solved ? w * h : '?', ans: true }; if (K === cntAt) Q.rows.forEach(r => { r.b = null; }); }
@@ -10659,17 +10659,17 @@
       // many tiles: grid paper, as the cards do
       const make = w * h > 50 ? [{ text: `Use grid paper. Draw ${rowsOf(h, w)} squares.${tileNote.replace('tile', 'square')}`, pic: rowsNew() }, { text: `Count the squares, one row at a time.`, pic: P9(nx => ({ q: [{ rows: arwQ(c, { tour: nx }), labs: rl() }] })) }]
         : [{ text: askRows ? `Cover the rectangle with square tiles, one row at a time.` : `${tileLine(h, w)}${tileNote}`, pic: rowsNew({ tiles: true }, []) }, { text: `Count the tiles, one row at a time.`, pic: P9(nx => ({ q: [{ tiles: true, rows: arwQ(c, { tour: nx }) }] })) }];
-      const see = [];
+      const see = [], PG = useTimes ? { H: 282, low: 156, hasLine: true } : { H: 340, low: 52 };   // one place for the rectangle, from See it to Write it
       const drawTx = sideLabs.length ? (sqW ? `Draw the square. Write ${lw(w)} on the sides.` : `Draw the rectangle. Write ${lw(w)} and ${lw(h)} on the sides.`) : `Look at the rectangle on the grid.`;
       // "Count the rows. Count the squares in one row.": a ? for the rows (the side) and one for the squares in a row (the top)
       const qLabs = sideLabs.length ? sideLabs : [{ ax: 'h', c: 0, lo: 0, hi: w, text: '?', box: true, out: -1 }, { ax: 'v', c: 0, lo: 0, hi: h, text: '?', box: true, out: -1 }];
-      const pic1 = P9(nx => { const q = { rows: arwQ(c, { tour: nx, at: true }), cellN: {}, labs: C9.given ? rl() : tl.map(l => Object.assign({}, l)) }; for (let i = 0; i < w; i++) q.cellN[i + ',0'] = { v: '', b: nx() }; return { q: [q] }; });
+      const pic1 = P9(nx => { const q = { rows: arwQ(c, { tour: nx, at: true }), cellN: {}, labs: C9.given ? rl() : tl.map(l => Object.assign({}, l)) }; for (let i = 0; i < w; i++) q.cellN[i + ',0'] = { v: '', b: nx() }; return Object.assign({ q: [q] }, PG); });
       if (askRows) see.push({ text: `${drawTx} Count the rows. Count the squares in one row.`, pic: pic1 });
-      else see.push({ text: `${drawTx} ${sideLabs.length && !grid ? 'Draw the squares inside: ' : 'It has '}${rowsOf(h, w)} squares.`, pic: rowsNew() });
-      const lineP = P9(() => ({ H: 280, low: 156, q: [{ labs: rl() }], line: { n: h, b: w, end: '?' }, eq: [arwT(`${fact(w, h)} = ?`)] }));
+      else see.push({ text: `${drawTx} ${sideLabs.length && !grid ? 'Draw the squares inside: ' : 'It has '}${rowsOf(h, w)} squares.`, pic: P9(nx => Object.assign({ q: [{ rows: arwQ(c, { tour: nx, at: true }), labs: rl() }] }, PG)) });
+      const lineP = P9(() => ({ H: 282, low: 156, q: [{ labs: rl() }], line: { n: h, b: w, end: '?' }, eq: [arwT(`${fact(w, h)} = ?`)] }));
       if (useTimes) see.push({ text: `${rowsOf(h, w)} squares: ${fact(w, h)} = ${BXA}. Count in ${w}s on the number line, one jump for each row.`, pic: lineP,
         q: { text: `${rowsOf(h, w)} squares: ${fact(w, h)} = ${BXA}. Count in ${w}s, one jump for each row.`, pic: lineP } });
-      else see.push({ text: h === 1 ? `Count the squares: ${BXA}.` : `Count in ${w}s, one row at a time. Write the total at the end of each row: ${Array.from({ length: h - 1 }, (_, k) => (k + 1) * w).join(', ')}, ${BXA}.`, pic: P9(nx => ({ q: [{ rows: arwQ(c, { tour: nx, end: arwSum(Array(h).fill(w), true) }), labs: rl() }] })) });
+      else see.push({ text: h === 1 ? `Count the squares: ${BXA}.` : `Count in ${w}s, one row at a time. Write the total at the end of each row: ${Array.from({ length: h - 1 }, (_, k) => (k + 1) * w).join(', ')}, ${BXA}.`, pic: P9(nx => Object.assign({ q: [{ rows: arwQ(c, { tour: nx, end: arwSum(Array(h).fill(w), true) }), labs: rl() }] }, PG)) });
       if (wantP) {
         if (!LU || !/area and the perimeter|find the perimeter/i.test(t)) return null;
         // the given sides where the card (or the first picture) has them: top 0, right 1, bottom 2, left 3
