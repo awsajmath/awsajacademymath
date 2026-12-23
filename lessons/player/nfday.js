@@ -286,9 +286,9 @@
       const head = topline(lv, key) + title(ttl, 190, 18, 15.5);
       const rA = row(L2 ? '66mm 1fr' : '48mm 1fr', 'grid-template-rows:1fr', bx(1, `Trace the ${n}.`, traceNumeral(n, L2 ? 40 : 54, key, L2 ? 57 : 39)) +
         bx(2, 'Trace. Then write.', hwRows(L2 ? 86 : 106, 16), '', '', 'col'));
-      const rB = row('1fr 1fr', 'grid-template-rows:1fr', bx(3, `Color ${n} balloons.`, balloons(L2 ? 20 : 10, L2 ? 10 : 5, L2 ? 74 : 60, key ? n : 0)) +
+      const rB = row('1fr 1fr', 'grid-template-rows:1fr', bx(3, `Color ${n} balloon${n === 1 ? '' : 's'}.`, balloons(L2 ? 20 : 10, L2 ? 10 : 5, L2 ? 74 : 60, key ? n : 0)) +
         bx(4, `Find and color every ${n}.`, findCircles(P.circles, n, 12.4, 5, 3.4, key)));
-      const rC = row(L2 ? '1fr 74mm' : '1fr 1fr', 'grid-template-rows:1fr', bx(5, `Draw ${n} dots in the ten frame${L2 ? 's' : ''}.`, tfBox(L2 ? 8 : 12)) +
+      const rC = row(L2 ? '1fr 74mm' : '1fr 1fr', 'grid-template-rows:1fr', bx(5, `Draw ${n} dot${n === 1 ? '' : 's'} in the ten frame${L2 ? 's' : ''}.`, tfBox(L2 ? 8 : 12)) +
         bx(6, 'What comes before and after?', `${labeledBox('before', 22, 17, key ? P.A.before : null)}<span style="font:700 26pt/1 Lexend;margin-top:6mm">${n}</span>${labeledBox('after', 22, 17, key ? P.A.after : null)}`));
       const strip = P.pics.map(p => `<div class="pi${key && p.ok ? ' on' : ''}">${picHTML(p)}</div>`).join('');
       const rD = `<div class="bx${DASH ? ' dash' : ''}"><div class="lb">${badge(7)}<span>Circle every picture that shows ${n}.</span></div><div class="c" style="justify-content:space-evenly;gap:0">${strip}</div></div>`;
@@ -299,7 +299,7 @@
     const head = `<div style="display:flex;align-items:center;gap:5mm;flex:none;height:13mm"><div style="width:${L2 ? 70 : 62}mm">${title(ttl, L2 ? 70 : 62, 12, 10.5, 'start')}</div><div class="top" style="flex:1;align-self:center">${key ? keyHead : 'Name<i></i>'}<span class="pill">${lv}</span></div></div>`;
     const rA = row(L2 ? '58mm 1fr' : '42mm 1fr', 'grid-template-rows:1fr', bx(1, `Trace the ${n}.`, traceNumeral(n, L2 ? 34 : 42, key, L2 ? 49 : 33)) +
       bx(2, 'Trace. Then write.', hwRows(L2 ? 98 : 112, 11.5), '', '', 'col'));
-    const rB = row('1fr 1fr', 'grid-template-rows:1fr', bx(3, `Color ${n} balloons.`, balloons(L2 ? 20 : 10, L2 ? 10 : 5, L2 ? 72 : 50, key ? n : 0)) + bx(4, `Draw ${n} dots.`, tfBox(L2 ? 7.2 : 11)));
+    const rB = row('1fr 1fr', 'grid-template-rows:1fr', bx(3, `Color ${n} balloon${n === 1 ? '' : 's'}.`, balloons(L2 ? 20 : 10, L2 ? 10 : 5, L2 ? 72 : 50, key ? n : 0)) + bx(4, `Draw ${n} dot${n === 1 ? '' : 's'}.`, tfBox(L2 ? 7.2 : 11)));
     const main = `<div class="g" style="grid-template-rows:58fr 52fr;gap:3.2mm;min-height:0">${rA}${rB}</div>`;
     const body = `<div class="g" style="grid-template-columns:1fr 15mm;gap:3.2mm;flex:1">${main}${trackCol(vals, n, 5, `Color ${n}.`, key)}</div>`;
     return `<div class="pg half">${head}${body}${foot(lv, 'All about ' + n, code, key)}</div>`;
@@ -386,7 +386,7 @@
   // Level 5 (Grade 3 default, Tim 20 Dec): a 3-digit number, 101 to 899, so every job stays within 1,000 (3.NBT).
   // The 4-digit Number Detective is Level 6, the Grade 4 default.
   function planC3(r) {
-    let n; do n = ri(r, 1, 8) * 100 + ri(r, 0, 99); while (n % 100 === 0 || n % 10 === 0 && r() < .7);
+    let n; do n = ri(r, 1, 8) * 100 + ri(r, 0, 99); while (n % 100 === 0 || n % 111 === 0 || n % 10 === 0 && r() < .7);   // 444 has one largest and smallest number, so the digit job is empty
     const hd = Math.floor(n / 100), tn = Math.floor(n / 10) % 10, on = n % 10, l2 = n % 100;
     const [big, small] = bigSmall(n);
     const A = { n, parity: n % 2 ? 'odd' : 'even', expanded: expandedInt(n), words: words(n), r10: Math.round(n / 10) * 10, r100: Math.round(n / 100) * 100,
@@ -411,7 +411,7 @@
     for (;;) {
       n = ri(r, 1, 8) * 1000 + ri(r, 0, 999); tries++;
       const hd = Math.floor(n / 100) % 10, l2 = n % 100;
-      if (n % 1000 === 0) continue;
+      if (n % 1000 === 0 || n % 1111 === 0) continue;
       if (L6) { if (hd < 1 || l2 > 59 || l2 < 2 || factorPairs(l2).length > 3) continue; }   // the clock job needs a real time
       break;
     }
@@ -451,12 +451,12 @@
     const oe = `<div style="display:flex;align-items:center;gap:2mm">${badge(1)}${ov('odd', key && A.parity === 'odd', 'font-size:11pt;padding:1.4mm 4mm')}${ov('even', key && A.parity === 'even', 'font-size:11pt;padding:1.4mm 4mm')}</div>`;
     const head = detHead(fmt(n), lv, 'Find out everything about today’s number.', oe, key);
     const r1 = row('1fr', 'height:23mm;flex:none', bx(2, 'Expanded form', line('fill', '', null, 12, key ? A.expanded : null, 170)));
-    const r2 = row('1fr', 'height:27mm;flex:none', bx(3, 'Word form: trace it', traceWords(A.words, 168, 10, key)));
+    const r2 = row('1fr', 'height:26mm;flex:none', bx(3, 'Word form: trace it', traceWords(A.words, 168, 10, key)));
     const rk = L6 ? [['10', A.r10], ['100', A.r100], ['1,000', A.r1000]] : [['10', A.r10], ['100', A.r100]];
     const rnd = `<div style="display:flex;flex-direction:column;gap:${L6 ? 3 : 6}mm;width:100%">` + rk.map(([k, v]) => line('fill', `to the nearest ${k}`, 46, 12, key ? fmt(v) : null, 30)).join('') + '</div>';
     const tbl = `<table class="t" style="width:100%"><tr><th style="width:30%"></th><th>less</th><th>more</th></tr>`
       + [['10', A.less10, A.more10], ['100', A.less100, A.more100]].concat(A.three ? [] : [['1,000', A.less1000, A.more1000]]).map(([k, a, b]) => `<tr><th>${k}</th><td style="height:9mm">${kcell(fmt(a), key, 24, 15)}</td><td>${kcell(fmt(b), key, 24, 15)}</td></tr>`).join('') + '</table>';
-    const r3 = row('1fr 1fr', 'height:50mm;flex:none', bx(4, `Round ${fmt(n)}.`, rnd) + bx(5, A.three ? '10 and 100 less and more' : '10, 100, and 1,000 less and more', tbl));
+    const r3 = row('1fr 1fr', 'height:48mm;flex:none', bx(4, `Round ${fmt(n)}.`, rnd) + bx(5, A.three ? '10 and 100 less and more' : '10, 100, and 1,000 less and more', tbl));
     const dig = '<div style="display:flex;flex-direction:column;gap:4mm;width:100%">' + line('fill', 'largest', 22, 12, key ? fmt(A.largest) : null, 50) + line('fill', 'smallest', 22, 12, key ? fmt(A.smallest) : null, 50) + '</div>';
     let r4, r5;
     if (L6) {
@@ -468,7 +468,7 @@
       const fac = `<div style="display:flex;flex-direction:column;gap:${np > 2 ? 2.4 : 4}mm;width:100%;font:700 13pt Lexend">`
         + A.pairs.map(([a, b]) => `<div style="display:flex;align-items:flex-end;gap:2mm"><span class="wl" style="width:15mm;height:${np > 2 ? 8 : 9}mm">${key ? kt(String(a), 13, 15) : ''}</span>×<span class="wl" style="width:15mm;height:${np > 2 ? 8 : 9}mm">${key ? kt(String(b), 13, 15) : ''}</span><span>= ${l2}</span></div>`).join('')
         + `<div style="display:flex;align-items:center;gap:3mm;margin-top:1mm">${ov('prime', key && A.prime === 'prime', 'font-size:11pt;padding:1.6mm 4mm')}${ov('composite', key && A.prime === 'composite', 'font-size:11pt;padding:1.6mm 4mm')}</div></div>`;
-      const clock = `<div style="display:flex;align-items:center;gap:6mm">${clockface(48, key ? A.clock : null)}${timeLines(A.clock, key)}</div>`;
+      const clock = `<div style="display:flex;align-items:center;gap:6mm">${clockface(45, key ? A.clock : null)}${timeLines(A.clock, key)}</div>`;
       r5 = row('1.18fr 1fr', 'flex:1;grid-template-rows:1fr', bx(8, 'Draw the hands on the clock.', clock, '', '', '', 'Hundreds digit = hour. Tens and ones = minutes.') +
         bx(9, `Find the factor pairs of ${l2}.`, fac, '', '', '', `Is ${l2} prime or composite? Circle.`));
     } else {
@@ -478,7 +478,7 @@
         bx(7, 'Digit math', math, '', '', '', `Add the digits. Multiply the ${A.prodPos[0]} and ${A.prodPos[1]} digits.`));
       let job8;
       if (A.clock) {
-        const clock = `<div style="display:flex;align-items:center;gap:6mm">${clockface(46, key ? A.clock : null)}${timeLines(A.clock, key)}</div>`;
+        const clock = `<div style="display:flex;align-items:center;gap:6mm">${clockface(45, key ? A.clock : null)}${timeLines(A.clock, key)}</div>`;
         job8 = bx(8, 'Draw the hands on the clock.', clock, '', '', '', 'Hundreds digit = hour. Tens and ones = minutes.');
       } else {
         const arrow = `<span style="font:700 10pt Andika;color:#3A4654;display:flex;flex-direction:column;align-items:center;line-height:1"><span>+${A.three ? 10 : 100}</span><span style="font:700 15pt Lexend;color:${INK}">→</span></span>`;
@@ -519,7 +519,7 @@
     const r3 = row('1fr 1fr', 'height:42mm;flex:none', bx(3, 'Write the digits.', pv) + bx(4, `Round ${num}.`, rnd));
     const ops = '<div style="display:flex;flex-direction:column;gap:3.2mm;width:100%">' + [['× 10 =', A.x10], ['× 100 =', A.x100], ['÷ 10 =', A.d10]].map(([op, v]) => line('fill', `${num} ${op}`, 30, 13, key ? v : null, 36)).join('') + '</div>';
     const r4 = row('1fr 1fr', 'height:53mm;flex:none', bx(5, 'Multiply and divide.', ops) + bx(6, 'Write &lt;, &gt;, or = in the circle.', cmpList(num, A.cmp, key, 16)));
-    const grid = `<div style="display:flex;align-items:center;gap:5mm">${hgrid(34, key ? A.shade : 0)}<div style="font:700 12pt Andika;display:flex;flex-direction:column;gap:2mm;white-space:nowrap"><span>1 square = 0.01</span><span style="font:400 10.5pt Andika;color:#3A4654">The whole grid = 1</span>${key ? `<b class="k" style="font-size:12pt">${A.shade} squares</b>` : ''}</div></div>`;
+    const grid = `<div style="display:flex;align-items:center;gap:5mm">${hgrid(34, key ? A.shade : 0)}<div style="font:700 12pt Andika;display:flex;flex-direction:column;gap:2mm;white-space:nowrap"><span>1 square = 0.01</span><span style="font:400 10.5pt Andika;color:#3A4654">The whole grid = 1</span>${key ? `<b class="k" style="font-size:12pt">${A.shade} square${A.shade === 1 ? '' : 's'}</b>` : ''}</div></div>`;
     const money = `<div style="display:grid;grid-template-columns:auto auto auto;align-items:end;column-gap:2.5mm;row-gap:5mm;font:700 13pt Andika">`
       + `<span style="text-align:right">QR ${num} =</span><span class="wl" style="width:18mm">${key ? kt(String(A.riyals), 16, 15) : ''}</span><span>riyals</span>`
       + `<span style="text-align:right">and</span><span class="wl" style="width:18mm">${key ? kt(String(A.dirhams), 16, 15) : ''}</span><span>dirhams</span>`

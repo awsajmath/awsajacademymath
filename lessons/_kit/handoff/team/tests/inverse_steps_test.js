@@ -83,7 +83,7 @@ async function run(p, c, rec) {
 
 (async () => {
   const b = await chromium.launch();
-  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */;
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */;
   const rec = [], skipped = {};
   let pages = CASES.map(c => ({ url: c.url, cases: [c] }));
   if (ALL) { const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'handoff/inverse-ops/pages.json'))).pages; const [i, n] = SH;

@@ -45,6 +45,14 @@
     if (ds[0] === 0) ds[0] = 1;
     return Number(ds.join(''));
   }
+  // "796 has 7 hundreds and [] tens.": the bigger places are given, so [] is the tens digit, never the 79 tens in 796
+  // (audit, 22 Dec). With more than 2 bigger places: "In 45,627 the hundreds digit is []."
+  function hasLine(n, k) {
+    var up = [];
+    for (var j = nd(n) - 1; j > k; j--) up.push(digitAt(n, j) + ' ' + K.unitWord(j, digitAt(n, j)));
+    if (up.length > 2) return 'In ' + fmt(n) + ' the ' + PLACE[k] + ' digit is [].';
+    return fmt(n) + ' has ' + (up.length ? up.join(', ') + ' and ' : '') + '[] ' + PLACE[k] + '.';
+  }
   function placeName(k, c) { return c === 1 ? K.PLACE1[k] : PLACE[k]; }
 
   // ======================================================================== qk_digit
@@ -101,7 +109,7 @@
       var form = P.form || 'worth';
       if (form === 'has2') {
         var ans = v.lines.map(function (x) { return String(digitAt(x.n, x.k)); });
-        var frame = v.lines.map(function (x) { return fmt(x.n) + ' has [] ' + PLACE[x.k] + '.'; }).join('\n');
+        var frame = v.lines.map(function (x) { return hasLine(x.n, x.k); }).join('\n');
         var steps = v.lines.map(function (x, i) {
           var d = digitAt(x.n, x.k), out = x.k >= nd(x.n);
           return st('Find the ' + PLACE[x.k] + ' digit in ' + fmt(x.n) + '.', out ? fmt(x.n) + ' has no ' + PLACE[x.k] + ' digit: 0' : 'the ' + PLACE[x.k] + ' digit is ' + d,
@@ -123,7 +131,7 @@
       var wrong = 'Reading the digit in the wrong place' + (k > 0 ? ', or writing the value ' + fmt(val) + ', not the digit.' : '.');
       if (form === 'digit') return { prompt: 'What is the ' + pl + ' digit in ' + fmt(n) + '?', frame: '[]', picture: '', ans: [String(d)], steps: [find, last], mistake: wrong, meta: { n: n, k: k } };
       // has: 538 has [] hundreds. (q 'write': the lesson asks "Write the tens in 67." first)
-      return { prompt: P.q === 'write' ? 'Write the ' + pl + ' in ' + fmt(n) + '.' : 'Complete.', frame: fmt(n) + ' has [] ' + pl + '.', picture: '', ans: [String(d)],
+      return { prompt: P.q === 'write' ? 'Write the ' + pl + ' in ' + fmt(n) + '.' : 'Complete.', frame: hasLine(n, k), picture: '', ans: [String(d)],
         steps: [find, st('Read the digit in the ' + pl + ' place.', 'the ' + pl + ' digit is ' + d, fmt(n) + ' has ' + d + ' in the ' + pl + ' place.'), last], mistake: wrong, meta: { n: n, k: k } };
     },
     demo: [
@@ -288,7 +296,7 @@
       for (tries = 0; tries < 600; tries++) {
         var start;
         if (t.from1) start = s * ri(r, 1, 2);   // from the step, or the next one: 10, 20, 30 or 20, 30, 40
-        else if (!t.off) start = s * ri(r, 3, Math.floor(max / s));
+        else if (!t.off) start = s * ri(r, 3, Math.min(99, Math.floor(max / s)));   // 100s: to 9,900, a step up from 100, 200 (audit, 22 Dec)
         else start = s * ri(r, 1, Math.floor(max / s)) + (s >= 10 ? (s / 10) * ri(r, 1, 9) + (s >= 100 && r() < 0.5 ? (s / 100) * ri(r, 1, 9) : 0) : ri(r, 1, s - 1));
         if (t.off && s === 1) throw new Error('qk_count: step 1 has no offset');
         if (P.form === 'both') {
@@ -403,7 +411,7 @@
   // ======================================================================== qk_times10
   // form 'times': What is 10 times 600? 10 x 600 = [] (10 first, as the lesson writes it)
   // form 'ratio': What is 700 / 70? (the answer is 10, or 100 at the top tier)
-  var XT = [{ D: 1, nz: 1, simple: 1 }, { D: 2, nz: 1, simple: 1 }, { D: 2, nz: 2, simple: 1 }, { D: 3, nz: 1, simple: 1 }, { D: 3, nz: 2, simple: 1 }, { D: 4, nz: 1, simple: 1 }];
+  var XT = [{ D: 1, nz: 1, simple: 1 }, { D: 2, nz: 1, simple: 1 }, { D: 2, nz: 2, simple: 1 }, { D: 3, nz: 1, simple: 1 }, { D: 3, nz: 2, simple: 1 }, { D: 4, nz: 2, simple: 1 }];
   var RT = [{ D: 2, nz: 1, f: 10, simple: 1 }, { D: 3, nz: 1, f: 10, simple: 1 }, { D: 4, nz: 1, f: 10, simple: 1 }, { D: 4, nz: 2, f: 10, simple: 1 }, { D: 4, nz: 1, f: 100, simple: 1 }];
   reg('qk_times10', {
     label: '10 times a number; a number divided by a tenth of it', grades: ['G3', 'G4', 'G5'], defaults: {},
@@ -457,7 +465,7 @@
         st('Each ten is 10 ones.', c + ' ' + tw + ' = ' + n + ' ones', n + ' ones make ' + c + ' ' + tw + '.'),
         st('Write the numbers.', ans.join(', '), 'The answer' + (ans.length > 1 ? 's are ' + ans.join(' and ') : ' is ' + ans[0]) + '.')];
       return { prompt: 'Complete the sentences.', frame: frame, picture: '', ans: ans, join: ', ', leak: 'joined', steps: steps,
-        mistake: 'Writing ' + c + ' ones: every ten is 10 ones.', meta: { c: c } };
+        mistake: 'Writing ' + c + (c === 1 ? ' one' : ' ones') + ': every ten is 10 ones.', meta: { c: c } };
     },
     demo: [
       { label: 'K, 20 is [] tens', params: { grade: 'K', form: 'both', tier: 1 }, values: { c: 2, ctx: 1 }, src: 'KG · Understand 20 · I Do 2: "Complete the sentences. 20 is ___ tens. 20 is ___ ones."' }]

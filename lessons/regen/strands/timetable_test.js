@@ -134,7 +134,7 @@ function durAnswer(H, p, d, what, fw) {
     H.ok(/\[\] minutes/.test(p.frame) && d < 60, what + ': a minutes box for a trip under an hour');
     return { answer: [String(d)], score };
   }
-  return { answer: [d < 60 ? String(d) : durText(d, fw)], value: (s) => parseDur(s, d) === d, score };
+  return { answer: [d < 60 ? d + (d === 1 ? ' minute' : ' minutes') : durText(d, fw)], value: (s) => parseDur(s, d) === d, score };
 }
 
 // ---------------------------------------------------------------- the solvers

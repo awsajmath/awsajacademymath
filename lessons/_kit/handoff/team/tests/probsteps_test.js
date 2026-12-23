@@ -44,7 +44,7 @@ const VIEW = () => {
   let multiShot = false, popShot = false;
   for (const [slug, g] of CASES) for (const lay of ['aplus', 'classic']) {
     const tag = `${slug} ${lay}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(800);
@@ -180,7 +180,7 @@ const VIEW = () => {
       txt: q('text').map(e => e.textContent).join('|'), chips: !!svg.closest('.ps-layer').querySelector('.ps-chips'), st: window.AwsajSteps.state() }; };
   for (const [slug, q, X, Y, pairTxt, lay] of [['g5-equivalent-fractions-and-simplifying', 'warm-1', 3, 2, '(3, 2)', 'aplus'], ['g5-equivalent-fractions-and-simplifying', 'warm-1', 3, 2, '(3, 2)', 'classic'], ['g5-read-and-plot-points-in-four-quadrants', 'ido-2', -2, -3, '(−2, −3)', 'aplus']]) {
     const tag = `coordinates ${slug} ${q} ${lay}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${slug}/index.html?layout=${lay}&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
@@ -230,7 +230,7 @@ const VIEW = () => {
     ['k-1-less', 'warm-3', v => [v[0].rings.length === 3, v[2].rings.filter(c => c === RES).length === 1 && v[2].st.pic.acts[2] === 'ring 1']],
     ['pk-identify-a-set', 'wedo-3', v => [v[0].rings.filter(c => c === NOW).length >= 1 && /^ring /.test(v[0].st.pic.acts[0]), v[2].rings.filter(c => c === NOW).length >= 1]]]) {
     const tag = `card picture ${slug} ${q}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
@@ -270,7 +270,7 @@ const VIEW = () => {
       filled: q ? [...q.querySelectorAll('.ps-abox.ps-filled')].map(b => b.textContent.replace(/\s/g, '')) : [] }; };
   {
     const slug = 'g3-represent-numbers-to-1000', tag = `rules ${slug}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
@@ -324,7 +324,7 @@ const VIEW = () => {
       verdict: [...box.querySelectorAll('.ps-verdict')].map(t => t.textContent.trim()), fill,
       filled: [...box.querySelectorAll('.ps-q .ps-abox.ps-filled')].map(b => b.textContent.replace(/\s/g, '')) }; };
   const runIn = async (slug, q) => {
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://127.0.0.1:${PORT}/lessons/${slug}/index.html`, { waitUntil: 'load' });
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
@@ -398,7 +398,7 @@ const VIEW = () => {
     ok(L && L.st.visual === 'hops' && ['0', '1', '5', '10'].every(n => L.ctx.includes(n)), `context range: 1 less than 7 on a 0 to 10 line (${L && L.ctx.join(' ')})`);
     ok(L && L.st.source === 'write' && L.st.goal === 'We find: 1 less than 7.' && L.why === 'Why? 1 less is 1 jump back: 7 jump back 1 is 6.', `house style: k-1-less ido-0 (L5 Write it data) shows its written goal and Why pill on the last step (${L && L.st.goal} / ${L && L.why})`);
     // stacked fractions: "Write 1 over 4." in a fraction lesson is written 1/4, stacked
-    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage();
+    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage();
       await p.goto(`http://127.0.0.1:${PORT}/lessons/g1-recognise-a-quarter/index.html`, { waitUntil: 'load' });
       await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
       await p.evaluate(() => { const e = document.querySelector('[data-q="ido-0"]'), s = e && e.closest('section'), i = window.AwsajPlayer.slides.indexOf(s); if (i >= 0) window.AwsajPlayer.nav.go(i); }); await wait(400);
@@ -408,7 +408,7 @@ const VIEW = () => {
       ok(fr.includes('14'), `stacked fractions: 1/4 drawn stacked in the step (${fr.join(',')})`);
       await ctx.close(); }
     // the goal line and the current step stay in view with the Guide panel open (1366x768); nothing cut under the goal
-    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage();
+    { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; window.AWSAJ_ASK_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage();
       await p.goto(`http://127.0.0.1:${PORT}/lessons/g2-understand-the-whole/index.html`, { waitUntil: 'load' });
       await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 30000 });
       await p.evaluate(() => { const g = document.getElementById('guide'); if (g && !g.classList.contains('open')) window.AwsajPlayer.guide(true); });

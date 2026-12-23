@@ -121,9 +121,9 @@ def addsub_facts(sid, rng, n):
             if a <= b: continue
             pool.add(('−', a, b, d))
     out = []
-    for o, a, b, d in sorted(pool, key=lambda p: rng.random()):
+    for o, a, b, d in sorted(sorted(pool), key=lambda p: rng.random()):   # sorted first: the same order on every run (print codes)
         r = a + b if o == '+' else a - b
-        out.append({'s': sid, 't': '%s %s %s = □' % (fs(a, d), o, fs(b, d)), 'a': fs(r, d)})
+        out.append({'s': sid, 't': '%s %s %s = □/%d' % (fs(a, d), o, fs(b, d), d), 'a': str(r)})   # 1/4 + 1/4 is 2/4 or 1/2: the bottom number is given
     return out
 
 
@@ -131,7 +131,7 @@ def tenths_facts(sid, rng):
     f = []
     for a in range(1, 10):
         f.append({'s': sid, 't': '0.%d = □/10' % a, 'a': str(a)})
-        f.append({'s': sid, 't': '%d/10 = □' % a, 'a': '0.%d' % a})
+        f.append({'s': sid, 't': 'Decimal: %d/10 = □' % a, 'a': '0.%d' % a})
     for a in rng.sample(range(1, 10), 6):
         f.append({'s': sid, 't': '%d/10 = □/100' % a, 'a': str(a * 10)})
     hs = rng.sample([h for h in range(1, 100) if h % 10], 20)
@@ -139,7 +139,7 @@ def tenths_facts(sid, rng):
         if i % 2:
             f.append({'s': sid, 't': '%s = □/100' % dec(Fr(h, 100)), 'a': str(h)})
         else:
-            f.append({'s': sid, 't': '%d/100 = □' % h, 'a': dec(Fr(h, 100))})
+            f.append({'s': sid, 't': 'Decimal: %d/100 = □' % h, 'a': dec(Fr(h, 100))})
     rng.shuffle(f)
     return f
 

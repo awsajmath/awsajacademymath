@@ -184,11 +184,14 @@ const solve = {
     if ((m = /^\w+ draws a rectangle\. It is (\d+\.\d) cm long and (\d+\.\d) cm wide\.$/.exec(s))) {
       return { answer: [decOut(qmul(qadd(num(m[1]), num(m[2])), Q(2)))], score: [0] };
     }
-    if ((m = new RegExp('^\\w+ has a garden in the shape of a rectangle\\. It is ' + FR + ' m long and ' + FR + ' m wide\\.$').exec(s))) {
-      const x = parts(m[1]), y = parts(m[2]);
+    if ((m = new RegExp('^\\w+ has a (?:garden|rug) in the shape of a rectangle\\. It is ' + FR + ' m long and ' + FR + ' m wide\\.$').exec(s))) {
+      const x = parts(m[1]), y = parts(m[2]), lw = qsub(num(m[1]), num(m[2]));
+      H.ok(lw[0] >= 0, 'fractions_story2: the length is the longer side');
       return { answer: fracOut(qmul(qadd(num(m[1]), num(m[2])), Q(2))), score: [x.w && y.w ? 2 : 1] };
     }
     if ((m = new RegExp('^\\w+ draws a triangle\\. Its sides are ' + FR + ' cm, ' + FR + ' cm and ' + FR + ' cm\\.$').exec(s))) {
+      const tri = [m[1], m[2], m[3]].map((x) => num(x)[0] / num(x)[1]).sort((x, y) => x - y);
+      H.ok(tri[0] + tri[1] > tri[2], 'fractions_story2: 3 sides that make a triangle');
       return { answer: fracOut(qadd(qadd(num(m[1]), num(m[2])), num(m[3]))), score: [3] };
     }
     m = /has (\d+) dh\. \w+ has (\d+) dh\. 100 dh = QR 1\./.exec(s);
@@ -217,4 +220,4 @@ const pages = [
   [[{ type: 'fractions_story2', params: { grade: 'G4', kind: 'take', num: 'frac' } }, { type: 'fractions_three', params: { grade: 'G5' } }], { count: 6, level: 'mixed' }]
 ];
 
-module.exports = { strand: 'fractions8', solve, params, pages };
+module.exports = { strand: 'fractions8', solve: require('./fractions_test.js').withWords(solve), params, pages };

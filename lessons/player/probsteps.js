@@ -496,12 +496,13 @@
     for (let x = e - 1; x >= Math.min(bot, e - 1); x--) ansDig[x] = 0;
     const aTop = e + uS.length - 1;
     const ansV = units * Math.pow(10, e), ansN = e >= 0 ? ansV : +ansV.toFixed(-e);
-    const ansS = e >= 0 ? fmt(ansN) : ansN.toFixed(-e);
+    const cm = v => String(v).replace(/^\d+/, i => fmt(+i));   // 3086.2 reads 3,086.2, as the steps say it
+    const ansS = e >= 0 ? fmt(ansN) : cm(ansN.toFixed(-e));
     const lo = Math.floor(+t / Math.pow(10, e) + 1e-9) * Math.pow(10, e), hi = lo + Math.pow(10, e), dec = Math.max(0, -e, dp.length);
-    const fx = v => e >= 0 ? fmt(v) : (+v.toFixed(dec)).toFixed(-e);
+    const fx = v => e >= 0 ? fmt(v) : cm((+v.toFixed(dec)).toFixed(-e));
     return { raw, pre, post, shown: qr ? raw : pre + raw.replace(/^\$\s?/, ''), n: +t, e, r, dd, up, half: dd === 5 && [...Array(Math.max(0, e - 1 - bot))].every((_, i) => at(e - 2 - i) === 0),
       dig, ansDig, top: Math.max(top, e, aTop), aTop, bot: Math.min(bot, e - 1), ansN, ansS: pre + ansS, lo, hi, loS: pre + fx(lo), hiS: pre + fx(hi),
-      midS: pre + (e >= 1 ? fmt(lo + Math.pow(10, e) / 2) : (lo + Math.pow(10, e) / 2).toFixed(1 - e)), mid: lo + Math.pow(10, e) / 2,
+      midS: pre + (e >= 1 ? fmt(lo + Math.pow(10, e) / 2) : cm((lo + Math.pow(10, e) / 2).toFixed(1 - e))), mid: lo + Math.pow(10, e) / 2,
       pad: e > top };
   }
   const rpLabel = x => x.e === 0 && x.pre === 'QR ' ? 'riyal' : x.e === 0 ? (x.bot < 0 ? 'whole number' : 'one') : x.e > 0 ? fmt(Math.pow(10, x.e)) : rpWord(x.e, 1);
@@ -625,6 +626,7 @@
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
   // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
+  const midSay = x => String(x.shown).includes('dh') ? String(x.midS).replace(/^(QR [\d,]+)\.(\d)0?$/, '$1 and $20 dh') : x.midS;   // "QR 6 and 50 dh", as the step says it
   function drawRoundLine(p, st) {
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item];
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
@@ -633,7 +635,7 @@
     const L0 = lng ? 130 : 90, R0 = lng ? 870 : 910, NY = 190, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0), fin = !!v.final, ansHi = x.up;
     s += `<line x1="${L0 - 30}" y1="${NY}" x2="${R0 + 30}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 20 : 10)}" x2="${X}" y2="${NY + (big ? 20 : 10)}" stroke="${v.half && i === 5 ? RD.olive : RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
-    if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + x.midS, ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
+    if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', LF) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="${LF}" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     const nX = NX(x.n);
@@ -718,7 +720,7 @@
     s += `<line x1="${L0 - 26}" y1="${NY}" x2="${R0 + 26}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 18 : 10)}" x2="${X}" y2="${NY + (big ? 18 : 10)}" stroke="${RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
     const fin = !!v.final, ansHi = x.up, nX = NX(x.n);
-    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + x.midS, ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
+    s += tx((L0 + R0) / 2, NY - 30, 'halfway ' + midSay(x), ` text-anchor="middle" font-size="24" fill="${RD.soft}"`);
     const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 56, str, 'res', 36) : tx(X, NY + 62, str, ` text-anchor="middle" font-size="36" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     if (fin) { const arc = hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 60, ' class="ps-hop rd-ans"'); s += arc.svg; }
@@ -740,7 +742,9 @@
     if (!src.example && window.AwsajShapes) { const shm = window.AwsajShapes.model(src); if (shm) return shm; }
     if (!src.example) { const keys = src.keys || [];
       const sq = seqOf(src, P, keys); if (sq) return sq;
+      const pw = src.pvType && src.from === 'write' && PVLEAD.test(String((src.steps[0] || {}).text || '')) ? pvWrite(src, P, A) : null; if (pw && pw.none) return { kind: 'words', ans: ansCore(A), html: '' };   // the See it picture stays beside the words; "1 hundred = □ tens": 10 strips, never one ten rod
       const bt = b10Of(src, P, A, keys); if (bt) return bt;
+      if (pw) return pw;   // also in place of the card's own empty boxes or circles: they never filled in, and "351 = 300 + 50 + □" was drawn as 300 + 50 = 350
       const sm = sumOf(src, P, keys); if (sm) return sm;
       const amm = amountModel(src, P, A); if (amm) return amm;
       const spm = splitModel(src, P, A); if (spm) return spm;
@@ -823,6 +827,7 @@
       return { kind: 'pv', list: cmpNums, ans: A, sign: signAns ? signAns[0] : null };
     // place value: one number (tens and ones, partition, digit value, write the number)
     if (/tens|ones|hundreds|thousands|digit|value|partition|write the number|place/.test(allLow)) {
+      if (src.from === 'write') { const w = pvWrite(src, P, A); if (w && (src.pvType || !w.none)) return w.none ? { kind: 'words', ans: ansCore(A), html: '' } : w; }
       const n = ints(an.length ? an : pn).concat(ints(nums(S))).find(x => x >= 10 && x < 1e6);
       if (n != null) return { kind: 'pv', list: [n], ans: A, blocks: n < 1000, hide: !pn.some(x => near(x, n)) };
     }
@@ -1664,7 +1669,9 @@
         if (q >= v.shown[j]) return; const o = p.ownP[oi].box, role = roleOf(j, q);
         const col = role === 'now' ? C.now : role === 'res' ? C.res : C.given;
         g += `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${(role === 'done' ? U * 0.5 : U * 1).toFixed(1)}"/>`;
-        if (role !== 'done') g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
+        // the running total under it, only where it is not printed on another piece (the total beside the chart always shows it)
+        const ly = o.y + o.h + pad, lw = fmt(runOf[j][q]).length * U * 1.3, onOther = p.ownP.some((z, zi) => zi !== oi && z.box && z.box.x < o.x + o.w / 2 + lw && z.box.x + z.box.w > o.x + o.w / 2 - lw && z.box.y < ly + U * 5 && z.box.y + z.box.h > ly);
+        if (role !== 'done' && !onOther) g += `<text class="ps-cnt" x="${(o.x + o.w / 2).toFixed(1)}" y="${(o.y + o.h + pad + U * 4.2).toFixed(1)}" text-anchor="middle" font-size="${(U * 4.2).toFixed(1)}"${roleTxt(role)}>${fmt(runOf[j][q])}</text>`;
       });
       left = `<g class="ps-b10">${g}</g>`; pvb = [x0 - m, y0 - m, W + 2 * m, H0 + 2 * m + U * 5];
     }
@@ -1685,7 +1692,7 @@
     for (const lay of ['side', 'under']) for (let ph = 200; ph <= 2400; ph += 25) {
       const pw = a * ph, W = lay === 'side' ? pw + G + 372 : Math.max(pw, 372 + G + 240), H = lay === 'side' ? Math.max(ph, 340) : ph + G + 162;
       const k = Math.min(R / W, 1 / H), chartW = 372 * k / R;
-      if (chartW < (lay === 'side' ? 0.2 : 0.28)) continue;   // the chart stays readable
+      if (chartW < (lay === 'side' ? 0.3 : 0.4)) continue;   // the chart stays readable
       if (!best || ph * k > best.sc) best = { lay, ph, pw, W, H, sc: ph * k };
     }
     if (!best) best = { lay: 'side', ph: 440, pw: a * 440, W: a * 440 + G + 372, H: 440 };
@@ -1867,6 +1874,9 @@
     };
     // a solid's flat drawing is not its name (a cuboid was named "rectangle", 22 Dec)
     const SOLID = /\b(solids?|3d|3-d|cubes?|cuboids?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
+    // "Name each angle", "Name the parts": the shapes' names are written only when the steps or the answer say one of them (an
+    // angle's dot was named "circle" and its letter card "rectangle", 23 Dec)
+    const SAID = noVerb((steps.map(x => x.text || '').join('. ') + '. ' + (ans || '')).toLowerCase()), NAMED = O.some(o => o.shape && new RegExp('\\b' + o.shape + 's?\\b').test(SAID));
     // "Count ..." with nothing named in the picture: only real things get a number. Words, letters and headings in the
     // picture (N, E, S, W, "Tally") never do, and sides, faces or minutes are not the objects (22 Dec): those are outlined
     const countAll = (raw, t) => {
@@ -1883,13 +1893,15 @@
         a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
-      else if (/\b(name)\b/.test(t)) a = { type: SOLID ? 'all' : 'name', objs: all };
+      else if (/\b(name)\b/.test(t)) a = { type: SOLID || (!NAMED && !/\bshapes?\b/.test(t)) ? 'all' : 'name', objs: all };
       else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
       else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
       if (a.type === 'none' && cp) a = { type: 'ring', objs: cp.objs, p: cp.p };      // "Yellow: 11."
       if (last && a.type !== 'ring') { const r = target(raw + ' ' + (ans || ''), k); if (r.length) a = { type: 'ring', objs: r, keep: a }; }
       if (a.type === 'ring') { lastRing = a.objs; lastP = !!a.p; }
       const by = /\bin (2|5|10|3|4)s\b/.exec(t); if (a.type === 'count' && by) a.by = +by[1];
+      // the shaded parts of two pictures, one above the other, cut into parts of a different size (halves and fourths) are never counted on as one
+      if (a.type === 'count' && !a.p && /\b(parts?|shaded|numerator|denominator)\b/.test(t)) { const w = a.objs.map(i => O[i].w), y = a.objs.map(i => O[i].y); if (Math.max(...w) > 1.3 * Math.min(...w) && Math.max(...y) - Math.min(...y) > 0.8 * O[a.objs[0]].h) a = { type: 'all', objs: a.objs }; }
       // the numbers under the objects never disagree with the step ("Count the gaps: 5" over 3 objects): outline them instead
       if (a.type === 'count') { const ns = nums(raw).filter(x => Number.isInteger(x) && x > 0), tot = a.objs.length * (a.by || 1);
         if (ns.length && !ns.some(x => x === tot) && !(a.by == null && ns.length >= 2 && ns.every((x, i) => x === i + 1))) a = { type: 'all', objs: a.objs, p: a.p }; }
@@ -1904,7 +1916,16 @@
     let s = `<svg class="ps-svg ps-pic" viewBox="${(x0 - m).toFixed(1)} ${(y0 - m).toFixed(1)} ${(W + 2 * m).toFixed(1)} ${(H + m).toFixed(1)}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="the problem's picture" font-family="Lexend, Andika, sans-serif">` + p.pic.inner;
     const pad = U * 1.6, sw = U * 0.9;
     const ring = (o, col, w, dash) => `<rect class="ps-ring" x="${(o.x - pad).toFixed(1)}" y="${(o.y - pad).toFixed(1)}" width="${(o.w + 2 * pad).toFixed(1)}" height="${(o.h + 2 * pad).toFixed(1)}" rx="${(Math.min(o.w, o.h) / 5 + pad).toFixed(1)}" fill="none" stroke="${col}" stroke-width="${w.toFixed(1)}"${dash ? ` stroke-dasharray="${(U * 2).toFixed(1)} ${(U * 1.5).toFixed(1)}"` : ''}/>`;
+    const single = (p.pic.inner.match(/<circle/g) || []).length === O0.length && !/<(rect|ellipse|path|polygon|image)/.test(p.pic.inner);
+    const tight = O0.some(o => O0.some(z => z !== o && Math.abs(z.x + z.w / 2 - o.x - o.w / 2) < (z.w + fs) / 2 && z.y > o.y + o.h / 2 && z.y < o.y + o.h + pad + fs * 1.05));
     const under = (o, txt, role) => { const y = Math.min(y0 + H0 + fs * 1.6, o.y + o.h + pad + fs * 1.05), x = o.x + o.w / 2;
+      // rows close together: a number under a counter would lie on the one below. All the numbers then go inside their own
+      // counters; on a group (a box of 3, a ten frame) the number is a small tag on its corner
+      if (tight && /^\d+$/.test(String(txt))) {
+        if (single) { const f = Math.min(fs * 1.1, o.h * .62, o.w * .42);
+          return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${(o.y + o.h / 2 + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}" font-weight="800" fill="#fff" stroke="#1A1614" stroke-width="${(f * .16).toFixed(1)}" stroke-linejoin="round" paint-order="stroke">${esc(txt)}</text>`; }
+        const f = Math.min(fs * .85, o.h * .4), w = f * (.7 + .62 * String(txt).length), cx = o.x - pad + w * .3, cy = o.y - pad + f * .3;
+        return `<rect x="${(cx - w / 2).toFixed(1)}" y="${(cy - f * .62).toFixed(1)}" width="${w.toFixed(1)}" height="${(f * 1.24).toFixed(1)}" rx="${(f * .35).toFixed(1)}" fill="#fff" stroke="${C.now}" stroke-width="${(f * .09).toFixed(1)}"/><text class="ps-cnt" x="${cx.toFixed(1)}" y="${(cy + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; }
       return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="${fs.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; };
     const show = (a, role) => {
       if (!a) return '';
@@ -2291,7 +2312,7 @@
     // the answer, written place by place; the point once it is brought down
     for (let j = 0; j < D; j++) if (v.res[j] != null) s += T(X(j), yR, String(v.res[j]), ` text-anchor="middle" font-size="50"` + roleTxt(!fin && lit === j ? 'now' : 'res'));
     if (v.ptDown) s += dot(yR, !fin && lit === 'pt' ? C.nowText : C.res);
-    if (v.sum) s += tag(X(v.sum[0]), yR - 8, String(v.sum[1]), 'now', 44);
+    if (v.sum) s += tag(X(v.sum[0]), yR - 8, ASKING ? '?' : String(v.sum[1]), 'now', 44);
     if (fin) s += `<rect x="${(x0 + sgw - 10).toFixed(1)}" y="${yL + 12}" width="${(W - sgw + 20).toFixed(1)}" height="66" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
   }
@@ -2300,6 +2321,8 @@
     if (p.views) { const v = p.views[Math.min(st.k, p.views.length - 1)]; st = Object.assign({}, st, { now: v.now || [], done: v.done || [], final: !!v.final, w: v.w, c: v.c, ex: v.ex, sum: v.sum }); }
     const wOn = j => st.w ? st.w.includes(j) : (st.done.includes(j) || st.now.includes(j)), cOn = j => st.c ? st.c.includes(j) : (st.done.includes(j) || st.now.includes(j)), exOn = j => st.ex ? st.ex.includes(j) : (st.done.includes(j) || st.now.includes(j));
     const D = String(Math.max(p.a, p.b, p.r)).length + (p.op === '+' ? 0 : 0), cw = 92, W = D * cw + cw, x0 = 500 - W / 2 + cw;
+    const rest = ASKEND && !st.final ? Array.from({ length: Math.min(D, String(p.r).length) }, (_, j) => j).filter(j => !wOn(j)) : [], asks = j => (ASKING || rest.length) && st.now.includes(j);
+    if (rest.length) st = Object.assign({}, st, { now: rest, done: Array.from({ length: D }, (_, j) => j).filter(j => wOn(j)), w: Array.from({ length: D }, (_, j) => j), c: st.c || st.done.concat(st.now), ex: st.ex || st.done.concat(st.now), sum: null });
     const H = 380; let s = svgOpen(H, 'ps-col', 'column method');
     const dig = (n, j) => { const t = String(n); return j < t.length ? +t[t.length - 1 - j] : null; };
     const X = j => x0 + (D - 1 - j) * cw + cw / 2;
@@ -2319,13 +2342,14 @@
       let res = null, c = 0;
       if (p.op === '+') { const sum = (aj || 0) + (bj || 0) + carry; res = sum % 10; c = sum >= 10 ? 1 : 0; if (j === D - 1 && c) { res = sum; c = 0; } }
       else { res = dig(p.r, j); }
+      const askJ = asks(j) && shown; if (askJ && res != null) res = '?';
       const crossed = p.op === '-' && Object.entries(ex).some(([k, e]) => e.from === j && exOn(+k));   // only once its own exchange is done   // the exchanged digit is crossed out on the exchange step
       // an exchange across a zero (4,503 − 2,178: 5 hundreds → 4, the 0 tens → 10 → 9, the ones 13): the zero is crossed
       // out and 9 written above it (random check, 12 Dec)
       if (p.op === '-' && Object.entries(ex).some(([k, e]) => exOn(+k) && e.from > j && +k < j))
         s += `<line x1="${X(j) - 20}" y1="160" x2="${X(j) + 20}" y2="124" stroke="${C.carry}" stroke-width="4"/>` + T(X(j), 108, '9', ` text-anchor="middle" font-size="30"` + roleTxt('carry'));
       if (shown || (p.op === '-' && exOn(j)) || crossed) {
-        if (p.op === '+' && c && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
+        if (p.op === '+' && c && !askJ && j + 1 < D && cOn(j)) s += `<circle cx="${X(j + 1) + 26}" cy="98" r="18" fill="#fff" stroke="${C.carry}" stroke-width="3"/>` + T(X(j + 1) + 26, 108, '1', ` text-anchor="middle" font-size="26"` + roleTxt('carry'));
         // Tim, 11 Dec: an exchange crosses out the digit and writes the new amount above it (the 5 ones crossed out, 15
         // written), not a small circled 1 beside it
         const recv = p.op === '-' && ex[j] && exOn(j);
@@ -2347,7 +2371,7 @@
     s += T(x0 - cw / 2, 236, OPS[p.op], ` text-anchor="middle" font-size="48" fill="${C.line}"`);
     s += `<line x1="${x0 - cw}" y1="262" x2="${x0 + D * cw}" y2="262" stroke="${C.line}" stroke-width="4"/>`;
     out.forEach(([j, d]) => { const now = st.now.includes(j); s += T(X(j) - (String(d).length > 1 ? 20 : 0), 326, d, ` text-anchor="middle" font-size="48"` + roleTxt(st.final ? 'res' : now ? 'now' : 'res')); });
-    if (st.sum) s += tag(X(st.sum[0]) - 20, 316, String(st.sum[1]), 'now', 44);
+    if (st.sum) s += tag(X(st.sum[0]), 316, ASKING ? '?' : String(st.sum[1]), 'now', 44);   // the whole sum inside its column (the 1 of 13 hung off the edge)
     if (st.final) s += `<rect x="${x0 - 8}" y="280" width="${D * cw + 16}" height="64" rx="10" fill="none" stroke="${C.res}" stroke-width="4"/>`;
     return s + '</svg>';
   }
@@ -2377,31 +2401,74 @@
         `<path class="ps-ah" d="M${bx},${by} L${bx + ah * 1.6},${by - ah} L${bx + ah * 1.6},${by + ah} Z" fill="${C.now}" stroke="${C.now}" stroke-width="2" stroke-linejoin="round"/>` + T(x0 + D * cw + 14, 190, '× ' + fmt(p.k), ` font-size="30"` + roleTxt('now')); }
     return s + '</svg>';
   }
+  // the Write it chart (22 Dec): it holds the number the written steps work on ("Write 408,056 in a place value chart."), never the
+  // answer's first number (400,000), and lights the columns, values and commas each step names. {none}: a unit fact ("Split 1
+  // hundred into tens") or an exchange has no digits to read, so the See it picture stays beside its words
+  const PVLEAD = /\bplace value chart\b|^Find the \d in \d|^Say \d[\d,]*\. Find the|^(?:Millions|(?:Hundred |Ten )?thousands|Hundreds|Tens): \d|^Split [\d,]+ at the comma|^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b|^\d[\d,]* is the (?:thousands|hundreds|tens|ones)\b|^Split 1 (?:hundred|thousand)\b|^Ring (?:a|each) group of 10\b|\b(?:write|goes over the hundreds:) \d/i;
+  function pvWrite(src, P, A) {
+    const tx = src.steps.map(x => String(x.text || '')), N0 = '(\\d{1,3}(?:,\\d{3})+|\\d+)', v = x => +String(x).replace(/,/g, ''); if (!tx.length) return null;
+    const all = tx.join(' '), last = tx[tx.length - 1];
+    if (/^(?:Split 1 |Ring (?:a|each) group|Count in \d|Count the (?:hundred|ten|thousand)|10 )|\beach (?:ring|strip|thousand|hundred) is\b|\bexchange/i.test(tx[0]) || /\bexchange\b/i.test(all)) return { none: true };
+    let list = tx.map(t => new RegExp('^' + N0 + ': the \\d is ').exec(t)).filter(Boolean).map(m => v(m[1])), m;
+    if (!list.length && (m = new RegExp('^(?:Write|Say|Partition|Read|Split|Look at|Find the \\d in) ' + N0 + '\\b').exec(tx[0])) && v(m[1]) >= 10) list = [v(m[1])];
+    if (!list.length && (m = new RegExp('\\bnum(?:ber|eral)s? (?:is|are) ' + N0 + '(?: and ' + N0 + ')?').exec(last))) list = [m[1], m[2]].filter(Boolean).map(v);
+    if (!list.length && /^(?:Millions|(?:Ten |Hundred )?thousands|Hundreds|Tens): \d/i.test(tx[0])) list = nums(A).slice(0, 1);
+    if (!list.length && /^\d[\d,]* is \d (?:thousands?|hundreds?|tens?)\b/i.test(tx[0]) && (m = new RegExp('= ' + N0 + '\\.?$').exec(last)) && !/\+[^=]*$/.test(last)) list = [v(m[1])];
+    if (!list.length && (m = new RegExp('(?:^|[.:] )' + N0 + ' =').exec(P))) list = [v(m[1])];   // "5,830 = 5,000 + 800 + □": the whole number
+    list = list.filter(x => Number.isInteger(x) && x >= 10 && x < 1e7); if (!list.length || list.length > 3) return null;
+    const D = String(Math.max(...list)).length, pn = nums(P), hide = (!list.every(n => pn.some(x => near(x, n))) && !new RegExp('^(?:Write|Say|Partition|Read|Split|Look at) ' + N0 + '\\b').test(tx[0])) || /^(?:Four|[A-Z][a-z]+(?: [a-z]+)* (?:million|thousand)):/.test(tx[0]);
+    const COL = { million: 6, 'hundred thousand': 5, 'ten thousand': 4, thousand: 3, hundred: 2, ten: 1, one: 0 };
+    let row = 0, groups = 0; const seen = {}, steps = tx.map((t, k) => { const now = new Set(), vals = new Set(), L = t.toLowerCase();
+      const wr = /\bwrite ((?:\d, )+\d)/i.exec(t), nm = list.findIndex(n => new RegExp('(^|[^\\d,])' + fmt(n) + '(?![\\d]|,\\d)').test(t)); if (list.length > 1 && k < tx.length - 1) { const q = wr ? list.indexOf(+wr[1].replace(/\D/g, '')) : nm; if (q >= 0) row = q; }
+      const n = String(list[row]), dg = j => +(n[n.length - 1 - j] || 0);
+      const c3 = /\bcount 3 (?:more )?places\b/i.test(t), g1 = /:\s*(?:write )?(\d{1,3})\.|\bwrite (\d{1,3})\.|\bneeds 3 digits/i.exec(t);
+      if (c3) { [0, 1, 2].forEach(i => now.add(groups * 3 + i)); groups++; }
+      else if (/\bin the millions group\b/.test(L)) now.add(6);
+      else if (/\b(?:millions|thousands|ones) (?:group|part): /.test(L)) for (const w of L.matchAll(/\b(millions|thousands|ones) (?:group|part): /g)) { const g = { millions: 2, thousands: 1, ones: 0 }[w[1]]; [0, 1, 2].forEach(i => now.add(g * 3 + i)); }
+      else if (hide && g1 && !/\b(?:millions|thousands|hundreds|tens|ones): \d\b/.test(L) && D > 3) { const g = /million/.test(L) ? 2 : /thousand/.test(L) ? 1 : 0; [0, 1, 2].forEach(i => now.add(g * 3 + i)); }
+      else for (const w of L.matchAll(/\b(million|hundred thousand|ten thousand|thousand|hundred|ten|one)(s?)\b/g)) { const j = COL[w[1]]; if (w[2] || /\d $/.test(L.slice(0, w.index)) || /\b(?:the|0) $/.test(L.slice(0, w.index)) && /^ (?:digit|place|column|part)/.test(L.slice(w.index + w[0].length))) now.add(j); }
+      if (/\blast 2 digits\b/i.test(t)) [1, 0].forEach(j => now.add(j));
+      if (k < tx.length - 1 && !/^Split/.test(tx[0])) nums(t).forEach(x => { for (let j = 0; j < n.length; j++) if (dg(j) && x === dg(j) * 10 ** j && (j || new RegExp('(?:\\+|ones (?:is|are)|one is) ' + x + '\\b').test(t)) && x !== list[row]) { now.add(j); vals.add(j); } });
+      if (k < tx.length - 1) for (const w of t.matchAll(/(?:^|: |: write |write )(\d{1,3})(?= (?:is|in|before|after)\b|\.)/gi)) { const p = n.length % 3 || 3, i = [n.slice(0, p)].concat(n.slice(p).match(/\d{3}/g) || []).findIndex((x, q, a) => +x === +w[1] && (q ? w[1].length === 3 : true) && !((a.length - 1 - q) * 3 < n.length && seen[row] && seen[row].has((a.length - 1 - q) * 3))); if (D > 3 && i >= 0) { const g = Math.ceil(n.length / 3) - 1 - i; [0, 1, 2].forEach(z => now.add(g * 3 + z)); } }   // "481 is four hundred eighty-one": the thousands group
+      if (/\bvalue of each digit|\bwrite each value\b/i.test(t)) for (let j = 0; j < n.length; j++) if (dg(j)) { now.add(j); vals.add(j); }
+      if (/\bread the digits\b|\bfrom the left\b/i.test(t) || wr) for (let j = 0; j < n.length; j++) now.add(j);
+      if (k === tx.length - 1) { now.clear(); const a = nums(t); for (let j = 1; j < n.length; j++) if (dg(j) && a.some(x => x === dg(j) * 10 ** j) && a.some(x => x !== list[row])) vals.add(j); if (vals.size > 1 && dg(0) && a.includes(dg(0))) vals.add(0);
+        list.forEach((n2, i) => { if (list.length > 1) for (let j = 1; j < String(n2).length; j++) { const d = +String(n2)[String(n2).length - 1 - j]; if (d && (seen[i] || new Set()).has(j) && (seen[i] || []).size === 1 && a.includes(d * 10 ** j)) (seen['v' + i] = seen['v' + i] || new Set()).add(j); } });
+        if (list.length > 1) vals.clear(); }
+      const C2 = [...now].filter(j => j < D); C2.forEach(j => { (seen[row] = seen[row] || new Set()).add(j); }); vals.forEach(j => { (seen['v' + row] = seen['v' + row] || new Set()).add(j); });
+      return { now: C2, row, groups, vals: list.map((_, i) => [...(seen['v' + i] || [])]), shown: list.map((_, i) => [...(seen[i] || [])]) }; });
+    return { kind: 'pv', list, ans: A, blocks: list.length === 1 && list[0] < 1000, hide, steps, commas: /\bcomma\b/i.test(all) };
+  }
   // place-value chart: one row per number, the place shown now lit; base-ten blocks for one number under 1,000
   function drawPV(p, st) {
-    const D = String(Math.max(...p.list)).length, cw = Math.min(150, 700 / D), x0 = 500 - D * cw / 2 + 60, rh = 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    const W = p.steps ? p.steps[Math.min(st.k, p.steps.length - 1)] : null;   // the Write it chart: what each step names
+    const anyV = W && p.steps.some(x => x.vals.some(a => a.length)), D = String(Math.max(...p.list)).length, cw = Math.min(150, (D > 5 ? 860 : 700) / D), x0 = 500 - D * cw / 2 + (D > 5 ? 0 : 60), rh = anyV ? 116 : 82, H = 80 + p.list.length * rh + (p.blocks ? 190 : 20);
+    const PL = PLACE.concat('millions'), on = j => W ? W.now.includes(j) : st.now.includes(j), was = j => W ? W.shown.some(a => a.includes(j)) : st.done.includes(j);
     let s = svgOpen(H, 'ps-pv', 'place value chart');
-    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = st.now.includes(j), done = st.done.includes(j);
-      s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
-      s += PLACE[j].split(' ').map((w, i, W) => T(x + cw / 2, W.length > 1 ? 38 + i * 26 : 50, w, ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done'))).join(''); }   // "ten thousands" on two lines: on one line it ran into the next heading
+    for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = on(j), done = was(j);
+      s += `<rect data-col="${PL[j]}" x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
+      const two = PL[j].split(' '), fz = cw < 125 ? 19 : cw < 150 ? 22 : 26, o = ` text-anchor="middle" font-size="${two[1] ? Math.min(fz, 21) : fz}"` + roleTxt(now ? 'now' : 'done');
+      s += two[1] ? T(x + cw / 2, 37, two[0], o) + T(x + cw / 2, 58, two[1], o) : T(x + cw / 2, 50, PL[j], o); }
     // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
-    const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
-    if (st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+    const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = !W && st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
+    if (!W && st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
     p.list.forEach((n, i) => {
-      const t = String(n), y = 64 + (i + 1) * rh - 18, win = st.final && (ansN.includes(n) && p.list.length > 1);
-      if (st.final && p.list.length === 1) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>`;
+      const t = String(n), y = 64 + i * rh + 64, win = !W && st.final && (ansN.includes(n) && p.list.length > 1);
+      if (st.final && p.list.length === 1 && (!W || ansN.includes(n))) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>`;
       if (win) s += `<rect x="${x0 - 8}" y="${y - 58}" width="${D * cw + 16}" height="${rh - 6}" rx="12" fill="none" stroke="${C.res}" stroke-width="5"/>` + T(x0 + D * cw + 24, y - 8, '✓', ` font-size="40" fill="${C.res}"`);
-      for (let k = 0; k < t.length; k++) { const j = t.length - 1 - k, x = x0 + (D - 1 - j) * cw + cw / 2;
-        if (p.hide && !st.final && !st.now.includes(j) && !st.done.includes(j)) continue;     // never the answer early: a digit only once its place is read
-        s += T(x, y, t[k], ` text-anchor="middle" font-size="52"` + roleTxt(st.now.includes(j) ? 'now' : 'given')); }
+      for (let k = 0; k < t.length; k++) { const j = t.length - 1 - k, x = x0 + (D - 1 - j) * cw + cw / 2, now = on(j) && (!W || W.row === i);
+        if (p.hide && !st.final && !(W ? W.shown[i].includes(j) : st.now.includes(j) || st.done.includes(j))) continue;     // never the answer early: a digit only once its place is read
+        s += T(x, y, t[k], ` text-anchor="middle" font-size="52"` + roleTxt(now ? 'now' : 'given'));
+        if (W && p.commas && j && j % 3 === 0 && W.groups * 3 >= j) s += T(x + cw / 2, y, ',', ` text-anchor="middle" font-size="60"` + roleTxt(st.final ? 'res' : 'now'));
+        if (W && W.vals[i].includes(j)) s += T(x, y + 38, fmt(+t[k] * 10 ** j), ` text-anchor="middle" font-size="${cw < 125 ? 25 : 28}"` + roleTxt(st.final ? 'res' : now ? 'now' : 'given')); }
     });
     if (p.list.length === 2 && st.final && p.sign) s += tag(x0 - 70, 64 + rh * 1.5 + 6, p.sign, 'res', 48);
     if (p.blocks) {   // hundreds as flats, tens as rods, ones as cubes, under their columns
       const n = p.list[0], by = 80 + p.list.length * rh + 30;
-      for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = st.now.includes(j) || st.done.includes(j) || st.final;
+      for (let j = 0; j < D; j++) { const d = +String(n)[String(n).length - 1 - j], x = x0 + (D - 1 - j) * cw, lit = on(j) || was(j) || st.final || (W && !p.hide);
         const col = B10C[2 - j] ? B10C[2 - j][0] : C.given, op = lit ? 1 : 0.35;
         for (let q = 0; q < d; q++) {
-          if (j === 2) s += `<rect class="ps-b10" x="${x + 8 + (q % 3) * 14}" y="${by + Math.floor(q / 3) * 14}" width="${cw * 0.55}" height="${cw * 0.55}" fill="${col}" opacity="${op}" stroke="#222" stroke-width="2"/>`;
+          if (j === 2) s += `<rect class="ps-b10" x="${x + 8 + (q % 3) * (cw - 16) / 3}" y="${by + Math.floor(q / 3) * (cw - 16) / 3}" width="${(cw - 16) / 3 - 5}" height="${(cw - 16) / 3 - 5}" fill="${col}" opacity="${op}" stroke="#222" stroke-width="2"/>`;
           else if (j === 1) s += `<rect class="ps-b10" x="${x + 8 + q * (cw - 16) / 9.5}" y="${by}" width="${Math.max(6, (cw - 16) / 12)}" height="140" fill="${col}" opacity="${op}" stroke="#222" stroke-width="1.5"/>`;
           else if (j === 0) s += `<rect class="ps-b10" x="${x + 10 + (q % 3) * 30}" y="${by + Math.floor(q / 3) * 30}" width="24" height="24" fill="${col}" opacity="${op}" stroke="#222" stroke-width="1.5"/>`;
         } }
@@ -3438,7 +3505,7 @@
     // (S.hidden). One whose picture does not fit keeps its steps in words, with the card's own picture (Tim, 11 Dec: split)
     const card = { el: it.el, tpl: it.tpl, ans };
     const cands = [
-      async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => ({ text: t })), type: it.m ? it.m.type : '', write: w } : null; },
+      async () => { const w = await writeOf(it.q); return w && (w.steps || []).length ? { from: 'write', label: 'Steps', prompt: text, answer: ans.replace(/^\s*answer:\s*/i, ''), steps: w.steps.map(t => { const p = String(t).split(/\s*\|\|\s*/); return p.length > 1 ? { text: p.join(' '), split: p[0] } : { text: t }; }), type: it.m ? it.m.type : '', write: w } : null; },
       async () => { if (!it.m) return null; const p = await ownProblem(it.m, text).catch(() => null);
         return p ? { from: 'engine', label: 'Steps', prompt: text, answer: String(p.answer || ''), steps: p.steps.map(s => stepOf(s)), type: it.m.type } : null; },
       // a paper whose steps are only answer keys ("Box 1.", "The answer."; round 4) teaches nothing: the guide's steps instead
@@ -3483,20 +3550,24 @@
     // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
     let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
+    // place value: the chart holds the number the steps work on; an exchange keeps the See it counters (never the card's empty circles)
+    // only on a place value problem (cpa_types.js names its type): a column addition also says "Write 46 over 27" and "Exchange 10 ones"
+    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); } catch (e) { }
+    let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
     // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
     const own = src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
-    if (own && own.all) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
+    if (own && own.all && !pvw) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
     // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
     if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
     SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
     SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
     // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
-    if (src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
+    if (!pvw && src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
     // a two-part story whose steps draw one bar: the bar is the picture, not part 1 worked out in columns from the first step
     if (src.from === 'write' && !src.example && model && model.kind === 'parts' && src.steps.some(x => /^Draw a .*\bbar\b/.test(x.text || ''))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp, own: true }; } }
-    if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
-    if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
+    if (own && !pvw && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
+    if (pvw) { } else if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -3577,7 +3648,7 @@
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
-      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+      if (!window.AWSAJ_NO_PICGUARD && !pvw) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -3960,7 +4031,7 @@
     // Make it, See it, Write it (L6, cpa.js): the Make it and See it steps run before these steps; opts.stage opens there
     const CPA = window.AwsajCPA; st.pre = CPA && CPA.pre && !data.src.example ? CPA.pre(it.el) : null; st.pi = -1;   // a worked example of another problem: Write it only
     if (st.pre && opts.step == null && opts.stage !== 'write') { const f = opts.stage ? st.pre.lines.findIndex(x => x.stage === opts.stage) : 0; if (f >= 0 && st.pre.lines.length) st.pi = f; }
-    if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0);
+    st.first = true; if (st.pi >= 0) showPre(st); else show(st, opts.step != null ? opts.step : 0, opts.step == null);
     document.body.classList.add('ps-open');
     document.body.classList.toggle('ps-inplace', mode === 'inplace');
     return true;
@@ -4017,7 +4088,7 @@
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
     const vis0 = data.model.kind === 'parts' ? (data.model.parts[0] || {}).vis : data.model.vis || data.model.kind, ownPic = !/^(chips|eq|count|groups|b10|pv|column|shift)$/.test(vis0 || '');
-    if (!data.src.example && !ownPic && !data.model.noCard) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+    if (!data.src.example && !ownPic && !data.model.noCard && !(data.model.kind === 'pv' && data.model.steps)) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
       // (quality check, 11 Dec: the grid took the room and the column shrank)
       if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O|^O\s*(Tth|t\s*h(?![a-z]))/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
@@ -4256,7 +4327,7 @@
   const inkAt = st => st.kn ? 'know' : st.pi >= 0 ? 'p' + st.pi : st.k;   // a Make it / See it step (cpa.js) keeps its own ink too
   // a Make it / See it step (L6, cpa.js): drawn by cpa.js, then this step's ink
   function showPre(st) { window.AwsajCPA.paintPre(st, show); requestAnimationFrame(() => sizeInk(st)); }
-  function showKnow(st) { st.pi = -1; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
+  function showKnow(st) { st.pi = -1; st.ask = null; st.view = 'step'; st.kn = true; window.AwsajCPA.paintKnow(st, show); requestAnimationFrame(() => sizeInk(st)); }   // Know it, after Write it
   const LW = 1000;                                  // the ink's own width (its height follows the steps' height)
   function bindStepInk(st) {
     const api = P.inkApi; if (!api || !api.bind) return;
@@ -4361,7 +4432,7 @@
     if (ft) { const a = +ft[1], b = +ft[2], d = b >= a ? 1 : -1;
       if (/\b(?:in 1s|ones|1 at a time|count (?:on|back))\b/i.test(t0) && Math.abs(b - a) <= 10) { const L = []; for (let v = a; v !== b + d; v += d) L.push(v); return L.join(', '); }
       return `${a} → ${b}`; }
-    const t = clean(s0.text || '').replace(/[.!?]+$/, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
+    const t = clean(s0.text || '').replace(/[.!?]+$/, '').replace(/\s*\((?:the )?nearest [^)]*\)/g, ''), eq = /(?:[^.?!:]|(?<=\d)\.(?=\d))*=\s*(?:[^.?!]|(?<=\d)\.(?=\d))+$/.exec(t);
     // a comparison ("So 401 < 426", "So 56 < 65, 71 > 70 and 40 = 40"): the signed sentences, never the last number alone (L5 compare pass, 18 Dec)
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
@@ -4388,56 +4459,127 @@
     return svg.replace(m[0], `viewBox="${x} ${y} ${w} ${(h + band).toFixed(1)}"`).replace(/<\/svg>\s*$/, `<g class="ps-callout">${tag(x + w / 2, y + h + band * 0.62, lab, role === 'res' ? 'res' : 'call', sz)}</g></svg>`);
   }
   let GIVEN = [], AREA_R = 0;
-  function show(st, k) {
+  // Ask first, answer on the next tap (Tim, 23 Dec: "it gives the answer one click too early ... highlight the ones, then after
+  // show the answer as 13 - change for all problems"). A step that works something out comes up with a ? in place of the result, in
+  // the words and in the picture; the next tap shows the result and the rest of its words. "||" in a step's text marks the same
+  // pause where there is no sum ("Count the birds. || There are 8."); it is never printed. {text, res, more} or null
+  // A step with two sums asks them one after the other ("Ones: 10 - 5 = ?", then "Tens: 9 - 4 = ?"): o.from = where the ask before ended
+  const ASKN = '(?:QR |\\$)?(?:\\d+ \\d+[\\u2044/]\\d+|\\d+[\\u2044/]\\d+|(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?)(?:%|\\u00b0)?', ASKU = '(?: (?!(?:is|are|and|so|make|makes)\\b)[a-zA-Z]+[\\u00b2\\u00b3]?){0,2}', ASKO = '(?:\\s?[+\\u2212\\u00d7\\u00f7]\\s?| - )';
+  const ASKB = '(?<![\\d:.,\\u2044/])', ASKE = '(?!\\d|[:.,\\u2044/]\\d)', ASKEQ = new RegExp(`${ASKB}(${ASKN}${ASKU}(?:${ASKO}\\(?${ASKN}\\)?${ASKU})+)\\s*=\\s*(${ASKN}(?: r \\d+)?)${ASKE}(?!${ASKU}${ASKO})`, 'g');
+  const ASKPH = new RegExp(`${ASKB}((?:half of|double) ${ASKN}${ASKU}|${ASKN} of ${ASKN}${ASKU}|${ASKN}${ASKU} (?:and|take away) ${ASKN}(?: more)?${ASKU}|${ASKN}${ASKU} (?:more|less) than ${ASKN}|${ASKN} groups of ${ASKN}(?: and ${ASKN} more)?)\\s+(?:is|are|make|makes|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| (?:and|or)\\b)`, 'gi');
+  const ASKFR = new RegExp(`${ASKB}(\\d+[\\u2044/]\\d+)\\s*=\\s*(${ASKN})${ASKE}(?!${ASKU}${ASKO})`, 'g'), ASKIS = new RegExp(`(\\b(?:is|are|has|have|gets?|costs?|equals|lands? on)|=)\\s+(${ASKN})${ASKE}(?!${ASKU}${ASKO}| r \\d)`, 'g');
+  function askOf(text, o) {
+    if (window.AWSAJ_ASK_OFF) return null;   // checks that go one step a click
+    o = o || {}; const t0 = String(text || ''), t = t0.replace(/\u00a0/g, ' '), from = o.from || 0;
+    if (o.split) return from ? null : { text: o.split, res: null, more: nums(t.slice(o.split.length)).map(fmt), at: t.length };
+    if (/^\s*check\b/i.test(t) || /\b(true|false|wrong|right|correct|mistake|we know)\b/i.test(t)) return null;
+    const val = x => String(x).replace(/^(?:QR |\$)/, '').replace(/\u2044/g, '/').replace(/[%\u00b0]$/, ''), said = String(o.said || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/'), NV = /\d+ \d+\/\d+|\d+\/\d+|(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?/g, vals = x => String(x || '').replace(/\u2044/g, '/').match(NV) || [], P = vals(o.prompt), A = vals(o.ans).concat(nums(o.ans || '').map(fmt));
+    const was = (r, x, any) => new RegExp(`${any ? '' : '(?:=|is|make|makes) (?:QR |\\$)?'}(?<![\\d.,/])${r.replace(/[.\/]/g, '\\$&')}(?!\\d|[.,/]\\d)`).test(x);
+    let best = null; const put = a => { if (a && (!best || a.at < best.at)) best = a; };
+    for (const re of [ASKEQ, ASKPH, ASKFR, ASKIS]) { re.lastIndex = 0; let m;
+      while ((m = re.exec(t))) { const r = val(m[2]), end = m.index + m[0].length, at = end - m[2].length, head = t.slice(0, at);
+        if (end <= from) continue;
+        if ((head.match(/\(/g) || []).length > (head.match(/\)/g) || []).length) continue;     // working in brackets
+        const pre = t.slice(0, m.index), told = o.last && re !== ASKIS && was(r, pre.replace(new RegExp(`${ASKN}${ASKU}(?:${ASKO}\\(?${ASKN}\\)?${ASKU})+\\s*=`, 'g'), '='), true);   // "So Ali plants 32 seeds. 8 x 4 = 32.": asked where it is first said
+        if (told && !was(r, said, true) && !P.includes(r) && end > from) { const f = new RegExp(`(?<![\\d.,/])${r.replace(/[.\/]/g, '\\$&')}(?!\\d|[.,/]\\d)`).exec(pre.replace(/\u2044/g, '/')), un = f && /^ (?!(?:r|more|times|of|in|for|with|on|and|or|out|is|are|as|to|by|than)\b)[a-z]+\b/i.exec(t.slice(f.index + r.length));
+          if (f && f.index >= from) { put({ text: t.slice(0, f.index) + '?' + (un ? un[0] : ''), res: r, more: vals(t.slice(f.index + r.length, m.index)).filter(x => x !== r), at: end }); break; } }
+        if (re === ASKIS ? !o.last || /[<>]/.test(t) || !A.includes(r) || P.includes(r) || was(r, said + ' ' + head, true) : re === ASKPH && P.includes(r) && !A.includes(r) || told ? true : o.last || re === ASKFR ? was(r, said) : (said + ' ' + head.slice(0, m.index)).includes(m[0].replace(/\u2044/g, '/'))) continue;   // worked out before; "So the total is 76": only an answer nobody has said yet
+        if (re === ASKFR && (P.includes(r) || was(r, said + ' ' + head.slice(0, m.index), true))) continue;
+        const ops = vals(m[1]), place = /\b(?:ones|tens|hundreds|thousands|tenths|hundredths|thousandths):\s*$/i.test(t.slice(0, m.index));   // "Tens: 2 + 3 = 5": digits, not the problem's own numbers
+        if (re === ASKEQ && !place && P.includes(r) && !ops.every(x => P.includes(x))) {   // "8 + 7 = 15" for "8 + ? = 15": the part is what is found
+          const z = ops.findIndex(x => A.includes(x) && !P.includes(x)); if (z >= 0 && was(ops[z], said + ' ' + t.slice(0, m.index), true)) continue;
+          if (z >= 0) {
+          let q = 0; for (const y of t.slice(m.index, at).replace(/\u2044/g, '/').matchAll(NV)) if (q++ === z) { const i = m.index + y.index; put({ text: t.slice(0, i) + '?' + t.slice(i + y[0].length, end) + '.', res: ops[z], more: [], at: end }); break; }
+          break; } }
+        else if (re === ASKEQ && !place && o.known && P.includes(r)) continue;
+        const rest = t.slice(end), u = new RegExp('^' + ASKU + '(?=[.,;:]|$)').exec(rest) || (re === ASKIS && /^ (?!(?:r|more|times|of|in|for|with|on|and|or|out|is|are|as|to|by|than)\b)[a-z]+\b/i.exec(rest)), sg = /[%\u00b0]$/.exec(m[2]);
+        put({ text: head + '?' + (sg ? sg[0] : '') + (u ? u[0] : ''), res: r.replace(/ r \d+$/, ''), more: vals((/ r (\d+)$/.exec(m[2]) || ['', ''])[1]).concat(vals(rest).filter(x => x !== r && !vals(head).includes(x))), at: end });
+        break;
+      } }
+    // Make it, See it: "Add the ones: 3 + 4. Write the ones in the answer." says the sum and the picture writes its result: the sum
+    // is asked first ("Add the ones: 3 + 4 = ?"); only: true = it asks only where the picture does write it (askMask counts)
+    if (!best && o.pre && !from && !/=/.test(t)) { const m = new RegExp(`${ASKB}(\\d[\\d,]*)\\s?([+\\u2212\\u00d7\\u00f7])\\s?(\\d[\\d,]*)((?: \\+ (?:the (?:exchanged|new|small) )?1)?)(?=[.:;]|$)`).exec(t);
+      if (m) { const a = +m[1].replace(/,/g, ''), b = +m[3].replace(/,/g, ''), v = (m[2] === '+' ? a + b : m[2] === '\u2212' ? a - b : m[2] === '\u00d7' ? a * b : a / b) + (m[4] ? 1 : 0), at = m.index + m[0].length;
+        if (Number.isInteger(v) && v >= 0 && !was(fmt(v), t.slice(0, at), true)) best = { text: t.slice(0, at) + ' = ?', res: fmt(v), more: v > 9 && v < 100 ? [String(v % 10), String(Math.floor(v / 10))] : [], at: t.length, only: true }; } }
+    return best;
+  }
+  const picTexts = host => [...host.querySelectorAll('svg text')].filter(t => !t.querySelector('text')).map(t => t.textContent.trim());
+  // the result in the picture: a number that is new in this step's drawing shows as ?, what is written after it waits
+  function askMask(host, ask, before) {
+    const was = {}; (before || []).forEach(x => { was[x] = (was[x] || 0) + 1; });
+    const has = (s, n) => new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`).test(s), put = (t, n, w) => { const f = x => { [...x.childNodes].forEach(c => { if (c.nodeType === 3) c.nodeValue = c.nodeValue.replace(new RegExp(`(?<![\\d,.\\/])${n.replace(/[.\/]/g, '\\$&')}(?![\\d\\/]|[,.]\\d)`), w); else f(c); }); }; f(t); };
+    const fresh = [...host.querySelectorAll('svg text')].filter(t => { const s = t.textContent.trim(); if (was[s] > 0) { was[s]--; return false; } return /\d/.test(s); }); let n0 = 0;
+    if (ask.res != null) { const mine = fresh.filter(t => has(t.textContent, ask.res)), twice = has(ask.text.replace(/\?.*$/, ''), ask.res); (twice ? mine.slice(-1) : mine).forEach(t => { n0++; put(t, ask.res, '?'); if (/^\W*\?\s*r\s*\d+$/.test(t.textContent.trim())) t.textContent = '?'; }); }
+    fresh.forEach(t => { const n = (ask.more || []).find(x => t.textContent.trim() === x); if (n != null) { n0++; t.textContent = ask.res == null || ask.only ? '?' : ''; } }); return n0;
+  }
+  let ASKEND = false;   // the last step asks: the columns not worked out yet light up, each with a ? (drawColumn)
+  let ASKING = false;   // while a column step asks: its digit and its carry are not written yet (drawColumn)
+  function show(st, k, first) {
     const { data, box } = st, pl = data.plan, M = pl.M;
     cuStop(st);
     k = Math.max(0, Math.min(M - 1, k)); st.k = k;
+    const wasAsk = !!st.ask, S0 = data.src.steps, sk = S0[k] || {};
+    const ask = st.ask = first && st.view !== 'all' && !sk.decide && !(MGC[st.it.q] || {})[k] ? askOf(sk.text, { split: sk.split, said: S0.slice(0, k).map(x => x.text).join(' '), prompt: data.src.prompt, ans: ansCore(data.src.answer), known: k < M - 1, last: k === M - 1, from: +first === first ? first : 0 }) : null;
+    const kp = ask && k === M - 1 && k ? k - 1 : k, atEnd = k === M - 1 && !ask;   // the last step asks over the work done so far
     const part = partOfStep(pl, k), ansNums = nums(ansCore(data.src.answer));   // the answer itself, not its working in brackets
     // the pictures: one per part, up to the current part (a later part shows from its first step)
     const wrap = box.querySelector('.ps-parts');
     GIVEN = st.given || [];
     { const pa = box.querySelector('.ps-part.ps-cur .ps-vis') || box.querySelector('.ps-parts'), r = pa ? pa.getBoundingClientRect() : null; if (r && r.width > 50 && r.height > 50) AREA_R = r.width / r.height; }
-    const now = picsAt(pl, k, M), prev = k > 0 ? picsAt(pl, k - 1, M) : null;
+    ASKING = !!ask && kp === k; ASKEND = !!ask && kp !== k; let now, prev; try { now = picsAt(pl, kp, M); ASKING = ASKEND = false; prev = kp > 0 ? picsAt(pl, kp - 1, M) : null; } finally { ASKING = ASKEND = false; }
     // every step changes the picture (Tim, 5 Dec, night): a step whose drawing is the same as the step before shows what it
     // does in the picture itself (its number or words in a gold label under the drawing)
     if (prev && prev.map(x => x.svg).join('') === now.map(x => x.svg).join('')) {
-      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[k] || {}, lab = data.model.own ? (k === M - 1 ? ownLabel(data, c) : /[=<>]/.test(s0.text || '') ? calloutOf(s0) : '') : calloutOf(s0);
-      if (c && lab) c.svg = callout(c.svg, lab, k === M - 1 ? 'res' : 'now');
+      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[kp] || {}, lab = ask && kp === k ? (/[=]/.test(ask.text) ? ask.text.replace(/^.*[:.]\s+(?=\S*\d)/, '').replace(/^So\s+/, '') : '') : data.model.own ? (kp === M - 1 ? ownLabel(data, c) : /[=<>]/.test(s0.text || '') ? calloutOf(s0) : '') : calloutOf(s0);
+      if (c && lab) c.svg = callout(c.svg, lab, kp === M - 1 && !ask ? 'res' : 'now');
     }
     let h = now.map(x => x.head + x.svg + x.tail).join('');
     if (pl.model.check && part >= pl.parts.length) {
-      const c = pl.model.check; h += `<div class="ps-part ps-cur ps-check" data-p="${pl.parts.length}"><div class="ps-pt">Check</div><div class="ps-vis" data-vis="compare">${drawChips({ list: [c.a, c.b], ans: `${fmt(c.a)} ${c.sign} ${fmt(c.b)}` }, { now: [0, 1], done: [], lit: [], final: k === M - 1 })}</div></div>`;
+      const c = pl.model.check; h += `<div class="ps-part ps-cur ps-check" data-p="${pl.parts.length}"><div class="ps-pt">Check</div><div class="ps-vis" data-vis="compare">${drawChips({ list: [c.a, c.b], ans: `${fmt(c.a)} ${c.sign} ${fmt(c.b)}` }, { now: [0, 1], done: [], lit: [], final: atEnd })}</div></div>`;
     }
     keepColors(st);
-    fillBoxes(st, k);
+    fillBoxes(st, ask ? k - 1 : k);
     const mg = MGC[st.it.q] || {};
-    const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
+    const prevK = st.shown, Mo = !mg[k] && st.view !== 'all' ? window.AwsajMotion : null, fwd = prevK == null || k > prevK || (wasAsk && k === prevK) || st.moWas !== 'write', moShot = Mo && fwd ? Mo.shot(wrap) : null, moNew = st.moWas !== 'write';   // the motion kit (tk/motion.js)
+    if (wrap._mo) wrap._mo.stop();
+    st.moWas = 'write'; { const ag = box.querySelector('.mo-again'); if (ag) ag.hidden = true; }
+    wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
     // (more than one "?" beside written steps: 2 answers or a fraction's 2 parts, so they stay "?", the answer is in the words)
     const manyQ = data.src.from === 'write' && data.model.kind === 'words' && [...box.querySelectorAll('.ps-parts svg text')].filter(t => t.dataset.psQ != null || t.textContent.trim() === '?').length > 1;
-    try { const bar = /^\s*((?:\d+ )?\d+)\u2044(\d+)\s*$/.exec(ansCore(data.src.barAns || '')), qa = manyQ ? null : bar ? bar[1] + '/' + bar[2] : ansNums.length === 1 && !/\u2044/.test(ansCore(data.src.answer)) ? fmt(ansNums[0]) : null;
+    // a table with two or more "?" for different answers (10 × 6 = ?, 10 × 9 = ?): one answer never fills them all
+    try { const bar = /^\s*((?:\d+ )?\d+)\u2044(\d+)\s*$/.exec(ansCore(data.src.barAns || '')), qa = manyQ ? null : bar ? bar[1] + '/' + bar[2] : ansNums.length === 1 && !/\u2044/.test(ansCore(data.src.answer)) ? fmt(ansNums[0]) : null, many = new Set((st.boxes || []).map(b => b.el.dataset.v).filter(Boolean)).size > 1;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
+        if (many) { const Q = [...t.closest('svg').querySelectorAll('text')].filter(z => z.dataset.psQ != null || z.textContent.trim() === '?'), z = Q.indexOf(t);
+          if (Q.length > 1) {   // as many "?" as boxes: each shows its own answer on the last step; else they stay "?"
+            if (z < 0 || Q.length !== st.boxes.length) return;
+            if (t.dataset.psQ == null) t.dataset.psQ = t.getAttribute('fill') || '';
+            if (atEnd) { t.textContent = st.boxes[z].el.dataset.v; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
+            else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); }
+            return; } }
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
-        if (qa && k === M - 1) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
+        if (qa && atEnd) { t.textContent = qa; t.setAttribute('fill', C.res); t.setAttribute('font-weight', '800'); }
         else { t.textContent = '?'; if (t.dataset.psQ) t.setAttribute('fill', t.dataset.psQ); else t.removeAttribute('fill'); } }); } catch (e) { }
     if (!mg[k]) try { partLight(st, wrap, k, M); } catch (e) { }
     if (!mg[k]) fitPics(st, wrap, now);
     // the jumps of this step play: a ball hops along each arc and bounces on landing (Tim, 11 Dec: "on all number line
     // problems and tools"; the shared motion in lessons/player/tk/hop.js), only going forward, one jump after another
     try { if (st.anim) { st.anim.stop(); st.anim = null; }
-      if (window.AwsajHop && !mg[k] && st.view !== 'all' && (prevK == null || k > prevK)) wrap.querySelectorAll('svg.ps-hops').forEach(sv => {
+      if (!Mo && window.AwsajHop && !mg[k] && st.view !== 'all' && (prevK == null || k > prevK)) wrap.querySelectorAll('svg.ps-hops').forEach(sv => {
         const hops = [...sv.querySelectorAll('path.ps-hop.ps-now')].map(p => ({ path: p, head: p.nextElementSibling && p.nextElementSibling.classList.contains('ps-ah') ? p.nextElementSibling : null }));
         if (hops.length) st.anim = window.AwsajHop.play(sv, hops, {}); }); } catch (e) { }
+    // what changed since the step before moves into place, jumps hop (tk/motion.js); the count-by list keeps its own motion (cuStart)
+    if (Mo && fwd && !wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !(st.pi >= 0) && !st.kn && wrap.isConnected && st.view !== 'all') Mo.play(wrap, moShot, { text: ask ? (kp === k ? ask.text.replace(/\?.*$/, '') : '') : (data.src.steps[k] || {}).text, still: !!ask && kp !== k, fresh: moNew, again: box.querySelector('.ps-stepnav') }); });
     // the notes: earlier ones muted, this one marked (its numbers in their colors)
     const lines = (t, last) => String(t || '').split(/(?<=[.!?])\s+(?=(?:So\b|[A-Z][a-z]))/).map(x => `<span class="ps-l${last && /^So\b/.test(x) ? ' ps-so' : ''}">${stackFr(noteHTML(x, st.given, ansNums, last, true))}</span>`).join(' ');
     // the Why prompt: a pill on the last step (Tim, 6 Dec: "[Why?] Point to the 2 sixths in 1 third.")
     const whyH = data.src.why ? `<span class="ps-why"><b class="ps-pill">Why?</b> ${stackFr(esc(data.src.why.replace(/^Why\?\s*/, '')))}</span>` : '';
     const all = st.view === 'all';
     box.querySelector('.ps-notes').innerHTML = (data.src.goal ? `<li class="ps-goal">${stackFr(esc(data.src.goal))}</li>` : '') + data.src.steps.slice(0, all ? M : k + 1).map((s, i) => {
-      const last = i === M - 1;
+      const last = i === M - 1 && !(ask && i === k), tx = ask && i === k ? ask.text : s.text;
       const so = last ? soLine(data, s.text) : '';
-      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(s.text, last)}${so ? ` <span class="ps-l ps-so">${stackFr(noteHTML(so, st.given, ansNums, true, true))}</span>` : ''}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
+      return `<li class="ps-note${i === k ? ' ps-now' : ' ps-was'}${last ? ' ps-last' : ''}" data-step="${i}"><span class="ps-n">${i + 1}</span><span class="ps-w">${lines(tx, last)}${so ? ` <span class="ps-l ps-so">${stackFr(noteHTML(so, st.given, ansNums, true, true))}</span>` : ''}${s.decide && i === k ? decideHTML(st, k, s.decide) : ''}${last && i === k ? whyH : ''}</span>${!(ask && i === k) && s.change && ((last && nums(s.change).some(x => !nums(s.text).some(y => near(x, y)))) || /[=+−×÷<>→]/.test(s.change) || /^[A-Z]/.test(s.change.trim())) ? `<span class="ps-c">${stackFr(noteHTML(s.change, st.given, ansNums, last, true))}</span>` : ''}</li>`;
     }).join('');
     box.querySelectorAll('.ps-decide button').forEach(b => { b.onclick = e => { e.stopPropagation(); (st.choice = st.choice || {})[k] = b.dataset.v; show(st, k); }; });
     box.querySelectorAll('.ps-tab').forEach(t => { const p = +t.dataset.p; t.classList.toggle('ps-on', p === part); t.classList.toggle('ps-done', p < part); t.setAttribute('aria-selected', String(p === part)); });
@@ -4451,6 +4593,8 @@
     requestAnimationFrame(() => { layoutSide(st); sizeInk(st); into(st); });
     if (!mg[k] && st.view !== 'all' && (prevK == null || k > prevK) && wrap.querySelector('svg.ps-arraychk')) requestAnimationFrame(() => { if (st.k === k && !st.cu) cuStart(st); });
     if (st.pre && window.AwsajCPA) window.AwsajCPA.paintWrite(st, show);
+    if (ask && kp === k) try { askMask(wrap, ask, st.picTx); } catch (e) { }
+    if (!ask) st.picTx = picTexts(wrap);
     const gl = stepGuide(data)[k] || {};
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: gl.part || part + 1, step: k + 1, total: M, guide: gl } }));
   }
@@ -4464,7 +4608,7 @@
   // a wide steps view (Tim, 5 Dec, night: pictures fill the Steps area): the picture left, as big as the room, the notes in
   // a column on the right (they scroll there); a short or narrow view keeps one column that scrolls
   function newLook(st, k, M) {
-    const box = st.box, all = st.view === 'all', last = k === M - 1;
+    const box = st.box, all = st.view === 'all', last = k === M - 1 && !st.ask;
     box.classList.toggle('ps-all', all); box.classList.toggle('ps-atend', last);
     box.querySelector('.ps-allbtn').hidden = !(st.fromAll && !all);
     const now = box.querySelector('.ps-notes .ps-note.ps-now'), big = box.querySelector('.ps-big');
@@ -4652,12 +4796,13 @@
     if (Math.abs(want - sc.scrollTop) > 1) sc.scrollTo({ top: Math.max(0, want), behavior: 'smooth' });
   }
   function next() { const st = S.open; if (!st) return state(); const M = st.data.plan.M;
-    if (st.pi >= 0) { if (st.pi < st.pre.lines.length - 1) { st.pi++; showPre(st); } else { st.pi = -1; show(st, 0); } return state(); }   // Make it, See it (cpa.js)
+    if (st.pi >= 0) { if (st.ask) { st.first = st.ask.at; showPre(st); } else if (st.pi < st.pre.lines.length - 1) { st.pi++; st.first = true; showPre(st); } else { st.pi = -1; show(st, 0, true); } return state(); }   // Make it, See it (cpa.js)
+    if (st.ask && !st.kn) { show(st, st.k, st.ask.at); return state(); }   // the step asked: now its answer
     if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.kn) st.kn = false;                                // Know it (cpa.js) done: all the steps
     else if (st.k >= M - 1 && st.pre && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
-    if (st.k < M - 1) show(st, st.k + 1); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
+    if (st.k < M - 1) show(st, st.k + 1, true); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
   function back() { const st = S.open; if (!st) return state();
     if (st.view === 'all') { st.view = 'step'; if (st.pre && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
@@ -4665,7 +4810,7 @@
     if (st.pi >= 0) { if (st.pi > 0) { st.pi--; showPre(st); } return state(); }   // Make it, See it (cpa.js)
     if (st.k === 0 && st.pre && st.pre.lines.length) { st.pi = st.pre.lines.length - 1; showPre(st); return state(); }
     if (st.k > 0) show(st, st.k - 1); return state(); }
-  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; st.kn = false; if (st.pre && st.pre.lines.length) { st.pi = 0; showPre(st); return state(); } show(st, 0); } return state(); }
+  function startOver() { const st = S.open; if (st) { st.choice = {}; st.view = 'step'; st.fromAll = false; st.kn = false; if (st.pre && st.pre.lines.length) { st.pi = 0; st.first = true; showPre(st); return state(); } show(st, 0, true); } return state(); }
   function close(quiet) {
     const st = S.open; if (!st) return false;
     S.open = null; cuStop(st);
@@ -4687,7 +4832,7 @@
     const st = S.open; if (!st) return { open: false };
     const pl = st.data.plan, part = partOfStep(pl, st.k);
     const pre = st.pre ? st.pre.lines.length : 0, stage = st.kn ? 'know' : st.pi >= 0 ? st.pre.lines[st.pi].stage : 'write';
-    return { open: true, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
+    return { open: true, ask: st.ask || null, problem: st.it.q, part: part + 1, parts: pl.parts.length, step: st.k + 1, total: pl.M, stage, pre: st.pi >= 0 ? st.pi + 1 : 0, preTotal: pre, mode: st.mode, view: st.view || 'step', count: st.cu ? { fact: st.cu.i + 1, of: st.cu.gs.length, answer: st.cu.ph === 1 } : null, source: st.data.src.from, why: st.data.src.why || '',
       visual: (pl.parts[Math.min(part, pl.parts.length - 1)] || {}).vis || pl.model.kind, pic: pl.model.kind === 'pic' ? { objs: pl.model.pic.objs.length, parts: pl.model.pic.parts.map(x => x.color).join(','), acts: pl.model.acts.map(x => x.type + (x.objs.length ? ' ' + x.objs.join('+') : '')) } : null, steps: st.data.src.steps.map(s => s.text), goal: st.data.src.goal || '', lmodel: lessonModel() };
   }
   document.addEventListener('keydown', e => {
@@ -4881,7 +5026,7 @@
 
   window.AwsajSteps = {
     open: (q, o) => open(q, o), next, back, startOver, close: () => close(), state, go,
-    _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
+    _ask: askOf, _askMask: askMask, _picTexts: picTexts, _showPre: () => { if (S.open && S.open.pi >= 0) showPre(S.open); },
     _know: () => { const st = S.open; if (st && st.pre && window.AwsajCPA) showKnow(st); },   // cpa.js: the Know it chip   // cpa.js: a stage chip inside the Steps
     guide: q => guideOf(q), current,
     has: q => !!(S.byQ[q] || SH.items[q]), sheet: () => sheetList(),
@@ -4890,10 +5035,12 @@
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
     _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
+    // what every step asks before it answers (checks): {prompt, answer, steps: [{t, ask}]}
+    _asks: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { prompt: d.src.prompt, answer: d.src.answer, steps: d.src.steps.map((x, k, A) => ({ t: x.text, ask: x.decide ? null : askOf(x.text, { split: x.split, said: A.slice(0, k).map(y => y.text).join(' '), prompt: d.src.prompt, ans: ansCore(d.src.answer), known: k < A.length - 1, last: k === A.length - 1 }) })) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
-    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], colors: C, ready: false
+    _model: src => buildModel(src), _plan: (m, s) => plan(m, s), _round: { tasks: rpTasks, item: rpItem, model: roundModel }, _pic: el => picOf(el), _item: q => S.byQ[q], _boxes: async q => { const it = S.byQ[q], d = await resolve(it), P = String(d.src.prompt || ''); return { P, keyed: (it.boxes || []).map(b => b && b.an || ''), v: [...P.matchAll(/□/g)].map((_, i) => ansVal(d, i)) }; }, colors: C, ready: false
   };
 
   /* ---------------------------------------------------------------- start */

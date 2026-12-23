@@ -144,9 +144,8 @@
       var dig = h + ':' + two0(m), pm = v.H >= 12 ? 'p.m.' : 'a.m.';
       var under = m === 0 ? 12 : m / 5;                   // the number the minute hand points to (when it is on one)
       var hourStep = m === 0 ? { text: 'Look at the short blue hand.', change: 'on ' + h, say: 'The hour hand points to ' + h + '.' } :
-        m < 30 || kind === 'digital' || kind === 'ampm' || kind === 'h24' || kind === 'half' ?
-          { text: 'Look at the short blue hand.', change: 'just past ' + h, say: 'The hour hand has gone past ' + h + '. The hour is ' + h + '.' } :
-          { text: 'Look at the short blue hand.', change: 'nearly ' + nx, say: 'The hour hand is nearly at ' + nx + '. It is still ' + h + ' and some minutes.' };
+        // where the hand really is (6:35 is just past halfway, not "just past 6"; 22 Dec audit)
+        { text: 'Look at the short blue hand.', change: hourWhere(h, m), say: 'The hour hand is ' + hourWhere(h, m) + '. ' + (kind === 'to' ? 'It is not ' + nx + " o'clock yet." : 'The hour is ' + h + '.') };
       var fives = function (n) { var o = []; for (var k = 5; k <= n; k += 5) o.push(k); return o.join(', '); };
       var minStep = m % 5 ? { text: 'Count the red hand in 5s, then 1s.', change: fives(m - m % 5) + ', then ' + (m % 5) + ' more: ' + m, say: 'Count in 5s from 12, then count the little marks.' } :
         m === 0 ? { text: 'Look at the long red hand.', change: 'on 12', say: "The minute hand on 12 means o'clock." } :
@@ -178,6 +177,7 @@
         steps = [hourStep, minStep];
         if (kind === 'ampm') steps.push({ text: 'It is ' + v.part + ': ' + pm, change: pm, say: (pm === 'a.m.' ? 'Morning times are a.m.' : 'After noon the times are p.m.') });
         if (kind === 'h24') steps.push(v.H === 12 ? { text: 'Noon: keep 12.', change: '12', say: 'Noon is 12 on the 24-hour clock.' } :
+          v.H < 12 ? { text: 'It is ' + v.part + ': keep the hour.', change: h + ' → ' + two0(h), say: h < 10 ? 'Write the hour with 2 digits.' : 'Morning hours stay the same.' } :
           { text: 'It is ' + v.part + ': add 12 to the hour.', change: h + ' + 12 = ' + v.H, say: 'After noon the hours go on: 13, 14, 15 ...' });
         var sfx = kind === 'ampm' ? ' ' + pm : '', H2 = function (x, mm) { return kind === 'h24' ? two0(x) + ':' + two0(mm) : x + ':' + two0(mm) + sfx; };
         M = [];
@@ -185,13 +185,15 @@
         if (m > 30) M.push([H2(kind === 'h24' ? (v.H + 1) % 24 : nx, m), 'read the hour from the next number']);
         if (m > 30 && m % 5 === 0) M.push([H2(kind === 'h24' ? (v.H + 1) % 24 : nx, 60 - m), 'wrote "' + (60 - m) + ' minutes to ' + nx + '" as ' + nx + ':' + two0(60 - m)]);
         if (kind === 'ampm') M.push([dig + ' ' + (pm === 'a.m.' ? 'p.m.' : 'a.m.'), 'mixed up a.m. and p.m.']);
-        if (kind === 'h24') M.push([h + ':' + two0(m), 'did not add 12'], [two0(v.H - 2) + ':' + two0(m), 'added 10, not 12']);
+        if (kind === 'h24' && v.H < 12) M.push([(h + 12) + ':' + two0(m), 'added 12 to a morning hour'], [h + ':' + two0(m), 'wrote the hour with 1 digit']);
+        else if (kind === 'h24') M.push([h + ':' + two0(m), 'did not add 12'], [two0(v.H - 2) + ':' + two0(m), 'added 10, not 12']);
         if (m === 0) M.push([kind === 'h24' ? '12:' + two0(h * 5 % 60) : '12:' + two0(h * 5 % 60) + sfx, 'mixed up the two hands'], [H2(hh, 12), 'wrote the 12 under the minute hand as minutes']);
         if (m % 5) M.push([H2(hh, Math.floor(m / 5)), 'counted the 5-minute steps, not the minutes']);
         if (m % 5 && Math.round(m / 5) !== Math.floor(m / 5)) M.push([H2(hh, Math.round(m / 5)), 'wrote the number near the minute hand as the minutes']);
         if (m && m < 30 && m % 5 === 0) M.push([H2(hh === 1 ? 12 : (kind === 'h24' ? v.H - 1 : hh - 1), m), 'read the hour from the number before']);
         if (m === 30 || m === 15) M.push([H2(nx, m), 'read the hour from the next number']);
       }
+      M = M.filter(function (w) { return w[0] !== (kind === 'hour' ? String(h) : ans); });   // 12:00 with the hands mixed up is 12:00 again
       var last = { text: af === 'abc' ? 'Circle the time.' : 'Write the time.', change: ans, say: 'It is ' + ans + '.' };
       if (kind === 'hour') last = { text: af === 'abc' ? 'Circle the hour.' : 'Write the hour.', change: af === 'line' ? h + " o'clock" : String(h), say: "It is " + h + " o'clock." };
       steps.push(last);
@@ -729,7 +731,7 @@
       core.steps = [{ text: v.wk === 'qto' ? 'A quarter is 15 minutes.' : '"To" means before the next hour.', change: (60 - m) + ' minutes before ' + nx, say: 'It is not ' + nx + " o'clock yet." },
         { text: 'Find the minutes past.', change: '60 − ' + (60 - m) + ' = ' + m, say: 'It is ' + m + ' minutes past ' + h + '.' },
         { text: 'The hour is one less.', change: nx + ' → ' + h, say: 'The hour is still ' + h + '.' },
-        { text: 'Write the digital time.', change: txt, say: words + ' is ' + txt + '.' }];
+        { text: 'Write the digital time.', change: txt, say: words.charAt(0).toUpperCase() + words.slice(1) + ' is ' + txt + '.' }];
       core.mistake = nx + ':' + two0(60 - m) + ' = read "to" as "past".';
       return core;
     }
@@ -794,13 +796,13 @@
         core.prompt = 'Write the digital time for ' + words + pt + '.';
         core.frame = '[]:[]' + (v.part ? ' ' + ap : ''); core.join = ':'; core.leak = 'joined';
         core.ans = [String(h), two0(m)]; core.meta.answerText = txt + (v.part ? ' ' + ap : '');
-        st.push({ text: 'Write the digital time.', change: txt, say: words + ' is ' + txt + '.' });
+        st.push({ text: 'Write the digital time.', change: txt, say: words.charAt(0).toUpperCase() + words.slice(1) + ' is ' + txt + '.' });
       } else {
         // the 24-hour time too, for a time after 1 p.m. (18:45); a time without a.m. or p.m. (11:30, 12:45) is not enough
         var acc = [txt + ' ' + ap, txt + ' ' + ap.replace(/\./g, '')].concat(v.H >= 13 ? [two0(v.H) + ':' + two0(m)] : []);
         core.prompt = 'Write the digital time for ' + words + pt + '.';
         core.ans = [acc[0]]; core.line = acc;
-        st.push({ text: 'Write the time with ' + ap, change: acc[0], say: words + pt + ' is ' + acc[0] + '.' });
+        st.push({ text: 'Write the time with ' + ap, change: acc[0], say: words.charAt(0).toUpperCase() + words.slice(1) + pt + ' is ' + acc[0] + '.' });
       }
       core.steps = st.slice(-6);
       core.mistake = toward ? nx + ':' + two0(60 - m) + ' = read "to" as "past"; ' + nx + ':' + two0(m) + ' = did not take the hour back.' : (h === 1 ? 12 : h - 1) + ':' + two0(60 - m) + ' = read "past" as "to".';
