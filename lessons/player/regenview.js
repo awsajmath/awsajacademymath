@@ -86,6 +86,14 @@
       var textW = (p.type === 'compare' ? p.frame.replace('[]', '').length : left.length + (p.boxes.length - 1) * 2) * 15 * cm;
       var room = avail ? avail - textW : null;
       if (p.type === 'compare') return '<div class="rg-frame">' + esc(p.frame.split('[]')[0]) + answerHTML(p, key, cm, room) + esc(p.frame.split('[]')[1]) + '</div>';
+      // a big number (1,379,466) has too many boxes for one line: they go on lines of their own, about 3 parts to a line
+      var cells = p.boxes.reduce(function (n, b) { return n + b.n; }, 0) + (p.boxes.length - 1) * 0.8;
+      if (p.type === 'partition' && avail && p.boxes.length > 3 && room / cells / 37.8 < p.boxSize * cm * 0.55) {
+        var wide = Math.max.apply(null, p.boxes.map(function (b) { return b.n; })), bc = Math.min(p.boxSize * cm, (avail * 0.94) / (wide * 3 + 1) / 37.8);
+        var part = function (b, i) { return boxHTML(b, p.answerParts[i], bc, key) + (i < p.boxes.length - 1 ? '<span>+</span>' : ''); }, lines = ['<span>' + esc(left) + '</span>'];
+        [0, 3].forEach(function (at) { lines.push(p.boxes.slice(at, at ? undefined : 3).map(function (b, k) { return part(b, at + k); }).join('')); });
+        return '<div class="rg-flines">' + lines.map(function (l) { return '<div class="rg-fl"><div class="rg-frame">' + l + '</div></div>'; }).join('') + '</div>';
+      }
       return '<div class="rg-frame">' + esc(left) + answerHTML(p, key, cm, room) + '</div>';
     }
     var spread = function (fs) { return '<div class="rg-frame" style="gap:.9em;font-size:calc(' + fs + 'px * var(--fs, 1))">' + p.frame.split(/\s{2,}/).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join('') + '</div>'; };
@@ -143,7 +151,13 @@
     var draw = w.draw || (K ? 'Show it with counters.' : 'Draw ' + (/^[AEIOU]/.test(w.schema) ? 'an ' : 'a ') + w.schema + ' bar.');
     // a long answer (Grade 6: 6 digits and more) gets Write and Solve on rows of their own, so the boxes and the unit fit
     var long = String(p.answer).replace(/[^0-9]/g, '').length >= (paper ? 6 : 5);
-    var h = '<div class="rg-wp' + (long ? ' rg-wp-long' : '') + (K ? ' rg-wp-k' : '') + (pics ? ' rg-wp-pics' : '') + (paper ? ' rg-wp-paper' : '') + '">' +
+    // on screen the boxes and the unit must fit beside the Solve tag: if not, the same rows of their own
+    var nar = !!(opts.avail && opts.avail < 600 && !paper);
+    if (!paper && opts.avail) {
+      var need = p.boxes.reduce(function (n, b) { return n + b.n; }, 0) * cm * 37.8 + String(w.unit).length * (nar ? 10 : 13);
+      if (need > (nar ? 150 : opts.avail / 2 - 100)) long = true;
+    }
+    var h = '<div class="rg-wp' + (long ? ' rg-wp-long' : '') + (K ? ' rg-wp-k' : '') + (nar ? ' rg-wp-nar' : '') + (pics ? ' rg-wp-pics' : '') + (paper ? ' rg-wp-paper' : '') + '">' +
       '<div class="rg-wp-head">' + (opts.number != null ? '<span class="rg-n rg-wp-n">' + opts.number + '</span>' : '') +
       '<div class="rg-wp-story">' + (K ? '<span class="rg-wp-ra">Teacher reads aloud.</span> ' : '') + wpStory(p, key) + '</div></div>' +
       (!paper || key ? '<div class="rg-wp-vocab">' + esc(w.vocab) + '</div>' : '');
@@ -168,12 +182,22 @@
       meta: Object.assign({}, p.meta, { keyPicture: null, slots: null, check: null }) }), opts);
     return top + rest.replace('<div class="rg-prompt"></div>', '');
   }
+  // which problems draw the strand way: the strand types, and any other type whose answer boxes sit in its sentence
+  // ("[] ten and [] ones"), or that has a drawing to check, a key picture, boxes in the picture or an open answer.
+  // The demo.html way knows none of these: it printed "[]" as it is and left the drawing out of the key.
+  function boxedWay(p) {
+    if (STRAND[p.type]) return true;
+    var m = p.meta || {};
+    if (m.wp || inFrame(p)) return false;
+    return String(p.frame || '').indexOf('[]') >= 0 || !!(m.check || m.keyPicture || m.slots || m.keyNote) || !!(p.choices && p.choices.style === 'picture');
+  }
   function problemHTML(p, opts) {
     if (p.meta && p.meta.wp) return wpHTML(p, opts || {});
     if (p.choices && p.choices.boxes) return bothHTML(p, opts || {});
     if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
-    if (STRAND[p.type] && !(p.choices && p.choices.style === 'circle')) return S.problemHTML(p, opts);  // a boxed type's circle form draws the circle way
+    if (boxedWay(p) && !(p.choices && p.choices.style === 'circle')) return S.problemHTML(p, opts);  // a boxed type's circle form draws the circle way
     opts = opts || {};
+    if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });   // the key shows the finished drawing
     var cm = opts.scale || 1;
     // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)
     var big = !p.picture;
@@ -252,6 +276,14 @@
         var boxes = bits.slice(0, holes).map(function (t, i) { return stackHole(bits, i, answerS(Object.assign({}, p, { boxes: [p.boxes[i]], answerParts: [p.answerParts[i]], answer: '' }), key, cm, null)); });
         return '<div class="rg-frame">' + bits.map(function (t, i) { return i < holes ? '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + textHTML(t) + boxes[i] + '</span>' : textHTML(t); }).join('') + '</div>';
       }
+      // each [] is a whole fraction (0.12 = []    0.337 = []): it takes 2 boxes, one on the other; more than 2 go on lines of their own
+      var gs = fmtOf(p) === 'fractions' && holes > 1 ? p.meta.groups || (p.boxes.length === 2 * holes ? p.boxes.slice(0, holes).map(function (b, i) { return [2 * i, 2 * i + 1]; }) : null) : null;
+      if (gs && gs.length === holes) {
+        var g = 0, items = p.frame.split(/\s{2,}/).map(function (t) {
+          bits = t.split('[]');
+          return '<span style="display:inline-flex;align-items:center;gap:8px;flex:none">' + bits.map(function (b, i) { return textHTML(b) + (i < bits.length - 1 ? fracHTML(p, gs[g++][0], cm * (holes > 2 ? 0.62 : 0.8), key) : ''); }).join('') + '</span>'; });
+        return '<div class="rg-frame" style="flex-wrap:wrap;gap:.35em 1.4em">' + items.join('') + '</div>';
+      }
       return '<div class="rg-frame' + (p.frame.length > 28 ? ' rg-words' : '') + '">' + textHTML(p.frame) + '</div>';
     }
     // a writing line (the Harder rung of the answer-style ladder: p.line.accept = every right way to write it); the key
@@ -262,7 +294,7 @@
         '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
         (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
     }
-    function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
+    function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && (h === p.boxes.length || (fmtOf(p) === 'fractions' && 2 * h === p.boxes.length))); }
     function problemS(p, opts) {
       opts = opts || {};
       if (opts.key && p.meta && p.meta.keyPicture) p = Object.assign({}, p, { picture: p.meta.keyPicture });
@@ -272,7 +304,7 @@
       if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, function (m0, i, a, w, h, b) {
         return '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="rg-slot">' +
           boxS(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>'; }) });
-      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0;
+      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0 && !(opts.avail && opts.avail < 600 && !opts.paper && p.frame.split('\n').length < 3);   // a small card stacks 2 lines over the picture, so the picture stays big
       return '<div class="rgs-in">' + (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
         '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
@@ -281,7 +313,7 @@
         // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
         // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
         // row; the key's picture (meta.keyPicture) loops the right one in red
-        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
+        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this one.') + '</div>' : '') :
           p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
           inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         // an open answer (meta.keyNote, round 10): the box shows one right answer; the note says it is an example and lists every right one
@@ -323,7 +355,7 @@
     for (var i = 0; i < pg.problems.length; i += per) sheets.push(pg.problems.slice(i, i + per));
     return sheets.map(function (ps, si) {
       var of = sheets.length > 1 ? ' · page ' + (si + 1) + ' of ' + sheets.length : '';
-      return '<div class="rg-pagewrap"><div class="rg-page' + (STRAND[pg.problems[0] && pg.problems[0].type] ? ' rgs' : '') + (wide ? ' rg-wide' : '') + '">' +
+      return '<div class="rg-pagewrap"><div class="rg-page' + ((pg.problems[0] && boxedWay(pg.problems[0])) ? ' rgs' : '') + (wide ? ' rg-wide' : '') + '">' +
         '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
         (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
         '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + (meta.heading ? ' problems' : ' problems, easy to hard') + esc(of) + '</div>' +

@@ -202,7 +202,7 @@
   "G1_Mixed_addition_and_subtraction|wedo|3": {
    "type": "wp_compare",
    "unknown": "bigger",
-   "band": 1,
+   "band": 2,
    "q": "Mariam scored 23 goals. Omar scored 14 more than Mariam. How many goals did Omar score?"
   },
   "G1_Mixed_addition_and_subtraction|youdo|5": {
@@ -214,7 +214,7 @@
   "G1_Mixed_addition_and_subtraction|youdo|6": {
    "type": "wp_compare",
    "unknown": "bigger",
-   "band": 1,
+   "band": 2,
    "q": "Yousef has 34 blue. Yousef has 17 more green than blue. How many green?"
   },
   "G2_Add_two_numbers_across_a_100|ido|1": {
@@ -238,7 +238,7 @@
   "G2_Add_2digit_and_3digit_numbers|ido|1": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 1,
+   "band": 2,
    "q": "Sara saves QR 105. Ali saves QR 87. How much do they save altogether?"
   },
   "G2_Add_2digit_and_3digit_numbers|wedo|4": {
@@ -712,7 +712,7 @@
   "G1_Word_problems_within_20_bar_models|ido|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "There are 15 dates. Ali eats 6. Find how many dates are left."
   },
   "G1_Word_problems_within_20_bar_models|ido|2": {
@@ -730,7 +730,7 @@
   "G1_Word_problems_within_20_bar_models|wedo|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "There are 14 balloons. 5 pop. Find how many balloons are left."
   },
   "G1_Word_problems_within_20_bar_models|wedo|2": {
@@ -754,7 +754,7 @@
   "G1_Word_problems_within_20_bar_models|youdo|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "There are 12 birds. 4 fly away. Find how many birds are left."
   },
   "G1_Word_problems_within_20_bar_models|youdo|2": {
@@ -796,7 +796,7 @@
   "G1_Word_problems_within_20_bar_models|exit|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "There are 16 cups. 7 cups break. Find how many cups are left."
   },
   "G2_Subtract_two_numbers_no_exchange|youdo|5": {
@@ -850,13 +850,13 @@
   "G2_Make_decisions|ido|0": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "Rashid scores 67 points, then 28 points. Find Rashid's total score."
   },
   "G2_Make_decisions|ido|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "A baker has 64 cookies. The baker sells 26. Find how many are left."
   },
   "G2_Make_decisions|wedo|0": {
@@ -874,7 +874,7 @@
   "G2_Make_decisions|youdo|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "There are 80 cookies. 35 are eaten. Find how many are left."
   },
   "G2_Make_decisions|youdo|3": {
@@ -886,19 +886,19 @@
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|ido|0": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "A school has 268 boys and 245 girls. Find how many children there are."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|ido|1": {
    "type": "wp_takeaway",
    "unknown": "result",
-   "band": 0,
+   "band": 1,
    "q": "A shop has 520 bottles of water. It sells 185. Find how many are left."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|ido|2": {
    "type": "wp_compare",
    "unknown": "difference",
-   "band": 0,
+   "band": 1,
    "q": "Amal reads 450 pages. Sara reads 280 pages. Find how many more pages Amal reads."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|wedo|0": {
@@ -910,13 +910,13 @@
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|wedo|1": {
    "type": "wp_puttogether",
    "unknown": "part",
-   "band": 1,
+   "band": 2,
    "q": "A farm has 800 chickens. 345 are brown. The rest are white. Find how many are white."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|wedo|2": {
    "type": "wp_compare",
    "unknown": "difference",
-   "band": 0,
+   "band": 1,
    "q": "A red rope is 625 cm long. A blue rope is 390 cm long. Find the difference."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|youdo|0": {
@@ -940,7 +940,7 @@
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|youdo|3": {
    "type": "wp_puttogether",
    "unknown": "part",
-   "band": 1,
+   "band": 2,
    "q": "A plane has 304 seats. 178 people sit down. Find how many seats are empty."
   },
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|youdo|5": {
@@ -958,7 +958,7 @@
   "G3_Solve_addition_and_subtraction_word_problems_within_1000_using_bar_models|exit|1": {
    "type": "wp_puttogether",
    "unknown": "part",
-   "band": 1,
+   "band": 2,
    "q": "760 people are at a show. 385 are adults. Find how many are children."
   },
   "G4_Add_whole_numbers_more_than_four_digits|wedo|3": {
@@ -1078,7 +1078,7 @@
   "G2_Add_and_subtract_100s|youdo|0": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 1,
+   "band": 2,
    "q": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300."
   },
   "G2_Complements_to_100|youdo|4": {
@@ -1090,13 +1090,13 @@
   "G2_Apply_number_bonds_within_10|wedo|2": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 1,
+   "band": 2,
    "q": "Khadija has 400 pencils. Khadija buys 500 more. Find how many pencils now."
   },
   "G2_Add_two_numbers_no_exchange|youdo|1": {
    "type": "wp_puttogether",
    "unknown": "result",
-   "band": 1,
+   "band": 2,
    "q": "A bus drives 230 km. Then it drives 169 km. Find the total."
   },
   "G3_Add_two_4digit_numbers_one_exchange|wedo|2": {

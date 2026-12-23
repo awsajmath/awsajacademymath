@@ -66,10 +66,10 @@ function claim(s, prompt) {
     const d = +m[2];
     return { truth: qeq(num(m[1] + '/' + m[2]), num(m[3])), cls: [d === 10 ? 0 : d === 100 ? 1 : d <= 5 ? 2 : 3] };
   }
-  if ((m = /^(?:(\d+) ones, (\d+) tenths and (\d+) thousandths|(\d+) ones and (\d+) (tenths|hundredths)|(\d+) thousandths) is ([\d.]+)$/.exec(s))) {
+  if ((m = /^(?:(\d+) ones?, (\d+) tenths? and (\d+) thousandths?|(\d+) ones? and (\d+) (tenths?|hundredths?)|(\d+) thousandths?) is ([\d.]+)$/.exec(s))) {
     let v, k;
     if (m[1]) { v = Q(+m[1] * 1000 + +m[2] * 100 + +m[3], 1000); k = 2; }
-    else if (m[4]) { v = Q(+m[4] * (m[6] === 'tenths' ? 10 : 100) + +m[5], m[6] === 'tenths' ? 10 : 100); k = m[6] === 'tenths' ? 0 : 1; }
+    else if (m[4]) { v = Q(+m[4] * (/^tenth/.test(m[6]) ? 10 : 100) + +m[5], /^tenth/.test(m[6]) ? 10 : 100); k = /^tenth/.test(m[6]) ? 0 : 1; }
     else { v = Q(+m[7], 1000); k = 3; }
     return { truth: qeq(v, num(m[8])), cls: [k] };
   }
@@ -138,7 +138,7 @@ function said(t) {
   let m;
   if (SAY[t]) return SAY[t].slice();
   if ((m = /^(\d+)\/(\d+)$/.exec(t))) return [+m[1], +m[2]];
-  if ((m = /^(\d+) (tenths|hundredths)$/.exec(t))) return [+m[1], m[2] === 'tenths' ? 10 : 100];
+  if ((m = /^(\d+) (tenths?|hundredths?)$/.exec(t))) return [+m[1], /^tenth/.test(m[2]) ? 10 : 100];
   if ((m = /^0\.(\d+)$/.exec(t))) return [+m[1], 10 ** m[1].length];
   return null;
 }
@@ -218,7 +218,7 @@ solve.fractions_shade = function (p, H) {
   const f = said(m[1] || m[4] || m[5]), s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
   H.ok(!!f && s.n === f[1] && s.eq && s.k === 0 && k.n === f[1] && k.k === f[0], 'fractions_shade: a white shape in equal parts; the key colors the fraction');
   const words = SAY[m[1]] ? 1 : 0;
-  const score = words ? [f[0] === 1 && f[1] === 2 ? 0 : f[0] === 1 ? 1 : 2, s.shape === 'pie' ? 1 : 0] : m[7] === 'decimal' || m[4] || /tenths|hundredths/.test(m[1] || m[5] || '') ? [f[1] === 10 ? 0 : 1] : [dBand5(f[1])];
+  const score = words ? [f[0] === 1 && f[1] === 2 ? 0 : f[0] === 1 ? 1 : 2, s.shape === 'pie' ? 1 : 0] : m[7] === 'decimal' || m[4] || /tenth|hundredth/.test(m[1] || m[5] || '') ? [f[1] === 10 ? 0 : 1] : [dBand5(f[1])];
   if (m[7] === 'fraction') return { answer: [String(f[0]), String(f[1])], score };
   if (m[7] === 'decimal') return { answer: [(f[0] / f[1]).toFixed(f[1] === 10 ? 1 : 2)], score };
   return { answer: [], key: f[0] + ' of ' + f[1] + ' parts colored', score };
@@ -239,7 +239,7 @@ function itemVal(s) {
   return num(s);
 }
 const dpS = (s) => Math.max(0, ...(String(s).match(/\d\.(\d+)/g) || []).map((x) => x.split('.')[1].length));
-const PLACE = { tenths: 1, hundredths: 2, thousandths: 3 };
+const PLACE = { tenths: 1, hundredths: 2, thousandths: 3, tenth: 1, hundredth: 2, thousandth: 3 };
 function caRule(lead) {
   let m;
   const val = (x) => itemVal(x);
@@ -250,7 +250,7 @@ function caRule(lead) {
     return { kind: 'roundto', xdp: to, ok: (s) => { const f = dpOf(s), u = Number(s.replace('.', '')), sh = 10 ** (f - to), rem = u % sh, res = (u - rem) / sh + (rem * 2 >= sh ? 1 : 0); return qeq(Q(res, 10 ** to), num(m[1])); } };
   }
   if ((m = /^Circle (?:all the numbers|the number|the one) equal to ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'eqdec', xdp: dpOf(m[1]), ok: (s) => qeq(itemVal(s), x) }; }
-  if ((m = /^Circle (?:all the numbers|the number|all that have) with (\d) (tenths|hundredths|thousandths)\.$/.exec(lead.replace('that have', 'that have with')))) { const p = PLACE[m[2]]; return { kind: 'digit', p, ok: (s) => (s.split('.')[1] || '').charAt(p - 1) === m[1] }; }
+  if ((m = /^Circle (?:all the numbers|the number|all that have) with (\d) (tenths?|hundredths?|thousandths?)\.$/.exec(lead.replace('that have', 'that have with')))) { const p = PLACE[m[2]]; return { kind: 'digit', p, ok: (s) => (s.split('.')[1] || '').charAt(p - 1) === m[1] }; }
   if ((m = /^Circle the fractions? equivalent to (\d+)\/(\d+)\.$/.exec(lead))) { const x = Q(+m[1], +m[2]); return { kind: 'equiv', ok: (s) => qeq(num(s), x), cls: [x[0] === 1 && +m[1] === 1 ? 0 : 1, +m[2] !== x[1] ? 1 : 0] }; }
   if ((m = /^Circle (?:all )?the (unit|non-unit|improper|mixed|fractions? in (?:its|their) simplest)/.exec(lead))) {
     const w = m[1];
@@ -262,7 +262,7 @@ function caRule(lead) {
   if ((m = /^Circle (?:all that are|the one that is) equal to (.+)\.$|^Circle all the ways to show (.+)\.$/.exec(lead))) { m[1] = m[1] || m[2]; }
   if (m && /equal to|ways to show/.test(lead)) { const x = val(m[1]); return { kind: 'same', ok: (s) => qeq(val(s), x), cls: [/tenth|\/10$|^0\.\d$/.test(m[1]) ? 0 : /hundredth|\/100$|^0\.\d\d$/.test(m[1]) ? 1 : 2] }; }
   if ((m = /^Circle (?:all that equal|the one that equals) ([\d.]+)\.$/.exec(lead))) { const x = num(m[1]); return { kind: 'divten', ok: (s) => qeq(val(s), x), cls: [dpOf(m[1]), qcmp(x, Q(1)) >= 0 ? 1 : 0] }; }
-  if ((m = /^Circle (\d+ (?:tenths|hundredths))\.$/.exec(lead))) { const x = val(m[1]); return { kind: 'same', ok: (s) => qeq(val(s), x), cls: [/tenth/.test(m[1]) ? 0 : 1] }; }
+  if ((m = /^Circle (\d+ (?:tenths?|hundredths?))\.$/.exec(lead))) { const x = val(m[1]); return { kind: 'same', ok: (s) => qeq(val(s), x), cls: [/tenth/.test(m[1]) ? 0 : 1] }; }
   if (/^Circle all the ones that are 1 whole\.$/.test(lead)) return { kind: 'whole', ok: (s) => qeq(val(s), Q(1)) };
   if ((m = /^Circle the (greater|smaller|greatest|smallest) (number|fraction)\.$/.exec(lead))) return { kind: 'max', big: /^g/.test(m[1]), n: /est$/.test(m[1]) ? 4 : 2 };
   return null;
@@ -393,4 +393,4 @@ const pages = [
   [[{ type: 'fractions_shapepick', params: { grade: 'G1', ask: 'half' } }, { type: 'fractions_shade', params: { grade: 'G1', form: 'write' } }], { count: 8, level: 'mixed' }]
 ];
 
-module.exports = { strand: 'fractions5', solve, params, pages, names: ['Tiny'] };
+module.exports = { strand: 'fractions5', solve: require('./fractions_test.js').withWords(solve), params, pages, names: ['Tiny'] };

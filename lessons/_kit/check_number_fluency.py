@@ -48,6 +48,10 @@ def check(f):
     if m: return int(a) == max(int(m.group(2)), int(m.group(3))) and m.group(2) != m.group(3)
     m = re.fullmatch(r'A ([a-z -]+) has □ (sides|corners|faces|vertices)', t)    # shapes (K.G.B.4, 1.G.A.1)
     if m: return SHAPE[m.group(1)][m.group(2)] == int(a)
+    m = re.fullmatch(r'Decimal: (\d+/10|\d+/100)', t)                          # 4.NF.C.6: the form of the answer is asked
+    if m: return '/' not in a and num(m.group(1)) == num(a)
+    m = re.fullmatch(r'Mixed number: (\d+)/(\d+) = □', t)                     # 4.NF.B.3
+    if m: w, fr = a.split(' '); return num(m.group(1) + '/' + m.group(2)) == num(a) and int(fr.split('/')[0]) < int(fr.split('/')[1])
     if t in HALVES: return HALVES[t] == a                                       # halves and quarters (1.G.A.3)
     m = re.fullmatch(r'Share (\d+) between (\d+)\. Each gets □', t)           # PK sharing
     if m: return int(m.group(1)) == int(m.group(2)) * int(a)
@@ -82,7 +86,26 @@ def check(f):
     return ev(t) == num(a)
 
 
-bad, unk, n = [], [], 0
+def open_form(f):
+    """A question with a fraction, no box and no form asked, that has two right answers a student can write
+    (1/10: 1/10 or 0.1; 1/4 + 1/4: 2/4 or 1/2; 14/6: 14/6 or 2 1/3). It must ask for one: "Decimal: 1/10", "1/4 + 1/4 = □/4"."""
+    t, a = f['t'], f['a']
+    if '□' in t or not re.search(r'\d/\d', t) or f.get('x') or ':' in t: return False
+    if re.fullmatch(r'\d+/\d+', t): return True
+    ds = [int(x) for x in re.findall(r'/(\d+)', t)]; v = num(a)
+    if v.denominator == 1: return False                                        # a whole number
+    d = max(ds) if re.search(r'[+−]', t) else 1
+    if '×' in t:
+        d = 1
+        for x in ds: d *= x
+    return d % v.denominator == 0 and d != v.denominator
+
+
+bad, unk, n, opn = [], [], 0, []
+for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:   # one picture, one fact: a bank never holds the same fact twice
+    for s in json.load(open(os.path.join(ROOT, 'lessons', 'player', 'fluency', g + '.json')))['skills']:
+        ks = [json.dumps({k: v for k, v in f.items() if k != 's'}, sort_keys=True) for f in s['facts']]
+        if len(ks) != len(set(ks)): bad.append((g, s['id'], 'the same fact twice', len(ks) - len(set(ks))))
 ccss_bad = []
 for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
     D = json.load(open(os.path.join(ROOT, 'lessons', 'player', 'fluency', g + '.json')))
@@ -91,11 +114,12 @@ for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
     facts = [f for L in D['levels'] for f in L['facts']] + [f for s in D['skills'] if s.get('topic') for f in s['facts']]
     ccss = os.path.exists(os.path.join(ROOT, 'lessons', 'papers', 'fluency', 'ccss', g + '.json'))
     for f in facts:
-        k = (f['t'], f['a'], str(f.get('x')), f.get('d'), (f.get('p') or '')[:200])
+        k = (f['t'], f['a'], str(f.get('x')), f.get('d'), f.get('p') or '')   # the whole picture: two pictures can start the same
         if k in seen: continue
         seen.add(k); n += 1
         try:
             if not check(f): bad.append((g, f['s'], f['t'], f['a']))
+            if open_form(f): opn.append((g, f['s'], f['t'], f['a']))
         except Exception as e:
             unk.append((g, f['s'], f['t'], f['a']))
         # Common Core ladders (Grade 3, 3.OA.C.7): x and / facts stay within 10 x 10 (no 11s or 12s, no dividend over 100)
@@ -123,5 +147,6 @@ for g in ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']:
 print(n, 'facts checked;', len(bad), 'wrong;', len(unk), 'not checked;', len(ccss_bad), 'outside Common Core (G3 within 10 x 10; PK, K, G1, G2 no x or /; PK, K, G1 within 20, 100, 120; G4, G5 no 11s or 12s)')
 for x in bad: print('WRONG', x)
 for x in unk[:40]: print('NOT CHECKED', x)
+for x in opn[:40]: print('TWO RIGHT ANSWERS (ask for one form)', x)
 for x in ccss_bad[:40]: print('NOT CCSS', x)
-sys.exit(1 if bad or ccss_bad else 0)
+sys.exit(1 if bad or ccss_bad or opn or unk else 0)

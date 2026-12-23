@@ -187,7 +187,7 @@
       return v;
     },
     build: function (v, P) {
-      var p = P.place || 10, base = T.round.build(v, P), q = fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ';
+      var p = P.place || 10, base = T.round.build(v, Object.assign({}, P, { noline: 1 })), q = fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ';
       return claimForm(P, {
         claim: q + fmt(v.truth ? v.ans : v.wrong), truth: v.truth, right: q + fmt(v.ans), why: v.why,
         work: [base.steps[0], base.steps[3], base.steps[4]], frame: q + '[].', ans: [fmt(v.ans)], meta: base.meta
@@ -230,7 +230,7 @@
         }
         if (f === 'flex') {
           var a = ri(r, t.lo, t.hi), b = ri(r, t.mlo, t.mhi), ansf = a * 10 + b;
-          var wf = pick(r, [{ w: Number(String(a) + String(b)), why: 'wrote ' + a + ' and then ' + b + '. ' + b + ' ones is 1 ten' + (b > 10 ? ' and ' + (b - 10) + ' ones' : '') }, { w: a + b, why: 'counted the tens as ones' }]);
+          var wf = pick(r, [{ w: Number(String(a) + String(b)), why: 'wrote ' + a + ' and then ' + b + '. ' + b + ' ones is 1 ten' + (b > 10 ? ' and ' + (b - 10) + ' ' + plural(b - 10, 'ones') : '') }, { w: a + b, why: 'counted the tens as ones' }]);
           return { f: f, a: a, m: b, ans: ansf, wrong: wf.w, why: wf.why, truth: truth };
         }
         if (f === 'order') {
@@ -269,18 +269,18 @@
       if (v.f === 'groups') {
         return claimForm(P, {
           story: 'Tiny has ' + v.a + ' ' + plural(v.a, 'groups') + ' of 10. Tiny has ' + v.m + ' more. Tiny says: \u201cThat is ' + fmt(c) + '.\u201d',
-          truth: v.truth, right: v.a + ' groups of 10 and ' + v.m + ' more is ' + fmt(v.ans), why: v.why,
-          work: [st('Count the groups in 10s.', fmt(v.a * 10), v.a + ' groups of 10 is ' + fmt(v.a * 10) + '.'),
+          truth: v.truth, right: v.a + ' ' + plural(v.a, 'groups') + ' of 10 and ' + v.m + ' more is ' + fmt(v.ans), why: v.why,
+          work: [st('Count the groups in 10s.', fmt(v.a * 10), v.a + ' ' + plural(v.a, 'groups') + ' of 10 is ' + fmt(v.a * 10) + '.'),
             st('Count on the ' + v.m + ' more.', fmt(v.a * 10) + ' + ' + v.m + ' = ' + fmt(v.ans), v.m >= 10 ? v.m + ' more has a ten in it.' : 'Count on the ones.')],
           frame: 'The number is [].', ans: [fmt(v.ans)], meta: { f: v.f, a: v.a, m: v.m }
         });
       }
       if (v.f === 'flex') {
-        var q = v.a + ' tens and ' + v.m + ' ones is ';
+        var q = v.a + ' ' + plural(v.a, 'tens') + ' and ' + v.m + ' ones is ', left = v.m - 10, now = (v.a + 1) + ' tens and ' + left + ' ' + plural(left, 'ones');
         return claimForm(P, {
           claim: q + fmt(c), truth: v.truth, right: q + fmt(v.ans), why: v.why,
-          work: [st(v.m + ' ones is 1 ten' + (v.m > 10 ? ' and ' + (v.m - 10) + ' ones.' : '.'), (v.a + 1) + ' tens and ' + (v.m - 10) + ' ones', 'Make a new ten from the ones.'),
-            st('Write the tens and the ones.', fmt(v.ans), (v.a + 1) + ' tens and ' + (v.m - 10) + ' ones is ' + fmt(v.ans) + '.')],
+          work: [st(v.m + ' ones is 1 ten' + (left ? ' and ' + left + ' ' + plural(left, 'ones') + '.' : '.'), now, 'Make a new ten from the ones.'),
+            st('Write the tens and the ones.', fmt(v.ans), now + ' is ' + fmt(v.ans) + '.')],
           frame: q + '[].', ans: [fmt(v.ans)], meta: { f: v.f, a: v.a, m: v.m }
         });
       }
@@ -290,7 +290,7 @@
         var said = bits.length === 2 ? bits.join(' and ') : bits[0] + ', ' + bits[1] + ' and ' + bits[2];
         return claimForm(P, {
           claim: said + ' is ' + fmt(c), truth: v.truth, right: said + ' is ' + fmt(v.ans), why: v.why,
-          work: [st('Put each digit in its place.', (v.h ? v.h + ' hundreds, ' : '') + v.t + ' tens, ' + v.o + ' ones', 'Hundreds first, then tens, then ones.'),
+          work: [st('Put each digit in its place.', (v.h ? v.h + ' ' + plural(v.h, 'hundreds') + ', ' : '') + v.t + ' ' + plural(v.t, 'tens') + ', ' + v.o + ' ' + plural(v.o, 'ones'), 'Hundreds first, then tens, then ones.'),
             st(v.t ? 'Write the digits in place order.' : 'No tens: write 0 in the tens.', fmt(v.ans), 'The number is ' + fmt(v.ans) + '.')],
           frame: 'The number is [].', ans: [fmt(v.ans)], meta: { f: v.f, said: v.said }
         });
@@ -396,7 +396,7 @@
       var w = K.words(v.n), c = v.truth ? v.n : v.wrong, grp = [Math.floor(v.n / 1e6), Math.floor(v.n / 1e3) % 1000, v.n % 1000];
       var work = v.n >= 1000 ? [st('Write each group of 3 digits.', grp.filter(function (x, i) { return i > 0 || x; }).map(function (x, i) { return i === 0 && v.n >= 1e6 ? String(x) : ('00' + x).slice(-3); }).join(', '), 'Each group has 3 digits. Fill with 0s.'),
         st('Put the groups together.', fmt(v.n), w + ' is ' + fmt(v.n) + '.')]
-        : [st('Write the digit for each place.', Math.floor(v.n / 100) + ' hundreds, ' + Math.floor(v.n / 10) % 10 + ' tens, ' + v.n % 10 + ' ones', 'One digit in each place.'),
+        : [st('Write the digit for each place.', [[Math.floor(v.n / 100), 'hundreds'], [Math.floor(v.n / 10) % 10, 'tens'], [v.n % 10, 'ones']].map(function (x) { return x[0] + ' ' + plural(x[0], x[1]); }).join(', '), 'One digit in each place.'),
           st('A place with nothing gets 0.', fmt(v.n), w + ' is ' + fmt(v.n) + '.')];
       return claimForm(P, {
         story: 'Tiny writes ' + w + ' as ' + fmt(c) + '.', truth: v.truth, right: w + ' = ' + fmt(v.n), why: v.why, work: work,
@@ -444,7 +444,7 @@
       else x = P.grade === 'K' ? 99 : pick(r, [99, 109]);   // K counts to 100
       var opts = t.band === 0 ? [{ w: x + 2, why: 'skipped a number' }, { w: x - 1, why: 'said the number before' }]
         : x >= 99 ? [{ w: x === 99 ? 1000 : 200, why: x === 99 ? 'wrote one hundred as 1000' : 'went to the next hundred, not the next ten' }, { w: (x + 1) + 10, why: 'went one ten too far' }]
-        : [{ w: x + 11, why: 'went to the ten after that' }, { w: Number(String(Math.floor(x / 10)) + '10'), why: 'wrote ' + Math.floor(x / 10) + ' tens and 10 ones as ' + Math.floor(x / 10) + '10' }, { w: x - 9, why: 'went back to the start of the ten' }];
+        : [{ w: x + 11, why: 'went to the ten after that' }, { w: Number(String(Math.floor(x / 10)) + '10'), why: 'wrote ' + Math.floor(x / 10) + (x < 20 ? ' ten' : ' tens') + ' and 10 ones as ' + Math.floor(x / 10) + '10' }, { w: x - 9, why: 'went back to the start of the ten' }];
       var o = pick(r, opts);
       return { x: x, wrong: o.w, why: o.why, truth: truth };
     },

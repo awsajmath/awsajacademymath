@@ -155,7 +155,7 @@
     if (n <= 20) return out;
     if (D <= 2) {
       out.push(st('Look at the tens digit.', digitAt(n, 1) + ' tens = ' + fmt(digitAt(n, 1) * 10), 'The ' + digitAt(n, 1) + ' is in the tens. It is worth ' + fmt(digitAt(n, 1) * 10) + '.'));
-      out.push(st('Look at the ones digit.', digitAt(n, 0) + ' ones', 'The ' + digitAt(n, 0) + ' is in the ones.'));
+      out.push(st('Look at the ones digit.', digitAt(n, 0) + (digitAt(n, 0) === 1 ? ' one' : ' ones'), 'The ' + digitAt(n, 0) + ' is in the ones.'));
       return out;
     }
     out.push(st('Say the value of each digit.', ps.join(', '), 'Start with the biggest place.'));
@@ -334,7 +334,7 @@
       var right = asWords ? words(n) : fmt(n);
       var ch = choiceList(r, v, right, wrongItems(r, n, { right: right, wrong: [asWords ? 'words' : 'num'] }, nChoices(n), z));
       var steps = [];
-      if (n <= 10) steps.push(st('Touch and count the cubes.', '1, 2, 3, ...', 'Touch each cube once. Say one number.'), st('The last number tells how many.', String(n), 'There are ' + n + '.'));
+      if (n <= 10) steps.push(st('Touch and count the cubes.', '1, 2, 3, ...', 'Touch each cube once. Say one number.'), st('The last number tells how many.', String(n), (n === 1 ? 'There is ' : 'There are ') + n + '.'));
       else if (D <= 3) {
         for (var k = D - 1; k >= 0; k--) {
           var d = digitAt(n, k);

@@ -33,8 +33,8 @@ const solve = {
       a = Math.max(...items.slice(0, 2).map((e) => Math.max(...e.split(' × ').map(N)))); b = a;
       return { answer: [LET[right]], right, score: [a <= 20 ? 0 : a <= 99 ? 1 : 2] };
     } else if (/^Circle × or ÷\.$/.test(pr)) {
-      if ((m = /^([\d,]+) [a-z]+ go into (\d+) [a-z]+\. Each [a-z]+ gets the same\./.exec(st))) { a = +m[2]; b = N(m[1]) / a; right = items.indexOf('÷'); }
-      else if ((m = /^(\d+) [a-z]+\. (\d+) [a-z]+ in each [a-z]+\./.exec(st))) { a = +m[1]; b = +m[2]; right = items.indexOf('×'); }
+      if ((m = /^([\d,]+) [a-z]+ go (?:into|on) (\d+) [a-z]+\. Each [a-z]+ gets the same\./.exec(st))) { a = +m[2]; b = N(m[1]) / a; right = items.indexOf('÷'); }
+      else if ((m = /^There are (\d+) [a-z]+\. There are (\d+) [a-z]+ (?:in|on) each [a-z]+\./.exec(st))) { a = +m[1]; b = +m[2]; right = items.indexOf('×'); }
     }
     H.ok(right >= 0 && a > 0 && b > 0, 'multdiv_whichop: a question the solver knows, and its right choice is there');
     // exactly one choice is right: no other choice reads the same
