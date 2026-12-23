@@ -304,7 +304,7 @@
       if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, function (m0, i, a, w, h, b) {
         return '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="rg-slot">' +
           boxS(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>'; }) });
-      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0 && !(opts.avail && opts.avail < 600 && !opts.paper);   // a small card stacks them, so the picture stays big
+      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0 && !(opts.avail && opts.avail < 600 && !opts.paper && p.frame.split('\n').length < 3);   // a small card stacks 2 lines over the picture, so the picture stays big
       return '<div class="rgs-in">' + (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
         '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big

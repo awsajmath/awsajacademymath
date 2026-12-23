@@ -382,15 +382,16 @@
     pick: function (r, t, P) { return { tens: P.form === 'ten' ? 10 * ri(r, t.lo, t.hi) : ri(r, t.lo, t.hi) }; },
     build: function (v, P) {
       var T = v.tens, h = Math.floor(T / 10), left = T % 10, body = '', form = P.form || 'how';
-      // 'ten': a row of 10 tens for each hundred, small; otherwise up to 20 tens a row
-      var per = form === 'ten' ? 10 : 20, rows = Math.ceil(T / per), rh = form === 'ten' ? 60 : 90, rw = form === 'ten' ? 7 : 10, dx = rw + 4, c9 = rh / 10;
+      // 'ten': a block of 10 tens for each hundred, small, up to 3 blocks side by side past 3 hundreds (9 rows ran off the
+      // card, so not every ten could be counted); otherwise up to 20 tens a row
+      var side = form === 'ten' && h > 3 ? (h === 4 ? 2 : 3) : 1, per = form === 'ten' ? 10 * side : 20, rows = Math.ceil(T / per), hole = 16, rh = form === 'ten' ? 60 : 90, rw = form === 'ten' ? 7 : 10, dx = rw + 4, c9 = rh / 10;
       for (var i = 0; i < T; i++) {
-        var x = 6 + (i % per) * dx, y = 6 + Math.floor(i / per) * (rh + 10);
+        var x = 6 + (i % per) * dx + (side > 1 ? Math.floor((i % per) / 10) * hole : 0), y = 6 + Math.floor(i / per) * (rh + 10);
         body += '<g data-part="rod"><rect x="' + x + '" y="' + y + '" width="' + rw + '" height="' + rh + '" fill="#f5c518" stroke="#8a6d00" stroke-width="1.2"/>';
         for (var k = 1; k < 10; k++) body += '<line x1="' + x + '" y1="' + (y + k * c9) + '" x2="' + (x + rw) + '" y2="' + (y + k * c9) + '" stroke="#8a6d00" stroke-width="0.5"/>';
         body += '</g>';
       }
-      var pic = svgWrap(Math.min(T, per) * dx + 10, rows * (rh + 10) + 2, body, 'tens'), gw = h === 1 ? 'group' : 'groups', hw = h === 1 ? 'hundred' : 'hundreds';
+      var pic = svgWrap(Math.min(T, per) * dx + 10 + (side - 1) * hole, rows * (rh + 10) + 2, body, 'tens'), gw = h === 1 ? 'group' : 'groups', hw = h === 1 ? 'hundred' : 'hundreds';
       var prompt = form === 'how' ? 'Count the tens. How many groups of 100 can you make?' : form === 'ten' ? '10 tens make 100. Count the tens. How many groups of 100?' : 'Count the tens. Make groups of 100. Complete.';
       var frame = form === 'how' ? '[] tens\n[] ' + gw + ' of 100 and [] tens left' : form === 'ten' ? 'There are [] tens.\n[] tens = [] groups of 100' : '[] ' + hw + '\n[] tens left';
       var ans = form === 'how' ? [String(T), String(h), String(left)] : form === 'ten' ? [String(T), String(T), String(h)] : [String(h), String(left)];
