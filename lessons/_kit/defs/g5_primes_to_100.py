@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use a friendly number first (is 6 prime? is 5 prime?), then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a hundred square on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: the exactly-two-factors definition, primes to 19, one factor tree. Leave the ★★★ problems until those are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Is 2 prime? Yes: factors 1 and 2; the only even prime. Shows: even prime and justifying.</li><li>Prime factors of 30: 2 × 3 × 5. Shows: factor tree to primes.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Is 2 prime? Yes: factors 1 and 2; the only even prime. Shows: even prime and justifying.</li></ul>
 <h4>Show call</h4><p>Show 53, 69 and 59. “Which are prime? Prove it by counting factors.” (53 and 59; 69 = 3 × 23, digit sum 15.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ is prime because it has exactly two factors.” “___ is composite because ___ = ___ × ___.”</p><h4>Support</h4><p>Counters, a hundred square, a times table square.</p>""",

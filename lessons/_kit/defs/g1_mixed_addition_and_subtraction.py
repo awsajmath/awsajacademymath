@@ -213,7 +213,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Builds both numbers to subtract:</b> “Build only 45, then take 23 away.”</li><li><b>“More than” word problems:</b> draw two bars and compare.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a number line on every table.</p>
 <h4>Skip if overloaded</h4><p>Protect: read the symbol, model with base 10 or the number line, answer. Leave the ★★★ problems until the + or − choice is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 + 16 = 61 and 45 − 16 = 29. Shows: chooses + or − and exchanges across a ten.</li><li>11 more than my number is 68: 68 − 11 = 57. Shows: finds the missing part from the bar.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>45 + 16 = 61 and 45 − 16 = 29. Shows: chooses + or − and exchanges across a ten.</li></ul>
 <h4>Show call</h4><p>Show 57 + 21 and 57 − 21 side by side (78 and 36): “Same numbers. Why are the answers different?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The symbol is ___, so I ___.”</p><h4>Support</h4><p>Base 10 (rods and cubes) and a 0 to 100 number line on the tables.</p>""",

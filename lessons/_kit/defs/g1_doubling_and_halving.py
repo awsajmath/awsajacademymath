@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Doubling or adding 2?” “Halving or taking 2?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: double with a picture, half with a picture, Majid's mistake. Leave double 30 and Khadija's number until the model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 9 = 9 + 9 = 18. Shows: doubling is the same amount again.</li><li>Half of 14 = 7. Shows: halving makes 2 equal parts.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Double 9 = 9 + 9 = 18. Shows: doubling is the same amount again.</li></ul>
 <h4>Show call</h4><p>Show “Double ___ = 16”. “How can halving help you find the missing number?” (Half of 16 is 8.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Double ___ is ___. It is ___ × 2.” “Half of ___ is ___. It is ___ ÷ 2.”</p><h4>Support</h4><p>Ten frames, two-color counters and 2 sharing boxes on the tables.</p>""",

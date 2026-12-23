@@ -106,7 +106,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Lay a ruler along the side of the rectangle to find the line the vertex is on.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Grids and rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read 3 points, plot 3 points, the square vertex. Leave the ★★★ problems for later.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A (6, 3). Shows: reads across, then up.</li><li>B (0, 7). Shows: plots on an axis.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A (6, 3). Shows: reads across, then up.</li></ul>
 <h4>Show call</h4><p>Show (3, 6) plotted for (6, 3). “What went wrong?”</p>""",
     "Sheet": sheet_guide("“The x-coordinate is ___. The y-coordinate is ___.” “Points on a horizontal line have the same y-coordinate.”", "Grids with colored axes, rulers, sharp pencils."),
 }

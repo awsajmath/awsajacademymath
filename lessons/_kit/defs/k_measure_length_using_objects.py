@@ -208,7 +208,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Mixed objects:</b> “Use the same object every time.”</li><li><b>Gaps:</b> “Push them together, then count.”</li><li><b>Not level:</b> “Where does the pen begin?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep real cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: measure in cubes and say “___ cubes long.” Leave the paper clips and Rashid (different units) until cube measuring is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li><li>Joud is wrong: the pen does not start level, it is 4 cubes long. Shows: checks the start.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The pencil is 5 cubes long. Shows: measures and uses the unit.</li></ul>
 <h4>Show call</h4><p>Lay cubes with a gap under an object. “Is this right? What must we fix before we count?” (Close the gaps, start level.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The ___ is ___ cubes long.”</p><h4>Support</h4><p>Real interlocking cubes and paper clips on the tables.</p>""",

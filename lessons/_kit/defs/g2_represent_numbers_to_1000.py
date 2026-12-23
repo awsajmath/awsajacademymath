@@ -120,7 +120,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is this one ten or one hundred?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Base 10 on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read base 10 in order, mixed-up pieces, one number with a 0. Leave Dana and Aisha until reading base 10 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 hundreds, 5 tens, 8 ones = 258. Shows: reads base 10 in order.</li><li>307: 3 flats, 7 cubes, 0 tens. Shows: draws a number with an empty place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 hundreds, 5 tens, 8 ones = 258. Shows: reads base 10 in order.</li></ul>
 <h4>Show call</h4><p>Show 4 flats and 6 cubes. “What number is this? Why is there a 0?” (406.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ hundreds, ___ tens and ___ ones. The number is ___.” “There are no ___, so I write 0.”</p><h4>Support</h4><p>Base 10 and a Hundreds, Tens, Ones chart on the tables.</p>""",

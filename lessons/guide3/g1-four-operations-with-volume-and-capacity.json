@@ -14,7 +14,7 @@
   {"n": 12, "say": "There are 4 bottles of 5 L.", "ask": "What is 4 × 5?", "look_for": {"right": "20 L", "mistake": "Writes 9 L, adding 4 and 5."}},
   {"n": 13, "say": "Do one step at a time.", "ask": "What is 70 + 15?", "look_for": {"right": "85 mL; 85 − 50 = 35 mL", "mistake": "Stops at 85 mL and forgets he drinks 50 mL."}},
   {"n": 14, "say": "Share equally means divide.", "ask": "What is 30 ÷ 2?", "look_for": {"right": "a) 15 mL (30 ÷ 2)", "mistake": "Circles 60 mL, doubling."}},
-  {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What is 45 + 32?", "look_for": {"right": "80 mL", "mistake": "For problem 3, forgets to take away the 34 mL."}},
+  {"n": 15, "say": "Read jug A, then jug B. Then add.", "ask": "What is 30 + 50?", "look_for": {"right": "80 mL", "mistake": "Writes 20 mL: takes away instead of adding."}},
   {"n": 16, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 2?", "look_for": {"right": "77 mL", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
   {"n": 17, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 3?", "look_for": {"right": "83 mL; 83 − 34 = 49 mL", "mistake": "For problem 3, forgets to take away the 34 mL."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 83 − 34?", "look_for": {"right": "1: 80 mL · 2: 77 mL · 3: 83 mL; 83 − 34 = 49 mL", "mistake": "Writes 51 mL, taking 3 from 4 the wrong way."}},

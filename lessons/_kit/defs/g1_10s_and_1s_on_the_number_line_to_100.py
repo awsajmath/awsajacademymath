@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Go back to a 0 to 10 line, then a line from one 10 to the next, then a line like 45 to 55.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 100 square and a long number line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a 1s line and read an arrow on a marked 1. Leave the number words and Dhiyab until reading is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The arrow is on 53. Shows: reads a 1s arrow between two 10s.</li><li>Fifty-nine: 4 marks after 55. Shows: places a number word on a line that does not start at a 10.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The arrow is on 53. Shows: reads a 1s arrow between two 10s.</li></ul>
 <h4>Show call</h4><p>Show a 60 to 70 line in 1s and a 0 to 100 line in 10s, each with an arrow on the 4th mark: “What is each interval worth? Read the start and end first.” (64 and 40)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The start is ___. The end is ___. Each interval is worth 1.” “It is between ___ and ___. It is ___.”</p><h4>Support</h4><p>A 100 square and a long number line on the tables.</p>""",

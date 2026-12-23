@@ -129,7 +129,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Write both numbers in a Tens | Ones table.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and a Tens | Ones table on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: tens first, then ones, say the words, write the symbol. Leave the sums and the tens and ones words (★★) and the reasoning (★★★) until symbols are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>93 &gt; 39 and 62 &lt; 69. Shows: tens first, then ones when tens are the same.</li><li>9 tens is greater. Shows: compares tens and ones words.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>93 &gt; 39 and 62 &lt; 69. Shows: tens first, then ones when tens are the same.</li></ul>
 <h4>Show call</h4><p>Show 74 and 77. “Which is less? How do you know?” (74, because the tens are the same and 4 ones is less than 7 ones.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is greater than ___.” “___ is less than ___.” “___ is equal to ___.”</p><h4>Support</h4><p>A Tens | Ones table, a 0 to 100 line and rods and cubes on the tables.</p>""",

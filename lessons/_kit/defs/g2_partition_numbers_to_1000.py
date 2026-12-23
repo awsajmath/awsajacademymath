@@ -99,7 +99,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>The whole and a part swapped:</b> “The whole goes on top. The parts add up to the whole.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base-10 blocks and a part-whole mat on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: standard partition, part-whole model, addition. Leave the ★★★ problems until standard partitioning is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>518 = 500 + 10 + 8. Shows: partitions into values and writes the addition.</li><li>300. Shows: reads value from the place.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>518 = 500 + 10 + 8. Shows: partitions into values and writes the addition.</li></ul>
 <h4>Show call</h4><p>Show 538 = 500 + 3 + 8 in a part-whole model. “Is this correct? How do you know?” (False: the 3 is worth 30.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundreds, ___ tens and ___ ones.” “The ___ is worth ___.” “___ = ___ + ___ + ___.”</p><h4>Support</h4><p>Base-10 blocks, place value counters and a part-whole mat.</p>""",

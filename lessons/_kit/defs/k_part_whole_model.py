@@ -125,7 +125,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Turn a real laminated model so the whole is not on top and ask again: “Where is the whole?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a laminated part-whole model and counters on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: name whole and parts, complete one model, say the stem. Leave the turned models and the “3 ways” / find-the-mistake problems until one model is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 5: the whole is 8. Shows: reads the model, says the stem.</li><li>The whole is 6: 2 different models (1 and 5, 4 and 2, 6 and 0...). Shows: finds more than one split.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Parts 3 and 5: the whole is 8. Shows: reads the model, says the stem.</li></ul>
 <h4>Show call</h4><p>Show a model with the whole at the bottom (6 and 3 on top, 9 below): “Where is the whole? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“___ is a part. ___ is a part. The whole is ___.” “___ is the whole.”</p><h4>Support</h4><p>Counters on the tables. Students can put real counters in the printed circles before they draw or write.</p>""",

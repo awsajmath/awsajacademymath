@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Look inside the shape at each corner.",
-   "ask": "What is the name of each angle?",
+   "say": "Acute means less than a right angle.",
+   "ask": "Is this angle less than a right angle?",
    "look_for": {
-    "right": "A right, B obtuse, C acute, D right",
-    "mistake": "Names the angle outside the shape."
+    "right": "A and C",
+    "mistake": "Circles the angle with the longest lines."
    }
   },
   {

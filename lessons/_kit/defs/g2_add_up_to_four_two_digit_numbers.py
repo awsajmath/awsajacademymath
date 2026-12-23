@@ -113,7 +113,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Skips a number:</b> “Touch each number as you add it.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 out.</p>
 <h4>Skip if overloaded</h4><p>Protect: three numbers with no new ten. Leave the ★★★ problems until the new ten is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>34 + 12 + 21 + 23 = 90. Shows: four numbers, ones make exactly 10.</li><li>19 + 11 + 36 = 66. Shows: finds a 10 in the ones.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>34 + 12 + 21 + 23 = 90. Shows: four numbers, ones make exactly 10.</li></ul>
 <h4>Show call</h4><p>Show a student's 72 for 27 + 13 + 42. “What happened to the ones?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Tens: ___. Ones: ___. ___ + ___ = ___.” “___ and ___ make 10.”</p><h4>Support</h4><p>Base 10 rods and cubes, ten frames and coins.</p>""",

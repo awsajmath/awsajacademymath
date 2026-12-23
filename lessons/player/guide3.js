@@ -91,11 +91,12 @@
   }
   const own = (host, sel) => [...host.querySelectorAll(sel)].filter(x => !x.closest('.gsplit, .gsupport, .gpart, .g3') && (!host.matches('.gq') || x.closest('.gq') === host));
   function noteParts(host) {
-    const D = { point: '', say: [], student: [], steps: [], watch: [], stu: '' };
+    const D = { point: '', say: [], tell: [], student: [], steps: [], watch: [], stu: '' };
     if (host.querySelector('.tws')) {
       D.point = own(host, '.tws-pt').map(e => txt(e).replace(/^(The Essential )?Point:\s*/i, '')).join(' ');
       D.say = own(host, '.tws-say').map(txt);
-      D.student = own(host, '.tws-st').map(e => txt(e).replace(/^Students say:\s*/i, ''));
+      D.tell = own(host, '.tws-tell').map(e => txt(e).replace(/^Tell students:\s*/i, ''));
+      D.student = own(host, '.tws-st:not(.tws-tell)').map(e => txt(e).replace(/^Students say:\s*/i, ''));
       D.steps = own(host, '.tws-step').map(txt);
       D.watch = own(host, '.tws-wt').map(e => { const t = txt(e).replace(/^Watch for:\s*/i, ''), m = t.split(/\s*\bSay:\s*/);
         return { mis: m[0].trim(), say: (m[1] || '').trim() }; });
@@ -108,7 +109,7 @@
         const sub = txt(g.querySelector('.gsub')).replace(/:\s*$/, ''), c = g.cloneNode(true); c.querySelectorAll('.gsub').forEach(x => x.remove());
         const t = txt(c), lis = [...c.querySelectorAll('li')].map(txt);
         if (k === 'pt') D.point += (D.point ? ' ' : '') + t;
-        else if (k === 'say') (/students/i.test(sub) ? D.student : D.say).push(t);
+        else if (k === 'say') (/^tell students/i.test(sub) ? D.tell : /students/i.test(sub) ? D.student : D.say).push(t);
         else if (k === 'do' && !sub) D.steps.push(...(lis.length ? lis : [t]));
         else if (k === 'watch') (lis.length ? lis : [t]).forEach(w => { const m = w.split(/\s*(?:Response:|\bSay:)\s*/i);
           if (m.length > 1) D.watch.push({ mis: m[0].trim(), say: m.slice(1).join(' ').trim() });
@@ -138,7 +139,7 @@
     // the number sentences come from the words only: a picture's labels (an area model's 30, 1, 10, 2) read as text made
     // "What is 31 x 12. x 30110231 x 12?" (S4, Tim 10 Dec)
     // and the answer boxes' digits; each part of the slide is read apart ("31 × 12." then the boxes, never "12.300")
-    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis').forEach(x => x.remove());
+    const w = c.cloneNode(true); w.querySelectorAll('svg, canvas, img, figure, .vis, .pic, .pvis, .ymini, .ylist .a, li > .a').forEach(x => x.remove());
     w.querySelectorAll('.jbox, .kd.ans, .box').forEach(x => { x.textContent = ' □ '; });
     w.querySelectorAll('div, p, li, br').forEach(x => x.after(' '));
     const wt = txt(w).replace(/[−–]/g, '-'), EX = '\\d[\\d,.]*\\s*(?:[+\\-×÷x*]\\s*\\d[\\d,.]*\\s*)+';
@@ -159,13 +160,53 @@
     const cw = host.querySelector('.np-cw'); return cw ? txt(cw).replace(/^Correct when:\s*/i, '') : '';
   }
 
+  /* ---------- a slide with several problems, one picked (final audit, 23 Dec) ----------
+     The written lines are one set for the whole slide ("What comes after 20 when we count in 10s?", "5: 30 · 6: ... · 7: 16",
+     "Box 4: says 14"), so with Check 7 on screen the Guide asked Check 5's question. Now the picked problem gets its own part:
+     its answer and its mistake by their number, and the question only when it fits this problem best; else the lines made from
+     this problem's own note (already in L) stay. SAY is for the whole slide ("Let's check each box together.") and stays. */
+  const STOP = new Set('what which many much how the are you does did have has can with from this that there they number answer when where'.split(' '));
+  const bagOf = t => { const o = String(t || '').toLowerCase().replace(/(\d),(?=\d{3})/g, '$1');
+    return new Set([...(o.match(/\d+(?:\.\d+)?/g) || []), ...(o.match(/[a-z]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.replace(/s$/, ''))]); };
+  const EXPR = /\d[\d,.]*(?:\s*[+\-−–×÷x*]\s*\d[\d,.]*)+/g, exOf = t => (String(t || '').match(EXPR) || []).map(e => e.replace(/[−–]/g, '-').replace(/[x*]/g, '×').replace(/[\s,]|[.,]$/g, ''));
+  // the one problem the question is about, -1 when none or more than one fits best. The same sum counts most, then its numbers, then its words
+  function askOwner(ask, cells) {
+    const A = [...bagOf(ask)], E = exOf(ask); if (!A.length || cells.length < 2) return -1;
+    const sc = cells.map(c0 => { const c = c0.cloneNode(true); c.querySelectorAll('.answer, .aval, .kd, .badge, style, script').forEach(x => x.remove());
+      const t = txt(c), B = bagOf(t), X = exOf(t);
+      return A.reduce((n, w) => n + (B.has(w) ? (/\d/.test(w) ? 2 : 1) : 0), 0) + (E.some(e => X.includes(e)) ? 6 : 0); });
+    const m = Math.max(...sc); return m >= 2 && sc.filter(x => x === m).length === 1 ? sc.indexOf(m) : -1;
+  }
+  function mineOnly(L, H, k, D) {
+    const cell = (P.probs ? P.probs() : [])[k], num = cell ? (txt(cell.querySelector('.badge, .num')).match(/\d+/) || [])[0] || String(k + 1) : String(k + 1);
+    const lf = H.look_for || {}, part = String(lf.right || '').split(/\s+·\s+(?=(?:Box |Problem )?\d+:\s)/i).find(x => new RegExp('^(?:Box |Problem )?' + num + ':\\s', 'i').test(x));
+    if (H.say) L.say = H.say;
+    // this slide's question, else the one written for the same problems on the answers slide (or the slide before it)
+    const cells = P.probs ? P.probs() : [], cur = N().cur(), sec = i => ((P.slides || [])[i] || { dataset: {} }).dataset.sec;
+    const near = [cur + 1, cur - 1].filter(i => sec(i) === sec(cur) && P.slides[i].querySelectorAll('.badge').length === P.slides[cur].querySelectorAll('.badge').length).map(i => HAND[i + 1]);
+    const mine = [H, ...near].find(e => e && e.ask && askOwner(e.ask, cells) === k);
+    if (mine) { L.ask = mine.ask; L.askFrom = 'hand'; }
+    L.ask = L.ask.replace(/(\d) - (?=\d)/g, '$1 − ');
+    if (part) { L.ok = part.replace(/^[^:]*:\s*/, ''); L.ok2 = ''; L.okFrom = 'hand'; }
+    else if (!L.ok && lf.right) { L.ok = lf.right; L.okFrom = 'hand'; }
+    const m = String(lf.mistake || '').match(/^(?:Box |Problem |For )?(\d+)(?: stars?)?[:,]\s*(.+)$/i);
+    if (m && m[1] === num && !/star/i.test(lf.mistake.slice(0, 14))) L.no = m[2].charAt(0).toUpperCase() + m[2].slice(1);
+    else if (!m && !L.no && lf.mistake) L.no = lf.mistake;
+    L.hand = true;
+  }
+
   /* ---------- the three lines ---------- */
+  const CHECKING = /^(mark your (own )?work|check your answers|check each box|let.s check (our|your|each)|tick each answer you got)/i;
+  const NO_FILL = /^(guesses without looking at the picture|answers without counting or checking|skips a step: read, circle, draw, write, solve)\.?$/i, ASK_FILL = /^what (is (the|your) answer( to problem \d+)?|do (you|we) do first)\?$/i;
+  const answersSlide = sl => /\banswers\b/i.test(txt(sl.querySelector('.bar > span, .bar, h1, h2'))) || !!sl.querySelector('.acell, .ylist .a');
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
     const L = { say: '', ask: '', askFrom: '', ok: '', ok2: '', okFrom: '', no: '' };
     // SAY: the teacher words (a sentence that is not a question), else The Essential Point, first sentence
     const sayS = D.say.flatMap(sentences).filter(s => !isQ(s));
-    L.say = sayS[0] || sentences(D.point)[0] || '';
+    // no teacher words: what the note tells students; on a problem they do alone never the Point ("15 groups of 0 = 0." is the answer)
+    const sl0 = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, alone = !!sl0 && /^(You Do|Exit|Extra)/.test(sl0.dataset.sec || '') && !answersSlide(sl0);
+    L.say = sayS[0] || D.tell.filter(s => s.length < 110)[0] || D.tell.flatMap(sentences)[0] || (alone ? 'Now try this one on your own.' : sentences(D.point)[0]) || '';
     // ASK: a question in the teacher words, the Watch for Say, the slide's question
     const qs = [...D.say, ...D.watch.map(w => w.say)].flatMap(sentences).filter(isQ);
     const sq = sentences(S.q).filter(isQ);
@@ -186,8 +227,22 @@
     else if (full) { L.ok = '“' + full + '”'; L.okFrom = 'students'; }
     else { const cw = correctWhen(h.host); if (cw) { L.ok = cw; L.okFrom = 'np'; } else if (stu.length) { L.ok = '“' + stu[0] + '”'; L.okFrom = 'frame'; } }
     L.no = sentences((D.watch.find(w => w.mis) || {}).mis || '')[0] || '';
-    const H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
-    if (H) { const lf = H.look_for || {};
+    let H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
+    if (H && alone && CHECKING.test(H.say || '')) H = null;                   // lines of the answers slide on a problem not done yet
+    if (H) {                                                                  // a line that says nothing gives way to the note's own
+      const lf = Object.assign({}, H.look_for); H = Object.assign({}, H, { look_for: lf });
+      // a line written for another problem ("3: agrees with Bilal", "Which one is the line in problem 1?") on a slide with one problem
+      const nb = !h.multi && sl0 && sl0.querySelectorAll('.badge').length === 1 ? (txt(sl0.querySelector('.badge')).match(/\d+/) || [])[0] : '';
+      const other = x => { const m = /^(?:box |problem )?(\d+): (?!\d)|\b(?:in|for|to) (?:box |problem )?(\d+)(?=[:,?]|$)|\bproblem (\d+)\b/i.exec(x || ''), k = m && (m[1] || (/problem|box/i.test(m[0]) ? m[2] : '') || m[3]); return !!nb && !!k && k !== nb; };
+      if (L.no && (NO_FILL.test(lf.mistake || '') || other(lf.mistake))) lf.mistake = '';
+      if (L.askFrom && other(H.ask)) H.ask = '';
+      // the slide has more boxes than the line names ("QR 8" for QR 8; QR 0.08; QR 7.92): the slide's whole answer
+      if (lf.right && !h.multi && L.okFrom === 'answer' && L.ok.length > lf.right.length + 1 && L.ok.startsWith(lf.right) && /^\s*[;·,]/.test(L.ok.slice(lf.right.length))) lf.right = '';
+      if (/^(note|slide|made)$/.test(L.askFrom) && ASK_FILL.test(H.ask || '')) H.ask = '';
+    }
+    if (sl0 && answersSlide(sl0) && L.askFrom === 'steps' && h.multi) { L.ask = 'What did you get? How do you know?'; L.askFrom = 'made'; }
+    if (H && h.multi && h.picked) mineOnly(L, H, h.k, D);
+    else if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
@@ -402,7 +457,7 @@
         if (x.matches('.tws-stu')) return add('stu', [x], tag);
         if (x.matches('.tws-pan')) return add('stu', [x], tag, { unhide: true });
         if (x.matches('.tws-line')) {
-          const k = x.querySelector('.tws-say') ? 'say' : x.querySelector('.tws-st') ? 'students' : x.querySelector('.tws-do') ? 'steps' : x.matches('.tws-wl') ? 'watch' : 'stu';
+          const k = x.querySelector('.tws-say, .tws-tell') ? 'say' : x.querySelector('.tws-st') ? 'students' : x.querySelector('.tws-do') ? 'steps' : x.matches('.tws-wl') ? 'watch' : 'stu';
           return add(k, [x], tag);
         }
         if (txt(x)) add('stu', [x], tag);
@@ -594,7 +649,9 @@
     if (!idea.children.length) idea.remove();
     // Say + Teacher words + Students say (one box, Say big on top)
     let say = q('.g3-say');
-    [['Teacher words', C.say, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
+    // on the exit ticket the teacher words hold the answer: they are for after the tickets are in
+    const sl = slideMode() && N().cur ? (P.slides || [])[N().cur()] : null, exit = !!sl && sl.dataset.sec === 'Exit' && !answersSlide(sl);
+    [[exit ? 'After the exit ticket' : 'Teacher words', C.say, 'say'], ['Students say', C.students, 'students']].forEach(([n, items, k]) => {
       if (!items.length) return;
       if (!say) { say = document.createElement('div'); say.className = 'g3l g3-say'; say.innerHTML = '<span class="g3k">Say</span>'; idea.isConnected ? idea.after(say) : q('.g3th').after(say); }
       const d = sub(n, 'g3t-' + k); if (fill(k, d.lastChild, items, best)) say.appendChild(d); });
@@ -754,6 +811,9 @@
     if (bestUp) { const bh = secEl('best', true); bh.classList.add('g3own', 'g3besth'); bh.querySelector('.g3secb').remove(); top.before(bh); addCls(top, 'g3bestb'); }
     if (top && top.parentElement === gb) top.after(card); else if (gHead.parentElement === gb) gHead.after(card); else gb.insertBefore(card, gb.firstChild);
     const SUP = supHost();
+    // the Tell students line that is the SAY already shows once (put back on the next render)
+    C.say = C.say.map(it => { const els = it.els.filter(e => { const x = e.querySelector && e.querySelector('.tws-tell'), hide = x && norm2(txt(x)).replace(/^tell students /, '') === norm2(L.say);
+      if (hide) mv(e, document.createElement('div')); return !hide; }); return els.length ? Object.assign({}, it, { els }) : null; }).filter(Boolean);
     if (AP) { teachFill(card, C, best, top, bestUp, matH, L); supFill(SUP, C, best, label); finish(gb, card, top, guide, SUP, fk); return; }
     // the Guide part: Your groups, then each section switched on
     const up = document.createElement('div'); up.className = 'g3own g3up';

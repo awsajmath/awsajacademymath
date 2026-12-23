@@ -100,7 +100,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Forgets the rest (78 + 6 = 80):</b> “You used 2 of the 6. How many are left?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and number lines on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1-digit + 1-digit with ten frames, then the number line from 16. Leave 2-digit starts above 40 and the ★★★ until secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 + 5: bond 2, then 10 + 3 = 13. Shows: bridges through 10.</li><li>18 + 4 = 22. Shows: bridges to the next ten from a 2-digit start.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 + 5: bond 2, then 10 + 3 = 13. Shows: bridges through 10.</li></ul>
 <h4>Show call</h4><p>Show 47 ___ 39 + 7. “Which is greater? Do not work it out. How does making the ten help?” (39 + 1 = 40, so 39 + 7 is 46: 47 is greater.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“The bond to 10 for ___ is ___. Then I need to add ___ more.”</p><h4>Support</h4><p>Ten frames, counters, a bonds to 10 strip and number lines.</p>""",

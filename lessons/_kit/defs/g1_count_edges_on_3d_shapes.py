@@ -128,7 +128,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Only the edges in front (Luay: 9):</b> “Count the dashed edges too.”</li><li><b>Counting an edge twice:</b> sticker each edge, or count top, bottom, sides.</li><li><b>The outline taken for an edge (“a cylinder has 4 edges”):</b> “Do 2 surfaces meet there?”</li><li><b>Edge, face, vertex mixed up:</b> “An edge is a line. A vertex is a point. A face is flat.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Real solids on every table: cube, cuboid, square-based and triangle-based pyramid, cylinder, cone, sphere. Stickers or small dots of play dough to mark edges.</p>
 <h4>Skip if overloaded</h4><p>Protect: count a cube and a cuboid with a system, the sphere (0) and Huda's cube and cuboid. Leave Yousef's rule and the ordering task until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A triangular prism has 9 edges. Shows: counts with a system, including the dashed edges.</li><li>“All 3D shapes have an even number of edges”: false, the prism has 9. Shows: reasons with an example.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A triangular prism has 9 edges. Shows: counts with a system, including the dashed edges.</li></ul>
 <h4>Show call</h4><p>Hold up a real cylinder and a real cube with stickers on the front edges only: “How many edges have no sticker yet? Prove it.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“A ___ has ___ edges.” “A ___ and a ___ have the same number of edges.”</p><h4>Support</h4><p>Real solids, stickers, colored pencils to mark top, bottom and sides.</p>""",

@@ -105,7 +105,7 @@ L["guide"] = {
 <p>We Do 1 is partly worked: the 10s from 0 to 60 are labeled. Students count on to the arrow and write 80.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a 0 to 100 line and base 10 rods on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: label the 10s on a 0 to 100 line and read an arrow on a 10. Leave the lines that do not start at 0 (★★) and Badr (★★★) until 0 to 100 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>70 on a 0 to 100 line. Shows: reads the 10s.</li><li>60 on a 20 to 100 line. Shows: reads the start, does not assume 50.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>70 on a 0 to 100 line. Shows: reads the 10s.</li></ul>
 <h4>Show call</h4><p>Show a 0 to 100 line and a 20 to 100 line, both with an arrow in the middle. “Is each arrow on 50? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The start is ___. The end is ___.” “There are ___ intervals. Each one is worth 10.” “The arrow is pointing to ___.”</p><h4>Support</h4><p>A big 0 to 100 line and base 10 rods on the tables.</p>""",

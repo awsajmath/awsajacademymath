@@ -224,7 +224,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Is it 150 or 105?” Then drop to the 5s (15) and back to the 50s (150).</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep a track marked in 50s on the board.</p>
 <h4>Skip if overloaded</h4><p>Protect: count forwards and backwards in 50s on a track. Leave the ★★★ money and find-the-mistake problems until counting is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li><li>150 and 1,000. Shows: counts back, and counts past 950.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 100, 150, 200, 250, 300, 350, 400, 450. Shows: counts forwards in 50s and crosses each hundred.</li></ul>
 <h4>Show call</h4><p>Show 9 boxes of 50 pencils. “How many pencils? How did you count?” (450: 2 boxes make 100, so 8 boxes make 400, and 50 more.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“50 more than ___ is ___.” “50 less than ___ is ___.” “2 fifties make 100.”</p><h4>Support</h4><p>A number line marked in 50s to 1,000 and play 50 dh coins on the tables.</p>""",

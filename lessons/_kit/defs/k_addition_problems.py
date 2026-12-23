@@ -151,7 +151,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers on the ten frame first, then come back to the story.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, two-color counters and number lines on the tables. Read each story aloud, in short parts.</p>
 <h4>Skip if overloaded</h4><p>Protect: read, model and write one-step additions with the stem. Leave the two-step, “how many more” and ★★★ questions until one-step is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dawood has 5 stickers, Fatima has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li><li>6 on a bus, 2 more get on: 6 + 2 = 8. Shows: adds “now” and can use a bond.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Dawood has 5 stickers, Fatima has 3: 5 + 3 = 8. Shows: turns a story into a number sentence.</li></ul>
 <h4>Show call</h4><p>Show 8 + 1 = 9: “Tell me a story that matches this addition.” (Many stories are correct.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“First there are ___, then ___ more.” “___ plus ___ is equal to ___.” “There are ___ in all.”</p><h4>Support</h4><p>Ten frames, two-color counters, cubes and a 0 to 10 number line on the tables.</p>""",

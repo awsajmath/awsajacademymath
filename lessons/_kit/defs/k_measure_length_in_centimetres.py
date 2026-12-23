@@ -156,7 +156,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>End between marks:</b> “Nearer to 5 or 6? Nearer 5, so 5 cm.”</li><li><b>Compares by looks only:</b> “Read both numbers. Which is greater?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Real rulers on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: start on 0, read the end, write “___ cm”. Leave the nearest cm and the ★★★ reasoning until measuring whole cm from 0 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The straw is 11 cm: lines up 0 and reads the end.</li><li>B is longer: 8 cm is greater than 5 cm.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>The straw is 11 cm: lines up 0 and reads the end.</li></ul>
 <h4>Show call</h4><p>“The rectangle is 10 cm long.” Its left edge is on 1 and its right edge on 10. “True or false? How do you know?” (False: measure from 0. It is 9 cm long.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More problems are on the Extra Practice sheet.</p>
 <h4>Sentence stems</h4><p>“The start is lined up with 0 cm. The end is lined up with ___ cm. It is ___ cm long.” “___ is longer because ___ is greater than ___.”</p><h4>Support</h4><p>15 cm rulers, cubes and classroom objects to measure.</p>""",

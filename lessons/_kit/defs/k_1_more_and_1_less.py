@@ -96,7 +96,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “More or less: which way do we step?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Read every question aloud. Keep counters, ten frames and a 10 to 20 track on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1 more and 1 less with objects and the track, and both stems. Leave Yousef's number and the “1 less than ___ is 1 more than ___” problem until forward 1 more and 1 less is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 17 is 18, 1 less than 20 is 19. Shows: 1 more and 1 less across 20.</li><li>13 is 1 more than 12, 12 is 1 less than 13. Shows: uses both stems.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1 more than 17 is 18, 1 less than 20 is 19. Shows: 1 more and 1 less across 20.</li></ul>
 <h4>Show call</h4><p>“1 more than my number is 14. What is my number?” (13.) Then “1 less than my number is 15.” (16.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“1 more than ___ is ___.” “1 less than ___ is ___.” “___ is 1 more than ___.”</p><h4>Support</h4><p>Counters, ten frames and a number track 10 to 20 on the tables.</p>""",

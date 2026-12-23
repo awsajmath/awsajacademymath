@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “More to make 1: is it 0.4 or 0.94?” then prove it on the grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred grids on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 100 hundredths = 1 whole, find the missing hundredths on the grid. Leave the ★★★ problems until the grid bonds are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.34 + 0.66 = 1; 34/100 + 66/100 = 1. Shows: a hundredths bond as a decimal and a fraction.</li><li>Maha: 0.8 + 0.2 = 1, not 0.92. Shows: does not mix tenths and hundredths.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.34 + 0.66 = 1; 34/100 + 66/100 = 1. Shows: a hundredths bond as a decimal and a fraction.</li></ul>
 <h4>Show call</h4><p>Show a grid with 57 hundredths shaded. “How many more make 1? How do you know?” (0.43.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundredths + ___ hundredths = 1 whole.” “100 hundredths make 1 whole.”</p><h4>Support</h4><p>Hundred grids, a 100-bead rack and a hundred square for bonds to 100.</p>""",

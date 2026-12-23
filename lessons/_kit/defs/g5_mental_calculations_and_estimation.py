@@ -117,7 +117,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Forced choice: “Partition or round and adjust?” then “Why?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Strategy card and a number line on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: one addition strategy and rounding to estimate. Leave ★★★ until those are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>57 + 35 = 92 with a named strategy. Shows: chooses a mental strategy.</li><li>790 − 210 ≈ 600. Shows: rounds to estimate.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>57 + 35 = 92 with a named strategy. Shows: chooses a mental strategy.</li></ul>
 <h4>Show call</h4><p>“48 × 19 is less than 1,000. True or false? Estimate to decide.” (50 × 20 = 1,000. Both numbers were rounded up, so 48 × 19 is less: true.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I used ___ because ___.” “___ is close to ___, so ___.” “___ rounded to the nearest ___ is ___.” “I rounded ___ to ___, then adjusted by ___.”</p><h4>Support</h4><p>Strategy card, number line, hundred square.</p>""",
