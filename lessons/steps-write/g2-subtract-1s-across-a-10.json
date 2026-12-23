@@ -294,7 +294,8 @@
    "Not enough? It crosses a 10.",
    "Circle a, b and d."
   ],
-  "answer": "a) 95 − 8, b) 613 − 5 and d) 452 − 6 cross a 10."
+  "answer": "a) 95 − 8, b) 613 − 5 and d) 452 − 6 cross a 10.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 95 − 8", "b) 613 − 5", "c) 238 − 7", "d) 452 − 6"], {"per": 2}], ["tbl", [["", "95 − 8", "613 − 5", "238 − 7", "452 − 6"], ["ones we have", "5", "3", "8", "2"], ["ones we take", "8", "5", "7", "6"], ["enough?", "No", "No", "Yes", "No"]], {"hl": [[3, 1], [3, 2], [3, 4]]}]]}]
  },
  "youdo-4": {
   "goal": "We find: 254 − 7 = ?",
@@ -333,7 +334,7 @@
   "goal": "We find: how much money Omar has left.",
   "steps": [
    "The pen: 72 − 2 = 70, and 70 − 3 = 67.",
-   "The ruler: 67 − 4 = 63.",
+   "The ruler: find 67 − 4.",
    "So Omar has 63 dh left."
   ],
   "why": "Omar pays 2 times, and we take away both amounts.",
@@ -342,7 +343,8 @@
    "67 − 4 = 63.",
    "63 dirhams are left."
   ],
-  "answer": "Omar has 63 dh left."
+  "answer": "Omar has 63 dh left.",
+  "keep": [{"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 1], [70, 67, "−3", 1]], "m": {"72": "r", "67": "b"}, "l": [60, 65, 70]}], ["eq", "72 − 5 = 67", 38]]}, {"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 0], [70, 67, "−3", 0], [67, 63, "−4", 1]], "m": {"72": "r", "67": "b", "63": "?"}, "l": [60, 65, 70]}], ["eq", "67 − 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 60, 74, 1, {"j": [[72, 70, "−2", 0], [70, 67, "−3", 0], [67, 63, "−4", 0]], "m": {"72": "r", "67": "b", "63": "b"}, "l": [60, 65, 70]}], ["eq", "72 − 5 − 4 = {b:63} dh", 38]]}]
  },
  "youdo-7": {
   "goal": "We find: why 95 − 8 is not 93.",

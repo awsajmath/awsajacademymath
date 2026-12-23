@@ -406,7 +406,8 @@
     ["So fill the 3 empty boxes. Then write the rule.", {"k": "own", "marks": [["path", "M250,6 H450 V118 H250 Z", "y"], ["arrow", 470, 34, 470, 92, "r"], ["t", 500, 62, "× ?", "r", 24], ["t", 282, 92, "?", "r", 30], ["t", 350, 92, "?", "r", 30], ["t", 418, 92, "?", "r", 30]], "crop": [0, 0, 530, 124]}]
    ]
   },
-  "fill": ["4", "12", "20", "40"]
+  "fill": ["4", "12", "20", "40"],
+  "mid": {"4": [null, "40", "40", "40"]}
  },
  "wedo-3": {
   "goal": "We find: another rule that turns 5 into 15.",

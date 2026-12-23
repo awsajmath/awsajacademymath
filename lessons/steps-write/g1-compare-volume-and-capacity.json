@@ -301,7 +301,8 @@
    "Empty means nothing in it.",
    "B is empty."
   ],
-  "answer": "B is empty."
+  "answer": "B is empty.",
+  "keep": [3, 0, 1, 3]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the water in A and B.",
@@ -316,7 +317,8 @@
    "Same tanks, same height.",
    "Equal means the same amount."
   ],
-  "answer": "A = B."
+  "answer": "A = B.",
+  "keep": [0, 1, 2, 3]
  },
  "youdo-6": {
   "goal": "We find: the containers in order by capacity, smallest first.",
@@ -331,7 +333,9 @@
    "Capacity is the most it can hold.",
    "I start with the smallest."
   ],
-  "answer": "The order is B (spoon), C (cup), A (bucket)."
+  "answer": "The order is B (spoon), C (cup), A (bucket).",
+  "keep": [0, 0, 3, 3],
+  "box": ["B", "C", "A"]
  },
  "youdo-7": {
   "goal": "We decide: is each sentence true or false?",

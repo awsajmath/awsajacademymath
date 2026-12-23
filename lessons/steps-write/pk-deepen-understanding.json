@@ -1,18 +1,419 @@
 {
  "warm-1": {
-  "goal": "We find: the triangle. We circle it.",
+  "goal": "We find: the triangle.",
   "steps": [
    "Look at the 3 shapes.",
-   "Touch each corner once. Count the corners.",
-   "Find the shape with 3 corners.",
-   "So the triangle is at the top right. Circle it."
+   "Touch the corners. Which shape has 3?",
+   "So the triangle has 3 corners. Circle it."
   ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 sides and 3 corners.",
   "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "I circle the triangle."
+   "Touch: 1, 2, 3 corners.",
+   "This is a triangle."
   ],
-  "answer": "I circle the triangle at the top right."
+  "answer": "The red shape is the triangle.",
+  "pic": {
+   "fp": "9a5ese",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 362, 268]},
+    {"k": "own", "crop": [-4, -6, 362, 268], "marks": [["paint", "M60 21a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M132 21a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M132 93a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M60 93a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M285 17a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M330 96a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M240 96a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -6, 362, 268], "marks": [["paint", "M285 17a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M330 96a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["paint", "M240 96a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z", "y", 1], ["t", 290, 38, "1", "k", 28], ["t", 316, 84, "2", "k", 28], ["t", 264, 84, "3", "k", 28], ["path", "M240 -2h100a14 14 0 0 1 14 14v89a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-89a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: the number after 7, 8, 9.",
+  "steps": [
+   "Point and say: 7, 8, 9.",
+   "Step on 1 more. What number is next?",
+   "So the next number is 10."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "7, 8, 9, 10.",
+   "10 is next."
+  ],
+  "answer": "The next number is 10.",
+  "pic": {
+   "fp": "1n3tffc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -40, 350, 130], "marks": [["path", "M36 0Q79.0 -40 122 0M119.9 -7.7L122 0L114.2 -1.6", "o"], ["path", "M126 0Q168.0 -40 210 0M207.9 -7.7L210 0L202.2 -1.7", "o"]]},
+    {"k": "own", "crop": [-4, -40, 350, 130], "marks": [["path", "M36 0Q79.0 -40 122 0M119.9 -7.7L122 0L114.2 -1.6", "o"], ["path", "M126 0Q168.0 -40 210 0M207.9 -7.7L210 0L202.2 -1.7", "o"], ["path", "M214 0Q257.0 -40 300 0M297.9 -7.7L300 0L292.2 -1.6", "o"]]},
+    {"k": "own", "crop": [-4, -40, 350, 130], "marks": [["path", "M36 0Q79.0 -40 122 0M119.9 -7.7L122 0L114.2 -1.6", "o"], ["path", "M126 0Q168.0 -40 210 0M207.9 -7.7L210 0L202.2 -1.7", "o"], ["path", "M214 0Q257.0 -40 300 0M297.9 -7.7L300 0L292.2 -1.6", "o"], ["fill", 276, 14, 52, 56, "w"], ["t", 302, 45, "10", "b", 72]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at the sky. Which one is dark?",
+   "So the picture with the moon is night. Circle it."
+  ],
+  "why": "At night the sky is dark. We see the moon and stars.",
+  "say": [
+   "The sun is out: day.",
+   "The moon is out: night."
+  ],
+  "answer": "The picture on the right is night. We see the moon.",
+  "pic": {
+   "fp": "1kd466d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 358, 146]},
+    {"k": "own", "crop": [-8, -8, 358, 146], "marks": [["path", "M24 10h108a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"], ["path", "M210 10h108a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 358, 146], "marks": [["path", "M198 -2h132a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-132a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the ball under the table.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each ball. Which one is under?",
+   "So the ball on the right is under. Circle it."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "The ball is under the table."
+  ],
+  "answer": "The ball is under the table in the picture on the right.",
+  "pic": {
+   "fp": "11js6xy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 428, 178]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["oval", 74, 35, 48, 48], ["oval", 294, 96, 48, 48]]},
+    {"k": "own", "crop": [-6, -6, 428, 178], "marks": [["path", "M232 -2h172a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the plate with more marbles.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Match 1 marble to 1 marble. Which has extra?",
+   "So 5 is more than 3. Circle that plate."
+  ],
+  "why": "The plate with extra marbles has more.",
+  "say": [
+   "3 marbles and 5 marbles.",
+   "5 is more than 3."
+  ],
+  "answer": "The plate on the right has more marbles. It has 5.",
+  "pic": {
+   "fp": "17ar08j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 488, 178]},
+    [{"k": "own", "crop": [-6, -6, 488, 178], "h": 190}, {"k": "own", "crop": [0, 3000, 624, 160], "marks": [["paint", "M106 3032a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["line", 132, 3064, 132, 3096, "k"], ["paint", "M106 3128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "r", 1], ["paint", "M196 3032a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["line", 222, 3064, 222, 3096, "k"], ["paint", "M196 3128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "b", 1], ["paint", "M286 3032a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "g", 1], ["line", 312, 3064, 312, 3096, "k"], ["paint", "M286 3128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "g", 1], ["paint", "M376 3128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "y", 1], ["paint", "M466 3128a26 26 0 1 0 52 0a26 26 0 1 0 -52 0Z", "p", 1], ["t", 48, 3032, "left", "k", 26], ["t", 48, 3128, "right", "k", 26]]}],
+    {"k": "own", "crop": [-6, -6, 488, 178], "marks": [["t", 74, 66, "1", "k", 28], ["t", 113, 66, "2", "k", 28], ["t", 152, 66, "3", "k", 28], ["t", 324, 66, "1", "k", 28], ["t", 363, 66, "2", "k", 28], ["t", 402, 66, "3", "k", 28], ["t", 324, 100, "4", "k", 28], ["t", 363, 100, "5", "b", 36], ["path", "M262 -2h202a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-202a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how to show 4 in the boxes.",
+  "steps": [
+   "Look at the card. It says 4.",
+   "Color 1 box at a time. Count: 1, 2.",
+   "So stop at 4. Now 4 boxes are colored."
+  ],
+  "why": "1 box for each number we say.",
+  "say": [
+   "1, 2, 3, 4. Stop.",
+   "4 boxes show 4."
+  ],
+  "answer": "4 boxes are colored.",
+  "pic": {
+   "fp": "1q8u1ql",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -5.7, 246, 217.7], "marks": [["path", "M92 -1h54a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -5.7, 246, 217.7], "marks": [["paint", "M4 112h46v46h-46Z", "y", 1], ["paint", "M50 112h46v46h-46Z", "y", 1], ["t", 27.0, 135.0, "1", "k", 36], ["t", 73.0, 135.0, "2", "k", 36]]},
+    {"k": "own", "crop": [-4, -5.7, 246, 217.7], "marks": [["paint", "M4 112h46v46h-46Z", "y", 1], ["paint", "M50 112h46v46h-46Z", "y", 1], ["paint", "M96 112h46v46h-46Z", "y", 1], ["paint", "M142 112h46v46h-46Z", "y", 1], ["t", 27.0, 135.0, "1", "k", 36], ["t", 73.0, 135.0, "2", "k", 36], ["t", 119.0, 135.0, "3", "k", 36], ["t", 165.0, 135.0, "4", "b", 44]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many marbles the boat can hold.",
+  "steps": [
+   "Look. The boat floats with these marbles.",
+   "Put in 1 more marble. The boat sinks.",
+   "Go back. Count these marbles. How many?",
+   "So the boat can hold 4 marbles."
+  ],
+  "why": "With 1 more marble the boat sinks, so we count the marbles before that.",
+  "say": [
+   "The boat holds 4.",
+   "5 is too many."
+  ],
+  "answer": "The boat held 4 marbles before it sank.",
+  "pic": {
+   "fp": "gr3lam",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 726, 222], "marks": [["path", "M102 37h96a10 10 0 0 1 10 10v17a10 10 0 0 1 -10 10h-96a10 10 0 0 1 -10 -10v-17a10 10 0 0 1 10 -10Z", "y"], ["fill", 78, 182, 146, 28, "w"], ["t", 150, 194, "? marbles", "k", 22]]},
+    {"k": "own", "crop": [-4, -4, 726, 222], "marks": [["oval", 597, 48, 34, 34], ["fill", 78, 182, 146, 28, "w"], ["t", 150, 194, "? marbles", "k", 22]]},
+    {"k": "own", "crop": [-4, -4, 726, 222], "marks": [["t", 108.9, 26, "1", "k", 26], ["t", 136.3, 26, "2", "k", 26], ["t", 163.7, 26, "3", "k", 26], ["t", 191.1, 26, "? ", "o", 34], ["fill", 78, 182, 146, 28, "w"], ["t", 150, 194, "? marbles", "k", 22]]},
+    {"k": "own", "crop": [-4, -4, 726, 222], "marks": [["t", 108.9, 26, "1", "k", 26], ["t", 136.3, 26, "2", "k", 26], ["t", 163.7, 26, "3", "k", 26], ["t", 191.1, 26, "4", "b", 34], ["fill", 78, 182, 146, 28, "w"], ["t", 150, 194, "4 marbles", "b", 26]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: a boat that holds more.",
+  "steps": [
+   "Look. The small boat holds 4 marbles.",
+   "Make a big boat. How many marbles now?",
+   "So the big boat holds more. It holds 8."
+  ],
+  "why": "A big boat has more room.",
+  "say": [
+   "The small boat holds 4.",
+   "The big boat holds 8.",
+   "8 is more than 4."
+  ],
+  "answer": "A bigger boat holds more marbles.",
+  "pic": {
+   "fp": "cr93fv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["paint", "M354 -16h344v246h-344Z", "w", 1], ["t", 526.0, 107.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["fill", 466, 18, 126, 53, "w"], ["line", 399, 71, 661, 71, "k"], ["t", 528, 40, "?", "k", 50]]},
+    {"k": "own", "crop": [-6, -40, 710, 276.4], "marks": [["t", 120, 34, "4", "k", 36], ["t", 528, 4, "8", "b", 46], ["path", "M368 -28h318a14 14 0 0 1 14 14v230a14 14 0 0 1 -14 14h-318a14 14 0 0 1 -14 -14v-230a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Other answers are right too, for example a wider boat or a boat with higher sides. In class the number of marbles can be different."
+ },
+ "wedo-0": {
+  "goal": "We find: how many legs there are in all.",
+  "steps": [
+   "Count the hen's legs. How many?",
+   "Color 2 boxes. Now count the goat's legs.",
+   "Color 4 more boxes. How many in all?",
+   "So there are 6 legs in all."
+  ],
+  "why": "We color 1 box for each leg. Then we count the boxes.",
+  "say": [
+   "2 legs and 4 legs.",
+   "6 legs in all."
+  ],
+  "answer": "There are 6 legs in all.",
+  "pic": {
+   "fp": "iq2oad",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 328, 290], "marks": [["t", 53.8, 146, "1", "k", 26], ["t", 83, 146, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, -2, 328, 290], "marks": [["t", 53.8, 146, "1", "k", 26], ["t", 83, 146, "2", "k", 26], ["t", 214, 146, "1", "k", 26], ["t", 236, 146, "2", "k", 26], ["t", 263, 146, "3", "k", 26], ["t", 286, 146, "? ", "o", 34], ["paint", "M15 164h58v58h-58Z", "y", 1], ["paint", "M73 164h58v58h-58Z", "y", 1], ["t", 44.0, 193.0, "1", "k", 36], ["t", 102.0, 193.0, "2", "k", 36]]},
+    {"k": "own", "crop": [-4, -2, 328, 290], "marks": [["t", 53.8, 146, "1", "k", 26], ["t", 83, 146, "2", "k", 26], ["t", 214, 146, "1", "k", 26], ["t", 236, 146, "2", "k", 26], ["t", 263, 146, "3", "k", 26], ["t", 286, 146, "4", "k", 26], ["paint", "M15 164h58v58h-58Z", "y", 1], ["paint", "M73 164h58v58h-58Z", "y", 1], ["paint", "M131 164h58v58h-58Z", "o", 1], ["paint", "M189 164h58v58h-58Z", "o", 1], ["paint", "M247 164h58v58h-58Z", "o", 1], ["paint", "M15 222h58v58h-58Z", "o", 1], ["t", 44.0, 193.0, "1", "k", 36], ["t", 102.0, 193.0, "2", "k", 36], ["t", 160.0, 193.0, "3", "k", 36], ["t", 218.0, 193.0, "4", "k", 36], ["t", 276.0, 193.0, "5", "k", 36], ["t", 44.0, 251.0, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -2, 328, 290], "marks": [["t", 53.8, 146, "1", "k", 26], ["t", 83, 146, "2", "k", 26], ["t", 214, 146, "1", "k", 26], ["t", 236, 146, "2", "k", 26], ["t", 263, 146, "3", "k", 26], ["t", 286, 146, "4", "k", 26], ["paint", "M15 164h58v58h-58Z", "y", 1], ["paint", "M73 164h58v58h-58Z", "y", 1], ["paint", "M131 164h58v58h-58Z", "o", 1], ["paint", "M189 164h58v58h-58Z", "o", 1], ["paint", "M247 164h58v58h-58Z", "o", 1], ["paint", "M15 222h58v58h-58Z", "o", 1], ["t", 44.0, 193.0, "1", "k", 36], ["t", 102.0, 193.0, "2", "k", 36], ["t", 160.0, 193.0, "3", "k", 36], ["t", 218.0, 193.0, "4", "k", 36], ["t", 276.0, 193.0, "5", "k", 36], ["t", 44.0, 251.0, "6", "b", 44]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many ducks there are in all.",
+  "steps": [
+   "Count the ducks on the left. How many?",
+   "3 here. Count the right. How many?",
+   "2 there. Count them all. How many?",
+   "So there are 5 ducks in all."
+  ],
+  "why": "We put the 2 groups together and count them all.",
+  "say": [
+   "3 here and 2 there.",
+   "5 in all."
+  ],
+  "answer": "I can see 3 here and 2 there. There are 5 ducks in all.",
+  "pic": {
+   "fp": "m3xoon",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 528, 234], "marks": [["t", 77, 120, "1", "k", 34], ["t", 155, 120, "2", "k", 34], ["t", 77, 193, "? ", "o", 42]]},
+    {"k": "own", "crop": [-4, -2, 528, 234], "marks": [["t", 77, 120, "1", "k", 34], ["t", 155, 120, "2", "k", 34], ["t", 77, 193, "3", "k", 34], ["t", 326, 120, "1", "k", 34], ["t", 404, 120, "? ", "o", 42]]},
+    {"k": "own", "crop": [-4, -2, 528, 234], "marks": [["t", 77, 120, "1", "k", 34], ["t", 155, 120, "2", "k", 34], ["t", 77, 193, "3", "k", 34], ["t", 326, 120, "4", "k", 34], ["t", 404, 120, "? ", "o", 42]]},
+    {"k": "own", "crop": [-4, -2, 528, 234], "marks": [["t", 77, 120, "1", "k", 34], ["t", 155, 120, "2", "k", 34], ["t", 77, 193, "3", "k", 34], ["t", 326, 120, "4", "k", 34], ["t", 404, 120, "5", "b", 42]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the boat with the most marbles.",
+  "steps": [
+   "Count the marbles in each boat. How many?",
+   "Look at 3, 6 and 4. Which is the most?",
+   "So 6 is the most. Circle Mona's boat."
+  ],
+  "why": "6 is more than 3, and 6 is more than 4.",
+  "say": [
+   "3, 6, 4.",
+   "6 is the most."
+  ],
+  "answer": "Mona's boat has the most marbles. It has 6.",
+  "pic": {
+   "fp": "1430bex",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -32, 712, 232], "marks": [["t", 110, 8, "?", "k", 36], ["t", 350, 8, "?", "k", 36], ["t", 590, 8, "?", "k", 36]]},
+    {"k": "own", "crop": [-6, -32, 712, 232], "marks": [["t", 110, 8, "3", "k", 36], ["t", 350, 8, "6", "k", 36], ["t", 590, 8, "4", "k", 36]]},
+    {"k": "own", "crop": [-6, -32, 712, 232], "marks": [["t", 110, 8, "3", "k", 36], ["t", 350, 8, "6", "b", 42], ["t", 590, 8, "4", "k", 36], ["path", "M248 -24h204a14 14 0 0 1 14 14v191a14 14 0 0 1 -14 14h-204a14 14 0 0 1 -14 -14v-191a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many legs there are in all.",
+  "steps": [
+   "Look at the fish. How many legs?",
+   "0 legs. Now count the hen's legs.",
+   "So there are 2 legs in all. Color 2."
+  ],
+  "why": "A fish has no legs. 0 means none.",
+  "say": [
+   "The fish has 0 legs.",
+   "The hen has 2 legs.",
+   "2 legs in all."
+  ],
+  "answer": "There are 2 legs in all. The fish has 0 and the hen has 2.",
+  "pic": {
+   "fp": "1wxde85",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, -2, 320, 290], "marks": [["t", 68, 128, "0", "k", 36], ["t", 224, 146, "1", "k", 26], ["t", 253, 146, "2", "k", 26], ["paint", "M10 164h58v58h-58Z", "y", 1], ["paint", "M68 164h58v58h-58Z", "y", 1], ["t", 39.0, 193.0, "1", "k", 36], ["t", 97.0, 193.0, "2", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many marbles are in the boat.",
+  "steps": [
+   "Look at the marbles in the boat.",
+   "Touch each marble. Count. How many?",
+   "So there are 5 marbles. Circle 5."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "5 marbles."
+  ],
+  "answer": "There are 5 marbles.",
+  "pic": {
+   "fp": "xehbiy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 328, 288], "marks": [["path", "M92 41h136a10 10 0 0 1 10 10v16a10 10 0 0 1 -10 10h-136a10 10 0 0 1 -10 -10v-16a10 10 0 0 1 10 -10Z", "y"]]},
+    {"k": "own", "crop": [-4, -2, 328, 288], "marks": [["t", 102, 28, "1", "k", 30], ["t", 131, 28, "2", "k", 30], ["t", 160, 28, "3", "k", 30], ["t", 189, 28, "4", "k", 30], ["t", 218, 28, "? ", "o", 38]]},
+    {"k": "own", "crop": [-4, -2, 328, 288], "marks": [["t", 102, 28, "1", "k", 30], ["t", 131, 28, "2", "k", 30], ["t", 160, 28, "3", "k", 30], ["t", 189, 28, "4", "k", 30], ["t", 218, 28, "5", "b", 38], ["path", "M136 194h48a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many boxes to color for the legs.",
+  "steps": [
+   "Count the legs of 1 hen. How many?",
+   "Color 2 boxes. Count the next hen.",
+   "So color 2 more. 4 boxes are colored."
+  ],
+  "why": "We color 1 box for each leg.",
+  "say": [
+   "2 legs and 2 legs.",
+   "4 legs. 4 boxes."
+  ],
+  "answer": "4 boxes are colored. There are 4 legs.",
+  "pic": {
+   "fp": "1f6hyzr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 298, 276], "marks": [["t", 50, 138, "1", "k", 26], ["t", 77, 138, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, -2, 298, 276], "marks": [["t", 50, 138, "1", "k", 26], ["t", 77, 138, "2", "k", 26], ["t", 210, 138, "1", "k", 26], ["t", 237, 138, "? ", "o", 34], ["paint", "M5 152h56v56h-56Z", "y", 1], ["paint", "M61 152h56v56h-56Z", "y", 1], ["t", 33.0, 180.0, "1", "k", 36], ["t", 89.0, 180.0, "2", "k", 36]]},
+    {"k": "own", "crop": [-4, -2, 298, 276], "marks": [["t", 50, 138, "1", "k", 26], ["t", 77, 138, "2", "k", 26], ["t", 210, 138, "1", "k", 26], ["t", 237, 138, "2", "k", 26], ["paint", "M5 152h56v56h-56Z", "y", 1], ["paint", "M61 152h56v56h-56Z", "y", 1], ["paint", "M117 152h56v56h-56Z", "o", 1], ["paint", "M173 152h56v56h-56Z", "o", 1], ["t", 33.0, 180.0, "1", "k", 36], ["t", 89.0, 180.0, "2", "k", 36], ["t", 145.0, 180.0, "3", "k", 36], ["t", 201.0, 180.0, "4", "b", 44]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many boxes to color.",
+  "steps": [
+   "Touch each marble. Count. How many?",
+   "Color 1 box for each marble.",
+   "So color 6 boxes for the 6 marbles."
+  ],
+  "why": "1 box for each marble, so the numbers are the same.",
+  "say": [
+   "1, 2, 3, 4, 5, 6.",
+   "6 marbles. 6 boxes."
+  ],
+  "answer": "There are 6 marbles in all. 6 boxes are colored.",
+  "pic": {
+   "fp": "1mrzlc8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "? ", "o", 36]]},
+    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "? ", "o", 36], ["paint", "M384 39h56v56h-56Z", "y", 1], ["paint", "M440 39h56v56h-56Z", "y", 1], ["paint", "M496 39h56v56h-56Z", "y", 1], ["t", 412.0, 67.0, "1", "k", 32], ["t", 468.0, 67.0, "2", "k", 32], ["t", 524.0, 67.0, "3", "k", 32]]},
+    {"k": "own", "crop": [-4, -2, 676, 196], "marks": [["t", 93.5, 30, "1", "k", 28], ["t", 124.1, 30, "2", "k", 28], ["t", 154.7, 30, "3", "k", 28], ["t", 185.3, 30, "4", "k", 28], ["t", 215.9, 30, "5", "k", 28], ["t", 246.5, 30, "6", "b", 36], ["paint", "M384 39h56v56h-56Z", "y", 1], ["paint", "M440 39h56v56h-56Z", "y", 1], ["paint", "M496 39h56v56h-56Z", "y", 1], ["paint", "M552 39h56v56h-56Z", "y", 1], ["paint", "M608 39h56v56h-56Z", "y", 1], ["paint", "M384 95h56v56h-56Z", "y", 1], ["t", 412.0, 67.0, "1", "k", 32], ["t", 468.0, 67.0, "2", "k", 32], ["t", 524.0, 67.0, "3", "k", 32], ["t", 580.0, 67.0, "4", "k", 32], ["t", 636.0, 67.0, "5", "k", 32], ["t", 412.0, 123.0, "6", "b", 40]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the boat with the most marbles.",
+  "steps": [
+   "Count the marbles in each boat. How many?",
+   "Look at 3, 7 and 5. Which is the most?",
+   "So 7 is the most. Circle the middle boat."
+  ],
+  "why": "7 is more than 3, and 7 is more than 5.",
+  "say": [
+   "3, 7, 5.",
+   "7 is the most."
+  ],
+  "answer": "The boat in the middle has the most marbles. It has 7.",
+  "pic": {
+   "fp": "1booz1h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 318, 568], "marks": [["t", 258, 38, "?", "k", 38], ["t", 258, 224, "?", "k", 38], ["t", 258, 416, "?", "k", 38]]},
+    {"k": "own", "crop": [-6, -6, 318, 568], "marks": [["t", 254, 48, "3", "k", 38], ["t", 254, 234, "7", "k", 38], ["t", 254, 426, "5", "k", 38]]},
+    {"k": "own", "crop": [-6, -6, 318, 568], "marks": [["t", 254, 48, "3", "k", 38], ["t", 254, 234, "7", "b", 44], ["t", 254, 426, "5", "k", 38], ["path", "M12 188h282a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-282a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many fish there are in all.",
+  "steps": [
+   "Count the fish on the left. How many?",
+   "4 here. Count on. How many in all?",
+   "So there are 7 fish in all. Circle 7."
+  ],
+  "why": "We count both groups. The last number tells how many.",
+  "say": [
+   "4 here and 3 there.",
+   "7 in all."
+  ],
+  "answer": "There are 7 fish in all.",
+  "pic": {
+   "fp": "11cljg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, 8, 358, 232], "marks": [["t", 57, 79, "1", "k", 26], ["t", 110, 79, "2", "k", 26], ["t", 57, 120, "3", "k", 26], ["t", 110, 120, "4", "k", 26], ["t", 247, 79, "5", "k", 26], ["t", 300, 79, "6", "k", 26], ["t", 247, 120, "7", "b", 34], ["path", "M151 150h48a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

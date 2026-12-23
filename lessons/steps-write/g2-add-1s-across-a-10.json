@@ -290,7 +290,8 @@
    "254 + 6 = 260.",
    "Not 250. False."
   ],
-  "answer": "True. Then False, because 254 + 6 = 260."
+  "answer": "True. Then False, because 254 + 6 = 260.",
+  "keep": [{"k": "gk", "p": [["nl", 365, 375, 1, {"j": [[367, 370, "+3"], [370, 372, "+2"]], "m": {"367": "r", "372": "b"}, "l": [370]}], ["eq", "367 + 5 = 372", 34]]}, {"k": "gk", "p": [["nl", 249, 262, 1, {"j": [[254, 260, "+6"]], "m": {"254": "r", "260": "b"}, "l": [250]}], ["eq", "254 + 6 = 260", 34]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "367 + 5 = 372", 34], {"gap": 40}], ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "254 + 6 = 250", 34], {"gap": 40}]], ["eq", "254 + 6 = {b:260}", 30]]}]
  },
  "wedo-2": {
   "goal": "We decide: does only the ones digit change in 385 + 7?",
@@ -340,7 +341,8 @@
    "10 or more: it crosses.",
    "Circle a), c) and d)."
   ],
-  "answer": "a), c) and d) cross a 10. 62 + 3 does not."
+  "answer": "a), c) and d) cross a 10. 62 + 3 does not.",
+  "keep": [0, 1, 2, 3, 4]
  },
  "youdo-7": {
   "goal": "We find: 845 + 9, and why Luay is wrong.",

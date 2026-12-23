@@ -339,7 +339,7 @@
    "After 6 comes 8, not 9. 9 does not belong.",
    "5s: say 15, 20, 25, 30, 35.",
    "After 20 comes 25, not 26. 26 does not belong.",
-   "So circle 9 in the 2s and 26 in the 5s."
+   "So circle 9 and 26. 9 is not in the 2s. 26 is not in the 5s."
   ],
   "why": "9 is not in the 2s count. 26 is not in the 5s count.",
   "say": [
@@ -348,7 +348,8 @@
    "9 does not belong.",
    "26 does not belong."
   ],
-  "answer": "9 does not belong in the 2s. 26 does not belong in the 5s."
+  "answer": "9 does not belong in the 2s. 26 does not belong in the 5s.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}, "l": 1}], ["trk", ["2", "4", "6", "9", "10"], {"now": 3}]]}, 2, {"k": "gk", "p": [["nl", 10, 35, 1, {"j": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]], "m": {}, "l": 5}], ["trk", ["15", "20", "26", "30", "35"], {"now": 2}]]}, {"k": "gk", "p": [["row", ["t", "2s"], ["trk", ["2", "4", "6", "9", "10"]], {"gap": 40}], ["row", ["t", "5s"], ["trk", ["15", "20", "26", "30", "35"]], {"gap": 40}]]}]
  },
  "youdo-8": {
   "goal": "We find: the numbers. Count in 10s from 37, forwards and backwards.",

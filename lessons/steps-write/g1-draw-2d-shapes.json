@@ -444,7 +444,8 @@
    "After means later.",
    "Now it is 6 o’clock."
   ],
-  "answer": "1 hour after 5 o’clock is 6 o’clock."
+  "answer": "1 hour after 5 o’clock is 6 o’clock.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", null, 0, {"lab": "?"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", 6, 0, {"lab": "6 o’clock"}], {"gap": 40}], ["eq", "1 hour after: {b:6 o’clock}", 28]]}]
  },
  "warm-2": {
   "goal": "We find: who is the shortest.",
@@ -459,6 +460,7 @@
    "Ali, Omar, Sara.",
    "Sara is the shortest."
   ],
-  "answer": "Sara is the shortest."
+  "answer": "Sara is the shortest.",
+  "keep": [0, 1, 1, {"k": "gk", "p": [["row", ["sh", [[30, 0], [70, 0], [70, 100], [30, 100]], {"c": "r", "lab": "Ali", "z": 120}], ["sh", [[30, 25], [70, 25], [70, 100], [30, 100]], {"c": "b", "lab": "Omar", "z": 120}], ["sh", [[30, 50], [70, 50], [70, 100], [30, 100]], {"c": "g", "lab": "Sara", "z": 120}]], ["eq", "shortest: {b:Sara}", 32]]}]
  }
 }

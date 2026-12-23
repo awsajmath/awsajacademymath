@@ -2,18 +2,470 @@
  "warm-2": {
   "goal": "We find: the square.",
   "steps": [
-   "Look at each shape.",
-   "Count the sides of each shape.",
-   "Find 4 straight sides, all the same length.",
-   "So the square is on the right. Circle it."
+   "Look at the 3 shapes.",
+   "Count the sides. Which shape has 4?",
+   "So this is the square. Circle it."
   ],
-  "why": "The shape on the right has 4 straight sides, all the same length, so it is a square.",
+  "why": "A square has 4 sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "The square is",
-   "on the right."
+   "4 sides, all the same.",
+   "This is the square."
   ],
-  "answer": "The square is on the right."
+  "answer": "The square is on the right. It has 4 sides, all the same.",
+  "pic": {
+   "fp": "1k1pd5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 452, 142]},
+    {"k": "own", "crop": [-6, -6, 452, 142], "marks": [["path", "M65 22L113 108L17 108Z", "o"], ["path", "M325 17h96v96h-96Z", "o"], ["t", 52, 68, "1", "k", 27.6], ["t", 78, 68, "2", "k", 27.6], ["t", 65, 94, "3", "k", 27.6], ["t", 373, 31, "1", "k", 27.6], ["t", 407, 66, "2", "k", 27.6], ["t", 373, 99, "3", "k", 27.6], ["t", 339, 66, "?", "k", 27.6]]},
+    {"k": "own", "crop": [-6, -6, 452, 142], "marks": [["path", "M325 17h96v96h-96Z", "o"], ["t", 373, 31, "1", "k", 27.6], ["t", 407, 66, "2", "k", 27.6], ["t", 373, 99, "3", "k", 27.6], ["t", 339, 66, "4", "b", 35.9], ["path", "M320 -2h106a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: the number after 4.",
+  "steps": [
+   "Point and say: 2, 3, 4.",
+   "Step 1 more. What comes after 4?",
+   "So 5 comes after 4."
+  ],
+  "why": "Each number is 1 more than the one before.",
+  "say": [
+   "2, 3, 4, 5.",
+   "5 comes after 4."
+  ],
+  "answer": "The next number is 5.",
+  "pic": {
+   "fp": "171a27d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 348, 134]},
+    {"k": "own", "crop": [-4, -46, 348, 134], "marks": [["path", "M212 -2Q257.0 -50 302 2M300.7 -5.9L302 2L294.4 -0.4", "o"], ["ring", 176, 0, 72, 84]]},
+    {"k": "own", "crop": [-4, -46, 348, 134], "marks": [["path", "M212 -2Q257.0 -50 302 2M300.7 -5.9L302 2L294.4 -0.4", "o"], ["fill", 274, 14, 56, 56, "w"], ["t", 301, 45, "5", "b", 89.7]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the plate with zero.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Look on each plate. Which has nothing?",
+   "So the plate on the right has zero. Circle it."
+  ],
+  "why": "Zero means nothing is there.",
+  "say": [
+   "Zero means nothing.",
+   "This plate has zero."
+  ],
+  "answer": "The plate on the right has zero.",
+  "pic": {
+   "fp": "1cvuld1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 538, 138]},
+    {"k": "own", "crop": [-4, -6, 538, 138], "marks": [["oval", 92, 34, 120, 58], ["oval", 368, 34, 120, 58]]},
+    {"k": "own", "crop": [-4, -6, 538, 138], "marks": [["path", "M343 -2h171a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-171a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "b"], ["t", 428, 67, "0", "b", 46.4]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Look at both sides. Which goes down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavy side goes down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 376, 212]},
+    {"k": "own", "crop": [-6, -2, 376, 212], "marks": [["oval", 2, 24, 144, 110], ["oval", 216, 102, 146, 78]]},
+    {"k": "own", "crop": [-6, -2, 376, 212], "marks": [["arrow", 288.8, 60, 288.8, 104, "b"], ["path", "M245 109h88a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the plate with 3 dots.",
+  "steps": [
+   "Look fast at the 2 plates.",
+   "Here are 2 dots. Which plate has 3?",
+   "So the plate on the right has 3. Circle it."
+  ],
+  "why": "We can see 3 dots fast. They look like a triangle.",
+  "say": [
+   "I see 3 dots.",
+   "I do not need to count."
+  ],
+  "answer": "The plate on the right has 3 dots.",
+  "pic": {
+   "fp": "1e5cyv0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 464, 206]},
+    {"k": "own", "crop": [-4, -4, 464, 206], "marks": [["ring", 103, 61, 72, 32], ["t", 139, 172, "2", "k", 40.3], ["t", 379, 172, "?", "k", 40.3]]},
+    {"k": "own", "crop": [-4, -4, 464, 206], "marks": [["path", "M314 -2h130a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "b"], ["t", 139, 172, "2", "k", 40.3], ["t", 379, 180, "3", "b", 48.4]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the whole of 4 and 1.",
+  "steps": [
+   "Look at the apples. See 2 parts.",
+   "4 and 1. How many in all?",
+   "So the whole is 5. Circle 5."
+  ],
+  "why": "The whole is all the apples together.",
+  "say": [
+   "4 and 1.",
+   "The whole is 5."
+  ],
+  "answer": "The whole is 5. The parts are 4 and 1.",
+  "pic": {
+   "fp": "1qxojvo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 336, 168]},
+    {"k": "own", "crop": [-4, -6, 336, 168], "marks": [["ring", 5, 0, 218, 55], ["ring", 272, 0, 52, 55], ["t", 114, 67, "4", "k", 40.9], ["t", 298, 67, "1", "k", 40.9]]},
+    {"k": "own", "crop": [-4, -6, 336, 168], "marks": [["ring", 5, 0, 218, 55], ["ring", 272, 0, 52, 55], ["t", 114, 67, "4", "k", 40.9], ["t", 298, 67, "1", "k", 40.9], ["path", "M192 75h38a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "2 red. How many yellow?",
+   "2 red, 3 yellow. How many in all?",
+   "So 2 and 3 make 5. 5 in all."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 2 red.",
+   "I see 3 yellow.",
+   "There are 5 in all."
+  ],
+  "answer": "I see 2 red and 3 yellow. There are 5 in all.",
+  "pic": {
+   "fp": "1sq65so",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 504, 195]},
+    {"k": "own", "crop": [-6, -6, 504, 195], "marks": [["ring", 3, 3, 186, 86], ["t", 96.0, 111, "2 red", "k", 37.1], ["ring", 203, 3, 286, 86], ["t", 346.0, 111, "? yellow", "k", 37.1]]},
+    {"k": "own", "crop": [-6, -6, 504, 195], "marks": [["ring", 3, 3, 186, 86], ["t", 96.0, 111, "2 red", "k", 37.1], ["ring", 203, 3, 286, 86], ["t", 346.0, 111, "3 yellow", "k", 37.1], ["path", "M9 131v10h474v-10", "k"], ["t", 246.0, 165, "?", "k", 49.5]]},
+    {"k": "own", "crop": [-6, -6, 504, 195], "marks": [["ring", 3, 3, 186, 86], ["t", 96.0, 111, "2 red", "k", 37.1], ["ring", 203, 3, 286, 86], ["t", 346.0, 111, "3 yellow", "k", 37.1], ["path", "M9 131v10h474v-10", "b"], ["t", 246.0, 165, "5", "b", 49.5]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "3 red. How many yellow?",
+   "3 red, 1 yellow. How many in all?",
+   "So 3 and 1 make 4. 4 in all."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 3 red.",
+   "I see 1 yellow.",
+   "There are 4 in all."
+  ],
+  "answer": "I see 3 red and 1 yellow. There are 4 in all.",
+  "pic": {
+   "fp": "14pl41f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 404, 195]},
+    {"k": "own", "crop": [-6, -6, 404, 195], "marks": [["ring", 3, 3, 286, 86], ["t", 146.0, 111, "3 red", "k", 46.3], ["ring", 303, 3, 86, 86], ["t", 338.0, 111, "? yellow", "k", 37.1]]},
+    {"k": "own", "crop": [-6, -6, 404, 195], "marks": [["ring", 3, 3, 286, 86], ["t", 146.0, 111, "3 red", "k", 46.3], ["ring", 303, 3, 86, 86], ["t", 338.0, 111, "1 yellow", "k", 37.1], ["path", "M9 131v10h374v-10", "k"], ["t", 196.0, 165, "?", "k", 61.8]]},
+    {"k": "own", "crop": [-6, -6, 404, 195], "marks": [["ring", 3, 3, 286, 86], ["t", 146.0, 111, "3 red", "k", 46.3], ["ring", 303, 3, 86, 86], ["t", 338.0, 111, "1 yellow", "k", 37.1], ["path", "M9 131v10h374v-10", "b"], ["t", 196.0, 165, "4", "b", 61.8]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the 2 parts of the pancakes.",
+  "steps": [
+   "Flip the pancakes. How many are light?",
+   "3 light. How many dark?",
+   "3 light, 2 dark. How many in all?",
+   "So 3 and 2 make 5. 5 in all."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 3 light.",
+   "I see 2 dark.",
+   "There are 5 in all."
+  ],
+  "answer": "I see 3 light and 2 dark. There are 5 in all.",
+  "pic": {
+   "fp": "hlav9h",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 484, 191.2]},
+    {"k": "own", "crop": [-6, -6, 484, 191.2], "marks": [["ring", 2.799999999999997, 2.799999999999997, 274.4, 82.4], ["t", 140.0, 107.2, "3 light", "k", 38.7], ["ring", 290.8, 2.799999999999997, 178.4, 82.4], ["t", 380.0, 107.2, "? dark", "k", 38.7]]},
+    {"k": "own", "crop": [-6, -6, 484, 191.2], "marks": [["ring", 2.799999999999997, 2.799999999999997, 274.4, 82.4], ["t", 140.0, 107.2, "3 light", "k", 38.7], ["ring", 290.8, 2.799999999999997, 178.4, 82.4], ["t", 380.0, 107.2, "2 dark", "k", 38.7], ["path", "M8.799999999999997 127.2v10h454.4v-10", "k"], ["t", 236.0, 161.2, "?", "k", 51.6]]},
+    {"k": "own", "crop": [-6, -6, 484, 191.2], "marks": [["ring", 2.799999999999997, 2.799999999999997, 274.4, 82.4], ["t", 140.0, 107.2, "3 light", "k", 38.7], ["ring", 290.8, 2.799999999999997, 178.4, 82.4], ["t", 380.0, 107.2, "2 dark", "k", 38.7], ["path", "M8.799999999999997 127.2v10h454.4v-10", "b"], ["t", 236.0, 161.2, "5", "b", 51.6]]}
+   ]
+  },
+  "note": "The parts can be different each time the student flips the pancakes. The whole is always 5."
+ },
+ "youdo-0": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "2 red. How many yellow?",
+   "2 red, 1 yellow. How many in all?",
+   "So 2 and 1 make 3. Circle 3."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 2 red.",
+   "I see 1 yellow.",
+   "There are 3 in all."
+  ],
+  "answer": "I see 2 red and 1 yellow. There are 3 in all.",
+  "pic": {
+   "fp": "1s8j91c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 274, 196]},
+    {"k": "own", "crop": [-6, -6, 274, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 167.2, 77.2], ["t", 86.0, 89.6, "2 red", "k", 33.0], ["ring", 182.4, 2.3999999999999986, 77.2, 77.2], ["t", 221.0, 89.6, "? yellow", "k", 33.0]]},
+    {"k": "own", "crop": [-6, -6, 274, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 167.2, 77.2], ["t", 86.0, 89.6, "2 red", "k", 33.0], ["ring", 182.4, 2.3999999999999986, 77.2, 77.2], ["t", 221.0, 89.6, "1 yellow", "k", 33.0]]},
+    {"k": "own", "crop": [-6, -6, 274, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 167.2, 77.2], ["t", 86.0, 89.6, "2 red", "k", 33.0], ["ring", 182.4, 2.3999999999999986, 77.2, 77.2], ["t", 221.0, 89.6, "1 yellow", "k", 33.0], ["path", "M112 103h38a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "3 red. How many yellow?",
+   "3 red, 2 yellow. How many in all?",
+   "So 3 and 2 make 5. Circle 5."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 3 red.",
+   "I see 2 yellow.",
+   "There are 5 in all."
+  ],
+  "answer": "I see 3 red and 2 yellow. There are 5 in all.",
+  "pic": {
+   "fp": "1s8j91c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 454, 196]},
+    {"k": "own", "crop": [-6, -6, 454, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 257.2, 77.2], ["t", 131.0, 89.6, "3 red", "k", 23.4], ["ring", 272.4, 2.3999999999999986, 167.2, 77.2], ["t", 356.0, 89.6, "? yellow", "k", 23.4]]},
+    {"k": "own", "crop": [-6, -6, 454, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 257.2, 77.2], ["t", 131.0, 89.6, "3 red", "k", 23.4], ["ring", 272.4, 2.3999999999999986, 167.2, 77.2], ["t", 356.0, 89.6, "2 yellow", "k", 23.4]]},
+    {"k": "own", "crop": [-6, -6, 454, 196], "marks": [["ring", 2.3999999999999986, 2.3999999999999986, 257.2, 77.2], ["t", 131.0, 89.6, "3 red", "k", 23.4], ["ring", 272.4, 2.3999999999999986, 167.2, 77.2], ["t", 356.0, 89.6, "2 yellow", "k", 23.4], ["path", "M280 103h38a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "1 red. How many yellow?",
+   "1 red, 3 yellow. How many in all?",
+   "So 1 and 3 make 4. 4 in all."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 1 red.",
+   "I see 3 yellow.",
+   "There are 4 in all."
+  ],
+  "answer": "I see 1 red and 3 yellow. There are 4 in all.",
+  "pic": {
+   "fp": "1sq65so",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-124, -2, 398, 212]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 50, 50, 36, 36], ["t", -62, 68, "1 red", "k", 43.9], ["path", "M122 50h36v108h-108v-36h72Z", "y"], ["t", -62, 140, "? yellow", "k", 43.9]]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 50, 50, 36, 36], ["t", -62, 68, "1 red", "k", 43.9], ["path", "M122 50h36v108h-108v-36h72Z", "y"], ["t", -62, 140, "3 yellow", "k", 43.9], ["path", "M212 48h10v112h-10", "k"], ["t", 248, 104, "?", "k", 65.8]]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 50, 50, 36, 36], ["t", -62, 68, "1 red", "k", 43.9], ["path", "M122 50h36v108h-108v-36h72Z", "y"], ["t", -62, 140, "3 yellow", "k", 43.9], ["path", "M212 48h10v112h-10", "b"], ["t", 248, 104, "4", "b", 65.8]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "1 red. How many yellow?",
+   "1 red, 4 yellow. How many in all?",
+   "So 1 and 4 make 5. 5 in all."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 1 red.",
+   "I see 4 yellow.",
+   "There are 5 in all."
+  ],
+  "answer": "I see 1 red and 4 yellow. There are 5 in all.",
+  "pic": {
+   "fp": "jfc4i9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-124, -2, 398, 212]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 86, 86, 36, 36], ["t", -62, 104, "1 red", "k", 43.9], ["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["t", -62, 146, "? yellow", "k", 43.9]]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 86, 86, 36, 36], ["t", -62, 104, "1 red", "k", 43.9], ["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["t", -62, 146, "4 yellow", "k", 43.9], ["path", "M212 48h10v112h-10", "k"], ["t", 248, 104, "?", "k", 65.8]]},
+    {"k": "own", "crop": [-124, -2, 398, 212], "marks": [["ring", 86, 86, 36, 36], ["t", -62, 104, "1 red", "k", 43.9], ["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["t", -62, 146, "4 yellow", "k", 43.9], ["path", "M212 48h10v112h-10", "b"], ["t", 248, 104, "5", "b", 65.8]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: groups, and how many dots in all.",
+  "steps": [
+   "Look fast. Which group do you see?",
+   "I see 4. How many more?",
+   "4 and 1. How many in all?",
+   "So 4 and 1 make 5. 5 in all."
+  ],
+  "why": "We can see small groups fast and put them together.",
+  "say": [
+   "I see 4 and 1.",
+   "There are 5 in all."
+  ],
+  "answer": "I see 4 and 1. There are 5 in all.",
+  "pic": {
+   "fp": "1oftlhy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-80, -2, 354, 212]},
+    {"k": "own", "crop": [-80, -2, 354, 212], "marks": [["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["t", -38, 68, "4", "k", 70.5]]},
+    {"k": "own", "crop": [-80, -2, 354, 212], "marks": [["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["ring", 86, 86, 36, 36], ["t", -38, 68, "4", "k", 70.5], ["t", -38, 122, "1", "k", 70.5], ["path", "M212 48h10v112h-10", "k"], ["t", 248, 104, "?", "k", 74.0]]},
+    {"k": "own", "crop": [-80, -2, 354, 212], "marks": [["oval", 51, 51, 34, 34], ["oval", 123, 51, 34, 34], ["oval", 51, 123, 34, 34], ["oval", 123, 123, 34, 34], ["path", "M86 68h36M140 86v36M122 140h-36M68 122v-36", "y"], ["ring", 86, 86, 36, 36], ["t", -38, 68, "4", "k", 70.5], ["t", -38, 122, "1", "k", 70.5], ["path", "M212 48h10v112h-10", "b"], ["t", 248, 104, "5", "b", 74.0]]}
+   ]
+  },
+  "note": "Other groups are right too, such as 2 and 3."
+ },
+ "youdo-1": {
+  "goal": "We find: how many dots there are in all.",
+  "steps": [
+   "Look fast. How many red?",
+   "2 red. How many yellow?",
+   "2 red, 2 yellow. How many in all?",
+   "So 2 and 2 make 4. Circle 4."
+  ],
+  "why": "We see 2 parts. We put them together.",
+  "say": [
+   "I see 2 red.",
+   "I see 2 yellow.",
+   "There are 4 in all."
+  ],
+  "answer": "I see 2 red and 2 yellow. There are 4 in all.",
+  "pic": {
+   "fp": "1s8j91c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-90, -4, 316, 262]},
+    {"k": "own", "crop": [-90, -4, 316, 262], "marks": [["ring", 66, 35, 88, 34], ["t", -34, 52, "2 red", "k", 31.9], ["ring", 66, 89, 88, 34], ["t", -34, 106, "? yellow", "k", 31.9]]},
+    {"k": "own", "crop": [-90, -4, 316, 262], "marks": [["ring", 66, 35, 88, 34], ["t", -34, 52, "2 red", "k", 31.9], ["ring", 66, 89, 88, 34], ["t", -34, 106, "2 yellow", "k", 31.9]]},
+    {"k": "own", "crop": [-90, -4, 316, 262], "marks": [["ring", 66, 35, 88, 34], ["t", -34, 52, "2 red", "k", 31.9], ["ring", 66, 89, 88, 34], ["t", -34, 106, "2 yellow", "k", 31.9], ["path", "M91 173h38a14 14 0 0 1 14 14v52a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-52a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: if the 2 plates have the same parts.",
+  "steps": [
+   "Look at both plates. How many red?",
+   "2 red and 2 red. How many yellow?",
+   "3 yellow and 3 yellow. Is it the same?",
+   "So yes, it is the same. 5 and 5."
+  ],
+  "why": "The dots moved, but the parts are the same.",
+  "say": [
+   "2 red and 3 yellow.",
+   "Both plates have 5.",
+   "Yes, the same."
+  ],
+  "answer": "Yes. Both plates have 2 red and 3 yellow. There are 5 on each plate.",
+  "pic": {
+   "fp": "1f1r6ny",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 418, 232]},
+    {"k": "own", "crop": [-6, -4, 418, 232], "marks": [["oval", 42.4, 42.4, 32, 32], ["oval", 103.6, 42.4, 32, 32], ["oval", 265.3, 73, 32, 32], ["oval", 331.6, 52.599999999999994, 32, 32], ["t", 45, 190, "2 red", "k", 29.9], ["t", 273, 190, "2 red", "k", 29.9], ["t", 127, 190, "? yellow", "k", 29.9], ["t", 355, 190, "? yellow", "k", 29.9]]},
+    {"k": "own", "crop": [-6, -4, 418, 232], "marks": [["oval", 42.4, 103.6, 32, 32], ["oval", 73, 103.6, 32, 32], ["oval", 103.6, 103.6, 32, 32], ["oval", 290.8, 42.4, 32, 32], ["oval", 306.1, 98.5, 32, 32], ["oval", 336.7, 98.5, 32, 32], ["t", 45, 190, "2 red", "k", 29.9], ["t", 273, 190, "2 red", "k", 29.9], ["t", 127, 190, "3 yellow", "k", 29.9], ["t", 355, 190, "3 yellow", "k", 29.9]]},
+    {"k": "own", "crop": [-6, -4, 418, 232], "marks": [["t", 45, 190, "2 red", "k", 29.9], ["t", 273, 190, "2 red", "k", 29.9], ["t", 127, 190, "3 yellow", "k", 29.9], ["t", 355, 190, "3 yellow", "k", 29.9], ["t", 203, 89, "=", "b", 74.6], ["t", 89, 215, "5", "b", 41.8], ["t", 317, 215, "5", "b", 41.8]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to color 1 red and 3 blue.",
+  "steps": [
+   "Here are 4 circles.",
+   "Color 1 circle red.",
+   "Now color 3 circles blue.",
+   "So 1 red and 3 blue make 4."
+  ],
+  "why": "We made 2 parts. All together there are 4.",
+  "say": [
+   "1 red and 3 blue.",
+   "There are 4 in all."
+  ],
+  "answer": "1 circle is red and 3 circles are blue. There are 4 in all.",
+  "pic": {
+   "fp": "tpxt04",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-94, -4, 348, 174]},
+    {"k": "own", "crop": [-94, -4, 348, 174], "marks": [["paint", "M8.2 39a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "r", 1], ["t", -48, 39, "1 red", "k", 43.0]]},
+    {"k": "own", "crop": [-94, -4, 348, 174], "marks": [["paint", "M8.2 39a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "r", 1], ["paint", "M96.2 39a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["paint", "M8.2 127a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["paint", "M96.2 127a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["t", -48, 39, "1 red", "k", 43.0], ["t", -48, 127, "3 blue", "k", 43.0]]},
+    {"k": "own", "crop": [-94, -4, 348, 174], "marks": [["paint", "M8.2 39a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "r", 1], ["paint", "M96.2 39a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["paint", "M8.2 127a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["paint", "M96.2 127a30.8 30.8 0 1 0 61.6 0a30.8 30.8 0 1 0 -61.6 0Z", "b", 1], ["t", -48, 39, "1 red", "k", 43.0], ["t", -48, 127, "3 blue", "k", 43.0], ["path", "M172 20h10v126h-10", "b"], ["t", 210, 83, "4", "b", 78.9]]}
+   ]
+  },
+  "note": "The student may color any 1 circle red and the other 3 blue."
+ },
+ "youdo-4": {
+  "goal": "We find: how to draw 2 red dots and 2 blue dots.",
+  "steps": [
+   "Here is an empty plate.",
+   "Draw 2 red dots.",
+   "Now draw 2 blue dots.",
+   "So 2 red and 2 blue make 4."
+  ],
+  "why": "Each color is 1 part. 2 and 2 is a double.",
+  "say": [
+   "2 red and 2 blue.",
+   "There are 4 in all."
+  ],
+  "answer": "The plate has 2 red dots and 2 blue dots. There are 4 in all.",
+  "pic": {
+   "fp": "1kwn7jp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-96, -2, 396, 240]},
+    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", -48, 86, "2 red", "k", 44.1]]},
+    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M72 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M132 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", -48, 86, "2 red", "k", 44.1], ["t", -48, 150, "2 blue", "k", 44.1]]},
+    {"k": "own", "crop": [-96, -2, 396, 240], "marks": [["paint", "M72 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M132 86a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M72 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M132 150a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", -48, 86, "2 red", "k", 44.1], ["t", -48, 150, "2 blue", "k", 44.1], ["path", "M242 56h10v124h-10", "b"], ["t", 276, 118, "4", "b", 69.3]]}
+   ]
+  },
+  "note": "The dots can be in other places on the plate."
  }
 }

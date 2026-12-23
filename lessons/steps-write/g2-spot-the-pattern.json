@@ -203,7 +203,7 @@
    "Hundreds: 3 and 3. Same.",
    "Tens: 1 and 3. Different.",
    "Ones: 5 and 5. Same.",
-   "So the tens digit changed."
+   "So circle tens. The tens digit changed."
   ],
   "why": "20 is 2 tens, and 1 ten + 2 tens = 3 tens.",
   "say": [
@@ -211,7 +211,8 @@
    "1 ten changed to 3 tens.",
    "The tens digit changed."
   ],
-  "answer": "The tens digit changed."
+  "answer": "The tens digit changed.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["pv", ["H", "T", "O"], [["3", "1", "5"], ["3", "3", "5"]], {"hl": 1, "names": ["315", "335"]}], ["opt", ["hundreds", "tens", "ones"], {}]]}]
  },
  "youdo-1": {
   "goal": "We find: 777 − 4, 777 − 40 and 777 − 400.",
@@ -228,7 +229,9 @@
    "777 − 40 = 737.",
    "777 − 400 = 377."
   ],
-  "answer": "777 − 4 = 773, 777 − 40 = 737 and 777 − 400 = 377."
+  "answer": "777 − 4 = 773, 777 − 40 = 737 and 777 − 400 = 377.",
+  "keep": [{"k": "gk", "p": [["eq", "7 − 4 = 3", 38], ["pv", ["Hundreds", "Tens", "Ones"], [["7", "7", "?"], ["7", "?", "7"], ["?", "7", "7"]], {"names": ["777 − 4", "777 − 40", "777 − 400"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "7", "3"], ["7", "?", "7"], ["?", "7", "7"]], {"hl": 2, "names": ["777 − 4", "777 − 40", "777 − 400"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "7", "3"], ["7", "3", "7"], ["?", "7", "7"]], {"hl": 1, "names": ["777 − 4", "777 − 40", "777 − 400"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "7", "3"], ["7", "3", "7"], ["3", "7", "7"]], {"hl": 0, "names": ["777 − 4", "777 − 40", "777 − 400"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["7", "7", "?"], ["7", "?", "7"], ["?", "7", "7"]], {"names": ["777 − 4", "777 − 40", "777 − 400"]}]]}],
+  "fill": ["3", "3", "3"]
  },
  "youdo-4": {
   "goal": "We find: the sums where only the tens digit changes.",
@@ -245,7 +248,8 @@
    "50 is 5 tens.",
    "Circle a and d."
   ],
-  "answer": "Only the tens digit changes in a) 352 + 30 and d) 614 + 50."
+  "answer": "Only the tens digit changes in a) 352 + 30 and d) 614 + 50.",
+  "keep": [{"k": "gk", "p": [["opt", [["a) 352 + 30", "now"], "b) 352 + 3", "c) 352 + 300", "d) 614 + 50"], {"per": 2}], ["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "2"], ["", "3", "0"], ["3", "8", "2"]], {"hl": 1, "names": ["352", "+ 30", "="]}]]}, {"k": "gk", "p": [["opt", ["a) 352 + 30", ["b) 352 + 3", "now"], "c) 352 + 300", "d) 614 + 50"], {"per": 2}], ["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "2"], ["", "", "3"], ["3", "5", "5"]], {"hl": 2, "names": ["352", "+ 3", "="]}]]}, {"k": "gk", "p": [["opt", ["a) 352 + 30", "b) 352 + 3", ["c) 352 + 300", "now"], "d) 614 + 50"], {"per": 2}], ["pv", ["Hundreds", "Tens", "Ones"], [["3", "5", "2"], ["3", "0", "0"], ["6", "5", "2"]], {"hl": 0, "names": ["352", "+ 300", "="]}]]}, {"k": "gk", "p": [["opt", ["a) 352 + 30", "b) 352 + 3", "c) 352 + 300", ["d) 614 + 50", "now"]], {"per": 2}], ["pv", ["Hundreds", "Tens", "Ones"], [["6", "1", "4"], ["", "5", "0"], ["6", "6", "4"]], {"hl": 1, "names": ["614", "+ 50", "="]}]]}, {"k": "gk", "p": [["opt", ["a) 352 + 30", "b) 352 + 3", "c) 352 + 300", "d) 614 + 50"], {"per": 2}], ["row", ["pv", ["H", "T", "O"], [["3", "5", "2"], ["3", "8", "2"]], {"hl": 1, "names": ["a)", ""]}], ["pv", ["H", "T", "O"], [["6", "1", "4"], ["6", "6", "4"]], {"hl": 1, "names": ["d)", ""]}], {"gap": 40}]]}]
  },
  "youdo-5": {
   "goal": "We decide: is 548 + 30 = 848?",
@@ -269,7 +273,7 @@
   "steps": [
    "Start at 482. 4 hundreds + 3 hundreds = 7 hundreds: 782.",
    "8 tens − 2 tens = 6 tens: 762.",
-   "2 ones + 7 ones = 9 ones: 769.",
+   "Add the ones: 2 ones + 7 ones.",
    "So we end at 769."
   ],
   "why": "Each step changes only 1 digit.",
@@ -278,7 +282,9 @@
    "782 − 20 = 762.",
    "762 + 7 = 769."
   ],
-  "answer": "The numbers are 782, 762 and 769. We end at 769."
+  "answer": "The numbers are 782, 762 and 769. We end at 769.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["", "", ""], ["", "", ""]], {"hl": 0, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["", "", ""]], {"hl": 1, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["7", "6", "?"]], {"hl": 2, "names": ["start", "+ 300", "− 20", "+ 7"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "8", "2"], ["7", "8", "2"], ["7", "6", "2"], ["?", "?", "?"]], {"names": ["start", "+ 300", "− 20", "+ 7"]}]]}],
+  "fill": ["7", "6", "9"]
  },
  "warm-2": {
   "goal": "We find: the other part of 90.",

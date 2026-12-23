@@ -1,18 +1,477 @@
 {
  "warm-3": {
-  "goal": "We find: the shape with 3 corners. We circle it.",
+  "goal": "We find: the shape with 3 corners.",
   "steps": [
    "Look at the 3 shapes.",
-   "Touch each corner once. Count the corners.",
-   "Find the shape with 3 corners.",
-   "So the triangle is in the middle. Circle it."
+   "Touch the corners. Which has 3?",
+   "So the triangle has 3 corners. Circle it."
   ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 straight sides and 3 corners.",
   "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "I circle the triangle."
+   "Count the corners.",
+   "1, 2, 3 corners.",
+   "It is a triangle."
   ],
-  "answer": "I circle the triangle in the middle."
+  "answer": "The triangle in the middle has 3 corners.",
+  "pic": {
+   "fp": "1tgnlu7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 360, 116]},
+    {"k": "own", "crop": [-6, -6, 360, 116], "marks": [["dot", 17, 19, "r"], ["dot", 83, 19, "r"], ["dot", 17, 85, "r"], ["dot", 83, 85, "r"], ["dot", 172, 20, "r"], ["dot", 136.5, 84, "r"], ["dot", 207.5, 84, "r"]]},
+    {"k": "own", "crop": [-6, -6, 360, 116], "marks": [["dot", 172, 20, "r"], ["dot", 136.5, 84, "r"], ["dot", 207.5, 84, "r"], ["path", "M131 0.5h82a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. How many?",
+   "So 3 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 fingers."
+  ],
+  "answer": "There are 3 fingers up.",
+  "pic": {
+   "fp": "19n2h3b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-20, -24, 156, 180]},
+    {"k": "own", "crop": [-20, -24, 156, 180], "marks": [["t", 33, 0, "1", "k", 34], ["t", 60, -9, "2", "k", 34], ["t", 89, 0, "?", "k", 34]]},
+    {"k": "own", "crop": [-20, -24, 156, 180], "marks": [["t", 33, 0, "1", "k", 34], ["t", 60, -9, "2", "k", 34], ["t", 89, 0, "3", "b", 42]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 1 more than 7.",
+  "steps": [
+   "Here are 7 counters and 1 more.",
+   "Put 1 more in. How many now?",
+   "So 7 and 1 more is 8. Circle 8."
+  ],
+  "why": "When we put in 1 more, we say the next number.",
+  "say": [
+   "7 and 1 more.",
+   "After 7 comes 8."
+  ],
+  "answer": "7 and 1 more is 8.",
+  "pic": {
+   "fp": "a11teu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 220, 230]},
+    {"k": "own", "crop": [-6, -4, 220, 230], "marks": [["fill", 86, 104, 36, 36, "w"], ["paint", "M91.8 64a12.2 12.2 0 1 0 24.4 0a12.2 12.2 0 1 0 -24.4 0Z", "g", 1], ["arrow", 104, 118, 104, 84], ["t", 24, 24, "1", "k", 28], ["t", 64, 24, "2", "k", 28], ["t", 104, 24, "3", "k", 28], ["t", 144, 24, "4", "k", 28], ["t", 184, 24, "5", "k", 28], ["t", 24, 64, "6", "k", 28], ["t", 64, 64, "7", "k", 28], ["t", 104, 64, "?", "k", 17]]},
+    {"k": "own", "crop": [-6, -4, 220, 230], "marks": [["fill", 86, 104, 36, 36, "w"], ["paint", "M91.8 64a12.2 12.2 0 1 0 24.4 0a12.2 12.2 0 1 0 -24.4 0Z", "g", 1], ["t", 24, 24, "1", "k", 28], ["t", 64, 24, "2", "k", 28], ["t", 104, 24, "3", "k", 28], ["t", 144, 24, "4", "k", 28], ["t", 184, 24, "5", "k", 28], ["t", 24, 64, "6", "k", 28], ["t", 64, 64, "7", "k", 28], ["t", 104, 64, "8", "b", 36], ["path", "M159 154h34a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the full jug.",
+  "steps": [
+   "Look at the 2 jugs.",
+   "Look at the water. Is it at the top?",
+   "So the jug on the left is full. Circle it."
+  ],
+  "why": "Full means the water comes up to the top.",
+  "say": [
+   "Look at the water.",
+   "It is at the top.",
+   "This jug is full."
+  ],
+  "answer": "The jug on the left is full.",
+  "pic": {
+   "fp": "ogf5fn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 372, 182]},
+    {"k": "own", "crop": [-8, -8, 372, 182], "marks": [["arrow", 62, 8, 62, 38], ["arrow", 253, 8, 253, 102]]},
+    {"k": "own", "crop": [-8, -8, 372, 182], "marks": [["path", "M11 -3h144a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-144a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. How many?",
+   "So there are 6 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "1qxqa3w",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 102, 102]},
+    {"k": "own", "crop": [-2, -2, 102, 102], "marks": [["paint", "M12.8 23.8a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 23.8a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M12.8 49a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 49a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M12.8 74.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 74.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 23.8, 23.8, "1", "k", 36], ["t", 74.2, 23.8, "2", "k", 36], ["t", 23.8, 49, "3", "k", 36], ["t", 74.2, 49, "4", "k", 36], ["t", 23.8, 74.2, "5", "k", 36], ["t", 74.2, 74.2, "?", "k", 36]]},
+    {"k": "own", "crop": [-2, -2, 102, 102], "marks": [["paint", "M12.8 23.8a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 23.8a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M12.8 49a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 49a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M12.8 74.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["paint", "M63.2 74.2a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "y", 1], ["t", 23.8, 23.8, "1", "k", 36], ["t", 74.2, 23.8, "2", "k", 36], ["t", 23.8, 49, "3", "k", 36], ["t", 74.2, 49, "4", "k", 36], ["t", 23.8, 74.2, "5", "k", 36], ["t", 74.2, 74.2, "6", "b", 44]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We decide: are the 2 dice the same?",
+  "steps": [
+   "Look at the 2 dice.",
+   "Count the dots on each. Same?",
+   "So 3 and 3 are the same. Circle yes."
+  ],
+  "why": "The same means as many dots on each dice.",
+  "say": [
+   "3 dots and 3 dots.",
+   "They are the same.",
+   "Yes!"
+  ],
+  "answer": "Yes, 3 and 3 are the same.",
+  "pic": {
+   "fp": "1eapxu3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 398, 102]},
+    {"k": "own", "crop": [-4, -6, 398, 102], "marks": [["paint", "M9.600000000000001 21.6a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M32 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M54.400000000000006 66.4a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 21.6, 21.6, "1", "k", 26], ["t", 44, 44, "2", "k", 26], ["t", 66.4, 66.4, "3", "k", 26], ["paint", "M121.6 21.6a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M144 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M166.4 66.4a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 133.6, 21.6, "1", "k", 26], ["t", 156, 44, "2", "k", 26], ["t", 178.4, 66.4, "?", "k", 16]]},
+    {"k": "own", "crop": [-4, -6, 398, 102], "marks": [["paint", "M9.600000000000001 21.6a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M32 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M54.400000000000006 66.4a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 21.6, 21.6, "1", "k", 26], ["t", 44, 44, "2", "k", 26], ["t", 66.4, 66.4, "3", "k", 26], ["paint", "M121.6 21.6a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M144 44a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M166.4 66.4a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["t", 133.6, 21.6, "1", "k", 26], ["t", 156, 44, "2", "k", 26], ["t", 178.4, 66.4, "3", "k", 26], ["oval", 222, 7, 74, 74, "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the first hand. How many?",
+   "2 fingers. How many on the next hands?",
+   "So 2 and 2 is a double."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "2 fingers and 2 fingers.",
+   "They are the same.",
+   "Double 2 is 4."
+  ],
+  "answer": "2 and 2 is a double. Double 2 is 4.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 500, 210]},
+    {"k": "own", "crop": [-4, -6, 500, 210], "marks": [["t", 58, 178, "2", "k", 44], ["t", 306, 178, "?", "k", 44], ["t", 432, 178, "?", "k", 44]]},
+    {"k": "own", "crop": [-4, -6, 500, 210], "marks": [["t", 58, 178, "2", "k", 44], ["t", 306, 178, "2", "b", 44], ["t", 432, 178, "2", "b", 44], ["path", "M257 -3h222a14 14 0 0 1 14 14v176a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-176a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the first group. How many?",
+   "1 banana. How many in the next group?",
+   "So 1 and 3 is not a double."
+  ],
+  "why": "A double is the same number again. 1 and 3 are not the same.",
+  "say": [
+   "1 banana and 3 bananas.",
+   "They are not the same.",
+   "Not a double."
+  ],
+  "answer": "1 and 3 is not a double.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 474, 140]},
+    {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "k", 40], ["t", 265, 107, "1", "k", 34], ["t", 347, 107, "2", "k", 34], ["t", 429, 107, "?", "k", 34]]},
+    {"k": "own", "crop": [-4, -4, 474, 140], "marks": [["t", 48, 112, "1", "b", 44], ["t", 347, 112, "3", "b", 44]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the numbers under the dice.",
+   "Look at the last dice. How many dots?",
+   "So 2 and 2 is a double."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "2 dots and 2 dots.",
+   "They are the same.",
+   "Double 2 is 4."
+  ],
+  "answer": "2 and 2 is a double. Double 2 is 4.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 490, 180]},
+    {"k": "own", "crop": [-8, -8, 490, 180], "marks": [["path", "M375 -3h78a18 18 0 0 1 18 18v78a18 18 0 0 1 -18 18h-78a18 18 0 0 1 -18 -18v-78a18 18 0 0 1 18 -18Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 490, 180], "marks": [["fill", 390, 112, 50, 46, "w"], ["t", 414, 138, "2", "b", 54], ["path", "M250 -5h209a14 14 0 0 1 14 14v142a14 14 0 0 1 -14 14h-209a14 14 0 0 1 -14 -14v-142a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the first dice. How many dots?",
+   "4 dots. How many on the next dice?",
+   "So 4 and 4 is a double."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "4 dots and 4 dots.",
+   "They are the same.",
+   "Double 4 is 8."
+  ],
+  "answer": "4 and 4 is a double. Double 4 is 8.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 490, 174]},
+    {"k": "own", "crop": [-8, -8, 490, 174], "marks": [["t", 54, 134, "4", "k", 44], ["t", 294, 134, "?", "k", 44], ["t", 414, 134, "?", "k", 44]]},
+    {"k": "own", "crop": [-8, -8, 490, 174], "marks": [["t", 54, 134, "4", "k", 44], ["t", 294, 134, "4", "b", 44], ["t", 414, 134, "4", "b", 44], ["path", "M250 -5h209a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-209a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the first dice. How many dots?",
+   "3 dots. How many on the next dice?",
+   "So 3 and 3 is a double."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "3 dots and 3 dots.",
+   "They are the same.",
+   "Double 3 is 6."
+  ],
+  "answer": "3 and 3 is a double. Double 3 is 6.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 490, 174]},
+    {"k": "own", "crop": [-8, -8, 490, 174], "marks": [["t", 54, 134, "3", "k", 44], ["t", 294, 134, "?", "k", 44], ["t", 414, 134, "?", "k", 44]]},
+    {"k": "own", "crop": [-8, -8, 490, 174], "marks": [["t", 54, 134, "3", "k", 44], ["t", 294, 134, "3", "b", 44], ["t", 414, 134, "3", "b", 44], ["path", "M250 -5h209a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-209a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the first pot. How many pencils?",
+   "3 pencils. How many in the next pots?",
+   "So 3 and 2 is not a double."
+  ],
+  "why": "A double is the same number again. 3 and 2 are not the same.",
+  "say": [
+   "3 pencils and 2 pencils.",
+   "They are not the same.",
+   "Not a double."
+  ],
+  "answer": "3 and 2 is not a double.",
+  "pic": {
+   "fp": "18kmwbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 434, 160]},
+    {"k": "own", "crop": [-6, -4, 434, 160], "marks": [["t", 50, 128, "3", "k", 44], ["t", 281, 128, "?", "k", 44], ["t", 383, 128, "?", "k", 44]]},
+    {"k": "own", "crop": [-6, -4, 434, 160], "marks": [["t", 50, 128, "3", "k", 44], ["t", 281, 128, "3", "b", 44], ["t", 383, 128, "2", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the 2 groups of fish.",
+   "Match them. Are the groups the same?",
+   "So 3 and 3 is a double. Circle thumbs up."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "3 fish and 3 fish.",
+   "They are the same.",
+   "It is a double."
+  ],
+  "answer": "3 and 3 is a double. Double 3 is 6.",
+  "pic": {
+   "fp": "ljpcly",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 266, 326]},
+    {"k": "own", "crop": [-6, -4, 266, 326], "marks": [["line", 50, 66, 50, 149, "n"], ["line", 128, 66, 128, 149, "n"], ["line", 206, 66, 206, 149, "n"], ["t", 50, 49, "1", "k", 26], ["t", 128, 49, "2", "k", 26], ["t", 206, 49, "3", "k", 26], ["t", 50, 167, "1", "k", 26], ["t", 128, 167, "2", "k", 26], ["t", 206, 167, "?", "k", 17]]},
+    {"k": "own", "crop": [-6, -4, 266, 326], "marks": [["line", 50, 66, 50, 149, "n"], ["line", 128, 66, 128, 149, "n"], ["line", 206, 66, 206, 149, "n"], ["t", 50, 49, "1", "k", 26], ["t", 128, 49, "2", "k", 26], ["t", 206, 49, "3", "k", 26], ["t", 50, 167, "1", "k", 26], ["t", 128, 167, "2", "k", 26], ["t", 206, 167, "3", "k", 26], ["oval", 33, 234, 84, 84, "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the 2 groups of strawberries.",
+   "Match them. Are the groups the same?",
+   "So 2 and 2 is a double. Circle thumbs up."
+  ],
+  "why": "A double is the same number again.",
+  "say": [
+   "2 strawberries and 2 strawberries.",
+   "They are the same.",
+   "It is a double."
+  ],
+  "answer": "2 and 2 is a double. Double 2 is 4.",
+  "pic": {
+   "fp": "ljpcly",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 200, 338]},
+    {"k": "own", "crop": [-6, -4, 200, 338], "marks": [["line", 53, 88, 53, 140, "n"], ["line", 136, 88, 136, 140, "n"], ["t", 53, 50, "1", "k", 26], ["t", 136, 50, "2", "k", 26], ["t", 53, 174, "1", "k", 26], ["t", 136, 174, "?", "k", 17]]},
+    {"k": "own", "crop": [-6, -4, 200, 338], "marks": [["line", 53, 88, 53, 140, "n"], ["line", 136, 88, 136, 140, "n"], ["t", 53, 50, "1", "k", 26], ["t", 136, 50, "2", "k", 26], ["t", 53, 174, "1", "k", 26], ["t", 136, 174, "2", "k", 26], ["oval", 0, 246, 84, 84, "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We decide: is it a double or not?",
+  "steps": [
+   "Look at the 2 groups of ducks.",
+   "Match them. Are the groups the same?",
+   "So 2 and 3 is not a double. Circle thumbs down."
+  ],
+  "why": "A double is the same number again. 2 and 3 are not the same.",
+  "say": [
+   "2 ducks and 3 ducks.",
+   "They are not the same.",
+   "It is not a double."
+  ],
+  "answer": "2 and 3 is not a double.",
+  "pic": {
+   "fp": "ljpcly",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 266, 326]},
+    {"k": "own", "crop": [-6, -4, 266, 326], "marks": [["line", 83, 76, 43, 150, "n"], ["line", 160, 76, 121, 150, "n"], ["t", 83, 58, "1", "k", 26], ["t", 160, 58, "2", "k", 26], ["t", 43, 176, "1", "k", 26], ["t", 121, 176, "2", "k", 26], ["t", 199, 176, "?", "k", 17]]},
+    {"k": "own", "crop": [-6, -4, 266, 326], "marks": [["line", 83, 76, 43, 150, "n"], ["line", 160, 76, 121, 150, "n"], ["t", 83, 58, "1", "k", 26], ["t", 160, 58, "2", "k", 26], ["t", 43, 176, "1", "k", 26], ["t", 121, 176, "2", "k", 26], ["t", 199, 176, "3", "k", 26], ["oval", 137, 234, 84, 84, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 cards with dots.",
+   "How many on each side? Same or not?",
+   "So 3 and 3 is the double. Point to it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 and 3 are the same.",
+   "2 and 4 are not.",
+   "3 and 3 is a double."
+  ],
+  "answer": "3 and 3 is the double. It is the card on the left.",
+  "pic": {
+   "fp": "21c0jb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 532, 168]},
+    {"k": "own", "crop": [-8, -8, 532, 168], "marks": [["t", 59, 138, "3", "k", 36], ["t", 169, 138, "3", "k", 36], ["t", 347, 138, "2", "k", 36], ["t", 457, 138, "4", "k", 36]]},
+    {"k": "own", "crop": [-8, -8, 532, 168], "marks": [["t", 59, 134, "3", "b", 36], ["t", 169, 134, "3", "b", 36], ["path", "M11 -3h206a14 14 0 0 1 14 14v129a14 14 0 0 1 -14 14h-206a14 14 0 0 1 -14 -14v-129a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Next, children show 4 fingers and 4 fingers: “Double 4 is 8.”"
+ },
+ "youdo-3": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 cards with dots.",
+   "How many on each side? Same or not?",
+   "So 2 and 2 is the double. Circle it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "2 and 2 are the same.",
+   "1 and 3 are not.",
+   "2 and 2 is a double."
+  ],
+  "answer": "2 and 2 is the double. It is the top card.",
+  "pic": {
+   "fp": "bxsf6s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -8, 208, 274]},
+    {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 113, "2", "k", 32], ["t", 139, 113, "2", "k", 32], ["t", 49, 242, "1", "k", 32], ["t", 139, 242, "3", "k", 32]]},
+    {"k": "own", "crop": [-10, -8, 208, 274], "marks": [["t", 49, 110, "2", "b", 32], ["t", 139, 110, "2", "b", 32], ["path", "M11 -3h166a14 14 0 0 1 14 14v99a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-99a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 pairs of dice.",
+   "How many on each? Which are the same?",
+   "So 4 and 4 is the double. Circle it."
+  ],
+  "why": "A double has the same number 2 times.",
+  "say": [
+   "4 and 3 are not the same.",
+   "4 and 4 are the same.",
+   "4 and 4 is a double."
+  ],
+  "answer": "4 and 4 is the double. It is the bottom pair.",
+  "pic": {
+   "fp": "bxsf6s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -8, 236, 296]},
+    {"k": "own", "crop": [-10, -8, 236, 296], "marks": [["t", 57, 125, "4", "k", 30], ["t", 159, 125, "3", "k", 30], ["t", 57, 264, "4", "k", 30], ["t", 159, 264, "4", "k", 30]]},
+    {"k": "own", "crop": [-10, -8, 236, 296], "marks": [["t", 57, 262, "4", "b", 30], ["t", 159, 262, "4", "b", 30], ["path", "M11 133h194a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-194a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Look. 3 apples and 3 more apples.",
+   "Count all the apples. How many?",
+   "So double 3 is 6. Circle 6."
+  ],
+  "why": "Double 3 is 3 and 3 more.",
+  "say": [
+   "3 and 3 more.",
+   "Count them all: 6.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6.",
+  "pic": {
+   "fp": "3ox0yj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 254, 328]},
+    {"k": "own", "crop": [-6, -4, 254, 328], "marks": [["t", 47, 50, "1", "k", 32], ["t", 121, 50, "2", "k", 32], ["t", 195, 50, "3", "k", 32], ["t", 47, 174, "4", "k", 32], ["t", 121, 174, "5", "k", 32], ["t", 195, 174, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -4, 254, 328], "marks": [["t", 47, 50, "1", "k", 32], ["t", 121, 50, "2", "k", 32], ["t", 195, 50, "3", "k", 32], ["t", 47, 174, "4", "k", 32], ["t", 121, 174, "5", "k", 32], ["t", 195, 174, "6", "b", 40], ["path", "M100 245h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

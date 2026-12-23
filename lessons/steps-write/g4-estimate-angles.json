@@ -229,7 +229,8 @@
     {"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]},
     [{"k": "frac", "items": [[1, 2, "1/2"], [3, 6, "3/6", "b"]]}, {"k": "cards", "items": ["2/6", "3/6", "4/6"], "now": [1]}]
    ]
-  }
+  },
+  "mid": {"2": ["3"]}
  },
  "ido-0": {
   "goal": "We find: the best estimate for the angle.",

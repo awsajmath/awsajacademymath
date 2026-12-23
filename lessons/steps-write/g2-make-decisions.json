@@ -97,14 +97,15 @@
    "“Altogether” asks for the whole.",
    "We know the parts.",
    "We put parts together to find the whole.",
-   "So we add."
+   "So we add: circle add +."
   ],
   "why": "Adding puts parts together to make the whole.",
   "say": [
    "The ? is the whole.",
    "Put parts together: add."
   ],
-  "answer": "We add."
+  "answer": "We add.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "whole: ?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["", [[6, "part: 6", "r"], [4, "part: 4", "b"]]]], {"top": "whole: ?"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "?"}], ["eq", "6 + 4 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "10"}], ["eq", "6 {b:+} 4 = {b:10}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "pre-1": {
   "goal": "We decide: add or subtract?",
@@ -112,14 +113,15 @@
    "The difference is the gap between 2 numbers.",
    "Line up the 2 bars. The gap is the extra part.",
    "Take the smaller number from the bigger number.",
-   "So we subtract."
+   "So we subtract: circle subtract −."
   ],
   "why": "The gap is what is left after we take away the smaller number.",
   "say": [
    "The ? is the gap.",
    "To find the gap: subtract."
   ],
-  "answer": "We subtract."
+  "answer": "We subtract.",
+  "keep": [{"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}], ["eq", "9 and 5: take 5 from 9", 30]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "4", "e"]]]], {}], ["eq", "9 {b:−} 5 = {b:4}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "wedo-1": {
   "goal": "We decide: + or − for each story.",
@@ -127,7 +129,7 @@
    "A: the ? is the whole. Put 34 and 25 together: add.",
    "B: 50 is the whole. Take away the 20 spent: subtract.",
    "C: the ? is the gap. Take 43 from 72: subtract.",
-   "So circle + for A, − for B and − for C."
+   "So circle A +, B − and C −."
   ],
   "why": "Add to find the whole. Subtract to find a part or a gap.",
   "say": [
@@ -135,7 +137,8 @@
    "B: part, subtract.",
    "C: gap, subtract."
   ],
-  "answer": "A is add. B is subtract. C is subtract."
+  "answer": "A is add. B is subtract. C is subtract.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["t", "34 and 25 altogether", "k", 26], ["opt", ["A +", "A −"], {}], {"gap": 20}], ["row", ["t", "50, spent 20", "k", 26], ["opt", ["B +", "B −"], {}], {"gap": 20}], ["row", ["t", "72 and 43, the gap", "k", 26], ["opt", ["C +", "C −"], {}], {"gap": 20}]]}]
  },
  "youdo-2": {
   "goal": "We decide: which number sentence finds how much more?",

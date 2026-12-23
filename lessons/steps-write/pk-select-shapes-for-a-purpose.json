@@ -1,18 +1,432 @@
 {
  "pre-0": {
-  "goal": "We find: the triangle. We circle it.",
+  "goal": "We find: the triangle.",
   "steps": [
-   "Look at each shape.",
-   "Touch each corner once. Count the corners.",
-   "Find the shape with 3 corners.",
-   "So the triangle is on the right. Circle it."
+   "Look at the 3 shapes.",
+   "Touch the corners. Which shape has 3?",
+   "So this is the triangle. Circle it."
   ],
-  "why": "It has 3 straight sides and 3 corners, so it is a triangle.",
+  "why": "A triangle has 3 sides and 3 corners.",
   "say": [
-   "A triangle has",
-   "3 sides, 3 corners.",
-   "I circle the triangle."
+   "Count the corners.",
+   "1, 2, 3.",
+   "It is a triangle."
   ],
-  "answer": "I circle the triangle on the right."
+  "answer": "The triangle is on the right.",
+  "pic": {
+   "fp": "165fg4t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 630, 146]},
+    {"k": "own", "crop": [-4, -6, 630, 146], "marks": [["dot", 77, 21, "r"], ["dot", 167, 21, "r"], ["dot", 167, 111, "r"], ["dot", 77, 111, "r"], ["dot", 547.5, 25, "r"], ["dot", 499, 107, "r"], ["dot", 596, 107, "r"]]},
+    {"k": "own", "crop": [-4, -6, 630, 146], "marks": [["path", "M489.5 0.5h116a14 14 0 0 1 14 14v103a14 14 0 0 1 -14 14h-116a14 14 0 0 1 -14 -14v-103a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 142, 142]},
+    {"k": "own", "crop": [-2, -2, 142, 142], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 40], ["t", 105.4, 32.6, "2", "k", 40], ["t", 32.6, 105.4, "3", "k", 40], ["t", 105.4, 105.4, "?", "k", 40]]},
+    {"k": "own", "crop": [-2, -2, 142, 142], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 40], ["t", 105.4, 32.6, "2", "k", 40], ["t", 32.6, 105.4, "3", "k", 40], ["t", 105.4, 105.4, "4", "b", 48]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many cars in all.",
+  "steps": [
+   "3 cars are here. 2 more come.",
+   "Count all the cars. How many?",
+   "So there are 5 cars."
+  ],
+  "why": "When more come, we count on.",
+  "say": [
+   "3 cars. 2 more come.",
+   "1, 2, 3, 4, 5.",
+   "5 cars."
+  ],
+  "answer": "There are 5 cars in all.",
+  "pic": {
+   "fp": "1wqgudn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 402, 206]},
+    {"k": "own", "crop": [-4, -4, 402, 206], "marks": [["t", 54, 97, "1", "k", 28], ["t", 140, 97, "2", "k", 28], ["t", 54, 180, "3", "k", 28], ["t", 355, 97, "4", "k", 28], ["t", 355, 182, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 402, 206], "marks": [["t", 54, 97, "1", "k", 28], ["t", 140, 97, "2", "k", 28], ["t", 54, 180, "3", "k", 28], ["t", 355, 97, "4", "k", 28], ["t", 355, 182, "5", "b", 36]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the longer ribbon.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "Look at the lines. Which ribbon sticks out?",
+   "So the red ribbon is longer. Circle it."
+  ],
+  "why": "The longer one sticks out at the ends.",
+  "say": [
+   "Look at the ends.",
+   "Red sticks out.",
+   "Red is longer."
+  ],
+  "answer": "The red ribbon is longer.",
+  "pic": {
+   "fp": "1uw7zr5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -8, 296, 176]},
+    {"k": "own", "crop": [-14, -8, 296, 176], "marks": [["line", 59, 28, 59, 162, "g"], ["line", 209, 28, 209, 162, "g"]]},
+    {"k": "own", "crop": [-14, -8, 296, 176], "marks": [["line", 59, 28, 59, 162, "g"], ["line", 209, 28, 209, 162, "g"], ["path", "M16 91h236a24 24 0 0 1 24 24v18a24 24 0 0 1 -24 24h-236a24 24 0 0 1 -24 -24v-18a24 24 0 0 1 24 -24Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Say the colors. Red, blue, red, blue, red.",
+   "Red, blue repeats. What comes after red?",
+   "So blue comes next. Circle blue."
+  ],
+  "why": "The part red, blue comes again and again.",
+  "say": [
+   "Red, blue, red, blue.",
+   "After red comes blue."
+  ],
+  "answer": "The blue circle comes next.",
+  "pic": {
+   "fp": "w3jd6p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 490, 216]},
+    {"k": "own", "crop": [-4, -6, 490, 216], "marks": [["path", "M15 -1h127a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-127a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"], ["path", "M183 -1h127a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-127a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "y"], ["paint", "M426 8h56v56h-56Z", "w", 1], ["t", 454, 36, "?", "k", 40]]},
+    {"k": "own", "crop": [-4, -6, 490, 216], "marks": [["paint", "M426 36a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z", "b", 1], ["path", "M281.6 99h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the big circle.",
+  "steps": [
+   "Look at the 3 circles.",
+   "Look at the lines. Which circle sticks out?",
+   "So the middle circle is big. Circle it."
+  ],
+  "why": "The big one takes up more space.",
+  "say": [
+   "Small, big, small.",
+   "This circle is big."
+  ],
+  "answer": "The big circle is in the middle.",
+  "pic": {
+   "fp": "zne5tm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 570, 170]},
+    {"k": "own", "crop": [-4, -8, 570, 170], "marks": [["line", 50, 46, 556, 46, "g"], ["line", 50, 106, 556, 106, "g"]]},
+    {"k": "own", "crop": [-4, -8, 570, 170], "marks": [["path", "M245.6 -3h130a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the square that does not belong.",
+  "steps": [
+   "Look at the 3 squares.",
+   "Look at 1 side of each. Which is small?",
+   "So the small square does not belong."
+  ],
+  "why": "It is the only small square.",
+  "say": [
+   "Look at the size.",
+   "This one is small.",
+   "It does not belong."
+  ],
+  "answer": "The small square does not belong because it is the only small one.",
+  "pic": {
+   "fp": "c3ucjz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -6, 508, 200]},
+    {"k": "own", "crop": [-10, -6, 508, 200], "marks": [["line", 8, 128, 78, 128, "g"], ["line", 124, 163, 264, 163, "g"], ["line", 308, 93, 393, 178, "g"]]},
+    {"k": "own", "crop": [-10, -6, 508, 200], "marks": [["path", "M11 47h64a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Other answers are right too: the orange square (the only orange one) or the turned square (the only turned one). Ask for the reason."
+ },
+ "ido-1": {
+  "goal": "We find: the shapes that do not belong.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Look at the colors. Which is different?",
+   "Blue does not belong. Which one has corners?",
+   "So the triangle also does not belong."
+  ],
+  "why": "Each one is different in 1 way.",
+  "say": [
+   "This one is blue.",
+   "This one has corners.",
+   "They do not belong."
+  ],
+  "answer": "The blue circle is the only blue one. The triangle is the only one with corners.",
+  "pic": {
+   "fp": "88sy8b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -8, 440, 208]},
+    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["paint", "M32 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b"], ["paint", "M188 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"], ["paint", "M354 180a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "g"]]},
+    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86], ["dot", 365, 44, "r"], ["dot", 320, 122, "r"], ["dot", 410, 122, "r"]]},
+    {"k": "own", "crop": [-10, -8, 440, 208], "marks": [["oval", 0, 40, 86, 86, "b"], ["path", "M323 31h84a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "The big circle is right too: it is the only big one. Any shape is right with a good reason."
+ },
+ "wedo-0": {
+  "goal": "We find: the shape that does not belong.",
+  "steps": [
+   "Look at the 4 shapes.",
+   "Look at the colors. Which is different?",
+   "So the red square does not belong."
+  ],
+  "why": "It is the only red shape.",
+  "say": [
+   "1 is red. 3 are blue.",
+   "Red does not belong."
+  ],
+  "answer": "The red square does not belong because it is the only red one.",
+  "pic": {
+   "fp": "ik66cr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 654, 190]},
+    {"k": "own", "crop": [-8, -6, 654, 190], "marks": [["paint", "M42 162a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "r", 1], ["paint", "M178 162a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b", 1], ["paint", "M334 162a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b", 1], ["paint", "M535 162a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z", "b", 1]]},
+    {"k": "own", "crop": [-8, -6, 654, 190], "marks": [["path", "M11 16h84a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "Other answers are right too: the turned square (the only turned one) or the rectangle (the only long one). Ask for the reason."
+ },
+ "wedo-1": {
+  "goal": "We find: the shape for the wheels.",
+  "steps": [
+   "The car needs 2 wheels.",
+   "Wheels roll. Which shape has no corners?",
+   "So the circle is the wheel. Circle it."
+  ],
+  "why": "A circle is round, so it can roll.",
+  "say": [
+   "A wheel is round.",
+   "A circle can roll."
+  ],
+  "answer": "The circle is the shape for the wheels.",
+  "pic": {
+   "fp": "3yd0ci",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 816, 166], "marks": [["oval", 28, 94.5, 58, 58], ["oval", 140, 94.5, 58, 58]]},
+    {"k": "own", "crop": [-6, -4, 816, 166], "marks": [["dot", 337, 43.5, "r"], ["dot", 407, 43.5, "r"], ["dot", 407, 113, "r"], ["dot", 337, 113, "r"], ["dot", 743.6, 46, "r"], ["dot", 707, 111, "r"], ["dot", 781, 111, "r"]]},
+    {"k": "own", "crop": [-6, -4, 816, 166], "marks": [["paint", "M32 123.5a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "n", 1], ["path", "M36.5 123.5a20.5 20.5 0 1 0 41.0 0a20.5 20.5 0 1 0 -41.0 0Z", "n"], ["path", "M43 123.5a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "n"], ["path", "M49.5 123.5a7.5 7.5 0 1 0 15.0 0a7.5 7.5 0 1 0 -15.0 0Z", "n"], ["line", 57, 123, 57, 124, "n"], ["paint", "M144 123.5a25 25 0 1 0 50 0a25 25 0 1 0 -50 0Z", "n", 1], ["path", "M148.5 123.5a20.5 20.5 0 1 0 41.0 0a20.5 20.5 0 1 0 -41.0 0Z", "n"], ["path", "M155 123.5a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "n"], ["path", "M161.5 123.5a7.5 7.5 0 1 0 15.0 0a7.5 7.5 0 1 0 -15.0 0Z", "n"], ["line", 169, 123, 169, 124, "n"], ["path", "M512.7 19.3h90a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the shape for the roof.",
+  "steps": [
+   "The house needs a roof.",
+   "Count the sides of the roof. How many?",
+   "It has 3 sides. Which shape fits?",
+   "So the triangle is the roof. Circle it."
+  ],
+  "why": "The roof has 3 sides, so a triangle fits.",
+  "say": [
+   "Count the sides. 1, 2, 3.",
+   "A triangle fits."
+  ],
+  "answer": "The triangle is the shape for the roof.",
+  "pic": {
+   "fp": "j2f58a",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 774, 222]},
+    {"k": "own", "crop": [-6, -8, 774, 222], "marks": [["path", "M8 82.4L169 82.4L88.6 8Z", "g"], ["t", 34, 34, "1", "k", 30], ["t", 143, 34, "2", "k", 30], ["t", 110, 101, "?", "k", 22]]},
+    {"k": "own", "crop": [-6, -8, 774, 222], "marks": [["path", "M8 82.4L169 82.4L88.6 8Z", "g"], ["t", 34, 34, "1", "k", 30], ["t", 143, 34, "2", "k", 30], ["t", 110, 101, "3", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 774, 222], "marks": [["paint", "M8 82.4L169 82.4L88.6 8Z", "r", 1], ["path", "M463.7 45.4h100a14 14 0 0 1 14 14v89a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-89a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the shapes that make the boat.",
+  "steps": [
+   "Look at the boat. It has 2 big parts.",
+   "Trace the bottom. Which shape is like it?",
+   "Trace the sail. Which shape is like it?",
+   "So the red shape and the triangle fit."
+  ],
+  "why": "The bottom has 4 sides and the sail has 3 sides.",
+  "say": [
+   "The bottom has 4 sides.",
+   "The sail has 3 sides."
+  ],
+  "answer": "The red shape makes the bottom and the triangle makes the sail.",
+  "pic": {
+   "fp": "qugfj8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 872, 214]},
+    {"k": "own", "crop": [-8, -4, 872, 214], "marks": [["path", "M8 148L218 148L183 197L43 197Z", "g"]]},
+    {"k": "own", "crop": [-8, -4, 872, 214], "marks": [["path", "M120 15L120 134L197 134Z", "g"]]},
+    {"k": "own", "crop": [-8, -4, 872, 214], "marks": [["path", "M323 52.5h140a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-140a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"], ["path", "M558.6 43.9h100a14 14 0 0 1 14 14v89a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-89a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the circle that does not belong.",
+  "steps": [
+   "Look at the 4 circles.",
+   "Say each color. Which is different?",
+   "So the blue circle does not belong. Circle it."
+  ],
+  "why": "It is the only blue circle.",
+  "say": [
+   "Red, red, blue, red.",
+   "Blue does not belong."
+  ],
+  "answer": "The blue circle does not belong because it is the only blue one.",
+  "pic": {
+   "fp": "jpj06j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 766, 180]},
+    {"k": "own", "crop": [-4, -46, 766, 180], "marks": [["arrow", 114, -42, 114, -2, "y"], ["arrow", 307, -42, 307, -2, "y"], ["arrow", 500, -42, 500, -2, "y"], ["arrow", 693, -42, 693, -2, "y"]]},
+    {"k": "own", "crop": [-4, -46, 766, 180], "marks": [["path", "M450.1 -3h100a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the triangle that does not belong.",
+  "steps": [
+   "Look at the 4 triangles.",
+   "Look how tall each is. Which is small?",
+   "So the small triangle does not belong. Circle it."
+  ],
+  "why": "It is the only small triangle.",
+  "say": [
+   "Big, big, big, small.",
+   "Small does not belong."
+  ],
+  "answer": "The small triangle does not belong because it is the only small one.",
+  "pic": {
+   "fp": "jpj06j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 304, 280]},
+    {"k": "own", "crop": [-8, -8, 304, 280], "marks": [["line", 66, 23, 66, 97, "r"], ["line", 222, 23, 222, 97, "r"], ["line", 88, 167, 88, 241, "r"], ["line", 222, 186, 222, 222, "r"]]},
+    {"k": "own", "crop": [-8, -8, 304, 280], "marks": [["path", "M189 160h66a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the shape for the door.",
+  "steps": [
+   "The house needs a door.",
+   "Count the corners of the door. How many?",
+   "It has 4 corners. Which shape fits?",
+   "So the tall rectangle fits. Circle it."
+  ],
+  "why": "A door is tall and has 4 corners.",
+  "say": [
+   "Count the corners. 4.",
+   "A tall rectangle fits."
+  ],
+  "answer": "The tall rectangle is the shape for the door.",
+  "pic": {
+   "fp": "w3lmwn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 828, 274]},
+    {"k": "own", "crop": [-4, -4, 828, 274], "marks": [["dot", 124, 168, "r"], ["dot", 172, 168, "r"], ["dot", 172, 256, "r"], ["dot", 124, 256, "r"], ["t", 110, 151, "1", "k", 26], ["t", 187, 151, "2", "k", 26], ["t", 187, 238, "3", "k", 26], ["t", 103, 232, "?", "k", 18]]},
+    {"k": "own", "crop": [-4, -4, 828, 274], "marks": [["dot", 124, 168, "r"], ["dot", 172, 168, "r"], ["dot", 172, 256, "r"], ["dot", 124, 256, "r"], ["t", 110, 151, "1", "k", 26], ["t", 187, 151, "2", "k", 26], ["t", 187, 238, "3", "k", 26], ["t", 103, 232, "4", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 828, 274], "marks": [["paint", "M124 168h48v88h-48Z", "o", 1], ["line", 128, 172, 128, 252, "o"], ["line", 133, 172, 133, 252, "o"], ["line", 138, 172, 138, 252, "o"], ["line", 143, 172, 143, 252, "o"], ["line", 148, 172, 148, 252, "o"], ["line", 153, 172, 153, 252, "o"], ["line", 158, 172, 158, 252, "o"], ["line", 163, 172, 163, 252, "o"], ["line", 168, 172, 168, 252, "o"], ["path", "M738.9 66.2h65.6a14 14 0 0 1 14 14v103.6a14 14 0 0 1 -14 14h-65.6a14 14 0 0 1 -14 -14v-103.6a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: if the 2 shapes are the same shape.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Count the sides of each. How many?",
+   "4 sides and 4 sides. Same shape?",
+   "So both are squares. Circle yes."
+  ],
+  "why": "A turned square is still a square.",
+  "say": [
+   "4 sides and 4 sides.",
+   "Both are squares.",
+   "Yes, the same shape."
+  ],
+  "answer": "Yes, both shapes are squares. One is turned.",
+  "pic": {
+   "fp": "1f7m4h5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-48, -4, 698, 184]},
+    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "?", "k", 20], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "?", "k", 20]]},
+    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["t", 63, 13, "1", "k", 28], ["t", 134, 86, "2", "k", 28], ["t", 63, 161, "3", "k", 28], ["t", -14, 86, "4", "k", 28], ["t", 314, 34, "1", "k", 28], ["t", 314, 138, "2", "k", 28], ["t", 210, 138, "3", "k", 28], ["t", 202, 34, "4", "k", 28]]},
+    {"k": "own", "crop": [-48, -4, 698, 184], "marks": [["path", "M404 9h85a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-85a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the shape for the tent.",
+  "steps": [
+   "The tent needs a shape.",
+   "Count the sides. How many?",
+   "It has 3 sides. What shape is it?",
+   "So it is a triangle. Draw it."
+  ],
+  "why": "A shape with 3 straight sides is a triangle.",
+  "say": [
+   "Count the sides. 1, 2, 3.",
+   "Draw a triangle."
+  ],
+  "answer": "A triangle is drawn for the tent.",
+  "pic": {
+   "fp": "wue2iu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -4, 194, 234]},
+    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "?", "k", 34]]},
+    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["dot", 8, 213, "r"], ["dot", 158, 213, "r"], ["dot", 83, 83, "r"], ["t", 33, 140, "1", "k", 34], ["t", 133, 140, "2", "k", 34], ["t", 83, 198, "3", "k", 34]]},
+    {"k": "own", "crop": [-14, -4, 194, 234], "marks": [["path", "M8 213L158 213L83 83Z", "b"]]}
+   ]
+  }
  }
 }

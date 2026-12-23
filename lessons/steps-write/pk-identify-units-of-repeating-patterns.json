@@ -1,0 +1,423 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count.",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 150, 150]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M55 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 69, 69, "3", "k", 30], ["t", 32.6, 105.4, "4", "k", 30], ["t", 105.4, 105.4, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 150, 150], "marks": [["paint", "M18.6 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 32.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M55 69a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M18.6 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M91.4 105.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 30], ["t", 105.4, 32.6, "2", "k", 30], ["t", 69, 69, "3", "k", 30], ["t", 32.6, 105.4, "4", "k", 30], ["t", 105.4, 105.4, "5", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the longer pencil.",
+  "steps": [
+   "Look at the 2 pencils.",
+   "Line up the ends. Which sticks out?",
+   "So the top pencil is longer. Circle it."
+  ],
+  "why": "We line up one end. The longer one goes further.",
+  "say": [
+   "Line up the ends.",
+   "The top pencil is longer."
+  ],
+  "answer": "The top pencil is longer.",
+  "pic": {
+   "fp": "1tj1ytc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 342, 172]},
+    [{"k": "own", "crop": [-8, -8, 342, 172], "h": 150}, {"k": "own", "crop": [0, 3000, 624, 130], "marks": [["paint", "M20 3010h536v36h-536Z", "y", 1], ["paint", "M556 3010L596 3028L556 3046Z", "o"], ["paint", "M20 3074h276v36h-276Z", "y", 1], ["paint", "M296 3074L336 3092L296 3110Z", "o"], ["line", 20, 3000, 20, 3120, "r"], ["ring", 326, 3002, 286, 52]]}],
+    {"k": "own", "crop": [-8, -8, 342, 172], "marks": [["path", "M10 -4h306a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-306a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the fair share.",
+  "steps": [
+   "Look at the 4 plates.",
+   "Count the dates on each plate.",
+   "Which 2 plates have the same?",
+   "So the top plates are fair. Circle them."
+  ],
+  "why": "A fair share means each plate has the same.",
+  "say": [
+   "3 and 3 is the same.",
+   "That is fair."
+  ],
+  "answer": "The top plates are the fair share: 3 and 3.",
+  "pic": {
+   "fp": "1b4x471",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 472, 344]},
+    {"k": "own", "crop": [-8, -8, 472, 344], "marks": [["t", 95, 114, "3", "k", 30], ["t", 308, 114, "3", "k", 30], ["t", 95, 286, "4", "k", 30], ["t", 308, 286, "2", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 472, 344], "marks": [["t", 95, 114, "3", "k", 30], ["t", 308, 114, "3", "k", 30], ["t", 95, 286, "4", "k", 30], ["t", 308, 286, "2", "k", 30], ["ring", 74, 94, 42, 40], ["ring", 287, 94, 42, 40]]},
+    {"k": "own", "crop": [-8, -8, 472, 344], "marks": [["t", 95, 114, "3", "k", 30], ["t", 308, 114, "3", "k", 30], ["t", 95, 286, "4", "k", 30], ["t", 308, 286, "2", "k", 30], ["path", "M10 -4h436a14 14 0 0 1 14 14v136a14 14 0 0 1 -14 14h-436a14 14 0 0 1 -14 -14v-136a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the shape with 4 sides.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Count the sides of each shape.",
+   "So the square has 4 sides. Circle it."
+  ],
+  "why": "A square has 4 straight sides.",
+  "say": [
+   "Count the sides.",
+   "The square has 4."
+  ],
+  "answer": "The square, on the right, has 4 sides.",
+  "pic": {
+   "fp": "1ks9v95",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 176]},
+    {"k": "own", "crop": [-8, -8, 454, 176], "marks": [["t", 67, 154, "0", "k", 30], ["t", 219, 154, "3", "k", 30], ["t", 371, 154, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 454, 176], "marks": [["t", 67, 154, "0", "k", 30], ["t", 219, 154, "3", "k", 30], ["t", 371, 154, "4", "b", 36], ["path", "M314 -4h114a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the counter that comes next.",
+  "steps": [
+   "Say the colors: red, blue, red.",
+   "Find the part that repeats.",
+   "Red is last. What comes next?",
+   "So blue comes next. Circle it."
+  ],
+  "why": "Red, blue repeats. After red comes blue.",
+  "say": [
+   "Red, blue, red, blue.",
+   "Blue comes next."
+  ],
+  "answer": "The blue counter comes next.",
+  "pic": {
+   "fp": "1pr51lb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 526, 226]},
+    {"k": "own", "crop": [-8, -8, 526, 226], "marks": [["ring", 10, 10, 154, 70]]},
+    {"k": "own", "crop": [-8, -8, 526, 226], "marks": [["ring", 346, 4, 162, 82]]},
+    {"k": "own", "crop": [-8, -8, 526, 226], "marks": [["fill", 436, 16, 58, 58, "w"], ["paint", "M438 45a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z", "b", 1], ["path", "M278 106h80a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-80a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the small shell.",
+  "steps": [
+   "Look at the 2 shells.",
+   "Look at each shell. Which is smaller?",
+   "So the right shell is small. Circle it."
+  ],
+  "why": "Small takes up less space.",
+  "say": [
+   "This shell is big.",
+   "This shell is small."
+  ],
+  "answer": "The shell on the right is small.",
+  "pic": {
+   "fp": "1o7p9q6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 324, 180]},
+    {"k": "own", "crop": [-8, -8, 324, 180], "marks": [["ring", -2, -2, 168, 168], ["ring", 202, 28, 108, 108]]},
+    {"k": "own", "crop": [-8, -8, 324, 180], "marks": [["path", "M213 25h86a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-86a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the repeat in the button pattern.",
+  "steps": [
+   "Say: pink, yellow, blue.",
+   "Find where pink comes again.",
+   "So the repeat is pink, yellow, blue."
+  ],
+  "why": "A pattern is one repeat again and again.",
+  "say": [
+   "Pink, yellow, blue.",
+   "Then it starts again."
+  ],
+  "answer": "This is a pink, yellow, blue pattern. The repeat is pink, yellow, blue.",
+  "pic": {
+   "fp": "1f2lpyb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 944, 258], "marks": [["fill", 0, 84, 928, 158, "w"], ["t", 464, 165, "?", "k", 50]]},
+    {"k": "own", "crop": [-8, -8, 944, 258], "marks": [["fill", 0, 84, 928, 158, "w"], ["t", 464, 165, "?", "k", 50], ["oval", 336, 8, 76, 76, "y"]]},
+    {"k": "own", "crop": [-8, -8, 944, 258], "marks": [["path", "M76 2h236a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-236a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the repeat in the acorn pattern.",
+  "steps": [
+   "Say: big, small, big, small.",
+   "Find where big comes again.",
+   "So the repeat is big acorn, small acorn."
+  ],
+  "why": "A pattern can repeat by size: big, small.",
+  "say": [
+   "Big, small.",
+   "Big, small again."
+  ],
+  "answer": "This is a big, small pattern. The repeat is big acorn, small acorn.",
+  "pic": {
+   "fp": "1x208s1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 946, 270], "marks": [["fill", 0, 94, 930, 160, "w"], ["t", 465, 180, "?", "k", 50]]},
+    {"k": "own", "crop": [-8, -8, 946, 270], "marks": [["fill", 0, 94, 930, 160, "w"], ["t", 465, 180, "?", "k", 50], ["ring", 272, 2, 92, 96]]},
+    {"k": "own", "crop": [-8, -8, 946, 270], "marks": [["path", "M88 0h158a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-158a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the repeat in the fruit pattern.",
+  "steps": [
+   "Say: apple, banana, pear.",
+   "Find where apple comes again.",
+   "So the repeat is apple, banana, pear."
+  ],
+  "why": "The repeat ends just before apple comes again.",
+  "say": [
+   "Apple, banana, pear.",
+   "Then apple again."
+  ],
+  "answer": "The repeat is apple, banana, pear.",
+  "pic": {
+   "fp": "tozis5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 868, 116]},
+    {"k": "own", "crop": [-8, -8, 868, 116], "marks": [["oval", 294, 16, 76, 76, "y"]]},
+    {"k": "own", "crop": [-8, -8, 868, 116], "marks": [["path", "M22 -4h250a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-250a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the repeat in the movement pattern.",
+  "steps": [
+   "Do it: clap, clap, jump.",
+   "Find where clap comes again.",
+   "So the repeat is clap, clap, jump."
+  ],
+  "why": "The repeat is clap, clap, jump. Then it starts again.",
+  "say": [
+   "Clap, clap, jump.",
+   "Then it starts again."
+  ],
+  "answer": "The repeat is clap, clap, jump.",
+  "pic": {
+   "fp": "as07mi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 704, 124]},
+    {"k": "own", "crop": [-8, -8, 704, 124], "marks": [["ring", 344, -2, 348, 112]]},
+    {"k": "own", "crop": [-8, -8, 704, 124], "marks": [["path", "M10 -4h312a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-312a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the repeat 3 times.",
+  "steps": [
+   "Say: red, yellow, yellow.",
+   "Find where red comes again.",
+   "Color the first box: red, yellow, yellow.",
+   "So color all 3 boxes the same."
+  ],
+  "why": "Each repeat is the same: red, yellow, yellow.",
+  "say": [
+   "Red, yellow, yellow.",
+   "3 times the same."
+  ],
+  "answer": "3 repeats of red, yellow, yellow.",
+  "pic": {
+   "fp": "16q1ti6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 666, 184]},
+    {"k": "own", "crop": [-8, -8, 666, 184], "marks": [["ring", 236, -1, 66, 66]]},
+    {"k": "own", "crop": [-8, -8, 666, 184], "marks": [["paint", "M14 104h50v50h-50Z", "r", 1], ["paint", "M76 104h50v50h-50Z", "y", 1], ["paint", "M138 104h50v50h-50Z", "y", 1], ["ring", 68, -1, 178, 66]]},
+    {"k": "own", "crop": [-8, -8, 666, 184], "marks": [["paint", "M14 104h50v50h-50Z", "r", 1], ["paint", "M76 104h50v50h-50Z", "y", 1], ["paint", "M138 104h50v50h-50Z", "y", 1], ["paint", "M238 104h50v50h-50Z", "r", 1], ["paint", "M300 104h50v50h-50Z", "y", 1], ["paint", "M362 104h50v50h-50Z", "y", 1], ["paint", "M462 104h50v50h-50Z", "r", 1], ["paint", "M524 104h50v50h-50Z", "y", 1], ["paint", "M586 104h50v50h-50Z", "y", 1]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where the repeat starts again.",
+  "steps": [
+   "Say: drum, bell, bell.",
+   "Find the drum. Where does it come again?",
+   "So it starts again at the next drum."
+  ],
+  "why": "The repeat starts again when the drum comes back.",
+  "say": [
+   "Drum, bell, bell.",
+   "Drum again: it starts again."
+  ],
+  "answer": "After drum, bell, bell, the next drum starts the repeat again.",
+  "pic": {
+   "fp": "gcy1y0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 850, 114]},
+    {"k": "own", "crop": [-8, -8, 850, 114], "marks": [["ring", 10, 4, 78, 80]]},
+    {"k": "own", "crop": [-8, -8, 850, 114], "marks": [["path", "M298 0h54a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the card that shows the repeat.",
+  "steps": [
+   "Say: stone, shell, stone, shell.",
+   "Find the repeat in the row.",
+   "Look at the 2 cards. Which matches?",
+   "So the left card matches. Circle it."
+  ],
+  "why": "The repeat is stone, shell. Then it starts again.",
+  "say": [
+   "Stone, shell.",
+   "The left card matches."
+  ],
+  "answer": "The left card, stone, shell, is the repeat.",
+  "pic": {
+   "fp": "kstr1m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 414, 262]},
+    {"k": "own", "crop": [-8, -8, 414, 262], "marks": [["ring", 16, 14, 180, 84]]},
+    {"k": "own", "crop": [-8, -8, 414, 262], "marks": [["ring", 16, 14, 180, 84], ["ring", -2, 128, 188, 120], ["ring", 212, 128, 188, 120]]},
+    {"k": "own", "crop": [-8, -8, 414, 262], "marks": [["path", "M9 126h166a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-166a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the repeat colored 2 times.",
+  "steps": [
+   "Say: green, red, blue.",
+   "Find the part that repeats.",
+   "Color the first box: green, red, blue.",
+   "So color the next box the same."
+  ],
+  "why": "Each repeat is the same: green, red, blue.",
+  "say": [
+   "Green, red, blue.",
+   "Again: green, red, blue."
+  ],
+  "answer": "Green, red, blue; green, red, blue.",
+  "pic": {
+   "fp": "140eunu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 300, 314]},
+    {"k": "own", "crop": [-8, -8, 300, 314], "marks": [["ring", 0, 0, 146, 54]]},
+    {"k": "own", "crop": [-8, -8, 300, 314], "marks": [["paint", "M22 90h72v72h-72Z", "g", 1], ["paint", "M106 90h72v72h-72Z", "r", 1], ["paint", "M190 90h72v72h-72Z", "b", 1]]},
+    {"k": "own", "crop": [-8, -8, 300, 314], "marks": [["paint", "M22 90h72v72h-72Z", "g", 1], ["paint", "M106 90h72v72h-72Z", "r", 1], ["paint", "M190 90h72v72h-72Z", "b", 1], ["paint", "M22 212h72v72h-72Z", "g", 1], ["paint", "M106 212h72v72h-72Z", "r", 1], ["paint", "M190 212h72v72h-72Z", "b", 1]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the repeat in the cube pattern.",
+  "steps": [
+   "Say the pattern: red, blue, blue.",
+   "Find where red comes again.",
+   "So the repeat is red, blue, blue."
+  ],
+  "why": "The repeat ends just before red comes again.",
+  "say": [
+   "Red, blue, blue.",
+   "The repeat is red, blue, blue."
+  ],
+  "answer": "The repeat is red, blue, blue.",
+  "pic": {
+   "fp": "hhxj5g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 600, 210]},
+    {"k": "own", "crop": [-8, -8, 600, 210], "marks": [["ring", 192, 0, 72, 72]]},
+    {"k": "own", "crop": [-8, -8, 600, 210], "marks": [["paint", "M184 116h64v64h-64Z", "r", 1], ["paint", "M260 116h64v64h-64Z", "b", 1], ["paint", "M336 116h64v64h-64Z", "b", 1], ["path", "M12 -2h172a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-172a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 1 repeat in the tower.",
+  "steps": [
+   "Start at the top. Say the colors.",
+   "Find where yellow starts again.",
+   "So loop yellow, yellow, green."
+  ],
+  "why": "One repeat ends just before yellow starts again.",
+  "say": [
+   "Yellow, yellow, green.",
+   "Then it starts again."
+  ],
+  "answer": "A loop goes around yellow, yellow, green.",
+  "pic": {
+   "fp": "iom77e",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 98, 448]},
+    {"k": "own", "crop": [-10, -10, 98, 448], "marks": [["ring", -2, 210, 82, 78]]},
+    {"k": "own", "crop": [-10, -10, 98, 448], "marks": [["path", "M8 -4h62a14 14 0 0 1 14 14v194a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-194a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the repeat drawn: big ball, small ball.",
+  "steps": [
+   "Say: big, small, big, small.",
+   "Draw a big ball in the top box.",
+   "What comes after big?",
+   "So draw a small ball."
+  ],
+  "why": "The repeat is big, then small. The sizes look different.",
+  "say": [
+   "Big ball, small ball.",
+   "Big, small."
+  ],
+  "answer": "A big ball, then a small ball.",
+  "pic": {
+   "fp": "1avul0j",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 312, 634]},
+    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1]]},
+    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1], ["t", 227, 390, "?", "k", 40]]},
+    {"k": "own", "crop": [-8, -8, 312, 634], "marks": [["paint", "M177 228a50 50 0 1 0 100 0a50 50 0 1 0 -100 0Z", "y", 1], ["paint", "M205 390a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z", "y", 1]]}
+   ]
+  }
+ }
+}

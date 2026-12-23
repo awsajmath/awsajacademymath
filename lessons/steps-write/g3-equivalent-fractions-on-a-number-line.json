@@ -304,7 +304,8 @@
    "They are the same length.",
    "Equivalent means same value."
   ],
-  "answer": "Equivalent means the same value."
+  "answer": "Equivalent means the same value.",
+  "keep": [{"k": "gk", "p": [["row", ["pie", [[1, 2, "1/2"]]], ["pie", [[2, 4, "2/4"]]], {"gap": 40}]]}, 0, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]]], ["eq", "1/2 {b:=} 2/4", 40], ["t", "equivalent: the same value", "k", 24]]}]
  },
  "pre-0": {
   "goal": "We find: the missing fractions on the line in fifths.",

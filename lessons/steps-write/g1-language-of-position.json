@@ -279,7 +279,8 @@
    "The cat is higher.",
    "The cat is above the dog."
   ],
-  "answer": "The cat is above the dog."
+  "answer": "The cat is above the dog.",
+  "keep": [{"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", null, 84]]}, {"k": "gk", "p": [["em", "🐱", "top shelf", 84], ["em", "🐶", "the shelf under it", 84]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["em", "⬆️", "go up", 90], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["em", "🐱", null, 84], ["em", "🐶", null, 84]], ["t", "The cat is above the dog.", "b", 24], {"gap": 30}], ["opt", ["above", "below"], {}]]}]
  },
  "youdo-3": {
   "goal": "We decide: is the circle to the left of the square?",
@@ -304,8 +305,8 @@
   "steps": [
    "Green is at the bottom.",
    "Yellow is on top.",
-   "Blue is next to green, and red is over blue.",
-   "Red is under yellow. All 4 clues work.",
+   "Red is below yellow. Go down from yellow.",
+   "Blue is between green and red. So blue is next to green.",
    "So from top to bottom: yellow, red, blue, green."
   ],
   "why": "Blue must be between green and red, and red must be below yellow.",
@@ -314,7 +315,8 @@
    "Yellow is on top.",
    "Blue is between green and red."
   ],
-  "answer": "From top to bottom: yellow, red, blue, green."
+  "answer": "From top to bottom: yellow, red, blue, green.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["?"], ["blue"], ["green"]]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["grid", 1, 4, {"f": [[0, 0, "y"], [0, 1, "r"], [0, 2, "b"], [0, 3, "g"]]}], ["tbl", [["yellow"], ["red"], ["blue"], ["green"]]], {"gap": 30}]]}]
  },
  "warm-2": {
   "goal": "We find: how many sides a hexagon has.",

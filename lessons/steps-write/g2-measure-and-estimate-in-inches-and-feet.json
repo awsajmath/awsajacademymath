@@ -260,7 +260,8 @@
    "Find the first mark.",
    "Start at 0."
   ],
-  "answer": "We start measuring at 0."
+  "answer": "We start measuring at 0.",
+  "keep": [0, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 3, "3 inches"], "u": "in"}], ["eq", "Start at {b:0}.", 38]]}]
  },
  "wedo-2": {
   "goal": "We find: about how long is a classroom door?",

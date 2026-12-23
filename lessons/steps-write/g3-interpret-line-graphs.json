@@ -272,12 +272,13 @@
    "The ones stay the same.",
    "35 − 20 = 15."
   ],
-  "answer": "35 − 20 = 15."
+  "answer": "35 − 20 = 15.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "3 tens − 2 tens = {b:1} ten", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 5, {"x": [0, 2, 0]}], ["eq", "1 ten and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 5, 45, 10, {"j": [[35, 25, "−10", 0], [25, 15, "−10", 0]], "m": {"35": "r", "15": "b"}, "l": []}], ["eq", "35 − 20 = {b:15}", 36]]}]
  },
  "youdo-7": {
   "goal": "We find: how much warmer, and the temperature now.",
   "steps": [
-   "Compare 35 °C and 20 °C: 35 − 20 = 15.",
+   "Compare 35 °C and 20 °C: 35 − 20 = ?",
    "It is 15 °C warmer at 12 o'clock.",
    "Then it gets 5 °C cooler: 35 − 5.",
    "So it is 15 °C warmer, and now it is 30 °C."
@@ -289,7 +290,8 @@
    "35 − 5 = 30.",
    "Now it is 30 °C."
   ],
-  "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C."
+  "answer": "It is 15 °C warmer at 12 o'clock. Now it is 30 °C.",
+  "keep": [{"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "?", "e"]]]], {}], ["eq", "35 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "35 − 20 = {b:15}", 36]]}, {"k": "gk", "p": [["nl", 20, 40, 1, {"j": [[35, 30, "−5", 1]], "m": {"35": "r", "30": "?"}, "l": [20, 40]}], ["eq", "35 − 5 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["12 o'clock", [[35, "35 °C", "r"]]], ["8 o'clock", [[20, "20 °C", "b"], [15, "15 °C", "g"]]]], {}], ["eq", "{b:15} °C warmer", 32], ["nl", 20, 40, 1, {"j": [[35, 30, "−5", 0]], "m": {"35": "r", "30": "b"}, "l": [20, 40]}], ["eq", "Now: {b:30} °C", 32]]}]
  },
  "wedo-2": {
   "goal": "We decide: is the plant 3 cm on day 2?",

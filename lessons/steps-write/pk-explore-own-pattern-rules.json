@@ -1,0 +1,439 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. Count. How many?",
+   "So 4 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4.",
+   "4 fingers."
+  ],
+  "answer": "There are 4 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 27, 46, "1", "k", 28], ["t", 47, 34, "2", "k", 28], ["t", 70, 26, "3", "k", 28], ["t", 92, 38, "?", "k", 28]]},
+    {"k": "own", "marks": [["t", 27, 46, "1", "k", 28], ["t", 47, 34, "2", "k", 28], ["t", 70, 26, "3", "k", 28], ["t", 92, 38, "4", "b", 34]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the full cup.",
+  "steps": [
+   "Look at the 3 cups.",
+   "Look at the top of each cup. Where is water?",
+   "So the middle cup is full. Circle it."
+  ],
+  "why": "Full means the water goes to the top.",
+  "say": [
+   "Water to the top.",
+   "This cup is full."
+  ],
+  "answer": "The middle cup is full.",
+  "pic": {
+   "fp": "ogezk5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 346, 112]},
+    {"k": "own", "crop": [-6, -6, 346, 112], "marks": [["ring", 2, 10, 80, 24], ["ring", 122, 10, 80, 24], ["ring", 242, 10, 80, 24]]},
+    {"k": "own", "crop": [-6, -6, 346, 112], "marks": [["path", "M130 6h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many groups of 2 there are.",
+  "steps": [
+   "Look at the boxes of apples.",
+   "Each box has 2. Count the boxes.",
+   "So there are 3 groups of 2."
+  ],
+  "why": "We count each group of 2 as 1.",
+  "say": [
+   "Each box has 2.",
+   "1, 2, 3 boxes.",
+   "3 groups of 2."
+  ],
+  "answer": "There are 3 groups of 2.",
+  "pic": {
+   "fp": "u2cqz7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 80, 49, "1", "k", 30], ["t", 256, 49, "2", "k", 30], ["t", 168, 159, "?", "k", 30]]},
+    {"k": "own", "marks": [["t", 80, 49, "1", "k", 30], ["t", 256, 49, "2", "k", 30], ["t", 168, 159, "3", "b", 36]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Find the sun. Find the moon.",
+   "So the moon shows night. Circle it."
+  ],
+  "why": "We see the moon and stars at night.",
+  "say": [
+   "The sun is in the day.",
+   "The moon is at night."
+  ],
+  "answer": "The picture with the moon and stars shows night.",
+  "pic": {
+   "fp": "1pldmkb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 354, 142]},
+    {"k": "own", "crop": [-6, -6, 354, 142], "marks": [["oval", 38, 25, 80, 80], ["oval", 228, 28, 80, 76]]},
+    {"k": "own", "crop": [-6, -6, 354, 142], "marks": [["path", "M197 -3h134a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Look at the row.",
+   "Say it: fish, duck, fish, duck, fish.",
+   "What comes after fish?",
+   "So a duck comes next. Circle it."
+  ],
+  "why": "A pattern goes again and again.",
+  "say": [
+   "Fish, duck, fish, duck.",
+   "Duck comes next."
+  ],
+  "answer": "A duck comes next.",
+  "pic": {
+   "fp": "1yunqzq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 486, 216]},
+    {"k": "own", "crop": [-6, -6, 486, 216], "marks": [["ring", 4, 2, 154, 72]]},
+    {"k": "own", "crop": [-6, -6, 486, 216], "marks": [["ring", 4, 2, 154, 72], ["ring", 394, 4, 76, 76]]},
+    {"k": "own", "crop": [-6, -6, 486, 216], "marks": [["fill", 404, 14, 56, 56, "w"], ["paint", "M404 50a24 15 0 1 0 48 0a24 15 0 1 0 -48 0Z", "y", 1], ["paint", "M428 30a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z", "y", 1], ["paint", "M450 28l14 3l-14 5Z", "o", 1], ["paint", "M441 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z", "o"], ["path", "M261 101h78a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-78a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the card that shows the part that repeats.",
+  "steps": [
+   "Look at the row.",
+   "Say it: flower, flower, leaf. Find it below.",
+   "So the left card is the same. Circle it."
+  ],
+  "why": "The part that repeats goes again and again.",
+  "say": [
+   "Flower, flower, leaf.",
+   "This card is the same."
+  ],
+  "answer": "The card on the left (flower, flower, leaf) matches.",
+  "pic": {
+   "fp": "9617eg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 450, 222]},
+    {"k": "own", "crop": [-6, -6, 450, 222], "marks": [["ring", 8, 4, 216, 66]]},
+    {"k": "own", "crop": [-6, -6, 450, 222], "marks": [["ring", 8, 4, 216, 66], ["path", "M25 101h200a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-200a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the rule of the pattern in the sand.",
+  "steps": [
+   "Look at the pattern.",
+   "Point and say: stone, shell, stone, shell.",
+   "Find where stone comes again.",
+   "So the rule is stone, shell."
+  ],
+  "why": "The rule is the part that repeats.",
+  "say": [
+   "Stone, shell, stone, shell.",
+   "The rule is stone, shell."
+  ],
+  "answer": "This is a stone, shell pattern. The rule is stone, shell.",
+  "pic": {
+   "fp": "a2objc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 558, 260]},
+    {"k": "own", "crop": [-6, -6, 558, 260], "marks": [["path", "M40 250L520 250M506.0 242.3L520 250L506.0 257.7", "o"]]},
+    {"k": "own", "crop": [-6, -6, 558, 260], "marks": [["oval", 190, 166, 76, 62]]},
+    {"k": "own", "crop": [-6, -6, 558, 260], "marks": [["path", "M200 156h148a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"], ["path", "M380 156h148a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: what comes next in the copy.",
+  "steps": [
+   "Look at the 2 lines.",
+   "Say the top: stone, shell, stone, shell.",
+   "What comes after the stone?",
+   "So shell, stone, shell come next."
+  ],
+  "why": "A copy of a pattern is the same.",
+  "say": [
+   "Stone, shell, stone, shell.",
+   "Next is a shell."
+  ],
+  "answer": "A shell comes next, then stone, shell.",
+  "pic": {
+   "fp": "18pyarp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 534, 220]},
+    {"k": "own", "crop": [-6, -6, 534, 220], "marks": [["ring", 4, 4, 174, 94], ["ring", 176, 4, 174, 94]]},
+    {"k": "own", "crop": [-6, -6, 534, 220], "marks": [["ring", 264, 122, 80, 80]]},
+    {"k": "own", "marks": [["fill", 272, 130, 64, 64, "w"], ["fill", 358, 130, 64, 64, "w"], ["fill", 444, 130, 64, 64, "w"], ["paint", "M299 175.6L272 156.4Q304 119.6 336 156.4L309 175.6Z", "o"], ["paint", "M297 173.6h14v8h-14Z", "o"], ["paint", "M359.0 174.6Q359.0 141.0 390 141.0Q421.0 141.0 421.0 174.6Q421.0 183.0 390 183.0Q359.0 183.0 359.0 174.6Z", "n"], ["paint", "M471 175.6L444 156.4Q476 119.6 508 156.4L481 175.6Z", "o"], ["paint", "M469 173.6h14v8h-14Z", "o"]], "crop": [-6, -6, 534, 220]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: each repeat of purple, red, green.",
+  "steps": [
+   "Look at the jewels.",
+   "Say it: purple, red, green.",
+   "Copy it in the boxes. What comes first?",
+   "So purple, red, green, two times."
+  ],
+  "why": "The rule is the part that repeats.",
+  "say": [
+   "Purple, red, green.",
+   "Purple, red, green."
+  ],
+  "answer": "Purple, red, green; purple, red, green.",
+  "pic": {
+   "fp": "t6zjjm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 684, 196]},
+    {"k": "own", "crop": [-6, -6, 684, 196], "marks": [["ring", 6, 14, 218, 56]]},
+    {"k": "own", "crop": [-6, -6, 684, 196], "marks": [["ring", 6, 14, 218, 56], ["ring", 226, 108, 72, 72]]},
+    {"k": "own", "crop": [-6, -6, 684, 196], "marks": [["paint", "M238 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "p", 1], ["paint", "M312 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "r", 1], ["paint", "M386 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "g", 1], ["paint", "M460 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "p", 1], ["paint", "M534 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "r", 1], ["paint", "M608 144a24 18 0 1 0 48 0a24 18 0 1 0 -48 0Z", "g", 1]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the same rule with cubes.",
+  "steps": [
+   "Look at the shells and stones.",
+   "Say it: shell, shell, stone.",
+   "Look at the cubes: red, red, blue.",
+   "So color red, red, blue again."
+  ],
+  "why": "Same, same, different is the rule.",
+  "say": [
+   "Shell, shell, stone.",
+   "Red, red, blue.",
+   "New things, same rule."
+  ],
+  "answer": "Red, red, blue (same, same, different).",
+  "pic": {
+   "fp": "1t9wrff",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 498, 190]},
+    {"k": "own", "crop": [-6, -6, 498, 190], "marks": [["ring", 2, 8, 250, 80]]},
+    {"k": "own", "crop": [-6, -6, 498, 190], "marks": [["ring", 2, 8, 250, 80], ["ring", 57, 108, 192, 72]]},
+    {"k": "own", "crop": [-6, -6, 498, 190], "marks": [["paint", "M243 114h60v60h-60Z", "r", 1], ["paint", "M303 114h60v60h-60Z", "r", 1], ["paint", "M363 114h60v60h-60Z", "b", 1]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the pattern around the plate.",
+  "steps": [
+   "Look at the plate.",
+   "Say the inside: red, yellow.",
+   "Go around the outside. What comes next?",
+   "So red, yellow, all the way around."
+  ],
+  "why": "The pattern goes again and again around the plate.",
+  "say": [
+   "Red, yellow, red, yellow.",
+   "8 counters all around."
+  ],
+  "answer": "Red, yellow all around the outside: 6 more counters, 8 in all.",
+  "pic": {
+   "fp": "1g1r6z1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["oval", 76, 76, 166, 166]]},
+    {"k": "own", "marks": [["oval", 254, 134, 50, 50]]},
+    {"k": "own", "marks": [["paint", "M258 159a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M222.9 243.9a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "y", 1], ["paint", "M138 279a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M53.099999999999994 243.9a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "y", 1], ["paint", "M18 159a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["paint", "M53.099999999999994 74.1a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "y", 1]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the line that is a pattern.",
+  "steps": [
+   "Look at the 2 lines.",
+   "Find shell, stone in the top line.",
+   "Try the bottom line. Does it go again?",
+   "So the top line is a pattern."
+  ],
+  "why": "A pattern goes again and again.",
+  "say": [
+   "Shell, stone, shell, stone.",
+   "The top line is a pattern."
+  ],
+  "answer": "The top line is a pattern. The bottom line is not.",
+  "pic": {
+   "fp": "dbjjm0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 512, 256]},
+    {"k": "own", "crop": [-6, -6, 512, 256], "marks": [["ring", 16, 16, 154, 80], ["ring", 172, 16, 154, 80], ["ring", 328, 16, 154, 80]]},
+    {"k": "own", "crop": [-6, -6, 512, 256], "marks": [["ring", 16, 150, 154, 80]]},
+    {"k": "own", "crop": [-6, -6, 512, 256], "marks": [["path", "M11 -3h478a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-478a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the same pattern in the boxes.",
+  "steps": [
+   "Look at the shells and stones.",
+   "Say it: shell, stone, shell, stone.",
+   "What goes in the first box?",
+   "So draw shell, stone, shell, stone."
+  ],
+  "why": "A pattern goes again and again.",
+  "say": [
+   "Shell, stone.",
+   "Shell, stone."
+  ],
+  "answer": "Shell, stone, shell, stone.",
+  "pic": {
+   "fp": "gz5mqp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 354, 362]},
+    {"k": "own", "crop": [-6, -6, 354, 362], "marks": [["ring", 6, 12, 164, 64], ["ring", 172, 12, 164, 64]]},
+    {"k": "own", "crop": [-6, -6, 354, 362], "marks": [["ring", 76, 117, 94, 94]]},
+    {"k": "own", "crop": [-6, -6, 354, 362], "marks": [["paint", "M118 176.5L93 158.5Q123 124.0 153 158.5L128 176.5Z", "o"], ["paint", "M116 174.5h14v8h-14Z", "o"], ["paint", "M189.0 178.0Q189.0 146.0 219 146.0Q249.0 146.0 249.0 178.0Q249.0 186.0 219 186.0Q189.0 186.0 189.0 178.0Z", "n"], ["paint", "M118 306.5L93 288.5Q123 254.0 153 288.5L128 306.5Z", "o"], ["paint", "M116 304.5h14v8h-14Z", "o"], ["paint", "M189.0 308.0Q189.0 276.0 219 276.0Q249.0 276.0 249.0 308.0Q249.0 316.0 219 316.0Q189.0 316.0 189.0 308.0Z", "n"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the colors for the jewels.",
+  "steps": [
+   "Look at the jewels.",
+   "Look at the box that is done.",
+   "What color goes first?",
+   "So color purple, red, green."
+  ],
+  "why": "The rule is the part that repeats.",
+  "say": [
+   "Purple, red, green.",
+   "Same as the box above."
+  ],
+  "answer": "Purple, red, green.",
+  "pic": {
+   "fp": "1ehw5t",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 372, 322]},
+    {"k": "own", "crop": [-6, -6, 372, 322], "marks": [["ring", 41, 86, 278, 106]]},
+    {"k": "own", "crop": [-6, -6, 372, 322], "marks": [["oval", 54, 219, 80, 80]]},
+    {"k": "own", "crop": [-6, -6, 372, 322], "marks": [["paint", "M62 259a32 23 0 1 0 64 0a32 23 0 1 0 -64 0Z", "p", 1], ["paint", "M148 259a32 23 0 1 0 64 0a32 23 0 1 0 -64 0Z", "r", 1], ["paint", "M234 259a32 23 0 1 0 64 0a32 23 0 1 0 -64 0Z", "g", 1]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the same pattern and its rule.",
+  "steps": [
+   "Look at the stones and shells.",
+   "Say it: stone, shell, shell.",
+   "Draw it in the boxes. What goes first?",
+   "So the rule is stone, shell, shell."
+  ],
+  "why": "The rule is the part that repeats.",
+  "say": [
+   "Stone, shell, shell.",
+   "The rule is stone, shell, shell."
+  ],
+  "answer": "Stone, shell, shell, stone, shell, shell. The rule is stone, shell, shell.",
+  "pic": {
+   "fp": "1w00bql",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 606, 246]},
+    {"k": "own", "crop": [-6, -6, 606, 246], "marks": [["ring", 28, 12, 264, 92]]},
+    {"k": "own", "crop": [-6, -6, 606, 246], "marks": [["ring", 10, 138, 86, 86]]},
+    {"k": "own", "crop": [-6, -6, 606, 246], "marks": [["paint", "M22.0 195.6Q22.0 162.0 53 162.0Q84.0 162.0 84.0 195.6Q84.0 204.0 53 204.0Q22.0 204.0 22.0 195.6Z", "n"], ["paint", "M138 194.5L113 176.5Q143 142.0 173 176.5L148 194.5Z", "o"], ["paint", "M136 192.5h14v8h-14Z", "o"], ["paint", "M228 194.5L203 176.5Q233 142.0 263 176.5L238 194.5Z", "o"], ["paint", "M226 192.5h14v8h-14Z", "o"], ["paint", "M330.0 195.6Q330.0 162.0 361 162.0Q392.0 162.0 392.0 195.6Q392.0 204.0 361 204.0Q330.0 204.0 330.0 195.6Z", "n"], ["paint", "M446 194.5L421 176.5Q451 142.0 481 176.5L456 194.5Z", "o"], ["paint", "M444 192.5h14v8h-14Z", "o"], ["paint", "M536 194.5L511 176.5Q541 142.0 571 176.5L546 194.5Z", "o"], ["paint", "M534 192.5h14v8h-14Z", "o"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the line that is a pattern.",
+  "steps": [
+   "Look at the 2 lines.",
+   "Find cup, spoon in the top line.",
+   "Try the bottom line. Does it go again?",
+   "So the top line is a pattern. Circle it."
+  ],
+  "why": "A pattern goes again and again.",
+  "say": [
+   "Cup, spoon, cup, spoon.",
+   "The top line is a pattern."
+  ],
+  "answer": "The top line (cup, spoon, again and again) is a pattern.",
+  "pic": {
+   "fp": "1xe3xw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 548, 270]},
+    {"k": "own", "crop": [-6, -6, 548, 270], "marks": [["ring", 16, 14, 166, 88], ["ring", 184, 14, 166, 88], ["ring", 352, 14, 166, 88]]},
+    {"k": "own", "crop": [-6, -6, 548, 270], "marks": [["ring", 16, 156, 166, 88]]},
+    {"k": "own", "crop": [-6, -6, 548, 270], "marks": [["path", "M11 -3h514a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-514a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a way to color the cubes with the same rule.",
+  "steps": [
+   "Look at the shells and stones.",
+   "Say it: shell, shell, stone.",
+   "Pick 2 colors: red and blue.",
+   "So here is 1 way: red, red, blue."
+  ],
+  "why": "Same, same, different is the rule.",
+  "say": [
+   "Shell, shell, stone.",
+   "Red, red, blue.",
+   "Red, red, blue."
+  ],
+  "answer": "Red, red, blue; red, red, blue.",
+  "pic": {
+   "fp": "1has9xs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 558, 230]},
+    {"k": "own", "crop": [-6, -6, 558, 230], "marks": [["ring", 16, 10, 260, 86]]},
+    {"k": "own", "crop": [-6, -6, 558, 230], "marks": [["ring", 16, 10, 260, 86], ["t", 63, 108, "red", "r", 22], ["t", 147, 108, "red", "r", 22], ["t", 231, 108, "blue", "b", 22]]},
+    {"k": "own", "crop": [-6, -6, 558, 230], "marks": [["paint", "M14 134h70v70h-70Z", "r", 1], ["paint", "M96 134h70v70h-70Z", "r", 1], ["paint", "M178 134h70v70h-70Z", "b", 1], ["paint", "M298 134h70v70h-70Z", "r", 1], ["paint", "M380 134h70v70h-70Z", "r", 1], ["paint", "M462 134h70v70h-70Z", "b", 1]]}
+   ]
+  },
+  "note": "Any 2 colors are right if they go same, same, different, 2 times."
+ }
+}

@@ -1,18 +1,450 @@
 {
  "warm-1": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is at the bottom. Circle it."
+   "Trace the sides. Which has 4 the same?",
+   "So this is the square. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "Count the sides: 4.",
+   "They are all the same.",
+   "It is a square."
   ],
-  "answer": "I circle the square at the bottom."
+  "answer": "The square is C. It has 4 sides, all the same.",
+  "pic": {
+   "fp": "76bzfl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 384, 258]},
+    {"k": "own", "crop": [-4, -4, 384, 258], "marks": [["path", "M72.5 62a43.2 43.2 0 1 0 86.4 0a43.2 43.2 0 1 0 -86.4 0Z", "o"], ["path", "M314 22.5L359 100.5L269 100.5Z", "o"], ["path", "M175.9 159h72v72h-72Z", "o"], ["t", 280, 55, "1", "k", 30], ["t", 348, 55, "2", "k", 30], ["t", 314, 111, "3", "k", 30], ["t", 212, 151, "1", "k", 30], ["t", 254, 195, "2", "k", 30], ["t", 212, 239, "3", "k", 30], ["t", 169, 195, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 384, 258], "marks": [["path", "M170 139h84a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"], ["t", 212, 172, "1", "k", 30], ["t", 236, 195, "2", "k", 30], ["t", 212, 218, "3", "k", 30], ["t", 188, 195, "4", "b", 34]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 6 dots. Circle 6."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "soeaq4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["paint", "M82.4 30.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 30.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M82.4 64a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 64a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M82.4 97.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 97.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 96.4, 30.4, "1", "k", 27], ["t", 163.6, 30.4, "2", "k", 27], ["t", 96.4, 64, "3", "k", 27], ["t", 163.6, 64, "4", "k", 27], ["t", 96.4, 97.6, "5", "k", 27], ["t", 163.6, 97.6, "?", "k", 27]]},
+    {"k": "own", "crop": [-4, -2, 268, 234], "marks": [["paint", "M82.4 30.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 30.4a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M82.4 64a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 64a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M82.4 97.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["paint", "M149.6 97.6a14 14 0 1 0 28 0a14 14 0 1 0 -28 0Z", "y", 1], ["t", 96.4, 30.4, "1", "k", 27], ["t", 163.6, 30.4, "2", "k", 27], ["t", 96.4, 64, "3", "k", 27], ["t", 163.6, 64, "4", "k", 27], ["t", 96.4, 97.6, "5", "k", 27], ["t", 163.6, 97.6, "6", "b", 35], ["path", "M107 145h46a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Look at each side. Which side is down?",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "Heavy goes down.",
+   "The brick is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 16, 372, 192]},
+    {"k": "own", "crop": [-4, 16, 372, 192], "marks": [["arrow", 13, 53, 13, 105], ["arrow", 350, 97, 350, 149]]},
+    {"k": "own", "crop": [-4, 16, 372, 192], "marks": [["path", "M245 110h87a14 14 0 0 1 14 14v37a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-37a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Point and say: apple, pear, apple, pear.",
+   "Apple, pear goes again. What is next?",
+   "So the apple is next. Circle it."
+  ],
+  "why": "The part apple, pear goes again and again.",
+  "say": [
+   "Apple, pear, apple, pear.",
+   "Next is apple."
+  ],
+  "answer": "The apple (B) comes next.",
+  "pic": {
+   "fp": "1qm1p0l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 466, 192]},
+    {"k": "own", "crop": [-4, -4, 466, 192], "marks": [["ring", 50, -1, 126, 70], ["ring", 194, -1, 126, 70]]},
+    {"k": "own", "crop": [-4, -4, 466, 192], "marks": [["ring", 50, -1, 126, 70], ["ring", 194, -1, 126, 70], ["fill", 354, 10, 48, 50, "w"], ["paint", "M357 38a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z", "r", 1], ["line", 378, 19.52, 380.73, 10.7, "o"], ["paint", "M380.1 13.220000000000002q7.35 -6.3 14.7 0q-7.35 6.3 -14.7 0Z", "g", 1], ["path", "M218 90h68a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the model that matches the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the tree. Is it left or right?",
+   "It is left. Find each tree below.",
+   "So this model matches the map. Circle it."
+  ],
+  "why": "On the map and on the model, the tree is on the left.",
+  "say": [
+   "The tree is on the left.",
+   "The pond is on the right.",
+   "They match."
+  ],
+  "answer": "The model on the right matches. The tree is on the left and the pond is on the right.",
+  "pic": {
+   "fp": "nwrktu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 480, 376]},
+    {"k": "own", "crop": [-4, -4, 480, 376], "marks": [["ring", 140, 20, 74, 92]]},
+    {"k": "own", "crop": [-4, -4, 480, 376], "marks": [["ring", 140, 20, 74, 92], ["ring", 105, 232, 73, 90], ["ring", 281, 232, 73, 90]]},
+    {"k": "own", "crop": [-4, -4, 480, 376], "marks": [["path", "M258 208h202a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-202a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: what comes first.",
+  "steps": [
+   "Look at the road.",
+   "Start at the green dot. What is first?",
+   "So the house is first. Circle it."
+  ],
+  "why": "Sara leaves the house before Sara gets to school.",
+  "say": [
+   "First, the house.",
+   "Next, the school."
+  ],
+  "answer": "The house comes first.",
+  "pic": {
+   "fp": "8x48ku",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 314, 358]},
+    {"k": "own", "crop": [-6, -2, 314, 358], "marks": [["ring", 11, 81, 60, 38]]},
+    {"k": "own", "crop": [-6, -2, 314, 358], "marks": [["path", "M13 213h110a14 14 0 0 1 14 14v110a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-110a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the house on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the start of the road. What is there?",
+   "So the house is at the start. Circle it."
+  ],
+  "why": "Sara starts at the house, so the house is at the start of the road.",
+  "say": [
+   "Sara starts here.",
+   "This is the house."
+  ],
+  "answer": "The house is at the start of the road.",
+  "pic": {
+   "fp": "lzxpaf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 648, 268]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 6, 104, 120, 52]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["path", "M59 8h72a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the order of the places on the map.",
+  "steps": [
+   "Start at the house. It is first.",
+   "Go along the road. What is next?",
+   "Trees, then the park. What is last?",
+   "So house, trees, park, then school."
+  ],
+  "why": "The places on the map are in the order Sara passes them.",
+  "say": [
+   "First the house.",
+   "Next the trees, then the park.",
+   "Last the school."
+  ],
+  "answer": "The order is house, trees, park, school.",
+  "pic": {
+   "fp": "jfd3zk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 44, 8, 102, 96], ["t", 30, 75, "1", "k", 40]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["arrow", 30, 130, 200, 130], ["t", 155, 205, "?", "k", 40]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["t", 155, 205, "2", "k", 40], ["t", 328, 205, "3", "k", 40], ["arrow", 30, 130, 420, 130], ["t", 466, 75, "?", "k", 40]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["t", 30, 75, "1", "k", 40], ["t", 155, 205, "2", "k", 40], ["t", 328, 205, "3", "k", 40], ["arrow", 30, 130, 590, 130], ["t", 466, 75, "4", "b", 40]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: what Sara passes first and next.",
+  "steps": [
+   "Start at the house.",
+   "Go along the road. What is first?",
+   "The trees are first. What is next?",
+   "So the trees are first. The park is next."
+  ],
+  "why": "We read the map from the start of the road.",
+  "say": [
+   "First, the trees.",
+   "Next, the park."
+  ],
+  "answer": "Sara passes the trees first and the park next.",
+  "pic": {
+   "fp": "7pn2s1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 44, 8, 102, 96]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["arrow", 30, 130, 230, 130], ["t", 155, 205, "?", "k", 40]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 182, 162, 122, 84], ["t", 155, 205, "1", "k", 40], ["arrow", 30, 130, 400, 130], ["t", 328, 205, "?", "k", 40]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["path", "M196 164h92a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-92a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"], ["path", "M363 167h82a14 14 0 0 1 14 14v57a14 14 0 0 1 -14 14h-82a14 14 0 0 1 -14 -14v-57a14 14 0 0 1 14 -14Z", "b"], ["t", 155, 205, "1", "b", 40], ["t", 328, 205, "2", "b", 40], ["arrow", 30, 130, 400, 130]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the carpet on our class map.",
+  "steps": [
+   "Look at the map of our class.",
+   "Find the door. What is next to it?",
+   "So here is the carpet, by the door."
+  ],
+  "why": "The map shows things where they are in our class.",
+  "say": [
+   "Here is the door.",
+   "The carpet is next to it."
+  ],
+  "answer": "The pink carpet is next to the door.",
+  "pic": {
+   "fp": "1ve0g64",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 184, 230, 90, 86]]},
+    {"k": "own", "marks": [["ring", 184, 230, 90, 86], ["path", "M261 118h114a14 14 0 0 1 14 14v68a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-68a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  },
+  "note": "In class, put the carpet photo on the pink carpet. The door is ringed in gold as the place to look near."
+ },
+ "wedo-2": {
+  "goal": "We find: the treasure on the map.",
+  "steps": [
+   "Look at the treasure map.",
+   "Find the X. What is next to it?",
+   "So the treasure is next to the palm tree."
+  ],
+  "why": "The X shows where the treasure is.",
+  "say": [
+   "X marks the spot.",
+   "It is next to the tree."
+  ],
+  "answer": "The treasure is at the X, next to the palm tree.",
+  "pic": {
+   "fp": "5s7nvl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 208, 88, 54, 54]]},
+    {"k": "own", "marks": [["ring", 50, 68, 102, 100], ["path", "M224 90h22a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-22a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: where the shop goes on the map.",
+  "steps": [
+   "Find the park.",
+   "Find the empty box near the park.",
+   "So draw the shop in the box."
+  ],
+  "why": "The box shows the place next to the park.",
+  "say": [
+   "Here is the park.",
+   "The shop goes next to it."
+  ],
+  "answer": "The shop goes in the box next to the park.",
+  "pic": {
+   "fp": "17t6kfg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 276, 164, 97, 90]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 276, 164, 97, 90], ["fill", 348, 10, 148, 95, "y"], ["t", 422, 57, "?", "k", 44]]},
+    {"k": "own", "crop": [-4, -4, 648, 268], "marks": [["ring", 276, 164, 97, 90], ["paint", "M367.8 15.9h108.5v83.1h-108.5Z", "b"], ["paint", "M367.8 15.9h21.7v19.2h-21.7Z", "r", 1], ["paint", "M389.4 15.9h21.7v19.2h-21.7Z", "w"], ["paint", "M411.1 15.9h21.7v19.2h-21.7Z", "r", 1], ["paint", "M432.9 15.9h21.7v19.2h-21.7Z", "w"], ["paint", "M454.6 15.9h21.7v19.2h-21.7Z", "r", 1], ["paint", "M383.5 47.9h38.5v28.7h-38.5Z", "w"], ["paint", "M431.6 47.9h26.9v51.1h-26.9Z", "o", 1]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the way from the house to the school.",
+  "steps": [
+   "Start at the green dot by the house.",
+   "Follow the dots. Where do they go?",
+   "So draw the line to the school."
+  ],
+  "why": "The road goes from the house to the school.",
+  "say": [
+   "Start at the house.",
+   "Stop at the school."
+  ],
+  "answer": "The line goes along the road from the house to the school.",
+  "pic": {
+   "fp": "1sp0c2y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 11, 125, 30, 30]]},
+    {"k": "own", "marks": [["arrow", 26, 140, 215, 140]]},
+    {"k": "own", "marks": [["path", "M26 140H352", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the way from the house to the school.",
+  "steps": [
+   "Start at the green dot by the house.",
+   "Follow the dots. Where do they go?",
+   "So draw the line to the school."
+  ],
+  "why": "The road goes from the house to the school.",
+  "say": [
+   "Start at the house.",
+   "Stop at the school."
+  ],
+  "answer": "The line goes along the road from the house to the school.",
+  "pic": {
+   "fp": "1sp0c2y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 11, 115, 30, 30]]},
+    {"k": "own", "marks": [["arrow", 26, 130, 215, 130]]},
+    {"k": "own", "marks": [["path", "M26 130H352", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: where the park goes on the map.",
+  "steps": [
+   "Find the trees.",
+   "Find the empty box next to the trees.",
+   "So draw the park in the box."
+  ],
+  "why": "The box is next to the trees.",
+  "say": [
+   "Here are the trees.",
+   "The park goes next to them."
+  ],
+  "answer": "The park goes in the box next to the trees.",
+  "pic": {
+   "fp": "epjv7q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 92, 172, 103, 68]]},
+    {"k": "own", "marks": [["fill", 194, 166.4, 102.5, 103.6, "y"], ["t", 245, 218, "?", "k", 44]]},
+    {"k": "own", "marks": [["paint", "M198.46 231a46.54 28.47 0 1 0 93.08 0a46.54 28.47 0 1 0 -93.08 0Z", "g"], ["line", 204.7, 238.15, 214.06, 188.1, "r"], ["line", 242.66, 238.15, 233.17, 188.1, "r"], ["line", 211.72, 188.1, 235.51, 188.1, "r"], ["line", 219.65, 190.7, 219.65, 219.3, "k"], ["line", 228.1, 190.7, 228.1, 219.3, "k"], ["line", 218.35, 219.3, 229.4, 219.3, "k"], ["line", 256.7, 193.3, 256.7, 238.15, "b"], ["path", "M256.7 193.3Q271.0 199.8 286.6 238.15", "b"]]}
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: what we pass first.",
+  "steps": [
+   "Start at the house.",
+   "Go along the road. What is first?",
+   "So the shop is first. Circle it."
+  ],
+  "why": "The first place after the house is the shop.",
+  "say": [
+   "Start at the house.",
+   "First, the shop."
+  ],
+  "answer": "We pass the shop first.",
+  "pic": {
+   "fp": "1836hbo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 24, 30, 77, 74]]},
+    {"k": "own", "marks": [["arrow", 40, 130, 146, 130]]},
+    {"k": "own", "marks": [["path", "M123 166h49a14 14 0 0 1 14 14v33a14 14 0 0 1 -14 14h-49a14 14 0 0 1 -14 -14v-33a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what Sara passes first.",
+  "steps": [
+   "Start at the house.",
+   "Go along the road. What is first?",
+   "So the trees are first. Circle them."
+  ],
+  "why": "The first place after the house is the trees.",
+  "say": [
+   "Start at the house.",
+   "First, the trees."
+  ],
+  "answer": "Sara passes the palm trees first.",
+  "pic": {
+   "fp": "1w3kefn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 24, 38, 77, 74]]},
+    {"k": "own", "marks": [["arrow", 40, 140, 150, 140]]},
+    {"k": "own", "marks": [["path", "M111 173h70a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a way to draw your own map.",
+  "steps": [
+   "Find the first box. What goes there?",
+   "Draw your house. What goes last?",
+   "Draw your school. What do you pass?",
+   "So here is 1 way: we pass trees."
+  ],
+  "why": "The map shows the start, what you pass, and the end.",
+  "say": [
+   "First, my house.",
+   "I pass the trees.",
+   "Last, my school."
+  ],
+  "answer": "This map shows a house, trees and a school, in order.",
+  "pic": {
+   "fp": "1agwwrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["fill", 24, 10, 139.3, 103.6, "y"], ["t", 94, 62, "?", "k", 44]]},
+    {"k": "own", "marks": [["paint", "M56.9 56.7h74.2v50.3h-74.2Z", "o"], ["paint", "M46.1 59.1L94.0 17.1L141.8 59.1Z", "r", 1], ["paint", "M86.0 80.5h17.0v26.5h-17.0Z", "o", 1], ["paint", "M65.0 67.3h14.8v13.2h-14.8Z", "b"], ["paint", "M108.8 67.3h14.8v13.2h-14.8Z", "b"], ["fill", 216.7, 10, 139.3, 103.6, "y"], ["t", 286, 62, "?", "k", 44]]},
+    {"k": "own", "marks": [["paint", "M56.9 56.7h74.2v50.3h-74.2Z", "o"], ["paint", "M46.1 59.1L94.0 17.1L141.8 59.1Z", "r", 1], ["paint", "M86.0 80.5h17.0v26.5h-17.0Z", "o", 1], ["paint", "M65.0 67.3h14.8v13.2h-14.8Z", "b"], ["paint", "M108.8 67.3h14.8v13.2h-14.8Z", "b"], ["paint", "M237.4 48.2h97.2v58.8h-97.2Z", "y"], ["paint", "M234.9 49.2L286.0 17.4L337.1 49.2Z", "b", 1], ["paint", "M278.3 37.84a7.699999999999999 7.699999999999999 0 1 0 15.399999999999999 0a7.699999999999999 7.699999999999999 0 1 0 -15.399999999999999 0Z", "w"], ["paint", "M276.8 81.4h18.5v25.6h-18.5Z", "o", 1], ["paint", "M244.6 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M244.6 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M260.0 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M260.0 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M300.8 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M300.8 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M316.2 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M316.2 78.9h11.2v10.2h-11.2Z", "b"], ["t", 190, 218, "?", "k", 50]]},
+    {"k": "own", "marks": [["paint", "M56.9 56.7h74.2v50.3h-74.2Z", "o"], ["paint", "M46.1 59.1L94.0 17.1L141.8 59.1Z", "r", 1], ["paint", "M86.0 80.5h17.0v26.5h-17.0Z", "o", 1], ["paint", "M65.0 67.3h14.8v13.2h-14.8Z", "b"], ["paint", "M108.8 67.3h14.8v13.2h-14.8Z", "b"], ["paint", "M237.4 48.2h97.2v58.8h-97.2Z", "y"], ["paint", "M234.9 49.2L286.0 17.4L337.1 49.2Z", "b", 1], ["paint", "M278.3 37.84a7.699999999999999 7.699999999999999 0 1 0 15.399999999999999 0a7.699999999999999 7.699999999999999 0 1 0 -15.399999999999999 0Z", "w"], ["paint", "M276.8 81.4h18.5v25.6h-18.5Z", "o", 1], ["paint", "M244.6 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M244.6 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M260.0 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M260.0 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M300.8 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M300.8 78.9h11.2v10.2h-11.2Z", "b"], ["paint", "M316.2 58.4h11.2v10.2h-11.2Z", "b"], ["paint", "M316.2 78.9h11.2v10.2h-11.2Z", "b"], ["path", "M170.2 255.2Q175.9 218.8 172 198", "o"], ["path", "M172 198Q154.1 182.0 138.2 203.2", "g"], ["path", "M172 198Q189.9 182.0 205.8 203.2", "g"], ["path", "M172 198Q159.6 182.0 148.6 213.6", "g"], ["path", "M172 198Q184.4 182.0 195.4 213.6", "g"], ["path", "M172 198Q175.4 182.0 178.5 196.7", "g"], ["path", "M212.4 254.6Q217.4 222.4 214 204", "o"], ["path", "M214 204Q198.2 189.9 184.1 208.6", "g"], ["path", "M214 204Q229.8 189.9 243.9 208.6", "g"], ["path", "M214 204Q203.0 189.9 193.3 217.8", "g"], ["path", "M214 204Q225.0 189.9 234.7 217.8", "g"], ["path", "M214 204Q217.0 189.9 219.8 202.8", "g"]]}
+   ]
+  },
+  "note": "Open task: any house, school and place the child really passes is right."
  }
 }

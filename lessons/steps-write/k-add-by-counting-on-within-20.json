@@ -304,8 +304,8 @@
   "goal": "We find: 2 + 7 = ? Who makes fewer jumps?",
   "steps": [
    "Joud starts at 2 and makes 7 jumps.",
-   "Khadija starts at 7 and makes 2 jumps: 8, 9.",
-   "Both land on 9.",
+   "Khadija starts at 7 and makes 2 jumps.",
+   "Both land on the same number.",
    "2 jumps is fewer than 7 jumps.",
    "So 2 + 7 = 9. Circle Khadija."
   ],
@@ -315,7 +315,8 @@
    "Count on 2: 8, 9.",
    "Khadija makes fewer jumps."
   ],
-  "answer": "2 + 7 = 9. Khadija makes fewer jumps."
+  "answer": "2 + 7 = 9. Khadija makes fewer jumps.",
+  "keep": [2, 3, 4, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "7 jumps", "r", 24], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "2 jumps", "b", 24]]}, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["eq", "2 + 7 = {b:9}", 40], ["opt", ["Joud", "Khadija"], {"z": 34}], {"gap": 30}]]}]
  },
  "youdo-5": {
   "goal": "We find: 2 + 5 = ? Start at the greater number.",

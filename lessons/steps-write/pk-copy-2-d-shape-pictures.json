@@ -1,196 +1,432 @@
 {
  "exit-0": {
-  "goal": "We find: the 2 missing shapes in the house.",
+  "goal": "We find: the 2 shapes that are missing.",
   "steps": [
-   "Look at the model house.",
-   "Find the roof: a triangle on top.",
-   "Find the window: a circle.",
-   "Draw the triangle on top of the square.",
-   "Draw the circle window on the square.",
-   "So I drew a triangle roof on top and a circle window."
+   "Look at both. What is missing?",
+   "Draw a triangle on top for the roof.",
+   "So draw a circle for the window."
   ],
-  "why": "The model has a triangle on top of the square and a circle window, so the copy needs them there.",
+  "why": "The copy needs the same shapes in the same places.",
   "say": [
-   "Same shape,",
-   "same place.",
-   "A triangle roof on top.",
-   "A circle window."
+   "The roof is a triangle.",
+   "The window is a circle."
   ],
-  "answer": "The missing shapes are a triangle roof on top and a circle window.",
-  "note": "The answer key is empty; the answer here is taken from the guide (a triangle roof on top and a circle window)."
+  "answer": "The 2 missing shapes are a triangle roof and a circle window.",
+  "note": "The answer key is empty; the answer here is taken from the guide (a triangle roof on top and a circle window).",
+  "pic": {
+   "fp": "vsj3sf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -30, 502, 314], "marks": [["t", 391, 20, "?", "k", 30], ["t", 355.5, 116.8, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -30, 502, 314], "marks": [["paint", "M294.0 68.0L489.0 68.0L391.5 -22.0Z", "r", 1], ["t", 355.5, 116.8, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -30, 502, 314], "marks": [["paint", "M294.0 68.0L489.0 68.0L391.5 -22.0Z", "r", 1], ["paint", "M333.0 116.8a22.5 22.5 0 1 0 45.0 0a22.5 22.5 0 1 0 -45.0 0Z", "b"]]}
+   ]
+  }
  },
  "ido-0": {
-  "goal": "We find: what shapes we can see, and how they are arranged.",
+  "goal": "We find: the shapes in the dog.",
   "steps": [
-   "Point to the body. It has 4 sides: a rectangle.",
-   "Point to the head, next to the body: a circle.",
-   "Point to the ears and tail: 3 sides, triangles.",
-   "Point to the legs under the body: thin rectangles.",
-   "So: rectangle body, circle head, triangle ears and tail, thin rectangle legs."
+   "Look at the dog. What shapes?",
+   "Trace the shapes with 4 sides.",
+   "Now trace the shapes with 3 sides.",
+   "So I see rectangles, triangles and 1 circle."
   ],
-  "why": "The body has 4 sides, the head is round, the ears and tail have 3 sides, and the legs are thin with 4 sides.",
+  "why": "A picture can be made of many shapes.",
   "say": [
-   "A picture is made of shapes.",
    "The body is a rectangle.",
    "The head is a circle.",
    "The ears are triangles."
   ],
-  "answer": "The dog has a rectangle body, a circle head next to it, triangle ears and tail, and thin rectangle legs under the body."
+  "answer": "The body and legs are rectangles. The head is a circle. The ears and tail are triangles.",
+  "pic": {
+   "fp": "imxakx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 382, 384]},
+    {"k": "own", "crop": [-4, -2, 382, 384], "marks": [["path", "M65.0 141.0L312.0 141.0L312.0 255.0L65.0 255.0Z", "r"], ["path", "M84.0 255.0L117.2 255.0L117.2 369.0L84.0 369.0Z", "r"], ["path", "M259.8 255.0L293.0 255.0L293.0 369.0L259.8 369.0Z", "r"]]},
+    {"k": "own", "crop": [-4, -2, 382, 384], "marks": [["path", "M65.0 141.0L8.0 107.8L65.0 79.2Z", "r"], ["path", "M274.0 79.2L288.2 8.0L321.5 69.8Z", "r"], ["path", "M335.8 69.8L364.2 8.0L364.2 85.9Z", "r"]]},
+    {"k": "own", "crop": [-24, -2, 402, 384], "marks": [["t", 188, 198, "rectangle", "b", 26], ["t", 188.5, 312, "rectangles", "b", 22], ["t", 312, 117, "circle", "b", 24], ["t", 56, 62, "triangle", "b", 24], ["t", 204, 34, "triangles", "b", 24]]}
+   ]
+  }
  },
  "ido-1": {
-  "goal": "We find: how to copy the dog with the same shapes in the same places.",
+  "goal": "We find: how to make the same dog.",
   "steps": [
-   "Put the rectangle body down first.",
-   "Put the circle head next to the body.",
-   "Put the thin rectangle legs under the body.",
-   "Add the triangle ears and tail. Turn them to match.",
-   "Check each shape: same shape, same place, same turn.",
-   "So my dog is the same as the model."
+   "Look at the dog. Find each shape.",
+   "Put the body down. Add the legs.",
+   "Add the head. What is still missing?",
+   "So add the ears and tail. It matches."
   ],
-  "why": "Each shape is the same, in the same place and turned the same way as the model.",
+  "why": "It is the same: same shapes, same places.",
   "say": [
-   "Same shape, same place,",
-   "same turn.",
-   "I made a dog",
-   "with a rectangle, a circle, triangles."
+   "Same shapes.",
+   "Same places."
   ],
-  "answer": "My copy uses the same shapes in the same places, turned the same way."
+  "answer": "My dog has the same shapes in the same places.",
+  "pic": {
+   "fp": "1715ira",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 584, 295]},
+    {"k": "own", "crop": [-4, -4, 584, 295], "marks": [["paint", "M294 2h280v283h-280Z", "w"], ["paint", "M364.0 116.0L507.0 116.0L507.0 182.1L364.0 182.1Z", "o", 1], ["paint", "M375.0 182.1L394.2 182.1L394.2 248.1L375.0 248.1Z", "b", 1], ["paint", "M476.8 182.1L496.0 182.1L496.0 248.1L476.8 248.1Z", "b", 1]]},
+    {"k": "own", "crop": [-4, -4, 584, 295], "marks": [["paint", "M294 2h280v283h-280Z", "w"], ["paint", "M364.0 116.0L507.0 116.0L507.0 182.1L364.0 182.1Z", "o", 1], ["paint", "M375.0 182.1L394.2 182.1L394.2 248.1L375.0 248.1Z", "b", 1], ["paint", "M476.8 182.1L496.0 182.1L496.0 248.1L476.8 248.1Z", "b", 1], ["paint", "M479.5 102.25a27.5 27.5 0 1 0 55.0 0a27.5 27.5 0 1 0 -55.0 0Z", "g", 1], ["t", 509, 53.05, "?", "k", 30], ["t", 343, 93.05, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 584, 295], "marks": [["paint", "M294 2h280v283h-280Z", "w"], ["paint", "M364.0 116.0L507.0 116.0L507.0 182.1L364.0 182.1Z", "o", 1], ["paint", "M375.0 182.1L394.2 182.1L394.2 248.1L375.0 248.1Z", "b", 1], ["paint", "M476.8 182.1L496.0 182.1L496.0 248.1L476.8 248.1Z", "b", 1], ["paint", "M364.0 116.0L331.0 96.8L364.0 80.2Z", "y", 1], ["paint", "M479.5 102.25a27.5 27.5 0 1 0 55.0 0a27.5 27.5 0 1 0 -55.0 0Z", "g", 1], ["paint", "M485.0 80.2L493.2 39.0L512.5 74.8Z", "p", 1], ["paint", "M520.8 74.8L537.2 39.0L537.2 84.2Z", "p", 1]]}
+   ]
+  }
  },
  "wedo-0": {
-  "goal": "We find: the shapes we can see in the flower.",
+  "goal": "We find: the shapes in the flower.",
   "steps": [
-   "Find the shape in the middle. It is round: a circle.",
-   "Dot each triangle around it. Count: 1, 2, 3, 4, 5, 6.",
-   "Look down at the stem. It is a long rectangle.",
-   "So I see 1 circle, 6 triangles and a long rectangle."
+   "Look at the middle. What shape?",
+   "A circle. Now count the triangles.",
+   "6 triangles. What shape is the stem?",
+   "So I see 1 circle, 6 triangles, 1 rectangle."
   ],
-  "why": "The middle is round, each petal has 3 sides, and the stem has 4 sides, long and thin.",
+  "why": "We name and count each shape we see.",
   "say": [
-   "I name and count the shapes.",
-   "A circle, 6 triangles,",
-   "a long rectangle."
+   "1 circle in the middle.",
+   "6 triangles around it.",
+   "The stem is a rectangle."
   ],
-  "answer": "The flower has a circle in the middle, 6 triangles around it and a long thin rectangle stem."
+  "answer": "The flower has 1 circle, 6 triangles and 1 long rectangle.",
+  "pic": {
+   "fp": "16yc2yt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -2, 202, 306], "marks": [["oval", 46, 60, 97, 97]]},
+    {"k": "own", "crop": [-6, -2, 202, 306], "marks": [["t", 94.6, 38, "1", "k", 26], ["t", 155, 74, "2", "k", 26], ["t", 155, 144, "3", "k", 26], ["t", 94.6, 178, "4", "k", 26], ["t", 34, 144, "5", "k", 26], ["t", 34, 74, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -2, 202, 306], "marks": [["t", 94.6, 38, "1", "k", 26], ["t", 155, 74, "2", "k", 26], ["t", 155, 144, "3", "k", 26], ["t", 94.6, 178, "4", "k", 26], ["t", 34, 144, "5", "k", 26], ["t", 34, 74, "6", "k", 26], ["path", "M88.0 209.0L101.0 209.0L101.0 292.0L88.0 292.0Z", "r"]]},
+    {"k": "own", "crop": [-6, -2, 210, 306], "marks": [["t", 94.6, 38, "1", "k", 26], ["t", 155, 74, "2", "k", 26], ["t", 155, 144, "3", "k", 26], ["t", 94.6, 178, "4", "k", 26], ["t", 34, 144, "5", "k", 26], ["t", 34, 74, "6", "b", 34], ["line", 105, 250, 124, 250, "b"], ["t", 94.6, 108, "circle", "b", 22], ["t", 158, 250, "rectangle", "b", 20]]}
+   ]
+  }
  },
  "wedo-1": {
-  "goal": "We find: how to copy the flower on top of the outline.",
+  "goal": "We find: how to copy the flower.",
   "steps": [
-   "Put the circle on its outline first.",
-   "Put each triangle on its outline.",
-   "Turn each triangle until its sides fit.",
-   "Put the long rectangle on the stem outline.",
-   "So every shape fits its outline: circle, then triangles, then stem."
+   "Look at the flower. Look at the outline.",
+   "Put the circle on its outline.",
+   "Put on the triangles. Turn them to fit.",
+   "So add the stem. The flowers match."
   ],
-  "why": "A shape fits when its sides match the outline, so each piece sits in its own place.",
+  "why": "A shape fits when its sides match the outline.",
   "say": [
-   "I turn each shape",
-   "to fit the outline.",
-   "The circle first,",
-   "then the triangles, then the stem."
+   "The circle goes first.",
+   "Turn each triangle to fit.",
+   "Now they match."
   ],
-  "answer": "Each shape sits on its outline: the circle first, then the triangles, then the stem."
+  "answer": "Each shape is on its outline. The flowers match.",
+  "pic": {
+   "fp": "f6qyjm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 350, 250]},
+    {"k": "own", "crop": [-4, -4, 350, 250], "marks": [["paint", "M245.10000000000002 91.8a27.5 27.5 0 1 0 55.0 0a27.5 27.5 0 1 0 -55.0 0Z", "p", 1]]},
+    {"k": "own", "crop": [-4, -4, 350, 250], "marks": [["paint", "M245.10000000000002 91.8a27.5 27.5 0 1 0 55.0 0a27.5 27.5 0 1 0 -55.0 0Z", "p", 1], ["paint", "M255.0 53.8L290.2 53.8L272.6 23.0Z", "b", 1], ["paint", "M296.7 57.5L314.3 88.0L332.2 57.4Z", "b", 1], ["paint", "M314.3 95.5L296.7 126.0L332.2 126.1Z", "b", 1], ["paint", "M290.2 129.7L255.0 129.7L272.6 160.5Z", "b", 1], ["paint", "M248.6 126.0L231.0 95.5L213.1 126.1Z", "b", 1], ["paint", "M231.0 88.0L248.6 57.5L213.1 57.4Z", "b", 1]]},
+    {"k": "own", "crop": [-4, -4, 350, 250], "marks": [["paint", "M268.2 119.2L277.0 119.2L277.0 218.2L268.2 218.2Z", "g", 1], ["paint", "M255.0 53.8L290.2 53.8L272.6 23.0Z", "b", 1], ["paint", "M296.7 57.5L314.3 88.0L332.2 57.4Z", "b", 1], ["paint", "M314.3 95.5L296.7 126.0L332.2 126.1Z", "b", 1], ["paint", "M290.2 129.7L255.0 129.7L272.6 160.5Z", "b", 1], ["paint", "M248.6 126.0L231.0 95.5L213.1 126.1Z", "b", 1], ["paint", "M231.0 88.0L248.6 57.5L213.1 57.4Z", "b", 1], ["paint", "M245.10000000000002 91.8a27.5 27.5 0 1 0 55.0 0a27.5 27.5 0 1 0 -55.0 0Z", "p", 1]]}
+   ]
+  }
  },
  "wedo-2": {
-  "goal": "We find: where the triangle goes in the boat.",
+  "goal": "We find: where the triangle goes.",
   "steps": [
-   "Look at the model. Find the sail: a triangle.",
-   "Put the red shape down first, then the mast.",
-   "Is the sail above or below the red shape? Above.",
-   "Turn the triangle so its long side faces the mast.",
-   "So the triangle goes above the red shape, next to the mast."
+   "Look at the boat. Trace the triangle.",
+   "Put the red shape down. Add the mast.",
+   "Where does the triangle go? Look back.",
+   "So it goes above, next to the mast."
   ],
-  "why": "In the model the sail is above the red shape, next to the mast, so the copy must match.",
+  "why": "The copy needs the same shape in the same place.",
   "say": [
-   "Same place, same turn.",
-   "The triangle goes",
-   "above the red shape."
+   "The triangle goes above.",
+   "It is next to the mast."
   ],
-  "answer": "The triangle goes above the red shape, next to the mast, with its long side facing the mast."
+  "answer": "The triangle goes above the red shape, next to the mast.",
+  "pic": {
+   "fp": "15qsrgu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 714, 216], "marks": [["path", "M119.0 29.0L119.0 131.0L185.0 131.0Z", "r"]]},
+    {"k": "own", "crop": [-4, -4, 714, 216], "marks": [["paint", "M268 3h436v202h-436Z", "w"], ["paint", "M398.0 143.0L578.0 143.0L548.0 185.0L428.0 185.0Z", "r", 1], ["paint", "M483.2 23h9.6v120h-9.6Z", "o", 1], ["line", 486.65000000000003, 26.85, 486.65000000000003, 139.15, "o"], ["line", 489.34999999999997, 26.85, 489.34999999999997, 139.15, "o"]]},
+    {"k": "own", "crop": [-4, -4, 714, 216], "marks": [["paint", "M268 3h436v202h-436Z", "w"], ["paint", "M398.0 143.0L578.0 143.0L548.0 185.0L428.0 185.0Z", "r", 1], ["paint", "M483.2 23h9.6v120h-9.6Z", "o", 1], ["line", 486.65000000000003, 26.85, 486.65000000000003, 139.15, "o"], ["line", 489.34999999999997, 26.85, 489.34999999999997, 139.15, "o"], ["path", "M119.0 29.0L119.0 131.0L185.0 131.0Z", "r"], ["t", 523, 90, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 714, 216], "marks": [["paint", "M268 3h436v202h-436Z", "w"], ["paint", "M398.0 143.0L578.0 143.0L548.0 185.0L428.0 185.0Z", "r", 1], ["paint", "M483.2 23h9.6v120h-9.6Z", "o", 1], ["line", 486.65000000000003, 26.85, 486.65000000000003, 139.15, "o"], ["line", 489.34999999999997, 26.85, 489.34999999999997, 139.15, "o"], ["paint", "M494.0 29.0L494.0 131.0L560.0 131.0Z", "y", 1]]}
+   ]
+  }
  },
  "wedo-3": {
-  "goal": "We decide: is my copy the same? What is different?",
+  "goal": "We find: if the copy is the same.",
   "steps": [
-   "Look at the model. Look at the copy.",
-   "Check each shape: same shape, same place?",
-   "Check the top triangle. Model: points up. Copy: points down.",
-   "So it is not the same. The top triangle is turned."
+   "Look at the rocket. Look at the copy.",
+   "Look at the tips. Which points down?",
+   "So it is not the same. Circle the tip."
   ],
-  "why": "Every shape matches except the top triangle, which points down instead of up.",
+  "why": "The tip of the copy is turned. It points down.",
   "say": [
-   "I check the turn.",
-   "It is not the same.",
-   "The top triangle points down."
+   "This tip points up.",
+   "The copy points down.",
+   "It is not the same."
   ],
-  "answer": "It is not the same: the top triangle points down, but on the model it points up."
+  "answer": "The copy is not the same. Its top triangle points down.",
+  "pic": {
+   "fp": "1kxqx5s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 350, 230]},
+    {"k": "own", "crop": [-4, -4, 350, 230], "marks": [["path", "M56 14h44a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M257 22h44a14 14 0 0 1 14 14v41a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-41a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 350, 230], "marks": [["path", "M257 22h44a14 14 0 0 1 14 14v41a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-41a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-0": {
-  "goal": "We find: the copy that is the same as the model house.",
+  "goal": "We find: the house that is the same.",
   "steps": [
-   "Look at the model: square, triangle roof, circle window.",
-   "Check each copy: same shapes, same places?",
-   "The copy with a square window is not the same.",
-   "The copy on the right has a circle window, like the model.",
-   "So the house on the right is the same. Circle it."
+   "Look at the house on top.",
+   "Look at its window. Which one matches?",
+   "So house C is the same. Circle it."
   ],
-  "why": "The house on the right has the same shapes in the same places, with a circle window like the model.",
+  "why": "The same house has the same shapes in the same places.",
   "say": [
-   "Same shapes, same places.",
-   "The same house",
-   "is on the right."
+   "The window is a circle.",
+   "House C is the same."
   ],
-  "answer": "The house on the right is the same as the model."
+  "answer": "House C, on the right, is the same.",
+  "pic": {
+   "fp": "epzimc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -9.4, 706.4, 435.4], "marks": [["path", "M261 -3h169a14 14 0 0 1 14 14v195a14 14 0 0 1 -14 14h-169a14 14 0 0 1 -14 -14v-195a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -9.4, 706.4, 435.4], "marks": [["oval", 293, 99, 52, 52, "k"], ["oval", 115, 315, 52, 52, "k"], ["oval", 330, 315, 52, 52, "k"], ["oval", 564, 315, 52, 52, "k"]]},
+    {"k": "own", "crop": [-4, -9.4, 706.4, 435.4], "marks": [["path", "M541 232h141a14 14 0 0 1 14 14v162a14 14 0 0 1 -14 14h-141a14 14 0 0 1 -14 -14v-162a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-1": {
-  "goal": "We find: the colors for the shapes in the copy.",
+  "goal": "We find: the colors that match.",
   "steps": [
-   "Look at the model. Find the bottom: red.",
-   "Color the bottom of the copy red.",
-   "Find the mast: brown. Color it brown.",
-   "Find the sail: yellow. Color it yellow.",
-   "So: red bottom, brown mast, yellow sail."
+   "Look at the colors on top.",
+   "The bottom is red. Color it red.",
+   "The mast is brown. Color it brown.",
+   "So color the sail yellow. The boats match."
   ],
-  "why": "Each shape in the copy gets the same color as that shape in the model.",
+  "why": "Each part has the same color in both boats.",
   "say": [
-   "Same shape, same color.",
-   "The bottom is red.",
-   "The mast is brown.",
-   "The sail is yellow."
+   "Red bottom. Brown mast.",
+   "Yellow sail.",
+   "The boats match."
   ],
-  "answer": "The bottom is red, the mast is brown and the sail is yellow, like the model."
+  "answer": "The boat has a red bottom, a brown mast and a yellow sail.",
+  "pic": {
+   "fp": "1whb2md",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, -4, 361, 444]},
+    {"k": "own", "crop": [-60, -4, 361, 444], "marks": [["paint", "M8.0 372.5L233.0 372.5L195.5 425.0L45.5 425.0Z", "r", 1]]},
+    {"k": "own", "crop": [-60, -4, 361, 444], "marks": [["paint", "M8.0 372.5L233.0 372.5L195.5 425.0L45.5 425.0Z", "r", 1], ["paint", "M114.5 222.5h12v150h-12Z", "o", 1], ["line", 118.19999999999999, 226.6, 118.19999999999999, 368.4, "o"], ["line", 122.80000000000001, 226.6, 122.80000000000001, 368.4, "o"]]},
+    {"k": "own", "crop": [-60, -4, 361, 444], "marks": [["paint", "M8.0 372.5L233.0 372.5L195.5 425.0L45.5 425.0Z", "r", 1], ["paint", "M114.5 222.5h12v150h-12Z", "o", 1], ["line", 118.19999999999999, 226.6, 118.19999999999999, 368.4, "o"], ["line", 122.80000000000001, 226.6, 122.80000000000001, 368.4, "o"], ["paint", "M128.0 230.0L128.0 357.5L210.5 357.5Z", "y", 1]]}
+   ]
+  }
  },
  "youdo-2": {
-  "goal": "We find: the copy that is the same as the model rocket.",
+  "goal": "We find: the rocket that is the same.",
   "steps": [
-   "Look at the model rocket. The top triangle points up.",
-   "Check each copy: the top, the sides, the window.",
-   "One copy has the top triangle turned. Not the same.",
-   "One copy has a shape missing. Not the same.",
-   "The middle rocket has every shape, turned the same way.",
-   "So the middle rocket is the same. Circle it."
+   "Look at the rocket on top.",
+   "Look at each tip. Which points down?",
+   "Not A. Now look for the red parts.",
+   "So rocket B is the same. Circle it."
   ],
-  "why": "The middle rocket has every shape in the same place, with the tip pointing up like the model.",
+  "why": "A has the tip down. C has no red parts.",
   "say": [
-   "I check the turn.",
-   "The tip points the same way.",
-   "The same rocket is in the middle."
+   "The tip points up.",
+   "It has 2 red parts.",
+   "Rocket B is the same."
   ],
-  "answer": "The middle rocket is the same as the model."
+  "answer": "Rocket B, in the middle, is the same.",
+  "pic": {
+   "fp": "epzimc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 552, 404], "marks": [["path", "M210 -2h120a14 14 0 0 1 14 14v176a14 14 0 0 1 -14 14h-120a14 14 0 0 1 -14 -14v-176a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 552, 404], "marks": [["path", "M252 18h36a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "y"], ["path", "M109 238h28a14 14 0 0 1 14 14v26a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-26a14 14 0 0 1 14 -14Z", "y"], ["path", "M307 236h28a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "y"], ["path", "M486 236h26a14 14 0 0 1 14 14v22a14 14 0 0 1 -14 14h-26a14 14 0 0 1 -14 -14v-22a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 552, 404], "marks": [["x", 82, 238, 82, 132], ["oval", 212, 130, 40, 54], ["oval", 288, 130, 40, 54], ["oval", 274, 330, 34, 48], ["oval", 334, 330, 34, 48], ["oval", 463, 330, 30, 48], ["oval", 505, 330, 30, 48]]},
+    {"k": "own", "crop": [-4, -4, 552, 404], "marks": [["x", 82, 238, 82, 132], ["x", 467, 238, 64, 132], ["path", "M270 216h102a14 14 0 0 1 14 14v148a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-148a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  },
  "youdo-3": {
-  "goal": "We find: the missing shape, and draw it.",
+  "goal": "We find: the missing shape.",
   "steps": [
-   "Look at the model dog.",
-   "Find the part that is missing: the head.",
-   "The head on the model is a circle.",
-   "Draw a circle at the top, next to the body.",
-   "So the missing shape is a circle for the head."
+   "Look at the dog on top.",
+   "What is missing here? Look at the top.",
+   "So draw a circle for the head."
   ],
-  "why": "On the model the head is a circle at the top next to the body, so the copy needs it there.",
+  "why": "The head on the top dog is a circle.",
   "say": [
-   "Same shape, same place.",
-   "The head is a circle",
-   "at the top."
+   "The head is missing.",
+   "The head is a circle."
   ],
-  "answer": "The missing shape is a circle for the head, at the top next to the body."
+  "answer": "The missing shape is a circle. It is the head.",
+  "pic": {
+   "fp": "18b21rj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, -4, 399, 548]},
+    {"k": "own", "crop": [-60, -4, 399, 548], "marks": [["oval", 171, 46, 69, 69], ["t", 232, 344.5, "?", "k", 30]]},
+    {"k": "own", "crop": [-60, -4, 399, 548], "marks": [["paint", "M197 344.5a35 35 0 1 0 70 0a35 35 0 1 0 -70 0Z", "g", 1]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many stars there are.",
+  "steps": [
+   "Count the top row. How many stars?",
+   "3 on top. Keep counting. How many?",
+   "So there are 6 stars."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "4, 5, 6.",
+   "6 stars."
+  ],
+  "answer": "There are 6 stars.",
+  "pic": {
+   "fp": "wkwvki",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 258, 168], "marks": [["t", 39, 41, "1", "k", 30], ["t", 125, 41, "2", "k", 30], ["t", 211, 41, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -2, 258, 168], "marks": [["t", 39, 41, "1", "k", 30], ["t", 125, 41, "2", "k", 30], ["t", 211, 41, "3", "k", 30], ["t", 39, 127, "4", "k", 30], ["t", 125, 127, "5", "k", 30], ["t", 211, 127, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -2, 258, 168], "marks": [["t", 39, 41, "1", "k", 30], ["t", 125, 41, "2", "k", 30], ["t", 211, 41, "3", "k", 30], ["t", 39, 127, "4", "k", 30], ["t", 125, 127, "5", "k", 30], ["t", 211, 127, "6", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many ducks there are now.",
+  "steps": [
+   "Count the ducks here. How many?",
+   "4 ducks. 1 more comes. How many now?",
+   "So there are 5 ducks."
+  ],
+  "why": "1 more duck is the next number: 4, then 5.",
+  "say": [
+   "4 ducks. 1 more comes.",
+   "4 and 1 more is 5."
+  ],
+  "answer": "There are 5 ducks.",
+  "pic": {
+   "fp": "7gv73u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 6, 364, 166], "marks": [["t", 27, 75, "1", "k", 30], ["t", 109, 75, "2", "k", 30], ["t", 27, 157, "3", "k", 30], ["t", 109, 157, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, 6, 364, 166], "marks": [["t", 27, 75, "1", "k", 30], ["t", 109, 75, "2", "k", 30], ["t", 27, 157, "3", "k", 30], ["t", 109, 157, "4", "k", 30], ["t", 306, 116, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, 6, 364, 166], "marks": [["t", 27, 75, "1", "k", 30], ["t", 109, 75, "2", "k", 30], ["t", 27, 157, "3", "k", 30], ["t", 109, 157, "4", "k", 30], ["t", 306, 116, "5", "b", 38]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Point and say: 18, 19.",
+   "What number comes after 19?",
+   "So the missing number is 20."
+  ],
+  "why": "Numbers go in order: 18, 19, 20, 21, 22.",
+  "say": [
+   "18, 19, 20.",
+   "20 comes after 19."
+  ],
+  "answer": "The missing number is 20.",
+  "pic": {
+   "fp": "cw3mqt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 386, 90]},
+    {"k": "own", "crop": [-4, -4, 386, 90], "marks": [["path", "M170 9h38a14 14 0 0 1 14 14v36a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-36a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 386, 90], "marks": [["fill", 158, 8, 62, 66, "w"], ["t", 189, 43.5, "20", "b", 68]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the lighter one.",
+  "steps": [
+   "Look at the teddy and the feather.",
+   "The lighter side goes up. Which is up?",
+   "So the feather is lighter. Circle it."
+  ],
+  "why": "The lighter side of a balance goes up.",
+  "say": [
+   "The feather goes up.",
+   "The feather is lighter."
+  ],
+  "answer": "The feather is lighter. Its side is up.",
+  "pic": {
+   "fp": "12pkgrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 14, 372, 196]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["arrow", 20, 100, 20, 150, "k"], ["arrow", 228, 96, 228, 46, "k"]]},
+    {"k": "own", "crop": [-4, 14, 372, 196], "marks": [["path", "M226 26h122a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-122a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the circle.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Trace each one. Which is round?",
+   "So C is the circle. Circle it."
+  ],
+  "why": "A circle is round. It has no corners.",
+  "say": [
+   "A circle is round.",
+   "It has no corners."
+  ],
+  "answer": "Shape C, on the right, is the circle.",
+  "pic": {
+   "fp": "b66tej",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -10, 592, 142]},
+    {"k": "own", "crop": [-4, -10, 592, 142], "marks": [["path", "M74.0 21.0L155.0 21.0L155.0 101.0L74.0 101.0Z", "r"], ["path", "M316.0 23.0L360.0 99.5L272.0 99.5Z", "r"], ["oval", 479, 21, 80, 80, "r"]]},
+    {"k": "own", "crop": [-4, -10, 592, 142], "marks": [["path", "M467 -5h104a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the shape above the square.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Find the square. What is above it?",
+   "So the triangle is above. Circle it."
+  ],
+  "why": "Above means higher up.",
+  "say": [
+   "Above means higher up.",
+   "The triangle is above the square."
+  ],
+  "answer": "The red triangle is above the square.",
+  "pic": {
+   "fp": "piwp9z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 156, 380]},
+    {"k": "own", "crop": [-6, -4, 156, 380], "marks": [["path", "M34 132h76a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -4, 156, 380], "marks": [["path", "M28 14h88a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

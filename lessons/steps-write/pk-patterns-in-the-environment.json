@@ -1,0 +1,413 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters.",
+  "steps": [
+   "Look at the counters.",
+   "Touch each counter. Count. How many?",
+   "So there are 7 counters."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 counters."
+  ],
+  "answer": "There are 7 counters.",
+  "pic": {
+   "fp": "1fxwjev",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 374, 164]},
+    {"k": "own", "crop": [-8, -8, 374, 164], "marks": [["t", 39, 39, "1", "k", 34], ["t", 109, 39, "2", "k", 34], ["t", 179, 39, "3", "k", 34], ["t", 249, 39, "4", "k", 34], ["t", 319, 39, "5", "k", 34], ["t", 39, 109, "6", "k", 34], ["t", 109, 109, "?", "k", 34]]},
+    {"k": "own", "crop": [-8, -8, 374, 164], "marks": [["t", 39, 39, "1", "k", 34], ["t", 109, 39, "2", "k", 34], ["t", 179, 39, "3", "k", 34], ["t", 249, 39, "4", "k", 34], ["t", 319, 39, "5", "k", 34], ["t", 39, 109, "6", "k", 34], ["t", 109, 109, "7", "b", 42]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the shape that rolls.",
+  "steps": [
+   "Look at the 2 shapes.",
+   "Trace each one. Which is round?",
+   "So the round shape rolls. Circle it."
+  ],
+  "why": "A sphere is round all over, so it can roll.",
+  "say": [
+   "It is round all over.",
+   "It has no flat sides.",
+   "It rolls."
+  ],
+  "answer": "The sphere, the ball shape, rolls.",
+  "pic": {
+   "fp": "l0p7ok",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 533, 190]},
+    {"k": "own", "crop": [-8, -8, 533, 190], "marks": [["path", "M89 54L133.1 27L203.6 43.5V120.6L159.5 147L89 130.5Z", "g"], ["oval", 369, 26, 122, 122, "g"]]},
+    {"k": "own", "crop": [-8, -8, 533, 190], "marks": [["path", "M354 -3h152a14 14 0 0 1 14 14v152a14 14 0 0 1 -14 14h-152a14 14 0 0 1 -14 -14v-152a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the lighter one.",
+  "steps": [
+   "Look at the dog and the cat.",
+   "Look at each side. Which is up?",
+   "So the cat is lighter. Circle it."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "This side is up.",
+   "The cat is lighter."
+  ],
+  "answer": "The cat is lighter.",
+  "pic": {
+   "fp": "12pkgrz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 333, 195]},
+    {"k": "own", "crop": [-8, -8, 333, 195], "marks": [["oval", 2.5, 129, 126, 30], ["oval", 188.3, 91, 126, 30]]},
+    {"k": "own", "crop": [-8, -8, 333, 195], "marks": [["path", "M197 18h108a14 14 0 0 1 14 14v75a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-75a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the double.",
+  "steps": [
+   "Look at the 2 ladybugs.",
+   "Look at both sides. Which are the same?",
+   "So 3 and 3 is a double. Circle it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "3 on this side.",
+   "3 on that side.",
+   "3 and 3 is a double."
+  ],
+  "answer": "The ladybug with 3 and 3 is the double.",
+  "pic": {
+   "fp": "1ezp2wj",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 607, 214]},
+    {"k": "own", "crop": [-8, -8, 607, 214], "marks": [["oval", 117.19999999999999, 61, 40, 112], ["oval", 180.2, 59, 40, 112], ["oval", 432.8, 61, 40, 112], ["oval", 495.79999999999995, 61, 40, 112]]},
+    {"k": "own", "crop": [-8, -8, 607, 214], "marks": [["t", 412, 42, "3", "b", 38], ["t", 557, 42, "3", "b", 38], ["path", "M388 -3h192a14 14 0 0 1 14 14v177a14 14 0 0 1 -14 14h-192a14 14 0 0 1 -14 -14v-177a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Say: red, blue, red, blue, red.",
+   "Red, blue comes again. What is next?",
+   "So blue comes next. Circle it."
+  ],
+  "why": "The pattern goes red, blue again and again.",
+  "say": [
+   "Red, blue, red, blue.",
+   "After red comes blue."
+  ],
+  "answer": "The blue circle comes next.",
+  "pic": {
+   "fp": "1pr51lb",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 528, 324]},
+    {"k": "own", "crop": [-8, -8, 528, 324], "marks": [["path", "M39 14h114a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M199 14h114a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 528, 324], "marks": [["path", "M39 14h114a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M199 14h114a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["fill", 421, 12, 70, 70, "w"], ["paint", "M432 47a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "b", 1], ["path", "M73 151h132a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-132a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how to copy the pattern.",
+  "steps": [
+   "Say: yellow, green, green. Again!",
+   "Color 3 beads: yellow, green, green.",
+   "So color yellow, green, green again."
+  ],
+  "why": "Each bead is the same color as the one above.",
+  "say": [
+   "Yellow, green, green.",
+   "Yellow, green, green."
+  ],
+  "answer": "The beads are yellow, green, green, yellow, green, green.",
+  "pic": {
+   "fp": "1ued7vm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 330]},
+    {"k": "own", "crop": [-8, -8, 454, 330], "marks": [["path", "M24 -2h180a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-180a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"], ["paint", "M16 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "y", 1], ["paint", "M84 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["paint", "M152 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["line", 46, 72, 46, 243, "n"], ["line", 114, 72, 114, 243, "n"], ["line", 182, 72, 182, 243, "n"]]},
+    {"k": "own", "crop": [-8, -8, 454, 330], "marks": [["paint", "M16 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "y", 1], ["paint", "M84 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["paint", "M152 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["paint", "M220 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "y", 1], ["paint", "M288 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["paint", "M356 278a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z", "g", 1], ["line", 46, 72, 46, 243, "n"], ["line", 114, 72, 114, 243, "n"], ["line", 182, 72, 182, 243, "n"], ["line", 250, 72, 250, 243, "n"], ["line", 318, 72, 318, 243, "n"], ["line", 386, 72, 386, 243, "n"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the pattern on the scarf.",
+  "steps": [
+   "Say: red, white, red, white.",
+   "Red, white comes again. What is next?",
+   "So it is red, white. Red is next."
+  ],
+  "why": "The colors go red, white again and again.",
+  "say": [
+   "Red, white, red, white.",
+   "This is a red, white pattern."
+  ],
+  "answer": "This is a red, white pattern. Red comes next.",
+  "pic": {
+   "fp": "zkkkqn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 600, 178]},
+    {"k": "own", "crop": [-4, -4, 600, 178], "marks": [["fill", 521.5, 10, 16, 150, "w"], ["path", "M37 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M137 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M237 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M337 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M437 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["t", 556, 85, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 600, 178], "marks": [["fill", 521.5, 10, 16, 150, "w"], ["path", "M37 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M137 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M237 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M337 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["path", "M437 2h66a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "y"], ["paint", "M524 14h50v142h-50Z", "r", 1], ["path", "M532 4h34a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the one that is a pattern.",
+  "steps": [
+   "Look at the top and the bottom.",
+   "Say each one. Which one repeats?",
+   "So heart, star repeats. Circle it."
+  ],
+  "why": "A pattern has a part that comes again and again.",
+  "say": [
+   "Heart, star, heart, star.",
+   "It repeats. It is a pattern."
+  ],
+  "answer": "The hearts and stars on top are a pattern. The bottom one does not repeat.",
+  "pic": {
+   "fp": "1m6mo91",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-12, -10, 560, 290]},
+    {"k": "own", "crop": [-12, -10, 560, 290], "marks": [["path", "M11 -3h514a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-514a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "y"], ["path", "M23 143h490a14 14 0 0 1 14 14v102a14 14 0 0 1 -14 14h-490a14 14 0 0 1 -14 -14v-102a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-12, -10, 560, 290], "marks": [["path", "M36 20h129a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M204 20h129a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M372 20h129a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"], ["path", "M10 -4h516a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-516a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the next 2 tiles.",
+  "steps": [
+   "Say: blue, yellow, blue, yellow.",
+   "Blue, yellow comes again. What is next?",
+   "So blue, then yellow comes next."
+  ],
+  "why": "The tiles go blue, yellow again and again.",
+  "say": [
+   "Blue, yellow, blue, yellow.",
+   "Next: blue, yellow."
+  ],
+  "answer": "Blue comes next, then yellow.",
+  "pic": {
+   "fp": "3be7t9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 344, 184]},
+    {"k": "own", "crop": [-8, -8, 344, 184], "marks": [["path", "M15 1h135a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-135a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M178 1h135a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-135a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M15 81h135a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-135a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["t", 204, 124, "?", "k", 30], ["t", 284, 124, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 344, 184], "marks": [["paint", "M164 84h80v80h-80Z", "b", 1], ["paint", "M204.0 100.0L228.0 124.0L204.0 148.0L180.0 124.0Z", "b"], ["paint", "M244 84h80v80h-80Z", "y", 1], ["paint", "M284.0 100.0L308.0 124.0L284.0 148.0L260.0 124.0Z", "y"], ["path", "M174 80h140a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-140a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the part that repeats.",
+  "steps": [
+   "Say: red, black, white. Keep going.",
+   "Start at red. Where is red again?",
+   "So red, black, white repeats."
+  ],
+  "why": "The colors start again at each red one.",
+  "say": [
+   "Red, black, white.",
+   "Red, black, white again."
+  ],
+  "answer": "The part that repeats is red, black, white.",
+  "pic": {
+   "fp": "191v524",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -14, 618, 134]},
+    {"k": "own", "crop": [-8, -14, 618, 134], "marks": [["oval", 4, 4, 66, 98], ["oval", 202, 4, 66, 98], ["oval", 400, 4, 66, 98]]},
+    {"k": "own", "crop": [-8, -14, 618, 134], "marks": [["path", "M16 -6h170a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-170a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"], ["path", "M216 -6h168a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-168a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "y"], ["path", "M414 -6h168a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-168a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "y"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the colors that come next.",
+  "steps": [
+   "Say: red, yellow, red, yellow.",
+   "Go around the plate. What is next?",
+   "So color red, yellow, red, yellow."
+  ],
+  "why": "The colors go red, yellow all around the plate.",
+  "say": [
+   "Red, yellow, red, yellow.",
+   "Red comes after yellow."
+  ],
+  "answer": "The next colors are red, yellow, red, yellow.",
+  "pic": {
+   "fp": "11wnb1d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 326, 326]},
+    {"k": "own", "crop": [-2, -2, 326, 326], "marks": [["arrow", 186, 262, 112, 240], ["t", 84.6, 266.2, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 326, 326], "marks": [["paint", "M61.599999999999994 266.2a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z", "r", 1], ["paint", "M14.399999999999999 201.2a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z", "y", 1], ["paint", "M14.399999999999999 120.8a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z", "r", 1], ["paint", "M61.599999999999994 55.8a23 23 0 1 0 46 0a23 23 0 1 0 -46 0Z", "y", 1]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: what comes next on the paper.",
+  "steps": [
+   "Say: star, heart, star, heart.",
+   "Star, heart comes again. What is next?",
+   "So star, heart, star, heart comes next."
+  ],
+  "why": "The pattern goes star, heart again and again.",
+  "say": [
+   "Star, heart, star, heart.",
+   "Next is the star."
+  ],
+  "answer": "Star, heart, star, heart comes next.",
+  "pic": {
+   "fp": "1o7qp1m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 742, 120]},
+    {"k": "own", "crop": [-8, -8, 742, 120], "marks": [["path", "M22 9h148a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M202 9h148a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-148a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["t", 408, 52, "?", "k", 30], ["t", 498, 52, "?", "k", 30], ["t", 588, 52, "?", "k", 30], ["t", 678, 52, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 742, 120], "marks": [["fill", 368, 12, 80, 80, "w"], ["fill", 458, 12, 80, 80, "w"], ["fill", 548, 12, 80, 80, "w"], ["fill", 638, 12, 80, 80, "w"], ["paint", "M408.0 19.3L416.5 40.3L439.1 41.9L421.7 56.5L427.2 78.4L408.0 66.4L388.8 78.4L394.3 56.5L376.9 41.9L399.5 40.3Z", "y", 1], ["paint", "M498.0 81.2C460.2 53.7 468.8 19.3 498.0 38.2C527.2 19.3 535.8 53.7 498.0 81.2Z", "r"], ["paint", "M588.0 19.3L596.5 40.3L619.1 41.9L601.7 56.5L607.2 78.4L588.0 66.4L568.8 78.4L574.3 56.5L556.9 41.9L579.5 40.3Z", "y", 1], ["paint", "M678.0 81.2C640.2 53.7 648.8 19.3 678.0 38.2C707.2 19.3 715.8 53.7 678.0 81.2Z", "r"], ["path", "M380 6h324a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-324a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the pattern.",
+  "steps": [
+   "Look at the top and the bottom.",
+   "Say each one. Which one repeats?",
+   "So circle, triangle repeats. Circle it."
+  ],
+  "why": "A pattern has a part that comes again and again.",
+  "say": [
+   "Circle, triangle, circle, triangle.",
+   "It repeats. It is a pattern."
+  ],
+  "answer": "The top one is the pattern: circle, triangle, circle, triangle.",
+  "pic": {
+   "fp": "1xe3xw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, -8, 512, 318]},
+    {"k": "own", "crop": [-60, -8, 512, 318], "marks": [["path", "M11 -3h370a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-370a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M16 167h360a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-360a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-60, -8, 512, 318], "marks": [["path", "M38 22h142a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-142a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M218 22h142a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-142a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["path", "M10 -4h372a14 14 0 0 1 14 14v110a14 14 0 0 1 -14 14h-372a14 14 0 0 1 -14 -14v-110a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the next 3 tiles.",
+  "steps": [
+   "Say: red, green, red, green.",
+   "Red is here. What comes next?",
+   "So color green, red, green."
+  ],
+  "why": "The tiles go red, green again and again.",
+  "say": [
+   "Red, green, red, green.",
+   "After red comes green."
+  ],
+  "answer": "The next tiles are green, red, green.",
+  "pic": {
+   "fp": "146aajn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 384, 294]},
+    {"k": "own", "crop": [-8, -8, 384, 294], "marks": [["path", "M20 186h58a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-58a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "y"], ["t", 139, 229, "?", "k", 30], ["t", 229, 229, "?", "k", 30], ["t", 319, 229, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 384, 294], "marks": [["paint", "M94 184h90v90h-90Z", "g", 1], ["paint", "M139.0 202.0L166.0 229.0L139.0 256.0L112.0 229.0Z", "g"], ["paint", "M184 184h90v90h-90Z", "r", 1], ["paint", "M229.0 202.0L256.0 229.0L229.0 256.0L202.0 229.0Z", "r"], ["paint", "M274 184h90v90h-90Z", "g", 1], ["paint", "M319.0 202.0L346.0 229.0L319.0 256.0L292.0 229.0Z", "g"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the pattern.",
+  "steps": [
+   "Look at the 3 pictures.",
+   "Say each one. Which one repeats?",
+   "So star, moon repeats. Circle it."
+  ],
+  "why": "A pattern has a part that comes again and again.",
+  "say": [
+   "Star, moon, star, moon.",
+   "This is a pattern."
+  ],
+  "answer": "The star and moon picture (B) is a pattern.",
+  "pic": {
+   "fp": "1esansx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 862, 212]},
+    {"k": "own", "crop": [-8, -8, 862, 212], "marks": [["path", "M73 -3h174a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "y"], ["path", "M367 -3h174a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "y"], ["path", "M661 -3h174a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 862, 212], "marks": [["path", "M367 -3h174a14 14 0 0 1 14 14v174a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-174a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: what comes next on the scarf.",
+  "steps": [
+   "Say: blue, yellow, blue, yellow.",
+   "Blue, yellow comes again. What is next?",
+   "So yellow comes next. Circle it."
+  ],
+  "why": "After blue comes yellow.",
+  "say": [
+   "Blue, yellow, blue, yellow.",
+   "The last one is blue.",
+   "Yellow is next."
+  ],
+  "answer": "The yellow stripe (A) comes next.",
+  "pic": {
+   "fp": "coroel",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-60, -4, 540, 334]},
+    {"k": "own", "crop": [-60, -4, 540, 334], "marks": [["fill", 371.5, 8, 20, 132, "w"], ["path", "M36 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M136 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M236 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["t", 404, 75, "?", "k", 30]]},
+    {"k": "own", "crop": [-60, -4, 540, 334], "marks": [["fill", 371.5, 8, 20, 132, "w"], ["path", "M36 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M136 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["path", "M236 4h68a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"], ["paint", "M370 14h50v122h-50Z", "y", 1], ["path", "M71 172h84a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the colors that come next.",
+  "steps": [
+   "Say: blue, blue, yellow. Again!",
+   "Go around the plate. What is next?",
+   "So color blue, blue, yellow."
+  ],
+  "why": "The beads go blue, blue, yellow all around.",
+  "say": [
+   "Blue, blue, yellow.",
+   "Blue, blue, yellow again."
+  ],
+  "answer": "The next beads are blue, blue, yellow.",
+  "pic": {
+   "fp": "13fsd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 308, 308]},
+    {"k": "own", "crop": [-2, -2, 308, 308], "marks": [["arrow", 126, 234, 78, 200], ["t", 48.1, 212, "?", "k", 30]]},
+    {"k": "own", "crop": [-2, -2, 308, 308], "marks": [["paint", "M24.1 212a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "b", 1], ["paint", "M9.799999999999997 131.2a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "b", 1], ["paint", "M50.900000000000006 60.1a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z", "y", 1]]}
+   ]
+  }
+ }
+}

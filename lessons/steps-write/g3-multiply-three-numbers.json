@@ -282,7 +282,7 @@
   "steps": [
    "Add the tens: 60 + 20 = 80.",
    "Add the ones: 4 + 8 = 12.",
-   "Put them together: 80 + 12 = 92.",
+   "Put them together: 80 + 12.",
    "So 64 + 28 = 92."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -290,7 +290,8 @@
    "Add the tens.",
    "64 + 28 = 92."
   ],
-  "answer": "64 + 28 = 92."
+  "answer": "64 + 28 = 92.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 20 = {b:80}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "4 + 8 = {b:12}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "80 + 12 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"], ["9", "2"]], {"names": [" ", "+", "="]}], ["eq", "64 + 28 = {b:92}", 36]]}]
  },
  "warm-2": {
   "goal": "We find: how much money there is in all.",

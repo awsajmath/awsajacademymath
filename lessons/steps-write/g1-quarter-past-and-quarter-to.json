@@ -265,7 +265,8 @@
    "Quarter to is before.",
    "Quarter past is after."
   ],
-  "answer": "The order is quarter to 4, 4 o’clock, quarter past 4."
+  "answer": "The order is quarter to 4, 4 o’clock, quarter past 4.",
+  "keep": [1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], {"gap": 40}]]}, 2, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "quarter to 4", "r": 80}], ["clk", 4, 0, {"lab": "4 o’clock", "r": 80}], ["clk", 4, 15, {"lab": "quarter past 4", "r": 80}], {"gap": 24}], ["t", "quarter to 4  →  4 o’clock  →  quarter past 4", "b", 22]]}]
  },
  "warm-2": {
   "goal": "We find: how many quarters make a whole.",

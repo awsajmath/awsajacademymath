@@ -900,6 +900,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
+    if (sec.dataset.ms === 'chart' || sec.dataset.ms === 'finish') return;   // Mastery Practice (mastery.js): its own layout
     if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
@@ -2482,7 +2483,11 @@
     // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
     let X = null;
     if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
-    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    // and Mastery Practice (mastery.js), after them
+    let MS = null;
+    if (L.masteryHtml) { try { MS = await readHtmlPages(new URL(L.masteryHtml, location.href).href); } catch (e) { MS = null; } }
+    const msPage0 = S.pages.length + (X ? X.pages.length : 0);
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : [], MS ? MS.pages.map(pg => ({ pg, R: MS, ms: true })) : []);
     const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
     // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
     if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
@@ -2492,12 +2497,15 @@
     if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
       pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
         SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (MS) MS.pages.forEach((pg, mi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: msPage0 + mi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
     if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
     box.innerHTML = '';
     xpPage0 = X ? S.pages.length : -1;
-    all.forEach(({ pg, R, xp }, i) => {
+    all.forEach(({ pg, R, xp, ms }, i) => {
       const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
-      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      el.innerHTML = ms ? `<span class="plabel">Mastery Practice · page ${i - msPage0 + 1} of ${MS.pages.length}</span>` : xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
       const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
       f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
       const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
@@ -2507,7 +2515,7 @@
       bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
       redrawSheetPage(i);
     });
-    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    S.fr.remove(); if (X) X.fr.remove(); if (MS) MS.fr.remove(); fitHtmlPages(); updateSheetCount();
     // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
     if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
   }

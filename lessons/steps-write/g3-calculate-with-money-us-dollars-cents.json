@@ -369,7 +369,8 @@
    "135 is 100 and 35.",
    "QR 1 and 35 dh."
   ],
-  "answer": "135 dh = QR 1 and 35 dh."
+  "answer": "135 dh = QR 1 and 35 dh.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c50", "c50"], {"lab": "100 dh"}], ["t", "=", "k", 40], ["mon", ["n1"], {"lab": "QR 1"}], {"gap": 40}]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh", "r"], [35, "35 dh", "b"]]]], {"top": "135 dh"}]]}, {"k": "gk", "p": [["bar", [["", [[100, "100 dh = QR 1", "r"], [35, "35 dh", "b"]]]], {"top": "135 dh"}]]}, {"k": "gk", "p": [["row", ["mon", ["n1"], {"lab": "QR 1"}], ["mon", ["c25", "c10"], {"lab": "35 dh"}], {"gap": 40}], ["eq", "135 dh = {b:QR 1} and {b:35 dh}", 32]]}]
  },
  "pre-1": {
   "goal": "We find: QR 1 more than QR 5 and 42 dh.",
@@ -384,7 +385,8 @@
    "The dirhams stay the same.",
    "QR 6 and 42 dh."
   ],
-  "answer": "QR 1 more is QR 6 and 42 dh."
+  "answer": "QR 1 more is QR 6 and 42 dh.",
+  "keep": [{"k": "gk", "p": [["mon", ["n5", "n1"], {}], ["eq", "QR 5 + QR 1 = {b:QR 6}", 32]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c5", "c1", "c1"], {}], ["eq", "42 dh", 32]]}, {"k": "gk", "p": [["mon", ["n5", "n1", "c25", "c10", "c5", "c1", "c1"], {"per": 7}], ["eq", "{b:QR 6} and {b:42 dh}", 32]]}]
  },
  "youdo-5": {
   "goal": "We find: is the total QR 5 and 10 dh?",
@@ -418,7 +420,8 @@
    "QR 2 more makes QR 7.",
    "QR 2 and 35 dh."
   ],
-  "answer": "The missing amount is QR 2 and 35 dh."
+  "answer": "The missing amount is QR 2 and 35 dh.",
+  "keep": [{"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 5, "100 dh"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh", 0], [5, 7, "QR 2"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}]]}, {"k": "gk", "p": [["nl", 4, 7, 0.1, {"j": [[4, 4.65, "65 dh", 0], [4.65, 5, "35 dh"], [5, 7, "QR 2"]], "m": {}, "l": [], "n": {"4": "QR 4", "5": "QR 5", "6": "QR 6", "7": "QR 7"}}], ["eq", "QR 4 and 65 dh + {b:QR 2 and 35 dh} = QR 7", 26]]}]
  },
  "wedo-3": {
   "goal": "We find: the missing part of QR 8 and 50 dh.",

@@ -282,7 +282,8 @@
    "24 tenths is 2.4.",
    "4 ones, 2 tenths is 4.2."
   ],
-  "answer": "2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones all show 2.4."
+  "answer": "2 ones and 4 tenths, 24 tenths, and 4 tenths and 2 ones all show 2.4.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["pv", ["Ones", "Tenths"], [["2", "4"]], {"pt": 0}], ["pvc", [1, 0.1], [2, 4], {}], ["opt", [["2 ones and 4 tenths", "now"], ["24 tenths", "now"], ["4 tenths and 2 ones", "now"], "4 ones and 2 tenths"], {"per": 2, "z": 24}]]}]
  },
  "warm-1": {
   "goal": "We find: the sum of 2/7 and 3/7.",

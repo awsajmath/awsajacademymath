@@ -282,14 +282,15 @@
    "87 has 8 tens: 80.",
    "87 has 7 ones: 7.",
    "8 + 7 is 15. 70 + 8 is 78.",
-   "So 80 + 7 makes 87. Circle it."
+   "So circle 80 + 7. It makes 87."
   ],
   "why": "80 + 7 is the tens and the ones of 87.",
   "say": [
    "87 is 8 tens and 7 ones.",
    "87 = 80 + 7."
   ],
-  "answer": "80 + 7 makes 87."
+  "answer": "80 + 7 makes 87.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 8, 0, {}], ["eq", "8 tens = {r:80}", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 7]}], ["eq", "7 ones = {b:7}", 38]]}, {"k": "gk", "p": [["opt", [["8 + 7", "now"], "80 + 7", ["70 + 8", "now"]], {}], ["eq", "8 + 7 = 15", 38], ["eq", "70 + 8 = 78", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 7], "lab": "87"}], ["opt", ["8 + 7", "80 + 7", "70 + 8"], {}]]}]
  },
  "youdo-0": {
   "goal": "We find: the parts of 34.",
@@ -303,7 +304,8 @@
    "The parts are tens and ones.",
    "34 = 30 + 4."
   ],
-  "answer": "The parts are 30 and 4."
+  "answer": "The parts are 30 and 4.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {}], ["pw", "34", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 4]}], ["pw", "34", ["30", "?"]]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 4]}], ["pw", "34", ["30", "4"]], ["eq", "34 = {b:30} + {b:4}", 38]]}]
  },
  "youdo-1": {
   "goal": "We find: the parts of 41.",
@@ -317,7 +319,8 @@
    "The parts are tens and ones.",
    "41 = 40 + 1."
   ],
-  "answer": "The parts are 40 and 1."
+  "answer": "The parts are 40 and 1.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 0, {}], ["pw", "41", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 1]}], ["pw", "41", ["40", "?"]]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 0, 1]}], ["pw", "41", ["40", "1"]], ["eq", "41 = {b:40} + {b:1}", 38]]}]
  },
  "youdo-2": {
   "goal": "We find: the parts of 72.",
@@ -331,7 +334,8 @@
    "The parts are tens and ones.",
    "72 = 70 + 2."
   ],
-  "answer": "The parts are 70 and 2."
+  "answer": "The parts are 70 and 2.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 7, 0, {}], ["pw", "72", ["70", "?"]]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 2]}], ["pw", "72", ["70", "?"]]]}, {"k": "gk", "p": [["b10", 0, 7, 0, {"a": [0, 0, 2]}], ["pw", "72", ["70", "2"]], ["eq", "72 = {b:70} + {b:2}", 38]]}]
  },
  "youdo-3": {
   "goal": "We find: the tens, the ones and the number.",
