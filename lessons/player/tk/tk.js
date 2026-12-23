@@ -349,7 +349,10 @@
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760); ctx.root.classList.toggle('wy-thin', rw > 0 && rw < 480);
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
+    // a short window (a tablet, a small laptop: the panel is under 500 px high): smaller words and buttons, or the step card beside the
+    // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
+    const rh = ctx.root.clientHeight / zr, low = ctx.mode === 'show' && !ctx.tr && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
+    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && rw >= 540 && rh < 440);
     eqFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
@@ -366,7 +369,7 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * 0.85 && (ctx.z || 1) <= 1) w = wMin;
+    if (w < wMin * 0.85 && (ctx.z || 1) <= 1 && !low) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);

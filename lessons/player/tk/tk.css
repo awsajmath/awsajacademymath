@@ -849,3 +849,26 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 .wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) { flex-wrap: nowrap; }
 .wyt.wy-dmon:not(.dmstack):not(.narrow) .wy-mrow:has(.wy-parts):not(:has(.wy-parts button:nth-child(5))) .wy-eqn { flex: 1 1 0; min-width: 0; padding: 0 4px; }
 .dm-fin { display: block; margin-top: 4px; }
+
+/* a short window (.wy-low, tk.js fit: the panel is under 500 px high): the picture keeps at least 96 px and the words and buttons get smaller;
+   a long step scrolls inside its card, with the buttons still in view (23 Dec: the picture lay over the words at 1024 x 700) */
+.wyt.wy-low.wy-dmon > .wy-main { gap: 6px; padding: 2px 8px 6px; }
+.wyt.wy-low.wy-dmon .wy-host { min-height: 96px; }
+.wyt.dmstack.wy-low.wy-dmon .wy-mrow { padding: 4px 8px 0; min-height: 0; gap: 6px; row-gap: 3px; }
+.wyt.wy-low.wy-dmon .wy-mrow .wy-parts { gap: 6px; }
+.wyt.wy-low.wy-dmon .wy-mrow .wy-parts button { width: 40px; height: 40px; min-width: 40px; min-height: 40px; font-size: 20px; }
+.wyt.dmstack.wy-low.wy-dmon .wy-mrow .wy-eqn { font-size: calc(23px * var(--z, 1)); }
+.wyt.wy-low.wy-dmon .wy-mrow .wy-mode { padding: 2px; }
+.wyt.wy-low.wy-dmon .wy-mrow .wy-mode button { min-height: 40px; height: 40px; padding: 0 12px; font-size: 16px; }
+.wyt.wy-low.wy-dmon .wy-mrow .wy-mi { width: 42px; height: 42px; min-width: 42px; min-height: 42px; }
+.wyt.dmstack.wy-low.wy-dmon:not(.wy-dmside) .wy-dm:has(.dm-card) { flex: 0 1 auto; min-height: 0; overflow: hidden; row-gap: 5px; padding-bottom: 0; grid-template-rows: minmax(0, 1fr) auto; }
+.wyt.dmstack.wy-low.wy-dmon:not(.wy-dmside) .wy-dm .dm-card { min-height: 0; overflow-y: auto; align-items: flex-start; }
+.wyt.dmstack.wy-low.wy-dmon .wy-dm .dm-card, .wyt.dmstack.wy-low.wy-dmon .wy-dm:has(.dm-card.ans) .dm-card { padding: 5px 10px; gap: 8px; line-height: 1.2; }
+.wyt.dmstack.wy-low.wy-dmon .wy-dm .dm-card .dm-t, .wyt.dmstack.wy-low.wy-dmon .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(17px * var(--z, 1)); line-height: 1.25; }
+.wyt.wy-low.wy-dmon .dm-card .dm-n { width: 32px; height: 32px; font-size: 18px; }
+.wyt.dmstack.wy-low.wy-dmon .wy-dm :is(.dm-back, .dm-next) { height: 46px; min-height: 46px; }
+.wyt.dmstack.wy-low.wy-dmon .wy-dm .dm-back { width: 46px; min-width: 46px; }
+.wyt.dmstack.wy-low.wy-dmon .wy-dm:has(.dm-card) :is(.dm-play, .dm-allb) { min-height: 46px; height: 46px; }
+.wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm { overflow: hidden; gap: 6px; }
+.wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm .dm-card { flex: 0 1 auto; min-height: 0; overflow-y: auto; align-items: flex-start; }
+.wyt.dmstack.wy-low.wy-dmside.wy-dmon .wy-dm > :not(.dm-card) { flex: none; margin-top: 0; }
