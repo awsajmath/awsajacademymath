@@ -26,10 +26,10 @@
   if (window.AwsajGuide3) return;
   const P = window.AwsajPlayer || {}, $ = id => document.getElementById(id);
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-  // text of an element; a fraction (.sfrac: .fn over .fd) reads "4/7"
+  // text of an element; a fraction (.sfrac: .fn over .fd; on a paper's slides .frac: i over u) reads "4/7"
   const txt = el => { if (!el) return ''; let e = el;
-    if (e.querySelector && e.querySelector('.sfrac')) { e = el.cloneNode(true);
-      e.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; }); }
+    if (e.querySelector && e.querySelector('.sfrac, .frac')) { e = el.cloneNode(true);
+      e.querySelectorAll('.sfrac, .frac').forEach(f => { const n = f.querySelector('.fn, i'), d = f.querySelector('.fd, u'); if (n && d) f.textContent = ' ' + n.textContent.trim() + '/' + d.textContent.trim() + ' '; }); }
     return e.textContent.replace(/\s+/g, ' ').replace(/\s+([,.;:?!)])/g, '$1').replace(/\(\s+/g, '(').trim(); };
   // house wording: no em dashes, never "test" (the word in a note: "check")
   const tidy = s => String(s || '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\b(start (?:at|with|from)) [★☆]+/gi, '$1 the star').replace(/[★☆]+\s*/g, '').replace(/\s*[—–]\s*/g, ', ').replace(/\bTest\b/g, 'Check').replace(/\btest\b/g, 'check').replace(/\s+/g, ' ').trim();
