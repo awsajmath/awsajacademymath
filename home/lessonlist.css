@@ -395,29 +395,33 @@
 /* the standard lesson row in other lists (Units tab, Enrichment, Standards, Today) */
 .ll-rows{display:grid;gap:8px;margin:6px 0}
 /* ---- More resources, 16 Dec (thread "Make standards and IXL links work in More resources"; mockups
-   /mnt/project-files/standards-ixl/mockups): MW4K as big picture tiles, 3 across, the name only in the pop-up (Q4) */
-.ws-list.ws-grid .ws-gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+   /mnt/project-files/standards-ixl/mockups): MW4K as big picture tiles;
+   23 Dec (Tim): IXL and MW4K tiles sit across the whole panel, 4 in a row, with the name under each picture */
+.ll-mrp .mr-c3{container:mrtiles/inline-size;min-width:0;grid-column:1/-1;border-top:2px solid var(--line);padding-top:4px}
+.ll-mrp .mr-ixl{margin-top:12px}.ll-mrp .mr-ixl .mr-l,.ll-mrp .mr-c3 .ws-lh{font-size:12px;margin-bottom:6px}
+.ll-mrp .mr-c3 .ws-all{font-size:12px;min-height:36px;padding:3px 12px;margin-top:8px}
+.ws-list.ws-grid .ws-gr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:6px}
+/* a narrow panel (the Intervention pathway, a pop-up, a phone): 2 in a row, so the pictures stay large */
+@container mrtiles (max-width:760px){.ws-list.ws-grid .ws-gr,.ll-mrp .px-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ws-list[data-ws-all="0"] .ws-tile.ws-more{display:none}
-.ws-tile{position:relative;display:block;margin:0}
+.ws-tile{position:relative;display:block;margin:0;container-type:inline-size}
 .ws-tile .ws-a{display:block}
 .ws-tile .ws-th{display:flex;width:100%;height:auto;aspect-ratio:17/22;border-radius:6px;border:1px solid var(--line-2,#D6CDBD);background:#fff}
 .ws-tile:hover .ws-th,.ws-tile .ws-a:focus-visible .ws-th{outline:3px solid #2E7D32;outline-offset:1px}
 .ws-tile .ws-pdf{font-size:14px}
-.ws-tile .ws-tb{position:absolute;left:5px;bottom:5px;display:flex;gap:3px;align-items:center}
+.ws-tile .ws-tn{display:block;font-size:14.5px;font-weight:600;line-height:1.3;padding:5px 2px 0}
+.ws-tile .ws-tb{display:flex;min-height:24px;margin-top:7px;gap:3px;align-items:center}
 .ws-tile .ws-g{margin:0;font-size:10px;font-weight:700;color:#1A1614;background:#EDE8DE;border-radius:3px;padding:2px 5px}
 .ws-tile .ws-g[data-ws-g="PK"]{background:#F2C8A0}.ws-tile .ws-g[data-ws-g="K"]{background:#F6C96A}
 .ws-tile .ws-g[data-ws-g="G1"]{background:#E86A5C;color:#FFF7F3}.ws-tile .ws-g[data-ws-g="G2"]{background:#9AB88B}
 .ws-tile .ws-g[data-ws-g="G3"]{background:#7A9AC2;color:#F3F7FB}.ws-tile .ws-g[data-ws-g="G4"]{background:#C291B8;color:#FBF5FA}
 .ws-tile .ws-g[data-ws-g="G5"]{background:#8B7FC0;color:#F5F3FB}
 .ws-tile .ws-tag{margin:0}
-.ws-tile .ws-key{position:absolute;right:5px;bottom:5px;font-size:10px;padding:3px 6px}
+.ws-tile .ws-key{position:absolute;right:0;top:calc(129.4cqw + 7px);font-size:10px;padding:3px 6px}
 .ws-big.named{padding:0;border-color:#1b1b1f}
 .ws-big .ws-bn{background:#1b1b1f;color:#fff;padding:8px 10px;font-size:13px;line-height:1.35;border-radius:9px 9px 0 0}
 .ws-big .ws-bn b{display:block;font-weight:600}.ws-big .ws-bn small{display:block;color:#ffd54f;font-size:11px;margin-top:2px}
 .ws-big.named img,.ws-big.named .ws-bad{margin:6px;width:calc(100% - 12px)}
-/* IXL: smaller pills with the whole skill name (Q5) */
-.ll-mrp .mr-cs .mr-c.ixl{background:#E9F6EE;border-color:#BFE3CC;color:#1B7A3D;font:500 10px/1.25 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.01em;padding:4px 7px;white-space:normal;text-align:left;text-transform:none}
-.ll-mrp .mr-cs .mr-c.ixl small{font-weight:700;margin-right:2px;color:var(--ink-3)}
 /* clickable standards, CCSS blue and EE purple, each opens the list of its lessons (home/stdpop.js, Q1 and Q2) */
 .ll-mrp .mr-cs .mr-c.std,.mr-c.std[data-std]{cursor:pointer;border-color:#1565C0;color:#1565C0;background:#fff}
 .ll-mrp .mr-cs .mr-c.std.ee,.mr-c.std.ee[data-std]{border-color:#6B5CA5;color:#6B5CA5;background:#F4F1FA}
