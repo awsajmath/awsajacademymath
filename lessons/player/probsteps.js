@@ -1874,6 +1874,9 @@
     };
     // a solid's flat drawing is not its name (a cuboid was named "rectangle", 22 Dec)
     const SOLID = /\b(solids?|3d|3-d|cubes?|cuboids?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
+    // "Name each angle", "Name the parts": the shapes' names are written only when the steps or the answer say one of them (an
+    // angle's dot was named "circle" and its letter card "rectangle", 23 Dec)
+    const SAID = noVerb((steps.map(x => x.text || '').join('. ') + '. ' + (ans || '')).toLowerCase()), NAMED = O.some(o => o.shape && new RegExp('\\b' + o.shape + 's?\\b').test(SAID));
     // "Count ..." with nothing named in the picture: only real things get a number. Words, letters and headings in the
     // picture (N, E, S, W, "Tally") never do, and sides, faces or minutes are not the objects (22 Dec): those are outlined
     const countAll = (raw, t) => {
@@ -1890,13 +1893,15 @@
         a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
-      else if (/\b(name)\b/.test(t)) a = { type: SOLID ? 'all' : 'name', objs: all };
+      else if (/\b(name)\b/.test(t)) a = { type: SOLID || (!NAMED && !/\bshapes?\b/.test(t)) ? 'all' : 'name', objs: all };
       else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
       else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
       if (a.type === 'none' && cp) a = { type: 'ring', objs: cp.objs, p: cp.p };      // "Yellow: 11."
       if (last && a.type !== 'ring') { const r = target(raw + ' ' + (ans || ''), k); if (r.length) a = { type: 'ring', objs: r, keep: a }; }
       if (a.type === 'ring') { lastRing = a.objs; lastP = !!a.p; }
       const by = /\bin (2|5|10|3|4)s\b/.exec(t); if (a.type === 'count' && by) a.by = +by[1];
+      // the shaded parts of two pictures, one above the other, cut into parts of a different size (halves and fourths) are never counted on as one
+      if (a.type === 'count' && !a.p && /\b(parts?|shaded|numerator|denominator)\b/.test(t)) { const w = a.objs.map(i => O[i].w), y = a.objs.map(i => O[i].y); if (Math.max(...w) > 1.3 * Math.min(...w) && Math.max(...y) - Math.min(...y) > 0.8 * O[a.objs[0]].h) a = { type: 'all', objs: a.objs }; }
       // the numbers under the objects never disagree with the step ("Count the gaps: 5" over 3 objects): outline them instead
       if (a.type === 'count') { const ns = nums(raw).filter(x => Number.isInteger(x) && x > 0), tot = a.objs.length * (a.by || 1);
         if (ns.length && !ns.some(x => x === tot) && !(a.by == null && ns.length >= 2 && ns.every((x, i) => x === i + 1))) a = { type: 'all', objs: a.objs, p: a.p }; }
