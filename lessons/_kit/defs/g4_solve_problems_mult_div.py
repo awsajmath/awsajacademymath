@@ -53,7 +53,7 @@ L = dict(
              work=S("15 × 32 = □") + ANS("players"), a="15 × 32 = 480 players",
              notes="READ it twice. SAY: 'What do I know? 15 players in each team, 32 teams. Equal groups, find the total: multiply.' Draw the bar: one box per team. Work it out: 15 × 30 = 450, 15 × 2 = 30, 450 + 30 = 480. Say the stem: 'I know 15 and 32, so I will multiply.'"),
         dict(wide=True, prompt="480 players. 378 players scored a point. How many players scored 0 points?",
-             svg=bar_model(["378", "?"], "480", fills=[BLUE, LORANGE]),
+             svg=bar_model(["378", "?"], "480", fills=[BLUE, LORANGE], sizes=[378, 102]),
              work=S("480 − 378 = □") + ANS("players"), a="480 − 378 = 102 players",
              notes="SAY: 'This is step 2. First I found 480. Now the bar has two parts: 378 scored, the rest did not.' Point to the ?: 'Part unknown, so subtract.' 480 − 378 = 102. 'First I multiplied, then I subtracted.'"),
         dict(prompt="Rashid puts 4 candies in each party bag. Rashid has 615 candies. How many bags can Rashid fill?",

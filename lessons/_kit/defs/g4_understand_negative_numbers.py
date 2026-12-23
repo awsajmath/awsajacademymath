@@ -56,7 +56,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Read the temperature.", svg=htherm(-6, 6, 1, 2, value=-4), work=fr("{B} °C"), a="−4 °C"),
-        dict(stars=1, prompt="Write the number at A.", svg=nline(-5, 5, 1, w=600, fs=32, letters=[(-3, "A")]), work=big("A = {B}"), a="−3"),
+        dict(stars=1, prompt="Write the number at A.", svg=nline(-5, 5, 1, w=600, fs=32, letters=[(-3, "A")], hide=[-3]), work=big("A = {B}"), a="−3"),
         dict(stars=1, prompt="Count back in 1s. Write the next 2 numbers.", work=big("2, 1, 0, {B}, {B}"), a="−1, −2"),
         dict(stars=2, prompt="Circle all the negative numbers.", work=mc(["−6", "6", "0", "−12"]), a="a) −6 and d) −12"),
         dict(stars=2, prompt="Order from coldest to warmest.", work=big("3 °C, −5 °C, −1 °C") + fr("{B}, {B}, {B}"), a="−5 °C, −1 °C, 3 °C"),
