@@ -113,7 +113,8 @@
     return null;
   }
   function isFactor(ARR, k, n) { const rem = n % k, q = Math.floor(n / k); return q < 1 || n > 100 ? null : ARR.plan({ kind: 'factor', a: k, b: q, R: q, C: k, T: q * k, N: n, rem, by: 'c', end: q, pre: [], post: [], verdict: rem ? 'No' : 'Yes' }, { look: 'dots' }); }
-  function demoFP(ctx, P) {
+  function demoFP(ctx, P) { const p = demoFP0(ctx, P); return p || !window.AwsajArr ? p : window.AwsajArr.more(P, { look: 'dots' }); }
+  function demoFP0(ctx, P) {
     const ARR = window.AwsajArr; if (!ARR || !ctx.start || !P || !P.text) return null; const n = JSON.parse(ctx.start).n, w = ARR.words(P), t = w.t.replace(/(\d)\.(?=\d+ ×)/g, '$1. '), V = ARR.vals(P), giv = TK.numsIn(t.replace(/\[[^\]]*\]/g, ' ')); let m;
     if (/factor tree|prime factors|0\.\d|half a factor/i.test(t)) return null;
     const sp = splitOf(ARR, t, P); if (sp) return sp;

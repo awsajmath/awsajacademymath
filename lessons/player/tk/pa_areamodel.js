@@ -157,7 +157,8 @@
     return { kind: 'frac', eq: z => `<span style="font-size:.8em;display:inline-flex;align-items:center;gap:6px">${E.g('').replace('></span>', `>${FA}</span>`)}${E.op('*')}${E.g('').replace('></span>', `>${FB}</span>`)}${EO}${z ? E.a('', true).replace('></span>', `>${H(n, d)}</span>`) : E.a('', false)}</span>`, steps: ARR.steps(L), end: n / d };
   }
   const near = (x, y) => Math.abs(x - y) < 1e-6;
-  function demoAM(ctx, P) {
+  function demoAM(ctx, P) { const A = window.AwsajArr, p = demoAM0(ctx, P); return p || !A || !P ? p : A.lshape(P) || A.more(P, { look: 'dots' }); }
+  function demoAM0(ctx, P) {
     const ARR = window.AwsajArr; if (!ARR || !ctx.start || !P) return null; const S = JSON.parse(ctx.start);
     if (S.mode === 'frac') return planFrac(ARR, S, P);
     const w = ARR.words(P), V = ARR.vals(P), inV = x => V.some(v => near(v, x)), given = TK.numsIn(w.t.replace(/\[[^\]]*\]/g, ' ')), inG = x => given.some(v => near(v, x));
@@ -184,6 +185,8 @@
     winW: (ctx, AW) => Math.min(AW * 0.62, 1100),
     init,
     demo: demoAM,
+    // every factor of a number, or is it prime: the factor pairs are found in order there
+    redirect(c, P) { const t = P && P.text || '', m = t.match(/\bis (\d+) (?:a )?prime/i) || t.match(/(?:list|find) all (?:the )?factors of (\d+)(?!\d| and)/i); return m && +m[1] <= 100 ? { k: 'factorpairs', n: +m[1] } : null; },
     // "158 ÷ 6" with the area set to 156: the box holds the problem's own number (the left over shows)
     fromProb(c, P) {
       const ARR = window.AwsajArr, A = num(c.area), b = num(c.b); if (c.mode !== 'divide' || !ARR || !P || !(A > 0 && b > 0)) return null;

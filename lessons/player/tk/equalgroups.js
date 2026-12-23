@@ -271,7 +271,7 @@
         const e = eachOf(S0), mu = e == null || pileOf(S0).length ? null : mulOf(P, S0.G, e), an = V;
         if (mu && !ARR.known(P) && !/True.*False|\bprime\b|which/i.test(lab) && (!an.length || an.some(x => near(x, S0.G * e)))) G = { kind: mu.x ? 'mul' : 'rows', word: 'groups', a: mu.a, b: mu.b, R: S0.G, C: e, T: S0.G * e, pre: [], post: [], rem: 0, u: 'r', end: S0.G * e };
       }
-      return G && ARR ? ARR.plan(G, { look: G.kind === 'area' || G.kind === 'square' ? 'tiles' : 'plates' }) : null;
+      return (G && ARR ? ARR.plan(G, { look: G.kind === 'area' || G.kind === 'square' ? 'tiles' : 'plates' }) : null) || (ARR ? ARR.more(P, { look: 'plates', G: S0.G, gs: S0.mode === 'show' && !S0.big && !pileOf(S0).length ? counts(S0) : null }) : null);
     },
     // the share's steps with their moves: the counters go from the pile to the plates
     moves(p, P) {
