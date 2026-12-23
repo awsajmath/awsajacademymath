@@ -133,5 +133,21 @@
   ],
   "answer": "6 faces, 12 edges, 8 vertices.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the shape that fits every clue.",
+  "steps": [
+   "A cylinder has 2 circle faces. It does not fit.",
+   "A pyramid has triangle faces. It does not fit.",
+   "A cube has 6 square faces, 12 edges and 8 vertices.",
+   "So circle a) cube."
+  ],
+  "why": "Only the cube has all square faces.",
+  "say": [
+   "6 square faces.",
+   "12 edges, 8 vertices.",
+   "It is a cube."
+  ],
+  "answer": "The shape is a) cube."
  }
 }

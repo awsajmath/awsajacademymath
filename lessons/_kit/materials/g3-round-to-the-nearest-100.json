@@ -4,17 +4,37 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "counters",
   "base10_rods",
   "base10_units",
-  "coins_notes",
-  "stickers",
-  "counters",
-  "cubes",
   "number_line",
-  "plates",
-  "paper_to_fold"
+  "cubes",
+  "meter_stick"
  ],
  "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 48 cm and a counter on 76 cm.",
+   "sources": [
+    "Warm-up 4",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 19 more"
+   ]
+  },
   {
    "id": "base10_rods",
    "item": "Base 10 rods (tens)",
@@ -25,7 +45,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "The 8 is 8 ten rods.",
+   "example": "Build the number with 6 ten rods and 3 cubes.",
    "sources": [
     "Check 6",
     "You Do (slide 26)"
@@ -34,77 +54,39 @@
   {
    "id": "base10_units",
    "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build 63 with 6 ten rods and 3 cubes.",
-   "sources": [
-    "You Do (slide 26)"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
    "per": "student",
    "per_amount": 10,
    "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor line from 100 to 200. Put a sticky note at the halfway, 150.",
+   "example": "Build the number with 6 ten rods and 3 cubes.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "We Do (slide 15)",
-    "... 12 more"
+    "You Do (slide 26)"
    ]
   },
   {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "5 stickers per student (55 for the class with the teacher set)",
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 100 to 200. Put a sticky note at the halfway, 150.",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "We Do (slide 15)",
-    "... 11 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 1,
+   "class_total": 11,
    "type": "print",
    "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
+   "used_in": "lesson",
+   "example": "Put a counter on 270 on your desk number line, starting at 200.",
    "sources": [
-    "Warm-up 1"
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "... 19 more"
    ]
   },
   {
@@ -123,49 +105,18 @@
    ]
   },
   {
-   "id": "number_line",
-   "item": "Number line",
-   "amount": "1 line per student (11 for the class with the teacher set)",
-   "per": "student",
+   "id": "meter_stick",
+   "item": "Meter stick or tape measure",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
    "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Count in hundreds on a number line: 100, 200, 300 …",
-   "sources": [
-    "Check 7",
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "plates",
-   "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "4 plates per student (44 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 4,
-   "class_total": 44,
+   "class_total": 4,
    "type": "real",
-   "print_instead": "group mats (squares on a sheet)",
+   "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "warm-up or check only",
-   "example": "Share 36 counters into 4 cups, one at a time.",
+   "example": "Lay a meter stick on the desk.",
    "sources": [
-    "Warm-up 1"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Fold a strip into 10 parts. Shade 7.",
-   "sources": [
-    "Warm-up 3"
+    "Warm-up 4"
    ]
   }
  ],

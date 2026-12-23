@@ -49,7 +49,7 @@
  "exit-0": {
   "goal": "We find: how many edges a triangular prism has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges of the front triangle: 3.",
    "Count the edges of the back triangle: 3.",
    "Count the edges that join the 2 triangles: 3.",
@@ -68,7 +68,7 @@
  "ido-0": {
   "goal": "We find: how many edges a cuboid has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
@@ -86,7 +86,7 @@
  "ido-1": {
   "goal": "We find: how many edges a square-based pyramid has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up to the top: 4.",
    "Add the 2 numbers.",
@@ -120,7 +120,7 @@
  "wedo-2": {
   "goal": "We find: how many edges a triangle-based pyramid has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the bottom: 3.",
    "Count the edges that go up to the top: 3.",
    "Add the 2 numbers.",
@@ -154,7 +154,7 @@
  "youdo-0": {
   "goal": "We find: how many edges a cube has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
@@ -172,7 +172,7 @@
  "youdo-1": {
   "goal": "We find: how many edges a cuboid has.",
   "steps": [
-   "An edge is a line where 2 faces meet. Count the dashed edges too.",
+   "An edge is a line where 2 surfaces meet. Count the dashed edges too.",
    "Count the edges around the top: 4.",
    "Count the edges around the bottom: 4.",
    "Count the edges that go up the sides: 4.",
@@ -190,17 +190,32 @@
  "youdo-2": {
   "goal": "We find: how many edges a sphere has.",
   "steps": [
-   "An edge is a line where 2 faces meet.",
+   "An edge is a line where 2 surfaces meet.",
    "Look all over the sphere. It has one curved surface.",
-   "It has no flat faces. Look for a place where 2 faces meet.",
+   "It has no flat faces. Look for a place where 2 surfaces meet.",
    "So there is no edge. A sphere has 0 edges."
   ],
-  "why": "A sphere has no flat faces, so no 2 faces meet.",
+  "why": "A sphere has no flat faces, so no 2 surfaces meet.",
   "say": [
    "A sphere has 1 curved surface.",
-   "No faces meet.",
+   "No surfaces meet.",
    "A sphere has 0 edges."
   ],
   "answer": "A sphere has 0 edges."
+ },
+ "warm-3": {
+  "goal": "We find: 35, 45, ?",
+  "steps": [
+   "35 to 45 is 10 more.",
+   "Every number goes up 10.",
+   "45 and 10 more is 55.",
+   "So the missing number is 55."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "35, 45, 55."
+  ],
+  "answer": "The missing number is 55."
  }
 }

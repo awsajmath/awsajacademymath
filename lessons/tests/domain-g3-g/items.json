@@ -199,13 +199,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6 equal parts",
+       "answer": "1/6",
        "accept": [
-        "6 equal parts"
+        "1/6"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
@@ -249,13 +249,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "What fraction of the area is the shaded part?",
-       "form_prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part? Type a fraction with a /.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal parts",
+       "answer": "1/8",
        "accept": [
-        "8 equal parts"
+        "1/8"
        ],
        "paper_answer": "8 equal parts",
        "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
@@ -612,7 +612,7 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "Which shapes are split into equal parts?",
-       "form_prompt": "Which shapes are split into equal parts?",
+       "form_prompt": "Which shapes are split into equal parts? Choose all.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -621,10 +621,10 @@
         "C",
         "D"
        ],
-       "answer": "A and C",
+       "answer": "A; C",
        "accept": [
-        "A and C",
-        "a and c"
+        "A",
+        "C"
        ],
        "paper_answer": "A and C",
        "answer_full": "A and C",
@@ -657,7 +657,8 @@
          "id": "5",
          "weeks": "W31-W33"
         }
-       ]
+       ],
+       "multi": true
       },
       {
        "id": "DOMAIN_G3_G-domain-post-2",
@@ -668,14 +669,13 @@
        "review": false,
        "ccss_label": "3.G.A.2",
        "prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Each part has 4 squares",
+       "answer": "1",
        "accept": [
-        "Each part has 4 squares",
-        "each part has 4 squares"
+        "1"
        ],
        "paper_answer": "Each part has 4 squares",
        "answer_full": "Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part.",
@@ -770,13 +770,15 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form_prompt": "Count the sides. Write the name. It is a ___.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon",
        "accept": [
-        "6"
+        "hexagon",
+        "Hexagon",
+        "a hexagon"
        ],
        "paper_answer": "hexagon",
        "answer_full": "hexagon (6 straight sides)",
@@ -820,14 +822,13 @@
        "review": false,
        "ccss_label": "3.G.A.1",
        "prompt": "Explain why this is not a triangle.",
-       "form_prompt": "Explain why this is not a triangle.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Explain why this is not a triangle. It is not a triangle because ___. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "It is not closed",
+       "answer": "1",
        "accept": [
-        "It is not closed",
-        "it is not closed"
+        "1"
        ],
        "paper_answer": "It is not closed",
        "answer_full": "It is not closed.",
@@ -870,8 +871,8 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Draw 3 different right triangles on the grid.",
-       "form_prompt": "Draw 3 different right triangles on the grid. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw 3 different right triangles.",
+       "form_prompt": "Draw 3 different right triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -922,14 +923,18 @@
        ],
        "review": false,
        "ccss_label": "3.G.A.1",
-       "prompt": "Circle the name of the shape.",
-       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape.",
        "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "kind": "choice",
+       "choices": [
+        "rhombus",
+        "parallelogram",
+        "trapezoid"
+       ],
+       "answer": "parallelogram",
        "accept": [
-        "1"
+        "parallelogram"
        ],
        "paper_answer": "parallelogram",
        "answer_full": "parallelogram",

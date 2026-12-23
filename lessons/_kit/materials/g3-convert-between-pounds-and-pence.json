@@ -8,6 +8,10 @@
   "coins_notes",
   "counters",
   "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
+  "number_line",
   "clock"
  ],
  "materials": [
@@ -29,24 +33,24 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "amount": "30 coins and notes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make piles of 100 dh. Exchange each pile for a QR 1 note: 7 notes.",
+   "example": "Put 2 play 50 dh coins next to it.",
    "sources": [
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "... 14 more"
+    "You Do (slide 16)",
+    "... 11 more"
    ]
   },
   {
@@ -59,24 +63,85 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make 9 rows of 6 counters.",
+   "example": "Put a counter on 68 on your desk number line, 60 to 70.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 3"
    ]
   },
   {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
-   "amount": "3 flats per student (33 for the class with the teacher set)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
+   "per_amount": 2,
+   "class_total": 22,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 300 with hundred flats.",
+   "example": "Push the rods together. Exchange 10 rods for 1 flat.",
    "sources": [
-    "Check 6"
+    "Warm-up 4",
+    "Check 5"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 435 and 287 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 435 and 287 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Cover each row with a cube stick of 6 cubes.",
+   "sources": [
+    "Warm-up 1"
+   ]
+  },
+  {
+   "id": "number_line",
+   "item": "Number line",
+   "amount": "1 line per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put a counter on 68 on your desk number line, 60 to 70.",
+   "sources": [
+    "Warm-up 3"
    ]
   },
   {

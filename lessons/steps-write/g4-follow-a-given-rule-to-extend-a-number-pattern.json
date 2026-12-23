@@ -377,17 +377,304 @@
  "pre-1": {
   "goal": "We find: 47 + 6.",
   "steps": [
-   "Start at 47. 47 needs 3 to make 50.",
-   "6 is 3 and 3. Jump 3 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Then jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
   "answer": "47 + 6 = 53."
+ },
+ "youdo-5": {
+  "goal": "We decide: does each pattern follow its rule?",
+  "steps": [
+   "Add 5: 5 + 5 = 10, 10 + 5 = 15, 15 + 5 = 20. True.",
+   "Subtract 3: 30 − 3 = 27, but 27 − 3 = 24, not 23. False.",
+   "Multiply by 2: 2 × 2 = 4, 4 × 2 = 8, 8 × 2 = 16. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Every jump must follow the rule. One wrong jump breaks the pattern.",
+  "say": [
+   "Read the rule.",
+   "Check every jump.",
+   "One wrong jump makes it False."
+  ],
+  "answer": "True, False (it must be 30, 27, 24, 21), True.",
+  "pic": {
+   "fp": "qi5iqn",
+   "make": [
+    [
+     "Put down 4 rows of 5 cubes, one row at a time. Count all. Do you say 5, 10, 15, 20?",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 5,
+      "as": "cube",
+      "rcuts": [
+       1,
+       2,
+       3
+      ]
+     }
+    ],
+    [
+     "Put the cards 30, 27, 23, 21 on a floor line. Stand on 30. Jump back 3 each time. Do you land on each card?",
+     {
+      "k": "line",
+      "lo": 20,
+      "hi": 31,
+      "step": 1,
+      "lab": [
+       21,
+       23,
+       27,
+       30
+      ],
+      "pts": [
+       [
+        30,
+        ""
+       ],
+       [
+        27,
+        ""
+       ],
+       [
+        23,
+        ""
+       ],
+       [
+        21,
+        ""
+       ]
+      ],
+      "jumps": [
+       [
+        30,
+        27,
+        "− 3"
+       ],
+       [
+        27,
+        24,
+        "− 3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Make 2 cubes. Double them, then double again, and again. Do you make 4, 8, 16?",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": [
+       2,
+       4,
+       8,
+       16
+      ],
+      "as": "cube",
+      "names": [
+       "2",
+       "4",
+       "8",
+       "16"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Rule 1 is Add 5. Draw the jumps between the numbers. Is every jump + 5?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 30,
+      "step": 1,
+      "lab": [
+       5,
+       10,
+       15,
+       20,
+       25,
+       30
+      ],
+      "pts": [
+       [
+        5,
+        ""
+       ],
+       [
+        10,
+        ""
+       ],
+       [
+        15,
+        ""
+       ],
+       [
+        20,
+        ""
+       ]
+      ],
+      "jumps": [
+       [
+        5,
+        10,
+        "+ 5"
+       ],
+       [
+        10,
+        15,
+        "+ 5"
+       ],
+       [
+        15,
+        20,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Rule 2 is Subtract 3. Start at 30 and draw the jumps back. Is every jump − 3?",
+     {
+      "k": "line",
+      "lo": 20,
+      "hi": 31,
+      "step": 1,
+      "lab": 1,
+      "pts": [
+       [
+        30,
+        ""
+       ],
+       [
+        27,
+        ""
+       ],
+       [
+        23,
+        ""
+       ],
+       [
+        21,
+        ""
+       ]
+      ],
+      "jumps": [
+       [
+        30,
+        27,
+        "− 3"
+       ],
+       [
+        27,
+        23,
+        "− 4"
+       ],
+       [
+        23,
+        21,
+        "− 2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Rule 3 is Multiply by 2. Is each bar 2 of the bar above it?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ],
+        "lab": "2"
+       },
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ],
+        "lab": "4"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "o"
+         ]
+        ],
+        "lab": "8"
+       },
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ],
+         [
+          8,
+          "8",
+          "o"
+         ]
+        ],
+        "lab": "16"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True when every number follows the rule. One wrong number makes it False.",
+     {
+      "k": "tab",
+      "head": [
+       "Rule",
+       "Pattern"
+      ],
+      "rows": [
+       [
+        "Add 5",
+        "5, 10, 15, 20"
+       ],
+       [
+        "Subtract 3",
+        "30, 27, 23, 21"
+       ],
+       [
+        "Multiply by 2",
+        "2, 4, 8, 16"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

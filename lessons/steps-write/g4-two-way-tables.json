@@ -71,7 +71,7 @@
   "steps": [
    "Find the Boys row.",
    "Find the Bus column.",
-   "Look where the row and the column meet: 18.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 18 boys go by bus."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -87,18 +87,20 @@
  "exit-1": {
   "goal": "We find: a and b.",
   "steps": [
-   "There are 2 boxes to find.",
-   "a: look at the Girls row. a = 22 − 9 = 13.",
-   "b: look at the Total row. b = 42 − 22 = 20.",
+   "There are 2 boxes to find. Do one at a time.",
+   "a: look at the Girls row. Take the part away from the total: 22 − 9 = 13.",
+   "b: look at the Swimming column. Add its 2 numbers: 7 + 13 = 20.",
+   "Check with the Total row: 20 + 22 = 42.",
    "So a = 13 and b = 20."
   ],
-  "why": "A part is the total take away the other part, so we subtract from each total.",
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
   "say": [
    "a is a part.",
    "a = 22 − 9 = 13.",
-   "b = 42 − 22 = 20."
+   "b is a total.",
+   "b = 7 + 13 = 20."
   ],
-  "answer": "a = 22 − 9 = 13; b = 42 − 22 = 20.",
+  "answer": "a = 22 − 9 = 13; b = 7 + 13 = 20.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide. The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
@@ -106,7 +108,7 @@
   "steps": [
    "Find the Art row.",
    "Find the Girls column.",
-   "Look where the row and the column meet: 11.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 11 girls go to Art club."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -124,9 +126,8 @@
   "steps": [
    "Look at the Football row.",
    "20 is the total. 14 is the part we know.",
-   "Take the part away from the total.",
-   "20 − 14 = 6.",
-   "So a = 6."
+   "Take the part away from the total: 20 − 14.",
+   "So 20 − 14 = 6. a = 6."
   ],
   "why": "The total is the whole, so whole take away a part gives the missing part.",
   "say": [
@@ -142,17 +143,16 @@
   "steps": [
    "Look at the Boys column.",
    "The parts are 14 and 5.",
-   "Add the parts to find the total.",
-   "14 + 5 = 19.",
-   "So b is 19."
+   "Add the parts to find the total: 14 + 5.",
+   "So 14 + 5 = 19. b = 19."
   ],
-  "why": "A total is the whole, so we add the parts in the column.",
+  "why": "A total is the whole, so we add the parts in the column. Check: 19 + 17 = 36.",
   "say": [
-   "b is the total",
-   "of the Boys column.",
+   "b is the Boys total.",
+   "I add the Boys column.",
    "14 + 5 = 19."
   ],
-  "answer": "14 + 5 = 19. b is 19.",
+  "answer": "14 + 5 = 19. b = 19.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "pre-0": {
@@ -160,14 +160,14 @@
   "steps": [
    "Find the Pencils row.",
    "Find the Blue column.",
-   "Look where they meet: 9.",
+   "Look where they meet. Read the number in that box.",
    "So there are 9 blue pencils."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
   "say": [
-   "I find the row",
-   "and the column.",
-   "Blue pencils: 9."
+   "I find the Pencils row.",
+   "I find the Blue column.",
+   "There are 9 blue pencils."
   ],
   "answer": "Blue pencils: 9.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -177,7 +177,7 @@
   "steps": [
    "Find the Girls row.",
    "Find the Car column.",
-   "Look where the row and the column meet: 12.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 12 girls go by car."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -193,13 +193,13 @@
  "wedo-1": {
   "goal": "We find: a and b.",
   "steps": [
-   "There are 2 boxes to find.",
-   "a: look at the Class 4B row. a = 25 − 12 = 13.",
-   "b: look at the Total row. b = 49 − 21 = 28.",
-   "Check b: 15 + 13 = 28.",
+   "There are 2 boxes to find. Do one at a time.",
+   "a: look at the Class 4B row. Take the part away from the total: 25 − 12 = 13.",
+   "b: look at the Rice column. Add its 2 numbers: 15 + 13 = 28.",
+   "Check with the Total row: 28 + 21 = 49.",
    "So a = 13 and b = 28."
   ],
-  "why": "A part is the total take away the other part, and a total is the parts added.",
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
   "say": [
    "a is a part.",
    "a = 25 − 12 = 13.",
@@ -212,17 +212,18 @@
  "wedo-3": {
   "goal": "We find: the 3 missing numbers in the table.",
   "steps": [
-   "There are 3 boxes to find.",
+   "There are 3 boxes to find. Do one at a time.",
    "Boys, Walk: look at the Boys row. 24 − 16 = 8.",
    "Girls, Bus: look at the Girls row. 26 − 11 = 15.",
    "Total, Walk: look at the Total row. 50 − 31 = 19.",
-   "So boys walk 8, girls by bus 15, walk total 19."
+   "Check the Walk column: 8 + 11 = 19.",
+   "So boys walk is 8, girls by bus is 15 and the walk total is 19."
   ],
-  "why": "Each missing box is in a line with a total, so whole take away part gives it.",
+  "why": "Each missing box is in a row with a total. The total take away the part we know gives it.",
   "say": [
-   "Start with 1 gap.",
+   "Total take away the part.",
    "Boys walk: 8.",
-   "Girls bus: 15.",
+   "Girls by bus: 15.",
    "Walk total: 19."
   ],
   "answer": "Boys walk: 24 − 16 = 8. Girls by bus: 26 − 11 = 15. Walk total: 50 − 31 = 19.",
@@ -233,7 +234,7 @@
   "steps": [
    "Find the Grade 4 row.",
    "Find the Banana column.",
-   "Look where the row and the column meet: 29.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 29 children in Grade 4 like bananas."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -250,14 +251,14 @@
   "goal": "We find: how many children like apples altogether.",
   "steps": [
    "Find the Apple column.",
-   "Go down to the Total row. Read the box: 38.",
-   "Check: 22 + 16 = 38.",
+   "Go down to the Total row. The Total box is all of the column: 22 + 16.",
+   "Read the number in the Total box.",
    "So 38 children like apples altogether."
   ],
   "why": "The Total box at the end of a column is all of that column added.",
   "say": [
-   "Altogether means the total.",
-   "Apple and Total: 38.",
+   "I find the Apple column.",
+   "I go down to Total.",
    "38 children like apples."
   ],
   "answer": "38 children like apples altogether.",
@@ -268,9 +269,8 @@
   "steps": [
    "Look at the Boys row.",
    "30 is the total. 21 is the part we know.",
-   "Take the part away from the total.",
-   "30 − 21 = 9.",
-   "So a = 9."
+   "Take the part away from the total: 30 − 21.",
+   "So 30 − 21 = 9. a = 9."
   ],
   "why": "The total is the whole, so whole take away a part gives the missing part.",
   "say": [
@@ -286,9 +286,8 @@
   "steps": [
    "Look at the Girls row.",
    "30 is the total. 6 is the part we know.",
-   "Take the part away from the total.",
-   "30 − 6 = 24.",
-   "So b = 24."
+   "Take the part away from the total: 30 − 6.",
+   "So 30 − 6 = 24. b = 24."
   ],
   "why": "The total is the whole, so whole take away a part gives the missing part.",
   "say": [
@@ -302,18 +301,215 @@
  "youdo-4": {
   "goal": "We find: a and b.",
   "steps": [
-   "There are 2 boxes to find.",
-   "a: look at the Class 4B row. a = 26 − 10 = 16.",
-   "b: look at the Total row. b = 45 − 18 = 27.",
+   "There are 2 boxes to find. Do one at a time.",
+   "a: look at the Class 4B row. Take the part away from the total: 26 − 10 = 16.",
+   "b: look at the Cat column. Add its 2 numbers: 11 + 16 = 27.",
+   "Check with the Total row: 27 + 18 = 45.",
    "So a = 16 and b = 27."
   ],
-  "why": "A part is the total take away the other part, so we subtract from each total.",
+  "why": "a is a part, so we take the other part away from the total. b is a total, so we add its 2 parts.",
   "say": [
    "a is a part.",
    "a = 26 − 10 = 16.",
-   "b = 45 − 18 = 27."
+   "b is a total.",
+   "b = 11 + 16 = 27."
   ],
-  "answer": "a = 26 − 10 = 16; b = 45 − 18 = 27.",
+  "answer": "a = 26 − 10 = 16; b = 11 + 16 = 27.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the time 25 minutes after 9:15.",
+  "steps": [
+   "Split 25 minutes: 10 + 10 + 5.",
+   "10 minutes after 9:15 is 9:25. 10 more is 9:35.",
+   "So 5 more minutes is 9:40."
+  ],
+  "why": "Count on in small jumps. The hour stays 9 because we do not pass 60 minutes.",
+  "say": [
+   "Start at 9:15.",
+   "Jump 10, 10 and 5 minutes."
+  ],
+  "answer": "9:15 + 25 minutes is 9:40.",
+  "pic": {
+   "fp": "gcmlyu",
+   "see": [
+    [
+     "Start at 9:15. The minute hand is on the 3.",
+     {
+      "k": "clock",
+      "times": [
+       "9:15"
+      ]
+     }
+    ],
+    [
+     "25 minutes is 10 + 10 + 5. Jump 10 to 9:25. Jump 10 to 9:35.",
+     {
+      "k": "open",
+      "stops": [
+       "9:15",
+       "9:25",
+       "9:35",
+       "?"
+      ],
+      "at": [
+       0,
+       10,
+       20,
+       25
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "10 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ]
+      ]
+     }
+    ],
+    [
+     "So jump the last 5 minutes. Write the time.",
+     {
+      "k": "open",
+      "stops": [
+       "9:15",
+       "9:25",
+       "9:35",
+       "?"
+      ],
+      "at": [
+       0,
+       10,
+       20,
+       25
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "10 min"
+       ],
+       [
+        1,
+        2,
+        "10 min"
+       ],
+       [
+        2,
+        3,
+        "5 min"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: 180° − 95°.",
+  "steps": [
+   "Count on from 95: 95 + 5 = 100.",
+   "Then 100 + 80 = 180.",
+   "So 5 + 80 = 85. 180° − 95° = 85°."
+  ],
+  "why": "Count on to find the difference between 95 and 180.",
+  "say": [
+   "Count on from 95.",
+   "Stop at 100 first."
+  ],
+  "answer": "180° − 95° = 85°.",
+  "pic": {
+   "fp": "1t4235o",
+   "see": [
+    [
+     "180° is a straight line. One part is 95°. The other part is missing.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        95,
+        "95°",
+        "o"
+       ],
+       [
+        85,
+        "?",
+        "g"
+       ]
+      ],
+      "turn": 180
+     }
+    ],
+    [
+     "Count on from 95 to 180. Jump 5 to 100. Then jump 80 to 180.",
+     {
+      "k": "open",
+      "stops": [
+       "95",
+       "100",
+       "180"
+      ],
+      "at": [
+       0,
+       12,
+       85
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 80"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the missing angle.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "95",
+        "100",
+        "180"
+       ],
+       "at": [
+        0,
+        12,
+        85
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "+ 5"
+        ],
+        [
+         1,
+         2,
+         "+ 80"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 + 80 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

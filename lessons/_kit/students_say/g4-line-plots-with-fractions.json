@@ -1,7 +1,7 @@
 {
  "slug": "g4-line-plots-with-fractions",
  "scripts": {
-  "d861c27ded": "*Divide undoes multiply*. / 8 × 9 = 72. | 72 ÷ 8 = [9].",
+  "d861c27ded": "*Divide undoes multiply*. / 8 × [9] = 72. | 72 ÷ 8 = [9].",
   "bfe399974a": "The first place / after the decimal point / is *tenths*. | 3 tenths = [0.3].",
   "e2c24f8842": "There are no tens. / I *exchange* 1 hundred / for 10 tens first. | 12 − 6 = [6]. / 402 − 156 = [246].",
   "6641180139": "1 fifth is 1 of / *5 equal parts*. | 35 ÷ 5 = [7]. / 1 fifth of 35 is [7].",

@@ -133,13 +133,14 @@
   "steps": [
    "Find chocolate and vanilla in the table.",
    "Chocolate is 13 and vanilla is 7.",
-   "How many more means subtract. Find the extra part.",
-   "13 − 7 = 6.",
-   "So 6 more chose chocolate than vanilla."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 13 − 7.",
+   "So 13 − 7 = 6. 6 more chose chocolate than vanilla."
   ],
-  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "why": "We match the 7 with 7. The part left over is the extra part.",
   "say": [
-   "How many more means subtract.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "13 − 7 = 6.",
    "6 more chose chocolate."
   ],
@@ -149,9 +150,9 @@
  "wedo-0": {
   "goal": "We find: how many children chose tennis.",
   "steps": [
-   "Find tennis in the table.",
-   "Slide across the tennis row to the Children column.",
-   "The number in that box is 8.",
+   "Find tennis in the Sport column.",
+   "Go across to the Children column.",
+   "Read the number in that box.",
    "So 8 children chose tennis."
   ],
   "why": "Each row pairs one thing with its number, so we read across the row.",
@@ -168,13 +169,14 @@
   "steps": [
    "Find football and tennis in the table.",
    "Football is 16 and tennis is 8.",
-   "How many more means subtract. Find the extra part.",
-   "16 − 8 = 8.",
-   "So 8 more chose football than tennis."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 16 − 8.",
+   "So 16 − 8 = 8. 8 more chose football than tennis."
   ],
-  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "why": "We match the 8 with 8. The part left over is the extra part.",
   "say": [
-   "How many more means subtract.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "16 − 8 = 8.",
    "8 more chose football."
   ],
@@ -184,9 +186,9 @@
  "youdo-0": {
   "goal": "We find: how many children chose banana.",
   "steps": [
-   "Find banana in the table.",
-   "Slide across the banana row to the Children column.",
-   "The number in that box is 4.",
+   "Find banana in the Fruit column.",
+   "Go across to the Children column.",
+   "Read the number in that box.",
    "So 4 children chose banana."
   ],
   "why": "Each row pairs one thing with its number, so we read across the row.",
@@ -203,13 +205,14 @@
   "steps": [
    "Find orange and banana in the table.",
    "Orange is 9 and banana is 4.",
-   "How many more means subtract. Find the extra part.",
-   "9 − 4 = 5.",
-   "So 5 more chose orange than banana."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 9 − 4.",
+   "So 9 − 4 = 5. 5 more chose orange than banana."
   ],
-  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "why": "We match the 4 with 4. The part left over is the extra part.",
   "say": [
-   "How many more means subtract.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "9 − 4 = 5.",
    "5 more chose orange."
   ],
@@ -220,15 +223,14 @@
   "goal": "We find: how many children there are in all.",
   "steps": [
    "Find the Children column: 7, 4, 9 and 5.",
-   "The total is all the parts put together.",
-   "7 + 4 = 11.",
-   "11 + 9 = 20.",
-   "20 + 5 = 25.",
-   "So there are 25 children in all."
+   "Put all the rows together. Add 2 numbers first: 7 + 4 = 11.",
+   "Add the next number: 11 + 9 = 20.",
+   "Add the last number: 20 + 5.",
+   "So 20 + 5 = 25. There are 25 children in all."
   ],
-  "why": "In all means the whole, so we add every row.",
+  "why": "Each row is a part of the class. All the rows together make the whole class.",
   "say": [
-   "In all means add.",
+   "I put all the rows together.",
    "7 + 4 = 11.",
    "11 + 9 = 20.",
    "20 + 5 = 25."

@@ -210,5 +210,125 @@
    "I circle 12."
   ],
   "answer": "12."
+ },
+ "warm-3": {
+  "goal": "We find: 70 + ? = 100",
+  "steps": [
+   "70 is 7 tens. 100 is 10 tens.",
+   "7 + 3 = 10. We need 3 tens.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "70 and 30 are the 2 parts of 100.",
+  "say": [
+   "The missing number is 30.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
+ },
+ "ido-1": {
+  "goal": "We decide: inches or feet for a classroom door?",
+  "steps": [
+   "1 inch is about 1 paper clip. 1 foot is a long ruler.",
+   "A door is a big thing.",
+   "Big things need the longer unit.",
+   "So circle feet."
+  ],
+  "why": "With inches we would count too many.",
+  "say": [
+   "A door is big.",
+   "Big things: feet."
+  ],
+  "answer": "Feet is the better unit for a classroom door."
+ },
+ "pre-1": {
+  "goal": "We find: the start number on a ruler.",
+  "steps": [
+   "Find the first mark on the ruler.",
+   "No space is counted there yet.",
+   "So we start measuring at 0."
+  ],
+  "why": "From 0, the end number tells the length.",
+  "say": [
+   "Find the first mark.",
+   "Start at 0."
+  ],
+  "answer": "We start measuring at 0."
+ },
+ "wedo-2": {
+  "goal": "We find: about how long is a classroom door?",
+  "steps": [
+   "7 cm is like a finger. Too short.",
+   "7 inches is like a book. Too short.",
+   "7 meters is taller than the classroom. Too long.",
+   "7 feet is 7 long rulers, about a door.",
+   "So circle c) 7 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "Think about the unit.",
+   "7 rulers is about a door.",
+   "About 7 feet."
+  ],
+  "answer": "A classroom door is about 7 feet long."
+ },
+ "youdo-2": {
+  "goal": "We decide: inches or feet for a pencil?",
+  "steps": [
+   "1 inch is about 1 paper clip. 1 foot is a long ruler.",
+   "A pencil is shorter than 1 foot.",
+   "Small things need the shorter unit.",
+   "So circle inches."
+  ],
+  "why": "1 foot is longer than the whole pencil.",
+  "say": [
+   "A pencil is small.",
+   "Small things: inches."
+  ],
+  "answer": "Inches is the better unit for a pencil."
+ },
+ "youdo-4": {
+  "goal": "We find: about how long is a teacher’s desk?",
+  "steps": [
+   "4 inches is about 4 paper clips. Too short.",
+   "4 feet is 4 long rulers. That is about a desk.",
+   "So circle 4 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "4 inches is too short.",
+   "A desk is about 4 feet."
+  ],
+  "answer": "A teacher’s desk is about 4 feet long."
+ },
+ "youdo-5": {
+  "goal": "We find: about how long is a pencil?",
+  "steps": [
+   "6 feet is 6 long rulers. That is taller than most people.",
+   "A pencil is shorter than 1 ruler. 6 feet is too long.",
+   "6 inches is about 6 paper clips.",
+   "So circle 6 inches."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "6 feet is too long.",
+   "A pencil is about 6 inches."
+  ],
+  "answer": "A pencil is about 6 inches long."
+ },
+ "youdo-6": {
+  "goal": "We find: about how long is a guitar?",
+  "steps": [
+   "3 cm and 3 inches fit in your hand. Too short.",
+   "3 meters is longer than a bed. Too long.",
+   "3 feet is 3 long rulers. That is about a guitar.",
+   "So circle 3 feet."
+  ],
+  "why": "The number is the same, and the unit decides the size.",
+  "say": [
+   "Think about the unit.",
+   "3 rulers is about a guitar.",
+   "About 3 feet."
+  ],
+  "answer": "A guitar is about 3 feet long."
  }
 }

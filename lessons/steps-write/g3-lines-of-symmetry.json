@@ -52,17 +52,17 @@
  "exit-1": {
   "goal": "We find: a line of symmetry on each shape.",
   "steps": [
-   "A: any line through the center fits exactly.",
-   "B: a fold straight down fits exactly, edge on edge.",
-   "C: a fold straight down or straight across fits exactly.",
-   "D: any of its 4 lines fits exactly.",
-   "So draw 1 line on each shape, then check it with a fold."
+   "A, the circle: more than 1 fold fits. Choose 1.",
+   "B, the trapezoid: try straight down and straight across. Which fold fits?",
+   "C, the rhombus: more than 1 fold fits. Choose 1.",
+   "D, the square: more than 1 fold fits. Choose 1.",
+   "So A: any line through the center. B: vertical. C: vertical or horizontal. D: any 1 of 4 lines."
   ],
   "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
   "say": [
-   "A line of symmetry",
-   "goes through the middle.",
-   "Fold to check."
+   "I try each fold.",
+   "The halves must match.",
+   "I draw 1 line on each."
   ],
   "answer": "A: any line through the center. B: vertical. C: vertical or horizontal. D: any of its 4 lines."
  },
@@ -70,11 +70,11 @@
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
    "The dashed line goes corner to corner. It cuts the rectangle into 2 parts.",
-   "Picture the gold part folding over the dashed line.",
-   "The corners do not meet. The parts do not fit exactly.",
-   "So no, the dashed line is not a line of symmetry."
+   "Picture 1 part folding over the dashed line.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
+   "So circle No. The corners do not meet."
   ],
-  "why": "Equal parts are not enough: the 2 parts must fit exactly on the fold.",
+  "why": "Equal parts are not enough. The 2 parts must fit exactly on the fold.",
   "say": [
    "Equal parts do not always match.",
    "The corners do not meet.",
@@ -85,15 +85,14 @@
  "ido-1": {
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
-   "The slanted dashed line cuts the shape into 2 parts.",
-   "Picture the gold part folding over the dashed line.",
-   "The 2 arms land on top of each other. They fit exactly.",
-   "So yes, the dashed line is a line of symmetry."
+   "The dashed line cuts the shape into 2 parts.",
+   "Picture 1 part folding over the dashed line.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
+   "So circle Yes. The 2 arms fit exactly."
   ],
-  "why": "A line of symmetry can be slanted: the 2 parts fit exactly on the fold.",
+  "why": "A line of symmetry can be diagonal. The 2 parts fit exactly on the fold.",
   "say": [
-   "A line of symmetry",
-   "can be diagonal.",
+   "The line can be diagonal.",
    "The arms match.",
    "I circle Yes."
   ],
@@ -102,66 +101,65 @@
  "ido-2": {
   "goal": "We find: how many lines of symmetry a square has.",
   "steps": [
-   "Find the center of the square. Every line goes through it.",
-   "A fold straight down fits exactly. A fold straight across fits exactly.",
-   "Each fold from corner to corner fits exactly. That is 2 more.",
-   "2 + 2 = 4.",
-   "So the square has 4 lines of symmetry."
+   "Find the center of the square. Every line of symmetry goes through it.",
+   "Try straight down and straight across. Do the halves fit? Draw each line that fits.",
+   "Try corner to corner, both ways. Do the halves fit? Draw each line that fits.",
+   "Count the lines you drew.",
+   "So 2 + 2 = 4. The square has 4 lines of symmetry."
   ],
   "why": "Each fold where the 2 halves fit exactly is a line of symmetry.",
   "say": [
-   "A square folds 4 ways.",
-   "Up and down, across,",
-   "and 2 corner to corner."
+   "I try straight down and across.",
+   "I try corner to corner.",
+   "The square has 4 lines."
   ],
   "answer": "4 lines of symmetry."
  },
  "pre-0": {
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
-   "Picture folding the heart on the dashed line.",
-   "Check all around the edge. The halves fit exactly.",
+   "Picture the heart folding on the dashed line.",
+   "Check all around the edge. Do the 2 halves fit exactly?",
    "So yes, the dashed line is a line of symmetry."
   ],
   "why": "When the 2 halves fit exactly on a fold, the line is a line of symmetry.",
   "say": [
-   "A line of symmetry",
-   "is a fold line.",
+   "I fold on the line.",
    "The halves match.",
-   "I circle Yes."
+   "It is a line of symmetry."
   ],
   "answer": "Yes."
  },
  "wedo-1": {
   "goal": "We find: a line of symmetry on each shape.",
   "steps": [
-   "A: a fold straight down fits exactly.",
-   "B: a fold straight down fits exactly.",
-   "C: a fold straight down fits exactly.",
-   "D: any of its 6 lines fits exactly.",
-   "So draw a vertical line on A, B and C, and 1 line on D."
+   "A, the kite: try straight down, straight across and corner to corner. Which fold fits?",
+   "B, the trapezoid: try each fold. Which fold fits?",
+   "C, the house: try each fold. Which fold fits?",
+   "D, the regular hexagon: more than 1 fold fits. Choose 1.",
+   "So draw a vertical line on A, B and C. Draw any 1 of the 6 lines on D."
   ],
   "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
   "say": [
+   "I try each fold.",
    "A, B and C: vertical.",
-   "D has 6 lines.",
-   "The halves match."
+   "D has 6 lines."
   ],
   "answer": "A: vertical. B: vertical. C: vertical. D: any of its 6 lines."
  },
  "youdo-0": {
   "goal": "We find: the line of symmetry on the triangle.",
   "steps": [
-   "Find the top vertex.",
-   "Picture folding from the top vertex straight down the middle.",
-   "The halves fit exactly, corner on corner.",
-   "So draw 1 vertical line straight down from the top vertex."
+   "Look at the triangle. Where can it fold in half?",
+   "Try straight down, straight across and corner to corner.",
+   "Check each fold. Do the 2 halves fit, corner on corner?",
+   "So draw 1 vertical line from the top vertex."
   ],
-  "why": "A line of symmetry is a fold line where the 2 halves match exactly.",
+  "why": "A line of symmetry is a fold line. The 2 halves match exactly.",
   "say": [
-   "I draw 1 line",
-   "straight down",
-   "from the top vertex."
+   "I draw 1 line.",
+   "It goes straight down.",
+   "It starts at the top vertex."
   ],
   "answer": "1 vertical line from the top vertex."
  },
@@ -169,15 +167,14 @@
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
    "The dashed line goes corner to corner across the square.",
-   "Picture the gold part folding over the dashed line.",
-   "The halves fit exactly, corner on corner.",
-   "So yes, the diagonal dashed line is a line of symmetry."
+   "Picture 1 part folding over the dashed line.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
+   "So circle Yes. A diagonal line can be a line of symmetry."
   ],
   "why": "A square folds corner to corner into 2 halves that match exactly.",
   "say": [
-   "A square folds",
-   "corner to corner.",
-   "It is a diagonal line.",
+   "I fold corner to corner.",
+   "The halves match.",
    "I circle Yes."
   ],
   "answer": "Yes (a diagonal line)."
@@ -185,33 +182,34 @@
  "youdo-3": {
   "goal": "We find: how many lines of symmetry the regular triangle has.",
   "steps": [
-   "Find the center. Every line goes through it.",
-   "Fold from the top vertex to the middle of the opposite side. It fits.",
-   "Do the same from each of the other 2 vertices. Both fit.",
-   "1 + 2 = 3.",
+   "Find the center. Every line of symmetry goes through it.",
+   "Try a line from the top vertex to the middle of the opposite side. Do the halves fit?",
+   "Do the same from each of the other 2 vertices.",
+   "Draw each line that fits. Count the lines.",
    "So the regular triangle has 3 lines of symmetry."
   ],
   "why": "A regular shape has as many lines of symmetry as sides.",
   "say": [
-   "3 sides, so",
-   "3 lines of symmetry.",
-   "Keep looking after one."
+   "I try from each vertex.",
+   "It has 3 sides.",
+   "It has 3 lines of symmetry."
   ],
   "answer": "3 lines of symmetry."
  },
  "youdo-4": {
   "goal": "We find: the squares to shade so the pattern is symmetrical.",
   "steps": [
-   "Take one blue square. Count the squares straight across to the line.",
-   "Count the same number on the other side, in the same row. Shade it.",
-   "Do this for every blue square.",
-   "So shade the mirror image on the right: 12 squares are shaded."
+   "Take 1 blue square. Count to the line: count every square, the blue one too.",
+   "Go past the line in the same row. Count the same number. Shade that square.",
+   "A square next to the line gets a partner next to the line.",
+   "Do the same for each blue square.",
+   "So shade the mirror image on the right. The whole pattern has 12 shaded squares."
   ],
   "why": "Each square needs a partner the same number of squares from the line.",
   "say": [
-   "Each square needs a partner",
-   "the same distance from the line.",
-   "Count from the line."
+   "Each square needs a partner.",
+   "I count to the line.",
+   "I count the same past it."
   ],
   "answer": "The mirror image on the right: each square has a partner the same number of squares from the line (12 squares shaded).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -219,17 +217,17 @@
  "youdo-7": {
   "goal": "We find: how many lines of symmetry a regular octagon has.",
   "steps": [
-   "Find the center. Every line goes through it.",
-   "Lines from corner to corner: 4 lines fit.",
-   "Lines from the middle of a side to the opposite side: 4 fit.",
-   "4 + 4 = 8.",
-   "So the regular octagon has 8 lines of symmetry."
+   "Find the center. Every line of symmetry goes through it.",
+   "Try each line from a corner to the opposite corner. Do the halves fit?",
+   "Try each line from the middle of a side to the middle of the opposite side.",
+   "Draw each line that fits. Count the lines.",
+   "So 4 + 4 = 8. The regular octagon has 8 lines of symmetry."
   ],
   "why": "A regular shape has as many lines of symmetry as sides.",
   "say": [
-   "8 sides, so",
-   "8 lines of symmetry.",
-   "Try the middle of sides."
+   "I try corner to corner.",
+   "I try side to side.",
+   "It has 8 lines of symmetry."
   ],
   "answer": "8 lines of symmetry."
  },
@@ -247,5 +245,19 @@
    "y stays 3."
   ],
   "answer": "(5, 3)"
+ },
+ "pre-2": {
+  "goal": "We find: how many sides a pentagon has.",
+  "steps": [
+   "Tick each side as you count.",
+   "Count: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "Each straight edge is 1 side.",
+  "say": [
+   "Count each side one time.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
  }
 }

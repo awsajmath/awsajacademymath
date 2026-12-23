@@ -179,5 +179,5 @@ def S(*lines_, lh=10):
 
 
 _CH = '<span style="border:1.4px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm">{}</span>'
-DEC = ('<p class="frame" style="white-space:nowrap;font-size:10pt;line-height:10mm">'
+DEC = ('<p class="frame" style="white-space:nowrap;font-size:9pt;line-height:10mm">'
        + " ".join(_CH.format(t) for t in ["Round up", "Drop it", "The answer", "Share it"]) + '</p>')

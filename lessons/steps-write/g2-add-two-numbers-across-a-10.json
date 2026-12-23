@@ -168,5 +168,50 @@
    "517 + 234 = 751."
   ],
   "answer": "46 + 37 = 83 and 517 + 234 = 751."
+ },
+ "warm-2": {
+  "goal": "We decide: which is more, 452 or 425?",
+  "steps": [
+   "The hundreds are the same: 4.",
+   "Look at the tens: 5 and 2. 5 is more.",
+   "So 452 > 425."
+  ],
+  "why": "452 is greater than 425.",
+  "say": [
+   "Start with the greatest place.",
+   "452 is greater than 425."
+  ],
+  "answer": "452 > 425."
+ },
+ "warm-3": {
+  "goal": "We find: 395 + 10 = ?",
+  "steps": [
+   "Add the tens: 39 + 1 = 40 tens.",
+   "The ones stay the same: 5.",
+   "So 395 + 10 = 405."
+  ],
+  "why": "We only add tens. The ones do not change.",
+  "say": [
+   "Add the tens.",
+   "The ones stay the same.",
+   "395 + 10 = 405."
+  ],
+  "answer": "395 + 10 = 405."
+ },
+ "exit-1": {
+  "goal": "We find: 28 + 43, and if we exchange.",
+  "steps": [
+   "Ones: 8 + 3 = 11. That is 10 or more: exchange.",
+   "Write 1 one. There is 1 new ten.",
+   "Tens: 2 + 4 + 1 = 7.",
+   "So 28 + 43 = 71. Yes, we exchange."
+  ],
+  "why": "11 ones make 1 ten and 1 one.",
+  "say": [
+   "8 + 3 = 11. Exchange.",
+   "2 + 4 + 1 = 7 tens.",
+   "28 + 43 = 71."
+  ],
+  "answer": "28 + 43 = 71. Yes, we exchange 10 ones for 1 ten."
  }
 }

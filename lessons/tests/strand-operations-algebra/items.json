@@ -1,10 +1,10 @@
 {
- "about": "Strand assessment (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand assessment (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start at PK4, stop after the first grade with 0 or 1 right (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
  "strand": "Operations and Algebra",
  "slug": "operations-algebra",
  "pass_mark": 2,
- "start_below": 3,
- "stop_missed": 2,
+ "start": "PK",
+ "stop_missed": 1,
  "grades": [
   "PK",
   "K",
@@ -199,17 +199,19 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the marbles. Color 1 box for each marble.",
-       "form_prompt": "Count the marbles. Color 1 box for each marble.",
+       "form_prompt": "Count the marbles. Color 1 box for each marble. How many marbles? Type the number.",
        "form": "as on paper",
        "help": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
+       "answer": "5",
        "accept": [
-        "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
-        "5. “there are 5 in all.” then: “i would make the boat bigger because ...”"
+        "5",
+        "five",
+        "5 marbles",
+        "5 boxes"
        ],
-       "paper_answer": "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
+       "paper_answer": "5 boxes colored (5 marbles)",
        "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
@@ -223,7 +225,8 @@
         "title": "Deepen understanding",
         "url": "/lessons/pk-deepen-understanding/",
         "problem": "Exit ticket 1"
-       }
+       },
+       "answer_full": "5 boxes colored (5 marbles)"
       },
       {
        "id": "STRAND_operations-algebra_PK-rung-A-2",
@@ -264,17 +267,19 @@
         "K.MD.A.2"
        ],
        "prompt": "Count the red rods. Match the brown rod.",
-       "form_prompt": "Count the red rods. Match the brown rod.",
+       "form_prompt": "Count the red rods. Match the brown rod. How many red rods are as long as 1 brown rod? Type the number.",
        "form": "as on paper",
        "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "answer": "4",
        "accept": [
-        "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
-        "4. “4 red rods measure the same as 1 brown rod.” check: line up and count again"
+        "4",
+        "four",
+        "4 red rods",
+        "4 rods"
        ],
-       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.”",
        "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
@@ -288,7 +293,8 @@
         "title": "Patterns and relationships",
         "url": "/lessons/pk-patterns-and-relationships/",
         "problem": "Exit ticket 1"
-       }
+       },
+       "answer_full": "4. “4 red rods measure the same as 1 brown rod.”"
       }
      ]
     },
@@ -303,15 +309,19 @@
         "K.OA.A.2"
        ],
        "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
-       "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "4; 2; 6. 6",
+       "answer": "4; 2; 6",
        "accept": [
-        "4; 2; 6. 6",
-        "4, 2, 6. 6"
+        "4; 2; 6",
+        "4, 2, 6",
+        "2; 4; 6",
+        "2, 4, 6",
+        "4 + 2 = 6",
+        "2 + 4 = 6"
        ],
        "paper_answer": "6 stickers",
        "read_aloud": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
@@ -544,15 +554,21 @@
         "2.OA.A.1"
        ],
        "prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "18; 53; 18; 35",
+       "answer": "53; −; 18; 35",
        "accept": [
-        "18; 53; 18; 35",
-        "18, 53, 18, 35"
+        "53; −; 18; 35",
+        "53; -; 18; 35",
+        "53; –; 18; 35",
+        "53; minus; 18; 35",
+        "53, −, 18, 35",
+        "53, -, 18, 35",
+        "53, –, 18, 35",
+        "53, minus, 18, 35"
        ],
        "paper_answer": "35",
        "read_aloud": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
@@ -582,9 +598,10 @@
        "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
@@ -616,13 +633,14 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the missing numbers in the 4 column.",
-       "form_prompt": "Write the missing numbers in the 4 column.",
+       "form_prompt": "Write the missing numbers in the 4 column, from top to bottom. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "16, 20",
+       "answer": "16; 20",
        "accept": [
+        "16; 20",
         "16, 20"
        ],
        "paper_answer": "16, 20",
@@ -751,14 +769,45 @@
         "4.OA.C.5"
        ],
        "prompt": "Find the rule. Write the next number.",
-       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form_prompt": "Find the rule. Write the next number. 30, 26, 22, 18, (a) ___ The rule is (b) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "14",
+       "answer": "14; subtract 4",
        "accept": [
-        "14"
+        "14; subtract 4",
+        "14, subtract 4",
+        "14; subtract 4 each time",
+        "14, subtract 4 each time",
+        "14; subtracting 4",
+        "14, subtracting 4",
+        "14; − 4",
+        "14, − 4",
+        "14; −4",
+        "14, −4",
+        "14; -4",
+        "14, -4",
+        "14; - 4",
+        "14, - 4",
+        "14; take away 4",
+        "14, take away 4",
+        "14; minus 4",
+        "14, minus 4",
+        "14; 4 less",
+        "14, 4 less",
+        "14; count back 4",
+        "14, count back 4",
+        "14; count back in 4s",
+        "14, count back in 4s",
+        "14; count back by 4s",
+        "14, count back by 4s",
+        "14; go down by 4",
+        "14, go down by 4",
+        "14; goes down by 4",
+        "14, goes down by 4",
+        "14; it goes down by 4",
+        "14, it goes down by 4"
        ],
        "paper_answer": "Subtract 4",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
@@ -783,18 +832,31 @@
         "4.OA.A.3"
        ],
        "prompt": "22 eggs. A box holds 6. How many full boxes?",
-       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___. Answer: (b) ___ full boxes. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "22 ÷ 6 = 3 r 4",
+       "answer": "3 r 4; 3",
        "accept": [
-        "22 ÷ 6 = 3 r 4"
+        "3 r 4; 3",
+        "3 r 4, 3",
+        "3 r4; 3",
+        "3 r4, 3",
+        "3r4; 3",
+        "3r4, 3",
+        "3 R 4; 3",
+        "3 R 4, 3",
+        "3 R4; 3",
+        "3 R4, 3",
+        "3R4; 3",
+        "3R4, 3",
+        "3 remainder 4; 3",
+        "3 remainder 4, 3"
        ],
        "paper_answer": "22 ÷ 6 = 3 r 4",
        "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-A-3.png",
        "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
@@ -821,16 +883,17 @@
         "5.OA.A.1"
        ],
        "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (8 + 5) × 3 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 13; Answer 39",
+       "answer": "13; 39",
        "accept": [
-        "( ) = 13; Answer 39",
-        "( ) = 13, Answer 39",
-        "( ) = 13; answer 39"
+        "13; 39",
+        "13, 39",
+        "13 and 39",
+        "( ) = 13; Answer 39"
        ],
        "paper_answer": "( ) = 13; Answer 39",
        "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -932,17 +995,19 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the marbles. Color 1 box for each marble.",
-       "form_prompt": "Count the marbles. Color 1 box for each marble.",
+       "form_prompt": "Count the marbles. Color 1 box for each marble. How many marbles? Type the number.",
        "form": "as on paper",
        "help": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
+       "answer": "4",
        "accept": [
-        "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
-        "4. “there are 4 in all.” then: “i would make the boat bigger because ...”"
+        "4",
+        "four",
+        "4 marbles",
+        "4 boxes"
        ],
-       "paper_answer": "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
+       "paper_answer": "4 boxes colored (4 marbles)",
        "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "scoring": "auto",
        "picture": true,
@@ -956,7 +1021,8 @@
         "title": "Deepen understanding",
         "url": "/lessons/pk-deepen-understanding/",
         "problem": "Exit ticket 1"
-       }
+       },
+       "answer_full": "4 boxes colored (4 marbles)"
       },
       {
        "id": "STRAND_operations-algebra_PK-rung-B-2",
@@ -965,14 +1031,17 @@
         "K.CC.B.5"
        ],
        "prompt": "Count the legs. Color a box for each leg.",
-       "form_prompt": "Count the legs. Color a box for each leg.",
+       "form_prompt": "Count the legs. Color a box for each leg. How many legs? Type the number.",
        "form": "as on paper",
        "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4 boxes colored",
+       "answer": "4",
        "accept": [
-        "4 boxes colored"
+        "4",
+        "four",
+        "4 legs",
+        "4 boxes"
        ],
        "paper_answer": "4 boxes colored",
        "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -1035,15 +1104,19 @@
         "K.OA.A.2"
        ],
        "prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total?",
-       "form_prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form_prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
        "kind": "text",
        "choices": [],
-       "answer": "6; 2; 8. 8",
+       "answer": "6; 2; 8",
        "accept": [
-        "6; 2; 8. 8",
-        "6, 2, 8. 8"
+        "6; 2; 8",
+        "6, 2, 8",
+        "2; 6; 8",
+        "2, 6, 8",
+        "6 + 2 = 8",
+        "2 + 6 = 8"
        ],
        "paper_answer": "8 stickers",
        "read_aloud": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
@@ -1280,15 +1353,21 @@
         "2.OA.A.1"
        ],
        "prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? The answer is ? = (d) ___ For (b), type + or −. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "18; 43; 18; 25",
+       "answer": "43; −; 18; 25",
        "accept": [
-        "18; 43; 18; 25",
-        "18, 43, 18, 25"
+        "43; −; 18; 25",
+        "43; -; 18; 25",
+        "43; –; 18; 25",
+        "43; minus; 18; 25",
+        "43, −, 18, 25",
+        "43, -, 18, 25",
+        "43, –, 18, 25",
+        "43, minus, 18, 25"
        ],
        "paper_answer": "25",
        "read_aloud": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
@@ -1313,14 +1392,21 @@
         "2.OA.A.1"
        ],
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
@@ -1352,13 +1438,14 @@
         "3.OA.C.7"
        ],
        "prompt": "Write the missing numbers in the 2 column.",
-       "form_prompt": "Write the missing numbers in the 2 column.",
+       "form_prompt": "Write the missing numbers in the 2 column, from top to bottom. (a) ___ (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "6, 8",
+       "answer": "6; 8",
        "accept": [
+        "6; 8",
         "6, 8"
        ],
        "paper_answer": "6, 8",
@@ -1487,14 +1574,45 @@
         "4.OA.C.5"
        ],
        "prompt": "Find the rule. Write the next number.",
-       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form_prompt": "Find the rule. Write the next number. 40, 36, 32, 28, (a) ___ The rule is (b) ___ Type the rule like this: add 10 or subtract 10. Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "24",
+       "answer": "24; subtract 4",
        "accept": [
-        "24"
+        "24; subtract 4",
+        "24, subtract 4",
+        "24; subtract 4 each time",
+        "24, subtract 4 each time",
+        "24; subtracting 4",
+        "24, subtracting 4",
+        "24; − 4",
+        "24, − 4",
+        "24; −4",
+        "24, −4",
+        "24; -4",
+        "24, -4",
+        "24; - 4",
+        "24, - 4",
+        "24; take away 4",
+        "24, take away 4",
+        "24; minus 4",
+        "24, minus 4",
+        "24; 4 less",
+        "24, 4 less",
+        "24; count back 4",
+        "24, count back 4",
+        "24; count back in 4s",
+        "24, count back in 4s",
+        "24; count back by 4s",
+        "24, count back by 4s",
+        "24; go down by 4",
+        "24, go down by 4",
+        "24; goes down by 4",
+        "24, goes down by 4",
+        "24; it goes down by 4",
+        "24, it goes down by 4"
        ],
        "paper_answer": "Subtract 4",
        "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
@@ -1519,18 +1637,31 @@
         "4.OA.A.3"
        ],
        "prompt": "17 children. A tent sleeps 3. How many tents are needed?",
-       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them.",
+       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___. Answer: (b) ___ tents. Type r for the remainder. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "17 ÷ 3 = 5 r 2",
+       "answer": "5 r 2; 6",
        "accept": [
-        "17 ÷ 3 = 5 r 2"
+        "5 r 2; 6",
+        "5 r 2, 6",
+        "5 r2; 6",
+        "5 r2, 6",
+        "5r2; 6",
+        "5r2, 6",
+        "5 R 2; 6",
+        "5 R 2, 6",
+        "5 R2; 6",
+        "5 R2, 6",
+        "5R2; 6",
+        "5R2, 6",
+        "5 remainder 2; 6",
+        "5 remainder 2, 6"
        ],
        "paper_answer": "17 ÷ 3 = 5 r 2",
        "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-B-3.png",
        "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
@@ -1557,16 +1688,17 @@
         "5.OA.A.1"
        ],
        "prompt": "Work it out. Write the value of each layer.",
-       "form_prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer. (9 + 5) × 4 Value of ( ): (a) ___ Answer: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 14; Answer 56",
+       "answer": "14; 56",
        "accept": [
-        "( ) = 14; Answer 56",
-        "( ) = 14, Answer 56",
-        "( ) = 14; answer 56"
+        "14; 56",
+        "14, 56",
+        "14 and 56",
+        "( ) = 14; Answer 56"
        ],
        "paper_answer": "( ) = 14; Answer 56",
        "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",

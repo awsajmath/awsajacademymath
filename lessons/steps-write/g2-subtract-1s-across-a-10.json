@@ -33,36 +33,36 @@
  "ido-0": {
   "goal": "We find: 32 − 5 = ?",
   "steps": [
-   "There are only 2 ones. The ones run out.",
+   "32 has only 2 ones. Take the ones first.",
    "5 is 2 and 3.",
-   "32 − 2 = 30.",
-   "30 − 3 = 27.",
+   "Start at 32. Jump back 2 to the ten.",
+   "Jump back 3 more.",
    "So 32 − 2 = 30 and 30 − 3 = 27. 32 − 5 = 27."
   ],
-  "why": "We took the 2 ones to reach 30, then 3 more from a ten. 2 and 3 make 5.",
+  "why": "We get to the ten first. Then we take away the rest.",
   "say": [
    "5 is 2 and 3.",
-   "32 − 2 = 30.",
-   "30 − 3 = 27."
+   "Jump back 2 to 30.",
+   "32 − 5 = 27."
   ],
-  "answer": "32 − 2 = 30 and 30 − 3 = 27, so 32 − 5 = 27."
+  "answer": "32 − 2 = 30. 30 − 3 = 27. 32 − 5 = 27."
  },
  "wedo-0": {
   "goal": "We find: 43 − 7 = ?",
   "steps": [
-   "Take the ones first. There are 3 ones.",
+   "43 has only 3 ones. Take the ones first.",
    "7 is 3 and 4.",
-   "43 − 3 = 40.",
-   "40 − 4 = 36.",
+   "Start at 43. Jump back 3 to the ten.",
+   "Jump back 4 more.",
    "So 43 − 3 = 40 and 40 − 4 = 36. 43 − 7 = 36."
   ],
-  "why": "We took the 3 ones to reach 40, then 4 more from a ten. 3 and 4 make 7.",
+  "why": "We get to the ten first. Then we take away the rest.",
   "say": [
    "7 is 3 and 4.",
-   "43 − 3 = 40.",
-   "40 − 4 = 36."
+   "Jump back 3 to 40.",
+   "43 − 7 = 36."
   ],
-  "answer": "43 − 3 = 40 and 40 − 4 = 36, so 43 − 7 = 36."
+  "answer": "43 − 3 = 40. 40 − 4 = 36. 43 − 7 = 36."
  },
  "warm-2": {
   "goal": "We find: the missing part in 520 = 500 + ?.",
@@ -229,5 +229,131 @@
    "526 − 9 = 517."
   ],
   "answer": "−6 to 520, −3 to 517. 526 − 9 = 517."
+ },
+ "warm-1": {
+  "goal": "We find: 76 − 4 = ?",
+  "steps": [
+   "Take away the ones: 6 − 4 = 2.",
+   "The tens stay the same: 7 tens.",
+   "So 76 − 4 = 72."
+  ],
+  "why": "We only take away ones.",
+  "say": [
+   "Start at 76.",
+   "76 − 4 = 72."
+  ],
+  "answer": "76 − 4 = 72."
+ },
+ "pre-0": {
+  "goal": "We find: 36 − ? = 30",
+  "steps": [
+   "We take away the gap between 30 and 36.",
+   "Start at 30. Count up to 36.",
+   "30, 31, 32, 33, 34, 35, 36. That is 6 jumps.",
+   "So 36 − 6 = 30."
+  ],
+  "why": "6 is the gap from 30 up to 36.",
+  "say": [
+   "The missing number is 6.",
+   "36 − 6 = 30."
+  ],
+  "answer": "36 − 6 = 30."
+ },
+ "exit-1": {
+  "goal": "We decide: does 561 − 3 cross a 10?",
+  "steps": [
+   "561 has only 1 one. We take 3.",
+   "3 is 1 and 2. 561 − 1 = 560.",
+   "560 − 2 = 558. We went past 560.",
+   "So circle Yes. 561 − 3 = 558."
+  ],
+  "why": "There are not enough ones, and we go into the next ten.",
+  "say": [
+   "1 one is not enough.",
+   "561 − 1 = 560.",
+   "560 − 2 = 558."
+  ],
+  "answer": "Yes, it crosses a 10. 561 − 3 = 558."
+ },
+ "wedo-2": {
+  "goal": "We find: all that cross a 10.",
+  "steps": [
+   "a) 5 ones, take 8. Not enough. It crosses.",
+   "b) 3 ones, take 5. Not enough. It crosses.",
+   "c) 8 ones, take 7. Enough. It stays: 231.",
+   "d) 2 ones, take 6. Not enough. It crosses.",
+   "So circle a), b) and d)."
+  ],
+  "why": "It crosses a 10 when we take more ones than the number has.",
+  "say": [
+   "Look at the ones.",
+   "Not enough? It crosses a 10.",
+   "Circle a, b and d."
+  ],
+  "answer": "a) 95 − 8, b) 613 − 5 and d) 452 − 6 cross a 10."
+ },
+ "youdo-4": {
+  "goal": "We find: 254 − 7 = ?",
+  "steps": [
+   "7 is 4 and 3.",
+   "254 − 4 = 250.",
+   "250 − 3 = 247.",
+   "So circle b) 247."
+  ],
+  "why": "We take 4 to reach 250, then 3 more to make 7.",
+  "say": [
+   "7 is 4 and 3.",
+   "254 − 4 = 250.",
+   "250 − 3 = 247."
+  ],
+  "answer": "The answer is b) 247."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "561 − 1 = 560, and 560 − 2 = 558. The first is true.",
+   "238 has 8 ones. 8 − 7 = 1.",
+   "The 3 tens stay. 238 − 7 = 231, not 221.",
+   "So circle True, then False."
+  ],
+  "why": "238 has enough ones, and its 3 tens do not change.",
+  "say": [
+   "561 − 3 = 558. True.",
+   "238 − 7 = 231.",
+   "221 is false."
+  ],
+  "answer": "The first is true. The second is false: 238 − 7 = 231."
+ },
+ "youdo-6": {
+  "goal": "We find: how much money Omar has left.",
+  "steps": [
+   "The pen: 72 − 2 = 70, and 70 − 3 = 67.",
+   "The ruler: 67 − 4 = 63.",
+   "So Omar has 63 dh left."
+  ],
+  "why": "Omar pays 2 times, and we take away both amounts.",
+  "say": [
+   "72 − 5 = 67.",
+   "67 − 4 = 63.",
+   "63 dirhams are left."
+  ],
+  "answer": "Omar has 63 dh left."
+ },
+ "youdo-7": {
+  "goal": "We find: why 95 − 8 is not 93.",
+  "steps": [
+   "We cannot take 8 ones from 5 ones.",
+   "8 is 5 and 3. 95 − 5 = 90.",
+   "90 − 3 = 87.",
+   "Ali did 8 − 5 in the ones. We must take 8 from 95.",
+   "So 95 − 8 = 87, not 93."
+  ],
+  "why": "We take away all of the 8, not the 8 minus the 5.",
+  "say": [
+   "95 − 5 = 90.",
+   "90 − 3 = 87.",
+   "Ali did 8 − 5."
+  ],
+  "answer": "Ali did 8 − 5. The right answer is 95 − 8 = 87."
  }
 }

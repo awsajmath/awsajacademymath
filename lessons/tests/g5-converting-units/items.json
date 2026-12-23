@@ -241,10 +241,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -774,10 +774,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -1193,10 +1193,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; . 1.5 m",
+       "answer": "150; 1.5 m",
        "accept": [
-        "150; . 1.5 m",
-        "150, . 1.5 m"
+        "150; 1.5 m",
+        "150, 1.5 m"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -1550,7 +1550,7 @@
     "review": false,
     "ccss_label": "2.MD.A.1",
     "prompt": "Complete the double number line.",
-    "form_prompt": "Complete the double number line. How many do you complete? Type the number. Type the 2 answers in order, with a ; between them.",
+    "form_prompt": "Complete the double number line. 1 m = 100 cm, 2 m = (a) ___ cm, 3 m = 300 cm, 4 m = (b) ___ cm, 5 m = 500 cm. Type the answers in order, with a ; between them.",
     "form": "rephrased",
     "kind": "text",
     "choices": [],
@@ -1592,7 +1592,7 @@
     "review": false,
     "ccss_label": "2.MD.B.5",
     "prompt": "Complete the column addition. The lengths are in cm.",
-    "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+    "form_prompt": "Complete the column addition. The lengths are in cm. 68 + 25 = ___ Type the total.",
     "form": "rephrased",
     "kind": "number",
     "choices": [],

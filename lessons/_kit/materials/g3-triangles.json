@@ -7,10 +7,13 @@
   "straws",
   "paper_to_fold",
   "ruler",
-  "string",
+  "geoboard",
   "grid_paper",
   "angle_tools",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "plates"
  ],
  "materials": [
@@ -24,17 +27,17 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "lesson",
-   "example": "Make a square with 4 straws of 5 cm.",
+   "example": "Make shape C with 4 straws.",
    "sources": [
-    "Warm-up 3",
-    "Check 5",
-    "Check 7",
     "I Do (slide 8)",
-    "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
-    "... 14 more"
+    "We Do (slide 13)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "1 · ★",
+    "... 7 more"
    ]
   },
   {
@@ -51,11 +54,9 @@
    "sources": [
     "Check 6",
     "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 13)",
-    "You Do (slide 16)",
-    "2 · ★",
+    "We Do (slide 12)",
     "You Do (slide 22)",
+    "You Do (slide 24)",
     "Support line (Student sheet note)"
    ]
   },
@@ -69,32 +70,29 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Measure each side with a ruler or a strip of paper. Mark equal sides with the same tick.",
+   "example": "Straws of 2 lengths, a paper square corner, dot or grid paper, rulers.",
    "sources": [
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 13)",
-    "You Do (slide 16)",
-    "2 · ★",
-    "You Do (slide 22)",
     "Support line (Student sheet note)"
    ]
   },
   {
-   "id": "string",
-   "item": "String or ribbon",
-   "amount": "1 piece per student (11 for the class with the teacher set)",
+   "id": "geoboard",
+   "item": "Geoboard and bands",
+   "amount": "1 board per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "real",
-   "print_instead": null,
+   "print_instead": "dot paper",
    "used_in": "lesson",
-   "example": "Make each shape with straws or string.",
+   "example": "Stretch a band into a square on the geoboard: 5 spaces on each side.",
    "sources": [
-    "I Do (slide 8)",
-    "You Do (slide 15)",
-    "1 · ★"
+    "Warm-up 3",
+    "Check 5",
+    "Check 7",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -125,6 +123,7 @@
    "example": "Fold a paper corner: a right angle.",
    "sources": [
     "Check 6",
+    "We Do (slide 12)",
     "We Do (slide 14)",
     "You Do (slide 18)",
     "4 · ★★★"
@@ -144,6 +143,51 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "5 flats per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 500 with 5 flats.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 flat into 10 rods.",
+   "sources": [
+    "Warm-up 2"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Break 1 rod into 10 cubes.",
+   "sources": [
+    "Warm-up 2"
    ]
   },
   {

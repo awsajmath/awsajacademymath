@@ -33,15 +33,17 @@
  "ido-0": {
   "goal": "We find: how many more cars were sold in March than in January.",
   "steps": [
-   "Read March: up, then across. It is 2,500.",
-   "Read January: up, then across. It is 1,000.",
-   "How many more means subtract: 2,500 − 1,000 = 1,500.",
-   "So 1,500 more cars were sold in March."
+   "Find March. Go up to the line, then across. It is 2,500.",
+   "Do the same for January. It is 1,000.",
+   "March is higher on the graph. Find the gap between the 2 numbers.",
+   "Write the bigger number first: 2,500 − 1,000.",
+   "So 2,500 − 1,000 = 1,500. 1,500 more cars were sold in March than in January."
   ],
-  "why": "The difference between the 2 readings tells how many more.",
+  "why": "The gap between the 2 points on the graph shows how many more.",
   "say": [
-   "I read off each month.",
-   "Then I subtract.",
+   "March is 2,500.",
+   "January is 1,000.",
+   "I find the gap.",
    "2,500 − 1,000 = 1,500."
   ],
   "answer": "2,500 − 1,000 = 1,500 more cars were sold in March.",
@@ -50,10 +52,10 @@
  "ido-1": {
   "goal": "We find: about what the heart rate is at 2 and a half minutes.",
   "steps": [
-   "Find halfway between 2 and 3 minutes at the bottom.",
-   "There is no point there, so we estimate.",
-   "Go up to the line, then across to the scale.",
-   "It is between 75 and 85.",
+   "Find 2 and a half minutes. It is halfway between 2 and 3.",
+   "There is no point there. We estimate.",
+   "Go up to the line, between the points at 75 and 85.",
+   "Go across to the side. Read about how much it is.",
    "So the heart rate is about 80."
   ],
   "why": "The line between 2 points shows a good guess for times in between.",
@@ -69,14 +71,13 @@
   "goal": "We find: the height at week 3.",
   "steps": [
    "Find week 3 at the bottom. Go up to the line.",
-   "Go across to the scale. Each line is 20.",
-   "It reads 60.",
+   "Go across to the side. It is right on a number. Read it.",
    "So the height at week 3 is 60 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
   "say": [
-   "Up from week 3 to the line.",
-   "Then across.",
+   "Up from week 3.",
+   "Then across to the side.",
    "The height is 60 cm."
   ],
   "answer": "The height at week 3 is 60 cm.",
@@ -85,16 +86,17 @@
  "wedo-0": {
   "goal": "We find: how much the heart rate went up from minute 0 to minute 1.",
   "steps": [
-   "Read minute 0: up, then across. It is 60.",
-   "Read minute 1: each small line is 5. Count from 60: 65, 70.",
-   "Went up means subtract: 70 − 60 = 10.",
-   "So the heart rate went up by 10."
+   "Find minute 0. Go up to the line, then across. It is 60.",
+   "Do the same for minute 1. It is between 60 and 80.",
+   "Each small step is 5. Count up 2 steps from 60: 65, 70.",
+   "The line goes up from 60 to 70. Find how far it goes up: 70 − 60.",
+   "So 70 − 60 = 10. The heart rate went up by 10."
   ],
-  "why": "The difference between the 2 readings is how much it went up.",
+  "why": "The line goes up. The gap between the 2 heights is how much the heart rate went up.",
   "say": [
-   "I read off each minute.",
-   "Then I subtract.",
-   "70 − 60 = 10."
+   "Minute 0 is 60.",
+   "Minute 1 is 70.",
+   "The gap is 70 − 60 = 10."
   ],
   "answer": "70 − 60 = 10. The heart rate went up by 10.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -102,17 +104,18 @@
  "wedo-1": {
   "goal": "We find: how much warmer Doha is than London in April.",
   "steps": [
-   "Find April at the bottom.",
-   "Go up to the Doha line, then across: 30 °C.",
-   "Go up to the London line, then across: 10 °C.",
-   "How much warmer means subtract: 30 − 10 = 20.",
-   "So Doha is 20 °C warmer than London in April."
+   "The Doha line is red. The London line is blue.",
+   "Find April. Go up to the Doha line, then across. It is 30 °C.",
+   "Go up to the London line, then across. It is 10 °C.",
+   "The Doha line is above the London line. Find the gap: 30 − 10.",
+   "So 30 − 10 = 20. Doha is 20 °C warmer than London in April."
   ],
-  "why": "The difference between the 2 lines at April tells how much warmer.",
+  "why": "The gap between the 2 lines at April shows how much warmer Doha is.",
   "say": [
-   "I read April on each line.",
-   "Doha 30, London 10.",
-   "30 − 10 = 20 °C."
+   "Doha is 30.",
+   "London is 10.",
+   "The gap is 30 − 10 = 20.",
+   "Doha is 20 °C warmer."
   ],
   "answer": "30 − 10 = 20. Doha is 20 °C warmer than London in April.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -121,8 +124,8 @@
   "goal": "We find: the height at week 5.",
   "steps": [
    "Find week 5 at the bottom. Go up to the line.",
-   "Go across to the scale on the side.",
-   "It is right on the 80 line.",
+   "Go across to the numbers on the side.",
+   "It is right on a number. Read it.",
    "So the height at week 5 is 80 cm."
   ],
   "why": "Up from the time, then across, reads the height at that time.",
@@ -138,15 +141,15 @@
   "goal": "We find: how many cars were sold in April.",
   "steps": [
    "Find April at the bottom. Go up to the line.",
-   "Go across to the scale. It goes up in 500s.",
-   "It is right on the 3,000 line.",
+   "Go across to the numbers on the side.",
+   "The scale goes up in 500s. It is right on a number. Read it.",
    "So 3,000 cars were sold in April."
   ],
   "why": "Up from the month, then across, reads the cars sold that month.",
   "say": [
    "Up from April.",
    "Then across.",
-   "It reads 3,000."
+   "3,000 cars were sold."
   ],
   "answer": "3,000 cars were sold in April.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -154,18 +157,952 @@
  "youdo-3": {
   "goal": "We find: how much the heart rate went up from minute 3 to minute 4.",
   "steps": [
-   "Read minute 3: each small line is 5. Count from 80: 85.",
-   "Read minute 4: up, then across. It is 100.",
-   "Went up means subtract: 100 − 85 = 15.",
-   "So the heart rate went up by 15."
+   "Find minute 3. Go up to the line, then across. It is between 80 and 100.",
+   "Each small step is 5. Count up 1 step from 80: 85.",
+   "Do the same for minute 4. It is right on 100.",
+   "The line goes up from 85 to 100. Find how far it goes up: 100 − 85.",
+   "So 100 − 85 = 15. The heart rate went up by 15."
   ],
-  "why": "The difference between the 2 readings is how much it went up.",
+  "why": "The line goes up. The gap between the 2 heights is how much the heart rate went up.",
   "say": [
-   "I read off each minute.",
-   "Then I subtract.",
-   "100 − 85 = 15."
+   "Minute 3 is 85.",
+   "Minute 4 is 100.",
+   "The gap is 100 − 85 = 15."
   ],
   "answer": "100 − 85 = 15. The heart rate went up by 15.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the next 2 numbers in 500s.",
+  "steps": [
+   "Each jump is 500.",
+   "Add 500 to 1,000. Then add 500 again.",
+   "So 1,000 + 500 = 1,500 and 1,500 + 500 = 2,000. Write 1,500, 2,000."
+  ],
+  "why": "A scale goes up in equal jumps. Here each jump is 500.",
+  "say": [
+   "Count in 500s.",
+   "Every jump is the same."
+  ],
+  "answer": "The next numbers are 1,500 and 2,000.",
+  "pic": {
+   "fp": "19zxa9i",
+   "see": [
+    [
+     "Draw the numbers on a line: 0, 500, 1,000. What is each jump?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2500,
+      "step": 500,
+      "ask": [],
+      "jumps": [
+       [
+        0,
+        500,
+        "+ 500"
+       ],
+       [
+        500,
+        1000,
+        "+ 500"
+       ]
+      ],
+      "lab": [
+       0,
+       500,
+       1000,
+       2500
+      ]
+     }
+    ],
+    [
+     "Each jump is 500. Jump 500 more, two times.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2500,
+      "step": 500,
+      "ask": [
+       1500,
+       2000
+      ],
+      "jumps": [
+       [
+        0,
+        500,
+        "+ 500"
+       ],
+       [
+        500,
+        1000,
+        "+ 500"
+       ],
+       [
+        1000,
+        1500,
+        "+ 500"
+       ],
+       [
+        1500,
+        2000,
+        "+ 500"
+       ]
+      ],
+      "lab": [
+       0,
+       500,
+       1000,
+       2500
+      ]
+     }
+    ],
+    [
+     "So add 500, and add 500 again. Write the 2 numbers.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 2500,
+       "step": 500,
+       "ask": [
+        1500,
+        2000
+       ],
+       "jumps": [
+        [
+         0,
+         500,
+         "+ 500"
+        ],
+        [
+         500,
+         1000,
+         "+ 500"
+        ],
+        [
+         1000,
+         1500,
+         "+ 500"
+        ],
+        [
+         1500,
+         2000,
+         "+ 500"
+        ]
+       ],
+       "lab": [
+        0,
+        500,
+        1000,
+        2500
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,000 + 500 = ?",
+        "? + 500 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: 2,500 − 1,000.",
+  "steps": [
+   "2,500 is 2 thousands and 5 hundreds.",
+   "Take 1 thousand from the 2 thousands. The 5 hundreds stay.",
+   "So 2,500 − 1,000 = 1,500."
+  ],
+  "why": "Only the thousands change. The hundreds stay the same.",
+  "say": [
+   "Take away 1 thousand.",
+   "The 5 hundreds stay."
+  ],
+  "answer": "2,500 − 1,000 = 1,500.",
+  "pic": {
+   "fp": "17jcq9",
+   "see": [
+    [
+     "Draw 2,500: 2 thousands and 5 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 1,000. Cross out 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 5
+       }
+      ],
+      "gone": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "So count what is left. Write the number.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "cnt": [
+        {
+         "Th": 2,
+         "H": 5
+        }
+       ],
+       "gone": {
+        "Th": 1
+       }
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "2,500 − 1,000 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: the best scale for 20, 40, 65 and 80.",
+  "steps": [
+   "The biggest number is 80.",
+   "1s: 80 jumps. That is too many.",
+   "100s: the first jump goes past 80. That is too big.",
+   "So 10s are best. 80 ÷ 10 = 8 jumps."
+  ],
+  "why": "A good scale reaches the biggest number in a few equal jumps.",
+  "say": [
+   "The biggest number is 80.",
+   "1s are too many.",
+   "100s are too big."
+  ],
+  "answer": "10s is the best scale.",
+  "pic": {
+   "fp": "zd22hv",
+   "see": [
+    [
+     "Try 1s. You need 80 jumps. Try 100s. The first jump goes past 80.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80,
+       "step": 1,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": "ends"
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 100,
+       "step": 100,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": [
+        0,
+        100
+       ]
+      }
+     ]
+    ],
+    [
+     "Try 10s. Can you count the jumps? Can you read the points?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 80,
+      "step": 10,
+      "pts": [
+       [
+        20,
+        ""
+       ],
+       [
+        40,
+        ""
+       ],
+       [
+        65,
+        ""
+       ],
+       [
+        80,
+        ""
+       ]
+      ],
+      "lab": 10
+     }
+    ],
+    [
+     "So write the scale that reaches 80 and is easy to read.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 80,
+       "step": 10,
+       "pts": [
+        [
+         20,
+         ""
+        ],
+        [
+         40,
+         ""
+        ],
+        [
+         65,
+         ""
+        ],
+        [
+         80,
+         ""
+        ]
+       ],
+       "lab": 10
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1s",
+        "10s",
+        "100s"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the next number in the pattern.",
+  "steps": [
+   "8 to 14 is 6 more. 14 to 20 is 6 more.",
+   "The jump is 6. Add 6 to 20.",
+   "So 20 + 6 = 26. Write 26."
+  ],
+  "why": "The pattern goes up by the same jump each time.",
+  "say": [
+   "Find the jump.",
+   "Each jump is 6."
+  ],
+  "answer": "The next number is 26.",
+  "pic": {
+   "fp": "ud2u7e",
+   "see": [
+    [
+     "Draw 8, 14 and 20. Find the jumps: 14 − 8 = 6 and 20 − 14 = 6.",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 32,
+      "step": 6,
+      "ask": [],
+      "jumps": [
+       [
+        8,
+        14,
+        "+ 6"
+       ],
+       [
+        14,
+        20,
+        "+ 6"
+       ]
+      ],
+      "lab": [
+       8,
+       14,
+       20
+      ]
+     }
+    ],
+    [
+     "The jump is always 6. Jump 6 more from 20.",
+     {
+      "k": "line",
+      "lo": 8,
+      "hi": 32,
+      "step": 6,
+      "ask": [
+       26
+      ],
+      "jumps": [
+       [
+        8,
+        14,
+        "+ 6"
+       ],
+       [
+        14,
+        20,
+        "+ 6"
+       ],
+       [
+        20,
+        26,
+        "+ 6"
+       ]
+      ],
+      "lab": [
+       8,
+       14,
+       20
+      ]
+     }
+    ],
+    [
+     "So add 6 to 20. Write the number.",
+     [
+      {
+       "k": "line",
+       "lo": 8,
+       "hi": 32,
+       "step": 6,
+       "ask": [
+        26
+       ],
+       "jumps": [
+        [
+         8,
+         14,
+         "+ 6"
+        ],
+        [
+         14,
+         20,
+         "+ 6"
+        ],
+        [
+         20,
+         26,
+         "+ 6"
+        ]
+       ],
+       "lab": [
+        8,
+        14,
+        20
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the total for March, April and June.",
+  "steps": [
+   "June is half of April: 3,000 ÷ 2 = 1,500.",
+   "March and April: 2,500 + 3,000 = 5,500.",
+   "Now add June.",
+   "So 5,500 + 1,500 = 7,000. The total is 7,000 cars."
+  ],
+  "why": "We must find June first. Then we can add all 3 months.",
+  "say": [
+   "June is half of April.",
+   "Find June first.",
+   "Then add 3 months."
+  ],
+  "answer": "The total is 7,000 cars.",
+  "pic": {
+   "fp": "xb8p2l",
+   "make": [
+    [
+     "Make strips from blocks of 500 cars. March: 5 blocks. April: 6 blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fold April in half. Half is 3 blocks. Make June with 3 blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "half"
+         ],
+         [
+          3,
+          5,
+          "half"
+         ]
+        ]
+       },
+       {
+        "lab": "June",
+        "parts": [
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 strips end to end. Count the blocks in 500s.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "o"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "g"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ],
+         [
+          500,
+          "500",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "March"
+         ],
+         [
+          5,
+          10,
+          "April"
+         ],
+         [
+          11,
+          13,
+          "June"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 2,500, 3,000 and half of April.",
+     {
+      "k": "story",
+      "nums": [
+       "March 2,500",
+       "April 3,000",
+       "June: half of April"
+      ],
+      "q": "What is the total for March, April and June?"
+     }
+    ],
+    [
+     "Draw a bar for March and a bar for April.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "parts": [
+         [
+          3000,
+          "3,000",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "June is half of April: 3,000 ÷ 2 = 1,500. Draw June.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "March",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "April",
+        "n": [
+         2,
+         1500,
+         "1,500",
+         "g"
+        ]
+       },
+       {
+        "lab": "June",
+        "parts": [
+         [
+          1500,
+          "1,500",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 bars in 1 row. Add March and April: 2,500 + 3,000 = 5,500.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          2500,
+          "2,500",
+          "o"
+         ],
+         [
+          3000,
+          "3,000",
+          "g"
+         ],
+         [
+          1500,
+          "1,500",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "5,500"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add June to 5,500. Write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           2500,
+           "2,500",
+           "o"
+          ],
+          [
+           3000,
+           "3,000",
+           "g"
+          ],
+          [
+           1500,
+           "1,500",
+           "p"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "5,500"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5,500 + 1,500 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

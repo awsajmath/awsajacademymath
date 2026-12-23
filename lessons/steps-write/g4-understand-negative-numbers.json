@@ -264,5 +264,893 @@
    "Circle B: −5 °C."
   ],
   "answer": "B: −5 °C"
+ },
+ "pre-2": {
+  "goal": "We find: 23 − 23.",
+  "steps": [
+   "Start with 23.",
+   "Take away all 23. Nothing is left.",
+   "So 23 − 23 = 0."
+  ],
+  "why": "A number take away itself leaves nothing.",
+  "say": [
+   "Take away all of it.",
+   "Nothing is left. Zero."
+  ],
+  "answer": "23 − 23 = 0.",
+  "pic": {
+   "fp": "yjc3ys",
+   "see": [
+    [
+     "Draw a bar of 23.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "23",
+        "parts": [
+         [
+          23,
+          "23",
+          "b"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take away all 23. Cross out the whole bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "23",
+        "parts": [
+         [
+          23,
+          "23",
+          "b",
+          "x"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So jump back 23 from 23. Write where you land.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 23,
+      "step": 1,
+      "ask": [
+       0
+      ],
+      "jumps": [
+       [
+        23,
+        0,
+        "− 23"
+       ]
+      ],
+      "lab": [
+       23
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: is Laith right that −10 comes after 0?",
+  "steps": [
+   "Laith counts down in 1s: 2, 1, 0.",
+   "−10 is 10 below 0. That jump is too big.",
+   "The next number is 1 less than 0.",
+   "So circle False. After 0 comes −1."
+  ],
+  "why": "Counting down in 1s goes past 0 to the first number below 0.",
+  "say": [
+   "Count down in ones.",
+   "Two, one, zero, negative one."
+  ],
+  "answer": "False. After 0 comes −1.",
+  "pic": {
+   "fp": "681871",
+   "make": [
+    [
+     "Put a number line on the floor. Stand on 2. Step back 1 each time: 2, 1, 0.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 2,
+      "step": 1,
+      "ask": [
+       -1
+      ],
+      "jumps": [
+       [
+        2,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "Take 1 more step back from 0. Where are you now?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        -1,
+        "1 back"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now walk to −10. Count the steps from 0: 10 steps.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        -10,
+        "10 steps"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line that goes up and down. Numbers get smaller as you go down.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 2,
+      "step": 1,
+      "vert": true,
+      "ask": [
+       -1
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "Laith counts 2, 1, 0. Each jump down is 1 less.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        2,
+        1,
+        "1 less"
+       ],
+       [
+        1,
+        0,
+        "1 less"
+       ]
+      ]
+     }
+    ],
+    [
+     "Then Laith says −10. From 0 to −10 is a jump of 10, not 1.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        -10,
+        "10 less"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump down only 1 from 0. Look at the box: what number is there?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        0,
+        -1,
+        "1 less"
+       ]
+      ]
+     }
+    ],
+    [
+     "So decide: is Laith right? Write the number that comes after 0.",
+     {
+      "k": "cards",
+      "items": [
+       "2",
+       "1",
+       "0",
+       "?"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the coldest temperature.",
+  "steps": [
+   "4 °C is above 0. 0 °C is lower than 4 °C.",
+   "−1 °C is 1 below 0.",
+   "−8 °C is 8 below 0.",
+   "So the coldest is c) −8 °C."
+  ],
+  "why": "The furthest below 0 is the coldest.",
+  "say": [
+   "Below zero is colder than zero.",
+   "Furthest below zero is the coldest."
+  ],
+  "answer": "c) −8 °C is the coldest.",
+  "pic": {
+   "fp": "pzw6db",
+   "make": [
+    [
+     "Put a paper number line on the table, from −10 to 6. Find 0.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 6,
+      "step": 1,
+      "ring": [
+       0
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Put a counter on 4 and on 0. Put one on −1, 1 step left of 0.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 6,
+      "step": 1,
+      "pts": [
+       [
+        4,
+        "",
+        "o"
+       ],
+       [
+        0,
+        "",
+        "g"
+       ],
+       [
+        -1,
+        "",
+        "b"
+       ]
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Put a counter on −8, 8 steps left of 0. Which counter is furthest left?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        4,
+        "",
+        "o"
+       ],
+       [
+        0,
+        "",
+        "g"
+       ],
+       [
+        -1,
+        "",
+        "b"
+       ],
+       [
+        -8,
+        "",
+        "p"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a thermometer. Up is warmer. Down is colder.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 6,
+      "step": 1,
+      "vert": true,
+      "lab": 2
+     }
+    ],
+    [
+     "Mark 4 °C, above 0. Mark 0 °C.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        4,
+        "b) 4",
+        "o"
+       ],
+       [
+        0,
+        "d) 0",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now go below 0. Mark −1 °C, 1 below. Mark −8 °C, 8 below.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -1,
+        "a) −1",
+        "b"
+       ],
+       [
+        4,
+        "b) 4",
+        "o"
+       ],
+       [
+        -8,
+        "c) −8",
+        "p"
+       ],
+       [
+        0,
+        "d) 0",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the lowest temperature.",
+     {
+      "k": "cards",
+      "items": [
+       "a) −1 °C",
+       "b) 4 °C",
+       "c) −8 °C",
+       "d) 0 °C"
+      ],
+      "w": 4
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: all the negative numbers.",
+  "steps": [
+   "a) −6 is less than 0. Yes.",
+   "b) 6 is more than 0. No.",
+   "c) 0 is not less than 0. No.",
+   "d) −12 is less than 0. Yes.",
+   "So circle a) −6 and d) −12."
+  ],
+  "why": "Negative numbers are less than 0. 0 is not negative.",
+  "say": [
+   "Negative means less than zero.",
+   "Zero is not negative."
+  ],
+  "answer": "a) −6 and d) −12 are negative.",
+  "pic": {
+   "fp": "u9zfd7",
+   "make": [
+    [
+     "Put a number line on the floor. Stand on 0.",
+     {
+      "k": "line",
+      "lo": -14,
+      "hi": 8,
+      "step": 2,
+      "ring": [
+       0
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Put the cards 6 and 0 on the line. Is 6 left or right of 0?",
+     {
+      "k": "line",
+      "lo": -14,
+      "hi": 8,
+      "step": 2,
+      "pts": [
+       [
+        6,
+        "",
+        "b"
+       ],
+       [
+        0,
+        "",
+        "g"
+       ]
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Put the cards −6 and −12 on the line. Are they left or right of 0?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        6,
+        "",
+        "b"
+       ],
+       [
+        0,
+        "",
+        "g"
+       ],
+       [
+        -6
+       ],
+       [
+        -12
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a number line. Find 0.",
+     {
+      "k": "line",
+      "lo": -14,
+      "hi": 8,
+      "step": 2,
+      "ring": [
+       0
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Numbers less than 0 are negative. Shade the part left of 0. 0 is not in it.",
+     {
+      "k": "line",
+      "lo": -14,
+      "hi": 8,
+      "step": 2,
+      "shade": [
+       [
+        -14,
+        0,
+        "b"
+       ]
+      ],
+      "lab": 2
+     }
+    ],
+    [
+     "Mark the 4 numbers: −6, 6, 0 and −12.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        -6,
+        "a)"
+       ],
+       [
+        6,
+        "b)",
+        "b"
+       ],
+       [
+        0,
+        "c)",
+        "g"
+       ],
+       [
+        -12,
+        "d)"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number that is less than 0.",
+     {
+      "k": "cards",
+      "items": [
+       "a) −6",
+       "b) 6",
+       "c) 0",
+       "d) −12"
+      ],
+      "w": 4
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: the order of 3 °C, −5 °C and −1 °C, coldest to warmest.",
+  "steps": [
+   "Below 0: −5 °C and −1 °C.",
+   "−5 is further below 0 than −1. −5 is colder.",
+   "3 °C is above 0. It is the warmest.",
+   "So the order is −5 °C, −1 °C, 3 °C."
+  ],
+  "why": "Further below 0 is colder.",
+  "say": [
+   "Start with the coldest.",
+   "Go up to the warmest."
+  ],
+  "answer": "From coldest to warmest: −5 °C, −1 °C, 3 °C.",
+  "pic": {
+   "fp": "17a9zv",
+   "make": [
+    [
+     "Put a number line on the table, from −6 to 4. Find 0.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 4,
+      "step": 1,
+      "ring": [
+       0
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "Put a counter on 3. It is 3 steps right of 0.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 4,
+      "step": 1,
+      "pts": [
+       [
+        3,
+        "",
+        "o"
+       ]
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "Put counters on −5 and −1. They are left of 0. Left is colder.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        3,
+        "",
+        "o"
+       ],
+       [
+        -5,
+        "",
+        "b"
+       ],
+       [
+        -1,
+        "",
+        "p"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a thermometer. The bottom is the coldest.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 4,
+      "step": 1,
+      "vert": true,
+      "lab": 1
+     }
+    ],
+    [
+     "Mark 3 °C. It is above 0.",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 4,
+      "step": 1,
+      "vert": true,
+      "pts": [
+       [
+        3,
+        "",
+        "o"
+       ]
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "Mark −5 °C and −1 °C. They are below 0. Which one is further down?",
+     {
+      "k": "line",
+      "lo": -6,
+      "hi": 4,
+      "step": 1,
+      "vert": true,
+      "pts": [
+       [
+        3,
+        "",
+        "o"
+       ],
+       [
+        -5,
+        "",
+        "b"
+       ],
+       [
+        -1,
+        "",
+        "p"
+       ]
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "So read the marks from the bottom up. Write them in order.",
+     [
+      {
+       "k": "line",
+       "lo": -6,
+       "hi": 4,
+       "step": 1,
+       "vert": true,
+       "pts": [
+        [
+         3,
+         "",
+         "o"
+        ],
+        [
+         -5,
+         "",
+         "b"
+        ],
+        [
+         -1,
+         "",
+         "p"
+        ]
+       ],
+       "lab": 1
+      },
+      {
+       "k": "cards",
+       "items": [
+        [
+         "?",
+         "coldest"
+        ],
+        [
+         "?",
+         ""
+        ],
+        [
+         "?",
+         "warmest"
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is −10 greater than −1?",
+  "steps": [
+   "−1 is 1 below 0.",
+   "−10 is 10 below 0. It is further down.",
+   "The number nearer 0 is greater here.",
+   "So circle False. −1 is greater than −10."
+  ],
+  "why": "Below 0, a number further from 0 is smaller.",
+  "say": [
+   "Greater is further right.",
+   "Negative ten is further left."
+  ],
+  "answer": "False. −1 is greater.",
+  "pic": {
+   "fp": "q3pdrk",
+   "make": [
+    [
+     "Put a number line on the floor. Stand on 0. Step right 10 times: 10. It is greater than 1.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        10,
+        "10 steps"
+       ]
+      ],
+      "pts": [
+       [
+        1,
+        "1",
+        "b"
+       ]
+      ],
+      "lab": 5
+     }
+    ],
+    [
+     "Go back to 0. Step left 1 time. You are on −1.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        -1
+       ]
+      ],
+      "pts": [
+       [
+        -1,
+        "−1",
+        "b"
+       ]
+      ],
+      "lab": 5
+     }
+    ],
+    [
+     "From 0, step left 10 times. You are on −10. Did you go toward the greater numbers?",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        -10,
+        "10 steps"
+       ]
+      ],
+      "pts": [
+       [
+        -10,
+        "",
+        "r"
+       ],
+       [
+        -1,
+        "",
+        "b"
+       ]
+      ],
+      "lab": 5
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the line. Numbers get greater to the right.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "lab": 5
+     }
+    ],
+    [
+     "Above 0, Saad is right: 10 is to the right of 1.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "pts": [
+       [
+        1,
+        "1",
+        "b"
+       ],
+       [
+        10,
+        "10"
+       ]
+      ],
+      "lab": 5
+     }
+    ],
+    [
+     "Below 0, mark −1. It is 1 below 0. Mark −10. It is 10 below 0.",
+     {
+      "k": "line",
+      "lo": -10,
+      "hi": 10,
+      "step": 1,
+      "pts": [
+       [
+        -1,
+        "−1",
+        "b"
+       ],
+       [
+        -10,
+        "−10"
+       ]
+      ],
+      "lab": 5
+     }
+    ],
+    [
+     "Look only at −10 and −1. Which one is further right?",
+     {
+      "k": "line",
+      "lo": -11,
+      "hi": 1,
+      "step": 1,
+      "pts": [
+       [
+        -1,
+        "",
+        "b"
+       ],
+       [
+        -10
+       ]
+      ],
+      "lab": 1
+     }
+    ],
+    [
+     "So decide: is Saad right? Write the greater number.",
+     {
+      "k": "eq",
+      "rows": [
+       "? is greater."
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

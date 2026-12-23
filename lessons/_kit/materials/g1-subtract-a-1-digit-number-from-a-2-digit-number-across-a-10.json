@@ -75,10 +75,10 @@
     "I Do (slide 9)",
     "We Do (slide 10)",
     "2 · ★★",
+    "3 · ★★★",
     "Exit 1",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 1 more"
+    "... 2 more"
    ]
   },
   {
@@ -91,17 +91,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a stick of 8 cubes.",
+   "example": "Take away the rest of the 9 cubes.",
    "sources": [
+    "Check 5",
     "Check 6",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
+    "2 · ★★",
     "3 · ★★★",
     "Exit 1",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 1 more"
+    "... 3 more"
    ]
   },
   {

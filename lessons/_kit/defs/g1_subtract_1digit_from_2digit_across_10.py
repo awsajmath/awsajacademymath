@@ -85,7 +85,7 @@ L = dict(
              notes="ASK: 'What is 30 − 7?' (23). 'So 32 take away what lands on 23?' Count the jumps from 32 back to 23: 9. Or: 32 is 2 more than 30, so take 2 more: 9."),
     ],
     youdo=[
-        dict(stars=1, prompt="Use the number line.", svg=bridge_line(16, 22, unit=50),
+        dict(stars=1, prompt="Use the number line.", svg=bridge_line(14, 22, unit=37.5),
              work=eqs("22 − 2 = {S}", "22 − 7 = {S}"), a="20 · 15"),
         dict(stars=1, prompt="Split 9. Work out 12 − 9.", svg=pw(9, 2, None),
              work=eqs("12 − 2 = {S}", "10 − {S} = {S}"), a="9 = 2 and 7 · 12 − 2 = 10 · 10 − 7 = 3"),

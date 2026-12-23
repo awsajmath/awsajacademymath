@@ -582,7 +582,7 @@ def _warms():
                     "Lay 2 real ribbons side by side, ends together."),
         "taller": (W4("Circle the <b>taller</b> tower.", side(tower(3, 44, BLU), tower(6, 44, RED), gap=80), "the red tower (on the right)", "Circle the taller tower.", "Height", "last term"),
                    "Build the towers with real cubes."),
-        "shorter_t": (W4("Circle the <b>shorter</b> tower.", side(tower(5, 44, ORG), tower(2, 44, PUR), tower(6, 44, BLU), gap=60), "the purple tower (in the middle)", "Circle the shorter tower.", "Height", "last term"),
+        "shorter_t": (W4("Circle the <b>shortest</b> tower.", side(tower(5, 44, ORG), tower(2, 44, PUR), tower(6, 44, BLU), gap=60), "the purple tower (in the middle)", "Circle the shortest tower.", "Height", "last term"),
                       "Build the towers with real cubes."),
         "heavier": (W4("Circle the <b>heavier</b> one.", balance("sweet", "brick", heavy="right"), "the brick (its side is down)", "Circle the heavier one.", "Mass", "last term"),
                     "Hold a sweet and a brick in your hands."),

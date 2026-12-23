@@ -7,7 +7,7 @@
   {"n": 5, "say": "Show me what you already know.", "ask": "What fraction is shaded?", "look_for": {"right": "5: 1/4 · 6: 8 · 7: bottom", "mistake": "Writing 1 third: counting only the white parts."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "How many eighths are in 1 whole?", "look_for": {"right": "5: 1/4 · 6: 8 · 7: bottom", "mistake": "Counting the lines and writing 9."}},
   {"n": 7, "say": "If the same amount is shaded, the fractions are equivalent.", "ask": "Are 1 half and 2 fourths the same amount?", "look_for": {"right": "Yes, the same amount is shaded.", "mistake": "Thinking equivalent means the same numbers."}},
-  {"n": 8, "say": "I compare the shaded parts on bars of the same length.", "ask": "Is 1 half the same as 2 fourths?", "look_for": {"right": "1/2 = 2/4", "mistake": "Saying 2 fourths is more because 2 is more than 1."}},
+  {"n": 8, "say": "I compare the shaded parts on bars of the same length.", "ask": "Is 1 half the same as 2 fourths?", "look_for": {"right": "Yes. 1/2 = 2/4", "mistake": "Saying 2 fourths is more because 2 is more than 1."}},
   {"n": 9, "say": "I count the eighths under the shaded half.", "ask": "How many eighths are equivalent to 1 half?", "look_for": {"right": "1/2 = 4/8", "mistake": "Writing 1 eighth: copying the 1."}},
   {"n": 10, "say": "Split every third into 3 parts, not just the shaded one.", "ask": "How many ninths are the same as 1 third?", "look_for": {"right": "1/3 = 3/9", "mistake": "Splitting only the shaded third."}},
   {"n": 11, "say": "Shade 2 fourths and compare with 1 half.", "ask": "Is it the same amount?", "look_for": {"right": "Yes. 1/2 = 2/4", "mistake": "Shading 1 fourth: copying the 1."}},

@@ -205,7 +205,7 @@ L["youdo"][7]["svg"] = _bc([4, 9, 2], w=110, h=130, fs=56, gap=26)
 
 WARM4 = [
     _calc("6 + 4 + 3 =", "13", "Addition", "fluency"),
-    _Wm(_wq("How much is shaded?", _rp([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B}"), "1 quarter", "How much is shaded?", "Fractions", "last week"),   # off-grade audit 27 Nov: was 1 third (thirds are 2.G.A.3; Grade 1 has halves and quarters, 1.G.A.3)
+    _Wm(_wq("How much is shaded?", _rp([1, 1, 1, 1], shaded=(0,), w=240, h=80), "{B} fourth"), "1 fourth", "How much is shaded?", "Fractions", "last week"),   # off-grade audit 27 Nov: was 1 third (thirds are 2.G.A.3; Grade 1 has halves and quarters, 1.G.A.3)
     _Wm(_big("8 + {B} = 10"), "2", "8 + ___ = 10", "Bonds to 10", "last month"),
     _Wm(_wq("What number is the arrow on?", _nl100(40), "{B}"), "40", "What number is the arrow on?", "Number line", "last term"),
 ]
@@ -320,7 +320,7 @@ warm_guides(L, [
       "Frame: “The arrow is on ___.”", "Put a finger on the arrow. Go straight down.", "Writing 30 or 50. Response: “Go straight down from the arrow.”", [NL(0, 100, step=10, marks=[40])],
       S(["Make a floor number line: 0, 10, 20 ... 100.", "Walk in 10s. Stop at 40."], ["Draw 4 sticks of 10.", "Count in 10s: 10, 20, 30, 40."], "“Count in 10s to the arrow: 40.”", [NL(0, 100, step=10, marks=[40])])),
 ])
-L["warm4"][1]["a"] = "1 quarter"  # no slash fraction on the answer slide
+L["warm4"][1]["a"] = "1 fourth"  # no slash fraction on the answer slide
 
 
 # ---- 27 Nov (best tools, G1 wave): every problem's 2-3 best tools, ranked (lesson model first), pre-loaded with its

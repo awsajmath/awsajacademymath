@@ -48,8 +48,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Rectangle: fold left onto right. The halves fit exactly, corner on corner.",
-   "Triangle: fold left onto right. The halves fit exactly, corner on corner.",
+   "Rectangle: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Triangle: do the same. Do the halves fit, corner on corner?",
    "So draw a line straight down the middle of each shape. Both sides are the same."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that match.",
@@ -66,10 +66,10 @@
   "steps": [
    "Picture a line straight down the middle of the triangle.",
    "Picture the left part folding over that line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
    "So circle No. When I fold it, the sides do not match."
   ],
-  "why": "A line of symmetry needs 2 halves that fit exactly; these do not.",
+  "why": "A line of symmetry needs 2 halves that fit exactly. These do not.",
   "say": [
    "I fold on the line.",
    "The two sides do not match.",
@@ -82,7 +82,7 @@
   "steps": [
    "The dashed line cuts the oval into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check all around the edge. The 2 parts fit exactly.",
+   "Check all around the edge. Do the 2 parts fit exactly?",
    "So circle Yes. It is symmetrical because both sides are the same."
   ],
   "why": "When 2 halves fit exactly on a fold, the line is a line of symmetry.",
@@ -97,13 +97,13 @@
   "goal": "We decide: are the two halves the same.",
   "steps": [
    "Flip the left half over in your mind.",
-   "Put it on the right half. They fit exactly.",
+   "Put it on the right half. Do they fit exactly?",
    "So yes, the halves are the same. One is a mirror of the other."
   ],
   "why": "A flipped half that fits exactly is the mirror of the other half.",
   "say": [
-   "Flip one half over.",
-   "The halves match like a mirror.",
+   "I flip one half over.",
+   "It fits on the other half.",
    "Yes, they are the same."
   ],
   "answer": "Yes (one is a mirror of the other)."
@@ -113,14 +113,14 @@
   "steps": [
    "The dashed line cuts the shape into 2 parts.",
    "Picture the left part folding over the dashed line.",
-   "Check each corner and each edge. The 2 parts do not fit exactly.",
+   "Check each corner and each edge. Do the 2 parts fit exactly?",
    "So circle No. The two sides are not the same."
   ],
-  "why": "A line in the middle is not always a line of symmetry; the halves must match.",
+  "why": "A line in the middle is not always a line of symmetry. The halves must match.",
   "say": [
    "Middle is not enough.",
    "The halves must match.",
-   "No, the sides are not the same."
+   "The sides are not the same."
   ],
   "answer": "No. The two sides are not the same."
  },
@@ -128,9 +128,9 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "House: fold left onto right from the top vertex. The halves fit exactly.",
-   "Rhombus: fold left onto right from the top vertex. The halves fit exactly.",
-   "So draw a line straight down the middle of each shape, top vertex to bottom."
+   "House: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Rhombus: do the same. Do the halves fit, corner on corner?",
+   "So draw a line straight down the middle of each shape, from the top vertex to the bottom."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
   "say": [
@@ -144,8 +144,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Trapezoid: fold left onto right. The halves fit exactly, corner on corner.",
-   "Kite: fold left onto right. The halves fit exactly, corner on corner.",
+   "Trapezoid: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Kite: do the same. Do the halves fit, corner on corner?",
    "So draw a vertical line down the middle of each shape."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
@@ -160,8 +160,8 @@
   "goal": "We find: the vertical line of symmetry on each shape.",
   "steps": [
    "A vertical line goes straight down.",
-   "Hexagon: fold left onto right. The halves fit exactly, corner on corner.",
-   "Pentagon: fold left onto right. The halves fit exactly, corner on corner.",
+   "Hexagon: picture the left half folding over the right half. Do the halves fit, corner on corner?",
+   "Pentagon: do the same. Do the halves fit, corner on corner?",
    "So draw a vertical line down the middle of each shape."
   ],
   "why": "A line of symmetry folds a shape into 2 halves that fit exactly.",
@@ -176,15 +176,16 @@
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. The slope goes the other way.",
+   "Count the squares from the other vertex across to the line.",
+   "Count the same number on the other side. Mark the new vertex.",
+   "Join the new vertex to the half with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a triangle with 3 sides and 3 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a triangle."
   ],
   "answer": "A triangle: 3 sides and 3 vertices."
@@ -193,15 +194,16 @@
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. The dashed line is not a side.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices in order with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a pentagon with 5 sides and 5 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a pentagon."
   ],
   "answer": "A pentagon: 5 sides and 5 vertices."
@@ -210,17 +212,33 @@
   "goal": "We find: the whole shape, and its sides and vertices.",
   "steps": [
    "Find each vertex of the half. A vertex on the line stays.",
-   "Count the squares from each vertex straight across to the line.",
-   "Count the same number of squares on the other side. Mark a new vertex.",
-   "Join the vertices. Copy the vertices one at a time.",
+   "Take 1 other vertex. Count the squares across to the line.",
+   "Count the same number on the other side. Mark the new vertex. Do the same for each vertex.",
+   "Join the new vertices in order with a ruler.",
+   "Count the sides. Then count the vertices.",
    "So it is a T shape with 8 sides and 8 vertices."
   ],
   "why": "Each new vertex is the same distance from the line as its partner.",
   "say": [
-   "I draw the same",
-   "on the other side.",
+   "I draw the same shape.",
+   "It is on the other side.",
    "It is a T shape."
   ],
   "answer": "A T shape: 8 sides and 8 vertices."
+ },
+ "warm-3": {
+  "goal": "We find: 43, 53, ?",
+  "steps": [
+   "43 to 53 is 10 more.",
+   "Every number goes up 10.",
+   "53 and 10 more is 63.",
+   "So the missing number is 63."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "43, 53, 63."
+  ],
+  "answer": "The missing number is 63."
  }
 }

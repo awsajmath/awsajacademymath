@@ -18,20 +18,19 @@
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count out 40 counters (1 counter = 1 g).",
+   "example": "Count out 30 counters. 1 counter stands for 1 g.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
     "We Do (slide 13)",
-    "You Do (slide 20)",
-    "You Do (slide 24)"
+    "You Do (slide 20)"
    ]
   },
   {
@@ -51,6 +50,7 @@
     "We Do (slide 14)",
     "You Do (slide 16)",
     "2 · ★★",
+    "You Do (slide 24)",
     "You Do (slide 26)"
    ]
   },
@@ -71,6 +71,7 @@
     "We Do (slide 14)",
     "You Do (slide 16)",
     "2 · ★★",
+    "You Do (slide 24)",
     "You Do (slide 26)"
    ]
   },
@@ -88,13 +89,13 @@
    "sources": [
     "Warm-up 3",
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "You Do (slide 15)",
-    "... 10 more"
+    "... 13 more"
    ]
   },
   {
@@ -115,24 +116,24 @@
   {
    "id": "plates",
    "item": "Paper plates, cups or hoops (for equal groups)",
-   "amount": "5 plates per student (55 for the class with the teacher set)",
+   "amount": "6 plates per student (66 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 6,
+   "class_total": 66,
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Deal them onto 5 plates.",
+   "example": "Put out 6 cups. They are the bags.",
    "sources": [
     "Warm-up 2",
+    "Check 5",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
     "Exit 2",
     "You Do (slide 20)",
-    "You Do (slide 22)",
-    "... 1 more"
+    "... 2 more"
    ]
   },
   {
@@ -145,9 +146,8 @@
    "type": "real",
    "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Put an apple on a kitchen scale.",
+   "example": "Put 3 sticks of 5 cubes on one side of a pan balance.",
    "sources": [
-    "Check 5",
     "You Do (slide 25)"
    ]
   },

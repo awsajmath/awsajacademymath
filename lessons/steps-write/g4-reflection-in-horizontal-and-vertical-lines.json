@@ -253,13 +253,13 @@
   "goal": "We find: how many squares from A to the line.",
   "steps": [
    "Start at A.",
-   "Count the squares straight across to the line: 1, 2, 3.",
+   "Count the squares straight across. Stop at the line.",
    "So A is 3 squares from the line."
   ],
-  "why": "We count the squares between A and the line, not the line's number.",
+  "why": "We count the squares between A and the line. We do not read the number under the line.",
   "say": [
-   "I count the squares",
-   "from A to the line.",
+   "I start at A.",
+   "I count to the line.",
    "A is 3 squares away."
   ],
   "answer": "3 squares.",
@@ -268,16 +268,379 @@
  "pre-2": {
   "goal": "We decide: is the dashed line a line of symmetry.",
   "steps": [
-   "Picture folding one half of the rectangle onto the other half.",
-   "The halves fit exactly, corner on corner.",
+   "Picture 1 half of the rectangle folding onto the other half.",
+   "Check each corner. Do the 2 halves fit exactly?",
    "So yes, the dashed line is a line of symmetry."
   ],
   "why": "When the 2 halves fit exactly on a fold, each half is a reflection of the other.",
   "say": [
-   "A line of symmetry",
-   "makes 2 matching halves.",
-   "I circle Yes."
+   "I fold on the line.",
+   "The halves match.",
+   "It is a line of symmetry."
   ],
   "answer": "Yes."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Faisal right?",
+  "steps": [
+   "A (2, 6) reflects in x = 5. The image is at (8, 6).",
+   "x changes from 2 to 8. y is 6 both times.",
+   "The point moves across. It does not move up or down.",
+   "So Faisal is right. The answer is True."
+  ],
+  "why": "A vertical mirror moves a point left or right only. The height, y, stays the same.",
+  "say": [
+   "The mirror is vertical.",
+   "The point moves across.",
+   "y stays the same."
+  ],
+  "answer": "True. The point moves across, not up or down: (2, 6) becomes (8, 6).",
+  "pic": {
+   "fp": "1mqzrot",
+   "make": [
+    [
+     "Put a pencil on the grid at x = 5. It stands up and down: a vertical mirror. Put a counter at (2, 6).",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "mirror": "x=5",
+      "pts": [
+       [
+        2,
+        6,
+        "A"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count the squares from the counter to the mirror: 3.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        2,
+        6,
+        5,
+        6,
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count 3 squares past the mirror. Put a new counter there. Did you go up or down?",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        2,
+        6,
+        5,
+        6,
+        "3"
+       ],
+       [
+        5,
+        6,
+        8,
+        6,
+        "3"
+       ]
+      ],
+      "pts": [
+       [
+        2,
+        6,
+        "A"
+       ],
+       [
+        8,
+        6,
+        "image",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the vertical line x = 5. Reflect A (2, 6). Its image is at (8, 6).",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       10
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "mirror": "x=5",
+      "arrows": [
+       [
+        2,
+        6,
+        8,
+        6
+       ]
+      ],
+      "pts": [
+       [
+        2,
+        6,
+        "A"
+       ],
+       [
+        8,
+        6,
+        "image",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try one more point. The image of B (4, 3) is at (6, 3). It goes straight across too.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        2,
+        6,
+        8,
+        6
+       ],
+       [
+        4,
+        3,
+        6,
+        3
+       ]
+      ],
+      "pts": [
+       [
+        2,
+        6,
+        "A"
+       ],
+       [
+        8,
+        6,
+        "image",
+        "g"
+       ],
+       [
+        4,
+        3,
+        "B"
+       ],
+       [
+        6,
+        3,
+        "image",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write the coordinates in a table. Look down the y column for each pair.",
+     {
+      "k": "tab",
+      "head": [
+       "point",
+       "x",
+       "y"
+      ],
+      "hc": [
+       2
+      ],
+      "rows": [
+       [
+        "A",
+        "2",
+        "6"
+       ],
+       [
+        "image of A",
+        "8",
+        "6"
+       ],
+       [
+        "B",
+        "4",
+        "3"
+       ],
+       [
+        "image of B",
+        "6",
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "So check: does y stay the same each time? Circle True or False.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where the image of A is.",
+  "steps": [
+   "A is at x = 2. The mirror is at x = 5. 5 − 2 = 3 squares.",
+   "Go 3 squares past the mirror: 5 + 3 = 8.",
+   "The mirror is vertical. y stays 3.",
+   "So the image is a) (8, 3)."
+  ],
+  "why": "The image is as far from the mirror as the point, on the other side.",
+  "say": [
+   "Count to the mirror: 3.",
+   "Count 3 past the mirror.",
+   "y stays the same."
+  ],
+  "answer": "The image is a) (8, 3).",
+  "pic": {
+   "fp": "ic8xu2",
+   "make": [
+    [
+     "Draw A (2, 3) and the line x = 5 on grid paper.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "mirror": "x=5",
+      "pts": [
+       [
+        2,
+        3,
+        "A"
+       ]
+      ]
+     }
+    ],
+    [
+     "Fold the paper on the line. Push a pin through A.",
+     {
+      "+": 1
+     }
+    ],
+    [
+     "Open the paper. The new hole is the image. Count the squares on each side of the fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        2,
+        3,
+        "A"
+       ],
+       [
+        8,
+        3,
+        "?"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw A (2, 3) and the mirror line x = 5.",
+     {
+      "k": "grid",
+      "x": [
+       0,
+       9
+      ],
+      "y": [
+       0,
+       8
+      ],
+      "mirror": "x=5",
+      "pts": [
+       [
+        2,
+        3,
+        "A"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count from A straight across to the mirror: 3 squares.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        2,
+        3,
+        5,
+        3,
+        "3"
+       ]
+      ]
+     }
+    ],
+    [
+     "Count 3 squares past the mirror. The image is there.",
+     {
+      "+": 1,
+      "arrows": [
+       [
+        2,
+        3,
+        5,
+        3,
+        "3"
+       ],
+       [
+        5,
+        3,
+        8,
+        3,
+        "3"
+       ]
+      ],
+      "pts": [
+       [
+        2,
+        3,
+        "A"
+       ],
+       [
+        8,
+        3,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "So read the image: how far across, how far up? Circle that point.",
+     {
+      "+": 1
+     }
+    ]
+   ]
+  }
  }
 }

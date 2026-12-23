@@ -221,7 +221,323 @@
    "Double both.",
    "Circle False."
   ],
-  "answer": "False. 10 miles ≈ 16 km."
+  "answer": "False. 10 miles ≈ 16 km.",
+  "pic": {
+   "fp": "fu4ihh",
+   "make": [
+    [
+     "Put 5 mile blocks in a row. Put 8 km blocks under them. The rows are about the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         8,
+         5,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "You need 10 miles. Put 5 more mile blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         10,
+         8,
+         "1",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "5"
+         ],
+         [
+          5,
+          9,
+          "5"
+         ]
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         8,
+         5,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "How many more km blocks do you need? Try 5 more blocks, as Huda did. Do they fill the row?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         10,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "parts": [
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "g"
+         ],
+         [
+          5,
+          "1",
+          "p"
+         ],
+         [
+          5,
+          "1",
+          "p"
+         ],
+         [
+          5,
+          "1",
+          "p"
+         ],
+         [
+          5,
+          "1",
+          "p"
+         ],
+         [
+          5,
+          "1",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "8"
+         ],
+         [
+          8,
+          12,
+          "5"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 5 miles over 8 km.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       ""
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       ""
+      ]
+     }
+    ],
+    [
+     "10 miles is 5 miles two times. Jump 5 again on top.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       10
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       ""
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Every jump of 5 miles is a jump of 8 km. Jump 8 again below.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       10
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       "?"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 5"
+       ],
+       [
+        0,
+        1,
+        "+ 8",
+        "b"
+       ],
+       [
+        1,
+        2,
+        "+ 8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Huda added 5 km for the second jump: 8 + 5 = 13. Is Huda's bar long enough?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "10 miles",
+        "parts": [
+         [
+          8,
+          "8 km",
+          "g"
+         ],
+         [
+          8,
+          "8 km",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          8,
+          "8 km",
+          "g"
+         ],
+         [
+          5,
+          "5 km",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write the right number of km.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 miles ≈ ? km"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: which road has the higher speed.",
@@ -252,7 +568,220 @@
    "Count the km.",
    "5 miles ≈ 8 km."
   ],
-  "answer": "5 miles ≈ 8 km."
+  "answer": "5 miles ≈ 8 km.",
+  "pic": {
+   "fp": "tzfh59",
+   "make": [
+    [
+     "Put 5 mile blocks in a row.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put km blocks under them. Start at the same place. 3 km blocks do not reach 2 miles.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         3,
+         5,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put more km blocks until the rows are the same length. Count the km blocks.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         8,
+         5,
+         "1",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 1 mile and 1 km. A mile is longer: about 1 km and a bit more.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 mile",
+        "parts": [
+         [
+          1.6,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "1 km",
+        "parts": [
+         [
+          1,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a line in km. Jump 1 mile.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 9,
+      "step": 1,
+      "lab": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "u": "",
+      "jumps": [
+       [
+        0,
+        1.6,
+        "1 mile"
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 5 miles. Count the km marks to the end.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 9,
+      "step": 1,
+      "lab": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "ask": [
+       8
+      ],
+      "jumps": [
+       [
+        0.0,
+        1.6,
+        "1 mile"
+       ],
+       [
+        1.6,
+        3.2,
+        "1 mile"
+       ],
+       [
+        3.2,
+        4.8,
+        "1 mile"
+       ],
+       [
+        4.8,
+        6.4,
+        "1 mile"
+       ],
+       [
+        6.4,
+        8.0,
+        "1 mile"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number of km for 5 miles.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "miles",
+         "n": [
+          5,
+          8,
+          "1",
+          "o"
+         ]
+        },
+        {
+         "lab": "km",
+         "n": [
+          8,
+          5,
+          "1",
+          "g"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 miles ≈ ? km"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the total distance in km.",
@@ -268,22 +797,520 @@
    "Add 32 km.",
    "About 56 km."
   ],
-  "answer": "15 miles ≈ 24 km. Ali cycles about 56 km in total."
+  "answer": "15 miles ≈ 24 km. Ali cycles about 56 km in total.",
+  "pic": {
+   "fp": "x218y2",
+   "make": [
+    [
+     "Take a strip. One side says 5 miles. The other side says 8 km.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "5 miles",
+        "one side"
+       ],
+       [
+        "8 km",
+        "other side"
+       ]
+      ]
+     }
+    ],
+    [
+     "Day 1 is 15 miles. Put 3 strips: 5, 10, 15 miles. Turn them over to read the km.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         3,
+         8,
+         "5 miles",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         3,
+         8,
+         "8 km",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Day 2 is 32 km. Put 4 more strips of 8 km. Count all the km.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          8,
+          "8 km",
+          "g"
+         ],
+         [
+          8,
+          "8 km",
+          "g"
+         ],
+         [
+          8,
+          "8 km",
+          "g"
+         ],
+         [
+          8,
+          "8 km",
+          "p"
+         ],
+         [
+          8,
+          "8 km",
+          "p"
+         ],
+         [
+          8,
+          "8 km",
+          "p"
+         ],
+         [
+          8,
+          "8 km",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "day 1"
+         ],
+         [
+          3,
+          6,
+          "day 2"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 15 miles and 32 km.",
+     {
+      "k": "story",
+      "nums": [
+       "15 miles",
+       "32 km"
+      ],
+      "q": "What is the total in km?"
+     }
+    ],
+    [
+     "The units are different. Change miles to km. Every 5 miles is about 8 km.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       10,
+       15
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       "",
+       ""
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        0,
+        1,
+        "+ 8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "15 miles is 3 jumps of 5 miles. 3 × 8 = 24 km.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       10,
+       15
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       16,
+       24
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "+ 5"
+       ],
+       [
+        1,
+        2,
+        "+ 5"
+       ],
+       [
+        2,
+        3,
+        "+ 5"
+       ],
+       [
+        0,
+        1,
+        "+ 8",
+        "b"
+       ],
+       [
+        1,
+        2,
+        "+ 8",
+        "b"
+       ],
+       [
+        2,
+        3,
+        "+ 8",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Now both days are in km. Draw day 1 and day 2 in one bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          24,
+          "24 km",
+          "g"
+         ],
+         [
+          32,
+          "32 km",
+          "p"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "day 1"
+         ],
+         [
+          1,
+          1,
+          "day 2"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts and write the total.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           24,
+           "24 km",
+           "g"
+          ],
+          [
+           32,
+           "32 km",
+           "p"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "day 1"
+          ],
+          [
+           1,
+           1,
+           "day 2"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "24 + 32 = ? km"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-2": {
   "goal": "We decide: which sentence is true.",
   "steps": [
-   "5 miles ≈ 8 km, so 1 mile is longer than 1 km.",
-   "a) and d) say km is longer. c) says they are equal.",
-   "So circle b) 1 mile is longer than 1 km."
+   "5 miles ≈ 8 km. The rows are about the same length.",
+   "Fewer miles fill the same length. Compare 1 mile and 1 km.",
+   "a) and d) say km is longer. No. c) says they are equal. No.",
+   "So each mile is longer. Circle b) 1 mile is longer than 1 km."
   ],
-  "why": "Fewer miles fill the same length, so each mile is longer.",
+  "why": "Fewer miles fill the same length, and that makes each mile longer.",
   "say": [
    "5 miles ≈ 8 km.",
    "A mile is longer.",
    "Circle b)."
   ],
-  "answer": "Circle b) 1 mile is longer than 1 km."
+  "answer": "Circle b) 1 mile is longer than 1 km.",
+  "pic": {
+   "fp": "19illcu",
+   "make": [
+    [
+     "Put 5 mile blocks over 8 km blocks. The rows are about the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         8,
+         5,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 block from each row. Put one under the other. Start at the same place.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1 mile",
+        "parts": [
+         [
+          8,
+          "",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "1 km",
+        "parts": [
+         [
+          5,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now take 2 blocks from each row. Look at the ends again.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "2 miles",
+        "n": [
+         2,
+         8,
+         "1 mile",
+         "o"
+        ]
+       },
+       {
+        "lab": "2 km",
+        "n": [
+         2,
+         5,
+         "1 km",
+         "g"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 5 miles and 8 km. They fill about the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         5,
+         8,
+         "1",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         8,
+         5,
+         "1",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 1 mile and 1 km. Use this to check a), b) and c).",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1 mile",
+         "parts": [
+          [
+           1.6,
+           "",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "1 km",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 1 km is longer than 1 mile.",
+        "b) 1 mile is longer than 1 km.",
+        "c) 1 mile = 1 km.",
+        "d) 2 km is longer than 2 miles."
+       ],
+       "w": 1,
+       "now": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at 2 miles and 2 km. Use this to check d).",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "2 miles",
+         "n": [
+          2,
+          8,
+          "1 mile",
+          "o"
+         ]
+        },
+        {
+         "lab": "2 km",
+         "n": [
+          2,
+          5,
+          "1 km",
+          "g"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 1 km is longer than 1 mile.",
+        "b) 1 mile is longer than 1 km.",
+        "c) 1 mile = 1 km.",
+        "d) 2 km is longer than 2 miles."
+       ],
+       "w": 1,
+       "now": [
+        3
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the one sentence that is true.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 1 km is longer than 1 mile.",
+       "b) 1 mile is longer than 1 km.",
+       "c) 1 mile = 1 km.",
+       "d) 2 km is longer than 2 miles."
+      ],
+      "w": 1
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: which is farther, 50 miles or 75 km.",
@@ -299,7 +1326,188 @@
    "80 is more than 75.",
    "Circle 50 miles."
   ],
-  "answer": "50 miles is farther. 50 miles ≈ 80 km, more than 75 km."
+  "answer": "50 miles is farther. 50 miles ≈ 80 km, more than 75 km.",
+  "pic": {
+   "fp": "1p1ddsp",
+   "make": [
+    [
+     "Take a strip. One side says 5 miles. The other side says 8 km.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "5 miles",
+        "one side"
+       ],
+       [
+        "8 km",
+        "other side"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 10 strips end to end: 50 miles. Under each one read 8 km.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "miles",
+        "n": [
+         10,
+         8,
+         "5",
+         "o"
+        ]
+       },
+       {
+        "lab": "km",
+        "n": [
+         10,
+         8,
+         "8",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut a strip for 75 km. Put it under them. Look at the ends.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "50 miles",
+        "n": [
+         10,
+         8,
+         "8",
+         "g"
+        ]
+       },
+       {
+        "lab": "75 km",
+        "parts": [
+         [
+          75,
+          "75 km",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "The units are different. Start with the fact: 5 miles ≈ 8 km.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       50
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       ""
+      ],
+      "at": [
+       0,
+       5,
+       50
+      ]
+     }
+    ],
+    [
+     "50 miles is 10 times 5 miles. Do the same to 8 km.",
+     {
+      "k": "dline",
+      "top": [
+       "miles",
+       0,
+       5,
+       50
+      ],
+      "bot": [
+       "km",
+       0,
+       8,
+       "?"
+      ],
+      "at": [
+       0,
+       5,
+       50
+      ],
+      "jumps": [
+       [
+        1,
+        2,
+        "× 10"
+       ],
+       [
+        1,
+        2,
+        "× 10",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 50 miles as 10 groups of 8 km. Draw 75 km under it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "50 miles",
+        "n": [
+         10,
+         8,
+         "8",
+         "g"
+        ]
+       },
+       {
+        "lab": "75 km",
+        "parts": [
+         [
+          75,
+          "75 km",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write 50 miles in km. Then circle the one that is farther.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "8 × 10 = ?",
+        "50 miles ≈ ? km"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "50 miles",
+        "75 km"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -344,5 +1552,184 @@
    "8 × 4 = 32."
   ],
   "answer": "8 × 4 = 32."
+ },
+ "pre-2": {
+  "goal": "We decide: what the ≈ sign means.",
+  "steps": [
+   "= means exactly the same.",
+   "≈ means close, but not exact. 5 miles ≈ 8 km.",
+   "So ≈ means approximately equal to."
+  ],
+  "why": "The wavy lines tell us the numbers are only about the same.",
+  "say": [
+   "= is exact.",
+   "≈ is about.",
+   "≈: approximately equal to."
+  ],
+  "answer": "≈ means approximately equal to.",
+  "pic": {
+   "fp": "1ob1vo",
+   "see": [
+    [
+     "Look at the = sign. The lines are straight. 1 km and 1,000 m are exactly the same length.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "1 km",
+         "parts": [
+          [
+           1,
+           "",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "1,000 m",
+         "parts": [
+          [
+           1,
+           "",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 km = 1,000 m"
+       ]
+      }
+     ]
+    ],
+    [
+     "Look at the ≈ sign. The lines are wavy. 5 miles and 8 km are close, but not exactly the same.",
+     [
+      {
+       "k": "line",
+       "lo": 7.8,
+       "hi": 8.2,
+       "step": 0.05,
+       "lab": [
+        7.8,
+        8,
+        8.2
+       ],
+       "fmt": "d1",
+       "u": " km",
+       "pts": [
+        [
+         8,
+         "8 km",
+         "g"
+        ],
+        [
+         8.05,
+         "5 miles",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 miles ≈ 8 km"
+       ]
+      }
+     ]
+    ],
+    [
+     "So choose the words that fit close, but not exact.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "exactly equal to",
+        "the same"
+       ],
+       [
+        "approximately equal to",
+        "about the same"
+       ]
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We decide: <, > or = for 0.46 and 0.6.",
+  "steps": [
+   "Look at the biggest place that is different: the tenths.",
+   "0.46 has 4 tenths. 0.6 has 6 tenths.",
+   "So 4 tenths is less than 6 tenths: 0.46 < 0.6. Write <."
+  ],
+  "why": "0.6 is 60 hundredths. 46 hundredths is less than 60 hundredths.",
+  "say": [
+   "Compare the tenths.",
+   "4 tenths is less.",
+   "0.46 < 0.6."
+  ],
+  "answer": "0.46 < 0.6.",
+  "pic": {
+   "fp": "1qobe9q",
+   "see": [
+    [
+     "Shade 0.46: 46 squares out of 100. It has 4 full columns: 4 tenths.",
+     {
+      "k": "sq100",
+      "n": [
+       46,
+       0
+      ],
+      "names": [
+       "0.46",
+       "0.6"
+      ]
+     }
+    ],
+    [
+     "Shade 0.6: 6 tenths. That is 60 squares, or 0.60.",
+     {
+      "k": "sq100",
+      "n": [
+       46,
+       60
+      ],
+      "names": [
+       "0.46",
+       "0.6"
+      ]
+     }
+    ],
+    [
+     "So look at which one covers more. Write <, > or =.",
+     [
+      {
+       "k": "sq100",
+       "n": [
+        46,
+        60
+       ],
+       "names": [
+        "0.46",
+        "0.6"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.46 ? 0.6"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

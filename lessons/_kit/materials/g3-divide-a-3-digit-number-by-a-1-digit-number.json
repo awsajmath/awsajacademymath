@@ -6,14 +6,14 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "mult_chart",
   "pv_chart",
   "part_whole_mat",
   "plates",
-  "paper_to_fold",
-  "base10_flats",
-  "base10_rods",
-  "base10_units",
   "clock",
   "shapes_2d",
   "stickers"
@@ -29,17 +29,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 844 with place value counters on an H T O chart.",
+   "example": "Make 5 groups of 63 with place value counters.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
-    "1 · ★",
-    "... 5 more"
+    "You Do (slide 22)",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -52,17 +45,100 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 7 rows of 8 counters.",
+   "example": "Count all the counters.",
+   "sources": [
+    "You Do (slide 22)"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "9 flats per student (99 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 9,
+   "class_total": 99,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 963 with base 10: 9 flats, 6 rods, 3 cubes.",
+   "sources": [
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 10 more"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "30 rods per student (330 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 30,
+   "class_total": 330,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share 365 as 35 rods and 15 cubes into 5 cups.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 7 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "20 units per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Exchange the rod for 10 cubes: 16 cubes. Share them: 4 each. 1 group is 144.",
+   "sources": [
+    "Check 5",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 13)",
+    "... 12 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "40 cubes per student (440 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 40,
+   "class_total": 440,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Share the 36 cubes into the 6 groups.",
    "sources": [
     "Warm-up 1",
-    "Check 7",
+    "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 15)",
-    "You Do (slide 17)",
+    "You Do (slide 16)",
     "3 · ★",
-    "5 · ★★★",
-    "Exit 1",
-    "... 1 more"
+    "4 · ★★",
+    "Exit 1"
    ]
   },
   {
@@ -90,17 +166,9 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 844 with place value counters on an H T O chart.",
+   "example": "Place value counters, an H T O chart, part-whole mats, a multiplication chart.",
    "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "We Do (slide 10)",
-    "We Do (slide 11)",
-    "You Do (slide 13)",
-    "You Do (slide 14)",
-    "You Do (slide 16)",
-    "You Do (slide 17)",
-    "... 6 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -128,70 +196,10 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Swap a counter for 10 smaller ones when you need to. Share into 5 cups: 73 each.",
+   "example": "Share 365 as 35 rods and 15 cubes into 5 cups.",
    "sources": [
     "You Do (slide 17)",
     "5 · ★★★"
-   ]
-  },
-  {
-   "id": "paper_to_fold",
-   "item": "Paper strips, squares or circles to fold and cut",
-   "amount": "3 pieces per student (33 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 3,
-   "class_total": 33,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Use a strip of paper for 848 cm.",
-   "sources": [
-    "Exit 2"
-   ]
-  },
-  {
-   "id": "base10_flats",
-   "item": "Base 10 flats (hundreds)",
-   "amount": "6 flats per student (66 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 6,
-   "class_total": 66,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 6 hundred flats.",
-   "sources": [
-    "Check 6"
-   ]
-  },
-  {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 8 ten rods.",
-   "sources": [
-    "Check 5"
-   ]
-  },
-  {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "10 units per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Take 8 ten rods.",
-   "sources": [
-    "Check 5"
    ]
   },
   {

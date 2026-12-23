@@ -41,7 +41,56 @@
    "Write 0 in an empty place.",
    "345,020."
   ],
-  "answer": "300,000 + 40,000 + 5,000 + 20 = 345,020."
+  "answer": "300,000 + 40,000 + 5,000 + 20 = 345,020.",
+  "pic": {
+   "fp": "nrgjjc",
+   "see": [
+    [
+     "Write each number in the chart. Line up the ones.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "300,000",
+       "40,000",
+       "5,000",
+       "20"
+      ]
+     }
+    ],
+    [
+     "Look down the H and O columns. There are no hundreds and no ones. Each place needs a 0.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "300,000",
+       "40,000",
+       "5,000",
+       "20"
+      ],
+      "hl": [
+       "H",
+       "O"
+      ]
+     }
+    ],
+    [
+     "So write one digit for each column. Read the number.",
+     {
+      "k": "pv",
+      "cols": "HTh TTh Th H T O",
+      "rows": [
+       "300,000",
+       "40,000",
+       "5,000",
+       "20",
+       "??????"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-0": {
   "goal": "We find: 2 1/4 as an improper fraction.",
@@ -251,5 +300,177 @@
    "The next terms are 19 and 23."
   ],
   "answer": "19, 23"
+ },
+ "pre-2": {
+  "goal": "We decide: which one is the improper fraction?",
+  "steps": [
+   "An improper fraction has a top number equal to or greater than the bottom number.",
+   "3 1/2 has a whole number and a fraction. It is a mixed number.",
+   "In 7/2, 7 is greater than 2.",
+   "So circle 7/2."
+  ],
+  "why": "7 halves is more than 1 whole, and it is written only as a fraction.",
+  "say": [
+   "7 is greater than 2.",
+   "7/2 is an improper fraction."
+  ],
+  "answer": "7/2 is the improper fraction.",
+  "pic": {
+   "fp": "17uszkj",
+   "see": [
+    [
+     "Draw 7/2. Every part is 1/2. There are 7 parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         1,
+         "1/2",
+         "o"
+        ],
+        "lab": "7/2"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 3 1/2 under it: 3 wholes and 1/2. It is the same length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         7,
+         1,
+         "1/2",
+         "o"
+        ],
+        "lab": "7/2"
+       },
+       {
+        "lab": "3 1/2",
+        "parts": [
+         [
+          2,
+          "1",
+          "g"
+         ],
+         [
+          2,
+          "1",
+          "g"
+         ],
+         [
+          2,
+          "1",
+          "g"
+         ],
+         [
+          1,
+          "1/2",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the one that is only a fraction, with the top number greater than the bottom number.",
+     {
+      "k": "cards",
+      "items": [
+       "7/2",
+       "3 1/2"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many tables are needed.",
+  "steps": [
+   "Each table has a group of 4 students.",
+   "Find how many groups of 4 are in 24.",
+   "So 24 ÷ 4 = 6. 6 tables are needed."
+  ],
+  "why": "Division finds how many groups of 4 are in 24.",
+  "say": [
+   "Make groups of 4.",
+   "24 ÷ 4 = 6.",
+   "6 tables."
+  ],
+  "answer": "6 tables are needed.",
+  "pic": {
+   "fp": "nmx5yt",
+   "see": [
+    [
+     "Read the story two times. Circle 24 and 4.",
+     {
+      "k": "story",
+      "nums": [
+       "24 students",
+       "4 at each table"
+      ],
+      "q": "How many tables are needed?"
+     }
+    ],
+    [
+     "Draw a bar for 24 students. Mark 4 for the first table. Mark 4 for the next table.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24",
+        "parts": [
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "o"
+         ],
+         [
+          16,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So mark groups of 4 to the end. Count the tables.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         6,
+         4,
+         "4",
+         "o"
+        ],
+        "top": "24",
+        "under": [
+         [
+          0,
+          5,
+          "? tables"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

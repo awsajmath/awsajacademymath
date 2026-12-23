@@ -294,5 +294,357 @@
    "624 + 758 = 1,382."
   ],
   "answer": "624 + 758 = 1,382."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fourth of 20.",
+  "steps": [
+   "1 fourth means 1 of 4 equal parts.",
+   "Share 20 into 4 equal parts. Take 1 part.",
+   "So 20 ÷ 4 = 5. 1 fourth of 20 is 5."
+  ],
+  "why": "To find 1 fourth, share the whole into 4 equal parts and take 1 part.",
+  "say": [
+   "4 equal parts make the whole.",
+   "20 shared by 4 is 5."
+  ],
+  "answer": "1 fourth of 20 is 5.",
+  "pic": {
+   "fp": "9ivmjk",
+   "see": [
+    [
+     "Draw one bar for 20. Cut it into 4 equal parts. Each part is 1 fourth.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "20",
+        "n": [
+         4,
+         5,
+         "1/4",
+         "o"
+        ],
+        "shade": 0
+       }
+      ]
+     }
+    ],
+    [
+     "Share 20 into the 4 parts, one at a time. Every part gets the same.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 5,
+      "as": "dot",
+      "names": [
+       "1/4",
+       "1/4",
+       "1/4",
+       "1/4"
+      ]
+     }
+    ],
+    [
+     "So count the dots in 1 part. Write the number.",
+     {
+      "+": 1,
+      "ring": [
+       0
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is each one true or false?",
+  "steps": [
+   "0.009: the 9 is in the thousandths. It is 9 thousandths. True.",
+   "0.05: the 5 is in the hundredths. It is 5 hundredths. False.",
+   "0.47 and 0.470: both have 4 tenths and 7 hundredths. True.",
+   "So circle True, False, True."
+  ],
+  "why": "The column of a digit tells its value. A 0 at the end after the point does not change the value.",
+  "say": [
+   "Find the column of the digit.",
+   "0.05 is 5 hundredths.",
+   "0.47 is equal to 0.470."
+  ],
+  "answer": "True. False (0.05 = 5 hundredths). True.",
+  "pic": {
+   "fp": "4zedpd",
+   "make": [
+    [
+     "Make 0.009. Put 9 counters in the thousandths column.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "th": 9
+       }
+      ],
+      "rows": [
+       "0.009"
+      ]
+     }
+    ],
+    [
+     "Make 0.05. Put 5 counters in the same column as the digit 5. Read its name.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "h": 5
+       }
+      ],
+      "rows": [
+       "0.05"
+      ]
+     }
+    ],
+    [
+     "Make 0.47 and then 0.470. Do you need different counters?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4,
+        "h": 7
+       }
+      ],
+      "rows": [
+       "0.47",
+       "0.470"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.009 in the chart. Which column is the 9 in?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "ring": [
+       [
+        0,
+        "th"
+       ]
+      ],
+      "hl": [
+       "th"
+      ],
+      "rows": [
+       "0.009"
+      ]
+     }
+    ],
+    [
+     "Write 0.05. Which column is the 5 in? Is it thousandths (th)?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "ring": [
+       [
+        1,
+        "h"
+       ]
+      ],
+      "hl": [
+       "th"
+      ],
+      "rows": [
+       "0.009",
+       "0.05"
+      ]
+     }
+    ],
+    [
+     "Write 0.47 and 0.470. Look at each column. 0 thousandths add nothing.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "t",
+       "h"
+      ],
+      "rows": [
+       "0.47",
+       "0.470"
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "eq",
+      "rows": [
+       "0.009 = 9 thousandths",
+       "0.05 = 5 thousandths",
+       "0.47 = 0.470"
+      ],
+      "size": 32
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: who is right, Amir or Noor?",
+  "steps": [
+   "Amir: 0.5 + 0.004 = 0.504. Yes.",
+   "Noor: 0.4 + 0.104. Tenths: 4 + 1 = 5. Thousandths: 4.",
+   "0.4 + 0.104 = 0.504. Yes.",
+   "So both are right."
+  ],
+  "why": "A number can be split in different ways. Noor moved 1 tenth to the other part.",
+  "say": [
+   "Add the parts.",
+   "4 tenths and 1 tenth make 5.",
+   "Both make 0.504."
+  ],
+  "answer": "Both are right. 0.5 + 0.004 = 0.504 and 0.4 + 0.104 = 0.504.",
+  "pic": {
+   "fp": "o5i9gd",
+   "make": [
+    [
+     "Make 0.504: 5 tenths and 4 thousandths.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 5,
+        "th": 4
+       }
+      ],
+      "rows": [
+       "0.504"
+      ]
+     }
+    ],
+    [
+     "Amir: split the counters. Put 5 tenths in one row and 4 thousandths in the other.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 5
+       },
+       {
+        "th": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Noor: split them again. Put 4 tenths in one row. Put all the rest in the other.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 4
+       },
+       {
+        "t": 1,
+        "th": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put each pair of rows back together. Do you get 0.504 each time?",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "cnt": [
+       {
+        "t": 5,
+        "th": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 0.504 in the chart. This is the whole.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "rows": [
+       [
+        "whole",
+        "0.504"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write Amir's parts under it: 0.5 and 0.004. Add each column.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "t"
+      ],
+      "rows": [
+       [
+        "whole",
+        "0.504"
+       ],
+       [
+        "Amir",
+        "0.5"
+       ],
+       [
+        "Amir",
+        "0.004"
+       ]
+      ]
+     }
+    ],
+    [
+     "Write Noor's parts: 0.4 and 0.104. Add each column. Look at the tenths: 4 and 1.",
+     {
+      "k": "pv",
+      "cols": "O . t h th",
+      "hl": [
+       "t"
+      ],
+      "rows": [
+       [
+        "whole",
+        "0.504"
+       ],
+       [
+        "Noor",
+        "0.4"
+       ],
+       [
+        "Noor",
+        "0.104"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle who is right. Their parts must make 0.504.",
+     {
+      "k": "cards",
+      "items": [
+       "Amir",
+       "Noor",
+       "both"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

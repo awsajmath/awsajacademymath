@@ -242,5 +242,1630 @@
    "5,000 − 1,236 = 3,764."
   ],
   "answer": "5,000 − 1,236 = 3,764."
+ },
+ "exit-1": {
+  "goal": "We find: how many coaches are needed.",
+  "steps": [
+   "Find how many 24s are in 768.",
+   "30 × 24 = 720.",
+   "768 − 720 = 48, and 48 = 2 × 24.",
+   "Add the coaches: 30 and 2.",
+   "So 768 ÷ 24 = 32. 32 coaches are needed."
+  ],
+  "why": "Nobody is left over, and every coach is full.",
+  "say": [
+   "How many 24s are in 768?",
+   "30 coaches, then 2 more."
+  ],
+  "answer": "768 ÷ 24 = 32. 32 coaches are needed.",
+  "pic": {
+   "fp": "1v6p2pb",
+   "make": [
+    [
+     "Make 24 with counters. This is 1 full coach.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 2,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "10 coaches seat 10 times as many: 240 people. Make 240.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 240 three times: 30 coaches, 720 people.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 4
+       },
+       {
+        "H": 2,
+        "T": 4
+       },
+       {
+        "H": 2,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "768 people travel. 48 more people need a seat. Make groups of 24 with 48.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 4,
+        "O": 8
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 24 and 768.",
+     {
+      "k": "story",
+      "nums": [
+       "24 people",
+       "768 people"
+      ],
+      "q": "How many coaches are needed?"
+     }
+    ],
+    [
+     "How many 24s are in 768? 10 coaches take 240 people. Fill a table.",
+     {
+      "k": "tab",
+      "rows": [
+       [
+        "10",
+        "240"
+       ],
+       [
+        "20",
+        "480"
+       ],
+       [
+        "30",
+        "720"
+       ],
+       [
+        "?",
+        "768"
+       ]
+      ],
+      "head": [
+       "coaches",
+       "people"
+      ]
+     }
+    ],
+    [
+     "Draw 768 as a bar. 30 coaches take 720. 768 − 720 = 48 people are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "768 people",
+        "parts": [
+         [
+          240,
+          "240"
+         ],
+         [
+          240,
+          "240"
+         ],
+         [
+          240,
+          "240"
+         ],
+         [
+          48,
+          "48",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "10 coaches"
+         ],
+         [
+          1,
+          1,
+          "10 coaches"
+         ],
+         [
+          2,
+          2,
+          "10 coaches"
+         ],
+         [
+          3,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find how many coaches take 48 people. Add them to 30. Is anyone left?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "768 people",
+         "parts": [
+          [
+           240,
+           "240"
+          ],
+          [
+           240,
+           "240"
+          ],
+          [
+           240,
+           "240"
+          ],
+          [
+           48,
+           "48",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           0,
+           "10 coaches"
+          ],
+          [
+           1,
+           1,
+           "10 coaches"
+          ],
+          [
+           2,
+           2,
+           "10 coaches"
+          ],
+          [
+           3,
+           3,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + ? = 768 ÷ 24"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 720 ÷ 6 by dividing by factors.",
+  "steps": [
+   "6 = 2 × 3.",
+   "Divide by 2 first: 720 ÷ 2 = 360.",
+   "Then divide 360 by 3.",
+   "So 360 ÷ 3 = 120. 720 ÷ 6 = 120."
+  ],
+  "why": "2 parts, each cut into 3, make 6 equal parts.",
+  "say": [
+   "6 is 2 times 3.",
+   "Divide by 2, then by 3."
+  ],
+  "answer": "720 ÷ 2 = 360 and 360 ÷ 3 = 120, so 720 ÷ 6 = 120.",
+  "pic": {
+   "fp": "7zsx4g",
+   "make": [
+    [
+     "Make 720. Exchange 1 hundred for 10 tens. Now you can share into 2.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 12
+       }
+      ],
+      "add": {
+       "T": 10
+      }
+     }
+    ],
+    [
+     "Share into 2 equal rows. Each row is 360.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 6
+       },
+       {
+        "H": 3,
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Take one row of 360. Share it into 3 equal rows. Count one row.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 2
+       },
+       {
+        "H": 1,
+        "T": 2
+       },
+       {
+        "H": 1,
+        "T": 2
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "720 ÷ 6: cut a bar into 6 equal parts. We want 1 part.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "720",
+        "n": [
+         6,
+         120,
+         "",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "6 = 2 × 3. First cut the bar into 2 parts: 720 ÷ 2 = 360.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "720",
+        "n": [
+         2,
+         360,
+         "360",
+         "w"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now cut each part into 3. There are 2 × 3 = 6 parts, as before.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "720",
+        "n": [
+         6,
+         120,
+         "",
+         "w"
+        ],
+        "shade": 3,
+        "under": [
+         [
+          0,
+          2,
+          "360"
+         ],
+         [
+          3,
+          5,
+          "360"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find 1 small part: share 360 into 3.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "720",
+         "parts": [
+          [
+           120,
+           "?",
+           "o"
+          ],
+          [
+           120,
+           "",
+           "o"
+          ],
+          [
+           120,
+           "",
+           "o"
+          ],
+          [
+           120,
+           "",
+           "w"
+          ],
+          [
+           120,
+           "",
+           "w"
+          ],
+          [
+           120,
+           "",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "360"
+          ],
+          [
+           3,
+           5,
+           "360"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "360 ÷ 3 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: how many buses are needed.",
+  "steps": [
+   "3 × 40 = 120. 3 buses are full.",
+   "130 − 120 = 10 people are left.",
+   "130 ÷ 40 = 3 r 10.",
+   "The 10 people need a bus too.",
+   "So 3 + 1 = 4. 4 buses are needed."
+  ],
+  "why": "The remainder is people. They need a seat, and that means 1 more bus.",
+  "say": [
+   "3 full buses take 120 people.",
+   "10 people are left.",
+   "They need 1 more bus."
+  ],
+  "answer": "130 ÷ 40 = 3 r 10. 4 buses are needed.",
+  "pic": {
+   "fp": "lpe7w",
+   "make": [
+    [
+     "Make 130 people with 13 ten counters. Each counter is 10 people.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 13
+       }
+      ]
+     }
+    ],
+    [
+     "4 counters are 40 people: 1 full bus. Make groups of 4 counters.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 4,
+      "as": "dot",
+      "left": 1,
+      "names": [
+       "bus 1",
+       "bus 2",
+       "bus 3"
+      ]
+     }
+    ],
+    [
+     "1 counter is left: 10 people have no seat. They want to go on the trip too. What do they need?",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 4,
+      "as": "dot",
+      "left": 1,
+      "names": [
+       "full",
+       "full",
+       "full"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 40 and 130.",
+     {
+      "k": "story",
+      "nums": [
+       "40 people",
+       "130 people"
+      ],
+      "q": "How many buses are needed?"
+     }
+    ],
+    [
+     "Draw a bar for 130 people. Fill buses of 40: 40, 80, 120.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "130 people",
+        "parts": [
+         [
+          40,
+          "40"
+         ],
+         [
+          40,
+          "40"
+         ],
+         [
+          40,
+          "40"
+         ],
+         [
+          10,
+          "10",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "bus 1"
+         ],
+         [
+          1,
+          1,
+          "bus 2"
+         ],
+         [
+          2,
+          2,
+          "bus 3"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "130 − 120 = 10. The 10 people that are left cannot stay behind.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "130 people",
+        "parts": [
+         [
+          40,
+          "40"
+         ],
+         [
+          40,
+          "40"
+         ],
+         [
+          40,
+          "40"
+         ],
+         [
+          10,
+          "10",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "full buses"
+         ],
+         [
+          3,
+          3,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the full buses and the remainder. Then write how many buses everyone needs.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "130 people",
+         "parts": [
+          [
+           40,
+           "40"
+          ],
+          [
+           40,
+           "40"
+          ],
+          [
+           40,
+           "40"
+          ],
+          [
+           10,
+           "10",
+           "g"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           2,
+           "full buses"
+          ],
+          [
+           3,
+           3,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "130 ÷ 40 = ? r ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: 68,000 ÷ 20.",
+  "steps": [
+   "20 = 2 × 10. Divide by 2, then by 10.",
+   "68 ÷ 2 = 34, and 68,000 ÷ 2 = 34,000.",
+   "Now divide 34,000 by 10. Each digit moves 1 place right.",
+   "So 34,000 ÷ 10 = 3,400. Circle b) 3,400."
+  ],
+  "why": "Dividing by 2 and then by 10 is the same as dividing by 20.",
+  "say": [
+   "20 is 2 × 10.",
+   "First divide by 2.",
+   "Then divide by 10."
+  ],
+  "answer": "68,000 ÷ 20 = 3,400, answer b).",
+  "pic": {
+   "fp": "1c42mms",
+   "make": [
+    [
+     "Put out 6 ten thousands and 8 thousands. This is 68,000.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 6,
+        "Th": 8
+       }
+      ]
+     }
+    ],
+    [
+     "20 is 2 × 10. First share into 2 equal groups. Each group is 34,000.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 4
+       },
+       {
+        "TTh": 3,
+        "Th": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 group. Now divide by 10. Slide each counter 1 place to the right. Read the new number.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 3,
+        "Th": 4
+       },
+       {}
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "We need 68,000 ÷ 20. Draw a bar for 68,000.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "68,000",
+        "parts": [
+         [
+          68,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "20 is 2 × 10. First cut the bar into 2 equal parts: 68,000 ÷ 2 = 34,000.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "68,000",
+        "n": [
+         2,
+         34,
+         "34,000",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each half into 10 equal parts. Now there are 20 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "68,000",
+        "n": [
+         20,
+         3.4,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          9,
+          "34,000"
+         ],
+         [
+          10,
+          19,
+          "34,000"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 small part is 34,000 ÷ 10. Each digit moves 1 place to the right.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "68,000",
+        "parts": [
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "o"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ],
+         [
+          3.4,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          4,
+          4,
+          "?"
+         ],
+         [
+          10,
+          19,
+          "34,000"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So find 34,000 ÷ 10. Circle the number.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 340",
+       "b) 3,400",
+       "c) 34,000",
+       "d) 1,360,000"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 480 ÷ 6 with factors.",
+  "steps": [
+   "6 = 2 × 3. Divide by 2, then by 3.",
+   "480 ÷ 2 = 240.",
+   "Now divide 240 by 3. Think: 24 tens ÷ 3.",
+   "So 240 ÷ 3 = 80, and 480 ÷ 6 = 80."
+  ],
+  "why": "2 × 3 = 6. Dividing by 2 and then by 3 is the same as dividing by 6.",
+  "say": [
+   "6 is 2 × 3.",
+   "First divide by 2.",
+   "Then divide by 3."
+  ],
+  "answer": "480 ÷ 2 = 240 and 240 ÷ 3 = 80.",
+  "pic": {
+   "fp": "1lw00l",
+   "make": [
+    [
+     "Put out 4 hundreds and 8 tens. This is 480.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 4,
+        "T": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Share into 2 equal groups. Each group is 240.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 2,
+        "T": 4
+       },
+       {
+        "H": 2,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 group. Exchange the 2 hundreds for 20 tens. Now there are 24 tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 24
+       }
+      ]
+     }
+    ],
+    [
+     "Share the 24 tens into 3 equal groups. How many tens are in each group?",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "?",
+      "names": "tens"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a bar for 480. We want 6 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "480",
+        "parts": [
+         [
+          480,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "6 is 2 × 3. First cut the bar into 2 equal parts: 480 ÷ 2 = 240.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "480",
+        "n": [
+         2,
+         240,
+         "240",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut each 240 into 3 equal parts. Now there are 6 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "480",
+        "n": [
+         6,
+         80,
+         "",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          2,
+          "240"
+         ],
+         [
+          3,
+          5,
+          "240"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how much 1 small part is: 240 ÷ 3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "480",
+        "n": [
+         6,
+         80,
+         [
+          "?",
+          "",
+          "",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          2,
+          "240"
+         ],
+         [
+          3,
+          5,
+          "240"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: which division facts are true?",
+  "steps": [
+   "Check each one with multiplication.",
+   "a) 2.5 × 200 = 500. True.",
+   "b) 4 × 300 = 1,200. True.",
+   "c) 8 × 60 = 480, not 4,800. False.",
+   "d) 18 × 5 = 90. True.",
+   "So circle a), b) and d)."
+  ],
+  "why": "Multiplication undoes division. In c) the answer must be 80, because 80 × 60 = 4,800.",
+  "say": [
+   "I check with multiplication.",
+   "8 × 60 is only 480.",
+   "c) is false."
+  ],
+  "answer": "a), b) and d) are true. 4,800 ÷ 60 = 80.",
+  "pic": {
+   "fp": "zyb2ou",
+   "make": [
+    [
+     "a) Take 5 notes of QR 100. Make groups of 200. Count the groups and the part group.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": [
+       "100 + 100",
+       "100 + 100",
+       "100"
+      ],
+      "names": [
+       "1 group",
+       "1 group",
+       "1/2 group"
+      ]
+     }
+    ],
+    [
+     "b) Take 12 notes of QR 100. Make groups of 300. Count the groups.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 1,
+      "as": "txt",
+      "t": "3 × 100",
+      "names": "300"
+     }
+    ],
+    [
+     "c) Make 8 groups of 60. Count in 60s: 60, 120, 180 ... 480. Is that 4,800?",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "60"
+     }
+    ],
+    [
+     "d) Take 9 tens. Share into 5 groups: 1 ten each. Exchange the other 4 tens for 40 ones: 8 ones each.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 1,
+      "as": "txt",
+      "t": "10 + 8"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) How many 200s make 500? 2 full jumps, then half a jump.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 500,
+      "step": 100,
+      "jumps": [
+       [
+        0,
+        200,
+        "200"
+       ],
+       [
+        200,
+        400,
+        "200"
+       ],
+       [
+        400,
+        500,
+        "half"
+       ]
+      ]
+     }
+    ],
+    [
+     "b) How many 300s make 1,200? Count the jumps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1200,
+      "step": 100,
+      "lab": 300,
+      "jumps": [
+       [
+        0,
+        300,
+        "300"
+       ],
+       [
+        300,
+        600,
+        "300"
+       ],
+       [
+        600,
+        900,
+        "300"
+       ],
+       [
+        900,
+        1200,
+        "300"
+       ]
+      ]
+     }
+    ],
+    [
+     "c) 10 groups of 60 make 600. Each jump is 10 groups. Count in 10s to 4,800.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4800,
+      "step": 600,
+      "lab": 1200,
+      "jumps": [
+       [
+        0,
+        600,
+        "10"
+       ],
+       [
+        600,
+        1200,
+        "10"
+       ],
+       [
+        1200,
+        1800,
+        "10"
+       ],
+       [
+        1800,
+        2400,
+        "10"
+       ],
+       [
+        2400,
+        3000,
+        "10"
+       ],
+       [
+        3000,
+        3600,
+        "10"
+       ],
+       [
+        3600,
+        4200,
+        "10"
+       ],
+       [
+        4200,
+        4800,
+        "10"
+       ]
+      ]
+     }
+    ],
+    [
+     "d) How many 5s make 90? 10 groups of 5 are 50. 8 groups of 5 are 40.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 90,
+      "step": 5,
+      "lab": 10,
+      "jumps": [
+       [
+        0,
+        50,
+        "10 groups"
+       ],
+       [
+        50,
+        90,
+        "8 groups"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle each card where the number of groups is right.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 500 ÷ 200 = 2.5",
+       "b) 1,200 ÷ 300 = 4",
+       "c) 4,800 ÷ 60 = 8",
+       "d) 90 ÷ 5 = 18"
+      ],
+      "w": 2
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the cost of 5 footballs.",
+  "steps": [
+   "8 footballs cost QR 960.",
+   "1 football: 960 ÷ 8 = 120. It costs QR 120.",
+   "5 footballs cost 5 times as much as 1 football.",
+   "So QR 120 × 5 = QR 600. The 5 footballs cost QR 600."
+  ],
+  "why": "When we know the price of 1, we can find the price of any number.",
+  "say": [
+   "First find the price of 1.",
+   "1 football costs QR 120.",
+   "Then multiply by 5."
+  ],
+  "answer": "1 football costs QR 120. The 5 footballs cost QR 600.",
+  "pic": {
+   "fp": "6kzvv5",
+   "make": [
+    [
+     "Take QR 960: 9 notes of 100, 1 note of 50 and 1 note of 10.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 50",
+       "QR 10"
+      ]
+     }
+    ],
+    [
+     "Exchange notes to share the money into 8 equal piles. 1 pile pays for 1 football.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "100 + 20",
+      "names": "1 football"
+     }
+    ],
+    [
+     "Take 5 of the piles. Count the money in the 5 piles.",
+     {
+      "+": 1,
+      "ring": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 960, 8 footballs and 5 more.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 960",
+       "8 footballs",
+       "5 more"
+      ],
+      "q": "How much do the 5 footballs cost?"
+     }
+    ],
+    [
+     "Draw a bar for QR 960. Cut it into 8 equal parts, 1 for each football.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8 footballs",
+        "top": "QR 960",
+        "n": [
+         8,
+         120,
+         "",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find 1 part: 960 ÷ 8 = 120. 1 football costs QR 120.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8 footballs",
+        "top": "QR 960",
+        "n": [
+         8,
+         120,
+         "120",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 5 more footballs. Each part is QR 120 again.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8 footballs",
+        "top": "QR 960",
+        "n": [
+         8,
+         120,
+         "120",
+         "o"
+        ]
+       },
+       {
+        "lab": "5 footballs",
+        "n": [
+         5,
+         120,
+         "120",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the cost of the 5 parts: QR 120 × 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "8 footballs",
+        "top": "QR 960",
+        "n": [
+         8,
+         120,
+         "120",
+         "o"
+        ]
+       },
+       {
+        "lab": "5 footballs",
+        "n": [
+         5,
+         120,
+         "120",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: why 22 buses are not enough.",
+  "steps": [
+   "22 × 24 = 528. 22 buses take 528 people.",
+   "532 − 528 = 4. 4 people are left.",
+   "The 4 people need a bus too. Add 1 bus.",
+   "So 22 + 1 = 23. 23 buses are needed."
+  ],
+  "why": "The remainder is people. They cannot stay behind.",
+  "say": [
+   "22 buses take 528 people.",
+   "4 people are left.",
+   "They need 1 more bus."
+  ],
+  "answer": "Amir is wrong: 4 people are left and need a bus too. 23 buses are needed.",
+  "pic": {
+   "fp": "1qqndo9",
+   "make": [
+    [
+     "Put out counters for 532 people.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "T": 3,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "20 buses hold 20 × 24 = 480 people. Take 480 away. 52 people still wait.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 5,
+        "O": 2
+       }
+      ]
+     }
+    ],
+    [
+     "Make groups of 24 from the 52. That is 2 more buses. 4 people are left over.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 24,
+      "left": 4,
+      "names": "1 bus"
+     }
+    ],
+    [
+     "22 buses are full. Look at the 4 people left over. Do they need a seat too?",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 532 people, 24 people and 22 r 4.",
+     {
+      "k": "story",
+      "nums": [
+       "532 people",
+       "24 people",
+       "22 r 4"
+      ],
+      "q": "Why is Amir wrong?"
+     }
+    ],
+    [
+     "Amir draws 22 full buses. Each bus holds 24 people.",
+     {
+      "k": "grp",
+      "n": 22,
+      "each": 1,
+      "as": "txt",
+      "t": "24"
+     }
+    ],
+    [
+     "22 × 24 = 528 people have a seat. 532 − 528 = 4 people have no seat.",
+     {
+      "k": "grp",
+      "n": 22,
+      "each": 1,
+      "as": "txt",
+      "t": "24",
+      "left": 4
+     }
+    ],
+    [
+     "Amir counts only the full buses. These 4 people need a seat too.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "22 × 24 = 528",
+        "532 − 528 = 4"
+       ]
+      },
+      {
+       "k": "grp",
+       "n": 1,
+       "each": 4,
+       "names": "no seat",
+       "ring": [
+        0
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how many buses are needed for everyone.",
+     {
+      "k": "grp",
+      "n": 22,
+      "each": 1,
+      "as": "txt",
+      "t": "24",
+      "left": 4
+     }
+    ]
+   ]
+  }
  }
 }

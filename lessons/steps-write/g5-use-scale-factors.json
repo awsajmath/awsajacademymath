@@ -162,16 +162,2010 @@
   "goal": "We find: the number 3 times as big as 5.",
   "steps": [
    "Draw a bar for 5. Under it, draw 3 bars of 5.",
-   "3 times as big means multiply by 3.",
-   "3 × 5 = 15.",
-   "So 15 is 3 times as big as 5."
+   "3 bars of 5 is 3 × 5.",
+   "So 3 × 5 = 15. 15 is 3 times as big as 5."
   ],
-  "why": "3 bars of 5 make 15.",
+  "why": "3 times as big means 3 equal bars of 5.",
   "say": [
-   "3 times as big",
-   "means multiply by 3.",
-   "3 × 5 = 15."
+   "3 bars of 5.",
+   "3 × 5 = 15.",
+   "15 is 3 times as big."
   ],
   "answer": "15 is 3 times as big as 5."
+ },
+ "wedo-2": {
+  "goal": "We decide: does scale factor 3 mean add 3?",
+  "steps": [
+   "Scale factor 3 means 3 times as long.",
+   "A 4 cm side becomes 4 × 3 = 12 cm.",
+   "Wafa adds: 4 + 3 = 7 cm. This is too short.",
+   "So Wafa is not right. Circle No. Multiply every side by 3."
+  ],
+  "why": "Multiplying every side keeps the shape. Adding changes the shape.",
+  "say": [
+   "Scale factor 3 means times 3.",
+   "It does not mean add 3."
+  ],
+  "answer": "No. Multiply every side by 3. A 4 cm side becomes 12 cm, not 7 cm.",
+  "pic": {
+   "fp": "1b4ggct",
+   "make": [
+    [
+     "Make a line of 4 cubes. This is a side of 4 cm. Leave space for the new side.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "new"
+       }
+      ]
+     }
+    ],
+    [
+     "Make it 3 times as long. Put down 3 lines of 4 cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ]
+        ],
+        "lab": "new"
+       }
+      ]
+     }
+    ],
+    [
+     "Now do what Wafa says. Take 4 cubes and add 3 cubes. Compare the 2 lines.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ]
+        ],
+        "lab": "new"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "lab": "Wafa"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a side of 4 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "parts": [
+         [
+          12,
+          "",
+          "w",
+          "d"
+         ]
+        ],
+        "lab": "new side"
+       }
+      ]
+     }
+    ],
+    [
+     "Scale factor 3 means 3 times as long. Draw 3 parts of 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "n": [
+         3,
+         4,
+         "4",
+         "g"
+        ],
+        "lab": "× 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Wafa adds 3. Draw 4 and 3 more. Compare the lengths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4"
+         ]
+        ],
+        "lab": "side"
+       },
+       {
+        "n": [
+         3,
+         4,
+         "4",
+         "g"
+        ],
+        "lab": "× 3"
+       },
+       {
+        "parts": [
+         [
+          4,
+          "4",
+          "p"
+         ],
+         [
+          3,
+          "3",
+          "p"
+         ]
+        ],
+        "lab": "+ 3"
+       }
+      ]
+     }
+    ],
+    [
+     "Try it on a 2 by 1 rectangle. Which new shape looks the same, but bigger?",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "start"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "sides × 3"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "grid": true,
+        "c": "p",
+        "t": "sides + 3"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Write what scale factor 3 does to a side.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "Yes or No?"
+      ],
+      "rows": [
+       [
+        "Scale factor 3 means add 3 to every side.",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how long the new side is.",
+  "steps": [
+   "1 1/2 means 1 whole and 1 half.",
+   "1 whole: 12 × 1 = 12.",
+   "1 half: 12 ÷ 2 = 6.",
+   "So 12 + 6 = 18. The new side is 18 cm."
+  ],
+  "why": "1 1/2 times as long is the whole side and half of it again.",
+  "say": [
+   "1 whole side is 12.",
+   "Half a side is 6.",
+   "12 and 6 is 18."
+  ],
+  "answer": "The new side is 18 cm.",
+  "pic": {
+   "fp": "khbct7",
+   "make": [
+    [
+     "Cut a paper strip 12 cm long.",
+     {
+      "k": "rule",
+      "hi": 14,
+      "unit": "cm",
+      "obj": [
+       0,
+       12,
+       "12 cm"
+      ]
+     }
+    ],
+    [
+     "Cut one more strip of 12 cm. Fold it in half. Each half is 6 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12 cm"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          6,
+          "6 cm",
+          "g"
+         ],
+         [
+          6,
+          "6 cm",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 whole strip and 1 half strip in a line. Measure the new length.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12 cm"
+         ],
+         [
+          6,
+          "6 cm",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Scale factor 1 1/2 means 1 whole and 1 half.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        2,
+        "1"
+       ],
+       [
+        1,
+        2,
+        "1/2",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw 1 whole side: 12 × 1 = 12.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12"
+         ],
+         [
+          6,
+          "",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw half a side: 12 ÷ 2 = 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12"
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          0,
+          "1 whole"
+         ],
+         [
+          1,
+          1,
+          "1 half"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So put the 2 parts together. Write how long the new side is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "12"
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "top": "?",
+        "under": [
+         [
+          0,
+          0,
+          "1 whole"
+         ],
+         [
+          1,
+          1,
+          "1 half"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the scale factor for each sentence.",
+  "steps": [
+   "The scale factor tells how many times as long the new side is.",
+   "Read the number of times in each sentence.",
+   "So 3 times as long is scale factor 3. 2 times as long is scale factor 2."
+  ],
+  "why": "“Times as long” and “scale factor” use the same number.",
+  "say": [
+   "3 times as long:",
+   "scale factor 3.",
+   "2 times as long:",
+   "scale factor 2."
+  ],
+  "answer": "The scale factors are 3 and 2.",
+  "pic": {
+   "fp": "142ebr6",
+   "make": [
+    [
+     "Cut a short paper strip. This is the old side. Leave space for the new side.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "old"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "new?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Make 3 copies. Put them in a line. The new side is 3 times as long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "old"
+         ]
+        ]
+       },
+       {
+        "n": [
+         3,
+         1,
+         "copy",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now make a line of only 2 copies. The new side is 2 times as long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "old"
+         ]
+        ]
+       },
+       {
+        "n": [
+         2,
+         1,
+         "copy",
+         "p"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw an old side. Draw a new side with 3 copies of it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1"
+         ]
+        ],
+        "lab": "old side"
+       },
+       {
+        "n": [
+         3,
+         1,
+         "1",
+         "g"
+        ],
+        "lab": "new side"
+       }
+      ]
+     }
+    ],
+    [
+     "The scale factor tells how many times as long. Count the copies.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1"
+         ]
+        ],
+        "lab": "old side"
+       },
+       {
+        "n": [
+         3,
+         1,
+         "1",
+         "g"
+        ],
+        "lab": "new side",
+        "under": [
+         [
+          0,
+          2,
+          "× ?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the second one: a new side with 2 copies.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "1"
+         ]
+        ],
+        "lab": "old side"
+       },
+       {
+        "n": [
+         2,
+         1,
+         "1",
+         "p"
+        ],
+        "lab": "new side",
+        "under": [
+         [
+          0,
+          1,
+          "× ?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write the 2 scale factors.",
+     {
+      "k": "tab",
+      "head": [
+       "New side",
+       "Scale factor"
+      ],
+      "rows": [
+       [
+        "3 times as long",
+        "?"
+       ],
+       [
+        "2 times as long",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how long the side is now.",
+  "steps": [
+   "Scale factor 3 means 3 times as long.",
+   "The old side is 4 cm. Find 3 groups of 4 cm.",
+   "So 4 × 3 = 12. The new side is 12 cm. Circle b)."
+  ],
+  "why": "To enlarge by scale factor 3, multiply the side by 3.",
+  "say": [
+   "Scale factor 3 means times 3.",
+   "4 times 3 is 12."
+  ],
+  "answer": "b) The side is 12 cm long now.",
+  "pic": {
+   "fp": "xhllq3",
+   "make": [
+    [
+     "Make a line of 4 cubes. This is the side of 4 cm.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 4,
+      "as": "cube",
+      "c1": "r"
+     }
+    ],
+    [
+     "Make 2 more lines of 4 cubes. Now there are 3 lines.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 4,
+      "rcuts": [
+       1,
+       2
+      ],
+      "as": "cube"
+     }
+    ],
+    [
+     "Put the 3 lines end to end. Count the cubes. This is the new side.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 4 cm and scale factor 3.",
+     {
+      "k": "story",
+      "nums": [
+       "4 cm",
+       "scale factor 3"
+      ],
+      "q": "How long is the side now?"
+     }
+    ],
+    [
+     "Draw the old side. The new side is 3 times as long.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4 cm"
+         ]
+        ],
+        "lab": "old side"
+       },
+       {
+        "lab": "new side",
+        "n": [
+         3,
+         4,
+         "4 cm",
+         "g"
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Count on in 4s. Make 3 jumps from 0.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 16,
+      "step": 4,
+      "lab": [
+       0,
+       4,
+       8,
+       16
+      ],
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ],
+       [
+        4,
+        8,
+        "4"
+       ],
+       [
+        8,
+        12,
+        "4"
+       ]
+      ],
+      "ask": [
+       12
+      ]
+     }
+    ],
+    [
+     "So find 3 groups of 4 cm. Circle the letter beside that length.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 7 cm",
+       "b) 12 cm",
+       "c) 43 cm",
+       "d) 1 cm"
+      ],
+      "w": 4
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which are enlargements of 2 cm by 1 cm?",
+  "steps": [
+   "a) 4 ÷ 2 = 2 and 2 ÷ 1 = 2. Same number. Yes.",
+   "b) 6 ÷ 2 = 3 and 3 ÷ 1 = 3. Same number. Yes.",
+   "c) 4 ÷ 2 = 2 and 3 ÷ 1 = 3. Not the same. No.",
+   "d) 10 ÷ 2 = 5 and 5 ÷ 1 = 5. Same number. Yes.",
+   "So circle a), b) and d)."
+  ],
+  "why": "In an enlargement, both sides are multiplied by the same number.",
+  "say": [
+   "Look at the length.",
+   "Look at the width.",
+   "Both use the same number."
+  ],
+  "answer": "a), b) and d) are enlargements.",
+  "pic": {
+   "fp": "1tcivvx",
+   "make": [
+    [
+     "Put 2 square tiles in a row. This is the 2 cm by 1 cm rectangle.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       }
+      ]
+     }
+    ],
+    [
+     "Make each side 2 times as long. You need 2 rows of 4 tiles.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "both sides × 2"
+       }
+      ]
+     }
+    ],
+    [
+     "Make each choice with tiles. Is each side the same number of times as long?",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "a"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "c": "p",
+        "t": "b"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "c": "b",
+        "t": "c"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          10,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "grid": true,
+        "c": "y",
+        "t": "d"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) 4 by 2. Length: 4 ÷ 2 = 2. Width: 2 ÷ 1 = 2.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "a) 4 by 2"
+       }
+      ]
+     }
+    ],
+    [
+     "b) 6 by 3. Length: 6 ÷ 2 = 3. Width: 3 ÷ 1 = 3.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "c": "p",
+        "t": "b) 6 by 3"
+       }
+      ]
+     }
+    ],
+    [
+     "c) 4 by 3. Length: 4 ÷ 2 = 2. Width: 3 ÷ 1 = 3.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "grid": true,
+        "c": "b",
+        "t": "c) 4 by 3"
+       }
+      ]
+     }
+    ],
+    [
+     "d) 10 by 5. Length: 10 ÷ 2 = 5. Width: 5 ÷ 1 = 5.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          2,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "2 by 1"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          10,
+          0
+         ],
+         [
+          10,
+          5
+         ],
+         [
+          0,
+          5
+         ]
+        ],
+        "grid": true,
+        "c": "y",
+        "t": "d) 10 by 5"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle every choice with the same number for length and width.",
+     {
+      "k": "tab",
+      "head": [
+       "Choice",
+       "Length",
+       "Width"
+      ],
+      "rows": [
+       [
+        "a) 4 by 2",
+        "× 2",
+        "× 2"
+       ],
+       [
+        "b) 6 by 3",
+        "× 3",
+        "× 3"
+       ],
+       [
+        "c) 4 by 3",
+        "× 2",
+        "× 3"
+       ],
+       [
+        "d) 10 by 5",
+        "× 5",
+        "× 5"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeters of A and B, and what we notice.",
+  "steps": [
+   "Perimeter is all the way around: add the 4 sides.",
+   "The sides of B: 4 × 3 = 12 cm and 2 × 3 = 6 cm.",
+   "A: add 4 + 2 + 4 + 2. B: add 12 + 6 + 12 + 6.",
+   "So A is 12 cm and B is 36 cm. 12 × 3 = 36: the perimeter is 3 times as long too."
+  ],
+  "why": "Every side is 3 times as long. All the sides together are 3 times as long too.",
+  "say": [
+   "Every side is times 3.",
+   "The perimeter is times 3 too."
+  ],
+  "answer": "A is 12 cm. B is 36 cm. The perimeter is 3 times as long too.",
+  "pic": {
+   "fp": "3d67cv",
+   "make": [
+    [
+     "Make rectangle A with tiles: 2 rows of 4.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "A: 4 by 2"
+       }
+      ]
+     }
+    ],
+    [
+     "Make every side 3 times as long. This is B: 6 rows of 12.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "A: 4 by 2"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "B: 12 by 6"
+       }
+      ]
+     }
+    ],
+    [
+     "Put string all the way around A. Then put string around B.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "c": "o",
+        "t": "A",
+        "trace": [
+         0,
+         1,
+         2,
+         3
+        ]
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "c": "g",
+        "t": "B",
+        "trace": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Open the 2 strings. Put them side by side. How many A strings fit along the B string?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "string A"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          36,
+          "string B",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 4 cm, 2 cm and scale factor 3.",
+     {
+      "k": "story",
+      "nums": [
+       "4 cm",
+       "2 cm",
+       "scale factor 3"
+      ],
+      "q": "What do you notice about the 2 perimeters?"
+     }
+    ],
+    [
+     "Find the sides of B: 4 × 3 = 12 cm and 2 × 3 = 6 cm.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "sides": [
+         "4 cm",
+         "2 cm",
+         "4 cm",
+         "2 cm"
+        ],
+        "c": "o",
+        "t": "A"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          6
+         ],
+         [
+          0,
+          6
+         ]
+        ],
+        "sides": [
+         "12 cm",
+         "6 cm",
+         "12 cm",
+         "6 cm"
+        ],
+        "c": "g",
+        "t": "B"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the 4 sides of A. Draw them in one line.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          2,
+          "2"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          2,
+          "2"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "Add the 4 sides of B. Draw them to the same scale, under A.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "parts": [
+         [
+          4,
+          "4"
+         ],
+         [
+          2,
+          "2"
+         ],
+         [
+          4,
+          "4"
+         ],
+         [
+          2,
+          "2"
+         ]
+        ],
+        "top": "?"
+       },
+       {
+        "lab": "B",
+        "parts": [
+         [
+          12,
+          "12",
+          "g"
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ],
+         [
+          12,
+          "12",
+          "g"
+         ],
+         [
+          6,
+          "6",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "So write both perimeters. Write how many times A fits in B.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          12,
+          "?"
+         ]
+        ],
+        "lab": "A"
+       },
+       {
+        "n": [
+         3,
+         12,
+         "",
+         "g"
+        ],
+        "lab": "B",
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

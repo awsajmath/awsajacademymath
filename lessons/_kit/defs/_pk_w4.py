@@ -134,7 +134,7 @@ def one_more(kind, n, nums, when="last week"):
     extra = svg._svg(86, 86, pkpic(kind, 43, 43, 66) +
                      f'<circle cx="43" cy="43" r="40" fill="none" stroke="{GRN}" stroke-width="4" stroke-dasharray="7 5"/>')
     pic = stack(side(line_of(kind, n, s=66, gap=14), extra, gap=34), numcards(nums, w=64, h=76, fs=50, gap=26, write=False), gap=22)
-    return _box(f'Count the {_pl(kind)} and 1 more. Circle the number.', pic, str(n + 1),
+    return _box(f'Count {n} {_pl(kind)} and 1 more. Circle the number.', pic, str(n + 1),
                 f"Count {n} {_pl(kind)} and 1 more. Circle the number.", "Number", when, "1 more",
                 "put 1 more real counter and count on from the number you have")
 

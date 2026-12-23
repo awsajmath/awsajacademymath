@@ -5,6 +5,7 @@
  "class_size": 10,
  "manipulatives": [
   "counters",
+  "cubes",
   "mult_chart",
   "plates",
   "paper_to_fold",
@@ -27,12 +28,27 @@
     "Check 5",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
     "We Do (slide 11)",
     "We Do (slide 12)",
-    "We Do (slide 13)",
-    "... 17 more"
+    "... 18 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build a tower of 4 cubes and a tower of 1 cube. Compare.",
+   "sources": [
+    "We Do (slide 14)"
    ]
   },
   {
@@ -60,17 +76,17 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Share the 30 onto 6 plates: 5 each.",
+   "example": "Share the 30 onto 6 plates.",
    "sources": [
     "Check 5",
     "Check 6",
+    "Check 7",
     "I Do (slide 8)",
+    "I Do (slide 9)",
     "We Do (slide 11)",
     "We Do (slide 13)",
     "We Do (slide 14)",
-    "You Do (slide 15)",
-    "You Do (slide 17)",
-    "... 9 more"
+    "... 11 more"
    ]
   },
   {
@@ -91,14 +107,14 @@
   {
    "id": "coins_notes",
    "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put down the QR 1 note.",
+   "example": "Count the coins: 25, then 35.",
    "sources": [
     "Warm-up 4"
    ]

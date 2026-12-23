@@ -191,18 +191,19 @@
  "wedo-3": {
   "goal": "We decide: which number is twelve?",
   "steps": [
-   "twelve is 1 ten and 2 ones.",
-   "Write 1 for the ten, then 2 for the ones.",
-   "2, 21 and 102 do not show 1 ten and 2 ones.",
+   "Twelve is 1 ten and 2 ones.",
+   "21 is 2 tens and 1 one. No.",
+   "102 is 1 hundred and 2 ones. No.",
+   "12 is 1 ten and 2 ones. Yes.",
    "So circle 12."
   ],
   "why": "12 has 1 in the tens place and 2 in the ones place.",
   "say": [
-   "twelve is 1 ten, 2 ones.",
+   "Twelve is 1 ten, 2 ones.",
    "1, then 2.",
-   "Circle 12."
+   "Twelve is 12."
   ],
-  "answer": "Circle 12."
+  "answer": "Twelve is 12."
  },
  "wedo-4": {
   "goal": "We decide: is 1 ten and 3 ones 103?",
@@ -273,18 +274,19 @@
  "youdo-5": {
   "goal": "We decide: which number is thirteen?",
   "steps": [
-   "thirteen is 1 ten and 3 ones.",
-   "Write 1 for the ten, then 3 for the ones.",
-   "3, 31 and 103 do not show 1 ten and 3 ones.",
+   "Thirteen is 1 ten and 3 ones.",
+   "31 is 3 tens and 1 one. No.",
+   "103 is 1 hundred and 3 ones. No.",
+   "13 is 1 ten and 3 ones. Yes.",
    "So circle 13."
   ],
   "why": "13 has 1 in the tens place and 3 in the ones place.",
   "say": [
-   "thirteen is 1 ten, 3 ones.",
+   "Thirteen is 1 ten, 3 ones.",
    "1, then 3.",
-   "Circle 13."
+   "Thirteen is 13."
   ],
-  "answer": "Circle 13."
+  "answer": "Thirteen is 13."
  },
  "youdo-6": {
   "goal": "We find: how to draw 12 on ten frames.",
@@ -355,14 +357,14 @@
  "warm-3": {
   "goal": "We find: the difference between 6 and 4.",
   "steps": [
-   "Line up 6 cubes and 4 cubes.",
-   "Match each of the 4 cubes to one of the 6.",
-   "2 cubes have no match.",
+   "Draw a row of 6 cubes. Draw a row of 4 cubes under it.",
+   "Match them 1 to 1.",
+   "How many have no match?",
    "So the difference is 2."
   ],
   "why": "The cubes with no match show how many more 6 is than 4.",
   "say": [
-   "Match one to one.",
+   "Match 1 to 1.",
    "Count the cubes with no match.",
    "The difference is 2."
   ],

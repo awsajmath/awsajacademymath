@@ -68,7 +68,7 @@ L = dict(
         dict(stars=2, prompt="Find a third of 21. Circle.", svg=numbar(3, whole=21, w=300), work=mc(["3", "7", "10"]), a="b) 7"),
         dict(stars=3, wide=True, prompt="Saad says: “A third of 12 is 3.” Saad is wrong. Explain why.", svg=plates([3, 3, 3, 3], r=11),
              work=fr("Saad made {B} groups. A third needs {B} groups.") + OF(12), a="4 groups; 3 groups; a third of 12 is 4"),
-        dict(stars=3, wide=True, prompt="There are 18 balls. A third of the balls are red. How many balls are NOT red?", svg=loose(18, per=9, r=14),
+        dict(stars=3, wide=True, prompt="There are 18 balls. A third of the balls are red. How many balls are NOT red?", svg=loose(18, per=9, r=14, col="white"),
              work=fr("{B} balls are not red"),
              a="A third of 18 = 6 red; 18 − 6 = 12 balls are not red"),
     ],

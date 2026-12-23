@@ -4,46 +4,80 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
-  "counters",
-  "word_cards",
+  "base10_rods",
+  "base10_units",
+  "clock",
   "timer",
   "whiteboard",
-  "base10_rods",
+  "counters",
   "cubes",
-  "plates",
-  "clock"
+  "plates"
  ],
  "materials": [
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 20,
-   "class_total": 220,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Deal 20 counters onto 2 plates.",
+   "example": "Make 100 minutes: 10 rods.",
    "sources": [
-    "Warm-up 3",
+    "Warm-up 1",
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
     "You Do (slide 17)",
-    "3 · ★★★"
+    "2 · ★★",
+    "3 · ★★★",
+    "... 2 more"
    ]
   },
   {
-   "id": "word_cards",
-   "item": "Word or picture cards",
-   "amount": "1 set per student (11 for the class with the teacher set)",
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 59 with 5 rods and 9 cubes.",
+   "sources": [
+    "I Do (slide 9)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★★",
+    "3 · ★★★",
+    "You Do (slide 21)",
+    "... 1 more"
+   ]
+  },
+  {
+   "id": "clock",
+   "item": "Geared or paper clock",
+   "amount": "1 clock per student (11 for the class with the teacher set)",
    "per": "student",
    "per_amount": 1,
    "class_total": 11,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Lay out 3 day cards: 24 hours each.",
+   "example": "Set a geared clock to 4:00.",
    "sources": [
-    "You Do (slide 25)"
+    "Warm-up 2",
+    "Check 7",
+    "We Do (slide 11)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -56,17 +90,13 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Watch a timer run for 1 minute.",
+   "example": "Run a 1 minute timer.",
    "sources": [
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
-    "We Do (slide 11)",
-    "We Do (slide 13)",
-    "You Do (slide 15)",
-    "1 · ★",
     "Exit 1",
-    "... 1 more"
+    "Support line (Student sheet note)"
    ]
   },
   {
@@ -85,18 +115,18 @@
    ]
   },
   {
-   "id": "base10_rods",
-   "item": "Base 10 rods (tens)",
-   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 20,
+   "class_total": 220,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Lay out 6 rods, then 3 more.",
+   "example": "Deal 20 counters onto 2 plates.",
    "sources": [
-    "Warm-up 1"
+    "Warm-up 3"
    ]
   },
   {
@@ -127,22 +157,6 @@
    "example": "Deal 20 counters onto 2 plates.",
    "sources": [
     "Warm-up 3"
-   ]
-  },
-  {
-   "id": "clock",
-   "item": "Geared or paper clock",
-   "amount": "1 clock per student (11 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Set a geared clock to 4:00.",
-   "sources": [
-    "Warm-up 2",
-    "Support line (Student sheet note)"
    ]
   }
  ],

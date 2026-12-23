@@ -14,7 +14,64 @@
    "1 and itself.",
    "23 is prime."
   ],
-  "answer": "23 is prime."
+  "answer": "23 is prime.",
+  "pic": {
+   "fp": "1hjzcoh",
+   "see": [
+    [
+     "Put 21 dots and 27 dots in equal rows. Each one makes 3 full rows.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 9
+      }
+     ]
+    ],
+    [
+     "Try 23 dots in 2 rows and in 3 rows. A row is not full.",
+     [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 12,
+       "on": 23
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 8,
+       "on": 23
+      }
+     ]
+    ],
+    [
+     "So circle the number that makes only 1 full row. It is prime.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "21",
+        "3 rows of 7"
+       ],
+       [
+        "23",
+        "?"
+       ],
+       [
+        "27",
+        "3 rows of 9"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We find: 4 m = ? cm.",
@@ -105,5 +162,1095 @@
    "55 × 6 = 330."
   ],
   "answer": "55 × 6 = 330."
+ },
+ "pre-1": {
+  "goal": "We decide: do we use +, −, × or ÷?",
+  "steps": [
+   "Each box holds 6 eggs. There are 4 boxes.",
+   "These are 4 equal groups of 6.",
+   "So multiply equal groups: use ×. 4 × 6 = 24 eggs."
+  ],
+  "why": "We multiply to find the total of equal groups.",
+  "say": [
+   "4 groups of 6.",
+   "Equal groups: multiply."
+  ],
+  "answer": "×. 4 × 6 = 24 eggs.",
+  "pic": {
+   "fp": "190zfwx",
+   "see": [
+    [
+     "Read the story two times. Circle 6 eggs in each box and 4 boxes.",
+     {
+      "k": "story",
+      "nums": [
+       "6 eggs in each box",
+       "4 boxes"
+      ],
+      "q": "How many eggs?"
+     }
+    ],
+    [
+     "Draw 4 boxes. Put 6 eggs in each box. The groups are equal.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 6,
+      "names": "box",
+      "c": "o"
+     }
+    ],
+    [
+     "So choose the sign for 4 equal groups of 6. Then find how many eggs.",
+     [
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 6,
+       "names": "box",
+       "c": "o"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "4 _ 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many candies are left.",
+  "steps": [
+   "The friends eat 9 bags, not 9 candies.",
+   "Bags left: 16 − 9 = 7.",
+   "Each bag has 12 candies. Multiply 7 by 12.",
+   "So 7 × 12 = 84. 84 candies are left."
+  ],
+  "why": "First we find the bags that are left. Then we find the candies in them.",
+  "say": [
+   "7 bags are left.",
+   "Each bag has 12 candies."
+  ],
+  "answer": "84 candies are left.",
+  "pic": {
+   "fp": "vo28sa",
+   "make": [
+    [
+     "Take 16 cubes. 1 cube is 1 bag of 12 candies.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 8,
+      "as": "cube"
+     }
+    ],
+    [
+     "The friends eat 9 bags. Take 9 cubes away. 7 bags are left.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 8,
+      "as": "cube",
+      "xo": 9
+     }
+    ],
+    [
+     "Write 12 on each bag that is left. Count in 12s to find the candies.",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 1,
+      "as": "txt",
+      "t": "12"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 12 candies, 16 bags and 9 bags.",
+     {
+      "k": "story",
+      "nums": [
+       "12 candies in a bag",
+       "16 bags",
+       "9 bags eaten"
+      ],
+      "q": "How many candies are left?"
+     }
+    ],
+    [
+     "Draw a bar for the 16 bags. The friends eat bags, not candies.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 bags",
+        "n": [
+         16,
+         1,
+         "",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cross out 9 bags. 16 − 9 = 7 bags are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "16 bags",
+        "n": [
+         16,
+         1,
+         "",
+         "o"
+        ],
+        "gone": 9,
+        "under": [
+         [
+          0,
+          6,
+          "7 bags left"
+         ],
+         [
+          7,
+          15,
+          "9 bags eaten"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each bag has 12 candies. 7 × 12: 7 × 10 = 70 and 7 × 2 = 14.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       2
+      ],
+      "h": [
+       7
+      ],
+      "cells": [
+       [
+        "70",
+        "14"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write how many candies are left.",
+     [
+      {
+       "k": "area",
+       "w": [
+        10,
+        2
+       ],
+       "h": [
+        7
+       ],
+       "cells": [
+        [
+         "70",
+         "14"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "70 + 14 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how much Saad pays.",
+  "steps": [
+   "Apples: 6 × 2 = 12. They cost QR 12.",
+   "Bananas: 5 × 1 = 5. They cost QR 5.",
+   "Put the 2 costs together.",
+   "So 12 + 5 = 17. Saad pays QR 17."
+  ],
+  "why": "First find the cost of each fruit. Then add the costs.",
+  "say": [
+   "6 apples cost QR 12.",
+   "5 bananas cost QR 5."
+  ],
+  "answer": "Saad pays QR 17.",
+  "pic": {
+   "fp": "aq9rzl",
+   "make": [
+    [
+     "Make 6 groups for the 6 apples. Put QR 2 in each group: 2, 4, 6, 8, 10, 12.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 1,
+      "as": "txt",
+      "t": "QR 2",
+      "names": "apple"
+     }
+    ],
+    [
+     "Make 5 groups for the 5 bananas. Put QR 1 in each group. That is QR 5.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 1,
+      "as": "txt",
+      "t": "QR 1",
+      "names": "banana"
+     }
+    ],
+    [
+     "Exchange the money for notes: QR 12 and QR 5. Put it all together. Count it.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 1",
+       "QR 1",
+       "QR 5"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 2, QR 1, 6 apples and 5 bananas.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 2",
+       "QR 1",
+       "6 apples",
+       "5 bananas"
+      ],
+      "q": "How much does Saad pay?"
+     }
+    ],
+    [
+     "Draw the apples: 6 parts of QR 2. 6 × 2 = 12.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "apples",
+        "n": [
+         6,
+         2,
+         "2",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "QR 12"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the bananas: 5 parts of QR 1. 5 × 1 = 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "apples",
+        "n": [
+         6,
+         2,
+         "2",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "QR 12"
+         ]
+        ]
+       },
+       {
+        "lab": "bananas",
+        "n": [
+         5,
+         1,
+         "1",
+         "y"
+        ],
+        "under": [
+         [
+          0,
+          4,
+          "QR 5"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 2 parts in one bar. We need the whole bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "?",
+        "parts": [
+         [
+          12,
+          "apples: 12",
+          "o"
+         ],
+         [
+          5,
+          "bananas: 5",
+          "y"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 costs. Write how much Saad pays.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "?",
+         "parts": [
+          [
+           12,
+           "apples: 12",
+           "o"
+          ],
+          [
+           5,
+           "bananas: 5",
+           "y"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "12 + 5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many marbles each person gets.",
+  "steps": [
+   "All the marbles: 3 × 123 = 369.",
+   "Count the people: 1 + 8 = 9. Noor plays too.",
+   "Share the marbles equally between 9 people.",
+   "So 369 ÷ 9 = 41. Each person gets 41 marbles."
+  ],
+  "why": "Noor shares too, and we divide by 9, not by 8.",
+  "say": [
+   "There are 369 marbles.",
+   "Noor and 8 friends: 9 people."
+  ],
+  "answer": "Each person gets 41 marbles.",
+  "pic": {
+   "fp": "4dgwfr",
+   "make": [
+    [
+     "Make 123 with counters for each bag. Make 3 bags.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "T": 2,
+        "O": 3
+       },
+       {
+        "H": 1,
+        "T": 2,
+        "O": 3
+       },
+       {
+        "H": 1,
+        "T": 2,
+        "O": 3
+       }
+      ]
+     }
+    ],
+    [
+     "Put the 3 bags together: 3 hundreds, 6 tens and 9 ones. That is 369.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 6,
+        "O": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Put out a plate for each person: Noor and 8 friends. That is 9 plates.",
+     {
+      "k": "grp",
+      "n": 9,
+      "each": 0,
+      "names": [
+       "Noor",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend"
+      ]
+     }
+    ],
+    [
+     "Exchange the 3 hundreds for 30 tens. Share 36 tens and 9 ones onto the 9 plates.",
+     {
+      "k": "grp",
+      "n": 9,
+      "each": 1,
+      "as": "txt",
+      "t": "?",
+      "names": [
+       "Noor",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend",
+       "friend"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 8 friends and 3 bags of 123.",
+     {
+      "k": "story",
+      "nums": [
+       "Noor",
+       "8 friends",
+       "3 bags of 123"
+      ],
+      "q": "How many does each person get?"
+     }
+    ],
+    [
+     "Draw the 3 bags. 3 × 123 = 369 marbles.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "369",
+        "n": [
+         3,
+         123,
+         "123",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Count the people. Noor plays too: 1 + 8 = 9.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "9 people",
+        "parts": [
+         [
+          1,
+          "Noor",
+          "p"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ],
+         [
+          1,
+          "friend",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the 369 marbles again. Cut the bar into 9 equal parts.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "369",
+        "n": [
+         9,
+         41,
+         "",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So share 369 into 9 parts. Write how many each person gets.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "369",
+         "n": [
+          9,
+          41,
+          [
+           "?",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           ""
+          ],
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "369 ÷ 9 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: how many more stickers Book B holds.",
+  "steps": [
+   "Book A, 1 page: 5 × 12 = 60.",
+   "Book A, 6 pages: 60 × 6 = 360.",
+   "Book B, 1 page: 9 × 16 = 144.",
+   "Book B, 8 pages: 144 × 8 = 1,152.",
+   "So 1,152 − 360 = 792. Book B holds 792 more stickers."
+  ],
+  "why": "First find the total for each book. Then compare the totals.",
+  "say": [
+   "Book A holds 360 stickers.",
+   "Book B holds 1,152 stickers.",
+   "How many more: subtract."
+  ],
+  "answer": "Book B holds 792 more stickers.",
+  "pic": {
+   "fp": "h0i327",
+   "make": [
+    [
+     "Make 1 page of Book A: 5 columns and 12 rows. 5 × 12 = 60 stickers.",
+     {
+      "k": "arr",
+      "r": 12,
+      "c": 5,
+      "as": "sq",
+      "top": "5",
+      "side": "12",
+      "c1": "o"
+     }
+    ],
+    [
+     "Make 1 page of Book B: 9 columns and 16 rows. 9 × 16 = 144 stickers.",
+     {
+      "k": "arr",
+      "r": 16,
+      "c": 9,
+      "as": "sq",
+      "top": "9",
+      "side": "16",
+      "c1": "g"
+     }
+    ],
+    [
+     "Put out 6 pages for Book A. 6 × 60 = 360.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 1,
+      "as": "txt",
+      "t": "60",
+      "names": "A page"
+     }
+    ],
+    [
+     "Put out 8 pages for Book B. 8 × 144 = 1,152. How many more is that?",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "144",
+      "names": "B page"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle the numbers for Book A and for Book B.",
+     {
+      "k": "story",
+      "nums": [
+       "A: 6 pages of 5 × 12",
+       "B: 8 pages of 9 × 16"
+      ],
+      "q": "How many more stickers does B hold?"
+     }
+    ],
+    [
+     "Book A: 1 page is 5 × 12 = 60. Draw 6 pages: 6 × 60 = 360.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "n": [
+         6,
+         60,
+         "60",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "360"
+         ]
+        ]
+       },
+       {
+        "lab": "B",
+        "parts": [
+         [
+          1152,
+          "",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Book B: 1 page is 9 × 16 = 144. Draw 8 pages: 8 × 144 = 1,152.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "n": [
+         6,
+         60,
+         "60",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          5,
+          "360"
+         ]
+        ]
+       },
+       {
+        "lab": "B",
+        "n": [
+         8,
+         144,
+         "144",
+         "g"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "1,152"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Compare the 2 bars. The part that is missing in A is how many more B holds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "parts": [
+         [
+          360,
+          "360",
+          "o"
+         ],
+         [
+          792,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       },
+       {
+        "lab": "B",
+        "parts": [
+         [
+          1152,
+          "1,152",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So subtract to find the missing part.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "A",
+         "parts": [
+          [
+           360,
+           "360",
+           "o"
+          ],
+          [
+           792,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        },
+        {
+         "lab": "B",
+         "parts": [
+          [
+           1152,
+           "1,152",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1,152 − 360 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-9": {
+  "goal": "We find: which packs are cheaper, and how much cheaper.",
+  "steps": [
+   "Packs of 6: 268 ÷ 6 = 44 r 4. We need 45 packs.",
+   "45 × 4 = 180. They cost QR 180.",
+   "Packs of 9: 268 ÷ 9 = 29 r 7. We need 30 packs.",
+   "30 × 5 = 150. They cost QR 150.",
+   "So circle packs of 9. 180 − 150 = 30. They are QR 30 cheaper."
+  ],
+  "why": "Every child needs a bottle. The children left over need 1 more pack.",
+  "say": [
+   "Every child needs a bottle.",
+   "Get 1 more pack.",
+   "Then compare the costs."
+  ],
+  "answer": "Packs of 9 are QR 30 cheaper.",
+  "pic": {
+   "fp": "eupm57",
+   "make": [
+    [
+     "Look at the packs. A pack of 6 costs QR 4. A pack of 9 costs QR 5.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": [
+       6,
+       9
+      ],
+      "as": "cube",
+      "names": [
+       "QR 4",
+       "QR 5"
+      ],
+      "c": "b"
+     }
+    ],
+    [
+     "44 packs of 6 hold 264 bottles. 4 children still need water. Get pack 45.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 6,
+      "as": "cube",
+      "on": 4,
+      "top": "pack 45: 4 children"
+     }
+    ],
+    [
+     "29 packs of 9 hold 261 bottles. 7 children still need water. Get pack 30.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 9,
+      "as": "cube",
+      "on": 7,
+      "top": "pack 30: 7 children"
+     }
+    ],
+    [
+     "Pay for the packs: 45 × QR 4 = QR 180 and 30 × QR 5 = QR 150. Compare the money.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 100",
+        "QR 50",
+        "QR 10",
+        "QR 10",
+        "QR 10"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 100",
+        "QR 50"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 268 children and the 2 packs.",
+     {
+      "k": "story",
+      "nums": [
+       "268 children",
+       "pack of 6: QR 4",
+       "pack of 9: QR 5"
+      ],
+      "q": "Which packs are cheaper? How much cheaper?"
+     }
+    ],
+    [
+     "268 ÷ 6 = 44 r 4. The 4 children need water too: 44 + 1 = 45 packs.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "",
+       "packs of 6",
+       "packs of 9"
+      ],
+      "rows": [
+       [
+        "cost of 1 pack",
+        "QR 4",
+        "QR 5"
+       ],
+       [
+        "packs we need",
+        "45",
+        ""
+       ],
+       [
+        "cost",
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "268 ÷ 9 = 29 r 7. The 7 children need water too: 29 + 1 = 30 packs.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "",
+       "packs of 6",
+       "packs of 9"
+      ],
+      "rows": [
+       [
+        "cost of 1 pack",
+        "QR 4",
+        "QR 5"
+       ],
+       [
+        "packs we need",
+        "45",
+        "30"
+       ],
+       [
+        "cost",
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find each cost: 45 × 4 = 180 and 30 × 5 = 150.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "",
+       "packs of 6",
+       "packs of 9"
+      ],
+      "rows": [
+       [
+        "cost of 1 pack",
+        "QR 4",
+        "QR 5"
+       ],
+       [
+        "packs we need",
+        "45",
+        "30"
+       ],
+       [
+        "cost",
+        "QR 180",
+        "QR 150"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the cheaper packs. Subtract to find how much cheaper.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "packs of 6",
+        "parts": [
+         [
+          180,
+          "QR 180",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "packs of 9",
+        "parts": [
+         [
+          150,
+          "QR 150",
+          "g"
+         ],
+         [
+          30,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

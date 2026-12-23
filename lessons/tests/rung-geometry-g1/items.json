@@ -279,13 +279,18 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Mark each side. Count the sides. Write the name.",
-       "form_prompt": "Mark each side. Count the sides. Write the name. It has ___ sides. It is a ________.",
+       "form_prompt": "Mark each side. Count the sides. Write the name. It has (a) ___ sides. It is a (b) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "5",
+       "answer": "5; pentagon",
        "accept": [
-        "5"
+        "5; pentagon",
+        "5, pentagon",
+        "5; a pentagon",
+        "5, a pentagon",
+        "five; pentagon",
+        "five, pentagon"
        ],
        "paper_answer": "It has 5 sides",
        "answer_full": "It has 5 sides. It is a pentagon.",
@@ -319,13 +324,20 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Kim says it is a square. Circle Yes or No.",
-       "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+       "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "No; 6; hexagon",
        "accept": [
-        "6"
+        "No; 6; hexagon",
+        "No, 6, hexagon",
+        "no; 6; hexagon",
+        "no, 6, hexagon",
+        "No; 6; a hexagon",
+        "No, 6, a hexagon",
+        "no; 6; a hexagon",
+        "no, 6, a hexagon"
        ],
        "paper_answer": "No",
        "answer_full": "No. It has 6 sides. It is a hexagon.",
@@ -584,10 +596,9 @@
         "C",
         "D"
        ],
-       "answer": "D, the cone",
+       "answer": "D",
        "accept": [
-        "D, the cone",
-        "d, the cone"
+        "D"
        ],
        "paper_answer": "D, the cone",
        "answer_full": "D, the cone",
@@ -756,13 +767,26 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. A ________ has ___ sides.",
+       "form_prompt": "Count the sides. Write the name. A (a) ___ has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "square; 4",
        "accept": [
-        "4"
+        "square; 4",
+        "square, 4",
+        "a square; 4",
+        "a square, 4",
+        "square; four",
+        "square, four",
+        "rhombus; 4",
+        "rhombus, 4",
+        "a rhombus; 4",
+        "a rhombus, 4",
+        "rhombus; four",
+        "rhombus, four",
+        "A square has 4 sides",
+        "A rhombus has 4 sides"
        ],
        "paper_answer": "A square has 4 sides",
        "answer_full": "A square has 4 sides.",
@@ -837,13 +861,18 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices. Write the name.",
-       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
+       "form_prompt": "Count the vertices. Write the name. A (a) ___ has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "square; 4",
        "accept": [
-        "4"
+        "square; 4",
+        "Square; 4",
+        "rhombus; 4",
+        "square, 4",
+        "Square, 4",
+        "rhombus, 4"
        ],
        "paper_answer": "A square has 4 vertices",
        "answer_full": "A square has 4 vertices.",
@@ -965,10 +994,9 @@
         "B",
         "C"
        ],
-       "answer": "C, the sphere",
+       "answer": "C",
        "accept": [
-        "C, the sphere",
-        "c, the sphere"
+        "C"
        ],
        "paper_answer": "C, the sphere",
        "answer_full": "C, the sphere",
@@ -1011,10 +1039,10 @@
         "C",
         "D"
        ],
-       "answer": "A",
+       "answer": "A; C",
        "accept": [
         "A",
-        "a"
+        "C"
        ],
        "paper_answer": "A",
        "answer_full": "A (cylinder) and C (cone)",
@@ -1037,7 +1065,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 4,
-       "step": "g1-sort-3d-shapes"
+       "step": "g1-sort-3d-shapes",
+       "multi": true
       },
       {
        "id": "RUNG_geometry_G1-rung-post-9",
@@ -1142,13 +1171,16 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Count the sides. Write the name.",
-       "form_prompt": "Count the sides. Write the name. A ________ has ___ sides.",
+       "form_prompt": "Count the sides. Write the name. A (a) ___ has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon; 6",
        "accept": [
-        "6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon, 6",
+        "Hexagon, 6"
        ],
        "paper_answer": "A hexagon has 6 sides",
        "answer_full": "A hexagon has 6 sides.",
@@ -1182,13 +1214,16 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Amal says it is a triangle. Circle Yes or No.",
-       "form_prompt": "Amal says it is a triangle. Circle Yes or No. Yes No It has ___ sides.",
+       "form_prompt": "Amal says it is a triangle. Is Amal right? Type yes or no. (a) ___ It has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "No; 4",
        "accept": [
-        "3"
+        "No; 4",
+        "no; 4",
+        "No, 4",
+        "no, 4"
        ],
        "paper_answer": "No",
        "answer_full": "No. It has 4 sides. A triangle has 3 sides.",
@@ -1222,13 +1257,16 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Count the vertices. Write the name.",
-       "form_prompt": "Count the vertices. Write the name. A ________ has ___ vertices.",
+       "form_prompt": "Count the vertices. Write the name. A (a) ___ has (b) ___ vertices. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "hexagon; 6",
        "accept": [
-        "6"
+        "hexagon; 6",
+        "Hexagon; 6",
+        "hexagon, 6",
+        "Hexagon, 6"
        ],
        "paper_answer": "A hexagon has 6 vertices",
        "answer_full": "A hexagon has 6 vertices.",
@@ -1302,16 +1340,16 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Write the sorting rule.",
-       "form_prompt": "Write the sorting rule.",
-       "form": "as on paper",
-       "kind": "text",
+       "form_prompt": "Write the sorting rule. ___ and ___ (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "squares and circles",
+       "answer": "1",
        "accept": [
-        "squares and circles"
+        "1"
        ],
-       "paper_answer": "squares and circles",
-       "answer_full": "squares and circles",
+       "paper_answer": "squares and circles (or: 4 sides and 0 sides)",
+       "answer_full": "squares and circles (or: 4 sides and 0 sides)",
        "points": 1,
        "help": "Say: \"Write the sorting rule.\" Point to the picture. Read the answer line: \"blankblank__ and blankblank__\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write the sorting rule.\" Point to the picture. Read the answer line: \"blankblank__ and blankblank__\". Do not read out numbers that are only in the picture.",
@@ -1342,13 +1380,16 @@
        "review": false,
        "ccss_label": "1.G.A.1",
        "prompt": "Kay sorted these. Is Kay right? Circle.",
-       "form_prompt": "Kay sorted these. Is Kay right? Circle. Yes No One shape has ___ sides.",
+       "form_prompt": "Kay sorted these. Is Kay right? Type Yes or No: (a) ___ One shape has (b) ___ sides. Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "3",
+       "answer": "No; 4",
        "accept": [
-        "3"
+        "No; 4",
+        "no; 4",
+        "No, 4",
+        "no, 4"
        ],
        "paper_answer": "No",
        "answer_full": "No. The kite has 4 sides, so it is not in the 3 sides group.",
@@ -1508,8 +1549,8 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.2",
-       "prompt": "Count the triangles in the square.",
-       "form_prompt": "Count the triangles in the square.",
+       "prompt": "Count the small triangles in the square.",
+       "form_prompt": "Count the small triangles in the square.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],

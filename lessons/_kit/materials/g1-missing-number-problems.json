@@ -9,8 +9,7 @@
   "base10_units",
   "cubes",
   "ten_frames",
-  "part_whole_mat",
-  "coins_notes"
+  "part_whole_mat"
  ],
  "materials": [
   {
@@ -28,6 +27,8 @@
     "Warm-up 1",
     "Check 6",
     "I Do (slide 8)",
+    "You Do (slide 14)",
+    "You Do (slide 15)",
     "1 · ★",
     "2 · ★★",
     "Support line (Student sheet note)"
@@ -49,11 +50,11 @@
     "Warm-up 3",
     "Warm-up 4",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
+    "You Do (slide 16)",
     "3 · ★★★",
     "Exit 2",
-    "... 3 more"
+    "... 2 more"
    ]
   },
   {
@@ -71,12 +72,12 @@
     "Warm-up 2",
     "Warm-up 4",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "We Do (slide 13)",
+    "You Do (slide 16)",
     "3 · ★★★",
     "Exit 2",
-    "You Do (slide 17)",
-    "... 2 more"
+    "You Do (slide 20)",
+    "... 1 more"
    ]
   },
   {
@@ -89,7 +90,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 9 cubes. Split them into 5 and 4.",
+   "example": "Take 9 cubes.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -98,8 +99,8 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "3 · ★★★",
-    "... 5 more"
+    "You Do (slide 16)",
+    "... 6 more"
    ]
   },
   {
@@ -116,6 +117,7 @@
    "sources": [
     "Warm-up 1",
     "Check 6",
+    "You Do (slide 15)",
     "2 · ★★",
     "Support line (Student sheet note)"
    ]
@@ -133,21 +135,6 @@
    "example": "Ten frames, counters and part-whole mats.",
    "sources": [
     "Support line (Student sheet note)"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Build 28 dh and 43 dh with 10 dh and 1 dh coins: 71 dh.",
-   "sources": [
-    "You Do (slide 20)"
    ]
   }
  ],

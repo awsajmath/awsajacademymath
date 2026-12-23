@@ -191,5 +191,20 @@
   ],
   "answer": "QR 16",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers."
+ },
+ "warm-3": {
+  "goal": "We find: 58 + 36 = ?",
+  "steps": [
+   "Add the tens: 50 + 30 = 80.",
+   "Add the ones: 8 + 6 = 14.",
+   "Put them together: 80 + 14 = 94.",
+   "So 58 + 36 = 94."
+  ],
+  "why": "Add tens to tens and ones to ones.",
+  "say": [
+   "Add the tens.",
+   "58 + 36 = 94."
+  ],
+  "answer": "58 + 36 = 94."
  }
 }

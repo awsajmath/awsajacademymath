@@ -157,5 +157,67 @@
    "3 1/6 = 19/6."
   ],
   "answer": "3 1/6 = 19/6."
+ },
+ "pre-1": {
+  "goal": "We find: 9, 12, ?",
+  "steps": [
+   "9 to 12 is 3 more.",
+   "Every number goes up 3.",
+   "12 and 3 more is 15.",
+   "So the missing number is 15."
+  ],
+  "why": "We count on in 3s. Every jump is the same size.",
+  "say": [
+   "Count on in 3s.",
+   "9, 12, 15."
+  ],
+  "answer": "The missing number is 15."
+ },
+ "pre-2": {
+  "goal": "We find: which one is the mixed number.",
+  "steps": [
+   "7/4 is one fraction. It counts only fourths.",
+   "1 3/4 has a whole number, 1, and a fraction, 3/4.",
+   "So 1 3/4 is the mixed number."
+  ],
+  "why": "A mixed number has a whole number and a fraction.",
+  "say": [
+   "A whole and a fraction.",
+   "1 3/4 is a mixed number."
+  ],
+  "answer": "The mixed number is 1 3/4."
+ },
+ "youdo-5": {
+  "goal": "We find: the improper fraction equal to 5 2/3.",
+  "steps": [
+   "1 whole is 3 thirds.",
+   "5 wholes: 5 × 3 = 15 thirds.",
+   "Add 2 more thirds: 15 + 2 = 17 thirds.",
+   "So 5 2/3 = 17/3. Circle 17/3."
+  ],
+  "why": "15 thirds make 5 wholes, and 2 thirds more is 17 thirds.",
+  "say": [
+   "5 × 3 = 15.",
+   "15 + 2 = 17.",
+   "5 2/3 is 17 thirds."
+  ],
+  "answer": "5 2/3 = 17/3."
+ },
+ "youdo-7": {
+  "goal": "We find: an improper fraction between 3 5/7 and 5 2/7.",
+  "steps": [
+   "3 5/7: 3 × 7 = 21. 21 + 5 = 26. It is 26/7.",
+   "5 2/7: 5 × 7 = 35. 35 + 2 = 37. It is 37/7.",
+   "Choose a numerator more than 26 and less than 37.",
+   "30 is more than 26 and less than 37.",
+   "So 30/7 works. Any numerator from 27 to 36 works."
+  ],
+  "why": "26/7 < 30/7 and 30/7 < 37/7.",
+  "say": [
+   "Change both to sevenths.",
+   "26 sevenths and 37 sevenths.",
+   "30 sevenths is between."
+  ],
+  "answer": "3 5/7 = 26/7 and 5 2/7 = 37/7. 30/7 is between them. Any from 27/7 to 36/7 works."
  }
 }

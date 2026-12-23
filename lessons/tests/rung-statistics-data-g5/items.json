@@ -1016,17 +1016,17 @@
        "review": false,
        "ccss_label": "5.G.A.2",
        "prompt": "Find how much the plant grew from week 1 to week 4.",
-       "form_prompt": "Find how much the plant grew from week 1 to week 4. (a) ___ − (b) ___ = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Look at the graph. Find how much the plant grew from week 1 to week 4. (a) ___ − (b) ___ = (c) ___ cm. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 4; 5",
+       "answer": "12; 4; 8",
        "accept": [
-        "9; 4; 5",
-        "9, 4, 5"
+        "12; 4; 8",
+        "12, 4, 8"
        ],
-       "paper_answer": "9 − 4 = 5",
-       "answer_full": "9 − 4 = 5",
+       "paper_answer": "12 − 4 = 8 cm",
+       "answer_full": "12 − 4 = 8 cm",
        "points": 1,
        "help": "Say: \"Find how much the plant grew from week 1 to week 4.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Find how much the plant grew from week 1 to week 4.\" Point to the picture. Read the answer line: \"blank − blank = blank cm\". Do not read out numbers that are only in the picture.",

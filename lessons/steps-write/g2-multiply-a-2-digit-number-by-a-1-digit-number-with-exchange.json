@@ -290,17 +290,46 @@
  "warm-0": {
   "goal": "We find: 45 + 8.",
   "steps": [
-   "Start at 45. 45 needs 5 to make 50.",
-   "8 is 5 and 3. Jump 5 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "45 needs 5 to make 50.",
+   "8 is 5 and 3.",
+   "Start at 45. Jump 5 to 50.",
+   "Then jump 3 more.",
    "So 45 + 8 = 53."
   ],
-  "why": "We made the next ten first: 45 + 5 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "45 needs 5 to make 50.",
    "8 is 5 and 3.",
-   "50 + 3 = 53."
+   "45 + 8 = 53."
   ],
   "answer": "45 + 8 = 53."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 30 = ?",
+  "steps": [
+   "30 is 3 tens.",
+   "4 × 3 = 12. That is 12 tens.",
+   "So 4 × 30 = 120."
+  ],
+  "why": "The fact is the same, but we count tens.",
+  "say": [
+   "4 groups of 30.",
+   "4 × 30 = 120."
+  ],
+  "answer": "4 × 30 = 120."
+ },
+ "youdo-6": {
+  "goal": "We find: 22 × ? = 88",
+  "steps": [
+   "22 is in every group. How many groups make 88?",
+   "Count in 22s: 22, 44, 66, 88. That is 4 groups.",
+   "So 22 × 4 = 88."
+  ],
+  "why": "4 groups of 22 make 88.",
+  "say": [
+   "The missing number is 4.",
+   "22 × 4 = 88."
+  ],
+  "answer": "22 × 4 = 88."
  }
 }

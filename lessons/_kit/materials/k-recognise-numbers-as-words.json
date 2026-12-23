@@ -21,7 +21,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Find seven on the grid. Put 7 counters out.",
+   "example": "Put out 10 counters in a row under them.",
    "sources": [
     "Check 5",
     "Check 7",
@@ -31,7 +31,7 @@
     "We Do (slide 11)",
     "We Do (slide 12)",
     "We Do (slide 13)",
-    "... 12 more"
+    "... 11 more"
    ]
   },
   {
@@ -44,13 +44,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers of 6, 7, ___, 9 cubes.",
+   "example": "Put 7 cubes out.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
     "Warm-up 4",
     "You Do (slide 21)",
-    "You Do (slide 23)"
+    "You Do (slide 23)",
+    "You Do (slide 26)"
    ]
   },
   {
@@ -63,10 +64,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 6 counters on a ten frame.",
+   "example": "Copy the counters on the slide onto a ten frame.",
    "sources": [
     "Check 5",
+    "I Do (slide 8)",
     "I Do (slide 9)",
+    "We Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
     "We Do (slide 13)",
     "You Do (slide 20)"
    ]
@@ -108,8 +113,10 @@
     "We Do (slide 10)",
     "We Do (slide 11)",
     "You Do (slide 22)",
+    "You Do (slide 24)",
     "You Do (slide 26)",
-    "Support line (Student sheet note)"
+    "You Do (slide 27)",
+    "... 1 more"
    ]
   }
  ],

@@ -4,12 +4,30 @@
  "grade": "G2",
  "class_size": 10,
  "manipulatives": [
+  "base10_rods",
   "ruler",
   "meter_stick",
   "counters",
   "ten_frames"
  ],
  "materials": [
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Lay base 10 rods along a meter stick, end to end.",
+   "sources": [
+    "Check 6",
+    "You Do (slide 18)",
+    "4 · ★★"
+   ]
+  },
   {
    "id": "ruler",
    "item": "Ruler (cm)",
@@ -20,17 +38,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Add a 31 cm ruler on top: 131 cm. Omar is taller.",
+   "example": "Look at 1 cm on a ruler.",
    "sources": [
     "Check 5",
-    "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "... 9 more"
    ]
   },
   {
@@ -43,17 +61,17 @@
    "type": "real",
    "print_instead": "paper meter strip (4 joined 25 cm strips)",
    "used_in": "lesson",
-   "example": "Lay 10 rulers of 10 cm along a meter stick.",
+   "example": "Lay 3 meter sticks end to end: 3 m.",
    "sources": [
     "Check 6",
     "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "We Do (slide 12)",
     "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 11 more"
+    "You Do (slide 18)",
+    "You Do (slide 19)",
+    "... 7 more"
    ]
   },
   {
@@ -82,7 +100,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Fill a ten frame and 6 more: 16.",
+   "example": "Fill a ten frame and put 6 more: 16.",
    "sources": [
     "Warm-up 1"
    ]

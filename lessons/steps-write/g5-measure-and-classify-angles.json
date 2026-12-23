@@ -145,17 +145,18 @@
  "ido-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, then 5 small marks: 35.",
-   "So the angle is 35°, not 145°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
+   "So the angle is 35°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 35°."
   ],
   "answer": "The angle is 35°."
@@ -163,17 +164,18 @@
  "wedo-0": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 120, then 5 small marks: 125.",
-   "So the angle is 125°, not 55°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the angle is 125°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 125°."
   ],
   "answer": "The angle is 125°."
@@ -181,17 +183,17 @@
  "youdo-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, 40, 50, 60.",
-   "So the angle is 60°, not 120°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
+   "So the angle is 60°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 60°."
   ],
   "answer": "The angle is 60°."
@@ -199,17 +201,17 @@
  "youdo-3": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is bigger than a square corner: obtuse, more than 90°.",
-   "Count up in 10s along that scale to 150.",
-   "So the angle is 150°, not 30°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+   "So the angle is 150°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Obtuse: more than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is obtuse: more than 90°.",
    "The angle is 150°."
   ],
   "answer": "The angle is 150°."
@@ -217,17 +219,17 @@
  "exit-1": {
   "goal": "We find: the size of the angle in degrees.",
   "steps": [
-   "Put the middle of the protractor on the vertex. Line up 0 with one arm.",
-   "The 0 on the arm is on the right. Use the scale that starts there.",
-   "The angle is smaller than a square corner: acute, less than 90°.",
-   "Count up in 10s: 10, 20, 30, 40.",
-   "So the angle is 40°, not 140°."
+   "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+   "Find the 0 on the right. Use the scale that starts at that 0.",
+   "Count up in 10s along that scale to the other arm.",
+   "Check: the angle is smaller than a square corner: acute. The number is less than 90.",
+   "So the angle is 40°."
   ],
-  "why": "We read the scale that starts at 0 on the arm. Acute or obtuse tells us we used the right scale.",
+  "why": "We read the scale that starts at the 0 on the arm. Acute tells us we used the right scale.",
   "say": [
-   "Middle on the vertex.",
-   "Start at the 0 on the arm.",
-   "Acute: less than 90°.",
+   "I start at the 0.",
+   "I count up in 10s.",
+   "It is acute: less than 90°.",
    "The angle is 40°."
   ],
   "answer": "The angle is 40°."
@@ -235,18 +237,19 @@
  "youdo-5": {
   "goal": "We find: how to draw a 65° angle at the dot.",
   "steps": [
-   "Draw a line. Put the protractor's middle on the dot at the left end.",
+   "Draw a line with a ruler. Mark a dot at the left end. Put the protractor's middle on it.",
    "Lay its 0 line along the line. Find the 0 on the right.",
-   "Count up that scale in 10s to 60, then 5 more to 65. Mark 65.",
-   "65° is less than 90°: the angle is smaller than a square corner.",
-   "So join the dot to the mark with a ruler: a 65° angle."
+   "Use the scale that starts at that 0. Count up in 10s to 60, then 5 more to 65. Mark 65.",
+   "Take the protractor away. Join the dot to the mark with a ruler.",
+   "Check: 65° is less than 90°. It is smaller than a square corner: acute.",
+   "So it is a 65° angle. Write 65° on it."
   ],
-  "why": "The scale that starts at 0 on the line counts the turn from the line, so the mark is at the right size.",
+  "why": "The scale that starts at the 0 on the line counts the turn from the line. The mark is at the right size.",
   "say": [
    "Middle on the dot.",
    "0 line along the line.",
-   "Count from that 0 to 65.",
-   "Join the dot to the mark."
+   "I count from that 0 to 65.",
+   "I join the dot to the mark."
   ],
   "answer": "Mark 65 on the scale that starts at the 0 on the line (the 0 on the right), then join the dot to the mark: an acute angle of 65°."
  },
@@ -330,5 +333,209 @@
   ],
   "answer": "Obtuse. 122° is more than 90°.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card."
+ },
+ "youdo-7": {
+  "goal": "We find: why Mo is wrong.",
+  "steps": [
+   "An acute angle is smaller than a square corner.",
+   "A 140° angle is bigger than a square corner. It cannot be acute.",
+   "A protractor has 2 rows of numbers. At this line one says 140 and the other says 40.",
+   "Use the row that starts at 0 on the angle's own line. The angle is 40°.",
+   "So an acute angle is less than 90°. Mo read the wrong row of numbers: the wrong scale."
+  ],
+  "why": "Look at the angle first. Is it smaller or bigger than a square corner? Then choose the scale that starts at 0.",
+  "say": [
+   "Acute is less than 90°.",
+   "140° is more than 90°.",
+   "Use the scale that starts at 0."
+  ],
+  "answer": "An acute angle is less than 90°. Mo read the wrong scale. The angle is 40°.",
+  "pic": {
+   "fp": "1yz31t0",
+   "make": [
+    [
+     "Draw an acute angle like Mo's angle. Take a sheet of paper with a square corner.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          40,
+          "",
+          "o"
+         ]
+        ],
+        "from": 140,
+        "t": "Mo's angle"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "",
+          "g"
+         ]
+        ],
+        "from": 90,
+        "t": "paper corner"
+       }
+      ]
+     }
+    ],
+    [
+     "Put the paper corner on the angle. The angle opens less than the square corner.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        50,
+        "",
+        "w"
+       ],
+       [
+        40,
+        "",
+        "o"
+       ]
+      ],
+      "from": 90
+     }
+    ],
+    [
+     "Put a protractor on the angle. One line points to 140. Mo read this number.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        40,
+        "",
+        "o"
+       ]
+      ],
+      "prot": true,
+      "from": 140
+     }
+    ],
+    [
+     "Look at the other line. It is at 180, not at 0. Count the tens between the 2 lines.",
+     {
+      "+": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw Mo's acute angle. Next to it draw a real angle of 140°. Do they look the same?",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          40,
+          "",
+          "o"
+         ]
+        ],
+        "from": 140,
+        "t": "Mo's angle"
+       },
+       {
+        "parts": [
+         [
+          140,
+          "",
+          "g"
+         ]
+        ],
+        "from": 40,
+        "t": "a real 140° angle"
+       }
+      ]
+     }
+    ],
+    [
+     "Put a square corner between them. An acute angle opens less than this. 140° opens more.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          40,
+          "",
+          "o"
+         ]
+        ],
+        "from": 140,
+        "t": "Mo's angle"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "",
+          "n"
+         ]
+        ],
+        "from": 90,
+        "t": "square corner"
+       },
+       {
+        "parts": [
+         [
+          140,
+          "",
+          "g"
+         ]
+        ],
+        "from": 40,
+        "t": "140°"
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the numbers Mo used. They start at 0 on the wrong side of the angle.",
+     {
+      "k": "angle",
+      "parts": [
+       [
+        40,
+        "",
+        "o"
+       ]
+      ],
+      "prot": true,
+      "from": 140
+     }
+    ],
+    [
+     "So write the degrees of a square corner. Then write what Mo read wrong.",
+     [
+      {
+       "k": "angle",
+       "parts": [
+        [
+         40,
+         "",
+         "o"
+        ]
+       ],
+       "prot": true,
+       "from": 140
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "An acute angle is less than ? °",
+        "Mo read the wrong ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

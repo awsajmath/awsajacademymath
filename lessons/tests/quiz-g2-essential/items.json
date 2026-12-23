@@ -424,10 +424,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 lines, 0 dots. 5; 0",
+       "answer": "5; 0",
        "accept": [
-        "5 lines, 0 dots. 5; 0",
-        "5 lines, 0 dots. 5, 0"
+        "5; 0",
+        "5, 0"
        ],
        "paper_answer": "5 lines, 0 dots",
        "answer_full": "5 lines, 0 dots. 5 tens and 0 ones.",
@@ -436,7 +436,7 @@
        "read_aloud": "Draw 50 with lines and dots. How many tens and how many ones?",
        "model_boxes": false,
        "answer_line": "___ tens and ___ ones",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -959,10 +959,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form_prompt": "Circle the closer number. Is the arrow closer to 400 or 500?",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "400",
+        "500"
+       ],
        "answer": "400",
        "accept": [
         "400"
@@ -1018,14 +1021,14 @@
        "prompt": "Draw base 10 to show 307.",
        "form_prompt": "Draw base 10 to show 307. ___ tens",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 hundreds, 0",
+       "answer": "0",
        "accept": [
-        "3 hundreds, 0"
+        "0"
        ],
        "paper_answer": "3 hundreds, 0 tens, 7 ones",
-       "answer_full": "3 hundreds, 0 tens, 7 ones (0 tens)",
+       "answer_full": "3 hundreds, 0 tens, 7 ones",
        "points": 1,
        "help": "Draw base 10 to show 307. How many tens?",
        "read_aloud": "Draw base 10 to show 307. How many tens?",
@@ -1072,10 +1075,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5 lines, 2 dots. 5; 2",
+       "answer": "5; 2",
        "accept": [
-        "5 lines, 2 dots. 5; 2",
-        "5 lines, 2 dots. 5, 2"
+        "5; 2",
+        "5, 2"
        ],
        "paper_answer": "5 lines, 2 dots",
        "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
@@ -1084,7 +1087,7 @@
        "read_aloud": "Draw 52 with lines and dots. How many tens and how many ones?",
        "model_boxes": false,
        "answer_line": "___ tens and ___ ones",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -1237,13 +1240,13 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "463 · 463; 423",
+       "answer": "463; 423",
        "accept": [
-        "463 · 463; 423",
-        "463 · 463, 423"
+        "463; 423",
+        "463, 423"
        ],
-       "paper_answer": "423",
-       "answer_full": "463 · 463 − 40 = 423",
+       "paper_answer": "463 − 40 = 423",
+       "answer_full": "463 − 40 = 423",
        "points": 1,
        "help": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
        "read_aloud": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
@@ -1287,10 +1290,13 @@
         "2.NBT.A.1"
        ],
        "prompt": "Circle the closer number.",
-       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form_prompt": "Circle the closer number. Is the arrow closer to 200 or 300?",
        "form": "rephrased",
-       "kind": "number",
-       "choices": [],
+       "kind": "choice",
+       "choices": [
+        "200",
+        "300"
+       ],
        "answer": "200",
        "accept": [
         "200"
@@ -1453,7 +1459,7 @@
         "2.NBT.B.8"
        ],
        "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form_prompt": "Complete the part-whole model. The whole is 972. One part is 872. What is the other part? Type the number.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1555,11 +1561,11 @@
        "prompt": "Use 2 jumps: 452 − 6.",
        "form_prompt": "Use 2 jumps: 452 − 6. 452 − 6 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "−2 to 450, −4 to 446",
+       "answer": "446",
        "accept": [
-        "−2 to 450, −4 to 446"
+        "446"
        ],
        "paper_answer": "−2 to 450, −4 to 446",
        "answer_full": "−2 to 450, −4 to 446. 446.",
@@ -1828,7 +1834,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 744 − 221 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -1929,14 +1935,16 @@
         "2.NBT.B.7"
        ],
        "prompt": "Sam says 85 − 32 = 63. Check it. Fix it.",
-       "form_prompt": "Sam says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Correct? Yes / No 85 − 32 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Sam says 85 − 32 = 63. Check it. Fix it. 63 + 32 = (a) ___ Is Sam correct? (b) ___ Type Yes or No. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "95; 53",
+       "answer": "95; No; 53",
        "accept": [
-        "95; 53",
-        "95, 53"
+        "95; No; 53",
+        "95; no; 53",
+        "95, No, 53",
+        "95, no, 53"
        ],
        "paper_answer": "53",
        "answer_full": "63 + 32 = 95, so No. 85 − 32 = 53",
@@ -2254,7 +2262,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 379 + 115 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2431,10 +2439,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 47,; 59",
+       "answer": "2; 2; 59",
        "accept": [
-        "2; 47,; 59",
-        "2, 47,, 59"
+        "2; 2; 59",
+        "2, 2, 59"
        ],
        "paper_answer": "59",
        "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
@@ -2480,7 +2488,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column subtraction.",
-       "form_prompt": "Complete the column subtraction. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. 985 − 805 = ___",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2715,10 +2723,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 39,; 28",
+       "answer": "2; 1; 28",
        "accept": [
-        "2; 39,; 28",
-        "2, 39,, 28"
+        "2; 1; 28",
+        "2, 1, 28"
        ],
        "paper_answer": "28",
        "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
@@ -2764,7 +2772,7 @@
         "2.NBT.B.7"
        ],
        "prompt": "Complete the column addition.",
-       "form_prompt": "Complete the column addition. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column addition. 680 + 209 = ___ Type the total.",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -2890,14 +2898,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -2991,10 +2998,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 39,; 28",
+       "answer": "2; 1; 28",
        "accept": [
-        "2; 39,; 28",
-        "2, 39,, 28"
+        "2; 1; 28",
+        "2, 1, 28"
        ],
        "paper_answer": "28",
        "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
@@ -3218,7 +3225,7 @@
         "2.MD.B.5"
        ],
        "prompt": "Complete the column subtraction. The lengths are in cm.",
-       "form_prompt": "Complete the column subtraction. The lengths are in cm. How many do you complete? Type the number.",
+       "form_prompt": "Complete the column subtraction. The lengths are in cm. 94 − 57 = ___ cm",
        "form": "rephrased",
        "kind": "number",
        "choices": [],
@@ -3266,15 +3273,17 @@
         "2.MD.A.2",
         "2.MD.A.3"
        ],
-       "prompt": "Find the length of the brush in inches and in centimeters.",
-       "form_prompt": "Find the length of the brush in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "prompt": "Find the length of the brush in inches and to the nearest centimeter.",
+       "form_prompt": "Find the length of the brush in inches and to the nearest centimeter. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
        "answer": "5; 13",
        "accept": [
         "5; 13",
-        "5, 13"
+        "5; about 13",
+        "5, 13",
+        "5, about 13"
        ],
        "paper_answer": "5 inches",
        "answer_full": "5 inches · about 13 cm",
@@ -3283,7 +3292,7 @@
        "read_aloud": "Find the length of the brush in inches and in centimeters.",
        "model_boxes": false,
        "answer_line": "___ inches ___ cm",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -3320,14 +3329,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -3498,10 +3506,11 @@
        "prompt": "Find the length of the crayon to the nearest inch.",
        "form_prompt": "Find the length of the crayon to the nearest inch. ___ inches",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 3",
+       "answer": "3",
        "accept": [
+        "3",
         "about 3"
        ],
        "paper_answer": "about 3 inches",
@@ -3599,14 +3608,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -3654,10 +3662,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2; 47,; 59",
+       "answer": "2; 2; 59",
        "accept": [
-        "2; 47,; 59",
-        "2, 47,, 59"
+        "2; 2; 59",
+        "2, 2, 59"
        ],
        "paper_answer": "59",
        "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
@@ -3873,10 +3881,11 @@
        "prompt": "Find the length of the stick to the nearest centimeter.",
        "form_prompt": "Find the length of the stick to the nearest centimeter. ___ cm",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 6",
+       "answer": "6",
        "accept": [
+        "6",
         "about 6"
        ],
        "paper_answer": "about 6 cm",
@@ -4097,10 +4106,11 @@
        "prompt": "Find the length of the straw to the nearest inch.",
        "form_prompt": "Find the length of the straw to the nearest inch. ___ inches",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "about 5",
+       "answer": "5",
        "accept": [
+        "5",
         "about 5"
        ],
        "paper_answer": "about 5 inches",
@@ -4147,14 +4157,13 @@
         "2.MD.A.4"
        ],
        "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
-       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length ___ cm. Width ___ cm. Difference ___ cm. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "Answers vary: length − width",
+       "answer": "1",
        "accept": [
-        "Answers vary: length − width",
-        "answers vary: length − width"
+        "1"
        ],
        "paper_answer": "Answers vary: length − width",
        "answer_full": "Answers vary: length − width",
@@ -5057,16 +5066,16 @@
         "2.MD.C.7"
        ],
        "prompt": "Draw the hands. Show 20 minutes to 2.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 2. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the hands. Show 20 minutes to 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "1",
        "accept": [
-        "4"
+        "1"
        ],
-       "paper_answer": "Long hand on 4",
-       "answer_full": "Long hand on 4. Short hand nearly at 2.",
+       "paper_answer": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
+       "answer_full": "Long hand on 8. Short hand between 1 and 2, nearer 2.",
        "points": 1,
        "help": "Draw the hands. Show 20 minutes to 2.",
        "read_aloud": "Draw the hands. Show 20 minutes to 2.",
@@ -5338,9 +5347,9 @@
         "8:15 p.m.",
         "8:15 a.m."
        ],
-       "answer": "8:15 p.m",
+       "answer": "8:15 p.m.",
        "accept": [
-        "8:15 p.m"
+        "8:15 p.m."
        ],
        "paper_answer": "8:15 p.m",
        "answer_full": "8:15 p.m.",
@@ -5432,16 +5441,16 @@
         "2.MD.C.7"
        ],
        "prompt": "Draw the hands. Show 20 minutes to 3.",
-       "form_prompt": "Draw the hands. Show 20 minutes to 3. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the hands. Show 20 minutes to 3. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "6",
+       "answer": "1",
        "accept": [
-        "6"
+        "1"
        ],
-       "paper_answer": "Long hand on 6",
-       "answer_full": "Long hand on 6. Short hand nearly at 3.",
+       "paper_answer": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
+       "answer_full": "Long hand on 8. Short hand between 2 and 3, nearer 3.",
        "points": 1,
        "help": "Draw the hands. Show 20 minutes to 3.",
        "read_aloud": "Draw the hands. Show 20 minutes to 3.",
@@ -5657,13 +5666,13 @@
         "2.MD.C.7"
        ],
        "prompt": "Draw the hands. Show 10:40.",
-       "form_prompt": "Draw the hands. Show 10:40. How many do you draw? Type the number.",
-       "form": "rephrased",
+       "form_prompt": "Draw the hands. Show 10:40. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
        "paper_answer": "Long hand on 8",
        "answer_full": "Long hand on 8. Short hand between 10 and 11.",
@@ -5837,9 +5846,10 @@
         "yellow",
         "green"
        ],
-       "answer": "yellow and purple",
+       "answer": "purple; yellow",
        "accept": [
-        "yellow and purple"
+        "purple",
+        "yellow"
        ],
        "paper_answer": "yellow and purple",
        "answer_full": "yellow and purple",
@@ -5870,7 +5880,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-essential-w23-2",
@@ -6266,10 +6277,10 @@
         "June",
         "May"
        ],
-       "answer": "April and June",
+       "answer": "April; June",
        "accept": [
-        "April and June",
-        "april and june"
+        "April",
+        "June"
        ],
        "paper_answer": "April and June",
        "answer_full": "April and June",
@@ -6297,7 +6308,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -6494,14 +6506,20 @@
         "2.MD.D.10"
        ],
        "prompt": "Use the chart. Circle True or False for each one.",
-       "form_prompt": "Use the chart. Circle True or False for each one.",
+       "form_prompt": "Use the chart. Type True or False for each one. Ali read 6 books. (a) ___ Mona read the most books. (b) ___ Sara read 2 more than Omar. (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "True",
+       "answer": "True; False; False",
        "accept": [
-        "True",
-        "true"
+        "True; False; False",
+        "true; false; false",
+        "T; F; F",
+        "t; f; f",
+        "True, False, False",
+        "true, false, false",
+        "T, F, F",
+        "t, f, f"
        ],
        "paper_answer": "True",
        "answer_full": "True. False (Sara read the most). False (10 − 9 = 1 more).",
@@ -7442,9 +7460,12 @@
         "19",
         "14"
        ],
-       "answer": "12, 20, 8, 14",
+       "answer": "12; 20; 8; 14",
        "accept": [
-        "12, 20, 8, 14"
+        "12",
+        "20",
+        "8",
+        "14"
        ],
        "paper_answer": "12, 20, 8, 14",
        "answer_full": "12, 20, 8, 14",
@@ -7472,7 +7493,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-essential-w30-2",
@@ -7711,9 +7733,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -7772,9 +7795,12 @@
         "19",
         "14"
        ],
-       "answer": "12, 20, 8, 14",
+       "answer": "12; 20; 8; 14",
        "accept": [
-        "12, 20, 8, 14"
+        "12",
+        "20",
+        "8",
+        "14"
        ],
        "paper_answer": "12, 20, 8, 14",
        "answer_full": "12, 20, 8, 14",
@@ -7802,7 +7828,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g2-essential-w31-4",

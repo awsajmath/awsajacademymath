@@ -3,8 +3,8 @@
  "scripts": {
   "b3ca60d4fb": "8 needs 2 / to *make 10*. / 9 is 2 and 7. | 8 + 2 = 10. / 10 + 7 = [17].",
   "8037f5b0dc": "A *side* is a straight line. / I count each side once. | The shape has [5] sides.",
-  "071b6ba9e9": "I start with the *greatest* coin. / Then I count on. | 25, 35, 45, 50. / There are [50] dirhams.",
-  "e315b7e6c9": "I take away *tens*, / then ones. | 92 − 40 = [52]. / 52 − 5 = [47].",
+  "071b6ba9e9": "I start with the *greatest* coin. / Then I count on. | 25, 35, 45, [50]. / There are [50] dirhams.",
+  "e315b7e6c9": "I take away *tens*, / then ones. | 92 − 40 = [52]. / [52] − 5 = [47].",
   "91c261f577": "Count in 4s: / *add 4* each time. | 4, 8, 12, [16].",
   "555b975bd5": "6 × 2 is / 6 *groups of 2*. | 6 × 2 = [12].",
   "ad423117c9": "3 *rows* of 4. / Count in 4s. | 4, 8, [12]. / 3 × 4 = [12].",
@@ -17,13 +17,17 @@
   "093583d79c": "× 4 is *double* × 2. | 11 × 2 = [22]. / Double 22 is [44]. / So 11 × 4 = [44].",
   "974ce031f4": "*Multiply* is equal groups. / 5 groups, 4 in each. | 5 groups of 4 = [20]. / 5 × 4 = [20].",
   "342bda033e": "Count in 4s: / *add 4* each time. | 0, 4, 8, [12], 16, / [20], 24, [28].",
-  "c12c984740": "*One array* gives 4 facts. / 4 × 5 = 5 × 4. | 4 × 5 = [20]. / 20 ÷ 4 = [5]. / 20 ÷ 5 = [4].",
-  "265bb1d4dc": "More 4s / means *more*. / 3 × 4 = 12. | 4 × 5 [=] 5 × 4. / 15 × 4 [<] 17 × 4. / 3 × 4 [>] 10.",
+  "c12c984740": "*One array* gives 4 facts. / 4 × 5 = 5 × 4. | 4 × 5 = [20]. / [20] ÷ 4 = [5]. / [20] ÷ 5 = [4].",
+  "265bb1d4dc": "More 4s / means *more*. / 3 × 4 = [12]. | 4 × 5 [=] 5 × 4. / 15 × 4 [<] 17 × 4. / 3 × 4 [>] 10.",
   "2d050c53b4": "Both facts use / the *same 3 numbers*. | 4 × 7 = [28]. / 28 ÷ 4 = [7].",
   "b3fb727dc1": "*Count in 4s* / for each fact. | 2 × 4 = [8]. / 5 × 4 = [20]. / 10 × 4 = [40].",
-  "5ab9cf25cc": "× 4 is *double* × 2. | 9 × 2 = [18]. / Double 18 is [36]. / So 9 × 4 = [36].",
+  "5ab9cf25cc": "× 4 is *double* × 2. | 9 × 2 = [18]. / Double [18] is [36]. / So 9 × 4 = [36].",
   "f596f90ef7": "Divide *undoes* multiply. / I count in 4s. | [7] × 4 = 28. / 4 × [12] = 48. / 24 ÷ 4 = [6].",
   "4f3d387dd2": "× 4 is *double* × 2. | 3 × 2 = 6. / Double 6 is [12]. / Talal is [not right].",
-  "3e6c117b21": "× 4 is *double* × 2. | 8 × 2 = [16]. / Double 16 is [32]. / So 8 × 4 = [32]."
+  "3e6c117b21": "× 4 is *double* × 2. | 8 × 2 = [16]. / Double 16 is [32]. / So 8 × 4 = [32].",
+  "97d8cc9ac5": "*One array* gives 4 facts. / 4 × 8 = 8 × 4. | 4 × 8 = [32]. / [32] ÷ 4 = [8]. / [32] ÷ 8 = [4].",
+  "d2a0e785c8": "*One array* gives 4 facts. / 4 × 6 = 6 × 4. | 4 × 6 = [24]. / [24] ÷ 4 = [6]. / [24] ÷ 6 = [4].",
+  "f80279cae0": "Both facts use / the *same 3 numbers*. | 4 × 7 = [28]. / [28] ÷ 4 = [7].",
+  "6310698a26": "× 4 is *double* × 2. | 8 × 2 = [16]. / Double [16] is [32]. / So 8 × 4 = [32]."
  }
 }

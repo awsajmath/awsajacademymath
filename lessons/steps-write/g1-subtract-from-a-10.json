@@ -47,31 +47,31 @@
   "answer": "4 + 6 = 10."
  },
  "exit-0": {
-  "goal": "We find: 10 − 6 = ? and 50 − 6.",
+  "goal": "We find: 10 − 6 and 50 − 6.",
   "steps": [
-   "10 − 6: start at 10. Jump back 6: 4.",
+   "10 − 6: start at 10. Jump back 6.",
    "50 − 6: start at 50. Jump back 6, the same jump.",
-   "The ones are 4. There is 1 ten fewer: the 40s.",
+   "The ones are the same in both answers.",
    "So 10 − 6 = 4 and 50 − 6 = 44."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
    "50 − 6 = 44."
   ],
-  "answer": "10 − 6 = 4, so 50 − 6 = 44.",
+  "answer": "10 − 6 = 4 and 50 − 6 = 44.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
  },
  "ido-0": {
-  "goal": "We find: 10 − 4 = ? and 20 − 4.",
+  "goal": "We find: 10 − 4 and 20 − 4.",
   "steps": [
-   "10 − 4: start at 10. Jump back 4: 6.",
+   "10 − 4: start at 10. Jump back 4.",
    "20 − 4: start at 20. Jump back 4, the same jump.",
-   "One frame changes. The other ten is still full: 1 ten and 6.",
+   "The ones are the same in both answers.",
    "So if 10 − 4 = 6, then 20 − 4 = 16."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
@@ -82,28 +82,29 @@
  "warm-3": {
   "goal": "We find: 47 + 6.",
   "steps": [
-   "Start at 47. 47 needs 3 to make 50.",
-   "6 is 3 and 3. Jump 3 to 50.",
-   "Then jump 3 more: 50 + 3 = 53.",
+   "47 needs 3 to make 50.",
+   "6 is 3 and 3.",
+   "Start at 47. Jump 3 to 50.",
+   "Then jump 3 more.",
    "So 47 + 6 = 53."
   ],
-  "why": "We made the next ten first: 47 + 3 = 50. Then 3 more is 53.",
+  "why": "We make the next ten first. Then we add the rest.",
   "say": [
    "47 needs 3 to make 50.",
    "6 is 3 and 3.",
-   "50 + 3 = 53."
+   "47 + 6 = 53."
   ],
   "answer": "47 + 6 = 53."
  },
  "wedo-0": {
-  "goal": "We find: 10 − 4 = ? and 80 − 4.",
+  "goal": "We find: 10 − 4 and 80 − 4.",
   "steps": [
-   "10 − 4: start at 10. Jump back 4: 6.",
+   "10 − 4: start at 10. Jump back 4.",
    "80 − 4: start at 80. Jump back 4, the same jump.",
-   "The ones are 6. There is 1 ten fewer: the 70s.",
+   "The ones are the same in both answers.",
    "So if 10 − 4 = 6, then 80 − 4 = 76."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
@@ -112,54 +113,52 @@
   "answer": "If 10 − 4 = 6, then 80 − 4 = 76."
  },
  "youdo-0": {
-  "goal": "We find: 20 − 2 = ? and 20 − 8.",
+  "goal": "We find: 20 − 2 and 20 − 8.",
   "steps": [
    "20 − 2: start at 20. Jump back 2.",
-   "10 − 2 = 8. One ten stays: 18.",
    "20 − 8: start at 20. Jump back 8.",
-   "10 − 8 = 2. One ten stays: 12.",
+   "One full ten stays each time.",
    "So 20 − 2 = 18 and 20 − 8 = 12."
   ],
   "why": "We take from one full ten. The other ten stays full.",
   "say": [
-   "The bond to 10 gives the ones.",
-   "There is 1 ten fewer.",
+   "One full ten stays.",
    "20 − 2 = 18.",
    "20 − 8 = 12."
   ],
   "answer": "20 − 2 = 18. 20 − 8 = 12."
  },
  "youdo-1": {
-  "goal": "We find: 40 − 1 = ? and 40 − 4.",
+  "goal": "We find: 40 − 1 and 40 − 4.",
   "steps": [
-   "40 − 1: start at 40. Jump back 1: 39.",
-   "40 − 4: start at 40. Jump back 4: 39, 38, 37, 36.",
+   "40 − 1: start at 40. Jump back 1.",
+   "40 − 4: start at 40. Jump back 4.",
+   "Look where you land each time.",
    "So 40 − 1 = 39 and 40 − 4 = 36."
   ],
-  "why": "Going back from 40 takes us into the 30s.",
+  "why": "Each jump back takes away 1. Going back from 40 takes us into the 30s.",
   "say": [
-   "I count back",
-   "on the number line.",
+   "I count back on the number line.",
    "40 − 1 = 39.",
    "40 − 4 = 36."
   ],
   "answer": "40 − 1 = 39. 40 − 4 = 36."
  },
  "youdo-2": {
-  "goal": "We find: 10 − 6 = ? and 70 − 6.",
+  "goal": "We find: 10 − 6 and 70 − 6.",
   "steps": [
-   "10 − 6: start at 10. Jump back 6: 4.",
+   "10 − 6: start at 10. Jump back 6.",
    "70 − 6: start at 70. Jump back 6, the same jump.",
-   "The ones are 4. There is 1 ten fewer: the 60s.",
-   "So 10 − 6 = 4, so 70 − 6 = 64."
+   "The ones are the same in both answers.",
+   "So 10 − 6 = 4 and 70 − 6 = 64."
   ],
-  "why": "The bond to 10 gives the ones, and there is 1 ten fewer.",
+  "why": "The bond to 10 gives the ones. There is 1 ten fewer.",
   "say": [
    "The bond to 10 gives the ones.",
    "There is 1 ten fewer.",
    "70 − 6 = 64."
   ],
-  "answer": "10 − 6 = 4, so 70 − 6 = 64."
+  "answer": "10 − 6 = 4 and 70 − 6 = 64."
  },
  "warm-2": {
   "goal": "We find: 10 dh + 10 dh + 5 dh = ?",
@@ -174,5 +173,83 @@
    "25 dirhams."
   ],
   "answer": "25 dirhams"
+ },
+ "pre-2": {
+  "goal": "We find: the tens in 50.",
+  "steps": [
+   "Write 50 in a place value chart.",
+   "Read each column: 5 tens, 0 ones.",
+   "So 50 has 5 tens."
+  ],
+  "why": "The place of a digit tells its value.",
+  "say": [
+   "Find the tens column.",
+   "50 has 5 tens."
+  ],
+  "answer": "50 has 5 tens."
+ },
+ "exit-1": {
+  "goal": "We find: which one is wrong, and 30 − 9 = ?",
+  "steps": [
+   "40 − 9 = 31 is right.",
+   "39 is more than 30. Take away must make 30 smaller.",
+   "30 is 2 tens and 10 ones. 10 − 9 = 1.",
+   "So 30 − 9 = 39 is wrong. 30 − 9 = 21."
+  ],
+  "why": "Take away makes a number smaller.",
+  "say": [
+   "Take away makes it smaller.",
+   "39 is more than 30.",
+   "30 − 9 = 21."
+  ],
+  "answer": "30 − 9 = 39 is wrong. 30 − 9 = 21."
+ },
+ "warm-1": {
+  "goal": "We find: the day after Monday.",
+  "steps": [
+   "Say the days in order: Sunday, Monday, Tuesday.",
+   "Sunday is before Monday.",
+   "So Tuesday comes after Monday."
+  ],
+  "why": "The days always come in the same order.",
+  "say": [
+   "Sunday, Monday, Tuesday.",
+   "Tuesday is after Monday."
+  ],
+  "answer": "Tuesday comes after Monday."
+ },
+ "wedo-1": {
+  "goal": "We find: Tamim’s mistake, 20 − 7 and 30 − 7.",
+  "steps": [
+   "20 is 1 ten and 10 ones. 10 − 7 = 3.",
+   "1 ten and 3 ones: 20 − 7 = 13.",
+   "30 is 2 tens and 10 ones. 10 − 7 = 3.",
+   "2 tens and 3 ones: 30 − 7 = 23.",
+   "So Tamim forgot 1 ten was opened. The answers are 13 and 23."
+  ],
+  "why": "We open 1 ten, so there is 1 ten fewer.",
+  "say": [
+   "Take away makes it smaller.",
+   "20 − 7 = 13.",
+   "30 − 7 = 23."
+  ],
+  "answer": "Tamim forgot there is 1 ten fewer. 20 − 7 = 13 and 30 − 7 = 23."
+ },
+ "youdo-3": {
+  "goal": "We find: Amal’s mistake and 50 − 4.",
+  "steps": [
+   "56 is more than 50. Take away must make 50 smaller.",
+   "50 is 4 tens and 10 ones.",
+   "10 − 4 = 6 ones.",
+   "4 tens and 6 ones is 46.",
+   "So Amal kept 5 tens, but 1 ten was opened. 50 − 4 = 46."
+  ],
+  "why": "We open 1 ten, so 4 tens stay.",
+  "say": [
+   "Take away makes it smaller.",
+   "10 − 4 = 6.",
+   "50 − 4 = 46."
+  ],
+  "answer": "Amal did not take away a ten. 50 − 4 = 46."
  }
 }

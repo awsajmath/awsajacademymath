@@ -82,7 +82,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="First 5. Now 2. Circle how many were taken away.", svg=stack(side(FIRST(5), tf(2, 0, 3, s=70), NOW(2), gap=40), cards([2, 3, 5], w=90, h=104, fs=62, gap=50), gap=24), work="",
-             a="3 were taken away. Then: first 8, now 6: 2 were taken away"),
+             a="3 were taken away"),
     ],
 )
 
@@ -112,7 +112,7 @@ L["guide"] = gdict(
     wedo_watch=("Guesses without matching “now”", "“Take off one at a time. Does it look like now yet?”"),
     youdo="Read each prompt aloud. Ten frames and two colors of counters on the tables. Children build the start, take away to “now”, then circle.",
     skip="Protect: count the empty circles and first 5, now 3. Leave the X (★★) and the fish (★★★) until “taken away” is secure.",
-    exit_items=["First 5, now 2: “3 were taken away.”", "First 8, now 6: “2 were taken away. How do you know?”"],
+    exit_items=["First 5, now 2: “3 were taken away.”", "If time, out loud: first 8, now 6: “2 were taken away. How do you know?”"],
     showcall="Build 6 on a ten frame. Cover it, then show 4. “First 6, now 4. How many did I take away?”",
     stems=["“First there were ___.”", "“Now there are ___.”", "“___ were taken away.”", "“I took away ___.”"],
     support="Act it live: hide some in your hand, show the rest, then open your hand to count what was taken.",
@@ -204,7 +204,7 @@ attach(L,
         _gd(intro="In this problem we find how many were taken away.",
             steps=["Count first: 5.", "Count now: 2.", "Count the empty circles: 3.", "Circle 3."],
             tools=[TF(5), NT(5)],
-            point="Find the part taken away; the part gone and the part left make the first amount.", reveals="Says 3 were taken away; for 8 to 6 says 2 and shows how. Note who says how many are left.",
+            point="Find the part taken away; the part gone and the part left make the first amount.", reveals="Says 3 were taken away. Note who says how many are left.",
             ell="Frame: “___ were taken away.”", tier2="Allow real counters.",
             watch="Circling 2. Note it; do not correct during the exit ticket."),
     ],
@@ -345,6 +345,6 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[5, 6, 7], answer=6, correct_when='Points to or taps 6: 6 (in the middle)', tool={'k': 'tenframe', 'count': 10}),
     ],
     "exit": [
-        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 were taken away. Then: first 8, now 6: 2 were taken away', tool={'k': 'tenframe', 'count': 5}),
+        dict(mode='tap', card='number', prompt='Point to the number that shows how many.', choices=[2, 3, 4], answer=3, correct_when='Points to or taps 3: 3 were taken away', tool={'k': 'tenframe', 'count': 5}),
     ],
 })

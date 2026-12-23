@@ -230,19 +230,18 @@
  "youdo-5": {
   "goal": "We find: how much money is left in the box.",
   "steps": [
-   "The whole is QR 83. Parts: QR 22, QR 37 and what is left.",
-   "First add: 22 + 37 = 59.",
-   "From QR 59: jump QR 1 to QR 60. Jump QR 23 to QR 83.",
-   "Add the jumps: 1 + 23 = 24.",
+   "Step 1: 83 − 22 = 61.",
+   "Step 2: 61 − 37. Take away 30 first: 61 − 30 = 31.",
+   "Then take away 7: 31 − 7 = 24.",
    "So QR 24 is left in the box."
   ],
-  "why": "The money taken and the money left make the whole QR 83.",
+  "why": "Ali and Mona both take money, so we take away two times.",
   "say": [
-   "Add what they take.",
-   "Count up to QR 83.",
+   "83 − 22 = 61.",
+   "61 − 37 = 24.",
    "QR 24 is left."
   ],
-  "answer": "QR 24 (83 − 22 = 61, 61 − 37 = 24)"
+  "answer": "QR 24 is left in the box."
  },
  "wedo-0": {
   "goal": "We find: QR 10 + QR 10, then take away QR 12.",
@@ -276,5 +275,50 @@
    "Circle 25 dh."
   ],
   "answer": "b) 25 dh"
+ },
+ "warm-2": {
+  "goal": "We find: 13 + ? = 20",
+  "steps": [
+   "Start at 13. Count up to 20.",
+   "13, 14, 15, 16, 17, 18, 19, 20. That is 7 jumps.",
+   "So 13 + 7 = 20."
+  ],
+  "why": "13 and 7 are the 2 parts of 20.",
+  "say": [
+   "The missing number is 7.",
+   "13 + 7 = 20."
+  ],
+  "answer": "13 + 7 = 20."
+ },
+ "youdo-6": {
+  "goal": "We find: why Bilal is wrong, and the change.",
+  "steps": [
+   "Step 1: the cost is 9 + 7 = 16.",
+   "QR 16 is the cost. It is not the change.",
+   "Step 2: take the cost from 20: 20 − 16 = 4.",
+   "So the change is QR 4. Bilal found the cost."
+  ],
+  "why": "Change is the money left after you pay.",
+  "say": [
+   "9 + 7 = 16. That is the cost.",
+   "20 − 16 = 4.",
+   "The change is QR 4."
+  ],
+  "answer": "The change is QR 4. Bilal found the total cost."
+ },
+ "youdo-7": {
+  "goal": "We find: how much more the book and the game cost than the cap.",
+  "steps": [
+   "Step 1: the book and the game cost 6 + 12 = 18.",
+   "Step 2: compare with the cap: 18 − 9 = 9.",
+   "So the book and the game cost QR 9 more."
+  ],
+  "why": "The gap between the 2 bars is how much more.",
+  "say": [
+   "6 + 12 = 18.",
+   "18 − 9 = 9.",
+   "QR 9 more."
+  ],
+  "answer": "The book and the game cost QR 9 more than the cap."
  }
 }

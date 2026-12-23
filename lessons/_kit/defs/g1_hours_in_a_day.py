@@ -33,7 +33,7 @@ L = dict(
     prereq=[
         dict(q=wq("What time is it?", clock(8, 0, r=100), "{B} o'clock"), a="8", slide="What time does the clock show?"),
         dict(q=wq("How many minutes in 1 hour?", None, None) + choices(["12", "60", "100"]), a="60", slide="How many minutes in 1 hour?"),
-        dict(q=wq("Circle the night.", None, None) + choices(["sun up", "moon up"]), a="moon up", slide="Is it night when the moon is up?"),
+        dict(q=wq("Circle the night.", None, None) + choices(["sun up", "moon up"]), a="moon up", slide="When is it night: sun up or moon up?"),
     ],
     intro=dict(
         vocab=[("hour", "60 minutes"), ("day", "24 hours, the day and the night"), ("hour hand", "the short hand on a clock")],
@@ -66,7 +66,7 @@ L = dict(
         dict(stars=1, prompt="Circle the unit.", svg=None, work=fr("Clap 1 time: " + '<span class="pick">seconds</span> <span class="pick">minutes</span> <span class="pick">hours</span>'),
              a="seconds"),
         dict(stars=2, prompt="Work it out.", svg=None, work=frs("12 + 12 = {B} hours"), calc=True, a="24"),
-        dict(stars=2, prompt="Circle the times you could be asleep.", svg=labeled([clock(2, 0, r=90), clock(10, 30, r=90)], gap=40),
+        dict(stars=2, prompt="Circle the times at night.", svg=labeled([clock(2, 0, r=90), clock(10, 30, r=90)], gap=40),
              work=mc(["2 at night", "2 in the day", "half past 10 at night", "half past 10 in the morning"]), a="a) and c)"),
         dict(stars=2, prompt="Circle the unit.", svg=None, work=fr("A school day: " + '<span class="pick">seconds</span> <span class="pick">minutes</span> <span class="pick">hours</span>'),
              a="hours"),
@@ -357,7 +357,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['12 in the day', '12 at night'], answer='12 in the day', correct_when='Points to or taps 12 in the day: a) 12 in the day', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['seconds', 'minutes', 'hours'], answer='seconds', correct_when='Points to or taps seconds: seconds', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[23, 24, 25], answer=24, correct_when='Shows 24 (the number cards): 24', tool={'k': 'numberline', 'from': 0, 'to': 30}),
-        dict(mode='tap', card='word', prompt='Point to the times you could be asleep.', choices=['2 at night', '2 in the day', 'half past 10 at night', 'half past 10 in the morning'], answers=['2 at night', 'half past 10 at night'], correct_when='Points to a) and c)', tool={'k': 'clock', 'time': '2:00', 'digital': False, 'hands': True}),
+        dict(mode='tap', card='word', prompt='Point to the times at night.', choices=['2 at night', '2 in the day', 'half past 10 at night', 'half past 10 in the morning'], answers=['2 at night', 'half past 10 at night'], correct_when='Points to a) and c)', tool={'k': 'clock', 'time': '2:00', 'digital': False, 'hands': True}),
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['seconds', 'minutes', 'hours'], answer='hours', correct_when='Points to or taps hours: hours', tool={'k': 'clock', 'time': '12:00'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many hours on your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7 hours', tool={'k': 'numberline', 'from': 0, 'to': 24, 'labels': [0, 7, 13, 24], 'jumps': [[24, 13, '−11'], [13, 7, '−6']]}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'The hour hand goes round ___ times.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '12 + 12 = ___.', 'choices': [23, 24, 25], 'answer': 24, 'card': 'number'}], correct_when='Says 2 and 24 (or holds up the cards): 2; 24', tool={'k': 'clock', 'time': '12:00', 'digital': False, 'hands': True}),

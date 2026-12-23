@@ -7,6 +7,7 @@
   "counters",
   "cubes",
   "number_line",
+  "plates",
   "ten_frames",
   "nonstandard_units"
  ],
@@ -21,7 +22,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 13 counters in a tank (a box): all the fish now.",
+   "example": "Put 13 counters in a box. They are all the fish now.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
@@ -42,7 +43,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a tower of 18 cubes: all the cookies.",
+   "example": "Make a tower of 18 cubes. They are all the cookies.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -71,6 +72,21 @@
    ]
   },
   {
+   "id": "plates",
+   "item": "Paper plates, cups or hoops (for equal groups)",
+   "amount": "4 plates per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "real",
+   "print_instead": "group mats (squares on a sheet)",
+   "used_in": "lesson",
+   "example": "Make a tower of 16 cubes. They are the cups.",
+   "sources": [
+    "You Do (slide 26)"
+   ]
+  },
+  {
    "id": "ten_frames",
    "item": "Ten frames",
    "amount": "2 frames per student (22 for the class with the teacher set)",
@@ -80,11 +96,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 12 counters on 2 ten frames (10 and 2).",
+   "example": "Put 12 counters on 2 ten frames: 10 and 2.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
-    "Warm-up 4",
     "Check 6",
     "Check 7",
     "Support line (Student sheet note)"
@@ -100,7 +115,7 @@
    "type": "real",
    "print_instead": "paper clip strip cards",
    "used_in": "warm-up or check only",
-   "example": "Make a triangle with 3 lolly sticks.",
+   "example": "Make a triangle with 3 craft sticks.",
    "sources": [
     "Warm-up 3"
    ]

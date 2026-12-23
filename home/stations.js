@@ -26,7 +26,7 @@
   function lessonData(path) {
     return once("L" + path, function () {
       return fetch(path + "index.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
-        var m = /window\.LESSON\s*=\s*(\{[\s\S]*?\});\s*<\/script>/.exec(t); try { return m ? JSON.parse(m[1]) : null; } catch (e) { return null; } }).catch(function () { return null; });
+        return window.awsajLessonOf ? window.awsajLessonOf(t) : null; }).catch(function () { return null; });
     });
   }
   function papers(path) { var k = String(path).replace(/\/$/, "").split("/").pop(); return once("P" + k, function () { return fetch("lessons/papers/" + k + "/parts.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }); }

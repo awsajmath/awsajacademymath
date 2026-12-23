@@ -33,14 +33,15 @@
  "pre-0": {
   "goal": "We find: 0.3 × 6 = ?",
   "steps": [
-   "0.3 is 3 tenths.",
-   "3 tenths × 6 = 18 tenths.",
-   "Exchange 10 tenths for 1 one: 1 one and 8 tenths.",
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal. Exchange 10 tenths for 1 one.",
    "So 0.3 × 6 = 1.8."
   ],
-  "why": "18 tenths is 1.8.",
+  "why": "3 tenths × 6 is 18 tenths, and 10 tenths make 1 one.",
   "say": [
-   "18 tenths = 1.8.",
+   "0.3 is 3 tenths.",
+   "3 × 6 is 18 tenths.",
    "0.3 × 6 = 1.8."
   ],
   "answer": "0.3 × 6 = 1.8."
@@ -48,14 +49,15 @@
  "pre-1": {
   "goal": "We find: 8.4 ÷ 4 = ?",
   "steps": [
-   "Share the ones: 8 ÷ 4 = 2.",
-   "Share the tenths: 4 tenths ÷ 4 = 1 tenth.",
+   "Write 4 outside and 8.4 inside. Put the decimal point on top, over the point inside.",
+   "Ones: 8 ÷ 4 = 2.",
+   "Tenths: 4 ÷ 4 = 1.",
    "So 8.4 ÷ 4 = 2.1."
   ],
   "why": "Check: 2.1 × 4 = 8.4.",
   "say": [
-   "8 ÷ 4 = 2.",
-   "4 tenths ÷ 4 = 1 tenth.",
+   "I share the ones first.",
+   "Then I share the tenths.",
    "8.4 ÷ 4 = 2.1."
   ],
   "answer": "8.4 ÷ 4 = 2.1."
@@ -63,47 +65,56 @@
  "wedo-0": {
   "goal": "We find: the mass of one marble. 3 marbles have a total mass of 12.6 g.",
   "steps": [
-   "The whole is 12.6 g. There are 3 equal parts.",
-   "Divide: 12.6 ÷ 3.",
-   "Ones: 12 ÷ 3 = 4. Tenths: 6 ÷ 3 = 2.",
-   "So 12.6 ÷ 3 = 4.2. One marble is 4.2 g."
+   "Read the story two times. Circle 3 and 12.6.",
+   "Draw a bar: 12.6 g in 3 equal parts. 1 part is missing: divide.",
+   "Write 3 outside and 12.6 inside. Put the decimal point on top, over the point inside.",
+   "1 ten will not share into 3. Ones: 12 ÷ 3 = 4.",
+   "Tenths: 6 ÷ 3 = 2.",
+   "So 12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
   ],
-  "why": "Check: 4.2 × 3 = 12.6.",
+  "why": "We know the whole and one part is missing, so we divide. Check: 4.2 × 3 = 12.6.",
   "say": [
-   "12.6 ÷ 3 = 4.2.",
+   "One part is missing.",
+   "I divide 12.6 by 3.",
    "One marble is 4.2 g."
   ],
-  "answer": "One marble is 4.2 g."
+  "answer": "12.6 ÷ 3 = 4.2. One marble has a mass of 4.2 g."
  },
  "wedo-1": {
   "goal": "We find: the length of 8 tables in a row. Each is 0.7 m.",
   "steps": [
-   "The whole is unknown: multiply. 0.7 × 8.",
-   "7 tenths × 8 = 56 tenths.",
-   "56 tenths is 5 ones and 6 tenths.",
+   "Read the story two times. Circle 0.7 and 8.",
+   "Draw a bar: 8 equal parts. Each part is 0.7 m. The whole is missing: multiply.",
+   "0.7 is 7 tenths. 0.7 × 8 is 8 groups of 7 tenths.",
+   "7 × 8 = 56. That is 56 tenths.",
+   "Write 56 tenths as a decimal: move each digit 1 place right.",
    "So 0.7 × 8 = 5.6. The length is 5.6 m."
   ],
-  "why": "7 × 8 = 56, and the answer is in tenths.",
+  "why": "We know one part and the whole is missing, so we multiply. 7 × 8 = 56, and the answer is in tenths.",
   "say": [
+   "The whole is missing.",
    "7 tenths × 8 = 56 tenths.",
-   "0.7 × 8 = 5.6 m."
+   "The length is 5.6 m."
   ],
-  "answer": "5.6 m."
+  "answer": "0.7 × 8 = 5.6. The length is 5.6 m."
  },
  "youdo-0": {
   "goal": "We find: the mass of 6 cakes. Each cake is 0.3 kg.",
   "steps": [
-   "The whole is unknown: multiply. 0.3 × 6.",
-   "3 tenths × 6 = 18 tenths.",
-   "18 tenths is 1 one and 8 tenths.",
+   "Read the story two times. Circle 0.3 and 6.",
+   "Draw a bar: 6 equal parts. Each part is 0.3 kg. The whole is missing: multiply.",
+   "0.3 is 3 tenths. 0.3 × 6 is 6 groups of 3 tenths.",
+   "3 × 6 = 18. That is 18 tenths.",
+   "Write 18 tenths as a decimal: move each digit 1 place right.",
    "So 0.3 × 6 = 1.8. The mass is 1.8 kg."
   ],
-  "why": "3 × 6 = 18, and the answer is in tenths.",
+  "why": "We know one part and the whole is missing, so we multiply. 3 × 6 = 18, and the answer is in tenths.",
   "say": [
+   "The whole is missing.",
    "3 tenths × 6 = 18 tenths.",
-   "0.3 × 6 = 1.8 kg."
+   "The mass is 1.8 kg."
   ],
-  "answer": "1.8 kg."
+  "answer": "0.3 × 6 = 1.8. The mass is 1.8 kg."
  },
  "youdo-1": {
   "goal": "We decide: true or false for each one.",
@@ -119,7 +130,217 @@
    "56 tenths is 5.6.",
    "Line 3 false."
   ],
-  "answer": "True. True. False (0.7 × 8 = 5.6)."
+  "answer": "True. True. False (0.7 × 8 = 5.6).",
+  "pic": {
+   "fp": "r1s540",
+   "make": [
+    [
+     "Make 0.12 nine times. That is 9 tenths and 18 hundredths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "t": 9,
+        "h": 18
+       }
+      ]
+     }
+    ],
+    [
+     "Exchange 10 hundredths for 1 tenth. Now there are 10 tenths. Exchange them for 1 one. Read the number.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 1,
+        "h": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Share 9.6 into 4 rows. 2 ones each. 1 one is left: exchange it for 10 tenths. Share 16 tenths.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "cnt": [
+       {
+        "O": 2,
+        "t": 4
+       },
+       {
+        "O": 2,
+        "t": 4
+       },
+       {
+        "O": 2,
+        "t": 4
+       },
+       {
+        "O": 2,
+        "t": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Put 7 tenths in each of 8 rows. Every 10 tenths make 1 one. How many ones?",
+     {
+      "k": "arr",
+      "r": 8,
+      "c": 7,
+      "side": "8",
+      "top": "7 tenths"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "9 jumps of 0.12 on the line. Where do we land?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1.2,
+      "step": 0.12,
+      "fmt": "d2",
+      "jumps": [
+       [
+        0.0,
+        0.12
+       ],
+       [
+        0.12,
+        0.24
+       ],
+       [
+        0.24,
+        0.36
+       ],
+       [
+        0.36,
+        0.48
+       ],
+       [
+        0.48,
+        0.6
+       ],
+       [
+        0.6,
+        0.72
+       ],
+       [
+        0.72,
+        0.84
+       ],
+       [
+        0.84,
+        0.96
+       ],
+       [
+        0.96,
+        1.08
+       ]
+      ],
+      "ring": [
+       1.08
+      ]
+     }
+    ],
+    [
+     "9.6 is a bar. Cut it into 4 equal parts. 96 tenths ÷ 4 = 24 tenths.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         2.4,
+         "2.4",
+         "w"
+        ],
+        "top": "9.6"
+       }
+      ]
+     }
+    ],
+    [
+     "8 jumps of 0.7. 56 tenths is 5 ones and 6 tenths.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 6.3,
+      "step": 0.7,
+      "jumps": [
+       [
+        0.0,
+        0.7
+       ],
+       [
+        0.7,
+        1.4
+       ],
+       [
+        1.4,
+        2.1
+       ],
+       [
+        2.1,
+        2.8
+       ],
+       [
+        2.8,
+        3.5
+       ],
+       [
+        3.5,
+        4.2
+       ],
+       [
+        4.2,
+        4.9
+       ],
+       [
+        4.9,
+        5.6
+       ]
+      ],
+      "ring": [
+       5.6
+      ]
+     }
+    ],
+    [
+     "So look at each row. Same number: True. Different number: False.",
+     {
+      "k": "tab",
+      "head": [
+       "Card says",
+       "Picture shows",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "0.12 × 9 = 1.08",
+        "1.08",
+        "?"
+       ],
+       [
+        "9.6 ÷ 4 = 2.4",
+        "2.4",
+        "?"
+       ],
+       [
+        "0.7 × 8 = 0.56",
+        "5.6",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 3,456 × 3.",
@@ -142,17 +363,17 @@
  "ido-0": {
   "goal": "We find: the mass of 7 bananas.",
   "steps": [
-   "Draw a bar: 7 equal parts. Each part is 0.18 kg.",
-   "The whole is missing, so multiply. Write 0.18 with 7 under it.",
-   "Hundredths: 8 × 7 = 56. Write 6, exchange 5 tenths.",
-   "Tenths: 1 × 7 + 5 = 12. Write 2, exchange 1 one.",
-   "Ones: 0 × 7 = 0. 0 + 1 = 1. Point under the point.",
+   "Read the story two times. Circle 0.18 and 7.",
+   "Draw a bar: 7 equal parts. Each part is 0.18 kg. The whole is missing: multiply.",
+   "Write 0.18. Write 7 under the last digit. Hundredths: 8 × 7 = 56. Write 6. Exchange 50 hundredths for 5 tenths.",
+   "Tenths: 1 × 7 = 7. Add the 5 tenths: 12. Write 2. Exchange 10 tenths for 1 one.",
+   "Ones: 0 × 7 = 0. Add the 1 one. Put the point in the answer, under the other point.",
    "So 7 bananas have a mass of 1.26 kg."
   ],
   "why": "We know one part and the whole is missing, so we multiply.",
   "say": [
-   "The whole is unknown.",
-   "So I multiply.",
+   "The whole is missing.",
+   "I multiply 0.18 by 7.",
    "The mass is 1.26 kg."
   ],
   "answer": "0.18 kg × 7 = 1.26 kg. The mass of 7 bananas is 1.26 kg."
@@ -160,17 +381,17 @@
  "ido-1": {
   "goal": "We find: how much Rashid got each time.",
   "steps": [
-   "Draw a bar: QR 29.40 in 7 equal parts. One part is missing.",
-   "2 tens cannot be shared into 7 groups. Look at 29 ones.",
-   "Ones: 29 ÷ 7 = 4 r 1. Exchange 1 one for 10 tenths.",
-   "Tenths: 10 + 4 = 14. 14 ÷ 7 = 2.",
-   "Hundredths: 0 ÷ 7 = 0. Put the point on top.",
+   "Read the story two times. Circle 7 and 29.40.",
+   "Draw a bar: QR 29.40 in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 29.40 inside. Put the decimal point on top. 2 tens will not share into 7. Look at 29 ones.",
+   "Ones: 29 ÷ 7 = 4 r 1. Exchange the 1 one left for 10 tenths: 10 + 4 = 14 tenths.",
+   "Tenths: 14 ÷ 7 = 2. There are no hundredths: write 0.",
    "So Rashid got QR 4.20 each time."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 29.40 by 7.",
    "Rashid got QR 4.20."
   ],
   "answer": "QR 29.40 ÷ 7 = QR 4.20. Rashid got QR 4.20 each time."
@@ -178,16 +399,17 @@
  "exit-0": {
   "goal": "We find: the length of one rod.",
   "steps": [
-   "Draw a bar: 0.84 m in 7 equal parts.",
-   "The whole is shared into equal parts: divide 0.84 by 7.",
-   "Ones: 0 ÷ 7 = 0. Tenths: 8 ÷ 7 = 1 r 1.",
-   "Exchange 1 tenth: 10 + 4 = 14 hundredths. 14 ÷ 7 = 2.",
-   "So one rod is 0.12 m long."
+   "Read the story two times. Circle 7 and 0.84.",
+   "Draw a bar: 0.84 m in 7 equal parts. 1 part is missing: divide.",
+   "Write 7 outside and 0.84 inside. Put the decimal point on top, over the point inside.",
+   "There are no ones: write 0 on top. Tenths: 8 ÷ 7 = 1 r 1.",
+   "Exchange the 1 tenth left for 10 hundredths: 10 + 4 = 14. Hundredths: 14 ÷ 7 = 2.",
+   "So 0.84 ÷ 7 = 0.12. One rod is 0.12 m long."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 0.84 by 7.",
    "One rod is 0.12 m."
   ],
   "answer": "0.84 m ÷ 7 = 0.12 m. One rod is 0.12 m long.",
@@ -213,17 +435,17 @@
  "youdo-2": {
   "goal": "We find: how much Hamad saved each week.",
   "steps": [
-   "Draw a bar: QR 16.65 in 5 equal parts. One part is missing.",
-   "1 ten cannot be shared into 5 groups. Look at 16 ones.",
-   "Ones: 16 ÷ 5 = 3 r 1. Exchange: 10 + 6 = 16 tenths.",
-   "Tenths: 16 ÷ 5 = 3 r 1. Exchange: 10 + 5 = 15 hundredths.",
-   "Hundredths: 15 ÷ 5 = 3. Put the point on top.",
+   "Read the story two times. Circle 5 and 16.65.",
+   "Draw a bar: QR 16.65 in 5 equal parts. 1 part is missing: divide.",
+   "Write 5 outside and 16.65 inside. Put the decimal point on top. 1 ten will not share into 5. Look at 16 ones.",
+   "Ones: 16 ÷ 5 = 3 r 1. Exchange the 1 one left for 10 tenths: 10 + 6 = 16 tenths.",
+   "Tenths: 16 ÷ 5 = 3 r 1. Exchange the 1 tenth left: 10 + 5 = 15 hundredths. Hundredths: 15 ÷ 5 = 3.",
    "So Hamad saved QR 3.33 each week."
   ],
   "why": "We know the whole and one part is missing, so we divide.",
   "say": [
-   "One part is unknown.",
-   "So I divide.",
+   "One part is missing.",
+   "I divide 16.65 by 5.",
    "Hamad saved QR 3.33."
   ],
   "answer": "QR 16.65 ÷ 5 = QR 3.33. Hamad saved QR 3.33 each week."
@@ -245,5 +467,547 @@
    "The change is QR 3.55."
   ],
   "answer": "QR 16.45; QR 3.55"
+ },
+ "pre-2": {
+  "goal": "We decide: × or ÷.",
+  "steps": [
+   "Each bag is 0.3 kg. There are 5 equal bags.",
+   "The whole is not known.",
+   "So we multiply: 5 × 0.3."
+  ],
+  "why": "We multiply to find the whole of equal parts.",
+  "say": [
+   "5 equal parts of 0.3.",
+   "The whole is not known.",
+   "We multiply."
+  ],
+  "answer": "We use ×, because the whole is not known.",
+  "pic": {
+   "fp": "1dw96np",
+   "see": [
+    [
+     "Read the story two times. Circle 5 bags and 0.3 kg.",
+     {
+      "k": "story",
+      "nums": [
+       "5 bags",
+       "0.3 kg"
+      ],
+      "q": "Find the total: × or ÷?"
+     }
+    ],
+    [
+     "Draw 5 equal parts of 0.3. The whole is not known.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         0.3,
+         "0.3"
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     "So write the sign. We know each part. We put 5 equal parts together.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          0.3,
+          "0.3"
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5 ? 0.3 = total"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the prime numbers.",
+  "steps": [
+   "A prime number has exactly 2 factors: 1 and itself.",
+   "15 = 3 × 5. Not prime.",
+   "21 = 3 × 7. Not prime.",
+   "The other 2 numbers make only 1 row.",
+   "So circle 17 and 23."
+  ],
+  "why": "A prime number makes only 1 row.",
+  "say": [
+   "15 is 3 × 5.",
+   "21 is 3 × 7.",
+   "17 and 23 are prime."
+  ],
+  "answer": "17 and 23 are prime.",
+  "pic": {
+   "fp": "1yepezf",
+   "see": [
+    [
+     "Put 15 dots and 21 dots in equal rows. Each one makes 3 equal rows.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 5
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "Try 17 dots and 23 dots in rows of 2, 3 and 4. The last row is never full.",
+     [
+      {
+       "k": "arr",
+       "r": 5,
+       "c": 4,
+       "on": 17
+      },
+      {
+       "k": "arr",
+       "r": 6,
+       "c": 4,
+       "on": 23,
+       "c1": "b"
+      }
+     ]
+    ],
+    [
+     "So circle the numbers that make only 1 row. They are prime.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "15",
+        "3 rows of 5"
+       ],
+       [
+        "17",
+        "?"
+       ],
+       [
+        "21",
+        "3 rows of 7"
+       ],
+       [
+        "23",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the price of one can.",
+  "steps": [
+   "Shop A: 23.40 ÷ 5 = 4.68. One can is QR 4.68.",
+   "Shop B: 14.01 ÷ 3 = 4.67. One can is QR 4.67.",
+   "The ones and tenths are the same. Compare hundredths: 7 is less than 8.",
+   "So 4.67 < 4.68. Shop B is cheaper for one can."
+  ],
+  "why": "Find the price of one can. Then we can compare.",
+  "say": [
+   "Find one can at each shop.",
+   "Compare QR 4.68 and QR 4.67.",
+   "Shop B is cheaper."
+  ],
+  "answer": "A: one can is QR 4.68. B: one can is QR 4.67. Shop B is cheaper.",
+  "pic": {
+   "fp": "1u68ge",
+   "make": [
+    [
+     "Shop A: take QR 23.40. Make 5 piles, one for each can.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 10",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "25 dh",
+       "10 dh",
+       "5 dh"
+      ]
+     }
+    ],
+    [
+     "Put QR 4 in each pile. QR 3.40 is left: 340 dirhams. Put 68 dirhams in each pile.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 1,
+      "as": "txt",
+      "t": "4 + 0.68",
+      "names": "1 can"
+     }
+    ],
+    [
+     "Shop B: share QR 14.01 into 3 piles. QR 4 each. QR 2.01 is left. 67 dirhams each.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "4 + 0.67",
+      "names": "1 can"
+     }
+    ],
+    [
+     "Take one pile from each shop. Which pile is smaller?",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "4 + 0.68",
+        "Shop A"
+       ],
+       [
+        "4 + 0.67",
+        "Shop B"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle the cans and the prices.",
+     {
+      "k": "story",
+      "nums": [
+       "5 cans",
+       "QR 23.40",
+       "3 cans",
+       "QR 14.01"
+      ],
+      "q": "Which shop is cheaper for one can?"
+     }
+    ],
+    [
+     "Draw a bar for each shop. One part is one can.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "n": [
+         5,
+         4.68,
+         "",
+         "o"
+        ],
+        "top": "QR 23.40"
+       },
+       {
+        "lab": "B",
+        "n": [
+         3,
+         4.67,
+         "",
+         "g"
+        ],
+        "top": "QR 14.01"
+       }
+      ]
+     }
+    ],
+    [
+     "Shop A: QR 23.40 ÷ 5 = QR 4.68 for one can.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "n": [
+         5,
+         4.68,
+         "4.68",
+         "o"
+        ],
+        "top": "QR 23.40"
+       },
+       {
+        "lab": "B",
+        "n": [
+         3,
+         4.67,
+         "",
+         "g"
+        ],
+        "top": "QR 14.01"
+       }
+      ]
+     }
+    ],
+    [
+     "Shop B: QR 14.01 ÷ 3 = QR 4.67 for one can.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "A",
+        "n": [
+         5,
+         4.68,
+         "4.68",
+         "o"
+        ],
+        "top": "QR 23.40"
+       },
+       {
+        "lab": "B",
+        "n": [
+         3,
+         4.67,
+         "4.67",
+         "g"
+        ],
+        "top": "QR 14.01"
+       }
+      ]
+     }
+    ],
+    [
+     "So write the shop with the smaller price.",
+     {
+      "k": "line",
+      "lo": 4.64,
+      "hi": 4.7,
+      "step": 0.01,
+      "fmt": "d2",
+      "pts": [
+       [
+        4.68,
+        "Shop A"
+       ],
+       [
+        4.67,
+        "Shop B",
+        "g"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the profit on each key ring.",
+  "steps": [
+   "Cost of 1: 2.32 ÷ 8 = 0.29. It is QR 0.29.",
+   "Price of 1: 3.20 ÷ 5 = 0.64. It is QR 0.64.",
+   "Profit is the price take away the cost.",
+   "So 0.64 − 0.29 = 0.35. The profit is QR 0.35."
+  ],
+  "why": "The price is more than the cost. The extra money is the profit.",
+  "say": [
+   "Find the cost of 1.",
+   "Find the price of 1.",
+   "Subtract to find the profit."
+  ],
+  "answer": "The cost is QR 0.29, the price is QR 0.64 and the profit is QR 0.35.",
+  "pic": {
+   "fp": "pufp50",
+   "make": [
+    [
+     "Cost: share QR 2.32 into 8 piles. Each pile gets 29 dirhams.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 1,
+      "as": "txt",
+      "t": "29 dh",
+      "names": "1 key ring"
+     }
+    ],
+    [
+     "Price: share QR 3.20 into 5 piles. Each pile gets 64 dirhams.",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 1,
+      "as": "txt",
+      "t": "64 dh",
+      "names": "1 key ring"
+     }
+    ],
+    [
+     "Take 64 dirhams, the price of 1. Take away 29 dirhams, the cost of 1. Count what is left.",
+     {
+      "k": "money",
+      "items": [
+       "25 dh",
+       "10 dh",
+       "25 dh",
+       "1 dh",
+       "1 dh",
+       "1 dh",
+       "1 dh"
+      ],
+      "x": 5
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle the 4 numbers.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 2.32",
+       "8 key rings",
+       "boxes of 5",
+       "QR 3.20"
+      ],
+      "q": "How much profit is made on each key ring?"
+     }
+    ],
+    [
+     "The cost of 8 key rings is QR 2.32. One part is the cost of 1: 2.32 ÷ 8 = 0.29.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Cost",
+        "n": [
+         8,
+         0.29,
+         "0.29",
+         "o"
+        ],
+        "top": "QR 2.32"
+       }
+      ]
+     }
+    ],
+    [
+     "The price of 5 key rings is QR 3.20. One part is the price of 1: 3.20 ÷ 5 = 0.64.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Cost",
+        "n": [
+         8,
+         0.29,
+         "0.29",
+         "o"
+        ],
+        "top": "QR 2.32"
+       },
+       {
+        "lab": "Price",
+        "n": [
+         5,
+         0.64,
+         "0.64",
+         "g"
+        ],
+        "top": "QR 3.20"
+       }
+      ]
+     }
+    ],
+    [
+     "Take 1 part from each bar. The gap is the profit.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "Price",
+        "parts": [
+         [
+          0.64,
+          "QR 0.64",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "Cost",
+        "parts": [
+         [
+          0.29,
+          "QR 0.29",
+          "o"
+         ],
+         [
+          0.35,
+          "?",
+          "w",
+          "d"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take the cost of 1 away from the price of 1.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "Price",
+         "parts": [
+          [
+           0.64,
+           "QR 0.64",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "Cost",
+         "parts": [
+          [
+           0.29,
+           "QR 0.29",
+           "o"
+          ],
+          [
+           0.35,
+           "?",
+           "w",
+           "d"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "0.64 − 0.29 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

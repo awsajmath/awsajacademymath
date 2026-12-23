@@ -197,5 +197,136 @@
    "18 + 64 = 82."
   ],
   "answer": "18 + 64 = 82."
+ },
+ "exit-1": {
+  "goal": "We decide: do we need an exchange?",
+  "steps": [
+   "43 + 21: the ones are 3 + 1 = 4.",
+   "4 is less than 10. No exchange.",
+   "27 + 35: the ones are 7 + 5 = 12.",
+   "12 is 10 or more. Yes, exchange.",
+   "So 43 + 21 is No, and 27 + 35 is Yes."
+  ],
+  "why": "Only 10 or more ones make a new ten.",
+  "say": [
+   "Look at the ones.",
+   "10 or more: exchange.",
+   "Less than 10: no exchange."
+  ],
+  "answer": "43 + 21: No. 27 + 35: Yes."
+ },
+ "wedo-1": {
+  "goal": "We decide: do we need an exchange?",
+  "steps": [
+   "52 + 34: the ones are 2 + 4 = 6.",
+   "6 is less than 10. No exchange.",
+   "27 + 46: the ones are 7 + 6 = 13.",
+   "13 is 10 or more. Yes, exchange.",
+   "So 52 + 34 is No, and 27 + 46 is Yes."
+  ],
+  "why": "Only 10 or more ones make a new ten.",
+  "say": [
+   "Look at the ones.",
+   "10 or more: exchange.",
+   "Less than 10: no exchange."
+  ],
+  "answer": "52 + 34: No. 27 + 46: Yes."
+ },
+ "warm-1": {
+  "goal": "We find: 6 tens and 3 ones.",
+  "steps": [
+   "6 tens is 60.",
+   "3 ones is 3.",
+   "60 and 3 is 63.",
+   "So circle 63."
+  ],
+  "why": "The tens digit comes first, then the ones digit.",
+  "say": [
+   "6 tens and 3 ones.",
+   "60 and 3 is 63."
+  ],
+  "answer": "6 tens and 3 ones is 63."
+ },
+ "youdo-0": {
+  "goal": "We find: what 10 ones make.",
+  "steps": [
+   "Count the ones: 12.",
+   "10 ones make 1 ten.",
+   "12 − 10 = 2. 2 ones are left.",
+   "So 12 ones = 1 ten and 2 ones."
+  ],
+  "why": "10 ones and 1 ten are the same amount.",
+  "say": [
+   "10 ones make 1 ten.",
+   "2 ones are left.",
+   "1 ten and 2 ones."
+  ],
+  "answer": "1 ten and 2 ones."
+ },
+ "youdo-3": {
+  "goal": "We find Tamim's mistake in 26 + 15.",
+  "steps": [
+   "Ones: 6 + 5 = 11. That is 10 or more.",
+   "Exchange 10 ones for 1 ten. 1 one is left.",
+   "Tens: 2 + 1 + 1 = 4.",
+   "Tamim did not exchange the 10 ones.",
+   "So 26 + 15 = 41, not 311."
+  ],
+  "why": "3 tens and 11 ones is the same as 4 tens and 1 one.",
+  "say": [
+   "Tamim did not exchange.",
+   "11 ones is 1 ten, 1 one.",
+   "26 + 15 = 41."
+  ],
+  "answer": "Tamim did not exchange. 26 + 15 = 41."
+ },
+ "youdo-4": {
+  "goal": "We find: 16 + 47 and 46 + 17.",
+  "steps": [
+   "Ones in both: 6 + 7 = 13. That is 1 ten and 3 ones.",
+   "16 + 47: 1 + 4 + 1 = 6 tens. 63.",
+   "46 + 17: 4 + 1 + 1 = 6 tens. 63.",
+   "So both answers are 63."
+  ],
+  "why": "Both have the same tens, 1 and 4, and the same ones, 6 and 7.",
+  "say": [
+   "Same tens and same ones.",
+   "Both totals are 63."
+  ],
+  "answer": "16 + 47 = 63 and 46 + 17 = 63. The totals are the same."
+ },
+ "youdo-6": {
+  "goal": "We find the missing tens digits: ?9 + ?3 = 62.",
+  "steps": [
+   "Ones: 9 + 3 = 12. That is 1 ten and 2 ones.",
+   "62 has 6 tens. 1 is the new ten.",
+   "6 − 1 = 5. The two boxes make 5 tens.",
+   "2 + 3 = 5. Write 2 and 3.",
+   "So 29 + 33 = 62 works. 19 + 43, 39 + 23 and 49 + 13 work too."
+  ],
+  "why": "The two tens digits and the new ten make 6 tens.",
+  "say": [
+   "9 + 3 = 12: a new ten.",
+   "The boxes make 5 tens.",
+   "29 + 33 = 62."
+  ],
+  "answer": "29 + 33 = 62 is one way. The tens digits make 5."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Reem right that 46 + 2_ = 7_ will not work?",
+  "steps": [
+   "Tens: 4 + 2 = 6. We need 7 tens.",
+   "6 ones and 4 or more make a new ten.",
+   "Try 7 ones: 6 + 7 = 13. That is 1 ten and 3 ones.",
+   "Tens: 4 + 2 + 1 = 7.",
+   "So circle No. 46 + 27 = 73 works."
+  ],
+  "why": "An exchange gives 1 more ten. Any ones digit from 4 to 9 works.",
+  "say": [
+   "An exchange makes a new ten.",
+   "46 + 27 = 73.",
+   "Reem is not right."
+  ],
+  "answer": "No. It works with an exchange: 46 + 27 = 73."
  }
 }

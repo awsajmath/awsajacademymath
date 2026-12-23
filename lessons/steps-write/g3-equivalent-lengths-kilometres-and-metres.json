@@ -350,5 +350,20 @@
    "450 + 270 = 720."
   ],
   "answer": "450 + 270 = 720."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000, 2,000, 3,000, ?",
+  "steps": [
+   "1,000 to 2,000 is 1,000 more.",
+   "Every number goes up 1,000.",
+   "3,000 and 1,000 more is 4,000.",
+   "So the missing number is 4,000."
+  ],
+  "why": "We count on in 1,000s. Every jump is the same size.",
+  "say": [
+   "Count on in 1,000s.",
+   "1,000, 2,000, 3,000, 4,000."
+  ],
+  "answer": "The missing number is 4,000."
  }
 }

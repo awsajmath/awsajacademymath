@@ -321,16 +321,18 @@
        "review": true,
        "ccss_label": "Review · K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 were taken away",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
         "3 were taken away"
        ],
        "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "answer_full": "3 were taken away",
        "points": 1,
        "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -455,9 +457,10 @@
         "38 + 60 = ?",
         "60 + 38 = ?"
        ],
-       "answer": "38 + ? = 60 and 60 − 38 = ?",
+       "answer": "38 + ? = 60; 60 − 38 = ?",
        "accept": [
-        "38 + ? = 60 and 60 − 38 = ?"
+        "38 + ? = 60",
+        "60 − 38 = ?"
        ],
        "paper_answer": "38 + ? = 60 and 60 − 38 = ?",
        "answer_full": "38 + ? = 60 and 60 − 38 = ? · ? = 22",
@@ -480,7 +483,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g2-solve-one-step-word-problems-using-bar-models"
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "multi": true
       },
       {
        "id": "RUNG_operations-algebra_G2-rung-pre-5",
@@ -495,9 +499,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -531,13 +536,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
@@ -622,16 +634,18 @@
        "review": true,
        "ccss_label": "Review · K.OA.A.1 · K.OA.A.2",
        "prompt": "First 5. Now 2. Circle how many were taken away.",
-       "form_prompt": "First 5. Now 2. Circle how many were taken away.",
+       "form_prompt": "First 5. Now 2. How many were taken away? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "3 were taken away",
+       "answer": "3",
        "accept": [
+        "3",
+        "three",
         "3 were taken away"
        ],
        "paper_answer": "3 were taken away",
-       "answer_full": "3 were taken away. Then: first 8, now 6: 2 were taken away",
+       "answer_full": "3 were taken away",
        "points": 1,
        "help": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"First 5. Now 2. Circle how many were taken away.\" Point to the picture. Do not read out numbers that are only in the picture.",
@@ -715,9 +729,10 @@
         "38 + 60 = ?",
         "60 + 38 = ?"
        ],
-       "answer": "38 + ? = 60 and 60 − 38 = ?",
+       "answer": "38 + ? = 60; 60 − 38 = ?",
        "accept": [
-        "38 + ? = 60 and 60 − 38 = ?"
+        "38 + ? = 60",
+        "60 − 38 = ?"
        ],
        "paper_answer": "38 + ? = 60 and 60 − 38 = ?",
        "answer_full": "38 + ? = 60 and 60 − 38 = ? · ? = 22",
@@ -740,7 +755,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g2-solve-one-step-word-problems-using-bar-models"
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "multi": true
       },
       {
        "id": "RUNG_operations-algebra_G2-rung-post-5",
@@ -751,13 +767,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now?",
-       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "46 books are on a shelf. 18 are taken. Then 25 are put back. How many books are on the shelf now? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "53",
+       "answer": "46; −; 18; 28; 28; +; 25; 53",
        "accept": [
-        "53"
+        "46; −; 18; 28; 28; +; 25; 53",
+        "46; −; 18; 28; 25; +; 28; 53",
+        "46; -; 18; 28; 28; +; 25; 53",
+        "46; -; 18; 28; 25; +; 28; 53",
+        "46, −, 18, 28, 28, +, 25, 53",
+        "46, −, 18, 28, 25, +, 28, 53",
+        "46, -, 18, 28, 28, +, 25, 53",
+        "46, -, 18, 28, 25, +, 28, 53"
        ],
        "paper_answer": "53",
        "answer_full": "−, + · 46 − 18 = 28 · 28 + 25 = 53",
@@ -791,13 +814,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether?",
-       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Sara has 34 beads. Amy has 15 more than Sara. How many beads do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "83",
+       "answer": "34; +; 15; 49; 34; +; 49; 83",
        "accept": [
-        "83"
+        "34; +; 15; 49; 34; +; 49; 83",
+        "34; +; 15; 49; 49; +; 34; 83",
+        "15; +; 34; 49; 34; +; 49; 83",
+        "15; +; 34; 49; 49; +; 34; 83",
+        "34, +, 15, 49, 34, +, 49, 83",
+        "34, +, 15, 49, 49, +, 34, 83",
+        "15, +, 34, 49, 34, +, 49, 83",
+        "15, +, 34, 49, 49, +, 34, 83"
        ],
        "paper_answer": "83",
        "answer_full": "+, + · 34 + 15 = 49 · 34 + 49 = 83",
@@ -975,9 +1005,10 @@
         "38 + 60 = ?",
         "60 + 38 = ?"
        ],
-       "answer": "38 + ? = 60 and 60 − 38 = ?",
+       "answer": "38 + ? = 60; 60 − 38 = ?",
        "accept": [
-        "38 + ? = 60 and 60 − 38 = ?"
+        "38 + ? = 60",
+        "60 − 38 = ?"
        ],
        "paper_answer": "38 + ? = 60 and 60 − 38 = ?",
        "answer_full": "38 + ? = 60 and 60 − 38 = ? · ? = 22",
@@ -1000,7 +1031,8 @@
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "skill": 2,
-       "step": "g2-solve-one-step-word-problems-using-bar-models"
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "multi": true
       },
       {
        "id": "RUNG_operations-algebra_G2-rung-postb-5",
@@ -1015,9 +1047,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "25",
+       "answer": "35; 35; 25",
        "accept": [
-        "25"
+        "35; 35; 25",
+        "35, 35, 25"
        ],
        "paper_answer": "25",
        "answer_full": "35 · 25",
@@ -1051,13 +1084,20 @@
        "review": false,
        "ccss_label": "2.OA.A.1",
        "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
-       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type + or − for the signs (b) and (f). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "45",
+       "answer": "18; +; 9; 27; 18; +; 27; 45",
        "accept": [
-        "45"
+        "18; +; 9; 27; 18; +; 27; 45",
+        "18; +; 9; 27; 27; +; 18; 45",
+        "9; +; 18; 27; 18; +; 27; 45",
+        "9; +; 18; 27; 27; +; 18; 45",
+        "18, +, 9, 27, 18, +, 27, 45",
+        "18, +, 9, 27, 27, +, 18, 45",
+        "9, +, 18, 27, 18, +, 27, 45",
+        "9, +, 18, 27, 27, +, 18, 45"
        ],
        "paper_answer": "45",
        "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",

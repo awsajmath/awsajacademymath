@@ -216,5 +216,65 @@
    "47 is odd."
   ],
   "answer": "47 is odd."
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 5 + 5 + 5 = ?",
+  "steps": [
+   "There are 4 groups of 5.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 5 + 5 + 5 + 5 = 20."
+  ],
+  "why": "All the groups are equal, and we can count in jumps.",
+  "say": [
+   "4 groups of 5.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "5 + 5 + 5 + 5 = 20."
+ },
+ "exit-1": {
+  "goal": "We find: why does an open shape have no perimeter?",
+  "steps": [
+   "Perimeter is the length all around a shape.",
+   "An open shape has a gap. The line stops there.",
+   "You cannot get back to the start on the line.",
+   "So an open shape has a gap. You cannot go all the way around."
+  ],
+  "why": "To have a perimeter, the edge must go all the way around.",
+  "say": [
+   "An open shape has a gap.",
+   "I cannot go all around.",
+   "It has no perimeter."
+  ],
+  "answer": "An open shape has a gap. You cannot go all the way around."
+ },
+ "pre-1": {
+  "goal": "We find: how many sides does a rectangle have?",
+  "steps": [
+   "Start at one side of the rectangle.",
+   "Touch each side once and count.",
+   "Count: 1, 2, 3, 4.",
+   "So a rectangle has 4 sides."
+  ],
+  "why": "There are 4 straight lines, one after the other, around the rectangle.",
+  "say": [
+   "Count: 1, 2, 3, 4.",
+   "A rectangle has 4 sides."
+  ],
+  "answer": "A rectangle has 4 sides."
+ },
+ "pre-2": {
+  "goal": "We find: how many sides does a pentagon have?",
+  "steps": [
+   "Start at one side of the pentagon.",
+   "Touch each side once and count.",
+   "Count: 1, 2, 3, 4, 5.",
+   "So a pentagon has 5 sides."
+  ],
+  "why": "There are 5 straight lines, one after the other, around the pentagon.",
+  "say": [
+   "Count: 1, 2, 3, 4, 5.",
+   "A pentagon has 5 sides."
+  ],
+  "answer": "A pentagon has 5 sides."
  }
 }

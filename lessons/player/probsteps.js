@@ -808,7 +808,7 @@
     if (fromSw.length >= 2 && ((!fromP.length && !exP.length) || (fromP.length === 1 && near(fromSw[0].a, fromP[0].a) && near(fromSw[0].b, fromP[0].b) && fromSw[0].op === fromP[0].op))) { const e1 = fromSw[0], e2 = fromSw.find((e, i) => i > 0 && (near(e.a, e1.r) || near(e.b, e1.r)) && !near(e.r, e1.r) && !near(e.r, e1.a) && !near(e.r, e1.b));   // not the inverse check (335 + 185 = 520)
       if (e2) return { kind: 'parts', parts: [partOf(e1, type, colSteps), partOf(near(e2.a, e1.r) ? e2 : { a: e1.r, op: e2.op, b: e2.a, r: e2.r }, type, colSteps)] }; }
     // one equation with no picture of its own (boxes): the card's picture when it has one (a scale, a number line, loops)
-    if (eqs.length) { const e = eqs[0]; const p = partOf(e, type, colSteps); if (p && (p.vis === 'eq' || p.vis === 'groups') && src.pic) return picM(); if (p) return { kind: 'parts', parts: [p] }; }
+    if (eqs.length) { const an = src.from === 'write' ? nums(ansCore(src.answer))[0] : null, e = (eqs[0].op === '÷' || eqs[0].op === '/') && an != null && !near(eqs[0].r, an) ? eqs.concat(fromS).find(x => !x.op2 && x.op === eqs[0].op && near(x.r, an)) || eqs[0] : eqs[0]; const p = partOf(e, type, colSteps); if (p && (p.vis === 'eq' || p.vis === 'groups') && src.pic && !(SKIPN && sumPic(src.pic))) return picM(); if (p) return { kind: 'parts', parts: [p] }; }
     // more / less than
     const ml = /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(P) || /(\d[\d,]*)\s+(more|less|fewer)\s+than\s+(\d[\d,]*)/i.exec(S);
     if (ml) { const d = nv(ml[1]), s0 = nv(ml[3]), op = /more/i.test(ml[2]) ? '+' : '-'; return { kind: 'parts', parts: [partOf({ a: s0, op, b: d, r: calc(s0, op, d) }, type, colSteps)] }; }
@@ -1865,15 +1865,25 @@
       const n = nums(raw); if (n.length === 1 && O.some(o => o.n > 1)) { r = all.filter(i => O[i].n === n[0]); if (r.length && r.length < all.length) return r; }
       return [];
     };
+    // a solid's flat drawing is not its name (a cuboid was named "rectangle", 22 Dec)
+    const SOLID = /\b(solids?|3d|3-d|cubes?|cuboids?|cones?|pyramids?|prisms?|cylinders?|spheres?)\b/i.test(steps.map(s => s.text || '').join(' '));
+    // "Count ..." with nothing named in the picture: only real things get a number. Words, letters and headings in the
+    // picture (N, E, S, W, "Tally") never do, and sides, faces or minutes are not the objects (22 Dec): those are outlined
+    const countAll = (raw, t) => {
+      const plain = all.filter(i => !O[i].label), part = /\b(sides?|corners?|faces?|edges?|vert(?:ex|ices)|angles?|minutes?|hours?|turns?|clockwise)\b/.test(t);
+      if (!part && plain.length === all.length) return { type: 'count', objs: all };
+      const said = nums(raw).concat(nums(ans)); if (!part && plain.length > 1 && said.includes(plain.length)) return { type: 'count', objs: plain };
+      return { type: 'all', objs: plain.length ? plain : all };
+    };
     steps.forEach((s, k) => {
       const raw = (s.text || '') + ' ' + (s.change || ''), t = raw.toLowerCase(), last = k === steps.length - 1;
       let a = { type: 'none', objs: [] };
       const cp = colorParts(t);
       if (/\bcount/.test(t)) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
-        a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : { type: 'count', objs: all }; }
+        a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
-      else if (/\b(name)\b/.test(t)) a = { type: 'name', objs: all };
+      else if (/\b(name)\b/.test(t)) a = { type: SOLID ? 'all' : 'name', objs: all };
       else if (/\b(look|read|say|each|all|see)\b/.test(t)) { const r = target(raw, k); a = r.length ? { type: 'ring', objs: r } : { type: 'all', objs: all }; }
       else { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; }
       if (a.type === 'none' && cp) a = { type: 'ring', objs: cp.objs, p: cp.p };      // "Yellow: 11."
@@ -1925,9 +1935,14 @@
   }
   // L5 Q2/Q3 (Ana, 13 Dec): a Write it run that skip counts ("Count in 5s, 6 times", "Count up in 4s to 24") draws the
   // jumps on a number line, not equal groups; SKIP is the size it counts in, set while that run's model is built
-  let SKIPN = 0;
-  function skipOf(src) { if (!src || src.from !== 'write') return 0; if (src.pic || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '')))) return 0;   // an array, a bar or sharing keeps its own picture
+  let SKIPN = 0, SHARES = false;   // SHARES: the written steps deal or share, so the parts are the people or plates, not groups of that size
+  const bareP = /^\s*\d+\s*×\s*\d+\s*=?\s*□?\s*$/;   // "10 × 7 =" and nothing else
+  const sumPic = pc => !!pc && !/<(circle|ellipse|image|path|polygon)\b/.test(pc.inner || '') && /^\s*\d+\s*×\s*\d[\d\s=□?]*$/.test(String(pc.inner || '').replace(/<[^>]*>/g, ' '));   // a picture that only writes the sum again
+  function skipOf(src) { if (!src || src.from !== 'write') return 0; if ((src.pic && !sumPic(src.pic)) || src.steps.some(x => /\b(rows?|columns?|arrays?|bars?|plates?|share|shared|deal|ten frames?|groups?)\b/i.test(String(x.text || '').replace(/\bgroups? of\b/gi, bareP.test(src.prompt || '') ? '' : '$&')))) return 0;   // an array, a bar or sharing keeps its own picture
     for (const x of src.steps || []) { const m = /\bcount (?:up )?in (\d+)s\b/i.exec(String(x.text || '')); if (m) return +m[1]; } return 0; }
+  // "10 × 3 =" with nothing else to look at (no picture, or a picture of the sum itself), and steps that count in jumps
+  function bareFact(it, src) { if (!bareP.test(String(src.prompt || '')) || !skipOf(src) || !/\bjumps?\b|\bcount in \d+s, \d+ times/i.test(src.steps.map(x => x.text).join(' '))) return false;
+    const t = String(cardPicHTML(it) || ''); return !t || (!/<(circle|image|img|ellipse)\b/.test(t) && /^\s*\d+\s*×\s*\d[\d\s=□?]*$/.test(t.replace(/<[^>]*>/g, ' '))); }
   function partOf(e, type, colSteps) {
     if (!e || e.a == null || e.b == null || e.r == null) return null;
     const { a, op, b, r } = e, int = [a, b, r].every(Number.isInteger);
@@ -1937,7 +1952,7 @@
       if (col && a >= 10 && b >= 10) return { vis: 'column', a, op, b, r, blank: e.blank };
       return hopsPart(e);
     }
-    if (op === '*' && int && SKIPN && (SKIPN === b || SKIPN === a) && r <= 144 && ![10, 100, 1000].includes(a) && ![10, 100, 1000].includes(b)) { const sz = SKIPN, n = r / sz;
+    if (op === '*' && int && SKIPN && (SKIPN === b || SKIPN === a) && r <= 144 && (SKIPN === 10 || ![10, 100, 1000].includes(a) && ![10, 100, 1000].includes(b))) { const sz = SKIPN, n = r / sz;
       if (Number.isInteger(n) && n >= 1 && n <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: n }, (_, i) => ({ from: i * sz, to: (i + 1) * sz, size: sz })), ans: r, op: '+', skip: true, groups: true, wskip: true, a: n, b: sz }; }
     if (op === '/' && int && SKIPN === b && r >= 1 && r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, wskip: true, a, b, div: true };
     if (op === '*' && int) {
@@ -1947,6 +1962,7 @@
       return { vis: 'column', a, op, b, r };
     }
     if (op === '/' && int) {
+      if (SHARES && a <= 60 && b <= 12) return { vis: 'groups', g: b, each: r, r, op, total: a, blank: e.blank };
       if (a <= 60 && b <= 12) return { vis: 'groups', g: r, each: b, r, op, total: a, blank: e.blank };
       if (r <= 12) return { vis: 'hops', start: 0, hops: Array.from({ length: r }, (_, i) => ({ from: i * b, to: (i + 1) * b, size: b })), ans: r, op: '+', skip: true, a, b, div: true };
     }
@@ -2164,7 +2180,7 @@
     // the line over a context range (Tim, 6 Dec): 0 to 10, 0 to 20, or the surrounding ten, hundred or thousand, so the
     // numbers sit where they are in the number system; the jumps are drawn to scale inside it
     const R = nlRange(lo0, hi0, p), lo = R.lo, hi = R.hi;
-    const L0 = 36, R0 = 964, X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;
+    const end = v => Math.max(36, fmt(v).length * 9.5 + 4), L0 = end(lo), R0 = 1000 - end(hi), X = v => L0 + (v - lo) / (hi - lo) * (R0 - L0), Y = 150;   // room for a long number at each end (20,000 was cut)
     let s = svgOpen(H, 'ps-hops', 'number line');
     s += `<line x1="${L0 - 30}" y1="${Y}" x2="${R0 + 30}" y2="${Y}" stroke="${C.line}" stroke-width="4"/>`;
     const ctx = [];   // the context ticks and their small labels (a problem's own number gets its big label below)
@@ -2367,7 +2383,7 @@
     let s = svgOpen(H, 'ps-pv', 'place value chart');
     for (let j = 0; j < D; j++) { const x = x0 + (D - 1 - j) * cw, now = st.now.includes(j), done = st.done.includes(j);
       s += `<rect x="${x}" y="14" width="${cw}" height="${50 + p.list.length * rh}" fill="${now ? C.nowFill : done ? C.soft : '#fff'}" stroke="${now ? C.now : '#9AA5B4'}" stroke-width="${now ? 5 : 2}"/>`;
-      s += T(x + cw / 2, 50, PLACE[j], ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done')); }
+      s += PLACE[j].split(' ').map((w, i, W) => T(x + cw / 2, W.length > 1 ? 38 + i * 26 : 50, w, ` text-anchor="middle" font-size="${cw < 120 ? 22 : 26}"` + roleTxt(now ? 'now' : 'done'))).join(''); }   // "ten thousands" on two lines: on one line it ran into the next heading
     // the answer: the numbers the answer (or the last step) names; none of the rows: the whole chart framed
     const ansN = nums(p.ans).concat(st.final ? st.lit : []), anyWin = st.final && p.list.length > 1 && p.list.some(n => ansN.includes(n));
     if (st.final && p.list.length > 1 && !anyWin) s += `<rect x="${x0 - 12}" y="8" width="${D * cw + 24}" height="${62 + p.list.length * rh}" rx="14" fill="none" stroke="${C.res}" stroke-width="5"/>`;
@@ -2741,7 +2757,7 @@
       for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; s += T(cx + Math.sin(a) * R * 0.66, cy - Math.cos(a) * R * 0.66 + 11, i, ` text-anchor="middle" font-size="34" font-weight="700" fill="#222"`); }
       s += hand(ma, R * 0.62, '#D32F2F', 6) + hand(ha, R * 0.4, '#1565C0', 12) + `<circle cx="${cx}" cy="${cy}" r="7" fill="#222"/>`; }
     if (st.isNow('hour')) s += tag(cx - R - 130, cy + 10, 'hour hand', 'now', 28);
-    if (st.isNow('minute')) s += tag(cx - R - 140, cy + 10, 'minute hand', 'now', 28);
+    if (st.isNow('minute')) s += tag(cx - R - 140, cy + (st.isNow('hour') ? 56 : 10), 'minute hand', 'now', 28);
     if (st.final) s += tag(cx + R + 120, cy + 14, p.h + ':' + String(p.m || 0).padStart(2, '0'), 'res', 44);
     return s + '</svg>';
   }
@@ -2841,7 +2857,7 @@
     evs.forEach(e => { if (e.step === k || e.step === last) now.push(key(e)); else if (e.step < k) done.push(key(e)); });
     const reached = w => evs.some(e => e.what === w && e.step <= k) || k === pl.M - 1, isNow = w => evs.some(e => e.what === w && e.step === k);
     const startEv = evs.find(e => e.what === 'start');
-    return { k, done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n,
+    return { k, done, now, reached, isNow, final: k === pl.M - 1 && pi === pl.parts.length - 1, lit: pl.ms[k].n, text: pl.ms[k].t,
       showStart: true, startRole: startEv && startEv.step === k ? 'now' : pi > 0 ? 'res' : 'given' };   // a later part starts from the result carried down
   }
   function partOfStep(pl, k) {
@@ -2850,6 +2866,25 @@
     const before = pl.evs.filter(e => e.step < k && !e.final); if (before.length) { const e = before[before.length - 1]; return e.part; }
     if (k === pl.M - 1) return pl.parts.length - 1 + (pl.model.check ? 1 : 0);
     return 0;
+  }
+  // the card's own part-whole model beside steps in words: its one empty circle shows "?" and, on the last step, the answer;
+  // on a step that adds the ones ("Add the ones: 3 + 4 = 7.") the ones digits of the parts are gold and underlined
+  function bondPic(p, st) {
+    const html = p.html || ''; if (!/<circle/i.test(html) || !/<line/i.test(html)) return html;
+    const d = document.createElement('div'); d.innerHTML = html; const sv = d.querySelector('svg'); if (!sv) return html;
+    const cs = [...sv.querySelectorAll('circle')], tx = [...sv.querySelectorAll('text')], A = (e, k) => +e.getAttribute(k) || 0;
+    if (cs.length !== 3 || sv.querySelectorAll('line').length !== 2 || cs.some(c => A(c, 'r') < 12)) return html;
+    const B = cs.map(c => ({ c, t: tx.filter(t => Math.hypot(A(t, 'x') - A(c, 'cx'), A(t, 'y') - A(c, 'cy')) < A(c, 'r')) })).map(b => Object.assign(b, { s: b.t.map(t => t.textContent.trim()).join('') }));
+    const E = B.filter(b => b.s === ''), K = B.filter(b => /^\d+$/.test(b.s)); if (E.length !== 1 || K.length !== 2) return html;
+    // the whole is the circle on its own row (above or below the 2 parts)
+    const ys = B.map(b => A(b.c, 'cy')), W = B.find((b, i) => ys.every((y, j) => j === i || Math.abs(y - ys[i]) > A(b.c, 'r'))); if (!W || B.filter(b => b !== W).some((b, i, a) => Math.abs(A(b.c, 'cy') - A(a[0].c, 'cy')) > 4)) return html;
+    const v = E[0] === W ? +K[0].s + +K[1].s : +W.s - +K.find(b => b !== W).s, an = nums(p.ans);
+    if (!(v >= 0) || !(!an.length || an.some(x => near(x, v)) || (an.length === 2 && K.every(b => an.some(x => near(x, +b.s)))))) return html;   // "= 6 + 3" is a key too; an Exit card has none
+    const t = K[0].t[0].cloneNode(false), c = E[0].c; t.setAttribute('x', A(c, 'cx')); t.setAttribute('y', A(c, 'cy') + (A(K[0].t[0], 'y') - A(K[0].c, 'cy')));
+    t.textContent = st.final ? fmt(v) : '?'; t.setAttribute('fill', st.final ? C.res : '#B77900'); t.setAttribute('font-weight', '800'); t.setAttribute('class', 'ps-bondq'); c.after(t); sv.appendChild(t);
+    if (!st.final && /\bones\b[^.]*\d\s*\+\s*\d/.test(st.text || '') && E[0] === W && K.some(b => b.s.length === 2)) K.forEach(b => { const n = b.t[0], q = b.s;
+      n.innerHTML = `${q.slice(0, -1)}<tspan fill="#B77900" text-decoration="underline">${q.slice(-1)}</tspan>`; });
+    return d.innerHTML;
   }
   function drawPart(p, st, color) {
     const v = p.vis || p.kind;
@@ -2878,7 +2913,7 @@
     if (v === 'shape' && window.AwsajShapes) return window.AwsajShapes.draw(p, st, { C, tag });
     if (v === 'b10' || v === 'b10pic') return drawB10(p, st);
     if (v === 'eq') return drawEq(p, st);
-    if (v === 'words') return p.html || '';   // steps in words only (the picture did not fit): the card's own picture, big, in its place
+    if (v === 'words') return bondPic(p, st);   // steps in words only (the picture did not fit): the card's own picture, big, in its place
     return drawChips(p, st);
   }
   const partTitle = (p) => p && p.a != null && p.op ? `${fmt(p.a)} ${OPS[p.op]} ${fmt(p.b)}` : p && p.start != null && p.hops ? `${fmt(p.start)} ${p.op === '-' ? '−' : '+'} ${fmt(Math.abs((p.end != null ? p.end : p.ans) - p.start))}` : '';
@@ -3079,7 +3114,7 @@
       let m, did = false;
       const d = (m = /\bin (\d+)s\b/.exec(t)) ? +m[1] : /\bin tens\b|\bjumps? of (?:10|ten)\b|\bone ten at a time\b/.test(t) ? 10 : /\bin hundreds\b/.test(t) ? 100 : /\bin ones\b|\bone at a time\b/.test(t) ? 1 : (m = /\b(?:jumps?|hops?) of (\d+)\b/.exec(t)) ? +m[1] : null;
       // where the line starts
-      if ((m = /\b(?:start|begin|starting)\s+(?:at|on|from|with)\s+(?:the\s+(?:larger|bigger|greater|smaller|first|whole)\s+(?:number\s*)?,?\s*)?(\d+)\b/.exec(t)) || (m = /\b(?:find|put (?:your )?finger on|point to|mark)\s+(\d+)\b(?!\s*(?:more|less|jumps?|hops?|times|tens|ones))/.exec(t))) {
+      if ((m = /\b(?:start|begin|starting)\s+(?:at|on|from|with)\s+(?:the\s+(?:larger|bigger|greater|smaller|first|whole)\s+(?:number\s*)?,?\s*)?(\d+)\b/.exec(t)) || (m = /\b(?:find|put (?:your )?finger on|point to|mark)\s+(\d+)\b(?!\s*(?:more|less|jumps?|hops?|times|tens|ones|numbers?|parts?|pairs?|groups?|facts?|digits?|ways?))/.exec(t))) {
         if (start == null || !hops.length) { start = cur = +m[1]; startStep = k; } }
       // a count: "Count on: 8, 9." / "Count back 3: 9, 8, 7." / "Count in 10s: 20, 30, 40."
       const run = /\bcount/.test(t) && (m = /(\d+(?:\s*,\s*\d+)+)/.exec(t.replace(/^.*?\bcount[^:]*?:\s*/, ' '))) ? nums(m[1]) : null;
@@ -3448,7 +3483,20 @@
     // M12: a missing addend or subtrahend is found with the inverse (or counted on in jumps of 1 when the gap is 8 or less)
     let inv = null; if (!dcm) { try { inv = invModel(src); } catch (e) { } if (inv) { words = false; delete S.words[it.q]; S.inv = S.inv || {}; S.inv[it.q] = inv.inv; } }
     if (inv && inv.steps) { src.lesson = src.steps; src.steps = inv.steps.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null })); }
-    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) } : dcm || buildModel(src)); } finally { SKIPN = 0; }
+    // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
+    // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
+    const own = src.from === 'write' && !src.example ? ownPicOf(it, src) : null;
+    if (own && own.all) { if (inv && src.lesson) src.steps = src.lesson; words = true; inv = null; dcm = null; }
+    // a bare fact whose written steps count jumps ("Count in 10s, 3 times", "That is 3 jumps") draws those jumps, not the turned fact's
+    if (words && !own && !inv && !dcm && src.from === 'write' && bareFact(it, src)) { words = false; delete S.words[it.q]; }
+    SHARES = src.from === 'write' && src.steps.some(x => /\b(deal|share|shared)\b/i.test(String(x.text || '')));
+    SKIPN = skipOf(src); let model; try { model = inv || (words ? { kind: 'words', ans: ansCore(src.answer), html: own ? own.html : cardPicHTML(it) || seeOf(it, src) } : dcm || buildModel(src)); } finally { SKIPN = 0; SHARES = false; }
+    // steps that count the card's rods, rows or jars keep that picture: the "digits move left" chart is another way
+    if (src.from === 'write' && !src.example && (modelVis(model) === 'eq' || (modelVis(model) === 'shift' && !/\b(digits?|zero|place value)\b/i.test(src.steps.map(x => x.text).join(' '))))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp }; } }
+    // a two-part story whose steps draw one bar: the bar is the picture, not part 1 worked out in columns from the first step
+    if (src.from === 'write' && !src.example && model && model.kind === 'parts' && src.steps.some(x => /^Draw a .*\bbar\b/.test(x.text || ''))) { const cp = cardPicHTML(it) || seeOf(it, src); if (cp) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: cp, own: true }; } }
+    if (own && !inv && !dcm && !/^(words|column)$/.test(modelVis(model))) { words = true; model = { kind: 'words', ans: ansCore(src.answer), html: own.html }; }
+    if (own && model.kind === 'words') model.own = true; else if (own) model.noCard = true;   // a column drawn big: the wide place value chart of the card is not drawn over the words
     // a number line only for a number line problem (quality check, 11 Dec): its jumps must land on the card's answer, and the
     // steps must not work on another model (a ten frame, a bar, counters, a clock, angles); else the steps in words beside
     // the card's own picture
@@ -3471,7 +3519,7 @@
         // L5: a skip count line that does not fit goes back to the picture the problem had without it (groups, the card's own)
         const back = model.parts.some(p => p && p.wskip) ? (() => { try { return buildModel(src); } catch (e) { return null; } })() : null;
         if (back && !(back.kind === 'parts' && back.parts.some(p => p && p.vis === 'hops'))) model = back;
-        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || '' }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
+        else { model = { kind: 'words', ans: ansCore(src.answer), html: own || seeOf(it, src), own: !own }; S.words[it.q] = S.words[it.q] || 'not a number line'; } }
     } } catch (e) { }
     // draw what the words say (quality check, 11 Dec): "Count on 9, 10, 11, 12" is four jumps of 1, not one +4; "Get to
     // 10" breaks a jump across the ten at 10 (8 + 7: +2 to 10, then +5)
@@ -3524,12 +3572,12 @@
           if (keyN.length === 1 && !near(keyN[0], wp.end) && near(keyN[0], tot)) { wp.blank = 'b'; wp.ans = tot; }   // the answer is the jump ("how many more")
           const m2 = { kind: 'parts', parts: [wp] }, d2 = { src, model: m2, plan: plan(m2, src.steps), it };
           if (!nlMisfit(d2) || (wp.blank === 'b' && /lands on/.test(nlMisfit(d2)))) { model = m2; it.data = d2; S.rebuilt = S.rebuilt || {}; S.rebuilt[it.q] = bad; bad = ''; } } }
-      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
+      if (bad) { model = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; it.data = { src, model, plan: plan(model, src.steps), it }; S.words[it.q] = 'number line: ' + bad; } } } catch (e) { }
     try { shown(it, src, text, ans, shownText, shownAns); } catch (e) { }
     try { const mk = it.data && it.data.model ? it.data.model.kind : '', own = mk === 'words' && /<svg|<img/i.test(it.data.model.html || ''); if (own) { } else if (/^(words|chips|eq|choice|groups)$/.test(mk) || (mk === 'parts' && it.data.model.parts.every(x => /^(chips|eq|choice|groups)$/.test(x.vis || x.kind || '')))) {
       const pb0 = pwbOf(it, src) || arrOf(it, src); if (pb0) { model = pb0; it.data = { src, model: pb0, plan: plan(pb0, src.steps), it }; S.bars = S.bars || {}; S.bars[it.q] = pb0.kind === 'arr' ? 'arr' + (pb0.split ? '-split' : '') : pb0.mode; } } } catch (e) { }
     try { const pb = picBad(it, text, ans); if (pb.length) { S.picBad = S.picBad || {}; S.picBad[it.q] = pb;
-      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || '' }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
+      if (!window.AWSAJ_NO_PICGUARD) { const mw = { kind: 'words', ans: ansCore(src.answer), html: cardPicHTML(it) || seeOf(it, src), own: !cardPicHTML(it) }; model = mw; it.data = { src, model: mw, plan: plan(mw, src.steps), it }; S.words[it.q] = 'picture shows ' + pb.map(fmt).join(', '); } } } catch (e) { }
     try { const fm = factCheck(it, src); if (fm) { model = fm; it.data = { src, model: fm, plan: plan(fm, src.steps), it }; S.facts = S.facts || {}; S.facts[it.q] = fm.kind === 'parts' ? 'parts' : fm.kind; } } catch (e) { }
     // the main idea (Tim, 6 Dec; Atomisation planner): the run names what we find or decide, and the last step answers the
     // question in the problem's own words ("So 7 children chose strawberry.")
@@ -3567,7 +3615,9 @@
     if (src.example) return;
     if (src.prompt === text) src.prompt = shownText;
     const a0 = ansShow(src.answer);
-    if (src.from === 'guide' || src.from === 'own') { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
+    if (/\u2044/.test(shownAns || '') && src.answer.replace(/\s+/g, '') === ans.replace(/^\s*answer:\s*/i, '').replace(/\s+/g, '')) src.barAns = shownAns.replace(/^\s*answer:\s*/i, '').replace(/\s+/g, ' ').trim();   // the answer boxes read this one: 8\u204410, never 810
+    if (src.barAns && it.data && it.data.model && it.data.model.kind === 'pic' && String(it.data.model.ans).replace(/\s/g, '') === ansShow(src.answer).replace(/\s/g, '')) it.data.model.ans = ansShow(src.barAns).replace(/\s*\u2044\s*/g, '/');   // the label under the picture
+    if (src.from === 'guide' || src.from === 'own' || (src.from === 'write' && /\u2044/.test(shownAns))) { const a = shownAns.replace(/^\s*answer:\s*/i, ''); if (src.answer === ans.replace(/^\s*answer:\s*/i, '')) src.answer = a; }
     const a1 = ansShow(src.answer);
     if (src.from === 'guide' && !src.lesson) {
       const g = guideSteps(it.q, true);
@@ -3727,20 +3777,21 @@
       out.push(stepOf({ text: `Jump ${W} ${fmt(a)} to make ${fmt(T)}: ${fmt(S)} ${O} ${fmt(a)} = ${fmt(T)}.`, say: `${fmt(a)} more makes ${fmt(T)}.` }));
       out.push(stepOf({ text: `Jump ${W} ${fmt(b)} more: ${fmt(T)} ${O} ${fmt(b)} = ${fmt(R)}.`, say: `Then ${fmt(b)} more. We land on ${fmt(R)}.` })); }
     else if (unit) { const L = []; for (let i = 1; i <= A; i++) { hops.push({ from: S + sg * (i - 1), to: S + sg * i, size: 1, step: 1 }); L.push(fmt(S + sg * i)); }
-      out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
+      if (src.from === 'write') out.push(stepOf({ text: `Make ${A} ${A === 1 ? 'jump' : 'jumps'} ${sg > 0 ? '' : 'back '}of 1. Say ${A === 1 ? 'the' : 'each'} number.` }), stepOf(src.steps[src.steps.length - 1]));   // the written So line stays its own last step
+      else out.push(stepOf({ text: `Count ${W} ${A}: ${L.join(', ')}.`, say: `Count ${W} ${A}. Say each number as you jump.` })); }
     else { let k = 0; for (let i = 0; i < p.hops.length; i++) { const h = p.hops[i], z = Math.abs(h.to - h.from);
         if (z === 1) { const L = []; while (i < p.hops.length && Math.abs(p.hops[i].to - p.hops[i].from) === 1) { hops.push(Object.assign({}, p.hops[i], { step: k + 1 })); L.push(fmt(p.hops[i].to)); i++; } i--;
           out.push(stepOf({ text: L.length > 1 ? `Count ${W} ${L.length}: ${L.join(', ')}.` : `Jump ${W} 1 to ${L[0]}.` })); }
         else { hops.push(Object.assign({}, h, { step: k + 1 })); out.push(stepOf({ text: `Jump ${W} ${fmt(z)} to ${fmt(h.to)}.` })); }
         k++; } }
     if (p.blank === 'b') out.push(stepOf({ text: unit ? `That is ${A} jumps.` : `The jump is ${fmt(A)}.` }));
-    else { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
+    else if (src.from !== 'write' || !unit) { const L = out[out.length - 1], so = e && e.r != null && !e.blank ? `So ${fmt(e.a)} ${e.op === '-' ? '−' : '+'} ${fmt(e.b)} = ${fmt(e.r)}.` : `So ${fmt(S)} ${O} ${fmt(A)} = ${fmt(R)}.`;
       L.text = L.text.replace(/\s*$/, ' ') + so; L.say = (L.say || '').replace(/\s*$/, ' ') + so; }
     p.hops = hops; p.words = true; p.startStep = 0; p.end = R;
     return out;
   }
   function largerFirst(src, model) {
-    if (model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;
+    if (src.from === 'write' || model.script || model.kind !== 'parts' || model.parts.length !== 1) return null;   // a written run keeps its own start (its line is rebuilt from its words)
     const p = model.parts[0], e = p.eq;
     if (p.vis !== 'hops' || p.op !== '+' || !e || e.op !== '+' || p.blank || !(e.b > e.a) || p.start !== e.b || !p.hops.length) return null;
     const first = String((src.steps[0] || {}).text || '') + ' ' + String((src.steps[0] || {}).change || '');
@@ -3966,7 +4017,7 @@
     // the problem's own picture beside the steps only when the steps draw another model of it (never a thumbnail: a number line,
     // a clock, the plane, a sequence or the picture itself are drawn big in the steps)
     const vis0 = data.model.kind === 'parts' ? (data.model.parts[0] || {}).vis : data.model.vis || data.model.kind, ownPic = !/^(chips|eq|count|groups|b10|pv|column|shift)$/.test(vis0 || '');
-    if (!data.src.example && !ownPic) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
+    if (!data.src.example && !ownPic && !data.model.noCard) { const pic = it.el.querySelector(it.kind === 'sheet' ? '.vis svg, .vis img' : '.pvis svg, .cvis svg, .evis svg, .ymini svg, .pvis img, .cvis img, :scope > svg, :scope > img');
       // a column problem drawn in its own place value grid (H T O): the steps draw that same column big, so not twice
       // (quality check, 11 Dec: the grid took the room and the column shrank)
       if (pic && vis0 === 'column' && /^(Th\s*)?H\s*T\s*O|^T\s*O|^O\s*(Tth|t\s*h(?![a-z]))/.test(pic.textContent.replace(/\s+/g, ' ').trim())) { /* skip */ }
@@ -3991,7 +4042,80 @@
   }
   // the answer box of the problem line: the slide's own joined digit box (its digits empty until the step that fills it),
   // never a "□" glyph; a problem with no box of its own gets one like it (one cell per digit of the answer)
+  // the picture for a Write it that reads the card: the card's own, else the type's See it picture (never one that shows the answer);
+  // all: no other drawing at all, for a table or a chart
+  const OWN_ALL = /^(tables-data|bar-chart|line-graph|pie-chart)$/, OWN_PIC = /^(symmetry|measure-angles|roman-numerals|times-as-many|mult-div-decimals|divide-fractions)$/;
+  const modelVis = m => !m ? '' : m.kind === 'parts' ? (m.parts[0] || {}).vis || '' : m.vis || m.kind;
+  function ownPicOf(it, src) {
+    let cp = null; try { cp = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; } catch (e) { }
+    if (!cp || !(OWN_ALL.test(cp.type || '') || OWN_PIC.test(cp.type || ''))) return null;
+    return { all: OWN_ALL.test(cp.type), html: cardPicHTML(it) || seePicHTML(src, cp) };
+  }
+  // no card picture at all: the type's See it picture stays beside the written words, so the half is never empty
+  function seeOf(it, src) { if (src.from !== 'write' || src.example) return ''; try { const cp = window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; return cp ? seePicHTML(src, cp) : ''; } catch (e) { return ''; } }
+  function seePicHTML(src, cp) {
+    const key = nums(ansCore(src.answer || '')), plain = h => { const d = document.createElement('div'); d.innerHTML = h; return [...d.querySelectorAll('text')].map(t => t.textContent.trim()); };
+    const S = (cp.lines || []).concat(cp.fold || []).filter(x => x.stage === 'see'), P = S.filter(x => x.pic), L = P.length ? P : S.filter(x => x.fall).map(x => ({ pic: x.fall }));
+    if (cp.type === 'bar-chart' && /\bmean\b/i.test(src.prompt || '')) for (const x of L) { let h = ''; try { h = x.pic(); } catch (e) { } if (/<svg/.test(h) && !plain(h).some(t => /\?/.test(t))) return h; }
+    for (let i = L.length - 1; i >= 0; i--) { let h = ''; try { h = L[i].pic(); } catch (e) { } if (h && /<svg/.test(h) && !plain(h).some(t => key.some(x => nums(t).some(y => near(x, y))))) return h; }
+    try { return L.length ? L[0].pic() || '' : ''; } catch (e) { return ''; }   // every one has the answer's number in it (4 + 4): the first, it shows the problem only
+  }
+  function saidEq(before, last) {
+    const T = '[A-Za-z\\d][\\w,.\\u2044]*', pre = new RegExp('((?:' + T + '\\s*[×÷+−-]\\s*)*' + T + ')\\s*=\\s*$').exec(before); if (!pre) return '';
+    const sq = t => t.replace(/\s+/g, ''), want = sq(pre[1]);
+    for (const c of last.replace(/^So\s+/, '').split(/[.,;:](?=\s|$)|\s+and\s+/)) { const p = c.split('='); if (p.length < 2) continue;
+      const m = new RegExp('((?:' + T + '\\s*[×÷+−-]\\s*)*' + T + ')\\s*$').exec(p[0]), v = p[p.length - 1].trim();
+      if (m && sq(m[1]) === want && /^(?:[A-Za-z]+|\d[\d,.]*(?:\u2044\d+)?|\d+ r \d+)$/.test(v)) return v; }
+    return '';
+  }
+  // a sum with several boxes ("□ × □ = □", "35 ÷ □ = 7"): the same sum said in the steps, the last one first; two sums of the same
+  // shape take the first and the second one said. Only a true whole number sum is used
+  function saidSum(P, i, steps) {
+    const E = /(?:\d[\d,]*|□)(?:\s*[×÷+−]\s*(?:\d[\d,]*|□))+\s*=\s*(?:\d[\d,]*|□)(?![\d.]*\s*[\u2044×÷+−])/g; let k = 0; const seen = {};
+    for (const m of P.matchAll(E)) { if (/[\d.\u2044×÷+−=]\s*$/.test(P.slice(0, m.index)) && !/=\s*□\s*$|\d\s$/.test(P.slice(0, m.index))) continue;
+      const first = (P.slice(0, m.index).match(/□/g) || []).length, n = (m[0].match(/□/g) || []).length, sh = m[0].replace(/\s+/g, ''); const nth = seen[sh] = (seen[sh] || 0) + 1;
+      if (i < first || i >= first + n || n < 1) continue;
+      const re = new RegExp('(?<![\\d.\\u2044]|[×÷+−]\\s?)' + sh.split(/([×÷+−=])/).map(t => t === '+' ? '\\+' : t === '□' ? '(\\d[\\d,]*)' : t).join('\\s*') + '(?![\\d.]*\\s*[\\u2044×÷+−]|\\d|\\.\\d|\\s+r\\s)', 'g');
+      for (let j = steps.length - 1; j >= 0; j--) { const h = [...String(steps[j].text || '').matchAll(re)].filter(x => { const t = x[0].replace(/[\s,]/g, '').split('='), o = t[0].match(/[×÷+−]/g), a = t[0].split(/[×÷+−]/).map(Number);
+          return o.length === 1 && near({ '×': a[0] * a[1], '÷': a[0] / a[1], '+': a[0] + a[1], '−': a[0] - a[1] }[o[0]], Number(t[1])); });
+        if (h.length >= nth) return h[nth - 1][1 + i - first].replace(/,$/, ''); }
+      return ''; }
+    return '';
+  }
+  // a sum in words of the page: 9 + 1 + 5, 4 × 3, 24 ÷ 6 (× and ÷ first); a number that is part of a longer sum or a fraction never starts one
+  const SUM_N = '\\d[\\d,]*(?:\\.\\d+)?', SUM_X = SUM_N + '(?:\\s*[+−×÷-]\\s*' + SUM_N + ')*', SUM_AT = '(?<![\\d,.:□]|[⁄/+−×÷=-]\\s*)(?<!(?<!=\\s*)□\\s*)', SUM_END = '(?![\\d,.:]*\\d|\\s*[⁄/+−×÷=□%-])';
+  function sumVal(e) {
+    const q = e.replace(/,(?=\d{3})/g, '').split(/\s*([+−×÷-])\s*/); let sum = 0, cur = +q[0], neg = 1;
+    for (let k = 1; k < q.length; k += 2) { const o = q[k], v = +q[k + 1]; if (o === '×') cur *= v; else if (o === '÷') cur /= v; else { sum += neg * cur; neg = o === '+' ? 1 : -1; cur = v; } }
+    return sum + neg * cur;
+  }
+  // "Write <, > or =": the sign that is true between the two sides of box i ('' when a side can't be worked out)
+  function signAt(prompt, i) {
+    const P = String(prompt || ''); if (!/<\s*,\s*>\s*,?\s*or\s*=/.test(P)) return '';
+    const at = [...P.matchAll(/□/g)][i]; if (!at) return '';
+    const L = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*$').exec(P.slice(0, at.index)), R = new RegExp('^\\s*(' + SUM_X + ')' + SUM_END + '(?!\\s*[a-zA-Z])').exec(P.slice(at.index + 1));
+    if (!L || !R) return ''; const a = sumVal(L[1]), c = sumVal(R[1]);
+    return !isFinite(a) || !isFinite(c) ? '' : Math.abs(a - c) < 1e-9 ? '=' : a < c ? '<' : '>';
+  }
+  // box i in a plain number sentence: 8 × 7 = □, □ × 7 = 56, 8 × □ = 56 (whole numbers only; '' for anything else)
+  function sumAt(prompt, i) {
+    const P = String(prompt || ''), at = [...P.matchAll(/□/g)][i]; if (!at || /[<>]|true|false|estimat|round|nearest|remainder|\br\b|\b[a-d]\)/i.test(P)) return '';
+    const n = z => +z.replace(/,/g, ''), ok = v => Number.isInteger(v) && v >= 0 ? String(v) : '', OP = '\\s*([+−×÷-])\\s*', N = '(\\d[\\d,]*)';
+    const L = P.slice(0, at.index), R = P.slice(at.index + 1); let m, q;
+    if ((m = new RegExp(SUM_AT + '(' + SUM_X + ')\\s*=\\s*$').exec(L)) && /[+−×÷-]/.test(m[1])) return /^(?:\d|\s*[⁄/.+−×÷=□%-]|\s*\d[\d,]*(?!\s*[+−×÷-]|[\d,]))/.test(R) ? '' : ok(sumVal(m[1]));
+    if (!/[\d⁄/.+−×÷=-]\s*$/.test(L) && (m = new RegExp('^\\s*=\\s*(' + SUM_X + ')' + SUM_END).exec(R)) && /[+−×÷-]/.test(m[1])) return ok(sumVal(m[1]));                                    // □ = 4 − 1
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*' + N + OP + '$').exec(L)) && !/^(?:\d|\s*[⁄/.+−×÷=%-]|\s*□(?!\s*=))/.test(R)) { const z = n(m[1]), x = n(m[2]), o = m[3]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }   // 4 = 1 + □
+    if ((m = new RegExp(SUM_AT + N + '\\s*=\\s*$').exec(L)) && (q = new RegExp('^' + OP + N + SUM_END).exec(R))) { const z = n(m[1]), y = n(q[2]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }   // 4 = □ + 1
+    if ((q = new RegExp('^\\s*=\\s*' + N + SUM_END).exec(R)) && (m = new RegExp(SUM_AT + N + OP + '$').exec(L))) { const x = n(m[1]), z = n(q[1]), o = m[2]; return ok(o === '+' ? z - x : o === '×' ? z / x : o === '÷' ? x / z : x - z); }
+    if ((q = new RegExp('^' + OP + N + '\\s*=\\s*' + N + SUM_END).exec(R)) && !/(?:\d|[⁄/.+−×÷=□-])\s*$/.test(L)) { const y = n(q[2]), z = n(q[3]), o = q[1]; return ok(o === '+' ? z - y : o === '×' ? z / y : o === '÷' ? z * y : z + y); }
+    return '';
+  }
   function ansVal(data, i) {
+    const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
+    const v = keyVal(data, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
+  }
+  function keyVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
     if (m.kind === 'cmp' && i === 0) return m.ans;      // the sign (a slide may key the box with a number)
     if (m.kind === 'round' && !(b && b.an)) {           // rounding: each number's answer; "between □ and □" are its two ends
@@ -4001,25 +4125,74 @@
       if (/between\s*□\s*and\s*$/i.test(pre)) return x.hiS;
       return x.ansS;
     }
+    // one box whose key on the page is another number than the written answer and is not said in its last step ("The mean is 8", keyed 3)
+    if (b && b.an && data.src.from === 'write' && data.it.boxes.length === 1) { const wa = nums(ansCore(data.src.answer)), k = nums(b.an), l = nums(String((data.src.steps[data.src.steps.length - 1] || {}).text || ''));
+      const say = /\bis (\d[\d,]*(?:\.\d+)?)\.?$/.exec(String((data.src.steps[data.src.steps.length - 1] || {}).text || '').trim());
+      if (say && wa.length === 1 && k.length === 1 && /^\s*\d[\d,.]*\s*$/.test(b.an) && near(wa[0], nums(say[1])[0]) && !near(k[0], wa[0]) && !nums(data.src.answer).some(x => near(x, k[0])) && /\bis\s*□\s*\.?\s*$/.test(data.src.prompt || '')) return say[1]; }
     if (b && b.an) return b.an;
     if (m.kind === 'seq' && m.blanks[i] != null) return fmt(m.vals[m.blanks[i]]);
-    const a = ansCore(data.src.answer);
+    const key = data.src.barAns || data.src.answer, one = /^((?:\d+\s+)?\d+\s*\u2044\s*\d+)[.;,]\s+[A-Z]/.exec(clean(key || '').trim());
+    const a = one ? one[1] : ansCore(key).replace(/^(\d[\d,]*(?:\.\d+)?)\.\s+[A-Z\d][\s\S]*\u2044[\s\S]*[a-z]{3}[\s\S]*$/, '$1');   // "3\u204410. There are 10 flowers.": the fraction; "9. 3\u20445 is more than half": the 9
+    if (data.src.barAns && (data.it.boxes || []).length === 1) {
+      const P = String(data.src.prompt || ''), sg = /^\s*(?:\d+ )?\d+\u2044\d+\s*([<>=])\s*(?:\d+ )?\d+\u2044\d+\s*$/.exec(clean(key).replace(/^=\s*/, ''));
+      if (sg && /\u2044\s*\d+\s*□\s*\d+\s*\u2044/.test(P)) return sg[1];                // 1\u20443 □ 1\u20445, keyed 1\u20443 > 1\u20445: the sign
+      const fs = clean(key).match(/\d+\u2044\d+/g) || [];                              // a fraction with a line or its numerator over the box: the denominator
+      if (fs.length === 1 && /fraction[^□]*(?:_{2,}|\d)\s+□\s*$/i.test(P)) return fs[0].split('\u2044')[1];
+    }
     // a box in a fraction (1/3 = □/6): its part of the answer 2/6 (the numerator 2), never all of it
     const fa = /^\s*(\d+)\s*\u2044\s*(\d+)\s*$/.exec(a), bm = [...String(data.src.prompt || '').matchAll(/□/g)][i];
-    if (fa && bm) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
+    if (fa && bm && ((data.src.prompt || '').match(/□\s*\u2044|(?<!□\s*)\u2044\s*□/g) || []).length < 2) { const P = data.src.prompt, bf = P.slice(0, bm.index), af = P.slice(bm.index + 1);
       if (/^\s*\u2044/.test(af) && !/\u2044\s*$/.test(bf)) return fa[1];
-      if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2]; }
+      if (/\u2044\s*$/.test(bf) && !/^\s*\u2044/.test(af)) return fa[2];
+      const pt = /^\s*(halves|thirds|fourths|quarters|fifths|sixths|eighths|tenths|hundredths|thousandths)\b/i.exec(af);      // 2\u20445 = □ tenths, keyed 4\u204410: the 4
+      if (pt && { halves: 2, thirds: 3, fourths: 4, quarters: 4, fifths: 5, sixths: 6, eighths: 8, tenths: 10, hundredths: 100, thousandths: 1000 }[pt[1].toLowerCase()] === +fa[2]) return fa[1]; }
+    // two or more fractions, two boxes each (□⁄□ and □⁄□ keyed "1⁄10. 1⁄27.")
+    const fs = [...String(a).matchAll(/(\d+)\s*\u2044\s*(\d+)/g)].flatMap(m => [m[1], m[2]]); if (fs.length > 2 && fs.length === (data.it.boxes || []).length && (String(data.src.prompt || '').match(/□\s*\u2044\s*□/g) || []).length * 2 === fs.length) return fs[i];
     // one answer per box ("□ × □ = □" keyed "4, 3, 12"): box i gets its own part, never the whole list
     const nb = (String(data.src.prompt || '').match(/□/g) || []).length, parts = String(a).split(/\s*[,;]\s+/);
-    if (nb > 1 && parts.length === nb) return parts[i];
+    if (nb > 1 && parts.length === nb && !(/\u2044/.test(a) && /:/.test(a))) return parts[i];
     // one answer per box, listed with · ("50 · 26 · 38 + 12 > 38 − 12"): box i gets part i (a sign box: its sign)
-    const nbx = (data.it.boxes || []).length, seg = clean(data.src.answer || '').replace(/^answer:\s*/i, '').split(/\s+·\s+/);
+    const nbx = (data.it.boxes || []).length, seg = clean(key || '').replace(/^answer:\s*/i, '').split(/\s+·\s+/);
     // (only when every part is a number or a comparison, so a word answer never fills a box)
     const sgn = (s, k) => { const b2 = [...String(data.src.prompt || '').matchAll(/□/g)][k], af = b2 ? String(data.src.prompt).slice(b2.index + 1) : '';
       return /[<>]/.test(s) && !/^\s*=/.test(af) ? /[<>]/.exec(s)[0] : ''; };
     if (nbx > 1 && seg.length === nbx && seg.every((s, k) => sgn(s, k) || /^[\d,.]+$/.test(ansCore(s)))) return sgn(seg[i], i) || ansCore(seg[i]);
+    // several boxes, each after its own sum ("12 ÷ 3 = □", "300 = □"): what the written last step says that same sum equals
+    // ("So 525 ÷ 5 = 100 + 5 = 105" gives 105); the whole left side must match, never only the number before the =
+    if (nbx > 1 && data.src.from === 'write' && bm) { const v = saidEq(String(data.src.prompt).slice(0, bm.index), String((data.src.steps[data.src.steps.length - 1] || {}).text || '')); if (v) return v; }
+    if (Math.max(nbx, nb) > 1 && !data.src.example) { const v = saidSum(String(data.src.prompt || ''), i, data.src.steps || []); if (v) return v; }
+    // several boxes and nothing on the page that says which part goes where: only an answer with one part per box fills them
+    // ("VII · XII · XXIII", "XL = 40 · VI = 6 · XLVI = 46"), else they stay empty. Never the whole key in box 1, never the
+    // next number of the key in a box it does not belong to ("36. 1.2 × 0.3 = 0.36" put 0.3 in box 3)
+    if (nbx > 1 && !data.src.example) return oneEach(key, nbx, i, data.src.prompt);
     if (i === 0 && !(/\u2044/.test(a) && (data.it.boxes || []).length > 1)) return a;   // a mixed number over its boxes (□ □⁄□): 3, 3, 4
     const ns = nums(a); return ns[i] != null ? fmt(ns[i]) : '';
+  }
+  function oneEach(answer, n, i, prompt) {
+    if (/_{2,}/.test(prompt || '')) return '';                                          // a writing line takes one part of the key too
+    const t = clean(answer || '').replace(/^answer:\s*/i, '').trim().replace(/\.$/, ''), ok = v => /^[\u2212-]?[\d,.]*\d$|^(?:\d+ )?\d+\u2044\d+$|^[IVXLCDM]+$|^[<>=]$/.test(v);
+    const F = '(?:\\d+ )?\\d+\\s*\\u2044\\s*\\d+', P = String(prompt || ''), inFr = /□\s*\u2044|\u2044\s*□/.test(P);
+    if (/\u2044/.test(t)) {                                                              // fractions in the key: over the boxes of □\u2044□, or one for each box
+      const kind = z => (z.match(new RegExp('□\\s+□\\s*\\u2044\\s*□|□\\s*\\u2044\\s*□|□|' + F + '|\\d[\\d,]*(?:\\.\\d+)?', 'g')) || []), low = z => z.replace(/\([^)]*\)/g, ' ');
+      const want = kind(P).filter(z => /□/.test(z)), first = low(t).split(/\.\s+(?=[A-Z])/)[0];
+      for (const w of [low(t), first]) {
+        const got = kind(w); if (got.length !== want.length || /[<>:]/.test(w)) continue;
+        if (inFr ? got.every((g, k) => /\u2044/.test(g) === /\u2044/.test(want[k]) && /\d \d/.test(g) === /□\s+□/.test(want[k])) : !/=/.test(w)) {
+          const out = got.flatMap((g, k) => inFr && /\u2044/.test(want[k]) ? g.split(/\s*\u2044\s*|\s+/) : [g.replace(/\s*\u2044\s*/, '\u2044').replace(/,$/, '')]);
+          return out.length === n ? out[i] : '';
+        }
+      }
+    }
+    const val = x => { x = x.trim(); if (/=\s*\S/.test(x) && !/[a-z]{4}[^=]*=/i.test(x)) x = x.slice(x.lastIndexOf('=') + 1).trim(); return x.replace(/^QR\s+/, ''); };
+    // "18 cm" for a box that has its unit after it ("The perimeter is □ cm"): the 18
+    const after = P.split('□').slice(1), unit = (x, k) => { const u = /^([\u2212-]?[\d,.]*\d) ([A-Za-z]+)$/.exec(x); return u && new RegExp('^\\s*' + u[2] + '\\b').test(after[k] || '') ? u[1] : x; };
+    for (const sep of [/\s+·\s+/, /[.;]\s+/, /[,;]\s+/]) { const seg = t.split(sep).map(val).map(unit); if (seg.length === n && seg.every(ok)) return seg[i]; }
+    if (/\u2044/.test(t)) return '';
+    // a sentence with one number per box: "2 ÷ 3. 4 ÷ 7. 3\u20445", "Between 50 and 60. About 58 (57, 58 or 59)". Not a fraction
+    // whose bar was lost ("610" for 6 tenths), a place value in words ("4 hundredths") or an expression ("2x and x + 2")
+    const w = t.replace(/\([^)]*\)/g, ' '), ns = w.match(/\d[\d,]*(?:\.\d+)?/g) || [];
+    if (ns.length !== n || /[=<>:]|\d[nxyab]\b|\b[nxy]\b|\d (?:ones?|tens?|hundreds?|thousands?|tenths?|hundredths?|thousandths?)\b/.test(w) || /\u2044/.test(prompt || '') && !/\u2044/.test(w)) return '';
+    return ns[i].replace(/,$/, '');
   }
   function ansBox(b, i, data) {
     const v = ansVal(data, i);
@@ -4042,8 +4215,9 @@
       if (want && !has) {
         const v = String(b.el.dataset.v || ''), d = v.replace(/[^0-9]/g, ''), cells = [...b.el.querySelectorAll(':scope > .jd')];
         cells.forEach(c => { if (!c.querySelector('.kd')) c.insertAdjacentHTML('beforeend', '<span class="kd"></span>'); });   // a digit cell written with no digit inside
-        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v)) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
-        else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${esc(v || '✓')}</span></span>`;
+        if (d && d.length === cells.length && !/[^0-9,.\s]/.test(v) && !(/[.]/.test(v) && !b.el.querySelector('.ps-sep'))) cells.forEach((c, q) => { c.querySelector('.kd').textContent = d[q]; });
+        else if (!v && st.boxes.length > 1) { b.el.classList.add('ps-filled'); return; }      // which part goes here is not known: it stays empty
+        else b.el.innerHTML = `<span class="jd ps-wide"><span class="kd">${stackFr(esc(v || '✓'))}</span></span>`;
         b.el.querySelectorAll('.ps-sep').forEach(x => x.classList.add('on'));
         b.el.classList.add('ps-filled');
       } else if (!want && has) { b.el.innerHTML = b.empty; b.el.classList.remove('ps-filled'); }
@@ -4060,7 +4234,7 @@
     if (!st || !st.pop) return;
     let bot = 0, top = 0;
     // a bar in the lower half counts even when it does not touch the screen's bottom (the sequence timeline, seqbar.js, sits under it)
-    ['#apbar', '#sbar', '#bar', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
+    ['#apbar', '#sbar', '#bar', '#lyBot', '#seqbar', '#navbar'].forEach(sel => { const e = document.querySelector(sel); if (!e) return; const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return;
       const r = e.getBoundingClientRect(); if (r.width < 200 || r.height < 20) return;
       if (sel === '#navbar') { if (r.top <= 2 && r.bottom < innerHeight / 3) top = Math.max(top, r.bottom); }
       else if (r.top > innerHeight / 2 && r.top < innerHeight) bot = Math.max(bot, innerHeight - r.top); });
@@ -4093,8 +4267,22 @@
     try { api.bind(cv, get, set, redraw, 0.7, saveInk); } catch (e) { }
     if (api.override) api.override({ get, set, redraw, save: saveInk });
   }
+  // Back and Next step always in view (22 Dec: on a laptop screen a long step pushed them past the bottom edge): first the
+  // earlier steps give way, then the step's words get smaller, a little at a time, and only on the steps that need it
+  function fitNav(st) {
+    const box = st && st.box; if (!box || !box.isConnected || !box.classList.contains('ps-new') || box.classList.contains('ps-all')) return;
+    const sc = box.querySelector('.ps-scroll'), nx = box.querySelector('.ps-stepnav .ps-next'), note = box.querySelector('.ps-big .ps-note'); if (!sc || !nx || !note) return;
+    box.classList.remove('ps-navtight', 'ps-navscroll'); note.style.fontSize = '';
+    const over = () => { const n = nx.getBoundingClientRect(); return n.height > 0 && n.bottom > Math.min(sc.getBoundingClientRect().bottom, box.getBoundingClientRect().bottom) + 1; };
+    if (!over()) return;
+    box.classList.add('ps-navtight');
+    const fs = parseFloat(getComputedStyle(note).fontSize) || 0;
+    for (let f = 0.94; fs && f > 0.57 && over(); f -= 0.06) note.style.fontSize = (fs * f).toFixed(1) + 'px';
+    if (over()) box.classList.add('ps-navscroll');   // the longest steps on the smallest screens: the step scrolls, never cut
+  }
   function sizeInk(st) {
     const cv = st && st.cv; if (!cv || !cv.isConnected) return;
+    fitNav(st); clearTimeout(st.fnT); st.fnT = setTimeout(() => fitNav(st), 160);   // again once a just-opened window has its size and its Make it line
     const sc = cv.parentElement;
     cv.style.height = '0px';
     const w = sc.clientWidth, h = Math.max(sc.scrollHeight, sc.clientHeight);
@@ -4164,8 +4352,10 @@
     return out;
   }
   // what a step does, short, for its label in the picture: its change ("= 12", "4 tens") or the last number phrase of its words
+  const HALF = /\s(?:a|all|an|and|are|as|at|back|between|by|can|do|does|each|equal|fit|fits|for|from|go|goes|has|have|if|in|into|is|it|long|make|makes|means|more|less|must|not|of|on|or|other|over|so|stays?|than|that|the|then|times|to|under|up|was|were|will|with)$/i;
   function calloutOf(s0) {
     const c = clean(s0.change || ''); if (c && c.length <= 28) return c;
+    if (/^(?:Read (?:it|the)|Circle \d|Draw an? [^.]*\bbar\b)/.test(s0.text || '')) return '';   // no answer yet: a lone number under the picture says nothing
     const t0 = clean(s0.text || ''), ft = /\bfrom\s+(\d+)\s+to\s+(\d+)\b/i.exec(t0);
     // "Count on in 1s from 6 to 11": the count itself, "6, 7, 8, 9, 10, 11" (Tim 11 Dec: a label that says what the step does)
     if (ft) { const a = +ft[1], b = +ft[2], d = b >= a ? 1 : -1;
@@ -4175,11 +4365,23 @@
     // a comparison ("So 401 < 426", "So 56 < 65, 71 > 70 and 40 = 40"): the signed sentences, never the last number alone (L5 compare pass, 18 Dec)
     const cmp = t.match(new RegExp(`(?:${NUM})(?:\\s*[<>=]\\s*(?:${NUM}))+`, 'g'));
     if (cmp && cmp.some(x => /[<>]/.test(x))) { const all = cmp.join(' · '); return all.length <= 28 ? all : cmp[cmp.length - 1]; }
-    if (eq && eq[0].trim().length <= 28) return eq[0].trim();
-    const ns = t.match(new RegExp(`(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')); if (ns && ns.length) return ns[ns.length - 1];
-    return t.length <= 28 ? t : t.split(/\s+/).slice(0, 4).join(' ') + ' ...';
+    if (eq && eq[0].trim().length <= 28) return eq[0].trim().replace(/^So\s+/, '');
+    // its last number with its unit ("5 students"), never half a phrase ("1 for", "2 and", "3 are"); a long step in words only: no label
+    const ns = (t.match(new RegExp(`(?:\\d+ )?\\d+\\s*[\\u2044/]\\s*\\d+|(?:${NUM})(?:\\s+[a-z]+)?`, 'gi')) || []).filter(x => !HALF.test(x)); if (ns.length) return ns[ns.length - 1].replace(/\s*\u2044\s*/, '/');   // a fraction whole: 8/10, never 10
+    return t.length <= 28 ? t : '';
   }
   // a label in a band added under the drawing (the viewBox grows, nothing moves)
+  // the last step beside the card's own picture: the answer, when it is one short thing with no fraction (a label cannot stack one)
+  // and the picture does not show it already
+  function ownLabel(data, c) {
+    const t = ansCore(data.src.answer).split(/\.\s/)[0].replace(/\.$/, '').trim(), last = String((data.src.steps[data.src.steps.length - 1] || {}).text || '');
+    if (!t || t.length > 28 || /[\u2044\/]/.test(t + last)) return '';
+    const ends = [...last.matchAll(/=\s*(QR\s*)?([^\s=,;]+?)[.,;]?(?=\s|$)(\s*[×÷+−])?/g)];
+    if (ends.some(m => m[3]) || new Set(ends.map(m => m[2])).size > 1) return '';   // 2 answers, or an equation as the answer: the words say it
+    const d = document.createElement('div'); d.innerHTML = c ? c.svg : '';
+    const n = nums(t), tx = [...d.querySelectorAll('text')].map(e => e.textContent.trim());
+    return tx.includes('?') && n.length === 1 || tx.some(x => x === t) ? '' : t;
+  }
   function callout(svg, lab, role) {
     const m = /viewBox="([-\d.]+) ([-\d.]+) ([-\d.]+) ([-\d.]+)"/.exec(svg); if (!m) return svg;
     const [x, y, w, h] = m.slice(1).map(Number), sz = Math.max(w, h * 1.6) * 0.034, band = sz * 2.2;
@@ -4199,7 +4401,7 @@
     // every step changes the picture (Tim, 5 Dec, night): a step whose drawing is the same as the step before shows what it
     // does in the picture itself (its number or words in a gold label under the drawing)
     if (prev && prev.map(x => x.svg).join('') === now.map(x => x.svg).join('')) {
-      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[k] || {}, lab = calloutOf(s0);
+      const c = now.find(x => x.cur) || now[now.length - 1], s0 = data.src.steps[k] || {}, lab = data.model.own ? (k === M - 1 ? ownLabel(data, c) : /[=<>]/.test(s0.text || '') ? calloutOf(s0) : '') : calloutOf(s0);
       if (c && lab) c.svg = callout(c.svg, lab, k === M - 1 ? 'res' : 'now');
     }
     let h = now.map(x => x.head + x.svg + x.tail).join('');
@@ -4211,7 +4413,9 @@
     const mg = MGC[st.it.q] || {};
     const prevK = st.shown; wrap.innerHTML = mg[k] || h; st.shown = k;
     // the last step: a "?" in the picture (the bar's missing part) shows the answer, bold blue (Tim 11 Dec)
-    try { const qa = ansNums.length === 1 ? fmt(ansNums[0]) : null;
+    // (more than one "?" beside written steps: 2 answers or a fraction's 2 parts, so they stay "?", the answer is in the words)
+    const manyQ = data.src.from === 'write' && data.model.kind === 'words' && [...box.querySelectorAll('.ps-parts svg text')].filter(t => t.dataset.psQ != null || t.textContent.trim() === '?').length > 1;
+    try { const bar = /^\s*((?:\d+ )?\d+)\u2044(\d+)\s*$/.exec(ansCore(data.src.barAns || '')), qa = manyQ ? null : bar ? bar[1] + '/' + bar[2] : ansNums.length === 1 && !/\u2044/.test(ansCore(data.src.answer)) ? fmt(ansNums[0]) : null;
       box.querySelectorAll('.ps-parts svg text, .ps-cardpic svg text').forEach(t => {
         if (t.dataset.psQ == null && t.textContent.trim() === '?') t.dataset.psQ = t.getAttribute('fill') || '';
         if (t.dataset.psQ == null) return;
@@ -4685,6 +4889,7 @@
     _sheetCount: doc => { const keep = SH.items; SH.items = {}; SH.doc = doc; try { return sheetList([...doc.querySelectorAll('[data-q]')].map(x => x.dataset.q)); } finally { SH.doc = null; SH.items = keep; } },
     hidden: () => Object.assign({}, S.hidden), skipped: () => Object.assign({}, S.skipped), words: () => Object.assign({}, S.words), rebuilt: () => Object.assign({}, S.rebuilt || {}),
     _resolve: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { inv: (S.inv || {})[q] || '', invSkip: d.src.invSkip || '', key: d.src.example ? '' : String((d.src.keys || [])[0] || ansCore(d.src.pageAns || '')), from: d.src.from, vis: d.model.kind === 'parts' ? d.model.parts.map(x => x && x.vis).join('+') : d.model.kind } : null, () => null) : Promise.resolve(null),
+    _boxes: q => S.byQ[q] ? resolve(S.byQ[q]).then(d => d ? { a: d.src.answer, p: d.src.prompt, an: (d.it.boxes || []).map(b => b.an || ''), v: (d.it.boxes || []).map((b, i) => String(ansVal(d, i) || '')) } : null, () => null) : Promise.resolve(null),
     picBad: () => Object.assign({}, S.picBad || {}), bars: () => Object.assign({}, S.bars || {}), facts: () => Object.assign({}, S.facts || {}),
     unfit: () => S.unfit.slice(), unfitWhy: () => Object.assign({}, S.unfitWhy), guideNew: () => S.guideNew.slice(), dropped: () => S.dropped.slice(),
     list: () => S.list.map(it => ({ q: it.q, kind: it.kind, sources: [it.m ? 'engine' : '', it.paper ? 'paper' : '', it.guide ? 'guide' : ''].filter(Boolean) })),
@@ -4692,8 +4897,8 @@
   };
 
   /* ---------------------------------------------------------------- start */
-  // the shared clock drawing (lessons/_kit/clock.js), for the clock steps
-  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../_kit/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
+  // the shared clock drawing (lessons/paper/clock.js: lessons/_kit is not on the live site), for the clock steps
+  if (!window.AwsajClock && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   // the shape library (shapes3d.js): the shape counting Steps
   if (!window.AwsajShapes && DIR) { try { const sc = document.createElement('script'); sc.src = DIR + 'shapes3d.js'; sc.async = true; document.head.appendChild(sc); } catch (e) { } }
   let tries = 0;

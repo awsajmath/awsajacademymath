@@ -399,10 +399,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
@@ -964,14 +964,18 @@
        "review": false,
        "ccss_label": "3.MD.A.1",
        "prompt": "2020 was a leap year. Is 2032 a leap year? Explain.",
-       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Explain. Yes No 2032 − 2020 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Yes or No? (a) ___ Explain. 2032 − 2020 = (b) ___ (c) ___ ÷ 4 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12; 12; 3",
+       "answer": "Yes; 12; 12; 3",
        "accept": [
-        "12; 12; 3",
-        "12, 12, 3"
+        "Yes; 12; 12; 3",
+        "yes; 12; 12; 3",
+        "Y; 12; 12; 3",
+        "Yes, 12, 12, 3",
+        "yes, 12, 12, 3",
+        "Y, 12, 12, 3"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.",
@@ -980,7 +984,7 @@
        "read_aloud": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No 2032 − 2020 = ___ ___ ÷ 4 = ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-priority-post-1.png",
        "source_lesson": {
@@ -1051,10 +1055,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
@@ -1658,14 +1662,18 @@
        "review": false,
        "ccss_label": "3.MD.A.1",
        "prompt": "2020 was a leap year. Is 2032 a leap year? Explain.",
-       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Explain. Yes No 2032 − 2020 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "2020 was a leap year. Is 2032 a leap year? Yes or No? (a) ___ Explain. 2032 − 2020 = (b) ___ (c) ___ ÷ 4 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "12; 12; 3",
+       "answer": "Yes; 12; 12; 3",
        "accept": [
-        "12; 12; 3",
-        "12, 12, 3"
+        "Yes; 12; 12; 3",
+        "yes; 12; 12; 3",
+        "Y; 12; 12; 3",
+        "Yes, 12, 12, 3",
+        "yes, 12, 12, 3",
+        "Y, 12, 12, 3"
        ],
        "paper_answer": "Yes",
        "answer_full": "Yes. 2032 − 2020 = 12. 12 ÷ 4 = 3, so it is 3 jumps of 4.",
@@ -1674,7 +1682,7 @@
        "read_aloud": "Say: \"2020 was a leap year. Is 2032 a leap year? Explain.\" Read the answer line: \"Yes No 2032 − 2020 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "Yes No 2032 − 2020 = ___ ___ ÷ 4 = ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": "/lessons/tests/g3-time/img/G3_MD_4-essential-post-1.png",
        "source_lesson": {
@@ -1745,10 +1753,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "120; 120",
+       "answer": "120; shorter",
        "accept": [
-        "120; 120",
-        "120, 120"
+        "120; shorter",
+        "120, shorter"
        ],
        "paper_answer": "120; shorter",
        "answer_full": "120; shorter (90 < 120)",
@@ -2093,8 +2101,12 @@
     "form": "rephrased",
     "kind": "text",
     "choices": [],
-    "answer": "half past 7; 7:30",
+    "answer": "7; 7; 30",
     "accept": [
+     "7; 7; 30",
+     "7, 7, 30",
+     "7; 7:30",
+     "7, 7:30",
      "half past 7; 7:30",
      "half past 7, 7:30"
     ],
@@ -2105,7 +2117,7 @@
     "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "It is half past ___ . ___ : ___",
-    "scoring": "teacher",
+    "scoring": "auto",
     "picture": true,
     "image": "/lessons/tests/g3-time/img/G3_MD_4-part1-G1-1.png",
     "source_lesson": {
@@ -2175,17 +2187,16 @@
     "review": false,
     "ccss_label": "2.MD.C.7",
     "prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
-    "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? Circle Yes or No.",
+    "form_prompt": "Is 327 seconds 3 minutes and 27 seconds? (a) ___ Type Yes or No. 327 seconds = (b) ___ minutes and (c) ___ seconds. Type the answers in order, with a ; between them.",
     "form": "as on paper",
-    "kind": "choice",
-    "choices": [
-     "Yes",
-     "No"
-    ],
-    "answer": "No: 5 minutes and 27 seconds",
+    "kind": "text",
+    "choices": [],
+    "answer": "No; 5; 27",
     "accept": [
-     "No: 5 minutes and 27 seconds",
-     "no: 5 minutes and 27 seconds"
+     "No; 5; 27",
+     "no; 5; 27",
+     "No, 5, 27",
+     "no, 5, 27"
     ],
     "paper_answer": "No: 5 minutes and 27 seconds",
     "answer_full": "No: 5 minutes and 27 seconds",

@@ -247,7 +247,80 @@
    "Exchange what is left over.",
    "Write each answer on top."
   ],
-  "answer": "90 ÷ 5 = 18."
+  "answer": "90 ÷ 5 = 18.",
+  "pic": {
+   "fp": "3763sz",
+   "see": [
+    [
+     "Draw a bar for 90. Split it into 50 and 40. Both are easy to divide by 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "90",
+        "parts": [
+         [
+          50,
+          "50",
+          "o"
+         ],
+         [
+          40,
+          "40",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Draw 5 equal rows. Put the 50 in first. 50 ÷ 5 = 10 in each row.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       8
+      ],
+      "h": [
+       5
+      ],
+      "wl": [
+       "10",
+       ""
+      ],
+      "cells": [
+       [
+        "50",
+        "40"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "So find 40 ÷ 5. Add it to 10. Write how many are in each row.",
+     {
+      "+": 1,
+      "wl": [
+       "10",
+       "?"
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 500 − 125 = .",
@@ -285,5 +358,21 @@
    "250 + 350 = 600."
   ],
   "answer": "250 + 350 = 600."
+ },
+ "warm-1": {
+  "goal": "We find: how many lines of symmetry a square has.",
+  "steps": [
+   "Picture a square. Fold it straight down, then straight across. Do the halves fit?",
+   "Fold it corner to corner, both ways. Do the halves fit?",
+   "Count each fold that fits.",
+   "So a square has 4 lines of symmetry."
+  ],
+  "why": "Each fold where the 2 halves fit exactly is a line of symmetry.",
+  "say": [
+   "I fold straight down and across.",
+   "I fold corner to corner.",
+   "A square has 4 lines."
+  ],
+  "answer": "A square has 4 lines of symmetry."
  }
 }

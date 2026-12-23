@@ -22,30 +22,29 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 30 counters (counters) and a mat with 3 parts.",
+   "example": "Take 30 counters and a mat with 3 parts.",
    "sources": [
     "Warm-up 3",
     "I Do (slide 8)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
     "You Do (slide 14)",
     "1 · ★",
     "Exit 1",
-    "Exit 2",
-    "... 6 more"
+    "You Do (slide 19)",
+    "Support line (Student sheet note)"
    ]
   },
   {
    "id": "cubes",
    "item": "Linking cubes (2 or more colors)",
-   "amount": "15 cubes per student (165 for the class with the teacher set)",
+   "amount": "30 cubes per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 15,
-   "class_total": 165,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Take 15 cubes. Make towers of 3: 5 towers.",
+   "example": "Take 30 cubes.",
    "sources": [
     "Warm-up 1",
     "Warm-up 2",

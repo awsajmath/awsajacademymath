@@ -132,7 +132,250 @@
    "Is it 38,000?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 38,000: 37,500, 38,499, 38,050."
+  "answer": "The numbers that round to 38,000: 37,500, 38,499, 38,050.",
+  "pic": {
+   "fp": "1hyocbi",
+   "make": [
+    [
+     "Lay tape on the floor from 37,000 to 39,000. Put a card on 38,000.",
+     {
+      "k": "line",
+      "lo": 37000,
+      "hi": 39000,
+      "step": 100,
+      "lab": [
+       37000,
+       38000,
+       39000
+      ],
+      "ring": [
+       38000
+      ]
+     }
+    ],
+    [
+     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        37500,
+        "fold"
+       ],
+       [
+        38500,
+        "fold"
+       ]
+      ]
+     }
+    ],
+    [
+     "Halfway rounds up. Color from 37,500 to just before 38,500. Everything here rounds to 38,000.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        37500,
+        38490
+       ]
+      ]
+     }
+    ],
+    [
+     "Place each number card. Is it in the colored part?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "37,500",
+        "38,499",
+        "38,500",
+        "37,499",
+        "38,050"
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 37000,
+       "hi": 39000,
+       "step": 100,
+       "lab": [
+        37000,
+        38000,
+        39000
+       ],
+       "shade": [
+        [
+         37500,
+         38490
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "38,000 is between 37,000 and 39,000. Mark halfway on each side.",
+     {
+      "k": "line",
+      "lo": 37000,
+      "hi": 39000,
+      "step": 100,
+      "lab": [
+       37000,
+       38000,
+       39000
+      ],
+      "ring": [
+       38000
+      ],
+      "pts": [
+       [
+        37500,
+        "37,500"
+       ],
+       [
+        38500,
+        "38,500"
+       ]
+      ]
+     }
+    ],
+    [
+     "37,500 is halfway and rounds up. Shade from there to just before 38,500.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        37500,
+        38490
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely at the start of the shading. Then look at the end. Which numbers are inside?",
+     [
+      {
+       "k": "line",
+       "lo": 37495,
+       "hi": 37505,
+       "step": 1,
+       "lab": [
+        37495,
+        37500,
+        37505
+       ],
+       "shade": [
+        [
+         37500,
+         37505
+        ]
+       ],
+       "pts": [
+        [
+         37499,
+         "37,499"
+        ],
+        [
+         37500,
+         "37,500"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 38495,
+       "hi": 38505,
+       "step": 1,
+       "lab": [
+        38495,
+        38500,
+        38505
+       ],
+       "shade": [
+        [
+         38495,
+         38499.5
+        ]
+       ],
+       "pts": [
+        [
+         38499,
+         "38,499"
+        ],
+        [
+         38500,
+         "38,500"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Now find 38,050 on the line. Is it inside the shaded part?",
+     {
+      "k": "line",
+      "lo": 37000,
+      "hi": 39000,
+      "step": 100,
+      "lab": [
+       37000,
+       38000,
+       39000
+      ],
+      "ring": [
+       38000
+      ],
+      "shade": [
+       [
+        37500,
+        38490
+       ]
+      ],
+      "pts": [
+       [
+        38050,
+        "38,050"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle every number that is in the shaded part.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "37,500",
+        "38,499",
+        "38,500",
+        "37,499",
+        "38,050"
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 37000,
+       "hi": 39000,
+       "step": 100,
+       "lab": [
+        37000,
+        38000,
+        39000
+       ],
+       "shade": [
+        [
+         37500,
+         38490
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "wedo-4": {
   "goal": "We find: 65,000 rounded to the nearest 10,000.",
@@ -267,7 +510,116 @@
    "It is before halfway.",
    "It rounds to 400,000."
   ],
-  "answer": "False. It is 400,000."
+  "answer": "False. It is 400,000.",
+  "pic": {
+   "fp": "1qml6tk",
+   "make": [
+    [
+     "Make a floor number line. Put a card at each end: 400,000 and 500,000.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": "ends"
+     }
+    ],
+    [
+     "Fold the line in half. Put the card 450,000 on the fold.",
+     {
+      "+": 1,
+      "half": 450000,
+      "lab": [
+       400000,
+       450000,
+       500000
+      ]
+     }
+    ],
+    [
+     "Stand on 428,513. Which end is closer to you?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        428513,
+        "428,513"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Mark 428,513. Which 2 hundred thousands is it between?",
+     {
+      "k": "line",
+      "lo": 300000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": 100000,
+      "pts": [
+       [
+        428513,
+        "428,513"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark halfway between them: 450,000. Is 428,513 before or after halfway?",
+     {
+      "+": 1,
+      "half": 450000
+     }
+    ],
+    [
+     "Look at Ali's number. Ali took away 100,000. Is 328,513 a multiple of 100,000?",
+     {
+      "k": "line",
+      "lo": 300000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": 100000,
+      "pts": [
+       [
+        428513,
+        "428,513"
+       ],
+       [
+        328513,
+        "328,513",
+        "p"
+       ]
+      ],
+      "jumps": [
+       [
+        428513,
+        328513,
+        "− 100,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Write the closer hundred thousand.",
+     {
+      "k": "line",
+      "lo": 300000,
+      "hi": 500000,
+      "step": 10000,
+      "lab": 100000,
+      "half": 450000,
+      "pts": [
+       [
+        428513,
+        "428,513"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: the number that rounds to 500,000.",
@@ -284,7 +636,212 @@
    "Find the one that is 500,000.",
    "Circle c."
   ],
-  "answer": "c) 512,300 rounds to 500,000."
+  "answer": "c) 512,300 rounds to 500,000.",
+  "pic": {
+   "fp": "8ltdk3",
+   "make": [
+    [
+     "Lay tape on the floor from 400,000 to 600,000. Put a card on 500,000.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 600000,
+      "step": 10000,
+      "lab": 100000,
+      "ring": [
+       500000
+      ]
+     }
+    ],
+    [
+     "Fold each side in half to find the 2 halfway points. Put a counter on each fold.",
+     {
+      "+": 1,
+      "pts": [
+       [
+        450000,
+        "fold"
+       ],
+       [
+        550000,
+        "fold"
+       ]
+      ]
+     }
+    ],
+    [
+     "Place each number card on the tape. Which one is between the folds?",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 449,999",
+        "b) 550,000",
+        "c) 512,300"
+       ],
+       "w": 3
+      },
+      {
+       "k": "line",
+       "lo": 400000,
+       "hi": 600000,
+       "step": 10000,
+       "lab": 100000,
+       "pts": [
+        [
+         450000,
+         "fold"
+        ],
+        [
+         550000,
+         "fold"
+        ]
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Mark halfway on each side of 500,000. Halfway rounds up.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 600000,
+      "step": 10000,
+      "lab": 100000,
+      "ring": [
+       500000
+      ],
+      "pts": [
+       [
+        450000,
+        "450,000"
+       ],
+       [
+        550000,
+        "550,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "Shade from 450,000 to just before 550,000. These numbers round to 500,000.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        450000,
+        549000
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely at a) 449,999 and b) 550,000. Are they inside the shaded part?",
+     [
+      {
+       "k": "line",
+       "lo": 449995,
+       "hi": 450005,
+       "step": 1,
+       "lab": [
+        449995,
+        450000,
+        450005
+       ],
+       "shade": [
+        [
+         450000,
+         450005
+        ]
+       ],
+       "pts": [
+        [
+         449999,
+         "449,999"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 549995,
+       "hi": 550005,
+       "step": 1,
+       "lab": [
+        549995,
+        550000,
+        550005
+       ],
+       "shade": [
+        [
+         549995,
+         549999.5
+        ]
+       ],
+       "pts": [
+        [
+         550000,
+         "550,000"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Now find c) 512,300. Is it inside the shaded part?",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 600000,
+      "step": 10000,
+      "lab": 100000,
+      "ring": [
+       500000
+      ],
+      "shade": [
+       [
+        450000,
+        549000
+       ]
+      ],
+      "pts": [
+       [
+        512300,
+        "512,300"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle the number that is in the shaded part.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "a) 449,999",
+        "b) 550,000",
+        "c) 512,300"
+       ],
+       "w": 3
+      },
+      {
+       "k": "line",
+       "lo": 400000,
+       "hi": 600000,
+       "step": 10000,
+       "lab": 100000,
+       "shade": [
+        [
+         450000,
+         549000
+        ]
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the digits that work in 14,?00 so it rounds to 14,000.",
@@ -300,15 +857,145 @@
    "0 to 4 hundreds stay.",
    "The digits are 0 to 4."
   ],
-  "answer": "The digits are 0, 1, 2, 3 and 4."
+  "answer": "The digits are 0, 1, 2, 3 and 4.",
+  "pic": {
+   "fp": "13d4o55",
+   "make": [
+    [
+     "Take digit cards 0 to 9. Each one can go in the box of 14,?00.",
+     [
+      {
+       "k": "cards",
+       "items": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+       ],
+       "w": 10
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14, ? 00"
+       ]
+      }
+     ]
+    ],
+    [
+     "Make a floor line from 14,000 to 15,000. Each step is 100. Put a counter on halfway.",
+     {
+      "k": "line",
+      "lo": 14000,
+      "hi": 15000,
+      "step": 100,
+      "lab": [
+       14000,
+       14500,
+       15000
+      ],
+      "pts": [
+       [
+        14500,
+        "halfway"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try each digit card. Stand on its number. Are you before halfway?",
+     {
+      "k": "line",
+      "lo": 14000,
+      "hi": 15000,
+      "step": 100,
+      "lab": [
+       14000,
+       14500,
+       15000
+      ],
+      "pts": [
+       [
+        14500,
+        "halfway"
+       ]
+      ],
+      "jumps": [
+       [
+        14000,
+        14100,
+        "1"
+       ],
+       [
+        14100,
+        14200,
+        "2"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw a line from 14,000 to 15,000. Each mark is 100 more. The marks are 14,?00.",
+     {
+      "k": "line",
+      "lo": 14000,
+      "hi": 15000,
+      "step": 100,
+      "lab": [
+       14000,
+       15000
+      ]
+     }
+    ],
+    [
+     "Mark halfway: 14,500. Halfway rounds up to 15,000, not to 14,000.",
+     {
+      "k": "line",
+      "lo": 14000,
+      "hi": 15000,
+      "step": 100,
+      "lab": [
+       14000,
+       14500,
+       15000
+      ],
+      "half": 14500
+     }
+    ],
+    [
+     "Shade all the marks before halfway. These numbers round to 14,000.",
+     {
+      "+": 1,
+      "shade": [
+       [
+        14000,
+        14450
+       ]
+      ]
+     }
+    ],
+    [
+     "So read each mark in the shaded part. Write its hundreds digit.",
+     "="
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the greatest whole number that rounds to 70,000.",
   "steps": [
    "Halfway between 70,000 and 80,000 is 75,000.",
-   "75,000 rounds up to 80,000.",
-   "74,999 is 1 less, so it stays nearer 70,000.",
-   "So the greatest is 74,999."
+   "75,000 rounds up to 80,000. It is too big.",
+   "The number just before 75,000 rounds to 70,000.",
+   "So 75,000 − 1 = 74,999. The greatest is 74,999."
   ],
   "why": "75,000 is halfway and rounds up, so 74,999 is the greatest that rounds to 70,000.",
   "say": [
@@ -316,7 +1003,125 @@
    "Halfway rounds up.",
    "The greatest is 74,999."
   ],
-  "answer": "The greatest is 74,999."
+  "answer": "The greatest is 74,999.",
+  "pic": {
+   "fp": "1wrrr3",
+   "make": [
+    [
+     "Make a floor line from 70,000 to 80,000. Fold it in half: 75,000.",
+     {
+      "k": "line",
+      "lo": 70000,
+      "hi": 80000,
+      "step": 1000,
+      "lab": [
+       70000,
+       75000,
+       80000
+      ],
+      "half": 75000
+     }
+    ],
+    [
+     "Stand on 75,000. Halfway rounds up. Which end do you walk to?",
+     {
+      "+": 1,
+      "pts": [
+       [
+        75000,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "Now take 1 small step back from 75,000. Which end do you walk to now?",
+     {
+      "k": "line",
+      "lo": 74996,
+      "hi": 75003,
+      "step": 1,
+      "lab": [
+       75000
+      ],
+      "jumps": [
+       [
+        75000,
+        74999,
+        "− 1"
+       ]
+      ],
+      "ask": [
+       74999
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "70,000 is between 60,000 and 80,000. Greater numbers are on the right side.",
+     {
+      "k": "line",
+      "lo": 60000,
+      "hi": 80000,
+      "step": 1000,
+      "lab": [
+       60000,
+       70000,
+       80000
+      ],
+      "ring": [
+       70000
+      ]
+     }
+    ],
+    [
+     "Mark halfway from 70,000 to 80,000. It is 75,000. Halfway rounds up to 80,000.",
+     {
+      "+": 1,
+      "half": 75000,
+      "lab": [
+       60000,
+       70000,
+       75000,
+       80000
+      ]
+     }
+    ],
+    [
+     "Look closely near 75,000. We need the last whole number before it.",
+     {
+      "k": "line",
+      "lo": 74996,
+      "hi": 75003,
+      "step": 1,
+      "lab": [
+       75000
+      ],
+      "shade": [
+       [
+        74996,
+        74999.5
+       ]
+      ],
+      "jumps": [
+       [
+        75000,
+        74999,
+        "− 1"
+       ]
+      ],
+      "ask": [
+       74999
+      ]
+     }
+    ],
+    [
+     "So write the number that is 1 less than 75,000.",
+     "="
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
@@ -382,5 +1187,146 @@
    "45,662 − 28,915 = 16,747."
   ],
   "answer": "45,662 − 28,915 = 16,747."
+ },
+ "pre-0": {
+  "goal": "We find: the next number when we count in 10,000s.",
+  "steps": [
+   "410,000 has 1 ten thousand and 420,000 has 2.",
+   "Each step adds 10,000.",
+   "So 420,000 + 10,000 = 430,000. The next number is 430,000."
+  ],
+  "why": "Only the ten thousands digit goes up by 1.",
+  "say": [
+   "Add 10,000 each time.",
+   "410,000, 420,000, 430,000."
+  ],
+  "answer": "The next number is 430,000.",
+  "pic": {
+   "fp": "1oxbczp",
+   "see": [
+    [
+     "Mark 410,000 and 420,000 on a number line.",
+     {
+      "k": "line",
+      "lo": 400000,
+      "hi": 440000,
+      "step": 10000,
+      "lab": [
+       400000,
+       410000,
+       420000
+      ],
+      "pts": [
+       [
+        410000,
+        null
+       ],
+       [
+        420000,
+        null
+       ]
+      ]
+     }
+    ],
+    [
+     "From 410,000 to 420,000 is 1 jump of 10,000. Make 1 more jump.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        410000,
+        420000,
+        "+ 10,000"
+       ],
+       [
+        420000,
+        430000,
+        "+ 10,000"
+       ]
+      ],
+      "ask": [
+       430000
+      ]
+     }
+    ],
+    [
+     "So write the number where the second jump lands.",
+     "="
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: how 543 and 554 compare.",
+  "steps": [
+   "Hundreds: 5 and 5. They are the same.",
+   "Tens: 4 tens is less than 5 tens.",
+   "So 543 < 554."
+  ],
+  "why": "Start at the greatest place. The first place that is different decides.",
+  "say": [
+   "The hundreds are the same.",
+   "4 tens is less than 5 tens.",
+   "543 is less than 554."
+  ],
+  "answer": "543 < 554.",
+  "pic": {
+   "fp": "3swjqk",
+   "see": [
+    [
+     "Write both numbers in a chart. The hundreds are the same. Look at the tens.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "543",
+       "554"
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "T"
+       ],
+       [
+        1,
+        "T"
+       ]
+      ]
+     }
+    ],
+    [
+     "Mark both numbers on a number line. Which one is further left?",
+     {
+      "k": "line",
+      "lo": 540,
+      "hi": 560,
+      "step": 1,
+      "lab": 5,
+      "pts": [
+       [
+        543,
+        "543"
+       ],
+       [
+        554,
+        "554"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write < or > between the numbers. The open side faces the greater number.",
+     {
+      "k": "eq",
+      "rows": [
+       "543 ? 554"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

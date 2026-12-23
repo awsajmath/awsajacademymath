@@ -136,22 +136,260 @@
   "answer": "The common factors of 12 and 20 are 1, 2 and 4."
  },
  "wedo-2": {
-  "goal": "We find: how many party bags Ahmed can make with 35 candies and 25 balloons.",
+  "goal": "We find: how many party bags Ahmed can make.",
   "steps": [
-   "Equal bags with none left use a common factor of 35 and 25.",
+   "The number of bags must divide 35 and 25.",
    "Factors of 35: 1, 5, 7, 35.",
    "Factors of 25: 1, 5, 25.",
-   "Common: 1 and 5. More than 1 bag: 5 bags.",
-   "Each bag: 35 ÷ 5 = 7 candies. 25 ÷ 5 = 5 balloons.",
-   "So Ahmed makes 5 bags, each with 7 candies and 5 balloons."
+   "Find the number in both lists that is more than 1. Divide 35 and 25 by it.",
+   "So Ahmed can make 5 bags. 35 ÷ 5 = 7 candies and 25 ÷ 5 = 5 balloons in each bag."
   ],
-  "why": "5 is the only common factor of 35 and 25 greater than 1.",
+  "why": "5 is the only common factor of 35 and 25 that is more than 1.",
   "say": [
    "Equal bags use a common factor.",
-   "5 bags.",
+   "5 divides 35 and 25.",
    "7 candies and 5 balloons each."
   ],
-  "answer": "The common factors are 1 and 5, so Ahmed makes 5 bags of 7 candies and 5 balloons."
+  "answer": "The common factors are 1 and 5. Ahmed can make 5 bags, each with 7 candies and 5 balloons.",
+  "pic": {
+   "fp": "1trpnp3",
+   "make": [
+    [
+     "Take 35 red counters for candies. Take 25 orange counters for balloons.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 35
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 25,
+       "c1": "o"
+      }
+     ]
+    ],
+    [
+     "Try 2 bags. 1 candy and 1 balloon are left over, in the gold box.",
+     [
+      {
+       "k": "grp",
+       "n": 3,
+       "each": [
+        17,
+        17,
+        1
+       ],
+       "ring": [
+        2
+       ]
+      },
+      {
+       "k": "grp",
+       "n": 3,
+       "each": [
+        12,
+        12,
+        1
+       ],
+       "ring": [
+        2
+       ],
+       "c": "o"
+      }
+     ]
+    ],
+    [
+     "Try 3 bags. Candies and balloons are left over again.",
+     [
+      {
+       "k": "grp",
+       "n": 4,
+       "each": [
+        11,
+        11,
+        11,
+        2
+       ],
+       "ring": [
+        3
+       ]
+      },
+      {
+       "k": "grp",
+       "n": 4,
+       "each": [
+        8,
+        8,
+        8,
+        1
+       ],
+       "ring": [
+        3
+       ],
+       "c": "o"
+      }
+     ]
+    ],
+    [
+     "Try more bags. With how many bags are no candies and no balloons left over?",
+     {
+      "k": "cards",
+      "items": [
+       "4 bags",
+       "5 bags",
+       "6 bags",
+       "7 bags"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 35 candies and 25 balloons.",
+     {
+      "k": "story",
+      "nums": [
+       "35 candies",
+       "25 balloons"
+      ],
+      "q": "How many bags can Ahmed make?"
+     }
+    ],
+    [
+     "The number of bags must divide 35. Write the factors of 35.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "35",
+        1,
+        5,
+        7,
+        35
+       ]
+      ]
+     }
+    ],
+    [
+     "It must divide 25 too. Write the factors of 25.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "35",
+        1,
+        5,
+        7,
+        35
+       ],
+       [
+        "25",
+        1,
+        5,
+        25
+       ]
+      ]
+     }
+    ],
+    [
+     "Ring the numbers in both rows. We want more than 1 bag.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "35",
+        1,
+        5,
+        7,
+        35
+       ],
+       [
+        "25",
+        1,
+        5,
+        25
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number of bags. Share both bars. Write what is in 1 bag.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          7,
+          "?"
+         ],
+         [
+          28,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "candies",
+        "top": "35",
+        "under": [
+         [
+          0,
+          0,
+          "1 bag"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          5,
+          "?",
+          "g"
+         ],
+         [
+          20,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "balloons",
+        "top": "25",
+        "under": [
+         [
+          0,
+          0,
+          "1 bag"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: is 1 a common factor of every pair of numbers?",
@@ -167,7 +405,159 @@
    "1 × n = n.",
    "1 is always a common factor."
   ],
-  "answer": "Yes. 1 is a factor of every number, so it is a common factor of every pair."
+  "answer": "Yes. 1 is a factor of every number, so it is a common factor of every pair.",
+  "pic": {
+   "fp": "17r2825",
+   "make": [
+    [
+     "Take 7 counters. Put 1 counter in each group. Is any counter left over?",
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 1
+     }
+    ],
+    [
+     "Take 9 counters. Put 1 counter in each group. Is any counter left over?",
+     {
+      "k": "grp",
+      "n": 9,
+      "each": 1
+     }
+    ],
+    [
+     "Choose your own number of counters. Do it again. What do you see?",
+     {
+      "k": "grp",
+      "n": 12,
+      "each": 1
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw 7 as 1 row of 7. 1 × 7 = 7.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 7,
+      "as": "sq",
+      "top": "7",
+      "side": "1"
+     }
+    ],
+    [
+     "Draw 9 as 1 row of 9. 1 × 9 = 9.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 9,
+      "as": "sq",
+      "top": "9",
+      "side": "1"
+     }
+    ],
+    [
+     "Count in 1s on a number line. You land on every number.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 12,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        ""
+       ],
+       [
+        1,
+        2,
+        ""
+       ],
+       [
+        2,
+        3,
+        ""
+       ],
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ],
+       [
+        9,
+        10,
+        ""
+       ],
+       [
+        10,
+        11,
+        ""
+       ],
+       [
+        11,
+        12,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       9
+      ]
+     }
+    ],
+    [
+     "So decide: is 1 a factor of every number? Circle Yes or No.",
+     {
+      "k": "tab",
+      "head": [
+       "Pair",
+       "Does 1 divide both?"
+      ],
+      "rows": [
+       [
+        "7 and 9",
+        "?"
+       ],
+       [
+        "20 and 60",
+        "?"
+       ],
+       [
+        "any 2 numbers",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-0": {
   "goal": "We find: the common factors of 6 and 9 from the two rows.",
@@ -306,7 +696,176 @@
    "6 is a factor of 60.",
    "6 is not a factor of 20."
   ],
-  "answer": "c) 6 is not a common factor of 20 and 60."
+  "answer": "c) 6 is not a common factor of 20 and 60.",
+  "pic": {
+   "fp": "ll30r4",
+   "make": [
+    [
+     "Take 20 counters. Make groups of 4. Is any counter left over?",
+     {
+      "k": "grp",
+      "n": 5,
+      "each": 4
+     }
+    ],
+    [
+     "Make groups of 5 with the 20 counters.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 5
+     }
+    ],
+    [
+     "Make groups of 6 with the 20 counters. Look at the side.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 6,
+      "left": 2
+     }
+    ],
+    [
+     "Make groups of 10 with the 20 counters. Then test 60 in the same way.",
+     {
+      "k": "grp",
+      "n": 2,
+      "each": 10
+     }
+    ]
+   ],
+   "see": [
+    [
+     "a) Cut 20 and 60 into 4s. Look at the end of each bar.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         5,
+         4,
+         "4",
+         "o"
+        ],
+        "lab": "20"
+       },
+       {
+        "n": [
+         15,
+         4,
+         "4",
+         "g"
+        ],
+        "lab": "60"
+       }
+      ]
+     }
+    ],
+    [
+     "b) Cut 20 and 60 into 5s.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         4,
+         5,
+         "5",
+         "o"
+        ],
+        "lab": "20"
+       },
+       {
+        "n": [
+         12,
+         5,
+         "5",
+         "g"
+        ],
+        "lab": "60"
+       }
+      ]
+     }
+    ],
+    [
+     "c) Cut 20 and 60 into 6s. 20 is 3 parts of 6 and 2 left over.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6"
+         ],
+         [
+          6,
+          "6"
+         ],
+         [
+          6,
+          "6"
+         ],
+         [
+          2,
+          "2",
+          "w"
+         ]
+        ],
+        "lab": "20"
+       },
+       {
+        "n": [
+         10,
+         6,
+         "6",
+         "g"
+        ],
+        "lab": "60"
+       }
+      ]
+     }
+    ],
+    [
+     "d) Cut 20 and 60 into 10s.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         2,
+         10,
+         "10",
+         "o"
+        ],
+        "lab": "20"
+       },
+       {
+        "n": [
+         6,
+         10,
+         "10",
+         "g"
+        ],
+        "lab": "60"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the number that does not fit both 20 and 60.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 4",
+       "b) 5",
+       "c) 6",
+       "d) 10"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: true or false for each common factor claim.",
@@ -324,7 +883,641 @@
    "4 for 12 and 18: false.",
    "1 for 7 and 9: true."
   ],
-  "answer": "True, False, True."
+  "answer": "True, False, True.",
+  "pic": {
+   "fp": "1qtwy26",
+   "make": [
+    [
+     "Make lines of 15 and 20 cubes. Cut both into 5s. Is any cube left over?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ]
+        ],
+        "lab": "15"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ]
+        ],
+        "lab": "20"
+       }
+      ]
+     }
+    ],
+    [
+     "Make lines of 12 and 18 cubes. Cut both into 4s. White cubes are left over.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ]
+        ],
+        "lab": "12"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ],
+         [
+          1,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "18"
+       }
+      ]
+     }
+    ],
+    [
+     "Make lines of 7 and 9 cubes. Cut both into 1s. Is any cube left over?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ]
+        ],
+        "lab": "7"
+       },
+       {
+        "parts": [
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ],
+         [
+          1,
+          "",
+          "b"
+         ],
+         [
+          1,
+          "",
+          "y"
+         ],
+         [
+          1,
+          "",
+          "r"
+         ],
+         [
+          1,
+          "",
+          "o"
+         ],
+         [
+          1,
+          "",
+          "g"
+         ],
+         [
+          1,
+          "",
+          "p"
+         ]
+        ],
+        "lab": "9"
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Sentence 1: count in 5s. Do you land on 15 and on 20?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 25,
+      "step": 5,
+      "jumps": [
+       [
+        0,
+        5,
+        ""
+       ],
+       [
+        5,
+        10,
+        ""
+       ],
+       [
+        10,
+        15,
+        ""
+       ],
+       [
+        15,
+        20,
+        ""
+       ]
+      ],
+      "ring": [
+       15,
+       20
+      ]
+     }
+    ],
+    [
+     "Sentence 2: count in 4s. Do you land on 12 and on 18?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       18,
+       20
+      ],
+      "jumps": [
+       [
+        0,
+        4,
+        ""
+       ],
+       [
+        4,
+        8,
+        ""
+       ],
+       [
+        8,
+        12,
+        ""
+       ],
+       [
+        12,
+        16,
+        ""
+       ],
+       [
+        16,
+        20,
+        ""
+       ]
+      ],
+      "ring": [
+       12,
+       18
+      ]
+     }
+    ],
+    [
+     "Sentence 3: count in 1s. Do you land on 7 and on 9?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        ""
+       ],
+       [
+        1,
+        2,
+        ""
+       ],
+       [
+        2,
+        3,
+        ""
+       ],
+       [
+        3,
+        4,
+        ""
+       ],
+       [
+        4,
+        5,
+        ""
+       ],
+       [
+        5,
+        6,
+        ""
+       ],
+       [
+        6,
+        7,
+        ""
+       ],
+       [
+        7,
+        8,
+        ""
+       ],
+       [
+        8,
+        9,
+        ""
+       ]
+      ],
+      "ring": [
+       7,
+       9
+      ]
+     }
+    ],
+    [
+     "So circle True if the first number is a factor of both. If not, circle False.",
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "True or false?"
+      ],
+      "rows": [
+       [
+        "5: 15 and 20",
+        "?"
+       ],
+       [
+        "4: 12 and 18",
+        "?"
+       ],
+       [
+        "1: 7 and 9",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We find: the greatest number of bags for 24 pencils and 18 erasers.",
@@ -332,17 +1525,273 @@
    "The number of bags must divide 24 and 18.",
    "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.",
    "Factors of 18: 1, 2, 3, 6, 9, 18.",
-   "Common: 1, 2, 3, 6. The greatest is 6 bags.",
-   "Each bag: 24 ÷ 6 = 4 pencils. 18 ÷ 6 = 3 erasers.",
-   "So 6 bags, each with 4 pencils and 3 erasers."
+   "Find the greatest number in both lists. Divide 24 and 18 by it.",
+   "So there are 6 bags. 24 ÷ 6 = 4 pencils and 18 ÷ 6 = 3 erasers in each bag."
   ],
-  "why": "6 is the greatest common factor of 24 and 18, so 6 bags use every pencil and eraser.",
+  "why": "6 is the greatest common factor of 24 and 18. No pencils or erasers are left over.",
   "say": [
-   "I use the greatest common factor.",
-   "6 bags.",
+   "Find the greatest common factor.",
+   "It is 6: make 6 bags.",
    "4 pencils and 3 erasers each."
   ],
-  "answer": "There are 6 bags, each with 4 pencils and 3 erasers."
+  "answer": "There are 6 bags, each with 4 pencils and 3 erasers.",
+  "pic": {
+   "fp": "eyew2s",
+   "make": [
+    [
+     "Take 24 red counters for pencils. Take 18 orange counters for erasers.",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 24
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 18,
+       "c1": "o"
+      }
+     ]
+    ],
+    [
+     "Make 3 bags. Each row is 1 bag: 8 pencils and 6 erasers. None are left over.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 8,
+       "hr": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 6,
+       "c1": "o",
+       "hr": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    ],
+    [
+     "Try 4 bags. The pencils fit, but 2 erasers are left over.",
+     [
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 6
+      },
+      {
+       "k": "grp",
+       "n": 4,
+       "each": 4,
+       "left": 2,
+       "c": "o"
+      }
+     ]
+    ],
+    [
+     "Try more bags. What is the greatest number with no pencils and no erasers left over?",
+     {
+      "k": "cards",
+      "items": [
+       "5 bags",
+       "6 bags",
+       "8 bags",
+       "9 bags",
+       "12 bags",
+       "18 bags"
+      ],
+      "w": 3
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 24 pencils and 18 erasers.",
+     {
+      "k": "story",
+      "nums": [
+       "24 pencils",
+       "18 erasers"
+      ],
+      "q": "What is the greatest number of bags?"
+     }
+    ],
+    [
+     "The number of bags must divide 24. Write the factors of 24.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "24",
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        24
+       ]
+      ]
+     }
+    ],
+    [
+     "It must divide 18 too. Write the factors of 18.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "24",
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        24
+       ],
+       [
+        "18",
+        1,
+        2,
+        3,
+        6,
+        9,
+        18
+       ]
+      ]
+     }
+    ],
+    [
+     "Ring the numbers in both rows. We want the greatest number of bags.",
+     {
+      "k": "tab",
+      "first": true,
+      "rows": [
+       [
+        "24",
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        24
+       ],
+       [
+        "18",
+        1,
+        2,
+        3,
+        6,
+        9,
+        18
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        0,
+        5
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        2
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        1,
+        4
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the number of bags. Share both bars. Write what is in 1 bag.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "?"
+         ],
+         [
+          20,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "pencils",
+        "top": "24",
+        "under": [
+         [
+          0,
+          0,
+          "1 bag"
+         ]
+        ]
+       },
+       {
+        "parts": [
+         [
+          3,
+          "?",
+          "g"
+         ],
+         [
+          15,
+          "",
+          "w"
+         ]
+        ],
+        "lab": "erasers",
+        "top": "18",
+        "under": [
+         [
+          0,
+          0,
+          "1 bag"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
@@ -392,5 +1841,186 @@
    "6,000 − 2,450 = 3,550."
   ],
   "answer": "6,000 − 2,450 = 3,550."
+ },
+ "warm-3": {
+  "goal": "We find: how many lines of symmetry a square has.",
+  "steps": [
+   "Side to side and top to bottom: 2 fold lines.",
+   "Corner to corner, both ways: 2 more fold lines.",
+   "So 2 + 2 = 4. A square has 4 lines of symmetry."
+  ],
+  "why": "On a line of symmetry, the 2 halves match when you fold.",
+  "say": [
+   "Fold the square in half.",
+   "The 2 halves match.",
+   "There are 4 ways to fold."
+  ],
+  "answer": "A square has 4 lines of symmetry.",
+  "pic": {
+   "fp": "41j5va",
+   "see": [
+    [
+     "Draw a square. Draw 2 fold lines: side to side and top to bottom. The halves match.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "y",
+        "cut": [
+         [
+          2,
+          0,
+          2,
+          4
+         ],
+         [
+          0,
+          2,
+          4,
+          2
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Now draw the fold lines from corner to corner, both ways. The halves match again.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          4,
+          0
+         ],
+         [
+          4,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "c": "y",
+        "cut": [
+         [
+          2,
+          0,
+          2,
+          4
+         ],
+         [
+          0,
+          2,
+          4,
+          2
+         ],
+         [
+          0,
+          0,
+          4,
+          4
+         ],
+         [
+          0,
+          4,
+          4,
+          0
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count all the fold lines. Write how many lines of symmetry there are.",
+     [
+      {
+       "k": "shape",
+       "shapes": [
+        {
+         "p": [
+          [
+           0,
+           0
+          ],
+          [
+           4,
+           0
+          ],
+          [
+           4,
+           4
+          ],
+          [
+           0,
+           4
+          ]
+         ],
+         "c": "y",
+         "cut": [
+          [
+           2,
+           0,
+           2,
+           4
+          ],
+          [
+           0,
+           2,
+           4,
+           2
+          ],
+          [
+           0,
+           0,
+           4,
+           4
+          ],
+          [
+           0,
+           4,
+           4,
+           0
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "lines of symmetry: ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

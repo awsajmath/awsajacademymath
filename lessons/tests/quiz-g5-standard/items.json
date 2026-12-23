@@ -216,10 +216,10 @@
         "50,000",
         "550,000"
        ],
-       "answer": "550,000 and 1,500,000",
+       "answer": "1,500,000; 550,000",
        "accept": [
-        "550,000 and 1,500,000",
-        "550000 and 1500000"
+        "1,500,000",
+        "550,000"
        ],
        "paper_answer": "550,000 and 1,500,000",
        "answer_full": "550,000 and 1,500,000",
@@ -247,7 +247,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -432,10 +433,10 @@
         "3,300,000",
         "5,031,284"
        ],
-       "answer": "2,437,105 and 5,031,284",
+       "answer": "2,437,105; 5,031,284",
        "accept": [
-        "2,437,105 and 5,031,284",
-        "2437105 and 5031284"
+        "2,437,105",
+        "5,031,284"
        ],
        "paper_answer": "2,437,105 and 5,031,284",
        "answer_full": "2,437,105 and 5,031,284",
@@ -463,7 +464,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g5-standard-w02-4",
@@ -675,7 +677,7 @@
         "5.NBT.B.5"
        ],
        "prompt": "Find 231 × 13. Complete the column method.",
-       "form_prompt": "Find 231 × 13. Complete the column method.",
+       "form_prompt": "Find 231 × 13. Complete the column method. 231 × 3 = (a) ___ 231 × 10 = (b) ___ 231 × 13 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -683,7 +685,8 @@
        "accept": [
         "693; 2,310; 3,003",
         "693; 2310; 3003",
-        "693, 2,310, 3,003"
+        "693, 2,310, 3,003",
+        "693, 2310, 3003"
        ],
        "paper_answer": "693; 2,310; 3,003",
        "answer_full": "693; 2,310; 3,003",
@@ -725,15 +728,15 @@
         "5.NBT.B.5"
        ],
        "prompt": "Find 312 × 23. Complete the column method.",
-       "form_prompt": "Find 312 × 23. Complete the column method.",
+       "form_prompt": "Find 312 × 23. Complete the column method on paper. 312 × 23 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "936; 6,240; 7,176",
+       "answer": "7176",
        "accept": [
-        "936; 6,240; 7,176",
-        "936; 6240; 7176",
-        "936, 6,240, 7,176"
+        "7176",
+        "7,176",
+        "936; 6240; 7176"
        ],
        "paper_answer": "936; 6,240; 7,176",
        "answer_full": "936; 6,240; 7,176",
@@ -1542,15 +1545,14 @@
         "5.NBT.A.2"
        ],
        "prompt": "Complete the chain. Then work out 6.088 × 1,000.",
-       "form_prompt": "Complete the chain. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
+       "form_prompt": "Complete the chain on paper: 6.088, then × 10, × 10, × 10. Then work out 6.088 × 1,000. 6.088 × 1,000 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
+       "answer": "6088",
        "accept": [
-        "60.88; 608.8; 6,088; 6.088; 1,000; 6,088; 10; 10; 10; 1,000",
-        "60.88; 608.8; 6088; 6.088; 1000; 6088; 10; 10; 10; 1000",
-        "60.88, 608.8, 6,088, 6.088, 1,000, 6,088, 10, 10, 10, 1,000"
+        "6088",
+        "6,088"
        ],
        "paper_answer": "60.88, 608.8, 6,088",
        "answer_full": "60.88, 608.8, 6,088. 6.088 × 1,000 = 6,088 (× 10 × 10 × 10 = × 1,000).",
@@ -1933,11 +1935,11 @@
         "b) No: 15 = 3 × 5, so divide by 3, then by 5",
         "c) No: divide by 15, then by 1"
        ],
-       "answer": "b) 15 = 3 × 5",
+       "answer": "b) No: 15 = 3 × 5, so divide by 3, then by 5",
        "accept": [
-        "b) 15 = 3 × 5",
-        "b",
-        "15 = 3 × 5"
+        "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+        "b)",
+        "b"
        ],
        "paper_answer": "b) 15 = 3 × 5",
        "answer_full": "b) 15 = 3 × 5 (5 × 10 = 50). 4,320 ÷ 15 = 288",
@@ -2132,11 +2134,12 @@
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "800 is 1/10 of 80.",
-        "800 is 10 times 80."
+        "800 is 1/10 of 80",
+        "800 is 10 times 80"
        ],
-       "answer": "10 times 80",
+       "answer": "800 is 10 times 80",
        "accept": [
+        "800 is 10 times 80",
         "10 times 80"
        ],
        "paper_answer": "10 times 80",
@@ -2228,16 +2231,18 @@
         "5.NBT.A.3"
        ],
        "prompt": "Write >, < or =.",
-       "form_prompt": "Write >, < or =. 2.7 (a) ___ 2.55 46.30 (b) ___ 46.3 Type the answers in order, with a ; between them.",
+       "form_prompt": "Write >, < or =. 2.7 (a) ___ 2.55 and 46.30 (b) ___ 46.3 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">. =",
+       "answer": ">; =",
        "accept": [
-        ">. ="
+        ">; =",
+        ">, =",
+        "> and ="
        ],
-       "paper_answer": ">. =",
-       "answer_full": ">. =.",
+       "paper_answer": "2.7 > 2.55; 46.30 = 46.3",
+       "answer_full": "2.7 > 2.55; 46.30 = 46.3",
        "points": 1,
        "help": "Write >, < or =. Which sign goes between 2.7 and 2.55: greater than, less than or equal to? Which sign goes between 46.30 and 46.3: greater than, less than or equal to?",
        "read_aloud": "Write >, < or =. Which sign goes between 2.7 and 2.55: greater than, less than or equal to? Which sign goes between 46.30 and 46.3: greater than, less than or equal to?",
@@ -2427,7 +2432,7 @@
         "5.NBT.B.5"
        ],
        "prompt": "Find 112 × 23. Complete the column method.",
-       "form_prompt": "Find 112 × 23. Complete the column method.",
+       "form_prompt": "Find 112 × 23. Complete the column method. 112 × 3 = (a) ___ 112 × 20 = (b) ___ 112 × 23 = (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -2435,7 +2440,8 @@
        "accept": [
         "336; 2,240; 2,576",
         "336; 2240; 2576",
-        "336, 2,240, 2,576"
+        "336, 2,240, 2,576",
+        "336, 2240, 2576"
        ],
        "paper_answer": "336; 2,240; 2,576",
        "answer_full": "336; 2,240; 2,576",
@@ -2876,10 +2882,10 @@
         "3,024 ÷ 30 ÷ 6",
         "3,024 ÷ 18 ÷ 18"
        ],
-       "answer": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4",
+       "answer": "3,024 ÷ 9 ÷ 4; 3,024 ÷ 6 ÷ 6",
        "accept": [
-        "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4",
-        "3024 ÷ 6 ÷ 6 and 3024 ÷ 9 ÷ 4"
+        "3,024 ÷ 9 ÷ 4",
+        "3,024 ÷ 6 ÷ 6"
        ],
        "paper_answer": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4",
        "answer_full": "3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 (6 × 6 = 36, 9 × 4 = 36). Answer 84.",
@@ -2907,7 +2913,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       }
      ]
     },
@@ -3342,12 +3349,13 @@
         "5.NF.A.1"
        ],
        "prompt": "Find 1/2 − 3/16 − 1/4.",
-       "form_prompt": "Find 1/2 − 3/16 − 1/4.",
+       "form_prompt": "Find 1/2 − 3/16 − 1/4. Type the answer as a fraction.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8/16 − 3/16 − 4/16 = 1/16",
+       "answer": "1/16",
        "accept": [
+        "1/16",
         "8/16 − 3/16 − 4/16 = 1/16"
        ],
        "paper_answer": "8/16 − 3/16 − 4/16 = 1/16",
@@ -3546,13 +3554,18 @@
         "5.NF.A.2"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1 3/4 − 1/2 + 1/4 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2",
+       "answer": "1 1/2",
        "accept": [
-        "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2"
+        "1 1/2",
+        "1 2/4",
+        "1 4/8",
+        "3/2",
+        "6/4",
+        "12/8"
        ],
        "paper_answer": "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2",
        "answer_full": "7/4 − 2/4 + 1/4 = 6/4 = 1 1/2",
@@ -3989,12 +4002,13 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the product. Write it in simplest form.",
-       "form_prompt": "Find the product. Write it in simplest form.",
+       "form_prompt": "Find the product. Write it in simplest form. 3/8 × 2/5 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6/40 = 3/20",
+       "answer": "3/20",
        "accept": [
+        "3/20",
         "6/40 = 3/20"
        ],
        "paper_answer": "6/40 = 3/20",
@@ -4038,7 +4052,7 @@
         "5.NF.B.5.A"
        ],
        "prompt": "Compare. Do not multiply. Circle >, < or =.",
-       "form_prompt": "Compare. Do not multiply. Circle >, < or =.",
+       "form_prompt": "Compare. Do not multiply. Circle >, < or =. 7/2 × 20 ○ 20",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -4093,10 +4107,11 @@
        "prompt": "Square: 1 unit by 1 unit. Find the shaded area.",
        "form_prompt": "Square: 1 unit by 1 unit. Find the shaded area. 1/2 × 1/4 = ___ square units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1/8 square units",
+       "answer": "1/8",
        "accept": [
+        "1/8",
         "1/8 square units"
        ],
        "paper_answer": "1/8 square units",
@@ -4195,15 +4210,24 @@
         "5.NBT.B.7"
        ],
        "prompt": "A bottle of milk costs QR 1.09. How much do 5 bottles cost?",
-       "form_prompt": "A bottle of milk costs QR 1.09. How much do 5 bottles cost? (a) ___ × (b) ___ = QR (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "A bottle of milk costs QR 1.09. How much do 5 bottles cost? QR (a) ___ × (b) ___ = QR (c) ___. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "QR 1.09; 5; 5",
+       "answer": "1.09; 5; 5.45",
        "accept": [
-        "QR 1.09; 5; 5",
-        "QR 1.09, 5, 5",
-        "qr 1.09; 5; 5"
+        "1.09; 5; 5.45",
+        "5; 1.09; 5.45",
+        "QR 1.09; 5; 5.45",
+        "QR 1.09; 5; QR 5.45",
+        "5; QR 1.09; 5.45",
+        "5; QR 1.09; QR 5.45",
+        "1.09, 5, 5.45",
+        "5, 1.09, 5.45",
+        "QR 1.09, 5, 5.45",
+        "QR 1.09, 5, QR 5.45",
+        "5, QR 1.09, 5.45",
+        "5, QR 1.09, QR 5.45"
        ],
        "paper_answer": "QR 1.09 × 5 = QR 5.45",
        "answer_full": "QR 1.09 × 5 = QR 5.45",
@@ -4388,13 +4412,15 @@
         "5.NF.B.7"
        ],
        "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 1/6 ÷ 2 = (a) ___ / 5/8 ÷ 2 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the answers. 1/6 ÷ 2 = (a) ___ 5/8 ÷ 2 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5/16",
+       "answer": "1/12; 5/16",
        "accept": [
-        "5/16"
+        "1/12; 5/16",
+        "1/12, 5/16",
+        "1/12 and 5/16"
        ],
        "paper_answer": "5/16",
        "answer_full": "1/12. 5/16.",
@@ -4437,9 +4463,10 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 1/8 cups",
+       "answer": "1 1/8",
        "accept": [
-        "1 1/8 cups"
+        "1 1/8",
+        "9/8"
        ],
        "paper_answer": "1 1/8 cups",
        "answer_full": "1 1/8 cups (9/4 × 1/2 = 9/8)",
@@ -4478,7 +4505,7 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 3/5 of 200 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -4792,13 +4819,18 @@
         "4.NF.C.6"
        ],
        "prompt": "Write each decimal as a fraction.",
-       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Write each decimal as a fraction. 0.9 = (a) ___ 0.09 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9/10",
+       "answer": "9/10; 9/100",
        "accept": [
-        "9/10"
+        "9/10; 9/100",
+        "9/10, 9/100",
+        "90/100; 9/100",
+        "90/100, 9/100",
+        "9/10 and 9/100",
+        "90/100 and 9/100"
        ],
        "paper_answer": "9/10",
        "answer_full": "9/10. 9/100.",
@@ -4807,7 +4839,7 @@
        "read_aloud": "Write each decimal as a fraction. What number is missing in 0.9 equals box /? What number is missing in 0.09 equals box /?",
        "model_boxes": false,
        "answer_line": "0.9 = ___ / 0.09 = ___ /",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -5106,7 +5138,7 @@
         "5.NF.B.4"
        ],
        "prompt": "Find the answer.",
-       "form_prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 2/5 of 45 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -5781,13 +5813,14 @@
         "5.NF.B.6"
        ],
        "prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic?",
-       "form_prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = (a) ___ / Type the answers in order, with a ; between them.",
+       "form_prompt": "Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = ___",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "fraction",
        "choices": [],
-       "answer": "15/24 = 5/8 of an hour",
+       "answer": "5/8",
        "accept": [
-        "15/24 = 5/8 of an hour"
+        "5/8",
+        "15/24"
        ],
        "paper_answer": "15/24 = 5/8 of an hour",
        "answer_full": "15/24 = 5/8 of an hour",
@@ -5957,10 +5990,11 @@
        "prompt": "Find the volume. Some cubes are hidden.",
        "form_prompt": "Find the volume. Some cubes are hidden. ___ cubic units",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "8 + 4 + 1 = 13",
+       "answer": "13",
        "accept": [
+        "13",
         "8 + 4 + 1 = 13"
        ],
        "paper_answer": "8 + 4 + 1 = 13 cubic units",
@@ -6236,18 +6270,16 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ m³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "answer": "70",
        "accept": [
-        "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
-        "A: 5 × 4 × 2 = 40 m³, B: 5 × 2 × 3 = 30 m³, Total: 70 m³",
-        "a: 5 × 4 × 2 = 40 m³; b: 5 × 2 × 3 = 30 m³; total: 70 m³"
+        "70"
        ],
-       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
-       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
+       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
        "points": 1,
        "help": "Split the solid into 2 prisms. Find the volume.",
        "read_aloud": "Split the solid into 2 prisms. Find the volume.",
@@ -6510,14 +6542,21 @@
         "5.G.A.1"
        ],
        "prompt": "Write the coordinates of A, B and C.",
-       "form_prompt": "Write the coordinates of A, B and C.",
+       "form_prompt": "Write the coordinates of A, B and C. A (a) ___ B (b) ___ C (c) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(1, 7); (6, 9); (8, 2)",
        "accept": [
         "(1, 7); (6, 9); (8, 2)",
-        "(1, 7), (6, 9), (8, 2)"
+        "(1, 7), (6, 9), (8, 2)",
+        "(1,7); (6,9); (8,2)",
+        "(1,7), (6,9), (8,2)",
+        "1, 7; 6, 9; 8, 2",
+        "1,7; 6,9; 8,2",
+        "A (1, 7); B (6, 9); C (8, 2)",
+        "A (1, 7), B (6, 9), C (8, 2)",
+        "A(1,7); B(6,9); C(8,2)"
        ],
        "paper_answer": "(1, 7); (6, 9); (8, 2)",
        "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
@@ -6560,23 +6599,78 @@
         "5.G.A.2"
        ],
        "prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
-       "form_prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line. New ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "form_prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line. Use whole numbers. New ( (a) ___ , (b) ___ ). Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "(4, 2); (4, 7); (4, 9)",
+       "answer": "4; 9",
        "accept": [
-        "(4, 2); (4, 7); (4, 9)",
-        "(4, 2), (4, 7), (4, 9)"
+        "4; 9",
+        "4; 0",
+        "4; 1",
+        "4; 3",
+        "4; 4",
+        "4; 5",
+        "4; 6",
+        "4; 8",
+        "4; 10",
+        "4; 11",
+        "4; 12",
+        "4; 13",
+        "4; 14",
+        "4; 15",
+        "4; 16",
+        "4; 17",
+        "4; 18",
+        "4; 19",
+        "4; 20",
+        "(4, 0)",
+        "(4, 1)",
+        "(4, 3)",
+        "(4, 4)",
+        "(4, 5)",
+        "(4, 6)",
+        "(4, 8)",
+        "(4, 9)",
+        "(4, 10)",
+        "(4, 11)",
+        "(4, 12)",
+        "(4, 13)",
+        "(4, 14)",
+        "(4, 15)",
+        "(4, 16)",
+        "(4, 17)",
+        "(4, 18)",
+        "(4, 19)",
+        "(4, 20)",
+        "4, 9",
+        "4, 0",
+        "4, 1",
+        "4, 3",
+        "4, 4",
+        "4, 5",
+        "4, 6",
+        "4, 8",
+        "4, 10",
+        "4, 11",
+        "4, 12",
+        "4, 13",
+        "4, 14",
+        "4, 15",
+        "4, 16",
+        "4, 17",
+        "4, 18",
+        "4, 19",
+        "4, 20"
        ],
-       "paper_answer": "(4, 2); (4, 7); (4, 9)",
-       "answer_full": "J (4, 2), K (4, 7). Both have x = 4. Any (4, y), e.g. (4, 9).",
+       "paper_answer": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
+       "answer_full": "Example: (4, 9). Any point (4, y) is right, but not J (4, 2) or K (4, 7).",
        "points": 1,
        "help": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
        "read_aloud": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
        "model_boxes": false,
        "answer_line": "New ( ___ , ___ )",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -6783,14 +6877,48 @@
         "5.G.A.2"
        ],
        "prompt": "A rectangle is drawn. Write the other 3 vertices.",
-       "form_prompt": "A rectangle is drawn. Write the other 3 vertices.",
+       "form_prompt": "A rectangle is drawn. Write the other 3 vertices, in any order. (a) ___ (b) ___ (c) ___ Type a point like this: (1, 8). Type a ; between the points.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(2, 4); (2, 2); (9, 2)",
        "accept": [
         "(2, 4); (2, 2); (9, 2)",
-        "(2, 4), (2, 2), (9, 2)"
+        "(2, 4), (2, 2), (9, 2)",
+        "(2,4); (2,2); (9,2)",
+        "(2,4), (2,2), (9,2)",
+        "2, 4; 2, 2; 9, 2",
+        "2,4; 2,2; 9,2",
+        "(2, 4); (9, 2); (2, 2)",
+        "(2, 4), (9, 2), (2, 2)",
+        "(2,4); (9,2); (2,2)",
+        "(2,4), (9,2), (2,2)",
+        "2, 4; 9, 2; 2, 2",
+        "2,4; 9,2; 2,2",
+        "(2, 2); (2, 4); (9, 2)",
+        "(2, 2), (2, 4), (9, 2)",
+        "(2,2); (2,4); (9,2)",
+        "(2,2), (2,4), (9,2)",
+        "2, 2; 2, 4; 9, 2",
+        "2,2; 2,4; 9,2",
+        "(2, 2); (9, 2); (2, 4)",
+        "(2, 2), (9, 2), (2, 4)",
+        "(2,2); (9,2); (2,4)",
+        "(2,2), (9,2), (2,4)",
+        "2, 2; 9, 2; 2, 4",
+        "2,2; 9,2; 2,4",
+        "(9, 2); (2, 4); (2, 2)",
+        "(9, 2), (2, 4), (2, 2)",
+        "(9,2); (2,4); (2,2)",
+        "(9,2), (2,4), (2,2)",
+        "9, 2; 2, 4; 2, 2",
+        "9,2; 2,4; 2,2",
+        "(9, 2); (2, 2); (2, 4)",
+        "(9, 2), (2, 2), (2, 4)",
+        "(9,2); (2,2); (2,4)",
+        "(9,2), (2,2), (2,4)",
+        "9, 2; 2, 2; 2, 4",
+        "9,2; 2,2; 2,4"
        ],
        "paper_answer": "(2, 4); (2, 2); (9, 2)",
        "answer_full": "(2, 4), (2, 2), (9, 2)",
@@ -6837,18 +6965,16 @@
         "5.MD.C.5.C"
        ],
        "prompt": "Split the solid into 2 prisms. Find the volume.",
-       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume. Total: ___ m³",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "answer": "70",
        "accept": [
-        "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
-        "A: 5 × 4 × 2 = 40 m³, B: 5 × 2 × 3 = 30 m³, Total: 70 m³",
-        "a: 5 × 4 × 2 = 40 m³; b: 5 × 2 × 3 = 30 m³; total: 70 m³"
+        "70"
        ],
-       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
-       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
+       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³. Or A: 50 and B: 20. A and B can swap.",
        "points": 1,
        "help": "Split the solid into 2 prisms. Find the volume.",
        "read_aloud": "Split the solid into 2 prisms. Find the volume.",
@@ -6893,11 +7019,13 @@
        "prompt": "Find the difference between the longest shell and the shortest shell.",
        "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1¾ − ¾ = 1",
+       "answer": "1",
        "accept": [
-        "1¾ − ¾ = 1"
+        "1",
+        "1¾ − ¾ = 1",
+        "4/4"
        ],
        "paper_answer": "1¾ − ¾ = 1 inch",
        "answer_full": "1¾ − ¾ = 1 inch",
@@ -7120,14 +7248,24 @@
         "5.G.A.2"
        ],
        "prompt": "A square is drawn. Write the other 2 vertices.",
-       "form_prompt": "A square is drawn. Write the other 2 vertices.",
+       "form_prompt": "A square is drawn. Write the other 2 vertices, in any order. (a) ___ (b) ___ Type a point like this: (1, 8). Type a ; between the points.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(6, 7); (2, 3)",
        "accept": [
         "(6, 7); (2, 3)",
-        "(6, 7), (2, 3)"
+        "(6, 7), (2, 3)",
+        "(6,7); (2,3)",
+        "(6,7), (2,3)",
+        "6, 7; 2, 3",
+        "6,7; 2,3",
+        "(2, 3); (6, 7)",
+        "(2, 3), (6, 7)",
+        "(2,3); (6,7)",
+        "(2,3), (6,7)",
+        "2, 3; 6, 7",
+        "2,3; 6,7"
        ],
        "paper_answer": "(6, 7); (2, 3)",
        "answer_full": "(6, 7) and (2, 3)",
@@ -7175,11 +7313,13 @@
        "prompt": "Find the difference between the longest shell and the shortest shell.",
        "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "1¾ − ¾ = 1",
+       "answer": "1",
        "accept": [
-        "1¾ − ¾ = 1"
+        "1",
+        "1¾ − ¾ = 1",
+        "4/4"
        ],
        "paper_answer": "1¾ − ¾ = 1 inch",
        "answer_full": "1¾ − ¾ = 1 inch",
@@ -7297,10 +7437,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a square has 4 equal sides",
+       "answer": "True",
        "accept": [
-        "True: a square has 4 equal sides",
-        "true: a square has 4 equal sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a square has 4 equal sides",
        "answer_full": "True: a square has 4 equal sides.",
@@ -7398,14 +7538,21 @@
         "5.G.A.2"
        ],
        "prompt": "A rectangle is drawn. Find P and Q.",
-       "form_prompt": "A rectangle is drawn. Find P and Q.",
+       "form_prompt": "A rectangle is drawn. Find P and Q. P (a) ___ Q (b) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(12, 3); (5, 5)",
        "accept": [
         "(12, 3); (5, 5)",
-        "(12, 3), (5, 5)"
+        "(12, 3), (5, 5)",
+        "(12,3); (5,5)",
+        "(12,3), (5,5)",
+        "12, 3; 5, 5",
+        "12,3; 5,5",
+        "P (12, 3); Q (5, 5)",
+        "P (12, 3), Q (5, 5)",
+        "P(12,3); Q(5,5)"
        ],
        "paper_answer": "(12, 3); (5, 5)",
        "answer_full": "P (12, 3), Q (5, 5)",
@@ -7587,12 +7734,13 @@
         "5.OA.A.1"
        ],
        "prompt": "Work it out: 25 + 9 × 13",
-       "form_prompt": "Work it out: 25 + 9 × 13",
+       "form_prompt": "Work it out: 25 + 9 × 13 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "9 × 13 = 117, 25 + 117 = 142",
+       "answer": "142",
        "accept": [
+        "142",
         "9 × 13 = 117, 25 + 117 = 142"
        ],
        "paper_answer": "9 × 13 = 117, 25 + 117 = 142",
@@ -7635,15 +7783,15 @@
         "5.OA.A.1"
        ],
        "prompt": "Work from the inside out.",
-       "form_prompt": "Work from the inside out.",
+       "form_prompt": "Work from the inside out. 2 × [12 − (4 + 5)] Value of ( ): (a) ___ Value of [ ]: (b) ___ Answer: (c) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "( ) = 9; [ ] = 3; Answer 6",
+       "answer": "9; 3; 6",
        "accept": [
-        "( ) = 9; [ ] = 3; Answer 6",
-        "( ) = 9, [ ] = 3, Answer 6",
-        "( ) = 9; [ ] = 3; answer 6"
+        "9; 3; 6",
+        "9, 3, 6",
+        "( ) = 9; [ ] = 3; Answer 6"
        ],
        "paper_answer": "( ) = 9; [ ] = 3; Answer 6",
        "answer_full": "( ) = 9; [ ] = 3; Answer 6",
@@ -7689,9 +7837,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "4 × (5 + 6)",
        "accept": [
-        "4"
+        "4 × (5 + 6)",
+        "4 x (5 + 6)",
+        "(5 + 6) × 4",
+        "(5 + 6) x 4",
+        "4(5 + 6)"
        ],
        "paper_answer": "4 ×",
        "answer_full": "4 × (5 + 6)",
@@ -7849,10 +8001,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
        "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
@@ -7899,14 +8051,21 @@
         "5.G.A.2"
        ],
        "prompt": "Find the coordinates of A, B and C.",
-       "form_prompt": "Find the coordinates of A, B and C.",
+       "form_prompt": "Find the coordinates of A, B and C. A (a) ___ B (b) ___ C (c) ___ Type a point like this: (1, 8). Type the answers in order, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
        "answer": "(2, 14); (12, 2); (7, 5)",
        "accept": [
         "(2, 14); (12, 2); (7, 5)",
-        "(2, 14), (12, 2), (7, 5)"
+        "(2, 14), (12, 2), (7, 5)",
+        "(2,14); (12,2); (7,5)",
+        "(2,14), (12,2), (7,5)",
+        "2, 14; 12, 2; 7, 5",
+        "2,14; 12,2; 7,5",
+        "A (2, 14); B (12, 2); C (7, 5)",
+        "A (2, 14), B (12, 2), C (7, 5)",
+        "A(2,14); B(12,2); C(7,5)"
        ],
        "paper_answer": "(2, 14); (12, 2); (7, 5)",
        "answer_full": "A (2, 14), B (12, 2), C (7, 5)",
@@ -8140,10 +8299,10 @@
         "999,999",
         "3,000,000"
        ],
-       "answer": "2,600,001 and 3,000,000",
+       "answer": "2,600,001; 3,000,000",
        "accept": [
-        "2,600,001 and 3,000,000",
-        "2600001 and 3000000"
+        "2,600,001",
+        "3,000,000"
        ],
        "paper_answer": "2,600,001 and 3,000,000",
        "answer_full": "2,600,001 and 3,000,000",
@@ -8174,7 +8333,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g5-standard-w29-4",
@@ -8189,12 +8349,13 @@
         "5.OA.A.1"
        ],
        "prompt": "Number the steps. Then work it out.",
-       "form_prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps on paper. Then work it out. 4 + 3 × 5 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer": "19",
        "accept": [
+        "19",
         "3 × 5 = 15, 4 + 15 = 19"
        ],
        "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
@@ -8248,11 +8409,9 @@
         "a) horizontal (across)",
         "b) vertical (up)"
        ],
-       "answer": "a) horizontal",
+       "answer": "a) horizontal (across)",
        "accept": [
-        "a) horizontal",
-        "a",
-        "horizontal"
+        "a) horizontal (across)"
        ],
        "paper_answer": "a) horizontal",
        "answer_full": "a) horizontal",
@@ -8442,9 +8601,13 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "5 × (8 − 3)",
        "accept": [
-        "5"
+        "5 × (8 − 3)",
+        "5 x (8 − 3)",
+        "(8 − 3) × 5",
+        "(8 − 3) x 5",
+        "5(8 − 3)"
        ],
        "paper_answer": "5 ×",
        "answer_full": "5 × (8 − 3)",
@@ -8502,10 +8665,10 @@
         "True",
         "False"
        ],
-       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer": "True",
        "accept": [
-        "True: a rhombus has 2 pairs of parallel sides",
-        "true: a rhombus has 2 pairs of parallel sides"
+        "True",
+        "true"
        ],
        "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
        "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
@@ -8871,14 +9034,13 @@
         "5.OA.B.3"
        ],
        "prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals).",
-       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x.",
+       "form_prompt": "Ana saves QR 5 each week. Write the pairs (week, riyals). Each y is ___ times x. Type the number for the last blank.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
+       "answer": "5",
        "accept": [
-        "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
-        "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)"
+        "5"
        ],
        "paper_answer": "(0, 0); (1, 5); (2, 10); (3, 15); (4, 20)",
        "answer_full": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20). Each y is 5 times x.",
@@ -8975,13 +9137,13 @@
         "5.NBT.B.7"
        ],
        "prompt": "Find 7.4 − 1.95. Complete the column method.",
-       "form_prompt": "Find 7.4 − 1.95. Complete the column method.",
+       "form_prompt": "Find 7.4 − 1.95. Complete the column method. 7.4 − 1.95 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "7.40 − 1.95 = 5.45",
+       "answer": "5.45",
        "accept": [
-        "7.40 − 1.95 = 5.45"
+        "5.45"
        ],
        "paper_answer": "7.40 − 1.95 = 5.45",
        "answer_full": "7.40 − 1.95 = 5.45",
@@ -9081,13 +9243,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Find the rule. Find the next term.",
-       "form_prompt": "Find the rule. Find the next term. Rule: add ___",
+       "form_prompt": "Find the rule. Find the next term. 2.56, 2.69, 2.82, ... Rule: add (a) ___ Next term: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "2.95",
+       "answer": "0.13; 2.95",
        "accept": [
-        "2.95"
+        "0.13; 2.95",
+        ".13; 2.95",
+        "add 0.13; 2.95",
+        "+ 0.13; 2.95",
+        "+0.13; 2.95",
+        "0.13, 2.95",
+        ".13, 2.95",
+        "add 0.13, 2.95",
+        "+ 0.13, 2.95",
+        "+0.13, 2.95"
        ],
        "paper_answer": "add 0.13; 2.95",
        "answer_full": "add 0.13; 2.95",
@@ -9359,13 +9530,22 @@
         "5.OA.B.3"
        ],
        "prompt": "Find the rule. Find the next term.",
-       "form_prompt": "Find the rule. Find the next term. Rule: subtract ___",
+       "form_prompt": "Find the rule. Find the next term. 22, 21.4, 20.8, ... Rule: subtract (a) ___ Next term: (b) ___ Type the answers in order, with a ; between them.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "0.6",
+       "answer": "0.6; 20.2",
        "accept": [
-        "0.6"
+        "0.6; 20.2",
+        ".6; 20.2",
+        "subtract 0.6; 20.2",
+        "− 0.6; 20.2",
+        "-0.6; 20.2",
+        "0.6, 20.2",
+        ".6, 20.2",
+        "subtract 0.6, 20.2",
+        "− 0.6, 20.2",
+        "-0.6, 20.2"
        ],
        "paper_answer": "subtract 0.6; 20.2",
        "answer_full": "subtract 0.6; 20.2",
@@ -9550,9 +9730,11 @@
         "48 ÷ (4 − 2)",
         "30 − 3 × 2"
        ],
-       "answer": "(2 + 4) × 4, 48 ÷",
+       "answer": "(2 + 4) × 4; 48 ÷ (4 − 2); 30 − 3 × 2",
        "accept": [
-        "(2 + 4) × 4, 48 ÷"
+        "(2 + 4) × 4",
+        "48 ÷ (4 − 2)",
+        "30 − 3 × 2"
        ],
        "paper_answer": "(2 + 4) × 4, 48 ÷",
        "answer_full": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2 (2 + 4 × 4 = 18)",
@@ -9580,7 +9762,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-g5-standard-w38-2",
@@ -9596,9 +9779,10 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "12.50",
        "accept": [
-        "12"
+        "12.50",
+        "12.5"
        ],
        "paper_answer": "QR 12.50",
        "answer_full": "QR 12.50",

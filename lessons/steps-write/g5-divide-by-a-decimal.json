@@ -32,15 +32,16 @@
  "ido-2": {
   "goal": "We find: 3.6 ÷ 0.4. We make the divisor a whole number.",
   "steps": [
-   "Multiply both numbers by 10.",
-   "3.6 × 10 = 36. 0.4 × 10 = 4.",
-   "36 ÷ 4: count up in 4s to 36: 9 jumps.",
-   "So 36 ÷ 4 = 9 and 3.6 ÷ 0.4 = 9."
+   "The divisor is 0.4. Multiply it by 10 to make a whole number: 4.",
+   "Multiply 3.6 by 10 too: 36.",
+   "Both numbers are 10 times bigger. The number of groups stays the same.",
+   "Divide the new whole numbers: 36 ÷ 4.",
+   "So 36 ÷ 4 = 9, and 3.6 ÷ 0.4 = 9."
   ],
-  "why": "Check: 9 × 0.4 = 3.6.",
+  "why": "Both numbers are 10 times bigger, so the number of groups does not change.",
   "say": [
    "I multiply both by 10.",
-   "36 ÷ 4 = 9.",
+   "Now I divide 36 by 4.",
    "3.6 ÷ 0.4 = 9."
   ],
   "answer": "3.6 ÷ 0.4 = 36 ÷ 4 = 9."
@@ -110,16 +111,16 @@
  "exit-0": {
   "goal": "We find: 2.4 ÷ 0.3.",
   "steps": [
-   "Make the divisor whole: multiply 0.3 by 10. It is 3.",
-   "Multiply 2.4 by 10 too. It is 24.",
-   "Both are 10 times bigger. The number of groups stays the same.",
-   "Divide the new numbers: 24 ÷ 3 = 8.",
-   "So 2.4 ÷ 0.3 = 8."
+   "The divisor is 0.3. Multiply it by 10 to make a whole number: 3.",
+   "Multiply 2.4 by 10 too: 24.",
+   "Both numbers are 10 times bigger. The number of groups stays the same.",
+   "Divide the new whole numbers: 24 ÷ 3.",
+   "So 24 ÷ 3 = 8, and 2.4 ÷ 0.3 = 8."
   ],
-  "why": "Multiplying both numbers by 10 makes the jumps bigger, but the number of jumps stays the same.",
+  "why": "Both numbers are 10 times bigger, so the number of groups does not change.",
   "say": [
-   "Multiply both by 10.",
-   "24 ÷ 3 = 8.",
+   "I multiply both by 10.",
+   "Now I divide 24 by 3.",
    "2.4 ÷ 0.3 = 8."
   ],
   "answer": "24 ÷ 3 = 8, so 2.4 ÷ 0.3 = 8.",
@@ -128,137 +129,1555 @@
  "ido-0": {
   "goal": "We find: how many 0.2s are in 1.",
   "steps": [
-   "Jump 0.2 at a time from 0 to 1.",
+   "Draw a number line from 0 to 1. Mark every 0.2.",
    "1 is 10 tenths. 0.2 is 2 tenths.",
    "It is the same as 10 ÷ 2.",
-   "10 ÷ 2 = 5. That is 5 jumps.",
-   "So 1 ÷ 0.2 = 5."
+   "Jump 0.2 at a time until you reach 1. Count the jumps.",
+   "So 10 ÷ 2 = 5, and 1 ÷ 0.2 = 5."
   ],
-  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in tenths, so we count how many groups of 2 tenths fit in 10 tenths.",
   "say": [
    "1 is 10 tenths.",
    "How many 2 tenths fit?",
-   "10 ÷ 2 = 5."
+   "1 ÷ 0.2 = 5."
   ],
   "answer": "There are 5 groups of 0.2 in 1. 1 ÷ 0.2 = 5."
  },
  "ido-1": {
   "goal": "We find: how many 0.3s are in 1.2.",
   "steps": [
-   "Jump 0.3 at a time from 0 to 1.2.",
+   "Draw a number line from 0 to 1.2. Mark every 0.3.",
    "1.2 is 12 tenths. 0.3 is 3 tenths.",
    "It is the same as 12 ÷ 3.",
-   "12 ÷ 3 = 4. That is 4 jumps.",
-   "So 1.2 ÷ 0.3 = 4."
+   "Jump 0.3 at a time until you reach 1.2. Count the jumps.",
+   "So 12 ÷ 3 = 4, and 1.2 ÷ 0.3 = 4."
   ],
-  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in tenths, so we count how many groups of 3 tenths fit in 12 tenths.",
   "say": [
    "1.2 is 12 tenths.",
    "How many 3 tenths fit?",
-   "12 ÷ 3 = 4."
+   "1.2 ÷ 0.3 = 4."
   ],
   "answer": "12 tenths ÷ 3 tenths = 4. 1.2 ÷ 0.3 = 4."
  },
  "wedo-0": {
   "goal": "We find: how many groups of 0.12 are in 0.48.",
   "steps": [
-   "Jump 0.12 at a time from 0 to 0.48.",
+   "Draw a number line from 0 to 0.48. Mark every 0.12.",
    "0.48 is 48 hundredths. 0.12 is 12 hundredths.",
    "It is the same as 48 ÷ 12.",
-   "48 ÷ 12 = 4. That is 4 jumps.",
-   "So 0.48 ÷ 0.12 = 4."
+   "Jump 0.12 at a time until you reach 0.48. Count the jumps.",
+   "So 48 ÷ 12 = 4, and 0.48 ÷ 0.12 = 4."
   ],
-  "why": "Hundredths ÷ hundredths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in hundredths, so we count how many groups of 12 hundredths fit in 48 hundredths.",
   "say": [
    "0.48 is 48 hundredths.",
    "How many 12 hundredths fit?",
-   "48 ÷ 12 = 4."
+   "0.48 ÷ 0.12 = 4."
   ],
   "answer": "There are 4 groups of 0.12 in 0.48. 0.48 ÷ 0.12 = 4."
  },
  "wedo-1": {
   "goal": "We find: how many 0.5s are in 2.",
   "steps": [
-   "Jump 0.5 at a time from 0 to 2.",
+   "Draw a number line from 0 to 2. Mark every 0.5.",
    "2 is 20 tenths. 0.5 is 5 tenths.",
    "It is the same as 20 ÷ 5.",
-   "20 ÷ 5 = 4. That is 4 jumps.",
-   "So 2 ÷ 0.5 = 4."
+   "Jump 0.5 at a time until you reach 2. Count the jumps.",
+   "So 20 ÷ 5 = 4, and 2 ÷ 0.5 = 4."
   ],
-  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in tenths, so we count how many groups of 5 tenths fit in 20 tenths.",
   "say": [
    "2 is 20 tenths.",
    "How many 5 tenths fit?",
-   "20 ÷ 5 = 4."
+   "2 ÷ 0.5 = 4."
   ],
   "answer": "There are 4 groups of 0.5 in 2. 2 ÷ 0.5 = 4."
  },
  "youdo-0": {
   "goal": "We find: how many 0.5s are in 1.",
   "steps": [
-   "Jump 0.5 at a time from 0 to 1.",
+   "Draw a number line from 0 to 1. Mark every 0.5.",
    "1 is 10 tenths. 0.5 is 5 tenths.",
    "It is the same as 10 ÷ 5.",
-   "10 ÷ 5 = 2. That is 2 jumps.",
-   "So 1 ÷ 0.5 = 2."
+   "Jump 0.5 at a time until you reach 1. Count the jumps.",
+   "So 10 ÷ 5 = 2, and 1 ÷ 0.5 = 2."
   ],
-  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in tenths, so we count how many groups of 5 tenths fit in 10 tenths.",
   "say": [
    "1 is 10 tenths.",
    "How many 5 tenths fit?",
-   "10 ÷ 5 = 2."
+   "1 ÷ 0.5 = 2."
   ],
   "answer": "There are 2 groups of 0.5 in 1. 1 ÷ 0.5 = 2."
  },
  "youdo-1": {
   "goal": "We find: how many 0.2s are in 0.8.",
   "steps": [
-   "Jump 0.2 at a time from 0 to 0.8.",
+   "Draw a number line from 0 to 0.8. Mark every 0.2.",
    "0.8 is 8 tenths. 0.2 is 2 tenths.",
    "It is the same as 8 ÷ 2.",
-   "8 ÷ 2 = 4. That is 4 jumps.",
-   "So 0.8 ÷ 0.2 = 4."
+   "Jump 0.2 at a time until you reach 0.8. Count the jumps.",
+   "So 8 ÷ 2 = 4, and 0.8 ÷ 0.2 = 4."
   ],
-  "why": "Tenths ÷ tenths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in tenths, so we count how many groups of 2 tenths fit in 8 tenths.",
   "say": [
    "0.8 is 8 tenths.",
    "How many 2 tenths fit?",
-   "8 ÷ 2 = 4."
+   "0.8 ÷ 0.2 = 4."
   ],
   "answer": "There are 4 groups of 0.2 in 0.8. 0.8 ÷ 0.2 = 4."
  },
  "youdo-2": {
   "goal": "We find: how many groups of 0.12 are in 0.36.",
   "steps": [
-   "Jump 0.12 at a time from 0 to 0.36.",
+   "Draw a number line from 0 to 0.36. Mark every 0.12.",
    "0.36 is 36 hundredths. 0.12 is 12 hundredths.",
    "It is the same as 36 ÷ 12.",
-   "36 ÷ 12 = 3. That is 3 jumps.",
-   "So 0.36 ÷ 0.12 = 3."
+   "Jump 0.12 at a time until you reach 0.36. Count the jumps.",
+   "So 36 ÷ 12 = 3, and 0.36 ÷ 0.12 = 3."
   ],
-  "why": "Hundredths ÷ hundredths is the same as whole numbers ÷ whole numbers, so we count the groups.",
+  "why": "Both numbers are in hundredths, so we count how many groups of 12 hundredths fit in 36 hundredths.",
   "say": [
    "0.36 is 36 hundredths.",
    "How many 12 hundredths fit?",
-   "36 ÷ 12 = 3."
+   "0.36 ÷ 0.12 = 3."
   ],
   "answer": "There are 3 groups of 0.12 in 0.36. 0.36 ÷ 0.12 = 3."
  },
  "youdo-3": {
   "goal": "We find: 2.7 ÷ 0.9, with a whole-number divisor.",
   "steps": [
-   "Make the divisor whole: multiply 0.9 by 10. It is 9.",
-   "Multiply 2.7 by 10 too. It is 27.",
-   "Both are 10 times bigger. The number of groups stays the same.",
-   "Divide the new numbers: 27 ÷ 9 = 3.",
-   "So 2.7 ÷ 0.9 = 3."
+   "The divisor is 0.9. Multiply it by 10 to make a whole number: 9.",
+   "Multiply 2.7 by 10 too: 27.",
+   "Both numbers are 10 times bigger. The number of groups stays the same.",
+   "Divide the new whole numbers: 27 ÷ 9.",
+   "So 27 ÷ 9 = 3, and 2.7 ÷ 0.9 = 3."
   ],
-  "why": "Multiplying both numbers by 10 makes the jumps bigger, but the number of jumps stays the same.",
+  "why": "Both numbers are 10 times bigger, so the number of groups does not change.",
   "say": [
-   "Multiply both by 10.",
-   "27 ÷ 9 = 3.",
+   "I multiply both by 10.",
+   "Now I divide 27 by 9.",
    "2.7 ÷ 0.9 = 3."
   ],
-  "answer": "27 ÷ 9 = 3, so 2.7 ÷ 0.9 = 3."
+  "answer": "27 ÷ 9 = 3. 2.7 ÷ 0.9 = 3."
+ },
+ "exit-1": {
+  "goal": "We find: how many 0.2s are in 0.6.",
+  "steps": [
+   "Draw a number line from 0 to 0.6. Mark every 0.2.",
+   "0.6 is 6 tenths. 0.2 is 2 tenths.",
+   "It is the same as 6 ÷ 2.",
+   "Jump 0.2 at a time until you reach 0.6. Count the jumps.",
+   "So 6 ÷ 2 = 3, and 0.6 ÷ 0.2 = 3."
+  ],
+  "why": "Both numbers are in tenths, so we count how many groups of 2 tenths fit in 6 tenths.",
+  "say": [
+   "0.6 is 6 tenths.",
+   "How many 2 tenths fit?",
+   "0.6 ÷ 0.2 = 3."
+  ],
+  "answer": "There are 3 groups of 0.2 in 0.6. 0.6 ÷ 0.2 = 3.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many 2s are in 10.",
+  "steps": [
+   "Count in 2s to 10: 2, 4, 6, 8, 10.",
+   "Count how many 2s you said.",
+   "So 10 ÷ 2 = 5. There are 5 twos in 10."
+  ],
+  "why": "Division can ask: how many groups fit?",
+  "say": [
+   "Count in 2s to 10.",
+   "5 twos make 10."
+  ],
+  "answer": "There are 5 twos in 10.",
+  "pic": {
+   "fp": "l0lnou",
+   "see": [
+    [
+     "Start at 0. Jump 2.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        2,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 2 until you get to 10.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 10,
+      "step": 1,
+      "jumps": [
+       [
+        0,
+        2,
+        "2"
+       ],
+       [
+        2,
+        4,
+        "2"
+       ],
+       [
+        4,
+        6,
+        "2"
+       ],
+       [
+        6,
+        8,
+        "2"
+       ],
+       [
+        8,
+        10,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Write how many 2s are in 10.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 10,
+       "step": 1,
+       "jumps": [
+        [
+         0,
+         2,
+         "2"
+        ],
+        [
+         2,
+         4,
+         "2"
+        ],
+        [
+         4,
+         6,
+         "2"
+        ],
+        [
+         6,
+         8,
+         "2"
+        ],
+        [
+         8,
+         10,
+         "2"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 ÷ 2 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: how 0.38 and 0.4 compare.",
+  "steps": [
+   "0.38 is 38 hundredths.",
+   "0.4 is 4 tenths. That is 40 hundredths.",
+   "40 is more than 38.",
+   "So 0.4 is larger. Circle b) 0.4."
+  ],
+  "why": "Compare the tenths first. More digits does not mean a larger number.",
+  "say": [
+   "3 tenths and 4 tenths.",
+   "4 tenths is more.",
+   "0.4 is larger."
+  ],
+  "answer": "b) 0.4 is larger.",
+  "pic": {
+   "fp": "1p0si9f",
+   "see": [
+    [
+     "Write both in the chart. Look at the tenths: 3 and 4.",
+     {
+      "k": "pv",
+      "cols": "O . t h",
+      "rows": [
+       "0.38",
+       "0.4"
+      ],
+      "hl": [
+       "t"
+      ]
+     }
+    ],
+    [
+     "0.38 is 38 squares. 0.4 is 4 full columns, 40 squares.",
+     {
+      "k": "sq100",
+      "n": [
+       38,
+       40
+      ],
+      "names": [
+       "0.38",
+       "0.4"
+      ]
+     }
+    ],
+    [
+     "So circle the greater number.",
+     {
+      "k": "cards",
+      "items": [
+       "a) 0.38",
+       "b) 0.4"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many QR 0.25 coins make QR 3.",
+  "steps": [
+   "4 coins of QR 0.25 make QR 1.",
+   "QR 3 has 3 groups of 4 coins.",
+   "In dirhams: 3.00 ÷ 0.25 = 300 ÷ 25.",
+   "So 3 × 4 = 12. 300 ÷ 25 = 12 coins."
+  ],
+  "why": "Division asks how many groups of 0.25 fit in 3.",
+  "say": [
+   "4 coins make 1 riyal.",
+   "3 groups of 4 is 12.",
+   "12 coins make 3 riyals."
+  ],
+  "answer": "12 coins make QR 3.",
+  "pic": {
+   "fp": "zr5j97",
+   "make": [
+    [
+     "Take QR 3: 3 notes of QR 1.",
+     {
+      "k": "money",
+      "items": [
+       "QR 1",
+       "QR 1",
+       "QR 1"
+      ]
+     }
+    ],
+    [
+     "Exchange one QR 1 for coins of 25 dh. 4 coins make QR 1.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "25 dh",
+        "25 dh",
+        "25 dh",
+        "25 dh"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 1",
+        "QR 1"
+       ]
+      }
+     ]
+    ],
+    [
+     "Do the same with every note. Each dot is 1 coin. Count all the coins.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 4,
+      "names": "QR 1",
+      "as": "dot"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 0.25 and QR 3.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 0.25",
+       "QR 3"
+      ],
+      "q": "How many of these coins make QR 3?"
+     }
+    ],
+    [
+     "Draw a bar for QR 3. Cut it into 3 parts of QR 1.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 3",
+        "parts": [
+         [
+          1,
+          "QR 1",
+          "w"
+         ],
+         [
+          1,
+          "QR 1",
+          "w"
+         ],
+         [
+          1,
+          "QR 1",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the first QR 1 into coins of 0.25. 4 coins fit.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 3",
+        "parts": [
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          1,
+          "QR 1",
+          "w"
+         ],
+         [
+          1,
+          "QR 1",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut every QR 1 the same way.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 3",
+        "parts": [
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ],
+         [
+          0.25,
+          "0.25",
+          "o"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4 coins"
+         ],
+         [
+          4,
+          7,
+          "4 coins"
+         ],
+         [
+          8,
+          11,
+          "4 coins"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count all the coins. Write the number in the boxes.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "QR 3",
+         "parts": [
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ],
+          [
+           0.25,
+           "0.25",
+           "o"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           11,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3.00 ÷ 0.25 = 300 ÷ 25 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: is each division true or false?",
+  "steps": [
+   "Make both numbers 10 times bigger. The answer stays the same.",
+   "5.6 ÷ 0.7 = 56 ÷ 7 = 8: True.",
+   "1.5 ÷ 0.5 = 15 ÷ 5 = 3. Not 0.3: False.",
+   "4 ÷ 0.2 = 40 ÷ 2 = 20: True.",
+   "So the answers are True, False, True."
+  ],
+  "why": "Division asks how many groups fit. 3 groups of 0.5 fit in 1.5.",
+  "say": [
+   "Times 10 for both numbers.",
+   "Divide the whole numbers.",
+   "Compare."
+  ],
+  "answer": "5.6 ÷ 0.7 = 8 is True. 1.5 ÷ 0.5 = 0.3 is False. 4 ÷ 0.2 = 20 is True.",
+  "pic": {
+   "fp": "hdw7lr",
+   "make": [
+    [
+     "5.6 ÷ 0.7: cut a strip 5.6 long. Cut off pieces of 0.7. Count the pieces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "5.6",
+        "n": [
+         8,
+         0.7,
+         "0.7"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1.5 ÷ 0.5: cut a strip 1.5 long. Cut off pieces of 0.5. Count the pieces.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1.5",
+        "n": [
+         3,
+         0.5,
+         "0.5"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "4 ÷ 0.2: cut 1 whole into pieces of 0.2. There are 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1",
+        "n": [
+         5,
+         0.2,
+         "0.2"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Do this for 4 wholes. Each cup is 1 whole. Count all the pieces.",
+     {
+      "k": "grp",
+      "n": 4,
+      "each": 5,
+      "names": "1"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "5.6 ÷ 0.7: jump 0.7 from 0 to 5.6. Count the jumps. Are there 8?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 5.6,
+      "step": 0.7,
+      "lab": [
+       0,
+       5.6
+      ],
+      "jumps": [
+       [
+        0.0,
+        0.7,
+        "0.7"
+       ],
+       [
+        0.7,
+        1.4,
+        "0.7"
+       ],
+       [
+        1.4,
+        2.1,
+        "0.7"
+       ],
+       [
+        2.1,
+        2.8,
+        "0.7"
+       ],
+       [
+        2.8,
+        3.5,
+        "0.7"
+       ],
+       [
+        3.5,
+        4.2,
+        "0.7"
+       ],
+       [
+        4.2,
+        4.9,
+        "0.7"
+       ],
+       [
+        4.9,
+        5.6,
+        "0.7"
+       ]
+      ]
+     }
+    ],
+    [
+     "1.5 ÷ 0.5: jump 0.5 from 0 to 1.5. Is the number of jumps 0.3?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 2,
+      "step": 0.5,
+      "jumps": [
+       [
+        0.0,
+        0.5,
+        "0.5"
+       ],
+       [
+        0.5,
+        1.0,
+        "0.5"
+       ],
+       [
+        1.0,
+        1.5,
+        "0.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "4 ÷ 0.2: there are 5 jumps in each whole. There are 4 wholes. Is that 20?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 4,
+      "step": 0.2,
+      "lab": 1,
+      "jumps": [
+       [
+        0.0,
+        0.2,
+        ""
+       ],
+       [
+        0.2,
+        0.4,
+        ""
+       ],
+       [
+        0.4,
+        0.6,
+        ""
+       ],
+       [
+        0.6,
+        0.8,
+        ""
+       ],
+       [
+        0.8,
+        1.0,
+        ""
+       ],
+       [
+        1.0,
+        1.2,
+        ""
+       ],
+       [
+        1.2,
+        1.4,
+        ""
+       ],
+       [
+        1.4,
+        1.6,
+        ""
+       ],
+       [
+        1.6,
+        1.8,
+        ""
+       ],
+       [
+        1.8,
+        2.0,
+        ""
+       ],
+       [
+        2.0,
+        2.2,
+        ""
+       ],
+       [
+        2.2,
+        2.4,
+        ""
+       ],
+       [
+        2.4,
+        2.6,
+        ""
+       ],
+       [
+        2.6,
+        2.8,
+        ""
+       ],
+       [
+        2.8,
+        3.0,
+        ""
+       ],
+       [
+        3.0,
+        3.2,
+        ""
+       ],
+       [
+        3.2,
+        3.4,
+        ""
+       ],
+       [
+        3.4,
+        3.6,
+        ""
+       ],
+       [
+        3.6,
+        3.8,
+        ""
+       ],
+       [
+        3.8,
+        4.0,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Check with whole numbers. Make both numbers 10 times bigger.",
+     {
+      "k": "eq",
+      "rows": [
+       "5.6 ÷ 0.7 = 56 ÷ 7",
+       "1.5 ÷ 0.5 = 15 ÷ 5",
+       "4 ÷ 0.2 = 40 ÷ 2"
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each one.",
+     {
+      "k": "cards",
+      "items": [
+       "5.6 ÷ 0.7 = 8",
+       "1.5 ÷ 0.5 = 0.3",
+       "4 ÷ 0.2 = 20"
+      ],
+      "w": 1
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 6 ÷ 0.2, and circle the answer.",
+  "steps": [
+   "There are 5 groups of 0.2 in 1.",
+   "6 has 6 wholes. That is 6 groups of 5.",
+   "Check: 6 ÷ 0.2 = 60 ÷ 2.",
+   "So 60 ÷ 2 = 30. 6 ÷ 0.2 = 30. Circle b)."
+  ],
+  "why": "0.2 is small, so many groups fit in 6.",
+  "say": [
+   "5 groups in each whole.",
+   "6 times 5 is 30.",
+   "I circle b."
+  ],
+  "answer": "b) 30. 6 ÷ 0.2 = 30.",
+  "pic": {
+   "fp": "7ngjr2",
+   "make": [
+    [
+     "Take a strip for 1 whole. Cut it into pieces of 0.2. There are 5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1",
+        "n": [
+         5,
+         0.2,
+         "0.2"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put these 5 pieces in a cup. The cup is 1 whole.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 5,
+      "names": "1",
+      "done": 1
+     }
+    ],
+    [
+     "We need 6 wholes. Fill all 6 cups. Count all the pieces.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 5,
+      "names": "1"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "How many 0.2s are in 6? First jump 0.2 from 0 to 1. That is 5 jumps.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 6,
+      "step": 0.2,
+      "lab": 1,
+      "jumps": [
+       [
+        0.0,
+        0.2,
+        ""
+       ],
+       [
+        0.2,
+        0.4,
+        ""
+       ],
+       [
+        0.4,
+        0.6,
+        ""
+       ],
+       [
+        0.6,
+        0.8,
+        ""
+       ],
+       [
+        0.8,
+        1.0,
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Each whole has 5 jumps. Go to 6.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 6,
+      "step": 0.2,
+      "lab": 1,
+      "jumps": [
+       [
+        0,
+        1,
+        "5"
+       ],
+       [
+        1,
+        2,
+        "5"
+       ],
+       [
+        2,
+        3,
+        "5"
+       ],
+       [
+        3,
+        4,
+        "5"
+       ],
+       [
+        4,
+        5,
+        "5"
+       ],
+       [
+        5,
+        6,
+        "5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Check: make both numbers 10 times bigger. 6 is now 60, and 0.2 is now 2.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t",
+       "rows": [
+        [
+         "6",
+         "6"
+        ],
+        [
+         "× 10",
+         "60"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "pv",
+       "cols": "T O . t",
+       "rows": [
+        [
+         "0.2",
+         "0.2"
+        ],
+        [
+         "× 10",
+         "2"
+        ]
+       ],
+       "move": [
+        0,
+        1
+       ]
+      }
+     ]
+    ],
+    [
+     "So find 6 groups of 5, or 60 ÷ 2. Circle the letter.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "6 ÷ 0.2 = 60 ÷ 2 = ?"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 3",
+        "b) 30",
+        "c) 0.3",
+        "d) 12"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We decide: is 3 ÷ 0.5 = 1.5?",
+  "steps": [
+   "0.5 is 1 half. 2 halves make 1 whole.",
+   "3 has 3 wholes. That is 3 groups of 2 halves.",
+   "1.5 is half of 3. That is 3 ÷ 2.",
+   "So 3 × 2 = 6. 3 ÷ 0.5 = 6. Bilal is not correct. Circle No."
+  ],
+  "why": "When we divide by a number less than 1, the answer is bigger than the start.",
+  "say": [
+   "2 halves in each whole.",
+   "6 halves in 3.",
+   "Bilal is not correct."
+  ],
+  "answer": "No. There are 6 halves in 3. 3 ÷ 0.5 = 6.",
+  "pic": {
+   "fp": "cv8ion",
+   "make": [
+    [
+     "Take 3 whole strips.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "Cut each strip into pieces of 0.5. That is 1 half. Count the pieces.",
+     {
+      "k": "frac",
+      "items": [
+       [
+        2,
+        2,
+        "",
+        "o"
+       ],
+       [
+        2,
+        2,
+        "",
+        "o"
+       ],
+       [
+        2,
+        2,
+        "",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "Bilal's 1.5 is this: 3 shared into 2 equal parts. Is that the same question?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3",
+        "n": [
+         2,
+         1.5,
+         "1.5",
+         "g"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "3 ÷ 0.5 asks: how many 0.5s are in 3? Jump 0.5 from 0. 2 jumps make 1.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 3,
+      "step": 0.5,
+      "jumps": [
+       [
+        0.0,
+        0.5,
+        "0.5"
+       ],
+       [
+        0.5,
+        1.0,
+        "0.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep jumping 0.5 until you get to 3.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 3,
+      "step": 0.5,
+      "jumps": [
+       [
+        0.0,
+        0.5,
+        "0.5"
+       ],
+       [
+        0.5,
+        1.0,
+        "0.5"
+       ],
+       [
+        1.0,
+        1.5,
+        "0.5"
+       ],
+       [
+        1.5,
+        2.0,
+        "0.5"
+       ],
+       [
+        2.0,
+        2.5,
+        "0.5"
+       ],
+       [
+        2.5,
+        3.0,
+        "0.5"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at Bilal's 1.5. It is half of 3. That is 3 ÷ 2, not 3 ÷ 0.5.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "3",
+        "n": [
+         2,
+         1.5,
+         "1.5",
+         "g"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the jumps. Is it 1.5? Circle Yes or No.",
+     [
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 3,
+       "step": 0.5,
+       "jumps": [
+        [
+         0.0,
+         0.5,
+         "0.5"
+        ],
+        [
+         0.5,
+         1.0,
+         "0.5"
+        ],
+        [
+         1.0,
+         1.5,
+         "0.5"
+        ],
+        [
+         1.5,
+         2.0,
+         "0.5"
+        ],
+        [
+         2.0,
+         2.5,
+         "0.5"
+        ],
+        [
+         2.5,
+         3.0,
+         "0.5"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 ÷ 0.5 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the money left, then how many stickers Sara buys.",
+  "steps": [
+   "Take away the pen: 5.00 − 2.20 = 2.80. QR 2.80 is left.",
+   "Each sticker is QR 0.35. Find how many 0.35s are in 2.80.",
+   "Make both numbers 100 times bigger: 280 ÷ 35.",
+   "Count in 35s: 35, 70, 105, 140, 175, 210, 245, 280.",
+   "So 280 ÷ 35 = 8. QR 2.80 is left and Sara buys 8 stickers."
+  ],
+  "why": "First find the money left. Then find how many groups of 0.35 fit.",
+  "say": [
+   "2.80 riyals are left.",
+   "280 divided by 35 is 8.",
+   "Sara buys 8 stickers."
+  ],
+  "answer": "Money left: QR 2.80. Stickers: 8.",
+  "pic": {
+   "fp": "abhcgj",
+   "make": [
+    [
+     "Take QR 5 in notes and coins.",
+     {
+      "k": "money",
+      "items": [
+       "QR 1",
+       "QR 1",
+       "50 dh",
+       "10 dh",
+       "10 dh",
+       "10 dh",
+       "QR 1",
+       "QR 1",
+       "10 dh",
+       "10 dh"
+      ]
+     }
+    ],
+    [
+     "The pen is QR 2.20. Take away 2 notes of QR 1 and 2 coins of 10 dh.",
+     {
+      "k": "money",
+      "items": [
+       "QR 1",
+       "QR 1",
+       "50 dh",
+       "10 dh",
+       "10 dh",
+       "10 dh",
+       "QR 1",
+       "QR 1",
+       "10 dh",
+       "10 dh"
+      ],
+      "x": 4
+     }
+    ],
+    [
+     "A sticker is 35 dh. Exchange the money left for small coins. Make piles of 35 dh.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 35,
+      "as": "txt",
+      "t": "35 dh"
+     }
+    ],
+    [
+     "Make piles until all the money is used. Count the piles.",
+     {
+      "k": "grp",
+      "n": 8,
+      "each": 35,
+      "as": "txt",
+      "t": "35 dh"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 5, QR 2.20 and QR 0.35.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 5",
+       "pen QR 2.20",
+       "sticker QR 0.35"
+      ],
+      "q": "How many stickers does Sara buy?"
+     }
+    ],
+    [
+     "Draw a bar for QR 5. The pen is one part. The rest is for stickers.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 5",
+        "parts": [
+         [
+          2.2,
+          "pen 2.20",
+          "o"
+         ],
+         [
+          2.8,
+          "?",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Find the money left. Line up the points.",
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "5.00",
+       "2.20"
+      ],
+      "ans": "?"
+     }
+    ],
+    [
+     "Count on in 35s, in dirhams. Stop at the money left.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 280,
+      "step": 35,
+      "ask": [
+       280
+      ],
+      "jumps": [
+       [
+        0,
+        35,
+        "35"
+       ],
+       [
+        35,
+        70,
+        "35"
+       ],
+       [
+        70,
+        105,
+        "35"
+       ],
+       [
+        105,
+        140,
+        "35"
+       ],
+       [
+        140,
+        175,
+        "35"
+       ],
+       [
+        175,
+        210,
+        "35"
+       ],
+       [
+        210,
+        245,
+        "35"
+       ],
+       [
+        245,
+        280,
+        "35"
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the money left. Then divide it by 0.35. Write how many stickers.",
+     {
+      "k": "eq",
+      "rows": [
+       "5.00 − 2.20 = ?",
+       "? ÷ 0.35 = ?"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

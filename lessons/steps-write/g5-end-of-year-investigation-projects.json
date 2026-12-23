@@ -118,17 +118,17 @@
  "pre-0": {
   "goal": "We find: QR 2.50 × 4.",
   "steps": [
-   "Write 2.50 with 4 under the ones.",
+   "Write 2.50. Write 4 under the last digit.",
    "Hundredths: 0 × 4 = 0.",
-   "Tenths: 5 × 4 = 20. Write 0, exchange 2 ones.",
-   "Ones: 2 × 4 = 8. 8 + 2 = 10.",
-   "Put the point in the answer, under the other point: 10.00.",
-   "So QR 2.50 × 4 = QR 10."
+   "Tenths: 5 × 4 = 20. Write 0. Exchange 20 tenths for 2 ones.",
+   "Ones: 2 × 4 = 8. Add the 2 ones. Write both digits.",
+   "Put the point in the answer, under the other point.",
+   "So QR 2.50 × 4 = QR 10.00. That is QR 10."
   ],
   "why": "We multiply each place, and 10 of one place make 1 of the next place.",
   "say": [
-   "Start with the hundredths.",
-   "10 or more: exchange.",
+   "I start with the hundredths.",
+   "10 or more: I exchange.",
    "QR 2.50 × 4 = QR 10."
   ],
   "answer": "QR 2.50 × 4 = QR 10."
@@ -149,5 +149,2206 @@
    "8 packets cost QR 36."
   ],
   "answer": "QR 36"
+ },
+ "ido-0": {
+  "goal": "We find: the cost of 24 juices.",
+  "steps": [
+   "Split QR 2.50 into QR 2 and QR 0.50.",
+   "24 × 2 = 48.",
+   "24 × 0.50 = 12.",
+   "So 48 + 12 = 60. The juice costs QR 60."
+  ],
+  "why": "Every student gets 1 juice. We need 24 equal groups of QR 2.50.",
+  "say": [
+   "24 groups of QR 2.50.",
+   "Split it into 2 parts.",
+   "Then add the parts."
+  ],
+  "answer": "The juice costs QR 60.",
+  "pic": {
+   "fp": "10yaj1g",
+   "make": [
+    [
+     "Take the money for 1 juice: QR 2.50.",
+     {
+      "k": "money",
+      "items": [
+       "QR 1",
+       "QR 1",
+       "50 dh"
+      ]
+     }
+    ],
+    [
+     "Take the money for 2 juices. QR 2.50 + QR 2.50 = QR 5. Exchange it for one QR 5 note.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 1",
+        "QR 1",
+        "50 dh",
+        "QR 1",
+        "QR 1",
+        "50 dh"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 5"
+       ]
+      }
+     ]
+    ],
+    [
+     "24 juices are 12 pairs. Put down 12 notes of QR 5. Count in 5s.",
+     {
+      "k": "money",
+      "items": [
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 24 students, 1 juice and QR 2.50.",
+     {
+      "k": "story",
+      "nums": [
+       "24 students",
+       "1 juice each",
+       "QR 2.50"
+      ],
+      "q": "What is the cost of the juice?"
+     }
+    ],
+    [
+     "Draw 24 groups of QR 2.50. Split 2.50 into 2 and 0.50.",
+     {
+      "k": "area",
+      "w": [
+       2,
+       0.5
+      ],
+      "h": [
+       24
+      ],
+      "wl": [
+       "QR 2",
+       "QR 0.50"
+      ],
+      "hl": [
+       "24"
+      ],
+      "cells": [
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 24 groups of QR 2: 24 × 2 = 48.",
+     {
+      "k": "area",
+      "w": [
+       2,
+       0.5
+      ],
+      "h": [
+       24
+      ],
+      "wl": [
+       "QR 2",
+       "QR 0.50"
+      ],
+      "hl": [
+       "24"
+      ],
+      "cells": [
+       [
+        "48",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 24 groups of QR 0.50. 2 of them make QR 1. 24 of them make QR 12.",
+     {
+      "k": "area",
+      "w": [
+       2,
+       0.5
+      ],
+      "h": [
+       24
+      ],
+      "wl": [
+       "QR 2",
+       "QR 0.50"
+      ],
+      "hl": [
+       "24"
+      ],
+      "cells": [
+       [
+        "48",
+        "12"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write the cost.",
+     [
+      {
+       "k": "area",
+       "w": [
+        2,
+        0.5
+       ],
+       "h": [
+        24
+       ],
+       "wl": [
+        "QR 2",
+        "QR 0.50"
+       ],
+       "hl": [
+        "24"
+       ],
+       "cells": [
+        [
+         "48",
+         "12"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "48 + 12 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many pizzas we can buy with QR 140.",
+  "steps": [
+   "1 pizza is QR 35. How many 35s are in 140?",
+   "2 pizzas: 35 + 35 = 70.",
+   "140 is 70 + 70. That is 2 groups of 2 pizzas.",
+   "So 140 ÷ 35 = 4. We can buy 4 pizzas."
+  ],
+  "why": "We divide to find how many groups of 35 fit in 140.",
+  "say": [
+   "1 pizza is QR 35.",
+   "How many 35s in 140?",
+   "2 pizzas are QR 70."
+  ],
+  "answer": "We can buy 4 pizzas.",
+  "pic": {
+   "fp": "frk4qn",
+   "make": [
+    [
+     "Take QR 140: 1 note of QR 100 and 4 notes of QR 10.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10"
+      ]
+     }
+    ],
+    [
+     "Exchange the money for small notes: 12 notes of QR 10 and 4 notes of QR 5.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 10",
+       "QR 5",
+       "QR 5",
+       "QR 5",
+       "QR 5"
+      ]
+     }
+    ],
+    [
+     "Make a pile of QR 35 for 1 pizza: 10, 10, 10 and 5. Put the pile to the side.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5",
+        "QR 5",
+        "QR 5"
+       ]
+      }
+     ]
+    ],
+    [
+     "Make a second pile of QR 35. Keep going until no money is left. Count the piles.",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 10",
+        "QR 5",
+        "QR 5"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 140 and QR 35.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 140 left",
+       "1 pizza is QR 35"
+      ],
+      "q": "How many pizzas can we buy?"
+     }
+    ],
+    [
+     "Draw a bar for QR 140. Cut off 35 for 1 pizza.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 140",
+        "parts": [
+         [
+          35,
+          "35",
+          "o"
+         ],
+         [
+          105,
+          "105",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut off 35 again. 2 pizzas are QR 70.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 140",
+        "parts": [
+         [
+          35,
+          "35",
+          "o"
+         ],
+         [
+          35,
+          "35",
+          "o"
+         ],
+         [
+          70,
+          "70",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "QR 70 is left. That is the same as the first 70. How many more pizzas is that?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 140",
+        "parts": [
+         [
+          35,
+          "35",
+          "o"
+         ],
+         [
+          35,
+          "35",
+          "o"
+         ],
+         [
+          70,
+          "70",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "2 pizzas"
+         ],
+         [
+          2,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So write how many 35s are in 140.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "QR 140",
+         "parts": [
+          [
+           35,
+           "35",
+           "o"
+          ],
+          [
+           35,
+           "35",
+           "o"
+          ],
+          [
+           70,
+           "70",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "2 pizzas"
+          ],
+          [
+           2,
+           2,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "140 ÷ 35 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "ido-2": {
+  "goal": "We find: 2 different boxes with a volume of 24 cm³.",
+  "steps": [
+   "Volume = length × width × height.",
+   "Box 1: 1 layer is 3 × 2 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
+   "Box 2: 1 layer is 6 × 1 = 6 cubes. We need 24 cubes: 24 ÷ 6 layers.",
+   "So 3 × 2 × 4 = 24 and 6 × 1 × 4 = 24."
+  ],
+  "why": "Boxes with different sides can hold the same number of cubes.",
+  "say": [
+   "Volume is length × width × height.",
+   "24 cubes fill each box."
+  ],
+  "answer": "3 × 2 × 4 = 24 and 6 × 1 × 4 = 24.",
+  "pic": {
+   "fp": "1ueh8i2",
+   "make": [
+    [
+     "Take 24 cubes. Each cube is 1 cm³.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 12,
+      "as": "cube",
+      "top": "24 cubes"
+     }
+    ],
+    [
+     "Box 1: make a bottom layer 3 long and 2 wide. That is 6 cubes.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 2,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "3",
+       "2",
+       "1"
+      ]
+     }
+    ],
+    [
+     "Add more layers of 6 until all 24 cubes are used. Count the layers.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 2,
+      "h": 4,
+      "cubes": true,
+      "labs": [
+       "3",
+       "2",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Box 2: take the cubes apart. Make a new bottom layer, 6 long and 1 wide. Build up again.",
+     {
+      "k": "box",
+      "l": 6,
+      "w": 1,
+      "h": 4,
+      "cubes": true,
+      "labs": [
+       "6",
+       "1",
+       "?"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Volume = length × width × height. We need 3 numbers that multiply to 24.",
+     {
+      "k": "eq",
+      "rows": [
+       "_ × _ × _ = 24"
+      ]
+     }
+    ],
+    [
+     "Box 1: draw 1 layer. 3 × 2 = 6 cubes in a layer.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 2,
+      "h": 1,
+      "cubes": true,
+      "labs": [
+       "3 cm",
+       "2 cm",
+       "1 cm"
+      ]
+     }
+    ],
+    [
+     "How many layers of 6 make 24? Draw all the layers.",
+     {
+      "k": "box",
+      "l": 3,
+      "w": 2,
+      "h": 4,
+      "cubes": true,
+      "labs": [
+       "3 cm",
+       "2 cm",
+       "?"
+      ]
+     }
+    ],
+    [
+     "Box 2: draw a different layer. 6 × 1 = 6 cubes. How many layers now?",
+     {
+      "k": "box",
+      "l": 6,
+      "w": 1,
+      "h": 4,
+      "cubes": true,
+      "labs": [
+       "6 cm",
+       "1 cm",
+       "?"
+      ]
+     }
+    ],
+    [
+     "So write the 3 numbers for each box.",
+     {
+      "k": "eq",
+      "rows": [
+       "3 × 2 × ? = 24",
+       "6 × 1 × ? = 24"
+      ]
+     }
+    ]
+   ]
+  },
+  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned round."
+ },
+ "pre-2": {
+  "goal": "We find: what fraction 6 is of 24.",
+  "steps": [
+   "24 is the whole. 6 is the part.",
+   "24 ÷ 6 = 4. The whole has 4 equal parts of 6.",
+   "So 6 is 1 of the 4 equal parts. 6 out of 24 is 1/4."
+  ],
+  "why": "The whole has 4 equal parts, and 6 is one of them.",
+  "say": [
+   "6 is the part.",
+   "24 is the whole.",
+   "6 is 1 fourth of 24."
+  ],
+  "answer": "6 out of 24 is 1/4.",
+  "pic": {
+   "fp": "1e8qrfh",
+   "see": [
+    [
+     "Draw a bar for 24. Shade 6.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24",
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ],
+         [
+          18,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut the rest into parts of 6 too. All the parts are equal.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24",
+        "n": [
+         4,
+         6,
+         "6",
+         "o"
+        ],
+        "shade": 1
+       }
+      ]
+     }
+    ],
+    [
+     "So count the equal parts. Write the shaded part as a fraction.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24",
+        "n": [
+         4,
+         6,
+         "6",
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "?"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: 1 fourth of 60.",
+  "steps": [
+   "A fourth is 1 of 4 equal parts.",
+   "Half of 60 is 30.",
+   "A fourth is half of 30.",
+   "So 60 ÷ 4 = 15. 1 fourth of 60 is 15."
+  ],
+  "why": "4 equal parts of 15 make 60.",
+  "say": [
+   "A fourth is 1 of 4 parts.",
+   "60 ÷ 4 = 15."
+  ],
+  "answer": "1 fourth of 60 is 15.",
+  "pic": {
+   "fp": "1psjnw",
+   "see": [
+    [
+     "Draw a bar for 60.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "60",
+        "parts": [
+         [
+          60,
+          "60",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Cut it in half. Each half is 30.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "60",
+        "n": [
+         2,
+         30,
+         "30",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So cut each half in half. Now there are 4 equal parts. Write how much 1 part is.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "60",
+        "n": [
+         4,
+         15,
+         [
+          "?",
+          "",
+          "",
+          ""
+         ],
+         "o"
+        ],
+        "shade": 1,
+        "under": [
+         [
+          0,
+          0,
+          "1/4"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We decide: did most students choose swimming?",
+  "steps": [
+   "\"Most\" means the greatest number.",
+   "Swimming has 4 students.",
+   "Football has 12 students. 12 is the greatest number.",
+   "So circle False. Football has the most: 12 students."
+  ],
+  "why": "The most is the greatest number in the table.",
+  "say": [
+   "Most means the greatest number.",
+   "Swimming has 4.",
+   "Football has 12."
+  ],
+  "answer": "False. Football has the most: 12 students.",
+  "pic": {
+   "fp": "1qc4xon",
+   "make": [
+    [
+     "Read the table. Dalal says swimming. Put 4 cubes in a row for swimming.",
+     {
+      "k": "arr",
+      "r": 1,
+      "c": 4,
+      "as": "cube",
+      "c1": "p",
+      "top": "swimming"
+     }
+    ],
+    [
+     "Make a row of cubes for each sport in the table.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "football",
+        "n": [
+         12,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "basketball",
+        "n": [
+         6,
+         1,
+         "",
+         "g"
+        ]
+       },
+       {
+        "lab": "swimming",
+        "n": [
+         4,
+         1,
+         "",
+         "p"
+        ]
+       },
+       {
+        "lab": "tennis",
+        "n": [
+         2,
+         1,
+         "",
+         "y"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look for the longest row. Is it swimming?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "football",
+        "n": [
+         12,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "basketball",
+        "n": [
+         6,
+         1,
+         "",
+         "g"
+        ]
+       },
+       {
+        "lab": "swimming",
+        "n": [
+         4,
+         1,
+         "",
+         "p"
+        ],
+        "under": [
+         [
+          0,
+          3,
+          "4"
+         ]
+        ]
+       },
+       {
+        "lab": "tennis",
+        "n": [
+         2,
+         1,
+         "",
+         "y"
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the table. \"Most\" means the greatest number.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "sport",
+       "students"
+      ],
+      "rows": [
+       [
+        "football",
+        "12"
+       ],
+       [
+        "basketball",
+        "6"
+       ],
+       [
+        "swimming",
+        "4"
+       ],
+       [
+        "tennis",
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw the swimming bar first. It goes up to 4.",
+     {
+      "k": "chart",
+      "as": "bar",
+      "cats": [
+       "football",
+       "basketball",
+       "swimming",
+       "tennis"
+      ],
+      "vals": [
+       null,
+       null,
+       4,
+       null
+      ],
+      "max": 12,
+      "step": 2,
+      "yl": "students",
+      "read": [
+       2
+      ]
+     }
+    ],
+    [
+     "Draw the other bars. Is any bar taller than swimming?",
+     {
+      "k": "chart",
+      "as": "bar",
+      "cats": [
+       "football",
+       "basketball",
+       "swimming",
+       "tennis"
+      ],
+      "vals": [
+       12,
+       6,
+       4,
+       2
+      ],
+      "max": 12,
+      "step": 2,
+      "yl": "students",
+      "hl": [
+       2
+      ],
+      "read": [
+       2
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Then write the sport with the tallest bar.",
+     {
+      "k": "chart",
+      "as": "bar",
+      "cats": [
+       "football",
+       "basketball",
+       "swimming",
+       "tennis"
+      ],
+      "vals": [
+       12,
+       6,
+       4,
+       2
+      ],
+      "max": 12,
+      "step": 2,
+      "yl": "students"
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the cost of the fence.",
+  "steps": [
+   "Each meter costs QR 15. There are 20 meters: 20 × 15.",
+   "20 × 10 = 200.",
+   "20 × 5 = 100.",
+   "So 200 + 100 = 300. The fence costs QR 300."
+  ],
+  "why": "20 equal costs of QR 15 is a multiplication.",
+  "say": [
+   "Each meter costs QR 15.",
+   "20 × 15 = 300."
+  ],
+  "answer": "The fence costs QR 300.",
+  "pic": {
+   "fp": "rsnow2",
+   "make": [
+    [
+     "Each meter of fence costs QR 15. Put a QR 10 note and a QR 5 note for 1 meter.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 5"
+      ]
+     }
+    ],
+    [
+     "Do it for 10 meters. 10 × 15 = 150, that is QR 150.",
+     {
+      "k": "grp",
+      "n": 10,
+      "as": "txt",
+      "t": "QR 15",
+      "each": 1
+     }
+    ],
+    [
+     "The fence is 20 meters. That is 2 groups of 10 meters. How much money is it?",
+     {
+      "k": "grp",
+      "n": 2,
+      "as": "txt",
+      "t": "QR 150",
+      "each": 1,
+      "names": "10 meters"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 20 m and QR 15 for each meter.",
+     {
+      "k": "story",
+      "nums": [
+       "20 m",
+       "QR 15 for each meter"
+      ],
+      "q": "What is the cost of the fence?"
+     }
+    ],
+    [
+     "20 meters at QR 15 is 20 × 15. Draw a rectangle. Split 15 into 10 and 5.",
+     {
+      "k": "area",
+      "w": [
+       10,
+       5
+      ],
+      "h": [
+       20
+      ],
+      "cells": [
+       [
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the first part: 20 × 10 = 200.",
+     {
+      "+": 1,
+      "cells": [
+       [
+        "200",
+        ""
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the next part: 20 × 5 = 100.",
+     {
+      "+": 1,
+      "cells": [
+       [
+        "200",
+        "100"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write the cost in QR.",
+     [
+      {
+       "k": "area",
+       "w": [
+        10,
+        5
+       ],
+       "h": [
+        20
+       ],
+       "cells": [
+        [
+         "200",
+         "100"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "200 + 100 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many packets we need for 24 m².",
+  "steps": [
+   "1 packet covers 3 m².",
+   "We need to know how many 3s are in 24.",
+   "So 24 ÷ 3 = 8. We need 8 packets."
+  ],
+  "why": "Each packet is one group of 3 m².",
+  "say": [
+   "1 packet covers 3 square meters.",
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "We need 8 packets.",
+  "pic": {
+   "fp": "wh6brv",
+   "make": [
+    [
+     "Lay 24 square tiles. Each tile is 1 m² of the garden bed.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 6,
+      "as": "sq",
+      "on": 0
+     }
+    ],
+    [
+     "1 packet covers 3 m². Color 3 tiles for the first packet.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 6,
+      "as": "sq",
+      "on": 3,
+      "c1": "o"
+     }
+    ],
+    [
+     "Color 3 tiles for each new packet until the bed is full. Count the packets.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 6,
+      "as": "sq",
+      "cuts": [
+       3
+      ],
+      "rcuts": [
+       1,
+       2,
+       3
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 3 m² and 24 m².",
+     {
+      "k": "story",
+      "nums": [
+       "3 m² for 1 packet",
+       "24 m²"
+      ],
+      "q": "How many packets do we need?"
+     }
+    ],
+    [
+     "Draw a bar for the whole bed: 24 m².",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 m²",
+        "parts": [
+         [
+          24,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "1 packet covers 3 m². Cut off a part of 3.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 m²",
+        "parts": [
+         [
+          3,
+          "3",
+          "o"
+         ],
+         [
+          21,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Keep cutting parts of 3 until the bar is full.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 m²",
+        "n": [
+         8,
+         3,
+         "3",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So count the parts. Write how many packets.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "24 m²",
+        "n": [
+         8,
+         3,
+         "3",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          7,
+          "? packets"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: is there enough money, and how much is left?",
+  "steps": [
+   "Add the costs: 300 + 36 = 336.",
+   "336 is less than 350.",
+   "Take the costs away from all the money.",
+   "So circle Yes. 350 − 336 = 14. QR 14 is left."
+  ],
+  "why": "The money is enough when the total cost is not more than the budget.",
+  "say": [
+   "The total cost is QR 336.",
+   "336 is less than 350.",
+   "There is enough money."
+  ],
+  "answer": "Yes. QR 14 is left.",
+  "pic": {
+   "fp": "vaj4ix",
+   "make": [
+    [
+     "Take QR 350: three QR 100 notes and one QR 50 note.",
+     {
+      "k": "money",
+      "items": [
+       "QR 50",
+       "QR 100",
+       "QR 100",
+       "QR 100"
+      ]
+     }
+    ],
+    [
+     "Pay QR 300 for the fence. Is there money left for the seeds?",
+     {
+      "k": "money",
+      "items": [
+       "QR 50",
+       "QR 100",
+       "QR 100",
+       "QR 100"
+      ],
+      "x": 3
+     }
+    ],
+    [
+     "Exchange the QR 50 for smaller notes: 4 tens, 1 five and 5 ones.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 5",
+       "QR 10",
+       "QR 10",
+       "QR 10"
+      ]
+     }
+    ],
+    [
+     "Pay QR 36 for the seeds: 10 + 10 + 10 + 5 + 1 = 36. Count what is left.",
+     {
+      "k": "money",
+      "items": [
+       "QR 10",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 1",
+       "QR 5",
+       "QR 10",
+       "QR 10",
+       "QR 10"
+      ],
+      "x": 5
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 350, QR 300 and QR 36.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 350",
+       "QR 300",
+       "QR 36"
+      ],
+      "q": "Is there enough money? How much is left?"
+     }
+    ],
+    [
+     "Draw a bar for all the money: QR 350.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 350",
+        "parts": [
+         [
+          350,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The fence takes QR 300 of it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 350",
+        "parts": [
+         [
+          300,
+          "300 fence",
+          "o"
+         ],
+         [
+          50,
+          "",
+          "w"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "The seeds take QR 36 more. 300 + 36 = 336. Does it fit in the bar?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "QR 350",
+        "parts": [
+         [
+          300,
+          "300 fence",
+          "o"
+         ],
+         [
+          36,
+          "36",
+          "g"
+         ],
+         [
+          14,
+          "",
+          "w"
+         ]
+        ],
+        "under": [
+         [
+          0,
+          1,
+          "336"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Subtract to find the part that is left.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "QR 350",
+         "parts": [
+          [
+           300,
+           "300 fence",
+           "o"
+          ],
+          [
+           36,
+           "36",
+           "g"
+          ],
+          [
+           14,
+           "",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           0,
+           1,
+           "336"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "350 − 336 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how tall the plant is in week 5.",
+  "steps": [
+   "Find the jumps: 5 − 2 = 3 and 9 − 5 = 4.",
+   "Each jump is 1 more. The next jumps are 5 and 6.",
+   "Week 4: 9 + 5 = 14 cm.",
+   "So week 5 is 14 + 6 = 20 cm."
+  ],
+  "why": "The plant grows 1 cm more each week than the week before.",
+  "say": [
+   "The jumps grow by 1.",
+   "Week 5 grows 6 cm."
+  ],
+  "answer": "In week 5 the plant is 20 cm tall.",
+  "pic": {
+   "fp": "13xl0ik",
+   "make": [
+    [
+     "Put cubes in a row for each week: 2, 5 and 9. 1 cube is 1 cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "week 1",
+        "n": [
+         2,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "week 2",
+        "n": [
+         5,
+         1,
+         "",
+         "o"
+        ]
+       },
+       {
+        "lab": "week 3",
+        "n": [
+         9,
+         1,
+         "",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at the new cubes each week. The plant grows 3, then 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "week 1",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "week 2",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "+3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 3",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          4,
+          "+4",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Each time it grows 1 cube more. Next it grows 5. Make week 4.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "week 1",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "week 2",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "+3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 3",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          4,
+          "+4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 4",
+        "parts": [
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          5,
+          "+5",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Next it grows 6. Make week 5. Count all its cubes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "week 1",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "week 2",
+        "parts": [
+         [
+          2,
+          "2",
+          "o"
+         ],
+         [
+          3,
+          "+3",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 3",
+        "parts": [
+         [
+          5,
+          "5",
+          "o"
+         ],
+         [
+          4,
+          "+4",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 4",
+        "parts": [
+         [
+          9,
+          "9",
+          "o"
+         ],
+         [
+          5,
+          "+5",
+          "g"
+         ]
+        ]
+       },
+       {
+        "lab": "week 5",
+        "parts": [
+         [
+          14,
+          "14",
+          "o"
+         ],
+         [
+          6,
+          "+6",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write the weeks and the heights in a table.",
+     {
+      "k": "tab",
+      "first": true,
+      "head": [
+       "week",
+       "1",
+       "2",
+       "3",
+       "4",
+       "5"
+      ],
+      "rows": [
+       [
+        "cm",
+        "2",
+        "5",
+        "9",
+        "",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Find each jump: 2 to 5 is + 3. 5 to 9 is + 4.",
+     {
+      "+": 1,
+      "top": [
+       [
+        1,
+        2,
+        "+ 3"
+       ],
+       [
+        2,
+        3,
+        "+ 4"
+       ]
+      ]
+     }
+    ],
+    [
+     "The jumps grow by 1. The next jump is + 5. 9 + 5 = 14.",
+     {
+      "+": 1,
+      "rows": [
+       [
+        "cm",
+        "2",
+        "5",
+        "9",
+        "14",
+        ""
+       ]
+      ],
+      "top": [
+       [
+        1,
+        2,
+        "+ 3"
+       ],
+       [
+        2,
+        3,
+        "+ 4"
+       ],
+       [
+        3,
+        4,
+        "+ 5"
+       ]
+      ]
+     }
+    ],
+    [
+     "The jump after that is 1 more again: + 6.",
+     {
+      "+": 1,
+      "rows": [
+       [
+        "cm",
+        "2",
+        "5",
+        "9",
+        "14",
+        "?"
+       ]
+      ],
+      "top": [
+       [
+        1,
+        2,
+        "+ 3"
+       ],
+       [
+        2,
+        3,
+        "+ 4"
+       ],
+       [
+        3,
+        4,
+        "+ 5"
+       ],
+       [
+        4,
+        5,
+        "+ 6"
+       ]
+      ]
+     }
+    ],
+    [
+     "So add 6 to week 4. Write the height in week 5.",
+     [
+      {
+       "k": "tab",
+       "first": true,
+       "head": [
+        "week",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+       ],
+       "rows": [
+        [
+         "cm",
+         "2",
+         "5",
+         "9",
+         "14",
+         "?"
+        ]
+       ],
+       "top": [
+        [
+         1,
+         2,
+         "+ 3"
+        ],
+        [
+         2,
+         3,
+         "+ 4"
+        ],
+        [
+         3,
+         4,
+         "+ 5"
+        ],
+        [
+         4,
+         5,
+         "+ 6"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "14 + 6 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the bed of 24 m² with the shortest fence.",
+  "steps": [
+   "Pairs that multiply to 24: 1 × 24, 2 × 12, 3 × 8, 4 × 6.",
+   "1 × 24: the fence is 50 m. 2 × 12: the fence is 28 m.",
+   "3 × 8: the fence is 22 m. Now add the sides of 4 × 6.",
+   "So 4 + 6 + 4 + 6 = 20. The 4 m × 6 m bed has the shortest fence: 20 m."
+  ],
+  "why": "The area stays 24 m². When the sides are close in length, the fence is shorter.",
+  "say": [
+   "All the beds have the same area.",
+   "The fence is the perimeter.",
+   "4 by 6 has the shortest fence."
+  ],
+  "answer": "4 m × 6 m. Its fence is 20 m.",
+  "pic": {
+   "fp": "gpdk39",
+   "make": [
+    [
+     "Take 24 square tiles. Each tile is 1 m². Make 2 rows of 12.",
+     {
+      "k": "arr",
+      "r": 2,
+      "c": 12,
+      "as": "sq",
+      "top": "12",
+      "side": "2"
+     }
+    ],
+    [
+     "Count the tile sides all around: 12 + 2 + 12 + 2 = 28. The fence is 28 m.",
+     {
+      "+": 1,
+      "top": "12 m",
+      "side": "2 m"
+     }
+    ],
+    [
+     "Use the same 24 tiles. Make 3 rows of 8. The fence is 8 + 3 + 8 + 3 = 22 m.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 8,
+      "as": "sq",
+      "top": "8 m",
+      "side": "3 m"
+     }
+    ],
+    [
+     "Try more rectangles with all 24 tiles. Count around each one. Look for the shortest fence.",
+     {
+      "k": "arr",
+      "r": 4,
+      "c": 6,
+      "as": "sq",
+      "on": 0,
+      "top": "?",
+      "side": "?"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "List the pairs that multiply to 24. Every bed has an area of 24 m².",
+     {
+      "k": "tab",
+      "head": [
+       "bed",
+       "fence around it"
+      ],
+      "rows": [
+       [
+        "1 m × 24 m",
+        ""
+       ],
+       [
+        "2 m × 12 m",
+        ""
+       ],
+       [
+        "3 m × 8 m",
+        ""
+       ],
+       [
+        "4 m × 6 m",
+        ""
+       ]
+      ]
+     }
+    ],
+    [
+     "Draw the long beds. Add the sides: 1 × 24 needs 50 m. 2 × 12 needs 28 m.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          24,
+          0
+         ],
+         [
+          24,
+          1
+         ],
+         [
+          0,
+          1
+         ]
+        ],
+        "sides": [
+         "24 m",
+         "1 m",
+         "",
+         ""
+        ],
+        "grid": true,
+        "c": "o",
+        "t": "fence 50 m"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          12,
+          0
+         ],
+         [
+          12,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "sides": [
+         "12 m",
+         "2 m",
+         "",
+         ""
+        ],
+        "grid": true,
+        "c": "g",
+        "t": "fence 28 m"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw the other beds. 3 × 8 needs 22 m. Add the sides of 4 × 6.",
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          8,
+          0
+         ],
+         [
+          8,
+          3
+         ],
+         [
+          0,
+          3
+         ]
+        ],
+        "sides": [
+         "8 m",
+         "3 m",
+         "",
+         ""
+        ],
+        "grid": true,
+        "c": "p",
+        "t": "fence 22 m"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          6,
+          0
+         ],
+         [
+          6,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "sides": [
+         "6 m",
+         "4 m",
+         "",
+         ""
+        ],
+        "grid": true,
+        "c": "y",
+        "t": "fence ? m"
+       }
+      ]
+     }
+    ],
+    [
+     "So find the last fence. Then write the sides of the bed with the shortest fence.",
+     {
+      "k": "tab",
+      "head": [
+       "bed",
+       "fence around it"
+      ],
+      "rows": [
+       [
+        "1 m × 24 m",
+        "50 m"
+       ],
+       [
+        "2 m × 12 m",
+        "28 m"
+       ],
+       [
+        "3 m × 8 m",
+        "22 m"
+       ],
+       [
+        "4 m × 6 m",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

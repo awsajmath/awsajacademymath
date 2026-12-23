@@ -277,5 +277,19 @@
    "456 − 120 = 336."
   ],
   "answer": "456 − 120 = 336."
+ },
+ "warm-2": {
+  "goal": "We find: 5 + 5 + 5 = ? × 5",
+  "steps": [
+   "Count the 5s: 1, 2, 3.",
+   "There are 3 groups of 5.",
+   "So 5 + 5 + 5 = 3 × 5."
+  ],
+  "why": "Both make 15.",
+  "say": [
+   "3 groups of 5.",
+   "5 + 5 + 5 is 3 × 5."
+  ],
+  "answer": "5 + 5 + 5 = 3 × 5."
  }
 }

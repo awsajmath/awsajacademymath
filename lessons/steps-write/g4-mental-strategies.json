@@ -76,20 +76,77 @@
   "answer": "9 × 8 = 72."
  },
  "warm-1": {
-  "goal": "We find: the value of the 7 in 47,215.",
+  "goal": "We find: how much the 7 is worth in 47,215.",
   "steps": [
    "Write 47,215 in a place value chart.",
    "The 7 is in the thousands place.",
-   "7 thousands is 7,000.",
-   "So the 7 is worth 7,000."
+   "It counts 7 groups of 1,000.",
+   "So 7 × 1,000 = 7,000. The 7 is worth 7,000."
   ],
-  "why": "The 7 is in the thousands place, so it is worth 7 thousands.",
+  "why": "The place of a digit tells how much it is worth.",
   "say": [
    "Find the 7.",
    "It is in the thousands.",
    "It is worth 7,000."
   ],
-  "answer": "The 7 in 47,215 is worth 7,000."
+  "answer": "The 7 in 47,215 is worth 7,000.",
+  "pic": {
+   "fp": "1m8o7fi",
+   "see": [
+    [
+     "Write 47,215 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "rows": [
+       "47,215"
+      ]
+     }
+    ],
+    [
+     "Find the 7. Read the name at the top of its column: Th, thousands.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "Th"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "So write how much 7 thousands are worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "TTh Th H T O",
+       "rows": [
+        "47,215"
+       ],
+       "ring": [
+        [
+         0,
+         "Th"
+        ]
+       ],
+       "hl": [
+        "Th"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 thousands = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We find: 6,254 − 2,138 = .",
@@ -127,5 +184,2047 @@
    "3,425 + 2,316 = 5,741."
   ],
   "answer": "3,425 + 2,316 = 5,741."
+ },
+ "ido-0": {
+  "goal": "We find: 3 totals. We use 8 + 4 = 12.",
+  "steps": [
+   "8 + 4 = 12. Use this fact with bigger units.",
+   "80 + 40 is 8 tens + 4 tens. That is 12 tens.",
+   "800 + 400 is 12 hundreds.",
+   "8,000 + 4,000 is 12 thousands.",
+   "So 80 + 40 = 120, 800 + 400 = 1,200 and 8,000 + 4,000 = 12,000."
+  ],
+  "why": "The fact is the same. Only the unit changes: tens, hundreds, thousands.",
+  "say": [
+   "8 + 4 = 12.",
+   "8 tens and 4 tens: 12 tens.",
+   "The unit changes."
+  ],
+  "answer": "120, 1,200 and 12,000.",
+  "pic": {
+   "fp": "ui4qwy",
+   "make": [
+    [
+     "Put 8 ones and 4 ones together. 8 + 4 = 12 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "O": 8
+       },
+       {
+        "O": 4
+       }
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Do the same with tens: 8 tens and 4 tens. That is 12 tens.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "T": 8
+       },
+       {
+        "T": 4
+       }
+      ],
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Do the same with hundreds: 8 hundreds and 4 hundreds. That is 12 hundreds.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "H": 8
+       },
+       {
+        "H": 4
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Do the same with thousands. The fact is the same. Only the unit changes.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "Th": 8
+       },
+       {
+        "Th": 4
+       }
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the fact: 8 ones and 4 ones make 12 ones.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8",
+          "o"
+         ],
+         [
+          4,
+          "4",
+          "g"
+         ]
+        ],
+        "top": "12 ones"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to tens. 80 is 8 tens. 40 is 4 tens.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "80",
+          "o"
+         ],
+         [
+          4,
+          "40",
+          "g"
+         ]
+        ],
+        "top": "12 tens"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to hundreds. 800 is 8 hundreds. 400 is 4 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "800",
+          "o"
+         ],
+         [
+          4,
+          "400",
+          "g"
+         ]
+        ],
+        "top": "12 hundreds"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to thousands. 8,000 is 8 thousands. 4,000 is 4 thousands.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          8,
+          "8,000",
+          "o"
+         ],
+         [
+          4,
+          "4,000",
+          "g"
+         ]
+        ],
+        "top": "12 thousands"
+       }
+      ]
+     }
+    ],
+    [
+     "So write each total as a number.",
+     {
+      "k": "tab",
+      "head": [
+       "add",
+       "total",
+       "number"
+      ],
+      "rows": [
+       [
+        "80 + 40",
+        "12 tens",
+        "?"
+       ],
+       [
+        "800 + 400",
+        "12 hundreds",
+        "?"
+       ],
+       [
+        "8,000 + 4,000",
+        "12 thousands",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: 502 + 305. We partition.",
+  "steps": [
+   "502 is 500 and 2. 305 is 300 and 5.",
+   "Add the hundreds: 500 + 300 = 800.",
+   "Add the ones: 2 + 5 = 7.",
+   "So 800 + 7 = 807. 502 + 305 = 807."
+  ],
+  "why": "Add the hundreds and the ones by themselves. Then put the parts together.",
+  "say": [
+   "Add the hundreds.",
+   "Add the ones.",
+   "Put the parts together."
+  ],
+  "answer": "502 + 305 = 807.",
+  "pic": {
+   "fp": "2lgvb5",
+   "make": [
+    [
+     "Build 502: 5 hundreds and 2 ones. Build 305 under it: 3 hundreds and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 5,
+        "O": 2
+       },
+       {
+        "H": 3,
+        "O": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Put the hundreds together: 5 hundreds and 3 hundreds are 8 hundreds, 800.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put the ones together: 2 ones and 5 ones are 7 ones. Now read all the counters.",
+     {
+      "+": 1,
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Partition 502 into 500 and 2. Partition 305 into 300 and 5.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "hundreds",
+       "ones"
+      ],
+      "rows": [
+       [
+        "502",
+        "500",
+        "2"
+       ],
+       [
+        "305",
+        "300",
+        "5"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "Add the hundreds. 500 + 300 = 800.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "hundreds",
+       "ones"
+      ],
+      "rows": [
+       [
+        "502",
+        "500",
+        "2"
+       ],
+       [
+        "305",
+        "300",
+        "5"
+       ],
+       [
+        "total",
+        "800",
+        ""
+       ]
+      ],
+      "first": true,
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "Add the ones. 2 + 5 = 7.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "hundreds",
+       "ones"
+      ],
+      "rows": [
+       [
+        "502",
+        "500",
+        "2"
+       ],
+       [
+        "305",
+        "300",
+        "5"
+       ],
+       [
+        "total",
+        "800",
+        "7"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       2
+      ]
+     }
+    ],
+    [
+     "So put the 2 parts together. Write the total.",
+     {
+      "k": "tab",
+      "head": [
+       "hundreds",
+       "ones",
+       "all together"
+      ],
+      "rows": [
+       [
+        "800",
+        "7",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "pre-2": {
+  "goal": "We find: the missing part of 8,030.",
+  "steps": [
+   "8,030 has 8 thousands and 3 tens.",
+   "3 tens are 30. The other part is 8 thousands.",
+   "So 8,030 = 8,000 + 30."
+  ],
+  "why": "The place of the 8 tells how much it is worth: 8 thousands.",
+  "say": [
+   "8 is in the thousands.",
+   "3 is in the tens."
+  ],
+  "answer": "8,030 = 8,000 + 30.",
+  "pic": {
+   "fp": "hul4dm",
+   "see": [
+    [
+     "Write 8,030 in the chart. One digit goes in each column.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "8,030"
+      ]
+     }
+    ],
+    [
+     "The 3 is in the tens. It is the 30. Now look at the 8. Which column is it in?",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "T"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "So write how much the 8 is worth.",
+     [
+      {
+       "k": "pv",
+       "cols": "Th H T O",
+       "rows": [
+        "8,030"
+       ],
+       "hl": [
+        "Th"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8,030 = ? + 30"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: 2 answers. We use 7 − 3 = 4.",
+  "steps": [
+   "7 − 3 = 4. Use this fact with bigger units.",
+   "700 − 300 is 7 hundreds − 3 hundreds. That is 4 hundreds.",
+   "70,000 − 30,000 is 4 ten thousands.",
+   "So 700 − 300 = 400 and 70,000 − 30,000 = 40,000."
+  ],
+  "why": "The fact is the same. Only the unit changes: hundreds, ten thousands.",
+  "say": [
+   "7 − 3 = 4.",
+   "4 hundreds are left.",
+   "4 ten thousands are left."
+  ],
+  "answer": "400 and 40,000.",
+  "pic": {
+   "fp": "t0mjl1",
+   "make": [
+    [
+     "Put 7 ones. Take away 3 ones. 7 − 3 = 4 ones.",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "O": 7
+       }
+      ],
+      "gone": {
+       "O": 3
+      },
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Put 7 hundreds. Take away 3 hundreds. How many hundreds are left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "H": 7
+       }
+      ],
+      "gone": {
+       "H": 3
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Put 7 ten thousands. Take away 3 ten thousands. How many are left?",
+     {
+      "k": "pv",
+      "cols": "TTh Th H T O",
+      "cnt": [
+       {
+        "TTh": 7
+       }
+      ],
+      "gone": {
+       "TTh": 3
+      },
+      "hl": [
+       "TTh"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the fact: 7 ones, take away 3 ones. 4 ones are left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4 ones",
+          "o"
+         ],
+         [
+          3,
+          "− 3",
+          "n"
+         ]
+        ],
+        "top": "7"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to hundreds. 700 is 7 hundreds. Take away 3 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4 hundreds",
+          "o"
+         ],
+         [
+          3,
+          "− 300",
+          "n"
+         ]
+        ],
+        "top": "700"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to ten thousands. 70,000 is 7 ten thousands. Take away 3 ten thousands.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          4,
+          "4 ten thousands",
+          "o"
+         ],
+         [
+          3,
+          "− 30,000",
+          "n"
+         ]
+        ],
+        "top": "70,000"
+       }
+      ]
+     }
+    ],
+    [
+     "So write each answer as a number.",
+     {
+      "k": "tab",
+      "head": [
+       "subtract",
+       "left",
+       "number"
+      ],
+      "rows": [
+       [
+        "700 − 300",
+        "4 hundreds",
+        "?"
+       ],
+       [
+        "70,000 − 30,000",
+        "4 ten thousands",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: 9,070 − 3,060. We partition.",
+  "steps": [
+   "9,070 is 9,000 and 70. 3,060 is 3,000 and 60.",
+   "Subtract the thousands: 9,000 − 3,000 = 6,000.",
+   "Subtract the tens: 70 − 60 = 10.",
+   "So 6,000 + 10 = 6,010. 9,070 − 3,060 = 6,010."
+  ],
+  "why": "Subtract the thousands and the tens by themselves. Then put the parts together.",
+  "say": [
+   "Subtract the thousands.",
+   "Subtract the tens.",
+   "Put the parts together."
+  ],
+  "answer": "9,070 − 3,060 = 6,010.",
+  "pic": {
+   "fp": "5twd3v",
+   "make": [
+    [
+     "Build 9,070: 9 thousands and 7 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 9,
+        "T": 7
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 3 thousands. 6 thousands are left.",
+     {
+      "+": 1,
+      "gone": {
+       "Th": 3
+      },
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Take away 6 tens. How many tens are left? Now read all that is left.",
+     {
+      "+": 1,
+      "gone": {
+       "Th": 3,
+       "T": 6
+      },
+      "hl": [
+       "T"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Partition 9,070 and 3,060 into thousands and tens.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "9,070",
+        "9,000",
+        "70"
+       ],
+       [
+        "3,060",
+        "3,000",
+        "60"
+       ]
+      ],
+      "first": true
+     }
+    ],
+    [
+     "Subtract the thousands: 9,000 − 3,000 = 6,000.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "9,070",
+        "9,000",
+        "70"
+       ],
+       [
+        "3,060",
+        "3,000",
+        "60"
+       ],
+       [
+        "left",
+        "6,000",
+        ""
+       ]
+      ],
+      "first": true,
+      "hc": [
+       1
+      ]
+     }
+    ],
+    [
+     "Subtract the tens: 70 − 60 = 10.",
+     {
+      "k": "tab",
+      "head": [
+       "number",
+       "thousands",
+       "tens"
+      ],
+      "rows": [
+       [
+        "9,070",
+        "9,000",
+        "70"
+       ],
+       [
+        "3,060",
+        "3,000",
+        "60"
+       ],
+       [
+        "left",
+        "6,000",
+        "10"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       2
+      ]
+     }
+    ],
+    [
+     "So put the 2 parts together. Write what is left.",
+     {
+      "k": "tab",
+      "head": [
+       "thousands",
+       "tens",
+       "all together"
+      ],
+      "rows": [
+       [
+        "6,000",
+        "10",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We decide: mental or column for each calculation.",
+  "steps": [
+   "5,020 + 9,060 has many zeros. 5,000 + 9,000 = 14,000 and 20 + 60 = 80.",
+   "That is easy in your head: 14,080. Mental.",
+   "2,456 + 1,378 has exchanges in the ones and the tens.",
+   "A column keeps the digits in line: 3,834. Column.",
+   "So circle mental for 5,020 + 9,060 and column for 2,456 + 1,378."
+  ],
+  "why": "Use mental when the parts are easy. Use a column when there are many exchanges.",
+  "say": [
+   "Look first.",
+   "Easy parts: mental.",
+   "Many exchanges: column."
+  ],
+  "answer": "Mental for 5,020 + 9,060 (14,080). Column for 2,456 + 1,378 (3,834).",
+  "pic": {
+   "fp": "1r42ohg",
+   "make": [
+    [
+     "Build 5,020 and 9,060. You need only thousands and tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "T": 2
+       },
+       {
+        "Th": 9,
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put the tens together: 2 and 6 are 8 tens. No exchange in the tens. Is this easy in your head?",
+     {
+      "+": 1,
+      "hl": [
+       "T"
+      ]
+     }
+    ],
+    [
+     "Build 2,456 and 1,378. You need all 4 places.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 4,
+        "T": 5,
+        "O": 6
+       },
+       {
+        "Th": 1,
+        "H": 3,
+        "T": 7,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Put the ones together: 6 + 8 = 14. That is more than 9, so exchange. Look at the tens too.",
+     {
+      "+": 1,
+      "hl": [
+       "O",
+       "T"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at 5,020 and 9,060. The hundreds and the ones are all 0.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "5,020",
+       "9,060"
+      ],
+      "hl": [
+       "H",
+       "O"
+      ]
+     }
+    ],
+    [
+     "Only 2 small sums are left: 5,000 + 9,000 and 20 + 60.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "5,020",
+       "9,060"
+      ],
+      "hl": [
+       "Th",
+       "T"
+      ]
+     }
+    ],
+    [
+     "Look at 2,456 and 1,378. No digit is 0. 6 + 8 = 14: exchange in the ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "2,456",
+       "1,378"
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "The tens are 5 + 7 and 1 more: 13. Exchange again.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "2,456",
+       "1,378"
+      ],
+      "hl": [
+       "T",
+       "O"
+      ]
+     }
+    ],
+    [
+     "So circle the better way for each one: mental or column.",
+     {
+      "k": "tab",
+      "head": [
+       "calculation",
+       "what to add"
+      ],
+      "rows": [
+       [
+        "5,020 + 9,060",
+        "2 easy parts"
+       ],
+       [
+        "2,456 + 1,378",
+        "4 parts, 2 exchanges"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: 2 totals. We use 6 + 3 = 9.",
+  "steps": [
+   "6 + 3 = 9. Use this fact with bigger units.",
+   "600 + 300 is 6 hundreds + 3 hundreds. That is 9 hundreds.",
+   "6,000 + 3,000 is 9 thousands.",
+   "So 600 + 300 = 900 and 6,000 + 3,000 = 9,000."
+  ],
+  "why": "The fact is the same. Only the unit changes: hundreds, thousands.",
+  "say": [
+   "6 + 3 = 9.",
+   "6 hundreds and 3 hundreds: 9 hundreds.",
+   "The unit changes."
+  ],
+  "answer": "900 and 9,000.",
+  "pic": {
+   "fp": "1hzdba9",
+   "make": [
+    [
+     "Put 6 ones and 3 ones together. 6 + 3 = 9 ones.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "O": 6
+       },
+       {
+        "O": 3
+       }
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ],
+    [
+     "Do the same with hundreds: 6 hundreds and 3 hundreds. How many hundreds?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "H": 6
+       },
+       {
+        "H": 3
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Do the same with thousands: 6 thousands and 3 thousands. How many thousands?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 6
+       },
+       {
+        "Th": 3
+       }
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the fact: 6 ones and 3 ones make 9 ones.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6",
+          "o"
+         ],
+         [
+          3,
+          "3",
+          "g"
+         ]
+        ],
+        "top": "9 ones"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to hundreds. 600 is 6 hundreds. 300 is 3 hundreds.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "600",
+          "o"
+         ],
+         [
+          3,
+          "300",
+          "g"
+         ]
+        ],
+        "top": "9 hundreds"
+       }
+      ]
+     }
+    ],
+    [
+     "Change the unit to thousands. 6,000 is 6 thousands. 3,000 is 3 thousands.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          6,
+          "6,000",
+          "o"
+         ],
+         [
+          3,
+          "3,000",
+          "g"
+         ]
+        ],
+        "top": "9 thousands"
+       }
+      ]
+     }
+    ],
+    [
+     "So write each total as a number.",
+     {
+      "k": "tab",
+      "head": [
+       "add",
+       "total",
+       "number"
+      ],
+      "rows": [
+       [
+        "600 + 300",
+        "9 hundreds",
+        "?"
+       ],
+       [
+        "6,000 + 3,000",
+        "9 thousands",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: 100 more and 100 less than 4,150.",
+  "steps": [
+   "The hundreds digit of 4,150 is 1.",
+   "For + 100, 1 hundred becomes 2 hundreds.",
+   "For − 100, 1 hundred becomes 0 hundreds.",
+   "So 4,150 + 100 = 4,250 and 4,150 − 100 = 4,050."
+  ],
+  "why": "Adding or subtracting 100 changes the hundreds. The other digits stay the same.",
+  "say": [
+   "100 more: the hundreds go up 1.",
+   "100 less: the hundreds go down 1."
+  ],
+  "answer": "4,250 and 4,050.",
+  "pic": {
+   "fp": "17sdczw",
+   "make": [
+    [
+     "Build 4,150: 4 thousands, 1 hundred and 5 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 1,
+        "T": 5
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 more hundred. Only the hundreds change. How many hundreds now?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 2,
+        "T": 5
+       }
+      ],
+      "add": {
+       "H": 1
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Start again with 4,150. Take away 1 hundred. How many hundreds now?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 1,
+        "T": 5
+       }
+      ],
+      "gone": {
+       "H": 1
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Write 4,150 in the chart. 100 more or 100 less changes the hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "4,150"
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Mark 4,150. It is halfway between 4,100 and 4,200.",
+     {
+      "k": "line",
+      "lo": 3950,
+      "hi": 4350,
+      "step": 50,
+      "lab": [
+       4000,
+       4100,
+       4150,
+       4200,
+       4300
+      ],
+      "pts": [
+       [
+        4150
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 100 more. Where do you land?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        4150,
+        4250,
+        "+ 100"
+       ]
+      ],
+      "ask": [
+       4250
+      ]
+     }
+    ],
+    [
+     "Start at 4,150 again. Jump 100 back.",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        4150,
+        4250,
+        "+ 100"
+       ],
+       [
+        4150,
+        4050,
+        "− 100"
+       ]
+      ],
+      "ask": [
+       4050,
+       4250
+      ]
+     }
+    ],
+    [
+     "So write the 2 answers. Only the hundreds digit changes.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "start",
+        "4,150"
+       ],
+       [
+        "+ 100",
+        "4,?50"
+       ],
+       [
+        "− 100",
+        "4,?50"
+       ]
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: 2,360 + 99.",
+  "steps": [
+   "99 is near 100. Add 100 first.",
+   "2,360 + 100 = 2,460.",
+   "99 is 1 less than 100. We added 1 too many. Take 1 off.",
+   "So 2,460 − 1 = 2,459. Circle a) 2,459."
+  ],
+  "why": "100 is easy to add. Then we take 1 off because 100 is 1 more than 99.",
+  "say": [
+   "Add 100.",
+   "That is 1 too many.",
+   "Take 1 off."
+  ],
+  "answer": "a) 2,459.",
+  "pic": {
+   "fp": "8gnweq",
+   "make": [
+    [
+     "Build 2,360: 2 thousands, 3 hundreds and 6 tens.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 3,
+        "T": 6
+       }
+      ]
+     }
+    ],
+    [
+     "Put 1 more hundred. 100 is easy to add. Now it is 2,460.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 4,
+        "T": 6
+       }
+      ],
+      "add": {
+       "H": 1
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "99 is 1 less than 100. Exchange 1 ten for 10 ones. Take 1 one away. How many now?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 2,
+        "H": 4,
+        "T": 5,
+        "O": 10
+       }
+      ],
+      "gone": {
+       "O": 1
+      },
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "99 is very near 100. It is 1 less.",
+     {
+      "k": "line",
+      "lo": 90,
+      "hi": 102,
+      "step": 1,
+      "lab": [
+       90,
+       100
+      ],
+      "pts": [
+       [
+        99,
+        "99"
+       ]
+      ],
+      "jumps": [
+       [
+        99,
+        100,
+        "1",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Start at 2,360. Add 100, the easy number. You land on 2,460.",
+     {
+      "k": "line",
+      "lo": 2340,
+      "hi": 2480,
+      "step": 10,
+      "lab": [
+       2360,
+       2400,
+       2460
+      ],
+      "pts": [
+       [
+        2360
+       ]
+      ],
+      "jumps": [
+       [
+        2360,
+        2460,
+        "+ 100"
+       ]
+      ]
+     }
+    ],
+    [
+     "100 is 1 too many. Look closely at 2,460. Jump back 1.",
+     {
+      "k": "line",
+      "lo": 2457,
+      "hi": 2463,
+      "step": 1,
+      "lab": [
+       2457,
+       2460,
+       2463
+      ],
+      "pts": [
+       [
+        2460
+       ]
+      ],
+      "jumps": [
+       [
+        2460,
+        2459,
+        "− 1"
+       ]
+      ],
+      "ask": [
+       2459
+      ]
+     }
+    ],
+    [
+     "So circle the number 1 less than 2,460.",
+     {
+      "k": "cards",
+      "items": [
+       "2,459",
+       "2,461",
+       "2,469",
+       "2,359"
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each equation.",
+  "steps": [
+   "5,000 − 1,000 = 4,000, then 1 back: 4,001. True.",
+   "4,826 + 300 = 5,126, not 41,126. False.",
+   "− 98 is the same as − 100, then + 2. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Take away too much, and you give some back. 11 hundreds are 1 thousand and 1 hundred.",
+  "say": [
+   "Round, then adjust.",
+   "Keep each digit in its place.",
+   "11 hundreds make 1,100."
+  ],
+  "answer": "True. False (4,826 + 300 = 5,126). True.",
+  "pic": {
+   "fp": "ptihmq",
+   "make": [
+    [
+     "Row 1. Put 5 thousands. Take away 1 thousand: 4,000. You took 1 too many. Put 1 one back.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5
+       },
+       {
+        "O": 1
+       }
+      ],
+      "gone": {
+       "Th": 1
+      }
+     }
+    ],
+    [
+     "Row 2. Build 4,826. Put 3 more hundreds. 11 hundreds: exchange 10 of them for 1 thousand.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 11,
+        "T": 2,
+        "O": 6
+       }
+      ],
+      "add": {
+       "H": 3
+      },
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Row 3. Build 98. Put 2 more ones. Now there are 10 tens, 100. How many too many if you take away 100?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 9,
+        "O": 10
+       }
+      ],
+      "add": {
+       "O": 2
+      },
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Row 1. 5,000 − 1,000 = 4,000. 999 is 1 less than 1,000. Jump 1 back up.",
+     {
+      "k": "line",
+      "lo": 3998,
+      "hi": 4004,
+      "step": 1,
+      "pts": [
+       [
+        4000
+       ]
+      ],
+      "jumps": [
+       [
+        4000,
+        4001,
+        "+ 1"
+       ]
+      ],
+      "ring": [
+       4001
+      ]
+     }
+    ],
+    [
+     "Row 2. Add 300 to 4,826. Jump 200 to 5,026, then 100 more.",
+     {
+      "k": "line",
+      "lo": 4726,
+      "hi": 5226,
+      "step": 100,
+      "pts": [
+       [
+        4826
+       ]
+      ],
+      "jumps": [
+       [
+        4826,
+        5026,
+        "+ 200"
+       ],
+       [
+        5026,
+        5126,
+        "+ 100"
+       ]
+      ],
+      "ring": [
+       5126
+      ]
+     }
+    ],
+    [
+     "Row 3. 8,240 − 100 = 8,140. That took 2 too many. Give 2 back. Is it the same as − 98?",
+     {
+      "k": "line",
+      "lo": 8136,
+      "hi": 8144,
+      "step": 1,
+      "lab": [
+       8136,
+       8138,
+       8140,
+       8142,
+       8144
+      ],
+      "pts": [
+       [
+        8140,
+        "− 100"
+       ]
+      ],
+      "jumps": [
+       [
+        8140,
+        8142,
+        "2"
+       ]
+      ]
+     }
+    ],
+    [
+     "So check each equation. Circle True or False.",
+     {
+      "k": "tab",
+      "head": [
+       "Equation",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "5,000 − 999 = 4,001",
+        "?"
+       ],
+       [
+        "4,826 + 300 = 41,126",
+        "?"
+       ],
+       [
+        "8,240 − 98 = 8,240 − 100 + 2",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: how much money the school has now.",
+  "steps": [
+   "The school spends money. Now there is less.",
+   "5,300 − 2,000 = 3,300. That is 1 too many. 3,300 + 1 = 3,301.",
+   "5,300 − 1,999 = 3,301. QR 3,301 is left.",
+   "Then the school gets QR 3,000 more. Add it.",
+   "So 3,301 + 3,000 = 6,301. The school has QR 6,301."
+  ],
+  "why": "First some money goes out. Then more money comes in. 1,999 is 1 less than 2,000.",
+  "say": [
+   "Take away 1,999.",
+   "Then add 3,000.",
+   "The school has QR 6,301."
+  ],
+  "answer": "The school has QR 6,301 now.",
+  "pic": {
+   "fp": "10q3p7k",
+   "make": [
+    [
+     "Take QR 5,300: 10 notes of QR 500 and 3 notes of QR 100.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500"
+      ]
+     }
+    ],
+    [
+     "The books cost QR 1,999. Pay QR 2,000: 4 notes of QR 500. That is QR 1 too much.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500"
+      ],
+      "x": 4
+     }
+    ],
+    [
+     "Get QR 1 back. Now the school has QR 3,301.",
+     {
+      "k": "money",
+      "items": [
+       "QR 100",
+       "QR 100",
+       "QR 100",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 500",
+       "QR 1"
+      ]
+     }
+    ],
+    [
+     "Then the school gets QR 3,000. Put 6 more notes of QR 500. How much now?",
+     [
+      {
+       "k": "money",
+       "items": [
+        "QR 100",
+        "QR 100",
+        "QR 100",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 1"
+       ]
+      },
+      {
+       "k": "money",
+       "items": [
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500",
+        "QR 500"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle QR 5,300, QR 1,999 and QR 3,000.",
+     {
+      "k": "story",
+      "nums": [
+       "QR 5,300",
+       "QR 1,999",
+       "QR 3,000"
+      ],
+      "q": "How much money does the school have now?"
+     }
+    ],
+    [
+     "Draw all the money. Cross out the money for the books.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3301,
+          "left",
+          "o"
+         ],
+         [
+          1999,
+          "1,999",
+          "n",
+          "x"
+         ]
+        ],
+        "top": "QR 5,300"
+       }
+      ]
+     }
+    ],
+    [
+     "1,999 is near 2,000. Take away 2,000: you are at 3,300. That is 1 too many, so jump 1 back up.",
+     {
+      "k": "line",
+      "lo": 3298,
+      "hi": 3304,
+      "step": 1,
+      "pts": [
+       [
+        3300
+       ]
+      ],
+      "jumps": [
+       [
+        3300,
+        3301,
+        "+ 1"
+       ]
+      ],
+      "ring": [
+       3301
+      ]
+     }
+    ],
+    [
+     "The school has QR 3,301. Then it gets QR 3,000 more. Draw it next to the money left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3301,
+          "3,301",
+          "o"
+         ],
+         [
+          3000,
+          "3,000",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So add the 2 parts. Write how much money the school has now.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          3301,
+          "3,301",
+          "o"
+         ],
+         [
+          3000,
+          "3,000",
+          "g"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We decide: is Luay right?",
+  "steps": [
+   "1,000 is 1 more than 999.",
+   "Subtract 1,000, and you take away 1 too many.",
+   "Luay takes 1 more away. Now 2 too many are gone.",
+   "Try 5,241 − 999. First 5,241 − 1,000 = 4,241. Then give 1 back.",
+   "So circle No. Subtract 1,000, then add 1: 4,241 + 1 = 4,242."
+  ],
+  "why": "Take away 1 too many, and you give 1 back.",
+  "say": [
+   "1,000 is 1 too many.",
+   "Give 1 back.",
+   "Subtract 1,000, then add 1."
+  ],
+  "answer": "No. 1,000 takes away 1 too many, so add 1 back. 5,241 − 999 = 4,242.",
+  "pic": {
+   "fp": "91n59g",
+   "make": [
+    [
+     "Try it with 5,241. Build it with counters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 5,
+        "H": 2,
+        "T": 4,
+        "O": 1
+       }
+      ]
+     }
+    ],
+    [
+     "Take away 1 thousand. 1,000 is easy to take away.",
+     {
+      "+": 1,
+      "gone": {
+       "Th": 1
+      },
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "You must take away only 999. 1,000 is 1 more than 999. Hold the extra 1. Do you give it back?",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "cnt": [
+       {
+        "Th": 4,
+        "H": 2,
+        "T": 4,
+        "O": 1
+       },
+       {
+        "O": 1
+       }
+      ],
+      "hl": [
+       "O"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Compare 999 and 1,000. 1,000 is 1 more.",
+     {
+      "k": "line",
+      "lo": 990,
+      "hi": 1002,
+      "step": 1,
+      "lab": [
+       990,
+       1000
+      ],
+      "pts": [
+       [
+        999,
+        "999"
+       ]
+      ],
+      "jumps": [
+       [
+        999,
+        1000,
+        "1",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Try 5,241 − 999. Jump back 1,000. You land on 4,241.",
+     {
+      "k": "line",
+      "lo": 3741,
+      "hi": 5741,
+      "step": 500,
+      "lab": [
+       4241,
+       5241
+      ],
+      "pts": [
+       [
+        5241
+       ]
+      ],
+      "jumps": [
+       [
+        5241,
+        4241,
+        "− 1,000"
+       ]
+      ]
+     }
+    ],
+    [
+     "Look closely at 4,241. You took away 1 too many. Luay jumps back 1 more. Does that fix it?",
+     {
+      "k": "line",
+      "lo": 4236,
+      "hi": 4246,
+      "step": 1,
+      "lab": [
+       4236,
+       4241,
+       4246
+      ],
+      "pts": [
+       [
+        4241
+       ]
+      ],
+      "jumps": [
+       [
+        4241,
+        4240,
+        "Luay",
+        "b"
+       ]
+      ]
+     }
+    ],
+    [
+     "Which jump gives back the extra 1?",
+     {
+      "+": 1,
+      "jumps": [
+       [
+        4241,
+        4240,
+        "Luay",
+        "b"
+       ],
+       [
+        4241,
+        4242,
+        "?"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Finish the sentence to say why.",
+     {
+      "k": "eq",
+      "rows": [
+       "1,000 takes away 1 too many,",
+       "then you must ? 1"
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

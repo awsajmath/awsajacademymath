@@ -31,7 +31,7 @@ L = dict(
     warm=[],
     prereq=[
         dict(q=f'<p class="big">3 + 5 = {SBOX}</p>', a="8", slide="3 + 5 = ___"),
-        dict(q=f'Count the tens.<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
+        dict(q=f'Count in tens. How many cubes?<div class="vis">{svg.base10(4, 0)}</div><p class="big">{SBOX}</p>', a="40", slide="4 tens rods. How many?"),
         dict(q=f'<p class="big">8 {M} 3 = {SBOX}</p>', a="5", slide=f"8 {M} 3 = ___"),
     ],
     intro=dict(
@@ -140,7 +140,7 @@ for p, g in zip(L["wedo"], [
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find 4 + 2. Then 40 + 20.", steps=["Cubes: 4 + 2 = 6.", "Rods: 4 tens + 2 tens = 6 tens.", "6 tens = 60."], tools=[BU(4), BU(2)],
         point="★ Ones fact, then tens fact.", ell="Frame: “If 4 + 2 = 6, then 40 + 20 = ___.”", tier2="Rods on the table.",
-        tell="“Count the tens.”", watch="Writing 6. Response: “6 tens is 60.”"),
+        tell="“Count in tens. How many cubes?”", watch="Writing 6. Response: “6 tens is 60.”"),
     _gd(intro=f"In this problem we use 5 {M} 3 = 2.", steps=[f"5 {M} 3 = 2.", "5 tens take away 3 tens = 2 tens.", "2 tens = 20."], tools=[BU(5)],
         point="★ Take away tens.", ell="Frame: “5 tens take away 3 tens is ___ tens.”", tier2="5 rods: take 3 away.",
         tell="“Use the first fact.”", watch="Writing 2. Response: “2 tens is 20.”"),

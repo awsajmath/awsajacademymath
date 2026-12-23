@@ -6,6 +6,10 @@
  "manipulatives": [
   "pv_counters",
   "counters",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
+  "cubes",
   "number_line",
   "pv_chart",
   "ten_frames",
@@ -30,9 +34,9 @@
     "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "You Do (slide 15)",
-    "You Do (slide 16)",
-    "... 3 more"
+    "We Do (slide 11)",
+    "We Do (slide 13)",
+    "... 15 more"
    ]
   },
   {
@@ -49,13 +53,73 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 2",
+    "Warm-up 4",
     "Check 5",
     "Check 6",
     "Check 7",
+    "I Do (slide 8)",
     "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 13)",
-    "... 8 more"
+    "... 19 more"
+   ]
+  },
+  {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "4 flats per student (44 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 4,
+   "class_total": 44,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 461: 4 flats, 6 rods, 1 cube.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "10 rods per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 461: 4 flats, 6 rods, 1 cube.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 461: 4 flats, 6 rods, 1 cube.",
+   "sources": [
+    "You Do (slide 25)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Take away 1 cube.",
+   "sources": [
+    "You Do (slide 25)"
    ]
   },
   {
@@ -68,7 +132,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Floor number line: stand on 12.",
+   "example": "Put a counter on 12 on your desk number line, 10 to 20.",
    "sources": [
     "Warm-up 4",
     "We Do (slide 12)",

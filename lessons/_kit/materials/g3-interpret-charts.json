@@ -8,26 +8,30 @@
   "cubes",
   "hundred_chart",
   "paper_to_fold",
-  "ruler",
+  "balance",
+  "containers",
   "grid_paper",
+  "base10_flats",
+  "base10_rods",
+  "base10_units",
   "straws",
   "clock",
+  "ruler",
   "nonstandard_units"
  ],
  "materials": [
   {
    "id": "counters",
    "item": "Two-color counters",
-   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "amount": "30 counters per student (330 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
+   "per_amount": 30,
+   "class_total": 330,
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 10 counters on each paper circle.",
+   "example": "Take 30 counters for Red.",
    "sources": [
-    "Warm-up 1",
     "Check 5",
     "Check 6",
     "I Do (slide 8)",
@@ -35,7 +39,8 @@
     "You Do (slide 12)",
     "You Do (slide 14)",
     "You Do (slide 15)",
-    "... 8 more"
+    "You Do (slide 17)",
+    "... 10 more"
    ]
   },
   {
@@ -48,17 +53,15 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build towers of cubes: 6, 3, 8, 5.",
+   "example": "Make 7 cube sticks of 8 cubes.",
    "sources": [
+    "Warm-up 1",
     "I Do (slide 9)",
     "We Do (slide 11)",
-    "You Do (slide 13)",
-    "You Do (slide 16)",
     "You Do (slide 18)",
     "You Do (slide 19)",
-    "2 · ★",
-    "5 · ★★",
-    "... 2 more"
+    "7 · ★★★",
+    "8 · ★★★"
    ]
   },
   {
@@ -86,33 +89,55 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 4 counters on each paper circle. Count all the counters.",
+   "example": "Share them on the 3 paper circles.",
    "sources": [
     "I Do (slide 8)",
     "We Do (slide 10)",
     "You Do (slide 12)",
+    "You Do (slide 13)",
     "You Do (slide 14)",
     "You Do (slide 15)",
+    "You Do (slide 16)",
     "You Do (slide 17)",
-    "1 · ★",
-    "3 · ★",
-    "... 3 more"
+    "... 12 more"
    ]
   },
   {
-   "id": "ruler",
-   "item": "Ruler (cm)",
-   "amount": "1 ruler per student (11 for the class with the teacher set)",
-   "per": "student",
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
    "per_amount": 1,
-   "class_total": 11,
-   "type": "print",
-   "print_instead": null,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
    "used_in": "lesson",
-   "example": "Stand a ruler next to the scale.",
+   "example": "Lay the strip on the scale.",
    "sources": [
-    "I Do (slide 9)",
-    "Support line (Student sheet note)"
+    "You Do (slide 13)",
+    "You Do (slide 16)",
+    "You Do (slide 18)",
+    "2 · ★",
+    "5 · ★★",
+    "7 · ★★★",
+    "You Do (slide 23)",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "containers",
+   "item": "Jugs, cups and containers with water or rice",
+   "amount": "2 per group of 3 or 4 (8 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 2,
+   "class_total": 8,
+   "type": "real",
+   "print_instead": "picture card of the jug scale",
+   "used_in": "lesson",
+   "example": "Hold a paper strip next to the Water bar.",
+   "sources": [
+    "You Do (slide 23)",
+    "You Do (slide 24)"
    ]
   },
   {
@@ -131,6 +156,51 @@
    ]
   },
   {
+   "id": "base10_flats",
+   "item": "Base 10 flats (hundreds)",
+   "amount": "2 flats per student (22 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 2,
+   "class_total": 22,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange 10 rods for 1 flat.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_rods",
+   "item": "Base 10 rods (tens)",
+   "amount": "15 rods per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 346 and 278 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "15 units per student (165 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 15,
+   "class_total": 165,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Build 346 and 278 with flats, rods and cubes.",
+   "sources": [
+    "Warm-up 4"
+   ]
+  },
+  {
    "id": "straws",
    "item": "Straws (with rubber bands for bundles of 10)",
    "amount": "10 straws per student (110 for the class with the teacher set)",
@@ -140,7 +210,7 @@
    "type": "real",
    "print_instead": "base 10 rod cards",
    "used_in": "warm-up or check only",
-   "example": "Make a square with 4 straws, each 5 cm.",
+   "example": "Make a square with 4 straws, each 5 cm long.",
    "sources": [
     "Warm-up 3"
    ]
@@ -161,6 +231,22 @@
    ]
   },
   {
+   "id": "ruler",
+   "item": "Ruler (cm)",
+   "amount": "1 ruler per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Measure the line with a ruler: 20 cm.",
+   "sources": [
+    "Warm-up 3",
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
    "id": "nonstandard_units",
    "item": "Small objects to measure with (paper clips, blocks, hand spans)",
    "amount": "10 objects per student (110 for the class with the teacher set)",
@@ -170,7 +256,7 @@
    "type": "real",
    "print_instead": "paper clip strip cards",
    "used_in": "warm-up or check only",
-   "example": "Make tally marks with lolly sticks: 2 gates of 5 and 3 more.",
+   "example": "Copy the tally marks with craft sticks.",
    "sources": [
     "Check 7"
    ]
@@ -181,6 +267,11 @@
    "item": "Student sheet",
    "file": "lessons/g3-interpret-charts/sheet.pdf",
    "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g3-interpret-charts/extra.pdf",
+   "amount": "1 per student who needs it"
   }
  ],
  "screen_tools": [
@@ -206,5 +297,5 @@
   }
  ],
  "support_line": "Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
- "problems_scanned": 36
+ "problems_scanned": 41
 }

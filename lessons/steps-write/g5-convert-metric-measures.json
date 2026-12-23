@@ -149,7 +149,188 @@
    "Compare the numbers.",
    "<, =, >."
   ],
-  "answer": "15 cm < 1.5 m, 5.1 L = 5,100 mL and 101 cm > 1 m."
+  "answer": "15 cm < 1.5 m, 5.1 L = 5,100 mL and 101 cm > 1 m.",
+  "pic": {
+   "fp": "1r7q8nv",
+   "make": [
+    [
+     "Lay a meter stick and half of one: 1.5 m. Put a 15 cm strip under it.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1.5 m",
+        "parts": [
+         [
+          100,
+          "1 m",
+          "o"
+         ],
+         [
+          50,
+          "half a meter",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "15 cm",
+        "parts": [
+         [
+          15,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Fill 5 liter jugs and a bit more: 5.1 L. Each liter is 1,000 mL. The small part is 100 mL.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "5.1 L",
+        "parts": [
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          1000,
+          "1,000",
+          "o"
+         ],
+         [
+          100,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Lay 101 cm of string next to a meter stick. Look at the end.",
+     {
+      "k": "rule",
+      "lo": 95,
+      "hi": 102.5,
+      "unit": "cm",
+      "mark": [
+       [
+        100,
+        "1 m"
+       ],
+       [
+        101,
+        "string"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1.5 m is 1.5 × 100 = 150 cm. Mark 15 cm and 150 cm.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 160,
+      "step": 10,
+      "lab": [
+       0,
+       50,
+       100
+      ],
+      "pts": [
+       [
+        15,
+        "15 cm",
+        "g"
+       ],
+       [
+        150,
+        "1.5 m = 150 cm",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "5.1 L × 1,000: each digit moves 3 places left. Read it in mL.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "L",
+        "5.1"
+       ],
+       [
+        "mL",
+        "5,100"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "1 m is 100 cm. Mark 100 cm and 101 cm.",
+     {
+      "k": "line",
+      "lo": 98,
+      "hi": 103,
+      "step": 1,
+      "pts": [
+       [
+        100,
+        "1 m",
+        "o"
+       ],
+       [
+        101,
+        "101 cm",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare the numbers in each pair. Write the 3 signs.",
+     {
+      "k": "eq",
+      "rows": [
+       "15 cm ? 150 cm",
+       "5,100 mL ? 5,100 mL",
+       "101 cm ? 100 cm"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "wedo-3": {
   "goal": "We decide: m to km, multiply by 1,000?",
@@ -164,7 +345,136 @@
    "Small to big: divide.",
    "Circle No."
   ],
-  "answer": "No. m to km is small to big, so divide by 1,000 (3,000 m = 3 km)."
+  "answer": "No. m to km is small to big, so divide by 1,000 (3,000 m = 3 km).",
+  "pic": {
+   "fp": "rqcddq",
+   "make": [
+    [
+     "Walk 100 m 10 times. You walked 1,000 m. That is 1 km.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "100 m"
+     }
+    ],
+    [
+     "Put 3 cards of 1,000 m on the table.",
+     {
+      "k": "grp",
+      "n": 3,
+      "each": 1,
+      "as": "txt",
+      "t": "1,000 m"
+     }
+    ],
+    [
+     "Each 1,000 m is 1 km. Write 1 km under each card. Count the km.",
+     {
+      "+": 1,
+      "names": "1 km"
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1 km is as long as 1,000 m. Draw km on top and m under.",
+     {
+      "k": "dline",
+      "top": [
+       "km",
+       0,
+       1,
+       2,
+       3
+      ],
+      "bot": [
+       "m",
+       0,
+       "1,000",
+       "",
+       ""
+      ]
+     }
+    ],
+    [
+     "Count on: 2 km is 2,000 m and 3 km is 3,000 m.",
+     {
+      "+": 1,
+      "bot": [
+       "m",
+       0,
+       "1,000",
+       "2,000",
+       "3,000"
+      ]
+     }
+    ],
+    [
+     "Try Ebtisam's way: 3,000 × 1,000 = 3,000,000. Can 3,000 m be 3,000,000 km?",
+     [
+      {
+       "k": "dline",
+       "top": [
+        "km",
+        0,
+        1,
+        2,
+        3
+       ],
+       "bot": [
+        "m",
+        0,
+        "1,000",
+        "2,000",
+        "3,000"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "Ebtisam: 3,000 m = 3,000,000 km"
+       ]
+      }
+     ]
+    ],
+    [
+     "Go from m up to km. Is the number of km bigger or smaller?",
+     {
+      "k": "tab",
+      "head": [
+       "m",
+       "1,000",
+       "2,000",
+       "3,000"
+      ],
+      "rows": [
+       [
+        "km",
+        "1",
+        "2",
+        "3"
+       ]
+      ],
+      "first": true,
+      "hc": [
+       3
+      ]
+     }
+    ],
+    [
+     "So circle Yes or No. Write × or ÷.",
+     {
+      "k": "eq",
+      "rows": [
+       "3,000 ? 1,000 = 3",
+       "m to km: ? by 1,000"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-6": {
   "goal": "We find: the car's mass in kg, then in g.",
@@ -180,7 +490,163 @@
    "kg to g: × 1,000.",
    "1,300,000 g."
   ],
-  "answer": "1.3 t = 1,300 kg = 1,300,000 g."
+  "answer": "1.3 t = 1,300 kg = 1,300,000 g.",
+  "pic": {
+   "fp": "2xzeud",
+   "make": [
+    [
+     "Make 1.3 t with cards: 1 t and 3 cards of 0.1 t.",
+     {
+      "k": "cards",
+      "items": [
+       "1 t",
+       "0.1 t",
+       "0.1 t",
+       "0.1 t"
+      ]
+     }
+    ],
+    [
+     "1 t is 1,000 kg. 0.1 t is 100 kg. Write the kg and add.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1 t",
+        "1,000 kg"
+       ],
+       [
+        "0.1 t",
+        "100 kg"
+       ],
+       [
+        "0.1 t",
+        "100 kg"
+       ],
+       [
+        "0.1 t",
+        "100 kg"
+       ]
+      ]
+     }
+    ],
+    [
+     "Think of 1 bag of 1 kg. It holds 1,000 g. Every kg of the car is 1,000 g.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1 kg",
+        "1,000 g"
+       ],
+       [
+        "1 kg",
+        "1,000 g"
+       ],
+       [
+        "1 kg",
+        "1,000 g"
+       ],
+       [
+        "more",
+        "?"
+       ]
+      ],
+      "w": 4
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Read the story two times. Circle 1.3 t and 1,000 kg.",
+     {
+      "k": "story",
+      "nums": [
+       "1.3 t",
+       "1 t = 1,000 kg"
+      ],
+      "q": "What is the mass in kg? In g?"
+     }
+    ],
+    [
+     "Draw the 2 steps: t to kg, then kg to g. Each step is × 1,000.",
+     {
+      "k": "mach",
+      "in": "1.3 t",
+      "ops": [
+       "× 1,000",
+       "× 1,000"
+      ],
+      "mid": [
+       "? kg"
+      ],
+      "out": "? g"
+     }
+    ],
+    [
+     "Step 1: 1.3 × 1,000. Each digit moves 3 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "t",
+        "1.3"
+       ],
+       [
+        "kg",
+        "1,300"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Step 2: 1,300 × 1,000. The 1 moves 3 places left, from Th to M.",
+     {
+      "k": "pv",
+      "cols": "M HTh TTh Th H T O",
+      "rows": [
+       [
+        "kg",
+        "1,300"
+       ],
+       [
+        "g",
+        "?,???,???"
+       ]
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ]
+      ],
+      "hl": [
+       "M"
+      ]
+     }
+    ],
+    [
+     "So move the 3 too, and fill the empty places with 0. Write the kg and the g.",
+     {
+      "+": 1,
+      "ring": [
+       [
+        0,
+        "H"
+       ]
+      ],
+      "hl": [
+       "HTh"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "exit-1": {
   "goal": "We decide: which is greater, 15 cm or 1.5 m.",
@@ -212,7 +678,148 @@
    "Compare the numbers.",
    "<, =, >."
   ],
-  "answer": "300 m < 1 km, 4,200 g = 4.2 kg and 60 mm > 5 cm."
+  "answer": "300 m < 1 km, 4,200 g = 4.2 kg and 60 mm > 5 cm.",
+  "pic": {
+   "fp": "10tewko",
+   "make": [
+    [
+     "Walk 100 m 10 times to make 1 km. Ring 300 m.",
+     {
+      "k": "grp",
+      "n": 10,
+      "each": 1,
+      "as": "txt",
+      "t": "100 m",
+      "ring": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "Make 4,200 g with bags. Each 1,000 g is 1 kg. 200 g is 0.2 kg.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1,000 g",
+        "1 kg"
+       ],
+       [
+        "1,000 g",
+        "1 kg"
+       ],
+       [
+        "1,000 g",
+        "1 kg"
+       ],
+       [
+        "1,000 g",
+        "1 kg"
+       ],
+       [
+        "200 g",
+        "0.2 kg"
+       ]
+      ]
+     }
+    ],
+    [
+     "Lay a strip of 60 mm on a ruler. Find 5 cm. Where does the strip end?",
+     {
+      "k": "rule",
+      "hi": 8,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       6,
+       "60 mm"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1 km is 1,000 m. Mark 300 m and 1 km.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 1000,
+      "step": 100,
+      "lab": "ends",
+      "u": " m",
+      "pts": [
+       [
+        300,
+        "300 m",
+        "o"
+       ],
+       [
+        1000,
+        "1 km",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "4.2 kg × 1,000: each digit moves 3 places left. Read it in g.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "kg",
+        "4.2"
+       ],
+       [
+        "g",
+        "4,200"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "1 cm is 10 mm, so 5 cm is 50 mm. Mark 50 mm and 60 mm.",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 70,
+      "step": 10,
+      "pts": [
+       [
+        50,
+        "5 cm",
+        "g"
+       ],
+       [
+        60,
+        "60 mm",
+        "o"
+       ]
+      ],
+      "u": ""
+     }
+    ],
+    [
+     "So compare the numbers in each pair. Write the 3 signs.",
+     {
+      "k": "eq",
+      "rows": [
+       "300 m ? 1,000 m",
+       "4,200 g ? 4,200 g",
+       "60 mm ? 50 mm"
+      ]
+     }
+    ]
+   ]
+  }
  },
  "youdo-5": {
   "goal": "We decide: which equal 1.5 m?",
@@ -228,7 +835,166 @@
    "Check each one.",
    "150 cm and 1,500 mm."
   ],
-  "answer": "Circle 150 cm and 1,500 mm (0.15 km = 150 m)."
+  "answer": "Circle 150 cm and 1,500 mm (0.15 km = 150 m).",
+  "pic": {
+   "fp": "1rbbbpp",
+   "make": [
+    [
+     "Lay a meter stick and half of one: 1.5 m.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1.5 m",
+        "parts": [
+         [
+          100,
+          "100 cm",
+          "o"
+         ],
+         [
+          50,
+          "50 cm",
+          "o"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Put a 15 cm strip under it. Do they match?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "1.5 m",
+        "parts": [
+         [
+          100,
+          "100 cm",
+          "o"
+         ],
+         [
+          50,
+          "50 cm",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "15 cm",
+        "parts": [
+         [
+          15,
+          "",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 1 cm on a ruler. It is 10 mm. How many mm are in 100 cm? In 50 cm?",
+     {
+      "k": "rule",
+      "hi": 5,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       1,
+       "10 mm"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "1.5 m is 100 cm and 50 cm. Mark 15 cm and 150 cm. Which one reaches 1.5 m?",
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 160,
+      "step": 10,
+      "lab": [
+       0,
+       50,
+       100
+      ],
+      "pts": [
+       [
+        15,
+        "15 cm",
+        "g"
+       ],
+       [
+        150,
+        "150 cm",
+        "g"
+       ]
+      ],
+      "ring": []
+     }
+    ],
+    [
+     "1 m is 1,000 mm. 1.5 × 1,000: each digit moves 3 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "m",
+        "1.5"
+       ],
+       [
+        "mm",
+        "1,500"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "Look at 0.15 km. 1 km is 1,000 m, so move 3 places left again. Read the meters.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "km",
+        "0.15"
+       ],
+       [
+        "m",
+        "150"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So circle every measure that is equal to 1.5 m.",
+     {
+      "k": "cards",
+      "items": [
+       "150 cm",
+       "15 cm",
+       "1,500 mm",
+       "0.15 km"
+      ],
+      "w": 4
+     }
+    ]
+   ]
+  }
  },
  "youdo-7": {
   "goal": "We decide: who is right, Dana or Amir?",
@@ -244,7 +1010,181 @@
    "Both give 1,050.",
    "Both are right."
   ],
-  "answer": "Both. × 100 then × 10 is the same as × 1,000. 1.05 m = 1,050 mm."
+  "answer": "Both. × 100 then × 10 is the same as × 1,000. 1.05 m = 1,050 mm.",
+  "pic": {
+   "fp": "ut1nvi",
+   "make": [
+    [
+     "Take a meter stick. It is 100 cm. Dana's first step is × 100: m to cm.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "1 m",
+        "n": [
+         10,
+         10,
+         "10 cm",
+         "o"
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Look at 1 cm. It is 10 mm. Dana's second step is × 10: cm to mm.",
+     {
+      "k": "rule",
+      "hi": 5,
+      "unit": "cm",
+      "mm": true,
+      "obj": [
+       0,
+       1,
+       "10 mm"
+      ]
+     }
+    ],
+    [
+     "10 cm is 100 mm. The meter stick is 10 parts of 100 mm. How many mm is that? Amir uses that number.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "1 m, in mm",
+         "n": [
+          10,
+          10,
+          "100",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 × 100 = ? mm"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Draw Dana's way: × 100, then × 10.",
+     {
+      "k": "mach",
+      "in": "1.05",
+      "ops": [
+       "× 100",
+       "× 10"
+      ],
+      "mid": [
+       "?"
+      ],
+      "out": "?"
+     }
+    ],
+    [
+     "× 100: each digit moves 2 places left. 1.05 becomes 105.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "m",
+        "1.05"
+       ],
+       [
+        "cm",
+        "105"
+       ]
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "× 10: each digit moves 1 more place left. That is 3 places in all.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "m",
+        "1.05"
+       ],
+       [
+        "cm",
+        "105"
+       ],
+       [
+        "mm",
+        "?,???"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ]
+     }
+    ],
+    [
+     "Draw Amir's way: × 1,000. Each digit moves 3 places left.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t h",
+      "rows": [
+       [
+        "m",
+        "1.05"
+       ],
+       [
+        "mm",
+        "?,???"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "So find both answers. Are they the same? Circle who is right.",
+     [
+      {
+       "k": "mach",
+       "in": "1.05",
+       "ops": [
+        "× 100",
+        "× 10"
+       ],
+       "mid": [
+        "105"
+       ],
+       "out": "?"
+      },
+      {
+       "k": "mach",
+       "in": "1.05",
+       "ops": [
+        "× 1,000"
+       ],
+       "out": "?"
+      }
+     ]
+    ]
+   ]
+  }
  },
  "pre-2": {
   "goal": "We decide: which is longest: 1 cm, 1 m or 1 mm?",
@@ -288,7 +1228,63 @@
    "Digits move 3 places left.",
    "3.4 × 1,000 = 3,400."
   ],
-  "answer": "3.4 × 1,000 = 3,400."
+  "answer": "3.4 × 1,000 = 3,400.",
+  "pic": {
+   "fp": "7tjsa2",
+   "see": [
+    [
+     "Write 3.4 in the chart: 3 ones and 4 tenths.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       "3.4"
+      ]
+     }
+    ],
+    [
+     "× 1,000 moves each digit 3 places left. Count from the ones: tens, hundreds, thousands.",
+     {
+      "k": "pv",
+      "cols": "Th H T O . t",
+      "rows": [
+       [
+        "",
+        "3.4"
+       ],
+       [
+        "× 1,000",
+        "?,???"
+       ]
+      ],
+      "hl": [
+       "Th"
+      ],
+      "ring": [
+       [
+        0,
+        "O"
+       ]
+      ]
+     }
+    ],
+    [
+     "So move the 4 three places too. Fill the empty places with 0. Circle the number.",
+     {
+      "+": 1,
+      "hl": [
+       "H"
+      ],
+      "ring": [
+       [
+        0,
+        "t"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-3": {
   "goal": "We find: 2,346 + 5,879.",
@@ -323,5 +1319,152 @@
    "The denominator stays 8."
   ],
   "answer": "7 eighths"
+ },
+ "pre-1": {
+  "goal": "We find: 2,500 ÷ 100. Is it 2.5, 25 or 250?",
+  "steps": [
+   "Write 2,500 on a place value chart.",
+   "÷ 100: each digit moves 2 places to the right.",
+   "2 thousands become 2 tens. 5 hundreds become 5 ones.",
+   "So 2,500 ÷ 100 = 25. Circle 25."
+  ],
+  "why": "Each digit is 100 times smaller.",
+  "say": [
+   "Digits move 2 places right.",
+   "2,500 ÷ 100 = 25."
+  ],
+  "answer": "2,500 ÷ 100 = 25.",
+  "pic": {
+   "fp": "1ljwtkm",
+   "see": [
+    [
+     "Write 2,500 in the chart: 2 thousands and 5 hundreds.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       "2,500"
+      ]
+     }
+    ],
+    [
+     "÷ 100 moves each digit 2 places right. The 2 moves from Th to T.",
+     {
+      "k": "pv",
+      "cols": "Th H T O",
+      "rows": [
+       [
+        "",
+        "2,500"
+       ],
+       [
+        "÷ 100",
+        "??"
+       ]
+      ],
+      "hl": [
+       "T"
+      ],
+      "ring": [
+       [
+        0,
+        "Th"
+       ]
+      ]
+     }
+    ],
+    [
+     "So move the 5 two places right too. Circle the number.",
+     {
+      "+": 1,
+      "hl": [
+       "O"
+      ],
+      "ring": [
+       [
+        0,
+        "H"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We decide: the best unit for a bag of rice.",
+  "steps": [
+   "1 g is about 1 paper clip. That is too light.",
+   "1 t is about 1 small car. That is too heavy.",
+   "So a bag of rice is a few kilograms. Circle kg."
+  ],
+  "why": "A good unit gives a small, easy number, like 5 kg.",
+  "say": [
+   "Grams are too small.",
+   "Tons are too big.",
+   "Rice is in kg."
+  ],
+  "answer": "The best unit for a bag of rice is kg.",
+  "pic": {
+   "fp": "srva4h",
+   "see": [
+    [
+     "Think of 1 g, 1 kg and 1 t.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "1 g",
+        "1 paper clip"
+       ],
+       [
+        "1 kg",
+        "1 liter of water"
+       ],
+       [
+        "1 t",
+        "1 small car"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a bag of rice on a balance. A few liters of water match it.",
+     {
+      "k": "bal",
+      "l": [
+       "rice"
+      ],
+      "r": [
+       "1 L",
+       "1 L",
+       "1 L",
+       "1 L",
+       "1 L"
+      ]
+     }
+    ],
+    [
+     "So circle the unit for a few liters of water. A paper clip is too light. A car is too heavy.",
+     {
+      "k": "cards",
+      "items": [
+       [
+        "g",
+        "paper clip"
+       ],
+       [
+        "kg",
+        "liter of water"
+       ],
+       [
+        "t",
+        "small car"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  }
 }

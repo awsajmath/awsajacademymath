@@ -257,5 +257,67 @@
    "10 and 2 more is 12."
   ],
   "answer": "Rami's number is 12."
+ },
+ "exit-1": {
+  "goal": "We find: fifteen and eighteen in numerals.",
+  "steps": [
+   "Teen means 1 ten.",
+   "Fifteen is 1 ten and 5 ones: 15.",
+   "Eighteen is 1 ten and 8 ones.",
+   "So fifteen = 15 and eighteen = 18."
+  ],
+  "why": "The 1 shows 1 ten. The next digit shows the ones.",
+  "say": [
+   "Fifteen: 1 ten, 5 ones.",
+   "Eighteen: 1 ten, 8 ones."
+  ],
+  "answer": "fifteen = 15 and eighteen = 18."
+ },
+ "pre-2": {
+  "goal": "We find: seven in numerals.",
+  "steps": [
+   "Read the word: seven.",
+   "Count: 1, 2, 3, 4, 5, 6, 7.",
+   "So seven = 7."
+  ],
+  "why": "The word seven names the number 7.",
+  "say": [
+   "1, 2, 3, 4, 5, 6, 7.",
+   "Seven is 7."
+  ],
+  "answer": "seven = 7."
+ },
+ "youdo-6": {
+  "goal": "We find: all the ways to show 14.",
+  "steps": [
+   "1 ten and 4 ones is 14. Yes.",
+   "fourteen is 14. Yes.",
+   "41 is 4 tens and 1 one. No.",
+   "10 + 4 = 14. Yes.",
+   "So circle 1 ten and 4 ones, fourteen, and 10 + 4."
+  ],
+  "why": "14 has 1 ten and 4 ones. 41 has 4 tens and 1 one.",
+  "say": [
+   "14 is 1 ten, 4 ones.",
+   "41 is 4 tens, 1 one.",
+   "10 + 4 = 14."
+  ],
+  "answer": "The ways to show 14 are 1 ten and 4 ones, fourteen, and 10 + 4."
+ },
+ "youdo-9": {
+  "goal": "We find: 10 + 5 + 3 = ?",
+  "steps": [
+   "Step 1: 10 + 5 = 15.",
+   "Step 2: 15 + 3.",
+   "Count on from 15: 16, 17, 18.",
+   "So Fatima has 18 riyals."
+  ],
+  "why": "Fatima gets more money 2 times, and the total grows 2 times.",
+  "say": [
+   "10 + 5 = 15.",
+   "15 + 3 = 18.",
+   "18 riyals."
+  ],
+  "answer": "Fatima has 18 riyals now."
  }
 }

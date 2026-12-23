@@ -27,13 +27,13 @@
    "sources": [
     "Warm-up 1",
     "Check 5",
+    "Check 6",
     "Check 7",
-    "I Do (slide 8)",
     "I Do (slide 9)",
     "I Do (slide 10)",
-    "We Do (slide 11)",
     "We Do (slide 12)",
-    "... 16 more"
+    "We Do (slide 13)",
+    "... 14 more"
    ]
   },
   {
@@ -54,9 +54,7 @@
     "I Do (slide 8)",
     "We Do (slide 11)",
     "You Do (slide 16)",
-    "3 · ★",
-    "You Do (slide 23)",
-    "... 1 more"
+    "3 · ★"
    ]
   },
   {
@@ -137,7 +135,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Stand on 8 on a floor number track.",
+   "example": "Put a counter on 8 on a desk number track.",
    "sources": [
     "Check 6",
     "Support line (Student sheet note)"

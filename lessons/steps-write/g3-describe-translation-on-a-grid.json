@@ -287,5 +287,21 @@
   ],
   "answer": "4 squares left and 3 squares down",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the minutes from 3:15 to 4:00.",
+  "steps": [
+   "3:15 to 3:30 is 15 minutes.",
+   "3:30 to 3:45 is 15 minutes. 3:45 to 4:00 is 15 minutes.",
+   "15 + 15 + 15 = 45.",
+   "So 3:15 to 4:00 is 45 minutes."
+  ],
+  "why": "15 + 45 = 60, and 60 minutes is 1 hour.",
+  "say": [
+   "Count on in 15s.",
+   "15, 30, 45.",
+   "45 minutes."
+  ],
+  "answer": "From 3:15 to 4:00 is 45 minutes."
  }
 }

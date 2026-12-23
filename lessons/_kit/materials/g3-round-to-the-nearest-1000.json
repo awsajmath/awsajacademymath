@@ -4,15 +4,54 @@
  "grade": "G3",
  "class_size": 10,
  "manipulatives": [
+  "pv_counters",
+  "counters",
   "number_line",
   "pv_chart",
   "digit_cards",
-  "coins_notes",
-  "stickers",
-  "counters",
-  "cubes"
+  "cubes",
+  "coins_notes"
  ],
  "materials": [
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 2,904 with place value counters.",
+   "sources": [
+    "Exit 2",
+    "You Do (slide 23)"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "10 counters per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put a counter on 3,000 on your desk number line, in thousands.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 14 more"
+   ]
+  },
   {
    "id": "number_line",
    "item": "Number line",
@@ -23,9 +62,17 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Number lines in steps of 100, a counting stick, a Th | H | T | O chart and counters.",
+   "example": "Put a counter on 3,000 on your desk number line, in thousands.",
    "sources": [
-    "Support line (Student sheet note)"
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "... 14 more"
    ]
   },
   {
@@ -38,10 +85,8 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 2,904 on a place value chart.",
+   "example": "Number lines in steps of 100, a counting stick, a Th | H | T | O chart and counters.",
    "sources": [
-    "Exit 2",
-    "You Do (slide 23)",
     "Support line (Student sheet note)"
    ]
   },
@@ -55,72 +100,10 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "3,?48 must be 3,500 or more to round to 4,000. Try each digit card.",
+   "example": "Try each digit card in the ? place.",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★"
-   ]
-  },
-  {
-   "id": "coins_notes",
-   "item": "Coins and notes (play money)",
-   "amount": "5 coins and notes per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Put 2 play QR 1 notes on the table.",
-   "sources": [
-    "Warm-up 2",
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 13)",
-    "We Do (slide 14)",
-    "... 7 more"
-   ]
-  },
-  {
-   "id": "stickers",
-   "item": "Stickers or sticky notes",
-   "amount": "5 stickers per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "real",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Make a floor line from 2,000 to 3,000. Put a sticky note at the halfway, 2,500.",
-   "sources": [
-    "I Do (slide 8)",
-    "I Do (slide 9)",
-    "I Do (slide 10)",
-    "We Do (slide 11)",
-    "We Do (slide 12)",
-    "We Do (slide 14)",
-    "You Do (slide 15)",
-    "1 · ★",
-    "... 3 more"
-   ]
-  },
-  {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "5 counters per student (55 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "warm-up or check only",
-   "example": "Make 8 rows of 5 counters.",
-   "sources": [
-    "Warm-up 1",
-    "Support line (Student sheet note)"
    ]
   },
   {
@@ -133,9 +116,25 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Make a 2 by 3 array of cubes: 6.",
+   "example": "Make 8 cube sticks of 5 cubes.",
    "sources": [
+    "Warm-up 1",
     "Warm-up 4"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Exchange each bill for 100 dh in coins.",
+   "sources": [
+    "Warm-up 2"
    ]
   }
  ],

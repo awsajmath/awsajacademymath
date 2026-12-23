@@ -636,12 +636,13 @@
         "4.NBT.B.5"
        ],
        "prompt": "Multiply. 24 × 12",
-       "form_prompt": "Multiply. 24 × 12",
+       "form_prompt": "Multiply. 24 × 12 = ___",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "48 + 240 = 288",
+       "answer": "288",
        "accept": [
+        "288",
         "48 + 240 = 288"
        ],
        "paper_answer": "48 + 240 = 288",
@@ -1229,14 +1230,20 @@
         "4.OA.B.4"
        ],
        "prompt": "Is 7 a factor of 56? Explain.",
-       "form_prompt": "Is 7 a factor of 56? Explain. Yes No (a) ___ × (b) ___ = 56 Type the answers in order, with a ; between them.",
+       "form_prompt": "Is 7 a factor of 56? Yes or No? (a) ___ Explain. (b) ___ × (c) ___ = 56 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7; 8",
+       "answer": "Yes; 7; 8",
        "accept": [
-        "7; 8",
-        "7, 8"
+        "Yes; 7; 8",
+        "Yes, 7, 8",
+        "yes; 7; 8",
+        "yes, 7, 8",
+        "Yes; 8; 7",
+        "Yes, 8, 7",
+        "yes; 8; 7",
+        "yes, 8, 7"
        ],
        "paper_answer": "Yes: 7 × 8 = 56",
        "answer_full": "Yes: 7 × 8 = 56",
@@ -1287,9 +1294,12 @@
         "3",
         "35"
        ],
-       "answer": "1, 5, 7 and 35",
+       "answer": "5; 1; 7; 35",
        "accept": [
-        "1, 5, 7 and 35"
+        "5",
+        "1",
+        "7",
+        "35"
        ],
        "paper_answer": "1, 5, 7 and 35",
        "answer_full": "1, 5, 7 and 35",
@@ -1317,7 +1327,8 @@
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
-       }
+       },
+       "multi": true
       },
       {
        "id": "quiz-path-multiplication-division-operations-g4-w04-3",
@@ -1328,12 +1339,19 @@
         "4.OA.B.4"
        ],
        "prompt": "Find all the factors of 50.",
-       "form_prompt": "Find all the factors of 50.",
+       "form_prompt": "Find all the factors of 50. Type them from smallest to greatest, with a ; between them.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1 × 50, 2 × 25, 5 × 10",
+       "answer": "1; 2; 5; 10; 25; 50",
        "accept": [
+        "1; 2; 5; 10; 25; 50",
+        "1, 2, 5, 10, 25, 50",
+        "50; 25; 10; 5; 2; 1",
+        "50, 25, 10, 5, 2, 1",
+        "1; 50; 2; 25; 5; 10",
+        "1, 50, 2, 25, 5, 10",
+        "1 × 50; 2 × 25; 5 × 10",
         "1 × 50, 2 × 25, 5 × 10"
        ],
        "paper_answer": "1 × 50, 2 × 25, 5 × 10",
@@ -1421,14 +1439,16 @@
         "4.OA.B.4"
        ],
        "prompt": "Write the factors of 25. Is 25 prime?",
-       "form_prompt": "Write the factors of 25. Is 25 prime? Factors: (a) ___ (b) ___ (c) ___ Yes No Type the answers in order, with a ; between them.",
+       "form_prompt": "Write the factors of 25. Is 25 prime? Factors, smallest first: (a) ___ (b) ___ (c) ___ Prime, Yes or No? (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 5; 25",
+       "answer": "1; 5; 25; No",
        "accept": [
-        "1; 5; 25",
-        "1, 5, 25"
+        "1; 5; 25; No",
+        "1; 5; 25; no",
+        "1, 5, 25, No",
+        "1, 5, 25, no"
        ],
        "paper_answer": "No",
        "answer_full": "No. 1, 5, 25: three factors.",
@@ -1437,7 +1457,7 @@
        "read_aloud": "Write the factors of 25. Is 25 prime?",
        "model_boxes": false,
        "answer_line": "Factors: ___ ___ ___ Yes No",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -1615,7 +1635,9 @@
        "answer": "3; 7; 21",
        "accept": [
         "3; 7; 21",
-        "3, 7, 21"
+        "3, 7, 21",
+        "7; 3; 21",
+        "7, 3, 21"
        ],
        "paper_answer": "21 stickers",
        "answer_full": "Mia: shade 1 box (7). Leo: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers.",
@@ -1661,9 +1683,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "d = 4 × 9 = 36 pounds",
+       "answer": "4; 9; 36",
        "accept": [
-        "d = 4 × 9 = 36 pounds"
+        "4; 9; 36",
+        "4, 9, 36",
+        "9; 4; 36",
+        "9, 4, 36"
        ],
        "paper_answer": "d = 4 × 9 = 36 pounds",
        "answer_full": "d = 4 × 9 = 36 pounds.",
@@ -1752,10 +1777,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "42; 6; 42",
+       "answer": "42; 6; 7",
        "accept": [
-        "42; 6; 42",
-        "42, 6, 42"
+        "42; 6; 7",
+        "42, 6, 7"
        ],
        "paper_answer": "42 = n × 6. n = 42 ÷ 6 = 7",
        "answer_full": "42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many.",
@@ -1852,10 +1877,12 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6,100 − 61 = 6,039",
+       "answer": "6,100; 6,100; 61; 6,039",
        "accept": [
-        "6,100 − 61 = 6,039",
-        "6100 − 61 = 6039"
+        "6,100; 6,100; 61; 6,039",
+        "6100; 6100; 61; 6039",
+        "6,100, 6,100, 61, 6,039",
+        "6100, 6100, 61, 6039"
        ],
        "paper_answer": "6,100 − 61 = 6,039",
        "answer_full": "6,100 − 61 = 6,039",
@@ -1899,13 +1926,26 @@
         "4.OA.A.3"
        ],
        "prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed?",
-       "form_prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? 243 ÷ 5 = (a) ___ Answer: (b) ___ packs Type the answers in order, with a ; between them.",
+       "form_prompt": "The school needs 243 notebooks. A pack has 5 notebooks. How many packs are needed? Type the remainder with r, like 5 r 1. 243 ÷ 5 = (a) ___ Answer: (b) ___ packs Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "243 ÷ 5 = 48 r 3, so 49 packs",
+       "answer": "48 r 3; 49",
        "accept": [
-        "243 ÷ 5 = 48 r 3, so 49 packs"
+        "48 r 3; 49",
+        "48 r3; 49",
+        "48r3; 49",
+        "48 R 3; 49",
+        "48 R3; 49",
+        "48R3; 49",
+        "48 remainder 3; 49",
+        "48 r 3, 49",
+        "48 r3, 49",
+        "48r3, 49",
+        "48 R 3, 49",
+        "48 R3, 49",
+        "48R3, 49",
+        "48 remainder 3, 49"
        ],
        "paper_answer": "243 ÷ 5 = 48 r 3, so 49 packs",
        "answer_full": "243 ÷ 5 = 48 r 3, so 49 packs",
@@ -1945,13 +1985,26 @@
         "4.OA.A.3"
        ],
        "prompt": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table?",
-       "form_prompt": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table? 259 ÷ 8 = (a) ___ Tables: (b) ___ Empty seats: (c) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table? Type the remainder with r, like 5 r 1. 259 ÷ 8 = (a) ___ Tables: (b) ___ Empty seats: (c) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "259 ÷ 8 = 32 r 3, so 33 tables",
+       "answer": "32 r 3; 33; 5",
        "accept": [
-        "259 ÷ 8 = 32 r 3, so 33 tables"
+        "32 r 3; 33; 5",
+        "32 r3; 33; 5",
+        "32r3; 33; 5",
+        "32 R 3; 33; 5",
+        "32 R3; 33; 5",
+        "32R3; 33; 5",
+        "32 remainder 3; 33; 5",
+        "32 r 3, 33, 5",
+        "32 r3, 33, 5",
+        "32r3, 33, 5",
+        "32 R 3, 33, 5",
+        "32 R3, 33, 5",
+        "32R3, 33, 5",
+        "32 remainder 3, 33, 5"
        ],
        "paper_answer": "259 ÷ 8 = 32 r 3, so 33 tables",
        "answer_full": "259 ÷ 8 = 32 r 3, so 33 tables. 8 − 3 = 5 empty seats.",
@@ -1960,7 +2013,7 @@
        "read_aloud": "259 people. Each table seats 8 people. How many tables are needed? How many empty seats are on the last table? What is 259 divided by 8?",
        "model_boxes": false,
        "answer_line": "259 ÷ 8 = ___ Tables: ___ Empty seats: ___",
-       "scoring": "teacher",
+       "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,

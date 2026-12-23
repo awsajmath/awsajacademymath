@@ -8,11 +8,12 @@
   "plates",
   "balance",
   "containers",
-  "objects",
   "counters",
   "base10_rods",
   "base10_units",
-  "ten_frames"
+  "ten_frames",
+  "coins_notes",
+  "objects"
  ],
  "materials": [
   {
@@ -27,7 +28,6 @@
    "used_in": "lesson",
    "example": "Build a tower of 7 cubes for the bag and 4 cubes for the book.",
    "sources": [
-    "Warm-up 3",
     "Check 5",
     "I Do (slide 9)",
     "I Do (slide 10)",
@@ -35,7 +35,8 @@
     "We Do (slide 13)",
     "We Do (slide 14)",
     "You Do (slide 16)",
-    "... 7 more"
+    "You Do (slide 17)",
+    "... 6 more"
    ]
   },
   {
@@ -97,21 +98,6 @@
    ]
   },
   {
-   "id": "objects",
-   "item": "Small toys or objects to count and sort",
-   "amount": "10 objects per student (110 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 10,
-   "class_total": 110,
-   "type": "real",
-   "print_instead": "card counters",
-   "used_in": "lesson",
-   "example": "A real balance scale, cubes, classroom objects (a book, a cup, an apple).",
-   "sources": [
-    "Support line (Student sheet note)"
-   ]
-  },
-  {
    "id": "counters",
    "item": "Two-color counters",
    "amount": "5 counters per student (55 for the class with the teacher set)",
@@ -121,7 +107,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Put 5 counters and 3 more on a ten frame.",
+   "example": "Put 5 counters on a ten frame.",
    "sources": [
     "Warm-up 1",
     "Check 6"
@@ -173,6 +159,37 @@
    "sources": [
     "Warm-up 1",
     "Check 6"
+   ]
+  },
+  {
+   "id": "coins_notes",
+   "item": "Coins and notes (play money)",
+   "amount": "10 coins and notes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Put out 6 coins of 5 dh: 30.",
+   "sources": [
+    "Warm-up 3"
+   ]
+  },
+  {
+   "id": "objects",
+   "item": "Small toys or objects to count and sort",
+   "amount": "10 objects per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "real",
+   "print_instead": "card counters",
+   "used_in": "warm-up or check only",
+   "example": "Lift a toy teddy.",
+   "sources": [
+    "Check 7",
+    "Support line (Student sheet note)"
    ]
   }
  ],

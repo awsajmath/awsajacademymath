@@ -126,13 +126,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 8 cookies between 2 teddies. Draw them.",
-       "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them. How many cookies does each teddy get? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "4 on each plate",
+       "answer": "4",
        "accept": [
-        "4 on each plate"
+        "4",
+        "four",
+        "4 cookies",
+        "4 on each plate",
+        "4 cookies on each plate",
+        "4 each"
        ],
        "paper_answer": "4 on each plate",
        "answer_full": "4 on each plate (8 in all)",
@@ -174,13 +179,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share 4 cookies between 2 plates. Draw them.",
-       "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them. How many cookies are on each plate? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 cookies on each plate",
+       "answer": "2",
        "accept": [
-        "2 cookies on each plate"
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 each"
        ],
        "paper_answer": "2 cookies on each plate",
        "answer_full": "2 cookies on each plate",
@@ -318,13 +328,18 @@
         "K.CC.B.5"
        ],
        "prompt": "Share the 4 cookies. Draw them on the plates.",
-       "form_prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form_prompt": "Share the 4 cookies. Draw them on the plates. How many on each plate? Type the number.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "2 cookies on each plate",
+       "answer": "2",
        "accept": [
-        "2 cookies on each plate"
+        "2",
+        "two",
+        "2 cookies",
+        "2 on each plate",
+        "2 cookies on each plate",
+        "2 and 2"
        ],
        "paper_answer": "2 cookies on each plate",
        "answer_full": "2 cookies on each plate",

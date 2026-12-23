@@ -4,10 +4,9 @@
   "steps": [
    "Add in pairs. Start with 8 + 5.",
    "8 needs 2 to make 10. 5 is 2 and 3.",
-   "10 + 3 = 13, so 8 + 5 = 13.",
+   "10 + 3 = 13. One pair makes 13.",
    "The other 8 + 5 is 13 too.",
-   "13 + 13 = 26.",
-   "So 8 + 5 + 8 + 5 = 26."
+   "So 8 + 5 + 8 + 5 = 13 + 13 = 26."
   ],
   "why": "Each pair 8 + 5 makes 13, and 13 + 13 = 26.",
   "say": [
@@ -318,5 +317,52 @@
    "468 + 357 = 825."
   ],
   "answer": "468 + 357 = 825."
+ },
+ "warm-3": {
+  "goal": "We find: 100 more than 562.",
+  "steps": [
+   "100 more changes the hundreds digit.",
+   "5 hundreds and 1 more is 6 hundreds.",
+   "The other digits stay the same.",
+   "So 100 more than 562 is 662."
+  ],
+  "why": "100 is 1 hundred.",
+  "say": [
+   "100 more: 562 + 100.",
+   "100 more than 562 is 662."
+  ],
+  "answer": "100 more than 562 is 662."
+ },
+ "pre-1": {
+  "goal": "We find: what is perimeter?",
+  "steps": [
+   "Start at one corner of a shape.",
+   "Go along every side, back to the start.",
+   "The length of that path is the perimeter.",
+   "So perimeter is the distance around."
+  ],
+  "why": "We measure the edge of the shape, not the space inside it.",
+  "say": [
+   "Trace the edge.",
+   "Go all the way around.",
+   "Perimeter is the distance around."
+  ],
+  "answer": "Perimeter is the distance around a shape."
+ },
+ "wedo-3": {
+  "goal": "We find: is perimeter the number of squares inside a shape?",
+  "steps": [
+   "Perimeter is the distance around a shape.",
+   "The squares inside tell the area.",
+   "The sentence tells about the squares inside. That is area.",
+   "So it is False. Perimeter is the distance around."
+  ],
+  "why": "Perimeter goes around. Area is inside.",
+  "say": [
+   "Perimeter is around.",
+   "Area is inside.",
+   "The sentence is False."
+  ],
+  "answer": "False. Perimeter is the distance around."
  }
 }

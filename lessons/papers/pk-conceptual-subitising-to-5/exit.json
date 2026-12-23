@@ -31,8 +31,8 @@
     "url": "lessons/pk-conceptual-subitising-to-5/",
     "problem": "Exit 1"
    },
-   "answer": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
-   "answer_full": "“I see 1 and 4. There are 5 in all.” Moved: still 5.",
+   "answer": "“I see 1 and 4. There are 5 in all.”",
+   "answer_full": "“I see 1 and 4. There are 5 in all.”",
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 208\" width=\"208\" height=\"208\"><circle cx=\"104.0\" cy=\"104.0\" r=\"100.0\" fill=\"#fffffe\" stroke=\"#222\" stroke-width=\"2.6\"/><circle cx=\"104.0\" cy=\"104.0\" r=\"84.0\" fill=\"none\" stroke=\"#c9ccd1\" stroke-width=\"2\"/><circle cx=\"68.0\" cy=\"68.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"140.0\" cy=\"68.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"104.0\" cy=\"104.0\" r=\"13.0\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"68.0\" cy=\"140.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"140.0\" cy=\"140.0\" r=\"13.0\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
    "teacher": {
     "introduce": "Show what you see.",

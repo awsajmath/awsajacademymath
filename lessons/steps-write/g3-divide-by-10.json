@@ -220,20 +220,20 @@
   "answer": "270 ÷ 10 = 27 and 720 ÷ 10 = 72."
  },
  "youdo-7": {
-  "goal": "We find: 360 ÷ 10.",
+  "goal": "We find: 360 ÷ 10, then ÷ 3.",
   "steps": [
-   "Write 360 in a place value chart: 3 hundreds and 6 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 hundreds become 3 tens. 6 tens become 6 ones.",
-   "So 360 ÷ 10 = 36."
+   "÷ 10: every digit moves 1 place right.",
+   "3 hundreds become 3 tens. 6 tens become 6 ones. 360 ÷ 10 = 36.",
+   "36 is 30 and 6. 30 ÷ 3 = 10. 6 ÷ 3 = 2.",
+   "10 + 2 = 12.",
+   "So 360 ÷ 10 = 36, and 36 ÷ 3 = 12."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 36 × 10 = 360.",
+  "why": "Check: 12 × 3 = 36, and 36 × 10 = 360.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "360 ÷ 10 = 36."
+   "360 ÷ 10 = 36.",
+   "36 ÷ 3 = 12."
   ],
-  "answer": "360 ÷ 10 = 36."
+  "answer": "360 ÷ 10 = 36. 36 ÷ 3 = 12."
  },
  "youdo-6": {
   "goal": "We find: how many 10 dh coins Aisha has.",

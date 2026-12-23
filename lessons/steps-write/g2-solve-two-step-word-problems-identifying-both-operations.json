@@ -226,5 +226,66 @@
    "They have 83 beads."
   ],
   "answer": "+, +. 34 + 15 = 49. 34 + 49 = 83."
+ },
+ "warm-1": {
+  "goal": "We find: 10 more than 46.",
+  "steps": [
+   "10 more changes the tens digit.",
+   "4 tens and 1 more is 5 tens.",
+   "The other digits stay the same.",
+   "So 10 more than 46 is 56."
+  ],
+  "why": "10 is 1 ten.",
+  "say": [
+   "10 more: 46 + 10.",
+   "10 more than 46 is 56."
+  ],
+  "answer": "10 more than 46 is 56."
+ },
+ "pre-2": {
+  "goal": "We find: 70 − ? = 40",
+  "steps": [
+   "We take away the gap between 40 and 70.",
+   "40 is 4 tens. 70 is 7 tens.",
+   "4 + 3 = 7. We need 3 tens.",
+   "So 70 − 30 = 40."
+  ],
+  "why": "30 is the gap from 40 up to 70.",
+  "say": [
+   "The missing number is 30.",
+   "70 − 30 = 40."
+  ],
+  "answer": "70 − 30 = 40."
+ },
+ "pre-1": {
+  "goal": "We decide: add or subtract to find how many are left?",
+  "steps": [
+   "We know the whole. Some went away.",
+   "The ? is the part that is left.",
+   "Take the gone part from the whole.",
+   "So we subtract."
+  ],
+  "why": "The ? is a part, and we take away to find it.",
+  "say": [
+   "Some went away.",
+   "The ? is a part.",
+   "We subtract."
+  ],
+  "answer": "We subtract to find how many are left."
+ },
+ "youdo-1": {
+  "goal": "We decide: which operation is step 1 and which is step 2?",
+  "steps": [
+   "Step 1: 20 more hats come. Put together: 30 + 20 = 50.",
+   "Step 2: 15 hats are sold. Take away: 50 − 15 = 35.",
+   "So circle + then −."
+  ],
+  "why": "Hats come in, then hats go out.",
+  "say": [
+   "Hats come: add.",
+   "Hats go: subtract.",
+   "Add, then subtract."
+  ],
+  "answer": "The operations are + then −."
  }
 }

@@ -1,4 +1,18 @@
-# Site size, option 3: compress the Guide notes in lesson pages (planned, not built)
+# Site size, option 3: the live copy of each lesson page is packed (built 22 Dec, waits for Tim's switch)
+
+**How it works now**
+- The repo's lesson pages stay plain JSON, so every builder and patch script works as before. Nothing has to be redone when lessons change: the packing runs on every push to main.
+- `lessons/_kit/compress_lessons.py` packs the `window.LESSON` data in a staged copy; `python3 lessons/_kit/publish.py --stage DIR --compress` makes that copy.
+- `.github/workflows/pages.yml` does this on every push to main and sends the copy to GitHub Pages. It deploys only when Settings > Pages > Source is "GitHub Actions"; until then it only builds.
+- The reader is in the databundles block (`lessons/player/databundles.js` and its 3 copies): `__awz` for the page itself, `window.awsajLessonOf(html)` for code that reads another lesson's page. Use that, not a pattern of your own.
+- Cloudflare still gets the plain pages (it has no total limit), so the backup does not depend on the packing.
+- Test: `lessons/_kit/handoff/team/tests/packed_lessons_test.js PLAIN PACKED`.
+
+**To switch it on:** merge, wait for the normal deploy, then Settings > Pages > Build and deployment > Source: **GitHub Actions**, then Actions > "Publish GitHub Pages" > Run workflow. Until that run ends, the site stays as it was. Then set `PAGES_PACKED = True` in publish.py so `--check` counts the packed size.
+
+**To go back:** set Source to "Deploy from a branch", main, / (root).
+
+The original plan (14 Dec) follows.
 
 Tim, 14 Dec: do this "later, when the site passes 900 MB". `python3 lessons/_kit/publish.py --check` warns at 900 MB.
 GitHub Pages is the live site (1 GB limit); Cloudflare is the backup.

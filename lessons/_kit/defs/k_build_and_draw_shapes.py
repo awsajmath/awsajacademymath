@@ -74,9 +74,9 @@ L = dict(
         dict(stars=2, prompt="Draw over the dashed lines. Count the sides.", svg=dotgrid(6, 5, 38, dashed=[BOXT]), work=fr("{S} sides"), a="a rectangle · 4 sides"),
         dict(stars=2, prompt="Count the sides.", svg=sticks(PENT, 130), work=fr("{S} sides"), a="5 sticks (a pentagon)"),
         dict(stars=2, prompt="Draw a triangle. Use the dots.", svg=dotgrid(5, 4, 40), a="any triangle: 3 straight sides, 3 corners"),
-        dict(stars=3, prompt="Circle True or False. Joud says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("{S} sticks"),
+        dict(stars=3, prompt="Circle True or False. Joud says: “I can build a square with 3 sticks.”", svg=kit(3, 4), work=TF + fr("A square needs") + fr("{S} sticks."),
              a="False. A square needs 4 sticks."),
-        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 1 dot"),
+        dict(stars=3, prompt="Draw a shape with 4 sides. It is not a square.", svg=dotgrid(6, 4, 38), a="for example a rectangle 3 dots by 2 dots"),
     ],
     exit=[
         dict(wide=True, prompt="1. Count the sides. 2. Circle the shape.", svg=sticks(SQ, 120), work=fr("{S} sides") + choices(["triangle", "square"]), a="4 sticks · square"),

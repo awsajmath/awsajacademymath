@@ -92,5 +92,121 @@
    "45° is acute."
   ],
   "answer": "45° is acute."
+ },
+ "warm-3": {
+  "goal": "We find: 15:40 as a 12-hour time.",
+  "steps": [
+   "15 is more than 12. It is after noon: p.m.",
+   "Take 12 away from 15 to find the hour.",
+   "The minutes stay the same: 40.",
+   "So 15 − 12 = 3. 15:40 = 3:40 p.m."
+  ],
+  "why": "The 24-hour clock keeps counting after 12. 13 is 1 p.m., 14 is 2 p.m.",
+  "say": [
+   "After 12:00 is p.m.",
+   "Take away 12.",
+   "The minutes stay the same."
+  ],
+  "answer": "15:40 is 3:40 p.m.",
+  "pic": {
+   "fp": "l69yxs",
+   "see": [
+    [
+     "Draw the time after noon. 12:00 is noon. After noon is p.m.",
+     {
+      "k": "dline",
+      "top": [
+       "24-hour",
+       "12:00",
+       "13:00",
+       "14:00",
+       "15:00",
+       "15:40"
+      ],
+      "bot": [
+       "12-hour",
+       "noon",
+       "",
+       "",
+       "",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       120,
+       180,
+       220
+      ]
+     }
+    ],
+    [
+     "Count on from noon: 13:00 is 1 p.m. 14:00 is 2 p.m.",
+     {
+      "k": "dline",
+      "top": [
+       "24-hour",
+       "12:00",
+       "13:00",
+       "14:00",
+       "15:00",
+       "15:40"
+      ],
+      "bot": [
+       "12-hour",
+       "noon",
+       "1 p.m.",
+       "2 p.m.",
+       "",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       120,
+       180,
+       220
+      ]
+     }
+    ],
+    [
+     "So count 1 more hour. Keep the 40 minutes. Write the time.",
+     [
+      {
+       "k": "dline",
+       "top": [
+        "24-hour",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "15:40"
+       ],
+       "bot": [
+        "12-hour",
+        "noon",
+        "1 p.m.",
+        "2 p.m.",
+        "?",
+        "?"
+       ],
+       "at": [
+        0,
+        60,
+        120,
+        180,
+        220
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15:40 = ? p.m."
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

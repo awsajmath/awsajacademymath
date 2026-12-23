@@ -86,15 +86,16 @@
   "goal": "We find: how many points Ali got.",
   "steps": [
    "Find the Ali bar. The scale goes up in 10s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 40 and 50.",
-   "Halfway is 5 more than 40: 40 + 5 = 45.",
-   "So Ali got 45 points."
+   "Halfway is 5 more than 40.",
+   "So 40 + 5 = 45. Ali got 45 points."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 10 is 5.",
+  "why": "Halfway between 2 numbers is half a step, and half of 10 is 5.",
   "say": [
    "The scale goes up in 10s.",
-   "Halfway between 40 and 50",
-   "is 45."
+   "It is halfway between 40 and 50.",
+   "40 + 5 = 45."
   ],
   "answer": "Ali got 45 points.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
@@ -103,15 +104,17 @@
   "goal": "We find: how many more points Saad got than Talal.",
   "steps": [
    "Find the Saad bar and the Talal bar. The scale goes up in 10s.",
-   "Saad is 70 and Talal is 40.",
-   "How many more: subtract. 70 − 40 = 30.",
-   "So Saad got 30 more points than Talal."
+   "Look across from the top of each bar: Saad is 70 and Talal is 40.",
+   "The Saad bar is taller. Find the extra part.",
+   "Write the bigger number first: 70 − 40.",
+   "So 70 − 40 = 30. Saad got 30 more points than Talal."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Saad 70, Talal 40.",
-   "70 − 40 = 30 more."
+   "Saad is 70.",
+   "Talal is 40.",
+   "70 − 40 = 30.",
+   "Saad got 30 more points."
   ],
   "answer": "70 − 40 = 30 more points.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -119,15 +122,16 @@
  "ido-0": {
   "goal": "We find: how many children chose apple.",
   "steps": [
-   "Find the apple bar. The scale goes up in 1s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 8.",
+   "Find the apple bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 8 children chose apple."
   ],
   "why": "The top of the bar lines up with its number on the scale.",
   "say": [
+   "The scale goes up in 1s.",
    "I read across from the top.",
-   "The apple bar reaches 8."
+   "8 children chose apple."
   ],
   "answer": "8 children chose apple.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -136,15 +140,17 @@
   "goal": "We find: how many more children chose apple than grapes.",
   "steps": [
    "Find the apple bar and the grapes bar. The scale goes up in 1s.",
-   "Apple is 8 and grapes is 4.",
-   "Write the bigger number first: 8 − 4 = 4.",
-   "So 4 more children chose apple than grapes."
+   "Look across from the top of each bar: apple is 8 and grapes is 4.",
+   "The apple bar is taller. Find the extra part.",
+   "Write the bigger number first: 8 − 4.",
+   "So 8 − 4 = 4. 4 more children chose apple than grapes."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Apple 8, grapes 4.",
-   "8 − 4 = 4 more."
+   "Apple is 8.",
+   "Grapes is 4.",
+   "8 − 4 = 4.",
+   "4 more chose apple."
   ],
   "answer": "8 − 4 = 4 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -153,15 +159,17 @@
   "goal": "We find: how many more children came on Wednesday than Tuesday.",
   "steps": [
    "Find the Wed bar and the Tue bar. The scale goes up in 10s.",
-   "Wednesday is 50 and Tuesday is 30.",
-   "Write the bigger number first: 50 − 30 = 20.",
-   "So 20 more children came on Wednesday."
+   "Look across from the top of each bar: Wed is 50 and Tue is 30.",
+   "The Wed bar is taller. Find the extra part.",
+   "Write the bigger number first: 50 − 30.",
+   "So 50 − 30 = 20. 20 more children came on Wednesday than Tuesday."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Wednesday 50, Tuesday 30.",
-   "50 − 30 = 20 more."
+   "Wed is 50.",
+   "Tue is 30.",
+   "50 − 30 = 20.",
+   "20 more came on Wednesday."
   ],
   "answer": "50 − 30 = 20 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -172,14 +180,14 @@
    "Find the running bar. The scale goes up in 2s.",
    "Look down from the end of the bar to the scale.",
    "The end is halfway between 6 and 8.",
-   "Halfway is 1 more than 6: 6 + 1 = 7.",
-   "So 7 children chose running."
+   "Halfway is 1 more than 6.",
+   "So 6 + 1 = 7. 7 children chose running."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 6 and 8",
-   "is 7."
+   "It is halfway between 6 and 8.",
+   "6 + 1 = 7."
   ],
   "answer": "7 children chose running (halfway between 6 and 8).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -187,16 +195,16 @@
  "youdo-0": {
   "goal": "We find: how many children have a dog.",
   "steps": [
-   "Find the dog bar. The scale goes up in 1s.",
-   "Read across from the top of the bar to the scale.",
-   "The top is right on 7.",
+   "Find the dog bar.",
+   "The scale goes up in 1s.",
+   "Look across from the top of the bar to the scale. Read the number.",
    "So 7 children have a dog."
   ],
   "why": "The top of the bar lines up with its number on the scale.",
   "say": [
-   "I go to the top.",
-   "I look across.",
-   "The dog bar reaches 7."
+   "The scale goes up in 1s.",
+   "I read across from the top.",
+   "7 children have a dog."
   ],
   "answer": "7 children have a dog.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -205,15 +213,17 @@
   "goal": "We find: how many more children have a cat than a fish.",
   "steps": [
    "Find the cat bar and the fish bar. The scale goes up in 1s.",
-   "Cat is 5 and fish is 3.",
-   "Write the bigger number first: 5 − 3 = 2.",
-   "So 2 more children have a cat."
+   "Look across from the top of each bar: cat is 5 and fish is 3.",
+   "The cat bar is taller. Find the extra part.",
+   "Write the bigger number first: 5 − 3.",
+   "So 5 − 3 = 2. 2 more children have a cat than a fish."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Cat 5, fish 3.",
-   "5 − 3 = 2 more."
+   "Cat is 5.",
+   "Fish is 3.",
+   "5 − 3 = 2.",
+   "2 more have a cat."
   ],
   "answer": "5 − 3 = 2 more children.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -222,15 +232,16 @@
   "goal": "We find: how many books Omar read.",
   "steps": [
    "Find the Omar bar. The scale goes up in 2s.",
+   "Look across from the top of the bar to the scale.",
    "The top is halfway between 8 and 10.",
-   "Halfway is 1 more than 8: 8 + 1 = 9.",
-   "So Omar read 9 books."
+   "Halfway is 1 more than 8.",
+   "So 8 + 1 = 9. Omar read 9 books."
   ],
-  "why": "Halfway between 2 marks is half a step, and half of 2 is 1.",
+  "why": "Halfway between 2 numbers is half a step, and half of 2 is 1.",
   "say": [
    "The scale goes up in 2s.",
-   "Halfway between 8 and 10",
-   "is 9."
+   "It is halfway between 8 and 10.",
+   "8 + 1 = 9."
   ],
   "answer": "Omar read 9 books (halfway between 8 and 10).",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -239,15 +250,17 @@
   "goal": "We find: how many more books Sara read than Mona.",
   "steps": [
    "Find the Sara bar and the Mona bar. The scale goes up in 2s.",
-   "Sara is 10 and Mona is 4.",
-   "Write the bigger number first: 10 − 4 = 6.",
-   "So Sara read 6 more books than Mona."
+   "Look across from the top of each bar: Sara is 10 and Mona is 4.",
+   "The Sara bar is taller. Find the extra part.",
+   "Write the bigger number first: 10 − 4.",
+   "So 10 − 4 = 6. Sara read 6 more books than Mona."
   ],
-  "why": "How many more is the difference between the 2 bars.",
+  "why": "The part of the taller bar above the shorter bar shows how many more.",
   "say": [
-   "How many more is the difference.",
-   "Sara 10, Mona 4.",
-   "10 − 4 = 6 more."
+   "Sara is 10.",
+   "Mona is 4.",
+   "10 − 4 = 6.",
+   "Sara read 6 more books."
   ],
   "answer": "10 − 4 = 6 more books.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
@@ -256,10 +269,10 @@
   "goal": "We find: how many children are in the class.",
   "steps": [
    "Look at every bar. The scale goes up in 1s.",
-   "Apple is 8, banana is 6, grapes is 4 and orange is 3.",
-   "8 + 6 = 14. 14 + 4 = 18.",
-   "18 + 3 = 21.",
-   "So 8 + 6 + 4 + 3 = 21 children."
+   "Look across from the top of each bar: apple is 8, banana is 6, grapes is 4 and orange is 3.",
+   "Put all the bars together. 8 + 6 = 14. 14 + 4 = 18.",
+   "Add the last bar: 18 + 3.",
+   "So 18 + 3 = 21. There are 21 children in the class."
   ],
   "why": "Every child chose 1 fruit, so adding every bar gives the whole class.",
   "say": [
@@ -286,5 +299,20 @@
    "There are 8 tally marks."
   ],
   "answer": "There are 8 tally marks."
+ },
+ "pre-0": {
+  "goal": "We find: 10, 20, 30, ?",
+  "steps": [
+   "10 to 20 is 10 more.",
+   "Every number goes up 10.",
+   "30 and 10 more is 40.",
+   "So the missing number is 40."
+  ],
+  "why": "We count on in 10s. Every jump is the same size.",
+  "say": [
+   "Count on in 10s.",
+   "10, 20, 30, 40."
+  ],
+  "answer": "The missing number is 40."
  }
 }

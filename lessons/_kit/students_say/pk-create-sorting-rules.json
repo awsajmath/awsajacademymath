@@ -2,9 +2,9 @@
  "slug": "pk-create-sorting-rules",
  "scripts": {
   "92bf6ab07c": "I look at the *color*. | [The blue car] / is on the left.",
-  "567a946a0e": "I touch each dot / *once*. | 1, 2. / [2] dots.",
-  "f0f62c54cd": "*The same* means / they match. | Teddy and teddy. / [The teddy] / on the right.",
-  "90ef6e06de": "I touch each finger / *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "567a946a0e": "I touch each dot / *once*. | 1, [2]. / [2] dots.",
+  "f0f62c54cd": "*The same* means / they match. | Teddy and [teddy]. / [The teddy] / on the right.",
+  "90ef6e06de": "I touch each finger / *once*. | 1, 2, 3, [4]. / [4] fingers.",
   "6a13b0f139": "I find what is / *the same* in all. | They are all [red].",
   "dc687274f4": "I can sort / *another way*. | By [color], [size] / or [holes].",
   "f609cf746b": "A *rule* tells / what belongs / in a group. | The one that does not fit / [does not belong].",

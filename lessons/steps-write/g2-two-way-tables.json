@@ -82,13 +82,14 @@
   "steps": [
    "Find Football and Rugby in the table.",
    "The Football total is 40 and the Rugby total is 20.",
-   "How many more means subtract. Find the extra part.",
-   "40 − 20 = 20.",
-   "So 20 more chose Football than Rugby."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 40 − 20.",
+   "So 40 − 20 = 20. 20 more children chose Football than Rugby."
   ],
-  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "why": "We match the 20 with 20. The part left over is the extra part.",
   "say": [
-   "How many more means subtract.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "40 − 20 = 20.",
    "20 more chose Football."
   ],
@@ -100,7 +101,7 @@
   "steps": [
    "Find the Run row.",
    "Find the Girls column.",
-   "Look where the row and the column meet: 6.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 6 girls chose Run."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -118,8 +119,8 @@
   "steps": [
    "Find the Swim row: 5 and 4.",
    "The total is all the parts put together.",
-   "5 + 4 = 9.",
-   "So the Swim total is 9."
+   "Add: 5 + 4.",
+   "So 5 + 4 = 9. The Swim total is 9."
   ],
   "why": "A total is the whole, so we add the parts in the row.",
   "say": [
@@ -135,9 +136,8 @@
   "steps": [
    "Look at the Car row.",
    "10 is the total. 5 is the part we know.",
-   "Take the part away from the total.",
-   "10 − 5 = 5.",
-   "So the missing number is 5."
+   "Take the part away from the total: 10 − 5.",
+   "So 10 − 5 = 5. The missing number is 5."
   ],
   "why": "The total is the whole, so whole take away a part gives the missing part.",
   "say": [
@@ -153,7 +153,7 @@
   "steps": [
    "Find the Football row.",
    "Find the Boys column.",
-   "Look where the row and the column meet: 12.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 12 boys chose Football."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -169,14 +169,14 @@
  "wedo-1": {
   "goal": "We find: the Football total and the Tennis total.",
   "steps": [
-   "There are 2 boxes to find in the Total column.",
-   "Football total: look at the Football row. 12 + 8 = 20.",
-   "Tennis total: look at the Tennis row. 5 + 9 = 14.",
+   "There are 2 boxes to find. Do one at a time.",
+   "Football total: look at the Football row. Add the parts: 12 + 8 = 20.",
+   "Tennis total: look at the Tennis row. Add the parts: 5 + 9 = 14.",
    "So the Football total is 20 and the Tennis total is 14."
   ],
   "why": "A total is the whole row, so we add the parts in each row.",
   "say": [
-   "The total is the row added.",
+   "I add the parts in each row.",
    "12 + 8 = 20.",
    "5 + 9 = 14."
   ],
@@ -188,13 +188,14 @@
   "steps": [
    "Find Football and Tennis in the table.",
    "The Football total is 20 and the Tennis total is 14.",
-   "How many more means subtract. Find the extra part.",
-   "20 − 14 = 6.",
-   "So 6 more chose Football than Tennis."
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 20 − 14.",
+   "So 20 − 14 = 6. 6 more chose Football than Tennis."
   ],
-  "why": "How many more is the difference between the two numbers, so we subtract.",
+  "why": "We match the 14 with 14. The part left over is the extra part.",
   "say": [
-   "How many more means subtract.",
+   "I line up the 2 bars.",
+   "I find the extra part.",
    "20 − 14 = 6.",
    "6 more chose Football."
   ],
@@ -206,7 +207,7 @@
   "steps": [
    "Find the Blue row.",
    "Find the Girls column.",
-   "Look where the row and the column meet: 6.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 6 girls chose Blue."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -224,7 +225,7 @@
   "steps": [
    "Find the Banana row.",
    "Find the Class 2 column.",
-   "Look where the row and the column meet: 8.",
+   "Look where the row and the column meet. Read the number in that box.",
    "So 8 children in Class 2 chose Banana."
   ],
   "why": "Each box belongs to one row and one column, so we read where they meet.",
@@ -242,8 +243,8 @@
   "steps": [
    "Find the Apple row: 7 and 5.",
    "The total is all the parts put together.",
-   "7 + 5 = 12.",
-   "So the Apple total is 12."
+   "Add: 7 + 5.",
+   "So 7 + 5 = 12. The Apple total is 12."
   ],
   "why": "A total is the whole, so we add the parts in the row.",
   "say": [
@@ -257,9 +258,9 @@
  "youdo-3": {
   "goal": "We find: the 2 missing numbers in the table.",
   "steps": [
-   "There are 2 boxes to find.",
-   "Walk total: look at the Walk row. 6 + 4 = 10.",
-   "Bus, Class A: look at the Bus row. 8 − 5 = 3.",
+   "There are 2 boxes to find. Do one at a time.",
+   "Walk total: look at the Walk row. Add the parts: 6 + 4 = 10.",
+   "Bus, Class A: look at the Bus row. Take the part away from the total: 8 − 5 = 3.",
    "So the Walk total is 10 and Bus Class A is 3."
   ],
   "why": "A total is the whole: we add parts to find it, and take a part away to find a part.",
@@ -276,9 +277,8 @@
   "steps": [
    "Look at the Bike row.",
    "7 is the total. 3 is the part we know.",
-   "Take the part away from the total.",
-   "7 − 3 = 4.",
-   "So the missing number is 4."
+   "Take the part away from the total: 7 − 3.",
+   "So 7 − 3 = 4. The missing number is 4."
   ],
   "why": "The total is the whole, so whole take away a part gives the missing part.",
   "say": [
@@ -288,5 +288,39 @@
   ],
   "answer": "7 − 3 = 4. The missing number is 4.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the 3 missing numbers in the table.",
+  "steps": [
+   "There are 3 boxes to find. Do one at a time.",
+   "Cats, Girls: look at the Cats row. 9 − 4 = 5.",
+   "Dogs, Boys: look at the Dogs row. 7 − 4 = 3.",
+   "Total, Girls: look at the Total row. 16 − 7 = 9.",
+   "Check the Girls column: 5 + 4 = 9.",
+   "So Cats girls is 5, Dogs boys is 3 and the Girls total is 9."
+  ],
+  "why": "Each row has a total. The total take away the part we know gives the missing part.",
+  "say": [
+   "Total take away the part.",
+   "Cats: 9 − 4 = 5.",
+   "Dogs: 7 − 4 = 3.",
+   "Girls total: 16 − 7 = 9."
+  ],
+  "answer": "Cats, Girls: 9 − 4 = 5. Dogs, Boys: 7 − 4 = 3. Girls total: 16 − 7 = 9."
+ },
+ "warm-3": {
+  "goal": "We find: 65 − 30 = ?",
+  "steps": [
+   "Take away the tens: 6 − 3 = 3 tens.",
+   "The ones stay the same: 5.",
+   "So 65 − 30 = 35."
+  ],
+  "why": "We only take away tens. The ones do not change.",
+  "say": [
+   "Take away the tens.",
+   "The ones stay the same.",
+   "65 − 30 = 35."
+  ],
+  "answer": "65 − 30 = 35."
  }
 }

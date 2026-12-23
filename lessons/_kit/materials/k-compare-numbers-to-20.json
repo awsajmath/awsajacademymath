@@ -11,7 +11,6 @@
   "number_line",
   "digit_cards",
   "word_cards",
-  "shapes_3d",
   "cubes"
  ],
  "materials": [
@@ -29,10 +28,13 @@
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
+    "Warm-up 4",
     "Check 5",
-    "You Do (slide 20)",
-    "You Do (slide 25)",
-    "Support line (Student sheet note)"
+    "I Do (slide 9)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "You Do (slide 16)",
+    "... 9 more"
    ]
   },
   {
@@ -45,7 +47,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 1 ten and 3 ones with a rod and cubes: 13.",
+   "example": "Build 1 ten and 3 ones with a rod and cubes.",
    "sources": [
     "You Do (slide 22)"
    ]
@@ -60,7 +62,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 1 ten and 3 ones with a rod and cubes: 13.",
+   "example": "Build 1 ten and 3 ones with a rod and cubes.",
    "sources": [
     "You Do (slide 22)"
    ]
@@ -75,7 +77,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 17 and 13 on 2 ten frames each.",
+   "example": "Copy the counters on the slide onto 2 ten frames.",
    "sources": [
     "Warm-up 1",
     "Warm-up 3",
@@ -98,9 +100,14 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make a floor number line 10 to 20.",
+   "example": "Put a counter on 10 on your desk number line, 10 to 20.",
    "sources": [
+    "Warm-up 4",
     "I Do (slide 9)",
+    "We Do (slide 14)",
+    "You Do (slide 20)",
+    "You Do (slide 24)",
+    "You Do (slide 27)",
     "Support line (Student sheet note)"
    ]
   },
@@ -133,22 +140,6 @@
    "example": "Match the word card twenty to the number card 20.",
    "sources": [
     "We Do (slide 12)"
-   ]
-  },
-  {
-   "id": "shapes_3d",
-   "item": "3D shapes (solids)",
-   "amount": "6 per group of 3 or 4 (24 for the class with the teacher set)",
-   "per": "group",
-   "per_amount": 6,
-   "class_total": 24,
-   "type": "real",
-   "print_instead": "nets printed on card",
-   "used_in": "lesson",
-   "example": "Put a cone on 12 and on 17.",
-   "sources": [
-    "We Do (slide 14)",
-    "You Do (slide 27)"
    ]
   },
   {

@@ -1,7 +1,7 @@
 {
  "slug": "pk-1-less",
  "scripts": {
-  "8c51673e77": "The last number / is *how many*. | 1, 2, 3, 4. / [4] fingers.",
+  "8c51673e77": "The last number / is *how many*. | 1, 2, 3, [4]. / [4] fingers.",
   "b0707db47a": "*Empty* means / nothing inside. | The bucket on the [right] / is empty.",
   "2fc4969cb7": "*Under* means / below. | The ball is under / in the [right] picture.",
   "0685f27746": "*Same* means / just like it. | I circle / the [teddy].",
@@ -12,7 +12,7 @@
   "cf7ce557f3": "1 step back / is *1 less*. | 1 less than 4 / is [3].",
   "c46ea488ba": "1 went away. / That is *1 less*. | 1, 2, 3, [4]. / 1 less than 5 / is [4].",
   "56a8255d18": "1 goes away. / *Count back* 1. | 1 less than 3 / is [2].",
-  "54f49de2ae": "*Before* means / 1 less. | 5, 4, 3, [2]. / [2] is before 3.",
+  "c05dea8a8f": "*1 less* means / 1 step back. | 5, 4, 3, [2]. / [2] is 1 less than 3.",
   "912472b7b9": "4 in the bag. / 1 comes out. / That is *1 less*. | [3] cubes / in the bag.",
   "48a4c7dbb3": "The last bun goes. / *None* left. | 1 less than 1 / is [0].",
   "148f2752b2": "1 swims away. / That is *1 less*. | There are / [4] fish.",

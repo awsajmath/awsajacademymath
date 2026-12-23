@@ -310,7 +310,6 @@
    "grade": "G1",
    "manipulatives": [
     "counters",
-    "cubes",
     "number_line",
     "hundred_chart",
     "base10_rods",
@@ -354,6 +353,7 @@
     "straws",
     "number_line",
     "hundred_chart",
+    "word_cards",
     "counters",
     "cubes",
     "ten_frames"
@@ -430,12 +430,12 @@
    "title": "Add two 2-digit numbers (across a 10)",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
     "ten_frames",
     "pv_chart",
-    "counters",
     "paper_to_fold"
    ]
   },
@@ -458,7 +458,6 @@
     "ruler",
     "grid_paper",
     "counters",
-    "straws",
     "ten_frames"
    ]
   },
@@ -493,9 +492,9 @@
    "manipulatives": [
     "base10_rods",
     "base10_units",
+    "cubes",
     "coins_notes",
     "counters",
-    "cubes",
     "ten_frames",
     "number_line"
    ]
@@ -535,14 +534,13 @@
    "title": "Compare lengths and heights",
    "grade": "G1",
    "manipulatives": [
+    "cm_cubes",
     "base10_rods",
     "base10_units",
     "cubes",
-    "straws",
     "paper_to_fold",
     "ruler",
     "meter_stick",
-    "string",
     "objects",
     "counters",
     "ten_frames",
@@ -557,11 +555,12 @@
     "plates",
     "balance",
     "containers",
-    "objects",
     "counters",
     "base10_rods",
     "base10_units",
-    "ten_frames"
+    "ten_frames",
+    "coins_notes",
+    "objects"
    ]
   },
   "g1-compare-number-sentences": {
@@ -572,8 +571,8 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "straws",
     "ten_frames",
+    "straws",
     "paper_to_fold"
    ]
   },
@@ -585,9 +584,9 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "number_line",
     "number_track",
     "ten_frames",
+    "number_line",
     "paper_to_fold"
    ]
   },
@@ -608,7 +607,6 @@
    "title": "Compare volume and capacity",
    "grade": "G1",
    "manipulatives": [
-    "cubes",
     "straws",
     "plates",
     "ruler",
@@ -616,6 +614,7 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "ten_frames",
     "paper_to_fold"
    ]
@@ -639,10 +638,10 @@
    "title": "Count edges on 3D shapes",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "cubes",
     "shapes_3d",
     "stickers",
-    "counters",
     "base10_rods",
     "base10_units",
     "ten_frames",
@@ -697,13 +696,13 @@
    "title": "Count in fractions up to a whole",
    "grade": "G1",
    "manipulatives": [
+    "counters",
+    "number_line",
     "fraction_pieces",
     "paper_to_fold",
-    "counters",
     "base10_rods",
     "base10_units",
-    "ten_frames",
-    "number_line"
+    "ten_frames"
    ]
   },
   "g1-count-money-notes-and-coins-us-dollars-cents": {
@@ -767,11 +766,11 @@
    "title": "Count objects to 100 by making 10s",
    "grade": "G1",
    "manipulatives": [
-    "counters",
     "base10_units",
     "cubes",
     "straws",
     "hundred_chart",
+    "counters",
     "base10_rods",
     "ten_frames"
    ]
@@ -804,6 +803,7 @@
     "base10_rods",
     "base10_units",
     "ten_frames",
+    "hundred_chart",
     "ruler",
     "tiles"
    ]
@@ -817,6 +817,7 @@
     "plates",
     "word_cards",
     "paper_to_fold",
+    "geoboard",
     "stickers",
     "base10_rods",
     "base10_units",
@@ -845,19 +846,18 @@
    "grade": "G1",
    "manipulatives": [
     "clock",
-    "tiles",
+    "counters",
     "base10_rods",
-    "ten_frames",
-    "objects"
+    "ten_frames"
    ]
   },
   "g1-describe-movement": {
    "title": "Describe movement",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "plates",
     "stickers",
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
@@ -913,13 +913,13 @@
    "grade": "G1",
    "manipulatives": [
     "counters",
+    "base10_rods",
     "cubes",
     "number_line",
     "mult_chart",
     "plates",
     "coins_notes",
     "stickers",
-    "base10_rods",
     "ten_frames"
    ]
   },
@@ -931,8 +931,8 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "plates",
     "ten_frames",
+    "plates",
     "clock",
     "objects"
    ]
@@ -942,12 +942,12 @@
    "grade": "G1",
    "manipulatives": [
     "counters",
-    "cubes",
     "ruler",
     "geoboard",
     "tiles",
     "base10_rods",
     "base10_units",
+    "cubes",
     "ten_frames",
     "clock",
     "shapes_2d"
@@ -959,11 +959,9 @@
    "manipulatives": [
     "counters",
     "cubes",
-    "ruler",
     "stickers",
     "base10_rods",
     "base10_units",
-    "straws",
     "ten_frames",
     "plates",
     "balance"
@@ -973,12 +971,12 @@
    "title": "Draw pictograms (2, 5 and 10)",
    "grade": "G1",
    "manipulatives": [
-    "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "number_track",
     "paper_to_fold",
-    "base10_rods",
-    "base10_units",
+    "counters",
     "ten_frames",
     "plates",
     "clock",
@@ -1001,15 +999,14 @@
    "title": "Estimate numbers on a number line",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
-    "cubes",
     "number_line",
     "hundred_chart",
-    "paper_to_fold",
     "coins_notes",
     "stickers",
-    "counters",
+    "cubes",
     "ten_frames",
     "clock",
     "tiles"
@@ -1046,7 +1043,6 @@
    "grade": "G1",
    "manipulatives": [
     "counters",
-    "cubes",
     "plates",
     "paper_to_fold",
     "base10_rods",
@@ -1078,6 +1074,8 @@
     "bead_string",
     "number_line",
     "coins_notes",
+    "ruler",
+    "objects",
     "counters",
     "cubes",
     "ten_frames",
@@ -1090,14 +1088,14 @@
    "grade": "G1",
    "manipulatives": [
     "counters",
+    "base10_rods",
     "plates",
     "paper_to_fold",
-    "base10_rods",
+    "ruler",
     "base10_units",
     "cubes",
     "ten_frames",
-    "number_line",
-    "ruler"
+    "number_line"
    ]
   },
   "g1-find-three-quarters": {
@@ -1106,8 +1104,9 @@
    "manipulatives": [
     "counters",
     "base10_rods",
-    "plates",
     "base10_units",
+    "plates",
+    "cubes",
     "ten_frames",
     "paper_to_fold"
    ]
@@ -1132,13 +1131,13 @@
    "grade": "G1",
    "manipulatives": [
     "base10_rods",
+    "base10_units",
     "cubes",
     "word_cards",
     "paper_to_fold",
     "ruler",
     "meter_stick",
     "counters",
-    "base10_units",
     "ten_frames"
    ]
   },
@@ -1182,8 +1181,10 @@
     "clock",
     "timer",
     "objects",
+    "counters",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "number_line"
    ]
   },
   "g1-interpret-pictograms-1-1": {
@@ -1204,13 +1205,12 @@
    "title": "Interpret pictograms (2, 5 and 10)",
    "grade": "G1",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "cubes",
-    "number_line",
     "number_track",
     "paper_to_fold",
     "counters",
-    "base10_rods",
-    "base10_units",
     "ten_frames",
     "plates",
     "balance"
@@ -1232,11 +1232,12 @@
    "title": "Introduction to parts and whole",
    "grade": "G1",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "cubes",
     "part_whole_mat",
-    "objects",
+    "word_cards",
     "counters",
-    "base10_rods",
     "ten_frames",
     "plates",
     "ruler"
@@ -1251,7 +1252,6 @@
     "plates",
     "word_cards",
     "containers",
-    "objects",
     "straws",
     "ten_frames",
     "paper_to_fold",
@@ -1306,7 +1306,6 @@
     "base10_rods",
     "plates",
     "paper_to_fold",
-    "base10_units",
     "cubes",
     "ten_frames"
    ]
@@ -1320,6 +1319,7 @@
     "ten_frames",
     "plates",
     "dice",
+    "paper_to_fold",
     "coins_notes"
    ]
   },
@@ -1329,12 +1329,14 @@
    "manipulatives": [
     "cubes",
     "paper_to_fold",
+    "string",
     "shapes_2d",
     "shapes_3d",
     "counters",
     "base10_rods",
     "base10_units",
-    "ten_frames"
+    "ten_frames",
+    "number_line"
    ]
   },
   "g1-make-tally-charts": {
@@ -1372,13 +1374,13 @@
    "grade": "G1",
    "manipulatives": [
     "cubes",
-    "straws",
     "string",
     "containers",
     "objects",
     "counters",
     "base10_rods",
     "base10_units",
+    "straws",
     "ten_frames",
     "shapes_2d"
    ]
@@ -1387,16 +1389,14 @@
    "title": "Measure in grams",
    "grade": "G1",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "cubes",
     "number_line",
-    "plates",
     "nonstandard_units",
     "balance",
     "weights",
-    "objects",
     "counters",
-    "base10_rods",
-    "base10_units",
     "ten_frames"
    ]
   },
@@ -1404,13 +1404,12 @@
    "title": "Measure in kilograms",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "number_line",
     "nonstandard_units",
     "balance",
     "weights",
     "containers",
-    "objects",
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
@@ -1421,28 +1420,28 @@
    "title": "Measure in liters",
    "grade": "G1",
    "manipulatives": [
+    "cubes",
     "number_line",
+    "plates",
     "containers",
     "counters",
     "base10_rods",
-    "cubes",
-    "ten_frames",
-    "plates"
+    "ten_frames"
    ]
   },
   "g1-measure-in-metres": {
    "title": "Measure in meters",
    "grade": "G1",
    "manipulatives": [
-    "cm_cubes",
+    "cubes",
+    "paper_to_fold",
     "ruler",
     "meter_stick",
+    "whiteboard",
     "counters",
     "base10_rods",
     "base10_units",
-    "cubes",
     "ten_frames",
-    "paper_to_fold",
     "coins_notes",
     "shapes_2d"
    ]
@@ -1457,6 +1456,7 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "ten_frames",
     "plates"
    ]
@@ -1468,11 +1468,11 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "number_line",
     "clock",
     "objects",
     "counters",
     "ten_frames",
+    "number_line",
     "timer"
    ]
   },
@@ -1485,18 +1485,17 @@
     "base10_units",
     "cubes",
     "ten_frames",
-    "part_whole_mat",
-    "coins_notes"
+    "part_whole_mat"
    ]
   },
   "g1-mixed-addition-and-subtraction": {
    "title": "Mixed addition and subtraction",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "number_line",
-    "counters",
     "cubes",
     "ten_frames",
     "hundred_chart",
@@ -1521,11 +1520,11 @@
    "title": "Non-unit fractions",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "cubes",
     "plates",
     "fraction_pieces",
     "paper_to_fold",
-    "counters",
     "base10_rods",
     "base10_units",
     "ten_frames",
@@ -1546,8 +1545,7 @@
     "number_track",
     "dice",
     "digit_cards",
-    "word_cards",
-    "coins_notes"
+    "word_cards"
    ]
   },
   "g1-o-clock-and-half-past": {
@@ -1566,12 +1564,12 @@
    "title": "Odd and even numbers",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
     "number_line",
     "hundred_chart",
-    "counters",
     "ten_frames",
     "coins_notes",
     "clock",
@@ -1588,8 +1586,7 @@
     "meter_stick",
     "counters",
     "ten_frames",
-    "shapes_2d",
-    "grid_paper"
+    "shapes_2d"
    ]
   },
   "g1-order-objects-and-numbers": {
@@ -1599,6 +1596,7 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "straws",
     "digit_cards",
     "counters",
     "ten_frames",
@@ -1626,18 +1624,19 @@
    "title": "Quarter past and quarter to",
    "grade": "G1",
    "manipulatives": [
-    "paper_to_fold",
     "clock",
     "stickers",
     "counters",
     "straws",
-    "ten_frames"
+    "ten_frames",
+    "paper_to_fold"
    ]
   },
   "g1-recognise-2d-and-3d-shapes": {
    "title": "Recognize 2D and 3D shapes",
    "grade": "G1",
    "manipulatives": [
+    "base10_flats",
     "cubes",
     "straws",
     "plates",
@@ -1714,6 +1713,7 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "straws",
     "ten_frames",
     "paper_to_fold"
@@ -1736,10 +1736,11 @@
    "title": "Recognize three quarters",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "cubes",
     "fraction_circles",
     "paper_to_fold",
-    "counters",
+    "shapes_2d",
     "base10_rods",
     "base10_units",
     "ten_frames",
@@ -1778,6 +1779,7 @@
     "counters",
     "cubes",
     "number_line",
+    "plates",
     "ten_frames",
     "nonstandard_units"
    ]
@@ -1790,6 +1792,7 @@
     "digit_cards",
     "ruler",
     "string",
+    "nonstandard_units",
     "shapes_2d",
     "geoboard",
     "tiles",
@@ -1808,12 +1811,12 @@
     "plates",
     "coins_notes",
     "string",
-    "shapes_2d",
     "shapes_3d",
     "bags_boxes",
     "stickers",
     "counters",
-    "ten_frames"
+    "ten_frames",
+    "number_line"
    ]
   },
   "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10": {
@@ -1890,14 +1893,13 @@
    "title": "Tables",
    "grade": "G1",
    "manipulatives": [
-    "cubes",
-    "word_cards",
-    "paper_to_fold",
-    "whiteboard",
     "counters",
+    "cubes",
+    "whiteboard",
     "base10_rods",
     "base10_units",
-    "ten_frames"
+    "ten_frames",
+    "paper_to_fold"
    ]
   },
   "g1-tell-the-time-to-5-minutes": {
@@ -1917,8 +1919,8 @@
    "grade": "G1",
    "manipulatives": [
     "number_line",
-    "paper_to_fold",
     "clock",
+    "objects",
     "counters",
     "base10_rods",
     "base10_units",
@@ -1930,21 +1932,21 @@
    "title": "Tell time to the hour",
    "grade": "G1",
    "manipulatives": [
-    "number_line",
     "clock",
     "counters",
     "cubes",
-    "ten_frames"
+    "ten_frames",
+    "number_line"
    ]
   },
   "g1-temperature": {
    "title": "Temperature",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "number_line",
     "paper_to_fold",
     "thermometer",
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
@@ -1962,20 +1964,21 @@
     "cubes",
     "number_line",
     "hundred_chart",
+    "bags_boxes",
     "straws",
     "ten_frames",
-    "plates",
-    "bags_boxes"
+    "plates"
    ]
   },
   "g1-the-2-times-table": {
    "title": "The 2 times-table",
    "grade": "G1",
    "manipulatives": [
+    "counters",
     "cubes",
     "number_line",
     "plates",
-    "counters",
+    "stickers",
     "base10_rods",
     "base10_units",
     "straws",
@@ -2005,6 +2008,7 @@
     "cubes",
     "number_line",
     "mult_chart",
+    "plates",
     "coins_notes",
     "base10_rods",
     "base10_units",
@@ -2032,6 +2036,7 @@
     "cubes",
     "plates",
     "paper_to_fold",
+    "string",
     "base10_rods",
     "base10_units",
     "ten_frames",
@@ -2045,6 +2050,7 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "pv_chart",
     "digit_cards",
     "counters",
     "ten_frames"
@@ -2070,7 +2076,6 @@
    "manipulatives": [
     "paper_to_fold",
     "ruler",
-    "shapes_2d",
     "geoboard",
     "grid_paper",
     "mirror",
@@ -2078,7 +2083,8 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "ten_frames"
+    "ten_frames",
+    "shapes_2d"
    ]
   },
   "g1-write-numbers-to-100-in-expanded-form": {
@@ -2102,6 +2108,7 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "straws",
     "hundred_chart",
     "digit_cards",
     "word_cards",
@@ -2113,12 +2120,12 @@
    "title": "Add 10s across a 100",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
     "number_line",
-    "counters",
-    "cubes",
     "ten_frames",
     "paper_to_fold",
     "clock"
@@ -2128,6 +2135,7 @@
    "title": "Add 1s across a 10",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
@@ -2135,8 +2143,7 @@
     "ten_frames",
     "number_line",
     "part_whole_mat",
-    "coins_notes",
-    "counters"
+    "coins_notes"
    ]
   },
   "g2-add-2-digit-and-3-digit-numbers": {
@@ -2144,14 +2151,13 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
+    "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
     "cubes",
     "number_line",
     "pv_chart",
-    "coins_notes",
-    "counters",
-    "base10_flats",
     "plates"
    ]
   },
@@ -2160,11 +2166,11 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
-    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
     "pv_chart",
+    "counters",
     "ten_frames",
     "plates",
     "coins_notes",
@@ -2193,6 +2199,10 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "number_line",
     "pv_chart",
     "ten_frames",
@@ -2226,6 +2236,9 @@
     "number_line",
     "balance",
     "weights",
+    "pv_counters",
+    "counters",
+    "pv_chart",
     "clock",
     "containers"
    ]
@@ -2234,12 +2247,12 @@
    "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
-    "hundred_chart",
-    "coins_notes",
     "number_line",
+    "hundred_chart",
     "plates",
     "paper_to_fold",
     "clock"
@@ -2264,13 +2277,15 @@
    "title": "Add lengths",
    "grade": "G2",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "pv_chart",
+    "paper_to_fold",
     "ruler",
     "meter_stick",
     "string",
     "counters",
-    "base10_rods",
-    "base10_units",
     "ten_frames"
    ]
   },
@@ -2291,14 +2306,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "ten_frames",
-    "pv_chart",
-    "balance",
-    "weights",
     "base10_flats",
     "base10_rods",
     "base10_units",
     "cubes",
+    "ten_frames",
+    "pv_chart",
     "clock"
    ]
   },
@@ -2312,6 +2325,7 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "ten_frames",
     "straws",
     "pv_chart",
     "coins_notes"
@@ -2323,11 +2337,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
-    "pv_chart",
-    "base10_flats",
+    "cubes",
     "ten_frames",
+    "pv_chart",
     "coins_notes"
    ]
   },
@@ -2427,15 +2442,16 @@
    "title": "Compare angles",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "straws",
+    "paper_to_fold",
     "clock",
     "ruler",
     "angle_tools",
     "base10_rods",
     "base10_units",
     "cubes",
-    "plates",
-    "paper_to_fold"
+    "plates"
    ]
   },
   "g2-compare-capacity-and-volume": {
@@ -2452,7 +2468,7 @@
     "cubes",
     "plates",
     "ruler",
-    "string"
+    "grid_paper"
    ]
   },
   "g2-compare-lengths": {
@@ -2462,7 +2478,7 @@
     "paper_to_fold",
     "ruler",
     "meter_stick",
-    "cm_cubes",
+    "base10_flats",
     "base10_rods",
     "base10_units",
     "cubes"
@@ -2472,6 +2488,7 @@
    "title": "Compare mass",
    "grade": "G2",
    "manipulatives": [
+    "base10_rods",
     "cubes",
     "nonstandard_units",
     "balance",
@@ -2479,7 +2496,6 @@
     "containers",
     "counters",
     "base10_flats",
-    "base10_rods",
     "base10_units",
     "ruler"
    ]
@@ -2489,13 +2505,14 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
+    "counters",
     "base10_flats",
     "base10_rods",
+    "base10_units",
     "number_line",
     "pv_chart",
     "digit_cards",
-    "base10_units",
-    "cubes",
+    "plates",
     "coins_notes"
    ]
   },
@@ -2506,12 +2523,15 @@
     "cm_cubes",
     "cubes",
     "straws",
+    "paper_to_fold",
     "ruler",
     "string",
     "tiles",
+    "counters",
     "base10_flats",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "plates"
    ]
   },
   "g2-complements-to-100": {
@@ -2520,6 +2540,7 @@
    "manipulatives": [
     "base10_rods",
     "base10_units",
+    "cubes",
     "number_line",
     "hundred_chart",
     "coins_notes",
@@ -2548,13 +2569,12 @@
    "title": "Count in 50s",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "base10_flats",
+    "base10_rods",
     "cubes",
-    "straws",
     "number_line",
     "coins_notes",
-    "counters",
-    "base10_rods",
     "base10_units",
     "ten_frames",
     "clock"
@@ -2623,12 +2643,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "cubes",
     "number_line",
     "mult_chart",
     "plates",
     "base10_rods",
-    "base10_units",
-    "cubes"
+    "base10_units"
    ]
   },
   "g2-divide-by-3": {
@@ -2648,13 +2668,13 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "number_line",
     "mult_chart",
     "plates",
-    "stickers",
-    "base10_rods",
-    "base10_units"
+    "stickers"
    ]
   },
   "g2-divide-by-8": {
@@ -2665,7 +2685,7 @@
     "cubes",
     "mult_chart",
     "plates",
-    "coins_notes",
+    "grid_paper",
     "base10_rods",
     "ten_frames"
    ]
@@ -2678,8 +2698,8 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "plates",
     "ten_frames",
+    "plates",
     "coins_notes",
     "clock"
    ]
@@ -2689,7 +2709,9 @@
    "grade": "G2",
    "manipulatives": [
     "cubes",
+    "paper_to_fold",
     "ruler",
+    "balance",
     "grid_paper",
     "counters",
     "base10_rods",
@@ -2703,11 +2725,11 @@
    "title": "Draw pictograms",
    "grade": "G2",
    "manipulatives": [
-    "counters",
+    "base10_rods",
     "cubes",
     "number_track",
     "paper_to_fold",
-    "base10_rods",
+    "counters",
     "base10_units",
     "plates",
     "coins_notes",
@@ -2720,6 +2742,7 @@
    "manipulatives": [
     "counters",
     "straws",
+    "paper_to_fold",
     "ruler",
     "shapes_2d",
     "geoboard",
@@ -2733,12 +2756,12 @@
    "title": "Equivalent capacities and volumes (liters and milliliters)",
    "grade": "G2",
    "manipulatives": [
-    "base10_flats",
+    "pv_counters",
+    "counters",
     "base10_rods",
     "base10_units",
     "plates",
     "containers",
-    "counters",
     "ten_frames",
     "clock",
     "balance",
@@ -2789,6 +2812,8 @@
    "grade": "G2",
    "manipulatives": [
     "base10_flats",
+    "base10_rods",
+    "base10_units",
     "number_line",
     "part_whole_mat",
     "paper_to_fold",
@@ -2796,8 +2821,6 @@
     "string",
     "grid_paper",
     "counters",
-    "base10_rods",
-    "base10_units",
     "ten_frames",
     "ruler"
    ]
@@ -2806,13 +2829,15 @@
    "title": "Equivalent masses (kilograms and grams)",
    "grade": "G2",
    "manipulatives": [
-    "cubes",
     "number_line",
     "paper_to_fold",
+    "nonstandard_units",
     "balance",
     "weights",
     "containers",
+    "pv_counters",
     "base10_flats",
+    "cubes",
     "clock"
    ]
   },
@@ -2820,16 +2845,16 @@
    "title": "Estimate answers",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
-    "cubes",
     "number_line",
     "hundred_chart",
     "pv_chart",
     "coins_notes",
     "containers",
-    "counters",
+    "cubes",
     "ten_frames"
    ]
   },
@@ -2837,9 +2862,11 @@
    "title": "Estimate on a number line to 1,000",
    "grade": "G2",
    "manipulatives": [
-    "paper_to_fold",
     "counters",
     "base10_flats",
+    "number_line",
+    "paper_to_fold",
+    "pv_counters",
     "base10_rods",
     "cubes",
     "ten_frames",
@@ -2870,7 +2897,9 @@
     "base10_units",
     "bead_string",
     "number_line",
-    "coins_notes"
+    "coins_notes",
+    "base10_flats",
+    "cubes"
    ]
   },
   "g2-flexible-partitioning-of-numbers-to-1000": {
@@ -2881,7 +2910,6 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "pv_chart",
     "counters",
     "straws",
     "ten_frames",
@@ -2899,6 +2927,7 @@
     "string",
     "balance",
     "containers",
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
@@ -2924,16 +2953,17 @@
    "title": "Horizontal and vertical",
    "grade": "G2",
    "manipulatives": [
-    "base10_flats",
     "straws",
     "paper_to_fold",
     "ruler",
     "string",
     "weights",
+    "grid_paper",
     "mirror",
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "clock",
     "geoboard"
    ]
@@ -2942,9 +2972,9 @@
    "title": "Hours and minutes - use durations",
    "grade": "G2",
    "manipulatives": [
-    "clock",
     "base10_rods",
     "base10_units",
+    "clock",
     "cubes",
     "weights"
    ]
@@ -2982,6 +3012,7 @@
     "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "pv_chart",
     "straws",
     "coins_notes",
@@ -2992,11 +3023,14 @@
    "title": "Hundreds",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "base10_flats",
     "base10_rods",
-    "base10_units",
-    "straws",
     "pv_chart",
+    "digit_cards",
+    "base10_units",
+    "cubes",
+    "straws",
     "coins_notes",
     "clock"
    ]
@@ -3005,11 +3039,12 @@
    "title": "Interpret bar charts",
    "grade": "G2",
    "manipulatives": [
+    "base10_rods",
     "cubes",
     "number_line",
     "hundred_chart",
     "ruler",
-    "base10_rods",
+    "balance",
     "base10_units"
    ]
   },
@@ -3018,10 +3053,9 @@
    "grade": "G2",
    "manipulatives": [
     "base10_rods",
+    "base10_units",
     "cubes",
     "number_track",
-    "ruler",
-    "base10_units",
     "plates",
     "coins_notes",
     "clock"
@@ -3045,11 +3079,12 @@
    "title": "Link multiplication and division",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "base10_rods",
     "base10_units",
-    "mult_chart",
     "cubes",
+    "mult_chart",
     "plates",
     "coins_notes"
    ]
@@ -3065,7 +3100,6 @@
     "base10_rods",
     "base10_units",
     "ten_frames",
-    "dice",
     "coins_notes",
     "stickers"
    ]
@@ -3074,6 +3108,7 @@
    "title": "Make connections",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
@@ -3090,15 +3125,13 @@
    "title": "Make decisions",
    "grade": "G2",
    "manipulatives": [
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
     "number_line",
     "coins_notes",
-    "string",
+    "counters",
     "ten_frames",
-    "bead_string",
     "plates"
    ]
   },
@@ -3110,6 +3143,7 @@
     "cubes",
     "paper_to_fold",
     "ruler",
+    "grid_paper",
     "base10_rods",
     "base10_units",
     "clock"
@@ -3119,16 +3153,19 @@
    "title": "Measure and estimate in inches and feet",
    "grade": "G2",
    "manipulatives": [
-    "cubes",
+    "cm_cubes",
+    "paper_to_fold",
     "ruler",
-    "meter_stick",
     "string",
     "nonstandard_units",
-    "cm_cubes",
+    "tiles",
     "base10_rods",
     "base10_units",
+    "cubes",
     "plates",
-    "clock"
+    "clock",
+    "meter_stick",
+    "objects"
    ]
   },
   "g2-measure-capacity-and-volume-in-litres-and-millilitres": {
@@ -3137,28 +3174,32 @@
    "manipulatives": [
     "plates",
     "containers",
-    "base10_flats",
+    "pv_counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "clock",
     "balance",
-    "weights"
+    "weights",
+    "objects"
    ]
   },
   "g2-measure-capacity-and-volume-in-millilitres": {
    "title": "Measure capacity and volume in milliliters",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "number_line",
     "plates",
     "paper_to_fold",
-    "coins_notes",
     "containers",
     "stickers",
-    "counters",
     "base10_flats",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "cubes",
+    "coins_notes"
    ]
   },
   "g2-measure-in-centimetres-and-millimetres": {
@@ -3166,19 +3207,25 @@
    "grade": "G2",
    "manipulatives": [
     "straws",
+    "paper_to_fold",
     "ruler",
     "meter_stick",
     "string",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "plates",
     "coins_notes",
-    "clock"
+    "clock",
+    "objects"
    ]
   },
   "g2-measure-in-metres-and-centimetres": {
    "title": "Measure in meters and centimeters",
    "grade": "G2",
    "manipulatives": [
+    "straws",
+    "paper_to_fold",
     "ruler",
     "meter_stick",
     "counters",
@@ -3194,10 +3241,13 @@
    "title": "Measure in millimeters",
    "grade": "G2",
    "manipulatives": [
-    "ruler",
     "counters",
+    "paper_to_fold",
+    "ruler",
+    "grid_paper",
     "base10_rods",
     "base10_units",
+    "cubes",
     "meter_stick",
     "shapes_2d"
    ]
@@ -3207,6 +3257,7 @@
    "grade": "G2",
    "manipulatives": [
     "straws",
+    "paper_to_fold",
     "ruler",
     "string",
     "counters",
@@ -3219,24 +3270,25 @@
    "title": "Measure mass in grams",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
+    "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "number_line",
     "nonstandard_units",
     "balance",
     "weights",
-    "containers",
-    "counters",
-    "base10_rods",
-    "base10_units",
-    "cubes",
-    "number_line",
-    "coins_notes"
+    "containers"
    ]
   },
   "g2-measure-mass-in-kilograms-and-grams": {
    "title": "Measure mass in kilograms and grams",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "counters",
-    "paper_to_fold",
+    "plates",
     "balance",
     "weights",
     "base10_flats",
@@ -3260,6 +3312,8 @@
     "grid_paper",
     "stickers",
     "counters",
+    "base10_rods",
+    "base10_units",
     "ten_frames"
    ]
   },
@@ -3267,6 +3321,7 @@
    "title": "Meters, centimeters and millimeters",
    "grade": "G2",
    "manipulatives": [
+    "base10_rods",
     "ruler",
     "meter_stick",
     "counters",
@@ -3277,12 +3332,11 @@
    "title": "Minutes and seconds",
    "grade": "G2",
    "manipulatives": [
-    "cubes",
-    "paper_to_fold",
-    "clock",
-    "timer",
     "base10_rods",
     "base10_units",
+    "paper_to_fold",
+    "timer",
+    "clock",
     "objects"
    ]
   },
@@ -3291,6 +3345,7 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
     "cubes",
@@ -3311,7 +3366,9 @@
     "number_line",
     "number_track",
     "hundred_chart",
+    "plates",
     "base10_rods",
+    "base10_units",
     "ten_frames"
    ]
   },
@@ -3320,16 +3377,17 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
     "cubes",
+    "number_line",
     "hundred_chart",
     "coins_notes",
     "ten_frames",
     "plates",
     "meter_stick",
-    "shapes_2d",
-    "stickers"
+    "shapes_2d"
    ]
   },
   "g2-multiplication-equal-groups": {
@@ -3337,11 +3395,11 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "cubes",
     "plates",
     "coins_notes",
     "base10_rods",
     "base10_units",
-    "cubes",
     "straws",
     "clock"
    ]
@@ -3353,6 +3411,7 @@
     "pv_counters",
     "counters",
     "mult_chart",
+    "pv_chart",
     "base10_rods",
     "base10_units",
     "cubes"
@@ -3362,13 +3421,12 @@
    "title": "Multiply a 2-digit number by a 1-digit number - with exchange",
    "grade": "G2",
    "manipulatives": [
-    "pv_counters",
-    "mult_chart",
-    "digit_cards",
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
+    "mult_chart",
+    "pv_counters",
+    "counters",
     "pv_chart",
     "clock",
     "objects"
@@ -3379,13 +3437,12 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
-    "base10_rods",
-    "base10_units",
     "cubes",
     "number_line",
-    "number_track",
     "plates",
     "base10_flats",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -3394,16 +3451,15 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "straws",
     "number_line",
     "plates",
     "coins_notes",
     "containers",
-    "objects",
     "base10_flats",
-    "base10_rods",
-    "base10_units",
     "ten_frames"
    ]
   },
@@ -3414,6 +3470,7 @@
     "cubes",
     "mult_chart",
     "plates",
+    "grid_paper",
     "counters",
     "base10_rods",
     "base10_units"
@@ -3424,9 +3481,10 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "cubes",
+    "mult_chart",
     "base10_rods",
     "base10_units",
-    "mult_chart",
     "paper_to_fold",
     "clock",
     "objects"
@@ -3436,13 +3494,13 @@
    "title": "Number line to 100",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "base10_rods",
-    "base10_units",
     "cubes",
-    "number_line",
     "paper_to_fold",
-    "meter_stick",
+    "base10_units",
     "straws",
+    "number_line",
     "clock"
    ]
   },
@@ -3450,12 +3508,12 @@
    "title": "Number line to 1,000",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "counters",
-    "number_line",
-    "paper_to_fold",
-    "string",
     "base10_flats",
     "base10_rods",
+    "number_line",
+    "paper_to_fold",
     "base10_units",
     "ten_frames",
     "coins_notes"
@@ -3465,11 +3523,11 @@
    "title": "Odd and even numbers",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "cubes",
     "number_line",
     "plates",
     "digit_cards",
-    "counters",
     "base10_rods",
     "base10_units"
    ]
@@ -3479,13 +3537,14 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
+    "counters",
+    "base10_flats",
     "base10_rods",
+    "base10_units",
     "pv_chart",
     "digit_cards",
-    "counters",
-    "base10_units",
-    "cubes",
     "ten_frames",
+    "plates",
     "shapes_2d"
    ]
   },
@@ -3500,8 +3559,8 @@
     "angle_tools",
     "base10_rods",
     "base10_units",
+    "cubes",
     "clock",
-    "timer",
     "string",
     "weights"
    ]
@@ -3510,13 +3569,14 @@
    "title": "Partition a rectangle into rows and columns of squares",
    "grade": "G2",
    "manipulatives": [
+    "plates",
     "paper_to_fold",
     "ruler",
     "tiles",
     "grid_paper",
+    "counters",
     "base10_rods",
     "base10_units",
-    "cubes",
     "clock",
     "objects"
    ]
@@ -3545,6 +3605,7 @@
     "base10_units",
     "pv_chart",
     "part_whole_mat",
+    "cubes",
     "ten_frames",
     "coins_notes",
     "clock"
@@ -3557,12 +3618,12 @@
     "cubes",
     "part_whole_mat",
     "fraction_pieces",
+    "paper_to_fold",
     "containers",
     "counters",
     "base10_flats",
     "base10_units",
     "plates",
-    "paper_to_fold",
     "coins_notes"
    ]
   },
@@ -3575,16 +3636,19 @@
     "base10_units",
     "hundred_chart",
     "coins_notes",
-    "cubes"
+    "cubes",
+    "plates"
    ]
   },
   "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form": {
    "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "pv_chart",
     "word_cards",
     "paper_to_fold",
@@ -3596,12 +3660,13 @@
    "title": "Read time on a digital clock",
    "grade": "G2",
    "manipulatives": [
-    "number_line",
     "clock",
     "objects",
     "counters",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "cubes",
+    "number_line"
    ]
   },
   "g2-reasoning-about-multiplication": {
@@ -3629,7 +3694,6 @@
     "base10_rods",
     "base10_units",
     "straws",
-    "paper_to_fold",
     "clock",
     "objects"
    ]
@@ -3655,6 +3719,7 @@
    "title": "Recognize and describe 3D shapes",
    "grade": "G2",
    "manipulatives": [
+    "base10_units",
     "cubes",
     "word_cards",
     "shapes_3d",
@@ -3662,7 +3727,6 @@
     "stickers",
     "counters",
     "base10_rods",
-    "base10_units",
     "shapes_2d"
    ]
   },
@@ -3670,14 +3734,14 @@
    "title": "Record the measurement data in a table",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "paper_to_fold",
     "coins_notes",
     "ruler",
-    "string",
     "stickers",
-    "counters",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "hundred_chart"
    ]
   },
   "g2-related-calculations": {
@@ -3690,7 +3754,6 @@
     "mult_chart",
     "pv_chart",
     "plates",
-    "coins_notes",
     "counters",
     "base10_flats"
    ]
@@ -3706,7 +3769,6 @@
     "straws",
     "bead_string",
     "hundred_chart",
-    "pv_chart",
     "counters",
     "ten_frames"
    ]
@@ -3715,9 +3777,13 @@
    "title": "Represent numbers to 1,000",
    "grade": "G2",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
+    "pv_chart",
     "straws"
    ]
   },
@@ -3745,21 +3811,20 @@
     "base10_units",
     "cubes",
     "paper_to_fold",
-    "coins_notes",
-    "string"
+    "coins_notes"
    ]
   },
   "g2-scaling": {
    "title": "Scaling",
    "grade": "G2",
    "manipulatives": [
+    "base10_rods",
     "cubes",
     "mult_chart",
-    "objects",
-    "counters",
-    "base10_rods",
-    "base10_units",
     "paper_to_fold",
+    "string",
+    "counters",
+    "base10_units",
     "coins_notes"
    ]
   },
@@ -3769,6 +3834,8 @@
    "manipulatives": [
     "counters",
     "cubes",
+    "paper_to_fold",
+    "stickers",
     "base10_rods",
     "base10_units"
    ]
@@ -3779,27 +3846,28 @@
    "manipulatives": [
     "cubes",
     "number_line",
-    "paper_to_fold",
     "coins_notes",
-    "ruler",
     "stickers",
     "counters",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "paper_to_fold",
+    "ruler"
    ]
   },
   "g2-solve-longer-by-problems-using-bar-models": {
    "title": "Solve 'longer by' problems using bar models",
    "grade": "G2",
    "manipulatives": [
+    "counters",
+    "base10_rods",
+    "base10_units",
     "straws",
     "number_line",
     "paper_to_fold",
     "ruler",
     "string",
-    "counters",
-    "base10_rods",
-    "base10_units",
+    "grid_paper",
     "cubes",
     "ten_frames"
    ]
@@ -3808,12 +3876,13 @@
    "title": "Solve one-step word problems using bar models",
    "grade": "G2",
    "manipulatives": [
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
+    "paper_to_fold",
     "coins_notes",
-    "string",
+    "ruler",
+    "counters",
     "base10_flats",
     "ten_frames",
     "geoboard"
@@ -3823,7 +3892,7 @@
    "title": "Solve problems with time",
    "grade": "G2",
    "manipulatives": [
-    "word_cards",
+    "paper_to_fold",
     "clock",
     "timer",
     "counters",
@@ -3842,7 +3911,7 @@
     "paper_to_fold",
     "ruler",
     "string",
-    "base10_flats",
+    "pv_counters",
     "base10_rods",
     "base10_units",
     "cubes"
@@ -3852,13 +3921,13 @@
    "title": "Solve two-step word problems identifying both operations",
    "grade": "G2",
    "manipulatives": [
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
     "bead_string",
     "coins_notes",
     "objects",
+    "counters",
     "paper_to_fold"
    ]
   },
@@ -3901,6 +3970,7 @@
     "number_line",
     "part_whole_mat",
     "coins_notes",
+    "ruler",
     "counters",
     "ten_frames"
    ]
@@ -3911,11 +3981,11 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "pv_chart",
-    "string",
-    "base10_flats",
     "ten_frames",
     "coins_notes"
    ]
@@ -3925,23 +3995,26 @@
    "grade": "G2",
    "manipulatives": [
     "fraction_pieces",
-    "paper_to_fold",
     "counters",
     "cubes",
-    "coins_notes"
+    "paper_to_fold",
+    "coins_notes",
+    "clock"
    ]
   },
   "g2-subtract-lengths": {
    "title": "Subtract lengths",
    "grade": "G2",
    "manipulatives": [
-    "number_line",
-    "ruler",
-    "meter_stick",
-    "string",
     "counters",
     "base10_rods",
     "base10_units",
+    "number_line",
+    "paper_to_fold",
+    "ruler",
+    "meter_stick",
+    "string",
+    "grid_paper",
     "cubes",
     "ten_frames"
    ]
@@ -3954,7 +4027,8 @@
     "part_whole_mat",
     "coins_notes",
     "counters",
-    "base10_rods"
+    "base10_rods",
+    "base10_units"
    ]
   },
   "g2-subtract-two-numbers-across-a-10": {
@@ -3962,9 +4036,13 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
-    "pv_chart",
+    "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
+    "pv_chart",
+    "string",
     "ten_frames",
     "paper_to_fold",
     "coins_notes"
@@ -3990,12 +4068,14 @@
    "grade": "G2",
    "manipulatives": [
     "pv_counters",
-    "pv_chart",
-    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
-    "ten_frames"
+    "cubes",
+    "counters",
+    "ten_frames",
+    "pv_chart",
+    "coins_notes"
    ]
   },
   "g2-tell-the-time-to-5-minutes": {
@@ -4033,7 +4113,9 @@
     "cubes",
     "hundred_chart",
     "mult_chart",
-    "coins_notes"
+    "paper_to_fold",
+    "coins_notes",
+    "angle_tools"
    ]
   },
   "g2-the-3-times-table": {
@@ -4041,8 +4123,13 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "cubes",
     "number_line",
     "stickers",
+    "base10_rods",
+    "base10_units",
+    "paper_to_fold",
+    "coins_notes",
     "clock",
     "ruler",
     "objects"
@@ -4054,6 +4141,7 @@
    "manipulatives": [
     "counters",
     "cubes",
+    "number_line",
     "plates",
     "base10_rods",
     "base10_units",
@@ -4070,6 +4158,7 @@
     "cubes",
     "number_line",
     "mult_chart",
+    "paper_to_fold",
     "base10_rods",
     "base10_units"
    ]
@@ -4111,8 +4200,10 @@
     "counters",
     "fraction_pieces",
     "paper_to_fold",
+    "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "clock"
    ]
   },
@@ -4136,6 +4227,7 @@
    "title": "Understand the whole",
    "grade": "G2",
    "manipulatives": [
+    "counters",
     "paper_to_fold",
     "base10_rods",
     "base10_units",
@@ -4149,9 +4241,9 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "mult_chart",
     "plates",
-    "cubes",
     "paper_to_fold"
    ]
   },
@@ -4159,26 +4251,27 @@
    "title": "Units of time",
    "grade": "G2",
    "manipulatives": [
-    "counters",
-    "word_cards",
+    "base10_rods",
+    "base10_units",
+    "clock",
     "timer",
     "whiteboard",
-    "base10_rods",
+    "counters",
     "cubes",
-    "plates",
-    "clock"
+    "plates"
    ]
   },
   "g2-use-am-and-pm": {
    "title": "Use am and pm",
    "grade": "G2",
    "manipulatives": [
-    "word_cards",
     "coins_notes",
     "clock",
     "stickers",
     "base10_rods",
     "cubes",
+    "plates",
+    "word_cards",
     "ruler",
     "tiles"
    ]
@@ -4188,10 +4281,10 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "base10_rods",
     "ruler",
     "grid_paper",
     "base10_flats",
-    "base10_rods",
     "base10_units",
     "cubes",
     "ten_frames",
@@ -4204,11 +4297,11 @@
    "title": "Use scales",
    "grade": "G2",
    "manipulatives": [
-    "paper_to_fold",
     "counters",
     "base10_rods",
-    "base10_units",
     "number_line",
+    "base10_units",
+    "cubes",
     "plates",
     "clock",
     "objects"
@@ -4219,16 +4312,15 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
+    "cubes",
     "straws",
     "word_cards",
     "ruler",
     "string",
     "tiles",
     "grid_paper",
-    "objects",
     "base10_rods",
     "base10_units",
-    "cubes",
     "ten_frames"
    ]
   },
@@ -4237,12 +4329,12 @@
    "grade": "G2",
    "manipulatives": [
     "counters",
-    "cubes",
-    "word_cards",
-    "calendar",
     "base10_rods",
     "base10_units",
+    "cubes",
+    "calendar",
     "plates",
+    "word_cards",
     "clock"
    ]
   },
@@ -4252,14 +4344,15 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "straws",
-    "number_track",
-    "mult_chart",
-    "plates",
     "base10_rods",
     "base10_units",
     "cubes",
-    "number_line"
+    "straws",
+    "number_line",
+    "number_track",
+    "mult_chart",
+    "paper_to_fold",
+    "plates"
    ]
   },
   "g3-12-times-table-and-division-facts": {
@@ -4270,9 +4363,9 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "mult_chart",
     "plates",
-    "coins_notes",
     "grid_paper",
     "straws",
     "number_line"
@@ -4283,10 +4376,14 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "cubes",
     "number_track",
     "hundred_chart",
     "mult_chart",
-    "plates"
+    "plates",
+    "base10_flats",
+    "base10_units"
    ]
   },
   "g3-7-times-table-and-division-facts": {
@@ -4301,7 +4398,6 @@
     "number_track",
     "mult_chart",
     "plates",
-    "base10_flats",
     "straws"
    ]
   },
@@ -4310,6 +4406,8 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "cubes",
     "ten_frames",
     "number_track",
     "hundred_chart",
@@ -4326,9 +4424,7 @@
     "pv_counters",
     "counters",
     "pv_chart",
-    "coins_notes",
-    "number_line",
-    "paper_to_fold"
+    "number_line"
    ]
   },
   "g3-add-fractions-and-mixed-numbers": {
@@ -4338,8 +4434,8 @@
     "number_line",
     "fraction_pieces",
     "counters",
-    "plates",
-    "coins_notes"
+    "cubes",
+    "plates"
    ]
   },
   "g3-add-two-4-digit-numbers-more-than-one-exchange": {
@@ -4348,12 +4444,11 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "pv_chart",
     "base10_flats",
     "base10_rods",
     "base10_units",
-    "plates",
-    "paper_to_fold",
+    "pv_chart",
+    "cubes",
     "clock"
    ]
   },
@@ -4363,11 +4458,11 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "pv_chart",
     "base10_flats",
     "base10_rods",
+    "base10_units",
     "cubes",
-    "paper_to_fold",
+    "pv_chart",
     "coins_notes"
    ]
   },
@@ -4379,6 +4474,9 @@
     "number_line",
     "fraction_pieces",
     "paper_to_fold",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "coins_notes",
     "angle_tools"
    ]
@@ -4391,6 +4489,9 @@
     "counters",
     "pv_chart",
     "grid_paper",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -4398,10 +4499,10 @@
    "title": "Area as multiplication",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "mult_chart",
     "tiles",
     "grid_paper",
-    "counters",
     "base10_rods",
     "base10_units",
     "straws",
@@ -4415,12 +4516,12 @@
     "cubes",
     "number_line",
     "paper_to_fold",
-    "coins_notes",
     "ruler",
     "string",
     "balance",
-    "stickers",
-    "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -4428,14 +4529,15 @@
    "title": "Calculate the perimeter of rectilinear shapes",
    "grade": "G3",
    "manipulatives": [
-    "straws",
     "paper_to_fold",
     "ruler",
+    "meter_stick",
     "string",
     "tiles",
     "grid_paper",
     "counters",
     "base10_flats",
+    "base10_units",
     "clock"
    ]
   },
@@ -4447,6 +4549,9 @@
     "part_whole_mat",
     "coins_notes",
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "plates"
    ]
   },
@@ -4455,14 +4560,14 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "number_line",
-    "pv_chart",
-    "digit_cards",
-    "coins_notes",
-    "counters",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "pv_chart",
+    "digit_cards",
+    "counters",
     "cubes",
+    "number_line",
     "paper_to_fold"
    ]
   },
@@ -4470,9 +4575,9 @@
    "title": "Compare amounts of money",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "coins_notes",
-    "counters",
     "straws"
    ]
   },
@@ -4482,7 +4587,6 @@
    "manipulatives": [
     "straws",
     "angle_tools",
-    "counters",
     "base10_flats",
     "paper_to_fold",
     "coins_notes",
@@ -4493,10 +4597,10 @@
    "title": "Compare and order mixed numbers",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "cubes",
     "number_line",
     "fraction_pieces",
-    "counters",
     "paper_to_fold",
     "coins_notes",
     "clock"
@@ -4506,6 +4610,7 @@
    "title": "Compare and order non-unit fractions",
    "grade": "G3",
    "manipulatives": [
+    "digit_cards",
     "fraction_pieces",
     "paper_to_fold",
     "counters",
@@ -4523,6 +4628,7 @@
     "grid_paper",
     "counters",
     "base10_rods",
+    "base10_units",
     "cubes"
    ]
   },
@@ -4532,6 +4638,7 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_rods",
     "number_line",
     "hundred_chart",
     "digit_cards"
@@ -4554,9 +4661,14 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "ruler",
-    "grid_paper"
+    "grid_paper",
+    "base10_flats",
+    "paper_to_fold",
+    "clock"
    ]
   },
   "g3-complete-a-symmetric-figure": {
@@ -4570,7 +4682,6 @@
     "grid_paper",
     "mirror",
     "pv_counters",
-    "coins_notes",
     "clock"
    ]
   },
@@ -4579,7 +4690,9 @@
    "grade": "G3",
    "manipulatives": [
     "clock",
-    "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "cubes"
    ]
   },
@@ -4591,6 +4704,10 @@
     "coins_notes",
     "counters",
     "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
+    "number_line",
     "clock"
    ]
   },
@@ -4598,9 +4715,10 @@
    "title": "Convert from the 24 hour clock",
    "grade": "G3",
    "manipulatives": [
-    "clock",
     "counters",
+    "clock",
     "base10_flats",
+    "cubes",
     "number_line",
     "coins_notes"
    ]
@@ -4609,23 +4727,25 @@
    "title": "Convert improper fractions to mixed numbers",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "fraction_pieces",
-    "counters",
-    "paper_to_fold",
-    "coins_notes"
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes"
    ]
   },
   "g3-convert-mixed-numbers-to-improper-fractions": {
    "title": "Convert mixed numbers to improper fractions",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "mult_chart",
     "fraction_pieces",
     "paper_to_fold",
     "pv_counters",
-    "counters",
     "cubes",
     "meter_stick"
    ]
@@ -4643,8 +4763,7 @@
     "base10_units",
     "word_cards",
     "timer",
-    "balance",
-    "weights"
+    "balance"
    ]
   },
   "g3-correspondence-problems": {
@@ -4664,9 +4783,12 @@
    "title": "Count beyond 1",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "fraction_pieces",
-    "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "straws",
     "paper_to_fold",
     "coins_notes"
@@ -4676,12 +4798,14 @@
    "title": "Count squares",
    "grade": "G3",
    "manipulatives": [
+    "paper_to_fold",
     "tiles",
     "grid_paper",
     "stickers",
     "counters",
-    "cubes",
-    "paper_to_fold",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "coins_notes"
    ]
   },
@@ -4691,6 +4815,8 @@
    "manipulatives": [
     "counters",
     "ruler",
+    "base10_rods",
+    "base10_units",
     "straws",
     "number_line"
    ]
@@ -4701,6 +4827,10 @@
    "manipulatives": [
     "counters",
     "grid_paper",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "number_line",
     "clock"
    ]
   },
@@ -4712,6 +4842,10 @@
     "tiles",
     "grid_paper",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "plates",
     "clock"
    ]
@@ -4720,14 +4854,16 @@
    "title": "Divide a 1-digit number by 10",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "cubes",
     "number_line",
     "pv_chart",
+    "plates",
     "containers",
     "base10_flats",
     "base10_rods",
-    "paper_to_fold",
+    "base10_units",
     "coins_notes"
    ]
   },
@@ -4735,12 +4871,14 @@
    "title": "Divide a 1- or 2-digit number by 100",
    "grade": "G3",
    "manipulatives": [
-    "counters",
-    "pv_chart",
-    "coins_notes",
     "pv_counters",
+    "counters",
+    "coins_notes",
     "base10_rods",
+    "base10_units",
+    "cubes",
     "hundred_chart",
+    "pv_chart",
     "meter_stick"
    ]
   },
@@ -4748,13 +4886,13 @@
    "title": "Divide a 2-digit number by 10",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "number_line",
-    "paper_to_fold",
-    "pv_counters",
     "base10_rods",
     "base10_units",
     "cubes",
+    "pv_chart",
     "coins_notes"
    ]
   },
@@ -4764,11 +4902,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "bead_string",
     "mult_chart",
     "plates",
-    "base10_rods",
-    "base10_units",
     "pv_chart",
     "coins_notes"
    ]
@@ -4777,10 +4916,10 @@
    "title": "Divide a 2-digit number by a 1-digit number (2)",
    "grade": "G3",
    "manipulatives": [
-    "pv_counters",
     "counters",
     "cubes",
     "mult_chart",
+    "pv_counters",
     "base10_rods",
     "base10_units",
     "paper_to_fold",
@@ -4793,14 +4932,14 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "pv_chart",
     "part_whole_mat",
     "plates",
-    "paper_to_fold",
-    "base10_flats",
-    "base10_rods",
-    "base10_units",
     "clock",
     "shapes_2d",
     "stickers"
@@ -4811,6 +4950,7 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "cubes",
     "mult_chart",
     "plates",
     "paper_to_fold",
@@ -4823,11 +4963,13 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "counters",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "cubes",
     "pv_chart",
     "coins_notes",
+    "counters",
     "straws",
     "meter_stick",
     "shapes_2d"
@@ -4840,11 +4982,10 @@
     "pv_counters",
     "counters",
     "base10_flats",
-    "pv_chart",
     "coins_notes",
     "base10_rods",
-    "cubes",
-    "straws"
+    "straws",
+    "pv_chart"
    ]
   },
   "g3-draw-2-d-shapes-on-a-grid": {
@@ -4854,7 +4995,6 @@
     "counters",
     "paper_to_fold",
     "ruler",
-    "string",
     "geoboard",
     "grid_paper",
     "stickers",
@@ -4870,7 +5010,6 @@
     "counters",
     "cubes",
     "number_line",
-    "plates",
     "paper_to_fold",
     "ruler",
     "base10_rods",
@@ -4883,23 +5022,26 @@
    "title": "Draw scaled picture and bar graphs",
    "grade": "G3",
    "manipulatives": [
+    "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "number_line",
-    "coins_notes",
     "grid_paper",
-    "counters"
+    "stickers"
    ]
   },
   "g3-efficient-multiplication": {
    "title": "Efficient multiplication",
    "grade": "G3",
    "manipulatives": [
-    "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "hundred_chart",
     "mult_chart",
     "ruler",
+    "counters",
     "base10_flats",
     "coins_notes",
     "clock"
@@ -4909,12 +5051,15 @@
    "title": "Efficient subtraction",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "number_line",
+    "paper_to_fold",
     "grid_paper",
-    "pv_counters",
-    "base10_rods",
     "clock",
     "meter_stick"
    ]
@@ -4926,8 +5071,8 @@
     "fraction_pieces",
     "paper_to_fold",
     "counters",
-    "cubes",
-    "plates",
+    "base10_flats",
+    "base10_units",
     "clock"
    ]
   },
@@ -4935,11 +5080,11 @@
    "title": "Equivalent fractions on a number line",
    "grade": "G3",
    "manipulatives": [
+    "counters",
+    "number_line",
     "paper_to_fold",
     "ruler",
-    "counters",
-    "coins_notes",
-    "balance"
+    "coins_notes"
    ]
   },
   "g3-equivalent-lengths-kilometres-and-metres": {
@@ -4950,9 +5095,7 @@
     "counters",
     "number_line",
     "pv_chart",
-    "meter_stick",
     "base10_flats",
-    "plates",
     "tiles"
    ]
   },
@@ -4960,22 +5103,22 @@
    "title": "Estimate answers",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "base10_flats",
     "number_line",
-    "pv_chart",
-    "coins_notes",
-    "pv_counters",
-    "counters"
+    "pv_chart"
    ]
   },
   "g3-estimate-on-a-number-line-to-10000": {
    "title": "Estimate on a number line to 10,000",
    "grade": "G3",
    "manipulatives": [
+    "counters",
+    "number_line",
+    "paper_to_fold",
     "coins_notes",
     "stickers",
-    "counters",
-    "paper_to_fold",
     "clock"
    ]
   },
@@ -4983,11 +5126,12 @@
    "title": "Estimate with money (US: dollars & cents)",
    "grade": "G3",
    "manipulatives": [
-    "number_line",
-    "coins_notes",
-    "stickers",
     "counters",
-    "paper_to_fold"
+    "number_line",
+    "pv_counters",
+    "pv_chart",
+    "paper_to_fold",
+    "coins_notes"
    ]
   },
   "g3-factor-pairs": {
@@ -4995,10 +5139,13 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "cubes",
     "mult_chart",
     "grid_paper",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "pv_chart",
-    "paper_to_fold",
     "clock"
    ]
   },
@@ -5011,6 +5158,8 @@
     "pv_chart",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "cubes",
     "clock"
    ]
   },
@@ -5018,10 +5167,13 @@
    "title": "Find missing lengths in rectilinear shapes",
    "grade": "G3",
    "manipulatives": [
-    "base10_rods",
     "straws",
     "paper_to_fold",
+    "ruler",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -5033,9 +5185,11 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "ten_frames",
     "number_line",
     "mult_chart",
-    "coins_notes",
+    "paper_to_fold",
+    "base10_flats",
     "clock"
    ]
   },
@@ -5049,6 +5203,7 @@
     "base10_rods",
     "pv_chart",
     "whiteboard",
+    "base10_units",
     "cubes",
     "paper_to_fold",
     "clock",
@@ -5059,9 +5214,12 @@
    "title": "Flexibly partition decimals",
    "grade": "G3",
    "manipulatives": [
-    "pv_chart",
     "pv_counters",
     "counters",
+    "pv_chart",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "hundred_chart",
     "plates"
    ]
@@ -5076,6 +5234,7 @@
     "ruler",
     "base10_rods",
     "base10_units",
+    "cubes",
     "clock"
    ]
   },
@@ -5089,31 +5248,34 @@
     "paper_to_fold",
     "coins_notes",
     "grid_paper",
-    "counters",
-    "plates"
+    "base10_flats",
+    "base10_rods",
+    "base10_units"
    ]
   },
   "g3-hours-minutes-and-seconds": {
    "title": "Hours, minutes and seconds",
    "grade": "G3",
    "manipulatives": [
-    "counters",
+    "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "mult_chart",
     "plates",
     "clock",
     "timer",
-    "straws"
+    "geoboard"
    ]
   },
   "g3-hundredths-as-decimals": {
    "title": "Hundredths as decimals",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "base10_flats",
     "hundred_chart",
-    "counters",
+    "pv_chart",
     "base10_rods",
     "base10_units",
     "paper_to_fold",
@@ -5124,12 +5286,11 @@
    "title": "Hundredths as fractions",
    "grade": "G3",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "bead_string",
     "hundred_chart",
-    "fraction_pieces",
-    "counters",
-    "plates",
-    "paper_to_fold"
+    "fraction_pieces"
    ]
   },
   "g3-hundredths-on-a-place-value-chart": {
@@ -5138,9 +5299,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "base10_rods",
+    "base10_units",
     "hundred_chart",
     "pv_chart",
     "digit_cards",
+    "cubes",
     "paper_to_fold",
     "coins_notes"
    ]
@@ -5153,8 +5317,11 @@
     "word_cards",
     "paper_to_fold",
     "clock",
+    "grid_paper",
     "angle_tools",
-    "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "plates"
    ]
   },
@@ -5162,11 +5329,14 @@
    "title": "Informal written methods for multiplication",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
+    "number_line",
     "mult_chart",
     "part_whole_mat",
+    "plates",
     "coins_notes",
     "clock"
    ]
@@ -5179,10 +5349,15 @@
     "cubes",
     "hundred_chart",
     "paper_to_fold",
-    "ruler",
+    "balance",
+    "containers",
     "grid_paper",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "straws",
     "clock",
+    "ruler",
     "nonstandard_units"
    ]
   },
@@ -5191,14 +5366,16 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
-    "number_line",
+    "paper_to_fold",
     "coins_notes",
     "clock",
     "ruler",
+    "balance",
     "stickers",
-    "base10_rods",
-    "base10_units",
+    "number_line",
     "plates"
    ]
   },
@@ -5210,6 +5387,9 @@
     "grid_paper",
     "mirror",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "straws",
     "coins_notes"
    ]
@@ -5218,12 +5398,15 @@
    "title": "Make a whole with hundredths",
    "grade": "G3",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "bead_string",
     "hundred_chart",
     "coins_notes",
+    "ruler",
     "string",
     "counters",
-    "paper_to_fold",
     "clock"
    ]
   },
@@ -5231,13 +5414,12 @@
    "title": "Make a whole with tenths",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "ten_frames",
     "bead_string",
-    "paper_to_fold",
     "base10_rods",
     "base10_units",
-    "coins_notes",
     "shapes_2d"
    ]
   },
@@ -5248,8 +5430,10 @@
     "tiles",
     "grid_paper",
     "counters",
-    "cubes",
-    "plates"
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes"
    ]
   },
   "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": {
@@ -5263,8 +5447,9 @@
     "weights",
     "containers",
     "base10_flats",
-    "coins_notes",
-    "string",
+    "base10_rods",
+    "cubes",
+    "paper_to_fold",
     "tiles"
    ]
   },
@@ -5272,25 +5457,23 @@
    "title": "Measure in kilometers and meters",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "number_line",
     "pv_chart",
-    "digit_cards",
     "ruler",
     "meter_stick",
-    "counters",
-    "base10_flats",
-    "base10_rods"
+    "cubes"
    ]
   },
   "g3-measure-to-the-half-and-quarter-inch": {
    "title": "Measure to the half and quarter inch",
    "grade": "G3",
    "manipulatives": [
+    "counters",
+    "number_line",
     "paper_to_fold",
     "ruler",
-    "counters",
-    "plates",
-    "fraction_pieces",
     "coins_notes",
     "clock",
     "tiles"
@@ -5304,8 +5487,8 @@
     "cubes",
     "number_line",
     "hundred_chart",
-    "coins_notes",
-    "pv_counters",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -5315,10 +5498,13 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "straws",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "pv_chart",
     "grid_paper",
+    "number_line",
     "coins_notes"
    ]
   },
@@ -5327,12 +5513,13 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "pv_chart",
     "grid_paper",
-    "base10_flats",
-    "base10_rods",
     "paper_to_fold",
     "balance",
     "weights",
@@ -5344,13 +5531,15 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "plates",
     "dice",
+    "paper_to_fold",
     "string",
-    "grid_paper",
-    "base10_rods",
-    "base10_units"
+    "grid_paper"
    ]
   },
   "g3-multiply-and-divide-by-7": {
@@ -5358,13 +5547,13 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "cubes",
     "mult_chart",
     "plates",
     "calendar",
     "ruler",
     "base10_rods",
     "base10_units",
-    "cubes",
     "clock"
    ]
   },
@@ -5374,7 +5563,6 @@
    "manipulatives": [
     "counters",
     "cubes",
-    "straws",
     "ten_frames",
     "mult_chart",
     "plates",
@@ -5389,11 +5577,11 @@
    "title": "Multiply by 1 and 0",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "cubes",
     "mult_chart",
     "plates",
     "string",
-    "counters",
     "number_line"
    ]
   },
@@ -5409,6 +5597,7 @@
     "mult_chart",
     "pv_chart",
     "straws",
+    "paper_to_fold",
     "clock"
    ]
   },
@@ -5416,11 +5605,14 @@
    "title": "Multiply by 100",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "base10_flats",
     "pv_chart",
-    "coins_notes",
+    "digit_cards",
     "base10_rods",
+    "paper_to_fold",
+    "coins_notes",
     "clock"
    ]
   },
@@ -5428,11 +5620,13 @@
    "title": "Multiply three numbers",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "mult_chart",
     "plates",
-    "paper_to_fold",
     "coins_notes",
     "clock"
    ]
@@ -5441,14 +5635,14 @@
    "title": "Number line to 1,000",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "base10_flats",
     "base10_rods",
     "number_line",
     "paper_to_fold",
-    "balance",
-    "weights",
-    "containers",
-    "counters",
+    "base10_units",
+    "pv_chart",
     "coins_notes",
     "clock"
    ]
@@ -5457,12 +5651,12 @@
    "title": "Number line to 10,000",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "paper_to_fold",
     "ruler",
     "containers",
-    "counters",
-    "base10_flats",
+    "pv_counters",
     "coins_notes"
    ]
   },
@@ -5470,11 +5664,11 @@
    "title": "Number lines with mixed numbers",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "fraction_pieces",
     "paper_to_fold",
     "ruler",
-    "counters",
     "base10_rods",
     "base10_units",
     "coins_notes"
@@ -5485,6 +5679,7 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "cubes",
     "mult_chart",
     "plates",
     "grid_paper",
@@ -5496,13 +5691,12 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "number_line",
-    "coins_notes",
-    "stickers",
     "counters",
-    "straws",
-    "plates",
-    "paper_to_fold"
+    "number_line",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "straws"
    ]
   },
   "g3-order-numbers-to-10000": {
@@ -5510,12 +5704,13 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "counters",
     "number_line",
     "pv_chart",
     "digit_cards",
-    "paper_to_fold",
     "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "coins_notes"
    ]
   },
@@ -5525,11 +5720,9 @@
    "manipulatives": [
     "part_whole_mat",
     "fraction_pieces",
-    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
-    "paper_to_fold",
     "coins_notes",
     "clock"
    ]
@@ -5541,8 +5734,8 @@
     "pv_counters",
     "counters",
     "pv_chart",
+    "number_line",
     "hundred_chart",
-    "paper_to_fold",
     "coins_notes"
    ]
   },
@@ -5557,6 +5750,7 @@
     "base10_units",
     "cubes",
     "pv_chart",
+    "digit_cards",
     "coins_notes",
     "meter_stick"
    ]
@@ -5571,7 +5765,7 @@
     "whiteboard",
     "paper_to_fold",
     "clock",
-    "string",
+    "ruler",
     "tiles",
     "angle_tools"
    ]
@@ -5580,14 +5774,15 @@
    "title": "Partition shapes into equal areas",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "paper_to_fold",
     "shapes_2d",
     "tiles",
     "grid_paper",
-    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "coins_notes",
     "clock"
    ]
@@ -5597,6 +5792,8 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "straws",
     "mult_chart",
@@ -5613,7 +5810,10 @@
     "string",
     "grid_paper",
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
+    "number_line",
     "tiles"
    ]
   },
@@ -5621,15 +5821,18 @@
    "title": "Perimeter of polygons",
    "grade": "G3",
    "manipulatives": [
+    "base10_rods",
+    "base10_units",
     "straws",
     "number_line",
     "part_whole_mat",
     "word_cards",
     "paper_to_fold",
-    "string",
-    "counters",
-    "cubes",
     "ruler",
+    "string",
+    "base10_flats",
+    "cubes",
+    "meter_stick",
     "angle_tools"
    ]
   },
@@ -5639,6 +5842,7 @@
    "manipulatives": [
     "counters",
     "straws",
+    "ruler",
     "string",
     "geoboard",
     "grid_paper",
@@ -5656,6 +5860,9 @@
     "mult_chart",
     "word_cards",
     "paper_to_fold",
+    "ruler",
+    "cubes",
+    "number_line",
     "plates",
     "tiles"
    ]
@@ -5669,12 +5876,14 @@
     "cubes",
     "straws",
     "number_line",
+    "ruler",
     "tiles",
     "grid_paper",
-    "pv_counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "paper_to_fold",
     "coins_notes",
-    "ruler",
     "string"
    ]
   },
@@ -5683,7 +5892,8 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
-    "ruler"
+    "ruler",
+    "cubes"
    ]
   },
   "g3-polygons": {
@@ -5693,6 +5903,7 @@
     "counters",
     "straws",
     "word_cards",
+    "paper_to_fold",
     "ruler",
     "geoboard",
     "grid_paper",
@@ -5700,7 +5911,6 @@
     "base10_rods",
     "base10_units",
     "cubes",
-    "paper_to_fold",
     "clock",
     "shapes_2d"
    ]
@@ -5709,11 +5919,15 @@
    "title": "Pounds, tens, ones and pence (US: dollars & cents)",
    "grade": "G3",
    "manipulatives": [
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "hundred_chart",
     "coins_notes",
     "counters",
-    "base10_rods",
+    "cubes",
     "straws",
+    "number_line",
     "paper_to_fold"
    ]
   },
@@ -5722,6 +5936,9 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "ruler",
     "grid_paper",
@@ -5734,14 +5951,16 @@
    "title": "Quadrilaterals",
    "grade": "G3",
    "manipulatives": [
-    "straws",
     "word_cards",
-    "paper_to_fold",
     "ruler",
     "geoboard",
     "grid_paper",
     "angle_tools",
-    "counters"
+    "pv_counters",
+    "counters",
+    "cubes",
+    "straws",
+    "number_line"
    ]
   },
   "g3-related-facts-multiplication-and-division": {
@@ -5754,6 +5973,8 @@
     "grid_paper",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "cubes",
     "number_line",
     "tiles"
    ]
@@ -5764,12 +5985,15 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "pv_chart",
-    "bags_boxes",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "cubes",
+    "pv_chart",
+    "bags_boxes",
+    "hundred_chart",
     "clock",
-    "weights"
+    "balance"
    ]
   },
   "g3-represent-numbers-to-10000": {
@@ -5778,12 +6002,12 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "base10_flats",
     "base10_rods",
     "base10_units",
-    "pv_chart",
-    "digit_cards",
     "cubes",
+    "digit_cards",
+    "base10_flats",
+    "pv_chart",
     "coins_notes"
    ]
   },
@@ -5791,12 +6015,12 @@
    "title": "Roman numerals",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "hundred_chart",
-    "dice",
     "digit_cards",
-    "counters",
+    "fraction_pieces",
     "coins_notes"
    ]
   },
@@ -5806,11 +6030,15 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "pv_chart",
+    "number_line",
     "digit_cards",
-    "coins_notes",
-    "stickers",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "straws",
+    "pv_chart",
+    "coins_notes",
     "clock"
    ]
   },
@@ -5818,55 +6046,52 @@
    "title": "Round to the nearest 10",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
     "cubes",
     "number_line",
     "hundred_chart",
-    "counters"
+    "fraction_pieces"
    ]
   },
   "g3-round-to-the-nearest-100": {
    "title": "Round to the nearest 100",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "base10_units",
-    "coins_notes",
-    "stickers",
-    "counters",
-    "cubes",
     "number_line",
-    "plates",
-    "paper_to_fold"
+    "cubes",
+    "meter_stick"
    ]
   },
   "g3-round-to-the-nearest-1000": {
    "title": "Round to the nearest 1,000",
    "grade": "G3",
    "manipulatives": [
+    "pv_counters",
+    "counters",
     "number_line",
     "pv_chart",
     "digit_cards",
-    "coins_notes",
-    "stickers",
-    "counters",
-    "cubes"
+    "cubes",
+    "coins_notes"
    ]
   },
   "g3-round-to-the-nearest-whole-number": {
    "title": "Round to the nearest whole number",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "pv_chart",
     "coins_notes",
-    "stickers",
     "pv_counters",
-    "counters",
+    "base10_flats",
     "base10_rods",
-    "base10_units",
-    "paper_to_fold"
+    "base10_units"
    ]
   },
   "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models": {
@@ -5874,12 +6099,13 @@
    "grade": "G3",
    "manipulatives": [
     "base10_flats",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "pv_chart",
-    "paper_to_fold",
     "grid_paper",
-    "stickers",
-    "counters"
+    "counters",
+    "number_line"
    ]
   },
   "g3-solve-problems-with-money-us-dollars-cents": {
@@ -5888,8 +6114,8 @@
    "manipulatives": [
     "number_line",
     "coins_notes",
-    "counters",
-    "plates",
+    "base10_rods",
+    "cubes",
     "meter_stick"
    ]
   },
@@ -5897,9 +6123,11 @@
    "title": "Subtract from mixed numbers",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "fraction_pieces",
-    "counters",
+    "base10_rods",
+    "base10_units",
     "paper_to_fold",
     "coins_notes",
     "clock"
@@ -5909,9 +6137,12 @@
    "title": "Subtract from whole amounts",
    "grade": "G3",
    "manipulatives": [
+    "counters",
+    "number_line",
     "fraction_pieces",
     "containers",
-    "counters",
+    "base10_rods",
+    "base10_units",
     "straws",
     "paper_to_fold",
     "coins_notes"
@@ -5923,14 +6154,13 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "cubes",
-    "pv_chart",
-    "coins_notes",
-    "containers",
-    "grid_paper",
-    "stickers",
     "base10_flats",
     "base10_rods",
+    "base10_units",
+    "pv_chart",
+    "coins_notes",
+    "grid_paper",
+    "stickers",
     "straws"
    ]
   },
@@ -5940,9 +6170,9 @@
    "manipulatives": [
     "pv_counters",
     "counters",
-    "cubes",
     "pv_chart",
     "grid_paper",
+    "cubes",
     "coins_notes",
     "clock"
    ]
@@ -5952,11 +6182,11 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
-    "counters",
     "base10_flats",
     "base10_rods",
-    "pv_chart",
     "base10_units",
+    "pv_chart",
+    "cubes",
     "paper_to_fold",
     "coins_notes"
    ]
@@ -5969,8 +6199,7 @@
     "cubes",
     "number_line",
     "fraction_pieces",
-    "paper_to_fold",
-    "coins_notes"
+    "paper_to_fold"
    ]
   },
   "g3-tenths-as-decimals": {
@@ -5979,9 +6208,10 @@
    "manipulatives": [
     "counters",
     "number_line",
-    "paper_to_fold",
+    "pv_counters",
     "base10_rods",
-    "base10_units"
+    "cubes",
+    "clock"
    ]
   },
   "g3-tenths-as-fractions": {
@@ -5992,6 +6222,8 @@
     "straws",
     "ten_frames",
     "number_line",
+    "base10_rods",
+    "base10_units",
     "paper_to_fold",
     "coins_notes",
     "clock"
@@ -6001,13 +6233,12 @@
    "title": "Tenths on a number line",
    "grade": "G3",
    "manipulatives": [
-    "number_line",
-    "paper_to_fold",
-    "coins_notes",
-    "ruler",
-    "stickers",
-    "pv_counters",
     "counters",
+    "number_line",
+    "ruler",
+    "pv_counters",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -6017,10 +6248,11 @@
    "manipulatives": [
     "pv_counters",
     "counters",
+    "number_line",
     "pv_chart",
-    "paper_to_fold",
     "base10_rods",
     "base10_units",
+    "cubes",
     "straws"
    ]
   },
@@ -6029,11 +6261,13 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "cubes",
     "number_track",
     "hundred_chart",
     "mult_chart",
     "ruler",
     "base10_rods",
+    "base10_units",
     "coins_notes"
    ]
   },
@@ -6042,12 +6276,11 @@
    "grade": "G3",
    "manipulatives": [
     "pv_counters",
+    "counters",
     "cubes",
     "ten_frames",
-    "pv_chart",
-    "plates",
+    "bags_boxes",
     "stickers",
-    "counters",
     "base10_flats",
     "base10_rods",
     "coins_notes",
@@ -6061,7 +6294,6 @@
     "counters",
     "grid_paper",
     "straws",
-    "plates",
     "coins_notes"
    ]
   },
@@ -6072,10 +6304,13 @@
     "straws",
     "paper_to_fold",
     "ruler",
-    "string",
+    "geoboard",
     "grid_paper",
     "angle_tools",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "plates"
    ]
   },
@@ -6089,6 +6324,9 @@
     "mult_chart",
     "plates",
     "coins_notes",
+    "objects",
+    "base10_rods",
+    "base10_units",
     "paper_to_fold"
    ]
   },
@@ -6114,6 +6352,7 @@
     "fraction_pieces",
     "base10_rods",
     "base10_units",
+    "cubes",
     "paper_to_fold",
     "coins_notes"
    ]
@@ -6126,10 +6365,10 @@
     "paper_to_fold",
     "tiles",
     "grid_paper",
-    "counters",
     "base10_flats",
     "base10_rods",
     "base10_units",
+    "cubes",
     "coins_notes"
    ]
   },
@@ -6141,8 +6380,12 @@
     "fraction_pieces",
     "paper_to_fold",
     "coins_notes",
+    "tiles",
     "stickers",
     "counters",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "clock"
    ]
   },
@@ -6151,6 +6394,9 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "mult_chart",
     "plates"
    ]
@@ -6160,24 +6406,27 @@
    "grade": "G3",
    "manipulatives": [
     "counters",
+    "paper_to_fold",
     "tiles",
     "grid_paper",
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
     "cubes",
-    "plates",
-    "paper_to_fold"
+    "plates"
    ]
   },
   "g3-write-money-using-decimals": {
    "title": "Write money using decimals",
    "grade": "G3",
    "manipulatives": [
+    "counters",
     "number_line",
     "hundred_chart",
     "pv_chart",
     "coins_notes",
     "pv_counters",
-    "counters",
-    "paper_to_fold",
+    "cubes",
     "clock"
    ]
   },
@@ -6193,7 +6442,8 @@
     "calendar",
     "base10_flats",
     "base10_rods",
-    "base10_units"
+    "base10_units",
+    "tiles"
    ]
   },
   "g4-10-100-1000-10000-100000-more-or-less": {
@@ -6803,6 +7053,17 @@
     "coins_notes"
    ]
   },
+  "g4-divide-with-an-area-model": {
+   "title": "Divide with an area model",
+   "grade": "G4",
+   "manipulatives": [
+    "base10_flats",
+    "base10_rods",
+    "base10_units",
+    "mult_chart",
+    "counters"
+   ]
+  },
   "g4-divide-with-remainders": {
    "title": "Divide with remainders",
    "grade": "G4",
@@ -7068,6 +7329,7 @@
     "number_line",
     "hundred_chart",
     "mult_chart",
+    "coins_notes",
     "pv_counters",
     "clock"
    ]
@@ -8025,7 +8287,6 @@
     "pv_counters",
     "counters",
     "grid_paper",
-    "objects",
     "pv_chart",
     "clock"
    ]
@@ -8138,10 +8399,10 @@
    "title": "Understand percentages",
    "grade": "G4",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "hundred_chart",
     "paper_to_fold",
-    "pv_counters",
     "plates"
    ]
   },
@@ -8156,7 +8417,6 @@
     "fraction_pieces",
     "containers",
     "grid_paper",
-    "objects",
     "pv_counters",
     "base10_flats",
     "cubes",
@@ -8665,6 +8925,14 @@
     "angle_tools"
    ]
   },
+  "g5-divide-by-a-2-digit-number-with-an-area-model": {
+   "title": "Divide by a 2-digit number with an area model",
+   "grade": "G5",
+   "manipulatives": [
+    "paper_to_fold",
+    "pv_counters"
+   ]
+  },
   "g5-divide-by-a-decimal": {
    "title": "Divide by a decimal",
    "grade": "G5",
@@ -8680,11 +8948,11 @@
    "title": "Divide decimals by integers",
    "grade": "G5",
    "manipulatives": [
-    "pv_counters",
     "counters",
     "pv_chart",
     "coins_notes",
     "grid_paper",
+    "pv_counters",
     "base10_rods",
     "base10_units",
     "clock"
@@ -8814,6 +9082,15 @@
     "pv_counters",
     "plates",
     "containers"
+   ]
+  },
+  "g5-find-a-percent-of-a-number-with-a-percent-bar": {
+   "title": "Find a percent of a number with a percent bar",
+   "grade": "G5",
+   "manipulatives": [
+    "paper_to_fold",
+    "pv_counters",
+    "counters"
    ]
   },
   "g5-find-pairs-of-values": {
@@ -9009,11 +9286,11 @@
    "manipulatives": [
     "pv_counters",
     "base10_rods",
+    "base10_units",
     "coins_notes",
     "grid_paper",
     "stickers",
     "counters",
-    "base10_units",
     "pv_chart"
    ]
   },
@@ -9518,6 +9795,7 @@
    "title": "Read and interpret pie charts",
    "grade": "G5",
    "manipulatives": [
+    "pv_counters",
     "counters",
     "mult_chart",
     "fraction_pieces",
@@ -9754,6 +10032,17 @@
     "meter_stick"
    ]
   },
+  "g5-solve-one-step-equations-with-a-bar-model": {
+   "title": "Solve one-step equations with a bar model",
+   "grade": "G5",
+   "manipulatives": [
+    "counters",
+    "cubes",
+    "mult_chart",
+    "paper_to_fold",
+    "balance"
+   ]
+  },
   "g5-solve-problems-with-coordinates": {
    "title": "Solve problems with coordinates",
    "grade": "G5",
@@ -9809,6 +10098,15 @@
     "pv_counters",
     "counters",
     "plates"
+   ]
+  },
+  "g5-solve-ratio-problems-with-a-ratio-table": {
+   "title": "Solve ratio problems with a ratio table",
+   "grade": "G5",
+   "manipulatives": [
+    "cubes",
+    "mult_chart",
+    "counters"
    ]
   },
   "g5-square-and-cube-numbers": {
@@ -10009,9 +10307,7 @@
     "cubes",
     "ten_frames",
     "number_track",
-    "digit_cards",
-    "shapes_2d",
-    "objects"
+    "word_cards"
    ]
   },
   "k-1-more-and-1-less": {
@@ -10045,10 +10341,11 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "straws",
     "ten_frames",
+    "number_line",
     "plates",
-    "cubes",
     "dice",
     "paper_to_fold"
    ]
@@ -10077,7 +10374,6 @@
     "bead_string",
     "number_line",
     "number_track",
-    "paper_to_fold",
     "digit_cards"
    ]
   },
@@ -10088,10 +10384,10 @@
     "counters",
     "base10_rods",
     "cubes",
-    "ten_frames",
     "number_line",
     "hundred_chart",
-    "plates"
+    "plates",
+    "ten_frames"
    ]
   },
   "k-add-ones-using-number-bonds": {
@@ -10141,6 +10437,7 @@
     "cubes",
     "ten_frames",
     "part_whole_mat",
+    "objects",
     "base10_rods",
     "base10_units"
    ]
@@ -10153,7 +10450,6 @@
     "cubes",
     "ten_frames",
     "number_line",
-    "plates",
     "base10_rods",
     "base10_units"
    ]
@@ -10165,7 +10461,7 @@
     "number_track",
     "word_cards",
     "counters",
-    "cubes",
+    "straws",
     "ten_frames",
     "plates",
     "digit_cards",
@@ -10176,11 +10472,11 @@
    "title": "Build and draw shapes",
    "grade": "K",
    "manipulatives": [
-    "counters",
     "straws",
     "word_cards",
     "geoboard",
     "grid_paper",
+    "counters",
     "cubes",
     "ten_frames",
     "tiles"
@@ -10196,7 +10492,6 @@
     "cubes",
     "number_line",
     "hundred_chart",
-    "plates",
     "digit_cards",
     "straws",
     "ten_frames"
@@ -10210,9 +10505,9 @@
     "cubes",
     "number_track",
     "plates",
-    "containers",
     "ten_frames",
-    "balance"
+    "balance",
+    "containers"
    ]
   },
   "k-compare-groups-by-matching": {
@@ -10234,6 +10529,7 @@
     "cubes",
     "string",
     "containers",
+    "objects",
     "counters"
    ]
   },
@@ -10242,11 +10538,11 @@
    "grade": "K",
    "manipulatives": [
     "cubes",
-    "balance",
     "containers",
-    "objects",
     "counters",
-    "ten_frames"
+    "ten_frames",
+    "balance",
+    "objects"
    ]
   },
   "k-compare-numbers-to-20": {
@@ -10260,7 +10556,6 @@
     "number_line",
     "digit_cards",
     "word_cards",
-    "shapes_3d",
     "cubes"
    ]
   },
@@ -10287,6 +10582,7 @@
     "number_track",
     "digit_cards",
     "word_cards",
+    "number_line",
     "sign_cards"
    ]
   },
@@ -10333,11 +10629,14 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "straws",
     "ten_frames",
     "pv_chart",
-    "plates"
+    "plates",
+    "balance"
    ]
   },
   "k-count-from-20-to-50": {
@@ -10348,6 +10647,8 @@
     "base10_rods",
     "base10_units",
     "cubes",
+    "number_line",
+    "number_track",
     "digit_cards",
     "ten_frames"
    ]
@@ -10374,7 +10675,7 @@
     "base10_units",
     "cubes",
     "ten_frames",
-    "bead_string"
+    "plates"
    ]
   },
   "k-count-in-2s": {
@@ -10400,6 +10701,7 @@
     "cubes",
     "number_track",
     "hundred_chart",
+    "coins_notes",
     "base10_rods",
     "ten_frames"
    ]
@@ -10425,7 +10727,8 @@
     "ten_frames",
     "plates",
     "objects",
-    "number_track"
+    "number_track",
+    "balance"
    ]
   },
   "k-count-objects": {
@@ -10449,7 +10752,8 @@
     "ten_frames",
     "number_track",
     "dice",
-    "digit_cards"
+    "digit_cards",
+    "word_cards"
    ]
   },
   "k-count-within-20": {
@@ -10458,9 +10762,9 @@
    "manipulatives": [
     "counters",
     "ten_frames",
+    "number_track",
     "digit_cards",
-    "cubes",
-    "number_track"
+    "cubes"
    ]
   },
   "k-days-of-the-week": {
@@ -10480,12 +10784,12 @@
    "title": "Describe position - above and below",
    "grade": "K",
    "manipulatives": [
+    "counters",
     "cubes",
     "plates",
     "shapes_2d",
     "tiles",
     "objects",
-    "counters",
     "ten_frames",
     "paper_to_fold"
    ]
@@ -10496,6 +10800,7 @@
    "manipulatives": [
     "counters",
     "cubes",
+    "number_track",
     "plates",
     "objects",
     "ten_frames",
@@ -10509,10 +10814,9 @@
     "counters",
     "shapes_2d",
     "tiles",
-    "cubes",
-    "ten_frames",
     "grid_paper",
-    "objects"
+    "cubes",
+    "ten_frames"
    ]
   },
   "k-describe-turns": {
@@ -10559,6 +10863,8 @@
     "number_line",
     "digit_cards",
     "paper_to_fold",
+    "coins_notes",
+    "stickers",
     "cubes",
     "ten_frames"
    ]
@@ -10568,10 +10874,10 @@
    "grade": "K",
    "manipulatives": [
     "counters",
-    "digit_cards",
-    "paper_to_fold",
+    "number_line",
     "ten_frames",
-    "number_line"
+    "digit_cards",
+    "paper_to_fold"
    ]
   },
   "k-fact-families-addition-facts": {
@@ -10626,8 +10932,7 @@
     "ruler",
     "counters",
     "cubes",
-    "ten_frames",
-    "bead_string"
+    "ten_frames"
    ]
   },
   "k-find-a-part": {
@@ -10635,7 +10940,6 @@
    "grade": "K",
    "manipulatives": [
     "counters",
-    "cubes",
     "part_whole_mat",
     "plates",
     "coins_notes",
@@ -10662,7 +10966,8 @@
     "paper_to_fold",
     "ruler",
     "counters",
-    "ten_frames"
+    "ten_frames",
+    "number_line"
    ]
   },
   "k-find-and-make-number-bonds-to-20": {
@@ -10706,26 +11011,27 @@
    "grade": "K",
    "manipulatives": [
     "cubes",
+    "word_cards",
     "nonstandard_units",
     "balance",
     "containers",
-    "objects",
-    "counters"
+    "counters",
+    "number_track"
    ]
   },
   "k-hours-minutes-and-seconds": {
    "title": "Hours, minutes and seconds",
    "grade": "K",
    "manipulatives": [
-    "cubes",
-    "word_cards",
-    "timer",
     "counters",
+    "cubes",
+    "number_track",
+    "word_cards",
+    "clock",
+    "timer",
     "base10_rods",
     "base10_units",
-    "ten_frames",
-    "number_track",
-    "clock"
+    "ten_frames"
    ]
   },
   "k-introduce-parts-and-wholes": {
@@ -10735,8 +11041,6 @@
     "counters",
     "cubes",
     "plates",
-    "paper_to_fold",
-    "objects",
     "ten_frames"
    ]
   },
@@ -10757,7 +11061,6 @@
    "manipulatives": [
     "counters",
     "base10_rods",
-    "base10_units",
     "straws",
     "cubes",
     "ten_frames",
@@ -10783,12 +11086,12 @@
    "grade": "K",
    "manipulatives": [
     "counters",
-    "ten_frames",
     "number_track",
     "plates",
     "whiteboard",
     "cubes",
     "straws",
+    "ten_frames",
     "tiles"
    ]
   },
@@ -10797,10 +11100,10 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "cubes",
     "plates",
     "objects",
     "whiteboard",
-    "cubes",
     "straws"
    ]
   },
@@ -10852,8 +11155,7 @@
     "balance",
     "containers",
     "counters",
-    "ten_frames",
-    "nonstandard_units"
+    "ten_frames"
    ]
   },
   "k-missing-number-problems": {
@@ -10888,6 +11190,8 @@
     "number_track",
     "dot_cards",
     "counters",
+    "base10_rods",
+    "base10_units",
     "straws",
     "ten_frames",
     "tiles"
@@ -10902,6 +11206,7 @@
     "base10_units",
     "cubes",
     "ten_frames",
+    "paper_to_fold",
     "straws",
     "part_whole_mat"
    ]
@@ -10913,6 +11218,7 @@
     "counters",
     "cubes",
     "ten_frames",
+    "part_whole_mat",
     "string"
    ]
   },
@@ -10921,21 +11227,23 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
     "ten_frames",
-    "number_line",
     "digit_cards",
-    "word_cards"
+    "word_cards",
+    "number_line"
    ]
   },
   "k-order-objects-and-numbers": {
    "title": "Order objects and numbers",
    "grade": "K",
    "manipulatives": [
-    "counters",
     "cubes",
     "number_track",
     "digit_cards",
+    "counters",
     "ten_frames"
    ]
   },
@@ -10943,14 +11251,14 @@
    "title": "Ordinal numbers",
    "grade": "K",
    "manipulatives": [
+    "counters",
     "cubes",
     "word_cards",
-    "shapes_2d",
+    "paper_to_fold",
     "tiles",
     "objects",
-    "counters",
     "number_track",
-    "paper_to_fold"
+    "balance"
    ]
   },
   "k-part-whole-model": {
@@ -10959,7 +11267,7 @@
    "manipulatives": [
     "counters",
     "part_whole_mat",
-    "objects",
+    "number_track",
     "tiles"
    ]
   },
@@ -10983,6 +11291,7 @@
     "counters",
     "cubes",
     "plates",
+    "word_cards",
     "string",
     "shapes_2d",
     "shapes_3d",
@@ -11018,6 +11327,8 @@
     "cubes",
     "plates",
     "whiteboard",
+    "base10_rods",
+    "base10_units",
     "string"
    ]
   },
@@ -11038,12 +11349,13 @@
    "grade": "K",
    "manipulatives": [
     "cubes",
-    "straws",
     "plates",
     "word_cards",
     "paper_to_fold",
+    "geoboard",
     "bags_boxes",
     "counters",
+    "straws",
     "ten_frames"
    ]
   },
@@ -11059,7 +11371,6 @@
     "shapes_3d",
     "bags_boxes",
     "counters",
-    "base10_units",
     "containers"
    ]
   },
@@ -11080,9 +11391,11 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "cubes",
     "plates",
     "whiteboard",
-    "cubes",
+    "base10_rods",
+    "base10_units",
     "ten_frames",
     "tiles"
    ]
@@ -11094,6 +11407,7 @@
     "cubes",
     "number_line",
     "coins_notes",
+    "counters",
     "straws",
     "plates"
    ]
@@ -11138,13 +11452,14 @@
    "grade": "K",
    "manipulatives": [
     "counters",
-    "straws",
     "plates",
     "word_cards",
     "shapes_2d",
+    "geoboard",
     "tiles",
     "bags_boxes",
     "cubes",
+    "straws",
     "ten_frames"
    ]
   },
@@ -11152,17 +11467,15 @@
    "title": "Sort 3-D shapes",
    "grade": "K",
    "manipulatives": [
-    "base10_flats",
-    "base10_units",
     "cubes",
     "plates",
     "dice",
     "paper_to_fold",
     "shapes_3d",
-    "objects",
     "bags_boxes",
     "counters",
     "base10_rods",
+    "base10_units",
     "ten_frames"
    ]
   },
@@ -11187,6 +11500,7 @@
     "cubes",
     "ten_frames",
     "plates",
+    "word_cards",
     "objects"
    ]
   },
@@ -11198,9 +11512,9 @@
     "plates",
     "word_cards",
     "shapes_2d",
+    "tiles",
     "objects",
-    "counters",
-    "tiles"
+    "counters"
    ]
   },
   "k-subtract-ones-using-number-bonds": {
@@ -11211,7 +11525,7 @@
     "ten_frames",
     "number_track",
     "part_whole_mat",
-    "cubes",
+    "straws",
     "tiles"
    ]
   },
@@ -11219,9 +11533,9 @@
    "title": "Subtraction - counting back",
    "grade": "K",
    "manipulatives": [
-    "cubes",
-    "number_line",
     "counters",
+    "number_line",
+    "cubes",
     "straws",
     "ten_frames",
     "number_track"
@@ -11246,6 +11560,7 @@
     "number_track",
     "whiteboard",
     "counters",
+    "straws",
     "ten_frames",
     "tiles"
    ]
@@ -11270,10 +11585,9 @@
    "manipulatives": [
     "counters",
     "cubes",
-    "plates",
-    "objects",
-    "straws",
     "ten_frames",
+    "plates",
+    "straws",
     "tiles"
    ]
   },
@@ -11284,7 +11598,7 @@
     "counters",
     "cubes",
     "plates",
-    "objects",
+    "straws",
     "ten_frames",
     "sign_cards"
    ]
@@ -11318,10 +11632,9 @@
     "counters",
     "base10_rods",
     "base10_units",
-    "straws",
     "ten_frames",
     "digit_cards",
-    "objects"
+    "geoboard"
    ]
   },
   "k-tens-to-100": {
@@ -11334,7 +11647,6 @@
     "cubes",
     "straws",
     "ten_frames",
-    "plates",
     "tiles"
    ]
   },
@@ -11342,15 +11654,16 @@
    "title": "The number line to 100",
    "grade": "K",
    "manipulatives": [
+    "counters",
     "base10_rods",
     "bead_string",
     "number_line",
     "hundred_chart",
     "digit_cards",
-    "shapes_3d",
-    "counters",
+    "string",
     "base10_units",
     "cubes",
+    "straws",
     "ten_frames"
    ]
   },
@@ -11374,12 +11687,11 @@
    "manipulatives": [
     "counters",
     "base10_rods",
+    "base10_units",
     "number_line",
     "digit_cards",
-    "base10_units",
     "cubes",
-    "tiles",
-    "objects"
+    "tiles"
    ]
   },
   "k-the-number-line": {
@@ -11426,6 +11738,7 @@
     "counters",
     "base10_rods",
     "base10_units",
+    "cubes",
     "ten_frames",
     "bead_string",
     "part_whole_mat"
@@ -11436,14 +11749,16 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
+    "cubes",
     "ten_frames",
     "bead_string",
     "part_whole_mat",
     "digit_cards",
-    "cubes",
-    "straws",
     "number_track",
-    "paper_to_fold"
+    "paper_to_fold",
+    "geoboard"
    ]
   },
   "k-understand-20": {
@@ -11458,6 +11773,7 @@
     "ten_frames",
     "bead_string",
     "number_track",
+    "pv_chart",
     "plates",
     "tiles"
    ]
@@ -11467,12 +11783,15 @@
    "grade": "K",
    "manipulatives": [
     "counters",
+    "base10_rods",
+    "base10_units",
     "cubes",
+    "number_track",
     "hundred_chart",
     "coins_notes",
     "straws",
     "ten_frames",
-    "number_track"
+    "digit_cards"
    ]
   },
   "k-use-a-number-line-to-20": {
@@ -11480,12 +11799,12 @@
    "grade": "K",
    "manipulatives": [
     "counters",
-    "bead_string",
     "number_line",
     "number_track",
     "digit_cards",
     "cubes",
-    "ten_frames"
+    "ten_frames",
+    "bead_string"
    ]
   },
   "k-write-number-sentences": {
@@ -12777,54 +13096,6 @@
     "objects",
     "counters",
     "cubes"
-   ]
-  },
-  "g4-divide-with-an-area-model": {
-   "title": "Divide with an area model",
-   "grade": "G4",
-   "manipulatives": [
-    "base10_flats",
-    "base10_rods",
-    "base10_units",
-    "mult_chart",
-    "counters"
-   ]
-  },
-  "g5-divide-by-a-2-digit-number-with-an-area-model": {
-   "title": "Divide by a 2-digit number with an area model",
-   "grade": "G5",
-   "manipulatives": [
-    "paper_to_fold",
-    "pv_counters"
-   ]
-  },
-  "g5-find-a-percent-of-a-number-with-a-percent-bar": {
-   "title": "Find a percent of a number with a percent bar",
-   "grade": "G5",
-   "manipulatives": [
-    "paper_to_fold",
-    "pv_counters",
-    "counters"
-   ]
-  },
-  "g5-solve-ratio-problems-with-a-ratio-table": {
-   "title": "Solve ratio problems with a ratio table",
-   "grade": "G5",
-   "manipulatives": [
-    "cubes",
-    "mult_chart",
-    "counters"
-   ]
-  },
-  "g5-solve-one-step-equations-with-a-bar-model": {
-   "title": "Solve one-step equations with a bar model",
-   "grade": "G5",
-   "manipulatives": [
-    "counters",
-    "cubes",
-    "mult_chart",
-    "paper_to_fold",
-    "balance"
    ]
   }
  }

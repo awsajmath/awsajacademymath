@@ -253,11 +253,7 @@
   const assistIndex = () => ASSIST || (ASSIST = json(LESSONS + '_kit/assistant/index.json').then(d => new Set((d && d.slugs) || [])));
   function lessonUrl(slug) { return LESSONS + encodeURIComponent(slug) + '/'; }
   function parseLesson(text) {
-    let o = {};
-    const m1 = text.match(/^<script>window\.LESSON = (.*);<\/script>$/m), m2 = text.match(/^<script>Object\.assign\(window\.LESSON, (.*)\);<\/script>$/m);
-    try { if (m1) o = JSON.parse(m1[1]); } catch (e) { }
-    try { if (m2) Object.assign(o, JSON.parse(m2[1])); } catch (e) { }
-    return o;
+    return (window.awsajLessonOf && window.awsajLessonOf(text)) || {};   // databundles.js: packed on the live site, plain in the repo
   }
   function loadLesson(slug) {
     if (!slug) return Promise.resolve(null);

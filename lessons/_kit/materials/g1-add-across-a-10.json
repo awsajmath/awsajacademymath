@@ -23,7 +23,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 16 counters on 2 ten frames.",
+   "example": "Put 16 counters on 2 ten frames: 10 and 6.",
    "sources": [
     "Warm-up 1",
     "Check 5",
@@ -95,7 +95,14 @@
    "example": "Put the ones together: 13 cubes.",
    "sources": [
     "Check 6",
-    "We Do (slide 11)"
+    "Check 7",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "You Do (slide 16)",
+    "3 · ★★★",
+    "You Do (slide 21)",
+    "... 5 more"
    ]
   },
   {
@@ -108,7 +115,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put 16 counters on 2 ten frames.",
+   "example": "Put 16 counters on 2 ten frames: 10 and 6.",
    "sources": [
     "Warm-up 1",
     "Check 5",

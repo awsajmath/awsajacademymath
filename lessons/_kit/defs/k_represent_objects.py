@@ -362,7 +362,7 @@ set_nopencil(L, {
 from defs._cpvfix import add_problem, fill_teacher, move  # noqa: E402
 # decision 7: a partly worked We Do 1 (the I Do 1 type): 3 counters are already drawn for the first 3 cookies; students draw the last 4
 add_problem(L, "wedo", dict(wide=True, prompt="Draw 1 counter for each cookie.", svg=W(svg.stack(nc(group("cookie", 7, s=50, per=4)), tfn(3, cell=50, frames=1), gap=22)),
-                            work=fr("3 counters are done.") + fr(NEED), a="7 counters: 5 on top, 2 below",
+                            work=fr("3 counters are done.") + fr("I need {B} counters in all."), a="7 counters: 5 on top, 2 below",
                             notes="Partly worked: 3 counters are drawn for the first 3 cookies. Students draw the last 4 and write 7."),
             dict(intro="In this problem we finish the last step.", point="7 cookies need 7 counters. 3 are drawn, so 4 more: 2 to finish the top row and 2 below.",
                  steps=["Count the 3 counters that are done: 1 counter for each of 3 cookies.", "Point to the next cookie. Draw 1 counter. Keep going to the last cookie.", "Count all the counters: 7. Write 7."],

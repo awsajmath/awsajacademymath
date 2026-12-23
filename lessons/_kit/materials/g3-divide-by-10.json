@@ -5,11 +5,13 @@
  "class_size": 10,
  "manipulatives": [
   "pv_counters",
-  "counters",
   "base10_flats",
   "base10_rods",
+  "base10_units",
+  "cubes",
   "pv_chart",
   "coins_notes",
+  "counters",
   "straws",
   "meter_stick",
   "shapes_2d"
@@ -31,25 +33,6 @@
    ]
   },
   {
-   "id": "counters",
-   "item": "Two-color counters",
-   "amount": "40 counters per student (440 for the class with the teacher set)",
-   "per": "student",
-   "per_amount": 40,
-   "class_total": 440,
-   "type": "print",
-   "print_instead": null,
-   "used_in": "lesson",
-   "example": "Share 36 counters into 3 groups: 12 in each.",
-   "sources": [
-    "Warm-up 2",
-    "Check 6",
-    "We Do (slide 10)",
-    "You Do (slide 21)",
-    "You Do (slide 25)"
-   ]
-  },
-  {
    "id": "base10_flats",
    "item": "Base 10 flats (hundreds)",
    "amount": "4 flats per student (44 for the class with the teacher set)",
@@ -59,7 +42,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Make 410 with 4 hundred flats and 1 ten rods.",
+   "example": "Make 410 with 4 hundred flats and 1 ten rod.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -82,7 +65,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Count: 27 rods, 72 rods.",
+   "example": "Exchange each flat for 10 rods: 30 + 5 = 35 rods.",
    "sources": [
     "Check 5",
     "I Do (slide 8)",
@@ -93,6 +76,38 @@
     "You Do (slide 14)",
     "You Do (slide 15)",
     "... 11 more"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "10 units per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Put out 36 rods: 36 tens.",
+   "sources": [
+    "Exit 2",
+    "You Do (slide 24)"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 10,
+   "class_total": 110,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Make 7 cube sticks of 10.",
+   "sources": [
+    "We Do (slide 10)",
+    "You Do (slide 21)"
    ]
   },
   {
@@ -120,10 +135,26 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Change each QR 1 for 10 coins of 10 dh.",
+   "example": "Exchange each QR 1 bill for 10 coins of 10 dh.",
    "sources": [
     "You Do (slide 16)",
     "3 · ★★★"
+   ]
+  },
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Take 18 counters.",
+   "sources": [
+    "Warm-up 2",
+    "Check 6"
    ]
   },
   {

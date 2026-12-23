@@ -4259,10 +4259,7 @@
     {
      "k": "coins",
      "coins": [
-      20,
-      10,
-      10,
-      10,
+      50,
       10,
       10,
       10
@@ -4271,19 +4268,16 @@
     {
      "k": "barmodel",
      "mode": "group",
-     "total": 60,
+     "total": 30,
      "each": 10,
-     "groups": 6
+     "groups": 3
     }
    ],
    "new": [
     {
      "k": "coins",
      "coins": [
-      20,
-      10,
-      10,
-      10,
+      50,
       10,
       10,
       10
@@ -4292,24 +4286,24 @@
     {
      "k": "barmodel",
      "mode": "group",
-     "total": 60,
+     "total": 30,
      "each": 10,
-     "groups": 6
+     "groups": 3
     },
     {
      "k": "equalgroups",
-     "groups": 6,
+     "groups": 3,
      "each": 10,
      "total": "?",
-     "answer": 60
+     "answer": 30
     }
    ],
    "why": [
-    "add equalgroups: 6 equal groups"
+    "add equalgroups: 3 equal groups"
    ],
    "fact": [
     "md",
-    6,
+    3,
     10,
     "x"
    ]
@@ -104942,7 +104936,7 @@
       ],
       [
        4,
-       9,
+       12,
        ""
       ]
      ]
@@ -104950,12 +104944,12 @@
     {
      "k": "numberline",
      "from": 0,
-     "to": 10,
+     "to": 14,
      "jumps": [
       [
        4,
-       9,
-       "+ 5"
+       12,
+       "+ 8"
       ]
      ]
     }
@@ -104973,7 +104967,7 @@
       ],
       [
        4,
-       9,
+       12,
        ""
       ]
      ]
@@ -104981,19 +104975,19 @@
     {
      "k": "numberline",
      "from": 0,
-     "to": 10,
+     "to": 14,
      "jumps": [
       [
        4,
-       9,
-       "+ 5"
+       12,
+       "+ 8"
       ]
      ]
     },
     {
      "k": "tenframe",
      "count": 4,
-     "count2": 5
+     "count2": 8
     }
    ],
    "why": [
@@ -105002,7 +104996,7 @@
    "fact": [
     "as",
     4,
-    5,
+    8,
     "+"
    ]
   },

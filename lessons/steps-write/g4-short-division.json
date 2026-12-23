@@ -274,5 +274,576 @@
    "24 ÷ 3 = 8."
   ],
   "answer": "24 ÷ 3 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 6 × 40.",
+  "steps": [
+   "40 is 4 tens.",
+   "6 × 4 = 24, and 6 × 4 tens = 24 tens.",
+   "So 24 tens = 240. 6 × 40 = 240."
+  ],
+  "why": "We multiply the 4. The size stays tens.",
+  "say": [
+   "40 is 4 tens.",
+   "6 × 4 tens is 24 tens."
+  ],
+  "answer": "6 × 40 = 240.",
+  "pic": {
+   "fp": "9iquts",
+   "see": [
+    [
+     "40 is 4 tens. Draw 6 rows. Put 4 tens in each row.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       },
+       {
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Count the tens: 6 × 4 tens = 24 tens.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        }
+       ],
+       "hl": [
+        "T"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "6 × 4 tens = 24 tens"
+       ]
+      }
+     ]
+    ],
+    [
+     "So write how much 24 tens are worth. 10 tens make 1 hundred.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "cnt": [
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        },
+        {
+         "T": 4
+        }
+       ],
+       "hl": [
+        "T"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "24 tens = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: 648 ÷ 2, one place at a time.",
+  "steps": [
+   "6 hundreds ÷ 2 = 3 hundreds.",
+   "4 tens ÷ 2 = 2 tens.",
+   "8 ones ÷ 2 = 4 ones.",
+   "Put the hundreds, tens and ones together.",
+   "So 648 ÷ 2 = 324."
+  ],
+  "why": "Each place is shared into 2 equal groups.",
+  "say": [
+   "Hundreds first.",
+   "Then tens, then ones."
+  ],
+  "answer": "3 hundreds, 2 tens and 4 ones: 648 ÷ 2 = 324.",
+  "pic": {
+   "fp": "1ssjesz",
+   "make": [
+    [
+     "Make 648 with counters: 6 hundreds, 4 tens and 8 ones.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 6,
+        "T": 4,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Make 2 rows. Share the hundreds: 6 hundreds ÷ 2.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3
+       },
+       {
+        "H": 3
+       }
+      ],
+      "hl": [
+       "H"
+      ]
+     }
+    ],
+    [
+     "Share the tens, then the ones. Read one row of the chart.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 2,
+        "O": 4
+       },
+       {
+        "H": 3,
+        "T": 2,
+        "O": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Cut 648 into 600, 40 and 8. The side is 2. Find each top number.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       20,
+       4
+      ],
+      "h": [
+       2
+      ],
+      "wl": [
+       "?",
+       "?",
+       "?"
+      ],
+      "cells": [
+       [
+        "600",
+        "40",
+        "8"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    [
+     "600 ÷ 2 = 300. That is 3 hundreds.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       20,
+       4
+      ],
+      "h": [
+       2
+      ],
+      "wl": [
+       "300",
+       "?",
+       "?"
+      ],
+      "cells": [
+       [
+        "600",
+        "40",
+        "8"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    [
+     "40 ÷ 2 = 20. That is 2 tens.",
+     {
+      "k": "area",
+      "w": [
+       300,
+       20,
+       4
+      ],
+      "h": [
+       2
+      ],
+      "wl": [
+       "300",
+       "20",
+       "?"
+      ],
+      "cells": [
+       [
+        "600",
+        "40",
+        "8"
+       ]
+      ],
+      "hi": [
+       [
+        0,
+        2
+       ]
+      ]
+     }
+    ],
+    [
+     "So find 8 ÷ 2. Then put the 3 top numbers together.",
+     [
+      {
+       "k": "area",
+       "w": [
+        300,
+        20,
+        4
+       ],
+       "h": [
+        2
+       ],
+       "wl": [
+        "300",
+        "20",
+        "?"
+       ],
+       "cells": [
+        [
+         "600",
+         "40",
+         "8"
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "300 + 20 + ? = 648 ÷ 2"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We decide: which divisions equal 104?",
+  "steps": [
+   "525 ÷ 5 = 105. No.",
+   "312 ÷ 3 = 104. Yes.",
+   "624 ÷ 6 = 104. Yes.",
+   "832 ÷ 8 = 104. Yes.",
+   "So circle 312 ÷ 3, 624 ÷ 6 and 832 ÷ 8."
+  ],
+  "why": "We can check each one: groups of 104 must make the start number.",
+  "say": [
+   "I work out each division.",
+   "I check with 104."
+  ],
+  "answer": "312 ÷ 3, 624 ÷ 6 and 832 ÷ 8 equal 104. 525 ÷ 5 = 105.",
+  "pic": {
+   "fp": "1vw16ay",
+   "make": [
+    [
+     "Make 104: 1 hundred and 4 ones. This is 1 group.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 3 groups of 104. There are 3 hundreds and 12 ones. Is that 312?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 5 groups of 104. There are 5 hundreds and 20 ones. Is that 525?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 1 more group: 6 groups. Is it 624? Then go on to 8 groups. Is it 832?",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "cnt": [
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       },
+       {
+        "H": 1,
+        "O": 4
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "If 525 ÷ 5 is 104, then 5 groups of 104 make 525. Find 500 + 20 = 520.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       4
+      ],
+      "h": [
+       5
+      ],
+      "cells": [
+       [
+        "500",
+        "20"
+       ]
+      ]
+     }
+    ],
+    [
+     "Test 312 ÷ 3. 3 groups of 104: 300 + 12 = 312.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       4
+      ],
+      "h": [
+       3
+      ],
+      "cells": [
+       [
+        "300",
+        "12"
+       ]
+      ]
+     }
+    ],
+    [
+     "Test 624 ÷ 6. 6 groups of 104: 600 + 24 = 624.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       4
+      ],
+      "h": [
+       6
+      ],
+      "cells": [
+       [
+        "600",
+        "24"
+       ]
+      ]
+     }
+    ],
+    [
+     "Test 832 ÷ 8. 8 groups of 104: 800 + 32 = 832.",
+     {
+      "k": "area",
+      "w": [
+       100,
+       4
+      ],
+      "h": [
+       8
+      ],
+      "cells": [
+       [
+        "800",
+        "32"
+       ]
+      ]
+     }
+    ],
+    [
+     "So compare the numbers in each row. Circle every division where they are the same.",
+     {
+      "k": "tab",
+      "head": [
+       "division",
+       "start number",
+       "groups of 104"
+      ],
+      "rows": [
+       [
+        "525 ÷ 5",
+        "525",
+        "520"
+       ],
+       [
+        "312 ÷ 3",
+        "312",
+        "312"
+       ],
+       [
+        "624 ÷ 6",
+        "624",
+        "624"
+       ],
+       [
+        "832 ÷ 8",
+        "832",
+        "832"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "exit-1": {
+  "goal": "We find: the digit in the hundreds place of 552 ÷ 6.",
+  "steps": [
+   "Write 552 under the division bar and 6 in front.",
+   "Hundreds: 5 ÷ 6 = 0 r 5. Write 0 above. Exchange: 5 small before the next digit.",
+   "Tens: 55 ÷ 6 = 9 r 1. Write 9 above. Exchange: 1 small before the next digit.",
+   "Ones: 12 ÷ 6 = 2. Write 2 above.",
+   "So the hundreds digit is 0, and 552 ÷ 6 = 92."
+  ],
+  "why": "5 hundreds is not enough to make groups of 6 hundreds, so we write 0 and exchange.",
+  "say": [
+   "Divide each place from the left.",
+   "Not enough? Write 0. Exchange.",
+   "552 ÷ 6 = 92."
+  ],
+  "answer": "0, 92"
  }
 }

@@ -203,7 +203,134 @@
    "Rows 1 and 3 are true.",
    "9 ÷ 100 is 0.09."
   ],
-  "answer": "True. False (9 ÷ 100 = 0.09). True."
+  "answer": "True. False (9 ÷ 100 = 0.09). True.",
+  "pic": {
+   "fp": "1oqjpfz",
+   "make": [
+    [
+     "Make 3.4. For × 100, move all counters 2 places left. Read the number.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "O": 3,
+        "t": 4
+       },
+       {
+        "H": 3,
+        "T": 4
+       }
+      ]
+     }
+    ],
+    [
+     "Make 9. For ÷ 100, move all counters 2 places right. Are they in the tenths?",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "O": 9
+       },
+       {
+        "h": 9
+       }
+      ]
+     }
+    ],
+    [
+     "Make 0.5. For × 1,000, move all counters 3 places left. Read the number.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "t": 5
+       },
+       {
+        "H": 5
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "3.4 × 100: each digit moves 2 places left. Write 0 in the ones place.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "3.4",
+       "340"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "9 ÷ 100: the 9 moves 2 places right. It lands in the hundredths.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "9",
+       "0.09"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "0.5 × 1,000: the 5 moves 3 places left. It lands in the hundreds.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "0.5",
+       "500"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So look at each row. Same number: True. Different number: False.",
+     {
+      "k": "tab",
+      "head": [
+       "Card says",
+       "Chart shows",
+       "True or False"
+      ],
+      "rows": [
+       [
+        "3.4 × 100 = 340",
+        "340",
+        "?"
+       ],
+       [
+        "9 ÷ 100 = 0.9",
+        "0.09",
+        "?"
+       ],
+       [
+        "0.5 × 1,000 = 500",
+        "500",
+        "?"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 456 + 375 = .",
@@ -223,5 +350,400 @@
    "456 + 375 = 831."
   ],
   "answer": "456 + 375 = 831."
+ },
+ "pre-0": {
+  "goal": "We find: how many places the digits move for × 100.",
+  "steps": [
+   "100 = 10 × 10.",
+   "The first × 10 moves the digits 1 place left.",
+   "The second × 10 moves them 1 more place left.",
+   "So the digits move 1 + 1 = 2 places. Circle 2."
+  ],
+  "why": "Each × 10 is 1 place. × 100 is × 10 and × 10 again.",
+  "say": [
+   "100 is 10 × 10.",
+   "The digits move 2 places."
+  ],
+  "answer": "The digits move 2 places.",
+  "pic": {
+   "fp": "1y3a08j",
+   "see": [
+    [
+     "Write 3 in the chart. × 10 moves it to the tens: 1 place.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "3",
+       "30",
+       ""
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "100 = 10 × 10. × 10 again moves it to the hundreds: 1 more place.",
+     {
+      "k": "pv",
+      "cols": "H T O",
+      "rows": [
+       "3",
+       "30",
+       "300"
+      ],
+      "move": [
+       1,
+       2
+      ]
+     }
+    ],
+    [
+     "So count the places from 3 to 300. Circle 1, 2 or 3.",
+     [
+      {
+       "k": "pv",
+       "cols": "H T O",
+       "rows": [
+        "3",
+        "300"
+       ],
+       "move": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "1",
+        "2",
+        "3"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: which way the digits move for ÷ 10.",
+  "steps": [
+   "45 ÷ 10 = 4.5. The number gets smaller.",
+   "The 4 moves from the tens to the ones.",
+   "So the digits move right. Circle right."
+  ],
+  "why": "Places on the right are worth less.",
+  "say": [
+   "÷ 10 makes a number smaller.",
+   "The digits move right."
+  ],
+  "answer": "The digits move right.",
+  "pic": {
+   "fp": "16afvhb",
+   "see": [
+    [
+     "Write 45 in the chart: 4 tens and 5 ones.",
+     {
+      "k": "pv",
+      "cols": "T O . t",
+      "rows": [
+       "45",
+       ""
+      ]
+     }
+    ],
+    [
+     "÷ 10 makes it smaller. 45 ÷ 10 = 4.5. Write 4.5 under it.",
+     {
+      "k": "pv",
+      "cols": "T O . t",
+      "rows": [
+       "45",
+       "4.5"
+      ]
+     }
+    ],
+    [
+     "So find the 4 in both rows. Circle which way it moved: left or right.",
+     [
+      {
+       "k": "pv",
+       "cols": "T O . t",
+       "rows": [
+        "45",
+        "4.5"
+       ],
+       "ring": [
+        [
+         0,
+         "T"
+        ],
+        [
+         1,
+         "O"
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "left",
+        "right"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the angle less than a right angle.",
+  "steps": [
+   "A right angle is a square corner: 90°.",
+   "An obtuse angle is more than 90°.",
+   "The last name is for angles less than 90°.",
+   "So circle acute."
+  ],
+  "why": "We name an angle by comparing it with a square corner.",
+  "say": [
+   "A right angle is 90°.",
+   "Acute is less than 90°."
+  ],
+  "answer": "An acute angle is less than a right angle.",
+  "pic": {
+   "fp": "26963d",
+   "see": [
+    [
+     "Draw a right angle. It is a square corner: 90°.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "right"
+       }
+      ]
+     }
+    ],
+    [
+     "Draw a smaller angle and a bigger angle. The bigger one is obtuse.",
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          40,
+          "",
+          "g"
+         ]
+        ],
+        "t": "?"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "right"
+       },
+       {
+        "parts": [
+         [
+          130,
+          "",
+          "p"
+         ]
+        ],
+        "t": "obtuse"
+       }
+      ]
+     }
+    ],
+    [
+     "So circle the name of the smaller angle.",
+     [
+      {
+       "k": "angle",
+       "angles": [
+        {
+         "parts": [
+          [
+           40,
+           "",
+           "g"
+          ]
+         ],
+         "t": "?"
+        },
+        {
+         "parts": [
+          [
+           90,
+           "90°"
+          ]
+         ],
+         "t": "right"
+        },
+        {
+         "parts": [
+          [
+           130,
+           "",
+           "p"
+          ]
+         ],
+         "t": "obtuse"
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "acute",
+        "right",
+        "obtuse"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "The start is missing. ? × 100 = 380.",
+   "The inverse of × 100 is ÷ 100.",
+   "Each digit of 380 moves 2 places right.",
+   "So 380 ÷ 100 = 3.8. Circle b)."
+  ],
+  "why": "÷ 100 takes us back to the start number.",
+  "say": [
+   "Go back with the inverse.",
+   "380 ÷ 100 = 3.8.",
+   "I circle b."
+  ],
+  "answer": "b) 3.8. The check: 3.8 × 100 = 380.",
+  "pic": {
+   "fp": "6qtih8",
+   "make": [
+    [
+     "Make 380 with counters. This is the end number.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "H": 3,
+        "T": 8
+       }
+      ]
+     }
+    ],
+    [
+     "Go back. The inverse of × 100 is ÷ 100. First ÷ 10: move 1 place right.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 8
+       }
+      ]
+     }
+    ],
+    [
+     "÷ 10 again: move the counters to the gold columns. Read the start number.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "cnt": [
+       {
+        "T": 3,
+        "O": 8
+       }
+      ],
+      "hl": [
+       "O",
+       "t"
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Draw the machine. A number goes in, × 100, and 380 comes out.",
+     {
+      "k": "mach",
+      "in": "?",
+      "ops": [
+       "× 100"
+      ],
+      "out": "380"
+     }
+    ],
+    [
+     "We want the start. Go back with the inverse: ÷ 100.",
+     {
+      "+": 1,
+      "back": [
+       "÷ 100"
+      ]
+     }
+    ],
+    [
+     "÷ 100: each digit of 380 moves 2 places right.",
+     {
+      "k": "pv",
+      "cols": "H T O . t h",
+      "rows": [
+       "380",
+       "?.?"
+      ],
+      "move": [
+       0,
+       1
+      ]
+     }
+    ],
+    [
+     "So circle the start number. Check: is it 380 after × 100?",
+     [
+      {
+       "k": "mach",
+       "in": "?",
+       "ops": [
+        "× 100"
+       ],
+       "out": "380",
+       "back": [
+        "÷ 100"
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 38",
+        "b) 3.8",
+        "c) 0.38",
+        "d) 3,800"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
  }
 }

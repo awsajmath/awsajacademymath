@@ -6,8 +6,9 @@
  "manipulatives": [
   "counters",
   "base10_rods",
-  "plates",
   "base10_units",
+  "plates",
+  "cubes",
   "ten_frames",
   "paper_to_fold"
  ],
@@ -27,11 +28,11 @@
     "Warm-up 1",
     "Warm-up 2",
     "Check 5",
-    "Check 7",
     "I Do (slide 8)",
     "I Do (slide 9)",
     "We Do (slide 10)",
     "We Do (slide 11)",
+    "We Do (slide 12)",
     "... 13 more"
    ]
   },
@@ -45,7 +46,24 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Build 45 with rods and cubes.",
+   "example": "Build 45: 4 rods and 5 cubes.",
+   "sources": [
+    "Warm-up 3",
+    "You Do (slide 16)",
+    "3 · ★★★"
+   ]
+  },
+  {
+   "id": "base10_units",
+   "item": "Base 10 unit cubes (ones)",
+   "amount": "5 units per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Build 45: 4 rods and 5 cubes.",
    "sources": [
     "Warm-up 3",
     "You Do (slide 16)",
@@ -76,18 +94,18 @@
    ]
   },
   {
-   "id": "base10_units",
-   "item": "Base 10 unit cubes (ones)",
-   "amount": "5 units per student (55 for the class with the teacher set)",
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "10 cubes per student (110 for the class with the teacher set)",
    "per": "student",
-   "per_amount": 5,
-   "class_total": 55,
+   "per_amount": 10,
+   "class_total": 110,
    "type": "print",
    "print_instead": null,
    "used_in": "warm-up or check only",
-   "example": "Build 45 with rods and cubes.",
+   "example": "Make a cube tower for each group on the slide.",
    "sources": [
-    "Warm-up 3"
+    "Check 7"
    ]
   },
   {

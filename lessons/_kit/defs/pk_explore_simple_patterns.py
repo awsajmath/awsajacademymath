@@ -46,7 +46,7 @@ L = dict(
              high=dict(q=f'Circle all the red buttons.{V(_w(row([("btn_round4", RED), ("btn_round4", BLU), ("btn_round2", RED), ("btn_round2", YEL)], s=64, gap=20)))}', a="the 2 red buttons", slide="Circle all the red buttons.")),
     ],
     prereq=[
-        dict(q=f'Circle the star.{V(side(one("circle", 110, BLU), one("star", 110, YEL), gap=60))}', a="the star (on the right)", slide="Circle the star. Then name the other shape."),
+        dict(q=f'Circle the star.{V(side(one("circle", 110, BLU), one("star", 110, YEL), gap=60))}', a="the star (on the right). The other shape is a circle", slide="Circle the star. Then name the other shape."),
         dict(q=f'Copy me: clap, jump.{V(actions(["clap", "jump"], s=100))}', a="the child claps, then jumps", slide="Copy me: clap, jump."),
     ],
     intro=dict(
@@ -74,7 +74,7 @@ L = dict(
              a="children copy: clap, jump, clap, jump",
              notes="Say and do: 'clap, jump, clap, jump.' Children join in. Then 'hands up, hands down'. SAY: 'We can do a pattern with actions too. I can hear a pattern.'"),
         dict(prompt="Find the T-shirts with a pattern. Then find a pattern in our classroom.", svg=shirts(["spotty", None, "stripy", "check", "star"], s=96, gap=18),
-             a="any pattern named: “This is a ___ pattern.”",
+             a="T-shirts 1, 3, 4 and 5 (spots, stripes, checks, stars). Not number 2: it is plain. Then any pattern in the room: “This is a ___ pattern.”",
              notes="Children look at clothes, rugs and walls. A child points to a pattern and names it with the stem. Others check: 'Does it happen again and again?'"),
     ],
     youdo=[
@@ -361,7 +361,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the one that holds more.', correct_when='Points to the bucket', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.3]}),
     ],
     "prereq": [
-        dict(mode='point', prompt='Point to the star.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the star (on the right)', tool={'k': 'objects', 'items': [{'kind': 'star', 'n': 1, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to the star.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the star (on the right) and says the other shape: a circle', tool={'k': 'objects', 'items': [{'kind': 'star', 'n': 1, 'color': 'yellow'}]}),
         dict(mode='say', prompt='Copy me: clap, jump.', frame='I clap, then I ___.', correct_when='Does it (or says it while the adult does it): the child claps, then jumps'),
     ],
     "ido": [
