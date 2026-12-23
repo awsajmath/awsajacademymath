@@ -4977,21 +4977,6 @@
     let tens = 0, ones = 0; for (const f of co.frames) { const n = f.filter(Boolean).length; if (n === 10) tens++; else ones += n; }
     return tens + ones ? { tens, ones } : null;
   }
-  // a stick for each ten and a dot for each one; o.totals: labels under the sticks ('' = empty box); o.ringT: ring the first k sticks with a label; o.ringO: ring 10 dots; o.dashT: dashed from that stick
-  function toSD(T, O, o) {
-    o = o || {}; const sp = o.totals ? 58 : 34, x0 = o.ringT ? 30 : 20, sh = 130, y0 = o.ringT ? 46 : 16, dx0 = x0 + T * sp + (T ? 30 : 0), dr = 12, dsp = 30;
-    const drows = Math.ceil(O / 5), W = Math.max(dx0 + Math.min(O, 5) * dsp + 20, 200), H = y0 + Math.max(sh, drows * dsp) + (o.totals ? 70 : 20);
-    let s = defs;
-    for (let i = 0; i < T; i++) { const x = x0 + i * sp, dash = o.dashT != null && i >= o.dashT;
-      const gold = o.goldT != null && i === o.goldT;
-      s += `<rect x="${x}" y="${y0}" width="18" height="${sh}" rx="4" fill="${dash ? '#fff' : BLUE}" stroke="${gold ? GOLD : INK}" stroke-width="${gold ? 4 : dash ? 2.4 : 2}"${dash ? ' stroke-dasharray="7 5"' : ''}/>`;
-      if (o.totals && i < o.totals.length) { const v = o.totals[i], bx = x + 9 - 25;
-        s += `<rect x="${bx}" y="${y0 + sh + 16}" width="50" height="38" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="${v ? 2.8 : 2.2}"${v ? '' : ' stroke-dasharray="6 4"'}/>` + (v ? txt(x + 9, y0 + sh + 36, v, { size: 18, fill: '#6E4300' }) : ''); } }
-    if (o.ringT) { const w = (o.ringT.k - 1) * sp + 18 + 20; s += `<rect x="${x0 - 10}" y="${y0 - 10}" width="${w}" height="${sh + 20}" rx="12" fill="none" stroke="${GOLD}" stroke-width="3.5"/>` + txt(x0 - 10 + w / 2, y0 - 26, o.ringT.lab, { size: 20, fill: '#6E4300' }); }
-    for (let j = 0; j < O; j++) { const cx = dx0 + (j % 5) * dsp + dr, cy = y0 + Math.floor(j / 5) * dsp + dr; s += `<circle cx="${cx}" cy="${cy}" r="${dr}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`; }
-    if (o.ringO && O >= 10) s += `<rect x="${dx0 - 6}" y="${y0 - 6}" width="${5 * dsp + 2}" height="${2 * dsp + 2}" rx="12" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
-    return svg(W, H, s);
-  }
   // ten rods and cubes (Make it); o.dots: 1 rod, 1 dashed rod and "..."; o.ringO: ring 10 cubes; o.dashT: rods from there dashed (to exchange)
   function toB10(T, O, o) {
     o = o || {}; const c = 20, rw = c, rh = 10 * c, sp = 34, x0 = 16, y0 = 16; let s = defs, x = x0;
@@ -5010,25 +4995,6 @@
     if (!nr && O) { const top = y0 + rh - c - (Math.ceil(O / per) - 1) * cs - 16; return svg(W, y0 + rh + 20 - top, `<g transform="translate(0,${-top})">${s}</g>`); }
     return svg(W, y0 + rh + 20, s);
   }
-  // full ten frames and a part-filled one (K-G1 cards that use ten frames); o.totals under each full frame
-  function toFrames(T, O, o) {
-    o = o || {}; const n = T + (O ? 1 : 0), per = n >= 3 ? 3 : 2, fw = 5 * C, fh = 2 * C, gx = 30, rh = fh + (o.totals ? 66 : 24); let s = '';
-    for (let i = 0; i < n; i++) { const x = 14 + (i % per) * (fw + gx), y = 14 + Math.floor(i / per) * rh, full = i < T;
-      s += frame(x, y, k => (full || k < O) ? { c: RED } : null);
-      if (o.totals && full && i < o.totals.length) { const v = o.totals[i]; s += `<rect x="${x + fw / 2 - 30}" y="${y + fh + 12}" width="60" height="38" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="${v ? 2.8 : 2.2}"${v ? '' : ' stroke-dasharray="6 4"'}/>` + (v ? txt(x + fw / 2, y + fh + 32, v, { size: 18, fill: '#6E4300' }) : ''); } }
-    const W = 14 + Math.min(n, per) * (fw + gx), H = 14 + Math.ceil(n / per) * rh, out = svg(W, H, s);
-    return n >= 3 ? out.replace(`width="${W}" height="${H}"`, `width="${Math.round(W * 0.68)}" height="${Math.round(H * 0.68)}"`) : out;
-  }
-  // a tens and ones chart: values or '' (empty box); o.top: the number or word over it
-  function toChart(t, u, o) {
-    o = o || {}; const W = 360, x0 = 40, cw = 140, y0 = o.top ? 64 : 14; let s = '';
-    if (o.top) s += txt(W / 2, 28, o.top, { size: 26, fill: INK });
-    [['Tens', t, BLUE], ['Ones', u, RED]].forEach(([h, v, col], i) => { const x = x0 + i * cw;
-      s += `<rect x="${x}" y="${y0}" width="${cw}" height="40" fill="#F4F6F9" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, y0 + 21, h, { size: 19, fill: col });
-      s += `<rect x="${x}" y="${y0 + 40}" width="${cw}" height="84" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
-      s += v === '' ? `<rect x="${x + cw / 2 - 28}" y="${y0 + 58}" width="56" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>` : txt(x + cw / 2, y0 + 83, v, { size: 40, fill: col }); });
-    return svg(W, y0 + 140, s);
-  }
   // a part-whole model: the whole on top, 2 parts below ('' = empty box)
   function toPW(wh, a, b) {
     const W = 420; let s = '';
@@ -5036,6 +5002,163 @@
     s += `<line x1="${W / 2}" y1="70" x2="110" y2="150" stroke="${INK}" stroke-width="2.4"/><line x1="${W / 2}" y1="70" x2="${W - 110}" y2="150" stroke="${INK}" stroke-width="2.4"/>`;
     s += node(W / 2, 50, wh, true) + node(110, 170, a) + node(W - 110, 170, b);
     return svg(W, 222, s);
+  }
+  // the tens and ones picture of every step: ten rods and cubes, sticks and dots, or ten frames, with the count written beside each
+  // piece, and a tens and ones chart or a number sentence at the right. o.kind 'rod' | 'stick' | 'frame'; o.ex: the last tens drawn as 10
+  // loose ones; o.tl / o.tt: labels under / over the tens; o.ol: labels of the ones; o.tour: [['t', 0], ['o', 2] ...] the pieces this step
+  // counts, in order; o.ring: [{t: [from, to], o: true, lab, ans}] a gold ring with its number; o.chart {t, o, n, at, ao}; o.eq: lines [[text, blue]]
+  const toLab = (x, y, v, o) => txt(x, y, v, Object.assign({ size: 20, fill: v === '?' ? '#6E4300' : INK }, o && o.ans ? { fill: BLUE, w: 800 } : null, o));
+  const toEq = (x, y, l) => txt(x, y, l.map(z => z[0] === '?' ? `<tspan fill="#6E4300">?</tspan>` : z[1] ? `<tspan fill="${BLUE}">${z[0]}</tspan>` : z[0]).join(''), { size: 34 });   // one line: [[text, blue] ...]
+  function toBlk(T, O, o) {
+    o = o || {}; const kind = o.kind || 'rod', fr = kind === 'frame', st = kind === 'stick', ex = o.ex || 0, tour = o.tour || [], YEL = '#F2C300';
+    const ti = (w, i) => tour.findIndex(z => z[0] === w && z[1] === i), wrap = (w, i, q) => { const k = ti(w, i); return k < 0 ? q : fdpAt(k, q); };
+    let s = defs, W = 0, H = 0; const tb = [], ob = [];   // the box of each ten and each one
+    if (fr) {
+      const n = T + (O ? 1 : 0), small = n > 2, cw = small ? 38 : 48, ch = small ? 50 : 62, r = small ? 12 : 16.5, top = o.tt ? 36 : 12, rh = 2 * ch + (o.tl || o.room ? 38 : 14) + (o.tt ? 26 : 0);
+      for (let i = 0; i < n; i++) { const x = 14 + (i % 2) * (5 * cw + 26), y = top + Math.floor(i / 2) * rh, full = i < T;
+        for (let j = 0; j < 10; j++) { const cx = x + (j % 5) * cw, cy = y + Math.floor(j / 5) * ch;
+          s += `<rect x="${cx}" y="${cy}" width="${cw}" height="${ch}" fill="#fff" stroke="${INK}" stroke-width="2.2"/>`;
+          if (full || j < O) { const mx = cx + cw / 2, my = full ? cy + ch / 2 : cy + r + (small ? 4 : 5); s += `<circle cx="${mx}" cy="${my}" r="${r}" fill="${full ? RED : YEL}" stroke="${INK}" stroke-width="1.6"/>`; if (!full) ob.push([mx - r, my - r, 2 * r, 2 * r, mx, cy + ch - (small ? 9.5 : 11), 'middle']); } }
+        if (full) tb.push([x, y, 5 * cw, 2 * ch, x + 2.5 * cw]); }
+      W = 14 + Math.min(n, 2) * (5 * cw + 26); H = top + Math.ceil(n / 2) * rh;
+      tb.forEach(b => { b.push(b[1] + b[3] + 19, b[1] - 17); });
+    } else {
+      const c = 24, top = o.tt ? 40 : 14, h = 10 * c, P = 48, x0 = 18;
+      for (let i = 0; i < T; i++) { const x = x0 + i * P, loose = i >= T - ex;
+        if (loose) for (let k = 0; k < 10; k++) s += st ? `<circle cx="${x + c / 2}" cy="${top + k * c + c / 2}" r="10.5" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>` : `<rect x="${x + 1}" y="${top + k * c + 1.5}" width="21" height="21" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>`;
+        else { let q = `<rect x="${x + (st ? 3 : 0)}" y="${top}" width="${st ? 18 : c}" height="${h}"${st ? ' rx="4"' : ''} fill="${st ? BLUE : YEL}" stroke="${INK}" stroke-width="2"/>`;
+          if (!st) for (let k = 1; k < 10; k++) q += `<line x1="${x}" x2="${x + c}" y1="${top + k * c}" y2="${top + k * c}" stroke="${INK}" stroke-width="1.2"/>`;
+          s += o.build ? fdpG(i, x, top, c, h) + fdpAt(i, q) : q; }
+        tb.push([x, top, c, h, x + c / 2, top + h + 19, top - 18]); }
+      const x1 = x0 + T * P + (T ? 26 : 0);
+      for (let j = 0; j < O; j++) { const x = x1 + Math.floor(j / 5) * 70, y = top + (j % 5) * 46; ob.push([x, y, c, c, x + c + 7, y + c / 2 + 1, 'start']);
+        s += st ? `<circle cx="${x + c / 2}" cy="${y + c / 2}" r="${c / 2}" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>` : `<rect x="${x}" y="${y}" width="${c}" height="${c}" fill="${RED}" stroke="${INK}" stroke-width="2"/>`; }
+      W = O ? x1 + Math.ceil(O / 5) * 70 : x0 + T * P; H = top + h + (o.tl || o.ring || o.room ? 38 : 14);
+    }
+    const lab = (w, i, x, y, v, a) => { if (v == null || v === '') return; const an = Array.isArray(v); s += wrap(w, i, toLab(x, y, an ? v[0] : v, { ans: an, anchor: a, size: fr && w === 'o' ? (T + 1 > 2 ? 14 : 17) : 20 })); };
+    tb.forEach((b, i) => { if (o.tl) lab('t', i, b[4], b[5], o.tl[i]); if (o.tt) lab('t', i, b[4], b[6], o.tt[i]); });
+    ob.forEach((b, i) => { if (o.ol) lab('o', i, b[4], b[5], o.ol[i], b[6]); });
+    tour.forEach(([w, i], k) => { const b = (w === 't' ? tb : ob)[i]; if (b) s += fdpG(k, b[0], b[1], b[2], b[3]); });
+    (o.ring || []).forEach(g => { const L = (g.t ? tb.slice(g.t[0], g.t[1]) : []).concat(g.o ? ob : []); if (!L.length) return; const xa = Math.min(...L.map(b => b[0])) - 7, xb = Math.max(...L.map(b => b[0] + b[2])) + 7, ya = Math.min(...L.map(b => b[1])) - 7, yb = Math.max(...L.map(b => b[1] + b[3])) + 7;
+      s += `<rect x="${xa}" y="${ya}" width="${xb - xa}" height="${yb - ya}" rx="9" fill="none" stroke="${g.ans ? BLUE : GOLD}" stroke-width="3.5"/>`; if (g.hot != null) s += fdpG(g.hot, xa, ya, xb - xa, yb - ya); if (g.lab != null) s += toLab((xa + xb) / 2, yb + 18, g.lab, { ans: g.ans, size: 24 }); if (yb + 34 > H) H = yb + 34; });
+    if (o.chart) { const c = o.chart, under = fr && tb.length + (O ? 1 : 0) === 2, cw = 92, hh = c.n != null && !under ? 220 : 128, X = under ? (W - (c.n != null ? 324 : 184)) / 2 : W + 26, Y = under ? H + 6 : Math.max(8, (H - hh) / 2 - 6), nx = under ? X + 276 : X + cw, ny = under ? Y + 2 : Y + 128;
+      [['Tens', c.t, BLUE, c.at], ['Ones', c.o, RED, c.ao]].forEach(([h, v, col, an], i) => { const x = X + i * cw;
+        s += `<rect x="${x}" y="${Y}" width="${cw}" height="38" fill="#F4F6F9" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, Y + 20, h, { size: 19, fill: col }) + `<rect x="${x}" y="${Y + 38}" width="${cw}" height="76" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+        if (c.hot) s += fdpG(i, x + 4, Y + 42, cw - 8, 68);
+        if (v !== '' && v != null) s += toLab(x + cw / 2, Y + 78, v, { size: 40, ans: an }); });
+      if (c.n != null) s += txt(nx, ny + 14, 'Number', { size: 18, w: 600 }) + `<rect x="${nx - 48}" y="${ny + 32}" width="96" height="60" rx="8" fill="#fff" stroke="${c.an ? BLUE : INK}" stroke-width="2.6"/>` + toLab(nx, ny + 63, c.n, { size: 36, ans: c.an });
+      if (!under) W = X + 2 * cw + 10; H = Math.max(H, Y + hh); }
+    if (o.eq && fr) { s += toEq(W / 2, H + 26, o.eq[0]); H += 56; } else if (o.eq) { const w = Math.max(...o.eq.map(l => l.map(z => z[0]).join('').length)) * 18.5; H = Math.max(H, o.eq.length * 60 + 20); o.eq.forEach((l, i) => { s += toEq(W + 24 + w / 2, H / 2 - (o.eq.length - 1) * 30 - 8 + i * 60, l); }); W += w + 34; }
+    return svg(Math.max(W, 190), H, s);
+  }
+  // a number (or its words) on top, an arrow from each digit to its column, the rods and cubes of each column, the value under them
+  function toCol(o) {
+    const cw = 250, X = 14, mid = X + cw, y0 = o.top ? 122 : 8, bh = o.body ? 172 : 0, yv = y0 + 40 + bh, st = o.kind === 'stick'; let s = defs;
+    const words = Array.isArray(o.top), d = words ? o.top : String(o.top || '').split(''), hot = (x, w) => `<rect x="${x - w / 2}" y="8" width="${w}" height="62" rx="9" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
+    if (o.top) { const wA = words ? d[0].length * 21 : 34, wB = words && d[1] ? d[1].length * 21 : 34, one = words && !d[1], xa = one ? mid : mid - (words ? 12 : 1) - wA / 2, xb = mid + (words ? 12 : 1) + wB / 2;
+      s += txt(xa, 40, d[0], { size: words ? 36 : 54, fill: o.arT ? BLUE : INK }) + (one ? '' : txt(xb, 40, d[1], { size: words ? 36 : 54, fill: o.arO ? RED : INK })); if (words && d[1]) s += txt(mid, 39, '-', { size: 36 });
+      const ar = (x1, x2) => `<path d="M${x1} 74L${x2} ${y0 - 5}" stroke="${GOLD}" stroke-width="4" fill="none" marker-end="url(#cpaAh)"/>`;
+      if (o.arT) s += ar(xa, X + cw / 2); if (o.arO) s += ar(one ? mid : xb, mid + cw / 2);
+      if (o.hotT) s += fdpG(0, xa - wA / 2, 12, wA, 54); if (o.hotO) s += fdpG(o.hotT ? 1 : 0, (one ? xa : xb) - wB / 2, 12, wB, 54); }
+    [['Tens', BLUE, o.vt, o.at], ['Ones', RED, o.vo, o.ao]].forEach(([h, col, v, an], i) => { const x = X + i * cw;
+      s += `<rect x="${x}" y="${y0}" width="${cw}" height="40" fill="#F4F6F9" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, y0 + 21, h, { size: 20, fill: col });
+      if (bh) s += `<rect x="${x}" y="${y0 + 40}" width="${cw}" height="${bh}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      s += `<rect x="${x}" y="${yv}" width="${cw}" height="62" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      if (o.hotB) s += fdpG(i, x + 5, y0 + 45, cw - 10, bh - 10);
+      if (v != null && v !== '') s += toLab(x + cw / 2, yv + 32, v, { size: /[a-z]/.test(v) ? 30 : 40, ans: an }); });
+    if (o.body) { const T = o.body.t || 0, O = o.body.o || 0, c = 15, x0 = X + cw / 2 - (T * 25 - 10) / 2, y1 = y0 + 51;
+      for (let i = 0; i < T; i++) { const x = x0 + i * 25; s += `<rect x="${x}" y="${y1}" width="${c}" height="150"${st ? ' rx="4"' : ''} fill="${st ? BLUE : '#F2C300'}" stroke="${INK}" stroke-width="1.8"/>`; if (!st) for (let k = 1; k < 10; k++) s += `<line x1="${x}" x2="${x + c}" y1="${y1 + k * c}" y2="${y1 + k * c}" stroke="${INK}" stroke-width="1"/>`; }
+      const nc = Math.ceil(O / 5), xo = mid + cw / 2 - (nc * 32 - 11) / 2; for (let j = 0; j < O; j++) { const x = xo + Math.floor(j / 5) * 32, y = y1 + (j % 5) * 30; s += st ? `<circle cx="${x + 11}" cy="${y + 11}" r="10.5" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>` : `<rect x="${x}" y="${y}" width="21" height="21" fill="${RED}" stroke="${INK}" stroke-width="1.8"/>`; } }
+    let H = yv + 72; if (o.tot != null) { const w = Math.max(100, String(o.tot).length * 21 + 28); s += `<rect x="${mid - w / 2}" y="${H + 4}" width="${w}" height="58" rx="8" fill="#fff" stroke="${o.an ? BLUE : INK}" stroke-width="2.6"/>` + toLab(mid, H + 34, o.tot, { size: 34, ans: o.an }); H += 72; }
+    return svg(2 * cw + 28, H, s);
+  }
+  // a part-whole model with the rods in one part and the cubes in the other
+  function toParts(N, o) {
+    const T = Math.floor(N / 10), O = N % 10, bw = 300, y0 = 128, bh = 226, W = 2 * bw + 44, st = o.kind === 'stick'; let s = defs + `<line x1="${W / 2}" y1="84" x2="${10 + bw / 2}" y2="${y0}" stroke="${INK}" stroke-width="2.6"/><line x1="${W / 2}" y1="84" x2="${W - 10 - bw / 2}" y2="${y0}" stroke="${INK}" stroke-width="2.6"/><circle cx="${W / 2}" cy="50" r="44" fill="#FFF3D6" stroke="${INK}" stroke-width="2.6"/>` + txt(W / 2, 52, N, { size: 36 });
+    const tour = o.tour || [], at = (w, i, q) => { const k = tour.findIndex(z => z[0] === w && z[1] === i); return k < 0 ? q : fdpAt(k, q); }, tg = (w, i, b) => { const k = tour.findIndex(z => z[0] === w && z[1] === i); return k < 0 ? '' : fdpG(k, ...b); };
+    [10, W - 10 - bw].forEach((x, i) => { const v = i ? o.vo : o.vt, an = i ? o.ao : o.at; s += `<rect x="${x}" y="${y0}" width="${bw}" height="${bh}" rx="12" fill="#fff" stroke="${INK}" stroke-width="2.6"/><rect x="${x + bw / 2 - 46}" y="${y0 + bh + 12}" width="92" height="56" rx="8" fill="#fff" stroke="${an ? BLUE : INK}" stroke-width="2.6"/>` + toLab(x + bw / 2, y0 + bh + 41, v == null ? '?' : v, { size: 34, ans: an }); });
+    if (o.t) for (let i = 0, x0 = 10 + bw / 2 - (T * 31 - 15) / 2; i < T; i++) { const x = x0 + i * 31, b = [x, y0 + 16, 16, 160]; s += `<rect x="${x}" y="${b[1]}" width="16" height="160"${st ? ' rx="4"' : ''} fill="${st ? BLUE : '#F2C300'}" stroke="${INK}" stroke-width="1.8"/>`; if (!st) for (let k = 1; k < 10; k++) s += `<line x1="${x}" x2="${x + 16}" y1="${b[1] + k * 16}" y2="${b[1] + k * 16}" stroke="${INK}" stroke-width="1"/>`; if (o.tl && o.tl[i]) s += at('t', i, toLab(x + 8, b[1] + 180, o.tl[i], { size: 18 })); s += tg('t', i, b); }
+    if (o.o) for (let j = 0, nc = Math.ceil(O / 5), x0 = W - 10 - bw / 2 - (nc * 64 - 14) / 2; j < O; j++) { const x = x0 + Math.floor(j / 5) * 64, y = y0 + 16 + (j % 5) * 40, b = [x, y, 24, 24]; s += st ? `<circle cx="${x + 12}" cy="${y + 12}" r="12" fill="${RED}" stroke="${INK}" stroke-width="1.6"/>` : `<rect x="${x}" y="${y}" width="24" height="24" fill="${RED}" stroke="${INK}" stroke-width="1.8"/>`; if (o.ol && o.ol[j]) s += at('o', j, toLab(x + 31, y + 13, o.ol[j], { anchor: 'start' })); s += tg('o', j, b); }
+    return svg(W, y0 + bh + 78, s);
+  }
+  // 1 ten and 10 ones: a rod, and 10 cubes laid along it. o: rod, cubes, labs ('?' for the last), ans, ring, eq
+  function toUnit(o) {
+    const c = 44, x0 = 14, tour = !!o.count; let s = defs; const y1 = 20, y2 = o.rod || o.room ? 96 : 40;
+    if (o.rod) { s += `<rect x="${x0}" y="${y1}" width="${10 * c}" height="${c}" fill="#F2C300" stroke="${INK}" stroke-width="2.2"/>`; for (let k = 1; k < 10; k++) s += `<line x1="${x0 + k * c}" x2="${x0 + k * c}" y1="${y1}" y2="${y1 + c}" stroke="${INK}" stroke-width="1.4"/>`; }
+    if (o.point) s += fdpG(0, x0, y1, 10 * c, c);
+    if (o.cubes) for (let k = 0; k < 10; k++) s += `<rect x="${x0 + k * c + 2}" y="${y2}" width="${c - 4}" height="${c - 4}" fill="${RED}" stroke="${INK}" stroke-width="2"/>`;
+    if (o.labs) { const yy = o.cubes ? y2 + 62 : y1 + 64; for (let k = 0; k < 10; k++) { const v = k === 9 && !o.ten ? '?' : k + 1, q = toLab(x0 + (k + .5) * c, yy, v, { size: 22, ans: k === 9 && o.ans }); s += tour ? fdpAt(k, q) + fdpG(k, x0 + k * c + 4, o.cubes ? y2 + 2 : y1 + 4, c - 8, c - 8) : q; } }
+    if (o.ring) s += `<rect x="${x0 - 6}" y="${y2 - 8}" width="${10 * c + 12}" height="${c + 12}" rx="10" fill="none" stroke="${GOLD}" stroke-width="4"/>`;
+    if (o.eq) s += toEq(x0 + 5 * c, 208, o.eq);
+    return svg(10 * c + 28, 236, s);
+  }
+  // 73 - 60 in columns: the digits of the answer as the words find them
+  function toSub(a, b, vo, vt) { const x = [150, 230]; let s = txt(x[0], 24, 'Tens', { size: 20, fill: BLUE }) + txt(x[1], 24, 'Ones', { size: 20, fill: RED });
+    [String(a), String(b)].forEach((n, r) => [...n].forEach((d, i) => { s += txt(x[i], 72 + r * 56, d, { size: 44 }); })); s += txt(70, 128, '−', { size: 44 }) + `<line x1="50" x2="280" y1="160" y2="160" stroke="${INK}" stroke-width="3"/>`;
+    s += toLab(x[0], 194, vt == null ? '?' : vt, { size: 44 }) + toLab(x[1], 194, vo == null ? '?' : vo, { size: 44 }); return svg(320, 226, s); }
+  const toSeq = (n, f) => Array.from({ length: n }, (_, i) => f(i));
+  const toAll = (T, O) => toSeq(T, i => ['t', i]).concat(toSeq(O, i => ['o', i]));
+  // Make it and See it: the count of the picture, its last number a ?
+  const toCnt = (T, O, o) => toBlk(T, O, Object.assign({ tl: toSeq(T, i => !O && i === T - 1 ? '?' : fmt(10 * i + 10)), ol: toSeq(O, i => i === O - 1 ? '?' : fmt(10 * T + i + 1)), tour: toAll(T, O) }, o));
+  const toHow = (T, O, o, w) => toBlk(T, O, Object.assign({ tt: w === 'ones' ? null : toSeq(T, i => i === T - 1 ? '?' : fmt(i + 1)), ol: w === 'tens' ? null : toSeq(O, i => i === O - 1 ? '?' : fmt(i + 1)), tour: w === 'tens' ? toAll(T, 0) : w === 'ones' ? toAll(0, O) : toAll(T, O) }, o));
+
+  // Write it: the picture for each written step. The count, the chart and the number fill in as the words say them; the answer is blue, last
+  function toWrite(K, t, fr, G) {
+    const flat = z => String(z || '').replace(/\u00a0/g, ' ').replace(/^\s*Answer\s*/, '').trim();
+    const N0 = K.N != null ? K.N : (K.T || 0) * 10 + (K.O || 0), T = Math.floor(N0 / 10), O = N0 % 10, ex0 = K.k === 'compose' && K.O >= 10 ? 1 : 0;
+    const word = K.k === 'w2n' || K.k === 'n2w' ? toWord(N0).split('-') : null;
+    return (said, now, o) => {
+      now = flat(now); o = o || {}; const all = (o.all || []).map(flat), k = o.k || 0, last = !!o.last, S = all.slice(0, k + 1), sd = S.join(' '), A = all.join(' '), has = re => re.test(sd);
+      const tS = last || has(new RegExp(`\\b${T} (?:full )?tens?\\b`)), oS = last || has(new RegExp(`\\b${O} ones?\\b|cubes: ${O}\\b`));
+      if (K.k === 'unit') {
+        const cnt = /\bcount\b/i.test(now);
+        if (K.rev) return toUnit({ room: true, cubes: true, labs: true, ten: true, count: k === 0, ring: has(/\bring\b/i), rod: has(/exchange/i) || last, point: /exchange/i.test(now), eq: [['10 ones = ', 0], [last ? '1' : '?', last], [' ten', 0]] });
+        const lay = has(/\bcubes\b/i) || last; return toUnit({ rod: true, room: true, point: k === 0, cubes: lay, labs: has(/count the cubes/i) || last, count: (cnt && lay) || (last && !has(/count the cubes/i)), ten: last, ans: last, eq: [['1 ten = ', 0], [last ? '10' : '?', last], [' ones', 0]] });
+      }
+      if (word) {
+        const w2 = K.k === 'w2n', w1 = word[1], st = { kind: 'rod', top: w2 ? word : fmt(N0) };
+        if (w2) { const p2 = !w1 || last || has(new RegExp(`\\b${w1} is ${O}\\b`)), wr = has(/write the tens digit/i); return toCol(Object.assign(st, { arT: true, arO: p2 && !!w1, hotT: k === 0, hotO: k === 1 && !!w1 && !wr, body: { t: T, o: p2 ? O : 0 }, vt: T, vo: p2 ? O : '', tot: last ? fmt(N0) : '?', an: last })); }
+        const sT = has(/tens word/i), sO = has(/ones word/i); return toCol(Object.assign(st, { arT: true, arO: true, hotT: /tens word/i.test(now), hotO: /ones word/i.test(now) && !/tens word/i.test(now), body: { t: T, o: O }, vt: last ? word[0] : sT ? '?' : '', vo: last ? w1 || '' : sO ? '?' : '', tot: last ? toWord(N0) : '?', an: last }));
+      }
+      if (K.k === 'exch') { const ring = has(/\bring\b/i), left = has(/not in the ring/i);
+        return toBlk(T, O, { ex: ring ? 0 : 1, room: true, ring: ring ? [{ t: [0, 1] }] : [], ol: left ? toSeq(O, i => i === O - 1 && !last ? '?' : fmt(i + 1)) : null, tour: left && !last ? toAll(0, O) : [], chart: { t: ring ? '1' : '', o: last ? fmt(O) : ring ? '?' : '', at: last, ao: last } }); }
+      if (K.k === 'flex' && (K.A[0] < T * 10 || K.A[1])) {
+        if (/subtract|\d − \d/i.test(A)) { const A0 = K.A[0], v = N0 - A0; if (!last) { if (k && has(/columns/i)) return toSub(N0, A0, has(/Ones/) && has(new RegExp(`= ${v % 10}\\.`)) ? v % 10 : null, has(/Tens:?\s*\d/) ? Math.floor(v / 10) : null); } }
+        const two = !!K.A[1], cur = two && (last || new RegExp(`\\b${K.A[1]}\\b`).test(sd)) ? 1 : 0, a = K.A[cur] / 10, bm = [...sd.matchAll(/(?:exchange|break) (\d) tens?/gi)].pop(), done = last || !!bm && +bm[1] === T - a, ex = done ? T - a : 0, v = N0 - a * 10, om = /ones are (\d+) and (\d+)/i.test(now) || (!/\b(?:exchange|break)\b/i.test(now) && !last && has(/ones are \d+ and \d+/i)), on = new RegExp(`\\b${v} ones\\b`), rings = [];
+        if (a < T && (done || new RegExp(`\\b${a * 10} is\\b`).test(sd))) rings.push({ t: [0, a], lab: fmt(a * 10) });
+        if (ex && om) { rings.push({ t: [a, T], lab: fmt(ex * 10) }); if (O) rings.push({ o: true, lab: fmt(O) }); } else if (ex && (last || on.test(sd))) rings.push({ t: [a, T], o: true, lab: fmt(v), ans: last });
+        if (/\d tens is \d+\. \d+ ones is/.test(now)) rings.forEach((g, i) => { g.hot = i; });
+        const eq = K.A.map((z, i) => { const w = N0 - z, sy = last || new RegExp(`= ${z} \\+ ${w}\\b`).test(sd); return [[`${N0} = ${z} + `, 0], [sy ? fmt(w) : '?', sy && (last || true)]]; });
+        return toBlk(T, O, { ex, ring: rings, room: true, eq }); }
+      if (K.k === 'part' || K.k === 'flex') {
+        const cR = has(/rods|tens part|the tens\b|tens is/i) || last, cO = has(/cubes|other part|ones digit|ones is|count on/i) || last, giv = K.k === 'flex' || K.given, tv = giv || last || has(new RegExp(`(?:is|parts?:?) ?${T * 10}\\b`)) && k > 0 || has(/tens is/i), ov = last || has(new RegExp(`(?:cubes: |ones is |has |and |That is )${O}\\b`)) && k > 0 && has(/cubes|ones/i) && cO && !/^The other part is the ones digit/.test(now) && has(new RegExp(`cubes: ${O}\\b|ones is ${O}\\b|has ${O} ones|and ${O}\\b\\.?|That is ${O}\\b`));
+        const cntT = /count the rods/i.test(now), cntO = /count the cubes/i.test(now), ansT = last && !giv, tl = has(/count the rods/i) ? toSeq(T, i => i === T - 1 && !tv ? '?' : fmt(10 * i + 10)) : null, ol = has(/count the cubes/i) ? toSeq(O, i => i === O - 1 && !ov ? '?' : fmt(i + 1)) : null;
+        return toParts(N0, { t: cR, o: cO, vt: tv ? fmt(T * 10) : null, vo: ov ? fmt(O) : null, at: ansT, ao: last, tl, ol, tour: last ? [] : (cntT ? toAll(T, 0) : []).concat(cntO ? toAll(0, O) : []) }); }
+      const counts = /count|frame/i.test(A);
+      if (K.k === 'decomp' && !counts) {
+        const first = has(/first digit|tens digit/i), lst = has(/last digit|ones digit/i), nT = K.ask === 'ones', nO = K.ask === 'tens', dr = has(/draw a rod/i) || !/draw a rod/i.test(A);
+        return toCol({ kind: 'rod', top: fmt(N0), hotB: /rods make/i.test(now), arT: first && !(nT && !has(/first digit/i)), arO: lst, hotT: /first digit|tens digit/i.test(now) && !last, hotO: /last digit|ones digit/i.test(now) && !last, body: { t: first && dr ? T : 0, o: lst && dr || last ? O : 0 },
+          vt: nT ? '' : last || tS && k ? fmt(T) : first ? '?' : '', vo: nO ? (last && has(/are? \d ones/i) ? fmt(O) : '') : last || oS && k ? fmt(O) : lst ? '?' : '', at: last, ao: last && !nO }); }
+      // counted: the numbers the words say go beside the pieces, one after another
+      const kind = fr || /\bframe/i.test(A) ? 'frame' : 'rod'; let c = 0, tt = null, tl = null, ol = null, tour = [], more = false;
+      S.forEach((z, i) => { const c0 = c, me = i === k; let mine = [], q = null; if (i === all.length - 1) return;
+        (z.match(/\d+/g) || []).forEach(v => { v = +v; if (c < T * 10 ? v === c + 10 : v === c + 1 && v <= N0) c = v; });
+        if (/in 10s|count the tens in/i.test(z) && c < T * 10) { c = T * 10; if (!O) q = 't'; }
+        if (/count on\b/i.test(z) && c >= T * 10 && c < N0 && !(c > c0 && c > T * 10)) if (!/^Count on the ones\. \d/.test(z)) { c = N0; q = 'o'; }
+        if (c > c0) { for (let v = c0; v < c;) { if (v < T * 10) { (tl = tl || [])[v / 10] = fmt(v + 10); mine.push(['t', v / 10]); v += 10; } else { if (!ol || ol.n) { ol = []; } ol[v - T * 10] = fmt(v + 1); mine.push(['o', v - T * 10]); v++; } }
+          if (q && !last) { if (q === 't') tl[T - 1] = '?'; else ol[O - 1] = '?'; } }
+        else {
+          if (/count the (?:rods|frames|full frames|10s)|point to the full|frame is full/i.test(z)) { mine = mine.concat(toAll(T, 0)); if (/count/i.test(z) && !/point|is full/i.test(z.split('Count')[0]) && !/^The red/.test(z)) tt = toSeq(T, j => fmt(j + 1)); if (tt) tt[T - 1] = last || new RegExp(`rods: ${T}\\b`).test(sd) || T === 1 ? fmt(T) : '?'; }
+          if (/count (?:the|them)\b(?! (?:rods|frames|full|10s|tens|rings|last))|in the last frame/i.test(z) && O) { mine = mine.concat(toAll(0, O)); ol = toSeq(O, j => fmt(j + 1)); ol.n = 1; if (!last && !new RegExp(`cubes: ${O}\\b`).test(sd)) ol[O - 1] = '?'; } }
+        if (me && mine.length) tour = mine; });
+      if (kind === 'frame' && tl) tt = null;
+      const e = { kind, ex: ex0, room: true, tl, tt, ol, tour: last ? [] : tour }, end = all[all.length - 1] || '', inN = K.k !== 'decomp' && new RegExp(`\\b${N0}\\b`).test(end);
+      if (K.ask === 'ten+') { e.eq = [[['10 + ', 0], [last ? fmt(O) : '?', last], [' = ', 0], [last ? fmt(N0) : '?', last]]]; return toBlk(T, O, e); }
+      const given = K.k === 'compose' && !/^(tn)$/.test(K.ask || ''), nT = K.k === 'decomp' && K.ask === 'ones', nO = K.k === 'decomp' && K.ask === 'tens', seenT = tS || nT && has(/1 ten/i) || given && T === 1 && c >= 10;
+      e.chart = { t: seenT ? fmt(T) : '?', o: nO && !last ? (oS ? fmt(O) : '') : oS && (O || last) ? fmt(O) : O ? '?' : '', at: last && !given && !nT, ao: last && !given && !nO, n: inN ? (last ? fmt(N0) : '?') : null, an: last };
+      if (K.k === 'decomp') Object.assign(e.chart, { n: fmt(N0), an: false });
+      return toBlk(T, O, e);
+    };
   }
   T.push({ id: 'tens-ones', match(t, ctx) {
     ctx = ctx || {};
@@ -5095,114 +5218,116 @@
     if (/^(decomp|part|flex|w2n|n2w)$/.test(K.k) && !(K.N >= 10 && K.N <= 99)) return null;
     if (K.k === 'w2n' && K.N < 20) return null;
     if (K.k === 'compose' && /How many tens\?/.test(t)) K.ask = 'tn';
-    return toSteps(K, quick, K.k === 'pic' ? early && K.fr : frames(), G);
+    return toSteps(K, quick, K.k === 'pic' ? early && K.fr : frames(), G, t);
   } });
-  function toSteps(K, quick, fr, G) {
-    let make = [], see = [], qk = null;
-    const tot = n => ['10'].concat(Array(Math.max(0, n - 1)).fill(''));
+  function toSteps(K, quick, fr, G, t) {
+    let make = [], see = [], qk = null; const ST = { kind: 'stick' }, FR = { kind: 'frame' };
     if (K.k === 'compose' || K.k === 'pic') {
       const T = K.T, O = K.O, ex = O >= 10, pic = K.k === 'pic', big = T + (O ? 1 : 0) >= 3;
       const tw = toTen(T, 'ten'), ow = toTen(O, 'one');
-      const tail = () => { if (K.ask === 'both') see.push({ text: fr ? 'How many full frames? That is the tens. How many more counters? That is the ones.' : 'How many sticks? That is the tens. How many dots? That is the ones.' });
-        else if (K.ask === 'tn') see.push({ text: fr ? 'How many full frames? That is the tens.' : 'How many sticks? That is the tens.' });
-        else if (K.ask === 'ten+') see.push({ text: fr ? 'Count the counters in the next frame. Write that number after 10 +.' : 'Count the dots. Write that number after 10 +.' }); };
+      const tail = () => { if (K.ask === 'both') see.push({ text: fr ? 'How many full frames? That is the tens. How many more counters? That is the ones.' : 'How many sticks? That is the tens. How many dots? That is the ones.', pic: () => toHow(T, O, Object.assign({ chart: { t: '?', o: '?' } }, fr ? FR : ST)) });
+        else if (K.ask === 'tn') see.push({ text: fr ? 'How many full frames? That is the tens.' : 'How many sticks? That is the tens.', pic: () => toHow(T, O, Object.assign({ chart: { t: '?', o: '' } }, fr ? FR : ST), 'tens') });
+        else if (K.ask === 'ten+') see.push({ text: fr ? 'Count the counters in the next frame. Write that number after 10 +.' : 'Count the dots. Write that number after 10 +.', pic: () => toHow(T, O, Object.assign({ eq: [[['10 + ', 0], ['?', 0]]] }, fr ? FR : ST), 'ones') }); };
       if (fr) {
         const cnt = T === 1 ? (O ? 'The full frame is 10. Count on the counters in the next frame.' : 'The full frame is 10.') : null;
-        make = [{ text: pic ? 'Take ten frames and counters. Make the same as the card.' : O ? `Fill ${T === 1 ? '1 ten frame' : `${T} ten frames`}. Put ${O} counters in the next frame.` : `Fill ${T === 1 ? '1 ten frame' : `${T} ten frames`}.`, pic: pic ? undefined : () => toFrames(T, O) },
-          { text: cnt || (O ? 'Count the full frames in 10s. Then count on the ones.' : 'Count the full frames in 10s.') }];
-        see = [{ text: pic ? 'Look at the ten frames on the card.' : `Draw ${T === 1 ? '1 full ten frame' : `${T} full ten frames`}${O ? ` and ${O} more` : ''}.`, pic: big ? undefined : () => toFrames(T, O) },
-          { text: cnt || (O ? 'Count in 10s, 1 full frame at a time. Then count on the ones.' : 'Count in 10s, 1 full frame at a time.'), pic: () => toFrames(T, O, { totals: tot(T) }) }];
+        make = [{ text: pic ? 'Take ten frames and counters. Make the same as the card.' : O ? `Fill ${T === 1 ? '1 ten frame' : `${T} ten frames`}. Put ${O} counters in the next frame.` : `Fill ${T === 1 ? '1 ten frame' : `${T} ten frames`}.`, pic: () => toBlk(T, O, FR) },
+          { text: cnt || (O ? 'Count the full frames in 10s. Then count on the ones.' : 'Count the full frames in 10s.'), pic: () => toCnt(T, O, FR) }];
+        see = [{ text: pic ? 'Look at the ten frames on the card.' : `Draw ${T === 1 ? '1 full ten frame' : `${T} full ten frames`}${O ? ` and ${O} more` : ''}.`, pic: () => toBlk(T, O, FR) },
+          { text: cnt || (O ? 'Count in 10s, 1 full frame at a time. Then count on the ones.' : 'Count in 10s, 1 full frame at a time.'), pic: () => toCnt(T, O, FR) }];
         tail();
-        qk = K.ask === 'both' ? { text: 'Count the full frames. That is the tens. Count the counters in the next frame. That is the ones.', pic: () => toFrames(T, O) }
-          : { text: cnt || (O ? 'Count the full frames in 10s. Then count on the ones.' : 'Count the full frames in 10s.'), pic: see[1].pic };
+        qk = K.ask === 'both' ? { text: 'Count the full frames. That is the tens. Count the counters in the next frame. That is the ones.', pic: () => toHow(T, O, FR) }
+          : { text: cnt || (O ? 'Count the full frames in 10s. Then count on the ones.' : 'Count the full frames in 10s.'), pic: () => toCnt(T, O, FR) };
       } else {
         const fromFr = pic && K.fr;   // G2 up: the card shows ten frames, we use rods and sticks
-        make = [{ text: pic ? (fromFr ? 'Take ten rods and cubes. Make the same number as the card.' : O ? 'Take ten rods and cubes. Make the same as the card.' : 'Take ten rods. Make the same as the card.') : O ? `Take ${toTen(T, 'ten rod')} and ${toTen(O, 'cube')}.` : `Take ${toTen(T, 'ten rod')}.`, pic: pic ? undefined : () => toB10(T, O) }];
-        if (ex) make.push({ text: 'There are 10 ones or more. Exchange 10 cubes for 1 ten rod.', pic: () => toB10(T, O, { ringO: true }) });
-        if (ex) make.push({ text: O > 10 ? 'Count the rods in 10s. Then count on the cubes that are left.' : 'Count the rods in 10s.', pic: () => toB10(T + 1, O - 10) });
-        else make.push({ text: T === 1 ? (O ? 'The rod is 10. Count on the cubes.' : 'The rod is 10.') : O ? 'Count the rods in 10s. Then count on the cubes.' : 'Count the rods in 10s.' });
-        see = [{ text: pic ? (fromFr ? 'Look at the card. Draw a stick for each full frame and a dot for each counter.' : O ? 'Look at the card. Draw a stick for each ten rod and a dot for each cube.' : 'Look at the card. Draw a stick for each ten rod.') : O ? `Draw ${T === 1 ? '1 stick' : `${T} sticks`} for ${tw} and ${O === 1 ? '1 dot' : `${O} dots`} for ${ow}.` : `Draw ${T === 1 ? '1 stick' : `${T} sticks`}, 1 for each ten.`, pic: () => toSD(T, O) }];
-        if (ex) see.push({ text: 'Ring 10 dots. They make 1 more ten.', pic: () => toSD(T, O, { ringO: true }) });
-        if (ex) see.push({ text: `The ring is 1 more ten. Draw it as a stick. Count the sticks in 10s.${O > 10 ? ' Then count on the dots that are left.' : ''}`, pic: () => toSD(T + 1, O - 10, { totals: tot(T + 1), goldT: T }) });
-        else see.push({ text: T === 1 ? (O ? 'The stick is 10. Count on the dots.' : 'The stick is 10.') : O ? 'Count the sticks in 10s. Then count on the dots in 1s.' : 'Count in 10s, 1 stick at a time.', pic: () => toSD(T, O, { totals: tot(T) }) });
+        make = [{ text: pic ? (fromFr ? 'Take ten rods and cubes. Make the same number as the card.' : O ? 'Take ten rods and cubes. Make the same as the card.' : 'Take ten rods. Make the same as the card.') : O ? `Take ${toTen(T, 'ten rod')} and ${toTen(O, 'cube')}.` : `Take ${toTen(T, 'ten rod')}.`, pic: () => toBlk(T + (ex ? 1 : 0), ex ? O - 10 : O, { ex: ex ? 1 : 0 }) }];
+        if (ex) make.push({ text: 'There are 10 ones or more. Exchange 10 cubes for 1 ten rod.', pic: () => toBlk(T + 1, O - 10, { ring: [{ t: [T, T + 1] }] }) });
+        if (ex) make.push({ text: O > 10 ? 'Count the rods in 10s. Then count on the cubes that are left.' : 'Count the rods in 10s.', pic: () => toCnt(T + 1, O - 10) });
+        else make.push({ text: T === 1 ? (O ? 'The rod is 10. Count on the cubes.' : 'The rod is 10.') : O ? 'Count the rods in 10s. Then count on the cubes.' : 'Count the rods in 10s.', pic: () => toCnt(T, O) });
+        see = [{ text: pic ? (fromFr ? 'Look at the card. Draw a stick for each full frame and a dot for each counter.' : O ? 'Look at the card. Draw a stick for each ten rod and a dot for each cube.' : 'Look at the card. Draw a stick for each ten rod.') : O ? `Draw ${T === 1 ? '1 stick' : `${T} sticks`} for ${tw} and ${O === 1 ? '1 dot' : `${O} dots`} for ${ow}.` : `Draw ${T === 1 ? '1 stick' : `${T} sticks`}, 1 for each ten.`, pic: () => toBlk(T + (ex ? 1 : 0), ex ? O - 10 : O, { kind: 'stick', ex: ex ? 1 : 0 }) }];
+        if (ex) see.push({ text: 'Ring 10 dots. They make 1 more ten.', pic: () => toBlk(T + 1, O - 10, { kind: 'stick', ex: 1, ring: [{ t: [T, T + 1] }] }) });
+        if (ex) see.push({ text: `The ring is 1 more ten. Draw it as a stick. Count the sticks in 10s.${O > 10 ? ' Then count on the dots that are left.' : ''}`, pic: () => toCnt(T + 1, O - 10, ST) });
+        else see.push({ text: T === 1 ? (O ? 'The stick is 10. Count on the dots.' : 'The stick is 10.') : O ? 'Count the sticks in 10s. Then count on the dots in 1s.' : 'Count in 10s, 1 stick at a time.', pic: () => toCnt(T, O, ST) });
         tail();
-        if (K.rev) see.push({ text: 'The ones came first in the words. Still write the tens digit first, then the ones digit.' });
-        qk = ex ? { text: 'Ring 10 ones. They make 1 more ten. Count the tens in 10s.', pic: () => toSD(T, O, { ringO: true }) }
-          : K.ask === 'both' ? { text: 'Count the sticks. That is the tens. Count the dots. That is the ones.', pic: () => toSD(T, O) }
-          : { text: T === 1 ? (O ? 'The stick is 10. Count on the dots.' : 'The stick is 10.') : O ? 'Count the tens in 10s. Then count on the ones.' : 'Count the tens in 10s.', pic: () => toSD(T, O, { totals: tot(T) }) };
+        if (K.rev) see.push({ text: 'The ones came first in the words. Still write the tens digit first, then the ones digit.', pic: () => toBlk(T, O, { kind: 'stick', chart: { t: fmt(T), o: fmt(O), hot: true } }) });
+        qk = ex ? { text: 'Ring 10 ones. They make 1 more ten. Count the tens in 10s.', pic: () => toCnt(T + 1, O - 10, { kind: 'stick', ex: 1, ring: [{ t: [T, T + 1] }] }) }
+          : K.ask === 'both' ? { text: 'Count the sticks. That is the tens. Count the dots. That is the ones.', pic: () => toHow(T, O, ST) }
+          : { text: T === 1 ? (O ? 'The stick is 10. Count on the dots.' : 'The stick is 10.') : O ? 'Count the tens in 10s. Then count on the ones.' : 'Count the tens in 10s.', pic: () => toCnt(T, O, ST) };
         if (G !== 'K' && !pic && !ex && O && O < 10 && !quick && !K.ask) see.push({ text: `${tw} is ${T * 10}. Write ${T * 10} and ${O} as the parts. The number is the whole.`, pic: () => toPW('', fmt(T * 10), fmt(O)) });
       }
     } else if (K.k === 'unit' && K.rev) {
-      make = [{ text: 'Take 10 cubes. Snap them into a rod.', pic: () => toB10(0, 10) }, { text: 'Count the ten rods you made.' }];
-      see = [{ text: 'Draw 10 dots. Ring them.', pic: () => toSD(0, 10, { ringO: true }) }, { text: 'A ring of 10 ones is a ten. Count the rings.' }];
+      make = [{ text: 'Take 10 cubes. Snap them into a rod.', pic: () => toUnit({ room: true, cubes: true }) }, { text: 'Count the ten rods you made.', pic: () => toUnit({ rod: true, point: true, cubes: true, ring: true }) }];
+      see = [{ text: 'Draw 10 dots. Ring them.', pic: () => toUnit({ cubes: true, ring: true }) }, { text: 'A ring of 10 ones is a ten. Count the rings.', pic: () => toUnit({ cubes: true, ring: true }) }];
       qk = { text: 'Ring 10 ones. Count the rings.', pic: see[0].pic };
     } else if (K.k === 'unit') {
-      make = [{ text: 'Take 1 ten rod. Lay cubes along it, 1 at a time.', pic: () => toB10(1, 3) }, { text: 'Count the cubes. Stop at the end of the rod.' }];
-      see = [{ text: 'Draw 1 stick for 1 ten. Split it into ones.', pic: () => toSD(1, 0) }, { text: 'Count the ones in 1 ten.' }];
-      qk = { text: 'Think of 1 ten rod. Count its cubes.', pic: () => toB10(1, 0) };
+      make = [{ text: 'Take 1 ten rod. Lay cubes along it, 1 at a time.', pic: () => toUnit({ rod: true, cubes: true }) }, { text: 'Count the cubes. Stop at the end of the rod.', pic: () => toUnit({ rod: true, cubes: true, labs: true, count: true }) }];
+      see = [{ text: 'Draw 1 stick for 1 ten. Split it into ones.', pic: () => toUnit({ rod: true }) }, { text: 'Count the ones in 1 ten.', pic: () => toUnit({ rod: true, labs: true, count: true }) }];
+      qk = { text: 'Think of 1 ten rod. Count its cubes.', pic: see[1].pic };
     } else if (K.k === 'exch') {
-      const O = K.O;
-      make = [{ text: `Take ${O} cubes.`, pic: () => toB10(0, O) }, { text: 'Snap 10 cubes into a rod. Exchange them for 1 ten rod.', pic: () => toB10(0, O, { ringO: true }) }, { text: 'How many ten rods? How many cubes are left?' }];
-      see = [{ text: `Draw ${O} dots.`, pic: () => toSD(0, O) }, { text: 'Ring 10 dots. They make 1 ten.', pic: () => toSD(0, O, { ringO: true }) }, { text: 'Count the dots that are not in the ring. They are the ones.' }];
-      qk = { text: 'Ring 10 ones. They make 1 ten. Count the ones left.', pic: see[1].pic };
+      const O = K.O - 10, left = o => toBlk(1, O, Object.assign({ tt: ['?'], ol: toSeq(O, i => i === O - 1 ? '?' : fmt(i + 1)), tour: toAll(1, O) }, o));
+      make = [{ text: `Take ${K.O} cubes.`, pic: () => toBlk(1, O, { ex: 1 }) }, { text: 'Snap 10 cubes into a rod. Exchange them for 1 ten rod.', pic: () => toBlk(1, O) }, { text: 'How many ten rods? How many cubes are left?', pic: () => left() }];
+      see = [{ text: `Draw ${K.O} dots.`, pic: () => toBlk(1, O, { kind: 'stick', ex: 1 }) }, { text: 'Ring 10 dots. They make 1 ten.', pic: () => toBlk(1, O, { kind: 'stick', ex: 1, ring: [{ t: [0, 1] }] }) }, { text: 'Count the dots that are not in the ring. They are the ones.', pic: () => left({ kind: 'stick', ex: 1, tt: null, tour: toAll(0, O), ring: [{ t: [0, 1] }] }) }];
+      qk = { text: 'Ring 10 ones. They make 1 ten. Count the ones left.', pic: see[2].pic };
     } else if (K.k === 'decomp' || K.k === 'part') {
-      const N = K.N, ask = K.ask || 'both';
-      make = fr && N < 30 ? [{ text: `Count out ${N} counters. Fill a ten frame. Then start the next frame.`, pic: () => toFrames(Math.floor(N / 10), N % 10) },
-        { text: ask === 'tens' ? 'How many full frames?' : ask === 'ones' ? 'How many counters are not in a full frame?' : 'How many full frames? How many more counters?' }]
-        : [{ text: `Count out ${N} cubes. Snap them into rods of 10, 1 rod at a time.`, pic: () => toB10(1, 0, { dots: true }) },
-        { text: ask === 'tens' ? 'How many rods of 10?' : ask === 'ones' ? 'How many cubes are left over?' : 'How many rods? How many cubes are left over?' }];
+      const N = K.N, ask = K.ask || 'both', T = Math.floor(N / 10), O = N % 10;
+      make = fr && N < 30 ? [{ text: `Count out ${N} counters. Fill a ten frame. Then start the next frame.`, pic: () => toBlk(T, O, FR) },
+        { text: ask === 'tens' ? 'How many full frames?' : ask === 'ones' ? 'How many counters are not in a full frame?' : 'How many full frames? How many more counters?', pic: () => toHow(T, O, FR, ask) }]
+        : [{ text: `Count out ${N} cubes. Snap them into rods of 10, 1 rod at a time.`, pic: () => toBlk(T, O, { build: true }) },
+        { text: ask === 'tens' ? 'How many rods of 10?' : ask === 'ones' ? 'How many cubes are left over?' : `How many rods?${O ? ' How many cubes are left over?' : ' Are any cubes left over?'}`, pic: () => toHow(T, O, null, ask) }];
       if (K.k === 'part') {
         const rw = fr && N < 30 ? ['full frames', 'counters'] : ['rods', 'cubes'];
-        see = [{ text: `Draw a part-whole model. ${N} is the whole.`, pic: () => toPW(fmt(N), K.given || '', '') }].concat(
-          G !== 'K' ? [{ text: 'One part is the tens: the tens digit, then a 0. The other part is the ones digit.' }]
-          : K.given ? [{ text: `${K.given} is the tens part. The other part is the ${rw[1]}.` }, { text: `Count the ${rw[1]}. Write that number.` }]
-          : [{ text: `Put the ${rw[0]} in one part. Put the ${rw[1]} in the other part.` }, { text: `Count the ${rw[0]} in 10s. Write that number. Count the ${rw[1]}. Write that number.` }]);
-        qk = { text: `${N} is the whole. One part is the tens, the other is the ones.`, pic: see[0].pic };
+        see = [{ text: `Draw a part-whole model. ${N} is the whole.`, pic: () => toParts(N, { vt: K.given }) }].concat(
+          G !== 'K' ? [{ text: 'One part is the tens: the tens digit, then a 0. The other part is the ones digit.', pic: () => toParts(N, { t: 1, o: 1, vt: K.given, kind: 'stick' }) }]
+          : K.given ? [{ text: `${K.given} is the tens part. The other part is the ${rw[1]}.`, pic: () => toParts(N, { t: 1, o: 1, vt: K.given }) }, { text: `Count the ${rw[1]}. Write that number.`, pic: () => toParts(N, { t: 1, o: 1, vt: K.given, ol: toSeq(O, i => i === O - 1 ? '?' : fmt(i + 1)), tour: toAll(0, O) }) }]
+          : [{ text: `Put the ${rw[0]} in one part. Put the ${rw[1]} in the other part.`, pic: () => toParts(N, { t: 1, o: 1 }) }, { text: `Count the ${rw[0]} in 10s. Write that number. Count the ${rw[1]}. Write that number.`, pic: () => toParts(N, { t: 1, o: 1, tl: toSeq(T, i => i === T - 1 ? '?' : fmt(10 * i + 10)), ol: toSeq(O, i => i === O - 1 ? '?' : fmt(i + 1)), tour: toAll(T, O) }) }]);
+        qk = { text: `${N} is the whole. One part is the tens, the other is the ones.`, pic: () => toParts(N, { t: 1, o: 1, vt: K.given, kind: 'stick' }) };
       } else if (G === 'K' && fr && N < 30) {
-        see = [{ text: `Draw ${N} counters. Fill a ten frame first.`, pic: () => toFrames(Math.floor(N / 10), N % 10) },
-          { text: ask === 'tens' ? 'How many full frames? That is the tens.' : ask === 'ones' ? 'Count the counters in the next frame. That is the ones.' : 'How many full frames? That is the tens. How many more counters? That is the ones.' }];
-        qk = { text: ask === 'tens' ? 'Count the full frames. That is the tens.' : ask === 'ones' ? 'Count the counters in the next frame. That is the ones.' : 'Count the full frames. That is the tens. Count the counters in the next frame. That is the ones.', pic: see[0].pic };
+        see = [{ text: `Draw ${N} counters. Fill a ten frame first.`, pic: () => toBlk(T, O, FR) },
+          { text: ask === 'tens' ? 'How many full frames? That is the tens.' : ask === 'ones' ? 'Count the counters in the next frame. That is the ones.' : 'How many full frames? That is the tens. How many more counters? That is the ones.', pic: () => toHow(T, O, Object.assign({ chart: { t: ask === 'ones' ? fmt(T) : '?', o: ask === 'tens' ? '' : '?' } }, FR), ask) }];
+        qk = { text: ask === 'tens' ? 'Count the full frames. That is the tens.' : ask === 'ones' ? 'Count the counters in the next frame. That is the ones.' : 'Count the full frames. That is the tens. Count the counters in the next frame. That is the ones.', pic: see[1].pic };
       } else {
-        see = [{ text: `Draw a tens and ones chart. Say ${N}.`, pic: () => toChart(ask === 'ones' ? fmt(Math.floor(N / 10)) : '', ask === 'tens' ? fmt(N % 10) : '', { top: fmt(N) }) },
-          { text: ask === 'tens' ? 'The first digit is in the tens place. It tells how many tens.' : ask === 'ones' ? 'The last digit is in the ones place. It tells how many ones.' : 'The first digit tells the tens. The last digit tells the ones. Write each one in its place.' }];
-        if (K.draw) see.push({ text: 'Draw a stick for each ten. Draw a dot for each one.' });
-        qk = { text: ask === 'tens' ? `Say ${N}. Which digit is in the tens place?` : ask === 'ones' ? `Say ${N}. Which digit is in the ones place?` : `Say ${N}. The first digit tells the tens. The last digit tells the ones.`, pic: see[0].pic };
+        const arr = b => toCol({ kind: 'stick', top: fmt(N), arT: ask !== 'ones', arO: ask !== 'tens', hotT: !b && ask !== 'ones', hotO: !b && ask !== 'tens', body: b || (K.draw ? {} : { t: ask === 'ones' ? 0 : T, o: ask === 'tens' ? 0 : O }), vt: ask === 'ones' ? '' : '?', vo: ask === 'tens' ? '' : '?' });
+        see = [{ text: `Draw a tens and ones chart. Say ${N}.`, pic: () => toCol({ kind: 'stick', top: fmt(N), body: {} }) },
+          { text: ask === 'tens' ? 'The first digit is in the tens place. It tells how many tens.' : ask === 'ones' ? 'The last digit is in the ones place. It tells how many ones.' : 'The first digit tells the tens. The last digit tells the ones. Write each one in its place.', pic: () => arr() }];
+        if (K.draw) see.push({ text: 'Draw a stick for each ten. Draw a dot for each one.', pic: () => arr({ t: T, o: O }) });
+        qk = { text: ask === 'tens' ? `Say ${N}. Which digit is in the tens place?` : ask === 'ones' ? `Say ${N}. Which digit is in the ones place?` : `Say ${N}. The first digit tells the tens. The last digit tells the ones.`, pic: () => arr() };
       }
     } else if (K.k === 'flex') {
       const N = K.N, T = Math.floor(N / 10), O = N % 10, A = K.A[0], a = A / 10, k = T - a;
+      // the tens that are kept in a ring, the others as 10 ones each; n: counted, 10 for each and then on in 1s
+      const flx = (z, n, kind) => { const x = T - z; return toBlk(T, O, { kind, ex: x, ring: [{ t: [0, z], lab: fmt(z * 10) }], tl: n ? toSeq(T, i => i < z ? '' : !O && i === T - 1 ? '?' : fmt((i - z + 1) * 10)) : null, ol: n ? toSeq(O, i => i === O - 1 ? '?' : fmt(x * 10 + i + 1)) : null, tour: n ? toAll(T, O).slice(z) : [] }); };
       const left = j => j === 1 ? `1 stick is left. It is 10 ones.${O ? ' Count on the dots from 10.' : ''}` : `${j} sticks are left. Count them in 10s.${O ? ' Then count on the dots.' : ''}`;
       if (k === 0) {
-        make = [{ text: `Count out ${N} cubes. Snap them into rods of 10, 1 rod at a time.`, pic: () => toB10(1, 0, { dots: true }) }, { text: `${A} is ${toTen(a, 'rod')}. How many cubes are left over?` }];
-        see = [{ text: `Draw a part-whole model: ${N} is the whole, ${A} is one part.`, pic: () => toPW(fmt(N), fmt(A), '') }, { text: `${A} is the tens. The other part is the ones.` }];
+        make = [{ text: `Count out ${N} cubes. Snap them into rods of 10, 1 rod at a time.`, pic: () => toBlk(T, O, { build: true }) }, { text: `${A} is ${toTen(a, 'rod')}. How many cubes are left over?`, pic: () => toHow(T, O, { ring: [{ t: [0, a], lab: fmt(A) }] }, 'ones') }];
+        see = [{ text: `Draw a part-whole model: ${N} is the whole, ${A} is one part.`, pic: () => toParts(N, { vt: fmt(A) }) }, { text: `${A} is the tens. The other part is the ones.`, pic: () => toParts(N, { t: 1, o: 1, vt: fmt(A), kind: 'stick' }) }];
       } else {
-        make = [{ text: `Make ${N}: ${toTen(T, 'ten rod')}${O ? ` and ${toTen(O, 'cube')}` : ''}.`, pic: () => toB10(T, O) },
-          { text: `${A} is ${toTen(a, 'ten rod')}. Exchange the other ${k === 1 ? 'ten rod' : `${k} ten rods`} for cubes.`, pic: () => toB10(T, O, { dashT: a }) },
-          { text: 'Count all the cubes.' }];
-        see = [{ text: `Draw a part-whole model: ${N} is the whole, ${A} is one part.`, pic: () => toPW(fmt(N), fmt(A), '') },
-          { text: `Draw ${N} as sticks and dots. Ring ${toTen(a, 'stick')} for ${A}.`, pic: () => toSD(T, O, { ringT: { k: a, lab: fmt(A) } }) },
-          { text: left(k), pic: () => toSD(T, O, { ringT: { k: a, lab: fmt(A) }, dashT: a }) }];
+        make = [{ text: `Make ${N}: ${toTen(T, 'ten rod')}${O ? ` and ${toTen(O, 'cube')}` : ''}.`, pic: () => toBlk(T, O) },
+          { text: `${A} is ${toTen(a, 'ten rod')}. Exchange the other ${k === 1 ? 'ten rod' : `${k} ten rods`} for cubes.`, pic: () => flx(a) },
+          { text: 'Count all the cubes.', pic: () => flx(a, 1) }];
+        see = [{ text: `Draw a part-whole model: ${N} is the whole, ${A} is one part.`, pic: () => toPW(fmt(N), fmt(A), '?') },
+          { text: `Draw ${N} as sticks and dots. Ring ${toTen(a, 'stick')} for ${A}.`, pic: () => toBlk(T, O, { kind: 'stick', ring: [{ t: [0, a], lab: fmt(A) }] }) },
+          { text: left(k), pic: () => flx(a, 1, 'stick') }];
       }
       if (K.A[1]) { const B = K.A[1], b = B / 10, k2 = T - b;
-        make.push({ text: `Now find what goes with ${B}. Keep ${toTen(b, 'ten rod')}.`, pic: () => toB10(T, O) },
-          { text: `Exchange the other ${k2 === 1 ? 'ten rod' : `${k2} ten rods`} for cubes. Count all the cubes.`, pic: () => toB10(T, O, { dashT: b }) });
-        see.push({ text: `Now find what goes with ${B}.`, pic: () => toPW(fmt(N), fmt(B), '') },
-          { text: `Draw ${N} as sticks and dots. Ring ${toTen(b, 'stick')} for ${B}.`, pic: () => toSD(T, O, { ringT: { k: b, lab: fmt(B) } }) },
-          { text: left(k2), pic: () => toSD(T, O, { ringT: { k: b, lab: fmt(B) }, dashT: b }) }); }
-      qk = k === 0 ? { text: `${A} is the tens part of ${N}. The other part is the ones digit.`, pic: () => toPW(fmt(N), fmt(A), '') } : { text: `${A} is ${toTen(a, 'ten')}. ${N} has ${toTen(T, 'ten')} and ${toTen(O, 'one')}. Find what is left.`, pic: () => toSD(T, O, { ringT: { k: a, lab: fmt(A) } }) };
+        make.push({ text: `Now find what goes with ${B}. Keep ${toTen(b, 'ten rod')}.`, pic: () => toBlk(T, O, { ring: [{ t: [0, b], lab: fmt(B) }] }) },
+          { text: `Exchange the other ${k2 === 1 ? 'ten rod' : `${k2} ten rods`} for cubes. Count all the cubes.`, pic: () => flx(b, 1) });
+        see.push({ text: `Now find what goes with ${B}.`, pic: () => toPW(fmt(N), fmt(B), '?') },
+          { text: `Draw ${N} as sticks and dots. Ring ${toTen(b, 'stick')} for ${B}.`, pic: () => toBlk(T, O, { kind: 'stick', ring: [{ t: [0, b], lab: fmt(B) }] }) },
+          { text: left(k2), pic: () => flx(b, 1, 'stick') }); }
+      qk = k === 0 ? { text: `${A} is the tens part of ${N}. The other part is the ones digit.`, pic: () => toParts(N, { t: 1, o: 1, vt: fmt(A), kind: 'stick' }) } : { text: `${A} is ${toTen(a, 'ten')}. ${N} has ${toTen(T, 'ten')} and ${toTen(O, 'one')}. Find what is left.`, pic: () => toBlk(T, O, { kind: 'stick', ring: [{ t: [0, a], lab: fmt(A) }] }) };
     } else if (K.k === 'w2n') {
-      const N = K.N, tw = K.w.split('-')[0], ow = K.w.split('-')[1];
-      make = [{ text: `Say ${K.w}. ${tw[0].toUpperCase() + tw.slice(1)} tells the tens. Take that many ten rods.` }].concat(ow ? [{ text: `${ow[0].toUpperCase() + ow.slice(1)} tells the ones. Take that many cubes.` }] : [{ text: 'There are no ones.' }]);
-      see = [{ text: 'Draw a tens and ones chart.', pic: () => toChart('', '', { top: K.w }) }, { text: ow ? 'Write the tens digit, then the ones digit.' : 'Write the tens digit. Write 0 in the ones.' }];
-      qk = { text: `${tw[0].toUpperCase() + tw.slice(1)} tells the tens.${ow ? ` ${ow[0].toUpperCase() + ow.slice(1)} tells the ones.` : ''} Write the digits in order.`, pic: see[0].pic };
+      const N = K.N, tw = K.w.split('-')[0], ow = K.w.split('-')[1], T = Math.floor(N / 10), O = N % 10, col = o => toCol(Object.assign({ top: K.w.split('-') }, o));
+      make = [{ text: `Say ${K.w}. ${tw[0].toUpperCase() + tw.slice(1)} tells the tens. Take that many ten rods.`, pic: () => col({ arT: true, hotT: true, body: { t: T } }) }].concat(ow ? [{ text: `${ow[0].toUpperCase() + ow.slice(1)} tells the ones. Take that many cubes.`, pic: () => col({ arT: true, arO: true, hotO: true, body: { t: T, o: O } }) }] : [{ text: 'There are no ones.', pic: () => col({ arT: true, body: { t: T } }) }]);
+      see = [{ text: 'Draw a tens and ones chart.', pic: () => col({ kind: 'stick', body: {} }) }, { text: ow ? 'Write the tens digit, then the ones digit.' : 'Write the tens digit. Write 0 in the ones.', pic: () => col({ kind: 'stick', arT: true, arO: !!ow, hotT: true, hotO: !!ow, body: { t: T, o: O }, vt: '?', vo: '?' }) }];
+      qk = { text: `${tw[0].toUpperCase() + tw.slice(1)} tells the tens.${ow ? ` ${ow[0].toUpperCase() + ow.slice(1)} tells the ones.` : ''} Write the digits in order.`, pic: see[1].pic };
     } else if (K.k === 'n2w') {
       const N = K.N, T = Math.floor(N / 10), O = N % 10;
-      make = [{ text: `Make ${N}: ${toTen(T, 'ten rod')}${O ? ` and ${toTen(O, 'cube')}` : ''}.`, pic: () => toB10(T, O) }, { text: 'Count the rods in 10s. Say the tens word.' }];
-      see = [{ text: `Write ${N} in a tens and ones chart.`, pic: () => toChart(fmt(T), fmt(O), { top: fmt(N) }) },
-        { text: O ? 'Say the tens word. Then say the ones word. Write them with a hyphen between.' : 'Say the tens word. Write it.' }];
-      qk = { text: O ? 'Say the tens word, then the ones word. Join them with a hyphen.' : 'Say the tens word.', pic: see[0].pic };
+      make = [{ text: `Make ${N}: ${toTen(T, 'ten rod')}${O ? ` and ${toTen(O, 'cube')}` : ''}.`, pic: () => toBlk(T, O) }, { text: 'Count the rods in 10s. Say the tens word.', pic: () => toBlk(T, O, { tl: toSeq(T, i => fmt(10 * i + 10)), tour: toAll(T, 0) }) }];
+      see = [{ text: `Write ${N} in a tens and ones chart.`, pic: () => toCol({ kind: 'stick', top: fmt(N), arT: true, arO: true, body: { t: T, o: O }, vt: fmt(T), vo: fmt(O) }) },
+        { text: O ? 'Say the tens word. Then say the ones word. Write them with a hyphen between.' : 'Say the tens word. Write it.', pic: () => toCol({ kind: 'stick', top: fmt(N), arT: true, arO: true, hotT: true, hotO: !!O, body: { t: T, o: O }, vt: fmt(T), vo: fmt(O), tot: '?' }) }];
+      qk = { text: O ? 'Say the tens word, then the ones word. Join them with a hyphen.' : 'Say the tens word.', pic: see[1].pic };
     }
     if (!see.length) return null;
-    return { type: 'tens-ones', make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: true };
+    return cuMark({ type: 'tens-ones', make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: true }, toWrite(K, t, fr, G));
   }
 
   /* ---------------------------------------------------------------- fraction-decimal-percent: tenths, hundredths, halves, fourths and fifths as fractions, decimals and percents (G3-G5)
