@@ -899,3 +899,20 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 .wyt .wy-dm .dm-card.why .dm-whyl + .dm-echo { border-top: 2px dashed #b9cfe9; margin-top: 8px; padding-top: 8px; }
 .dm-card.why .dm-n .ic { width: 26px; height: 26px; }
 html.dark .dm-card.ask, .wyt.dark .dm-card.ask, html[data-tk-theme="dark"] .dm-card.ask { background: #33261a; } html[data-tk-theme="dark"] .dm-card.ask .dm-q { color: #ffb27a; background: none; border-color: #ffb27a; } html[data-tk-theme="dark"] .eq-box .dm-q { color: #ffb27a; }
+
+/* a narrow side panel on a small laptop: the picture comes first. The tool's own controls and buttons are 46 px and share
+   their rows, so the picture keeps its room (23 Dec: Fraction circles, 10, 100, Compare and Picture graph had none left) */
+@media (max-height: 900px) {
+  html .wyt.wy-thin:not(.wy-dmon) .wy-top { padding: 5px 10px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-vals { justify-content: center; gap: 5px 12px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-vals:not([hidden]) > :is(.wy-fields, .wy-right) { display: contents; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-f.big { flex-direction: row; align-items: center; gap: 8px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-top :is(.wy-f button, .wy-f input, .wy-sb, .wy-right button, .wy-step) { min-height: 46px; height: 46px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-top :is(.wy-f button, .wy-sb) { min-width: 46px; width: auto; font-size: 20px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-top .wy-sg { padding: 2px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-top .wy-cv { min-width: 40px; font-size: 22px; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-bar { flex-wrap: wrap; gap: 6px; padding: 6px 8px; justify-content: center; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-bar > :is(.wy-bl, .wy-br) { display: contents; }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-bar :is(.wy-b, .wy-eye) { min-height: 46px; height: 46px; min-width: 46px; padding: 0 9px; border-radius: 14px; font-size: calc(16px * min(var(--z, 1), 1.15)); }
+  html .wyt.wy-thin:not(.wy-dmon) .wy-bar > .wyfb { margin-left: 0; }
+}
