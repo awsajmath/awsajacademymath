@@ -359,7 +359,7 @@
  "wedo-3": {
   "goal": "We decide: is Jassim right?",
   "steps": [
-   "Count each plate: 2, 3, 2, 2.",
+   "Count the plates: 1, 2, 3, 4.",
    "One plate has 3. The groups are not equal.",
    "Add all the sweets: 2 + 3 + 2 + 2.",
    "So there are 9 sweets, not 8. Circle False."
