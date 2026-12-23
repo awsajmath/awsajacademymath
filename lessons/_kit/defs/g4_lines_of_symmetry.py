@@ -68,7 +68,7 @@ L = dict(
         dict(stars=1, prompt="Is the dashed line a line of symmetry? Circle Yes or No.", svg=sshape("heart", s=100, lines="all"), work=YN, a="Yes"),
         dict(stars=1, prompt="Shade squares to make the shape symmetrical.", svg=symgrid(8, 6, [(1, 0), (2, 0), (1, 1), (4, 1), (5, 1), (2, 2), (3, 2), (4, 2)], ("h", 3), cell=44),
              work="", a="The mirror image below the line: each square has a partner the same number of rows below the line (8 squares shaded)."),
-        dict(stars=2, prompt="Draw all the lines of symmetry. Write how many.", svg=sshape("hexagon", s=105, write=True), work=fr("{B} lines"), a="6"),
+        dict(stars=2, prompt="Draw all the lines of symmetry. Write how many.", svg=sshape("hexagon", s=105, write=True).replace("233.4", "237.9").replace("60.6", "56.1"), work=fr("{B} lines"), a="6"),
         dict(stars=2, prompt="How many lines of symmetry does this pentagon have? Circle one.", svg=sshape("pentagon", s=95), work=mc(["1", "2", "4", "5"]), a="d) 5"),
         dict(stars=2, wide=True, prompt="Circle all the shapes with more than 1 line of symmetry.", svg=shapes_row(["kite", "square", "arrow", "hexagon"], s=66, write=False),
              work=choices(["A", "B", "C", "D"]), a="B and D"),

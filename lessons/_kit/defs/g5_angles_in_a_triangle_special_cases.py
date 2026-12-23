@@ -18,6 +18,14 @@ def tri(A, B, **k):
     k["afit"] = True
     return _tri0(A, B, **k)
 
+
+def nts(s):
+    """"Not drawn to scale" beside the top corner (the drawn angles are not the real ones)."""
+    t = lambda y, w: (f'<text x="8" y="{y}" font-family="Andika, sans-serif" font-size="40" font-weight="400" fill="#444" '
+                      f'text-anchor="start">{w}</text>')
+    return s[:s.rindex('</svg>')] + t(46, "Not drawn") + t(96, "to scale") + s[s.rindex('</svg>'):]
+
+
 ISO = {1: 1, 2: 1}            # dashes on the 2 slanted sides
 EQU = {0: 1, 1: 1, 2: 1}
 BAR = lambda parts: {"k": "barmodel", "mode": "partwhole", "whole": 180, "parts": parts}
@@ -63,7 +71,7 @@ L = dict(
     wedo=[
         dict(prompt="The triangle is isosceles. Find angle a.", svg=tri(40, 40, labels=("a", "", "100°"), ticks=ISO, fs=52),
              work=fr("a = (180° − 100°) ÷ 2 = {B}°"), a="40"),
-        dict(prompt="The triangle is isosceles. Find angle a.", svg=tri(75, 75, labels=("", "75°", "a"), ticks=ISO, fs=52),
+        dict(prompt="The triangle is isosceles. Find angle a.", svg=nts(tri(75, 75, labels=("", "75°", "a"), ticks=ISO, fs=52)),
              work=fr("a = {B}°"), a="30", notes="Both base angles are 75°. 75 + 75 = 150. 180 − 150 = 30."),
         dict(prompt="Majid says: “a = 180° − 50° = 130°.” Circle True or False.", svg=tri(50, 50, labels=("50°", "", "a"), ticks=ISO, fs=52), work=TF,
              a="False. Both base angles are 50°. a = 180 − 100 = 80°."),
@@ -73,7 +81,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="The triangle is equilateral. Circle the size of angle a.", svg=tri(60, 60, labels=("a", "", ""), ticks=EQU, fs=52),
              work=mc(["45°", "60°", "90°"]), a="b) 60°"),
-        dict(stars=1, prompt="The triangle is isosceles. Find angle a.", svg=tri(80, 80, labels=("a", "", "20°"), ticks=ISO, fs=52),
+        dict(stars=1, prompt="The triangle is isosceles. Find angle a.", svg=nts(tri(80, 80, labels=("a", "", "20°"), ticks=ISO, fs=52)),
              work=fr("a = (180° − 20°) ÷ 2 = {B}°"), a="80"),
         dict(stars=1, prompt="The triangle is isosceles. Find angle a.", svg=tri(35, 35, labels=("35°", "", "a"), ticks=ISO, fs=52),
              work=fr("a = 180° − 35° − 35° = {B}°"), a="110"),

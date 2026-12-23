@@ -46,7 +46,7 @@ L = dict(
         dict(prompt="Split every part into 3.", svg=split_bar(5, 4, 3, pick=1, w=440), work=fr("4/5 ÷ 3 = {F}"), a="4/15"),
         dict(prompt="3/8 ÷ 2 = 3/4. Circle True or False. Explain.", work=f'<p class="frame"><span class="pick">True</span> <span class="pick">False</span></p>' + lines(1),
              a="False. 3/4 is bigger than 3/8. 3/8 ÷ 2 = 3/16."),
-        dict(prompt="Dana has 3/5 of a cake. She shares it equally with 4 children. Find the fraction of the cake each child gets.",
+        dict(prompt="Dana has 3/5 of a cake. She shares it equally between 4 children. Find the fraction of the cake each child gets.",
              work=fr("{F} of the cake"), a="3/20"),
     ],
     youdo=[
@@ -147,7 +147,7 @@ for p, g in zip(L["wedo"], [
         watch="Agreeing because 8 ÷ 2 = 4. Response: “Dividing the denominator makes the parts bigger. Check with the bar.”",
         tools=[{"k": "fractionbar", "den": 16, "shaded": 3}]),
     _gd(intro="In this problem we share a cake fraction.", point="3 does not share into 4, so split every fifth into 4: 3/5 ÷ 4 = 3/20 of the whole cake.",
-        say="“Shared equally with 4: divide by 4.”", ell="Pre-teach “shares equally”. Frame: “Each child gets ___ of the cake.”",
+        say="“Shared equally between 4: divide by 4.”", ell="Pre-teach “shares equally”. Frame: “Each child gets ___ of the cake.”",
         tier2="Draw a bar of 5 parts, 3 shaded; split every part into 4.", watch="Writing 3/9 (adding). Response: “5 parts, each split into 4.”",
         tools=[{"k": "barmodel", "mode": "share", "total": "3/5", "groups": 4, "each": "?"}]),
 ]): p["guide"] = g

@@ -67,7 +67,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Count the dots. Point to the number.", svg=side(dotplate(P6["ring"], s=200), numcards([6, 7, 8], w=80, h=96, fs=64, gap=30, write=False), gap=70),
-             work="", a="6 (points to the 6 card); then counts out 8 cubes from a pile"),
+             work="", a="6 (points to the 6 card)"),
     ],
 )
 L["warm4"] = [
@@ -101,7 +101,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Spread out means more:</b> spread 6 buttons, then bunch them. “Count: still 6.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud and point to the pictures. Counters and a ten frame on each table.</p>
 <h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (count, then circle the number). Leave the ten frame of 8, the coloring and the matching (Extra Practice) until counting to 8 is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child counts the dots on the plate and points to 6.</li><li>The child counts out 8 cubes from a pile: “There are 8 in all.”</li></ul>
+    "Exit": """<h4>Exit ticket (about 3 minutes, one child at a time)</h4><ul><li>The child counts the dots on the plate and points to 6.</li><li>If time, out loud: the child counts out 8 cubes from a pile: “There are 8 in all.”</li></ul>
 <h4>Show call</h4><p>Flash a dot plate of 7. “How many? Where else can you find 7 in the room?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“There are ___.” “I can see ___.” “There are ___ in all.”</p>
@@ -187,9 +187,9 @@ attach(L,
             watch="Matching by position, not by count. Response: “Count the dots. Find that number.”", reveals="Links quantity to the numeral. Skip if overloaded."),
     ],
     exit=[
-        _gd(intro="In this problem we count the dots and find the number.", steps=["Touch each dot: 1 to 6.", "Point to 6.", "Count out 8 cubes from a pile."],
+        _gd(intro="In this problem we count the dots and find the number.", steps=["Touch each dot: 1 to 6.", "Point to 6."],
             tools=[{"k": "counters", "n": 6, "color": "red"}],
-            point="Count to find how many; link to the numeral; count out 8 and stop.", reveals="Counts the plate (6), points to 6, counts out 8 and stops. Note who recounts.",
+            point="Count to find how many; link to the numeral.", reveals="Counts the plate (6) and points to 6. Note who recounts.",
             ell="Frame: “There are 6.”", tier2="Allow the child to touch the dots.",
             watch="Losing the start on the ring of dots. Note it; do not correct during the exit ticket."),
     ],
@@ -246,7 +246,7 @@ _add26(L, {
            "“Count first. Then find that number.”", [{"k": "dice", "n": 1, "value": 6}, {"k": "fingers", "n": 7}, _NC]),
     ],
     "exit": [
-        _S(["Put a counter on each dot.", "Count: 1 to 6. Find the 6 card.", "Then count out 8 cubes from a pile."], ["Touch each dot once.", "Point to the number you said last."],
+        _S(["Put a counter on each dot.", "Count: 1 to 6. Find the 6 card."], ["Touch each dot once.", "Point to the number you said last."],
            "“One touch, one number. 6.”", [{"k": "dotcards", "n": 6, "layout": "scatter"}, _NC]),
     ],
 })
@@ -338,7 +338,7 @@ set_nopencil(L, {
         dict(mode='match', prompt='Move each one to its match.', pairs=[['dot card', '6'], ['fingers', '7'], ['fish', '8']], pics={'dot card': np_pic(die(6, s=90)), 'fingers': np_pic(side(ahand(5, 120, tone='brown', side='L'), ahand(2, 120, tone='brown'), gap=6)), 'fish': np_pic(grid_of('fish', 8, per=4, s=36, gap=8))}, correct_when='Moves or points each one to its match: dot card to 6; fingers to 7; fish to 8', tool={'k': 'numcards', 'from': 6, 'to': 8}),
     ],
     "exit": [
-        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 (points to the 6 card); then counts out 8 cubes from a pile', tool={'k': 'dotcards', 'n': 6, 'layout': 'scatter'}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many dots on your fingers.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 (points to the 6 card)', tool={'k': 'dotcards', 'n': 6, 'layout': 'scatter'}),
     ],
 })
 
@@ -418,6 +418,6 @@ fill_teacher(L, {
     "youdo": [(None, None), (None, None), (None, None), (None, _O), (None, "Reteach the prerequisite: the full top row is 5. Fill it together: 1 to 5, then count on."),
               (None, "Reteach the prerequisite: count out and stop. Color 3 circles, then 5."),
               (None, "Reteach the prerequisite: count a set, then find the number. Match one card at a time.")],
-    "exit": [("“Count the dots. Point to the number.” Then: “Give me 8 cubes.”", _O)],
+    "exit": [("“Count the dots. Point to the number.”", _O)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "Count, then circle the number" problems

@@ -178,12 +178,12 @@
   "answer": "rectangle"
  },
  "youdo-1": {
-  "goal": "We find: how many triangles are in the square.",
+  "goal": "We find: how many small triangles are in the square.",
   "steps": [
    "Look at the dashed lines inside the square.",
    "Color one small triangle. Say 1.",
    "Color each triangle once. Count as you go.",
-   "So 1, 2, 3, 4. There are 4 triangles. Write 4."
+   "So 1, 2, 3, 4. There are 4 small triangles. Write 4."
   ],
   "why": "The 2 dashed lines cut the square into small triangles. We count each one once.",
   "say": [

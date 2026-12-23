@@ -22,7 +22,7 @@
   "fa82d346ca": "Right to left / faces the *other way*. | It is a [half turn].",
   "a891032de7": "Left to right / faces the *other way*. | It is a [half turn].",
   "b32ed63960": "A *half turn* / faces the other way. | Up becomes [down].",
-  "da45d4b544": "2 *quarter turns* / make a half turn. | It faces the other way. / It is [true].",
+  "da45d4b544": "2 *quarter turns* / make a [half turn]. | It faces the [other way]. / It is [true].",
   "fe418cf92c": "Khadija: 1 quarter turn. / Mo: 3 quarter turns / the *other way*. | Both end [right]. / [Yes].",
   "8de6c7a80d": "Left to up / is a *small turn*. | It is a [quarter turn]."
  }

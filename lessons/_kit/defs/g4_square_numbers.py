@@ -64,7 +64,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Is 25 a square number? Complete.", work=fr("25 = {B} × {B} = {B}²"), a="5 × 5 = 5². Yes."),
-        dict(wide=True, prompt="Find 6². Nasser says 12. Who is right?", work=fr(SQ(6) + " = {B} × {B} = {B}"), a="6 × 6 = 36. Nasser did 6 × 2."),
+        dict(wide=True, prompt="Find 6². Nasser says 12. Is Nasser right?", work=fr(SQ(6) + " = {B} × {B} = {B}"), a="6 × 6 = 36. No, Nasser did 6 × 2."),
     ],
 )
 L["student_intro"] = "In this lesson we will find square numbers. A square number is a number times itself."

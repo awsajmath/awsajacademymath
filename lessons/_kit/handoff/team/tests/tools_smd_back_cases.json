@@ -2808,5 +2808,1021 @@
 "k": "actionpattern",
 "l": "pk-build-numbers-beyond-10-10-13",
 "q": "warm-0"
+},
+{
+"k": "datatable",
+"l": "g2-minutes-and-seconds",
+"q": "warm-3"
+},
+{
+"k": "partwhole",
+"l": "g2-multiples-of-5-and-10",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g2-multiplication-equal-groups",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g2-tell-the-time-to-the-minute",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g2-the-8-times-table",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g3-11-times-table-and-division-facts",
+"q": "wedo-3"
+},
+{
+"k": "tally",
+"l": "g3-comparison-sum-and-difference",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "youdo-2"
+},
+{
+"k": "datatable",
+"l": "g3-divide-a-number-by-1-and-itself",
+"q": "youdo-4"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "ido-0"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-0"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-3"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-1"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "ido-1"
+},
+{
+"k": "tally",
+"l": "g3-interpret-charts",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "youdo-11"
+},
+{
+"k": "datatable",
+"l": "g3-multiply-by-1-and-0",
+"q": "exit-1"
+},
+{
+"k": "datatable",
+"l": "g3-years-months-weeks-and-days",
+"q": "ido-2"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "wedo-3"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-5"
+},
+{
+"k": "datatable",
+"l": "g4-compare-calculations",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-0"
+},
+{
+"k": "datatable",
+"l": "g4-read-and-write-numbers-to-1000000",
+"q": "youdo-9"
+},
+{
+"k": "datatable",
+"l": "g5-add-or-multiply",
+"q": "pre-1"
+},
+{
+"k": "datatable",
+"l": "g5-angles-in-a-triangle",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g5-convert-customary-units-of-weight-and-capacity",
+"q": "pre-0"
+},
+{
+"k": "datatable",
+"l": "g5-convert-customary-units-of-weight-and-capacity",
+"q": "pre-1"
+},
+{
+"k": "datatable",
+"l": "g5-divide-a-fraction-by-an-integer",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g5-divide-any-fraction-by-an-integer",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+"q": "exit-1"
+},
+{
+"k": "partwhole",
+"l": "g5-find-pairs-of-values",
+"q": "wedo-2"
+},
+{
+"k": "datatable",
+"l": "g5-formulae",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g5-pie-charts-with-percentages",
+"q": "youdo-5"
+},
+{
+"k": "datatable",
+"l": "g5-primes-to-100",
+"q": "youdo-1"
+},
+{
+"k": "datatable",
+"l": "g5-ratio-and-fractions",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g5-ratio-problems",
+"q": "wedo-3"
+},
+{
+"k": "datatable",
+"l": "g5-solve-multi-step-problems",
+"q": "youdo-9"
+},
+{
+"k": "datatable",
+"l": "g5-solve-problems-with-division",
+"q": "wedo-1"
+},
+{
+"k": "datatable",
+"l": "g5-solve-problems-with-division",
+"q": "youdo-4"
+},
+{
+"k": "datatable",
+"l": "g5-use-ratio-language",
+"q": "wedo-2"
+},
+{
+"l": "g3-compare-decimals",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-divide-a-1-digit-number-by-10",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-divide-a-1-digit-number-by-10",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-divide-a-2-digit-number-by-10",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-estimate-answers",
+"q": "youdo-6",
+"k": "partwhole",
+"ri": 0
+},
+{
+"l": "g3-estimate-answers",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-estimate-on-a-number-line-to-10000",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-flexibly-partition-decimals",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-flexibly-partition-decimals",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-halves-and-quarters-as-decimals",
+"q": "wedo-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-hundredths-on-a-place-value-chart",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-order-decimals",
+"q": "youdo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-order-decimals",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-order-decimals",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-order-decimals",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-100",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-10-100-or-1000",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-10-100-or-1000",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-10",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-1000",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-round-to-the-nearest-whole-number",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-number-line",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-number-line",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-number-line",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-number-line",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-place-value-chart",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-place-value-chart",
+"q": "exit-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-place-value-chart",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-tenths-on-a-place-value-chart",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-write-money-using-decimals",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-write-money-using-decimals",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-write-money-using-decimals",
+"q": "youdo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-and-subtract-decimals-across-1",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-and-subtract-decimals-across-1",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-decimals-with-different-numbers-of-decimal-places",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-decimals-with-different-numbers-of-decimal-places",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-decimals-with-different-numbers-of-decimal-places",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimal-sequences",
+"q": "pre-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimal-sequences",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimal-sequences",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimal-sequences",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimals-up-to-2-decimal-places",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimals-up-to-2-decimal-places",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimals-up-to-2-decimal-places",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimals-up-to-2-decimal-places",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-decimals-up-to-2-decimal-places",
+"q": "youdo-4",
+"k": "partwhole",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-hundredths",
+"q": "pre-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-hundredths",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-hundredths",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-hundredths",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-hundredths",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-tenths",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-tenths",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-equivalent-fractions-and-decimals-tenths",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "ido-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "exit-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiply-and-divide-decimals-missing-values",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-number-line-to-1000000",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "ido-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "exit-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-round-to-1-decimal-place",
+"q": "pre-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-round-to-the-nearest-whole-number",
+"q": "pre-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-as-decimals",
+"q": "ido-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-as-decimals",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-as-decimals",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-as-fractions",
+"q": "youdo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-as-fractions",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-thousandths-on-a-place-value-chart",
+"q": "wedo-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-fraction-line-plots",
+"q": "ido-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-fractions-as-division",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-mental-calculations-and-estimation",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-round-decimals",
+"q": "pre-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-round-decimals",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-round-any-integer",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-multiples-of-10",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-multiples-of-10",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-multiples-of-10",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-number-line-to-100",
+"q": "pre-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-number-line-to-100",
+"q": "exit-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g2-multiples-of-5-and-10",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-count-on-to-120",
+"q": "youdo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-count-in-5s",
+"q": "pre-2",
+"k": "partwhole",
+"ri": 0
+},
+{
+"l": "g1-count-on-to-120",
+"q": "exit-1",
+"k": "bundles",
+"ri": 0
+},
+{
+"l": "g4-multiples-of-10-100-and-1000",
+"q": "ido-0",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples-of-10-100-and-1000",
+"q": "ido-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples-of-10-100-and-1000",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples-of-10-100-and-1000",
+"q": "youdo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples-of-10-100-and-1000",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-multiply-three-numbers",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+"q": "ido-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+"q": "youdo-11",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-common-factors",
+"q": "exit-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-factors",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-factors",
+"q": "youdo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-factors",
+"q": "youdo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-factors",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-primes-to-100",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-add-fractions-within-1",
+"q": "warm-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-factors",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-common-factors",
+"q": "ido-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-common-factors",
+"q": "wedo-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-common-factors",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g5-solve-ratio-problems-with-a-ratio-table",
+"q": "youdo-8",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-10-more-10-less",
+"q": "exit-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-the-5-and-10-times-tables",
+"q": "youdo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g3-correspondence-problems",
+"q": "youdo-7",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-order-objects-and-numbers",
+"q": "youdo-8",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "pk-verbal-counting-patterns",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-order-objects-and-numbers",
+"q": "warm-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-missing-number-problems",
+"q": "warm-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-50",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-100",
+"q": "wedo-1",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-100",
+"q": "youdo-5",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-100",
+"q": "youdo-6",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-100",
+"q": "wedo-4",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "k-the-number-line-to-100",
+"q": "exit-0",
+"k": "partwhole",
+"ri": 0
+},
+{
+"l": "k-count-in-coins",
+"q": "warm-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g1-count-in-2s-5s-and-10s",
+"q": "ido-2",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "wedo-3",
+"k": "partwhole",
+"ri": 0
+},
+{
+"l": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+"q": "wedo-3",
+"k": "datatable",
+"ri": 0
+},
+{
+"l": "g4-multiples",
+"q": "youdo-7",
+"k": "countingstick",
+"ri": 0
 }
 ]

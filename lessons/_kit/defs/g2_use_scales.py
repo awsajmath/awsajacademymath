@@ -49,7 +49,7 @@ L = dict(
         vocab=[("scale", "the numbers and marks on a measuring tool"), ("interval", "the gap between 2 marks"),
                ("equal parts", "parts that are the same size")],
         svg=nline(0, 100, 10, hl=3),
-        rule="Count the gaps, not the marks. The end number ÷ the gaps = 1 interval.",
+        rule="Count the gaps, not the marks. If the scale starts at 0: the end number ÷ the gaps = 1 interval.",
         stem="100 is split into ___ equal parts, so each part is worth ___. The scale counts in ___s.",
     ),
     ido=[

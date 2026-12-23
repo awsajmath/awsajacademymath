@@ -1,8 +1,8 @@
 {"slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres",
  "slides": [
   {"n": 1, "say": "Today we read the volume in a jug in liters and milliliters.", "ask": "How many mL are in 1 L?", "look_for": {"right": "1,000 mL", "mistake": "Says 100 mL: thinks 1 L is 100 mL, like 100 cm in 1 m."}},
-  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 64 + 29?", "look_for": {"right": "1: 30 · 2: 9:50 · 3: 93 · 4: 1,000", "mistake": "Writing 83: forgetting the exchange."}},
-  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many grams are in 1 kg?", "look_for": {"right": "1: 30 · 2: 9:50 · 3: 93 · 4: 1,000", "mistake": "Writing 100 g in 1 kg."}},
+  {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 64 + 29?", "look_for": {"right": "1: 30 · 2: 9:20 · 3: 93 · 4: 1,000", "mistake": "Writing 83: forgetting the exchange."}},
+  {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many grams are in 1 kg?", "look_for": {"right": "1: 30 · 2: 9:20 · 3: 93 · 4: 1,000", "mistake": "Writing 100 g in 1 kg."}},
   {"n": 4, "say": "Today we read the volume in a jug in liters and milliliters.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read a mass in kilograms and grams.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many milliliters are in 1 liter?", "look_for": {"right": "5: 1,000 · 6: 200 · 7: 1,000", "mistake": "Writing 100 mL in 1 liter."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 1,000 ÷ 5?", "look_for": {"right": "5: 1,000 · 6: 200 · 7: 1,000", "mistake": "Writing 20 for 1,000 ÷ 5."}},

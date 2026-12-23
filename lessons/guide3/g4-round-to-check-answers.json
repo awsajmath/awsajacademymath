@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Check if 6,489 is past halfway, 6,500.",
-   "ask": "What is the best estimate?",
+   "ask": "What is the estimate to the nearest 1,000?",
    "look_for": {
     "right": "b) 9,000",
     "mistake": "Circles c) 10,000: rounds 6,489 up."

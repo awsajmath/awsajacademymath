@@ -47,7 +47,7 @@ L = dict(
         dict(prompt="Complete. Explain what is the same.", svg=svg.stack(plates(2, 5, r=16, color=RED), plates(5, 2, r=16, color=GRN), gap=26),
              work=eq("2 × 5 = {B}") + eq("5 × 2 = {B}"), a="10 · 10. Same numbers, the other way round. Same total.",
              notes="ASK: 'Top: how many groups? Bottom: how many groups?' Both make 10. SAY: '2 × 5 and 5 × 2 have the same total.'"),
-        dict(prompt="Write the multiplication.", svg=plates(9, 1, r=20, per_row=3), work=MULT, a="9 × 1 = 9",
+        dict(prompt="Write the multiplication.", svg=plates(9, 1, r=20, per_row=3), work=MULT, a="9 × 1 = 9 (3 × 3 = 9 is right too: 3 rows of 3)",
              notes="ASK: 'How many in each group? Just 1.' SAY: '9 groups of 1 is 9.'"),
     ],
     youdo=[

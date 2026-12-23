@@ -45,10 +45,10 @@
   {
    "id": "K_Add_by_counting_on_within_20-exit-2",
    "n": 2,
-   "prompt": "First 2 birds. Then 6 more come. Circle the number you count on from. How many now?",
+   "prompt": "First 2 birds. Then 6 more come. Circle the greater number. Count on from it.",
    "kind": "text",
    "answer_line": "2 6\n2 + 6 = ___",
-   "read_aloud": "Say: \"First 2 birds. Then 6 more come. Circle the number you count on from. How many now?\" Point to the picture.",
+   "read_aloud": "Say: \"First 2 birds. Then 6 more come. Circle the greater number. Count on from it.\" Point to the picture.",
    "ccss": "K.OA.A.2, K.OA.A.1, K.CC.A.2",
    "source_lesson": {
     "title": "Add by counting on within 10",

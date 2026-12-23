@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 2.31 to 1 decimal place?",
    "look_for": {
-    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 (5 hundredths: halfway rounds up) · 6: 1.7 L · 7: 4.25 and 4.34 · 8: False. 9.96 is between 9.90 and 10.00, after halfway: 10.0.",
+    "right": "1: 2.3 · 2: 8.6 · 3: 4.3; 7.9 · 4: a) 2.45, b) 2.54 and d) 2.49 · 5: 3,086.2 (5 hundredths: round up) · 6: 1.7 L · 7: 4.25 and 4.34 · 8: False. 9.96 is between 9.90 and 10.00, after halfway: 10.0.",
     "mistake": "Writes 2: rounds to a whole number."
    }
   },

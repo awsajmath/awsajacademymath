@@ -17,6 +17,16 @@ WARM4 = [
     Wm(f'Circle the larger decimal.{mc(["3.6", "3.06"])}', "a) 3.6", "Which is larger: 3.6 or 3.06?", "Compare decimals", "last term"),
 ]
 
+def _pb99():
+    """99% shaded: a thin strip of 1% at the end of the bar is not shaded, with its label."""
+    s = pb(10, top="8,000", shade=10)
+    b = ('<rect x="881.2" y="90" width="8.8" height="110" fill="#ffffff" stroke="#c0392b" stroke-width="2.6" data-cell="0"/>'
+         '<text x="840" y="156" font-family="Andika, sans-serif" font-size="32" font-weight="700" fill="#c0392b" text-anchor="middle">1%</text>')
+    return s[:s.rindex("</svg>")] + b + s[s.rindex("</svg>"):]
+
+
+PB99 = _pb99()
+
 L = dict(
     id="G5_Percentage_of_an_amount_multi_step", warm_h=30, check_h=46,
     tools=["barmodel", "decimalgrid", "column", "multchart"],
@@ -44,7 +54,7 @@ L = dict(
         dict(prompt="Find 15% of 80.", svg=ladder([("100%", "80"), ("10%", "?"), ("5%", "?")], ["÷ 10", "÷ 2"]),
              work=fr("15% = 10% + 5% = {B}"), a="10% = 8, 5% = 4, 15% = 12",
              notes="10% is 8. 5% is half of 10%: 4. 15% is made up of 10% and 5%: 8 + 4 = 12."),
-        dict(wide=True, prompt="Find 99% of 8,000.", svg=pb(10, top="8,000", shade=10), work=frs("1% of 8,000 = {B}", "99% = 8,000 − {B} = {B}"),
+        dict(wide=True, prompt="Find 99% of 8,000.", svg=PB99, work=frs("1% of 8,000 = {B}", "99% = 8,000 − {B} = {B}"),
              a="80; 8,000 − 80 = 7,920", notes="99% is 1% less than the whole. 1% is 80, so 8,000 − 80 = 7,920."),
     ],
     wedo=[

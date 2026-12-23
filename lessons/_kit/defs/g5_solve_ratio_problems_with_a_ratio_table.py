@@ -30,7 +30,25 @@ class R:
 
     def pic(self, upto=0, helper=False, **kw):
         t = rtable(self.names, self.rows(), upto=upto, arrows=[(0, 1, f"× {self.k}" if (upto is None or KEY()) else "× __")], ask=self.ans, **kw)
-        return side_by_side(tapes(self.names, self.a, self.b, groups=1), t) if helper else t
+        return tint(self.names, side_by_side(tapes(self.names, self.a, self.b, groups=1), t) if helper else t)
+
+
+HUE = {"red": ("#d62828", "#f8cfca"), "blue": ("#1f5fa8", "#cfe3f7"), "yellow": ("#f2c200", "#fff0a8"), "green": ("#2e7d32", "#cdebc4")}
+
+
+def hues(names):
+    return [HUE.get(n.split()[0]) for n in names]
+
+
+def tint(names, s):
+    """names with a color word ("red cubes") get squares, chips and rows in that color."""
+    h = hues(names)
+    if not all(h): return s
+    for r, old in enumerate((("#1f5fa8", "#cfe3f7"), ("#b26a00", "#fbd9b0"))):
+        for i in (0, 1): s = s.replace(f'"{old[i]}"', f'"@{r}{i}"')
+    for r in (0, 1):
+        for i in (0, 1): s = s.replace(f'"@{r}{i}"', f'"{h[r][i]}"')
+    return s
 
 
 def one(n, name):
@@ -61,8 +79,9 @@ def steps(r):
 
 
 def sup(r):
+    c1, c2 = [n.split()[0] for n in r.names] if all(hues(r.names)) else ("blue", "orange")
     return dict(
-        concrete=[f"Make one group: {r.a} blue cubes and {r.b} orange cubes.",
+        concrete=[f"Make one group: {r.a} {c1} cubes and {r.b} {c2} cubes.",
                   f"Make more of the same group until one color shows {r.known}: {r.k} groups.",
                   f"Count the other color: {fmt(r.ans)}."],
         visual=[f"Draw {r.k} groups of {r.a} and {r.b} squares.", "Write the table: one column per group, or jump with × straight away.",
@@ -142,7 +161,7 @@ L = dict(
         P(Y7, stars=3, prompt="A recipe uses 2 cups of flour for every 3 cups of milk. How much milk for 8 cups of flour?"),
         P(Y8, stars=3, multistep=True, prompt="In a class, for every 2 boys there are 3 girls. There are 12 girls. How many boys?"),
         dict(stars=3, prompt="Laith says: “2 to 3 is the same as 4 to 5. I added 2 to both.” Circle True or False. Explain.",
-             svg=side_by_side(tapes(("red", "blue"), 2, 3, groups=1), rtable(("red cubes", "blue cubes"), [(2, 3), (4, "?")], upto=1, ask=6)),
+             svg=tint(("red", "blue"), side_by_side(tapes(("red", "blue"), 2, 3, groups=1), rtable(("red cubes", "blue cubes"), [(2, 3), (4, "?")], upto=1, ask=6))),
              work=frame('True &nbsp; False') + frame(f'2 to 3 is the same as 4 to {BOX}'), wide=True,
              a="6 (False: 2 × 2 = 4, so 3 × 2 = 6: 4 to 6)"),
     ],

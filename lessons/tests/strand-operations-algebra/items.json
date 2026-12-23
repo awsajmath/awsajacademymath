@@ -1,10 +1,10 @@
 {
- "about": "Strand assessment (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand assessment (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start at PK4, stop after the first grade with 0 or 1 right (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
  "strand": "Operations and Algebra",
  "slug": "operations-algebra",
  "pass_mark": 2,
- "start_below": 3,
- "stop_missed": 2,
+ "start": "PK",
+ "stop_missed": 1,
  "grades": [
   "PK",
   "K",

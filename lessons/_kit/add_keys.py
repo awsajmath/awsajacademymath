@@ -25,6 +25,7 @@ BLOCK = re.compile(r'<!--aw-key-->.*?<!--/aw-key-->', re.S)
 
 def plain(s):
     s = re.sub(r'<br\s*/?>', ' ', str(s or ''))
+    s = re.sub(r'<(?=[\s\d(−;·,]|$)', '&lt;', s)          # a less than sign, not a tag: "79 < 80 · 100 > 93", "<; >"
     s = re.sub(r'<[^>]+>', '', s)
     return re.sub(r'\s+', ' ', H.unescape(s).replace('\u00a0', ' ')).strip()
 

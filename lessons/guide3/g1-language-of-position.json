@@ -7,7 +7,7 @@
   {"n": 5, "say": "Show me what you already know about position.", "ask": "Is the cat on or under the table?", "look_for": {"right": "A: B · B: under · C: B (the car)", "mistake": "C: picks the thing at the end, not the middle."}},
   {"n": 6, "say": "Tick each answer that matches.", "ask": "Which one is in the middle?", "look_for": {"right": "A: B · B: under · C: B (the car)", "mistake": "A: picks the square for the triangle."}},
   {"n": 7, "say": "Say where it is and what it is next to.", "ask": "Which hand makes an L?", "look_for": {"right": "The left hand makes an L.", "mistake": "Mixes up left and right."}},
-  {"n": 8, "say": "Your left hand makes an L.", "ask": "Which shape is to the left of the square?", "look_for": {"right": "B (the triangle)", "mistake": "Circles the shape on the right."}},
+  {"n": 8, "say": "Your left hand makes an L.", "ask": "Which shape is just to the left of the square?", "look_for": {"right": "B (the triangle)", "mistake": "Circles the shape on the right."}},
   {"n": 9, "say": "Look at where the triangle is and where the square is.", "ask": "Is the triangle higher or lower than the square?", "look_for": {"right": "above", "mistake": "Circles below, mixing up above and below."}},
   {"n": 10, "say": "Between means in the middle of 2 things.", "ask": "What is on each side of the car?", "look_for": {"right": "cup and bucket", "mistake": "Circles the car as one of the 2 words."}},
   {"n": 11, "say": "Use your hands to find right.", "ask": "Which animal is to the right of the frog?", "look_for": {"right": "the cat", "mistake": "Circles the dog, mixing up left and right."}},

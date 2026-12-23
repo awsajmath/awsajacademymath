@@ -2,8 +2,8 @@
  "slug": "g4-common-multiples",
  "scripts": {
   "a2dae6a9eb": "7 × 9 is / 7 *groups* of 9. / 7 × 10 = 70. | 70 − 7 = [63]. / 7 × 9 = [63].",
-  "819759aa57": "638 is between / 630 and 640. / It is *closer* to 640. | 638 rounds / to [640].",
-  "6ab15f1507": "I *exchange* 10 ones / for 1 ten. | 7 + 6 = 13. / 4 + 8 + 1 = 13. / 347 + 586 = [933].",
+  "819759aa57": "638 is between / 630 and 640. / It is *closer* to [640]. | 638 rounds / to [640].",
+  "6ab15f1507": "I *exchange* 10 ones / for 1 ten. | 7 + 6 = [13]. / 4 + 8 + 1 = [13]. / 347 + 586 = [933].",
   "280acd6330": "Every corner / of a rectangle / is a *right angle*. | A rectangle has / [4] right angles.",
   "2b739dbed3": "I count in *9s*. / Each step is 9. | 9, 18, [27], / [36], [45].",
   "51d5ed11c4": "A *multiple* of 6 / is in the 6s count. | I circle [12], [24] / and [36].",
@@ -25,6 +25,8 @@
   "9320579cfa": "A *common multiple* / is in *both* times tables. | 36 for 4 and 9: [true]. / 20 for 4 and 6: [false]. / 30 for 3 and 5: [true].",
   "af18172bb8": "Shaded *and* ringed / is a *common multiple*. | The common multiples / of 6 and 9 / are [18, 36] and [54].",
   "35260585ac": "I count in *12s*. / I stop at the first / in the 9s. | 12, 24, 36. / 9 × 4 = 36. / I circle [b], [36].",
-  "6f0856f91d": "I count in *9s* from 63. / Multiples of 5 / end in 0 or 5. | 63, 72, 81, / 90, 99. / The answer is [90]."
+  "6f0856f91d": "I count in *9s* from 63. / Multiples of 5 / end in 0 or 5. | 63, 72, 81, / 90, 99. / The answer is [90].",
+  "d39be59d3c": "*Same day* means / a common multiple / of 3 and 10. | [30] is the first. / 1 + [30] = [31]. / They swim on [31 March].",
+  "9cfa9241d0": "I count in *12s*. / I stop at the first / in the 9s. | 12, 24, [36]. / 9 × 4 = [36]. / I circle [b], [36]."
  }
 }

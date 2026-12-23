@@ -717,7 +717,7 @@
  ],
  "g3-11-times-table-and-division-facts": [
   {
-   "has": "11 to 99 repeat the digit, but 110 and 121 do not. One example that",
+   "has": "110 and 121 have 2 digits the same, but 12 × 11 = 132 does not. One example that",
    "old": {
     "k": "barmodel",
     "mode": "partwhole",
@@ -2711,6 +2711,268 @@
     "fits": "Find 5% of 400."
    },
    "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "45% = 50% − 5%: QR 250",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": 50,
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 2,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 45% of QR 500.",
+    "gets": 225,
+    "pct": [
+     50,
+     -5
+    ]
+   },
+   "why": "45% is worked as 50% − 5%"
+  },
+  {
+   "has": "45% = 50% − 5%: QR 250",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 500,
+    "groups": 2,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 45% of QR 500.",
+    "gets": 225,
+    "pct": [
+     50,
+     -5
+    ]
+   },
+   "why": "45% is worked as 50% − 5%"
+  },
+  {
+   "has": "15% = 10% + 5% = 8 + 4",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": 8
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 80.",
+    "gets": 12,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "15% = 10% + 5% = 8 + 4",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 80,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 80.",
+    "gets": 12,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "10% = 30, 5% = 15, so 15%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": 30
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 300.",
+    "gets": 45,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "10% = 30, 5% = 15, so 15%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 300,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 15% of 300.",
+    "gets": 45,
+    "pct": [
+     10,
+     5
+    ]
+   },
+   "why": "15% is worked as 10% + 5%"
+  },
+  {
+   "has": "55% = 50% + 5% = 500",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": 100
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "fits": "Find 55% of 1,000.",
+    "gets": 550,
+    "pct": [
+     50,
+     5
+    ]
+   },
+   "why": "55% is worked as 50% + 5%"
+  },
+  {
+   "has": "55% = 50% + 5% = 500",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1000,
+    "groups": 2,
+    "each": "?",
+    "fits": "Find 55% of 1,000.",
+    "gets": 550,
+    "pct": [
+     50,
+     5
+    ]
+   },
+   "why": "55% is worked as 50% + 5%"
+  },
+  {
+   "has": "60% = QR 720, 15% = QR 180",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": 120,
+    "unit": "QR"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 60% of QR 1,200.",
+    "gets": 720,
+    "then": "Now find 15%. Then take both away from QR 1,200."
+   },
+   "why": "the bar works the first percent and says what comes next"
+  },
+  {
+   "has": "60% = QR 720, 15% = QR 180",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 1200,
+    "groups": 10,
+    "each": "?",
+    "unit": "QR",
+    "fits": "Find 60% of QR 1,200.",
+    "gets": 720,
+    "then": "Now find 15%. Then take both away from QR 1,200."
+   },
+   "why": "the bar works the first percent and says what comes next"
+  },
+  {
+   "has": "1% = 60, 6,000 − 60",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 6000,
+    "groups": 100,
+    "each": "?"
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 6000,
+    "parts": [
+     60,
+     "?"
+    ],
+    "answer": 5940,
+    "fits": "1% of 6,000 is 60. 99% is the rest. 6,000 − 60 ="
+   },
+   "why": "99% is asked for, not 1%"
   }
  ],
  "g5-percentage-of-an-amount-one-step": [
@@ -2734,6 +2996,47 @@
     "then": "Halve the next numbers the same way."
    },
    "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "10% = 38, 20% = 76",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 380,
+    "groups": 10,
+    "each": 38
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 380,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 380.",
+    "gets": 76
+   },
+   "why": "20% is asked for, not 10%"
+  },
+  {
+   "has": "50% = 1,280 and 10% = 256",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2560,
+    "groups": 10,
+    "each": 256
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 2560,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 50% of 2,560.",
+    "gets": 1280,
+    "then": "Now find 10%. Then take both away from 2,560."
+   },
+   "why": "the bar works the first percent and says what comes next"
   }
  ],
  "g5-percentages-missing-values": [
@@ -2757,6 +3060,49 @@
     "then": "4 equal parts of 100%: each part is 25%."
    },
    "why": "the set-up did not fit this problem"
+  },
+  {
+   "has": "40% = 188, so 10% = 47",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "?",
+    "groups": 10,
+    "each": 47,
+    "answer": 470
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 10,
+    "each": 47,
+    "total": "?",
+    "answer": 470,
+    "fits": "10% of the children is 47. How many children in 10 equal parts? 10 × 47 =",
+    "then": "188 are boys. Take them away to find the girls."
+   },
+   "why": "the whole is all the children, not the girls"
+  },
+  {
+   "has": "36 ÷ 12 = 3 is 1%",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": "?",
+    "groups": 10,
+    "each": 30,
+    "answer": 300
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "equal",
+    "groups": 100,
+    "each": 3,
+    "total": "?",
+    "answer": 300,
+    "fits": "36 ÷ 12 = 3, so 1% is 3. 100% is 100 equal parts of 3. 100 × 3 ="
+   },
+   "why": "the problem goes through 1%"
   }
  ],
  "g5-pie-charts-with-percentages": [
@@ -2793,6 +3139,76 @@
    },
    "new": null,
    "why": "a bar can not help here"
+  },
+  {
+   "has": "Football 20% is 40. Dancing",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "answer": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 200.",
+    "gets": 40,
+    "then": "Now find 5% for dancing. Then take away."
+   },
+   "why": "the bar works the football part"
+  },
+  {
+   "has": "10% of 200 is 20, so 20% is 40",
+   "old": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "share",
+    "total": 200,
+    "groups": 10,
+    "each": "?",
+    "fits": "Find 20% of 200.",
+    "gets": 40
+   },
+   "why": "20% of 200 is asked for"
+  },
+  {
+   "has": "The parts add to 100%. 50 + 30",
+   "old": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     50,
+     30,
+     "?"
+    ],
+    "answer": 20
+   },
+   "new": {
+    "k": "barmodel",
+    "mode": "partwhole",
+    "whole": 100,
+    "parts": [
+     50,
+     30,
+     "?"
+    ],
+    "answer": 20,
+    "unit": "%",
+    "fits": "A is 50%. B is 30%. C is the rest. 100 − 50 − 30 ="
+   },
+   "why": "the numbers are percents"
   }
  ],
  "g5-primes-to-100": [

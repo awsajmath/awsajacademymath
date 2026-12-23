@@ -60,9 +60,9 @@ L = dict(
              a="the middle timer (all the sand at the top)",
              notes="ASK: 'Where is the sand when we start?' (at the top) 'Where is it when it is finished?' (at the bottom) "
                    "A child points to each. Turn a real timer and watch the sand move from the top to the bottom."),
-        dict(prompt="Find the toast that was in for a short time.", svg=cards(["bread_white", "toast", "toast_burnt"], s=150, gap=30),
-             a="the light toast (middle): it was in the toaster for a short time (the white bread on the left was not toasted)",
-             notes="SAY: 'This bread was not in the toaster. This toast was in for a short time. This toast was in for a long time.' "
+        dict(prompt="Find the toast that was in for a short time.", svg=cards(["toast", "toast_burnt"], s=150, gap=30),
+             a="the light toast (on the left): it was in the toaster for a short time",
+             notes="SAY: 'This toast was in for a short time. This toast was in for a long time.' "
                    "ASK: 'Which was in for a short time? How do you know?' (It is a little brown.)"),
     ],
     youdo=[
@@ -167,11 +167,11 @@ for p, g in zip(L["wedo"], [
         ell="Words: start, finished. Point up, then down.", tier2="Turn a real timer and watch.",
         watch="Choosing the timer with sand at the bottom. Response: “The sand has run down. Is it starting or finished?”"),
     _gd(intro="Bread in the toaster for a short time or a long time.",
-        steps=["Look at the three pieces.", "The plain bread was not toasted.", "The light toast was in for a short time.", "Point to it."],
+        steps=["Look at the 2 pieces.", "The dark toast was in for a long time.", "The light toast was in for a short time.", "Point to it."],
         tools=[TIMER],
         point="A longer time makes a bigger change. The light toast changed a little, so it was in for a short time; the dark toast was in for a long time.", say="“Which was in the toaster for a short time? How do you know?”", student="“It is a little brown.”",
         ell="Words: short time, long time.", tier2="Show real toast (adult uses the toaster).",
-        watch="Choosing the plain bread. Response: “Was it in the toaster at all?”"),
+        watch="Choosing the dark toast. Response: “Dark means a long time. Which is only a little brown?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="Two timers. Which has finished?",
@@ -247,7 +247,7 @@ _add26(L, {
            "“Ali collected 8 pom poms before the sand ran out.”", [{"k": "tenframe", "count": 8}, _TM]),
         _S(["Turn a real sand timer. Watch the sand fall.", "Point: top at the start, bottom at the end."], ["Point to where the sand is in each timer.", "All at the top: just starting."],
            "“The sand starts at the top and ends at the bottom.”", [_TM]),
-        _S(["Show bread, light toast and dark toast (or pictures).", "Talk: the longer in the toaster, the browner."], ["Put the pictures in order: white, light, dark.", "The light one is in the middle."],
+        _S(["Show bread, light toast and dark toast (or pictures).", "Talk: the longer in the toaster, the browner."], ["Point to the light toast, then the dark toast.", "The light one is a little brown."],
            "“A little brown: a short time.”", [_TM]),
     ],
     "youdo": [
@@ -345,7 +345,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to show your answer.', correct_when='Points to Children count their claps, for example: “I did 20 claps.”', tool={'k': 'timer'}),
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8 pom poms', tool={'k': 'countmat', 'n': 8, 'kind': 'pom-pom', 'layout': 'scatter'}),
         dict(mode='point', prompt='Point to the timer that is just starting.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the middle timer (all the sand at the top)', tool={'k': 'timer'}),
-        dict(mode='point', prompt='Point to the toast that was in for a short time.', choices=['left', 'middle', 'right'], answer='middle', at='middle', correct_when='Points to the light toast (middle): it was in the toaster for a short time', tool={'k': 'timer'}),
+        dict(mode='point', prompt='Point to the toast that was in for a short time.', choices=['left', 'right'], answer='left', at='left', correct_when='Points to the light toast (on the left): it was in the toaster for a short time', tool={'k': 'timer'}),
     ],
     "youdo": [
         dict(mode='point', prompt='Point to the timer that has finished.', choices=['left', 'right'], answer='right', at='right', correct_when='Points to the right timer (all the sand at the bottom)', tool={'k': 'timer'}),

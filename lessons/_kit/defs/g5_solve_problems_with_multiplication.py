@@ -8,12 +8,24 @@ practised: 4-option multiple choice, True / False rows, 2-step money and word pr
 "Explain why". Money in QR. Year build yb76."""
 from defs._yb76_g5 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, tf_rows, vis, pbar,
                            MUL_T, MC_T, PV_T, GRID_T)
-from defs._g4_problems import adjust_bar
 from defs._yb48 import nc
 
 
 def ADJ(n, m):
-    return nc(adjust_bar(n, m))
+    """the whole bar is n × 100 (bracket on top); the blue part is n × 99 (bracket under it); the red part is the 1 group
+    to take away."""
+    x0, y0, w, h, sw = 60, 62, 440, 90, 60
+    xs = x0 + w - sw
+    F_ = 'font-family="Andika, sans-serif" font-weight="700" text-anchor="middle"'
+    T_ = lambda x, y, t, fs, c="#222": f'<text x="{x}" y="{y}" {F_} font-size="{fs}" fill="{c}">{t}</text>'
+    br = lambda a, b, y, d: f'<path d="M{a} {y} v{d} H{b} v{-d}" fill="none" stroke="#222" stroke-width="2.6"/>'
+    b = (f'<rect x="{x0}" y="{y0}" width="{w - sw}" height="{h}" fill="#9fcbe8" stroke="#222" stroke-width="2.5"/>'
+         f'<rect x="{xs}" y="{y0}" width="{sw}" height="{h}" fill="#f6c9c3" stroke="#C0392B" stroke-width="2.5" stroke-dasharray="6 4"/>'
+         f'<line x1="{xs}" y1="{y0 + h}" x2="{xs + sw}" y2="{y0}" stroke="#C0392B" stroke-width="3"/>')
+    b += T_(x0 - 28, y0 + h / 2 + 10, n, 28) + br(x0, x0 + w, y0 - 10, -10) + T_(x0 + w / 2, y0 - 30, f"{n} × 100", 30)
+    b += br(x0, xs - 4, y0 + h + 10, 10) + T_((x0 + xs) / 2, y0 + h + 50, f"{n} × {m}", 30)
+    b += T_(xs + sw / 2, y0 + h + 50, f"− {n}", 30, "#C0392B")
+    return nc(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 214" width="530" height="214">{b}</svg>')
 
 
 WARM4 = [
