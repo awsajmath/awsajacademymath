@@ -63,8 +63,8 @@
   }
   /* a step's words as a better question: a word answer is a choice, a count that says every number asks for the last one.
      o.names: the things in the problem (a choice of things). null: the words are good as they are */
-  const POOL = [['empty', 'nearly empty', 'half full', 'nearly full', 'full'], ['not full', 'full'], ['less water', 'more water'], ['the most water', 'the least water'], ['the most', 'the least'], ['large', 'small'], ['heavy', 'light'], ['heavy and large', 'heavy and small', 'light and large', 'light and small'], ['taller', 'shorter'], ['tallest', 'shortest'], ['longest', 'shortest'], ['greatest', 'smallest'],
-    ['longer', 'shorter'], ['higher', 'lower'], ['bigger', 'smaller'], ['heavier', 'lighter'], ['heaviest', 'lightest'], ['more', 'less'], ['more', 'fewer'], ['right', 'wrong'], ['correct', 'wrong'], ['the same', 'not the same'], ['the same as', 'more than', 'less than'], ['earlier', 'later'], ['before', 'after'], ['a.m.', 'p.m.'], ['noon', 'midnight'], ['acute', 'right', 'obtuse'], ['clockwise', 'counterclockwise'], ['long', 'short'],
+  const POOL = [['empty', 'nearly empty', 'half full', 'nearly full', 'full'], ['not full', 'full'], ['less water', 'more water'], ['the most water', 'the least water'], ['the most', 'the least'], ['large', 'small'], ['heavy', 'light'], ['heavy and large', 'heavy and small', 'light and large', 'light and small'], ['long', 'short'], ['same', 'different'], ['the top', 'the bottom'], ['both ends', '1 end'], ['the other end', 'the start'], ['tall', 'wide'], ['taller', 'shorter'], ['tallest', 'shortest'], ['longest', 'shortest'], ['greatest', 'smallest'],
+    ['longer', 'shorter'], ['higher', 'lower'], ['bigger', 'smaller'], ['heavier', 'lighter'], ['heaviest', 'lightest'], ['more', 'less'], ['more', 'fewer'], ['right', 'wrong'], ['correct', 'wrong'], ['the same', 'not the same'], ['the same as', 'more than', 'less than'], ['earlier', 'later'], ['before', 'after'], ['a.m.', 'p.m.'], ['noon', 'midnight'], ['acute', 'right', 'obtuse'], ['clockwise', 'counterclockwise'],
     ['close to the top', 'in the middle', 'close to the bottom'], ['halfway up', 'to the top', 'near the bottom'], ['the bottom', 'the middle', 'the top'], ['pour one into the other', 'only look at them'], ['equal', 'not equal'], ['always true', 'sometimes true', 'never true'],
     ['ruler', 'meter stick'], ['inches', 'feet', 'yards'], ['feet', 'miles'], ['inch', 'foot', 'yard'], ['millimeters', 'centimeters', 'meters', 'kilometers'], ['mm', 'cm', 'm', 'km'], ['grams', 'kilograms'], ['g', 'kg'], ['milliliters', 'liters'], ['mL', 'L'], ['ounces', 'pounds'], ['seconds', 'minutes', 'hours', 'days'], ['weeks', 'months', 'years'], ['north', 'east', 'south', 'west'], ['up', 'right', 'down', 'left'], ['a quarter turn', 'a half turn', 'a three-quarter turn', 'a full turn'], ['True', 'False'], ['Yes', 'No'], ['Right', 'Wrong']];
   const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -72,7 +72,8 @@
   function opts(w, all, names) {
     w = w.trim(); if (!w || /[|:\]\[]/.test(w)) return null; const near = (L, i) => [L[(i + L.length - 1) % L.length], L[i], L[(i + 1) % L.length]], lw = w.toLowerCase();
     const P = POOL.find(p => p.some(x => x.toLowerCase() === lw)); if (P) { const cap = w[0] !== w[0].toLowerCase(); let L = P.map(x => cap ? x[0].toUpperCase() + x.slice(1) : x), i = L.findIndex(x => x.toLowerCase() === lw); if (L.length > 4) L = L.filter((x, j) => j === i || j % 2 === 0); return `${bar(L)}:${L.find(x => x.toLowerCase() === lw)}`; }
-    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) return `${bar(near(L, i))}:${w}`; }
+    for (const L of [DAYS, MON]) { const i = L.indexOf(w); if (i >= 0) { const said = L.filter(x => all.includes(x)); if (said.length > 1 && said.length < 5) return `${bar(said)}:${w}`; }
+      if (i >= 0) return `${bar(near(L, i))}:${w}`; }
     const letters = [...new Set((all.match(/\b[A-F]\b(?!')/g) || []))].sort(); 
     if (/^[A-F]$/.test(w)) { const L = letters.length > 1 ? letters : 'ABC'.split(''); return L.includes(w) && L.length < 6 ? `${bar(L)}:${w}` : null; }
     let m = w.match(/^([A-F])( and |, )([A-F])$/); if (m) { const L = letters.length > 2 ? letters : 'ABC'.split(''), Z = []; L.forEach((a, i) => L.slice(i + 1).forEach(b => Z.push(a + m[2] + b))); const me = [m[1], m[3]].sort().join(m[2]); if (m[2] === ', ' && L.length === 2) return `${bar(['A, B', 'B, A'])}:${w}`; if (!Z.includes(w) || me !== w) return null; const rest = Z.filter(x => x !== w).slice(0, 2); return `${bar(rest.concat(w).sort())}:${w}`; }
@@ -83,9 +84,13 @@
   const NUM = /^−?\d[\d,]*(?:\.\d+)?$/, LIST = /([:,.]?)\s*(?:<span class="dm-[a-z]+">)?((?:\d+(?:,\d{3})*(?:<\/span>)?, (?:<span class="dm-[a-z]+">)?)+)(?:(?:\d+(?:,\d{3})*(?:<\/span>)? )?(?:\.\.\.|…),? )?(?:<span class="dm-[a-z]+">)?(\d+(?:,\d{3})*)(?:<\/span>)?(?=[.\s])/;
   function words(p, i, o) {
     const c = C(), say = p.steps[i].say, last = i === p.steps.length - 1; if (!c || !say) return null; o = o || {}; let h = c.ends(say).trim(), ch = 0; const all = p.steps.map(x => x.say.replace(/<[^>]+>/g, ' ')).join(' ');
+    // a list of words in order is 1 choice; a sign between two numbers is picked
+    if (/(?:>[^<\d]+<\/span>, <span class="dm-a">[^<\d]+<\/span>){1}/.test(h) && (h.match(/<\/span>, <span class="dm-a">/g) || []).length > 1) h = h.replace(/<\/span>, <span class="dm-a">/g, ', ');
+    { const sg = h.match(/^([^.<]*?\d[\d,.]*[^.<>=]*?) ([<>=]|&lt;|&gt;) (\d[\d,.]*(?: [A-Za-z]+)?)\. So /); if (sg && /class="dm-a">[^<]*\d/.test(h) && /[<>=] ?(?:<span[^>]*>)?\d[^<]*(?:<\/span>)?\.?(?: <span class="dm-a">(?:True|False)<\/span>\.?)?$|&[lg]t;/.test(h)) { const tf = (h.match(/class="dm-a">(True|False)</) || [])[1]; const to = h.replace(/<[^>]+>/g, '').match(/So ([^.<>=]*\d[^.<>=]*(?:\.\d+[^.<>=]*)?) (?:[<>=]|&lt;|&gt;) (\d[\d,.]*(?: [A-Za-z]+)?)/), L3 = to ? to[1] : sg[1], R3 = (to ? to[2] : sg[3]).replace(/\.$/, ''); return { ask: `${L3} [[<|=|>:${sg[2].replace('&lt;', '<').replace('&gt;', '>')}]] ${R3}.${tf ? ` True or false? [[True|False:${tf}]]` : ''}`, hint: 'The open side goes to the bigger number.' }; } }
     // a count: "Count the spaces: 1, 2, 3 ... 17." asks for the last number
     const stop = h.match(/Stop at (\d[\d,]*)/); if (stop && h.match(LIST) && h.match(LIST)[3] === stop[1]) return false;      // the number is given: there is nothing to find
     if (!o.keep && /count/i.test(h)) { const m = h.match(LIST); if (m) { const n = m[3], t = h.replace(LIST, ''), rest = t.slice(m.index); h = t; ch = 1; const re = new RegExp('(^|[^\\d.,>])' + n.replace(/,/g, ',') + '(?![\\d]|[.,:]\\d)'); if (!new RegExp('class="dm-a">[^<]*\\b' + n + '\\b').test(rest)) { if (/^[^A-Z]*(?:That is |[A-Z]?)[^A-Z]*$/.test(rest.split(/(?<=\.) (?=[A-Z])/).slice(0, 2).join(' ').replace(/^\W*That is/, '').replace(/\b(?:mL|L|QR)\b/g, '')) && re.test(rest)) h = t.slice(0, m.index) + rest.replace(re, `$1[[${n}]]`); else h = `${t.slice(0, m.index)}${/^[.]/.test(rest) ? '' : '.'}${rest.replace(/^\./, '.')} How many? [[${n}]]`; } h = h.replace(/count(?: on)?(<\/span>)?\s*\.\s+How many/i, 'Count$1. How many'); } }
+    h = h.replace(/So <span class="dm-a">([−-]?[\d,.]+)<\/span> (<|>|&lt;|&gt;) <span class="dm-a">([−-]?[\d,.]+)<\/span>/g, (z, a, s, b) => { ch = 1; return `So ${a} [[<|=|>:${s.replace('&lt;', '<').replace('&gt;', '>')}]] ${b}`; });
     h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => { const u = w.trim(); if (NUM.test(u)) return ch ? `[[${u}]]` : z; const sg = u.match(/^(\S+) ([<>=]) (\S+)$/); if (sg) { ch = 1; return `${sg[1]} [[<|=|>:${sg[2]}]] ${sg[3]}`; } if (/^[<>=]$/.test(u)) { ch = 1; return `[[<|=|>:${u}]]`; } const q = opts(u, all, o.names); if (q) { ch = 1; return `[[${q}]]`; } return z; });
     if (!ch) return null; h = h.replace(/<span class="dm-a">([^<]*)<\/span>/g, (z, w) => /\d/.test(w) && !/\d:\d/.test(w) ? w.replace(/\d+(?:,\d{3})*(?:\.\d+)?/g, v => `[[${v}]]`) : (ch = -1, z)); if (ch < 0) return null;
     // the same number said in plain words is a box too
@@ -95,6 +100,8 @@
     if (/\[\[[^\]]*\|/.test(h)) [...new Set(S)].forEach(n => { const q = `[[${n}]]`; if (new RegExp('(^|\\D)' + n + '(\\D|$)').test((TK.probInfo && TK.probInfo().text) || '') && new RegExp('(^|[^\\d.,[])' + n + '(?![\\d\\]]|[.,:]\\d)').test(h)) h = h.split(q).join(n); });
     // True or False at the end gets its question
     h = h.replace(/\.? *(\[\[True\|False:\w+\]\])\.?$/, '. True or false? $1').replace(/^\. /, ''); void last;
+    // "Not 8 cm. No." is a question; so is the sign between two numbers that are known
+    h = h.replace(/Not ([^.]+(?:\.\d+)?[^.]*)\. (\[\[Yes\|No:No\]\])/, 'Is it $1? $2').replace(/So ([−-]?)\[\[([−-]?[\d,.]+)\]\] (<|>|&lt;|&gt;) ([−-]?)\[\[([−-]?[\d,.]+)\]\]/g, (z, a, b, s, c2, d) => `So ${a}${b} [[<|=|>:${s.replace('&lt;', '<').replace('&gt;', '>')}]] ${c2}${d}`);
     return (h.match(/\[\[/g) || []).length ? { ask: h } : null;
   }
   function on(ctx, pl, p, tries, o) {
@@ -105,7 +112,13 @@
       x.try = t; if (t.move) { const an = x.anim; x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an && an(c); } });
     return pl;
   }
-  window.AwsajTry = { on, pick, step, bank, draw, words, opts, spec };
+  // "The top pencil goes farther. The top pencil is longer." -> "Which one is longer? Tap it." (+ True or false); '' when it does not say
+  function which(say, n) {
+    const h = C().ends(say), A = [...h.matchAll(/<span class="dm-a">([^<]*)<\/span>/g)].map(m => m[1].trim()), tf = A.find(x => /^(True|False)$/.test(x)), yn = A.find(x => /^(Yes|No)$/.test(x)), re = /\b(longer|shorter|taller|longest|shortest|tallest|greater|smaller|greatest|smallest|heavier|lighter|heaviest|lightest|warmer|nearly full|half full|nearly empty|full|empty|the same|the most|the least|most|least|more|less|fewer|higher|lower)\b( water| votes| marbles)?/;
+    const w = A.map(x => x.match(re)).find(Boolean) || h.replace(/<[^>]+>/g, '').match(new RegExp('(?:is|are|has|have|holds?|can hold) (?:the )?' + re.source)); if (!w) return ''; const v = w[0].replace(/^(?:is|are|has|have|holds?|can hold) /, ''), has = /water|votes|marbles|most|least|more|less|fewer/.test(v), hold = /hold/.test(h);
+    if (/^(the )?same/.test(v)) return `Which ${n} are the same? Tap them.`; return `Which ${n > 1 ? 'ones' : 'one'} ${hold && has ? (n > 1 ? 'hold' : 'holds') : has ? (n > 1 ? 'have' : 'has') : n > 1 ? 'are' : 'is'} ${/^(longest|shortest|tallest|greatest|smallest|heaviest|lightest)$/.test(v) ? 'the ' : ''}${v}? Tap ${n > 1 ? 'them' : 'it'}.${tf ? ` True or false? [[True|False:${tf}]]` : yn ? ` Yes or no? [[Yes|No:${yn}]]` : ''}`;
+  }
+  window.AwsajTry = { which, on, pick, step, bank, draw, words, opts, spec };
 })();
 /* Kit tool: scale (Weighing scale; key balance = the same tool as a balance). Set-up keys as before:
    { k: 'scale', mode: 'dial', value (or "?" with answer), max, step, minor (marks between numbers), unit, hide,

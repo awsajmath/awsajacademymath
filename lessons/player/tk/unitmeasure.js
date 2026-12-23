@@ -387,7 +387,7 @@
         if (Z.ghost || Z.nb) { /* the thing to draw is not there yet */ } else if (q.pcs) { const pw = w / q.pcs; for (let k = 0; k < q.pcs; k++) g += cube(Z, x + k * pw, by, pw, bh, k + 1, i, k, /^red/.test(q.n) ? 'r' : 0); }
         else g += `<g data-bar="${i}">${pt ? `<path d="M${x} ${by}H${x + w - pt}L${x + w} ${by + bh / 2}L${x + w - pt} ${by + bh}H${x}Z" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 7 : 3}" stroke-linejoin="round"/>` : `<rect x="${x}" y="${/^line$|line/.test(q.n) ? by + bh / 2 - 9 : by}" width="${w}" height="${/^line$|line/.test(q.n) ? 18 : bh}" rx="${/ribbon|bar|rod|^.$/.test(q.n) ? 4 : 12}" fill="${q.c}" stroke="${win ? BL : INK}" stroke-width="${win ? 7 : 3}"/>`}</g>`;
         if (Z.un === 'cup') g += vess(q.n, 70, y + row - 14, Math.min(92, row - 16), win); if (q.n.length > 1) g += tx(cap(q.n), Z.dash != null && Z.dash >= 0 && x + 6 < X0 + Z.dash * u && x + 6 + q.n.length * 15 > X0 + Z.dash * u ? X0 + Z.dash * u + 10 : x + 6, y + 17, 26, win ? BL : INK, 'start'); else g += `<circle cx="${x + 26}" cy="${by + bh / 2}" r="18" fill="#fff" stroke="${win ? BL : INK}" stroke-width="3"/>${tx(q.n, x + 26, by + bh / 2, 25)}`;
-        if (Z.cu && Z.cu[i]) { for (let k = 0; k < q.v; k++) g += cube(Z, x + k * u, by + bh + 4, u, ch, Z.box || (Z.tens ? (u < 36 ? null : (k + 1) * 10) : k + 1), i, k); if ((n > 1 || Z.ans) && !q.self && !(Z.nb && Z.num) && !Z.tens && !Z.box) { const t = uTxt(Z, q.v) + (Z.ans && Z.un === 'cube' && !Z.big ? (q.v === 1 ? ' cube' : ' cubes') : Z.ans && Z.un === 'clip' ? ' clips' : ''), hi = Z.ans || Z.at === i || win; if (!Z.big) { const fs = 28, tw = t.length * 17 + 22, cx = q.n.length > 1 ? Math.max(Math.min(x + w - tw / 2, 590 - tw / 2), x + q.n.length * 16 + 26 + tw / 2) : x + w - tw / 2 - 8 > x + 46 + tw / 2 ? x + w - tw / 2 - 8 : x + w + tw / 2 + 8, cy = q.n.length > 1 ? y + 16 : by + bh / 2; g += `<g data-ct="${i}"><rect x="${cx - tw / 2}" y="${cy - 17}" width="${tw}" height="34" rx="8" fill="#fff" stroke="${hi ? BL : INK}" stroke-width="3"/>${tx(t, cx, cy, fs, hi ? BL : INK)}</g>`; } } }
+        if (Z.cu && Z.cu[i]) { for (let k = 0; k < (Z.cuN != null && Z.cuI === i ? Z.cuN : q.v); k++) g += cube(Z, x + k * u, by + bh + 4, u, ch, Z.box || (Z.tens ? (u < 36 ? null : (k + 1) * 10) : k + 1), i, k); if (!(Z.cuN != null && Z.cuI === i) && (n > 1 || Z.ans) && !q.self && !(Z.nb && Z.num) && !Z.tens && !Z.box) { const t = uTxt(Z, q.v) + (Z.ans && Z.un === 'cube' && !Z.big ? (q.v === 1 ? ' cube' : ' cubes') : Z.ans && Z.un === 'clip' ? ' clips' : ''), hi = Z.ans || Z.at === i || win; if (!Z.big) { const fs = 28, tw = t.length * 17 + 22, cx = q.n.length > 1 ? Math.max(Math.min(x + w - tw / 2, 590 - tw / 2), x + q.n.length * 16 + 26 + tw / 2) : x + w - tw / 2 - 8 > x + 46 + tw / 2 ? x + w - tw / 2 - 8 : x + w + tw / 2 + 8, cy = q.n.length > 1 ? y + 16 : by + bh / 2; g += `<g data-ct="${i}"><rect x="${cx - tw / 2}" y="${cy - 17}" width="${tw}" height="34" rx="8" fill="#fff" stroke="${hi ? BL : INK}" stroke-width="3"/>${tx(t, cx, cy, fs, hi ? BL : INK)}</g>`; } } }
         if (Z.tens && u < 36 && Z.cu && Z.cu[i]) for (let k = 5; k < q.v; k += 10) g += tx('100 cm', x + k * u, by + bh + 4 + ch / 2, 30);
         if (Z.mix) { let mxx = x; Z.mix.forEach((v, k) => { const c = Z.mixH ? (v === Math.max(...Z.mix) ? ['#d5f0e0', '#1e8a4c'] : ['#ffe3c8', '#e07a1f']) : ['#fff', '#5f6f80']; g += `<g data-cu="m"><rect x="${mxx + 2}" y="${by + bh + 8}" width="${v * u - 4}" height="${v > 1 ? 50 : 34}" rx="${k % 2 ? 18 : 6}" fill="${c[0]}" stroke="${c[1]}" stroke-width="4"/>${tx(String(k + 1), mxx + v * u / 2, by + bh + (v > 1 ? 33 : 25), 25)}</g>`; mxx += v * u; }); }
         if (Z.big) { const by2 = by + bh + ch + 10; for (let k = 0; k < q.v / 2; k++) g += cube(Z, x + k * 2 * u, by2, 2 * u, Math.min(2 * u, 70), k + 1, 'b', k, 1); }
@@ -443,9 +443,23 @@
       return q.fade(A('[data-dmi]'), { gap: 200, ms: 500 }).light(A('[data-ga]'));
     };
   }
+  /* Try it: lay the cubes 1 at a time to the end of the thing (+), tap the longer one or the glass with the most water, tap
+     them in order. The other steps keep their boxes */
+  function tryOf(p, Y) {
+    const S = p.steps, bare = x => x.replace(/<[^>]+>/g, ''), cl = p.kind; let laid = 0;
+    return S.map((x, i) => { const B = x.D, A = i && S[i - 1].D, say = bare(window.AwsajCount.ends(x.say)), T = B.it; if (!A || !T || !A.it || B.sp || B.bl || A.sp || A.bl) return undefined;
+      const nw = (B.cu || []).map((z, k) => z && !(A.cu && A.cu[k]) ? k : -1).filter(k => k >= 0);
+      if (!laid && !B.h && !B.tens && !B.box && !B.big && !B.num && B.nr == null && nw.length === 1 && Number.isInteger(T[nw[0]].v) && T[nw[0]].v > 1 && T[nw[0]].v <= 12 && !T[nw[0]].pcs && /[Cc]ount/.test(say) && B.un !== 'cup') { const k = nw[0], v = T[k].v, w = B.un === 'clip' ? 'paper clip' : 'cube'; laid = 1;
+        return Y.step({ ask: `${/Each cube is 1 \w+\./.test(say) ? say.match(/Each cube is 1 \w+\./)[0] + ' ' : ''}Lay ${w}s from the start to the end${T.length > 1 && T[k].n.length > 1 ? ` of the ${T[k].n.replace(/^(the|my) /, '')}` : T.length > 1 ? ` of ${T[k].n}` : ''}. Tap +.`, want: v, max: v + 1, low: 'It is not at the end yet.', high: 'That is past the end. Tap −.', plusL: `Lay 1 more ${w}`, D: n => ({ ...B, cuI: k, cuN: n, ans: 0, at: null }) }); }
+      if (B.num && T.length > 2 && A.it.length === T.length) { const W = T.map(q => A.it.findIndex(z => z.n === q.n && z.v === q.v)); if (W.every(z => z >= 0) && new Set(W).size === W.length) return Y.pick({ ask: `Tap them in order. ${(say.match(/\w+ (?:water |comes |one )?first\b/) || ['Tap the first one first'])[0].replace(/^(\w)/, z => z.toUpperCase())}.`, at: '[data-dmi]', key: 'dmi', seq: 1, want: W, D: { ...A, win: null }, hint: 'Look at them again.' }); }
+      const wn = (B.win || []).filter(z => !(A.win || []).includes(z)); if (!B.num && !B.bal && !A.bal && wn.length && wn.length < T.length && T.length < 6 && A.it.length === T.length && !/[<>=]/.test(say) && /^(compare|water|same|longest)$/.test(cl)) { const q = Y.which(x.say, wn.length); if (q) return Y.pick({ ask: q, at: '[data-dmi]', key: 'dmi', want: wn, D: A, hint: B.wt ? 'Look at the top of the water.' : B.h ? 'Look at the tops.' : 'Look at the other ends.' }); }
+      return undefined; });
+  }
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I0 = SM.info(Pb); if (s.q) Object.assign(I0, { text: s.q, low: SM.lower(s.q) }); p = s.job ? jobOf(s, I0) : planOf(s, I0); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    if (p) p.steps = p.steps.filter(Boolean);
+    const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map(x => ({ say: x.say, run: S => { S.dm = x.D; }, mo: moveDm(x.D) })) });
+    return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y), { names: ((p.steps[0].D || {}).it || []).map(x => x.n) }) : pl;
   }
   const def = {
     demo,
@@ -503,6 +517,7 @@
     },
     rowY: (s, i) => lay(s).ty + i * RH(s),
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const rm = ctx.room ? ctx.room() : { w: 0, h: 0 };
       Object.defineProperty(ctx.s, '_ra', { value: rm.w > 40 && rm.h > 40 ? rm.w / rm.h : 0, writable: true, configurable: true, enumerable: false });

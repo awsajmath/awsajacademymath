@@ -575,9 +575,22 @@
       return q;
     };
   }
+  /* Try it: lay 1 block in each space up to the end (+), move the dot to the length that is wanted, tap the longer one, tap
+     the lengths in order. The other steps keep their boxes */
+  function tryOf(p, Y) {
+    const S = p.steps, bare = x => x.replace(/<[^>]+>/g, '');
+    return S.map((x, i) => { const B = x.D, A = i && S[i - 1].D, say = bare(window.AwsajCount.ends(x.say)); if (!A || B.jt || A.jt || B.nl) return undefined;
+      if (p.kind === 'draw' && B.dot && B.dot.length === 2 && A.dot && A.dot.length === 1 && Number.isInteger(B.dot[1]) && B.dot[1] <= 15) return Y.step({ ask: `${bare(S[0].say).split(/(?<=[a-z0-9])\. /)[0]}. Move the dot from 0 to the right place. Tap +.`, want: B.dot[1], max: Math.min(B.dot[1] + 2, Math.floor(B.L)), low: 'The line is too short.', high: 'The line is too long. Tap −.', plus: '→', minus: '←', plusL: 'Move the dot 1 on', minusL: 'Move the dot 1 back', D: v => ({ ...B, blk: null, dot: [0, v] }) });
+      if (B.blk && !A.blk && B.blk.n > 1 && B.blk.n <= 12 && B.objs.length === 1 && /^Count/.test(say)) { const k = B.blk.k; return Y.step({ ask: `${k === 10 ? 'Count each cm as 10 mm.' : B.objs[0].a ? 'Count the spaces, not the marks.' : 'Count the spaces.'} Tap + for each ${B.blk.r ? 'whole ' : ''}space, up to the end.`, want: B.blk.n, max: Math.min(B.blk.n + 1, Math.floor(B.L - B.objs[0].a)), low: 'It is not at the end yet.', high: 'That is past the end. Tap −.', plusL: 'Count 1 more space', D: v => ({ ...B, gb: 0, blk: { n: v, k } }) }); }
+      if (B.objs.length > 1 && B.num && B.was && A.objs.length === B.objs.length) { const W = B.objs.map(q => A.objs.findIndex(z => z.n === q.n && z.b === q.b)); if (W.every(z => z >= 0) && new Set(W).size === W.length) return Y.pick({ ask: `Tap them in order. ${(say.match(/(Longest|Shortest) first/) || ['Shortest first'])[0]}.`, at: '[data-ob]', key: 'ob', seq: 1, want: W, D: A, hint: 'Look at the end of each one.' }); }
+      const wn = (B.win || []).filter(z => !(A.win || []).includes(z)); if (/^(many|compare)$/.test(p.kind) && wn.length === 1 && B.objs.length > 1 && A.objs.length === B.objs.length && !/[<>=]/.test(say)) { const q = Y.which(x.say, 1); if (q) return Y.pick({ ask: q, at: '[data-ob]', key: 'ob', want: wn, D: A, hint: 'Look at the end of each one.' }); }
+      return undefined; });
+  }
   function demo(ctx, Pb) {
     if (!ctx.start || !SM) return null; const s = JSON.parse(ctx.start); let p = null; try { const I = SM.info(Pb); p = s.job ? jobOf(s.job, I) : planOf(s, s.q ? Object.assign(I, { text: s.q, low: SM.lower(s.q) }) : I); } catch (e) { p = null; if (window.__jobErr) window.__jobErr(e); }
-    return p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
+    if (p) p.steps = p.steps.filter(Boolean);
+    const Y = window.AwsajTry, pl = p && SM.demo(ctx, { kind: p.kind, eq: p.eq, steps: p.steps.map((x, i) => ({ say: x.say, run: S => { S.dm = x.D; }, mo: x.D.jt ? moveJob(x.D) : moveDm(x.D, i ? p.steps[i - 1].D : null) })) });
+    return pl && Y ? Y.on(ctx, pl, p, tryOf(p, Y)) : pl;
   }
   const def = {
     demo,
@@ -637,6 +650,7 @@
     },
     summary: ctx => { const s = ctx.s, a = val(s, s.ox); return { unit: s.cm ? 'cm' : 'in', len: s.len, marks: D(s), length: Math.round(s.olen * 1000) / 1000, start: Math.round(a * 1000) / 1000, end: Math.round((a + s.olen) * 1000) / 1000, pins: s.pins.slice(), object: s.object, coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     draw(ctx) {
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, drawDm)) return;      // Try it: the student's turn
       if (ctx.s.dm && ctx.mode === 'show') return drawDm(ctx, ctx.s.dm);
       const { s, v } = ctx, sel = ctx.sel || {}, W = WOf(s), p = P(s), n = s.len * D(s), RW = s.len * p + 40, ex = s.ox + s.olen * p;
       let g = `<g data-obj="1"${sel.obj ? ' class="sel"' : ''}><rect class="w3-hit" x="${s.ox - 8}" y="${OY - 10}" width="${s.olen * p + 16}" height="${OH + 20}" rx="10"/>${objSVG(s.object, s.ox, OY, s.olen * p, OH, s.col.obj || OBJC[s.object])}</g>`;
