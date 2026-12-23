@@ -549,7 +549,16 @@
    "80 and 90."
   ],
   "answer": "720 ÷ 9 = 80 and 720 ÷ 8 = 90.",
-  "keep": [[{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 250}, {"k": "eq", "rows": ["8 × 9 = 72"], "size": 36}], [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 230}, {"k": "eq", "rows": ["72 ÷ 9 = 8", "72 ÷ 8 = 9"], "size": 36}], {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1], "same": true}, [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}], [{"k": "bar", "rows": [{"n": [9, 80, "80", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 90, "90", "g"], "top": "720"}]}]]
+  "keep": [[{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 250}, {"k": "eq", "rows": ["8 × 9 = 72"], "size": 36}], [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 230}, {"k": "eq", "rows": ["72 ÷ 9 = 8", "72 ÷ 8 = 9"], "size": 36}], {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1], "same": true}, [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}], [{"k": "bar", "rows": [{"n": [9, 80, "80", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 90, "90", "g"], "top": "720"}]}]],
+  "pic": {"fp": "1hq1ljy", "make": [
+    ["Put down 72 tens counters: 8 rows of 9. This is 720.", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["72 tens = 720"], "size": 30}]],
+    ["Share 72 tens into 9 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "hc": [0], "top": "9 groups"}, {"k": "eq", "rows": ["72 tens ÷ 9 = ? tens"], "size": 30}]],
+    ["Now share 72 tens into 8 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "hr": [0], "side": "8"}, {"k": "eq", "rows": ["72 tens ÷ 8 = ? tens"], "size": 30}]]], "see": [
+    ["Look at the fact. 8 rows of 9 make 72.", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["8 × 9 = 72"]}]],
+    ["Use the fact to divide. 72 ÷ 9 = ? and 72 ÷ 8 = ?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["72 ÷ 9 = ?", "72 ÷ 8 = ?"]}]],
+    ["72 ÷ 9 = 8 and 72 ÷ 8 = 9. How many tens make 720?", {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1]}],
+    ["720 is 72 tens. Share it into 9 parts, then into 8 parts.", [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}]],
+    ["So write how much 1 part is each time.", [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "720"}]}, {"k": "eq", "rows": ["720 ÷ 9 = ?", "720 ÷ 8 = ?"], "size": 30}]]]}
  },
  "exit-1": {
   "goal": "We find: 85 × 6.",
@@ -566,6 +575,15 @@
    "85 × 6 = 510."
   ],
   "answer": "85 × 6 = 510.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 56, 434, 68]]}, {"k": "own", "marks": [["ring", 434, 56, 90, 68]]}, [{"k": "own", "marks": [["ring", 434, 56, 90, 68]], "h": 230}, {"k": "eq", "rows": ["425 + 85 = ?"], "size": 36}], [{"k": "own", "marks": [["fill", 240, 144, 48, 36, "w"], ["t", 264, 163, "510", "b", 30]], "h": 230}, {"k": "gk", "p": [["eq", "85 × 6 = 425 + 85 = {b:510}", 36]]}]]
+  "keep": [{"k": "own", "marks": [["ring", 4, 56, 434, 68]]}, {"k": "own", "marks": [["ring", 434, 56, 90, 68]]}, [{"k": "own", "marks": [["ring", 434, 56, 90, 68]], "h": 230}, {"k": "eq", "rows": ["425 + 85 = ?"], "size": 36}], [{"k": "own", "marks": [["fill", 240, 144, 48, 36, "w"], ["t", 264, 163, "510", "b", 30]], "h": 230}, {"k": "gk", "p": [["eq", "85 × 6 = 425 + 85 = {b:510}", 36]]}]],
+  "pic": {"fp": "nhucw", "make": [
+    ["Make 1 group of 85. 5 groups like this make 425.", [{"k": "gk", "p": [["b10", 0, 8, 5, {"lab": "85"}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "85"}]],
+    ["The question is 85 × 6. How many more groups do you need?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "85"}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
+    ["You need 1 more group. Show 425. Add 85. How many in all?", [{"k": "gk", "p": [["b10", 4, 2, 5, {"a": [0, 8, 5]}]]}, {"k": "eq", "rows": ["425 + 85 = ?"]}]]], "see": [
+    ["Look at the bar. 5 boxes of 85 make 425.", {"k": "own", "marks": [["path", "M6,58 H436 V122 H6 Z", "r"]]}],
+    ["85 × 6 is 6 boxes. How many more boxes is that?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 230}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
+    ["It is 1 more box of 85. Add 80 first. 425 + 80 = ?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 170}, {"k": "open", "stops": ["425", "?", " "], "at": [0, 80, 100], "jumps": [[0, 1, "+ 80"]]}]],
+    ["425 + 80 = 505. Now add 5 more. Where do you land?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 170}, {"k": "open", "stops": ["425", "505", "?"], "at": [0, 80, 100], "jumps": [[0, 1, "+ 80"], [1, 2, "+ 5"]]}]],
+    ["So write the answer to 85 × 6.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["85 × 6 = 425 + 85 = ?"]}]]]}
  }
 }

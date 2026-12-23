@@ -697,7 +697,15 @@
    "The cylinder is different."
   ],
   "answer": "The cylinder, the 4th shape",
-  "keep": [{"k": "own", "marks": [["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 10, 0, 348, 128], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 376, -2, 110, 130], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}]
+  "keep": [{"k": "own", "marks": [["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 10, 0, 348, 128], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}, {"k": "own", "marks": [["ring", 376, -2, 110, 130], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "cube", "k", 24], ["t", 431, 114, "cylinder", "k", 24]], "crop": [0, -4, 492, 136]}],
+  "pic": {"fp": "t0j5e", "make": [
+    ["Put out 4 real solids like these.", {"k": "own", "crop": [0, -4, 492, 136]}],
+    ["Pick up the first one. Feel a face. Is it flat or curved?", {"k": "own", "marks": [["path", "M28,75.4 L69.1,85 L69.1,40 L28,30.4 Z", "r"], ["t", 61, 114, "?", "b", 24]], "crop": [0, -4, 492, 136]}],
+    ["It is flat. Feel the others. Is a face flat? Is one curved?", {"k": "own", "marks": [["path", "M151,75.4 L192.1,85 L192.1,40 L151,30.4 Z", "r"], ["path", "M274,75.4 L315.1,85 L315.1,40 L274,30.4 Z", "r"], ["path", "M405.5,18.6 V76 A25.2,8.6 0 0 0 455.9,76 V18.6", "r"], ["t", 61, 114, "flat", "k", 24], ["t", 184, 114, "?", "b", 24], ["t", 307, 114, "?", "b", 24], ["t", 431, 114, "?", "b", 24]], "crop": [0, -4, 492, 136]}]], "see": [
+    ["Point to each shape. Say its name.", {"k": "own", "marks": [["t", 61, 114, "?", "b", 24], ["t", 184, 114, "?", "b", 24], ["t", 307, 114, "?", "b", 24], ["t", 431, 114, "?", "b", 24]], "crop": [0, -4, 492, 136]}],
+    ["The first shape is a cube. Is the next one a cube too?", {"k": "own", "marks": [["path", "M28,75.4 L69.1,85 L69.1,40 L28,30.4 Z", "r"], ["path", "M151,75.4 L192.1,85 L192.1,40 L151,30.4 Z", "r"], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "?", "b", 24]], "crop": [0, -4, 492, 136]}],
+    ["Look at the last 2 shapes. Look at the faces.", {"k": "own", "marks": [["path", "M274,75.4 L315.1,85 L315.1,40 L274,30.4 Z", "r"], ["path", "M405.5,18.6 V76 A25.2,8.6 0 0 0 455.9,76 V18.6", "r"], ["t", 61, 114, "cube", "k", 24], ["t", 184, 114, "cube", "k", 24], ["t", 307, 114, "?", "b", 24], ["t", 431, 114, "?", "b", 24]], "crop": [0, -4, 492, 136]}],
+    ["So circle the shape that is not like the others.", {"k": "own", "crop": [0, -4, 492, 136]}]]}
  },
  "exit-1": {
   "goal": "We find: which shapes are spheres and which are cylinders.",
@@ -714,6 +722,16 @@
    "B and D are cylinders."
   ],
   "answer": "Spheres: A, C. Cylinders: B, D.",
-  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 32, 72, 112], ["ring", 184, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40]]}, {"k": "own", "marks": [["ring", 96, 32, 72, 112], ["ring", 272, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}, {"k": "own", "marks": [["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}]
+  "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 8, 32, 72, 112], ["ring", 184, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40]]}, {"k": "own", "marks": [["ring", 96, 32, 72, 112], ["ring", 272, 32, 72, 112], ["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}, {"k": "own", "marks": [["t", 495, 104, "A   C", "b", 40], ["t", 731, 104, "B   D", "b", 40]]}],
+  "pic": {"fp": "oh7yul", "make": [
+    ["Put out 2 hoops. Take a ball and a can.", [{"k": "own"}, {"k": "gk", "p": [["row", ["em", "⚽", "ball", 80], ["em", "🥫", "can", 80], {"gap": 60}]]}]],
+    ["A sphere is like a ball. A cylinder is like a can.", [{"k": "own", "crop": [382, 0, 462, 178], "h": 190}, {"k": "gk", "p": [["row", ["sol", "sphere", "sphere"], ["sol", "cylinder", "cylinder"], {"gap": 90}]]}]],
+    ["Take A. Is it like the ball or the can? Which hoop?", [{"k": "own", "marks": [["path", "M16,105 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own", "marks": [["t", 495, 112, "?", "b", 30], ["t", 731, 112, "?", "b", 30]]}]],
+    ["It is like the ball. Put it here. Now take B. Which hoop?", [{"k": "own", "marks": [["path", "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9", "r"]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own", "marks": [["t", 450, 106, "A", "b", 38], ["t", 731, 112, "?", "b", 30]]}]]], "see": [
+    ["Read the names: spheres, cylinders. Look at A, B, C and D.", {"k": "own"}],
+    ["Look at A. Trace it. Is it round all over?", [{"k": "own", "marks": [["path", "M16,105 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0", "r"], ["t", 44, 162, "?", "b", 30]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own"}]],
+    ["Yes. A is a sphere. Write A here. Now look at B.", [{"k": "own", "marks": [["path", "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9", "r"], ["t", 132, 162, "?", "b", 30]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own", "marks": [["t", 450, 106, "A", "b", 38]]}]],
+    ["B has 2 flat circles. It is a cylinder. Write B here.", [{"k": "own", "marks": [["path", "M112,79.9 a20.2,6.9 0 1,0 40.4,0 a20.2,6.9 0 1,0 -40.4,0 M112,79.9 V125.8 A20.2,6.9 0 0 0 152.4,125.8 V79.9", "r"]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own", "marks": [["t", 450, 106, "A", "b", 38], ["t", 686, 106, "B", "b", 38]]}]],
+    ["So look at C and D. Write each letter in its hoop.", [{"k": "own", "marks": [["t", 220, 162, "?", "r", 30], ["t", 308, 162, "?", "r", 30]], "crop": [0, 30, 350, 150], "h": 230}, {"k": "own", "marks": [["t", 450, 106, "A", "b", 38], ["t", 686, 106, "B", "b", 38]]}]]]}
  }
 }

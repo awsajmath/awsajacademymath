@@ -694,6 +694,16 @@
    "C is the odd one out."
   ],
   "answer": "C is the odd one out. It is the only one with a curved surface.",
-  "keep": [[{"k": "own", "marks": [["ring", 30, 2, 170, 216], ["ring", 246, 2, 204, 216]]}, {"k": "gk", "p": [["t", "flat faces", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "curved surface", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "only C has a curved surface", "b", 26], ["opt", ["A", "B", ["C", "now"]], {"per": 4}]]}]]
+  "keep": [[{"k": "own", "marks": [["ring", 30, 2, 170, 216], ["ring", 246, 2, 204, 216]]}, {"k": "gk", "p": [["t", "flat faces", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "curved surface", "m", 26]]}], [{"k": "own", "marks": [["ring", 500, 2, 160, 216]]}, {"k": "gk", "p": [["t", "only C has a curved surface", "b", 26], ["opt", ["A", "B", ["C", "now"]], {"per": 4}]]}]],
+  "pic": {"fp": "12t5nxk", "make": [
+    ["Take a cube, a box and a ball.", {"k": "own"}],
+    ["Put your hand on each side of the cube. It feels flat.", {"k": "own", "marks": [["path", "M168.5 135.8L168.5 65.1L128.1 89.3L128.1 160Z", "y"], ["path", "M63.5 144.9L128.1 160L128.1 89.3L63.5 74.2Z", "y"], ["path", "M103.9 50L168.5 65.1L128.1 89.3L63.5 74.2Z", "y"]]}],
+    ["Put your hand on the box. Does it feel flat, too?", {"k": "own", "marks": [["path", "M168.5 135.8L168.5 65.1L128.1 89.3L128.1 160Z", "y"], ["path", "M63.5 144.9L128.1 160L128.1 89.3L63.5 74.2Z", "y"], ["path", "M103.9 50L168.5 65.1L128.1 89.3L63.5 74.2Z", "y"], ["path", "M403 141.8L403 99.9L377.8 117.6L377.8 159.6Z", "y"], ["path", "M293 142.7L377.8 159.6L377.8 117.6L293 100.8Z", "y"], ["path", "M318.2 83L403 99.9L377.8 117.6L293 100.8Z", "y"]]}],
+    ["Roll the ball in your hands. Can you feel a flat face?", {"k": "own", "marks": [["path", "M168.5 135.8L168.5 65.1L128.1 89.3L128.1 160Z", "y"], ["path", "M63.5 144.9L128.1 160L128.1 89.3L63.5 74.2Z", "y"], ["path", "M103.9 50L168.5 65.1L128.1 89.3L63.5 74.2Z", "y"], ["path", "M403 141.8L403 99.9L377.8 117.6L377.8 159.6Z", "y"], ["path", "M293 142.7L377.8 159.6L377.8 117.6L293 100.8Z", "y"], ["path", "M318.2 83L403 99.9L377.8 117.6L293 100.8Z", "y"], ["path", "M525 105A55 55 0 1 0 635 105A55 55 0 1 0 525 105Z", "b"]]}]], "see": [
+    ["2 shapes are alike. 1 is the odd one out.", {"k": "own"}],
+    ["Look at A. Does it have flat faces?", [{"k": "own", "marks": [["path", "M168.5 135.8L168.5 65.1L128.1 89.3L128.1 160Z", "y"], ["path", "M63.5 144.9L128.1 160L128.1 89.3L63.5 74.2Z", "y"], ["path", "M103.9 50L168.5 65.1L128.1 89.3L63.5 74.2Z", "y"]]}, {"k": "tab", "head": ["Shape", "Flat faces?"], "rows": [["A", "?"], ["B", ""], ["C", ""]]}]],
+    ["A has flat faces. Look at B. Does it have flat faces?", [{"k": "own", "marks": [["path", "M403 141.8L403 99.9L377.8 117.6L377.8 159.6Z", "y"], ["path", "M293 142.7L377.8 159.6L377.8 117.6L293 100.8Z", "y"], ["path", "M318.2 83L403 99.9L377.8 117.6L293 100.8Z", "y"]]}, {"k": "tab", "head": ["Shape", "Flat faces?"], "rows": [["A", "yes"], ["B", "?"], ["C", ""]]}]],
+    ["B has flat faces, too. Now look at C.", [{"k": "own", "marks": [["path", "M525 105A55 55 0 1 0 635 105A55 55 0 1 0 525 105Z", "b"]]}, {"k": "tab", "head": ["Shape", "Flat faces?"], "rows": [["A", "yes"], ["B", "yes"], ["C", "?"]]}]],
+    ["So circle the one that is different.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["A", "B", "C"], {"per": 3}]]}]]]}
  }
 }

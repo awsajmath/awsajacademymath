@@ -617,5 +617,31 @@
     ["So circle Yes or No. Write why. Name a better unit.", [{"k": "own", "marks": [], "crop": [-60, 20, 270, 110], "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: the best unit for the capacity of a glass.",
+  "steps": [
+   "Capacity is how much a glass holds.",
+   "cm is for length. g is for mass. They do not fit.",
+   "A glass holds less than 1 L.",
+   "So circle mL. A glass holds about 250 mL."
+  ],
+  "why": "We choose the unit that fits. A glass is much smaller than 1 L.",
+  "say": [
+   "Capacity is how much it holds.",
+   "A glass is less than 1 L.",
+   "So we use mL."
+  ],
+  "answer": "Circle mL. A glass holds about 250 mL.",
+  "pic": {"fp": "1jvqc6q", "make": [
+    ["Take a glass of water and an empty 1 L jug.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0, "t": "1 L jug"}]}]],
+    ["Pour the water into the jug. Is the jug full?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}]}],
+    ["No. Keep pouring. 4 glasses fill the jug: 1 L.", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.5, "t": "2"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.75, "t": "3"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "4 glasses"}]}],
+    ["Look at 1 glass again. Is it more than 1 L or less than 1 L?", {"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass"}, {"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 1, "t": "1 L"}]}]], "see": [
+    ["Capacity is how much a glass holds. Which units measure that?", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]],
+    ["cm is for length. g is for how heavy. They do not fit.", [{"k": "gk", "p": [["sh", [[12, 0], [88, 0], [76, 100], [24, 100]], {"c": "b", "lab": "1 glass of water", "z": 110}]]}, {"k": "cards", "items": [["cm", "length"], ["L", "capacity"], ["mL", "capacity"], ["g", "mass"]], "dim": [0, 3]}]],
+    ["This jug holds 1 L. Does 1 glass fill it?", [{"k": "jug", "jugs": [{"max": 1, "step": 0.25, "lab": 1, "unit": "L", "lev": 0.25, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
+    ["1 L is 1,000 mL. A glass holds about 250 of these small parts.", [{"k": "jug", "jugs": [{"max": 1000, "step": 250, "lab": 250, "lev": 250, "t": "1 glass of water"}]}, {"k": "cards", "items": ["L", "mL"]}]],
+    ["So circle the best unit for a glass.", [{"k": "eq", "rows": ["A glass holds about 250 ?"]}, {"k": "cards", "items": ["cm", "L", "mL", "g"]}]]]}
  }
 }

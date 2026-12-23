@@ -595,7 +595,17 @@
    "396 ÷ 6 = 66."
   ],
   "answer": "396 ÷ 6 = 66",
-  "keep": [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["198"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, {"k": "gk", "p": [["eq", "396 ÷ 6 = {b:66}", 34]]}]]
+  "keep": [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["?"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "?", "mid": ["198"]}, {"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, [{"k": "mach", "in": "396", "ops": ["÷ 2", "÷ 3"], "out": "66", "mid": ["198"]}, {"k": "gk", "p": [["eq", "396 ÷ 6 = {b:66}", 34]]}]],
+  "pic": {"fp": "1f5hyp7", "make": [
+    ["Build 396. Exchange 1 hundred and 1 ten. Now share by 2.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 18, "O": 16}], "add": {"T": 10, "O": 10}}, {"k": "eq", "rows": ["396 ÷ 2 = ?"]}]],
+    ["Share into 2 equal rows. Each row is 198.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 8}, {"H": 1, "T": 9, "O": 8}]}, {"k": "eq", "rows": ["396 ÷ 2 = 198"]}]],
+    ["Take 1 row, 198. Exchange again: 18 tens and 18 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 18, "O": 18}], "add": {"T": 10, "O": 10}}],
+    ["Share into 3 equal groups. How many tens and ones in each?", [{"k": "pv", "cols": "H T O", "cnt": [{"T": 18, "O": 18}, {}, {}, {}]}, {"k": "eq", "rows": ["198 ÷ 3 = ?"]}]]], "see": [
+    ["Look at the arrows. 6 = 2 × 3. Divide by 2, then by 3.", {"k": "own", "marks": [["ring", 120, 6, 56, 34], ["ring", 312, 6, 56, 34]]}],
+    ["Draw a bar for 396. Cut it into 2 parts. 396 ÷ 2 = ?", [{"k": "own", "marks": [["t", 244, 72, "?", "r", 30]], "h": 130}, {"k": "bar", "rows": [{"parts": [[396, "396", "y"]]}, {"n": [2, 198, "?", "o"]}]}]],
+    ["Each part is 198. Cut each part into 3. 198 ÷ 3 = ?", [{"k": "own", "marks": [["t", 244, 72, "198", "b", 34], ["t", 436, 72, "?", "r", 30]], "h": 130}, {"k": "bar", "rows": [{"parts": [[396, "396", "y"]]}, {"n": [2, 198, "198", "o"]}, {"n": [6, 66, ["?", "", "", "", "", ""], "g"]}]}]],
+    ["There are 6 small parts. Dividing by 2, then 3 is dividing by 6.", [{"k": "own", "marks": [["t", 244, 72, "198", "b", 34], ["t", 436, 72, "?", "r", 30]], "h": 130}, {"k": "bar", "rows": [{"parts": [[396, "396", "y"]]}, {"n": [2, 198, "198", "o"]}, {"n": [6, 66, ["1", "2", "3", "4", "5", "6"], "g"]}]}]],
+    ["So write 198 and the last number. It is 396 ÷ 6.", [{"k": "own", "marks": [["t", 244, 72, "198", "b", 34], ["t", 436, 72, "?", "r", 30]], "h": 130}, {"k": "eq", "rows": ["198 ÷ 3 = ?", "396 ÷ 6 = ?"]}]]]}
  },
  "exit-1": {
   "goal": "We find: 1,200 ÷ 4, using 12 ÷ 4 = 3.",

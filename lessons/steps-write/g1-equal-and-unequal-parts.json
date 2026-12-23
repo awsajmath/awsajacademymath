@@ -31,7 +31,16 @@
   ],
   "answer": "The parts are unequal.",
   "note": "Answer key is empty; answer taken from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 24, 34, "1", "k", 28], ["t", 104, 34, "2", "k", 28], ["t", 204, 34, "3", "k", 28]]}, {"k": "own", "marks": [["arrow", 24, 34, 43, 34, "b"], ["arrow", 24, 34, 5, 34, "b"], ["arrow", 104, 34, 163, 34, "b"], ["arrow", 104, 34, 45, 34, "b"], ["arrow", 204, 34, 243, 34, "b"], ["arrow", 204, 34, 165, 34, "b"], ["t", 24, 16, "small", "k", 22], ["t", 104, 16, "big", "k", 28], ["t", 204, 16, "medium", "k", 28]]}, [{"k": "own", "marks": [["t", 24, 34, "small", "k", 22], ["t", 104, 34, "big", "k", 28], ["t", 204, 34, "medium", "k", 28]]}, {"k": "gk", "p": [["opt", ["equal", ["unequal", "now"]], {"per": 2}]]}]]
+  "keep": [{"k": "own", "marks": [["t", 24, 34, "1", "k", 28], ["t", 104, 34, "2", "k", 28], ["t", 204, 34, "3", "k", 28]]}, {"k": "own", "marks": [["arrow", 24, 34, 43, 34, "b"], ["arrow", 24, 34, 5, 34, "b"], ["arrow", 104, 34, 163, 34, "b"], ["arrow", 104, 34, 45, 34, "b"], ["arrow", 204, 34, 243, 34, "b"], ["arrow", 204, 34, 165, 34, "b"], ["t", 24, 16, "small", "k", 22], ["t", 104, 16, "big", "k", 28], ["t", 204, 16, "medium", "k", 28]]}, [{"k": "own", "marks": [["t", 24, 34, "small", "k", 22], ["t", 104, 34, "big", "k", 28], ["t", 204, 34, "medium", "k", 28]]}, {"k": "gk", "p": [["opt", ["equal", ["unequal", "now"]], {"per": 2}]]}]],
+  "pic": {"fp": "w1gd8g", "make": [
+    ["Cut a paper strip into 3 parts, like this.", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32]]}],
+    ["Put part 1 on part 2. Does it cover all of part 2?", {"k": "own", "marks": [["fill", 44, 4, 40, 60, "y"], ["path", "M44 4L84 4L84 64L44 64Z", "b"], ["t", 64, 34, "1", "k", 32], ["t", 124, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32]]}],
+    ["Put part 1 on part 3. Does it cover all of part 3?", {"k": "own", "marks": [["fill", 164, 4, 40, 60, "y"], ["path", "M164 4L204 4L204 64L164 64Z", "b"], ["t", 104, 34, "2", "k", 32], ["t", 184, 34, "1", "k", 32], ["t", 224, 34, "3", "k", 32]]}]], "see": [
+    ["There are 3 parts. Are they the same size?", {"k": "own", "crop": [0, 0, 248, 96]}],
+    ["Draw a line as long as part 1.", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"]], "crop": [0, 0, 248, 96]}],
+    ["Draw a line for part 2. Is it as long as the red line?", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"]], "crop": [0, 0, 248, 96]}],
+    ["Draw a line for part 3. Is it the same as the others?", {"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"], ["line", 166, 80, 242, 80, "g"]], "crop": [0, 0, 248, 96]}],
+    ["So circle equal (same size) or unequal (not the same size).", [{"k": "own", "marks": [["t", 24, 34, "1", "k", 32], ["t", 104, 34, "2", "k", 32], ["t", 204, 34, "3", "k", 32], ["line", 6, 80, 42, 80, "r"], ["line", 46, 80, 162, 80, "b"], ["line", 166, 80, 242, 80, "g"]], "crop": [0, 0, 248, 96]}, {"k": "gk", "p": [["opt", ["equal", "unequal"], {"per": 2}]]}]]]}
  },
  "ido-0": {
   "goal": "We find: how many groups, and how many candies in each group.",

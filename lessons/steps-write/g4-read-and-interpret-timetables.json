@@ -640,6 +640,15 @@
    "Stop at the Health center: 14:20."
   ],
   "answer": "14:20",
-  "keep": [{"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46], ["arrow", 312, 216, 432, 216, "r"]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 441, 171, 110, 44], ["ring", 8, 170, 296, 46]]}]
+  "keep": [{"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46], ["arrow", 312, 216, 432, 216, "r"]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 441, 171, 110, 44], ["ring", 8, 170, 296, 46]]}],
+  "pic": {"fp": "6fmjo4", "make": [
+    ["Put a finger on Bus station. Slide it across to 13:30.", {"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46], ["arrow", 308, 58, 436, 58, "r"]]}],
+    ["This is our bus. Cover the other 2 buses with paper strips.", {"k": "own", "marks": [["fill", 310, 2, 122, 276, "y"], ["fill", 560, 2, 122, 276, "y"], ["ring", 438, 8, 116, 46]]}],
+    ["Slide your finger down. Stop at Health center. What time is there?", {"k": "own", "marks": [["fill", 310, 2, 122, 276, "y"], ["fill", 560, 2, 122, 276, "y"], ["ring", 438, 8, 116, 46], ["ring", 8, 170, 296, 46], ["arrow", 558, 58, 558, 192, "r"]]}]], "see": [
+    ["Look at the timetable. Each column is 1 bus.", {"k": "own"}],
+    ["Find the Bus station row. Find 13:30 in this row.", {"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46]]}],
+    ["This is our bus. Stay in its column.", {"k": "own", "marks": [["ring", 437, 7, 118, 264]]}],
+    ["Where does the bus go? Find the Health center row.", {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46]]}],
+    ["So go across to our column. Write the time.", {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46], ["arrow", 310, 220, 436, 220, "r"]]}]]}
  }
 }

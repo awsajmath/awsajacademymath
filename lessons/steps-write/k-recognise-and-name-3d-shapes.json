@@ -707,6 +707,16 @@
    "B is the cylinder."
   ],
   "answer": "B is the cylinder.",
-  "keep": [{"k": "own", "marks": [["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["line", 170, 52, 226, 52, "r"], ["line", 170, 122, 226, 122, "r"]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["ring", 152, 4, 92, 132], ["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}]
+  "keep": [{"k": "own", "marks": [["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["line", 170, 52, 226, 52, "r"], ["line", 170, 122, 226, 122, "r"]], "crop": [0, 0, 396, 172]}, {"k": "own", "marks": [["ring", 152, 4, 92, 132], ["t", 66, 154, "cube", "k", 24], ["t", 198, 154, "cylinder", "k", 24], ["t", 330, 154, "cone", "k", 24]], "crop": [0, 0, 396, 172]}],
+  "pic": {"fp": "2rdbrn", "make": [
+    ["Take 3 real solids like these. Feel each one.", {"k": "own", "crop": [0, 0, 396, 172]}],
+    ["Pick up A. Are its faces flat or curved?", {"k": "own", "marks": [["ring", 18, 36, 94, 96], ["t", 66, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}],
+    ["Pick up B. Feel the side. Feel the top. What do you feel?", {"k": "own", "marks": [["path", "M169,51.8 a28.8,9.8 0 1,0 57.6,0 a28.8,9.8 0 1,0 -57.6,0", "r"], ["path", "M169,51.8 V117.4 A28.8,9.8 0 0 0 226.6,117.4 V51.8", "r"], ["t", 198, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}],
+    ["Pick up C. Touch the point. Does a cylinder have a point?", {"k": "own", "marks": [["oval", 316, 36, 28, 28], ["t", 330, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}]], "see": [
+    ["A cylinder is like a can: 2 flat circles and 1 curved side.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["em", "🥫", "can", 90]]}]],
+    ["Look at A. Trace a face. Is it a circle?", {"k": "own", "marks": [["path", "M28,116 L75,127 L75,75.6 L28,64.6 Z", "r"], ["t", 66, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}],
+    ["Look at B. Trace the top. Is it a circle?", {"k": "own", "marks": [["path", "M169,51.8 a28.8,9.8 0 1,0 57.6,0 a28.8,9.8 0 1,0 -57.6,0", "r"], ["t", 198, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}],
+    ["Look at C. It has a point. Is it like a can?", {"k": "own", "marks": [["oval", 316, 36, 28, 28], ["t", 330, 152, "?", "b", 34]], "crop": [0, 0, 396, 172]}],
+    ["So circle the shape that is like a can.", {"k": "own"}]]}
  }
 }

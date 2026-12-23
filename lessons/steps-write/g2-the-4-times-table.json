@@ -544,6 +544,16 @@
    "28 ÷ 4 = 7."
   ],
   "answer": "4 × 7 = 28 and 28 ÷ 4 = 7.",
-  "keep": [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "top": "7 in each row", "side": "4"}, {"k": "line", "lo": 0, "hi": 28, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]]}, [{"k": "grp", "n": 4, "each": 7, "names": ["row 1", "row 2", "row 3", "row 4"], "h": 210}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}], [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "h": 210}, {"k": "eq", "rows": ["4 × 7 = 28", "28 ÷ 4 = 7"]}]]
+  "keep": [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "top": "7 in each row", "side": "4"}, {"k": "line", "lo": 0, "hi": 28, "step": 7, "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"]]}, [{"k": "grp", "n": 4, "each": 7, "names": ["row 1", "row 2", "row 3", "row 4"], "h": 210}, {"k": "eq", "rows": ["28 ÷ 4 = 7"]}], [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3], "h": 210}, {"k": "eq", "rows": ["4 × 7 = 28", "28 ÷ 4 = 7"]}]],
+  "pic": {"fp": "ejz8vf", "make": [
+    ["Build 4 rows. Put 7 counters in each row.", {"k": "arr", "r": 4, "c": 7}],
+    ["Slide the rows apart. Count in 7s. How many counters?", [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3]}, {"k": "eq", "rows": ["4 groups of 7 = ?"]}]],
+    ["7, 14, 21, 28. There are 28 counters.", [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3]}, {"k": "eq", "rows": ["4 groups of 7 = 28"]}]],
+    ["Take all 28. Share them into 4 rows. How many in each row?", [{"k": "arr", "r": 4, "c": 7, "rcuts": [1, 2, 3]}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}]]], "see": [
+    ["Look at the array. Each row has 7 dots.", {"k": "own", "marks": [["path", "M3,3 h202 v28 h-202 Z", "n"]], "crop": [-6, -6, 262, 133]}],
+    ["Count the rows in 7s. How many dots are there?", {"k": "own", "marks": [["path", "M3,3 h202 v28 h-202 Z", "n"], ["path", "M3,32 h202 v28 h-202 Z", "n"], ["path", "M3,61 h202 v28 h-202 Z", "n"], ["path", "M3,90 h202 v28 h-202 Z", "n"], ["t", 232, 17, "7", "b", 28], ["t", 232, 46, "14", "b", 28], ["t", 232, 104, "?", "r", 28]], "crop": [-6, -6, 262, 133]}],
+    ["7, 14, 21, 28. There are 28 dots.", {"k": "own", "marks": [["path", "M3,3 h202 v28 h-202 Z", "n"], ["path", "M3,32 h202 v28 h-202 Z", "n"], ["path", "M3,61 h202 v28 h-202 Z", "n"], ["path", "M3,90 h202 v28 h-202 Z", "n"], ["t", 232, 17, "7", "b", 28], ["t", 232, 46, "14", "b", 28], ["t", 232, 75, "21", "b", 28], ["t", 232, 104, "28", "b", 28]], "crop": [-6, -6, 262, 133]}],
+    ["Share 28 into 4 equal rows. How many are in each row?", [{"k": "own", "marks": [["path", "M3,3 h202 v28 h-202 Z", "n"], ["path", "M3,32 h202 v28 h-202 Z", "n"], ["path", "M3,61 h202 v28 h-202 Z", "n"], ["path", "M3,90 h202 v28 h-202 Z", "n"]], "crop": [-6, -6, 262, 133], "h": 210}, {"k": "eq", "rows": ["28 ÷ 4 = ?"]}]],
+    ["So write rows × 7 = total. Then write total ÷ 4 = 1 row.", [{"k": "own", "marks": [["path", "M3,3 h202 v28 h-202 Z", "n"], ["path", "M3,32 h202 v28 h-202 Z", "n"], ["path", "M3,61 h202 v28 h-202 Z", "n"], ["path", "M3,90 h202 v28 h-202 Z", "n"]], "crop": [-6, -6, 262, 133], "h": 210}, {"k": "eq", "rows": ["? × ? = ?", "? ÷ ? = ?"]}]]]}
  }
 }

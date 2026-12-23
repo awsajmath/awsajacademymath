@@ -320,7 +320,16 @@
   ],
   "answer": "A is longer.",
   "note": "Exit answer key is empty; A is from the guide.",
-  "keep": [{"k": "open", "stops": ["3:00", "3:40"], "jumps": [[0, 1, "A: 40 min"]]}, {"k": "open", "stops": ["3:10", "3:40", "3:45"], "jumps": [[0, 1, "B: 30 min"], [1, 2, "5 min"]], "at": [0, 30, 42]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[40, "40 min", "b"]]}, {"lab": "B", "parts": [[35, "35 min", "r"]]}]}, {"k": "gk", "p": [["opt", [["A: 40 minutes", "now"], ["B: 35 minutes", "dim"]]]]}]
+  "keep": [{"k": "open", "stops": ["3:00", "3:40"], "jumps": [[0, 1, "A: 40 min"]]}, {"k": "open", "stops": ["3:10", "3:40", "3:45"], "jumps": [[0, 1, "B: 30 min"], [1, 2, "5 min"]], "at": [0, 30, 42]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[40, "40 min", "b"]]}, {"lab": "B", "parts": [[35, "35 min", "r"]]}]}, {"k": "gk", "p": [["opt", [["A: 40 minutes", "now"], ["B: 35 minutes", "dim"]]]]}],
+  "pic": {"fp": "1p5aby5", "make": [
+    ["A: set a clock to 3:00.", {"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "A: start 3:00"}]]]}],
+    ["Move the minute hand to 3:40. Count in 5s.", {"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "A: start 3:00"}], ["clk", 3, 40, {"lab": "A: end 3:40", "a": [0, 40]}]]]}],
+    ["B: set a clock to 3:10. Move it to 3:45. Count in 5s.", {"k": "gk", "p": [["row", ["clk", 3, 10, {"lab": "B: start 3:10"}], ["clk", 3, 45, {"lab": "B: end 3:45", "a": [10, 45]}]]]}],
+    ["Look at the gold paths. Which minute hand moved more?", {"k": "gk", "p": [["row", ["clk", 3, 40, {"lab": "A: ? minutes", "a": [0, 40]}], ["clk", 3, 45, {"lab": "B: ? minutes", "a": [10, 45]}]]]}]], "see": [
+    ["Draw A from 3:00 to 3:40. How many minutes?", {"k": "line", "lo": 180, "hi": 230, "step": 5, "lab": 10, "fmt": "t", "jumps": [[180, 220, "A: ?"]]}],
+    ["A is 40 minutes. Draw B from 3:10 to 3:45.", {"k": "line", "lo": 180, "hi": 230, "step": 5, "lab": 10, "fmt": "t", "jumps": [[180, 220, "A: 40"], [190, 225, "B: ?", "b"]]}],
+    ["Jump B to 3:40. Then jump to 3:45. 30 + 5 = ?", [{"k": "line", "lo": 180, "hi": 230, "step": 5, "lab": 10, "fmt": "t", "jumps": [[180, 220, "A: 40"], [190, 220, "B: 30", "b"], [220, 225, "5", "b"]]}, {"k": "eq", "rows": ["30 + 5 = ?"]}]],
+    ["So compare 40 minutes and 35 minutes. Circle the longer time.", [{"k": "bar", "rows": [{"lab": "A", "parts": [[40, "40 minutes", "b"]]}, {"lab": "B", "parts": [[35, "35 minutes", "g"]]}]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]]}
  },
  "youdo-2": {
   "goal": "We decide: the duration from 7:00 to 8:00.",

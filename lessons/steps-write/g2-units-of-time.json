@@ -324,7 +324,16 @@
   ],
   "answer": "It takes 10 seconds to do 5 star jumps.",
   "note": "Exit answer key is empty; seconds is from the guide.",
-  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1]
+  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1],
+  "pic": {"fp": "z96d4c", "make": [
+    ["Set a stopwatch to 0. One full turn is 1 minute.", {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 0, "t": "start"}],
+    ["Do 5 star jumps. Then stop. Where is the hand?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10, "t": "stop"}]],
+    ["The hand moved to 10. It did not make a full turn. Which unit?", [{"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]], "see": [
+    ["Read it: 5 star jumps take 10 of a unit. Which unit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]],
+    ["Try hours. 10 hours is a whole day at school and more. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "8:00 a.m.", "r": 70}], ["t", "10 hours", "k", 26], ["clk", 6, 0, {"lab": "6:00 p.m.", "r": 70}], {"gap": 24}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [2]}]],
+    ["Try minutes. The long hand moves from 12 to 2. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["clk", 9, 10, {"a": [0, 10], "lab": "10 minutes", "r": 70}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [1]}]],
+    ["Try seconds. Count to 10 as you jump. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 2, "jump 1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"]], "u": ""}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [0]}]],
+    ["So circle the unit that fits 5 quick jumps.", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]]}
  },
  "youdo-1": {
   "goal": "We decide: <, > or = for 1 day and 20 hours.",
