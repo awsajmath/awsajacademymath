@@ -189,6 +189,7 @@ html.aplus.ly44 #apPen .ap-rb.on{background:var(--ly-gold);color:var(--ly-ink);b
 html.aplus.ly44 #apPen .ap-rb .mini{top:6px;right:12px;border:1.5px solid #fff}
 html.aplus.ly44 #apPen .ap-rviews{display:none!important}
 html.aplus.ly44 #apPen .ap-rfs{margin-top:auto}
+html.aplus.ly44 #apPen .ap-rfs::after{letter-spacing:-.035em} /* "Full screen" fits the 60px rail at 12px */
 html.aplus.ly44 #apPen .ap-fly{color:var(--c-ink)}
 html.aplus.ly44 #apPen .ap-fly{left:112px}
 html.aplus.ly44.ap-penR #apPen .ap-fly{left:auto;right:112px}
