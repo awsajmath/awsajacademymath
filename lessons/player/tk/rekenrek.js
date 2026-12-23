@@ -85,7 +85,7 @@
       const own = /on top|below|\brows?\b/i.test(say) && B.rows.length === 2 || /\brows? of\b/i.test(say), nw = Object.keys(B.mk || {}).filter(k => B.mk[k][1] && !((A && A.mk[k]) || [])[1]);
       if (/\bslide\b/i.test(say) && R0.join() !== B.rows.join() && Math.abs(n1 - n0) <= 100) {
         const up = n1 > n0, cl = own || n1 === n0, ask = C.doSay(say).replace(/Now there are \d+\.?/, '').trim() + ' Tap or drag a bead.';
-        return { w: n1 === n0 ? 5 : n1 < n0 ? 4 : A ? 3 : 2, task: { move: true, ask, start: S => pick(S, { t: 'slide', up, n0 }),
+        return { w: n1 === n0 ? 5 : n1 < n0 ? 4 : A ? 3 : 2, task: { move: true, ask, start: S => pick(S, { t: 'slide', up, n0, goal: B.rows.slice(), dir: cl ? B.rows.map((x, j) => Math.sign(x - (R0[j] || 0))) : null }),
           check: S => { const t = sumR(S.rows); if (cl ? S.rows.join() === B.rows.join() : t === n1) return true; if (t === n0 && S.rows.join() === R0.join()) return 'Tap a bead to slide it.';
             if (cl) { const r = S.rows.findIndex((x, j) => x !== B.rows[j]); return S.rows.length === 2 ? `${r ? 'Bottom' : 'Top'} row: ${S.rows[r]} on the left.` : `Look at row ${r + 1}. It has ${S.rows[r]}.`; }
             return !A || /\bto make\b|\bleave\b/i.test(say) ? `Now ${t} ${t === 1 ? 'is' : 'are'} on the left.` : t > n0 === up ? `You slid ${Math.abs(t - n0)}.` : 'Go the other way.'; } } }; }
@@ -154,7 +154,8 @@
         s.rows.forEach((c, i) => { const y = 15 + i * G.rh + G.rh / 2;
           if (tm.t === 'slide') for (let j = 0; j < 10; j++) g += `<rect data-bead="${i}:${j}" x="${bx(G, j, c) - G.D / 2}" y="${y - G.rh / 2}" width="${G.D}" height="${G.rh}" fill="transparent" style="cursor:pointer"/>`;
           if (tm.t === 'row' && tm.ids.includes(i) && !RL[i]) g += C.hit('r' + i, X0 - 8, y - G.rh / 2 + 2, 10 * G.D + 26, G.rh - 4, { r: 16, l: 'Count this row' }); });
-        if (tm.t === 'slide') { const n = total(s); if (tm.up || n > tm.n0) { const i = s.rows.findIndex(c => c < 10); if (i >= 0) g += ring(bx(G, s.rows[i], s.rows[i]), 15 + i * G.rh + G.rh / 2); } else { let i = s.rows.length - 1; while (i > 0 && !s.rows[i]) i--; if (s.rows[i]) g += ring(bx(G, s.rows[i] - 1, s.rows[i]), 15 + i * G.rh + G.rh / 2); } }
+        if (tm.t === 'slide' && tm.dir) tm.dir.forEach((d, i) => { const c = s.rows[i], y = 15 + i * G.rh + G.rh / 2; if (d > 0 && c < 10) g += ring(bx(G, c, c), y); if (d < 0 && c > 0) g += ring(bx(G, c - 1, c), y); });
+        else if (tm.t === 'slide') { const n = total(s); if (tm.up || n > tm.n0) { const i = s.rows.findIndex(c => c < 10); if (i >= 0) g += ring(bx(G, s.rows[i], s.rows[i]), 15 + i * G.rh + G.rh / 2); } else { let i = s.rows.length - 1; while (i > 0 && !s.rows[i]) i--; if (s.rows[i]) g += ring(bx(G, s.rows[i] - 1, s.rows[i]), 15 + i * G.rh + G.rh / 2); } }
         if (tm.t === 'num') tm.ids.forEach(k => { if ((MK[k] || [])[1]) return; const [i, j] = k.split(':').map(Number), x = bx(G, j, s.rows[i]), y = 15 + i * G.rh + G.rh / 2; g += C.hit('b' + k, x - G.D / 2, y - G.D / 2, G.D, G.D, { r: G.D / 2, l: 'Count this bead' }); });
         if (tm.t === 'slide') C.taps(ctx, Object.assign(() => false, { free: 1 })); else C.taps(ctx, a => { const k = a.slice(1); if (a[0] === 'r') { s.rl[k] = [tm.L[tm.ids.filter(z => s.rl[z]).length], 'g']; return; } s.mk[k] = [tm.c, tm.L[tm.ids.filter(z => (s.mk[z] || [])[1]).length]]; });
       }
