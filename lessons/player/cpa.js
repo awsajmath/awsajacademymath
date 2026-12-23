@@ -136,14 +136,25 @@
   const TAG = { make: ['MAKE IT', 'hands-on'], see: ['SEE IT', 'picture'], write: ['WRITE IT', 'numbers'], know: ['KNOW IT', 'say it'] };
   const tagH = k => `<span class="cpa-tag cpa-t-${k}"><b>${TAG[k][0]}</b><i>${TAG[k][1]}</i></span>`;
   function pre(el) {
-    const c = forProblem(el); if (!c || c.mode === 'pill') return null;
+    const c = forProblem(el); if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
+      if (!(window.AwsajGaps && AwsajGaps.first && AwsajGaps.first(el))) return null; const ty = window.AwsajCPATypes.forProblem(el, {});
+      return ty ? { lines: [], fold: [], hold: ty.see.map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always })), mode: 'pill', type: ty.type } : null; }
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
+    if (ty) keepList(el, make, see);
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
     return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
+  }
+  // keep (steps-write, 23 Dec): a typed problem whose Write it picture is not what the written step says names the picture of each written step:
+  // a See it picture (its place, from 0), a Make it picture ("m0") or its own picture spec; -1 leaves the type's own. A type that draws its written steps itself wins
+  function keepList(el, make, see) {
+    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!K || see.some(x => x.always === 'all')) return;
+    const last = see.filter(x => x.pic).pop(); if (!last) return;
+    const P = K.map(k => { try { const x = k === -1 ? null : typeof k === 'number' ? see[k] : typeof k === 'string' ? make[+k.slice(1)] : { pic: G.steps([['', k]])[0].pic }; return x && (x.pic || x.fall) ? (x.pic || x.fall)() : ''; } catch (e) { console.warn('cpa keep', e); return ''; } });
+    last.always = 'all'; last.write = (said, now, o) => o.all.length === P.length ? P[o.k] : '';
   }
   function foldBtn(st, show) {
     const box = st.box; box.querySelectorAll('.cpa-fold').forEach(x => x.remove());
@@ -259,7 +270,7 @@
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
   function keepPic(st) {
     const k = st.ask && st.k && st.k === st.data.plan.M - 1 ? st.k - 1 : st.k;   // the last step asks over the picture of the step before
-    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
+    const host = st.box.querySelector('.ps-parts'), own = st.pre.lines.concat(st.pre.fold, st.pre.hold || []).filter(x => x.pic && x.stage === 'see').pop(); if (!host || !own) return;
     const all = own.always === 'all';   // 'all': the type draws every written step itself, so the slide's own picture (a table to fill in) steps aside as in See it
     if (!all && cardPicShown(st.box)) return;
     // own.always: the type's picture follows the written steps (counters with their counts), so it takes the place of the card's still one
@@ -276,7 +287,7 @@
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) return;
+    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) keepPic(st); return; }
     keepPic(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
