@@ -12014,6 +12014,179 @@
   }
   // n pieces of 1/d in rows of d (one row per whole), cols: the fill index of each piece; away: the last pieces taken off
   const asfRows = (d, cols, away) => { const rows = []; cols.forEach((c, i) => { if (i % d === 0) rows.push([]); rows[rows.length - 1].push({ d, col: c, away: away && i >= cols.length - away }); }); return rows; };
+  /* The moving pictures of add-sub-fractions (See it and Write it): one drawing, asw*, that every step fills in. A step that shades,
+     splits or counts goes round its parts in order (data-tour) and the part gets its color as it is named (data-at). The bars are
+     exact: every bar is the same length, all its parts are equal, and a split keeps the shaded length. Under the bars the numbers:
+     each fraction over its own denominator, ? for what is not found yet, the answer in blue on the last step only. */
+  const ASW_F = ['#F6B26B', '#93C47D', '#C9A7E0', '#F4B6CF'], ASW_Q = '#C98A00';
+  const aswFlat = s => String(s || '').replace(/\u00a0/g, ' ').replace(/\u2044/g, '/').replace(/ - /g, ' − ');
+  // the number sentence of a step as tokens: {k: 'f' (a fraction, w: its whole number) | 'n' | 'o' (+ − =) | 'w' (3 fifths)}
+  function aswEqs(s) {
+    const T = '(?:\\d+ \\d+\\/\\d+|\\d+\\/\\d+|\\d+)(?![\\d\\/])', L = aswFlat(s).match(new RegExp(`(?<![\\d\\/])${T}(?: [+−=] ${T})+`, 'g')) || [], W = /\d+ [a-z]+(?: [+−=] \d+(?: [a-z]+)?)+/g;
+    let c = L.filter(x => /\//.test(x)); if (!c.length) c = aswFlat(s).match(W) || [];
+    return c.map(aswTok);
+  }
+  const aswTok = x => x.split(/ (?=[+−=] )|(?<= [+−=]) /).map(p => { p = p.trim(); let m;
+    return /^[+−=]$/.test(p) ? { k: 'o', s: p } : (m = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(p)) ? { k: 'f', w: m[1] || '', n: m[2], d: m[3] } : (m = /^(\d+) ([a-z]+)$/.exec(p)) ? { k: 'w', n: m[1], s: m[2] } : { k: 'n', n: p }; });
+  // draws tokens in the middle of a line. A token can carry col (its numerator), dcol, q ('?' all of it, 'n' the numerator only, 'f' ?/?), div (÷ k
+  // over and under the = before it), tn / td (data-tour of its numerator / denominator), at (comes in with that box)
+  function aswLine(T, y, o) {
+    o = o || {}; const cx = o.cx || 320, max = o.max || 610; let z = o.size || 32;
+    const wd = (t, z) => { const D = s => String(s).length * z * .62; return t.k === 'o' ? z * (t.div ? 2.5 : 1.25) : t.k === 'w' ? (t.q ? 1 : String(t.n).length) * z * .62 + t.s.length * z * .52 + z * .45 : t.k === 'n' || t.q === '?' ? D(t.q ? '?' : t.n) + 6 : (t.w && !t.q ? D(t.w) + 7 : 0) + Math.max(D(t.q ? '?' : t.n), D(t.q === 'f' ? '?' : t.d)) + 12; };
+    T.forEach((t, i) => { if (t.k === 'o' && T[i + 1] && T[i + 1].div) t.div = T[i + 1].div; });
+    const tot = z => T.reduce((a, t) => a + wd(t, z), 0); if (tot(z) > max) z = z * max / tot(z);
+    let x = cx - tot(z) / 2, s = '';
+    T.forEach(t => { const w = wd(t, z), m = x + w / 2; let g = '';
+      if (t.k === 'o') { g = txt(m, y + 1, t.s, { size: z }); if (t.div) { const a = z * .95; g += `<path d="M${m - a} ${y - z * 1.15}Q${m} ${y - z * 1.7} ${m + a} ${y - z * 1.15}M${m - a} ${y + z * 1.2}Q${m} ${y + z * 1.75} ${m + a} ${y + z * 1.2}" fill="none" stroke="${ASW_Q}" stroke-width="3" stroke-linecap="round"/>` + txt(m, y - z * .92, `÷ ${t.div}`, { size: z * .58, fill: '#6E4300' }) + txt(m, y + z * .98, `÷ ${t.div}`, { size: z * .58, fill: '#6E4300' }); } }
+      else if (t.q === '?') g = txt(m, y + 1, '?', { size: z, fill: ASW_Q, w: 800 });
+      else if (t.k === 'n') g = txt(m, y + 1, t.n, { size: z, fill: t.col });
+      else if (t.k === 'w') { const nw = (t.q ? 1 : String(t.n).length) * z * .62; g = txt(x + z * .15 + nw / 2, y + 1, t.q ? '?' : t.n, { size: z, fill: t.q ? ASW_Q : t.col }) + txt(x + z * .55 + nw, y + 1, t.s, { size: z * .92, fill: t.dcol, anchor: 'start', w: 600 }); if (t.tn != null) g += fdpG(t.tn, x + z * .15 - 2, y - z * .6, nw + 4, z * 1.1); }
+      else { let X = x; if (t.w && !t.q) { const ww = String(t.w).length * z * .62; g += txt(X + ww / 2 + 3, y + 1, t.w, { size: z, fill: t.col }); X += ww + 5; } const fw = x + w - X, c = X + fw / 2;
+        g += txt(c, y - z * .62, t.q ? '?' : t.n, { size: z, fill: t.q ? ASW_Q : t.col, w: t.q ? 800 : 700 }) + `<line x1="${c - fw / 2 + 3}" x2="${c + fw / 2 - 3}" y1="${y}" y2="${y}" stroke="${t.dcol || INK}" stroke-width="3"/>`;
+        const dn = txt(c, y + z * .7, t.q === 'f' ? '?' : t.d, { size: z, fill: t.q === 'f' ? ASW_Q : t.dcol }); g += t.td != null ? fdpAt(t.td, dn) + fdpG(t.td, c - fw / 2 + 2, y + z * .12, fw - 4, z * 1.12) : dn;
+        if (t.tn != null) g += fdpG(t.tn, c - fw / 2 + 2, y - z * 1.2, fw - 4, z * 1.1); }
+      s += t.at != null ? fdpAt(t.at, g) : g; x += w; });
+    return s;
+  }
+  // the bars. row: {d, sub (small parts in each part), cells [color index | 'a' | null] (d * sub), at {cell: box}: colored with that box, tour {cell: box}, num {cell: n},
+  // fine (the small parts show), cut {part: box}: that part is split with that box, x [cells], ring, lab, lab2, at2 (the box lab2 comes with), name, col, rl / ll (right / left of the bar), sp (space above)}
+  function aswBars(rows, o) {
+    o = o || {}; const LW = o.LW || 20, RW = o.RW || 20, W = 640, BW = W - LW - RW, BH = o.BH || 54, GAP = o.GAP || 22; let y = 14, s = '';
+    rows.forEach(r => { const sub = r.sub || 1, n = r.d * sub, cw = BW / n, X = i => LW + i * cw, xs = new Set(r.x || []); y += r.sp || 0; const end = () => { y += BH + GAP; }; if (r.no) { end(); return; }
+      const at = r.at || {}, tour = r.tour || {}, cut = r.cut || {}; let g = `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="#fff"/>`;
+      for (let i = 0; i < n; i++) { const f = r.cells[i]; if (f == null) continue; const q = `<rect x="${X(i)}" y="${y}" width="${Math.min(cw + .6, LW + BW - X(i))}" height="${BH}" fill="${xs.has(i) ? '#FBE3C9' : f === 'a' ? '#BBD3F5' : ASW_F[f]}"/>`; g += at[i] != null ? fdpAt(at[i], q) : q; }
+      for (let j = 0; j < r.d; j++) { let l = ''; if (r.fine) for (let k = 1; k < sub; k++) { const xx = X(j * sub + k); l += `<line x1="${xx}" x2="${xx}" y1="${y}" y2="${y + BH}" stroke="${ASW_Q}" stroke-width="2.4" stroke-dasharray="6 4"/>`; }
+        g += cut[j] != null ? fdpAt(cut[j], l) + fdpG(cut[j], X(j * sub), y, cw * sub, BH) : l; if (j) g += `<line x1="${X(j * sub)}" x2="${X(j * sub)}" y1="${y}" y2="${y + BH}" stroke="${INK}" stroke-width="2.6"/>`; }
+      g += `<rect x="${LW}" y="${y}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+      Object.keys(Object.assign({}, at, tour)).forEach(i => { g += fdpG(at[i] != null ? at[i] : tour[i], X(+i), y, cw, BH); });
+      Object.entries(r.num || {}).forEach(([i, v]) => { const t = txt(X(+i) + cw / 2, y + BH / 2 + 1, v, { size: Math.min(26, cw * .62, 60 / String(v).length), w: 800 }), b = tour[i] != null ? tour[i] : at[i]; g += b != null ? fdpAt(b, t) : t; });
+      (r.x || []).forEach(i => { const m = Math.min(12, cw * .22); g += `<path d="M${X(i) + m} ${y + 9}L${X(i) + cw - m} ${y + BH - 9}M${X(i) + cw - m} ${y + 9}L${X(i) + m} ${y + BH - 9}" fill="none" stroke="#B4530A" stroke-width="${cw < 34 ? 3 : 4}" stroke-linecap="round"/>`; });
+      if (r.ring) g += `<rect x="${LW - 7}" y="${y - 7}" width="${BW + 14}" height="${BH + 14}" rx="10" fill="none" stroke="${r.ring === 'a' ? BLUE : ASW_Q}" stroke-width="4"/>`;
+      const c = y + BH / 2 + 1, two = r.lab2 || r.name; if (r.name) g += txt(LW - 12, c - 13, r.name, { size: Math.min(20, 130 / r.name.length), anchor: 'end', w: 600 });
+      if (r.lab) g += txt(LW - 12, two ? c + (r.name ? 13 : -13) : c, r.lab, { size: 22, anchor: 'end', fill: r.col || INK });
+      if (r.lab2) { const z = r.lab2.length > 4 ? 19 : 22, t = txt(LW - 12, c + 13, r.lab2, { size: z, anchor: 'end', fill: r.col || INK }) + txt(LW - 18 - r.lab2.length * z * .6, c + 13, '=', { size: z, anchor: 'end', fill: r.col || INK }); g += r.at2 != null ? fdpAt(r.at2, t) : t; }
+      if (r.rl) { const t = txt(LW + BW + 14, c, r.rl, { size: 20, anchor: 'start', fill: r.rc || '#6E4300' }); g += r.atr != null ? fdpAt(r.atr, t) : t; }
+      if (r.ll) { const t = txt(LW - 16, c, r.ll, { size: 26, anchor: 'end', fill: '#6E4300', w: 800 }); g += r.atl != null ? fdpAt(r.atl, t) : t; }
+      if (r.box != null) g += fdpG(r.box, LW, y, BW, BH);
+      s += g; end(); });
+    y += -GAP + 12; (o.lines || []).forEach(l => { if (l.T) s += aswLine(l.T, y + l.h / 2, l); if (l.s) s += l.s(y); y += l.h; });
+    return svg(W, y, s);
+  }
+  // fraction strips, exact pieces: rows of {d, col, away (taken off: dashed, lower), gold, b (box), at (comes in with its box)}; o.wholes: a 1 whole strip over every row
+  function aswStrips(rows, o) {
+    o = o || {}; const LW = 20, W = 640, BW = 600, PH = 46, thin = rows.some(r => r.some(p => BW / p.d < 36)), GAP = 14; let s = '', y = 10;
+    const whole = () => { s += `<rect x="${LW}" y="${y}" width="${BW}" height="${PH}" rx="4" fill="#FFF3C4" stroke="${INK}" stroke-width="2.6"/>` + txt(320, y + PH / 2 + 1, '1 whole', { size: 20 }); y += PH + (o.wholes ? 6 : GAP); };
+    if (!o.wholes) whole();
+    rows.forEach((r, ri) => { let x = LW; const low = r.some(p => p.away) ? 34 : 0; if (o.wholes) whole(); const nar = r.length && BW / r[0].d < 36;
+      if (nar && !(o.wholes && ri)) { s += txt(LW, y + 9, `each piece is 1/${r[0].d}`, { size: 17, anchor: 'start', w: 600 }); y += 22; }
+      r.forEach(p => { const w = BW / p.d, yy = y + (p.away ? low : 0);
+        let q = p.away ? `<rect x="${x + 2}" y="${yy}" width="${w - 4}" height="${PH}" rx="4" fill="#fff" stroke="${GOLD}" stroke-width="2.6" stroke-dasharray="6 4"/>` : `<rect x="${x + 1}" y="${yy}" width="${w - 2}" height="${PH}" rx="4" fill="${ASW_F[p.col]}" stroke="${p.gold ? GOLD : INK}" stroke-width="${p.gold ? 3 : 2}"/>`;
+        if (w >= 36) q += txt(x + w / 2, yy + PH / 2 + 1, `1/${p.d}`, { size: w >= 44 ? 16 : 13, w: 600, fill: p.away ? '#8A6A00' : INK });
+        s += (p.at && p.b != null ? fdpAt(p.b, q) : q) + (p.b != null ? fdpG(p.b, x, yy, w, PH) : ''); x += w; });
+      y += PH + GAP + low; });
+    void thin; return svg(W, y + 2, s);
+  }
+  // "4: 4, 8, 12" and "6: 6, 12" with the shared number ringed: "12 is in the 4 and 6 times tables."
+  const aswTables = (ds, L) => ({ h: 40 * ds.length + 6, s: y => ds.map((d, i) => { const n = L / d, st = Math.min(54, 520 / n), yy = y + 22 + i * 40; return txt(66, yy, `${d}s:`, { size: 22, anchor: 'end', w: 600 }) + Array.from({ length: n }, (_, k) => txt(96 + k * st, yy, (k + 1) * d, { size: 22, w: k === n - 1 ? 800 : 500 })).join('') + `<circle cx="${96 + (n - 1) * st}" cy="${yy - 1}" r="18" fill="none" stroke="${ASW_Q}" stroke-width="3"/>`; }).join('') });
+  /* C: {kind: 'same' | 'whole' | 'compare' | 'diff', terms [[n, d]], op, cmp, Lc}. The picture of one moment S: sh (fractions shaded), nsh (first new one), split / nsplit,
+     conv [fractions written with the new denominator] / nconv, x (crossed out), join / njoin, ring, eq (0 none, 1 "= ?", 2 "= ?/7", 3 the simplest form too, 4 the answer), T (its tokens),
+     cnt: what the step counts (all, left, extra, full, rest, bar, each, second), nums (the counts show), tabs, ans */
+  function aswPic(C, S, tight) {
+    const { kind, terms, op, Lc } = C, add = op === '+', [a, d] = terms[0], sum = terms.reduce((p, f, i) => p + (i && !add ? -1 : 1) * f[0] * Lc / f[1], 0); let i9 = 0; const nx = () => i9++, take = kind === 'whole' ? terms[1][0] : terms.slice(1).reduce((p, f) => p + f[0] * Lc / f[1], 0);
+    const rows = [], o = {}, cnt = S.cnt, ans = S.ans;
+    if (kind === 'same' || kind === 'whole') {
+      const D = Lc, top = kind === 'whole' ? a * D : add ? sum : a, nb = Math.ceil(top / D), left = add ? sum : top - take, own = []; terms.forEach((f, i) => { if (add) for (let k = 0; k < f[0]; k++) own.push(i); }); if (!add) for (let k = 0; k < top; k++) own.push(0);
+      const upto = !S.sh ? 0 : add ? terms.slice(0, S.sh).reduce((p, f) => p + f[0], 0) : top, from = S.nsh == null ? upto : add ? terms.slice(0, S.nsh).reduce((p, f) => p + f[0], 0) : 0, full = Math.floor(left / D);
+      const lbl = nb > 1 && (S.ringed || S.wl); if (nb > 1 || kind === 'whole') { o.RW = 96; o.LW = kind === 'whole' && nb > 1 ? 54 : 20; }
+      if (cnt === 'full') Array.from({ length: full }, nx);
+      for (let b = 0; b < nb; b++) { const r = { d: D, cells: [], at: {}, tour: {}, num: {}, x: [] };
+        for (let i = 0; i < D; i++) { const k = b * D + i; r.cells.push(k >= upto ? null : ans && !add && k < left || S.lit && k < left ? 'a' : own[k]); if (S.x && k >= top - take && k < top) r.x.push(i);
+          if (k >= from && k < upto) r.at[i] = S.nsh === 'whole' ? b : nx(); else if (cnt === 'all' && k < sum || cnt === 'left' && k < left || cnt === 'rest' && k >= full * D && k < left) { r.tour[i] = nx(); if (S.nums) r.num[i] = cnt === 'rest' ? k - full * D + 1 : k + 1; }
+          else if (S.rest && k >= full * D && k < left) r.num[i] = k - full * D + 1; }
+        const isF = (b + 1) * D <= left; if (S.ring && isF) { r.ring = ans ? 'a' : 'g'; if (S.ringed) r.rl = '1 whole'; }
+        if (S.wl) r.rl = `= ${D}/${D}`; if ((cnt === 'full' || S.full) && isF) { r.ll = b + 1; if (cnt === 'full') { r.atl = b; r.box = b; } } if (cnt === 'bar') r.box = nx(); rows.push(r); }
+      void lbl;
+    } else if (kind === 'compare') { o.LW = 104; const t2 = terms[1][0];
+      [a, t2].forEach((n, q) => { const r = { d, cells: [], at: {}, tour: {}, num: {}, lab: `${n}/${d}`, name: (C.names || [])[q], col: ASF_P.e[q] };
+        for (let i = 0; i < d; i++) { r.cells.push(!S.sh || i >= n ? null : (ans || S.lit) && !q && i >= t2 ? 'a' : q); if (S.nsh != null && i < n) r.at[i] = nx(); else if (cnt === 'extra' && !q && i >= t2 && i < n) { r.tour[i] = nx(); if (S.nums) r.num[i] = i - t2 + 1; } else if (S.extra && !q && i >= t2 && i < n) r.num[i] = i - t2 + 1; }
+        if (!S.sh) r.lab = ''; rows.push(r); });
+    } else { o.LW = 100; const nbs = terms.map(f => Math.max(1, Math.ceil(f[0] / f[1]))), nr = nbs.reduce((p, x) => p + x, 0) + (add ? Math.ceil(sum / Lc) : 0); if (nr > 3) { o.BH = nr > 4 ? 42 : 48; o.GAP = 16; }
+      const top0 = a * Lc / d;
+      terms.forEach((f, i) => { const sub = Lc / f[1], per = Lc, n = f[0] * sub, box = S.nconv && S.nconv.includes(i) ? nx() : null;
+        for (let b = 0; b < nbs[i]; b++) { const r = { d: f[1], sub, fine: S.split && sub > 1, cells: [], at: {}, tour: {}, num: {}, cut: {}, x: [], col: ASF_P.e[i], lab: b ? '' : `${f[0]}/${f[1]}` };
+          for (let k = 0; k < per; k++) { const g = b * per + k; r.cells.push(!S.sh || g >= n ? null : (ans || S.lit) && !i && !add && (C.cmp ? g >= take : g < top0 - take) ? 'a' : i);
+            if (S.nsh != null && g < n) { if (k % sub === 0) r.last = nx(); r.at[k] = r.last; } else if (box != null && g < n) r.tour[k] = box;
+            else if (g < n && (cnt === 'each' || cnt === 'second' && i)) r.tour[k] = Lc > 12 ? (k % sub === 0 ? (r.last = nx()) : r.last) : nx();
+            else if (cnt === 'extra' && !i && g >= take && g < n) { r.tour[k] = nx(); if (S.nums) r.num[k] = g - take + 1; } else if (S.extra && !i && g >= take && g < n) r.num[k] = g - take + 1; else if (cnt === 'left' && !i && g < top0 - take) r.tour[k] = nx();
+            if (S.x && !i && g >= top0 - take && g < top0) r.x.push(k); }
+          if (S.nsplit && sub > 1) for (let j = 0; j < f[1]; j++) r.cut[j] = nx();
+          if (!b && S.conv && S.conv.includes(i) && sub > 1) { r.lab2 = `${n}/${Lc}`; if (box != null) r.at2 = box; }
+          rows.push(r); } });
+      if (add && (S.join || !tight)) { const own = []; terms.forEach((f, i) => { for (let k = 0; k < f[0] * Lc / f[1]; k++) own.push(i); }); const bx = S.njoin ? terms.map(nx) : null;
+        for (let b = 0; b * Lc < sum; b++) { const r = { d: Lc, no: !S.join, cells: [], at: {}, lab: b ? '' : 'total', sp: b ? 0 : 12 }; for (let k = 0; k < Lc; k++) { const g = b * Lc + k; r.cells.push(g < sum ? own[g] : null); if (bx && g < sum) r.at[k] = bx[own[g]]; } if (S.ring && (b + 1) * Lc <= sum) r.ring = ans ? 'a' : 'g'; rows.push(r); } } }
+    // the numbers under the bars
+    const L = []; if (S.tabs) L.push(aswTables([...new Set(terms.map(f => f[1]))].sort((p, q) => p - q), Lc));
+    else if (S.T && S.eq) { let T = S.T.map(t => Object.assign({}, t)), li = -1; T.forEach((t, i) => { if (t.k === 'o' && t.s !== '=') li = i; }); let oi = 0;
+      T.forEach((t, i) => { if (t.k === 'o') { if (t.s === '=') oi = 0; return; } if (i <= li + 1) { t.col = add || kind === 'diff' || kind === 'compare' ? ASF_P.e[oi] : oi ? INK : ASF_P.e[0]; t.op = i >= li - 1 || add && kind !== 'whole'; oi++; } else if (S.eq === 4) t.col = t.dcol = BLUE; });
+      const res = li + 3; if (S.eq < 4) { T = T.slice(0, S.eq === 3 ? res + 3 : res + 1); if (T[res]) T[res].q = S.eq === 1 || T[res].k === 'n' ? '?' : 'n'; if (S.eq === 3 && T[res + 2]) T[res + 2].q = 'f'; }
+      if (S.div && T[res + 2]) T[res + 2].div = S.div;
+      if (S.neq) { T.forEach((t, i) => { if (t.op && i <= li + 1) t.tn = nx(); }); if (T[res] && T[res].k === 'f') T[res].td = nx(); }
+      L.push({ T, h: S.eq >= 3 && S.div ? 112 : 92, size: 34 }); }
+    else if (!tight) L.push({ h: C.simp ? 112 : 92 });
+    o.lines = L; return aswBars(rows, o);
+  }
+  // Write it: every written step in turn moves the picture on
+  function aswWrite(C) {
+    const N = C.terms.length, kind = C.kind;
+    return (said, now, o) => { const all = ((o || {}).all || []).map(aswFlat), K = (o || {}).k || 0, last = !!(o || {}).last, end = all[all.length - 1] || '', S = { sh: 0, conv: [], eq: 0 };
+      const cc = C.names ? C : Object.assign({}, C, { names: kind === 'compare' ? [(/on (\w+)'s bar/.exec(all.join(' ')) || [])[1], (/than (\w+)\b/.exec(end) || [])[1]] : null, simp: /Simplify/.test(all.join(' ')) });
+      let T = aswEqs(end).pop(); const res = C.terms.reduce((p, f, i) => p + (i && C.op !== '+' ? -1 : 1) * f[0] * C.Lc / f[1], 0);
+      if (!T || !T.some(t => t.k === 'o' && t.s !== '=')) T = aswTok(`${C.terms.map(f => `${f[0] * C.Lc / f[1]}/${C.Lc}`).join(` ${C.op} `)} = ${/\d+ [a-z]+ths?\b|\d+ (?:thirds?|halves|half)\b/.test(end) && !/\//.test(end) ? `${res} ${asfPl(C.Lc).replace(/^/, '')}` : `${res}/${C.Lc}`}`);
+      S.T = T;
+      for (let j = 0; j <= K; j++) { const t = all[j], c = j === K; if (j === all.length - 1 && last) { S.ans = true; S.eq = 4; S.cnt = null; if (S.ring || /\bfull bar/.test(t)) S.ring = true; if (kind === 'diff' && C.op !== '+' && !C.cmp) S.x = true; break; }
+        if (/\bShade\b|^Change to|^Each whole is/.test(t) && (kind !== 'same' || S.sh < N)) { const b4 = S.sh; S.sh = kind !== 'same' || C.op !== '+' || /and then|\bmore\b/.test(t) ? N : 1; if (c && !/^Change|^Each whole/.test(t)) S.nsh = kind === 'whole' ? 'whole' : b4; }
+        if (/\b[Ww]holes? (?:is|are) \d+\/\d+/.test(t)) S.wl = true;
+        if (kind === 'diff' && (/[Ss]plit each/.test(t) || /^Change to/.test(t))) { S.split = true; if (c && !/^Change/.test(t)) S.nsplit = true; }
+        if (kind === 'diff') { const v = C.terms.map((f, i) => t.includes(`${f[0]}/${f[1]} = `) ? i : -1).filter(i => i >= 0); S.conv = S.conv.concat(v); if (c && v.length) S.nconv = v; }
+        S.tabs = c && /times tables/.test(t);
+        if (/Cross out/.test(t) || /Subtract the numerators/.test(t)) { S.x = true; S.eq = Math.max(S.eq, kind === 'same' && !/Subtract/.test(t) ? 0 : 1); }
+        if (/(?:Add|Subtract) the numerators/.test(t)) { S.eq = 2; S.neq = c; if (kind === 'diff' && C.op === '+') { S.join = true; S.njoin = c; } }
+        if (/\bRing\b/.test(t)) S.ring = S.ringed = true;
+        if (/Is it full/.test(t) && c) S.cnt = 'bar';
+        if (/Count the full bars/.test(t)) { S.ring = S.full = true; if (c) S.cnt = 'full'; }
+        if (/Count the other parts/.test(t)) { S.rest = true; if (c) { S.cnt = 'rest'; S.nums = true; } }
+        if (/Count the extra/.test(t)) { S.eq = Math.max(S.eq, 1); S.extra = true; if (c) { S.cnt = 'extra'; S.nums = true; } }
+        if (/^Simplify/.test(t)) { S.eq = 3; S.div = (/by (\d+)/.exec(t) || [])[1]; }
+      }
+      if (S.nsh != null && kind === 'diff') S.nconv = null;
+      if (S.rest && kind === 'whole' && S.ans) S.rest = true;
+      return aswPic(cc, S); };
+  }
+  // splitting a fraction into parts: the bar, then a color for each part of the sum; {a, d, W}: W whole bars before the last one
+  function aswSplit(C) {
+    const { a, d, W } = C, tot = `${W ? W + ' ' : ''}${a}/${d}`;
+    const draw = (S) => { let i9 = 0; const nx = () => i9++, rows = [], lines = [];
+      if (W) { const DC = [2, 0, 1, 3]; for (let b = 0; b <= W; b++) { const n = b < W ? d : a, r = { d, cells: [], at: {} }, bx = S.nsh ? nx() : null; for (let i = 0; i < d; i++) { r.cells.push(S.sh && i < n ? (b < W ? DC[b % 4] : DC[(W) % 4]) : null); if (bx != null && i < n) r.at[i] = bx; }
+          if (b < W && S.wl) { r.rl = `= ${d}/${d}`; if (S.nwl) { r.box = nx(); r.atr = r.box; } } rows.push(r); }
+        if (S.T && S.T[0]) { const T = S.T[0].map(t => Object.assign({}, t)); T.forEach((t, i) => { if (i > 1 && t.k !== 'o') t.col = t.dcol = BLUE; }); lines.push({ T, h: 92, size: 34 }); } else lines.push(S.wl || S.q ? { T: aswTok(`${tot} = 1`).map((t, i) => i === 2 ? { k: 'n', n: 1, q: '?' } : t), h: 92, size: 34 } : { h: 92 });
+        return aswBars(rows, { RW: 96, lines }); }
+      let y = '', H = 0; const G = S.G.length ? S.G : [null];
+      G.forEach((g, gi) => { const r = { d, cells: [], at: {}, tour: {}, num: {} }, nw = S.nG && gi === G.length - 1; let own = []; if (g) g.forEach((n, q) => { const b = nw ? nx() : null; for (let k = 0; k < n; k++) own.push([q, b]); });
+        for (let i = 0; i < d; i++) { r.cells.push(i < a ? (g ? own[i][0] % 4 : 0) : null); if (i < a && g && own[i][1] != null) r.at[i] = own[i][1]; if (i < a && S.nsh) r.at[i] = nx(); if (i < a && S.unit) { r.num[i] = `1/${d}`; if (S.nunit) r.tour[i] = nx(); } }
+        let T = null; if (S.T && S.T[gi]) { T = S.T[gi].map(t => Object.assign({}, t)); let q = 0; T.forEach((t, i) => { if (i > 1 && t.k !== 'o') { t.col = t.dcol = BLUE; q++; } }); } else if (g || S.unit || S.q) T = aswTok(`${tot} = 1`).map((t, i) => i === 2 ? { k: 'n', n: 1, q: '?' } : t);
+        const v = aswBars([r], { lines: [T ? { T, h: 88, size: 32 } : { h: 88 }] }), h = +/viewBox="0 0 640 ([\d.]+)"/.exec(v)[1]; y += `<g transform="translate(0,${H})">${fdpIn(v)}</g>`; H += h + 4; });
+      return svg(640, H, y); };
+    const write = (said, now, o) => { const all = ((o || {}).all || []).map(aswFlat), K = o.k, S = { G: [], sh: false };
+      for (let j = 0; j <= K; j++) { const t = all[j], c = j === K; if (c && o.last) { S.T = aswEqs(t); if (S.unit) S.nunit = false; break; }
+        if (/\bShade\b/.test(t)) { S.sh = true; if (c) S.nsh = true; }
+        if (/^Color/.test(t)) { const p = [...t.matchAll(/(\d+) parts?/g)].map(m => +m[1]); S.G.push(p.length > 1 && p.reduce((x, y) => x + y, 0) === a ? p : Array(a).fill(1)); if (c) S.nG = true; }
+        if (/^Each shaded part/.test(t)) { S.unit = true; if (c) S.nunit = true; }
+        if (/^Each full bar/.test(t)) { S.wl = true; if (c) S.nwl = true; } }
+      return draw(S); };
+    return { draw, write };
+  }
+  // the pieces a step names, in turn: key(piece, i, row) gives the pieces of one box the same key (null: not named); at: they come in with their box
+  const aswB = (rows, key, at) => { const ks = new Map(); let i = 0; return rows.map((r, ri) => r.map(p => { const k = key(p, i++, ri); if (k == null) return p; if (!ks.has(k)) ks.set(k, ks.size); return Object.assign({}, p, { b: ks.get(k), at }); })); };
   T.push({ id: 'add-sub-fractions', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
@@ -12076,33 +12249,35 @@
       const nf = /Add the (\d) fractions/i.exec(w); if (nf && +nf[1] !== terms.length || /from 1 whole/i.test(w) && !(terms[0][0] === 1 && terms[0][1] === 1)) return null;
     }
     if (!kind && !terms) return null;
-    const P = ASF_P, cw = i => P.w[i];
+    const cw = i => ASF_P.w[i];
     const cardT = [(ctx.card || {}).tp || ''].concat((ctx.card || {}).make || [], (ctx.card || {}).see || []).join(' ');
-    const ret = () => ({ type: 'add-sub-fractions', kind, make, see });
-    let make, see;
+    let make, see, wr = null, C9 = null;
+    const ret = () => cuMark({ type: 'add-sub-fractions', kind, make, see }, wr || aswWrite(C9));   // cuMark: every written step draws its own picture
+    const qck = (text, S) => cuMark({ type: 'add-sub-fractions', kind, make: [], see: [{ text, pic: aP(S) }] }, aswWrite(C9)), aP = S => () => aswPic(C9, S, true);
     if (kind === 'decompose') {
       const { W: W0, a, d } = dec, s1 = `1/${d}`;
       if (W0) {
-        // the card's colors: each whole its own color (blue, orange, green), the last fraction the next color
-        const DC = [3, 0, 1, 2], fc = DC[W0];
-        const rows = sh => { const r = []; for (let i = 0; i <= W0; i++) r.push({ d, cells: Array.from({ length: d }, (_, k) => !sh ? null : i < W0 ? DC[i] : k < a ? fc : null) }); return r; };
+        // each whole its own color, the last fraction the next color (blue stays for the answer)
+        const DC = [2, 0, 1, 3], fc = DC[W0], Z = aswSplit({ a, d, W: W0 });
         const pieces = []; for (let i = 0; i < W0; i++) pieces.push(Array.from({ length: d }, () => ({ d, col: DC[i] }))); pieces.push(Array.from({ length: a }, () => ({ d, col: fc })));
-        make = [{ text: `Make ${W0} wholes and ${asfNm(a, d)} with ${s1} fraction strip pieces. Fill each 1 whole strip with pieces.`, pic: () => asfStrips(pieces, { P, wholes: true }) },
-          { text: 'Count the pieces in each whole. Count the pieces that are left.' }];
-        see = [{ text: `Draw ${W0 + 1} bars. Split each bar into ${d} equal parts.`, pic: () => asfBars(rows(false), P) },
-          { text: `Shade ${W0} whole bars and ${asfNm(a, d)} of the last bar.`, pic: () => asfBars(rows(true), P) },
-          { text: 'Each full bar is 1 whole. Count its parts.' },
-          { text: `Write the sum: each whole, then the ${asfPl(d)}.` }];
+        make = [{ text: `Make ${W0} wholes and ${asfNm(a, d)} with ${s1} fraction strip pieces. Fill each 1 whole strip with pieces.`, pic: () => aswStrips(pieces, { wholes: true }) },
+          { text: 'Count the pieces in each whole. Count the pieces that are left.', pic: () => aswStrips(aswB(pieces, (p, i) => i), { wholes: true }) }];
+        see = [{ text: `Draw ${W0 + 1} bars. Split each bar into ${d} equal parts.`, pic: () => Z.draw({ G: [] }) },
+          { text: `Shade ${W0} whole bars and ${asfNm(a, d)} of the last bar.`, pic: () => Z.draw({ G: [], sh: true, nsh: true }) },
+          { text: 'Each full bar is 1 whole. Count its parts.', pic: () => Z.draw({ G: [], sh: true, wl: true, nwl: true }) },
+          { text: `Write the sum: each whole, then the ${asfPl(d)}.`, pic: () => Z.draw({ G: [], sh: true, wl: true }) }];
+        wr = Z.write;
         kind = 'decompose-mixed';
       } else {
-        const rows = [{ d, cells: Array.from({ length: d }, (_, i) => i < a ? 0 : null) }];
-        make = [{ text: `Make ${asfNm(a, d)} with ${s1} fraction strip pieces.`, pic: () => asfStrips(asfRows(d, Array(a).fill(0)), { P }) },
-          { text: dec.unit ? `Each piece is 1 ${asfSg(d)}. Count the pieces.` : `Split the pieces into groups. Each group is one part of the sum.${dec.two ? ' Then split them a different way.' : ''}` }];
-        see = [{ text: `Draw a bar in ${d} equal parts. Shade ${a} parts.`, pic: () => asfBars(rows, P) },
-          { text: dec.unit ? `Each shaded part is 1 ${asfSg(d)}: one part of the sum.` : `Color the shaded parts in 2 colors. Each color is one part of the sum.${dec.two ? ' Then color them a different way.' : ''}` },
-          { text: dec.two ? 'Write the 2 sums.' : 'Write the sum.' }];
+        const Z = aswSplit({ a, d, W: 0 }), ways = dec.two ? [[1, a - 1], a > 3 ? [2, a - 2] : Array(a).fill(1)] : [[1, a - 1]], gp = g => g.map((n, i) => Array.from({ length: n }, () => ({ d, col: i })));
+        make = [{ text: `Make ${asfNm(a, d)} with ${s1} fraction strip pieces.`, pic: () => aswStrips(asfRows(d, Array(a).fill(0))) },
+          { text: dec.unit ? `Each piece is 1 ${asfSg(d)}. Count the pieces.` : `Split the pieces into groups. Each group is one part of the sum.${dec.two ? ' Then split them a different way.' : ''}`, pic: () => dec.unit ? aswStrips(aswB(asfRows(d, Array(a).fill(0)), (p, i) => i)) : aswStrips(aswB(gp(ways[0]), (p, i, r) => r, true)) }];
+        see = [{ text: `Draw a bar in ${d} equal parts. Shade ${a} parts.`, pic: () => Z.draw({ G: [], sh: true, nsh: true }) },
+          { text: dec.unit ? `Each shaded part is 1 ${asfSg(d)}: one part of the sum.` : `Color the shaded parts in 2 colors. Each color is one part of the sum.${dec.two ? ' Then color them a different way.' : ''}`, pic: () => dec.unit ? Z.draw({ G: [], sh: true, unit: true, nunit: true }) : Z.draw({ G: ways, sh: true, nG: true }) },
+          { text: dec.two ? 'Write the 2 sums.' : 'Write the sum.', pic: () => Z.draw(dec.unit ? { G: [], sh: true, unit: true } : { G: ways, sh: true }) }];
+        wr = Z.write;
       }
-      if (quick) return { type: 'add-sub-fractions', kind, make: [], see: [see[0]] };
+      if (quick) return cuMark({ type: 'add-sub-fractions', kind, make: [], see: [see[0]] }, wr);
       return ret();
     }
     // the terms: fractions, or a whole number then 1 fraction to take away
@@ -12117,19 +12292,18 @@
       if (n > 4 || !ASF_N[d] || d > 12 || n * d > 40 || a >= n * d) return null;
       kind = 'whole';
       const ws = n === 1 ? '' : 's', left = n * d - a, full = Math.floor(left / d);
-      // st: 0 empty, 1 shaded, 2 crossed, 3 the parts left in blue; ring: the full bars left
-      const rows = (st, ring) => Array.from({ length: n }, (_, b) => ({ d, cells: Array.from({ length: d }, (_, i) => !st ? null : st === 3 && b * d + i < left ? 'a' : 0),
-        x: st >= 2 ? [...Array(d).keys()].filter(i => b * d + i >= left) : [], ring: ring && b < full }));
-      make = [{ text: `Make ${n} whole${ws} with 1/${d} fraction strip pieces: fill ${n === 1 ? 'a 1 whole strip' : `${n} whole strips`}.`, pic: () => asfStrips(asfRows(d, Array(n * d).fill(0)), { P, wholes: true }) },
-        { text: `Take away ${asfNm(a, d)}. ${left < d ? 'Count the pieces that are left.' : left % d ? 'Count the full wholes, then the pieces left.' : 'Count the full wholes that are left.'}`, pic: () => asfStrips(asfRows(d, Array(n * d).fill(0), a), { P, wholes: true }) }];
-      see = [{ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} for ${n} whole${ws}. Split ${n === 1 ? 'it' : 'each bar'} into ${d} equal parts.`, pic: () => asfBars(rows(0), P) },
-        { text: `Shade all the parts in ${cw(0)}.`, pic: () => asfBars(rows(1), P) },
-        { text: `Cross out ${asfNm(a, d)}, from the end.`, pic: () => asfBars(rows(2), P) }];
-      if (left < d) see.push({ text: `Count the parts that are not crossed out. Write the answer in ${asfPl(d)}.`, pic: () => asfBars(rows(3), P) });
-      else if (left % d) see.push({ text: `Count the full bars that are not crossed out.`, pic: () => asfBars(rows(2, true), P) },
-        { text: 'Count the other parts that are not crossed out. Write the mixed number.', pic: () => asfBars(rows(3, true), P) });
-      else see.push({ text: 'Count the full bars that are not crossed out. Write the answer as a whole number.', pic: () => asfBars(rows(3, true), P) });
-      if (quick) return { type: 'add-sub-fractions', kind, make: [], see: [{ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} in ${d} equal parts for ${n} whole${ws}. Cross out ${asfNm(a, d)}.`, pic: () => asfBars(rows(2), P) }] };
+      const pcs = asfRows(d, Array(n * d).fill(0)), pcsX = asfRows(d, Array(n * d).fill(0), a);
+      C9 = { kind: 'whole', terms, op, Lc: d }; const X = o => Object.assign({ sh: 1, x: true, T: aswTok(`${n} − ${a}/${d} = ${left}/${d}`) }, o);
+      make = [{ text: `Make ${n} whole${ws} with 1/${d} fraction strip pieces: fill ${n === 1 ? 'a 1 whole strip' : `${n} whole strips`}.`, pic: () => aswStrips(pcs, { wholes: true }) },
+        { text: `Take away ${asfNm(a, d)}. ${left < d ? 'Count the pieces that are left.' : left % d ? 'Count the full wholes, then the pieces left.' : 'Count the full wholes that are left.'}`, pic: () => aswStrips(aswB(pcsX, (p, i, r) => p.away ? null : r < full ? 'r' + r : i), { wholes: true }) }];
+      see = [{ text: `Draw ${n === 1 ? 'a bar' : `${n} bars`} for ${n} whole${ws}. Split ${n === 1 ? 'it' : 'each bar'} into ${d} equal parts.`, pic: aP({}) },
+        { text: `Shade all the parts in ${cw(0)}.`, pic: aP({ sh: 1, nsh: 'whole' }) },
+        { text: `Cross out ${asfNm(a, d)}, from the end.`, pic: aP(X({})) }];
+      if (left < d) see.push({ text: `Count the parts that are not crossed out. Write the answer in ${asfPl(d)}.`, pic: aP(X({ cnt: 'left', lit: true, eq: 2 })) });
+      else if (left % d) see.push({ text: `Count the full bars that are not crossed out.`, pic: aP(X({ ring: true, cnt: 'full' })) },
+        { text: 'Count the other parts that are not crossed out. Write the mixed number.', pic: aP(X({ ring: true, cnt: 'rest', lit: true, eq: 1 })) });
+      else see.push({ text: 'Count the full bars that are not crossed out. Write the answer as a whole number.', pic: aP(X({ ring: true, cnt: 'full', lit: true, eq: 1 })) });
+      if (quick) return qck(`Draw ${n === 1 ? 'a bar' : `${n} bars`} in ${d} equal parts for ${n} whole${ws}. Cross out ${asfNm(a, d)}.`, X({ eq: 1 }));
       return ret();
     }
     if (terms.some(f => !ASF_N[f[1]])) return null;
@@ -12139,52 +12313,52 @@
     const cmp = !add && terms.length === 2 && /how much (more|further|longer)|difference between/i.test(w);
     // simplify only where the card does: the simple-fractions lesson, or a card that says "simplify", and the answer simplifies
     const resN = Math.round(val * Lc), simp = (!quick && /simple-fractions/.test(L) || /\bsimplify\b/i.test(cardT)) && asfGcd(resN, Lc) > 1 && resN % Lc !== 0;
-    const simpStep = { text: 'Simplify: divide the numerator and the denominator by the same number.' };
+    const g9 = asfGcd(resN, Lc), NT = terms.length;
+    C9 = { kind: ds.length > 1 ? 'diff' : cmp && terms[0][0] <= terms[0][1] ? 'compare' : 'same', terms, op, cmp, Lc, simp, quick };
+    const X = o => Object.assign({ sh: NT, T: aswTok(`${terms.map(f => `${f[0]}/${f[1]}`).join(` ${op} `)} = ${resN}/${Lc}${simp ? ` = ${resN / g9}/${Lc / g9}` : ''}`) }, o);
+    const simpStep = { text: 'Simplify: divide the numerator and the denominator by the same number.', pic: aP(X({ eq: 3, lit: !add, x: !add && !cmp, split: ds.length > 1, join: add && ds.length > 1, ring: resN > Lc })) };
     if (ds.length === 1) {
       const d = ds[0], sumN = terms.reduce((p, f) => p + f[0], 0), top = add ? sumN : terms[0][0], nb = Math.ceil(top / d);
       if (d > 12 && d !== 20 || nb > 4 || terms.some((f, i) => i && !add && f[0] > top)) return null;
       kind = 'same';
       const cells = []; if (add) terms.forEach((f, i) => { for (let k = 0; k < f[0]; k++) cells.push(i); }); else for (let k = 0; k < top; k++) cells.push(0);
       const take = add ? 0 : terms.slice(1).reduce((p, f) => p + f[0], 0), left = top - take;   // parts crossed out, parts left
-      // upto: parts shaded; xs: cross out; ans: the parts left in blue; ring: ring the full bars (of the total, or of the parts left)
-      const bars = (upto, xs, ans, ring) => Array.from({ length: nb }, (_, b) => ({ d, cells: Array.from({ length: d }, (_, i) => { const k = b * d + i; return k >= upto ? null : ans && k < left ? 'a' : cells[k]; }),
-        x: xs ? [...Array(d).keys()].filter(i => { const k = b * d + i; return k < top && k >= top - take; }) : [], ring: ring && (b + 1) * d <= (add ? sumN : left) }));
       const res = add ? sumN : left, many = form(res, d);
-      const bar1 = nb > 1 ? [{ text: `Draw ${nb} bars, each in ${d} equal parts. Each bar is 1 whole.`, pic: () => asfBars(bars(0), P) }, { text: `Shade ${names[0]} in ${cw(0)}.`, pic: () => asfBars(bars(top), P) }]
-        : [{ text: `Draw a bar in ${d} equal parts. Shade ${names[0]} in ${cw(0)}.`, pic: () => asfBars(bars(top), P) }];
+      const bar1 = nb > 1 ? [{ text: `Draw ${nb} bars, each in ${d} equal parts. Each bar is 1 whole.`, pic: aP({}) }, { text: `Shade ${names[0]} in ${cw(0)}.`, pic: aP({ sh: 1, nsh: 0 }) }]
+        : [{ text: `Draw a bar in ${d} equal parts. Shade ${names[0]} in ${cw(0)}.`, pic: aP({ sh: 1, nsh: 0 }) }];
       const on = nb > 1 ? `${nb} bars of ${d} equal parts. Each bar is 1 whole.` : `a bar of ${d} equal parts.`;
       if (add) {
         const c2 = names.slice(1).map((nm, i) => `${nm} more in ${cw(i + 1)}`);
-        make = [{ text: `Make ${cmdList(names)} with 1/${d} fraction strip pieces, one color for each. All the pieces are the same size.`, pic: () => asfStrips(terms.flatMap((f, i) => asfRows(d, Array(f[0]).fill(i))), { P }) },
-          { text: `Join the pieces in a line under the 1 whole strip.${nb > 1 ? ' When the strip is full, go on under a new 1 whole strip.' : ''} Count the ${asfPl(d)}.`, pic: () => asfStrips(asfRows(d, cells), { P, wholes: nb > 1 }) }];
+        make = [{ text: `Make ${cmdList(names)} with 1/${d} fraction strip pieces, one color for each. All the pieces are the same size.`, pic: () => aswStrips(terms.flatMap((f, i) => asfRows(d, Array(f[0]).fill(i)))) },
+          { text: `Join the pieces in a line under the 1 whole strip.${nb > 1 ? ' When the strip is full, go on under a new 1 whole strip.' : ''} Count the ${asfPl(d)}.`, pic: () => aswStrips(aswB(asfRows(d, cells), (p, i) => i, true), { wholes: nb > 1 }) }];
         see = [...bar1,
-          { text: `Shade ${cmdList(c2)}, next to the ${cw(0)} part${terms[0][0] === 1 ? '' : 's'}.`, pic: () => asfBars(bars(sumN), P) }];
-        if (many) see.push({ text: ringTx(sumN, d), pic: () => asfBars(bars(sumN, false, false, true), P) });
-        see.push({ text: `Count all the shaded parts. Write the total in ${asfPl(d)}${many}.` });
+          { text: `Shade ${cmdList(c2)}, next to the ${cw(0)} part${terms[0][0] === 1 ? '' : 's'}.`, pic: aP(X({ nsh: 1 })) }];
+        if (many) see.push({ text: ringTx(sumN, d), pic: aP(X({ ring: true, ringed: true })) });
+        see.push({ text: `Count all the shaded parts. Write the total in ${asfPl(d)}${many}.`, pic: aP(X({ ring: !!many, ringed: !!many, cnt: 'all', eq: 2 })) });
         if (simp) see.push(simpStep);
         if (quick) { const ask = partsOnly ? ` Write how many ${asfPl(d)}.` : sumN === d ? ' Is the bar full?' : sumN > d ? (Math.floor(sumN / d) > 1 ? ' Ring each full bar.' : ' Ring the full bar.') : '';
-          return { type: 'add-sub-fractions', kind, make: [], see: [{ text: `Shade ${names[0]} and then ${cmdList(names.slice(1))} more on ${on} Count the shaded parts.${ask}${simp ? ' Simplify the answer.' : ''}`, pic: () => asfBars(bars(sumN, false, false, sumN > d), P) }] }; }
+          return qck(`Shade ${names[0]} and then ${cmdList(names.slice(1))} more on ${on} Count the shaded parts.${ask}${simp ? ' Simplify the answer.' : ''}`, X({ nsh: 0, eq: 2, ring: sumN > d })); }
       } else if (cmp && nb === 1) {
         // a compare story: 2 bars, one under the other; the extra parts of the first bar
         kind = 'same-compare';
-        const t2 = terms[1][0], two = st => [0, 1].map(r => ({ d, cells: Array.from({ length: d }, (_, i) => !st ? null : r === 0 ? (i < top ? (st === 2 && i >= t2 ? 'a' : 0) : null) : i < t2 ? 1 : null) }));
-        make = [{ text: `Make ${names[0]} and ${names[1]} with 1/${d} fraction strip pieces. Put them in 2 rows, one under the other. Start each row at the left.`, pic: () => asfStrips([asfRows(d, Array(top).fill(0))[0], asfRows(d, Array(t2).fill(1))[0]], { P }) },
-          { text: 'Count the extra pieces in the top row.', pic: () => asfStrips([Array.from({ length: top }, (_, i) => ({ d, col: 0, gold: i >= t2 })), asfRows(d, Array(t2).fill(1))[0]], { P }) }];
-        see = [{ text: `Draw 2 bars in ${d} equal parts, one under the other.`, pic: () => asfBars(two(0), P) },
-          { text: `Shade ${names[0]} in ${cw(0)} on the first bar. Shade ${names[1]} in ${cw(1)} on the second bar.`, pic: () => asfBars(two(1), P) },
-          { text: `Count the extra shaded parts on the first bar. Write the answer in ${asfPl(d)}.`, pic: () => asfBars(two(2), P) }];
+        const t2 = terms[1][0];
+        make = [{ text: `Make ${names[0]} and ${names[1]} with 1/${d} fraction strip pieces. Put them in 2 rows, one under the other. Start each row at the left.`, pic: () => aswStrips([asfRows(d, Array(top).fill(0))[0], asfRows(d, Array(t2).fill(1))[0]]) },
+          { text: 'Count the extra pieces in the top row.', pic: () => aswStrips(aswB([Array.from({ length: top }, (_, i) => ({ d, col: 0, gold: i >= t2 })), asfRows(d, Array(t2).fill(1))[0]], (p, i) => p.gold ? i : null)) }];
+        see = [{ text: `Draw 2 bars in ${d} equal parts, one under the other.`, pic: aP({}) },
+          { text: `Shade ${names[0]} in ${cw(0)} on the first bar. Shade ${names[1]} in ${cw(1)} on the second bar.`, pic: aP({ sh: 2, nsh: 0 }) },
+          { text: `Count the extra shaded parts on the first bar. Write the answer in ${asfPl(d)}.`, pic: aP(X({ cnt: 'extra', lit: true, eq: 2 })) }];
         if (simp) see.push(simpStep);
-        if (quick) return { type: 'add-sub-fractions', kind, make: [], see: [{ text: `Shade ${names[0]} and ${names[1]} on 2 bars of ${d} equal parts, one under the other. Count the extra shaded parts.`, pic: () => asfBars(two(2), P) }] };
+        if (quick) return qck(`Shade ${names[0]} and ${names[1]} on 2 bars of ${d} equal parts, one under the other. Count the extra shaded parts.`, X({ cnt: 'extra', eq: 2 }));
       } else {
         const outN = cmdList(names.slice(1));
-        make = [{ text: `Make ${names[0]} with 1/${d} fraction strip pieces.`, pic: () => asfStrips(asfRows(d, cells), { P, wholes: nb > 1 }) },
-          { text: `Take away ${outN}. Count the pieces that are left.`, pic: () => asfStrips(asfRows(d, cells, take), { P, wholes: nb > 1 }) }];
+        make = [{ text: `Make ${names[0]} with 1/${d} fraction strip pieces.`, pic: () => aswStrips(asfRows(d, cells), { wholes: nb > 1 }) },
+          { text: `Take away ${outN}. Count the pieces that are left.`, pic: () => aswStrips(aswB(asfRows(d, cells, take), (p, i) => p.away ? null : i), { wholes: nb > 1 }) }];
         see = [...bar1,
-          { text: `Cross out ${outN} of the shaded parts, from the end.`, pic: () => asfBars(bars(top, true), P) }];
-        if (many) see.push({ text: ringTx(left, d), pic: () => asfBars(bars(top, true, false, true), P) });
-        see.push({ text: `Count the shaded parts that are not crossed out. Write the answer in ${asfPl(d)}${many}.`, pic: () => asfBars(bars(top, true, true, !!many), P) });
+          { text: `Cross out ${outN} of the shaded parts, from the end.`, pic: aP(X({ x: true })) }];
+        if (many) see.push({ text: ringTx(left, d), pic: aP(X({ x: true, ring: true, ringed: true })) });
+        see.push({ text: `Count the shaded parts that are not crossed out. Write the answer in ${asfPl(d)}${many}.`, pic: aP(X({ x: true, ring: !!many, ringed: !!many, cnt: 'left', lit: true, eq: 2 })) });
         if (simp) see.push(simpStep);
-        if (quick) return { type: 'add-sub-fractions', kind, make: [], see: [{ text: `Shade ${names[0]} on ${on} Cross out ${outN}. Count the shaded parts that are left.${simp ? ' Simplify the answer.' : ''}`, pic: () => asfBars(bars(top, true), P) }] };
+        if (quick) return qck(`Shade ${names[0]} on ${on} Cross out ${outN}. Count the shaded parts that are left.${simp ? ' Simplify the answer.' : ''}`, X({ nsh: 0, x: true, eq: 2 }));
       }
       return ret();
     }
@@ -12193,64 +12367,58 @@
     kind = ds.includes(Lc) ? 'related' : 'unlike';
     const pL = asfPl(Lc), need = ds.filter(d => d !== Lc), tn = f => `${f[0]}/${f[1]}`;
     const nbs = terms.map(f => Math.max(1, Math.ceil(f[0] / f[1])));
-    // one bar per fraction (2 for an improper one); fine: split to the common size; xs: crossed in the first bar; ans: the answer parts in blue
     const sub0 = Lc / terms[0][1], takeL = terms.slice(1).reduce((p, f) => p + f[0] * Lc / f[1], 0), top0 = terms[0][0] * sub0;
-    const rows = (fine, xs, ans) => terms.flatMap((f, i) => { const sub = fine ? Lc / f[1] : 1, per = f[1] * sub;
-      return Array.from({ length: nbs[i] }, (_, b) => ({ d: f[1], sub, lab: b ? '' : tn(f), col: P.e[i],
-        cells: Array.from({ length: per }, (_, k) => { const g = b * per + k; if (g >= f[0] * sub) return null;
-          if (ans && i === 0 && (cmp ? g >= takeL : g < top0 - takeL)) return 'a'; return i; }),
-        x: xs && i === 0 ? [...Array(per).keys()].filter(k => k >= top0 - takeL && k < top0) : [] })); });
     const chunk = (pcs, d) => { const out = []; pcs.forEach((p, k) => { if (k % d === 0) out.push([]); out[out.length - 1].push(p); }); return out; };
     const coarse = idx => idx.flatMap(i => chunk(Array.from({ length: terms[i][0] }, () => ({ d: terms[i][1], col: i })), terms[i][1]));
-    const cover = idx => idx.flatMap(i => terms[i][1] === Lc ? coarse([i]) : chunk(Array.from({ length: terms[i][0] * Lc / terms[i][1] }, () => ({ d: Lc, col: i, gold: true })), Lc));
+    const cover = idx => idx.flatMap(i => terms[i][1] === Lc ? coarse([i]) : chunk(Array.from({ length: terms[i][0] * Lc / terms[i][1] }, (_, k) => ({ d: Lc, col: i, gold: true, g: i + '-' + Math.floor(k * terms[i][1] / Lc) })), Lc));
+    const swap = rows => aswStrips(aswB(rows, p => p.g == null ? null : p.g, true)), left9 = rows => aswStrips(aswB(rows, (p, i) => p.away ? null : i));   // each piece exchanged in turn; the pieces left, counted
     const all = terms.map((_, i) => i);
     const exch = `Exchange ${cmdList(need.map(d => `each 1/${d} piece for ${Lc / d} pieces of 1/${Lc}`))}.`;
     const split = `Split ${cmdList(need.map(d => `each ${asfSg(d)} into ${Lc / d} equal parts`))}. Now every bar has ${Lc} equal parts.`;
     const tables = `${Lc} is in the ${cmdList([...ds].sort((a, b) => a - b).map(String))} times tables.`;
     const imp = nbs.some(x => x > 1);
-    const draw = imp ? [{ text: `Draw ${cmdList(terms.map((f, i) => nbs[i] > 1 ? `${nbs[i]} bars for ${names[i]}` : `a bar for ${names[i]}`))}, all the same length.`, pic: () => asfBars(rows(false).map(r => Object.assign({}, r, { cells: r.cells.map(() => null) })), P) },
-      { text: `Shade ${cmdList(names.map((nm, i) => `${nm} in ${cw(i)}`))}.`, pic: () => asfBars(rows(false), P) }]
-      : [{ text: `Draw a bar for each fraction, all the same length. Shade ${cmdList(names.map((nm, i) => `${nm} in ${cw(i)}`))}.`, pic: () => asfBars(rows(false), P) }];
-    const splitSt = kind === 'unlike' ? [{ text: `The parts are not the same size. ${tables}` }, { text: split, pic: () => asfBars(rows(true), P) }]
-      : [{ text: `The parts are not the same size. ${split}`, pic: () => asfBars(rows(true), P) }];
+    const draw = imp ? [{ text: `Draw ${cmdList(terms.map((f, i) => nbs[i] > 1 ? `${nbs[i]} bars for ${names[i]}` : `a bar for ${names[i]}`))}, all the same length.`, pic: aP({}) },
+      { text: `Shade ${cmdList(names.map((nm, i) => `${nm} in ${cw(i)}`))}.`, pic: aP(X({ nsh: 0 })) }]
+      : [{ text: `Draw a bar for each fraction, all the same length. Shade ${cmdList(names.map((nm, i) => `${nm} in ${cw(i)}`))}.`, pic: aP(X({ nsh: 0 })) }];
+    const splitSt = kind === 'unlike' ? [{ text: `The parts are not the same size. ${tables}`, pic: aP(X({ tabs: true })) }, { text: split, pic: aP(X({ split: true, nsplit: true })) }]
+      : [{ text: `The parts are not the same size. ${split}`, pic: aP(X({ split: true, nsplit: true })) }];
     if (add) {
       const many = form(resN, Lc), nj = Math.ceil(resN / Lc);
       const jc = []; terms.forEach((f, i) => { for (let k = 0; k < f[0] * Lc / f[1]; k++) jc.push(i); });
-      const joined = ring => Array.from({ length: nj }, (_, b) => ({ d: Lc, cells: Array.from({ length: Lc }, (_, k) => b * Lc + k < resN ? jc[b * Lc + k] : null), ring: ring && (b + 1) * Lc <= resN }));
-      make = [{ text: `Make ${cmdList(names)} with fraction strip pieces. The pieces are not the same size.`, pic: () => asfStrips(coarse(all), { P }) },
-        { text: exch, pic: () => asfStrips(cover(all), { P }) },
-        { text: `Now all the pieces are ${pL}. Join them in a line under the 1 whole strip.${nj > 1 ? '' : ` Count the ${pL}.`}`, pic: () => asfStrips(nj > 1 ? asfRows(Lc, jc.slice(0, Lc)) : asfRows(Lc, jc), { P }) }];
-      if (nj > 1) make.push({ text: `When the strip is full, go on under a new 1 whole strip. Count the ${pL}.`, pic: () => asfStrips(asfRows(Lc, jc), { P, wholes: true }) });
-      see = [...draw, ...splitSt, { text: `Count the shaded ${pL} in each bar. Add them.` }];
-      if (many) see.push({ text: `Join the shaded ${pL} on bars of ${Lc} equal parts. ${ringTx(resN, Lc)}`, pic: () => asfBars(joined(true), P) });
-      see.push({ text: `Write the total in ${pL}${many}.` });
+      make = [{ text: `Make ${cmdList(names)} with fraction strip pieces. The pieces are not the same size.`, pic: () => aswStrips(coarse(all)) },
+        { text: exch, pic: () => swap(cover(all)) },
+        { text: `Now all the pieces are ${pL}. Join them in a line under the 1 whole strip.${nj > 1 ? '' : ` Count the ${pL}.`}`, pic: () => aswStrips(aswB(asfRows(Lc, jc.slice(0, Lc)), (p, i) => i, true)) }];
+      if (nj > 1) make.push({ text: `When the strip is full, go on under a new 1 whole strip. Count the ${pL}.`, pic: () => aswStrips(aswB(asfRows(Lc, jc), (p, i) => i < Lc ? null : i, true), { wholes: true }) });
+      see = [...draw, ...splitSt, { text: `Count the shaded ${pL} in each bar. Add them.`, pic: aP(X({ split: true, cnt: 'each' })) }];
+      if (many) see.push({ text: `Join the shaded ${pL} on bars of ${Lc} equal parts. ${ringTx(resN, Lc)}`, pic: aP(X({ split: true, join: true, njoin: true, ring: true })) });
+      see.push({ text: `Write the total in ${pL}${many}.`, pic: aP(X({ split: true, join: true, njoin: !many, ring: !!many, eq: 2 })) });
     } else if (cmp) {
       kind += '-compare';
-      make = [{ text: `Make ${names[0]} and ${names[1]} with fraction strip pieces, one row for each. Start each row at the left.`, pic: () => asfStrips(coarse(all), { P }) },
-        { text: exch, pic: () => asfStrips(cover(all), { P }) },
-        { text: `Now all the pieces are ${pL}. Count the extra pieces in the top row.` }];
-      see = [...draw, ...splitSt, { text: `Count the shaded ${pL} in each bar.` },
-        { text: `Count how many more the longer bar has. Write the answer in ${pL}.`, pic: () => asfBars(rows(true, false, true), P) }];
+      make = [{ text: `Make ${names[0]} and ${names[1]} with fraction strip pieces, one row for each. Start each row at the left.`, pic: () => aswStrips(coarse(all)) },
+        { text: exch, pic: () => swap(cover(all)) },
+        { text: `Now all the pieces are ${pL}. Count the extra pieces in the top row.`, pic: () => aswStrips(aswB(cover(all), (p, i) => p.col ? null : i < takeL ? null : i)) }];
+      see = [...draw, ...splitSt, { text: `Count the shaded ${pL} in each bar.`, pic: aP(X({ split: true, cnt: 'each' })) },
+        { text: `Count how many more the longer bar has. Write the answer in ${pL}.`, pic: aP(X({ split: true, cnt: 'extra', lit: true, eq: 2 })) }];
     } else {
       // take away on one bar, as the cards do: the first fraction exchanged, the parts crossed out
       if (terms.slice(1).every(f => f[1] === Lc)) {
-        const top = Array.from({ length: top0 }, () => ({ d: Lc, col: 0, gold: true }));
-        make = [{ text: `Make ${names[0]} with 1/${terms[0][1]} fraction strip pieces.`, pic: () => asfStrips(coarse([0]), { P }) },
-          { text: exch, pic: () => asfStrips(chunk(top, Lc), { P }) },
-          { text: `Take away ${cmdList(names.slice(1))}. Count the pieces that are left.`, pic: () => asfStrips(chunk(top.map((p, k) => Object.assign({}, p, { away: k >= top0 - takeL })), Lc), { P }) }];
+        const top = Array.from({ length: top0 }, (_, k) => ({ d: Lc, col: 0, gold: true, g: Math.floor(k / sub0) }));
+        make = [{ text: `Make ${names[0]} with 1/${terms[0][1]} fraction strip pieces.`, pic: () => aswStrips(coarse([0])) },
+          { text: exch, pic: () => swap(chunk(top, Lc)) },
+          { text: `Take away ${cmdList(names.slice(1))}. Count the pieces that are left.`, pic: () => left9(chunk(top.map((p, k) => Object.assign({}, p, { away: k >= top0 - takeL })), Lc)) }];
       } else {
         const topEx = Array.from({ length: top0 }, () => ({ d: Lc, col: 0, gold: sub0 > 1 }));
-        make = [{ text: `Make ${cmdList(names)} with fraction strip pieces, one row for each. The pieces are not the same size.`, pic: () => asfStrips(coarse(all), { P }) },
-          { text: exch, pic: () => asfStrips(cover(all), { P }) },
-          { text: `Count the ${pL} in the ${cmdList(terms.slice(1).map(tn))} row${terms.length > 2 ? 's' : ''}.` },
-          { text: `Take that many ${pL} away from the top row. Count the pieces that are left.`, pic: () => asfStrips(chunk(topEx.map((p, k) => Object.assign({}, p, { away: k >= top0 - takeL })), Lc), { P }) }];
+        make = [{ text: `Make ${cmdList(names)} with fraction strip pieces, one row for each. The pieces are not the same size.`, pic: () => aswStrips(coarse(all)) },
+          { text: exch, pic: () => swap(cover(all)) },
+          { text: `Count the ${pL} in the ${cmdList(terms.slice(1).map(tn))} row${terms.length > 2 ? 's' : ''}.`, pic: () => aswStrips(aswB(cover(all), (p, i) => p.col ? i : null)) },
+          { text: `Take that many ${pL} away from the top row. Count the pieces that are left.`, pic: () => left9(chunk(topEx.map((p, k) => Object.assign({}, p, { away: k >= top0 - takeL })), Lc)) }];
       }
       see = [...draw, ...splitSt,
-        { text: `Count the shaded ${pL} in the ${cmdList(terms.slice(1).map(tn))} bar${terms.length > 2 ? 's' : ''}. Cross out that many shaded ${pL} in the ${tn(terms[0])} bar.`, pic: () => asfBars(rows(true, true), P) },
-        { text: `Count the shaded ${pL} that are not crossed out. Write the answer in ${pL}.`, pic: () => asfBars(rows(true, true, true), P) }];
+        { text: `Count the shaded ${pL} in the ${cmdList(terms.slice(1).map(tn))} bar${terms.length > 2 ? 's' : ''}. Cross out that many shaded ${pL} in the ${tn(terms[0])} bar.`, pic: aP(X({ split: true, x: true, cnt: 'second' })) },
+        { text: `Count the shaded ${pL} that are not crossed out. Write the answer in ${pL}.`, pic: aP(X({ split: true, x: true, cnt: 'left', lit: true, eq: 2 })) }];
     }
     if (simp) see.push(simpStep);
-    if (quick) return { type: 'add-sub-fractions', kind, make: [], see: [{ text: `Change to ${pL}${kind.startsWith('unlike') ? `. ${tables} ${split}` : `: ${split.charAt(0).toLowerCase() + split.slice(1)}`} Then ${add ? 'add' : 'subtract'} the ${pL}.${simp ? ' Simplify the answer.' : ''}`, pic: () => asfBars(rows(true), P) }] };
+    if (quick) return qck(`Change to ${pL}${kind.startsWith('unlike') ? `. ${tables} ${split}` : `: ${split.charAt(0).toLowerCase() + split.slice(1)}`} Then ${add ? 'add' : 'subtract'} the ${pL}.${simp ? ' Simplify the answer.' : ''}`, X({ split: true, nsplit: true }));
     return ret();
   } });
 
