@@ -24942,6 +24942,88 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const top = o.arrow && o.arrow.length ? Y - 96 : ov ? Y - 136 : o.arcs && o.arcs.length ? Y - 80 : 10;
     return svgV(W, top, bot + 8 - top, s);
   }
+  // ---- the number line steps (23 Dec): one line for the whole problem; each step adds what its words say. M: P0, n, D, dec, asFrac, labs [i],
+  // box [i], arrow [i], over, seq {all, known} (numbers as i), ask (the interval), cnt (how many), marks
+  function fnlRun(M) {
+    const { P0, n, D, dec } = M, W = 640, x0 = 42, x1 = W - 42, sp = (x1 - x0) / n, X = i => x0 + i * sp, af = new Set(M.asFrac || []), cl = (v, a, b) => Math.max(a, Math.min(b, v)), box = M.box || [], arrow = M.arrow || [], over = M.over || [], labs = M.labs, isW = i => (P0 + i) % D === 0;
+    // a number of the line with its middle at x and its top at y: 1, 3/4, 1 3/4 or 0.7
+    const seen = labs.concat(box), two = sp < 42 && !dec && seen.some(i => seen.includes(i + 1) && (!isW(i) || !isW(i + 1)) && P0 + i > D), lowQ = i => two && !isW(i) && (P0 + i) % 2 === 1, zOf = i => { const P = P0 + i, gp = Math.min(3, ...seen.filter(q => q !== i && lowQ(q) === lowQ(i)).map(q => Math.abs(q - i))), sp = gp * (x1 - x0) / n; return isW(i) && !af.has(i) ? cl(sp * .6, 22, 30) : dec ? cl(sp * .5, 15, 26) : P > D && !af.has(i) ? cl((sp - 9) / 2.2, 13, 24) : cl(sp * .5, 15, 25); };
+    const F = (x, y, a, b, z, fill) => txt(x.toFixed(1), (y + z * .5).toFixed(1), a, { size: z, w: 700, fill }) + `<line x1="${(x - z * .62).toFixed(1)}" x2="${(x + z * .62).toFixed(1)}" y1="${(y + z * 1.1).toFixed(1)}" y2="${(y + z * 1.1).toFixed(1)}" stroke="${fill || INK}" stroke-width="2.4"/>` + txt(x.toFixed(1), (y + z * 1.72).toFixed(1), b, { size: z, w: 700, fill });
+    const num = (x, y, i, fill, z) => { const P = P0 + i; z = z || zOf(i); if (isW(i) && !af.has(i)) return txt(x.toFixed(1), (y + z * .62).toFixed(1), P / D, { size: z, fill }); if (dec) return txt(x.toFixed(1), (y + z * .62).toFixed(1), (P / D).toFixed(1), { size: z, fill }); const w = af.has(i) ? 0 : Math.floor(P / D), r = P - w * D; return (w ? txt((x - z * .62).toFixed(1), (y + z * 1.1).toFixed(1), w, { size: z * 1.15, fill }) : '') + F(w ? x + z * .52 : x, y, r, D, z, fill); };
+    const nw = i => { const z = zOf(i), P = P0 + i; return isW(i) && !af.has(i) ? z * .7 * String(P / D).length + 10 : dec ? z * 1.75 : (P > D && !af.has(i) ? z * 2.2 : z * 1.4); }, nh = i => isW(i) && !af.has(i) || dec ? zOf(i) * 1.3 : zOf(i) * 2.3;
+    const hopT = /(?:Count|count|Jump|jump|Move|Start)/, valAt = s => { const m = /(\d+) (\d+)\/(\d+)|(\d+)\/(\d+)|(\d+(?:\.\d)?)/.exec(s); if (!m) return null; const v = m[1] ? +m[1] + m[2] / m[3] : m[4] ? m[4] / m[5] : +m[6]; return Math.round(v * D) - P0; };
+    const before = i => { const b = labs.filter(g => g < i); return b.length ? b[b.length - 1] : 0; };
+    const span = (a, b) => { const o = [], d = a < b ? 1 : -1; for (let i = a; i !== b; i += d) o.push([i, i + d]); return o; };
+    const route = t => { if (M.seq) { const A = M.seq.all; return A.slice(1).map((v, i) => [A[i], v]); }
+      const m = /[Ss]tart at ([\d\/ .]+?)(?:[.,]\s|\.$|$)/.exec(t), st = m ? valAt(m[1]) : null;
+      if (arrow.length) { const j = /second/i.test(t) ? 1 : 0, q = arrow.length > 1 && !/first|second/i.test(t) ? arrow : [arrow[j]]; return q.flatMap(i => { const a = st != null && st >= 0 && st < i && q.length === 1 ? st : before(i); return span(a, i); }); }
+      if (!box.length) return []; const lo = Math.min(...box), hi = Math.max(...box); if (st != null && st > hi) return span(st, lo); return span(st != null && st >= 0 && st <= lo ? st : before(lo), hi); };
+    const w0 = (() => { for (let i = 0; i + D <= n; i++) if (isW(i)) return i; return null; })(), wholes = []; for (let i = 0; i + D <= n; i++) if (isW(i)) wholes.push(i);
+    const say = (z, t, last, L, st) => { const m = Object.assign({}, z, { tour: '', gv: /\d equal (?:intervals|parts)/.test(t) }), mk = st === 'make'; if (M.seq && !L.some(q => /Mark the numbers|paper number line/.test(q))) m.known = true; if (/arrow/.test(t)) m.arr = true;
+      if (last) { m.arr = m.fin = true; m.known = true; if (M.seq || box.length || arrow.length) m.arcs = m.arcs && m.arcs.length && !m.few && arrow.length < 2 ? m.arcs : M.marks || over.length ? [] : route(''); m.one = false; return m; }
+      if (mk) {
+        if (/paper number line|paper strip/.test(t)) { m.wh = true; m.known = !!M.seq; } if (/^Lay|^Cut|\. Lay|Cut (?:a )?1 whole|^Fold/.test(t)) { m.st = true; m.tour = 'strips'; } if (/^Fold/.test(t)) m.plain = true; if (/small equal strips/.test(t)) m.plain = true;
+        if (/^Put a counter on .*arrow|^Move the counter/.test(t)) { m.ctr = [arrow[/second/.test(t) ? 1 : 0]]; m.tour = 'from'; m.fr = before(m.ctr[0]); }
+        else if (/Move (?:along|back|it)/.test(t)) { m.known = true; if (/How many strips/.test(t)) { m.tour = 'pass'; m.ctr = [M.seq.known[1]]; } else { m.arcs = route(t); m.ctr = m.arcs.length ? [m.arcs[0][0]] : []; } }
+        else if (/^Count \d+ strips/.test(t)) { m.ctr = arrow; m.tour = 'from'; m.fr = 0; }
+        else if (/^Count the strips/.test(t)) m.tour = /marks between/.test(t) ? 'both' : 'ints'; else if (/^Each part is one/.test(t)) m.tour = 'ints';
+        if (/Draw a (?:mark|line) on each fold/.test(t)) { m.tour = 'marks'; m.gold = true; }
+        return m; }
+      if (!M.seq || /Mark the numbers/.test(t)) { if (!m.known) m.tour = 'known'; m.known = true; }
+      if (/make 1 whole|fill 1 whole|is 1 whole|[Ee]ach whole/.test(t)) { m.whole = true; if (z.whole) m.tour = 'wh'; }
+      if (/(?:has|with) \d+ equal|Count the intervals|Count the spaces|There are \d+ (?:equal )?intervals|that many equal|^\d+ equal intervals/.test(t)) m.tour = 'ints';
+      if (/\bjump(?: back)? is|same jump/.test(t) && M.seq) { const k = M.seq.known, A = M.seq.all; m.arcs = A.slice(1).map((v, i) => [A[i], v]).filter(a => k.includes(a[0]) && k.includes(a[1])); m.few = true; }
+      if (/how many [a-z]+ from|How many [a-z]+ from/.test(t) && M.seq) m.tour = 'pass';
+      if (/(?:Start|start) at|Count (?:on|back)|^Jump \d|Jump \d+\/|one more|more jump|to each box|for each jump|^\d+ jumps?/.test(t) && (M.seq || box.length || arrow.length) && !/^\W*Each jump/.test(t)) { m.arcs = route(t); if (arrow.length > 1 && z.arcs && z.arcs.length && !m.arcs.some(a => z.arcs.some(b => b[0] === a[0]))) m.arcs = z.arcs.concat(m.arcs); m.few = false; m.tour = ''; if (/[Bb]ack \d+\/\d+ is/.test(t)) m.arcs = m.arcs.slice(0, 1);
+        const kp = L.findIndex(q => /ounting on past/.test(q)), i0 = L.indexOf(t); if (kp > i0 && i0 >= 0 && !isW(m.arcs[0][0])) { const c = m.arcs.findIndex(a => isW(a[1])); if (c >= 0 && c < m.arcs.length - 1) m.arcs = m.arcs.slice(0, c + 1); } }
+      if (/ounting on past/.test(t) && box.length) { const s0 = L.find(q => /[Ss]tart at/.test(q)); m.arcs = route(s0 || t); }
+      if (/Past |Keep the|whole number (?:before|just)|same as \d/.test(t) && m.tour === '' && !(m.arcs && m.arcs !== z.arcs)) { m.tour = 'whole'; const b = /before the (?:first |second )?arrow: (\d+)|after (\d+)\. Keep|Keep the (\d+)/.exec(t); m.at = b ? (+(b[1] || b[2] || b[3])) * D - P0 : null; if (/same as/.test(t)) { const v = valAt(t); m.at = v; } }
+      if (/Share 10 tenths/.test(t)) { m.sh = true; m.tour = 'sh'; }
+      if (/out of/.test(t)) { m.one = true; if (!m.tour && z.one) m.tour = 'one'; }
+      if (/[Cc]ount the (?:marks|lines)/.test(t)) { m.tour = 'marks'; m.gold = true; } else if (/are the ends/.test(t)) m.tour = 'ends';
+      if (/^So write|^Write/.test(t)) m.tour = 'ask';
+      return m; };
+    const draw = (z, L, j, last, st) => {
+      const mk = st === 'make', up = arrow.length ? 188 : over.length || M.ask ? 104 : M.seq ? 112 : 96, Y = up; let s = '', late = ''; const G = gkTour();
+      const strip = mk, LY = i => ly + (lowQ(i) ? 65 : 0), ft = !over.length && M.ask, ly = Y + 26, H = (two ? 63 : 0) + Y + (strip ? (wholes.length ? 188 : 146) : ft ? (L.some(q => /whole/.test(q)) ? 204 : 160) : 146);
+      s += `<line x1="${x0 - 24}" x2="${x1 + 24}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3.6"/>`;
+      for (let i = 0; i <= n; i++) { const wh = isW(i), g = z.gold && i && i < n; s += `<line x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${Y - (wh ? 19 : 13)}" y2="${Y + (wh ? 19 : 13)}" stroke="${g ? GOLD : INK}" stroke-width="${g ? 6 : wh ? 3.8 : 2.8}"/>`; }
+      const kn = M.seq ? (z.known ? labs : labs.filter(i => !M.seq.known.includes(i) || i === 0 || i === n)) : mk && !z.known ? labs.filter(i => isW(i) || i === 0 || i === n) : labs, lB = i => [X(i) - Math.max(nw(i), 26) / 2 - 3, LY(i) - 4, Math.max(nw(i), 26) + 6, nh(i) + 8];
+      const stem = i => lowQ(i) ? `<line x1="${X(i).toFixed(1)}" x2="${X(i).toFixed(1)}" y1="${Y + 16}" y2="${LY(i) - 6}" stroke="${INK}" stroke-width="1.6" stroke-dasharray="4 4"/>` : ''; kn.forEach(i => { s += stem(i) + num(X(i), LY(i), i); });
+      if (!mk || z.known) box.forEach(i => { const ly = LY(i), w = Math.min(Math.max(nw(i) + 6, 30), Math.max(sp - 3, Math.min(nw(i) + 6, 60))), h = nh(i) + 10; s += stem(i) + `<rect x="${(X(i) - w / 2).toFixed(1)}" y="${ly - 5}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="6" fill="#fff" stroke="${z.fin ? BLUE : INK}" stroke-width="2.6"/>`; if (z.fin) late += num(X(i), ly, i, BLUE); else if (z.arcs && z.arcs.length && !z.few) late += txt(X(i).toFixed(1), (ly + h / 2 - 4).toFixed(1), '?', { size: Math.min(26, w * .7), w: 800, fill: GK_ASK }); if (z.tour === 'ask') late += G([X(i) - w / 2 - 1, ly - 6, w + 2, h + 2]); });
+      // strips under the line (Make it); the 1 whole bar under it (See it, Write it)
+      const wy = ly + 70 + (two ? 63 : 0), bar = (x, y, w, f, t, z1) => `<rect x="${x.toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="38" fill="${f}" stroke="${INK}" stroke-width="2.4"/>` + (t ? txt((x + w / 2).toFixed(1), y + 20, t, { size: z1 || 20 }) : '');
+      if (mk) { if (z.wh) wholes.forEach(i => { s += bar(X(i), wy, D * sp, '#FFF3C4', '1 whole'); }); if (z.st) for (let i = 0; i < n; i++) { const y = wy + (wholes.length ? 42 : 0), cx = X(i) + sp / 2, zz = cl(sp * .3, 11, 15); s += bar(X(i), y, sp, FNL_STRIP[i % 2]); if (!z.plain && sp >= 30) s += dec ? txt(cx.toFixed(1), y + 20, (1 / D).toFixed(1), { size: zz + 2 }) : F(cx, y + 1, 1, D, zz); if (z.tour === 'strips' && i < Math.max(D, 0)) late += G([X(i), y, sp, 38]); } }
+      if (!mk && z.whole) wholes.filter(i => M.box && box.length ? true : true).forEach(i => { s += `<rect x="${X(i).toFixed(1)}" y="${wy + 8}" width="${(D * sp).toFixed(1)}" height="32" fill="#FFF3C4" stroke="${INK}" stroke-width="2.2"/>` + (z.sh ? Array.from({ length: 10 }, (_, q) => `<rect x="${(X(i) + q * D * sp / 10).toFixed(1)}" y="${wy + 8}" width="${(D * sp / 10).toFixed(1)}" height="32" fill="${FNL_STRIP[Math.floor(q * D / 10) % 2]}" stroke="${INK}" stroke-width="1.6"/>` + txt((X(i) + (q + .5) * D * sp / 10).toFixed(1), wy + 25, '0.1', { size: 17 })).join('') : txt((X(i) + D * sp / 2).toFixed(1), wy + 25, '1 whole', { size: 19 })); if (z.tour === 'sh') for (let q = 0; q < D; q++) late += G([X(i + q), wy + 8, sp, 32]); if (z.tour === 'wh') late += G([X(i), wy + 8, D * sp, 32]); });
+      // jumps
+      const arcs = z.arcs || [], ah = d => Math.min(over.length || M.ask ? 46 : 62, 20 + Math.abs(d) * sp * .42);
+      arcs.forEach(([a, b]) => { const h = ah(b - a), xa = X(a), xb = X(b); s += `<path d="M${xa.toFixed(1)} ${Y - 16}Q${((xa + xb) / 2).toFixed(1)} ${(Y - 16 - h * 1.5).toFixed(1)} ${xb.toFixed(1)} ${Y - 16}" fill="none" stroke="${GOLD}" stroke-width="3.6" marker-end="url(#cpaAh)"/>`; const q = M.seq && !mk ? (M.seq.askJ ? (z.fin ? 1 : z.few || z.tour === 'ask' ? '?' : 0) : 1) : 0, zz = cl(Math.abs(xb - xa) * .3, 13, 19), k = Math.abs(b - a), yt = Y - 20 - h * .75; if (q && (arcs.length < 7 || a === arcs[0][0])) late += q === '?' ? txt(((xa + xb) / 2).toFixed(1), (yt - 12).toFixed(1), '?', { size: 22, w: 800, fill: GK_ASK }) : txt(((xa + xb) / 2 - zz * .75).toFixed(1), (yt - zz * 1.15).toFixed(1), b < a ? '−' : '+', { size: zz, w: 700, fill: M.seq.askJ ? BLUE : GK_ASK }) + F((xa + xb) / 2 + zz * .45, yt - zz * 2.2, k, D, zz, M.seq.askJ ? BLUE : GK_ASK); });
+      const cY = over.length || M.marks ? Y + 36 : Y - 32, z2 = cl(sp * .45, 15, 24), cnt = (i, v, q) => txt((X(i) + sp / 2).toFixed(1), cY, v, { size: z2, w: 800, fill: q ? GK_ASK : INK }), iB = i => [X(i) + 1.5, Y - 21, sp - 3, 42];
+      const ask = (M.cnt || M.ask || over.length) && !z.gv;
+      if (z.tour === 'ints' || z.tour === 'both') { const a = M.ask || M.cnt || over.length ? 0 : (w0 == null ? 0 : w0), k = Math.min(D, n - a); for (let q = 0; q < k; q++) late += G(iB(a + q), cnt(a + q, ask && q === k - 1 ? '?' : q + 1, ask && q === k - 1)); }
+      if (z.tour === 'both') for (let i = 1; i < n; i++) late += G([X(i) - 7, Y - 16, 14, 32], '');
+      if (z.tour === 'pass') { const [a, b] = M.seq.known, lo = Math.min(a, b); for (let q = 0; q < Math.abs(b - a); q++) late += G(iB(lo + q), z.arcs && z.arcs.length ? txt((X(lo + q) + sp / 2).toFixed(1), Y - 25, q + 1, { size: 14, w: 800 }) : cnt(lo + q, q + 1)); }
+      if (z.tour === 'from') for (let q = 0; q < z.ctr[0] - z.fr; q++) late += G([X(z.fr + q) + 1.5, wy + (wholes.length ? 42 : 0), sp - 3, 38], cnt(z.fr + q, q + 1));
+      if (z.tour === 'known') kn.forEach(i => { late += G(lB(i)); });
+      if (z.tour === 'whole') (z.at != null && z.at >= 0 && z.at <= n && kn.includes(z.at) ? [z.at] : kn.filter(isW)).forEach(i => { late += G(lB(i)); });
+      if (z.tour === 'marks') for (let i = 1; i < n; i++) late += G([X(i) - 8, Y - 18, 16, 36], txt(X(i).toFixed(1), Y - 34, i === n - 1 ? '?' : i, { size: z2, w: 800, fill: i === n - 1 ? GK_ASK : INK }));
+      if (z.tour === 'ends') [0, n].forEach(i => { late += G([X(i) - 10, Y - 22, 20, 44]); });
+      if (z.tour === 'ask' && !box.length && !arrow.length && !over.length) { if (M.marks) for (let i = 1; i < n; i++) { const l = i === n - 1; late += txt(X(i).toFixed(1), Y - 34, l ? '?' : i, { size: z2, w: 800, fill: l ? GK_ASK : INK }) + (l ? G([X(i) - 14, Y - 50, 28, 32]) : ''); } if (M.cnt) for (let i = 0; i < n; i++) { const l = i === n - 1; late += cnt(i, l ? '?' : i + 1, l) + (l ? G([X(i) + sp / 2 - 14, cY - 16, 28, 32]) : ''); } }
+      // the number at the arrow, over it
+      arrow.forEach((i, q) => { if (mk || M.late && !z.arr) return; const x = X(i), near = arrow.length > 1 && Math.abs(X(arrow[1]) - X(arrow[0])) < 84 ? (q ? 1 : -1) * (84 - Math.abs(X(arrow[1]) - X(arrow[0]))) / 2 : 0, h = Math.max(42, nh(i) + 12), w = Math.max(46, nw(i) + 18); s += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${Y - 112}" y2="${Y - 34}" stroke="${RED}" stroke-width="4.6"/><polygon points="${(x - 10).toFixed(1)},${Y - 38} ${(x + 10).toFixed(1)},${Y - 38} ${x.toFixed(1)},${Y - 20}" fill="${RED}"/>`;
+        s += `<rect x="${(x + near - w / 2).toFixed(1)}" y="${Y - 112 - h}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="6" fill="#fff" stroke="${z.fin ? BLUE : INK}" stroke-width="2.6"/>`; late += z.fin ? num(x + near, Y - 112 - h + 6, i, BLUE) : txt((x + near).toFixed(1), (Y - 112 - h / 2 + 1).toFixed(1), '?', { size: 26, w: 800, fill: GK_ASK }); if (z.tour === 'ask') late += G([x + near - w / 2 - 1, Y - 113 - h, w + 2, h + 2]); });
+      if (z.ctr) z.ctr.forEach(i => { late += `<circle cx="${X(i).toFixed(1)}" cy="${Y}" r="12" fill="${BLUE}" stroke="${INK}" stroke-width="2"/>`; });
+      // the fraction of each interval
+      const fz = cl(sp * .42, 15, 27), fy = Y - 26 - fz * 2.3, one = (i, d, c) => F(X(i) + sp / 2, fy, 1, d, fz, c);
+      if (over.length && !mk) for (let i = 0; i < n; i++) { const w = Math.min(sp - 6, fz * 2), y = fy - 4; s += `<rect x="${(X(i) + sp / 2 - w / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${(fz * 2.3 + 8).toFixed(1)}" rx="6" fill="#fff" stroke="${z.fin ? BLUE : INK}" stroke-width="2.4"/>`; if (z.fin) late += one(i, D, BLUE); else if (z.one || z.tour === 'ask') late += one(i, '?', GK_ASK); if (z.tour === 'ask') late += G([X(i) + sp / 2 - w / 2, y, w, fz * 2.3 + 8]); }
+      const B0 = Y + (L.some(q => /whole/.test(q)) ? 172 : 122) + (two ? 63 : 0), foot = (t, v, c, tour) => { const w = t.length * 12.4; let h = txt((W / 2 - 30).toFixed(1), B0, t, { size: 23, w: 600 }); h += v; if (tour) h += G([W / 2 - 30 + w / 2 + 4, B0 - 32, 48, 64]); return h; };
+      const xq = t => W / 2 - 30 + t.length * 12.4 / 2 + 28;
+      if (!over.length && M.ask && (z.one || z.tour === 'ask' || z.fin)) { const t = 'Each interval is'; if (mk) s += ''; else late += foot(t, z.fin ? (dec && D !== 10 ? txt(xq(t), B0, (1 / D).toFixed(1), { size: 28, w: 800, fill: BLUE }) : F(xq(t), B0 - 27, 1, D, 25, BLUE)) : dec && D !== 10 ? txt(xq(t), B0, '?', { size: 28, w: 800, fill: GK_ASK }) : F(xq(t), B0 - 27, 1, '?', 25, GK_ASK), 0, z.tour === 'ask'); if (z.fin) for (let i = 0; i < Math.min(n, D); i++) late += cnt(i, i + 1); }
+      else if (z.one && over.length && !z.fin && z.tour !== 'ask') late += G([X(0), Y - 21, sp, 42], '');
+      if (!M.ask && M.cnt && z.fin) for (let i = 0; i < n; i++) late += txt((X(i) + sp / 2).toFixed(1), cY, i + 1, { size: z2, w: 800, fill: i === n - 1 ? BLUE : INK });
+      if (M.marks && z.fin) for (let i = 1; i < n; i++) late += txt(X(i).toFixed(1), Y - 34, i, { size: z2, w: 800, fill: i === n - 1 ? BLUE : INK });
+      return svg(W, Math.ceil(H), defs + s + late); };
+    return { say, draw }; }
   T.push({ id: 'fraction-number-line', match(t, ctx) {
     ctx = ctx || {};
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick', el = ctx.el;
@@ -24954,7 +25036,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (FNL_X.test(L) && !/^(?:Count (?:on )?in (?:tenths|[a-z]+)(?:: [\d\/ ,]+,|\. Complete the number line\.)|Complete the number line(?: (?:from \d to \d )?in [a-z]+(?: \(quarters\))?)?\.)$/.test(w)) return null;
     const MKS = /^(?:You want|To make) (\d{1,2}) equal (?:intervals|parts) from 0 to 1\. How many (marks|lines) do you draw between 0 and 1\? (?:marks|lines)$/.test(w);   // "draw" here is a question, not a drawing card
     if (!MKS && /true|false|\byes\b|\bno\b|\bsays?\b|circle|which|\bwho\b|explain|right\?|agree|mistake|wrong|could|draw|\bmark (and|\d|[A-E])|point [A-E]|odd one|left|right of|estimate|about|closer|compare|[<>]|shade|colou?r|cuts?\b|apples?|split the line|before|after halfway|midpoint between|%|×|÷|\+|−/i.test(w)) return null;
-    const out = (kind, make, see, qk) => quick ? { type: 'fraction-number-line', kind, make: [], see: [qk || see[0]] } : { type: 'fraction-number-line', kind, make, see };
+    const out = (kind, make, see, qk, M) => gkDress(quick ? { type: 'fraction-number-line', kind, make: [], see: [qk || see[0]] } : { type: 'fraction-number-line', kind, make, see }, fnlRun(M));
     const askInt = /what is each (interval|jump)|each interval is(?! \d)|interval worth|what fraction is each interval|each interval\?/i.test(w);
     const askCount = /how many (equal )?intervals|there are equal intervals|count the intervals|intervals:/i.test(w);
     const askMarks = /count the marks|how many (marks|lines)/i.test(w);
@@ -24970,7 +25052,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         const see = [{ text: `Draw a line from ${lo} to ${hi} with ${D} equal intervals.`, pic: () => fnlDraw(lo * D, D, D, { lab, arcs: Array.from({ length: D }, (_, i) => [i, i + 1]) }) },
           { text: `The ${D} intervals are equal. Together they make 1 whole. What fraction is 1 of them?` },
           { text: 'So write the fraction for each interval.' }];
-        return out('interval', make, see, { text: `${D} equal intervals make 1 whole. What fraction is 1 of them?`, pic: see[0].pic });
+        return out('interval', make, see, { text: `${D} equal intervals make 1 whole. What fraction is 1 of them?`, pic: see[0].pic }, { P0: lo * D, n: D, D, labs: lab, ask: true });
       }
       const k = +m[5]; if (+m[6] !== lo || k < 1 || k >= D) return null;
       const make = [{ text: fnlNoSet(D) ? `Make a paper number line from ${lo} to ${hi}. Cut a 1 whole strip into ${D} equal parts. Lay them under it.` : `Make a paper number line from ${lo} to ${hi}. Lay ${fnlSt(D)} under it: ${D} make 1 whole.`, pic: () => fnlDraw(lo * D, D, D, { lab, strips: true }) },
@@ -24978,7 +25060,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `Draw a line from ${lo} to ${hi} with ${D} equal intervals. Each interval is ${fnlUnit(D)}.`, pic: () => fnlDraw(lo * D, D, D, { lab }) },
         { text: `Start at ${lo}. Jump ${k} intervals. Put the arrow there.`, pic: () => fnlDraw(lo * D, D, D, { lab, arcs: Array.from({ length: k }, (_, i) => [i, i + 1]), arrow: [k] }) },
         { text: 'So write the number at the arrow.' }];
-      return out('words-arrow', make, see, see[1]);
+      return out('words-arrow', make, see, see[1], { P0: lo * D, n: D, D, labs: lab, arrow: [k], late: true });
     }
     // ---- words only: how many marks go inside 0 and 1 for k equal intervals
     if ((m = /^(?:You want|To make) (\d{1,2}) equal (?:intervals|parts) from 0 to 1\. How many (marks|lines) do you draw between 0 and 1\? (?:marks|lines)$|^To make (\d{1,2}) equal parts, how many (lines|marks) go inside 0 and 1\? (?:lines|marks)$/.exec(w))) {
@@ -24988,7 +25070,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `Draw a line from 0 to 1 with ${D} equal intervals.`, pic: () => fnlDraw(0, D, D, { lab: [0, D], arcs: Array.from({ length: D }, (_, i) => [i, i + 1]) }) },
         { text: `Count the ${word} inside, between 0 and 1. The ${word} at 0 and 1 are the ends, not inside.`, pic: () => fnlDraw(0, D, D, { lab: [0, D], gold: Array.from({ length: D - 1 }, (_, i) => i + 1) }) },
         { text: `So write how many ${word}.` }];
-      return out('marks', make, see, see[1]);
+      return out('marks', make, see, see[1], { P0: 0, n: D, D, labs: [0, D], marks: true });
     }
     const R = fnlRead(el); if (!R) return null;
     // ---- a row of tiles: counting in fractions
@@ -25015,7 +25097,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (past) see.push({ text: `${D} ${CF_N[D][1]} make 1 whole. Past a whole, write the whole number, then the ${CF_N[D][1]}.` });
       const what = /fractions?\.$/i.test(w) ? 'fraction' : 'number', nx = /write the next (\d)/i.exec(w);
       see.push({ text: askJ ? `So write each jump and the next ${nx ? nx[1] : ''} numbers.`.replace('  ', ' ') : nx ? `So write the next ${nx[1]} ${what}s.` : blanks > 1 ? `So write the missing ${what}s.` : `So write the missing ${what}.` });
-      return out('sequence', make, see, see[1]);
+      return out('sequence', make, see, see[1], { P0: lo, n, D, labs: lab.slice().sort((a, b) => a - b), box, asFrac: afI, seq: { all: all.map(I), askJ, known: kn.map(i => I(vals[i])) } });
     }
     // ---- the card's number line
     const { D, P0, n, labs, blanks, arrows, over } = R, dec = R.dec || /tenths-on-a-number-line|tenths-as-decimals/.test(L), gi = Object.keys(labs).map(Number).sort((a, b) => a - b), asFrac = R.asFrac, nm = i => asFrac.includes(i) ? `${P0 + i}/${D}` : fnlNm(P0 + i, D, dec);
@@ -25042,7 +25124,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = []; if (look) see.push(look); if (askInt) see.push(SHARE);
       arrows.forEach((i, j) => { const f = from(i); see.push({ text: `${many ? (j ? 'The second arrow' : 'The first arrow') + ': start' : 'Start'} at ${nm(f)}. Count on ${inS} to ${nmA(j)}. Touch each mark.`, pic: () => fnlDraw(P0, n, D, { dec, asFrac, lab: gi, arrow: arrows, arcs: Array.from({ length: i - f }, (_, q) => [f + q, f + q + 1]) }) }); });
       see.push({ text: askInt ? `So write each interval and the ${what} at the arrow.` : many ? `So write the ${what}s at the arrows.` : `So write the ${what} at the arrow.` });
-      return out('arrow', make, see, see[look ? 1 : 0]);
+      return out('arrow', make, see, see[look ? 1 : 0], { P0, n, D, dec, asFrac, labs: gi, arrow: arrows, ask: askInt });
     }
     if (arrows.length) return null;
     // boxes under the marks
@@ -25060,7 +25142,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (!dec && blanks.some(b => P0 + b > D)) see.push({ text: `${D} ${PL} make 1 whole. Past a whole, write the whole number, then the ${PL}.` });
       if (dec && D === 10 && blanks.some(b => wholes.some(i => i !== f0 && i >= Math.min(f0, b) && i <= Math.max(f0, b)))) see.push({ text: '10 tenths make 1 whole. Keep counting on past the whole number.' });
       see.push({ text: askInt ? `So write each interval and the ${what} in the box${blanks.length > 1 ? 'es' : ''}.` : `So write the ${what} in each box.` });
-      return out('fill', make, see, see[look ? 1 : 0]);
+      return out('fill', make, see, see[look ? 1 : 0], { P0, n, D, dec, asFrac, labs: gi, box: blanks, ask: askInt });
     }
     if (blanks.length) return null;
     // boxes over the intervals
@@ -25070,7 +25152,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const see = [{ text: `Count the intervals from ${nm(0)} to ${nm(n)}. Touch each one.`, pic: () => fnlDraw(P0, n, D, { asFrac, lab: gi, over, arcs: Array.from({ length: n }, (_, q) => [q, q + 1]) }) },
         { text: 'The intervals are equal and make 1 whole. Each one is 1 out of that many.' },
         { text: 'So write that fraction over each interval.' }];
-      return out('over', make, see, see[0]);
+      return out('over', make, see, see[0], { P0, n, D, asFrac, labs: gi, over });
     }
     // no arrows and no boxes: how many intervals / marks, what is each interval
     if (!(askInt || askCount || askMarks) || n !== D || P0 % D || gi.length !== 2 || gi[0] !== 0 || gi[1] !== n) return null;
@@ -25081,7 +25163,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     see.push({ text: `Count the intervals: the gaps from one mark to the next. Touch each one.`, pic: () => fnlDraw(P0, n, D, { asFrac, lab: gi, arcs: Array.from({ length: n }, (_, q) => [q, q + 1]) }) });
     if (askInt) see.push({ text: `The intervals are equal and fill 1 whole, from ${nm(0)} to ${nm(n)}. Each one is 1 out of that many.` });
     see.push({ text: askMarks && askCount || askMarks && /intervals/i.test(w) ? 'So write how many marks and how many intervals.' : askCount && askInt ? 'So write how many intervals and the fraction for each interval.' : askCount ? 'So write how many intervals.' : 'So write the fraction for each interval.' });
-    return out('interval', make, see, askMarks ? see[0] : { text: `Count the intervals from ${nm(0)} to ${nm(n)}.${askInt ? ' Each one is 1 out of that many.' : ''}`, pic: () => fnlDraw(P0, n, D, { asFrac, lab: gi, arcs: Array.from({ length: n }, (_, q) => [q, q + 1]) }) });
+    return out('interval', make, see, askMarks ? see[0] : { text: `Count the intervals from ${nm(0)} to ${nm(n)}.${askInt ? ' Each one is 1 out of that many.' : ''}`, pic: () => fnlDraw(P0, n, D, { asFrac, lab: gi, arcs: Array.from({ length: n }, (_, q) => [q, q + 1]) }) }, { P0, n, D, dec, asFrac, labs: gi, ask: askInt || /each interval/i.test(w) , cnt: askCount || /intervals/i.test(w), marks: askMarks });
   } });
 
   /* ---------------------------------------------------------------- function-machine-rule: rules, function machines, number patterns (G2-G5)
