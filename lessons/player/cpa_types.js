@@ -16573,13 +16573,15 @@
   function adeChart(rows, n, o) {
     o = o || {}; const und = !!o.under, cw = o.dots ? 108 : 74, x0 = 64, W = x0 + n * cw + 20, hd = 12, ex = hd + 40, r0 = und ? ex + 8 : ex + 34, rh = 58, ln = r0 + rows.length * rh + 4, ra = ln + 10, H0 = ra + 66 + (und ? 34 : 0);
     const hi = o.hi || [], exs = o.ex || [], askK = o.askK || [], dt = o.dots;
+    // the digits of the 2 numbers (and "10 → 1") carry a hidden / and the newest small 1 is drawn last: a step that asks hides the new small 1, never a digit of the sum
+    const hid = und ? '<tspan font-size="0">/</tspan>' : ''; let sm = '', smN = '';
     const dr = 8, dg = 19, drow = dt ? Math.max(2, ...dt.cnt.map(c => Math.ceil(c / 5))) : 0, dy = H0 + 8, dh = dt ? drow * dg + 18 : 0, H = dt ? dy + dh + 34 : H0;
     let s = dt ? defs : '';
     for (let k = n - 1, c = 0; k >= 0; k--, c++) { const x = x0 + c * cw, on = hi.includes(k);
       s += `<rect x="${x}" y="${hd}" width="${cw}" height="40" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + cw / 2, hd + 21, PHD[k], { size: 22, fill: PCOL[k] });
       s += `<rect x="${x}" y="${ex}" width="${cw}" height="${ln - ex - 4}" fill="${on ? '#FFF3C4' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 4 : 2}"/>`;
-      if (exs.includes(k)) { const ey = und ? ra + 62 : ex + 3; s += `<rect x="${x + cw / 2 - (und ? 12 : 15)}" y="${ey}" width="${und ? 24 : 30}" height="${und ? 24 : 28}" rx="5" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + cw / 2, ey + (und ? 13 : 15), '1', { size: und ? 17 : 22, w: 800, fill: '#6E4300' }); }
-      rows.forEach((v, i) => { if (k < ndig(v)) s += txt(x + cw / 2, r0 + i * rh + 29, dgt(v, n)[k], { size: 38, w: 800, fill: ADE_COL[i] }); });
+      if (exs.includes(k)) { const ey = und ? ra + 62 : ex + 3, one = `<rect x="${x + cw / 2 - (und ? 12 : 15)}" y="${ey}" width="${und ? 24 : 30}" height="${und ? 24 : 28}" rx="5" fill="#FFE08A" stroke="${GOLD}" stroke-width="2.4"/>` + txt(x + cw / 2, ey + (und ? 13 : 15), '1', { size: und ? 17 : 22, w: 800, fill: '#6E4300' }); if (!und) s += one; else if (k === o.cur + 1) smN += one; else sm += one; }
+      rows.forEach((v, i) => { if (k < ndig(v)) s += txt(x + cw / 2, r0 + i * rh + 29, hid + dgt(v, n)[k], { size: 38, w: 800, fill: ADE_COL[i] }); });
       const cur = o.cur === k;
       s += `<rect x="${x + 10}" y="${ra + 4}" width="${cw - 20}" height="52" rx="6" fill="${cur ? '#FFF3C4' : '#fff'}" stroke="${cur || askK.includes(k) ? GOLD : INK}" stroke-width="${cur ? 3.5 : 2.4}"/>`;
       if (o.ask || askK.includes(k)) s += txt(x + cw / 2, ra + 31, '?', { size: 32, w: 800, fill: GOLD });
@@ -16587,9 +16589,9 @@
         s += `<rect x="${x}" y="${dy}" width="${cw}" height="${dh}" fill="${on ? '#FFF8DC' : '#fff'}" stroke="${INK}" stroke-width="2"/>`;
         for (let j = 0; j < cnt; j++) s += `<circle cx="${x + 16 + (j % 5) * dg}" cy="${dy + 15 + Math.floor(j / 5) * dg}" r="${dr}" fill="${PCOL[k]}"/>`;
         if (ring) { s += `<rect x="${x + 3}" y="${dy + 3}" width="${cw - 6}" height="${2 * dg + 3}" rx="8" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>`;
-          if (c > 0) { const tx = x - cw / 2; s += `<path d="M${x + 8} ${dy + 2 * dg + 8}Q${x - 4} ${dy + dh + 26} ${tx} ${dy + dh - 4}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - 2, dy + dh + 22, '10 → 1', { size: 17, fill: '#6E4300' }); } } }
+          if (c > 0) { const tx = x - cw / 2; s += `<path d="M${x + 8} ${dy + 2 * dg + 8}Q${x - 4} ${dy + dh + 26} ${tx} ${dy + dh - 4}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(x - 2, dy + dh + 22, hid + '10 → 1', { size: 17, fill: '#6E4300' }); } } }
     }
-    s += txt(x0 - 26, r0 + (rows.length - 1) * rh + 29, '+', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
+    s += sm + smN + txt(x0 - 26, r0 + (rows.length - 1) * rh + 29, '+', { size: 40, w: 800 }) + `<line x1="${x0 - 46}" x2="${x0 + n * cw}" y1="${ln}" y2="${ln}" stroke="${INK}" stroke-width="4"/>`;
     return svg(W, H, s);
   }
   // a number line from a with jumps [{d, lab}] (lab '?' hides the size), drawn to the scale of span (all the jumps); the middle stops are not named; the end box is empty
@@ -18831,8 +18833,8 @@
     grp.forEach(g => { const top = g[g.length - 1];
       see.push({ text: g.map(colW).join(' '), pic: pics({ hi: g, ex: exAt(top + 1), askK: Array.from({ length: top + 1 }, (_, j) => j), cur: top, dots: dots(g[0]) }) }); });
     see.push({ text: 'So write the answer. Read it from the left.', pic: pics({ ex: exAt(n - 1), ask: true }) });
-    if (quick) return { type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.`, pic: pics({ ask: true }) }] };
-    return { type: 'column-add', kind, make, see };
+    if (quick) return cuMark({ type: 'column-add', kind, make: [], see: [{ text: `Write ${A} and ${B} in columns, ones under ones. Add the ones first, then each column to the left. 10 or more in a column: exchange 10 for 1. Write it small under the next column.`, pic: pics({ ask: true }) }] }, csWrite(a, b, '+'));
+    return cuMark({ type: 'column-add', kind, make, see }, csWrite(a, b, '+'));
   } });
 
   /* ---------------------------------------------------------------- place-value-large: read and write numbers from 1,000 to 9,999,999 (G4-G5)
