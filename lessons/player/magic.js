@@ -272,6 +272,7 @@
   // every mark in root goes; returns { undo } to put them all back (null: there was none)
   function clearMarks(root) {
     const U = [];
+    moreRoots(root).forEach(m => { const c = clearMarks(m); if (c) U.push(c.undo); });
     root.querySelectorAll('[data-mg-fill]').forEach(m => { const c = m.getAttribute('data-mg-c'), a = +m.getAttribute('data-mg-a') || 1; unfill(m); U.push(() => fill(m, c, a)); });
     root.querySelectorAll('[data-mg-on]').forEach(m => U.push(hideSlotU(m)));
     const gone = detach([...root.querySelectorAll('[data-mg="cell"], [data-mg="txt"], [data-mg="note"]')]); if (gone.length) U.push(() => reattach(gone));
@@ -324,12 +325,16 @@
     if (colorPicture(ctx)) return true;
     return colorText(ctx) || colorBox(ctx);
   }
+  // the shape under a tap on a problem's other picture: it lives in <aw-more>'s own tree (player.js)
+  const inMore = ctx => { const m = ctx.el.matches && ctx.el.matches('aw-more') && ctx.el.shadowRoot, e = m && m.elementFromPoint(ctx.x, ctx.y); return e && m.contains(e) ? { ...ctx, el: e } : ctx; };
+  const moreRoots = root => [...root.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean);
   function colorPicture(ctx) {
+    ctx = inMore(ctx);
     const svg = outerSvg(ctx.el); if (!svg) return false;
     // a number or a word printed in the picture: its letters take the colour
     const tx = ctx.el.closest('text, tspan');
     if (tx && svg.contains(tx) && tx.textContent.trim() && !tx.dataset.mg && hitsBox(tx, ctx.x, ctx.y)) { toggleFill(ctx, tx); return true; }
-    if (!ctx.tool && !svg.closest('#stage section, #ydpop, .page, .ps-layer, #rgpop')) return false;
+    if (!ctx.tool && !(svg.getRootNode().host || svg).closest('#stage section, #ydpop, .page, .ps-layer, #rgpop')) return false;
     const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
     const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s) && !s.closest('[data-mgk="part"]') && (!ctx.tool || seen(s)));
     const real = all.filter(s => !s.dataset.mg);
@@ -982,12 +987,14 @@
     });
   }
   const WHITE = /^(white|#fff|#ffffff)$/i;
-  function svgCells(svg) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+  function svgCells(svg, line) {                   // write-in cells of a picture students write on (number tracks, part-whole)
+    // several pictures joined into one (render_html.py join_svgs): each one keeps its own cells
+    if (svg.hasAttribute('data-pics')) return [...svg.children].flatMap(c => c.tagName.toLowerCase() === 'svg' ? svgCells(c, line) : []);
     const marked = !!svg.querySelector('[data-cell="1"]');
-    if (!marked && !svg.hasAttribute('data-write')) return [];
+    if (!line && !marked && !svg.hasAttribute('data-write')) return [];
     const cells = [...svg.querySelectorAll('rect, circle')].filter(c => {
       if (inDefs(c) || c.dataset.mg) return false;
-      const dc = c.getAttribute('data-cell'); if (dc === '0' || (marked && dc !== '1')) return false;
+      const dc = c.getAttribute('data-cell'); if (line ? dc !== '0' : dc === '0' || (marked && dc !== '1')) return false;   // line: the boxes of a number sentence drawn beside the picture
       if (!marked) {
         if (!WHITE.test(c.getAttribute('fill') || '') || !c.hasAttribute('stroke')) return false;
         if (c.tagName.toLowerCase() === 'rect') { const w = +c.getAttribute('width'), h = +c.getAttribute('height'); if (!(h >= 18 && h <= 160 && w >= 18 && w <= 180 && w / h >= 0.4 && w / h <= 2.6)) return false; }
@@ -1059,7 +1066,41 @@
     if (!sheet) wrapBlanks(prob);
     const boxes = [...prob.querySelectorAll(sheet ? '.box, .calcA .cq' : '.sbox, .mg-blank, .box')].filter(b => !b.parentNode.closest('.box, .sbox, .answer, template'));
     const cells = []; prob.querySelectorAll('svg').forEach(s => { if (s.parentElement.closest('svg')) return; cells.push(...svgCells(s)); });
-    return { boxes, cells };
+    // the problem's other pictures (<aw-more>, player.js): each one's cells are a group of their own
+    const more = []; prob.querySelectorAll('aw-more').forEach(m => { if (!m.shadowRoot || m.closest('.answer')) return;
+      m.shadowRoot.querySelectorAll('svg').forEach(s => { if (s.parentElement && s.parentElement.closest('svg')) return; const c = svgCells(s), l = c.length ? [] : svgCells(s, true); if (c.length || l.length) more.push({ svg: s, cells: c.length ? c : l, line: !c.length }); }); });
+    return { boxes, cells, more };
+  }
+  // an answer line drawn as a picture ("4/10 = [ ]/[ ] + [ ]/[ ]", "Each interval is [ ]/[ ]", "[ ], [ ], [ ]"): the answer's own
+  // number sentence, words, fraction or list that fits it. No clear fit: nothing here (never a guess)
+  function lineVals(more, ans, vals) {
+    const clause = ans.split(/\s*[·;|]\s*|\.\s+/).filter(c => nums(c).length);
+    more.forEach((g, gi) => {
+      const items = []; g.svg.querySelectorAll('rect, circle, text').forEach(e => { if (g.cells.includes(e)) items.push({ c: e }); else if (e.tagName.toLowerCase() === 'text' && !e.dataset.mg && e.textContent.trim()) items.push({ t: e.textContent.trim() }); });
+      const n = g.cells.length, put = v => g.cells.forEach((c, i) => vals.set(c, v[i])), one = L => L.length && L.every(v => v.join() === L[0].join()) ? L[0] : null;
+      const inOrder = items.filter(x => x.c).every((x, i) => x.c === g.cells[i] || n > 2);
+      if (items.some(x => x.t && /^\d\.(\s|$)/.test(x.t)) || !inOrder) return;      // "1. [ ]   2. [ ]": two answers, each with its own working
+      // the printed numbers with the spaces between them, as they come in the answer
+      const pat = []; items.forEach(x => { if (x.c) pat.push(x); else fracNums(x.t).forEach(k => pat.push({ k })); });
+      if (pat.some(p => p.k)) {
+        const a = fracNums(ans), hits = [];
+        for (let i = 0; i + pat.length <= a.length; i++) if (pat.every((p, j) => p.c || p.k === a[i + j])) hits.push(g.cells.map(c => a[i + pat.findIndex(p => p.c === c)]));
+        // the answer gives only what goes in the spaces ("8/5 = 1 3/5"): the same order as on the line
+        const m = fracNums(noParen(ans)); if (!hits.length && m.length === n && words(noParen(ans)) <= 1) { let q = 0; items.forEach(x => { if (x.c) vals.set(x.c, m[q++]); }); return; }
+        const v = one(hits); if (v) put(v);
+        return;
+      }
+      const b = n === 2 ? g.cells.map(c => c.getBoundingClientRect()) : null, stack = b && Math.abs(b[0].left - b[1].left) < 4 && b[1].top > b[0].top + 4;
+      if (stack) {                               // one fraction: after the same words, else the only fraction in the answer
+        const A = /\d\s*\/\s*\d/.test(ans) ? flat(ans) : flat(ans).replace(/(\d+) (half|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)s?\b/gi, (x, a, w) => a + '/' + (['half', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth'].indexOf(w.toLowerCase()) + 2));   // "5 sevenths"
+        const w = items.filter(x => x.t).map(x => x.t).join(' '), at = w ? A.toLowerCase().indexOf(flat(w).toLowerCase()) : -1;
+        const fr = [...(at < 0 ? A : A.slice(at + flat(w).length)).matchAll(/(\d+)\s*\/\s*(\d+)/g)].map(m => [m[1], m[2]]);
+        const v = at < 0 ? one(fr) : fr[0]; if (v) put(v);
+        return;
+      }
+      const fit = clause.filter(c => nums(c).length === n && !/[=/]/.test(c));   // a list: this picture's own part of the answer
+      if (fit.length && fit.length === more.length) put(nums(fit[gi]));
+    });
   }
   // ----- tokens: numbers (as render_sheet2.annotate_answers), fractions as two numbers, or a short word answer -----
   const NUM = /(^|[^\d/])(\d[\d,]*(?:\.\d+)?(?::\d\d)?)(?![\d/])/g;
@@ -1123,10 +1164,9 @@
     const S = slotsOf(prob, sheet), vals = new Map();
     const seen = nums(textOf(prob));
     const pre = b => b.getAttribute && b.getAttribute('data-an');
-    S.boxes.forEach(b => { if (pre(b)) vals.set(b, pre(b)); });
+    [...S.boxes, ...S.cells].forEach(b => { if (pre(b)) vals.set(b, pre(b)); });      // the builder wrote the answer on the space
     // a space in a stacked fraction takes the answer's fraction with the same printed part ("2/4 = [ ]/8")
     S.boxes.forEach(b => { if (!vals.has(b) && b.closest('.sfrac')) { const v = byFraction(b, ans || ''); vals.set(b, v || ''); } });
-    const all = [...S.cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
     const own = b => S.boxes.includes(b) && !pre(b);
     const tryMap = (list, a) => {
       const v = assign(list.length, a, seen); if (!v) return false;
@@ -1137,21 +1177,42 @@
       for (let i = 0; i + list.length <= t.length; i++) { put(t.slice(i, i + list.length)); if (ok()) return true; }
       free.forEach(s => vals.delete(s)); return false;
     };
-    if (ans && all.length && !all.every(s => vals.has(s))) {
-      if (!tryMap(all, ans)) {
-        const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
-        let a2 = noParen(ans); S.boxes.forEach(b => { if (pre(b)) a2 = a2.replace(new RegExp('(^|[^\\d])' + pre(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])'), '$1 '); });
-        if (S.cells.length && !tryMap(S.cells, ans)) tryMap(S.cells, a2);
-        if (rest.length) tryMap(rest, S.cells.length ? ans : a2) || tryMap(rest, a2);
+    const fill = cells => {
+      const all = [...cells, ...S.boxes].filter(b => !b.closest || !b.closest('.sfrac'));   // the picture comes first on the page
+      if (ans && all.length && !all.every(s => vals.has(s))) {
+        if (!tryMap(all, ans)) {
+          const rest = S.boxes.filter(b => !vals.has(b) && !b.closest('.sfrac'));
+          let a2 = noParen(ans); S.boxes.forEach(b => { if (pre(b)) a2 = a2.replace(new RegExp('(^|[^\\d])' + pre(b).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '(?![\\d])'), '$1 '); });
+          if (cells.length && !tryMap(cells, ans)) tryMap(cells, a2);
+          if (rest.length) tryMap(rest, cells.length ? ans : a2) || tryMap(rest, a2);
+        }
       }
-    }
-    if (ans) {
-      S.boxes.forEach(b => { if (!vals.has(b)) { const v = byContext(b, ans); if (v) vals.set(b, v); } });
-      const free = S.cells.filter(c => !vals.has(c));
-      if (free.length >= 2 && free.length === S.cells.length && !/\d\s*\/\s*\d/.test(ans)) {      // one number, one digit per cell (a column method)
-        const t = nums(noParen(ans)).filter(x => !seen.includes(x)), dg = t.join('').replace(/\D/g, '');
-        if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
+      if (ans) {
+        S.boxes.forEach(b => { if (!vals.has(b)) { const v = byContext(b, ans); if (v) vals.set(b, v); } });
+        const free = cells.filter(c => !vals.has(c));
+        if (free.length >= 2 && free.length === cells.length && !/\d\s*\/\s*\d/.test(ans)) {      // one number, one digit per cell (a column method)
+          const t = nums(noParen(ans)).filter(x => !seen.includes(x)), dg = t.join('').replace(/\D/g, '');
+          if (dg.length === free.length && t.length <= 3 && words(noParen(ans)) <= 3) free.forEach((c, i) => vals.set(c, dg[i]));
+        }
       }
+    };
+    if (!S.more.length) fill(S.cells);
+    else {
+      if (ans) lineVals(S.more, ans, vals);
+      // the picture's empty parts are the parts of the sum below it ("32 × 3 = [90] + [6] = [96]": 90 and 6)
+      const sum = S.more.find(g => g.line && /^[^+]*(=|^)[^=]*\+[^=]*(=[^=+]*)?$/.test([...g.svg.querySelectorAll('text')].map(t => t.textContent.trim()).join(' ')) && g.cells.every(c => vals.has(c)));
+      if (sum) {
+        const ks = [...sum.svg.querySelectorAll('rect, text')], end = ks.map(k => k.textContent.trim()).lastIndexOf('='), plus = ks.findIndex(k => k.textContent.trim() === '+');
+        const parts = sum.cells.filter(c => end < plus || ks.indexOf(c) < end);
+        if (parts.length === S.cells.length && S.cells.every(c => !vals.has(c))) S.cells.forEach((c, i) => vals.set(c, vals.get(parts[i])));
+      }
+      S.more = S.more.filter(g => !g.line || g.cells.every(c => vals.has(c)));      // a number sentence is filled whole or not at all
+      const left = S.more.flatMap(g => g.cells).filter(c => !vals.has(c)), first = [...S.cells, ...S.boxes].filter(b => !vals.has(b));
+      if (first.length || !left.length) fill(S.cells);
+      if (left.length && !first.every(b => vals.has(b))) { first.forEach(b => vals.delete(b)); fill([...S.cells, ...left]); if (!first.every(b => vals.has(b))) { [...first, ...left].forEach(b => vals.delete(b)); fill(S.cells); } }
+      else if (left.length && !first.length) fill(left);
+      S.cells.concat(left).forEach(c => { if (/=.*\w|\w.*=/.test(vals.get(c) || '')) vals.delete(c); });   // a whole number sentence never goes in one space
+      S.cells = [...S.cells, ...S.more.flatMap(g => g.cells)];
     }
     badLines(S.boxes.filter(own), vals).forEach(l => S.boxes.forEach(b => { if (own(b) && l.contains(b)) vals.delete(b); }));   // never show a wrong number
     const ch = choicesOf(prob, sheet, ans);
@@ -1297,7 +1358,7 @@
     const R = solve(prob, ans, sheet);
     // which space was tapped: a box, a cell of the picture, a choice
     let slot = R.boxes.find(b => b === el || b.contains(el)) || (sheet && el.closest('.calcA .cband') ? R.boxes.find(b => b.matches('.cq') && el.closest('.cband').contains(b)) : null);
-    if (!slot && el.closest('svg')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
+    if (!slot && el.closest('svg, aw-more')) slot = R.cells.find(c => hits(c, ctx.x, ctx.y));
     if (slot) {
       if (slot.hasAttribute('data-mg-on')) { const v = R.vals.get(slot); hideSlot(slot); push(ctx, () => slot.isConnected, () => showSlot(slot, v), () => hideSlot(slot)); return true; }
       const v = R.vals.get(slot);

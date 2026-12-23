@@ -94,7 +94,7 @@ L = dict(
         dict(wide=True, prompt="The arrow faces N. It makes a half turn clockwise. Circle where it faces now.", svg=BIG(compass(None, ghost="N", turn=2)), work=DIR, a="S"),
         dict(prompt="The minute hand turns from 12 to 3. Circle the turn.", svg=BIG(clock(12, 15)), work=QW(), a="a) quarter turn clockwise"),
         dict(prompt="Wafa says a half turn clockwise ends in the same place as a half turn counterclockwise. Is Wafa right? Circle. Explain.",
-             svg=BIG(row(compass("S", ghost="N", turn=2, r=70), compass("S", ghost="N", turn=2, cw=False, r=70), gap=30)), work=yes_no() + lines(1),
+             svg=BIG(row(compass(None, ghost="N", turn=2, r=70), compass(None, ghost="N", turn=2, cw=False, r=70), gap=30)), work=yes_no() + lines(1),
              a="Yes. Both turns end facing the opposite way (N to S)."),
     ],
     youdo=[

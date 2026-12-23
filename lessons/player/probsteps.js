@@ -2883,7 +2883,11 @@
           : T(ax + bs * (cell * 0.3 + 8), (ay + by) / 2 + 8, b, ` text-anchor="${bs < 0 ? 'end' : 'start'}" font-size="24" font-weight="700" fill="${col}"`); });
       const word = axis === 'x' ? (sg < 0 ? 'left ' : 'across ') + N : (sg < 0 ? 'down ' : 'up ') + N;
       const [ex, ey] = pt(N), [sx, sy] = pt(0);
-      const lx = axis === 'x' ? Math.max(110, Math.min(890, (sx + ex) / 2)) : Math.max(110, Math.min(880, sx + bs * (cell * 0.6 + 96))), ly = axis === 'x' ? Math.max(40, sy - cell * 0.7 - 30) : (sy + ey) / 2 + 12;
+      // a short move's label keeps off the axis numbers: "down 1" goes under the x numbers; "across 1" goes under them too, or,
+      // when the point is below the axis, beside the y numbers
+      const row = Y(0) + lf + 48, short = axis === 'x' && N <= 2, under = short && p.y > 0, half = word.length * 8 + 12;
+      const lx = axis === 'x' ? Math.max(110, Math.min(890, short && (!under || y0 < 0) ? X(0) + sg * (half + (sg < 0 ? 48 : 10)) : (sx + ex) / 2)) : Math.max(110, Math.min(880, sx + bs * (cell * 0.6 + 96))), ly = axis === 'x' ? (under ? row : Math.max(40, sy - cell * 0.7 - 30)) : sg < 0 ? Math.max(row, (sy + ey) / 2 + 12) : (sy + ey) / 2 + 12;
+      if (st.final && axis === 'y' && sg < 0 && N <= 2) return h;      // the pair's box is in this place now
       h += now ? tag(lx, ly, word, 'now', 32) : T(lx, ly, word, ` text-anchor="middle" font-size="30" font-weight="700" fill="${col}"`);
       return h;
     };
@@ -2893,12 +2897,14 @@
     const lit = st.reached('point'), px = X(p.x), py = Y(p.y), toRight = px < 760;
     if (lit) s += `<circle cx="${px}" cy="${py}" r="30" fill="${st.final ? '#E3F1E4' : C.nowFill}" stroke="${st.final ? C.res : C.now}" stroke-width="5" class="ps-pt-lit${st.isNow('point') ? ' ps-now' : ''}"/>`;
     s += `<circle cx="${px}" cy="${py}" r="${lit ? 15 : 12}" fill="${lit ? (st.final ? C.res : C.now) : C.done}" class="ps-pt"/>`;
-    if (p.name && !st.final) s += T(px + (toRight ? 36 : -36), py - 26, p.name, ` text-anchor="${toRight ? 'start' : 'end'}" font-size="34" font-weight="700" fill="${lit ? C.line : C.done}"`);
+    const nr = toRight && p.x >= 0;      // left of the y-axis its name goes on the left, off the y numbers
+    if (p.name && !st.final) s += T(px + (nr ? 36 : -36), p.y < 0 ? Math.max(py + 12, Y(0) + lf + 44) : py - 26, p.name, ` text-anchor="${nr ? 'start' : 'end'}" font-size="34" font-weight="700" fill="${lit ? C.line : C.done}"`);
     // the pair, written last: (x blue, y red) in the answer's green box
     if (st.final) {
       const txt = `${p.name ? p.name + ' ' : ''}(${f(p.x)}, ${f(p.y)})`, w = txt.length * 21 + 40, bh = 58;
-      let bx = toRight ? px + 40 : px - 40 - w, by = py - bh + 6;
-      bx = Math.max(6, Math.min(994 - w, bx)); by = Math.max(6, Math.min(H - bh - 6, by));
+      let bx = nr || (toRight && px - 40 - w < 6) ? px + 40 : px - 40 - w, by = py - bh + 6;
+      bx = Math.max(6, Math.min(994 - w, bx)); if (p.y < 0) by = Math.max(py - 10, Y(0) + lf + 20);      // under the x numbers, never on them
+      by = Math.max(6, Math.min(H - bh - 6, by));
       s += `<rect x="${bx}" y="${by}" width="${w}" height="${bh}" rx="12" fill="#fff" stroke="${C.res}" stroke-width="4" class="ps-pair"/>`;
       s += `<text x="${bx + w / 2}" y="${by + 41}" text-anchor="middle" font-size="36" font-weight="700" fill="${C.res}">${p.name ? esc(p.name) + ' ' : ''}(<tspan fill="${XC}">${f(p.x)}</tspan>, <tspan fill="${YC}">${f(p.y)}</tspan>)</text>`;
     }
