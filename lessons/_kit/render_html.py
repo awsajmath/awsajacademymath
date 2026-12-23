@@ -696,6 +696,8 @@ def slide(sec, inner, notes="", answer=""):
     # answer spaces ("___") show as landscape boxes, like the sheet (Tim, Q4 change: width 1.5 x height)
     inner = re.sub(r"(?<![\w>])_{3,}(?![\w])", SBOX, inner) if "<style>" not in inner else re.sub(
         r"(<style>.*?</style>)|_{3,}", lambda m: m.group(1) or SBOX, inner, flags=re.S)
+    # "___, ___" at the start of the work line: the first space is a box too, not a line beside boxes (23 Dec)
+    inner = re.sub(r'(<div class="frame">)_{3,}(?=, *(?:<span class="sbox"|_{3,}))', lambda m: m.group(1) + SBOX, inner)
     dec = bool(re.search(r"\d\.\d", re.sub(r"<[^>]+>", " ", re.sub(r"<svg\b.*?</svg>|<style\b.*?</style>", " ", inner, flags=re.S))))
     inner = MARK_RE.sub(lambda m: jbox(m.group(2), key=bool(m.group(1)), dec=dec), inner)
     if 'class="jbox"' in inner: inner = f"<style>{JBOX_CSS}</style>" + inner

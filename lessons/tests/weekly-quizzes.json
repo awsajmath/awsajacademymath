@@ -3,18 +3,18 @@
  "generated": "2026-12-23",
  "counts": {
   "quizzes": 806,
-  "questions": 3852,
-  "week": 2671,
-  "as_is": 2967,
-  "same_question": 699,
-  "new_problem": 3079,
+  "questions": 3858,
+  "week": 2677,
+  "as_is": 2973,
+  "same_question": 696,
+  "new_problem": 3085,
   "gate_fail": 0,
-  "gate_warn": 4566,
+  "gate_warn": 4565,
   "layout_fail": 1,
-  "layout_warn": 1296,
+  "layout_warn": 1297,
   "review": 1181,
   "numbers": 885,
-  "same_problem": 74
+  "same_problem": 77
  },
  "quizzes": [
   {
@@ -7263,11 +7263,12 @@
     "items": "lessons/tests/quiz-g1-standard/items.json"
    },
    "path": "versions.standard.forms.w16.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g1-compare-lengths-and-heights",
     "g1-order-lengths-and-heights",
+    "g1-compare-lengths-with-a-string",
     "g1-o-clock-and-half-past",
     "g1-hours-in-a-day",
     "g1-minutes-in-an-hour"
@@ -8059,11 +8060,12 @@
     "items": "lessons/tests/quiz-g1-priority/items.json"
    },
    "path": "versions.priority.forms.w16.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g1-compare-lengths-and-heights",
     "g1-order-lengths-and-heights",
+    "g1-compare-lengths-with-a-string",
     "g1-o-clock-and-half-past"
    ],
    "ccss": [
@@ -8870,12 +8872,13 @@
     "items": "lessons/tests/quiz-g1-essential/items.json"
    },
    "path": "versions.essential.forms.w16.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g1-measure-in-centimetres",
     "g1-compare-lengths-and-heights",
-    "g1-order-lengths-and-heights"
+    "g1-order-lengths-and-heights",
+    "g1-compare-lengths-with-a-string"
    ],
    "ccss": [
     "1.G.A.3",
@@ -16607,10 +16610,11 @@
     "items": "lessons/tests/quiz-g4-standard/items.json"
    },
    "path": "versions.standard.forms.w23.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g4-regular-and-irregular-polygons",
+    "g4-sort-shapes-by-lines-and-angles",
     "g4-lines-of-symmetry"
    ],
    "ccss": [
@@ -17983,10 +17987,11 @@
     "items": "lessons/tests/quiz-g4-priority/items.json"
    },
    "path": "versions.priority.forms.w23.items",
-   "questions": 4,
+   "questions": 5,
    "review": 2,
    "lessons": [
     "g4-regular-and-irregular-polygons",
+    "g4-sort-shapes-by-lines-and-angles",
     "g4-lines-of-symmetry"
    ],
    "ccss": [
@@ -19337,12 +19342,13 @@
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
    "path": "versions.essential.forms.w23.items",
-   "questions": 5,
+   "questions": 6,
    "review": 2,
    "lessons": [
     "g4-draw-lines-and-angles-accurately",
     "g2-parallel-and-perpendicular",
-    "g4-regular-and-irregular-polygons"
+    "g4-regular-and-irregular-polygons",
+    "g4-sort-shapes-by-lines-and-angles"
    ],
    "ccss": [
     "4.G.A.1",
@@ -27750,10 +27756,12 @@
    "questions": 6,
    "review": 0,
    "lessons": [
+    "g1-compare-lengths-with-a-string",
     "k-tell-the-time-to-the-hour",
     "g1-o-clock-and-half-past"
    ],
    "ccss": [
+    "1.MD.A.1",
     "1.MD.B.3"
    ],
    "merged_weeks": [],
@@ -29299,16 +29307,18 @@
    "questions": 6,
    "review": 0,
    "lessons": [
+    "g4-sort-shapes-by-lines-and-angles",
     "g3-lines-of-symmetry",
     "g4-lines-of-symmetry"
    ],
    "ccss": [
+    "4.G.A.2",
     "4.G.A.3"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
