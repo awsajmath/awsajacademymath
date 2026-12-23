@@ -26,6 +26,9 @@
   "b7fdadb2a0": "Rounding finds / the *nearest multiple*. / It does not take away. | 428,513 rounds to [400,000]. / It is [false].",
   "d907f41e89": "450,000 to 549,999 / round to *500,000*. | [512,300] rounds to 500,000. / I circle [c)].",
   "6c142439f7": "The *midpoint* is 14,500. / Hundreds less than 5 / round down. | The digit can be / [0, 1, 2, 3 or 4].",
-  "904115bb86": "75,000 is *halfway*. / Halfway rounds up. | The greatest number / is [74,999]."
+  "904115bb86": "75,000 is *halfway*. / Halfway rounds up. | The greatest number / is [74,999].",
+  "c002f0a7c4": "Each place has / its own *multiples*. / I look at the next digit. | [362,900], [363,000], / [360,000], / [400,000].",
+  "446d3f5e30": "*Halfway* rounds up. / 63,500 to 64,499 / round to 64,000. | I circle [63,500], / [63,780] and [64,499].",
+  "3c9c843f60": "45,000 is *halfway*. / Halfway rounds up. | It rounds to [50,000]. / I circle [c)]."
  }
 }

@@ -1,0 +1,149 @@
+{
+ "id": "G1_Subtract_two_2digit_across_10",
+ "module": "g1_subtract_two_2digit_across_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Lulwa has 71 beads. 34 are red. The rest are yellow. How many are yellow?\", svg=bar(71, [34, None], [34, 37]), work=eq(\"71 − 34 = {B}\"), a=\"71 − 34 = 37 yellow\", notes=\"ASK: 'Is the whole missing or a part?' (a part, so subtract). 'Do we need an exchange?' (1 − 4: yes). 11 − 4 = 7, 6 − 3 = 3 tens: 37.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [34, &quot;?&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [34, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[71, 37, &quot;\\u221234&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 71, &quot;b&quot;: 34, &quot;op&quot;: &quot;-&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the yellow beads.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 71 and 34.</li><li>Draw a Take away bar.</li><li>Write 71 − 34 = ?</li><li>Solve: 71 − 34 = 37.</li><li>Check: 34 + 37 = 71.</li><li>Why? Point to the missing part.</li></ol><h4>Teaching point</h4><p>“The rest” means subtract the part.</p><h4>Teacher words</h4><p>“Is the whole missing or a part?”</p><h4>ELL access</h4><p>Students say: “71 is the *whole*. / 34 is a part. / I subtract to find the rest. | 71 − 34 = [37]. / [37] are yellow.”</p><h4>Tier 2-3 access</h4><p>Smaller: 11 beads, 4 are red. How many are yellow? Then 71 and 34.</p><h4>Watch for</h4><p>Adding 71 + 34. Response: “71 is all the beads. Can yellow be more?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 1}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 71, &quot;b&quot;: 34}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [34, &quot;?&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 71 with rods and cubes.</li><li>Not enough ones: exchange 1 rod for 10 cubes.</li><li>Take away 4 cubes and 3 rods.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Draw 71 as sticks and dots.</li><li>Break 1 stick into 10 dots.</li><li>Cross out 4 dots and 3 sticks.</li><li>Count what is left.</li></ol><h5>Teacher words</h5><p>“All 71. Take away the 34 red. The rest are yellow.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 71 \\u2212 34 with your number cards.&quot;, &quot;choices&quot;: [36, 37, 38], &quot;answer&quot;: 37, &quot;correct_when&quot;: &quot;Shows 37 after the steps: 71 \\u2212 34 = 37 yellow&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [34, &quot;?&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many beads are yellow.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 71 and 34.",
+     "Draw a Take away bar. The whole is 71. One part is 34. The other part is the ? box.",
+     "Take the part from the whole: 71 − 34.",
+     "Exchange 1 ten for 10 ones first. Take away the ones. Then take away the tens.",
+     "So 71 − 34 = 37. 37 beads are yellow."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 34 + 37 = 71.",
+    "say": [
+     "A part is missing.",
+     "71 − 34 = 37.",
+     "37 beads are yellow."
+    ],
+    "answer": "71 − 34 = 37. 37 beads are yellow.",
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many beads are yellow.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "71",
+       "34"
+      ],
+      "q": "Find how many beads are yellow."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          34,
+          "34",
+          "r"
+         ],
+         [
+          37,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "71"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           34,
+           "34",
+           "r"
+          ],
+          [
+           37,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "71"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "71 − 34 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "col",
+      "op": "−",
+      "rows": [
+       "71",
+       "34"
+      ],
+      "ans": "?",
+      "heads": true,
+      "ex": {
+       "1": "6",
+       "0": "11"
+      }
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           34,
+           "34",
+           "r"
+          ],
+          [
+           37,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "71"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "71 − 34 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "A part is missing, so take away.",
+    "ask": "What is 71 − 34?",
+    "right": "71 − 34 = 37 yellow",
+    "mistake": "Writes 43, taking 1 from 4."
+   },
+   "materials": "7 base 10 rods, 11 base 10 unit cubes"
+  }
+ ]
+}

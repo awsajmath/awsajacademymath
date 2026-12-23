@@ -1,0 +1,1499 @@
+{
+ "id": "G2_Add_two_numbers_across_a_100",
+ "module": "g2_add_two_numbers_across_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 5,
+   "item": "dict(prompt=\"Khalid says 348 + 271 = 519. Is Khalid correct?\", svg=side(speech(\"Khalid\", \"348 + 271 = 519\", 210), colm(\"348\", \"271\")),\n work=yes_no() + eqn(\"348 + 271 = {B}\"),\n a=\"No. 4 tens + 7 tens = 11 tens: exchange. 3 + 2 + 1 = 6 hundreds. 348 + 271 = 619\",\n notes=\"ASK: 'How many tens? 4 + 7 = 11 tens.' SAY: 'Khalid wrote 1 ten but forgot the hundred from the exchange.' Show 11 ten counters, exchange 10 for a hundred. '3 + 2 + 1 = 6 hundreds. 619, not 519.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid's answer.</p><h4>Teaching point</h4><p>Find Khalid's mistake: the exchange was not added.</p><h4>Teacher words</h4><p>“How many tens? Did Khalid add the new hundred?”</p><h4>Students say</h4><p>“4 tens + 7 tens = 11 tens. I add the new hundred. 3 + 2 + 1 = 6. 348 + 271 = 619, not 519. I circle No.”</p><h4>ELL access</h4><p>Students say: “4 tens + 7 tens / = 11 tens. / I *add the new hundred*. | 3 + 2 + 1 = [6]. / 348 + 271 = [619], not 519. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 619 and 519. Ask, did Khalid add the new hundred?</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Count the tens: 4 + 7. Is that 10 or more?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 348}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 348 and 271 with flats, rods and cubes.</li><li>Exchange 10 rods for 1 flat.</li><li>Count the flats.</li><li>Compare with Khalid's 5 hundreds.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to Khalid's answer: 519.</li><li>Add the tens yourself.</li><li>Check Khalid's hundreds digit.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271}]\"></div><h5>Teacher words</h5><p>“Where did the new hundred go?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 348}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid correct?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 4 tens + 7 tens = 11 tens: exchange. 3 + 2 + 1 = 6 hundreds. 348 + 271 = 619&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 348, &quot;b&quot;: 271, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Khalid correct?",
+    "steps": [
+     "Ones: 8 + 1 = 9.",
+     "Tens: 4 + 7 = 11 tens.",
+     "Write 1. Exchange 10 tens for 1 hundred.",
+     "Hundreds: 3 + 2 + 1 = 6.",
+     "Khalid wrote 5 hundreds. Khalid did not add the new hundred.",
+     "So circle No. 348 + 271 = 619, not 519."
+    ],
+    "why": "If we do not add the new hundred, the total is 100 too small.",
+    "say": [
+     "4 and 7 make 11 tens.",
+     "Add the new hundred.",
+     "The total is 619."
+    ],
+    "answer": "No. 348 + 271 = 619.",
+    "pic": {
+     "fp": "3s2dqt",
+     "first": true,
+     "make": [
+      [
+       "Push the tens together. How many now?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 11,
+           "O": 8
+          },
+          {
+           "H": 2,
+           "O": 1
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 + 7 = ? tens"
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 11 tens.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 11,
+           "O": 8
+          },
+          {
+           "H": 2,
+           "O": 1
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 + 7 = 11 tens"
+         ]
+        }
+       ]
+      ],
+      [
+       "Take 10 tens away. Exchange them for 1 hundred.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 3,
+           "T": 11,
+           "O": 8
+          },
+          {
+           "H": 2,
+           "O": 1
+          }
+         ],
+         "gone": {
+          "T": 10
+         }
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 tens = 1 hundred"
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the new hundred with the hundreds. Count them. Does Khalid have the same?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 4,
+          "T": 1,
+          "O": 8
+         },
+         {
+          "H": 2,
+          "O": 1
+         }
+        ],
+        "add": {
+         "H": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Khalid says 519. Work it out in the columns. Ones: 8 + 1 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M3,3 H262 V81 H3 Z",
+          "y"
+         ],
+         [
+          "path",
+          "M447,33 H501 V141 H447 Z",
+          "r"
+         ],
+         [
+          "t",
+          474,
+          168,
+          "?",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "8 + 1 = 9. Write 9.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M3,3 H262 V81 H3 Z",
+          "y"
+         ],
+         [
+          "path",
+          "M447,33 H501 V141 H447 Z",
+          "r"
+         ],
+         [
+          "t",
+          474,
+          168,
+          "9",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Tens: 4 + 7 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M393,33 H447 V141 H393 Z",
+           "r"
+          ],
+          [
+           "t",
+           474,
+           168,
+           "9",
+           "b",
+           32
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 + 7 = ? tens"
+         ]
+        }
+       ]
+      ],
+      [
+       "4 + 7 = 11 tens. Write 1. Exchange 10 tens for 1 hundred: a small 1.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M393,33 H447 V141 H393 Z",
+           "r"
+          ],
+          [
+           "t",
+           420,
+           168,
+           "1",
+           "b",
+           32
+          ],
+          [
+           "t",
+           474,
+           168,
+           "9",
+           "b",
+           32
+          ],
+          [
+           "t",
+           366,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 + 7 = 11 tens"
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the hundreds. Compare with Khalid's 519. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           366,
+           168,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           420,
+           168,
+           "1",
+           "b",
+           32
+          ],
+          [
+           "t",
+           474,
+           168,
+           "9",
+           "b",
+           32
+          ],
+          [
+           "t",
+           366,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         474,
+         168,
+         "?",
+         "r",
+         28
+        ],
+        [
+         "ring",
+         449,
+         35,
+         50,
+         104
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 270,
+        "marks": [
+         [
+          "t",
+          474,
+          168,
+          "9",
+          "b",
+          28
+         ],
+         [
+          "ring",
+          395,
+          35,
+          50,
+          104
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 + 7 = 11 tens"
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         474,
+         168,
+         "9",
+         "b",
+         28
+        ],
+        [
+         "t",
+         420,
+         168,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         395,
+         35,
+         50,
+         104
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         474,
+         168,
+         "9",
+         "b",
+         28
+        ],
+        [
+         "t",
+         420,
+         168,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         168,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         341,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         353,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         474,
+         168,
+         "9",
+         "b",
+         28
+        ],
+        [
+         "t",
+         420,
+         168,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         168,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         341,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         353,
+         195,
+         26,
+         26
+        ],
+        [
+         "path",
+         "M3,3 H262 V81 H3 Z",
+         "y"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         474,
+         168,
+         "9",
+         "b",
+         28
+        ],
+        [
+         "t",
+         420,
+         168,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         168,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         366,
+         208,
+         "1",
+         "r",
+         26
+        ]
+       ]
+      }
+     ]
+    },
+    "mid": {
+     "1": [
+      "9"
+     ]
+    },
+    "ask": "Khalid says 348 + 271 = 519. Is Khalid correct? {Yes|*No} // 348 + 271 = [619]"
+   },
+   "g3": {
+    "say": "4 tens + 7 tens = 11 tens, so we exchange.",
+    "ask": "Is Khalid correct?",
+    "right": "No. 4 tens + 7 tens = 11 tens: exchange. 3 + 2 + 1 = 6 hundreds. 348 + 271 = 619",
+    "mistake": "Says Yes: forgets the new hundred from 11 tens, like Khalid."
+   },
+   "materials": "6 base 10 flats, 11 base 10 rods, 9 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"What are the missing digits?\", svg=colm(\"5?3\", \"29?\", ans=\"839\"),\n work=eq(\"Ones: 3 + {S} = 9\") + eq(\"Tens: {S} + 9 = 13 tens\"),\n a=\"Ones: 3 + 6 = 9 · Tens: 4 + 9 = 13 · 543 + 296 = 839\",\n notes=\"ASK: 'The answer has 3 tens. 9 tens + what makes 13 tens?' (4). SAY: 'The tens made 13, so there was an exchange: 5 + 2 + 1 = 8 hundreds.' Check the hundreds together.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 543, &quot;b&quot;: 296}]\"></div><h4>Introduce</h4><p>In this problem we find missing digits.</p><h4>Teaching point</h4><p>Work back from the answer to find missing digits.</p><h4>How to do it</h4><ol><li>I work back from the answer.</li><li>13 tens: I exchange.</li><li>3 + 6 = 9.</li><li>4 + 9 = 13.</li><li>So 543 + 296 = 839.</li></ol><h4>Teacher words</h4><p>“9 tens and what make 13 tens?”</p><h4>Students say</h4><p>“I work back from the answer. 13 tens: I exchange. 3 + 6 = 9. 4 + 9 = 13. 543 + 296 = 839.”</p><h4>ELL access</h4><p>Students say: “I work back / from the answer. / 13 tens: I *exchange*. | 3 + [6] = 9. / [4] + 9 = 13. / 543 + 296 = 839.”</p><h4>Tier 2-3 access</h4><p>Give the first step: the ones digit 6 is written. Student finds the tens digit: ? + 9 = 13.</p><h4>Watch for</h4><p>Writing 1 (9 + 1 = 10). Response: “The answer shows 3 tens. That means 13 tens.”</p><h4>If stuck</h4><p>Do the ones first: 3 + ? = 9.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 543, &quot;b&quot;: 296, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 543}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 3 counters in a ten frame.</li><li>Count the counters you add to make 9.</li><li>Put out 9 rods.</li><li>Count the rods you add to make 13.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 3}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 9}]\"></div><h5>Visual</h5><ol><li>Point to the column on the slide.</li><li>Fill the ones first.</li><li>Then fill the tens.</li></ol><h5>Teacher words</h5><p>“What makes 9 ones? What makes 13 tens?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 543, &quot;b&quot;: 296, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 543, &quot;b&quot;: 296}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 13, &quot;parts&quot;: [&quot;?&quot;, 9], &quot;answer&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the missing digits.&quot;, &quot;frame&quot;: &quot;The missing digits are ___ and ___.&quot;, &quot;correct_when&quot;: &quot;Says them (or holds up the digit cards): Ones: 3 + 6 = 9 \\u00b7 Tens: 4 + 9 = 13 \\u00b7 543 + 296 = 839&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 543, &quot;b&quot;: 296, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing digits.",
+    "steps": [
+     "Ones: 3 + 6 = 9.",
+     "Tens: 4 + 9 = 13. That is 13 tens.",
+     "10 tens make 1 hundred. Write a small 1 under H. 5 + 2 + 1 = 8.",
+     "So the missing digits are 4 and 6. 543 + 296 = 839."
+    ],
+    "why": "We work back from the total, one column at a time.",
+    "say": [
+     "3 and 6 make 9.",
+     "4 and 9 make 13 tens.",
+     "543 + 296 = 839."
+    ],
+    "answer": "3 + 6 = 9 ones. 4 + 9 = 13 tens. 543 + 296 = 839.",
+    "pic": {
+     "fp": "1gowgxa",
+     "make": [
+      [
+       "Ones: take 3 cubes. Add cubes until you have 9. Count what you add.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           0,
+           3
+          ],
+          [
+           "t",
+           "+  ?  =",
+           "n",
+           30
+          ],
+          [
+           "b10",
+           0,
+           0,
+           9
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Tens: take 9 rods. The total is 13 tens. This is 1 hundred and 3 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           9,
+           0
+          ],
+          [
+           "t",
+           "+  ?  =",
+           "n",
+           30
+          ],
+          [
+           "b10",
+           1,
+           3,
+           0
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Add rods to the 9 until you have 13 rods. Count the rods you add.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            9,
+            0
+           ],
+           [
+            "t",
+            "+  ?  =",
+            "n",
+            30
+           ],
+           [
+            "b10",
+            0,
+            13,
+            0
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 tens = 1 hundred"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones: 3 + ? = 9.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M148,33 H202 V195 H148 Z",
+           "r"
+          ],
+          [
+           "t",
+           175,
+           114,
+           "?",
+           "r",
+           28
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          240,
+          232
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "9",
+           "parts": [
+            [
+             3,
+             "3",
+             "o"
+            ],
+            [
+             6,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the tens: ? + 9 ends in 3. 3 is less than 9. The total must be 13 tens.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M94,33 H148 V195 H94 Z",
+           "r"
+          ],
+          [
+           "t",
+           121,
+           60,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           175,
+           114,
+           "?",
+           "r",
+           28
+          ]
+         ],
+         "crop": [
+          0,
+          0,
+          240,
+          232
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "13",
+           "parts": [
+            [
+             9,
+             "9",
+             "o"
+            ],
+            [
+             4,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "10 of the 13 tens make 1 hundred. The small 1 goes under the hundreds: 5 + 2 + 1 = 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M40,33 H94 V195 H40 Z",
+          "r"
+         ],
+         [
+          "t",
+          121,
+          60,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          175,
+          114,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          67,
+          214,
+          "1",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         240,
+         232
+        ]
+       }
+      ],
+      [
+       "So write the 2 missing digits. Then add again to check.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          121,
+          60,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          175,
+          114,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          67,
+          214,
+          "1",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         240,
+         232
+        ]
+       }
+      ]
+     ],
+     "w": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    "fill": [
+     "4",
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "The tens make 13 tens, so we exchange.",
+    "ask": "What are the missing digits?",
+    "right": "Ones: 3 + 6 = 9 · Tens: 4 + 9 = 13 · 543 + 296 = 839",
+    "mistake": "Writing 1 because 9 + 1 = 10."
+   },
+   "materials": "9 counters, 1 ten frame, 13 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Work out 458 + 376. How many exchanges?\", svg=colm(\"458\", \"376\"),\n work=choices([\"1\", \"2\"]) + eqn(\"458 + 376 = {B}\"),\n a=\"2 exchanges: 14 ones, 13 tens · 458 + 376 = 834\",\n notes=\"SAY: 'Ones: 8 + 6 = 14. Exchange: 1 ten, 4 ones.' 'Tens: 5 + 7 + 1 = 13 tens. Exchange again: 1 hundred, 3 tens.' 'Hundreds: 4 + 3 + 1 = 8.' ASK: 'What is each small 1 worth?' (1 ten, then 1 hundred).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 458, &quot;b&quot;: 376}]\"></div><h4>Introduce</h4><p>In this problem we count 2 exchanges.</p><h4>Teaching point</h4><p>Two exchanges in one addition.</p><h4>How to do it</h4><ol><li>8 + 6 = 14: I exchange.</li><li>5 + 7 + 1 = 13: I exchange again.</li><li>458 + 376 = 834.</li><li>So I made 2 exchanges: 458 + 376 = 834.</li></ol><h4>Teacher words</h4><p>“Ones: 14. Exchange. Tens: 5 + 7 + 1 = 13. Exchange again.”</p><h4>Students say</h4><p>“8 + 6 = 14: I exchange. 5 + 7 + 1 = 13: I exchange again. 458 + 376 = 834. I made 2 exchanges.”</p><h4>ELL access</h4><p>Students say: “8 + 6 = 14: I exchange. / 5 + 7 + 1 = 13: / I *exchange again*. | 458 + 376 = [834]. / I made [2] exchanges.”</p><h4>Tier 2-3 access</h4><p>Fewer: do the ones column only: 8 + 6 = 14, exchange. Then the tens.</p><h4>Watch for</h4><p>Forgetting the ten from the ones (824). Response: “5 + 7 + 1. Add the new ten.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 458, &quot;b&quot;: 376, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 458}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 458 and 376 with flats, rods and cubes.</li><li>Exchange 10 for 1 whenever a place has 10 or more.</li><li>Count your exchanges.</li><li>Count the flats, rods and cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 458, &quot;b&quot;: 376, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the column on the slide.</li><li>Add each column, ones first.</li><li>Write each small 1 in a different color.</li><li>Count the small 1s.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 458, &quot;b&quot;: 376}]\"></div><h5>Teacher words</h5><p>“Count the exchanges.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;a&quot;: 458, &quot;b&quot;: 376, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 458, &quot;b&quot;: 376}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 458}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 458 + 376 with your number cards.&quot;, &quot;choices&quot;: [833, 834, 835], &quot;answer&quot;: 834, &quot;correct_when&quot;: &quot;Shows 834 (number cards, arrow cards or base ten): 2 exchanges: 14 ones, 13 tens \\u00b7 458 + 376 = 834&quot;, &quot;tool&quot;: {&quot;a&quot;: 458, &quot;b&quot;: 376, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 458 + 376, and how many exchanges.",
+    "steps": [
+     "Ones: 8 + 6 = 14.",
+     "Write 4. Exchange 10 ones for 1 ten.",
+     "Tens: 5 + 7 + 1 = 13.",
+     "Write 3. Exchange 10 tens for 1 hundred.",
+     "Hundreds: 4 + 3 + 1 = 8.",
+     "So 458 + 376 = 834. Count the small 1s: 2 exchanges. Circle 2."
+    ],
+    "why": "We exchange each time a column has 10 or more.",
+    "say": [
+     "14 ones: exchange.",
+     "13 tens: exchange again.",
+     "The total is 834."
+    ],
+    "answer": "There are 2 exchanges. 458 + 376 = 834.",
+    "pic": {
+     "fp": "h8g02z",
+     "first": true,
+     "make": [
+      [
+       "Build 458 with counters. Build 376 under it.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 4,
+          "T": 5,
+          "O": 8
+         },
+         {
+          "H": 3,
+          "T": 7,
+          "O": 6
+         }
+        ]
+       }
+      ],
+      [
+       "Push the ones together. How many now?",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 4,
+           "T": 5,
+           "O": 14
+          },
+          {
+           "H": 3,
+           "T": 7
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 + 6 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 14 ones. Take 10 away. Exchange them for 1 ten.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 4,
+           "T": 5,
+           "O": 14
+          },
+          {
+           "H": 3,
+           "T": 7
+          }
+         ],
+         "gone": {
+          "O": 10
+         }
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 + 6 = 14",
+          "10 ones = 1 ten"
+         ]
+        }
+       ]
+      ],
+      [
+       "Add the new ten. Are there 10 tens or more? Exchange again.",
+       [
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "cnt": [
+          {
+           "H": 4,
+           "T": 13,
+           "O": 4
+          },
+          {
+           "H": 3
+          }
+         ],
+         "add": {
+          "T": 1
+         }
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 + 7 + 1 = ? tens"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Ones: 8 + 6 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M148,33 H202 V141 H148 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 + 6 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Ones: 8 + 6 = 14. Write 4. Write a small 1 in the tens.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M148,33 H202 V141 H148 Z",
+           "r"
+          ],
+          [
+           "t",
+           175,
+           168,
+           "4",
+           "b",
+           32
+          ],
+          [
+           "t",
+           121,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 + 6 = 14"
+         ]
+        }
+       ]
+      ],
+      [
+       "Tens: 5 + 7 + 1 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M94,33 H148 V141 H94 Z",
+           "r"
+          ],
+          [
+           "t",
+           175,
+           168,
+           "4",
+           "b",
+           32
+          ],
+          [
+           "t",
+           121,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 + 7 + 1 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Tens: 5 + 7 + 1 = 13. Write 3. Write a small 1 in the hundreds.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M94,33 H148 V141 H94 Z",
+           "r"
+          ],
+          [
+           "t",
+           121,
+           168,
+           "3",
+           "b",
+           32
+          ],
+          [
+           "t",
+           175,
+           168,
+           "4",
+           "b",
+           32
+          ],
+          [
+           "t",
+           67,
+           208,
+           "1",
+           "r",
+           22
+          ],
+          [
+           "t",
+           121,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 + 7 + 1 = 13"
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the exchanges. Circle 1 or 2. Then add the hundreds and the small 1.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           67,
+           168,
+           "?",
+           "r",
+           28
+          ],
+          [
+           "t",
+           121,
+           168,
+           "3",
+           "b",
+           32
+          ],
+          [
+           "t",
+           175,
+           168,
+           "4",
+           "b",
+           32
+          ],
+          [
+           "t",
+           67,
+           208,
+           "1",
+           "r",
+           22
+          ],
+          [
+           "t",
+           121,
+           208,
+           "1",
+           "r",
+           22
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "1",
+          "2"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 270,
+        "marks": [
+         [
+          "ring",
+          150,
+          35,
+          50,
+          104
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8 + 6 = 14"
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         150,
+         35,
+         50,
+         104
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 270,
+        "marks": [
+         [
+          "t",
+          175,
+          168,
+          "4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          121,
+          208,
+          "1",
+          "r",
+          26
+         ],
+         [
+          "ring",
+          96,
+          35,
+          50,
+          104
+         ],
+         [
+          "ring",
+          108,
+          195,
+          26,
+          26
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "5 + 7 + 1 = 13"
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         96,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         108,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         67,
+         168,
+         "8",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         42,
+         35,
+         50,
+         104
+        ],
+        [
+         "ring",
+         54,
+         195,
+         26,
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         175,
+         168,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         168,
+         "3",
+         "b",
+         28
+        ],
+        [
+         "t",
+         67,
+         168,
+         "8",
+         "b",
+         28
+        ],
+        [
+         "t",
+         121,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "t",
+         67,
+         208,
+         "1",
+         "r",
+         26
+        ],
+        [
+         "ring",
+         52,
+         195,
+         30,
+         27
+        ],
+        [
+         "ring",
+         106,
+         195,
+         30,
+         27
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Work out 458 + 376. How many exchanges? {1|*2} // 458 + 376 = [834]"
+   },
+   "g3": {
+    "say": "Add the ones, then the tens, and count the exchanges.",
+    "ask": "What is 458 + 376?",
+    "right": "2 exchanges: 14 ones, 13 tens · 458 + 376 = 834",
+    "mistake": "Writing 824: forgetting the ten from the ones."
+   },
+   "materials": "8 base 10 flats, 13 base 10 rods, 14 base 10 unit cubes"
+  }
+ ]
+}

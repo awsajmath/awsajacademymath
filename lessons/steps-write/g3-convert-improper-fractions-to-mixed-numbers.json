@@ -661,5 +661,24 @@
   ],
   "answer": "Yes. 24/6 = 4.",
   "keep": [{"k": "bar", "rows": [{"n": [6, 1, "1/6", "b"], "shade": 6, "top": "1 whole"}]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]]}]}, [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "1"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "2"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "3"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "4"}], "h": 210}, {"k": "eq", "rows": ["24 ÷ 6 = 4"]}], [{"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "1"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "2"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "3"}, {"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"]], "lab": "4"}], "h": 210}, {"k": "eq", "rows": ["24/6 = 4"], "h": 210}, {"k": "gk", "p": [["opt", [["Yes", "now"], "No"], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: did Yousef finish the mixed number for 30/7?",
+  "steps": [
+   "7 sevenths make 1 whole.",
+   "3 9/7 has the same total, but 9 sevenths is more than 1 whole. Yousef can make 1 more whole.",
+   "Divide: 30 ÷ 7 = 4 r 2.",
+   "So circle No. 30/7 = 4 2/7."
+  ],
+  "why": "In a finished mixed number, the fraction part is less than 1 whole.",
+  "say": [
+   "9 sevenths is more than 1 whole.",
+   "Make 1 more whole.",
+   "4 and 2 sevenths."
+  ],
+  "answer": "No. 9 sevenths is more than 1 whole. 30/7 = 4 2/7.",
+  "pic": {"fp": "1spgu7d", "first": true, "make": [["Yousef has 30 sevenths. Make 1 whole with 7 sevenths.", {"k": "frac", "items": [[7, 7, "1 whole"]], "as": "circle"}], ["Yousef made 3 wholes. 9 sevenths are left.", {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "Left", "n": [9, 1, "1/7", "g"]}]}], ["Put 1 whole under the 9 sevenths. Can Yousef make 1 more whole?", {"k": "bar", "rows": [{"lab": "Left", "n": [9, 1, "1/7", "g"]}, {"lab": "1 whole", "n": [7, 1, "1/7", "o"]}]}]], "see": [["Look at Yousef's answer: 3 9/7. Look at the fraction part.", {"k": "own", "marks": [["ring", 208, 48, 46, 86]]}], ["Draw 1 whole. It is 7 sevenths. Draw 9 sevenths under it. Which is longer?", [{"k": "own", "marks": [["ring", 208, 48, 46, 86]], "crop": [25, -4, 260, 172], "h": 150}, {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "Yousef", "n": [9, 1, "1/7", "g"]}]}]], ["Check with division. Jump in 7s to 30. How many jumps fit?", [{"k": "own", "crop": [25, -4, 260, 172], "h": 150}, {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": [0, 7, 14, 21, 30], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"]], "ring": [30]}]], ["So circle Yes or No for Yousef. Write why. Then write the mixed number.", {"k": "own"}]], "write": [[{"k": "own", "marks": [["ring", 208, 48, 46, 86]], "crop": [25, -4, 260, 172], "h": 150}, {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "Yousef", "n": [9, 1, "1/7", "g"]}]}], [{"k": "own", "marks": [["ring", 208, 48, 46, 86]], "crop": [25, -4, 260, 172], "h": 150}, {"k": "bar", "rows": [{"lab": "1 whole", "n": [7, 1, "1/7", "o"]}, {"lab": "Yousef", "n": [9, 1, "1/7", "g"]}]}], [{"k": "own", "crop": [25, -4, 260, 172], "h": 150}, {"k": "line", "lo": 0, "hi": 35, "step": 1, "lab": [0, 7, 14, 21, 28], "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 30, "+2"]]}], [{"k": "own", "crop": [25, -4, 260, 172], "h": 150}, {"k": "own", "crop": [-4, 182, 318, 108], "h": 130, "marks": [["t", 179.6, 235, "4", "b", 44], ["t", 265.6, 212, "2", "b", 32]]}]]},
+  "note": "3 9/7 has the same value as 30/7. It is not finished, because the fraction part is more than 1 whole.",
+  "ask": "Yousef divides: 30/7 = 3 9/7. Is Yousef finished? Explain why. {Yes|*No}"
  }
 }

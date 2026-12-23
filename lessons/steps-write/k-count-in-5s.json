@@ -450,5 +450,23 @@
     ["So write how many fingers.", {"k": "own", "crop": [-14, -22, 144, 166]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Jassim right?",
+  "steps": [
+   "Count in 5s: 10, 15, 20.",
+   "Jump 5 more. After 20 comes 25.",
+   "Jassim says 24, not 25.",
+   "So Jassim is not right. Circle False."
+  ],
+  "why": "After 20 comes 25. The 5s end in 5 or 0, and 24 ends in 4.",
+  "say": [
+   "The 5s end in 5 or 0.",
+   "After 20 comes 25.",
+   "Jassim is not right."
+  ],
+  "answer": "False. After 20 comes 25.",
+  "pic": {"fp": "1fx7nf4", "first": true, "make": [["Make 2 groups of 5 cubes. This is 10.", {"k": "grp", "n": 2, "each": 5, "as": "cube", "names": ["5", "10"]}], ["Put 5 more each time. Count on: 15, 20.", {"k": "grp", "n": 4, "each": 5, "as": "cube", "names": ["5", "10", "15", "20"]}], ["Put 5 more. Is it 24?", {"k": "grp", "n": 5, "each": 5, "as": "cube", "names": ["5", "10", "15", "20", "?"]}]], "see": [["Read Jassim's numbers.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}]]}], ["Start at 10. Jump 5 each time.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}], ["What is 5 more than 20? Is it 24?", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}], ["So circle True or False.", {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}], ["opt", ["True", ["False", ""]]]]}]], "write": [{"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "?"], {"j": "+5"}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"]], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5"}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5", "now": 3}], {"gap": 28}]]}, {"k": "gk", "p": [["row", ["t", "Jassim", "k", 26], ["trk", ["10", "15", "20", "24"], {"now": [3]}], {"gap": 20}], ["row", ["t", "Count", "b", 26], ["trk", ["10", "15", "20", "25"], {"j": "+5", "now": 3}], {"gap": 28}], ["opt", ["True", ["False", "now"]]]]}]},
+  "ask": "Jassim counts in 5s: 10, 15, 20, 24. Circle True or False: Jassim is right. // {True|*False}"
  }
 }

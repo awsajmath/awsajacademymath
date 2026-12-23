@@ -24,6 +24,8 @@
   "c86a879ad1": "Choice of 2: show only A and B. Ask, which has 2 plates?",
   "16934174f5": "Give the first step: the 2 circles are drawn. Student draws 5 dots in each.",
   "99490d6568": "Fewer: compare 2 plates first, 5 and 4. Ask, same number? Then the third.",
-  "c5af097971": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "c5af097971": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9a426d2dd0": "Prerequisite first: count the plates (4), then one plate (5). Then say 4 groups of 5.",
+  "bde643d3a6": "Fewer: compare A and D only. Count each. Then B and C."
  }
 }

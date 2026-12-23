@@ -463,5 +463,24 @@
    ]
   },
   "box": ["9"]
+ },
+ "youdo-7": {
+  "goal": "We decide: is Noor right that there are 10 cars?",
+  "steps": [
+   "3 spaces are empty.",
+   "Count the cars, not the spaces: 1, 2, 3, 4, 5, 6 ...",
+   "So the last number is 7. Circle False. There are 7 cars."
+  ],
+  "why": "A full frame is 10, but 3 spaces have no car.",
+  "say": [
+   "Count the cars, not spaces.",
+   "3 spaces are empty.",
+   "Circle False. There are 7."
+  ],
+  "answer": "False. There are 7 cars.",
+  "pic": {"fp": "z0u84z", "make": [["Look at the cars. Take a ten frame. It has 10 spaces.", [{"k": "own", "h": 140}, {"k": "gk", "p": [["tf", 0, 0]]}]], ["Put 1 counter for each car. Are any spaces empty?", [{"k": "own", "h": 140}, {"k": "gk", "p": [["tf", 7, 0]]}]], ["Touch and count the counters, not the spaces.", {"k": "gk", "p": [["tf", 7, 0], ["eq", "[?] counters", 38]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the cars.", {"k": "own"}], ["Point to the last 3 spaces. Are there cars in them?", {"k": "own", "marks": [["path", "M160,82 h234 v78 h-234 Z", "b"]]}], ["Count the cars, not the spaces.", {"k": "own", "marks": [["t", 43, 47, "1", "w", 26], ["t", 121, 47, "2", "w", 26], ["t", 199, 47, "3", "w", 26], ["t", 277, 47, "4", "w", 26], ["t", 355, 47, "5", "w", 26], ["t", 43, 125, "6", "w", 26], ["t", 121, 125, "?", "w", 26]]}], ["So circle True or False. Write how many cars.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "[?] cars", 38]]}]]]},
+  "fill": [
+   "7"
+  ]
  }
 }

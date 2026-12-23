@@ -438,5 +438,25 @@
    ]
   },
   "box": ["3", "8"]
+ },
+ "youdo-8": {
+  "goal": "We find: 48 + 25 = ?",
+  "steps": [
+   "Ones: 8 + 5 = 13.",
+   "13 is 1 ten and 3 ones. Write 3.",
+   "Tens: add 4, 2 and the new ten.",
+   "So 4 + 2 + 1 = 7 tens. 48 + 25 = 73."
+  ],
+  "why": "13 ones make 1 new ten and 3 ones. We add the new ten with the tens.",
+  "say": [
+   "Ones first: 13.",
+   "1 new ten and 3 ones.",
+   "48 + 25 = 73."
+  ],
+  "answer": "48 + 25 = 73.",
+  "pic": {"fp": "1udkb4u", "make": [["Build 48 and 25 with rods and cubes.", {"k": "gk", "p": [["row", ["b10", 0, 4, 8, {"lab": "48"}], ["b10", 0, 2, 5, {"lab": "25"}], {"gap": 60}]]}], ["Put the 8 cubes and 5 cubes on ten frames. Is 1 frame full?", {"k": "gk", "p": [["tf", 8, 5]]}], ["Exchange the 10 cubes in the full frame for 1 rod.", {"k": "gk", "p": [["row", ["tf", 8, 2], ["b10", 0, 1, 0, {"lab": "1 rod"}], {"gap": 60}]]}]], "see": [["Look at the ones first. 8 + 5 = ?", {"k": "own", "marks": [["ring", 107, 40, 56, 120]]}], ["8 + 5 = 13. That is 1 ten and 3 ones. Write 3.", {"k": "own", "marks": [["ring", 107, 40, 56, 120], ["t", 135, 197, "3", "b", 42]]}], ["Write the new ten with the tens.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32]]}], ["Now look at the tens: 4 tens, 2 tens and 1 new ten.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 40, 56, 120]]}], ["So add the tens. Write the tens digit under the line.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 167, 56, 60]]}]]},
+  "box": [
+   "7"
+  ]
  }
 }

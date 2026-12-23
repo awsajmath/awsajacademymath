@@ -1,0 +1,280 @@
+{
+ "id": "G2_Measure_in_metres_and_centimetres",
+ "module": "g2_measure_in_metres_and_centimetres",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Find the height of the plant with its pot.\", svg=tall(140, \"plant\"), work=MCM(), a=\"1 m and 40 cm\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}]\"></div><h4>Introduce</h4><p>In this problem we measure the plant with its pot.</p><h4>Teaching point</h4><p>Past 1 m by 4 tens of cm: 1 m and 40 cm.</p><h4>How to do it</h4><ol><li>Follow the red line to the stick.</li><li>Find 1 m.</li><li>Count on in 10s: 10, 20, 30, 40.</li></ol><h4>ELL access</h4><p>Students say: “I find *1 m*. / Then I count on / in 10s of cm. | 10, 20, 30, [40]. / The plant is / [1] m and [40] cm tall.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 m and 40 cm, or 1 m and 4 cm? Count on from 1 m in 10s.</p><h4>Watch for</h4><p>Writing 1 m and 4 cm. Response: “Each mark is 10 cm. Count 10, 20, 30, 40.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 140, &quot;parts&quot;: [100, 40], &quot;unit&quot;: &quot;cm&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Stand a meter stick on the floor.</li><li>Stand a ruler on top of it.</li><li>Count up the ruler in 10s to the same height as the plant.</li><li>Say the meters, then the centimeters.</li></ol><h5>Visual</h5><ol><li>Point to the top of the plant.</li><li>Follow the red dotted line to the stick.</li><li>Point to 1 m.</li><li>Count up in 10s to the dotted line.</li></ol><h5>Teacher words</h5><p>“1 meter, then 40 centimeters more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 1, &quot;label&quot;: &quot;m&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 200, &quot;step&quot;: 100, &quot;label&quot;: &quot;cm&quot;}, &quot;pairs&quot;: [[1, 100], [2, 200]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 140, &quot;parts&quot;: [100, 40], &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2], &quot;job&quot;: {&quot;t&quot;: &quot;measure&quot;, &quot;u&quot;: [&quot;m&quot;, &quot;cm&quot;], &quot;v&quot;: 140, &quot;th&quot;: &quot;plant&quot;, &quot;tall&quot;: 1}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ m and ... cm.&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;1 m and ___ cm.&quot;, &quot;choices&quot;: [29, 30, 31], &quot;answer&quot;: 30, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 1 m and 40 cm (or holds up the number cards): 1 m and 40 cm&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 2, &quot;step&quot;: 1, &quot;label&quot;: &quot;m&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 200, &quot;step&quot;: 100, &quot;label&quot;: &quot;cm&quot;}, &quot;pairs&quot;: [[1, 100], [2, 200]]}, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the height of the plant with its pot.",
+    "steps": [
+     "The plant is taller than 1 m.",
+     "Count on from 1 m in 10s: 10, 20, 30, ...",
+     "Stop at the red line.",
+     "So the plant is 1 m and 40 cm tall."
+    ],
+    "why": "The first stick is 1 m. Count only the extra cm after 1 m.",
+    "say": [
+     "Find 1 m first.",
+     "Count on in 10s.",
+     "1 m and 40 cm."
+    ],
+    "answer": "The plant is 1 m and 40 cm tall.",
+    "pic": {
+     "make": [
+      [
+       "Stand a meter stick next to the plant. The plant is taller than 1 m.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          114,
+          0,
+          118,
+          134,
+          "w"
+         ],
+         [
+          "fill",
+          162,
+          110,
+          70,
+          38,
+          "w"
+         ],
+         [
+          "t",
+          188,
+          136,
+          "1 m",
+          "n",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         270,
+         265.2
+        ]
+       }
+      ],
+      [
+       "Put a second meter stick on top of the first one.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M120,135 H160 V20 H120 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         270,
+         265.2
+        ]
+       }
+      ],
+      [
+       "Start at 1 m. Count on in 10s to the top of the plant.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M120,135 H160 V20 H120 Z",
+          "r"
+         ],
+         [
+          "t",
+          226,
+          123.5,
+          "10",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          112.0,
+          "20",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          100.5,
+          "30",
+          "r",
+          24
+         ],
+         [
+          "t",
+          258,
+          89.0,
+          "?",
+          "r",
+          18
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         280,
+         165
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the plant. Follow the red line from the top to the stick.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          22,
+          89.0,
+          116,
+          89.0,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         270,
+         265.2
+        ]
+       }
+      ],
+      [
+       "Find 1 m on the stick. The plant goes past 1 m.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          162,
+          123,
+          54,
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         270,
+         265.2
+        ]
+       }
+      ],
+      [
+       "Start at 1 m. Count on in 10s. Each small mark here is 10 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          226,
+          123.5,
+          "10",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          112.0,
+          "20",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          100.5,
+          "30",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         280,
+         165
+        ]
+       }
+      ],
+      [
+       "So count on to the red line. Write 1 m and the extra cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          226,
+          123.5,
+          "10",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          112.0,
+          "20",
+          "r",
+          24
+         ],
+         [
+          "t",
+          226,
+          100.5,
+          "30",
+          "r",
+          24
+         ],
+         [
+          "t",
+          258,
+          89.0,
+          "?",
+          "r",
+          18
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         280,
+         165
+        ]
+       }
+      ]
+     ],
+     "fp": "ja1sh8"
+    },
+    "fill": [
+     "40"
+    ]
+   },
+   "g3": {
+    "say": "Find the 1 m mark, then count on in centimeters.",
+    "ask": "How tall is the plant with its pot?",
+    "right": "1 m and 40 cm",
+    "mistake": "Writes 1 m and 4 cm: reads the 40 mark as 4."
+   },
+   "materials": "1 meter stick, 1 ruler"
+  }
+ ]
+}

@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
+   "say": "Test each sentence with a rectangle.",
    "ask": "Is the first sentence true?",
    "look_for": {
-    "right": "False (see A and B); True",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False (5 by 1 and 4 by 2: the same perimeter, not the same area); True",
+    "mistake": "Circles True for the first sentence: thinks the same distance around means the same number of squares."
    }
   },
   {

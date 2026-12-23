@@ -24,5 +24,5 @@
   {"n": 22, "say": "Let's find every scale that shows 4 cubes.", "ask": "Which scales show a mass of 4 cubes?", "look_for": {"right": "A and C (level). Not B (tilted).", "mistake": "Circles B too: counts 4 cubes on a tilted scale."}},
   {"n": 23, "say": "Let's take 2 cubes away from 7.", "ask": "Which side goes down?", "look_for": {"right": "the book (it is now heavier than 5 cubes)", "mistake": "Circles the cubes: thinks fewer cubes go down."}},
   {"n": 24, "say": "The ball side is down.", "ask": "Is the mass of the ball 4 cubes?", "look_for": {"right": "No. The ball is heavier than 4 cubes.", "mistake": "Circles Yes: counts 4 cubes, but the scale is not level."}},
-  {"n": 25, "say": "Let's compare 2 masses.", "ask": "Which is heavier: the pencil or the book?", "look_for": {"right": "the book (7 cubes is more than 2 cubes)", "mistake": "Circles the pencil: it looks longer."}}
+  {"n": 25, "say": "Let's compare 2 masses.", "ask": "Which is heavier: the car or the apple?", "look_for": {"right": "the car (5 cubes is more than 3 cubes)", "mistake": "Circles the apple: picks the one with fewer cubes."}}
  ]}

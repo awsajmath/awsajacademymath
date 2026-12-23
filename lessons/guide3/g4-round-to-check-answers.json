@@ -177,8 +177,8 @@
    "say": "Round each amount to the nearest 1,000, then add.",
    "ask": "Which shop made the most money?",
    "look_for": {
-    "right": "A: 16,000. B: 15,000. C: 17,000. Shop C.",
-    "mistake": "Rounds 11,613 down to 11,000: looks only at the thousands digit."
+    "right": "A: 16,000. B: 18,000. C: 17,000. Shop B.",
+    "mistake": "Rounds 8,614 down to 8,000: looks only at the thousands digit."
    }
   },
   {

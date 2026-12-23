@@ -1,0 +1,270 @@
+{
+ "id": "G3_Efficient_multiplication",
+ "module": "g3_efficient_multiplication",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Halve one number. Double the other. Work out 22 × 5.\", svg=dh(\"22\", \"5\", None, None),\n             work=F_(f\"So 22 × 5 = {BOX}\"), a=\"22 × 5 = 11 × 10 = 110\",\n             notes=\"SAY: 'Halve 22: 11. Double 5: 10. 11 × 10 is easy: 110.' Check on the array if needed: 22 columns of 5 cut in half and stacked make 11 columns of 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 22, &quot;showTotal&quot;: true, &quot;split&quot;: 11}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 10, &quot;cols&quot;: 11, &quot;showTotal&quot;: true, &quot;label&quot;: &quot;Array: 11 \\u00d7 10&quot;}]\"></div><h4>Introduce</h4><p>In this problem we halve and double.</p><h4>Teaching point</h4><p>Halve 22 and double 5: 11 × 10 is the same array turned and cut, so 22 × 5 = 110.</p><h4>How to do it</h4><ol><li>Halve 22: 11.</li><li>Double 5: 10.</li><li>11 × 10 = 110.</li></ol><h4>ELL access</h4><p>Students say: “I *halve* 22, / I *double* 5. / The total stays the same. | 11 × 10 = [110]. / So 22 × 5 = [110].”</p><h4>Tier 2-3 access</h4><p>Give the first step: half of 22 is 11 and double 5 is 10, written. Student does 11 × 10.</p><h4>Watch for</h4><p>Halving both. Response: “Halve ONE, double the OTHER.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 22, &quot;showTotal&quot;: true, &quot;split&quot;: 11}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 10, &quot;cols&quot;: 11, &quot;showTotal&quot;: true, &quot;label&quot;: &quot;Array: 11 \\u00d7 10&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out a printed 5 by 22 array.</li><li>Cut it into 2 equal halves, top to bottom.</li><li>Put one half under the other.</li><li>Count the rows and the dots in 1 row.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 22}]\"></div><h5>Visual</h5><ol><li>Draw 22 × 5 as an array.</li><li>Cut it in half.</li><li>Draw the halves one above the other.</li><li>Work out the new multiplication.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 22}]\"></div><h5>Teacher words</h5><p>“Halve one number, double the other. The counters do not change.”</p><h5>More ideas</h5><p>Try 4 × 5 = 2 × 10 first.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 22, &quot;showTotal&quot;: true, &quot;split&quot;: 11}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 11, &quot;ask&quot;: [10]}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 11, &quot;hit&quot;: [10, 11]}]\"></div>",
+   "steps": {
+    "goal": "We find: 22 × 5. We halve one number and double the other.",
+    "steps": [
+     "Halve 22: 11.",
+     "Double 5: 10.",
+     "11 × 10 = 110.",
+     "So 22 × 5 = 110."
+    ],
+    "why": "22 × 5 and 11 × 10 are the same array, cut and turned.",
+    "say": [
+     "Halve 22: 11.",
+     "Double 5: 10.",
+     "22 × 5 = 110."
+    ],
+    "answer": "22 × 5 = 11 × 10 = 110.",
+    "ask": "Halve one number. Double the other. Work out 22 × 5. // So 22 × 5 = [110]",
+    "pic": {
+     "fp": "1lyggb5",
+     "first": true,
+     "make": [
+      [
+       "Take a paper array with 5 rows of 22 squares.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 22,
+        "as": "sq"
+       }
+      ],
+      [
+       "Cut it into 2 equal halves. How many columns are in each half?",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 22,
+        "as": "sq",
+        "cuts": [
+         11
+        ]
+       }
+      ],
+      [
+       "Put one half under the other. Count the columns and the rows.",
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 11,
+        "as": "sq",
+        "rcuts": [
+         5
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the card. We halve 22 and double 5.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Draw 22 × 5. Cut the 22 in half.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 22,
+         "as": "sq",
+         "cuts": [
+          11
+         ]
+        }
+       ]
+      ],
+      [
+       "Put the halves one under the other. The 22 is halved. The 5 rows are doubled.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "arr",
+         "r": 10,
+         "c": 11,
+         "as": "sq",
+         "rcuts": [
+          5
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the 2 new numbers and multiply them.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          75,
+          181,
+          "11",
+          "b",
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         10,
+         340,
+         204
+        ],
+        "h": 150
+       },
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 22,
+        "as": "sq",
+        "cuts": [
+         11
+        ],
+        "top": "22"
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          75,
+          181,
+          "11",
+          "b",
+          40
+         ],
+         [
+          "t",
+          245,
+          181,
+          "10",
+          "b",
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         10,
+         340,
+         204
+        ],
+        "h": 130
+       },
+       {
+        "k": "arr",
+        "r": 10,
+        "c": 11,
+        "as": "sq",
+        "rcuts": [
+         5
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          75,
+          181,
+          "11",
+          "b",
+          40
+         ],
+         [
+          "t",
+          245,
+          181,
+          "10",
+          "b",
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         10,
+         340,
+         204
+        ],
+        "h": 200
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "11 × 10 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          75,
+          181,
+          "11",
+          "b",
+          40
+         ],
+         [
+          "t",
+          245,
+          181,
+          "10",
+          "b",
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         10,
+         340,
+         204
+        ],
+        "h": 200
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "22 × 5 = 110"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Halve one number and double the other.",
+    "ask": "What are half of 22 and double 5?",
+    "right": "22 × 5 = 11 × 10 = 110",
+    "mistake": "Halves 22 but does not double 5: writes 11 × 5 = 55."
+   },
+   "materials": "1 printed array (5 by 22, to cut)"
+  }
+ ]
+}

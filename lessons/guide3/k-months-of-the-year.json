@@ -24,6 +24,6 @@
   {"n": 22, "say": "Let's circle all the months between.", "ask": "Which months are between April and August?", "look_for": {"right": "May, June, July", "mistake": "Circles September: thinks it comes before August."}},
   {"n": 23, "say": "Let's read a calendar.", "ask": "What day is 3 March?", "look_for": {"right": "Tuesday", "mistake": "Circles Monday: reads the day for 2."}},
   {"n": 24, "say": "Let's find a missing month.", "ask": "Which month is missing?", "look_for": {"right": "November", "mistake": "Circles September: says the month before October."}},
-  {"n": 25, "say": "Let's check Jassim.", "ask": "Is Jassim right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
-  {"n": 26, "say": "Let's read a calendar.", "ask": "What day is 3 March?", "look_for": {"right": "Sunday", "mistake": "Circles Monday: reads the day for 2."}}
+  {"n": 25, "say": "Let's check Hamad.", "ask": "Is Hamad right?", "look_for": {"right": "False. 12 months.", "mistake": "Says true: does not count all 12 months."}},
+  {"n": 26, "say": "Let's read a calendar.", "ask": "What day is 19 November?", "look_for": {"right": "Thursday", "mistake": "Circles Wednesday: reads the day for 18."}}
  ]}

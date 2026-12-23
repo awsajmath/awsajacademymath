@@ -1,0 +1,515 @@
+{
+ "id": "G2_Make_connections",
+ "module": "g2_make_connections",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"43 + 25 = 68. Use it. Add in columns.\", svg=colc(\"430\", \"250\", \"+\", n=3), work=fr(\"430 + 250 = {B}\"), a=\"680\",\n notes=\"Partners: A says the ones, B writes. 0 + 0 = 0, 3 + 5 = 8, 4 + 2 = 6: 680. “Same digits as 68, one place bigger.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 430, &quot;b&quot;: 250, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we use 43 + 25 = 68 to add in columns.</p><h4>Teaching point</h4><p>430 + 250: the same digits in tens and hundreds: 680.</p><h4>ELL access</h4><p>Students say: “43 + 25 = 68. / *Same digits* in / the tens and hundreds. | 430 + 250 = [680].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 43 + 25 = 68 is written beside the columns. Student writes 430 + 250.</p><h4>Watch for</h4><p>Lining up 250 under the wrong columns. Response: “Hundreds under hundreds.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 430, &quot;b&quot;: 250, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 680, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 430 with 4 flats and 3 rods.</li><li>Build 250 with 2 flats and 5 rods.</li><li>Push them together and count.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 430, &quot;b&quot;: 250, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the H, T and O columns.</li><li>Add the ones.</li><li>Add the tens.</li><li>Add the hundreds.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 430, &quot;b&quot;: 250, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“43 + 25 = 68, so 430 + 250 = 680.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 430, &quot;b&quot;: 250, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 680, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 43, &quot;b&quot;: 25, &quot;op&quot;: &quot;+&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 430 + 250 with your number cards.&quot;, &quot;choices&quot;: [670, 680, 690], &quot;answer&quot;: 680, &quot;correct_when&quot;: &quot;Shows 680 (number cards, arrow cards or base ten): 680&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 680, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 430 + 250.",
+    "steps": [
+     "Ones: 0 + 0 = 0.",
+     "Tens: 3 + 5 = 8.",
+     "Hundreds: 4 + 2 = 6.",
+     "So 430 + 250 = 680. It is 68 tens."
+    ],
+    "why": "43 + 25 = 68, so 43 tens and 25 tens make 68 tens.",
+    "say": [
+     "43 + 25 = 68.",
+     "68 tens is 680.",
+     "430 + 250 = 680."
+    ],
+    "answer": "430 + 250 = 680.",
+    "pic": {
+     "fp": "14yh84q",
+     "make": [
+      [
+       "Build 430: 4 flats and 3 rods. Build 250: 2 flats and 5 rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           4,
+           3,
+           0,
+           {
+            "lab": "430"
+           }
+          ]
+         ],
+         [
+          "row",
+          [
+           "b10",
+           2,
+           5,
+           0,
+           {
+            "lab": "250"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the rods together: 3 rods and 5 rods. How many rods now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           4,
+           0,
+           0,
+           {
+            "lab": "400"
+           }
+          ],
+          [
+           "b10",
+           2,
+           0,
+           0,
+           {
+            "lab": "200"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           0,
+           {
+            "a": [
+             0,
+             5,
+             0
+            ],
+            "lab": "?"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 8 rods. That is 80.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           4,
+           0,
+           0,
+           {
+            "lab": "400"
+           }
+          ],
+          [
+           "b10",
+           2,
+           0,
+           0,
+           {
+            "lab": "200"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           0,
+           {
+            "a": [
+             0,
+             5,
+             0
+            ],
+            "lab": "80"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the flats together too. How many flats? Read the number.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            4,
+            0,
+            0,
+            {
+             "lab": "400"
+            }
+           ],
+           [
+            "b10",
+            2,
+            0,
+            0,
+            {
+             "lab": "200"
+            }
+           ],
+           [
+            "b10",
+            0,
+            3,
+            0,
+            {
+             "a": [
+              0,
+              5,
+              0
+             ],
+             "lab": "80"
+            }
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "430 + 250 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the columns. 430 is 43 tens. 250 is 25 tens.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "43 and 430 have the same digits. The digits move one place. 25 and 250 do the same.",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "pv",
+         "cols": "H T O",
+         "rows": [
+          "43",
+          "430"
+         ],
+         "move": [
+          0,
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "Add the ones: 0 + 0 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M162,43 H216 V147 H162 Z",
+          "r"
+         ],
+         [
+          "t",
+          189,
+          174,
+          "?",
+          "b",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "0 + 0 = 0. Write 0.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M162,43 H216 V147 H162 Z",
+          "r"
+         ],
+         [
+          "t",
+          189,
+          174,
+          "0",
+          "b",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "Add the tens: 3 + 5 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108,43 H162 V147 H108 Z",
+          "r"
+         ],
+         [
+          "t",
+          189,
+          174,
+          "0",
+          "b",
+          40
+         ],
+         [
+          "t",
+          135,
+          174,
+          "?",
+          "b",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "3 + 5 = 8. Write 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M108,43 H162 V147 H108 Z",
+          "r"
+         ],
+         [
+          "t",
+          189,
+          174,
+          "0",
+          "b",
+          40
+         ],
+         [
+          "t",
+          135,
+          174,
+          "8",
+          "b",
+          40
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the hundreds. Then check with the fact you know: 43 + 25 = 68.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M54,43 H108 V147 H54 Z",
+           "r"
+          ],
+          [
+           "t",
+           189,
+           174,
+           "0",
+           "b",
+           40
+          ],
+          [
+           "t",
+           135,
+           174,
+           "8",
+           "b",
+           40
+          ],
+          [
+           "t",
+           81,
+           174,
+           "?",
+           "r",
+           40
+          ]
+         ],
+         "h": 290
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "43 + 25 = 68"
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M162,43 H216 V147 H162 Z",
+         "r"
+        ],
+        [
+         "t",
+         189,
+         174,
+         "?",
+         "b",
+         40
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M108,43 H162 V147 H108 Z",
+         "r"
+        ],
+        [
+         "t",
+         189,
+         174,
+         "0",
+         "b",
+         40
+        ],
+        [
+         "t",
+         135,
+         174,
+         "?",
+         "b",
+         40
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M54,43 H108 V147 H54 Z",
+         "r"
+        ],
+        [
+         "t",
+         189,
+         174,
+         "0",
+         "b",
+         40
+        ],
+        [
+         "t",
+         135,
+         174,
+         "8",
+         "b",
+         40
+        ],
+        [
+         "t",
+         81,
+         174,
+         "?",
+         "b",
+         40
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          189,
+          174,
+          "0",
+          "b",
+          40
+         ],
+         [
+          "t",
+          135,
+          174,
+          "8",
+          "b",
+          40
+         ],
+         [
+          "t",
+          81,
+          174,
+          "6",
+          "b",
+          40
+         ]
+        ],
+        "h": 290
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "43 + 25 = 68"
+        ]
+       }
+      ]
+     ]
+    },
+    "mid": {
+     "1": [
+      "0"
+     ],
+     "2": [
+      "8"
+     ],
+     "3": [
+      "6"
+     ]
+    },
+    "ask": "43 + 25 = 68. Use it. Add in columns. // 430 + 250 = [680]"
+   },
+   "g3": {
+    "say": "Use 43 + 25 = 68 to help you add in columns.",
+    "ask": "What is 430 + 250?",
+    "right": "680",
+    "mistake": "Lining up 250 under the wrong columns."
+   },
+   "materials": "6 base 10 flats, 8 base 10 rods"
+  }
+ ]
+}

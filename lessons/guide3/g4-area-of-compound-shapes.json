@@ -177,8 +177,8 @@
    "say": "Find the calculation that splits the shape into 2 rectangles.",
    "ask": "Which calculation finds the area?",
    "look_for": {
-    "right": "a) 4 × 9 + 6 × 3",
-    "mistake": "Picks c) 10 × 9: treats the shape as one big rectangle."
+    "right": "b) 3 × 8 + 7 × 5",
+    "mistake": "Picks c) 10 × 8: treats the shape as one big rectangle."
    }
   },
   {

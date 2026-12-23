@@ -25,5 +25,5 @@
   {"n": 23, "say": "Let's find the one in the wrong group.", "ask": "Which one is in the wrong group?", "look_for": {"right": "the dog in the cats hoop", "mistake": "Circles a dog in the dogs hoop."}},
   {"n": 24, "say": "Let's sort apples, pears and oranges.", "ask": "What is the total?", "look_for": {"right": "apples 5, pears 4, oranges 3, total 12", "mistake": "Puts a pear with the apples: they look alike."}},
   {"n": 25, "say": "Let's count frogs and cats.", "ask": "What is the total?", "look_for": {"right": "frogs 5, cats 3, total 8", "mistake": "Writes 5 for the total: forgets to add the cats."}},
-  {"n": 26, "say": "Let's find the one in the wrong group.", "ask": "Which one is in the wrong group?", "look_for": {"right": "the ball in the apples hoop", "mistake": "Circles an apple: does not see the ball is not an apple."}}
+  {"n": 26, "say": "Let's find the one in the wrong group.", "ask": "Which one is in the wrong group?", "look_for": {"right": "the apple in the balls hoop", "mistake": "Circles a ball: does not see the apple is not a ball."}}
  ]}

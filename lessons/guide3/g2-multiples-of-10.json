@@ -25,6 +25,6 @@
   {"n": 23, "say": "Times 10 makes each digit 10 times bigger.", "ask": "What is 42 × 10?", "look_for": {"right": "420 · 350 · 280", "mistake": "Writes 402 for 42 × 10: puts the 0 in the middle."}},
   {"n": 24, "say": "Find how many 10s make 120.", "ask": "How many weeks does Omar save?", "look_for": {"right": "10 × 12 = 120. 12 weeks", "mistake": "Writes 120: gives the money, not the number of weeks."}},
   {"n": 25, "say": "A multiple of 10 ends in 0.", "ask": "Which numbers are multiples of 10?", "look_for": {"right": "70 and 300. They end in 0 (they are made of only tens)", "mistake": "Circles 806: sees a 0 but not at the end."}},
-  {"n": 26, "say": "Find how many 10s make 40.", "ask": "How many packs are there?", "look_for": {"right": "10 × 4 = 40. 4 packs", "mistake": "Writes 40 packs: gives the number of pencils, not packs."}},
-  {"n": 27, "say": "10 tens and 8 tens make 18 tens.", "ask": "What is 18 × 10?", "look_for": {"right": "100 · 80 · 180", "mistake": "Writes 80: forgets to add the 10 tens."}}
+  {"n": 26, "say": "Find how many 10s make 50.", "ask": "How many packs are there?", "look_for": {"right": "10 × 5 = 50. 5 packs", "mistake": "Writes 50 packs: gives the number of crayons, not packs."}},
+  {"n": 27, "say": "10 tens and 7 tens make 17 tens.", "ask": "What is 17 × 10?", "look_for": {"right": "100 · 70 · 170", "mistake": "Writes 70: forgets to add the 10 tens."}}
  ]}

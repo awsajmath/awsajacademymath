@@ -26,5 +26,5 @@
   {"n": 24, "say": "Let's find a number between 9 and 17.", "ask": "How many could there be?", "look_for": {"right": "Any number from 10 to 16 (more than 9, fewer than 17).", "mistake": "Draws 9 or 17: copies a frame that is already there."}},
   {"n": 25, "say": "Let's check Majid's order.", "ask": "Is Majid right?", "look_for": {"right": "No.", "mistake": "Says yes: sees 15 is big but misses that 9 is smallest."}},
   {"n": 26, "say": "Let's order 9, 20 and 19.", "ask": "What is the order, greatest first?", "look_for": {"right": "20, 19, 9", "mistake": "Writes 9, 19, 20: puts the smallest first, not the greatest."}},
-  {"n": 27, "say": "Let's check an idea about 3, 15 and 10.", "ask": "True or false?", "look_for": {"right": "True.", "mistake": "Says false: thinks the middle number changes when the order flips."}}
+  {"n": 27, "say": "Let's check an idea about 18, 6 and 12.", "ask": "True or false?", "look_for": {"right": "True.", "mistake": "Says false: thinks the middle number changes when the order flips."}}
  ]}

@@ -25,6 +25,8 @@
   "07abc50e8c": "40 is [4] *tens*. / mm to cm is ÷ 10. | 40 mm = [4] cm.",
   "0b6af120c5": "38 is *30 and 8*. / 30 mm is [3 cm]. | 38 mm / = [3] cm [8] mm.",
   "3c5727e612": "4 cm is [40 mm], / [not 400]. | [40] + 6 = [46]. / 4 cm 6 mm = [46] mm. / It is [False].",
-  "fabd0e970a": "Use the *same unit* first. / 9 cm is [90 mm]. | [90] − 65 = [25]. / The pencil is [25] mm longer."
+  "fabd0e970a": "Use the *same unit* first. / 9 cm is [90 mm]. | [90] − 65 = [25]. / The pencil is [25] mm longer.",
+  "8e7969bbcc": "8 cm is *80 mm*. / Then add 4 mm. | 80 + 4 = [84]. / 8 cm 4 mm = [84] mm.",
+  "a01025c60f": "90 mm is *9 cm*, / not 90 cm. | 95 mm = [9] cm [5] mm. / Dana is [not right]."
  }
 }

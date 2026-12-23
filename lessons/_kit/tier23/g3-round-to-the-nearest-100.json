@@ -28,6 +28,9 @@
   "27ca4d8a61": "Fewer: find the smallest only. Ask, does 349 round to 400? Does 350?",
   "fcd302f40f": "Prerequisite first: 31 rounds to 0. Then ask, can 40 round to 0?",
   "dccaaaac18": "Smaller: desk 16 cm, mat 8 cm first: count on from 8 to 16. Then 48 to 76.",
-  "8aa135d1a9": "Smaller: desk 16 cm, mat 8 cm first: count on from 8 to 16. Then 48 to 76."
+  "8aa135d1a9": "Smaller: desk 16 cm, mat 8 cm first: count on from 8 to 16. Then 48 to 76.",
+  "60764c81ac": "Say it first: halfway goes to the next hundred. Pair it: 85 rounds to 90, so 850 rounds to 900.",
+  "92a4295ad4": "Choice of 2: 0 or 100. Prerequisite first: 0 is a multiple of 100.",
+  "a0419b9008": "Choice of 2: 800 or 900. Ask first, does 840 end in 00?"
  }
 }

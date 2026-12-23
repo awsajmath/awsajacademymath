@@ -501,5 +501,30 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Ones: 5 + 8 = 13. The top ones digit is 3.",
+   "13 ones means 1 ten was exchanged.",
+   "Tens: 6 − 1 = 5.",
+   "5 − 4 = 1. The bottom tens digit is 4.",
+   "So the digits are 3 and 4: 763 − 348 = 415."
+  ],
+  "why": "When the answer has more ones than the top number, a ten was exchanged.",
+  "say": [
+   "13 − 8 = 5.",
+   "1 ten was exchanged.",
+   "5 − 4 = 1.",
+   "The missing digits are 3 and 4."
+  ],
+  "answer": "The missing digits are 3 and 4: 763 − 348 = 415.",
+  "pic": {"fp": "39wv4m", "make": [["Look at the ones. 5 are left. Put down 5 counters.", [{"k": "own", "marks": [["ring", 155, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 8}]]}]], ["Put back the 8 that were taken. How many ones were there?", [{"k": "own", "marks": [["ring", 155, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 15, "lab": "5 + 8 = ?"}]]}]], ["13 counters. Make 1 ten. How many ones are over?", [{"k": "own", "marks": [["ring", 155, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 15, "lab": "13"}]]}]], ["Now the tens. There are 6 rods. 1 rod was exchanged. How many rods are left?", [{"k": "own", "marks": [["ring", 101, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 0, {"x": [0, 1, 0], "lab": "6 − 1 = ?"}]]}]], ["5 rods. Take rods until 1 is left. How many did you take?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40], ["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 − ? = 1"}]]}]]], "see": [["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 155, 40, 40, 40], ["ring", 101, 94, 40, 40]], "crop": [0, -4, 380, 207]}], ["Ones: something take away 8 leaves 5. Add back: 5 + 8 = ?", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 8 = 5", "n", 34], ["t", 292, 114, "5 + 8 = ?", "n", 34]], "crop": [0, -4, 380, 207]}], ["5 + 8 = 13. There were 13 ones. 1 ten was exchanged.", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34]], "crop": [0, -4, 380, 207]}], ["Tens: there were 6. 1 ten was exchanged. 6 − 1 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34], ["t", 292, 114, "6 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}], ["6 − 1 = 5. Think: 5 take away what leaves 1?", {"k": "own", "marks": [["line", 109, 73, 129, 51, "r"], ["t", 139, 42, "5", "r", 18], ["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34], ["t", 292, 114, "5 − ? = 1", "n", 34]], "crop": [0, -4, 380, 207]}], ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 175, 60, "?", "r", 26], ["t", 121, 114, "?", "r", 26], ["line", 109, 73, 129, 51, "r"], ["t", 139, 42, "5", "r", 18]], "h": 180}, {"k": "eq", "rows": ["415 + 3?8 = 76?"]}]]]},
+  "fill": [
+   "3",
+   "4",
+   "4",
+   "3"
+  ]
  }
 }

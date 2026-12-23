@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Count the places the digits move.",
-   "ask": "What times 63 makes 6,300?",
+   "ask": "What times 7 makes 7,000?",
    "look_for": {
-    "right": "100; 1,000",
-    "mistake": "Writes 10: sees zeros added but does not count the 2 places the digits move."
+    "right": "1,000; 100",
+    "mistake": "Writes 10: sees zeros added but does not count the 3 places the 7 moves."
    }
   },
   {
@@ -186,16 +186,16 @@
    "say": "Do × 1,000 first, then ÷ 100.",
    "ask": "What is the output?",
    "look_for": {
-    "right": "24,000; 240. Overall it is × 10.",
-    "mistake": "Writes 2,400: moves the digits only 1 place for ÷ 100."
+    "right": "43,000; 430. Overall it is × 10.",
+    "mistake": "Writes 4,300: moves the digits only 1 place for ÷ 100."
    }
   },
   {
    "n": 22,
-   "say": "Work out 35 × 10 × 10 to check.",
-   "ask": "Is Rami right?",
+   "say": "Work out 26 × 10 × 10 to check.",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "False. 35 × 10 × 10 = 3,500 = 35 × 100.",
+    "right": "False. 26 × 10 × 10 = 2,600 = 26 × 100.",
     "mistake": "Agrees with × 20: adds the 10s instead of multiplying them."
    }
   },

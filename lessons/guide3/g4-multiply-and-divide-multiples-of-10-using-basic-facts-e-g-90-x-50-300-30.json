@@ -183,20 +183,20 @@
   },
   {
    "n": 21,
-   "say": "2,400 is 24 hundreds.",
-   "ask": "What is 2,400 ÷ 6?",
+   "say": "2,800 is 28 hundreds.",
+   "ask": "What is 2,800 ÷ 4?",
    "look_for": {
-    "right": "4; 4 hundreds; 400",
-    "mistake": "Writes 40: says tens, not hundreds."
+    "right": "7; 7 hundreds; 700",
+    "mistake": "Writes 70: says tens, not hundreds."
    }
   },
   {
    "n": 22,
-   "say": "Find 5 × 4 first, then think about the place.",
-   "ask": "Is Ebtisam right?",
+   "say": "Find 8 × 5 first, then think about the place.",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "No. 20 hundreds = 2,000.",
-    "mistake": "Agrees with Ebtisam: forgets the 0 in 20."
+    "right": "No. 40 hundreds = 4,000.",
+    "mistake": "Agrees with Hamad: forgets the 0 in 40."
    }
   },
   {

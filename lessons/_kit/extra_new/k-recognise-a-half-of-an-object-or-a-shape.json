@@ -1,0 +1,35 @@
+{
+ "id": "K_Recognise_a_half_of_an_object_or_a_shape",
+ "module": "k_recognise_a_half_of_an_object_or_a_shape",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Is half of the rectangle shaded? Circle Yes or No.\", svg=one(\"rect\", size=160, cut=(V, -0.6), shade=1), work=YN, a=\"No\", notes=\"ASK: “Is the shaded part the same size as the white part?” (No, it is bigger.) SAY: “Not equal, so not a half.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check if half of the rectangle is shaded.</p><h4>Teaching point</h4><p>The shaded part and the white part must be the same size.</p><h4>How to do it</h4><ol><li>Look at the shaded part.</li><li>Look at the white part.</li><li>Are they the same size? No.</li><li>Circle no.</li></ol><h4>Teacher words</h4><p>“Is the shaded part the same size as the white part?”</p><h4>Students say</h4><p>“Halves are 2 equal parts. The parts are not equal. I circle No.”</p><h4>ELL access</h4><p>Students say: “Halves are / 2 *equal* parts. | The parts are [not equal]. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Pair it: a rectangle with half shaded first. Then this rectangle. Ask, same size?</p><h4>Watch for</h4><p>Circling yes because a part is shaded. Response: “Compare the 2 parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;symmetry&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut a paper rectangle like the picture.</li><li>Lay the white part on the shaded part.</li><li>Check if they match.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1, &quot;unequal&quot;: true}]\"></div><h5>Visual</h5><ol><li>Point to the rectangle on the slide.</li><li>Trace the blue part.</li><li>Trace the white part.</li><li>Check if they are the same size.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1, &quot;unequal&quot;: true}]\"></div><h5>Teacher words</h5><p>“The shaded part is bigger than the white part, so it is not half.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1, &quot;unequal&quot;: true}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;show&quot;: [&quot;symmetry&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;parts&quot;, &quot;list&quot;: [{&quot;sh&quot;: &quot;rectangle&quot;, &quot;cut&quot;: &quot;v.45&quot;, &quot;shade&quot;: [0]}], &quot;ask&quot;: &quot;half&quot;}}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;job&quot;: &quot;fold&quot;, &quot;items&quot;: [{&quot;s&quot;: &quot;cols&quot;, &quot;sh&quot;: [0], &quot;ws&quot;: [2.1, 1]}], &quot;ask&quot;: &quot;equal&quot;, &quot;words&quot;: &quot;No. The 2 parts are not equal, so it is not half.&quot;, &quot;lb&quot;: &quot;Is it half?&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is half of the rectangle shaded?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 2, &quot;shade&quot;: 1, &quot;unequal&quot;: true}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is half of the rectangle shaded?",
+    "steps": [
+     "Look at the shaded part.",
+     "Look at the white part.",
+     "Compare: they are not the same size.",
+     "So circle No. Half is not shaded."
+    ],
+    "why": "The shaded part and the white part are not the same size, so they are not halves.",
+    "say": [
+     "Halves are 2 equal parts.",
+     "The parts are not equal.",
+     "I circle No."
+    ],
+    "answer": "No, half of the rectangle is not shaded."
+   },
+   "g3": {
+    "say": "Let's check if half of the rectangle is shaded.",
+    "ask": "Is half of the rectangle shaded?",
+    "right": "No",
+    "mistake": "Circles Yes because a part is shaded."
+   },
+   "materials": "1 paper rectangle"
+  }
+ ]
+}

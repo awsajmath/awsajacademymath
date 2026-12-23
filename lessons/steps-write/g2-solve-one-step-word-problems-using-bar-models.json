@@ -559,5 +559,45 @@
    ]
   },
   "fill": ["63", "63"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many more dirhams Sara needs.",
+  "steps": [
+   "The gap is the book bar take away Sara's bar: 85 − 50.",
+   "85 − 30 = 55.",
+   "Take away 20 more.",
+   "So 55 − 20 = 35. Sara needs 35 more dirhams."
+  ],
+  "why": "The gap is the part of 85 that Sara does not have. Check: 50 + 35 = 85.",
+  "say": [
+   "The book is 85.",
+   "Sara has 50.",
+   "The gap is 35 dirhams."
+  ],
+  "answer": "85 − 50 = 35. Sara needs 35 more dirhams.",
+  "pic": {"fp": "brth7l", "make": [["Put out 50 dh in coins for Sara. The book costs 85 dh.", {"k": "gk", "p": [["row", ["t", "Book: 85 dh", "n", 28]], ["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "Sara: 50 dh"}]]}], ["Add a 10 dh coin. 50 + 10 = ?", {"k": "gk", "p": [["row", ["t", "Book: 85 dh", "n", 28]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "Sara: 50 dh"}], ["mon", ["c10"], {"lab": "new"}]], ["eq", "50 + 10 = [?]", 32]]}], ["50 + 10 = 60. Sara needs more coins.", {"k": "gk", "p": [["row", ["t", "Book: 85 dh", "n", 28]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "Sara: 50 dh"}], ["mon", ["c10"], {"lab": "new"}]], ["eq", "50 + 10 = 60", 32]]}], ["Keep adding coins until you have 85 dh. Count only the new coins.", {"k": "gk", "p": [["row", ["t", "Book: 85 dh", "n", 28]], ["row", ["mon", ["c10", "c10", "c10", "c10", "c10"], {"lab": "Sara: 50 dh"}], ["mon", ["c10"], {"q": 1, "lab": "new: ?"}]]]}]], "see": [["Read the story two times. Circle 85 and 50. Find them in the bars.", {"k": "own", "marks": [["ring", 177, 12, 54, 36], ["ring", 255, 78, 54, 36]]}], ["Look at the dashed box. It is the money Sara still needs.", {"k": "own", "marks": [["ring", 319.5, 8, 148.5, 42]]}], ["The gap is 85 − 50. First jump back 30. 85 − 30 = ?", [{"k": "own", "marks": [["ring", 319.5, 8, 148.5, 42]], "h": 150}, {"k": "open", "stops": ["0", "?", "85"], "at": [0, 55, 85], "jumps": [[2, 1, "−30"]]}]], ["85 − 30 = 55. We need to take away 20 more.", [{"k": "own", "marks": [["ring", 319.5, 8, 148.5, 42]], "h": 150}, {"k": "open", "stops": ["0", "55", "85"], "at": [0, 55, 85], "jumps": [[2, 1, "−30"]]}]], ["So jump back 20 more. Write how many dirhams Sara needs.", [{"k": "own", "marks": [["ring", 319.5, 8, 148.5, 42]], "h": 150}, {"k": "open", "stops": ["0", "?", "55", "85"], "at": [0, 35, 55, 85], "jumps": [[3, 2, "−30"], [2, 1, "−20"]]}]]]},
+  "fill": [
+   "35",
+   "35"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: how many boats were at the beach at first.",
+  "steps": [
+   "The 2 parts are 14 sailed away and 32 left.",
+   "We do not know the whole at first: ? − 14 = 32.",
+   "Add the parts to find the whole: 14 + 32.",
+   "Ones: 4 and 2 make 6.",
+   "Tens: 1 and 3 make 4.",
+   "So 14 + 32 = 46. There were 46 boats at first."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 46 − 32 = 14.",
+  "say": [
+   "The whole is missing.",
+   "14 + 32 = 46."
+  ],
+  "answer": "46 boats at first.",
+  "ask": "Some boats are at the beach. 14 sail away. 32 are left. How many boats were there at first? // ? − 14 = 32. ? = [46]",
+  "pic": {"fp": "1t9t6fb", "first": true, "make": [["Build the 14 boats that sailed away. Build the 32 boats that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 4, {"lab": "14 sailed away"}], ["b10", 0, 3, 2, {"lab": "32 left"}], {"gap": 70}]]}], ["Put them together again. How many boats were there at first?", {"k": "gk", "p": [["b10", 0, 4, 6, {"lab": "? boats at first"}]]}]], "see": [["Read the story two times. Circle 14 and 32.", {"k": "story", "nums": ["14", "32"], "q": "How many boats were there at first?"}], ["Look at the bar. 14 sailed away. 32 are left.", {"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}], ["The top is all the boats at first. Add the parts: 14 + 32 = ?", [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}]], ["So add in columns. Start with the ones. Write the number of boats.", {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "?", "heads": true, "hi": [0]}]], "write": [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "crop": [0, 0, 328, 130]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["? − 14 = 32"]}], [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["14 + 32 = ?"]}], {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "_6", "heads": true, "hi": [0]}, {"k": "col", "op": "+", "rows": ["14", "32"], "ans": "46", "heads": true, "hi": [1]}, [{"k": "own", "marks": [["t", 52.7, 116, "sailed away", "r", 21], ["t", 212.7, 116, "left", "b", 21], ["fill", 140, 8, 48, 38, "w"], ["t", 164, 27, "46", "b", 42]], "h": 230, "crop": [0, 0, 328, 130]}, {"k": "eq", "rows": ["46 − 14 = 32"]}]]}
  }
 }

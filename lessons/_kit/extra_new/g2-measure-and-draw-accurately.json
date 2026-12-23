@@ -1,0 +1,414 @@
+{
+ "id": "G2_Measure_and_draw_accurately",
+ "module": "g2_measure_and_draw_accurately",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Use your ruler. Draw a line 90 mm long.\", wide=True, work=DRAW, a=\"a 9 cm line (90 mm = 9 cm)\",\n notes=\"90 mm is 9 cm: draw from 0 to 9.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [9]}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;mm&quot;: true, &quot;object&quot;: &quot;stick&quot;}]\"></div><h4>Introduce</h4><p>In this problem we draw 90 mm.</p><h4>Teaching point</h4><p>90 mm = 9 cm: draw from 0 to 9.</p><h4>How to do it</h4><ol><li>90 mm is 9 cm.</li><li>Draw from 0 to 9.</li></ol><h4>ELL access</h4><p>Students say: “10 mm is *1 cm*. / 90 mm is 9 cm. | I draw from 0 / to [9] cm.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 90 mm = 9 cm is written. Student draws 0 to 9.</p><h4>Watch for</h4><p>Drawing 90 cm. Response: “mm is the small unit.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;mm&quot;: true, &quot;object&quot;: &quot;stick&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [9]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 0 of the ruler on a dot.</li><li>Count 90 small mm marks.</li><li>Mark a dot there.</li><li>Join the dots along the ruler.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;mm&quot;: true}]\"></div><h5>Visual</h5><ol><li>Find 90 mm on a ruler.</li><li>Draw a line from 0 to that mark.</li><li>Check it with a ruler.</li></ol><h5>Teacher words</h5><p>“We start at 0 so all 9 cm are counted.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;mm&quot;: true, &quot;object&quot;: &quot;stick&quot;}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;label&quot;: &quot;cm&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;label&quot;: &quot;mm&quot;}, &quot;pairs&quot;: [[&quot;?&quot;, 90]], &quot;answers&quot;: [9]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;cm-mm&quot;, &quot;rows&quot;: [1, 2, 10], &quot;job&quot;: {&quot;t&quot;: &quot;measure&quot;, &quot;v&quot;: 90, &quot;want&quot;: &quot;small&quot;, &quot;th&quot;: &quot;line&quot;, &quot;draw&quot;: 1}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the ruler to show a line 90 mm long.&quot;, &quot;correct_when&quot;: &quot;Builds it: a 9 cm line (90 mm = 9 cm)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15, &quot;start&quot;: 0, &quot;end&quot;: 9, &quot;mm&quot;: true, &quot;object&quot;: &quot;stick&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how to draw a line 90 mm long.",
+    "steps": [
+     "10 mm = 1 cm.",
+     "Count in 10s: 10, 20, 30, 40, 50, 60, 70, 80, 90. That is 9 tens.",
+     "90 mm = 9 cm.",
+     "Draw a dot at 0 and a dot at 9.",
+     "So join the dots from 0 to 9: 90 mm = 9 cm."
+    ],
+    "why": "Each cm on the ruler is 10 mm.",
+    "say": [
+     "10 mm is 1 cm.",
+     "90 mm is 9 cm.",
+     "Draw from 0 to 9."
+    ],
+    "answer": "The line is 9 cm long, and 9 cm = 90 mm.",
+    "ask": "Use your ruler. Draw a line 90 mm long.",
+    "pic": {
+     "fp": "12t6ry7",
+     "first": true,
+     "make": [
+      [
+       "Put the 0 of the ruler on a dot.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            [
+             0,
+             0.12,
+             "dot"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the small mm marks in 10s: 10, 20, 30, and on to 90.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            [
+             0,
+             1,
+             "10"
+            ],
+            [
+             1,
+             2,
+             "20"
+            ],
+            [
+             2,
+             3,
+             "30"
+            ],
+            [
+             3,
+             4,
+             "40"
+            ],
+            [
+             4,
+             5,
+             "50"
+            ],
+            [
+             5,
+             6,
+             "60"
+            ],
+            [
+             6,
+             7,
+             "70"
+            ],
+            [
+             7,
+             8,
+             "80"
+            ],
+            [
+             8,
+             9,
+             "90"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a dot at 90 mm. Join the dots along the ruler.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            0,
+            9,
+            "90 mm"
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Each small space is 1 mm. 10 small spaces make 1 cm.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            0,
+            1,
+            "10 mm"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count in 10s to find 90 mm.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            [
+             0,
+             1,
+             "10"
+            ],
+            [
+             1,
+             2,
+             "20"
+            ],
+            [
+             2,
+             3,
+             "30"
+            ],
+            [
+             3,
+             4,
+             "40"
+            ],
+            [
+             4,
+             5,
+             "50"
+            ],
+            [
+             5,
+             6,
+             "60"
+            ],
+            [
+             6,
+             7,
+             "70"
+            ],
+            [
+             7,
+             8,
+             "80"
+            ],
+            [
+             8,
+             9,
+             "90"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "How many cm is 90 mm? Read the ruler.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            0,
+            9,
+            "90 mm = ? cm"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw a line from 0 to that mark. Check it with your ruler.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "ruler",
+          10,
+          {
+           "mm": 1,
+           "o": [
+            [
+             0,
+             0.12,
+             "dot"
+            ],
+            [
+             8.94,
+             9.06,
+             "dot"
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "mm": 1,
+          "o": [
+           0,
+           1,
+           "10 mm"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "mm": 1,
+          "o": [
+           [
+            0,
+            1,
+            "10"
+           ],
+           [
+            1,
+            2,
+            "20"
+           ],
+           [
+            2,
+            3,
+            "30"
+           ],
+           [
+            3,
+            4,
+            "40"
+           ],
+           [
+            4,
+            5,
+            "50"
+           ],
+           [
+            5,
+            6,
+            "60"
+           ],
+           [
+            6,
+            7,
+            "70"
+           ],
+           [
+            7,
+            8,
+            "80"
+           ],
+           [
+            8,
+            9,
+            "90"
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "mm": 1,
+          "o": [
+           0,
+           9,
+           "90 mm = 9 cm"
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "mm": 1,
+          "o": [
+           [
+            0,
+            0.12,
+            "dot"
+           ],
+           [
+            8.94,
+            9.06,
+            "dot"
+           ]
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "ruler",
+         10,
+         {
+          "mm": 1,
+          "o": [
+           0,
+           9,
+           "90 mm = 9 cm"
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Change 90 mm to cm before you draw.",
+    "ask": "How long is your line in cm?",
+    "right": "a 9 cm line (90 mm = 9 cm)",
+    "mistake": "Drawing a 90 cm line."
+   },
+   "materials": "1 ruler"
+  }
+ ]
+}

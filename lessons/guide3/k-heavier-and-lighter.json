@@ -24,6 +24,6 @@
   {"n": 22, "say": "Majid thinks bigger is heavier.", "ask": "Is Majid right?", "look_for": {"right": "False. The can side went down: the can is heavier.", "mistake": "Says true: thinks bigger means heavier."}},
   {"n": 23, "say": "Let's describe a paper clip.", "ask": "Which words fit the paper clip?", "look_for": {"right": "light, small", "mistake": "Circles one word only: misses that 2 words fit."}},
   {"n": 24, "say": "Let's describe a melon.", "ask": "Which words fit the melon?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
-  {"n": 25, "say": "Let's describe a car.", "ask": "Which words fit the car?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
+  {"n": 25, "say": "Let's describe a camel.", "ask": "Which words fit the camel?", "look_for": {"right": "heavy, large", "mistake": "Circles one word only: misses that 2 words fit."}},
   {"n": 26, "say": "Let's think about a real book and pencil.", "ask": "Which picture is right?", "look_for": {"right": "A (the heavier book goes down)", "mistake": "Circles B: thinks the long pencil is heavier."}}
  ]}

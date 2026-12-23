@@ -194,7 +194,7 @@
   const seeF = k => k === 'cone' ? { fc: markF(k), pitch: -0.42 } : { fc: markF(k) };
   const front0 = k => { const m = mesh(k), R = m.V.map(p => turnXY(p, YAW, PITCH)); return m.F.filter(f => { const n = turnXY(outN(m, f), YAW, PITCH); return n[2] > 1e-4; }).map(f => f.id).sort((a, b) => V3.avg(m.F[b].v.map(i => R[i]))[1] - V3.avg(m.F[a].v.map(i => R[i]))[1]); };
   function groupsE(k) {            // the edges in groups we can count: top, bottom, sides (a lying prism: 2 ends, then the long edges)
-    const m = mesh(k); if (!POLY(k)) return k === 'cylinder' ? [['o', ['0'], 'round the top'], ['g', ['1'], 'round the bottom']] : k === 'cone' ? [['o', ['0'], 'round the bottom']] : [];
+    const m = mesh(k); if (!POLY(k)) return k === 'cylinder' ? [['o', ['0'], 'round the top'], ['g', ['1'], 'around the bottom']] : k === 'cone' ? [['o', ['0'], 'around the bottom']] : [];
     const ax = k === 'triangular prism' ? 0 : 1, lo = Math.min(...m.V.map(p => p[ax])), hi = Math.max(...m.V.map(p => p[ax])), at = (e, v) => e.v.every(i => Math.abs(m.V[i][ax] - v) < 1e-6), A = m.E.filter(e => at(e, hi)), B = m.E.filter(e => at(e, lo)), S = m.E.filter(e => !at(e, hi) && !at(e, lo)), ids = L => L.map(e => String(e.id)), pyr = /pyramid/.test(k);
     return (pyr ? [['o', ids(B), 'on the bottom'], ['g', ids(S), 'going up to the point']] : ax ? [['o', ids(A), 'on the top'], ['g', ids(B), 'on the bottom'], ['p', ids(S), 'on the sides']] : [['o', ids(B), 'on one triangle end'], ['g', ids(A), 'on the other end'], ['p', ids(S), 'joining the ends']]);
   }

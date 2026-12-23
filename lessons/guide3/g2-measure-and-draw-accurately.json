@@ -18,7 +18,7 @@
   {"n": 16, "say": "Start each side at 0 on the ruler.", "ask": "How long and how wide is your rectangle?", "look_for": {"right": "a 6 cm by 3 cm rectangle", "mistake": "Draws 7 cm by 4 cm: starts the ruler at 1, not 0."}},
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How long is the line in mm?", "look_for": {"right": "1: 9 cm · 2: 56 mm · 3: a 6 cm by 3 cm rectangle", "mistake": "Writes 5 for problem 2: reads the cm, not the mm."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "How long is the line?", "look_for": {"right": "7 cm", "mistake": "Writes 8: counts the marks, not the spaces."}},
-  {"n": 19, "say": "Change 40 mm to cm before you draw.", "ask": "How long is your line in cm?", "look_for": {"right": "a 4 cm line (40 mm = 4 cm)", "mistake": "Drawing a 40 cm line."}},
+  {"n": 19, "say": "Change 90 mm to cm before you draw.", "ask": "How long is your line in cm?", "look_for": {"right": "a 9 cm line (90 mm = 9 cm)", "mistake": "Drawing a 90 cm line."}},
   {"n": 20, "say": "Line up the end with 0.", "ask": "How long is the line?", "look_for": {"right": "3 cm", "mistake": "Writes 4: counts the marks, not the spaces."}},
   {"n": 21, "say": "Put your pencil at 0 and draw to 7.", "ask": "How long is your line?", "look_for": {"right": "a 7 cm line", "mistake": "Starts at the edge of the ruler, so the line is too long."}},
   {"n": 22, "say": "Find where the line starts and where it ends.", "ask": "How long is the line?", "look_for": {"right": "4 cm (from 3 to 7)", "mistake": "Writing 7: reading the end number."}},

@@ -26,6 +26,10 @@
   "c78b3d27c6": "Fewer: do 8,962 only. Give the 2 hundreds: 8,900 and 9,000.",
   "c18380eec6": "Fewer: check 3 numbers only: 4,499, 4,500 and 4,950. Ask, closer to 4,000 or 5,000?",
   "2fe750df80": "Choice of 2: 4,500 or 4,600. Show 4,549 on a 4,500 to 4,600 line; mark halfway 4,550.",
-  "dad232657e": "Prerequisite first: list 3 numbers that round to 2,600 (2,580, 2,600, 2,620). Then round each to 1,000."
+  "dad232657e": "Prerequisite first: list 3 numbers that round to 2,600 (2,580, 2,600, 2,620). Then round each to 1,000.",
+  "4a6a8862f4": "Give the first step: 4,735 is between 4,700 and 4,800 is written. Student says which is closer.",
+  "1f7e1b06d6": "Fewer: round to the nearest 10 and 100 only. Say the column to check first.",
+  "772c9842e2": "Choice of 2: 9,000 or 10,000. Prerequisite first: say 10 thousands make 10,000.",
+  "1100ed2879": "Say it first: a 5 rounds up to the next ten. Then 85 rounds to 90, then 6,285."
  }
 }

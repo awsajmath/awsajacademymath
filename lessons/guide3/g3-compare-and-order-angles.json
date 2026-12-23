@@ -20,7 +20,7 @@
   {"n": 18, "say": "In this problem we draw an angle.", "ask": "What do you do first?", "look_for": {"right": "an acute angle that turns more than A", "mistake": "Draws a right or obtuse angle."}},
   {"n": 19, "say": "Let's check your answers.", "ask": "Why must the new angle be acute?", "look_for": {"right": "1: A · 2: B · 3: B, C, A · 4: an acute angle that turns more than A", "mistake": "Circles A for box 2: picks the obtuse angle that opens more."}},
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "Do longer lines make a greater angle?", "look_for": {"right": "1: C, A, B · 2: False", "mistake": "Orders the angles by the length of the lines."}},
-  {"n": 21, "say": "In this problem we check a statement.", "ask": "What do you do first?", "look_for": {"right": "False. A and B are both acute, but B turns more.", "mistake": "Circles True."}},
+  {"n": 21, "say": "Look at A and B. Both are obtuse.", "ask": "Do A and B turn the same amount?", "look_for": {"right": "False. A and B are both obtuse, but B turns more.", "mistake": "Circles True: thinks the same name means the same size."}},
   {"n": 22, "say": "One angle is a right angle that is turned.", "ask": "Does turning an angle change its size?", "look_for": {"right": "B", "mistake": "Circles A: thinks a turned right angle is smaller."}},
   {"n": 23, "say": "Check each angle with the right angle checker.", "ask": "Which angles open wider than the checker?", "look_for": {"right": "A and C", "mistake": "Circles B: it is close to a right angle but less."}},
   {"n": 24, "say": "Faisal says A is greater because its lines are longer.", "ask": "Which angle turns more?", "look_for": {"right": "False. B is greater.", "mistake": "Agrees with Faisal: looks at the lines, not the turn."}},

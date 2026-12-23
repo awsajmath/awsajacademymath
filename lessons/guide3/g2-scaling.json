@@ -19,7 +19,7 @@
   {"n": 17, "say": "Find Rashid's stickers first, then compare.", "ask": "How many more stickers does Rashid have?", "look_for": {"right": "3 × 10 = 30. 30 − 10 = 20 more.", "mistake": "Writes 30: stops after step 1."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "How many more stickers does Rashid have?", "look_for": {"right": "1: 3 · 2: 5 × 8 = 40 m · 3: 3 × 10 = 30. 30 − 10 = 20 more.", "mistake": "Writing 30: stopping after step 1."}},
   {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "How many bananas does Ebtisam have?", "look_for": {"right": "6 × 5 = 30 bananas", "mistake": "Writing 11: adding."}},
-  {"n": 20, "say": "Check Bilal's answer with the bar model.", "ask": "Is Bilal right?", "look_for": {"right": "No. 2 × 6 = 12. Bilal added 2.", "mistake": "Says yes: thinks twice as many means add 2."}},
+  {"n": 20, "say": "Check Khalid's answer with the bar model.", "ask": "Is Khalid right?", "look_for": {"right": "No. 2 × 7 = 14. Khalid added 2.", "mistake": "Says yes: thinks twice as many means add 2."}},
   {"n": 21, "say": "Draw 2 bars of 5 m for the blue rope.", "ask": "How long is the blue rope?", "look_for": {"right": "10 m", "mistake": "Writing 7: adding."}},
   {"n": 22, "say": "Draw 3 bars of 4 for Laith.", "ask": "How many cards does Laith have?", "look_for": {"right": "12 cards", "mistake": "Writing 7: adding."}},
   {"n": 23, "say": "Draw 5 equal parts of 4.", "ask": "How many apples does Ebtisam have?", "look_for": {"right": "5 × 4 = 20 apples", "mistake": "Writes 9: adds 5 + 4, not 5 × 4."}},

@@ -511,5 +511,42 @@
    "72 − 38 = 34."
   ],
   "answer": "72 − 38 = 34."
+ },
+ "youdo-8": {
+  "goal": "We find: who ran the shortest distance.",
+  "steps": [
+   "Shortest means the smallest number.",
+   "Thousands: 6, 2, 4 and 2. Maryam and Yousef have 2 thousands.",
+   "Maryam and Yousef: hundreds the same. Tens: 8 and 4.",
+   "So Yousef ran the shortest distance: 2,347 m."
+  ],
+  "why": "Yousef's distance has 2 thousands and fewer tens than Maryam's.",
+  "say": [
+   "Shortest is smallest.",
+   "Thousands first, then tens.",
+   "Yousef ran the shortest."
+  ],
+  "answer": "Yousef ran the shortest distance (2,347 m).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {"fp": "5uhha7", "first": true, "make": [["Cut a paper strip for each child: 1 cm for every 100 m. Which 2 strips are short?", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[6120, "6,120 m", "o"]]}, {"lab": "Maryam", "parts": [[2385, "", "o"]], "under": [[0, 0, "2,385 m"]]}, {"lab": "Hamad", "parts": [[4260, "4,260 m", "o"]]}, {"lab": "Yousef", "parts": [[2347, "", "o"]], "under": [[0, 0, "2,347 m"]]}]}], ["The strips of Maryam and Yousef are short. They look almost the same.", {"k": "bar", "rows": [{"lab": "Dana", "parts": [[6120, "6,120 m", "o"]]}, {"lab": "Maryam", "parts": [[2385, "", "o"]], "under": [[0, 0, "2,385 m"]]}, {"lab": "Hamad", "parts": [[4260, "4,260 m", "o"]]}, {"lab": "Yousef", "parts": [[2347, "", "o"]], "under": [[0, 0, "2,347 m"]]}]}], ["Build 2,385 for Maryam and 2,347 for Yousef. Start at the thousands. Which place is different first?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3, "T": 8, "O": 5}, {"Th": 2, "H": 3, "T": 4, "O": 7}]}], ["The thousands and hundreds are the same. The tens are different. Which row has fewer tens?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3, "T": 8, "O": 5}, {"Th": 2, "H": 3, "T": 4, "O": 7}], "hl": ["T"]}]], "see": [["Look at the table. The shortest distance is the smallest number.", {"k": "own"}], ["Compare the thousands. Maryam and Yousef have the fewest: 2 thousands.", [{"k": "own", "marks": [["ring", 6, 106, 356, 46], ["ring", 6, 206, 356, 46]], "h": 160}, {"k": "pv", "cols": "Th H T O", "rows": [["Dana", "6,120"], ["Maryam", "2,385"], ["Hamad", "4,260"], ["Yousef", "2,347"]], "hl": ["Th"], "ring": [[1, "Th"], [3, "Th"]]}]], ["Compare Maryam and Yousef. Are the hundreds the same?", [{"k": "own", "marks": [["ring", 6, 106, 356, 46], ["ring", 6, 206, 356, 46]], "h": 160}, {"k": "pv", "cols": "Th H T O", "rows": [["Maryam", "2,385"], ["Yousef", "2,347"]], "hl": ["H"]}]], ["Yes. Both have 3 hundreds. Now look at the tens: 8 tens and 4 tens.", [{"k": "own", "marks": [["ring", 6, 106, 356, 46], ["ring", 6, 206, 356, 46]], "h": 160}, {"k": "pv", "cols": "Th H T O", "rows": [["Maryam", "2,385"], ["Yousef", "2,347"]], "hl": ["T"]}]], ["So choose the smaller number. Circle the name.", [{"k": "own", "h": 160}, {"k": "cards", "items": ["Dana", "Maryam", "Hamad", "Yousef"]}]]], "write": [{"k": "own"}, [{"k": "own", "marks": [["ring", 6, 106, 356, 46], ["ring", 6, 206, 356, 46]], "h": 160}, {"k": "pv", "cols": "Th H T O", "rows": [["Dana", "6,120"], ["Maryam", "2,385"], ["Hamad", "4,260"], ["Yousef", "2,347"]], "hl": ["Th"], "ring": [[1, "Th"], [3, "Th"]]}], [{"k": "own", "marks": [["ring", 6, 106, 356, 46], ["ring", 6, 206, 356, 46]], "h": 160}, {"k": "pv", "cols": "Th H T O", "rows": [["Maryam", "2,385"], ["Yousef", "2,347"]], "hl": ["T"]}], [{"k": "own", "h": 230, "marks": [["ring", 6, 206, 356, 46, "b"]]}, {"k": "gk", "p": [["opt", ["Dana", "Maryam", "Hamad", ["Yousef", "now"]], {"per": 4}]]}]]},
+  "ask": "The table shows how far 4 children ran. Who ran the shortest distance? {Dana|Maryam|Hamad|*Yousef}"
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the thousands: 4, 3, 3 and 4.",
+   "3,465 and 3,420 have the same thousands and hundreds. Compare the tens: 6 and 2.",
+   "4,310 and 4,052 have the same thousands. Compare the hundreds: 3 and 0.",
+   "So 3,420 < 3,465 < 4,052 < 4,310."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "3,420 < 3,465 < 4,052 < 4,310.",
+  "note": "Some numbers are only in the card picture or choice chips."
  }
 }

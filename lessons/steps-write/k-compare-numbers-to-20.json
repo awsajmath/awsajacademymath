@@ -613,5 +613,24 @@
     [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]], ["eq", "14 is {b:greater} than 8", 36], ["opt", [["greater", "now"], "less"]]]}]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: a number between 13 and 18.",
+  "steps": [
+   "Jar B has more than 13.",
+   "Jar B has fewer than 18.",
+   "Look between 13 and 18 on the line.",
+   "So jar B can have 14, 15, 16 or 17 candies. Write 1 number."
+  ],
+  "why": "Between means more than 13 and fewer than 18.",
+  "say": [
+   "More than 13.",
+   "Fewer than 18.",
+   "14 is between 13 and 18."
+  ],
+  "answer": "Jar B has 14, 15, 16 or 17 candies.",
+  "pic": {"fp": "18cxzu4", "make": [["Make a floor line from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1}], ["Put card A on 13. Put card C on 18.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]]}]], ["Stand between A and C. Say your number.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}]]], "see": [["Read it two times. Teacher reads, class says it back.", {"k": "own"}], ["Jar B has more than jar A. Point to 13.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]}], ["Jar B has fewer than jar C. Point to 18.", {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}], ["Find 13 and 18 on the line. B is between.", [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}]], ["So choose 1 number between. Write it.", [{"k": "own", "h": 150}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]]}]]], "write": [{"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"]]}, {"k": "own", "marks": [["path", "M16,56 h76 v52 h-76 Z", "b"], ["path", "M276,56 h76 v52 h-76 Z", "b"]]}, [{"k": "own", "h": 130}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[13, "A", "r"], [18, "C", "r"]], "jumps": [[13, 18, "B ?"]]}], [{"k": "own", "marks": [["fill", 152, 61, 64, 42, "w"], ["t", 184, 82, "14", "b", 34]], "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "ring": [14, 15, 16, 17], "pts": [[13, "A", "r"], [14, "B", "b"], [18, "C", "r"]]}]], "first": true},
+  "note": "Any one of 14, 15, 16 and 17 is right.",
+  "ask": "Jar B has more candies than jar A. Jar B has fewer candies than jar C. How many candies are in jar B? Write 1 number. // Jar B has [14] candies."
  }
 }

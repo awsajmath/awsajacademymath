@@ -1,0 +1,466 @@
+{
+ "id": "G2_Subtract_two_numbers_across_a_10",
+ "module": "g2_subtract_two_numbers_across_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Find the missing digits.\", svg=cm(\"76?\", \"3?8\", M, ans=\"415\"), work=\"\", a=\"13 ones − 8 = 5, so the ones digit is 3 · 5 tens − 4 = 1, so 4 · 763 − 348 = 415\", notes=\"ASK: 'What take away 8 gives 5?' (13). SAY: '13 ones means we exchanged. The top ones digit is 3.' 'After the exchange there are 5 tens. 5 − what = 1?' (4).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 763, &quot;b&quot;: 348}]\"></div><h4>Introduce</h4><p>In this problem we find the missing digits.</p><h4>Teaching point</h4><p>Add back: 5 + 8 = 13. This is more than 9, so there was an exchange.</p><h4>How to do it</h4><ol><li>Ones: ? − 8 = 5. 13 − 8 = 5, so the digit is 3.</li><li>13 ones means there was an exchange: 5 tens left.</li><li>Tens: 5 − ? = 1, so 4.</li><li>Hundreds: 7 − 3 = 4.</li></ol><h4>Teacher words</h4><p>“What take away 8 gives 5?”</p><h4>Students say</h4><p>“5 + 8 = 13 ones, so there was an exchange. 13 − 8 = 5: digit 3. 5 − 4 = 1. 763 − 348 = 415.”</p><h4>ELL access</h4><p>Students say: “5 + 8 = 13 ones, / so there was / an *exchange*. | 13 − 8 = 5: digit [3]. / 5 − [4] = 1. / 763 − 348 = [415].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the ones digit 3 is written. Student finds the tens digit.</p><h4>Watch for</h4><p>Writing 13 in one box. Response: “The box holds one digit. The ones digit is 3.”</p><h4>If stuck</h4><p>Do the hundreds first: 7 − 3 = 4.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 763}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 763, &quot;b&quot;: 348}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 415: 4 flats, 1 rod, 5 cubes.</li><li>Add 8 cubes.</li><li>Exchange 10 cubes for 1 rod.</li><li>Add rods until there are 6 rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 415, &quot;b&quot;: 8, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 415 as squares, sticks and dots.</li><li>Draw 8 more dots.</li><li>Circle 10 dots to make 1 new stick.</li><li>Draw sticks until there are 6 sticks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 415, &quot;b&quot;: 8, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Teacher words</h5><p>“Not enough ones? Exchange 1 ten for 10 ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 763, &quot;b&quot;: 348, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 763, &quot;b&quot;: 348}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 763}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me the missing digit.&quot;, &quot;frame&quot;: &quot;The missing digit is ___.&quot;, &quot;correct_when&quot;: &quot;Says them (or holds up the digit cards): 13 ones \\u2212 8 = 5, so the ones digit is 3 \\u00b7 5 tens \\u2212 4 = 1, so 4 \\u00b7 763 \\u2212 348 = 415&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 763, &quot;b&quot;: 348, &quot;op&quot;: &quot;-&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the 2 missing digits.",
+    "steps": [
+     "Ones: 5 + 8 = 13. The top ones digit is 3.",
+     "13 ones means 1 ten was exchanged.",
+     "Tens: 6 − 1 = 5.",
+     "5 − 4 = 1. The bottom tens digit is 4.",
+     "So the digits are 3 and 4: 763 − 348 = 415."
+    ],
+    "why": "When the answer has more ones than the top number, a ten was exchanged.",
+    "say": [
+     "13 − 8 = 5.",
+     "1 ten was exchanged.",
+     "5 − 4 = 1.",
+     "The missing digits are 3 and 4."
+    ],
+    "answer": "The missing digits are 3 and 4: 763 − 348 = 415.",
+    "pic": {
+     "make": [
+      [
+       "Look at the ones. 5 are left. Put down 5 counters.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           155,
+           148,
+           40,
+           40
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ]
+           ],
+           {
+            "per": 8
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put back the 8 that were taken. How many ones were there?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           155,
+           94,
+           40,
+           40
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             8,
+             "b"
+            ]
+           ],
+           {
+            "per": 15,
+            "lab": "5 + 8 = ?"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "13 counters. Make 1 ten. How many ones are over?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           155,
+           40,
+           40,
+           40
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             8,
+             "b"
+            ]
+           ],
+           {
+            "per": 15,
+            "lab": "13"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now the tens. There are 6 rods. 1 rod was exchanged. How many rods are left?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           101,
+           40,
+           40,
+           40
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "x": [
+             0,
+             1,
+             0
+            ],
+            "lab": "6 − 1 = ?"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 rods. Take rods until 1 is left. How many did you take?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           101,
+           94,
+           40,
+           40
+          ],
+          [
+           "ring",
+           101,
+           148,
+           40,
+           40
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "5 − ? = 1"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the chart. 2 digits are missing.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          155,
+          40,
+          40,
+          40
+         ],
+         [
+          "ring",
+          101,
+          94,
+          40,
+          40
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         380,
+         207
+        ]
+       }
+      ],
+      [
+       "Ones: something take away 8 leaves 5. Add back: 5 + 8 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M150,34 h50 v159 h-50 Z",
+          "o"
+         ],
+         [
+          "t",
+          292,
+          60,
+          "? − 8 = 5",
+          "n",
+          34
+         ],
+         [
+          "t",
+          292,
+          114,
+          "5 + 8 = ?",
+          "n",
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         380,
+         207
+        ]
+       }
+      ],
+      [
+       "5 + 8 = 13. There were 13 ones. 1 ten was exchanged.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M150,34 h50 v159 h-50 Z",
+          "o"
+         ],
+         [
+          "t",
+          292,
+          60,
+          "13 − 8 = 5",
+          "n",
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         380,
+         207
+        ]
+       }
+      ],
+      [
+       "Tens: there were 6. 1 ten was exchanged. 6 − 1 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M96,34 h50 v159 h-50 Z",
+          "o"
+         ],
+         [
+          "t",
+          292,
+          60,
+          "13 − 8 = 5",
+          "n",
+          34
+         ],
+         [
+          "t",
+          292,
+          114,
+          "6 − 1 = ?",
+          "n",
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         380,
+         207
+        ]
+       }
+      ],
+      [
+       "6 − 1 = 5. Think: 5 take away what leaves 1?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          109,
+          73,
+          129,
+          51,
+          "r"
+         ],
+         [
+          "t",
+          139,
+          42,
+          "5",
+          "r",
+          18
+         ],
+         [
+          "path",
+          "M96,34 h50 v159 h-50 Z",
+          "o"
+         ],
+         [
+          "t",
+          292,
+          60,
+          "13 − 8 = 5",
+          "n",
+          34
+         ],
+         [
+          "t",
+          292,
+          114,
+          "5 − ? = 1",
+          "n",
+          34
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         380,
+         207
+        ]
+       }
+      ],
+      [
+       "So write the 2 missing digits. Add to check.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           175,
+           60,
+           "?",
+           "r",
+           26
+          ],
+          [
+           "t",
+           121,
+           114,
+           "?",
+           "r",
+           26
+          ],
+          [
+           "line",
+           109,
+           73,
+           129,
+           51,
+           "r"
+          ],
+          [
+           "t",
+           139,
+           42,
+           "5",
+           "r",
+           18
+          ]
+         ],
+         "h": 180
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "415 + 3?8 = 76?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "39wv4m"
+    },
+    "fill": [
+     "3",
+     "4",
+     "4",
+     "3"
+    ]
+   },
+   "g3": {
+    "say": "Work back from the answer to find each digit.",
+    "ask": "What are the missing digits?",
+    "right": "763 − 348 = 415",
+    "mistake": "Writes 5 in the tens box: forgets 1 ten was exchanged."
+   },
+   "materials": "4 base 10 flats, 6 base 10 rods, 13 base 10 unit cubes, 1 place value chart"
+  }
+ ]
+}

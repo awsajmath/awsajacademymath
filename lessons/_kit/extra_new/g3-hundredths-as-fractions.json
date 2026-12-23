@@ -1,0 +1,83 @@
+{
+ "id": "G3_Hundredths_as_fractions",
+ "module": "g3_hundredths_as_fractions",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle all that are equal to 9 tenths.\", work=choices([sf(90, 100), sf(9, 100), \"90 hundredths\", sf(9, 10)]),\n             a=\"90/100, 90 hundredths and 9/10\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 90}]\"></div><h4>Introduce</h4><p>In this problem we circle every card equal to 9 tenths.</p><h4>Teaching point</h4><p>9 tenths = 9 columns = 90 squares: 9/10, 90/100 and 90 hundredths. 9 hundredths is only 9 squares.</p><h4>How to do it</h4><ol><li>Read each card.</li><li>Is it 9 columns or 90 squares?</li><li>Circle every one that is.</li></ol><h4>ELL access</h4><p>Students say: “9 tenths is / 9 columns, / *90 squares*. | [90/100], [90 hundredths] / and [9/10]. / 9/100 is only 9 squares.” Read each card aloud.</p><h4>Tier 2-3 access</h4><p>Fewer: check 2 cards only, 90/100 and 9/100. Shade 9 columns first.</p><h4>Watch for</h4><p>Circling 9 hundredths. Response: “9 squares or 9 columns?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 90}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade 9 columns of a hundred square.</li><li>Count the shaded squares.</li><li>Circle each card that names this amount.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 90, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a hundred square.</li><li>Shade 9 columns.</li><li>Circle each card that names this amount.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 90, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“9 tenths is 90 hundredths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 90}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0.9, &quot;to&quot;: 1, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 0.9, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;0.90&quot;}]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.90&quot;}]\"></div>",
+   "steps": {
+    "goal": "We decide: which are equal to 9 tenths?",
+    "steps": [
+     "9 tenths is 9 columns: 90 small squares.",
+     "90/100: 90 squares. Yes. 9/100: only 9 squares. No.",
+     "90 hundredths: 90 squares. Yes.",
+     "9/10: 9 tenths. Yes.",
+     "So circle 90/100, 90 hundredths and 9/10."
+    ],
+    "why": "90/100, 90 hundredths and 9/10 are all 9 columns.",
+    "say": [
+     "9 tenths is 9 columns.",
+     "9 columns is 90 hundredths."
+    ],
+    "answer": "90/100, 90 hundredths and 9/10 are equal to 9 tenths.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "90/100",
+           "now"
+          ],
+          [
+           "9/100",
+           "dim"
+          ],
+          [
+           "90 hundredths",
+           "now"
+          ],
+          [
+           "9/10",
+           "now"
+          ]
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "sq100",
+       "n": [
+        90,
+        90,
+        90
+       ],
+       "names": [
+        "90/100",
+        "90 hundredths",
+        "9/10"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Find every card equal to 9 tenths.",
+    "ask": "Is it 9 squares or 9 columns?",
+    "right": "90/100, 90 hundredths and 9/10",
+    "mistake": "Circles 9/100: thinks 9 small squares are 9 tenths."
+   },
+   "materials": "1 hundred square"
+  }
+ ]
+}

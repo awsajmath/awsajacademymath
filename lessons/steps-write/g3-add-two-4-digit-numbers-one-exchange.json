@@ -485,5 +485,44 @@
     [{"k": "own", "marks": [["t", 177, 175, "1", "b", 36], ["t", 123, 219, "1", "b", 26], ["t", 123, 175, "7", "b", 36], ["t", 69, 175, "5", "b", 36]], "crop": [0, 0, 224, 236]}, {"k": "cards", "items": ["ones", "tens", "hundreds"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 381 m + 254 m = ? m",
+  "steps": [
+   "Draw a bar model. The parts are 381 m and 254 m.",
+   "Ones: 1 + 4 = 5.",
+   "Tens: 8 + 5 = 13. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 3 + 2 + 1 = 6.",
+   "So 381 m + 254 m = 635 m."
+  ],
+  "why": "Altogether means put the 2 parts together, so we add.",
+  "say": [
+   "Altogether means add.",
+   "8 + 5 = 13 tens: exchange.",
+   "381 + 254 = 635 m."
+  ],
+  "answer": "381 + 254 = 635 m.",
+  "seePics": [{"k": "bar", "rows": [{"parts": [[381, "381 m", "r"], [254, "254 m", "b"]], "top": "?"}]}, {"k": "col", "op": "+", "rows": ["381", "254"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["381 m + 254 m = ? m"]}],
+  "makePics": [{"k": "gk", "p": [["b10", 3, 8, 1, {"lab": "381"}], ["b10", 2, 5, 4, {"lab": "254"}]]}, {"k": "gk", "p": [["b10", 3, 8, 1, {"a": [2, 5, 4]}]]}, {"k": "gk", "p": [["b10", 6, 3, 5, {"lab": "?"}], ["t", "10 tens → 1 hundred", "g", 26]]}]
+ },
+ "youdo-9": {
+  "goal": "We find: the missing digit.",
+  "steps": [
+   "Ones: 6 + 8 = 14. Write 4. Exchange 10 ones for 1 ten.",
+   "Tens: 3 + 2 + 1 = 6. There is no exchange.",
+   "Hundreds: the digit + 2 = 7.",
+   "So 7 − 2 = 5. The missing digit is 5: 536 + 228 = 764."
+  ],
+  "why": "We start with the ones. Then we know each exchange.",
+  "say": [
+   "14 ones: exchange.",
+   "6 tens: no exchange.",
+   "The missing digit is 5."
+  ],
+  "answer": "The missing digit is 5: 536 + 228 = 764.",
+  "pic": {"fp": "pxfk7b", "make": [["Build 228. Build 3 tens and 6 ones above it. The hundreds are missing.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 6}, {"H": 2, "T": 2, "O": 8}]}], ["Push the counters together. Ones: 6 + 8 = ?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 14}]}], ["6 + 8 = 14. Exchange 10 ones for 1 ten.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 14}], "gone": {"O": 10}}], ["Put the new ten with the tens. How many tens now?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 4}], "add": {"T": 1}}], ["There are 6 tens. The total has 7 hundreds. How many more hundreds do you need?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 2, "T": 5, "O": 4}], "add": {"T": 1}}]], "see": [["Start with the ones: 6 + 8 = ?", {"k": "own", "marks": [["ring", 151, 37, 52, 164]]}], ["6 + 8 = 14. The 4 is there. Exchange 10 ones: a small 1 in the tens.", {"k": "own", "marks": [["ring", 151, 37, 52, 164], ["t", 139, 50, "1", "g", 19]]}], ["Now the tens. 3 + 2 + 1 = ?", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}], ["3 + 2 + 1 = 6. The 6 is there. There is no exchange.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 97, 37, 52, 164]]}], ["Look at the hundreds. The missing digit + 2 must make 7.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}], ["Think of the 7 hundreds. 2 hundreds are here. What is missing?", [{"k": "own", "h": 170, "marks": [["t", 139, 50, "1", "g", 19], ["ring", 43, 37, 52, 164]]}, {"k": "gk", "p": [["pw", "700", ["?", "200"]]]}]], ["So write the missing digit in the box. Add again to check.", {"k": "own", "marks": [["t", 139, 50, "1", "g", 19]]}]]},
+  "box": [
+   "5"
+  ]
  }
 }

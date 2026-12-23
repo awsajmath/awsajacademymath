@@ -1,0 +1,478 @@
+{
+ "id": "G4_Compare_and_order_fractions_greater_than_1",
+ "module": "g4_compare_order_fractions_greater_than_1",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Dana compares 2 fractions. Is Dana right?\", svg=col(bubble(\"Dana\", [(11, 6), \"=\", (11, 4)], fs=40), wbars((11, 6), (11, 4), nb=3, unit=140, h=36, fs=28), gap=8),\n work=f'<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p>', a=\"No. Fourths are bigger than sixths, so 11/4 > 11/6.\",\n notes=\"Cold call: 'Dana says 11 = 11 so they are the same. Look at the bars.' 'When the numerators are the same, the greater the denominator, the smaller the fraction.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;marks&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;to&quot;: 3}]\"></div><h4>Introduce</h4><p>We check what Dana says.</p><h4>Teaching point</h4><p>Same numerator is not equal: <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">4</span></span> &gt; <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">6</span></span>.</p><h4>How to do it</h4><ol><li>Same numerator: fourths are greater than sixths.</li><li>11 fourths is greater than 11 sixths.</li><li>Dana is wrong.</li></ol><h4>Teacher words</h4><p>“Same number of parts, but which parts are bigger?”</p><h4>Students say</h4><p>“Same numerator: fourths are greater than sixths. 11 fourths is greater than 11 sixths. Dana is not right.”</p><h4>ELL access</h4><p>Students say: “*Same numerator*: / fourths are greater / than sixths. | 11 fourths is [greater] / than 11 sixths. / Dana is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 fourth and 1 sixth on strips. Ask, which part is greater?</p><h4>Watch for</h4><p>Agreeing because 11 = 11. “Look at the bars.”</p><h4>This shows</h4><p>Rejects “same numerator = equal”.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;marks&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;to&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 11 sixths and 11 fourths with strips.</li><li>Line up the left ends.</li><li>The fourths row is much longer.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 4, 6], &quot;line&quot;: &quot;11/4&quot;}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;marks&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;to&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Draw both rows of whole bars. Shade 11 parts of each.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;marks&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;to&quot;: 3}]\"></div><h5>Teacher words</h5><p>“11 parts each, but fourths are bigger than sixths, so <span class=\"sfrac\"><span class=\"fn\">11</span><span class=\"fd\">4</span></span> is greater.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [4, 6], &quot;marks&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;to&quot;: 3}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 4, 6], &quot;line&quot;: &quot;11/4&quot;}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Fraction&quot;, &quot;cols&quot;: [&quot;Wholes&quot;, &quot;Left over&quot;], &quot;rows&quot;: [&quot;11/4&quot;, &quot;11/6&quot;], &quot;data&quot;: [[2, &quot;3/4&quot;], [1, &quot;5/6&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Fraction&quot;, &quot;Wholes&quot;, &quot;Left over&quot;], &quot;rows&quot;: [[&quot;11/4&quot;, &quot;2@1&quot;, &quot;3/4@1&quot;], [&quot;11/6&quot;, &quot;1@2&quot;, &quot;5/6@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Dana says {11/6 = 11/4}. Make wholes to check.&quot;, &quot;4 fourths make 1 whole. 11 fourths is |2 wholes| and 3/4.&quot;, &quot;6 sixths make 1 whole. 11 sixths is ~1 whole~ and 5/6.&quot;, &quot;2 wholes is more than 1 whole. So 11/4 &gt; 11/6. Is Dana right? [No]. // Fourths are bigger parts than sixths. // *11/4* is greater than *11/6*.&quot;], &quot;eq&quot;: [&quot;Is Dana right?&quot;, &quot;No&quot;], &quot;ans&quot;: &quot;no&quot;}}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Dana right that 11/6 = 11/4?",
+    "steps": [
+     "Both fractions have 11 parts.",
+     "Compare 1 part: 1/4 is bigger than 1/6.",
+     "11 bigger parts make more than 11 smaller parts.",
+     "So the answer is No. 11/4 > 11/6."
+    ],
+    "why": "The numerators are the same. The fraction with the bigger parts is greater.",
+    "say": [
+     "Both have 11 parts.",
+     "Fourths are bigger than sixths.",
+     "11 fourths is greater."
+    ],
+    "answer": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+    "pic": {
+     "make": [
+      [
+       "Take one 1/6 piece and one 1/4 piece. Line up the left ends. Which is longer?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "1/6",
+          "parts": [
+           [
+            10,
+            "1/6",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "1/4",
+          "parts": [
+           [
+            15,
+            "1/4",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "1",
+          "parts": [
+           [
+            60,
+            "1 whole",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put down 11 sixths in a row. 6 sixths make 1 whole.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ]
+          ],
+          "lab": "11/6",
+          "under": [
+           [
+            0,
+            5,
+            "1 whole"
+           ],
+           [
+            6,
+            11,
+            "1 whole"
+           ],
+           [
+            12,
+            17,
+            "1 whole"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put down 11 fourths under it. Start at the same edge. Do the rows end together?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "o"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ],
+           [
+            10,
+            "",
+            "w"
+           ]
+          ],
+          "lab": "11/6",
+          "under": []
+         },
+         {
+          "parts": [
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "g"
+           ],
+           [
+            15,
+            "",
+            "w"
+           ]
+          ],
+          "lab": "11/4",
+          "under": [
+           [
+            0,
+            3,
+            "1 whole"
+           ],
+           [
+            4,
+            7,
+            "1 whole"
+           ],
+           [
+            8,
+            11,
+            "1 whole"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Dana says 11/6 = 11/4. Both fractions have 11 parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M160,38 H352 V134 H160 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 1 part in each row. Are the parts the same size?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          68,
+          216,
+          29,
+          42
+         ],
+         [
+          "ring",
+          68,
+          296,
+          41,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a finger at the end of the colored parts in each row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          336.7,
+          208,
+          336.7,
+          268,
+          "r"
+         ],
+         [
+          "line",
+          477.0,
+          288,
+          477.0,
+          348,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "So do 11/6 and 11/4 end at the same place? Circle Yes or No for Dana.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "line",
+           336.7,
+           208,
+           336.7,
+           268,
+           "r"
+          ],
+          [
+           "line",
+           477.0,
+           288,
+           477.0,
+           348,
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "hxfa0q"
+    }
+   },
+   "g3": {
+    "say": "Same numerators, so look at the size of each part.",
+    "ask": "Which is bigger, 1/4 or 1/6?",
+    "right": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+    "mistake": "Says yes: sees 11 on top of both and thinks they are equal."
+   },
+   "materials": "1 set of fraction strips (11 sixths, 11 fourths)"
+  }
+ ]
+}

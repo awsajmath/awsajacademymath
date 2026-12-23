@@ -520,5 +520,22 @@
     {"k": "own", "marks": [["t", 240.1, 61.2, "<", "b", 54], ["t", 122, 179.6, "1", "b", 42], ["t", 174.6, 157.8, "1", "b", 34], ["t", 395.6, 179.6, "1", "b", 42], ["t", 448.2, 157.8, "2", "b", 34]]}
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Dana right that 11/6 = 11/4?",
+  "steps": [
+   "Both fractions have 11 parts.",
+   "Compare 1 part: 1/4 is bigger than 1/6.",
+   "11 bigger parts make more than 11 smaller parts.",
+   "So the answer is No. 11/4 > 11/6."
+  ],
+  "why": "The numerators are the same. The fraction with the bigger parts is greater.",
+  "say": [
+   "Both have 11 parts.",
+   "Fourths are bigger than sixths.",
+   "11 fourths is greater."
+  ],
+  "answer": "No. Fourths are bigger than sixths, so 11/4 > 11/6.",
+  "pic": {"fp": "hxfa0q", "make": [["Take one 1/6 piece and one 1/4 piece. Line up the left ends. Which is longer?", {"k": "bar", "rows": [{"lab": "1/6", "parts": [[10, "1/6", "o"]]}, {"lab": "1/4", "parts": [[15, "1/4", "g"]]}, {"lab": "1", "parts": [[60, "1 whole", "y"]]}]}], ["Put down 11 sixths in a row. 6 sixths make 1 whole.", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": [[0, 5, "1 whole"], [6, 11, "1 whole"], [12, 17, "1 whole"]]}]}], ["Put down 11 fourths under it. Start at the same edge. Do the rows end together?", {"k": "bar", "rows": [{"parts": [[10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "o"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"], [10, "", "w"]], "lab": "11/6", "under": []}, {"parts": [[15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "g"], [15, "", "w"]], "lab": "11/4", "under": [[0, 3, "1 whole"], [4, 7, "1 whole"], [8, 11, "1 whole"]]}]}]], "see": [["Dana says 11/6 = 11/4. Both fractions have 11 parts.", {"k": "own", "marks": [["path", "M160,38 H352 V134 H160 Z", "g"]]}], ["Look at 1 part in each row. Are the parts the same size?", {"k": "own", "marks": [["ring", 68, 216, 29, 42], ["ring", 68, 296, 41, 42]]}], ["Put a finger at the end of the colored parts in each row.", {"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}], ["So do 11/6 and 11/4 end at the same place? Circle Yes or No for Dana.", [{"k": "own", "marks": [["line", 336.7, 208, 336.7, 268, "r"], ["line", 477.0, 288, 477.0, 348, "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

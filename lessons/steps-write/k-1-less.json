@@ -475,5 +475,22 @@
    ]
   },
   "box": ["3"]
+ },
+ "youdo-10": {
+  "goal": "We decide: is 1 less than 7 equal to 8?",
+  "steps": [
+   "Find 7.",
+   "Step back 1: 6.",
+   "1 less than 7 is 6, not 8.",
+   "8 is 1 more than 7.",
+   "So circle False."
+  ],
+  "why": "1 less goes back to 6. 8 is 1 more, not 1 less.",
+  "say": [
+   "1 less than 7 is 6.",
+   "8 is 1 more.",
+   "Khalid is not right."
+  ],
+  "answer": "False. 1 less than 7 is 6."
  }
 }

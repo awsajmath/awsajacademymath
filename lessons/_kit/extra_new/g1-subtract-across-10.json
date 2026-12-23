@@ -1,0 +1,335 @@
+{
+ "id": "G1_Subtract_across_10",
+ "module": "g1_subtract_across_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Find 17 − 9. Draw the jumps.\", svg=jl(7, 17), work=eqs(\"17 − 7 = {S}\", \"10 − 2 = {S}\"), a=\"17 − 7 = 10, 10 − 2 = 8\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;jumps&quot;: [[17, 10], [10, 8]]}]\"></div><h4>Introduce</h4><p>In this problem we draw the jumps.</p><h4>Teaching point</h4><p>17 − 7 = 10, then 10 − 2 = 8. Jump back 7, then 2.</p><h4>How to do it</h4><ol><li>Draw −7 to 10.</li><li>Draw −2.</li><li>Land on 8.</li></ol><h4>ELL access</h4><p>Students say: “I jump back 7 / to *get to 10*. / 9 is 7 and 2. | 17 − 7 = 10. / 10 − 2 = [8].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the jump 17 − 7 = 10 is drawn. Student jumps back 2 more.</p><h4>Watch for</h4><p>Jumps drawn forward. Response: “Subtract goes back.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 7}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [7, 2]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 6, &quot;to&quot;: 17, &quot;step&quot;: 1, &quot;jumps&quot;: [[17, 10, &quot;\\u22127&quot;], [10, 8, &quot;\\u22122&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 17 counters on 2 ten frames: 10 and 7.</li><li>Take away the 7 loose counters.</li><li>Take 2 more from the full frame.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 7}]\"></div><h5>Visual</h5><ol><li>Point to the number line from 7 to 17.</li><li>Draw a jump back 7 from 17.</li><li>Draw a jump back 2 more.</li><li>Read where you land.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7, &quot;to&quot;: 17, &quot;step&quot;: 1}]\"></div><h5>Teacher words</h5><p>“9 is 7 and 2. 17 − 7 = 10. 10 − 2 = 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;jumps&quot;: [[17, 10], [10, 8]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 7}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 9, &quot;parts&quot;: [7, 2]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Jump a counter along the number line to find 17 \\u2212 9.&quot;, &quot;correct_when&quot;: &quot;Builds it: 17 \\u2212 7 = 10, 10 \\u2212 2 = 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;jumps&quot;: [[17, 10], [10, 8]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 17 − 9 = ?",
+    "steps": [
+     "9 is 7 and 2.",
+     "Start at 17. Jump back 7 to the ten.",
+     "Jump back 2 more.",
+     "So 17 − 7 = 10 and 10 − 2 = 8. 17 − 9 = 8."
+    ],
+    "why": "We get to the ten first. Then we take away the rest.",
+    "say": [
+     "9 is 7 and 2.",
+     "Jump back 7 to 10.",
+     "17 − 9 = 8."
+    ],
+    "answer": "17 − 7 = 10. 10 − 2 = 8. 17 − 9 = 8.",
+    "keep": [
+     0,
+     1,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        7,
+        18,
+        1,
+        {
+         "j": [
+          [
+           17,
+           10,
+           "−7",
+           0
+          ],
+          [
+           10,
+           8,
+           "−2",
+           1
+          ]
+         ],
+         "m": {
+          "17": "r",
+          "10": "k",
+          "8": "?"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        7,
+        18,
+        1,
+        {
+         "j": [
+          [
+           17,
+           10,
+           "−7",
+           0
+          ],
+          [
+           10,
+           8,
+           "−2",
+           1
+          ]
+         ],
+         "m": {
+          "17": "r",
+          "10": "k",
+          "8": "b"
+         }
+        }
+       ],
+       [
+        "eq",
+        "{r:17} − {b:9} = [8]",
+        40
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Jump back 7 to 10, then 2 more.",
+    "ask": "Where do we land after 17 − 7?",
+    "right": "17 − 7 = 10, 10 − 2 = 8",
+    "mistake": "Writes 10: stops at 10 and forgets the last jump."
+   },
+   "materials": "17 counters, 2 ten frames"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Sara works out 12 − 9: 12 − 2 = 10, 10 + 7 = 17. Circle True or False. Explain.\", work=TF + eq(\"12 − 9 = {B}\"), a=\"False. Sara added. 12 − 2 = 10, 10 − 7 = 3.\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we test Sara.</p><h4>Teaching point</h4><p>12 − 9 must be less than 12. Sara added 7. 12 − 2 = 10, 10 − 7 = 3.</p><h4>How to do it</h4><ol><li>Is 17 more than 12?</li><li>Fix: 10 − 7 = 3.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “*Take away* makes it less. | 12 − 2 = 10, / 10 − 7 = [3]. / Sara is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is the answer more or less than 12? Then do 12 − 2 = 10 together.</p><h4>Watch for</h4><p>Circling True. Response: “Can taking away make it bigger?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 15, &quot;step&quot;: 1, &quot;jumps&quot;: [[12, 10, &quot;\\u22122&quot;], [10, 3, &quot;\\u22127&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 12 counters on 2 ten frames: 10 and 2.</li><li>Take 9 away.</li><li>Count what is left.</li><li>Compare it with Sara's 17.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw 12 on a number line.</li><li>Jump back 2 to 10.</li><li>Jump back 7 more.</li><li>Read where you land.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 15, &quot;step&quot;: 1, &quot;jumps&quot;: [[12, 10, &quot;\\u22122&quot;]]}]\"></div><h5>Teacher words</h5><p>“Subtract makes it smaller. 12 − 9 cannot be 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 1, &quot;to&quot;: 15, &quot;step&quot;: 1, &quot;jumps&quot;: [[12, 10, &quot;\\u22122&quot;], [10, 3, &quot;\\u22127&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 12, &quot;parts&quot;: [9, &quot;?&quot;], &quot;answer&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. Sara added. 12 \\u2212 2 = 10, 10 \\u2212 7 = 3.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Sara right? True or false.",
+    "steps": [
+     "9 is 2 and 7.",
+     "Start at 12. Jump back 2 to 10.",
+     "Jump back 7 more.",
+     "Compare with Sara's work: 10 + 7.",
+     "So it is False. Sara added 7. 12 − 9 = 3, not 17."
+    ],
+    "why": "We take away, so the answer is less than 12.",
+    "say": [
+     "9 is 2 and 7.",
+     "Jump back 2, then 7.",
+     "12 − 9 = 3.",
+     "It is false."
+    ],
+    "answer": "False. Sara added. 12 − 2 = 10 and 10 − 7 = 3. 12 − 9 = 3.",
+    "keep": [
+     0,
+     1,
+     2,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        2,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           3,
+           "−7",
+           1
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "k",
+          "3": "?"
+         }
+        }
+       ],
+       [
+        "eq",
+        "12 − 2 = 10,  10 − 7 = [?]",
+        30
+       ],
+       [
+        "t",
+        "Sara: 12 − 2 = 10,  10 + 7 = 17",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        2,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           3,
+           "−7",
+           1
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "k",
+          "3": "b"
+         }
+        }
+       ],
+       [
+        "eq",
+        "12 − 9 = [3]",
+        36
+       ],
+       [
+        "opt",
+        [
+         [
+          "True",
+          "dim"
+         ],
+         [
+          "False",
+          "now"
+         ]
+        ],
+        {
+         "z": 28
+        }
+       ]
+      ]
+     }
+    ],
+    "seePics": [
+     -1,
+     -1,
+     -1,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        2,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           3,
+           "−7",
+           1
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "k",
+          "3": "?"
+         }
+        }
+       ],
+       [
+        "eq",
+        "12 − 2 = 10,  10 − 7 = [?]",
+        30
+       ],
+       [
+        "t",
+        "Sara: 12 − 2 = 10,  10 + 7 = 17",
+        "k",
+        30
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        2,
+        13,
+        1,
+        {
+         "j": [
+          [
+           12,
+           10,
+           "−2",
+           0
+          ],
+          [
+           10,
+           3,
+           "−7",
+           1
+          ]
+         ],
+         "m": {
+          "12": "r",
+          "10": "k",
+          "3": "?"
+         }
+        }
+       ],
+       [
+        "eq",
+        "12 − 9 = [?]",
+        36
+       ],
+       [
+        "opt",
+        [
+         "True",
+         "False"
+        ],
+        {
+         "z": 28
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "Let's check each step Sara wrote.",
+    "ask": "What is 10 − 7?",
+    "right": "False. Sara added. 12 − 2 = 10, 10 − 7 = 3.",
+    "mistake": "Agrees with Sara that it is 17."
+   },
+   "materials": "12 counters, 2 ten frames"
+  }
+ ]
+}

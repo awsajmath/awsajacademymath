@@ -406,5 +406,21 @@
     ["So circle Yes or No.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: where the arrow points after a quarter turn clockwise.",
+  "steps": [
+   "Lay your pencil on the arrow. It points right.",
+   "Clockwise is the way clock hands go.",
+   "Turn the pencil 1 quarter turn clockwise.",
+   "So draw the end arrow pointing down."
+  ],
+  "why": "Clock hands go from 3 to 6 in a quarter turn, so right turns to down.",
+  "say": [
+   "Clockwise is the clock way.",
+   "1 quarter turn.",
+   "Right turns to down."
+  ],
+  "answer": "An arrow pointing down."
  }
 }

@@ -1,0 +1,363 @@
+{
+ "id": "G5_Add_and_subtract_any_two_fractions",
+ "module": "g5_add_and_subtract_any_two_fractions",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Rashid uses 10 for 1/2 + 4/5. Eman uses 20. Find both answers. Are they equal?\",\n             svg=col(E((5, 10), \"+\", (8, 10), \"=\", (None, 10), \"=\", (\"m\", None, None, 10), fs=34),\n                     E((10, 20), \"+\", (16, 20), \"=\", (None, 20), \"=\", (\"m\", None, None, 20), fs=34), gap=10),\n             work=choices([\"Yes\", \"No\"]), wide=True, a=\"13/10 = 1 3/10 and 26/20 = 1 6/20 = 1 3/10. Yes, equal. 10 is the smallest common multiple.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5, 10], &quot;to&quot;: 1}]\"></div><h4>Introduce</h4><p>We compare Rashid's and Eman's methods.</p><h4>Teaching point</h4><p>Any common multiple works. <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span> and <span class=\"sfrac\"><span class=\"fn\">26</span><span class=\"fd\">20</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">20</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>: the same. 10 is the smallest, so the numbers are smaller.</p><h4>How to do it</h4><ol><li>Rashid: <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">10</span></span> + <span class=\"sfrac\"><span class=\"fn\">8</span><span class=\"fd\">10</span></span> = <span class=\"sfrac\"><span class=\"fn\">13</span><span class=\"fd\">10</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>.</li><li>Eman: <span class=\"sfrac\"><span class=\"fn\">10</span><span class=\"fd\">20</span></span> + <span class=\"sfrac\"><span class=\"fn\">16</span><span class=\"fd\">20</span></span> = <span class=\"sfrac\"><span class=\"fn\">26</span><span class=\"fd\">20</span></span> = <span class=\"mixw\">1</span><span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">20</span></span>.</li><li>Simplify <span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">20</span></span> = <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">10</span></span>.</li><li>Circle Yes.</li></ol><h4>ELL access</h4><p>Students say: “Any *common multiple* works. / 10 is the smallest. | 13 tenths = [1 3/10]. / 26 twentieths = [1 3/10]. / I circle [Yes].”</p><h4>Tier 2-3 access</h4><p>Fewer: do Rashid's way only (13 tenths). Then show Eman's answer and ask, equal?</p><h4>Watch for</h4><p>Thinking only one is right. Response: “Simplify Eman's answer.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5, 10], &quot;to&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 13, &quot;bars&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay <span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> + <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span> with tenths: 5 + 8 = 13 tenths.</li><li>Lay it again with twentieths: 10 + 16 = 26.</li><li>Both reach 1 whole and a bit more: the same length.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 13, &quot;bars&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Draw 2 bars of 1 whole: one in 10, one in 20.</li><li>Shade 13 tenths and 26 twentieths. They end at the same place.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5, 10], &quot;to&quot;: 1}]\"></div><h5>Teacher words</h5><p>“Any common multiple works. 10 gives smaller numbers.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 2, 5, 10]}, {&quot;k&quot;: &quot;fractionlines&quot;, &quot;dens&quot;: [2, 5, 10], &quot;to&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 10, &quot;shaded&quot;: 13, &quot;bars&quot;: 2}]\"></div>",
+   "steps": {
+    "goal": "We find: both answers, and if they are equal.",
+    "steps": [
+     "Rashid: 5/10 + 8/10 = 13/10 = 1 3/10.",
+     "Eman: 10/20 + 16/20 = 26/20 = 1 6/20.",
+     "Make Eman's answer simple: 6/20 = 3/10.",
+     "So Eman's answer is 1 3/10 too. Circle Yes."
+    ],
+    "why": "10 and 20 are both multiples of 2 and 5. 10 is the smallest, so its numbers are easier.",
+    "say": [
+     "Rashid has 13 tenths.",
+     "Eman has 26 twentieths.",
+     "They are the same amount."
+    ],
+    "answer": "Yes, they are equal. 13/10 = 1 3/10 and 26/20 = 1 6/20 = 1 3/10.",
+    "pic": {
+     "make": [
+      [
+       "Rashid: put 5 tenths and 8 tenths end to end. Put 1 whole strip over them.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            5,
+            "5/10",
+            "o"
+           ],
+           [
+            8,
+            "8/10",
+            "g"
+           ]
+          ],
+          "lab": "Rashid"
+         }
+        ]
+       }
+      ],
+      [
+       "Eman: put 10 pieces of 1/20 and 16 pieces of 1/20 end to end.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            5,
+            "5/10",
+            "o"
+           ],
+           [
+            8,
+            "8/10",
+            "g"
+           ]
+          ],
+          "lab": "Rashid"
+         },
+         {
+          "parts": [
+           [
+            5,
+            "10/20",
+            "o"
+           ],
+           [
+            8,
+            "16/20",
+            "g"
+           ]
+          ],
+          "lab": "Eman"
+         }
+        ]
+       }
+      ],
+      [
+       "Look past the 1 whole strip. How much more does each one have?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            5,
+            "5/10",
+            "o"
+           ],
+           [
+            8,
+            "8/10",
+            "g"
+           ]
+          ],
+          "lab": "Rashid",
+          "under": [
+           [
+            0,
+            1,
+            "1 whole and ?"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            5,
+            "10/20",
+            "o"
+           ],
+           [
+            8,
+            "16/20",
+            "g"
+           ]
+          ],
+          "lab": "Eman",
+          "under": [
+           [
+            0,
+            1,
+            "1 whole and ?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 rows. Rashid uses tenths. Eman uses twentieths.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Rashid cuts the 2 bars into 10 parts. Eman cuts the same bars into 20 parts.",
+       [
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           2,
+           "5/10",
+           "o",
+           5
+          ],
+          [
+           4,
+           5,
+           "8/10",
+           "g",
+           2
+          ]
+         ]
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           2,
+           "10/20",
+           "o",
+           10
+          ],
+          [
+           4,
+           5,
+           "16/20",
+           "g",
+           4
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Jump the parts on 2 lines. Rashid is on top. Eman is under.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1.5,
+         "step": 0.1,
+         "fmt": "f10",
+         "lab": [
+          0,
+          1
+         ],
+         "jumps": [
+          [
+           0,
+           0.5,
+           "5/10"
+          ],
+          [
+           0.5,
+           1.3,
+           "8/10"
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1.5,
+         "step": 0.05,
+         "fmt": "f20",
+         "lab": [
+          0,
+          1
+         ],
+         "jumps": [
+          [
+           0,
+           0.5,
+           "10/20"
+          ],
+          [
+           0.5,
+           1.3,
+           "16/20"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look past 1. 10 tenths make 1. 20 twentieths make 1. What is left?",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1.5,
+         "step": 0.1,
+         "fmt": "f10",
+         "lab": [
+          0,
+          1
+         ],
+         "jumps": [
+          [
+           0,
+           0.5,
+           "5/10"
+          ],
+          [
+           0.5,
+           1.3,
+           "8/10"
+          ]
+         ],
+         "ring": [
+          1
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 1.5,
+         "step": 0.05,
+         "fmt": "f20",
+         "lab": [
+          0,
+          1
+         ],
+         "jumps": [
+          [
+           0,
+           0.5,
+           "10/20"
+          ],
+          [
+           0.5,
+           1.3,
+           "16/20"
+          ]
+         ],
+         "ring": [
+          1
+         ]
+        }
+       ]
+      ],
+      [
+       "So write both answers. Compare them. Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1wqvqaf"
+    },
+    "box": [
+     "13",
+     "1",
+     "3",
+     "26",
+     "1",
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "Rashid and Eman use different common multiples.",
+    "ask": "Are their answers equal?",
+    "right": "Yes. 13/10 = 1 3/10 and 26/20 = 1 6/20 = 1 3/10.",
+    "mistake": "Thinking a different denominator gives a different answer."
+   },
+   "materials": "2 sets of fraction strips"
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "id": "G3_Add_up_to_two_4_digit_numbers_no_exchange",
+ "module": "g3_add_up_to_two_4_digit_numbers_no_exchange",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Find the missing digits.\", svg=colsum(5324, 3253, ans=8577, hide={(\"a\", 1), (\"b\", 2)}),\n             a=\"5,324 + 3,253 = 8,577: the missing digits are 3 (hundreds) and 5 (tens).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;5,324&quot;, &quot;b&quot;: &quot;3,253&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;5,324&quot;, &quot;b&quot;: &quot;3,253&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 5324, &quot;b&quot;: 3253, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000, &quot;to&quot;: 9000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[5324, 8577, &quot;+3253&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we find the missing digits.</p><h4>Teaching point</h4><p>Use the total: what adds to the top digit to make the answer digit?</p><h4>How to do it</h4><ol><li>Hundreds: ? + 2 = 5, so 3.</li><li>Tens: 2 + ? = 7, so 5.</li><li>Check: 5,324 + 3,253 = 8,577.</li></ol><h4>Teacher words</h4><p>“2 tens add how many tens make 7 tens?”</p><h4>Students say</h4><p>“I use the total. What adds to make each digit? 3 + 2 = 5. 2 + 5 = 7. The digits are 3 and 5.”</p><h4>ELL access</h4><p>Students say: “I use the *total*. / What adds to make / each digit? | [3] + 2 = 5. / 2 + [5] = 7. / The digits are [3] and [5].”</p><h4>Tier 2-3 access</h4><p>Fewer: find the tens digit only: 2 + ? = 7.</p><h4>Watch for</h4><p>Writing 9 (adding 2 + 7). Response: “The answer is 7. What do we add to 2 to make 7?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [&quot;?&quot;, 2]}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;5,324&quot;, &quot;b&quot;: &quot;3,253&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 2 hundreds counters.</li><li>Add hundreds counters until there are 5.</li><li>Count the counters you added.</li><li>Do the same for the tens: start with 2 and stop at 7.</li></ol><h5>Visual</h5><ol><li>Draw a part-whole model for the hundreds: whole 5, parts ? and 2.</li><li>Draw one for the tens: whole 7, parts 2 and ?.</li></ol><h5>Teacher words</h5><p>“The answer digit is the whole. The digit we know is one part. Find the other part.”</p><h5>More ideas</h5><p>Count on with fingers from the known digit to the answer digit.</p></details>",
+   "steps": {
+    "goal": "We find: the 2 missing digits.",
+    "steps": [
+     "Hundreds: ? + 2 = 5. Think 5 − 2.",
+     "Tens: 2 + ? = 7. Think 7 − 2.",
+     "So 5 − 2 = 3 and 7 − 2 = 5. Write 3 hundreds and 5 tens: 5,324 + 3,253 = 8,577."
+    ],
+    "why": "The total of a column take away the digit we know gives the missing digit.",
+    "say": [
+     "Look at one column.",
+     "Total take away the part.",
+     "That is the missing digit."
+    ],
+    "answer": "The missing digits are 3 (hundreds) and 5 (tens): 5,324 + 3,253 = 8,577.",
+    "pic": {
+     "make": [
+      [
+       "Hundreds: put down 2 counters of 100. The total has 5 hundreds.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pvc",
+          [
+           100
+          ],
+          [
+           2
+          ]
+         ],
+         [
+          "eq",
+          "[?] + 2 = 5"
+         ]
+        ]
+       }
+      ],
+      [
+       "Add more counters of 100 until you have 5. Count how many you add.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "2 hundreds"
+           ],
+           [
+            "pvc",
+            [
+             100
+            ],
+            [
+             2
+            ]
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "add"
+           ],
+           [
+            "t",
+            "?",
+            "r",
+            60
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "5 hundreds"
+           ],
+           [
+            "pvc",
+            [
+             100
+            ],
+            [
+             5
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Tens: put down 2 counters of 10. Add more until you have 7.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pvc",
+          [
+           10
+          ],
+          [
+           2
+          ]
+         ],
+         [
+          "eq",
+          "2 + [?] = 7"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ones: 4 + 3 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M183 33H229V179H183Z",
+          "b"
+         ],
+         [
+          "fill",
+          186,
+          134,
+          40,
+          42,
+          "w"
+         ],
+         [
+          "t",
+          206,
+          156,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "4 + 3 = 7. Look at each column the same way.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M183 33H229V179H183Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the hundreds. A number and 2 make 5.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M83 33H129V179H83Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar for the hundreds. The total is 5. One part is 2.",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "marks": [
+          [
+           "path",
+           "M83 33H129V179H83Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Hundreds",
+           "top": "5",
+           "parts": [
+            [
+             3,
+             "?",
+             "y"
+            ],
+            [
+             2,
+             "2",
+             "o"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Now look at the tens. 2 and a number make 7. Draw a bar.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M133 33H179V179H133Z",
+           "b"
+          ]
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Tens",
+           "top": "7",
+           "parts": [
+            [
+             2,
+             "2",
+             "o"
+            ],
+            [
+             5,
+             "?",
+             "y"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So find the 2 missing parts. Write one digit in each empty box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          106,
+          56,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          156,
+          106,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "39wv4m"
+    },
+    "fill": [
+     "3",
+     "5"
+    ]
+   },
+   "g3": {
+    "say": "Use the total to find each missing digit.",
+    "ask": "What adds to 2 to make 5?",
+    "right": "5,324 + 3,253 = 8,577: the missing digits are 3 (hundreds) and 5 (tens).",
+    "mistake": "Writes 9 (adding 2 + 7)."
+   },
+   "materials": "12 place value counters"
+  }
+ ]
+}

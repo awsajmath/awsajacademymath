@@ -23,7 +23,7 @@
   {"n": 21, "say": "Let's find all the things we do in the morning.", "ask": "Which things do we do in the morning?", "look_for": {"right": "A, C and D (wake up, breakfast, school)", "mistake": "Circles only A: stops after one morning thing."}},
   {"n": 22, "say": "Let's order 3 pictures.", "ask": "What happens first, next and last?", "look_for": {"right": "bed 3, play 2, wake up 1", "mistake": "Writes 1 for bed: numbers the pictures left to right."}},
   {"n": 23, "say": "Let's order a day.", "ask": "What happens first, next and last?", "look_for": {"right": "bed 3, breakfast 2, wake up 1", "mistake": "Writes 1 for bed: numbers the pictures left to right."}},
-  {"n": 24, "say": "Now try this one on your own.", "ask": "Is brushing teeth before or after bed?", "look_for": {"right": "before", "mistake": "Guesses without looking at the picture."}},
-  {"n": 25, "say": "Now try this one on your own.", "ask": "Is it morning, afternoon or evening?", "look_for": {"right": "evening", "mistake": "Guesses without looking at the picture."}},
+  {"n": 24, "say": "Now try this one on your own.", "ask": "Do you go to bed before or after school?", "look_for": {"right": "after", "mistake": "Guesses without looking at the picture."}},
+  {"n": 25, "say": "Now try this one on your own.", "ask": "Is it morning, afternoon or evening?", "look_for": {"right": "morning", "mistake": "Guesses without looking at the picture."}},
   {"n": 26, "say": "Let's draw something after school.", "ask": "Can you draw something you do after school?", "look_for": {"right": "Any sensible after-school activity (play, read, eat dinner).", "mistake": "Draws breakfast: draws something before school, not after."}}
  ]}

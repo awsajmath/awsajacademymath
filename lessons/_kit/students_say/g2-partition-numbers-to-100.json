@@ -27,6 +27,8 @@
   "84cfc052fc": "Whole − part / = the *other part*. | 62 − 50 = [12]. / 62 − 32 = [30].",
   "2f7a87bfee": "1 less ten / means *10 more ones*. | 45 = 40 + [5]. / 45 = 30 + [15]. / 45 = 20 + [25].",
   "63885ade40": "16 ones is / *1 ten* and 6 ones. | 1 ten and 16 ones / make [26]. / 10 + 16 = [26].",
-  "31194d81d0": "I add *each one*, / then check. | 30 + 15 = 45: [True]. / 20 + 15 = [35]: [False]. / [35] + 10 = 45: [True]."
+  "31194d81d0": "I add *each one*, / then check. | 30 + 15 = 45: [True]. / 20 + 15 = [35]: [False]. / [35] + 10 = 45: [True].",
+  "23c3d7c2a9": "*6 tens* is 60. | 6 + 4 = 10, not 64. / 64 = [60] + [4]. / Sara is [not right].",
+  "79816f2b0c": "I *exchange* 1 ten / for 10 ones. | 4 tens and [12] ones. / 52 = 40 + [12]."
  }
 }

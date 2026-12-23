@@ -472,5 +472,23 @@
    ]
   },
   "fill": ["3", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the difference between −14 and −8.",
+  "steps": [
+   "Mark −14 and −8 on the number line.",
+   "Both are below 0. We do not cross 0.",
+   "Count the jumps from −14 to −8, 1 at a time.",
+   "So there are 6 jumps. Circle b) 6."
+  ],
+  "why": "Both numbers are on the same side of 0. We count the jumps between them.",
+  "say": [
+   "Both are below 0.",
+   "I count the jumps.",
+   "Circle b) 6."
+  ],
+  "answer": "b) 6",
+  "ask": "What is the difference between −14 and −8? Circle. {a) 22|*b) 6|c) −6|d) 8}",
+  "pic": {"fp": "1fuccw7", "first": true, "make": [["Make a paper number line from −15 to 1. The numbers below 0 are on the left.", {"k": "line", "lo": -15, "hi": 1, "pts": []}], ["Put a red clip on −14 and a blue clip on −8.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}], ["Move your finger from the red clip to the blue clip. Count each mark.", "="]], "see": [["Draw a number line. Mark −14 and −8.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}], ["Look for 0. Are both numbers on the same side of 0?", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [], "ring": [0]}], ["Count the jumps from −14 to −8, 1 at a time.", {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}], ["So circle the number of jumps.", [{"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}, {"k": "cards", "items": ["a) 22", "b) 6", "c) −6", "d) 8"], "w": 4}]]], "write": [{"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": []}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [], "ring": [0]}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "?"]]}, {"k": "line", "lo": -15, "hi": 1, "pts": [[-14, "", "r"], [-8, "", "b"]], "jumps": [[-14, -13, "1"], [-13, -12, "2"], [-12, -11, "3"], [-11, -10, "4"], [-10, -9, "5"], [-9, -8, "6"]]}]}
  }
 }

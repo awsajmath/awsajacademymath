@@ -1,0 +1,734 @@
+{
+ "id": "G2_One_step_word_problems_bar_models",
+ "module": "g2_one_step_bar_models",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"A book costs 85 dirhams. Sara has 50 dirhams. How many more dirhams does Sara need?\", svg=cmp(\"Sara\", 50, \"Book\", 85, diff=\"?\"), work=EQ(85, \"−\", 50, \"?\", u=\"dirhams\"), a=\"85 − 50 = ? · ? = 35 dirhams\", notes=\"SAY: 'Compare the money with the price.' ASK: 'Which bar is longer?' (the book.) 'The gap is what Sara needs. Subtract: 85 − 50 = 35 dirhams.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 10, 10, 5], &quot;price&quot;: &quot;85 dh&quot;}]\"></div><h4>Introduce</h4><p>In this problem Sara needs more dirhams.</p><h4>Teaching point</h4><p>Compare money: how much more is needed.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 85 and 50.</li><li>Draw a Compare bar.</li><li>Write 85 − 50 = ?</li><li>Solve: 85 − 50 = 35.</li><li>Check: 50 + 35 = 85.</li><li>Why? Point to the gap.</li></ol><h4>Teacher words</h4><p>“Which bar is longer?”</p><h4>Students say</h4><p>“How many more is the gap. I subtract. 85 − 50 = 35. Sara needs 35 more dirhams.”</p><h4>ELL access</h4><p>Students say: “How many more / is the *gap*. / I subtract. | 85 − 50 = [35]. / Sara needs [35] more dirhams.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 85 − 50 = ? is written. Student counts on from 50 to 85.</p><h4>Watch for</h4><p>Adding 85 + 50. Response: “The gap is what Sara needs. Subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 10, 10, 5], &quot;price&quot;: &quot;85 dh&quot;, &quot;grade&quot;: &quot;Grade 2&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 50 dh in play coins: 25, 10, 10 and 5 dh.</li><li>Put an 85 dh price card beside it.</li><li>Add coins to reach 85.</li><li>Count the coins you added.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [25, 10, 10, 5], &quot;price&quot;: &quot;85 dh&quot;}]\"></div><h5>Visual</h5><ol><li>Point to Sara's bar: 50.</li><li>Point to the Book bar: 85.</li><li>Point to the ? gap.</li><li>Find 85 − 50.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}]\"></div><h5>Teacher words</h5><p>“The gap is what Sara still needs.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;A book costs 85 dirhams. Sara has 50 dirhams. How many more dirhams does Sara need?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 85, &quot;step&quot;: 5, &quot;labels&quot;: [50, 80, 85], &quot;jumps&quot;: [[50, 80, &quot;+30&quot;], [80, 85, &quot;+5&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 85 \\u2212 50 with your number cards.&quot;, &quot;choices&quot;: [34, 35, 36], &quot;answer&quot;: 35, &quot;correct_when&quot;: &quot;Shows 35 (the number cards): 85 \\u2212 50 = ? \\u00b7 ? = 35 dirhams&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;Sara&quot;, &quot;value&quot;: 50}, {&quot;label&quot;: &quot;Book&quot;, &quot;value&quot;: 85}], &quot;diff&quot;: &quot;?&quot;, &quot;unit&quot;: &quot;dirhams&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many more dirhams Sara needs.",
+    "steps": [
+     "The gap is the book bar take away Sara's bar: 85 − 50.",
+     "85 − 30 = 55.",
+     "Take away 20 more.",
+     "So 55 − 20 = 35. Sara needs 35 more dirhams."
+    ],
+    "why": "The gap is the part of 85 that Sara does not have. Check: 50 + 35 = 85.",
+    "say": [
+     "The book is 85.",
+     "Sara has 50.",
+     "The gap is 35 dirhams."
+    ],
+    "answer": "85 − 50 = 35. Sara needs 35 more dirhams.",
+    "pic": {
+     "fp": "brth7l",
+     "make": [
+      [
+       "Put out 50 dh in coins for Sara. The book costs 85 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Book: 85 dh",
+           "n",
+           28
+          ]
+         ],
+         [
+          "mon",
+          [
+           "c10",
+           "c10",
+           "c10",
+           "c10",
+           "c10"
+          ],
+          {
+           "lab": "Sara: 50 dh"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add a 10 dh coin. 50 + 10 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Book: 85 dh",
+           "n",
+           28
+          ]
+         ],
+         [
+          "row",
+          [
+           "mon",
+           [
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10"
+           ],
+           {
+            "lab": "Sara: 50 dh"
+           }
+          ],
+          [
+           "mon",
+           [
+            "c10"
+           ],
+           {
+            "lab": "new"
+           }
+          ]
+         ],
+         [
+          "eq",
+          "50 + 10 = [?]",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "50 + 10 = 60. Sara needs more coins.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Book: 85 dh",
+           "n",
+           28
+          ]
+         ],
+         [
+          "row",
+          [
+           "mon",
+           [
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10"
+           ],
+           {
+            "lab": "Sara: 50 dh"
+           }
+          ],
+          [
+           "mon",
+           [
+            "c10"
+           ],
+           {
+            "lab": "new"
+           }
+          ]
+         ],
+         [
+          "eq",
+          "50 + 10 = 60",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep adding coins until you have 85 dh. Count only the new coins.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "Book: 85 dh",
+           "n",
+           28
+          ]
+         ],
+         [
+          "row",
+          [
+           "mon",
+           [
+            "c10",
+            "c10",
+            "c10",
+            "c10",
+            "c10"
+           ],
+           {
+            "lab": "Sara: 50 dh"
+           }
+          ],
+          [
+           "mon",
+           [
+            "c10"
+           ],
+           {
+            "q": 1,
+            "lab": "new: ?"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 85 and 50. Find them in the bars.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          177,
+          12,
+          54,
+          36
+         ],
+         [
+          "ring",
+          255,
+          78,
+          54,
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the dashed box. It is the money Sara still needs.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          319.5,
+          8,
+          148.5,
+          42
+         ]
+        ]
+       }
+      ],
+      [
+       "The gap is 85 − 50. First jump back 30. 85 − 30 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           319.5,
+           8,
+           148.5,
+           42
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "open",
+         "stops": [
+          "0",
+          "?",
+          "85"
+         ],
+         "at": [
+          0,
+          55,
+          85
+         ],
+         "jumps": [
+          [
+           2,
+           1,
+           "−30"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "85 − 30 = 55. We need to take away 20 more.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           319.5,
+           8,
+           148.5,
+           42
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "open",
+         "stops": [
+          "0",
+          "55",
+          "85"
+         ],
+         "at": [
+          0,
+          55,
+          85
+         ],
+         "jumps": [
+          [
+           2,
+           1,
+           "−30"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So jump back 20 more. Write how many dirhams Sara needs.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           319.5,
+           8,
+           148.5,
+           42
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "open",
+         "stops": [
+          "0",
+          "?",
+          "55",
+          "85"
+         ],
+         "at": [
+          0,
+          35,
+          55,
+          85
+         ],
+         "jumps": [
+          [
+           3,
+           2,
+           "−30"
+          ],
+          [
+           2,
+           1,
+           "−20"
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "35",
+     "35"
+    ]
+   },
+   "g3": {
+    "say": "85 is the whole and 50 is a part.",
+    "ask": "How many more dirhams does Sara need?",
+    "right": "85 − 50 = ? · ? = 35 dirhams",
+    "mistake": "Writes 135: adds 85 + 50 because of the word more."
+   },
+   "materials": "6 coins, 1 price card"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Some boats are at the beach. 14 sail away. 32 are left. How many boats were there at first?\", svg=bm(\"?\", [14, 32], W=320), work=eqn(\"? − 14 = 32\") + eqn(\"? = {B}\"), a=\"? − 14 = 32 · ? = 46 boats\", notes=\"SAY: 'We do not know the start.' ASK: 'The boats that sailed and the boats left: are they parts?' (yes.) 'The whole is missing, so add: 14 + 32 = 46.' Check: 46 − 14 = 32.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the boats at first.</p><h4>Teaching point</h4><p>Start unknown: the whole is missing.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 14 and 32.</li><li>Draw a Take away bar.</li><li>Write ? − 14 = 32.</li><li>Solve: 32 + 14 = 46.</li><li>Check: 46 − 14 = 32.</li><li>Why? Point to the whole.</li></ol><h4>Teacher words</h4><p>“The boats that sailed and the boats left are parts.”</p><h4>Students say</h4><p>“The ? is the whole. The whole is all the parts, so I add. 32 + 14 = 46. There were 46 boats.”</p><h4>ELL access</h4><p>Students say: “The ? is the *whole*. / The whole is all the parts, / so I add. | 32 + 14 = [46]. / There were [46] boats.”</p><h4>Tier 2-3 access</h4><p>Smaller: some boats, 4 sail away, 5 are left first (9). Then 14 and 32.</p><h4>Watch for</h4><p>Subtracting 32 − 14 = 18. Response: “Did the beach have fewer boats at first, or more?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 32 with 3 rods and 2 cubes. They are the boats left.</li><li>Build 14 with 1 rod and 4 cubes. They sailed away.</li><li>Push them together: all the boats at first.</li><li>Count the rods, then the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 32, &quot;b&quot;: 14, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the ? on top: the boats at first.</li><li>Point to the parts 14 and 32.</li><li>Add the parts to find ?.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}]\"></div><h5>Teacher words</h5><p>“The start is the whole: add the parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Some boats are at the beach. 14 sail away. 32 are left. How many boats were there at first?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the missing number with your number cards.&quot;, &quot;choices&quot;: [45, 46, 47], &quot;answer&quot;: 46, &quot;correct_when&quot;: &quot;Shows 46 (the number cards): ? \\u2212 14 = 32 \\u00b7 ? = 46 boats&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [14, 32], &quot;unit&quot;: &quot;boats&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many boats were at the beach at first.",
+    "steps": [
+     "The 2 parts are 14 sailed away and 32 left.",
+     "We do not know the whole at first: ? − 14 = 32.",
+     "Add the parts to find the whole: 14 + 32.",
+     "Ones: 4 and 2 make 6.",
+     "Tens: 1 and 3 make 4.",
+     "So 14 + 32 = 46. There were 46 boats at first."
+    ],
+    "why": "The whole is missing. We add the parts. Check: 46 − 32 = 14.",
+    "say": [
+     "The whole is missing.",
+     "14 + 32 = 46."
+    ],
+    "answer": "46 boats at first.",
+    "ask": "Some boats are at the beach. 14 sail away. 32 are left. How many boats were there at first? // ? − 14 = 32. ? = [46]",
+    "pic": {
+     "fp": "1t9t6fb",
+     "first": true,
+     "make": [
+      [
+       "Build the 14 boats that sailed away. Build the 32 boats that are left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           4,
+           {
+            "lab": "14 sailed away"
+           }
+          ],
+          [
+           "b10",
+           0,
+           3,
+           2,
+           {
+            "lab": "32 left"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put them together again. How many boats were there at first?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          4,
+          6,
+          {
+           "lab": "? boats at first"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 14 and 32.",
+       {
+        "k": "story",
+        "nums": [
+         "14",
+         "32"
+        ],
+        "q": "How many boats were there at first?"
+       }
+      ],
+      [
+       "Look at the bar. 14 sailed away. 32 are left.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52.7,
+          116,
+          "sailed away",
+          "r",
+          21
+         ],
+         [
+          "t",
+          212.7,
+          116,
+          "left",
+          "b",
+          21
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         328,
+         130
+        ]
+       }
+      ],
+      [
+       "The top is all the boats at first. Add the parts: 14 + 32 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           52.7,
+           116,
+           "sailed away",
+           "r",
+           21
+          ],
+          [
+           "t",
+           212.7,
+           116,
+           "left",
+           "b",
+           21
+          ]
+         ],
+         "h": 230,
+         "crop": [
+          0,
+          0,
+          328,
+          130
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "14 + 32 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So add in columns. Start with the ones. Write the number of boats.",
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "14",
+         "32"
+        ],
+        "ans": "?",
+        "heads": true,
+        "hi": [
+         0
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         52.7,
+         116,
+         "sailed away",
+         "r",
+         21
+        ],
+        [
+         "t",
+         212.7,
+         116,
+         "left",
+         "b",
+         21
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        328,
+        130
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52.7,
+          116,
+          "sailed away",
+          "r",
+          21
+         ],
+         [
+          "t",
+          212.7,
+          116,
+          "left",
+          "b",
+          21
+         ]
+        ],
+        "h": 230,
+        "crop": [
+         0,
+         0,
+         328,
+         130
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "? − 14 = 32"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52.7,
+          116,
+          "sailed away",
+          "r",
+          21
+         ],
+         [
+          "t",
+          212.7,
+          116,
+          "left",
+          "b",
+          21
+         ]
+        ],
+        "h": 230,
+        "crop": [
+         0,
+         0,
+         328,
+         130
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "14 + 32 = ?"
+        ]
+       }
+      ],
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "14",
+        "32"
+       ],
+       "ans": "_6",
+       "heads": true,
+       "hi": [
+        0
+       ]
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "14",
+        "32"
+       ],
+       "ans": "46",
+       "heads": true,
+       "hi": [
+        1
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          52.7,
+          116,
+          "sailed away",
+          "r",
+          21
+         ],
+         [
+          "t",
+          212.7,
+          116,
+          "left",
+          "b",
+          21
+         ],
+         [
+          "fill",
+          140,
+          8,
+          48,
+          38,
+          "w"
+         ],
+         [
+          "t",
+          164,
+          27,
+          "46",
+          "b",
+          42
+         ]
+        ],
+        "h": 230,
+        "crop": [
+         0,
+         0,
+         328,
+         130
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "46 − 14 = 32"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Draw the bar, then mark the unknown part.",
+    "ask": "How many boats were there at first?",
+    "right": "? − 14 = 32 · ? = 46 boats",
+    "mistake": "Writes 18: takes 14 from 32 because of sail away."
+   },
+   "materials": "4 base 10 rods, 6 base 10 unit cubes"
+  }
+ ]
+}

@@ -15,7 +15,7 @@
   "105689680b": "5 tens and 5 tens / make *10 tens*. | 5 + 5 = 10. / So 50 + [50] = 100.",
   "c61074dd15": "9 tens needs 1 ten / to *make 100*. | 9 + 1 = 10. / So 90 + [10] = 100.",
   "dbf4dffb40": "*Both numbers* / must be tens. | 30 + 7 is not 100. / 30 + [70] = 100.",
-  "ab8d6bc01d": "I check each one / with its *bond to 10*. | 2 + 9 = 11, not 10. / [20 + 90] / is not 100.",
+  "ab8d6bc01d": "I check each one / with its *bond to 10*. | 5 + 6 = 11, not 10. / [50 + 60] / is not 100.",
   "08b74ba4ff": "6 tens and [4] tens / make *10 tens*. | 6 + [4] = 10. / So 60 + [40] = 100.",
   "075175ef84": "I use the *bond to 10*. / Then I write tens. | [90] + 10 = 100. / 100 = 40 + [60]. / [80] + 20 = 100.",
   "3afc3cb02b": "6 is not 60. / *Both numbers* / must be tens. | 6 + 40 = [46]. / I circle [No]. / 60 + 40 = 100.",
@@ -26,6 +26,7 @@
   "3b20635d38": "One number goes up 10. / The other goes down 10. / The *whole stays* 100. | 20 + [80], / 30 + [70], / 40 + [60].",
   "b42fa50ef1": "I think of a *bond to 10*. / Then I make both tens. | [10 + 90], / [50 + 50], / [70 + 30].",
   "5cb6fc1085": "8 tens and 2 tens / make *10 tens*. | 8 + 2 = 10. / So 80 + [20] = 100.",
-  "df67344180": "8 tens and [2] tens / make *10 tens*. | 8 + 2 = 10. / So 80 + [20] = 100."
+  "df67344180": "8 tens and [2] tens / make *10 tens*. | 8 + 2 = 10. / So 80 + [20] = 100.",
+  "ee7b63e947": "*Both numbers* / must be tens. | 20 + 8 is not 100. / 20 + [80] = 100."
  }
 }

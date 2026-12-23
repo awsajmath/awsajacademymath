@@ -1,0 +1,449 @@
+{
+ "id": "G3_Understand_improper_fractions",
+ "module": "g3_understand_improper_fractions",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says, “There are 2 improper fractions.” Is Yousef right?\", svg=cards2([(7, 12), (6, 6), (1, 8), (17, 5), (7, 3)], fs=34, write=False, ch=100),\n             work=choices([\"Yes\", \"No\"]) + f'<p class=\"frame\">There are {BOX} improper fractions.</p>', a=\"No. There are 3: 6/6, 17/5 and 7/3.\",\n             notes=\"ASK for each card: 'Is the numerator the same as or greater than the denominator?' Stop at 6/6: 'Same as counts. 6/6 is 1 whole: improper.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 7, &quot;bars&quot;: 3, &quot;label&quot;: &quot;7/3&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 6, &quot;bars&quot;: 1, &quot;label&quot;: &quot;6/6&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef. Yousef says there are 2 improper fractions.</p><h4>Teaching point</h4><p>Improper means the numerator is the same as or greater than the denominator, so the fraction is 1 whole or more. <span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">6</span></span> is 1 whole, so it is improper too.</p><h4>How to do it</h4><ol><li>Read each fraction.</li><li>Is the numerator the same as or greater than the denominator?</li><li>Yes: it is an improper fraction.</li><li>Count them: 3. Circle No.</li></ol><h4>Teacher words</h4><p>“Is the numerator the same as or greater than the denominator?”</p><h4>Students say</h4><p>“Improper: the numerator is the same or greater than the denominator. Yousef is not right. There are 3.”</p><h4>ELL access</h4><p>Students say: “*Improper*: the numerator / is the same or greater / than the denominator. | Yousef is [not right]. / There are [3].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 3 sevenths and 7 thirds. Ask, which numerator is greater? Then check the rest.</p><h4>Watch for</h4><p>Leaving out <span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">6</span></span>. Response: “Greater than OR equal to. <span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">6</span></span> = 1, still improper.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 7, &quot;bars&quot;: 3}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 6, &quot;shaded&quot;: 6, &quot;bars&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pick a fraction card.</li><li>Shade that many parts on printed fraction strips.</li><li>Look for a full strip or more.</li><li>Do the same for each card.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 3, 5, 6, 8, 12]}]\"></div><h5>Visual</h5><ol><li>Point to each fraction card on the slide.</li><li>Compare its top and bottom numbers.</li><li>Put a check mark by a card with the top number the same or bigger.</li></ol><h5>Teacher words</h5><p>“Same as or greater than: 6 sixths counts too.”</p><h5>More ideas</h5><p>Sort the cards into 2 piles: less than 1 whole, 1 whole or more.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 3, &quot;shaded&quot;: 7, &quot;bars&quot;: 3, &quot;label&quot;: &quot;7/3&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 3, &quot;den&quot;: 3, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: &quot;7/3&quot;, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;mixedfrac&quot;, &quot;num&quot;: 7, &quot;den&quot;: 3}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Yousef right about 2 improper fractions?",
+    "steps": [
+     "7/12: 7 is less than 12. Not improper.",
+     "6/6: the numbers are the same. It is 1 whole. Improper.",
+     "1/8: 1 is less than 8. Not improper.",
+     "17/5: 17 is bigger than 5. Improper.",
+     "7/3: 7 is bigger than 3. Improper.",
+     "So there are 3 improper fractions. Circle No: Yousef is not right."
+    ],
+    "why": "An improper fraction is 1 whole or more. 6/6 is 1 whole, so it counts too.",
+    "say": [
+     "Same or bigger on top: improper.",
+     "6 sixths, 17 fifths, 7 thirds.",
+     "There are 3."
+    ],
+    "answer": "No. There are 3 improper fractions: 6/6, 17/5 and 7/3.",
+    "pic": {
+     "make": [
+      [
+       "Put 6 sixth pieces under a whole strip. Do they fill it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            6,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/6",
+            "o"
+           ],
+           [
+            1,
+            "1/6",
+            "o"
+           ],
+           [
+            1,
+            "1/6",
+            "o"
+           ],
+           [
+            1,
+            "1/6",
+            "o"
+           ],
+           [
+            1,
+            "1/6",
+            "o"
+           ],
+           [
+            1,
+            "1/6",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put 7 third pieces under a whole strip. Do they fill it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            3,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ],
+           [
+            1,
+            "1/3",
+            "o"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put 1 eighth piece under a whole strip. Does it fill it?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            8,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            1,
+            "1/8",
+            "o"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ],
+           [
+            1,
+            "",
+            "w"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Now try 7/12 and 17/5. Which pieces fill 1 whole or more?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            60,
+            "1 whole",
+            "w"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            35,
+            "7/12",
+            "o"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            204,
+            "17/5",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the cards. Improper means the top number is the same as the bottom number, or bigger.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         483,
+         120
+        ]
+       }
+      ],
+      [
+       "Look at 7/12. Do 7 parts fill 1 whole of 12 parts?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           1,
+           1,
+           86.8,
+           106
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           7,
+           12
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 6/6. Do 6 parts fill 1 whole of 6 parts?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           99.8,
+           1,
+           82.5,
+           106
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           6,
+           6
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 1/8. Does 1 part fill 1 whole of 8 parts?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           194.3,
+           1,
+           82.5,
+           106
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           1,
+           8
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 17/5. Do 17 parts fill 1 whole of 5 parts?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           288.8,
+           1,
+           86.8,
+           106
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           17,
+           5
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at 7/3. Do 7 parts fill 1 whole of 3 parts?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           387.6,
+           1,
+           82.5,
+           106
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ],
+         "h": 150
+        },
+        {
+         "k": "frac",
+         "items": [
+          [
+           7,
+           3
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the improper fractions. Circle Yes or No. Then write the number.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          483,
+          120
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No",
+          "? improper fractions"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1hrvv42"
+    },
+    "fill": [
+     "3"
+    ]
+   },
+   "g3": {
+    "say": "Yousef says there are 2 improper fractions.",
+    "ask": "Is 6/6 improper?",
+    "right": "No: there are 3, 6/6, 17/5 and 7/3.",
+    "mistake": "Leaves out 6/6: thinks the top must be greater."
+   },
+   "materials": "4 sets of fraction strips"
+  }
+ ]
+}

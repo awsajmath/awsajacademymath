@@ -459,5 +459,39 @@
     [{"k": "own", "marks": [], "h": 110}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20 dh", "w"]]}, {"lab": "1.", "parts": [[10, "10"], [10, "10"]], "under": [[0, 1, "2 coins"]]}, {"lab": "2.", "parts": [[5, "5", "g"], [5, "5", "g"], [5, "5", "g"], [5, "5", "g"]], "under": [[0, 3, "4 coins"]]}]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many dirhams Noor has.",
+  "steps": [
+   "Noor has 6 coins. Each coin is 10 dh.",
+   "Draw a number line from 0. Make 6 jumps of 10.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60.",
+   "So 10 + 10 + 10 + 10 + 10 + 10 = 60. Noor has 60 dirhams."
+  ],
+  "why": "Each coin is a group of 10, so we count in 10s.",
+  "say": [
+   "Each coin is 10.",
+   "I count in 10s.",
+   "10, 20, 30, 40, 50, 60.",
+   "Noor has 60 dirhams."
+  ],
+  "answer": "10 + 10 + 10 + 10 + 10 + 10 = 60 · 60 dirhams"
+ },
+ "youdo-9": {
+  "goal": "We decide: is 5 + 5 + 5 the same as 3 + 3 + 3 + 3 + 3?",
+  "steps": [
+   "Count the top picture in 5s: 3 groups of 5.",
+   "5 + 5 + 5 = 15.",
+   "Count the bottom picture in 3s: 3, 6, 9, 12, 15.",
+   "So the totals are the same. Circle True. Both make 15."
+  ],
+  "why": "Different equal groups can make the same total.",
+  "say": [
+   "3 groups of 5 is 15.",
+   "5 groups of 3 is 15.",
+   "It is true."
+  ],
+  "answer": "True. Both make 15.",
+  "pic": {"fp": "1wjc371", "make": [["Make 3 towers of 5 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [5, 10], "top": "5 + 5 + 5"}], ["Make 5 towers of 3 cubes. Lay them in a line.", {"k": "arr", "r": 1, "c": 15, "as": "cube", "cuts": [3, 6, 9, 12], "top": "3 + 3 + 3 + 3 + 3"}], ["Put 1 counter for each cube. Is one line longer?", {"k": "gk", "p": [["cu", [[5, "r"], [5, "b"], [5, "r"]], {"per": 16}], ["cu", [[3, "r"], [3, "b"], [3, "r"], [3, "b"], [3, "r"]], {"per": 16}]]}]], "see": [["Look at the 2 pictures: groups of 5 and groups of 3.", {"k": "own"}], ["Draw a bar with 3 parts of 5.", [{"k": "own", "marks": [["ring", 2, 2, 240, 72]], "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}]}]], ["Draw a bar with 5 parts of 3 under it.", [{"k": "own", "marks": [["ring", 0, 80, 372, 76]], "h": 140, "crop": [-4, 0, 380, 160]}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["Look at the ends of the bars. Count each bar.", [{"k": "own", "h": 140}, {"k": "bar", "rows": [{"lab": "5s", "parts": [[5, "5"], [5, "5"], [5, "5"]], "top": "?"}, {"lab": "3s", "parts": [[3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"], [3, "3", "g"]], "under": [[0, 4, "?"]]}]}]], ["So circle True or False. Write what both make.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

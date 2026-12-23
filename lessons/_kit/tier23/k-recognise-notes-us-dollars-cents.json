@@ -26,6 +26,7 @@
   "950463b7ae": "Choice of 2: show the QR 10 note and a card that says 30. Ask, which is a real note?",
   "5aa6c8f20e": "Prerequisite first: 5 + 5 = 10 on 2 hands. Then ask, more or the same as QR 10?",
   "79bf8d7e0c": "Fewer: order only QR 1 and QR 10 first. Then add QR 50.",
-  "2fa3f60ef8": "Prerequisite first: compare 1 rod and 2 rods. Ask, which is greater? Then 19 and 23."
+  "2fa3f60ef8": "Prerequisite first: compare 1 rod and 2 rods. Ask, which is greater? Then 19 and 23.",
+  "5fabf22a8b": "Give the first step: cover the other notes. Student counts the QR 50 notes."
  }
 }

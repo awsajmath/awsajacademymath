@@ -19,7 +19,7 @@
   {"n": 17, "say": "Count all the bags, then count in 5s.", "ask": "How many bags of 5 are there?", "look_for": {"right": "4 equal groups of 5; 5, 10, 15, 20: 20 dates", "mistake": "Says 2 groups, counting only Ali's bags."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "How many dates are there in all?", "look_for": {"right": "1: 5 equal groups of 2 · 2: A and C · 3: 4 equal groups of 5; 5, 10, 15, 20: 20 dates", "mistake": "Circles only A: stops after finding one picture of 4 groups of 3."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "How many groups are there?", "look_for": {"right": "5 equal groups of 4", "mistake": "Writes 4 equal groups of 5, swapping."}},
-  {"n": 20, "say": "Count the groups, then how many in each.", "ask": "How many are in each group?", "look_for": {"right": "3 equal groups of 10", "mistake": "Writes 10 equal groups of 3, swapping."}},
+  {"n": 20, "say": "Count the groups, then how many in each.", "ask": "How many are in each group?", "look_for": {"right": "4 equal groups of 10", "mistake": "Writes 10 equal groups of 4, swapping."}},
   {"n": 21, "say": "Each ring is 1 group.", "ask": "How many rings are there?", "look_for": {"right": "2 equal groups of 5", "mistake": "Writes 5 equal groups of 2, swapping."}},
   {"n": 22, "say": "Each plate gets the same.", "ask": "How many on each plate?", "look_for": {"right": "3 plates with 4 counters on each", "mistake": "Draws 4 plates of 3: swaps the groups and the number in each."}},
   {"n": 23, "say": "Ring 2 each time.", "ask": "How many groups of 2 are there?", "look_for": {"right": "5 equal groups of 2", "mistake": "Rings some groups of 3: does not count 2 each time."}},

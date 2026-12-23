@@ -547,5 +547,40 @@
   ],
   "answer": "It is a triangle.",
   "keep": [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"]], "arrows": [[0, 0, 1, 0], [1, 0, 1, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"]], "arrows": [[0, 0, 3, 0], [3, 0, 3, 4]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [[0, 0, 6, 0], [6, 0, 6, 1]]}, {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, [{"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 1, "A (1, 1)"], [3, 4, "B (3, 4)"], [6, 1, "C (6, 1)"]], "arrows": [], "polys": [{"p": [[1, 1], [3, 4], [6, 1]], "c": "b"}]}, {"k": "gk", "p": [["t", "3 straight sides: triangle", "b", 32]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: D, the 4th vertex of the square. We plot it.",
+  "steps": [
+   "Count the squares from A to B: 4.",
+   "A square has 4 equal sides, so each side is 4.",
+   "Count up 4 squares from A.",
+   "D is level with C: 3 across, 5 up.",
+   "So D is at (3, 5)."
+  ],
+  "why": "D is 4 squares above A and level with C, so all 4 sides are 4 squares long.",
+  "say": [
+   "A square has 4 equal sides.",
+   "Each side is 4 squares.",
+   "D is above A.",
+   "D is at (3, 5)."
+  ],
+  "answer": "D is at (3, 5)."
+ },
+ "youdo-9": {
+  "goal": "We decide: is Khalid's shape a rectangle?",
+  "steps": [
+   "Join the points in Khalid's order. The lines cross.",
+   "The sides of a rectangle do not cross.",
+   "Join around the outside: (1, 2), (6, 2), (6, 5), (1, 5). This makes a rectangle.",
+   "So Khalid's shape is not a rectangle. Circle False."
+  ],
+  "why": "The order matters. Join the vertices one by one around the outside.",
+  "say": [
+   "The lines cross.",
+   "Go around the outside.",
+   "It is False."
+  ],
+  "answer": "False. Khalid's lines cross. Join the points in order around the outside to make a rectangle.",
+  "pic": {"fp": "tyzecj", "make": [["Put 4 pegs on a geoboard: (1, 2), (6, 5), (6, 2) and (1, 5).", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": []}], ["Put string from peg to peg in Khalid's order: 1, 2, 3, 4, back to 1. Look at the middle.", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "1", "o"], [6, 5, "2", "o"], [6, 2, "3", "o"], [1, 5, "4", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 5], [6, 2], [1, 5]], "c": "g"}]}], ["Now put the string around the outside of the pegs. What is different?", {"k": "grid", "x": [0, 8], "y": [0, 6], "pts": [[1, 2, "", "o"], [6, 5, "", "o"], [6, 2, "", "o"], [1, 5, "", "o"]], "arrows": [], "polys": [{"p": [[1, 2], [6, 2], [6, 5], [1, 5]], "c": "g"}]}]], "see": [["Look at Khalid's shape. Follow the order: 1, 2, 3, 4, and back to 1.", {"k": "own", "marks": [["dot", 96.8, 214.4, "o"], ["dot", 316.8, 82.4, "o"], ["dot", 316.8, 214.4, "o"], ["dot", 96.8, 82.4, "o"], ["t", 76.8, 232.4, "1", "b", 26], ["t", 336.8, 64.4, "2", "b", 26], ["t", 336.8, 232.4, "3", "b", 26], ["t", 76.8, 64.4, "4", "b", 26]]}], ["Look inside the ring. The lines cross in the middle.", {"k": "own", "marks": [["ring", 180.8, 122.4, 52, 52]]}], ["A rectangle has 4 sides around the outside. Its sides do not cross. It has 4 square corners.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 3], [0, 3]], "right": [0, 1, 2, 3], "t": "a rectangle"}]}], ["So compare Khalid's shape with the rectangle. Circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["sh", "rectangle", {"lab": "a rectangle"}]]}]]]}
  }
 }

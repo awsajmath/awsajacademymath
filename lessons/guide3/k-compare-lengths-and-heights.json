@@ -18,7 +18,7 @@
   {"n": 16, "say": "Circle all the words that fit, not just one.", "ask": "What is your answer?", "look_for": {"right": "heavy, large, long", "mistake": "Circling only one word."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B · 2: B · 3: heavy, large, long", "mistake": "Circles A for 1: mixes up taller and shorter."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Which words tell about the butterfly?", "look_for": {"right": "light, small, short", "mistake": "Circles only one word: stops after the first."}},
-  {"n": 19, "say": "Let's say it both ways.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is longer than B. (B is shorter than A.)", "mistake": "Circles shorter: mixes up longer and shorter."}},
+  {"n": 19, "say": "Let's say it both ways.", "ask": "Is B longer or shorter than A?", "look_for": {"right": "B is longer than A. (A is shorter than B.)", "mistake": "Circles shorter: mixes up longer and shorter."}},
   {"n": 20, "say": "Let's find the longer ribbon.", "ask": "Which ribbon is longer?", "look_for": {"right": "B", "mistake": "Circles A: mixes up longer and shorter."}},
   {"n": 21, "say": "Let's write longer or shorter.", "ask": "Is A longer or shorter than B?", "look_for": {"right": "A is shorter than B. (B is longer than A.)", "mistake": "Circles longer: looks at B, not A."}},
   {"n": 22, "say": "Let's compare Ali and a tree.", "ask": "Who is taller: Ali or the tree?", "look_for": {"right": "the tree", "mistake": "Circles Ali (a person must be taller)."}},

@@ -1,0 +1,335 @@
+{
+ "id": "G1_Subtract_from_a_10",
+ "module": "g1_subtract_from_a_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam has 7 packs of 10 dates. Maryam gives 2 dates to Hamad and 6 dates to Aisha. 1. Find how many dates Maryam gives. 2. Find how many dates are left.\", svg=packs10(7), work=True, a=\"2 + 6 = 8 given away. 70 − 8 = 62.\", notes=\"ASK: 'How many dates? 70. How many given away? 2 and 6 is 8.' 'If 10 − 8 = 2, then 70 − 8 = 62.' ASK: 'Did everyone use the same method?'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[70, 68, &quot;\\u22122&quot;], [68, 62, &quot;\\u22126&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[70, 68, &quot;\\u22122&quot;], [68, 62, &quot;\\u22126&quot;]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [2, 6, &quot;?&quot;], &quot;answer&quot;: 62}]\"></div><h4>Introduce</h4><p>In this problem Maryam gives dates away.</p><h4>How to do it</h4><ol><li>Gives 2 + 6 = 8.</li><li>70 − 8.</li><li>10 − 8 = 2, so 62.</li><li>Write both steps on the grid.</li></ol><h4>Teaching point</h4><p>Solve a story: add what is given away, then subtract.</p><h4>Teacher words</h4><p>“How many altogether? How many given away?”</p><h4>ELL access</h4><p>Students say: “First I find / how many she *gives*. / Then I take away. | 2 + 6 = [8]. / 70 − [8] = [62].”</p><h4>Tier 2-3 access</h4><p>Fewer: do only step 1, 2 + 6 = 8. Then give 10 − 8 = 2 for step 2.</p><h4>Watch for</h4><p>Doing 70 − 2 only. Response: “Aisha got dates too. How many in all were given?”</p><h4>If stuck</h4><p>Jump back 2, then 6, on the number line.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [2, 6, &quot;?&quot;]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 70, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[70, 62, &quot;\\u22128&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 7 rods for the 7 packs of 10.</li><li>Exchange 1 rod for 10 cubes.</li><li>Take away 2 cubes for Hamad and 6 cubes for Aisha.</li><li>Count what is left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 70, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 7 packs of 10.</li><li>Draw 10 dots for the last pack.</li><li>Cross out 2 dots, then 6 dots.</li><li>Count what is left.</li></ol><h5>Teacher words</h5><p>“Add what she gives: 8. Then 70 − 8.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [61, 62, 63], &quot;answer&quot;: 62, &quot;correct_when&quot;: &quot;Shows 62 after the steps: 2 + 6 = 8 given away. 70 \\u2212 8 = 62.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 0}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many dates Maryam gives, and how many are left.",
+    "steps": [
+     "7 packs of 10 are 70 dates.",
+     "2 + 6 = 8. Maryam gives 8 dates.",
+     "10 − 8 = 2. Take 8 from 1 pack.",
+     "So 70 − 8 = 62. There are 62 dates left."
+    ],
+    "why": "First find how many Maryam gives. Then take it from 1 ten.",
+    "say": [
+     "2 and 6 make 8.",
+     "70 take away 8.",
+     "62 dates are left."
+    ],
+    "answer": "Maryam gives 8 dates. 70 − 8 = 62 dates are left.",
+    "pic": {
+     "make": [
+      [
+       "Put 1 rod for each pack of 10. How many dates?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "7 rods are 70 dates.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0,
+          {
+           "lab": "70"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 1 rod for 10 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          10,
+          {
+           "lab": "70"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Give Hamad 2 cubes and Aisha 6 cubes. How many cubes is that?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "6 rods"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           2,
+           {
+            "lab": "Hamad"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           6,
+           {
+            "lab": "Aisha"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Maryam gave 8 cubes. Look at your rods and cubes. How many are left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "6 rods"
+           }
+          ],
+          [
+           "t",
+           "and ? cubes",
+           "b",
+           26
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the 7 packs.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the packs in tens. How many dates?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          168,
+          80,
+          "? dates",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         336,
+         98
+        ]
+       }
+      ],
+      [
+       "7 packs are 70 dates.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          168,
+          80,
+          "70 dates",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         336,
+         98
+        ]
+       }
+      ],
+      [
+       "Maryam gives 2 and 6. 2 + 6 = ?",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "gives",
+           "parts": [
+            [
+             2,
+             "2",
+             "r"
+            ],
+            [
+             6,
+             "6",
+             "g"
+            ]
+           ],
+           "top": "?"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "2 + 6 = 8. Maryam gives 8 dates.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "gives",
+           "parts": [
+            [
+             2,
+             "2",
+             "r"
+            ],
+            [
+             6,
+             "6",
+             "g"
+            ]
+           ],
+           "top": "8"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Open the last pack of 10. Take 8 from it.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           289,
+           1,
+           46,
+           58
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "last pack",
+           "parts": [
+            [
+             8,
+             "8",
+             "r"
+            ],
+            [
+             2,
+             "?",
+             "w"
+            ]
+           ],
+           "top": "10"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many are left.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           289,
+           1,
+           46,
+           58
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 + 6 = 8",
+          "70 − 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1lhtteq"
+    }
+   },
+   "g3": {
+    "say": "Find how many in all, then how many given away.",
+    "ask": "What is 2 + 6?",
+    "right": "2 + 6 = 8 given away. 70 − 8 = 62.",
+    "mistake": "Writes 78, adding 8."
+   },
+   "materials": "7 base 10 rods, 10 base 10 unit cubes"
+  }
+ ]
+}

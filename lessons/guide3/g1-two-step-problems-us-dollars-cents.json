@@ -23,6 +23,6 @@
   {"n": 21, "say": "Work it out first, then circle.", "ask": "What is 25 + 30?", "look_for": {"right": "b) 25 dh", "mistake": "Circles 55 dh, the total."}},
   {"n": 22, "say": "Step 1 total, and step 2 difference.", "ask": "What is 6 + 12?", "look_for": {"right": "QR 9 more (6 + 12 = 18, 18 − 9 = 9)", "mistake": "Writes QR 27, adding all 3."}},
   {"n": 23, "say": "Total first, then change.", "ask": "What is 8 + 5?", "look_for": {"right": "QR 13; QR 7", "mistake": "Writes QR 13, giving the total."}},
-  {"n": 24, "say": "Take away in columns.", "ask": "What is 64 − 28?", "look_for": {"right": "QR 36", "mistake": "Writes QR 44, taking 4 from 8."}},
+  {"n": 24, "say": "Take away in columns.", "ask": "What is 73 − 46?", "look_for": {"right": "QR 27", "mistake": "Writes QR 33, taking 3 from 6."}},
   {"n": 25, "say": "Take away one part at a time.", "ask": "What is 83 − 22?", "look_for": {"right": "QR 24 (83 − 22 = 61, 61 − 37 = 24)", "mistake": "Writes QR 61, forgetting Mona."}}
  ]}

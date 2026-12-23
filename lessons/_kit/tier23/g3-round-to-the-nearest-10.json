@@ -26,6 +26,9 @@
   "a9fa47e511": "Fewer: do 712 only. Give the 2 tens: 710 and 720.",
   "e7c7300165": "Fewer: check 389, 379 and 381 only. Ask, closer to 380?",
   "5531885926": "Choice of 2: 560 or 570. Count the jumps: 2 back to 560, 8 on to 570.",
-  "9c41094342": "Pattern first: round 50, 51, 52, 53, 54, 55 one at a time. Ask, where does it change?"
+  "9c41094342": "Pattern first: round 50, 51, 52, 53, 54, 55 one at a time. Ask, where does it change?",
+  "7eec2a915a": "Prerequisite first: 700 is a multiple of 10. Then round 3 to the nearest 10 (0), so 703 rounds to 700.",
+  "e8bf97ea47": "Smaller: round 52 first (50). Then put the hundred back: 252.",
+  "9d42b4b04c": "Fewer: check 3 numbers only: 611, 615, 617. Ask, closer to 610 or 620?"
  }
 }

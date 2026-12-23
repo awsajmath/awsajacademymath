@@ -26,6 +26,6 @@
   {"n": 24, "say": "Let's fill the gaps in the hundred square.", "ask": "What numbers are missing?", "look_for": {"right": "67, 70 · 76, 79 · 88", "mistake": "Writes 610 for 70: does not change to the next ten."}},
   {"n": 25, "say": "Let's put the numbers in order.", "ask": "What is the right order?", "look_for": {"right": "78, 79, 80, 81, 82, 83", "mistake": "Misses 80 after 79."}},
   {"n": 26, "say": "Let's check what Noor says.", "ask": "Is Noor right?", "look_for": {"right": "False. After 79 comes 80.", "mistake": "Thinks after 79 comes 90."}},
-  {"n": 27, "say": "Let's count backwards from 75.", "ask": "What numbers do you say?", "look_for": {"right": "72, 71, 70", "mistake": "Writes 76, 77: counts forwards, not backwards."}},
-  {"n": 28, "say": "Let's find the number Wafa missed.", "ask": "What number is missing?", "look_for": {"right": "90", "mistake": "Says 91: skips 90 like Wafa."}}
+  {"n": 27, "say": "Let's count backwards from 65.", "ask": "What numbers do you say?", "look_for": {"right": "62, 61, 60", "mistake": "Writes 66, 67: counts forwards, not backwards."}},
+  {"n": 28, "say": "Let's find the number Khalid missed.", "ask": "What number is missing?", "look_for": {"right": "80", "mistake": "Says 81: skips 80 like Khalid."}}
  ]}

@@ -25,6 +25,8 @@
   "be20ed5441": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4a4db170a4": "Fewer: count the 10 dh coins only (30). Then count on the 5s.",
   "eb668abadc": "Give the first step: 60 + ? = 65 is written. Student finds 5, then tries 50.",
-  "28fbc96036": "Choice of 2: show only 45 and 52. Ask, which ends in 5 or 0?"
+  "28fbc96036": "Choice of 2: show only 45 and 52. Ask, which ends in 5 or 0?",
+  "e3787c3c25": "Prerequisite first: is 35 a multiple of 5? Of 10? Then read each sentence.",
+  "6608d41a74": "Fewer: count the 10 dh coins only (50). Then count on the 5s."
  }
 }

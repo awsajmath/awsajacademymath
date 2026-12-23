@@ -26,6 +26,9 @@
   "dbd5a3ebe3": "Fewer: show 2 cards only, 40 + 12 and 50 + 20. Ask, which makes 52?",
   "edf491c7e4": "Choice of 2: show only b) 35 and a) 215. Do 20 + 15 first.",
   "bd646dad2a": "Smaller: 31 = ? + 21 first (10). Then 81 = ? + 21.",
-  "fb2326bb9d": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?"
+  "fb2326bb9d": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?",
+  "531567af51": "Prerequisite first: 60 + 3 = 63 alone. Then ask, true or false, 73 = 60 + 3?",
+  "a47250fae8": "Give the first step: 85 = 80 + 5 is written. Student moves 1 ten: 10 + 5 = 15.",
+  "bc542de3cf": "Smaller: 1 ten and 14 ones first (24). Then 4 tens and 14 ones."
  }
 }

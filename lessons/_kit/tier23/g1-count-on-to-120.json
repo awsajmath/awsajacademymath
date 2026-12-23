@@ -32,6 +32,10 @@
   "8f3a2ec8d7": "Smaller: start at 5 and count on 3. Then start at 89 and count on 7.",
   "09e14312fa": "Smaller: count back from 10: 9, 8, 7. Then from 120.",
   "dd96435b00": "Fewer: fill one row only, 98 and 100. Then the next row.",
-  "200dadc9d8": "Smaller: start at 0 and count on 10: 10. Then start at 100."
+  "200dadc9d8": "Smaller: start at 0 and count on 10: 10. Then start at 100.",
+  "ba5511d46c": "Smaller: start at 5 and count on 3. Then start at 109 and count on 7.",
+  "6f6c8b7a16": "Choice of 2: show only 109 and 190. Say: 100 and 9 more.",
+  "a8042828e8": "Pair it: 1, 2, 3, 4, then 101, 102, 103, 104. Ask, what is the same?",
+  "d02f95cf6f": "Fewer: fill the top row only (96, 99). Then the bottom row."
  }
 }

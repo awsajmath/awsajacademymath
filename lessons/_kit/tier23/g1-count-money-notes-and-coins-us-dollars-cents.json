@@ -26,6 +26,7 @@
   "ba73189afb": "Smaller: QR 10 and 2 coins of 50 dh first (QR 11). Then add QR 5.",
   "a5396bebd3": "Smaller: QR 10, 50 dh, 50 dh first (QR 11). Then the full set.",
   "245a7e7c2f": "Fewer: count the notes only (QR 6). Then add the 2 coins as QR 1.",
-  "282268f19e": "Give the fact: 50 dh and 50 dh make QR 1. Student counts QR 5, then 6."
+  "282268f19e": "Give the fact: 50 dh and 50 dh make QR 1. Student counts QR 5, then 6.",
+  "f3cfcc289d": "Prerequisite first: 25, 50, 75, 100 dh is QR 1. Then QR 5 + QR 1."
  }
 }

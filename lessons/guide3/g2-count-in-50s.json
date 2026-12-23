@@ -25,9 +25,9 @@
   {"n": 23, "say": "In 50s we only say numbers ending in 50 or 00.", "ask": "Which numbers do we say?", "look_for": {"right": "750, 350, 800, 950", "mistake": "Circling 505 or 75 because they have a 5."}},
   {"n": 24, "say": "Count the money in 50s, row by row.", "ask": "How many dirhams are there?", "look_for": {"right": "550 dirhams", "mistake": "Writing 11: counting the coins."}},
   {"n": 25, "say": "Count on 50 from 950 with care.", "ask": "What is 50 more than 950?", "look_for": {"right": "150 · 1,000", "mistake": "Writes 960: adds 1 ten, not 5 tens, to 950."}},
-  {"n": 26, "say": "Each mark is 50.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "400 · 550", "mistake": "Writes 204: counts each mark as 1, not 50."}},
-  {"n": 27, "say": "Take away 50 each time.", "ask": "What is 50 less than 850?", "look_for": {"right": "800, 700, 650", "mistake": "Writes 900 after 850: counts on, not back."}},
-  {"n": 28, "say": "Count the money in 50s.", "ask": "How many dirhams are there?", "look_for": {"right": "300 dirhams", "mistake": "Writing 6: counting the coins."}},
+  {"n": 26, "say": "Each mark is 50.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "450 · 650", "mistake": "Writes 303: counts each mark as 1, not 50."}},
+  {"n": 27, "say": "Take away 50 each time.", "ask": "What is 50 less than 700?", "look_for": {"right": "650, 550, 500", "mistake": "Writes 750 after 700: counts on, not back."}},
+  {"n": 28, "say": "Count the money in 50s.", "ask": "How many dirhams are there?", "look_for": {"right": "400 dirhams", "mistake": "Writing 8: counting the coins."}},
   {"n": 29, "say": "Let's count on 50 from 950 and check Nasser's last number.", "ask": "Is Nasser right?", "look_for": {"right": "No. After 950 comes 1,000.", "mistake": "Writing 960 or 1,050 after 950."}},
   {"n": 30, "say": "Each mark is 50.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "700 · 850", "mistake": "Writing 504: counting each mark as 1."}}
  ]}

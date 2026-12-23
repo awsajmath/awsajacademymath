@@ -1,0 +1,685 @@
+{
+ "id": "G5_Calculate_with_metric_measures",
+ "module": "g5_calculate_with_metric_measures",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "MS(prompt=\"A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters.\",\n           svg=mbar(\"dolphin: ?\", [(1, \"58 cm\")] * 4, w=520), work=frs(\"4 × 58 cm = {B} cm\", \"{B} cm = {B} m\"), a=\"232 cm = 2.32 m.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 58, &quot;unit&quot;: &quot;cm&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the dolphin's length.</p><h4>Teaching point</h4><p>4 times as long: 4 × 58 = 232 cm = 2.32 m.</p><h4>How to do it</h4><p>1. Draw 4 bars of 58 cm. 2. Multiply. 3. Convert to m: ÷ 100.</p><h4>ELL access</h4><p>Students say: “4 times as long / is *4 equal parts* of 58 cm. | 4 × 58 = [232] cm. / 232 cm = [2.32] m.”</p><h4>Tier 2-3 access</h4><p>Fewer: find the cm only, 4 × 58. Then convert: 100 cm = 1 m.</p><h4>Watch for</h4><p>Adding 4 to 58. Response: “4 times means 4 bars.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 58, &quot;unit&quot;: &quot;cm&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 232}, {&quot;k&quot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 30}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut 4 paper strips 58 cm long. Lay them end to end.</li><li>Measure with a meter stick: 232 cm.</li><li>100 cm make 1 m: 2.32 m.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Bar: 4 equal parts of 58 cm.</li><li>232 cm = 2 m and 32 cm = 2.32 m.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 58, &quot;unit&quot;: &quot;cm&quot;, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 232}]\"></div><h5>Teacher words</h5><p>“4 times as long: 4 equal bars.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters.&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 58, &quot;unit&quot;: &quot;cm&quot;, &quot;k&quot;: &quot;barmodel&quot;}}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 58, &quot;unit&quot;: &quot;cm&quot;}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1, 2, 3, 4]}]\"></div>",
+   "steps": {
+    "goal": "We find: the length of the dolphin in meters.",
+    "steps": [
+     "The dolphin is 4 times as long as the fish.",
+     "4 × 58 = 232. The dolphin is 232 cm long.",
+     "100 cm = 1 m. Divide the centimeters by 100.",
+     "So 232 ÷ 100 = 2.32. The dolphin is 2.32 m long."
+    ],
+    "why": "232 cm is 2 whole meters and 32 cm more.",
+    "say": [
+     "4 times 58 is 232.",
+     "100 centimeters is 1 meter.",
+     "The dolphin is 2.32 meters long."
+    ],
+    "answer": "The dolphin is 232 cm = 2.32 m long.",
+    "pic": {
+     "fp": "ore2qw",
+     "make": [
+      [
+       "Cut a paper strip as long as the fish: 58 cm.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "fish",
+          "parts": [
+           [
+            58,
+            "58 cm",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cut 3 more strips the same. Lay the 4 strips end to end for the dolphin.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "fish",
+          "parts": [
+           [
+            58,
+            "58 cm",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "dolphin",
+          "parts": [
+           [
+            58,
+            "58 cm",
+            "b"
+           ],
+           [
+            58,
+            "58 cm",
+            "y"
+           ],
+           [
+            58,
+            "58 cm",
+            "g"
+           ],
+           [
+            58,
+            "58 cm",
+            "p"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put meter sticks under the dolphin. How many whole meters fit? How much is left?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "dolphin",
+          "parts": [
+           [
+            58,
+            "58 cm",
+            "b"
+           ],
+           [
+            58,
+            "58 cm",
+            "y"
+           ],
+           [
+            58,
+            "58 cm",
+            "g"
+           ],
+           [
+            58,
+            "58 cm",
+            "p"
+           ]
+          ]
+         },
+         {
+          "lab": "sticks",
+          "parts": [
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            100,
+            "1 m",
+            "o"
+           ],
+           [
+            32,
+            "?",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the dolphin's bar. It is 4 fish long. Each fish is 58 cm.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          6,
+          54,
+          133,
+          72
+         ]
+        ]
+       }
+      ],
+      [
+       "Split 58 into 50 and 8. Multiply each part by 4.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 130
+        },
+        {
+         "k": "area",
+         "w": [
+          50,
+          8
+         ],
+         "h": [
+          4
+         ],
+         "cells": [
+          [
+           "200",
+           "32"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Add the 2 parts to find the centimeters.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 130
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "200 + 32 = ? cm"
+         ]
+        }
+       ]
+      ],
+      [
+       "The dolphin is 232 cm. Every 100 cm is 1 meter.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           180,
+           6,
+           160,
+           27,
+           "w"
+          ],
+          [
+           "t",
+           260,
+           20,
+           "dolphin: 232 cm",
+           "b",
+           22
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "232 cm",
+           "parts": [
+            [
+             100,
+             "100 cm",
+             "o"
+            ],
+            [
+             100,
+             "100 cm",
+             "o"
+            ],
+            [
+             32,
+             "32",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             0,
+             "1 m"
+            ],
+            [
+             1,
+             1,
+             "1 m"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So divide the centimeters by 100. Write the meters with a decimal point.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           180,
+           6,
+           160,
+           27,
+           "w"
+          ],
+          [
+           "t",
+           260,
+           20,
+           "dolphin: 232 cm",
+           "b",
+           22
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "232 cm ÷ 100 = ? m"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         6,
+         54,
+         133,
+         72
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          180,
+          6,
+          160,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          260,
+          20,
+          "dolphin: 232 cm",
+          "b",
+          22
+         ]
+        ],
+        "h": 130
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 × 58 = 232"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          180,
+          6,
+          160,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          260,
+          20,
+          "dolphin: 232 cm",
+          "b",
+          22
+         ]
+        ],
+        "h": 130
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "232 cm",
+          "parts": [
+           [
+            100,
+            "100 cm",
+            "o"
+           ],
+           [
+            100,
+            "100 cm",
+            "o"
+           ],
+           [
+            32,
+            "32",
+            "w"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "1 m"
+           ],
+           [
+            1,
+            1,
+            "1 m"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          180,
+          6,
+          160,
+          27,
+          "w"
+         ],
+         [
+          "t",
+          260,
+          20,
+          "dolphin: 232 cm",
+          "b",
+          22
+         ]
+        ],
+        "h": 130
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "232 cm ÷ 100 = 2.32 m"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "A fish is 58 cm long. A dolphin is 4 times as long as the fish. How long is the dolphin? Write the answer in meters. // 4 × 58 cm = [232] cm, [232] cm = [2.32] m"
+   },
+   "g3": {
+    "say": "The dolphin is 4 times as long as the fish.",
+    "ask": "How long is the dolphin in meters?",
+    "right": "232 cm = 2.32 m.",
+    "mistake": "Writes 23.2 m: divides 232 by 10, not 100."
+   },
+   "materials": "4 paper strips (58 cm), 1 meter stick per group"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Circle True or False for each one.\", wide=True,\n             work=tf_rows(\"1.2 m + 80 cm = 2 m\", \"2 L + 600 mL = 602 mL\", \"3 kg − 800 g = 2.2 kg\"), a=\"True. False (2,600 mL). True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [2]}]\"></div><h4>Introduce</h4><p>In this problem we check each sentence.</p><h4>Teaching point</h4><p>Same unit first: 120 + 80 = 200 cm = 2 m; 2,000 + 600 = 2,600 mL; 3,000 − 800 = 2,200 g = 2.2 kg.</p><h4>How to do it</h4><p>1. Convert to one unit. 2. Calculate. 3. Circle True or False.</p><h4>ELL access</h4><p>Students say: “*Same unit* first. / 2 L + 600 mL / is 2,600 mL, not 602. | 1st is [true]. / 2nd is [false]. / 3rd is [true].” Teach True = right, False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: do the first 2 sentences only. Convert to 1 unit first.</p><h4>Watch for</h4><p>Calling 602 mL true. Response: “2 L is how many mL?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [2, 2.6]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [2.2, 3]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;m-cm&quot;, &quot;rows&quot;: [1.2, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use a meter stick: 1.2 m + 80 cm reaches 2 m.</li><li>Use jugs: 2 L + 600 mL = 2,600 mL, not 602.</li><li>Use a scale: 3 kg − 800 g = 2,200 g.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [2, 2.6]}]\"></div><h5>Visual</h5><ol><li>Change each to one unit on a double number line.</li><li>Then check each sentence.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;ml&quot;}, &quot;pairs&quot;: [[2, 2000], [2.6, 2600]]}]\"></div><h5>Teacher words</h5><p>“Same unit first. Then the bar shows what to do.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [2]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 3000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;ml&quot;}, &quot;pairs&quot;: [[2, 2000]]}, {&quot;k&quot;: &quot;ratiotable&quot;, &quot;rows&quot;: [&quot;L&quot;, &quot;ml&quot;], &quot;pairs&quot;: [[2, 2000]], &quot;moves&quot;: true}]\" data-meta=\"{&quot;ratiotable&quot;: {&quot;name&quot;: &quot;Ratio table&quot;, &quot;why&quot;: &quot;A two-row table you grow by \\u00d7 and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is each sentence True or False?",
+    "steps": [
+     "1.2 m = 120 cm. 120 + 80 = 200 cm = 2 m. True.",
+     "2 L = 2,000 mL. 2,000 + 600 = 2,600 mL, not 602 mL. False.",
+     "3 kg = 3,000 g. 3,000 − 800 = 2,200 g = 2.2 kg. True.",
+     "So the answers are True, False, True."
+    ],
+    "why": "We can add or take away only when the units are the same.",
+    "say": [
+     "Change to one unit first.",
+     "Then add or take away."
+    ],
+    "answer": "The answers are True, False, True.",
+    "pic": {
+     "fp": "1n4t9b0",
+     "make": [
+      [
+       "Lay down 1.2 m of string: 120 cm. Add 80 cm more. Where does it end?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 250,
+        "step": 10,
+        "lab": 50,
+        "u": " cm",
+        "pts": [
+         [
+          100,
+          "1 m"
+         ],
+         [
+          200,
+          "2 m"
+         ]
+        ],
+        "jumps": [
+         [
+          0,
+          120,
+          "120 cm",
+          "b"
+         ],
+         [
+          120,
+          200,
+          "80 cm",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Pour 2 L into a big jug: 2,000 mL. Add 600 mL. Is the water at 602 mL?",
+       {
+        "k": "jug",
+        "jugs": [
+         {
+          "max": 4000,
+          "step": 200,
+          "lab": 1000,
+          "lev": 2600,
+          "unit": "mL",
+          "t": "2 L + 600 mL"
+         }
+        ]
+       }
+      ],
+      [
+       "Put 3 kg of rice on a scale: 3,000 g. Take off 800 g. Read the scale.",
+       {
+        "k": "dial",
+        "max": 4000,
+        "step": 100,
+        "lab": 500,
+        "val": 2200,
+        "unit": "g"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The units are different. Change each sentence to one unit first.",
+       {
+        "k": "tab",
+        "head": [
+         "Big unit",
+         "Small unit"
+        ],
+        "rows": [
+         [
+          "1.2 m",
+          "120 cm"
+         ],
+         [
+          "2 L",
+          "2,000 mL"
+         ],
+         [
+          "3 kg",
+          "3,000 g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Sentence 1: 120 cm + 80 cm. Put the bar under 2 m. Are they equal?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "2 m = 200 cm",
+          "parts": [
+           [
+            200,
+            "200 cm",
+            "n"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            120,
+            "120 cm",
+            "o"
+           ],
+           [
+            80,
+            "80 cm",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Sentence 2: 2,000 mL + 600 mL = 2,600 mL. Is that the same as 602 mL?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "2,600 mL",
+          "parts": [
+           [
+            2000,
+            "2,000 mL",
+            "o"
+           ],
+           [
+            600,
+            "600",
+            "g"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            602,
+            "602",
+            "n"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Sentence 3: 3,000 g − 800 g = 2,200 g. Is that the same as 2.2 kg?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "3 kg = 3,000 g",
+          "parts": [
+           [
+            2200,
+            "2,200 g",
+            "o"
+           ],
+           [
+            800,
+            "800 g",
+            "g",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So decide for each sentence. Circle True or False.",
+       {
+        "k": "tab",
+        "head": [
+         "Sentence",
+         "True or False"
+        ],
+        "rows": [
+         [
+          "1.2 m + 80 cm = 2 m",
+          "?"
+         ],
+         [
+          "2 L + 600 mL = 602 mL",
+          "?"
+         ],
+         [
+          "3 kg − 800 g = 2.2 kg",
+          "?"
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "✓",
+     "✗",
+     "✓"
+    ]
+   },
+   "g3": {
+    "say": "Change to the same unit first.",
+    "ask": "Is 2 L + 600 mL equal to 602 mL?",
+    "right": "True. False (2,600 mL). True.",
+    "mistake": "Circles True for 602 mL: adds 2 + 600 without changing 2 L to 2,000 mL."
+   },
+   "materials": "1 meter stick per group, 1 kitchen scale per group, 2 measuring jugs per group"
+  }
+ ]
+}

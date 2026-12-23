@@ -1,0 +1,641 @@
+{
+ "id": "G2_Subtract_fractions",
+ "module": "g2_subtract_fractions",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Complete the part-whole model.\", svg=pic(pwf((10, 12), [(3, 12), None]), E((10, 12), MINUS, (3, 12), \"=\", (None, None))), work=\"\", a=\"7/12\", notes=\"ASK: 'The whole is 10 twelfths. One part is 3 twelfths. What is the other part?' SAY: 'A part-whole model shows a subtraction.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;10/12&quot;, &quot;parts&quot;: [&quot;3/12&quot;, &quot;?&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;10/12&quot;, &quot;parts&quot;: [&quot;3/12&quot;, &quot;?&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 10}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;den&quot;: 12, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [&quot;10/12&quot;, {&quot;at&quot;: &quot;7/12&quot;, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;7/12&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we find the missing part.</p><h4>Teaching point</h4><p>A part-whole model shows a subtraction: whole − part = part.</p><h4>How to do it</h4><ol><li>The whole is 10 twelfths.</li><li>One part is 3 twelfths.</li><li>10 − 3 = 7.</li><li>Write 7 over 12.</li></ol><h4>Teacher words</h4><p>“What is the other part?”</p><h4>Students say</h4><p>“Whole take away part is the other part. 10 twelfths − 3 twelfths = 7 twelfths.”</p><h4>ELL access</h4><p>Students say: “*Whole* take away part / is the other part. | 10 twelfths − 3 twelfths / = [7] twelfths.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 10 − 3 = 7. Then say it in twelfths.</p><h4>Watch for</h4><p>Writing 13 twelfths (adding). Response: “Can a part be bigger than the whole?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 12, &quot;shaded&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Color 10 parts on a printed twelfths strip.</li><li>Cover 3 colored parts with your hand.</li><li>Count the colored parts you can see.</li></ol><h5>Visual</h5><ol><li>Point to 10 twelfths in the top circle.</li><li>Draw a 12-part bar with 10 parts shaded.</li><li>Cross out 3 shaded parts.</li><li>Count the shaded parts left.</li></ol><h5>Teacher words</h5><p>“Whole take away a part leaves the other part.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the right fraction.&quot;, &quot;choices&quot;: [&quot;6 out of 12&quot;, &quot;7 out of 12&quot;, &quot;8 out of 12&quot;], &quot;answer&quot;: &quot;7 out of 12&quot;, &quot;correct_when&quot;: &quot;Points to or taps 7 out of 12: 7 out of 12&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;10/12&quot;, &quot;parts&quot;: [&quot;3/12&quot;, &quot;?&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing part of 10/12.",
+    "steps": [
+     "The whole is 10/12. One part is 3/12.",
+     "All the pieces are twelfths, the same size.",
+     "Take 3 twelfths from 10 twelfths.",
+     "So 10/12 − 3/12 = 7/12. Write 7/12."
+    ],
+    "why": "The pieces stay the same size. Only the number of pieces changes.",
+    "say": [
+     "10 twelfths take away 3 twelfths.",
+     "7 twelfths are left.",
+     "The bottom number stays 12."
+    ],
+    "answer": "The missing part is 7/12.",
+    "pic": {
+     "make": [
+      [
+       "Fold a strip into 12 equal parts. Color 10 parts.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          10,
+          12,
+          "10/12",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Make another strip with 3 parts colored. This is one part of the 10.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          10,
+          12,
+          "10/12",
+          "o"
+         ],
+         [
+          3,
+          12,
+          "3/12",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the 3 green parts on top of the 10 orange parts. How many orange parts can you see?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          10,
+          12,
+          "10/12",
+          "o"
+         ],
+         [
+          3,
+          12,
+          "3/12",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The whole is 10/12. One part is 3/12. The other part is empty.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          137,
+          124,
+          100,
+          100
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a bar for 1 whole. Color the 10/12. How big is each piece?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          14,
+          0,
+          226,
+          230
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             9,
+             "10/12"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Each piece is 1/12. Color 3 pieces green for the part 3/12.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           18,
+           124,
+           100,
+           100
+          ]
+         ],
+         "crop": [
+          14,
+          0,
+          226,
+          230
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             1,
+             "1/12",
+             "g"
+            ],
+            [
+             1,
+             "1/12",
+             "g"
+            ],
+            [
+             1,
+             "1/12",
+             "g"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "1/12",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             9,
+             "10/12"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "The other orange pieces are the other part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           137,
+           124,
+           100,
+           100
+          ]
+         ],
+         "crop": [
+          14,
+          0,
+          226,
+          230
+         ],
+         "h": 170
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             3,
+             "3/12",
+             "g"
+            ],
+            [
+             7,
+             "?",
+             "o"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ],
+            [
+             1,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             1,
+             "10/12"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So take 3 twelfths from 10 twelfths. Write the fraction in both places.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          186.5,
+          174,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          224,
+          262,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          224,
+          303,
+          "?",
+          "r",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "rmpc3"
+    },
+    "fill": [
+     "7/12",
+     "7",
+     "12"
+    ]
+   },
+   "g3": {
+    "say": "The whole take away the part gives the other part.",
+    "ask": "What is the missing part?",
+    "right": "7/12",
+    "mistake": "Writes 13/12: adds the whole and the part."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Find the missing numerator.\", svg=E((None, 9), MINUS, (3, 9), \"=\", (5, 9)), work=\"\", a=\"8\", notes=\"THINK ALOUD: 'Something subtract 3 ninths is 5 ninths. I add back: 5 + 3 = 8. So 8 ninths.' Check with a bar.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}, {&quot;k&quot;: &quot;fractionstrips&quot;, &quot;dens&quot;: [1, 9], &quot;shade&quot;: {&quot;9&quot;: 8}}]\"></div><h4>Introduce</h4><p>In this problem we find the missing numerator.</p><h4>Teaching point</h4><p>Addition undoes subtraction: 5 ninths + 3 ninths = 8 ninths.</p><h4>How to do it</h4><ol><li>? − 3 ninths = 5 ninths.</li><li>Add back: 5 + 3 = 8.</li><li>Write 8.</li></ol><h4>Teacher words</h4><p>“What did we start with?”</p><h4>Students say</h4><p>“Add undoes subtract. I add 5 and 3. 8 ninths − 3 ninths = 5 ninths.”</p><h4>ELL access</h4><p>Students say: “*Add undoes subtract*. / I add 5 and 3. | [8] ninths − 3 ninths / = 5 ninths.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 8 or 2. Check each: 8 − 3 and 2 − 3.</p><h4>Watch for</h4><p>Writing 2. Response: “Check: 2 ninths subtract 3 ninths?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a printed ninths strip.</li><li>Color 5 parts.</li><li>Color 3 more parts in a new color.</li><li>Count all the colored parts.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 9 equal parts.</li><li>Shade 5 parts.</li><li>Shade 3 more parts in a new color.</li><li>Count all the shaded parts.</li></ol><h5>Teacher words</h5><p>“Adding back undoes taking away.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 9, &quot;shaded&quot;: 8}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing top number.",
+    "steps": [
+     "Something take away 3/9 leaves 5/9.",
+     "Put the 2 parts back together.",
+     "5 ninths and 3 ninths. The pieces stay ninths.",
+     "So 5/9 + 3/9 = 8/9. Write 8: 8/9 − 3/9 = 5/9."
+    ],
+    "why": "Adding undoes taking away.",
+    "say": [
+     "5 ninths are left.",
+     "Put 3 ninths back.",
+     "5 + 3 = 8. Write 8."
+    ],
+    "answer": "The missing top number is 8: 8/9 − 3/9 = 5/9.",
+    "pic": {
+     "make": [
+      [
+       "5/9 is left at the end. Fold a strip into 9 parts. Color 5.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          5,
+          9,
+          "5/9",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "3/9 was taken away. Color 3 parts on another strip.",
+       {
+        "k": "frac",
+        "items": [
+         [
+          5,
+          9,
+          "5/9 left",
+          "o"
+         ],
+         [
+          3,
+          9,
+          "3/9 taken",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Cut out the colored parts. Put them back together. How many ninths?",
+       {
+        "k": "frac",
+        "items": [
+         [
+          5,
+          9,
+          "5/9 left",
+          "o"
+         ],
+         [
+          3,
+          9,
+          "3/9 taken",
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Something take away 3/9 leaves 5/9. The top number is missing.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          8,
+          2,
+          46,
+          40
+         ]
+        ],
+        "crop": [
+         -2,
+         -6,
+         254,
+         100
+        ]
+       }
+      ],
+      [
+       "Draw a bar for the start. 3/9 is taken away.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           97,
+           -2,
+           56,
+           90
+          ]
+         ],
+         "crop": [
+          -2,
+          -8,
+          254,
+          104
+         ],
+         "h": 130
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "? ninths",
+           "parts": [
+            [
+             5,
+             "",
+             "w"
+            ],
+            [
+             3,
+             "3/9 taken",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "The other part is what is left: 5/9.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           189,
+           -2,
+           56,
+           90
+          ]
+         ],
+         "crop": [
+          -2,
+          -8,
+          254,
+          104
+         ],
+         "h": 130
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "? ninths",
+           "parts": [
+            [
+             5,
+             "5/9 left",
+             "o"
+            ],
+            [
+             3,
+             "3/9 taken",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So put the 2 parts together again. Write the top number.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           31,
+           22.5,
+           "?",
+           "r",
+           26
+          ]
+         ],
+         "h": 130
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "? ninths",
+           "parts": [
+            [
+             5,
+             "5/9 left",
+             "o"
+            ],
+            [
+             3,
+             "3/9 taken",
+             "g"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "106hqwr"
+    },
+    "fill": [
+     "8",
+     "8"
+    ]
+   },
+   "g3": {
+    "say": "Add the parts back to find the whole.",
+    "ask": "What is the missing numerator?",
+    "right": "8",
+    "mistake": "Writes 2: does 5 − 3, not adding the parts back."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

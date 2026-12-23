@@ -1,0 +1,119 @@
+{
+ "id": "G4_Measure_angles_up_to_180",
+ "module": "g4_measure_angles_up_to_180",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Measure the angle to the nearest 5°.\", svg=P(155), work=fr(\"The angle is {B}°.\"), a=\"155°\",\n notes=\"Count from the 0 on the arm: 150, then 5 small marks: 155. Obtuse.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 155, &quot;protractor&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we measure to the nearest 5°.</p><h4>Teaching point</h4><p>Small marks are 1°. 150, then 5 marks: 155.</p><h4>How to do it</h4><ol><li>Obtuse.</li><li>Count from 0 on the arm.</li><li>150, then 5 marks.</li><li>155°.</li></ol><h4>ELL access</h4><p>Students say: “Small marks are *1°*. / It is obtuse. | 150, then 5 small marks. / The angle is [155]°.”</p><h4>Tier 2-3 access</h4><p>Give the first step: the 0 on the arm is circled and 150 is marked. Student counts 5 small marks.</p><h4>Watch for</h4><p>Writing 150. Response: “Count the small marks.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 155, &quot;protractor&quot;: true}, {&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 155}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make the angle with 2 geostrips (or 2 pencils). Hold a paper right angle in it: obtuse.</li><li>Put a real protractor on it: the center on the vertex, the 0 on the right along one arm.</li><li>Count from that 0 in 10s to 150, then 5 small marks: 155.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 155, &quot;protractor&quot;: true}]\"></div><h5>Visual</h5><ol><li>Sketch the angle and a right angle corner beside it: it is obtuse, so the reading must be more than 90.</li><li>Color the right 0 and its scale. Read where the other arm crosses: 155°.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;angle&quot;, &quot;deg&quot;: 155}]\"></div><h5>Teacher words</h5><p>“It is obtuse, so it is 155°, not 25°. We count from the 0 on the arm.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 155, &quot;protractor&quot;: true, &quot;hideDeg&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 180, &quot;step&quot;: 10, &quot;labels&quot;: [0, 90, 180], &quot;marks&quot;: [{&quot;at&quot;: 155, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 155}]}, {&quot;k&quot;: &quot;turns&quot;, &quot;job&quot;: &quot;sweep&quot;, &quot;deg&quot;: 155, &quot;by&quot;: 10}]\"></div>",
+   "steps": {
+    "goal": "We find: the size of the angle in degrees.",
+    "steps": [
+     "The middle of the protractor is on the vertex. Its 0 line is on one arm.",
+     "Find the 0 on the right. Use the scale that starts at that 0.",
+     "Count up in 10s along that scale to the other arm.",
+     "The arm is halfway between 2 tens. Count 5 more from the last ten.",
+     "Check: the angle is bigger than a square corner: obtuse. The number is more than 90.",
+     "So the angle is 155°."
+    ],
+    "why": "We read the scale that starts at the 0 on the arm. Obtuse tells us we used the right scale.",
+    "say": [
+     "I start at the 0.",
+     "I count up in 10s.",
+     "It is obtuse: more than 90°.",
+     "The angle is 155°."
+    ],
+    "answer": "The angle is 155°.",
+    "keep": [
+     1,
+     2,
+     3,
+     4,
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          155,
+          "?"
+         ]
+        ],
+        "t": "obtuse: more than 90°"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "square corner"
+       }
+      ]
+     },
+     {
+      "k": "angle",
+      "parts": [
+       [
+        155,
+        "155°"
+       ]
+      ],
+      "from": 0,
+      "prot": true
+     }
+    ],
+    "seePics": [
+     -1,
+     -1,
+     -1,
+     -1,
+     -1,
+     {
+      "k": "angle",
+      "angles": [
+       {
+        "parts": [
+         [
+          155,
+          "?"
+         ]
+        ],
+        "t": "bigger"
+       },
+       {
+        "parts": [
+         [
+          90,
+          "90°"
+         ]
+        ],
+        "t": "square corner"
+       }
+      ]
+     },
+     {
+      "k": "angle",
+      "parts": [
+       [
+        155,
+        "?"
+       ]
+      ],
+      "from": 0,
+      "prot": true
+     }
+    ]
+   },
+   "g3": {
+    "say": "Count up in 5s from the 0 on the arm.",
+    "ask": "What is the angle to the nearest 5°?",
+    "right": "155°",
+    "mistake": "Writes 25°: reads the wrong scale."
+   },
+   "materials": "2 geostrips, 1 right-angle checker, 1 protractor"
+  }
+ ]
+}

@@ -1,0 +1,776 @@
+{
+ "id": "G1_Partition_numbers_to_100",
+ "module": "g1_partition_numbers_to_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 5,
+   "item": "dict(prompt=\"Circle the one that makes 68.\", work=__import__(\"lessons\").choices([\"80 + 6\", \"6 + 8\", \"60 + 8\"]), a=\"60 + 8\",\n notes=\"ASK: “68: how many tens? What are they worth?” (60.) 6 + 8 is only 14.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 68}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 68, &quot;parts&quot;: [60, 8]}]\"></div><h4>Introduce</h4><p>In this problem we find the parts of 68.</p><h4>Teaching point</h4><p>60 + 8 is the tens and the ones of 68.</p><h4>How to do it</h4><ol><li>68 has 6 tens: 60.</li><li>68 has 8 ones: 8.</li><li>Circle 60 + 8.</li></ol><h4>Teacher words</h4><p>“Is 6 + 8 the same as 68?”</p><h4>Students say</h4><p>“68 is 6 tens and 8 ones. 68 = 60 + 8.”</p><h4>ELL access</h4><p>Students say: “68 is *6 tens* / and 8 ones. | 68 = [60 + 8].” Read each choice aloud.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 60 + 8 and 6 + 8. Ask, which makes 68?</p><h4>Watch for</h4><p>Circling 80 + 6. Response: “Which digit is the tens in 68?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count rods in tens. Touch each rod: 10, 20, 30. The tens part is that number, not the digit.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 68, &quot;parts&quot;: [60, 8]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 68 with rods and cubes.</li><li>Count the rods in tens.</li><li>Find the card that matches the rods and cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 68, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 68 as sticks and dots.</li><li>Count the sticks in tens.</li><li>Check each card against the sticks and dots.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 68, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“6 tens is worth 60, not 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 68, &quot;parts&quot;: [60, 8]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 68, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to the right one.&quot;, &quot;choices&quot;: [&quot;80 + 6&quot;, &quot;6 + 8&quot;, &quot;60 + 8&quot;], &quot;answer&quot;: &quot;60 + 8&quot;, &quot;correct_when&quot;: &quot;Points to or taps 60 + 8: 60 + 8&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 68, &quot;parts&quot;: [60, 8]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which one makes 68.",
+    "steps": [
+     "68 has 6 tens: 60.",
+     "68 has 8 ones: 8.",
+     "6 + 8 is 14. 80 + 6 is 86.",
+     "So circle 60 + 8. It makes 68."
+    ],
+    "why": "60 + 8 is the tens and the ones of 68.",
+    "say": [
+     "68 is 6 tens and 8 ones.",
+     "68 = 60 + 8."
+    ],
+    "answer": "60 + 8 makes 68.",
+    "ask": "Circle the one that makes 68. {80 + 6|6 + 8|*60 + 8}",
+    "pic": {
+     "fp": "blwr2l",
+     "first": true,
+     "make": [
+      [
+       "Build 68 with rods and cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          8,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods in tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "? tens"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           8,
+           {
+            "lab": "ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count the cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "6 tens"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           8,
+           {
+            "lab": "? ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the digits of 68. How many tens? How many ones?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "6",
+             "8"
+            ]
+           ],
+           {}
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           8,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The 6 is 6 tens. How much are 6 tens worth?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "6",
+             "8"
+            ]
+           ],
+           {
+            "hl": 0
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {}
+          ],
+          [
+           "eq",
+           "6 tens = [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "The 8 is 8 ones.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "6",
+             "8"
+            ]
+           ],
+           {
+            "hl": 1
+           }
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           0,
+           8,
+           {}
+          ],
+          [
+           "eq",
+           "8 ones = 8",
+           36
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So find the card with the tens and the ones of 68. Circle it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          8,
+          {}
+         ],
+         [
+          "opt",
+          [
+           "80 + 6",
+           "6 + 8",
+           "60 + 8"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {}
+        ],
+        [
+         "eq",
+         "6 tens = {r:60}",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {
+          "a": [
+           0,
+           0,
+           8
+          ]
+         }
+        ],
+        [
+         "eq",
+         "8 ones = {b:8}",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "80 + 6",
+           "dim"
+          ],
+          [
+           "6 + 8",
+           "dim"
+          ],
+          "60 + 8"
+         ],
+         {}
+        ],
+        [
+         "eq",
+         "6 + 8 = 14",
+         36
+        ],
+        [
+         "eq",
+         "80 + 6 = 86",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         6,
+         0,
+         {
+          "a": [
+           0,
+           0,
+           8
+          ]
+         }
+        ],
+        [
+         "opt",
+         [
+          "80 + 6",
+          "6 + 8",
+          [
+           "60 + 8",
+           "now"
+          ]
+         ],
+         {}
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check what each one makes.",
+    "ask": "What are 6 tens worth?",
+    "right": "60 + 8",
+    "mistake": "Circles 6 + 8: reads the digits, not their values."
+   },
+   "materials": "6 base 10 rods, 8 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Faisal partitions 54 into 5 and 4. Is Faisal right? Circle.\", svg=PW(54, [5, 4]), work=yes_no() + fr(\"54 = {B} + 4\"), a=\"No. 54 = 50 + 4\",\n notes=\"SAY: “5 and 4 make 9, not 54.” Build 54: 5 rods are worth 50. The tens part is 50.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [50, 4]}]\"></div><h4>Introduce</h4><p>In this problem we check Faisal's parts.</p><h4>Teaching point</h4><p>The parts must add back to the whole.</p><h4>How to do it</h4><ol><li>Add Faisal's parts: 5 + 4 = 9.</li><li>9 is not 54: Faisal is wrong.</li><li>5 tens is worth 50.</li><li>Write 54 = 50 + 4.</li></ol><h4>Teacher words</h4><p>“Do 5 and 4 make 54?”</p><h4>Students say</h4><p>“The parts must add back to the whole. 5 + 4 = 9, not 54. I circle No. 54 = 50 + 4.”</p><h4>ELL access</h4><p>Students say: “The parts must / *add back* to the whole. | 5 + 4 = 9, not 54. / I circle [No]. / 54 = [50] + 4.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 5 tens is 50. Then ask, do 5 and 4 make 54?</p><h4>Watch for</h4><p>Agreeing with Faisal. Response: “Add the parts. Do they make 54?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the parts add back to the whole. Build 54 with rods and cubes and count it.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [50, 4]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 54: 5 rods and 4 cubes.</li><li>Make Faisal's parts with 5 cubes and 4 cubes.</li><li>Count Faisal's cubes.</li><li>Count the rods in tens.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 5 sticks and 4 dots.</li><li>Count the sticks in tens.</li><li>Write that number under the sticks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“The parts must make the whole. 5 + 4 is 9, but 50 + 4 is 54.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [50, 4]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Faisal right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 54 = 50 + 4&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [50, 4]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Faisal right that 54 is 5 and 4?",
+    "steps": [
+     "5 + 4 = 9.",
+     "9 is not 54. The parts must make the whole.",
+     "The 5 in 54 means 5 tens, not 5 ones.",
+     "So circle No. 5 tens is 50, and 54 = 50 + 4."
+    ],
+    "why": "The 5 in 54 is 5 tens. It is worth 50.",
+    "say": [
+     "The parts must add back.",
+     "5 + 4 = 9, not 54.",
+     "54 = 50 + 4."
+    ],
+    "answer": "No. 54 = 50 + 4.",
+    "pic": {
+     "fp": "1tvsplk",
+     "make": [
+      [
+       "Build 54 with rods and cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          4,
+          {
+           "lab": "54"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Show Faisal’s parts: 5 counters and 4 counters. How many counters?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           5,
+           4,
+           {
+            "lab": "54"
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "5 + 4 = ?"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "5 + 4 = 9. Is it the same as 54?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           5,
+           4,
+           {
+            "lab": "54"
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "5 + 4 = 9"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the 5 rods. How much are they?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "?"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           4,
+           {
+            "lab": "4"
+           }
+          ],
+          {
+           "gap": 80
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Faisal does. Look at the 2 parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          106,
+          84,
+          84
+         ],
+         [
+          "ring",
+          116,
+          106,
+          84,
+          84
+         ]
+        ],
+        "crop": [
+         -6,
+         -6,
+         214,
+         204
+        ]
+       }
+      ],
+      [
+       "Put Faisal’s parts together. 5 + 4 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           106,
+           84,
+           84
+          ],
+          [
+           "ring",
+           116,
+           106,
+           84,
+           84
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          -6,
+          -6,
+          214,
+          204
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "5 + 4 = ?"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 + 4 = 9. Is 9 the same as the whole, 54?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           59,
+           2,
+           84,
+           84
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          -6,
+          -6,
+          214,
+          204
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ],
+            [
+             4,
+             "b"
+            ]
+           ],
+           {
+            "lab": "5 + 4 = 9"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw 54. How many rods?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           59,
+           2,
+           84,
+           84
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          -6,
+          -6,
+          214,
+          204
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           5,
+           4,
+           {
+            "lab": "54"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 rods. Count them in tens.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           106,
+           84,
+           84
+          ]
+         ],
+         "h": 170,
+         "crop": [
+          -6,
+          -6,
+          214,
+          204
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            5,
+            0,
+            {
+             "lab": "5 tens = ?"
+            }
+           ],
+           [
+            "b10",
+            0,
+            0,
+            4,
+            {
+             "lab": "4 ones"
+            }
+           ],
+           {
+            "gap": 80
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Then write the missing part.",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "crop": [
+          -6,
+          -6,
+          214,
+          204
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ],
+           {}
+          ],
+          [
+           "eq",
+           "54 = [?] + 4",
+           32
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check what the 5 in 54 is worth.",
+    "ask": "What are 5 tens worth?",
+    "right": "No. 54 = 50 + 4",
+    "mistake": "Says Yes because 54 has a 5 and a 4."
+   },
+   "materials": "5 base 10 rods, 9 base 10 unit cubes"
+  }
+ ]
+}

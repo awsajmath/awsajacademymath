@@ -23,6 +23,7 @@
   "470842e122": "A double is / *the same number* twice. | [4] + [4] = 8.",
   "386b0bcd2d": "1 ten and the *same again* / is 2 tens. | Double 10 is [20].",
   "c6724d05b6": "10 is *double* [5]. / [5] and [5] make 10. | There were [5] first.",
-  "057559cf46": "I draw the *same* / on the empty frame. | 5 + 5 = [10]. / Double 5 is [10]."
+  "057559cf46": "I draw the *same* / on the empty frame. | 5 + 5 = [10]. / Double 5 is [10].",
+  "6f352a1310": "Double 5 is 5 / and the *same again*. | Double 5 is [10], not 6. / It is [false]."
  }
 }

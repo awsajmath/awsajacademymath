@@ -23,7 +23,7 @@
   {"n": 21, "say": "Check the faces at the back of every shape.", "ask": "How many faces does shape A have?", "look_for": {"right": "A 6 · B 5 · C 6 · D 5", "mistake": "Counts only the faces we can see."}},
   {"n": 22, "say": "One cube uses 6 stickers.", "ask": "What is 6 + 6 + 6?", "look_for": {"right": "3 cubes (6 + 6 + 6 = 18)", "mistake": "Writes 18 cubes, mixing up stickers and cubes."}},
   {"n": 23, "say": "Count the face on the bottom too.", "ask": "How many faces does the pyramid have?", "look_for": {"right": "False. It has 5 faces: 1 square and 4 triangles.", "mistake": "Says True, forgetting the square on the bottom."}},
-  {"n": 24, "say": "Count the flat faces on each shape.", "ask": "Which shape has 1 circle face?", "look_for": {"right": "B, the cone", "mistake": "Picks the cylinder, which has 2."}},
-  {"n": 25, "say": "A face must be flat.", "ask": "Is the side flat or curved?", "look_for": {"right": "2 flat faces (circles) and 1 curved surface", "mistake": "Counts the curved surface as a face and says 3."}},
+  {"n": 24, "say": "Look at the flat faces on each shape.", "ask": "Which shape has only square faces?", "look_for": {"right": "C, the cube", "mistake": "Picks the rectangular prism, which has 6 faces but not all squares."}},
+  {"n": 25, "say": "A face must be flat.", "ask": "Is the side flat or curved?", "look_for": {"right": "1 flat face (circle) and 1 curved surface", "mistake": "Counts the curved surface as a face and says 2."}},
   {"n": 26, "say": "The curved part is not a face.", "ask": "Which shape has no flat faces?", "look_for": {"right": "1 circle face: C (cone) · 2 circle faces: A (cylinder) · no faces: B (sphere)", "mistake": "Matches the cylinder to 1 circle face."}}
  ]}

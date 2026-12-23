@@ -1,0 +1,362 @@
+{
+ "id": "G2_Scaling",
+ "module": "g2_scaling",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Khalid says: “Twice as many as 7 is 9.” Is Khalid right? Circle.\", svg=cmp_bars([(\"7\", 1, \"7\"), (\"twice\", 2, \"7\")]), work=yes_no(), a=\"No. 2 × 7 = 14. Khalid added 2.\", notes=\"ASK: “Twice as many: add 2, or 2 times?” 2 × 7 = 14.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 14, &quot;fits&quot;: &quot;Twice as many as 7: 2 \\u00d7 7 =&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 14, &quot;fits&quot;: &quot;Twice as many as 7: 2 \\u00d7 7 =&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [14, 7]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[7, 14, &quot;+7&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid's idea.</p><h4>Teaching point</h4><p>Twice as many as 7 is 2 × 7 = 14, not 7 + 2.</p><h4>How to do it</h4><ol><li>Twice: 2 copies.</li><li>2 × 7 = 14.</li><li>Circle no.</li></ol><h4>ELL access</h4><p>Students say: “*Twice as many* / means 2 × 7, / not 7 + 2. | 2 × 7 = [14]. / Khalid is [not right].”</p><h4>Tier 2-3 access</h4><p>Pair it: 7 + 2 and 2 × 7 side by side. Ask, which is twice as many?</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Copies or more?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 14, &quot;fits&quot;: &quot;Twice as many as 7: 2 \\u00d7 7 =&quot;}, {&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [7, 7]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a tower of 7 cubes.</li><li>Make 2 towers of 7 cubes for twice.</li><li>Count the cubes in the 2 towers.</li><li>Compare with 9.</li></ol><h5>Visual</h5><ol><li>Point to the bar of 7.</li><li>Point to the twice bar: 7 and 7.</li><li>Add the parts.</li><li>Compare with 9.</li></ol><h5>Teacher words</h5><p>“Twice means 2 groups of 7, not 2 more.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 2 \\u00d7 7 = 14. Khalid added 2.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;7&quot;, &quot;value&quot;: 7}, {&quot;label&quot;: &quot;twice&quot;, &quot;value&quot;: 14}], &quot;diff&quot;: &quot;?&quot;, &quot;answer&quot;: 14}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is twice as many as 7 the same as 9?",
+    "steps": [
+     "Twice means 2 groups.",
+     "2 groups of 7: 2 × 7 = 14.",
+     "Khalid added 2: 7 + 2 = 9.",
+     "So 14 is not 9. Khalid is not right. Circle No."
+    ],
+    "why": "Twice means 2 times the number. It does not mean 2 more.",
+    "say": [
+     "Twice means 2 times.",
+     "2 times 7 is 14.",
+     "Khalid added 2."
+    ],
+    "answer": "No. Twice as many as 7 is 14. Khalid added 2.",
+    "pic": {
+     "make": [
+      [
+       "Make a row of 7 counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "t",
+           "7"
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ]
+           ],
+           {
+            "per": 12
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Twice means 2 times. Make one more row of 7. How many counters in 2 rows?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ]
+           ],
+           {
+            "per": 12
+           }
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ]
+           ],
+           {
+            "per": 12
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "2 rows of 7 make 14. Now make Khalid's way: 7 and 2 more.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "t",
+           "twice 7"
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ],
+            [
+             7,
+             "p"
+            ]
+           ],
+           {
+            "per": 15
+           }
+          ],
+          [
+           "t",
+           "Khalid"
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ],
+            [
+             2,
+             "r"
+            ]
+           ],
+           {
+            "per": 15
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Start both rows at the same place. Are the rows the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "t",
+           "twice 7"
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ],
+            [
+             7,
+             "p"
+            ]
+           ],
+           {
+            "per": 15
+           }
+          ],
+          [
+           "t",
+           "Khalid: 9"
+          ],
+          [
+           "cu",
+           [
+            [
+             7,
+             "p"
+            ],
+            [
+             2,
+             "r"
+            ]
+           ],
+           {
+            "per": 15
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Khalid says. Look at the bars. The top bar is 7.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          106,
+          2,
+          72,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Twice is 2 parts of 7. 7 + 7 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M106,74 H242 V136 H106 Z"
+         ],
+         [
+          "t",
+          276,
+          105,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         300,
+         138
+        ]
+       }
+      ],
+      [
+       "7 + 7 = 14. Twice as many as 7 is 14.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M106,74 H242 V136 H106 Z"
+         ],
+         [
+          "t",
+          276,
+          105,
+          "14",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         300,
+         138
+        ]
+       }
+      ],
+      [
+       "Look at Khalid's number, 9. What did Khalid add to 7?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "twice 7",
+          "parts": [
+           [
+            7,
+            "7",
+            "p"
+           ],
+           [
+            7,
+            "7",
+            "p"
+           ]
+          ],
+          "top": "14"
+         },
+         {
+          "lab": "Khalid",
+          "parts": [
+           [
+            7,
+            "7",
+            "p"
+           ],
+           [
+            2,
+            "?",
+            "r"
+           ]
+          ],
+          "top": "9"
+         }
+        ]
+       }
+      ],
+      [
+       "So compare 14 and 9. Is Khalid right? Circle Yes or No.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "twice 7",
+           "parts": [
+            [
+             7,
+             "7",
+             "p"
+            ],
+            [
+             7,
+             "7",
+             "p"
+            ]
+           ],
+           "top": "14"
+          },
+          {
+           "lab": "Khalid",
+           "parts": [
+            [
+             7,
+             "7",
+             "p"
+            ],
+            [
+             2,
+             "2",
+             "r"
+            ]
+           ],
+           "top": "9"
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "9y043w"
+    }
+   },
+   "g3": {
+    "say": "Check Khalid's answer with the bar model.",
+    "ask": "Is Khalid right?",
+    "right": "No. 2 × 7 = 14. Khalid added 2.",
+    "mistake": "Says yes: thinks twice as many means add 2."
+   },
+   "materials": "30 linking cubes"
+  }
+ ]
+}

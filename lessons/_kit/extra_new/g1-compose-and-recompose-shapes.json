@@ -1,0 +1,243 @@
+{
+ "id": "G1_Compose_and_recompose_shapes",
+ "module": "g1_compose_and_recompose_shapes",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 0,
+   "item": "dict(prompt=\"Draw 1 line in the square. Make 2 triangles.\", svg=tiles([(SQ, \"white\")], cell=100, mode=\"outline\", out=SQ), a=\"a line from corner to corner\",\n notes=\"Fold a paper square corner to corner to check. ASK: 'How many sides does each part have?' (3).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;right triangle&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we split a square into 2 triangles.</p><h4>Teaching point</h4><p>A line from corner to corner splits the square into 2 equal triangles, because each part has 3 sides.</p><h4>How to do it</h4><ol><li>Find 2 corners across from each other.</li><li>Draw 1 straight line.</li><li>Count: 2 triangles.</li></ol><h4>Teacher words</h4><p>“Corner to corner.”</p><h4>Students say</h4><p>“A line from corner to corner makes 2 triangles. I draw a line from corner to corner. I made 2 triangles.”</p><h4>ELL access</h4><p>Students say: “A line / from *corner to corner* / makes 2 triangles. | I draw a line / [from corner to corner]. / I made [2] triangles.” Gesture the line in the air.</p><h4>Tier 2-3 access</h4><p>Point: point to 2 corners across from each other. Then draw the line.</p><h4>Watch for</h4><p>A line across the middle. Response: “That makes 2 rectangles. Go corner to corner.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;right triangle&quot;]}, {&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [], &quot;outline&quot;: &quot;square&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a paper square.</li><li>Fold it different ways.</li><li>Find a fold that makes 2 pieces with 3 sides each.</li><li>Draw a line on that fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 2, &quot;free&quot;: true}]\"></div><h5>Visual</h5><ol><li>Draw a square.</li><li>Draw 1 straight line.</li><li>Count the sides of each piece.</li><li>Try again until each piece has 3 sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;right triangle&quot;]}]\"></div><h5>Teacher words</h5><p>“Corner to corner makes 2 triangles. Each piece has 3 sides.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [], &quot;outline&quot;: &quot;square&quot;}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;, &quot;right triangle&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [3, 0], [3, 3], [0, 3]], [[0, 0], [0, 3], [3, 3]]], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Make 2 triangles, using pattern blocks.&quot;, &quot;correct_when&quot;: &quot;Builds it: a line from corner to corner&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [], &quot;outline&quot;: &quot;square&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 1 line that makes 2 triangles.",
+    "steps": [
+     "Pick 1 corner.",
+     "Find the corner across from it.",
+     "So draw 1 straight line between them. You see 2 triangles."
+    ],
+    "why": "Each part has 3 sides, so each part is a triangle.",
+    "say": [
+     "Corner to corner.",
+     "1 line.",
+     "2 triangles."
+    ],
+    "answer": "1 line from corner to corner makes 2 triangles.",
+    "pic": {
+     "make": [
+      [
+       "Take a paper square and a straw.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          2,
+          134,
+          118,
+          134,
+          "o"
+         ]
+        ],
+        "crop": [
+         -4,
+         0,
+         128,
+         144
+        ]
+       }
+      ],
+      [
+       "Find 2 corners across from each other.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          2,
+          134,
+          118,
+          134,
+          "o"
+         ],
+         [
+          "dot",
+          10,
+          10,
+          "b"
+         ],
+         [
+          "dot",
+          110,
+          110,
+          "b"
+         ]
+        ],
+        "crop": [
+         -4,
+         0,
+         128,
+         144
+        ]
+       }
+      ],
+      [
+       "Put the straw on the 2 dots. What parts do you see?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 4 corners.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          10,
+          10,
+          "n"
+         ],
+         [
+          "dot",
+          110,
+          10,
+          "n"
+         ],
+         [
+          "dot",
+          110,
+          110,
+          "n"
+         ],
+         [
+          "dot",
+          10,
+          110,
+          "n"
+         ]
+        ]
+       }
+      ],
+      [
+       "Pick 1 corner. Put a dot on it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          10,
+          10,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a dot on the corner across from it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          10,
+          10,
+          "r"
+         ],
+         [
+          "dot",
+          110,
+          110,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw 1 line between the dots. Count the triangles.",
+       "="
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         10,
+         10,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         10,
+         10,
+         "r"
+        ],
+        [
+         "dot",
+         110,
+         110,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         10,
+         10,
+         "r"
+        ],
+        [
+         "dot",
+         110,
+         110,
+         "r"
+        ],
+        [
+         "line",
+         10,
+         10,
+         110,
+         110,
+         "r"
+        ],
+        [
+         "t",
+         40,
+         80,
+         "1",
+         "b",
+         44
+        ],
+        [
+         "t",
+         80,
+         42,
+         "2",
+         "b",
+         44
+        ]
+       ]
+      }
+     ],
+     "fp": "zf0mir"
+    },
+    "note": "The line can go between the other 2 corners too."
+   },
+   "g3": {
+    "say": "Go from corner to corner.",
+    "ask": "Where does the line go?",
+    "right": "a line from corner to corner",
+    "mistake": "Draws the line across the middle and makes 2 rectangles."
+   },
+   "materials": "1 paper square"
+  }
+ ]
+}

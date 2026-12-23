@@ -21,7 +21,7 @@
   {"n": 19, "say": "In this problem a library buys books in May and June.", "ask": "How many books does it have now?", "look_for": {"right": "285 + 346 = 631. 631 + 268 = 899 books", "mistake": "Stops at 631."}},
   {"n": 20, "say": "Let's check your answers.", "ask": "Why does 905 have a 0 in the tens?", "look_for": {"right": "1: 822 · 2: 927 · 3: 831 · 4: 905 · 5: 899 books", "mistake": "Writes 631 books: stops before adding the June books."}},
   {"n": 21, "say": "In this problem we add with 2 exchanges.", "ask": "What do you do first?", "look_for": {"right": "725", "mistake": "Missed small 1s. Note it for tomorrow. This shows Exchanges in every column that needs it."}},
-  {"n": 22, "say": "A farm has 368 chickens and 456 ducks.", "ask": "How many birds are there in all?", "look_for": {"right": "824 birds", "mistake": "Writes 714: misses the exchanges."}},
+  {"n": 22, "say": "A farm has 275 goats and 467 sheep.", "ask": "How many animals are there in all?", "look_for": {"right": "742 animals", "mistake": "Writes 632: misses the exchanges."}},
   {"n": 23, "say": "Check the ones and tens of each sum.", "ask": "Which columns make 10 or more?", "look_for": {"right": "278 + 456 = 734", "mistake": "Circles 234 + 345: thinks 4 + 5 makes 10, but it is 9."}},
   {"n": 24, "say": "Work out 476 + 259 first.", "ask": "What is 476 + 259?", "look_for": {"right": "True", "mistake": "Circles False without working it out."}},
   {"n": 25, "say": "Find the missing hundreds digit.", "ask": "What plus 1 plus the small 1 makes 3?", "look_for": {"right": "1", "mistake": "Writes 2: forgets the small 1 from the tens."}},

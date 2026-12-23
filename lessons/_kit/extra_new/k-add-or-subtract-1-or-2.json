@@ -1,0 +1,424 @@
+{
+ "id": "K_Add_or_subtract_1_or_2",
+ "module": "k_add_or_subtract_1_or_2",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 4,
+   "item": "dict(wide=True, prompt=\"Maryam says 10 − 2 = 9. True or false?\", svg=nlj(rings=(10,), fs=28), work=TF + sub(10, 2), a=f\"False. 10 {M} 2 = 8. Maryam counted the 10.\",\n             notes=\"Maryam said “10, 9” and counted the start. Jump first: 1 jump to 9, 2 jumps to 8. 10 − 2 = 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check Maryam. Maryam says 10 − 2 = 9.</p><h4>Teaching point</h4><p>The start is not a jump: Maryam said “10, 9”, so Maryam counted the start.</p><h4>How to do it</h4><ol><li>Circle 10.</li><li>Jump back 2: 9, 8.</li><li>Land on 8: Maryam is wrong.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Jump first, then say the number.”</p><h4>ELL access</h4><p>Students say: “The start / is *not a jump*. | 9, 8. / 10 − 2 = [8], not 9. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 10 − 1 on the line. Ask, where does the first jump land?</p><h4>Watch for</h4><p>Agreeing with Maryam. Response: “How many jumps did Maryam make? Count the arcs.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 10 counters on a ten frame.</li><li>Take 2 away, 1 at a time.</li><li>Count the counters left.</li><li>Compare with Maryam's 9.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Point to 10 on the line on the slide.</li><li>Make 2 jumps back.</li><li>Read the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10]}]\"></div><h5>Teacher words</h5><p>“10 is the start, not a jump. Jump, then say the number: 9, 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;]]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Maryam right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. 10 \\u2212 2 = 8. Maryam counted the 10.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10], &quot;jumps&quot;: [[10, 9, &quot;&quot;], [9, 8, &quot;&quot;]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 10 − 2 = 9 true?",
+    "steps": [
+     "Start at 10.",
+     "Jump back 2: 9, 8.",
+     "We land on 8, not 9.",
+     "So circle False. 10 − 2 = 8."
+    ],
+    "why": "Maryam counted the 10 as a jump. 2 jumps back from 10 land on 8.",
+    "say": [
+     "Do not count the start.",
+     "10 − 2 = 8.",
+     "Maryam is not right."
+    ],
+    "answer": "False. 10 − 2 = 8.",
+    "pic": {
+     "fp": "1kydalk",
+     "first": true,
+     "make": [
+      [
+       "Put 10 counters on a ten frame.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 2 away, 1 at a time.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0,
+          {
+           "x": 2
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the counters left. Is it 9?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Find 10 on the line. We start here.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -10,
+         384,
+         136
+        ]
+       }
+      ],
+      [
+       "Jump back 1. Do not count the 10.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -10,
+         384,
+         136
+        ],
+        "marks": [
+         [
+          "path",
+          "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+          "r"
+         ],
+         [
+          "t",
+          345,
+          14,
+          "1",
+          "r",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump back 1 more. Where do we land?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -10,
+         384,
+         136
+        ],
+        "marks": [
+         [
+          "path",
+          "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+          "r"
+         ],
+         [
+          "t",
+          345,
+          14,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "path",
+          "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48",
+          "r"
+         ],
+         [
+          "t",
+          311,
+          14,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "fill",
+          277,
+          86,
+          34,
+          34,
+          "w"
+         ],
+         [
+          "t",
+          294,
+          103,
+          "?",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Then write 10 − 2.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -10,
+          384,
+          136
+         ],
+         "h": 190,
+         "marks": [
+          [
+           "path",
+           "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+           "r"
+          ],
+          [
+           "t",
+           345,
+           14,
+           "1",
+           "r",
+           22
+          ],
+          [
+           "path",
+           "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48",
+           "r"
+          ],
+          [
+           "t",
+           311,
+           14,
+           "2",
+           "r",
+           22
+          ],
+          [
+           "fill",
+           277,
+           86,
+           34,
+           34,
+           "w"
+          ],
+          [
+           "t",
+           294,
+           103,
+           "?",
+           "b",
+           26
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "opt",
+            [
+             "True",
+             [
+              "False",
+              ""
+             ]
+            ]
+           ],
+           [
+            "eq",
+            "10 − 2 = [?]",
+            36
+           ],
+           {
+            "gap": 36
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -10,
+        384,
+        136
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -10,
+        384,
+        136
+       ],
+       "marks": [
+        [
+         "path",
+         "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+         "r"
+        ],
+        [
+         "t",
+         345,
+         14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "path",
+         "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48",
+         "r"
+        ],
+        [
+         "t",
+         311,
+         14,
+         "2",
+         "r",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -10,
+        384,
+        136
+       ],
+       "marks": [
+        [
+         "path",
+         "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+         "r"
+        ],
+        [
+         "t",
+         345,
+         14,
+         "1",
+         "r",
+         22
+        ],
+        [
+         "path",
+         "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48",
+         "r"
+        ],
+        [
+         "t",
+         311,
+         14,
+         "2",
+         "r",
+         22
+        ],
+        [
+         "ring",
+         276,
+         84,
+         36,
+         38
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -10,
+         384,
+         136
+        ],
+        "h": 190,
+        "marks": [
+         [
+          "path",
+          "M360 52 Q345.0 8 330 52 M333 40 L330 52 L342 48",
+          "r"
+         ],
+         [
+          "t",
+          345,
+          14,
+          "1",
+          "r",
+          22
+         ],
+         [
+          "path",
+          "M326 52 Q311.0 8 296 52 M299 40 L296 52 L308 48",
+          "r"
+         ],
+         [
+          "t",
+          311,
+          14,
+          "2",
+          "r",
+          22
+         ],
+         [
+          "ring",
+          276,
+          84,
+          36,
+          38
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "opt",
+           [
+            "True",
+            [
+             "False",
+             "now"
+            ]
+           ]
+          ],
+          [
+           "eq",
+           "10 − 2 = [?]",
+           36
+          ],
+          {
+           "gap": 36
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "8"
+    ],
+    "ask": "Maryam says 10 − 2 = 9. True or false? {True|*False} // 10 − 2 = [8]"
+   },
+   "g3": {
+    "say": "Maryam says 10 − 2 = 9.",
+    "ask": "What is 10 − 2?",
+    "right": "False. 10 − 2 = 8. Maryam counted the 10.",
+    "mistake": "Says true: counts the 10 as a jump, like Maryam."
+   },
+   "materials": "10 counters, 1 ten frame"
+  }
+ ]
+}

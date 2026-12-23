@@ -1,0 +1,1207 @@
+{
+ "id": "G2_Count_in_50s",
+ "module": "g2_count_in_50s",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Write the numbers the arrows point to.\", wide=True,\n svg=nl(300, 800, 10, labels=[300, 350, 800], arrows=[(450, None), (650, None)], **ARROWS),\n work=\"\", a=\"450 · 650\",\n notes=\"ASK: 'How much is each step on the line?' (50: 300, then 350). Count in 50s from 300 to each arrow, touching every mark.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 800, &quot;step&quot;: 50, &quot;labels&quot;: [300, 350, 750, 800], &quot;marks&quot;: [{&quot;at&quot;: 450, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we read a number line marked in 50s.</p><h4>Teaching point</h4><p>Find the size of each step first: 300 to 350 is 50.</p><h4>How to do it</h4><ol><li>Read 300 and 350: each step is 50.</li><li>Count in 50s from 300 to the first arrow.</li><li>Write 450.</li><li>Count on to the next arrow: 650.</li></ol><h4>Teacher words</h4><p>“How much is each step? How do you know?”</p><h4>Students say</h4><p>“Each step is 50. 300, 350, 400, 450. The next arrow points to 650.”</p><h4>ELL access</h4><p>Students say: “Each *step* is 50. | 300, 350, 400, [450]. / The next arrow / points to [650].”</p><h4>Tier 2-3 access</h4><p>Give the first step: each step is 50 is written. Student counts from 300 to the arrow.</p><h4>Watch for</h4><p>Counting each mark as 1 (303). Response: “Read 2 labels. 300, then 350. Each step is 50.”</p><h4>If stuck</h4><p>Reteach the prerequisite: find the size of one step. Read 2 labels next to each other, then count on in 50s.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 800, &quot;step&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [450, 650]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 300 on your desk number line, 300 to 800.</li><li>Move the counter in jumps of 50 to each arrow.</li><li>Say the number at each arrow.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 300, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [300, 350, 800], &quot;marks&quot;: [{&quot;at&quot;: 450, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 50, &quot;to&quot;: 800}]\"></div><h5>Visual</h5><ol><li>Point to 300 on the line.</li><li>Count on in 50s at each tick mark.</li><li>Write the number at each arrow.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 300, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [300, 350, 800], &quot;marks&quot;: [{&quot;at&quot;: 450, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 50, &quot;to&quot;: 800}]\"></div><h5>Teacher words</h5><p>“Count the marks in 50s.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 800, &quot;step&quot;: 50, &quot;labels&quot;: [300, 350, 750, 800], &quot;marks&quot;: [{&quot;at&quot;: 450, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 50, &quot;from&quot;: 300}, {&quot;k&quot;: &quot;unitmeasure&quot;, &quot;mode&quot;: &quot;length&quot;, &quot;items&quot;: [{&quot;name&quot;: &quot;strip&quot;, &quot;len&quot;: 10, &quot;color&quot;: &quot;yellow&quot;}], &quot;unit&quot;: &quot;cubes&quot;, &quot;units&quot;: true, &quot;job&quot;: {&quot;t&quot;: &quot;spaces&quot;, &quot;a&quot;: 300, &quot;b&quot;: 800, &quot;n&quot;: 10, &quot;at&quot;: [3, 7]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the numbers the arrows point to, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;The first arrow points to ___.&quot;, &quot;choices&quot;: [350, 400, 450], &quot;answer&quot;: 400, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;The second arrow points to ___.&quot;, &quot;choices&quot;: [500, 550, 600], &quot;answer&quot;: 550, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says them (or holds up the number cards): 450 \\u00b7 650&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 800, &quot;step&quot;: 50, &quot;labels&quot;: [300, 350, 750, 800], &quot;marks&quot;: [{&quot;at&quot;: 450, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}]}, &quot;choices&quot;: [400, 450, 500], &quot;answer&quot;: 450, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the numbers the arrows point to.",
+    "steps": [
+     "Read 300 and 350. Each step is 50.",
+     "Count in 50s: 350, 400, 450.",
+     "The first arrow points to 450.",
+     "Count on: 500, 550, 600, 650.",
+     "The second arrow points to 650.",
+     "So the arrows point to 450 and 650."
+    ],
+    "why": "Each step is 50. 4 steps on from 450 is 650.",
+    "say": [
+     "Each step is 50.",
+     "300, 350, 400, 450.",
+     "Then 500, 550, 600, 650."
+    ],
+    "answer": "The arrows point to 450 and 650.",
+    "ask": "Write the numbers the arrows point to.",
+    "pic": {
+     "fp": "12jvpll",
+     "first": true,
+     "make": [
+      [
+       "Make a number line from 300 to 800. Make 10 equal parts.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put a finger on 350. Jump in 50s to the first arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M95.2 86Q125.80000000000001 46 156.4 86",
+          "r"
+         ],
+         [
+          "path",
+          "M156.4 86Q187.0 46 217.60000000000002 86",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep jumping in 50s to the second arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M95.2 86Q125.80000000000001 46 156.4 86",
+          "r"
+         ],
+         [
+          "path",
+          "M156.4 86Q187.0 46 217.60000000000002 86",
+          "r"
+         ],
+         [
+          "path",
+          "M217.60000000000002 86Q248.20000000000002 46 278.8 86",
+          "r"
+         ],
+         [
+          "path",
+          "M278.8 86Q309.40000000000003 46 340.0 86",
+          "r"
+         ],
+         [
+          "path",
+          "M340.0 86Q370.6 46 401.2 86",
+          "r"
+         ],
+         [
+          "path",
+          "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86",
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It starts at 300. The next mark is 350.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "From 300 to 350, how big is 1 step?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M34.0 86Q64.6 46 95.2 86",
+          "r"
+         ],
+         [
+          "t",
+          64.6,
+          52,
+          "?",
+          "k",
+          20
+         ]
+        ]
+       }
+      ],
+      [
+       "Each step is 50. Count on from 350 to the first arrow.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M95.2 86Q125.80000000000001 46 156.4 86",
+          "r"
+         ],
+         [
+          "path",
+          "M156.4 86Q187.0 46 217.60000000000002 86",
+          "r"
+         ],
+         [
+          "t",
+          217.6,
+          23,
+          "?",
+          "r",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "So count on in 50s to the second arrow. Write both numbers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M217.60000000000002 86Q248.20000000000002 46 278.8 86",
+          "r"
+         ],
+         [
+          "t",
+          248.20000000000002,
+          116,
+          "50",
+          "k",
+          20
+         ],
+         [
+          "path",
+          "M278.8 86Q309.40000000000003 46 340.0 86",
+          "r"
+         ],
+         [
+          "t",
+          309.40000000000003,
+          116,
+          "50",
+          "k",
+          20
+         ],
+         [
+          "path",
+          "M340.0 86Q370.6 46 401.2 86",
+          "r"
+         ],
+         [
+          "t",
+          370.6,
+          116,
+          "50",
+          "k",
+          20
+         ],
+         [
+          "path",
+          "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86",
+          "r"
+         ],
+         [
+          "t",
+          431.80000000000007,
+          116,
+          "50",
+          "k",
+          20
+         ],
+         [
+          "t",
+          217.6,
+          23,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          462.4,
+          23,
+          "?",
+          "r",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M34.0 86Q64.6 46 95.2 86",
+         "r"
+        ],
+        [
+         "t",
+         64.6,
+         52,
+         "50",
+         "k",
+         20
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M95.2 86Q125.80000000000001 46 156.4 86",
+         "r"
+        ],
+        [
+         "t",
+         125.80000000000001,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M156.4 86Q187.0 46 217.60000000000002 86",
+         "r"
+        ],
+        [
+         "t",
+         187.0,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "t",
+         156.4,
+         125,
+         "400",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.60000000000002,
+         125,
+         "450",
+         "b",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         156.4,
+         125,
+         "400",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.60000000000002,
+         125,
+         "450",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.6,
+         23,
+         "450",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M217.60000000000002 86Q248.20000000000002 46 278.8 86",
+         "r"
+        ],
+        [
+         "t",
+         248.20000000000002,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M278.8 86Q309.40000000000003 46 340.0 86",
+         "r"
+        ],
+        [
+         "t",
+         309.40000000000003,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M340.0 86Q370.6 46 401.2 86",
+         "r"
+        ],
+        [
+         "t",
+         370.6,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "path",
+         "M401.20000000000005 86Q431.80000000000007 46 462.40000000000003 86",
+         "r"
+        ],
+        [
+         "t",
+         431.80000000000007,
+         52,
+         "50",
+         "k",
+         20
+        ],
+        [
+         "t",
+         156.4,
+         125,
+         "400",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.60000000000002,
+         125,
+         "450",
+         "b",
+         24
+        ],
+        [
+         "t",
+         278.8,
+         125,
+         "500",
+         "b",
+         24
+        ],
+        [
+         "t",
+         340.0,
+         125,
+         "550",
+         "b",
+         24
+        ],
+        [
+         "t",
+         401.20000000000005,
+         125,
+         "600",
+         "b",
+         24
+        ],
+        [
+         "t",
+         462.40000000000003,
+         125,
+         "650",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.6,
+         23,
+         "450",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         156.4,
+         125,
+         "400",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.60000000000002,
+         125,
+         "450",
+         "b",
+         24
+        ],
+        [
+         "t",
+         278.8,
+         125,
+         "500",
+         "b",
+         24
+        ],
+        [
+         "t",
+         340.0,
+         125,
+         "550",
+         "b",
+         24
+        ],
+        [
+         "t",
+         401.20000000000005,
+         125,
+         "600",
+         "b",
+         24
+        ],
+        [
+         "t",
+         462.40000000000003,
+         125,
+         "650",
+         "b",
+         24
+        ],
+        [
+         "t",
+         217.6,
+         23,
+         "450",
+         "b",
+         26
+        ],
+        [
+         "t",
+         462.4,
+         23,
+         "650",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         217.6,
+         23,
+         "450",
+         "b",
+         26
+        ],
+        [
+         "t",
+         462.4,
+         23,
+         "650",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Each mark is 50.",
+    "ask": "What numbers do the arrows point to?",
+    "right": "450 · 650",
+    "mistake": "Writes 303: counts each mark as 1, not 50."
+   },
+   "materials": "1 number line (300 to 800), 1 counter"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Count back in 50s. Fill in the track.\", wide=True, svg=t50([750, 700, None, 600, None, None, 450], arcs=\"−50\"),\n work=\"\", a=\"650, 550, 500\",\n notes=\"Partners: A points, B says the number. ASK: 'What is 50 less than 600?' (550). Watch for 700, 650, 700.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 450, &quot;to&quot;: 750, &quot;step&quot;: 50, &quot;labels&quot;: [750, 700, 600, 450], &quot;marks&quot;: [{&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we count back in 50s from 750.</p><h4>Teaching point</h4><p>Count back in 50s across the hundreds: 650, then 600, then 550.</p><h4>How to do it</h4><ol><li>Start at 750, then 700.</li><li>Take away 50: 650.</li><li>600 is next. Then 550, 500.</li><li>Check: 450 is at the end.</li></ol><h4>Teacher words</h4><p>“What is 50 less than 600?”</p><h4>Students say</h4><p>“Take away 50 each time. 750, 700, 650, 600, 550, 500, 450.”</p><h4>ELL access</h4><p>Students say: “*Take away 50* / each time. | 750, 700, [650], 600, / [550], [500], 450.”</p><h4>Tier 2-3 access</h4><p>Pattern first: count back in 5s from 75 to 45. Then in 50s from 750.</p><h4>Watch for</h4><p>Counting forward by mistake (700, 750). Response: “The numbers go down. Take away 50.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 50 less is one jump back. Count back in 50s on a line marked in 50s.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 450, &quot;to&quot;: 750, &quot;step&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[750, 700, &quot;\\u221250&quot;], [700, 650, &quot;\\u221250&quot;], [650, 600, &quot;\\u221250&quot;], [600, 550, &quot;\\u221250&quot;], [550, 500, &quot;\\u221250&quot;], [500, 450, &quot;\\u221250&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 750 with 7 flats and 5 rods.</li><li>Exchange 1 flat for 10 rods each time you need rods.</li><li>Take away 5 rods for each jump back.</li><li>Say each number as you take away.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 750, &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 750, 700, 600 and 450 on the track.</li><li>Count back 50 at a time.</li><li>Write the missing numbers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 450, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [450, 600, 700, 750], &quot;marks&quot;: [{&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 50, &quot;to&quot;: 750}]\"></div><h5>Teacher words</h5><p>“Count back 50 each time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 450, &quot;to&quot;: 750, &quot;step&quot;: 50, &quot;labels&quot;: [750, 700, 600, 450], &quot;marks&quot;: [{&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 50, &quot;from&quot;: 450}, {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Count back in 50s: 750, 700, ___, 600, ___, ___, 450, and show each missing number.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;The missing numbers are ___.&quot;, &quot;choices&quot;: [799, 800, 801], &quot;answer&quot;: 800, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 2nd missing number.&quot;, &quot;choices&quot;: [699, 700, 701], &quot;answer&quot;: 700, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [649, 650, 651], &quot;answer&quot;: 650, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says them (or points while the adult says them): 650, 550, 500&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 450, &quot;to&quot;: 750, &quot;step&quot;: 50, &quot;labels&quot;: [750, 700, 600, 450], &quot;marks&quot;: [{&quot;at&quot;: 650, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 550, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}]}, &quot;choices&quot;: [600, 650, 700], &quot;answer&quot;: 650, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers when we count back in 50s.",
+    "steps": [
+     "Read 750, 700. The numbers get smaller.",
+     "Jump −50 from 700: 650.",
+     "Read 600. Jump −50: 550.",
+     "Jump −50 from 550: 500.",
+     "Check: 50 less than 500 is 450.",
+     "So the missing numbers are 650, 550 and 500."
+    ],
+    "why": "Each box is 50 less: 750, 700, 650, 600, 550, 500, 450.",
+    "say": [
+     "Take away 50 each time.",
+     "750, 700, 650, 600,",
+     "550, 500, 450."
+    ],
+    "answer": "The missing numbers are 650, 550 and 500.",
+    "pic": {
+     "fp": "1ey3w2z",
+     "make": [
+      [
+       "Put out QR 750: one QR 500, two QR 100 and one QR 50.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n500",
+           "n100",
+           "n100",
+           "n50"
+          ],
+          {
+           "lab": "QR 750"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away the QR 50. Now there is QR 700.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n500",
+           "n100",
+           "n100",
+           "n50"
+          ],
+          {
+           "x": [
+            3
+           ],
+           "lab": "QR 700"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange one QR 100 for two QR 50. It is still QR 700.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n500",
+           "n100",
+           "n50",
+           "n50"
+          ],
+          {
+           "lab": "QR 700"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take away one QR 50. Count the money that is left.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n500",
+           "n100",
+           "n50",
+           "n50"
+          ],
+          {
+           "x": [
+            3
+           ],
+           "lab": "QR ?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the track: 750, 700. The arrows say −50.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          40,
+          132,
+          64
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         464,
+         112
+        ]
+       }
+      ],
+      [
+       "The first empty box is 50 less than 700. Take one 50 away from 700.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           130,
+           40,
+           68,
+           64
+          ]
+         ],
+         "crop": [
+          -4,
+          -2,
+          464,
+          112
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "mon",
+           [
+            "n500",
+            "n100",
+            "n50",
+            "n50"
+           ],
+           {
+            "x": [
+             3
+            ],
+            "lab": "700 − 50"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now find 600. Jump back 50, then 50 again, to fill the next 2 boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M197,45 h62 v54 h-62 Z",
+          "o"
+         ],
+         [
+          "path",
+          "M261,45 h126 v54 h-126 Z",
+          "b"
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         464,
+         112
+        ]
+       }
+      ],
+      [
+       "So write the 3 missing numbers. Check: the last jump must land on 450.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          164,
+          72,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          292,
+          72,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "t",
+          356,
+          72,
+          "?",
+          "r",
+          28
+         ],
+         [
+          "ring",
+          386,
+          40,
+          68,
+          64
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         464,
+         112
+        ]
+       }
+      ]
+     ]
+    },
+    "fill": [
+     "650",
+     "550",
+     "500"
+    ]
+   },
+   "g3": {
+    "say": "Take away 50 each time.",
+    "ask": "What is 50 less than 700?",
+    "right": "650, 550, 500",
+    "mistake": "Writes 750 after 700: counts on, not back."
+   },
+   "materials": "7 base 10 flats, 10 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"How much money?\", svg=coins50(8, per_row=4), work=frame(f'{BOX} dirhams'), a=\"400 dirhams\",\n notes=\"Count the coins in 50s together: 50, 100, 150, 200, 250, 300, 350, 400. ASK: 'How many 50 dh coins make 100 dirhams?' (2).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 50, 50, 50, 50, 50, 50, 50]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 400, &quot;step&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 50, &quot;+50&quot;], [50, 100, &quot;+50&quot;], [100, 150, &quot;+50&quot;], [150, 200, &quot;+50&quot;], [200, 250, &quot;+50&quot;], [250, 300, &quot;+50&quot;], [300, 350, &quot;+50&quot;], [350, 400, &quot;+50&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we count 50 dh coins.</p><h4>Teaching point</h4><p>Each coin is 50 dirhams. 2 coins make 100 dirhams.</p><h4>How to do it</h4><ol><li>Touch each coin.</li><li>Count in 50s: 50, 100, 150, 200, 250, 300, 350, 400.</li><li>Write 400 dirhams.</li></ol><h4>Teacher words</h4><p>“How many coins make 100 dirhams?”</p><h4>Students say</h4><p>“Each coin is 50 dh. 2 coins make 100. 100, 200, 300, 400. There are 400 dirhams.”</p><h4>ELL access</h4><p>Students say: “Each coin is 50 dh. / 2 coins *make 100*. | 100, 200, 300, [400]. / There are [400] dirhams.”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 coins first (100 dh). Then 4 coins, then 8.</p><h4>Watch for</h4><p>Writing 8 (the number of coins). Response: “8 coins. Each coin is 50 dirhams. Count in 50s.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 5s, then in 50s. 2 fifties make 100: put coins of 50 dh in pairs.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 50, 50, 50, 50, 50, 50, 50]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay out 8 play 50 dh coins in 2 rows of 4.</li><li>Count on in 50s as you touch each coin.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 50, 50, 50, 50, 50, 50, 50]}]\"></div><h5>Visual</h5><ol><li>Point to each 50 dh coin.</li><li>Say the total at each coin.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 500, &quot;step&quot;: 50, &quot;labels&quot;: [0, 50, 100], &quot;jumps&quot;: [[0, 50, &quot;+50&quot;], [50, 100, &quot;+50&quot;]]}]\"></div><h5>Teacher words</h5><p>“Each coin is 50.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 50, 50, 50, 50, 50, 50, 50]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 400, &quot;step&quot;: 50, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 50, &quot;+50&quot;], [50, 100, &quot;+50&quot;], [100, 150, &quot;+50&quot;], [150, 200, &quot;+50&quot;], [200, 250, &quot;+50&quot;], [250, 300, &quot;+50&quot;], [300, 350, &quot;+50&quot;], [350, 400, &quot;+50&quot;]]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 50, &quot;ask&quot;: [8]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Point to how much money.&quot;, &quot;choices&quot;: [&quot;390 dirhams&quot;, &quot;400 dirhams&quot;, &quot;410 dirhams&quot;], &quot;answer&quot;: &quot;400 dirhams&quot;, &quot;correct_when&quot;: &quot;Points to or taps 400 dirhams: 400 dirhams&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;coins&quot;: [50, 50, 50, 50, 50, 50, 50, 50]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much money?",
+    "steps": [
+     "Each coin is 50 dh. There are 8 coins.",
+     "Count 50 for each coin. Start with 50.",
+     "The first row: 50, 100, 150, 200.",
+     "Keep going: 250, 300, 350. Then 1 more 50.",
+     "So there are 400 dirhams."
+    ],
+    "why": "8 jumps of 50 land on 400.",
+    "say": [
+     "Each coin is 50 dirhams.",
+     "2 coins make 100.",
+     "I count in 50s."
+    ],
+    "answer": "There are 400 dirhams.",
+    "ask": "How much money? [400] dirhams",
+    "pic": {
+     "fp": "1lbjgas",
+     "first": true,
+     "make": [
+      [
+       "Put down 8 coins of 50 dh. Make 2 rows of 4.",
+       {
+        "k": "own",
+        "h": 290
+       }
+      ],
+      [
+       "Touch the coins in the first row. Count in 50s.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          336,
+          79
+         ]
+        ]
+       }
+      ],
+      [
+       "Touch the coins in the second row. Keep counting in 50s.",
+       {
+        "k": "own",
+        "h": 290,
+        "marks": [
+         [
+          "ring",
+          1,
+          87,
+          336,
+          79
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the coins. Each coin is 50 dh.",
+       {
+        "k": "own",
+        "h": 290
+       }
+      ],
+      [
+       "2 coins make 100 dh.",
+       [
+        {
+         "k": "own",
+         "h": 230,
+         "marks": [
+          [
+           "ring",
+           1,
+           1,
+           165,
+           79
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "50",
+            "100",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+           ],
+           {
+            "per": 8
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the first row: 50, 100, 150, 200.",
+       [
+        {
+         "k": "own",
+         "h": 230,
+         "marks": [
+          [
+           "ring",
+           1,
+           1,
+           336,
+           79
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "50",
+            "100",
+            "150",
+            "200",
+            "",
+            "",
+            "",
+            ""
+           ],
+           {
+            "per": 8
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the second row too. Write the last number.",
+       [
+        {
+         "k": "own",
+         "h": 230,
+         "marks": [
+          [
+           "ring",
+           1,
+           87,
+           336,
+           79
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "50",
+            "100",
+            "150",
+            "200",
+            "?",
+            "?",
+            "?",
+            "?"
+           ],
+           {
+            "per": 8
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "h": 290,
+       "marks": [
+        [
+         "t",
+         40,
+         62,
+         "1",
+         "b",
+         24
+        ],
+        [
+         "t",
+         126,
+         62,
+         "2",
+         "b",
+         24
+        ],
+        [
+         "t",
+         212,
+         62,
+         "3",
+         "b",
+         24
+        ],
+        [
+         "t",
+         298,
+         62,
+         "4",
+         "b",
+         24
+        ],
+        [
+         "t",
+         40,
+         148,
+         "5",
+         "b",
+         24
+        ],
+        [
+         "t",
+         126,
+         148,
+         "6",
+         "b",
+         24
+        ],
+        [
+         "t",
+         212,
+         148,
+         "7",
+         "b",
+         24
+        ],
+        [
+         "t",
+         298,
+         148,
+         "8",
+         "b",
+         24
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          78,
+          79
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "50",
+           "",
+           "",
+           "",
+           "",
+           "",
+           "",
+           ""
+          ],
+          {
+           "per": 8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "ring",
+          1,
+          1,
+          336,
+          79
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "50",
+           "100",
+           "150",
+           "200",
+           "",
+           "",
+           "",
+           ""
+          ],
+          {
+           "per": 8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230,
+        "marks": [
+         [
+          "ring",
+          1,
+          87,
+          336,
+          79
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "50",
+           "100",
+           "150",
+           "200",
+           "250",
+           "300",
+           "350",
+           "?"
+          ],
+          {
+           "per": 8
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 230
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "50",
+           "100",
+           "150",
+           "200",
+           "250",
+           "300",
+           "350",
+           "400"
+          ],
+          {
+           "per": 8
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the money in 50s.",
+    "ask": "How many dirhams are there?",
+    "right": "400 dirhams",
+    "mistake": "Writing 8: counting the coins."
+   },
+   "materials": "8 coins (50 dh)"
+  }
+ ]
+}

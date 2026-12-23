@@ -19,7 +19,7 @@
   {"n": 17, "say": "Let's double 0.", "ask": "What is double 0?", "look_for": {"right": "Double 0 is 0.", "mistake": "Writes 2: thinks double always makes more."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: Double 1 is 2. · 2: the middle domino (4 and 4) · 3: 2 · 4: Double 0 is 0.", "mistake": "Writes 11: writes 1 twice, not 1 + 1."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6. 3 + 3 = 6.", "mistake": "Writes 33: writes 3 twice, not 3 + 3."}},
-  {"n": 20, "say": "Let's draw double 3.", "ask": "What is double 3?", "look_for": {"right": "Double 3 is 6.", "mistake": "Draws 4 below."}},
+  {"n": 20, "say": "Let's draw double 4.", "ask": "What is double 4?", "look_for": {"right": "Double 4 is 8.", "mistake": "Draws 5 below."}},
   {"n": 21, "say": "Now try this one on your own.", "ask": "What goes in the box?", "look_for": {"right": "5", "mistake": "Guesses without looking at the picture."}},
   {"n": 22, "say": "Mo has 1 cookie, and now Mo has 3.", "ask": "Is it true or false?", "look_for": {"right": "False. Double 1 is 2, not 3.", "mistake": "Circles True: thinks any more is double."}},
   {"n": 23, "say": "Let's find the missing number.", "ask": "What is the number?", "look_for": {"right": "4. Double 4 is 8 (4 + 4 = 8).", "mistake": "Writes 16: doubles 8."}}

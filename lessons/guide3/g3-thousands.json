@@ -23,7 +23,7 @@
   {"n": 21, "say": "Count on in 1,000s.", "ask": "What comes after 3,000?", "look_for": {"right": "4,000 · 5,000", "mistake": "Writes 3,100: counts in hundreds."}},
   {"n": 22, "say": "Group the 30 hundreds into tens.", "ask": "How many thousands are 30 hundreds?", "look_for": {"right": "3 thousands · 3,000", "mistake": "Writes 30,000: does not group the hundreds."}},
   {"n": 23, "say": "Dhiyab has 9 stickers of 1,000 points.", "ask": "How many stickers does Amir have?", "look_for": {"right": "9,000 points · 5,000 points", "mistake": "Writes 4,000 for Amir: uses the 4 fewer as his stickers."}},
-  {"n": 24, "say": "Let's check each picture for 4,000.", "ask": "How much is 4 hundreds?", "look_for": {"right": "B and C (A is only 400)", "mistake": "Circles A: sees 4 counters and thinks 4,000."}},
-  {"n": 25, "say": "Let's group the hundreds into tens.", "ask": "How many groups of 10 hundreds?", "look_for": {"right": "40 hundreds = 4 thousands", "mistake": "Writes 40 thousands: does not group the hundreds."}},
+  {"n": 24, "say": "Let's check each picture for 3,000.", "ask": "How much is 3 hundreds?", "look_for": {"right": "B and C (A is only 300)", "mistake": "Circles A: sees 3 counters and thinks 3,000."}},
+  {"n": 25, "say": "Let's group the hundreds into tens.", "ask": "How many groups of 10 hundreds?", "look_for": {"right": "60 hundreds = 6 thousands", "mistake": "Writes 60 thousands: does not group the hundreds."}},
   {"n": 26, "say": "Each thousand is 10 hundreds.", "ask": "How many hundreds are in 6,000?", "look_for": {"right": "60 · 80 · 5,000", "mistake": "Writes 6 for 6,000: gives the thousands."}}
  ]}

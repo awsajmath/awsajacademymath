@@ -1,0 +1,300 @@
+{
+ "id": "K_Understand_17_18_and_19",
+ "module": "k_understand_17_18_and_19",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"Maryam says: “Here are all the numbers from 11 to 19.” Write the missing number.\",\n             svg=nc(cards([\"11\", \"12\", \"13\", \"14\", \"15\", \"16\", \"18\", \"19\"], w=62, h=60, fs=30, gap=10)), work=fr(\"{B}\"), a=\"17\",\n             notes=\"Count along: 15, 16, 17, 18. 17 is missing. 17 is 1 ten and 7 ones.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}]\"></div><h4>Introduce</h4><p>In this problem we check Maryam's numbers.</p><h4>Teaching point</h4><p>From 11 to 19 every number comes once. 17 is missing.</p><h4>How to do it</h4><ol><li>Read the cards: 11 to 16.</li><li>The next card is 18.</li><li>Write 17.</li></ol><h4>Teacher words</h4><p>“Read the cards. Which number is missing?”</p><h4>ELL access</h4><p>Students say: “From 11 to 19, / each number comes *once*. | 16, [17], 18. / [17] is missing.”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 to 9 with 7 missing first. Then 11 to 19.</p><h4>Watch for</h4><p>Writing 20. Response: “Count from 16: 16, 17, 18.”</p><h4>If stuck</h4><p>Reteach the prerequisite: say the numbers 11 to 19 in order on a number track.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay number cards 11 to 19 in order, like the slide.</li><li>Count along and touch each card.</li><li>Find where a card is missing.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}]\"></div><h5>Visual</h5><ol><li>Point to each card on the slide and say it.</li><li>Stop at the gap.</li><li>Write the missing number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}]\"></div><h5>Teacher words</h5><p>“We count in order: 16, 17, 18. 17 is missing.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;count2&quot;: 7, &quot;frames&quot;: 2}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [16, 17, 18], &quot;answer&quot;: 17, &quot;correct_when&quot;: &quot;Shows the 17 card: 17&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 11, &quot;to&quot;: 19, &quot;hide&quot;: [17]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing number from 11 to 19.",
+    "steps": [
+     "From 11 to 19, each number comes once.",
+     "Read the cards: 11, 12, 13 ... 16.",
+     "The next card is 18.",
+     "Count on from 16. One number is not there.",
+     "So the missing number is 17."
+    ],
+    "why": "17 comes between 16 and 18.",
+    "say": [
+     "Each number comes once.",
+     "16, 17, 18.",
+     "17 is missing."
+    ],
+    "answer": "The missing number is 17.",
+    "pic": {
+     "fp": "156z1pj",
+     "make": [
+      [
+       "Put the number cards in order.",
+       {
+        "k": "cards",
+        "items": [
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "18",
+         "19"
+        ],
+        "w": 9
+       }
+      ],
+      [
+       "Touch each card. Say the number. Stop at 16.",
+       {
+        "k": "cards",
+        "items": [
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "18",
+         "19"
+        ],
+        "w": 9,
+        "now": [
+         5
+        ]
+       }
+      ],
+      [
+       "Touch the next card. Does 18 come just after 16?",
+       {
+        "k": "cards",
+        "items": [
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "18",
+         "19"
+        ],
+        "w": 9,
+        "now": [
+         6
+        ]
+       }
+      ],
+      [
+       "Move 18 and 19 along. One card is missing here.",
+       {
+        "k": "cards",
+        "items": [
+         "11",
+         "12",
+         "13",
+         "14",
+         "15",
+         "16",
+         "?",
+         "18",
+         "19"
+        ],
+        "w": 9
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at Maryam's cards. Point and say each number.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count from 11. Stop at 16.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          363,
+          3,
+          64,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the next card. It is 18.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          435,
+          3,
+          64,
+          62
+         ]
+        ]
+       }
+      ],
+      [
+       "Count on from 16. What comes next?",
+       [
+        {
+         "k": "own",
+         "h": 90,
+         "marks": [
+          [
+           "ring",
+           363,
+           3,
+           64,
+           62
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "15",
+            "16",
+            "?",
+            "18"
+           ],
+           {
+            "now": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the missing number.",
+       [
+        {
+         "k": "own",
+         "h": 90
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "15",
+            "16",
+            "?",
+            "18"
+           ],
+           {
+            "now": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own"
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         426,
+         64
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         435,
+         3,
+         64,
+         62
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 90,
+        "marks": [
+         [
+          "ring",
+          363,
+          3,
+          64,
+          62
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "15",
+           "16",
+           "?",
+           "18"
+          ],
+          {
+           "now": 2
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 90
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "15",
+           "16",
+           "17",
+           "18"
+          ],
+          {
+           "now": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check Maryam's numbers.",
+    "ask": "What is the missing number?",
+    "right": "17",
+    "mistake": "Writes 20: says the number after 19, not the gap."
+   },
+   "materials": "1 set of number cards (11 to 19)"
+  }
+ ]
+}

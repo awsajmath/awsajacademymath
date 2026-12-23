@@ -495,5 +495,22 @@
    ]
   },
   "fill": ["60"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is midnight to midnight 12 hours?",
+  "steps": [
+   "Midnight to noon: the hour hand turns once. 12 hours.",
+   "Noon to midnight: it turns again. 12 + 12 = 24.",
+   "24 hours is not 12 hours.",
+   "So circle False. Midnight to midnight is 24 hours."
+  ],
+  "why": "12 hours is only 1 turn. Midnight to midnight is 2 turns: 1 day, 24 hours.",
+  "say": [
+   "Midnight to midnight is 2 turns.",
+   "12 + 12 = 24 hours."
+  ],
+  "answer": "False. Midnight to midnight is 24 hours.",
+  "ask": "Noor says: “From midnight to the next midnight is 12 hours.” Circle True or False. {True|*False} // [24] hours",
+  "pic": {"fp": "2lzvaf", "first": true, "make": [["Set a clock to 12. It is midnight.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight", "r": 80}]]}], ["Turn the hour hand 1 time around. Now it is noon. Count the hours.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}]]}], ["Turn it 1 more time. Now it is midnight again.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}]], "see": [["Draw a clock. Midnight to noon is 1 turn.", {"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}]]}], ["Draw 1 more clock. Noon to midnight is 1 more turn.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "midnight to noon", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "noon to midnight", "r": 80, "a": [0, 59.5]}], {"gap": 50}]]}], ["Write 12 hours under each clock. Add them.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = [?]", 38]]}], ["So is it 12 hours? Circle True or False. Write the hours.", {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "[?] hours", 44], ["opt", ["True", "False"], {"z": 40}]]}]], "write": [{"k": "gk", "p": [["clk", 12, 0, {"lab": "midnight to noon: 12 hours", "r": 80, "a": [0, 59.5]}]]}, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], ["clk", 12, 0, {"lab": "12 hours", "r": 80, "a": [0, 59.5]}], {"gap": 50}], ["eq", "12 + 12 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["1 turn", [[12, "12 hours", "b"]]], ["midnight to midnight", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]]]]}, {"k": "gk", "p": [["bar", [["", [[12, "12 hours", "b"], [12, "12 hours", "g"]]]], {"top": "midnight to midnight"}], ["eq", "{b:24} hours", 40], ["opt", ["True", "False"]]]}]}
  }
 }

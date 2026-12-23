@@ -489,5 +489,23 @@
    "64 − 23 = 41."
   ],
   "answer": "64 − 23 = 41."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Maryam right that the denominator is 4?",
+  "steps": [
+   "Count the parts: 4.",
+   "Check the size of each part.",
+   "The parts are not the same size. They are not equal.",
+   "A fraction needs equal parts. Maryam is not right.",
+   "So circle No, and write: The parts are not equal."
+  ],
+  "why": "The 4 parts are not the same size, so they are not fourths and the denominator cannot be 4.",
+  "say": [
+   "A fraction needs equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No: the parts are not equal, so the denominator is not 4.",
+  "ask": "Maryam says the denominator is 4. Do you agree? Circle. {Yes|*No} // The parts are not [equal]."
  }
 }

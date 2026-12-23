@@ -24,6 +24,8 @@
   "36010eacc2": "I do *1 step* / at a time. | Forwards 2 is [up]. / Turn right. / Forwards 3 is [right].",
   "4d2058aa9f": "*Clockwise* is / the way clock hands go. | A quarter turn clockwise / [is] a right turn: / [True].",
   "f1a27b1a9d": "A *turn* changes / which way is forwards. | Up 2, then right 2 / [reaches] the house: [Yes].",
-  "fced2ffb0c": "*Forwards* is / the way it faces. / A turn changes it. | [1] square forwards, / turn [right], / [3] squares forwards."
+  "fced2ffb0c": "*Forwards* is / the way it faces. / A turn changes it. | [1] square forwards, / turn [right], / [3] squares forwards.",
+  "b5923402ee": "A *half turn* / faces the opposite way. | Right, then left / goes back to the start: / [never].",
+  "5066051857": "*Forwards* is / the way it faces. / A turn changes it. | [3] squares forwards, / turn [left], / [2] squares forwards."
  }
 }

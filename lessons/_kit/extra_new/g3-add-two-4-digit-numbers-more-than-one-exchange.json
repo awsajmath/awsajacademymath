@@ -1,0 +1,145 @@
+{
+ "id": "G3_Add_two_4digit_numbers_more_than_one_exchange",
+ "module": "g3_add_two_4digit_more_exchanges",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"A farm has 275 goats and 467 sheep. How many animals are there altogether?\", svg=\"\", work=fr(\"275 + 467 = {B} animals\"), a=\"742 animals\", calc=False,\n             notes=\"ASK: 'Put together: add.' Ones 12, tens 7 + 6 + 1 = 14, hundreds 2 + 4 + 1 = 7. Two exchanges: 742.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 275, &quot;b&quot;: 467, &quot;op&quot;: &quot;+&quot;}]\"></div><h4>Introduce</h4><p>In this problem we add goats and sheep.</p><h4>Teaching point</h4><p>Put together: add the parts.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 275 and 467.</li><li>Draw a Put together bar.</li><li>Write 275 + 467 = ?</li><li>Solve: 467 + 275 = 742.</li><li>Check: 742 − 467 = 275.</li><li>Why? Point to the whole.</li></ol><h4>Students say</h4><p>“Altogether means add the parts. I exchange 10 ones, then 10 tens. 275 + 467 = 742. There are 742 animals.”</p><h4>ELL access</h4><p>Students say: “*Altogether* means / add the parts. / I exchange 10 ones, then 10 tens. | 275 + 467 = [742]. / There are [742] animals.” Pre-teach goats, sheep, animals with pictures.</p><h4>Tier 2-3 access</h4><p>Partly done: the ones column is done (12, exchange 1 ten). Student does tens and hundreds.</p><h4>Watch for</h4><p>632 (missed exchanges). Response: “Say the stem in every column.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 275, &quot;b&quot;: 467, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 742}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 275 and 467 with base 10 flats, rods and cubes.</li><li>Put the blocks for both numbers together.</li><li>Exchange 10 for 1 in any place with 10 or more.</li><li>Read the total.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 275, &quot;b&quot;: 467, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}]\"></div><h5>Visual</h5><ol><li>Draw dots for 275 and 467 on an H T O chart.</li><li>Circle 10 dots in each column that has 10 or more.</li><li>Draw 1 dot in the next column for each circle.</li><li>Count the dots in each column.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 275, &quot;k&quot;: &quot;pvchart&quot;}, {&quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 467, &quot;k&quot;: &quot;pvchart&quot;}]\"></div><h5>Teacher words</h5><p>“10 in a column? Exchange it for 1 in the next column.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;a&quot;: 275, &quot;b&quot;: 467, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: 275, &quot;b&quot;: 467, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 742}]\"></div>",
+   "steps": {
+    "goal": "We find: how many animals there are altogether.",
+    "steps": [
+     "Read the story two times.",
+     "Circle 275 and 467.",
+     "Draw a Put together bar. The parts are 275 and 467. The whole is the ? box.",
+     "Add the parts: 275 + 467.",
+     "Write 275 + 467 in columns. Start with the ones. Exchange when you need to.",
+     "So 275 + 467 = 742. There are 742 animals altogether."
+    ],
+    "why": "The whole is missing. We add the parts. Check: 742 − 467 = 275.",
+    "say": [
+     "The whole is missing.",
+     "275 + 467 = 742.",
+     "There are 742 animals altogether."
+    ],
+    "answer": "275 + 467 = 742 animals.",
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many animals there are altogether.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "275",
+       "467"
+      ],
+      "q": "Find how many animals there are altogether."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          275,
+          "275",
+          "r"
+         ],
+         [
+          467,
+          "467",
+          "b"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           275,
+           "275",
+           "r"
+          ],
+          [
+           467,
+           "467",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "275 + 467 = ?"
+       ]
+      }
+     ],
+     {
+      "k": "col",
+      "op": "+",
+      "rows": [
+       "275",
+       "467"
+      ],
+      "ans": "?",
+      "heads": true,
+      "hi": [
+       0
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           275,
+           "275",
+           "r"
+          ],
+          [
+           467,
+           "467",
+           "b"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "275 + 467 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "A farm has 275 goats and 467 sheep.",
+    "ask": "How many animals are there in all?",
+    "right": "742 animals",
+    "mistake": "Writes 632: misses the exchanges."
+   },
+   "materials": "7 base 10 flats, 14 base 10 rods, 12 base 10 unit cubes"
+  }
+ ]
+}

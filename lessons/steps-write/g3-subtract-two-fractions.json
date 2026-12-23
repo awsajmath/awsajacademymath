@@ -626,5 +626,47 @@
    ]
   },
   "box": ["3", "7"]
+ },
+ "youdo-8": {
+  "goal": "We find: the missing part.",
+  "steps": [
+   "The whole is 7/8. One part is 2/8.",
+   "Whole − part = the other part. We do 7/8 − 2/8.",
+   "The parts are eighths. The denominator stays 8.",
+   "So 7 − 2 = 5. The other part is 5/8."
+  ],
+  "why": "The 2 parts make the whole. Take away one part to find the other.",
+  "say": [
+   "The whole is 7 eighths.",
+   "Take away 2 eighths.",
+   "This gives the other part."
+  ],
+  "answer": "The missing part is 5/8. 7/8 − 2/8 = 5/8.",
+  "pic": {"fp": "12lozc0", "make": [["Take 7 pieces. Each piece is 1/8. This is the whole.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"]], "top": "whole: 7/8"}]}], ["Turn over 2 pieces. This is the part we know: 2/8.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"]], "top": "whole: 7/8"}]}], ["Look at the other pieces. They are the other part. How many eighths?", {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "g"], [1, "1/8", "g"]], "top": "whole: 7/8", "under": [[0, 4, "?"], [5, 6, "2/8"]]}]}]], "see": [["Look at the part-whole model. The whole is 7/8. One part is 2/8.", {"k": "own"}], ["Draw a bar with 8 equal parts. Color 7 parts for the whole.", [{"k": "own", "marks": [["ring", 96, 3, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "", "w"]]}]}]], ["Now take away the part we know, 2/8. Cross out 2 parts.", [{"k": "own", "marks": [["ring", 30, 131, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o", "x"], [1, "1/8", "o", "x"], [1, "", "w"]]}]}]], ["The parts that are left are the other part. Whole − part = other part.", [{"k": "own", "marks": [["ring", 162, 131, 102, 101]], "crop": [0, 0, 294, 240], "h": 190}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o"], [1, "1/8", "o", "x"], [1, "1/8", "o", "x"], [1, "", "w"]], "under": [[0, 4, "?"]]}]}]], ["So write the same top number in the 2 boxes.", {"k": "own", "marks": [["ring", 188, 144, 50, 36], ["ring", 218, 261, 64, 43]]}]]},
+  "box": [
+   "5",
+   "5"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We decide: is Noor right?",
+  "steps": [
+   "Start with 8 ninths. Cross out 2 ninths.",
+   "Subtract only the numerators: 8 − 2 = 6.",
+   "Each part is still 1/9. The denominator stays 9, not 0.",
+   "So 8/9 − 2/9 = 6/9. Noor is not right. Circle No."
+  ],
+  "why": "The denominator tells the size of the parts. We do not subtract it.",
+  "say": [
+   "The parts are ninths.",
+   "They are still ninths.",
+   "We subtract only the numerators."
+  ],
+  "answer": "No, Noor is not right because the parts are still ninths. 8/9 − 2/9 = 6/9.",
+  "pic": {"fp": "u0atw3", "make": [["Take 8 pieces. Each piece is 1/9.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"]]}]}], ["Take away 2 pieces.", {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o", "x"], [1, "1/9", "o", "x"]]}]}], ["Pick up 1 piece that is left. Is it still 1/9? Did it change size?", [{"k": "own", "marks": [["ring", 209.4, 56, 48, 80]], "crop": [0, 0, 281.4, 163], "h": 150}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o", "x"], [1, "1/9", "o", "x"]]}]}]]], "see": [["Read Noor's work. Look at Noor's answer: 6 over 0.", {"k": "own", "marks": [["ring", 209.4, 56, 48, 80]]}], ["Draw a bar with 9 equal parts. Color 8 parts for 8/9.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"]]}]}]], ["Cross out 2 parts for 2/9.", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]]}]}]], ["Look at the parts that are left. What is the size of each part?", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"]], "under": [[0, 0, "?"]]}]}]], ["Each part is still 1/9. Now look at the bottom number of Noor's answer.", [{"k": "own", "marks": [["ring", 213.4, 95, 40, 40]]}, {"k": "bar", "rows": [{"parts": [[1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "1/9", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "1/9", "w"]]}]}]], ["So circle Yes or No. Write why. Then write the right answer.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]], "w": [2, 3, 4, 5]},
+  "box": [
+   "6",
+   "9"
+  ]
  }
 }

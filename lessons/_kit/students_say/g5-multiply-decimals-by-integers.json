@@ -25,6 +25,7 @@
   "8209f23f5e": "I use the *fact*, / then keep the place value. | 0.08 × 3 = 0.24: [true]. / 0.6 × 7 = 42: [false]. / 1.5 × 2 = 3: [true].",
   "e6399760e2": "A 0 in the tenths / *holds the place*. / I exchange 10 hundredths. | 2.09 × 6 = [12.54].",
   "10960a6738": "5.2 is *52 tenths*. / I estimate: 5 × 4 = 20. | 52 × 4 = [208]. / 5.2 × 4 = [20.8]. / I circle [a].",
-  "f82a6d17a2": "I *multiply* for 4 jars. / Then I add the rice. | 3.25 × 4 = [13] kg. / [13] + 2.5 = [15.5] kg."
+  "f82a6d17a2": "I *multiply* for 4 jars. / Then I add the rice. | 3.25 × 4 = [13] kg. / [13] + 2.5 = [15.5] kg.",
+  "7ddbcaf97b": "I use the *fact* / 326 × 3 = 978. / Then I place the point. | 32.6 × 3 = [97.8]. / 3.26 × 3 = [9.78]."
  }
 }

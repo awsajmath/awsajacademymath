@@ -24,5 +24,5 @@
   {"n": 22, "say": "6 groups of 3, so count in 3s 6 times.", "ask": "What is 6 × 3?", "look_for": {"right": "18", "mistake": "Writes 9: adds 6 + 3."}},
   {"n": 23, "say": "13 × 3 is one more group of 3 than 12 × 3.", "ask": "What is 13 × 3?", "look_for": {"right": "39 · 33 · 45", "mistake": "Writes 37: adds 1, not 3."}},
   {"n": 24, "say": "14 × 3 is 2 more groups of 3 than 12 × 3.", "ask": "What is 14 × 3?", "look_for": {"right": "36 + 6 = 42", "mistake": "Writes 38: adds 2, not 2 threes."}},
-  {"n": 25, "say": "Count how many 3s make each number.", "ask": "What number times 3 makes 27?", "look_for": {"right": "9 · 6 · 10", "mistake": "Writes 24: takes 3 from 27 instead of counting the 3s."}}
+  {"n": 25, "say": "Count how many 3s make each number.", "ask": "What number times 3 makes 21?", "look_for": {"right": "7 · 8 · 12", "mistake": "Writes 18: takes 3 from 21 instead of counting the 3s."}}
  ]}

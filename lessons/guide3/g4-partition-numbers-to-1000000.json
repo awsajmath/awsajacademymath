@@ -184,10 +184,10 @@
   {
    "n": 21,
    "say": "Write the value of each digit.",
-   "ask": "What is 134,923 in expanded form?",
+   "ask": "What is 256,718 in expanded form?",
    "look_for": {
-    "right": "100,000 + 30,000 + 4,000 + 900 + 20 + 3",
-    "mistake": "Writes 1 + 3 + 4 + 9 + 2 + 3: writes the digits, not their values."
+    "right": "200,000 + 50,000 + 6,000 + 700 + 10 + 8",
+    "mistake": "Writes 2 + 5 + 6 + 7 + 1 + 8: writes the digits, not their values."
    }
   },
   {
@@ -255,11 +255,11 @@
   },
   {
    "n": 29,
-   "say": "Add Aisha's parts.",
-   "ask": "Is Aisha right?",
+   "say": "Add Lulwa's parts.",
+   "ask": "Is Lulwa right?",
    "look_for": {
-    "right": "False. 40,000 + 5,000 + 600 + 20 + 7",
-    "mistake": "Agrees with Aisha: sees the same digits."
+    "right": "False. 80,000 + 3,000 + 500 + 90 + 2",
+    "mistake": "Agrees with Lulwa: sees the same digits."
    }
   },
   {
@@ -267,17 +267,17 @@
    "say": "Put each value in its own column.",
    "ask": "What is the number in standard form?",
    "look_for": {
-    "right": "82,163",
-    "mistake": "Writes 802,163: adds a column."
+    "right": "94,736",
+    "mistake": "Writes 904,736: adds a column."
    }
   },
   {
    "n": 31,
    "say": "Read the thousands group, say thousand, then the rest.",
-   "ask": "What is 134,923 in words?",
+   "ask": "What is 412,375 in words?",
    "look_for": {
-    "right": "one hundred thirty-four thousand, nine hundred twenty-three",
-    "mistake": "Writes one three four, digit by digit."
+    "right": "four hundred twelve thousand, three hundred seventy-five",
+    "mistake": "Writes four one two, digit by digit."
    }
   }
  ]

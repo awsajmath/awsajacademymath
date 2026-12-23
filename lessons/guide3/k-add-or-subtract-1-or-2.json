@@ -23,6 +23,6 @@
   {"n": 21, "say": "Let's write quick facts.", "ask": "What is 1 + 2?", "look_for": {"right": "1 + 2 = 3 · 5 − 1 = 4 · 0 + 2 = 2 · 3 − 2 = 1", "mistake": "Writes 6: adds for 5 − 1."}},
   {"n": 22, "say": "Let's find Jaber's number.", "ask": "What goes in the box?", "look_for": {"right": "7. 7 − 1 = 6", "mistake": "Writes 5: takes 1 away from 6."}},
   {"n": 23, "say": "Bilal has 2 fewer candies than Joud.", "ask": "What is 9 − 2?", "look_for": {"right": "9 − 2 = 7. Bilal has 7 candies.", "mistake": "Writes 8 (counted the start)."}},
-  {"n": 24, "say": "Khadija says 5 − 2 = 4.", "ask": "What is 5 − 2?", "look_for": {"right": "False. 5 − 2 = 3. Khadija counted the 5.", "mistake": "Says true: counts the 5 as a jump, like Khadija."}},
+  {"n": 24, "say": "Maryam says 10 − 2 = 9.", "ask": "What is 10 − 2?", "look_for": {"right": "False. 10 − 2 = 8. Maryam counted the 10.", "mistake": "Says true: counts the 10 as a jump, like Maryam."}},
   {"n": 25, "say": "Nasser eats 1 carrot, then 1 more.", "ask": "What goes in the boxes?", "look_for": {"right": "8 − 1 = 7 · 7 − 1 = 6. Nasser has 6 carrots left.", "mistake": "Starts step 2 at 8 again."}}
  ]}

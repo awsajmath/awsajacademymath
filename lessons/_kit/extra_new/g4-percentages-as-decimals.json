@@ -1,0 +1,217 @@
+{
+ "id": "G4_Percentages_as_decimals",
+ "module": "g4_percentages_as_decimals",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad says: “0.8 is 8%.” Is Hamad right?\", svg=hsq(80, cell=30),\n             work=yes_no() + fr(\"0.8 = {B}%\"), a=\"No. 0.8 = 8 tenths = 80 hundredths = 80%.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>0.8 = 8 tenths = 80 hundredths = 80%. 8% is only 8 squares.</p><h4>How to do it</h4><p>1. Shade 0.8: 8 columns. 2. Count the squares: 80. 3. Write 80%.</p><h4>ELL access</h4><p>Students say: “0.8 is 8 tenths. / 8 tenths is *80 hundredths*. | 0.8 = [80%], not 8%. / Hamad is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 0.8 is 8 columns on a hundred square. Count the squares: 80.</p><h4>Watch for</h4><p>Agreeing with Hamad. Response: “How many squares are in 8 columns?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade 8 columns of a hundred square.</li><li>Count the small squares: 80.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80}]\"></div><h5>Visual</h5><ol><li>Shade 8 squares on a second square. Compare: 8% is much less.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80}]\"></div><h5>Teacher words</h5><p>“0.8 is 8 tenths, which is 80 hundredths: 80%.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 80}, {&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 80}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.8&quot;}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: is Hamad right that 0.8 is 8%?",
+    "steps": [
+     "0.8 is 8 tenths.",
+     "8 tenths is 8 columns: 80 hundredths.",
+     "Percent means out of 100. 8% is only 8 squares.",
+     "So circle No. 0.8 = 80%."
+    ],
+    "why": "0.8 is 80 hundredths, which is 80%.",
+    "say": [
+     "0.8 is 8 tenths.",
+     "8 tenths is 80%."
+    ],
+    "answer": "No. 0.8 = 8 tenths = 80 hundredths = 80%.",
+    "ask": "Hamad says: “0.8 is 8%.” Is Hamad right? {Yes|*No} // 0.8 = [80]%"
+   },
+   "g3": {
+    "say": "Let's count how many hundredths are in 0.8.",
+    "ask": "Is Hamad right?",
+    "right": "No. 0.8 = 8 tenths = 80 hundredths = 80%.",
+    "mistake": "Agrees with Hamad: writes 8%."
+   },
+   "materials": "1 hundred square"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Write &lt;, &gt; or = in each box.\", wide=True, work=CMP(\"0.72\", \"58%\") + CMP(\"0.36\", \"63%\") + CMP(\"70%\", \"0.7\"),\n             a=\"0.72 > 58% (72%). 0.36 < 63% (36%). 70% = 0.7.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 72}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 58}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 36}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 63}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}]\"></div><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 36}]\"></div><h4>Introduce</h4><p>In this problem we compare a decimal and a percent.</p><h4>Teaching point</h4><p>Make both percents: 0.72 = 72% > 58%; 0.36 = 36% < 63%; 70% = 0.7.</p><h4>How to do it</h4><p>1. Change the decimal to a percent. 2. Compare. 3. Write &lt;, &gt; or =.</p><h4>ELL access</h4><p>Students say: “*Percent* means out of 100. / I change the decimal / to a percent. | 0.72 is 72%. 0.72 [&gt;] 58%. / 0.36 is 36%. 0.36 [&lt;] 63%. / 70% [=] 0.7.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 70% and 0.7 only. Then 0.72 and 58%.</p><h4>Watch for</h4><p>Writing 0.36 > 63% (looks at digits). Response: “Change 0.36 to a percent first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 72}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 58}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 36}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 63}, {&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 70}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Shade each decimal on a hundred square.</li><li>Shade each percent on another. Compare the areas.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 72}]\"></div><h5>Visual</h5><ol><li>Write each decimal as a percent first: 72%, 36%, 70%.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 58}]\"></div><h5>Teacher words</h5><p>“Same form first, then compare.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 72}, {&quot;k&quot;: &quot;percentgrid&quot;, &quot;shaded&quot;: 72}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.72&quot;}]\" data-meta=\"{&quot;percentgrid&quot;: {&quot;name&quot;: &quot;Percent grid&quot;, &quot;why&quot;: &quot;A 100 grid read as percent, fraction and decimal at once.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: <, > or = for each pair.",
+    "steps": [
+     "Make both percents. 0.72 = 72%. 72% > 58%.",
+     "0.36 = 36%. 36% < 63%.",
+     "0.7 = 70 hundredths = 70%. 70% = 70%.",
+     "So write >, < and =."
+    ],
+    "why": "With both in percents, compare the numbers.",
+    "say": [
+     "Same form first.",
+     "Then compare."
+    ],
+    "answer": "0.72 > 58%, 0.36 < 63% and 70% = 0.7.",
+    "pic": {
+     "fp": "1k2jpp8",
+     "make": [
+      [
+       "Shade 0.72 and 58% on 2 hundred squares. Which one covers more?",
+       {
+        "k": "sq100",
+        "n": [
+         72,
+         58
+        ],
+        "names": [
+         "0.72",
+         "58%"
+        ]
+       }
+      ],
+      [
+       "Shade 0.36 and 63%. Which one covers more?",
+       {
+        "k": "sq100",
+        "n": [
+         36,
+         63
+        ],
+        "names": [
+         "0.36",
+         "63%"
+        ]
+       }
+      ],
+      [
+       "Shade 70% and 0.7. 0.7 is 7 full columns. Does one cover more?",
+       {
+        "k": "sq100",
+        "n": [
+         70,
+         70
+        ],
+        "names": [
+         "70%",
+         "0.7"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Change each decimal to a percent. Hundredths tell how many out of 100.",
+       {
+        "k": "tab",
+        "head": [
+         "Decimal",
+         "Hundredths",
+         "Percent"
+        ],
+        "rows": [
+         [
+          "0.72",
+          "72",
+          "72%"
+         ],
+         [
+          "0.36",
+          "36",
+          "36%"
+         ],
+         [
+          "0.7 = 0.70",
+          "70",
+          "70%"
+         ]
+        ]
+       }
+      ],
+      [
+       "First pair: put 0.72 and 58% on a percent line. Which one is farther right?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "u": "%",
+        "lab": 20,
+        "pts": [
+         [
+          72,
+          "0.72"
+         ],
+         [
+          58,
+          "58%",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Second pair: put 0.36 and 63% on the line. Which one is farther right?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "u": "%",
+        "lab": 20,
+        "pts": [
+         [
+          36,
+          "0.36"
+         ],
+         [
+          63,
+          "63%",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Last pair: put 0.7 and 70% on the line. Look: is it 1 place or 2?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "u": "%",
+        "lab": 20,
+        "pts": [
+         [
+          70,
+          "0.7 and 70%"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write <, > or = in each box.",
+       {
+        "k": "eq",
+        "rows": [
+         "0.72 ? 58%",
+         "0.36 ? 63%",
+         "70% ? 0.7"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Write <, > or = in each box. // 0.72 [>] 58% , 0.36 [<] 63% , 70% [=] 0.7",
+    "fill": [
+     ">",
+     "<",
+     "="
+    ]
+   },
+   "g3": {
+    "say": "Change each decimal to a percent first.",
+    "ask": "Which sign goes in each box?",
+    "right": "0.72 > 58% (72%). 0.36 < 63% (36%). 70% = 0.7.",
+    "mistake": "Writes 0.36 > 63%: looks at the digits and does not change 0.36 to 36%."
+   }
+  }
+ ]
+}

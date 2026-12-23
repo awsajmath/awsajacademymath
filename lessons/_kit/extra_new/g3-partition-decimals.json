@@ -1,0 +1,36 @@
+{
+ "id": "G3_Partition_decimals",
+ "module": "g3_partition_decimals",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Partition 7.26 into 3 parts.\", svg=col(__import__(\"defs._yb13\", fromlist=[\"pw\"]).pw(\"7.26\", [None, None, None], r=50, gap=34), eqs(\"7.26 = {B} + {B} + {B}\", fs=34), gap=12),\n             a=\"7.26 = 7 + 0.2 + 0.06\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7.26, &quot;parts&quot;: [7, 0.2, 0.06]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;7.26&quot;}]\"></div><h4>Introduce</h4><p>We partition 7.26 into 3 parts.</p><h4>Teaching point</h4><p>7 ones, 2 tenths, 6 hundredths: 7.26 = 7 + 0.2 + 0.06.</p><h4>How to do it</h4><ol><li>Ones: 7.</li><li>Tenths: 0.2.</li><li>Hundredths: 0.06.</li></ol><h4>ELL access</h4><p>Students say: “The digit's *place* / gives its value. / Ones, tenths, hundredths. | 7.26 = [7] + [0.2] / + [0.06].”</p><h4>Tier 2-3 access</h4><p>Smaller: 7.2 = 7 + 0.2 first. Then 7.26.</p><h4>Watch for</h4><p>Writing 7 + 2 + 6. Response: “What is each digit worth?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;7.26&quot;, &quot;parts&quot;: [&quot;7&quot;, &quot;0.2&quot;, &quot;0.06&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;7.26&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 7.26 with counters in an O t h chart.</li><li>Take each column out as its own part.</li><li>Write the value of each part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;7.26&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 7.26 at the top of the model.</li><li>Write one part in each empty circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;answers&quot;: [7, 0.2, 0.06], &quot;k&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;, &quot;?&quot;], &quot;whole&quot;: 7.26}]\"></div><h5>Teacher words</h5><p>“Each column is one part.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7.26, &quot;parts&quot;: [7, 0.2, 0.06]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;7.26&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 7, &quot;to&quot;: 8, &quot;decimals&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 7.26, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: &quot;7.26&quot;}]}]\"></div>",
+   "steps": {
+    "goal": "We find: 7.26 split into 3 parts.",
+    "steps": [
+     "Write 7.26 in a place value chart.",
+     "The 7 is in the ones: write just the digit.",
+     "The 2 is in the tenths: write 0, the point, then the digit.",
+     "The 6 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+     "So 7.26 = 7 + 0.2 + 0.06."
+    ],
+    "why": "Each digit is worth that many of its column: 7.26 = 7 + 0.2 + 0.06.",
+    "say": [
+     "Find each digit's column.",
+     "Write each value.",
+     "7.26 = 7 + 0.2 + 0.06."
+    ],
+    "answer": "7.26 = 7 + 0.2 + 0.06."
+   },
+   "g3": {
+    "say": "Let's find what each digit of 7.26 is worth.",
+    "ask": "What is the 2 worth?",
+    "right": "7.26 = 7 + 0.2 + 0.06",
+    "mistake": "Writes 7 + 2 + 6: forgets the value of each digit."
+   },
+   "materials": "15 place value counters, 1 place value chart"
+  }
+ ]
+}

@@ -25,6 +25,9 @@
   "c660e865b7": "I *exchange* 1 ten / for 10 ones. / 47 is still 47. | 47 = 4 tens and [7] ones. / [7] + 10 = [17]. / 47 = 3 tens and [17] ones.",
   "18b3112b7c": "*The digit's place* / gives its value. | 8 tens and 5 ones / is [85]. / I circle [b].",
   "9e0f54fc06": "[10 tens] / make 100. | 10, 20 ... 100. / There are [10] tens. / 10 tens = [1] group of 100.",
-  "726e9f116a": "0 cannot be / the *tens digit*. / The least tens digit is [2]. | [2] tens and [0] ones / is [20]."
+  "726e9f116a": "0 cannot be / the *tens digit*. / The least tens digit is [2]. | [2] tens and [0] ones / is [20].",
+  "697b15e662": "I *exchange* 1 ten / for 10 ones. / 53 is still 53. | 53 = 5 tens and [3] ones. / 53 = 4 tens and [13] ones.",
+  "5f8e2352fb": "A line is *1 ten*. / A dot is *1 one*. | 3 tens and 6 ones / is [36], not 63. / I circle [No].",
+  "a4a59102f0": "A line is *1 ten*. / A dot is *1 one*. | 45 is [4] lines / and [5] dots."
  }
 }

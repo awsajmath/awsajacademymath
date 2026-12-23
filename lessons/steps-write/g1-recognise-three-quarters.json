@@ -433,5 +433,40 @@
    "34, 44."
   ],
   "answer": "10 more than 34 is 44."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right that this is three fourths?",
+  "steps": [
+   "Count the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "1 of 4 is one fourth, not three fourths.",
+   "So circle False. It is one fourth."
+  ],
+  "why": "Only 1 of the 4 parts is shaded, so it is one fourth.",
+  "say": [
+   "I count the shaded parts.",
+   "1 is shaded: 1 fourth.",
+   "I circle False."
+  ],
+  "answer": "False: one fourth is shaded, not three fourths."
+ },
+ "youdo-9": {
+  "goal": "We find: how many of the 4 cubes are green.",
+  "steps": [
+   "Count all the cubes: 4.",
+   "1 cube is blue. The others are green.",
+   "Count the green cubes.",
+   "So 3 of the 4 cubes are green: three fourths."
+  ],
+  "why": "3 of the 4 cubes are green, so three fourths of the cubes are green.",
+  "say": [
+   "3 of 4 cubes are green.",
+   "That is 3 fourths."
+  ],
+  "answer": "3 of the 4 cubes are green.",
+  "pic": {"fp": "gvsy3z", "make": [["Take green and blue cubes. Make this row.", {"k": "own"}], ["Touch each cube. How many cubes in all?", [{"k": "own"}, {"k": "eq", "rows": ["? cubes in all"]}]], ["There are 4 cubes in all.", [{"k": "own"}, {"k": "eq", "rows": ["4 cubes in all"]}]], ["Now touch only the green cubes. How many are green?", [{"k": "own", "marks": [["path", "M0 0H88V88H0Z", "o"], ["path", "M160 0H328V88H160Z", "o"]], "crop": [-8, -8, 344, 104]}, {"k": "eq", "rows": ["? green cubes"]}]]], "see": [["Look at the row of cubes.", {"k": "own"}], ["Read the sentence. It says 4 cubes. Point to all 4.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 124, 44, "2", "w", 34], ["t", 204, 44, "3", "w", 34], ["t", 284, 44, "4", "w", 34]]}], ["Now point to the green cubes only. Count them.", {"k": "own", "marks": [["t", 44, 44, "1", "w", 34], ["t", 204, 44, "?", "w", 34], ["t", 284, 44, "?", "w", 34]]}], ["So write how many are green.", [{"k": "own"}, {"k": "eq", "rows": ["? of the 4 cubes are green"]}]]]},
+  "fill": [
+   "3"
+  ]
  }
 }

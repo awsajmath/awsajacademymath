@@ -1,0 +1,429 @@
+{
+ "id": "G1_Add_to_the_next_10",
+ "module": "g1_add_to_the_next_10",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"Find the missing number.\", svg=bridge_line(40, 50, unit=40, write=True), work=eq(\"{B} + 44 = 50\"), a=\"6\",\n             notes=\"SAY: 'The box is first now. It still asks: what goes with 44 to make 50?' Draw the jump 44 to 50. 'Bond for 4 is 6.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;jumps&quot;: [[44, 50, &quot;+?&quot;]], &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we find ___ + 44 = 50.</p><h4>Teaching point</h4><p>Missing number first.</p><h4>Teacher words</h4><p>“What goes with 44 to make 50?”</p><h4>Students say</h4><p>“44 has 4 ones. Find the bond to 10. 6 + 44 = 50.”</p><h4>ELL access</h4><p>Students say: “44 has 4 ones. / Find the *bond to 10*. | [6] + 44 = 50.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: ? + 4 = 10. Then ? + 44 = 50.</p><h4>Watch for</h4><p>Writing 94 (adding). Response: “44 and what make 50?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 4}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;jumps&quot;: [[44, 50, &quot;+?&quot;]], &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 44: 4 rods and 4 cubes.</li><li>Add cubes until the ones make a ten. Count the cubes you added.</li><li>Exchange the 10 cubes for a rod: 50.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 44, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to 44 on the number line.</li><li>Draw one jump from 44 to 50.</li><li>Count the steps in the jump. Write the number on the jump.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 40, &quot;to&quot;: 50, &quot;jumps&quot;: [[44, 50, &quot;+?&quot;]], &quot;answer&quot;: 6}]\"></div><h5>Teacher words</h5><p>“The box is first. It still asks: what goes with 44 to make 50? 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 44, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 4}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: ? + 44 = 50.",
+    "steps": [
+     "44 has 4 ones.",
+     "Start at 44. Jump to 50.",
+     "Count the ones in the jump.",
+     "So the jump is 6. 6 + 44 = 50."
+    ],
+    "why": "4 ones and 6 ones make 1 ten. That gives the next ten.",
+    "say": [
+     "4 and 6 make 10.",
+     "6 + 44 = 50."
+    ],
+    "answer": "6 + 44 = 50.",
+    "keep": [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "b10",
+        0,
+        4,
+        4,
+        {
+         "lab": "44"
+        }
+       ]
+      ]
+     },
+     0,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        43,
+        51,
+        1,
+        {
+         "j": [
+          [
+           44,
+           45,
+           "",
+           1
+          ],
+          [
+           45,
+           46,
+           "",
+           1
+          ],
+          [
+           46,
+           47,
+           "",
+           1
+          ],
+          [
+           47,
+           48,
+           "",
+           1
+          ],
+          [
+           48,
+           49,
+           "",
+           1
+          ],
+          [
+           49,
+           50,
+           "",
+           1
+          ]
+         ],
+         "m": {
+          "44": "r",
+          "50": "k"
+         }
+        }
+       ],
+       [
+        "t",
+        "How many jumps of 1?",
+        "k",
+        24
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        43,
+        51,
+        1,
+        {
+         "j": [
+          [
+           44,
+           50,
+           "+6",
+           1
+          ]
+         ],
+         "m": {
+          "44": "r",
+          "50": "k"
+         }
+        }
+       ],
+       [
+        "eq",
+        "[6] + {r:44} = 50",
+        40
+       ]
+      ]
+     }
+    ],
+    "seePics": [
+     -1,
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        43,
+        51,
+        1,
+        {
+         "j": [
+          [
+           44,
+           45,
+           "",
+           1
+          ],
+          [
+           45,
+           46,
+           "",
+           1
+          ],
+          [
+           46,
+           47,
+           "",
+           1
+          ],
+          [
+           47,
+           48,
+           "",
+           1
+          ],
+          [
+           48,
+           49,
+           "",
+           1
+          ],
+          [
+           49,
+           50,
+           "",
+           1
+          ]
+         ],
+         "m": {
+          "44": "r",
+          "50": "k"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "nl",
+        43,
+        51,
+        1,
+        {
+         "j": [
+          [
+           44,
+           50,
+           "+?",
+           1
+          ]
+         ],
+         "m": {
+          "44": "r",
+          "50": "k"
+         }
+        }
+       ],
+       [
+        "eq",
+        "[?] + {r:44} = 50",
+        40
+       ]
+      ]
+     }
+    ]
+   },
+   "g3": {
+    "say": "The missing number comes first, so count on from 44 to 50.",
+    "ask": "What goes with 44 to make 50?",
+    "right": "6",
+    "mistake": "Writes 94, adding 44 and 50."
+   },
+   "materials": "5 base 10 rods, 10 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 5,
+   "item": "dict(prompt=\"Sara says: “1 + 9 = 10, so 51 + 9 = 60.” Circle Yes or No.\", svg=tall(bridge_line(50, 60, hops=[(51, 60)], unit=40)), work=yes_no(),\n             a=\"Yes. 51 has 1 one. 1 + 9 = 10, so 51 + 9 = 60.\",\n             notes=\"ASK: 'Which ones digit? 1. Bond to 10 for 1? 9.' Jump on the line from 51 to 60 to check.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;jumps&quot;: [[51, 60, &quot;+9&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check Sara.</p><h4>Teaching point</h4><p>Check a claim with the bond.</p><h4>How to do it</h4><ol><li>51 has 1 one.</li><li>1 and 9 make 10.</li><li>51 + 9 = 60.</li><li>Sara is right.</li><li>I circle Yes.</li></ol><h4>Teacher words</h4><p>“Which ones digit? Bond for 1?”</p><h4>Students say</h4><p>“51 has 1 one. 1 and 9 make 10. 51 + 9 = 60. Sara is right.”</p><h4>ELL access</h4><p>Students say: “51 has 1 one. / 1 and 9 *make 10*. | 51 + 9 = [60]. / Sara is [right].” Thumbs up for yes, down for no.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1 + 9 = 10. Then ask, yes or no, 51 + 9 = 60?</p><h4>Watch for</h4><p>Saying no because 51 + 9 looks big. Response: “Jump it: 51 to 60.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 1}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;jumps&quot;: [[51, 60, &quot;+?&quot;]], &quot;answer&quot;: 9}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 51: 5 rods and 1 cube.</li><li>Add cubes until the ones make a ten. Count the cubes you added.</li><li>Exchange the 10 cubes for a rod. Count the rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 51, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to 51 on the number line.</li><li>Trace the jump from 51 to 60.</li><li>Read the label: +9.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;jumps&quot;: [[51, 60, &quot;+9&quot;]]}]\"></div><h5>Teacher words</h5><p>“51 has 1 one. 1 + 9 = 10, so 51 + 9 = 60. Sara is right.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;jumps&quot;: [[51, 60, &quot;+9&quot;]]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 51, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Sara right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes: Yes. 51 has 1 one. 1 + 9 = 10, so 51 + 9 = 60.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50, &quot;to&quot;: 60, &quot;jumps&quot;: [[51, 60, &quot;+9&quot;]]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Sara right that 51 + 9 = 60?",
+    "steps": [
+     "51 has 1 one.",
+     "1 + 9 = 10. The ones make a new ten.",
+     "5 tens and 1 new ten is 6 tens.",
+     "So 51 + 9 = 60. Sara is right. Circle Yes."
+    ],
+    "why": "1 and 9 make a ten, so 51 and 9 make the next ten.",
+    "say": [
+     "1 and 9 make 10.",
+     "51 and 9 make 60.",
+     "Sara is right."
+    ],
+    "answer": "Yes. 1 + 9 = 10, so 51 + 9 = 60.",
+    "pic": {
+     "make": [
+      [
+       "Build 51: 5 rods and 1 cube.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          1,
+          {
+           "lab": "51"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 9 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          1,
+          {
+           "lab": "51 + 9",
+           "a": [
+            0,
+            0,
+            9
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the 1 cube and 9 cubes on a ten frame. Is it full?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          1,
+          9
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Sara says. Then look at the number line.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "1 + 9 = 10",
+          "51 + 9 = 60"
+         ]
+        }
+       ]
+      ],
+      [
+       "Find 51 on the number line. It has 1 one.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          40,
+          104,
+          36,
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the jump of 9 from 51.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          40,
+          104,
+          36,
+          32
+         ],
+         [
+          "ring",
+          216,
+          -12,
+          44,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Look where the jump ends. Is it the same as Sara's number?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          400,
+          104,
+          36,
+          32
+         ]
+        ],
+        "crop": [
+         0,
+         -18,
+         444,
+         160
+        ]
+       }
+      ],
+      [
+       "So circle Yes if Sara is right. Circle No if not.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "ring",
+           40,
+           104,
+           36,
+           32
+          ],
+          [
+           "ring",
+           400,
+           104,
+           36,
+           32
+          ]
+         ],
+         "crop": [
+          0,
+          -18,
+          444,
+          160
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1dx3rn7"
+    }
+   },
+   "g3": {
+    "say": "Look at the ones digit of 51.",
+    "ask": "What goes with 1 to make 10?",
+    "right": "Yes. 51 has 1 one. 1 + 9 = 10, so 51 + 9 = 60.",
+    "mistake": "Says No: counts the 51 mark as a jump and lands on 59."
+   },
+   "materials": "6 base 10 rods, 10 base 10 unit cubes"
+  }
+ ]
+}

@@ -424,5 +424,21 @@
    "I circle Yes."
   ],
   "answer": "8 × 4 = 32. Yes, 32 is more than 29."
+ },
+ "youdo-6": {
+  "goal": "We decide: are 9 sets of 4 markers enough for 34 children?",
+  "steps": [
+   "Find the total first: 9 sets of 4.",
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "9 × 4 = 36. Compare: 36 is more than 34.",
+   "So circle Yes. 9 × 4 = 36 markers is enough."
+  ],
+  "why": "36 markers is more than 34 children.",
+  "say": [
+   "9 × 4 = 36.",
+   "36 is more than 34.",
+   "I circle Yes."
+  ],
+  "answer": "9 × 4 = 36. Yes, 36 is more than 34."
  }
 }

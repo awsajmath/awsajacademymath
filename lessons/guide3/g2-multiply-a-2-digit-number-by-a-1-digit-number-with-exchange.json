@@ -23,6 +23,6 @@
   {"n": 21, "say": "Multiply the ones, then the tens, then add.", "ask": "What is 34 × 4?", "look_for": {"right": "136", "mistake": "Writes 1216: puts 12 tens next to 16, not adding 120 + 16."}},
   {"n": 22, "say": "Multiply the ones, then the tens, then add.", "ask": "What is 25 × 5?", "look_for": {"right": "125", "mistake": "Writes 10025: puts 100 next to 25, not adding 100 + 25."}},
   {"n": 23, "say": "Use each card only once.", "ask": "What multiplication did you make?", "look_for": {"right": "Many answers, e.g. 12 × 5 = 60 or 21 × 5 = 105", "mistake": "Writes 25 × 5: uses the 5 card twice."}},
-  {"n": 24, "say": "Look at how Dalal wrote the 15 ones.", "ask": "Is Dalal right?", "look_for": {"right": "No. 15 ones must be exchanged: 60 + 15 = 75", "mistake": "Says yes: does not see that 615 puts 6 tens next to 15 ones."}},
-  {"n": 25, "say": "Multiply each part by 4, then add the parts.", "ask": "What is 14 × 4?", "look_for": {"right": "40 · 16 · 56", "mistake": "Writes 44: does 10 × 4 = 40, then adds 4, not 4 × 4."}}
+  {"n": 24, "say": "Look at how Khalid wrote the 14 ones.", "ask": "Is Khalid right?", "look_for": {"right": "No. 14 ones must be exchanged: 60 + 14 = 74", "mistake": "Says yes: does not see that 614 puts 6 tens next to 14 ones."}},
+  {"n": 25, "say": "Multiply each part by 5, then add the parts.", "ask": "What is 13 × 5?", "look_for": {"right": "50 · 15 · 65", "mistake": "Writes 53: does 10 × 5 = 50, then adds 3, not 3 × 5."}}
  ]}

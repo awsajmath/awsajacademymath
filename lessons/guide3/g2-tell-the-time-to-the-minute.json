@@ -25,5 +25,5 @@
   {"n": 23, "say": "Count in 5s, then in 1s, to place the minute hand.", "ask": "Where does the minute hand go?", "look_for": {"right": "Minute hand 2 marks past 3; hour hand just past 2", "mistake": "Puts the minute hand on 1 for 17 minutes."}},
   {"n": 24, "say": "The hour hand is going to the next hour.", "ask": "Which hour is the hour hand going to?", "look_for": {"right": "3; 3", "mistake": "Writes 2: names the hour just gone."}},
   {"n": 25, "say": "Count the marks from the hand on to the 12.", "ask": "What time is it?", "look_for": {"right": "6 minutes to 1", "mistake": "Says 6 minutes to 12: names the hour just gone."}},
-  {"n": 26, "say": "Read the time on the card, then draw the minute hand first.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 8; hour hand between 10 and 11", "mistake": "Puts the minute hand on 4: reads the 40 as 4."}}
+  {"n": 26, "say": "Read the time on the card, then draw the minute hand first.", "ask": "Where does the minute hand go?", "look_for": {"right": "minute hand on 10; hour hand between 4 and 5", "mistake": "Puts the minute hand on 5: reads the 50 as 5."}}
  ]}

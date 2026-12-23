@@ -24,6 +24,6 @@
   {"n": 22, "say": "Let's look at 2 tens and 10 ones.", "ask": "What is 2 tens and 10 ones?", "look_for": {"right": "30. 10 ones make 1 more ten: 3 tens.", "mistake": "Writes 210: writes 2, then 10."}},
   {"n": 23, "say": "Let's put Fatima's tens and Rami's ones together.", "ask": "What number do they make?", "look_for": {"right": "29 (2 tens and 9 ones)", "mistake": "Writes 11: adds 2 + 9, not tens and ones."}},
   {"n": 24, "say": "Let's draw 32 with tens and ones.", "ask": "How many tens and ones make 32?", "look_for": {"right": "3 tens (rods) and 2 ones (cubes).", "mistake": "Draws 32 single cubes: does not make tens."}},
-  {"n": 25, "say": "Let's draw 23 with tens and ones.", "ask": "How many tens and ones make 23?", "look_for": {"right": "2 tens (rods) and 3 ones (cubes). 2 tens and 3 ones.", "mistake": "Draws 23 single cubes: does not make tens."}},
-  {"n": 26, "say": "Let's count the rod and the cubes.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 8 ones (18)", "mistake": "Writes 9 (the rod as 1)."}}
+  {"n": 25, "say": "Let's draw 34 with tens and ones.", "ask": "How many tens and ones make 34?", "look_for": {"right": "3 tens (rods) and 4 ones (cubes). 3 tens and 4 ones.", "mistake": "Draws 34 single cubes: does not make tens."}},
+  {"n": 26, "say": "Let's count the rod and the cubes.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 7 ones (17)", "mistake": "Writes 8 (the rod as 1)."}}
  ]}

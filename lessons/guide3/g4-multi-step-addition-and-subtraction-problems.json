@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Find the children first: 15,600 − 9,050.",
+   "say": "Find the children first: 16,700 − 9,080.",
    "ask": "How many more adults than children are there?",
    "look_for": {
-    "right": "Children 6,550. 2,500 more adults.",
-    "mistake": "Writes 6,550 as the answer: stops after step 1."
+    "right": "Children 7,620. 1,460 more adults.",
+    "mistake": "Writes 7,620 as the answer: stops after step 1."
    }
   },
   {
    "n": 21,
-   "say": "Take off the 40 extra, then halve.",
-   "ask": "Is Lulwa right?",
+   "say": "Take off the 60 extra, then halve.",
+   "ask": "Is Sara right?",
    "look_for": {
-    "right": "False. 600 + 640 = 1,240. 1,200 − 40 = 1,160. 580 boys, 620 girls.",
-    "mistake": "Agrees with Lulwa: does not check the total."
+    "right": "False. 800 + 860 = 1,660. 1,600 − 60 = 1,540. 770 girls, 830 boys.",
+    "mistake": "Agrees with Sara: does not check the total."
    }
   },
   {

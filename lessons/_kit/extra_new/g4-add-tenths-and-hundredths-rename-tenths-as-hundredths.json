@@ -1,0 +1,354 @@
+{
+ "id": "G4_Add_tenths_and_hundredths",
+ "module": "g4_add_tenths_and_hundredths",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Aisha says 5/10 + 3/100 = 8/110. Is Aisha right?\", svg=grid100(5, 3, cell=26),\n             work=choices([\"Yes\", \"No\"]) + f'<div class=\"vis\">{xeq([(5, 10), \"+\", (3, 100), \"=\", (None, 100)], fs=30)}</div>',\n             a=\"No. 5/10 + 3/100 = 53/100.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50, &quot;shaded2&quot;: 3, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>We check what Aisha says.</p><h4>Teaching point</h4><p>The denominator names the size of the parts. Adding denominators makes a new part size that is not in the picture. The grid shows 53 of 100 squares: <span class=\"sfrac\"><span class=\"fn\">53</span><span class=\"fd\">100</span></span>.</p><h4>How to do it</h4><ol><li>Look at the grid: 53 squares are shaded.</li><li><span class=\"sfrac\"><span class=\"fn\">53</span><span class=\"fd\">100</span></span>, not <span class=\"sfrac\"><span class=\"fn\">8</span><span class=\"fd\">110</span></span>.</li><li>Circle No.</li></ol><h4>Teacher words</h4><p>“Count the shaded squares. Is it 8?”</p><h4>Students say</h4><p>“I do not add the denominators. 5 tenths = 50 hundredths. 50 + 3 = 53 hundredths, not 8 over 110. I circle No.”</p><h4>ELL access</h4><p>Students say: “I do not add / the *denominators*. / 5 tenths = 50 hundredths. | 50 + 3 = [53] hundredths, / not 8 over 110. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 5 tenths = 50 hundredths. Then add 3 hundredths and compare with Aisha.</p><h4>Watch for</h4><p>Agreeing because 5 + 3 = 8. Response: “5 tenths is 50 hundredths.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50, &quot;shaded2&quot;: 3, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 100, &quot;shaded&quot;: 53}]\"></div><h5>Concrete (hands-on)</h5><ol><li>A hundred flat is 1 whole. A ten rod is 1 tenth. A small cube is 1 hundredth.</li><li>Lay 5 rods on the flat: 5 tenths. Count the cubes in them: 50.</li><li>Add 3 small cubes. Count all the cubes: 53 hundredths.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.53&quot;}]\"></div><h5>Visual</h5><ol><li>Hundred grid: shade 5 columns blue: 50 squares.</li><li>Shade 3 more squares orange.</li><li>Count all the shaded squares: <span class=\"sfrac\"><span class=\"fn\">53</span><span class=\"fd\">100</span></span>.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50, &quot;shaded2&quot;: 3, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h5>Teacher words</h5><p>“Count the shaded squares: 53, not 8. Adding the denominators makes no sense: the grid still has 100 squares.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;decimalgrid&quot;, &quot;shaded&quot;: 50, &quot;shaded2&quot;: 3, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;O&quot;, &quot;t&quot;, &quot;h&quot;], &quot;digits&quot;: &quot;0.53&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 0.1, &quot;decimals&quot;: 2, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, &quot;0.5&quot;, &quot;+0.5&quot;], [&quot;0.5&quot;, &quot;0.53&quot;, &quot;+0.03&quot;]]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Aisha right?",
+    "steps": [
+     "1 column has 10 small squares. 5 × 10 = 50.",
+     "5 columns have 50 small squares: 5/10 = 50/100.",
+     "3/100 is 3 orange small squares. The whole has 100 parts, not 110.",
+     "Aisha's 8/110 is less than 5/10. The total must be more than 5/10.",
+     "So circle No. 50/100 + 3/100 = 53/100."
+    ],
+    "why": "The denominator tells the size of the parts. We make the parts the same size. We do not add denominators.",
+    "say": [
+     "5 tenths are 50 hundredths.",
+     "50 and 3 make 53.",
+     "It is 53 hundredths."
+    ],
+    "answer": "No, Aisha is not right. 5/10 + 3/100 = 50/100 + 3/100 = 53/100.",
+    "pic": {
+     "make": [
+      [
+       "The flat is 1 whole. A rod is 1 tenth. A small cube is 1 hundredth.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           1,
+           0,
+           0,
+           {
+            "lab": "1 whole"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {
+            "lab": "1 tenth"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           1,
+           {
+            "lab": "1 hundredth"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 5 rods: 5 tenths. Count the small squares on them by tens. 5 × 10 = ?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "lab": "? hundredths"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "5 × 10 = 50. 5 tenths are 50 hundredths.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "lab": "50 hundredths"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 3 small cubes. Both parts are hundredths now. How many hundredths in all?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "50 hundredths"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "lab": "3 hundredths"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the big square. It is 1 whole. 1 column is 1 tenth. Blue is 5 columns: 5/10.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4 4 H134 V264 H4 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "1 column has 10 small squares. 5 columns have 5 × 10 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4 4 H134 V264 H4 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5/10 = ?/100"
+         ]
+        }
+       ]
+      ],
+      [
+       "5 × 10 = 50. 5 columns have 50 small squares.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4 4 H134 V264 H4 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5/10 = 50/100"
+         ]
+        }
+       ]
+      ],
+      [
+       "Orange is 3 small squares: 3/100. The whole still has 100 parts, not 110.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          134,
+          4,
+          26,
+          78
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw the 2 shaded parts in 1 bar. Draw Aisha's answer, 8/110, under it.",
+       [
+        {
+         "k": "own",
+         "h": 160
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             50,
+             "5/10",
+             "b"
+            ],
+            [
+             3,
+             "",
+             "o"
+            ],
+            [
+             47,
+             "",
+             "w"
+            ]
+           ],
+           "top": "1 whole",
+           "under": [
+            [
+             1,
+             1,
+             "3/100"
+            ]
+           ]
+          },
+          {
+           "parts": [
+            [
+             7.2727,
+             "",
+             "p"
+            ],
+            [
+             92.7273,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             0,
+             "8/110"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So compare the 2 bars. Are they the same? Circle Yes or No.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             50,
+             "5/10",
+             "b"
+            ],
+            [
+             3,
+             "",
+             "o"
+            ],
+            [
+             47,
+             "",
+             "w"
+            ]
+           ],
+           "top": "1 whole",
+           "under": [
+            [
+             1,
+             1,
+             "3/100"
+            ]
+           ]
+          },
+          {
+           "parts": [
+            [
+             7.2727,
+             "",
+             "p"
+            ],
+            [
+             92.7273,
+             "",
+             "w"
+            ]
+           ],
+           "under": [
+            [
+             0,
+             0,
+             "8/110"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ],
+         "w": 2
+        }
+       ]
+      ]
+     ],
+     "w": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "fp": "6fi5s9"
+    },
+    "mid": {
+     "1": [
+      "50"
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the shaded squares on the grid.",
+    "ask": "What is 5/10 + 3/100?",
+    "right": "No. 5/10 + 3/100 = 53/100.",
+    "mistake": "Agrees with Aisha: writes 8/110."
+   },
+   "materials": "1 base 10 flat, 5 base 10 rods, 3 base 10 unit cubes"
+  }
+ ]
+}

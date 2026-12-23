@@ -1,0 +1,735 @@
+{
+ "id": "G1_Make_equal_groups_grouping",
+ "module": "g1_make_equal_groups_grouping",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Dana has 30 counters. Dana says: “I can only make equal groups of 5 or equal groups of 10.” Is Dana right? Circle Yes or No. Explain why.\", work=yes_no() + lines(1),\n a=\"No. 30 also makes groups of 2, 3, 6 and 15.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 10, &quot;cols&quot;: 3}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}]\"></div><h4>Introduce</h4><p>In this problem we check what Dana says.</p><h4>Teaching point</h4><p>30 also makes groups of 2, 3, 6 and 15, so Dana is not right.</p><h4>How to do it</h4><ol><li>Try groups of 3: 3, 6 … 30.</li><li>It works.</li><li>Circle no. Explain.</li></ol><h4>ELL access</h4><p>Students say: “30 makes *equal groups* / of many sizes. | [No]. 30 makes groups / of [2], [3], [6] / and [15] too.”</p><h4>Tier 2-3 access</h4><p>Fewer: try groups of 3 only: 3, 6 ... 30. Ask, is Dana right?</p><h4>Watch for</h4><p>Agreeing with Dana. Response: “Try groups of 3.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;step&quot;: 3, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 3, &quot;1&quot;], [3, 6, &quot;2&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;4&quot;], [12, 15, &quot;5&quot;], [15, 18, &quot;6&quot;], [18, 21, &quot;7&quot;], [21, 24, &quot;8&quot;], [24, 27, &quot;9&quot;], [27, 30, &quot;10&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 30 cubes.</li><li>Make sticks of 3.</li><li>Check that no cubes are left over.</li><li>Try sticks of 2 the same way.</li></ol><h5>Visual</h5><ol><li>Jump in 3s from 0 on a number line.</li><li>Check if you land on 30.</li></ol><h5>Teacher words</h5><p>“Dana is not right: 30 also makes equal groups of 2, 3, 6 and 15.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. 30 also makes groups of 2, 3, 6 and 15.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 3, &quot;item&quot;: &quot;counters&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: can 30 counters only make equal groups of 5 or 10?",
+    "steps": [
+     "Test groups of 3. Count in 3s until you reach 30.",
+     "We land on 30. None are left. Groups of 3 work.",
+     "Groups of 2 work too.",
+     "So Dana is not right. Circle No."
+    ],
+    "why": "30 also makes equal groups of 2, 3, 6 and 15.",
+    "say": [
+     "Count in 3s to 30.",
+     "None are left.",
+     "Groups of 3 work too."
+    ],
+    "answer": "No. 30 also makes groups of 2, 3, 6 and 15.",
+    "ask": "Dana has 30 counters. Dana says: “I can only make equal groups of 5 or equal groups of 10.” Is Dana right? Circle Yes or No. Explain why. {Yes|*No}",
+    "pic": {
+     "fp": "15ahvxd",
+     "first": true,
+     "make": [
+      [
+       "Put out 30 counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            30,
+            "r"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Make a group of 3. Make 1 more group of 3.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          3
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep making groups of 3. Are any counters left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          10,
+          3
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a number line from 0 to 30.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          30,
+          1,
+          {
+           "j": [],
+           "l": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump in 3s from 0.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          30,
+          1,
+          {
+           "j": [
+            [
+             0,
+             3,
+             "+3"
+            ],
+            [
+             3,
+             6,
+             "+3"
+            ],
+            [
+             6,
+             9,
+             "+3"
+            ],
+            [
+             9,
+             12,
+             "+3"
+            ]
+           ],
+           "l": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep jumping. Do you land on 30?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          30,
+          1,
+          {
+           "j": [
+            [
+             0,
+             3,
+             "+3"
+            ],
+            [
+             3,
+             6,
+             "+3"
+            ],
+            [
+             6,
+             9,
+             "+3"
+            ],
+            [
+             9,
+             12,
+             "+3"
+            ],
+            [
+             12,
+             15,
+             "+3"
+            ],
+            [
+             15,
+             18,
+             "+3"
+            ],
+            [
+             18,
+             21,
+             "+3"
+            ],
+            [
+             21,
+             24,
+             "+3"
+            ],
+            [
+             24,
+             27,
+             "+3"
+            ],
+            [
+             27,
+             30,
+             "+3"
+            ]
+           ],
+           "l": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now try jumps of 2. Do you land on 30?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          30,
+          1,
+          {
+           "j": [
+            [
+             0,
+             2,
+             ""
+            ],
+            [
+             2,
+             4,
+             ""
+            ],
+            [
+             4,
+             6,
+             ""
+            ],
+            [
+             6,
+             8,
+             ""
+            ],
+            [
+             8,
+             10,
+             ""
+            ],
+            [
+             10,
+             12,
+             ""
+            ],
+            [
+             12,
+             14,
+             ""
+            ],
+            [
+             14,
+             16,
+             ""
+            ],
+            [
+             16,
+             18,
+             ""
+            ],
+            [
+             18,
+             20,
+             ""
+            ],
+            [
+             20,
+             22,
+             ""
+            ],
+            [
+             22,
+             24,
+             ""
+            ],
+            [
+             24,
+             26,
+             ""
+            ],
+            [
+             26,
+             28,
+             ""
+            ],
+            [
+             28,
+             30,
+             ""
+            ]
+           ],
+           "l": [
+            0,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "So are 5 and 10 the only groups? Circle Yes or No.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          30,
+          1,
+          {
+           "j": [
+            [
+             0,
+             3,
+             "+3"
+            ],
+            [
+             3,
+             6,
+             "+3"
+            ],
+            [
+             6,
+             9,
+             "+3"
+            ],
+            [
+             9,
+             12,
+             "+3"
+            ],
+            [
+             12,
+             15,
+             "+3"
+            ],
+            [
+             15,
+             18,
+             "+3"
+            ],
+            [
+             18,
+             21,
+             "+3"
+            ],
+            [
+             21,
+             24,
+             "+3"
+            ],
+            [
+             24,
+             27,
+             "+3"
+            ],
+            [
+             27,
+             30,
+             "+3"
+            ]
+           ],
+           "l": [
+            0,
+            3,
+            6,
+            9,
+            12,
+            15,
+            18,
+            21,
+            24,
+            27,
+            30
+           ]
+          }
+         ],
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         30,
+         1,
+         {
+          "j": [
+           [
+            0,
+            3,
+            "+3"
+           ],
+           [
+            3,
+            6,
+            "+3"
+           ],
+           [
+            6,
+            9,
+            "+3"
+           ],
+           [
+            9,
+            12,
+            "+3"
+           ],
+           [
+            12,
+            15,
+            "+3"
+           ],
+           [
+            15,
+            18,
+            "+3"
+           ],
+           [
+            18,
+            21,
+            "+3"
+           ],
+           [
+            21,
+            24,
+            "+3"
+           ],
+           [
+            24,
+            27,
+            "+3"
+           ],
+           [
+            27,
+            30,
+            "+3"
+           ]
+          ],
+          "l": [
+           0,
+           3,
+           6,
+           9,
+           12,
+           15,
+           18,
+           21,
+           24,
+           27,
+           30
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         10,
+         3
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         0,
+         30,
+         1,
+         {
+          "j": [
+           [
+            0,
+            2,
+            ""
+           ],
+           [
+            2,
+            4,
+            ""
+           ],
+           [
+            4,
+            6,
+            ""
+           ],
+           [
+            6,
+            8,
+            ""
+           ],
+           [
+            8,
+            10,
+            ""
+           ],
+           [
+            10,
+            12,
+            ""
+           ],
+           [
+            12,
+            14,
+            ""
+           ],
+           [
+            14,
+            16,
+            ""
+           ],
+           [
+            16,
+            18,
+            ""
+           ],
+           [
+            18,
+            20,
+            ""
+           ],
+           [
+            20,
+            22,
+            ""
+           ],
+           [
+            22,
+            24,
+            ""
+           ],
+           [
+            24,
+            26,
+            ""
+           ],
+           [
+            26,
+            28,
+            ""
+           ],
+           [
+            28,
+            30,
+            ""
+           ]
+          ],
+          "l": [
+           0,
+           2,
+           4,
+           6,
+           8,
+           10,
+           12,
+           14,
+           16,
+           18,
+           20,
+           22,
+           24,
+           26,
+           28,
+           30
+          ]
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "10 groups of 3"
+        ],
+        [
+         "nl",
+         0,
+         30,
+         1,
+         {
+          "j": [
+           [
+            0,
+            3,
+            "+3"
+           ],
+           [
+            3,
+            6,
+            "+3"
+           ],
+           [
+            6,
+            9,
+            "+3"
+           ],
+           [
+            9,
+            12,
+            "+3"
+           ],
+           [
+            12,
+            15,
+            "+3"
+           ],
+           [
+            15,
+            18,
+            "+3"
+           ],
+           [
+            18,
+            21,
+            "+3"
+           ],
+           [
+            21,
+            24,
+            "+3"
+           ],
+           [
+            24,
+            27,
+            "+3"
+           ],
+           [
+            27,
+            30,
+            "+3"
+           ]
+          ],
+          "l": [
+           0,
+           3,
+           6,
+           9,
+           12,
+           15,
+           18,
+           21,
+           24,
+           27,
+           30
+          ]
+         }
+        ],
+        [
+         "opt",
+         [
+          "Yes",
+          "No"
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Try other group sizes too.",
+    "ask": "Can 30 make groups of 3?",
+    "right": "No. 30 also makes groups of 2, 3, 6 and 15.",
+    "mistake": "Circles Yes: does not try other group sizes like 2 or 3."
+   },
+   "materials": "30 linking cubes"
+  }
+ ]
+}

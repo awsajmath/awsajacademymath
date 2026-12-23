@@ -408,5 +408,20 @@
     ["So circle True or False.", [{"k": "own", "crop": [-70, -4, 264, 208], "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: where to draw the triangle.",
+  "steps": [
+   "Put your finger on the circle.",
+   "Below means lower down. Go down from the circle.",
+   "So draw the triangle below the circle."
+  ],
+  "why": "Below means lower down than the circle.",
+  "say": [
+   "Below means lower down.",
+   "I draw a triangle",
+   "below the circle."
+  ],
+  "answer": "A triangle under (below) the circle."
  }
 }

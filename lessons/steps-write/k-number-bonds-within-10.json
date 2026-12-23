@@ -585,5 +585,25 @@
    ]
   },
   "fill": ["6"]
+ },
+ "youdo-6": {
+  "goal": "We find: the bonds to 7.",
+  "steps": [
+   "Check 2 + 5 = 7. Yes.",
+   "Check 4 + 2 = 6. No.",
+   "Check 5 + 3 = 8. No.",
+   "Check 5 + 2 = 7. Yes.",
+   "So the bonds to 7 are 2 + 5 and 5 + 2."
+  ],
+  "why": "Only 2 + 5 and 5 + 2 have a whole of 7.",
+  "say": [
+   "Is the whole 7?",
+   "I check each one.",
+   "2 + 5 makes 7.",
+   "5 + 2 makes 7."
+  ],
+  "answer": "2 + 5 and 5 + 2 are bonds to 7.",
+  "pic": {"fp": "8y18tk", "make": [["Put 7 blue counters in a row. This is your check row.", {"k": "gk", "p": [["cu", [[7, "b"]], {"per": 11, "lab": "check: 7"}]]}], ["Build 2 + 5 under it. Is it as long as the check row?", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"per": 11}], ["cu", [[2, "r"], [5, "y"]], {"per": 11}]], ["eq", "2 + 5", 38]]}], ["Build 4 + 2. Is it as long?", {"k": "gk", "p": [["col", ["cu", [[7, "b"]], {"per": 11}], ["cu", [[4, "r"], [2, "y"]], {"per": 11}]], ["eq", "4 + 2", 38]]}], ["Build the other boxes. Check each one.", [{"k": "own", "crop": [-4, -4, 252, 140], "h": 170}, {"k": "gk", "p": [["cu", [[7, "b"]], {"per": 11, "lab": "check: 7"}]]}]]], "see": [["Read each box. We look for a whole of 7.", {"k": "own", "crop": [-4, -4, 252, 140]}], ["2 + 5. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M4,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[2, "r"], [5, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "2 + 5 = [?]", 38]]}]], ["4 + 2. How many counters in all?", [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = [?]", 38]]}]], ["4 + 2 = 6. Is 6 the same as 7?", [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = 6", 38]]}]], ["5 + 3. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M4,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 3 = [?]", 38]]}]], ["5 + 2. How many? Is it the same as 7?", [{"k": "own", "marks": [["path", "M122,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 2 = [?]", 38]]}]], ["So circle the bonds to 7.", {"k": "own", "crop": [-4, -4, 252, 140]}]], "first": true, "write": [[{"k": "own", "marks": [["path", "M4,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[2, "r"], [5, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "2 + 5 = 7", 38]]}], [{"k": "own", "marks": [["path", "M122,4 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[4, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "4 + 2 = 6", 38]]}], [{"k": "own", "marks": [["path", "M4,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [3, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 3 = 8", 38]]}], [{"k": "own", "marks": [["path", "M122,66 h118 v62 h-118 Z", "g"]], "crop": [-4, -4, 252, 140], "h": 150}, {"k": "gk", "p": [["col", ["cu", [[5, "r"], [2, "y"]], {"per": 11}], ["cu", [[7, "e"]], {"per": 11}]], ["eq", "5 + 2 = 7", 38]]}], {"k": "own", "crop": [-4, -4, 252, 140], "marks": [["path", "M7,7 h112 v56 h-112 Z", "b"], ["path", "M125,69 h112 v56 h-112 Z", "b"]]}]},
+  "ask": "Circle the bonds to 7."
  }
 }

@@ -1,0 +1,544 @@
+{
+ "id": "G4_Round_to_check_answers",
+ "module": "g4_round_to_check_answers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Estimate each shop's total. Round to the nearest 1,000. Which shop made the most money?\",\n             svg=table_svg([\"\", \"Shop A\", \"Shop B\", \"Shop C\"], [[\"Morning\", \"QR 7,000\", \"QR 3,008\", \"QR 5,240\"],\n                                                               [\"Afternoon\", \"QR 8,614\", \"QR 14,527\", \"QR 12,183\"]],\n                           cw=[150, 140, 140, 140], fs=22),\n             work=True, a=\"A: 7,000 + 9,000 = 16,000. B: 3,000 + 15,000 = 18,000. C: 5,000 + 12,000 = 17,000. Shop B.\",\n             notes=\"Partners round each amount, then add each column. A: 16,000. B: 18,000. C: 17,000. “Shop B made the most money.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000, &quot;to&quot;: 9000, &quot;step&quot;: 100, &quot;labels&quot;: [8000, 9000]}]\"></div><h4>Introduce</h4><p>In this problem 3 shops count their money.</p><h4>Teaching point</h4><p>Round each amount, add each shop's estimate, then compare the totals.</p><h4>How to do it</h4><ol><li>A: 7,000 + 9,000 = 16,000.</li><li>B: 3,000 + 15,000 = 18,000.</li><li>C: 5,000 + 12,000 = 17,000.</li><li>Shop B made the most.</li></ol><h4>ELL access</h4><p>Students say: “I *round* each number, / then add. / That is the estimate. | A: [16,000]. B: [18,000]. / C: [17,000]. / Shop [B] made the most.” Read the table with a finger: shop, then morning, then afternoon.</p><h4>Tier 2-3 access</h4><p>Fewer: estimate Shop A and Shop B only. Then compare.</p><h4>Watch for</h4><p>Rounding 8,614 to 8,000. Response: “Nearer 8,000 or 9,000?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Shop A&quot;, &quot;Shop B&quot;, &quot;Shop C&quot;], &quot;vals&quot;: [16000, 18000, 17000], &quot;step&quot;: 2000, &quot;title&quot;: &quot;Estimated totals (QR)&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000, &quot;to&quot;: 9000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [8500, 8614]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use thousand counters for each rounded amount: A 7 and 9, B 3 and 15, C 5 and 12.</li><li>Count each shop's thousands: 16, 18, 17.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 8500}]\"></div><h5>Visual</h5><ol><li>Bar graph of the 3 estimates: 16,000, 18,000, 17,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Shop A&quot;, &quot;Shop B&quot;, &quot;Shop C&quot;], &quot;vals&quot;: [16000, 18000, 17000], &quot;step&quot;: 2000, &quot;title&quot;: &quot;Estimated totals (QR)&quot;}]\"></div><h5>Teacher words</h5><p>“Round each amount, then add each shop.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000, &quot;to&quot;: 9000, &quot;step&quot;: 100, &quot;labels&quot;: [8000, 9000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 8500}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 8000, &quot;to&quot;: 9000, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 8614, &quot;half&quot;: true, &quot;ticks&quot;: &quot;all&quot;}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: which shop made the most money?",
+    "steps": [
+     "Round each amount to the nearest 1,000.",
+     "Shop A: 7,000 + 9,000 = 16,000.",
+     "Shop B: 3,000 + 15,000 = 18,000.",
+     "Shop C: 5,000 + 12,000 = 17,000.",
+     "So 18,000 is the most. Shop B made the most money."
+    ],
+    "why": "When we round, the totals are easy to add and compare.",
+    "say": [
+     "Round each amount.",
+     "Add for each shop."
+    ],
+    "answer": "Shop B (about QR 18,000)",
+    "pic": {
+     "fp": "ru8ej1",
+     "make": [
+      [
+       "Shop A: QR 7,000 and about QR 9,000. Take a thousand counter for each QR 1,000.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 7
+         },
+         {
+          "Th": 9
+         }
+        ]
+       }
+      ],
+      [
+       "Push the thousands of Shop A together. 7 + 9 = ?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 7
+         },
+         {
+          "Th": 9
+         }
+        ],
+        "hl": [
+         "Th"
+        ]
+       }
+      ],
+      [
+       "7 + 9 = 16 thousands. Exchange 10 thousands for 1 ten thousand.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 1,
+          "Th": 6
+         }
+        ]
+       }
+      ],
+      [
+       "Do the same for Shop B: 3 and 15 thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 3
+         },
+         {
+          "Th": 15
+         }
+        ]
+       }
+      ],
+      [
+       "Do the same for Shop C: 5 and 12 thousands. Which shop has the most thousands?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "Th": 5
+         },
+         {
+          "Th": 12
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the table. Read the morning money and the afternoon money of each shop.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Round QR 8,614. The hundreds digit is 6. Which thousand is nearer?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           156,
+           98,
+           136,
+           42
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 8000,
+         "hi": 9000,
+         "step": 100,
+         "lab": "ends",
+         "pts": [
+          [
+           8614,
+           "8,614",
+           "r"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "8,614 is nearer 9,000. Shop A: 7,000 + 9,000 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           152,
+           2,
+           144,
+           142
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shop",
+          "morning",
+          "afternoon",
+          "total"
+         ],
+         "rows": [
+          [
+           "A",
+           "7,000",
+           "9,000",
+           "?"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "7,000 + 9,000 = 16,000. This is the estimate for Shop A.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           152,
+           2,
+           144,
+           142
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shop",
+          "morning",
+          "afternoon",
+          "total"
+         ],
+         "rows": [
+          [
+           "A",
+           "7,000",
+           "9,000",
+           "16,000"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "Look at Shop B and Shop C. Round each amount to the nearest 1,000.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           292,
+           2,
+           144,
+           142
+          ],
+          [
+           "ring",
+           432,
+           2,
+           144,
+           142
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shop",
+          "morning",
+          "afternoon",
+          "total"
+         ],
+         "rows": [
+          [
+           "A",
+           "7,000",
+           "9,000",
+           "16,000"
+          ],
+          [
+           "B",
+           "?",
+           "?",
+           ""
+          ],
+          [
+           "C",
+           "?",
+           "?",
+           ""
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "3,008 is near 3,000. 14,527 is near 15,000. 5,240 is near 5,000. 12,183 is near 12,000.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           292,
+           2,
+           144,
+           142
+          ],
+          [
+           "ring",
+           432,
+           2,
+           144,
+           142
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shop",
+          "morning",
+          "afternoon",
+          "total"
+         ],
+         "rows": [
+          [
+           "A",
+           "7,000",
+           "9,000",
+           "16,000"
+          ],
+          [
+           "B",
+           "3,000",
+           "15,000",
+           ""
+          ],
+          [
+           "C",
+           "5,000",
+           "12,000",
+           ""
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ],
+      [
+       "So find the totals of B and C. Circle the shop with the most money.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "h": 150
+        },
+        {
+         "k": "tab",
+         "head": [
+          "shop",
+          "morning",
+          "afternoon",
+          "total"
+         ],
+         "rows": [
+          [
+           "A",
+           "7,000",
+           "9,000",
+           "16,000"
+          ],
+          [
+           "B",
+           "3,000",
+           "15,000",
+           "?"
+          ],
+          [
+           "C",
+           "5,000",
+           "12,000",
+           "?"
+          ]
+         ],
+         "first": true
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [],
+        "h": 140
+       },
+       {
+        "k": "tab",
+        "head": [
+         "shop",
+         "morning",
+         "afternoon",
+         "total"
+        ],
+        "rows": [
+         [
+          "A",
+          "7,000",
+          "9,000",
+          ""
+         ],
+         [
+          "B",
+          "3,000",
+          "15,000",
+          ""
+         ],
+         [
+          "C",
+          "5,000",
+          "12,000",
+          ""
+         ]
+        ],
+        "first": true
+       }
+      ],
+      {
+       "k": "tab",
+       "head": [
+        "shop",
+        "morning",
+        "afternoon",
+        "total"
+       ],
+       "rows": [
+        [
+         "A",
+         "7,000",
+         "9,000",
+         "16,000"
+        ],
+        [
+         "B",
+         "3,000",
+         "15,000",
+         ""
+        ],
+        [
+         "C",
+         "5,000",
+         "12,000",
+         ""
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "tab",
+       "head": [
+        "shop",
+        "morning",
+        "afternoon",
+        "total"
+       ],
+       "rows": [
+        [
+         "A",
+         "7,000",
+         "9,000",
+         "16,000"
+        ],
+        [
+         "B",
+         "3,000",
+         "15,000",
+         "18,000"
+        ],
+        [
+         "C",
+         "5,000",
+         "12,000",
+         ""
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "tab",
+       "head": [
+        "shop",
+        "morning",
+        "afternoon",
+        "total"
+       ],
+       "rows": [
+        [
+         "A",
+         "7,000",
+         "9,000",
+         "16,000"
+        ],
+        [
+         "B",
+         "3,000",
+         "15,000",
+         "18,000"
+        ],
+        [
+         "C",
+         "5,000",
+         "12,000",
+         "17,000"
+        ]
+       ],
+       "first": true
+      },
+      {
+       "k": "tab",
+       "head": [
+        "shop",
+        "morning",
+        "afternoon",
+        "total"
+       ],
+       "rows": [
+        [
+         "A",
+         "7,000",
+         "9,000",
+         "16,000"
+        ],
+        [
+         "B",
+         "3,000",
+         "15,000",
+         "18,000"
+        ],
+        [
+         "C",
+         "5,000",
+         "12,000",
+         "17,000"
+        ]
+       ],
+       "first": true,
+       "ring": [
+        [
+         1,
+         3
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Round each amount to the nearest 1,000, then add.",
+    "ask": "Which shop made the most money?",
+    "right": "A: 16,000. B: 18,000. C: 17,000. Shop B.",
+    "mistake": "Rounds 8,614 down to 8,000: looks only at the thousands digit."
+   },
+   "materials": "51 place value counters"
+  }
+ ]
+}

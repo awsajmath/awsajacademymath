@@ -20,7 +20,7 @@
   {"n": 18, "say": "Count the lines in 2s up to 6 L.", "ask": "Which line shows 6 L?", "look_for": {"right": "Shade up to the 6 L line (the 3rd line).", "mistake": "Shades to the 6th line, not the 6 L line."}},
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "Which line shows 6 L?", "look_for": {"right": "1: 4 L · 2: 7 L · 3: 2 L; 14 L · 4: Shade up to the 6 L line (the 3rd line).", "mistake": "Writes 7 L for 14 L, counting each line as 1."}},
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What is each line worth?", "look_for": {"right": "1: 4 L · 2: liters", "mistake": "Writes 2 L, counting each line as 1."}},
-  {"n": 21, "say": "Half full means the whole holds 2 times as much.", "ask": "What is 3 + 3?", "look_for": {"right": "6 L", "mistake": "Writes 3 L, giving the water, not the capacity."}},
+  {"n": 21, "say": "Half full means the whole holds 2 times as much.", "ask": "What is 4 + 4?", "look_for": {"right": "8 L", "mistake": "Writes 4 L, giving the water, not the capacity."}},
   {"n": 22, "say": "Think about big or small.", "ask": "Does a spoon hold 1 liter?", "look_for": {"right": "b) a big bottle", "mistake": "Circles c) a bath: thinks 1 liter is a lot of water."}},
   {"n": 23, "say": "Check if the water is on a line or between.", "ask": "Is the water halfway between 30 and 40?", "look_for": {"right": "35 L (halfway between 30 and 40)", "mistake": "Writes 30 L, reading the line under."}},
   {"n": 24, "say": "Count in 10s.", "ask": "What comes after 20 in 10s?", "look_for": {"right": "30 L", "mistake": "Writes 3 L, counting the bottles."}},

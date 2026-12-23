@@ -27,6 +27,8 @@
   "eb42b6c58f": "250,000 up to 349,999 / round to *300,000*. | [275,600] rounds to 300,000. / I circle [c].",
   "8daeecf8e1": "I check the digit / *to the right*. / 6 rounds up, 4 does not. | 96,000 to 100,000 is [true]. / 849,999 rounds to [800,000]. / So it is [false].",
   "b4375146b1": "[550,000] is *halfway*: / it rounds up. / 650,000 rounds up to 700,000. | The least is [550,000]. / The greatest is [649,999].",
-  "c844907b0e": "8 boxes is [not enough]. / I *round up* / to the next box. | 8 × 12 = [96]. / [9] × 12 = [108]. / The cafe needs [9] boxes."
+  "c844907b0e": "8 boxes is [not enough]. / I *round up* / to the next box. | 8 × 12 = [96]. / [9] × 12 = [108]. / The cafe needs [9] boxes.",
+  "243e304132": "6 boxes is only 60 markers. / 60 is *not enough*. | Dana needs [7] boxes. / Yousef is [not right].",
+  "5a3acc2024": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 46,538 rounds to [47,000]. / I circle [c]."
  }
 }

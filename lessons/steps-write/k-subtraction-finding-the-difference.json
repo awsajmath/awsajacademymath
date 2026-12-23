@@ -484,5 +484,24 @@
     ["So is it 5? Circle True or False.", [{"k": "own", "h": 150, "marks": [["line", 49, 43.1, 49, 66.9, "g"], ["line", 95, 43.1, 95, 66.9, "g"], ["line", 141, 43.1, 141, 66.9, "g"], ["path", "M165.0,6.9 h228.0 v38.2 h-228.0 Z", "b"]]}, {"k": "gk", "p": [["eq", "The difference is 5.", 38], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many balls Yousef has.",
+  "steps": [
+   "Read it two times. Teacher reads, class says it back.",
+   "Circle 9 and 3.",
+   "Draw a Compare bar. Aisha’s bar is 9. Yousef’s bar is 3 shorter. Yousef’s bar is the ? box.",
+   "Yousef has 3 fewer: 9 − 3.",
+   "So 9 − 3 = 6. Yousef has 6 balls."
+  ],
+  "why": "The bar we find is shorter. A part of the long bar is missing. Check: 3 + 6 = 9.",
+  "say": [
+   "A part is missing.",
+   "9 − 3 = 6.",
+   "Yousef has 6 balls."
+  ],
+  "answer": "6. 9 − 3 = 6.",
+  "keep": [0, 1, 2, 3, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "6", "b"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = 6"]}]],
+  "seePics": [{"k": "gk", "p": ["t", "Find how many balls Yousef has.", "k", 26]}, {"k": "story", "nums": ["9", "3"], "q": "Find how many balls Yousef has."}, {"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}], [{"k": "bar", "rows": [{"lab": "Aisha", "parts": [[9, "9", "r"]]}, {"lab": "Yousef", "parts": [[6, "?", "o", "d"], [3, "3", "o", "x"]]}]}, {"k": "eq", "rows": ["9 − 3 = ?"]}]]
  }
 }

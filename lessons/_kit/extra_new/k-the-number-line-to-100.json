@@ -1,0 +1,567 @@
+{
+ "id": "K_The_number_line_to_100",
+ "module": "k_the_number_line_to_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Where does 46 go? Circle the arrow.\", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(12, \"A\"), (46, \"B\"), (88, \"C\")], W=600, fs=22),\n             work=choices([\"A\", \"B\", \"C\"]), a=\"B. 46 is very close to 50.\",\n             notes=\"ASK: 'Is 46 more or less than 50? Close to 0 or close to 50?' Then point: B.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [46, 50]}]\"></div><h4>Introduce</h4><p>In this problem we find where 46 goes.</p><h4>Teaching point</h4><p>Estimate: close to 50.</p><h4>Teacher words</h4><p>“Close to 0 or close to 50?”</p><h4>Students say</h4><p>“46 is close to 50. I circle B.”</p><h4>ELL access</h4><p>Students say: “46 is *close to* 50. | I circle [B].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: cover one wrong arrow. Ask, which is close to 50?</p><h4>Watch for</h4><p>Choosing A. Response: “Is 46 near 0?”</p><h4>If stuck</h4><p>Reteach the prerequisite: less than 50 and more than 50. Put a cone on 50 on a floor line: less is left, more is right.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [46, 50]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a 0 to 100 bead string on your desk.</li><li>Put a counter on 50, the middle.</li><li>Find 46 on the string.</li><li>Circle the arrow at that place on the slide.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 46}]\"></div><h5>Visual</h5><ol><li>Point to the red mark at 50, the middle.</li><li>Count on in tens along the marks to 40.</li><li>Find the arrow after 40, just before 50.</li><li>Circle it.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [50], &quot;step&quot;: 10, &quot;to&quot;: 100}]\"></div><h5>Teacher words</h5><p>“46 is close to 50.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [46, 50]}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 46}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;How far&quot;], &quot;rows&quot;: [&quot;to 0&quot;, &quot;to 100&quot;, &quot;to 50&quot;], &quot;data&quot;: [[&quot;46&quot;], [&quot;54&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;From 46&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;From 46&quot;, &quot;How far&quot;], &quot;rows&quot;: [[&quot;to 0&quot;, &quot;46&quot;], [&quot;to 100&quot;, &quot;54&quot;], [&quot;to 50&quot;, &quot;4@1&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;46 is {46} from 0. That is far.&quot;, &quot;46 is |54| from 100. That is far too.&quot;, &quot;46 is only [4] from 50. Circle B. // The smallest gap is the closest. // 46 is close to *50*.&quot;], &quot;eq&quot;: [&quot;46 and 4 more is 50. How far?&quot;, &quot;4&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the arrow.&quot;, &quot;at&quot;: 3, &quot;correct_when&quot;: &quot;Points to B. 46 is very close to 50.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [46, 50]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which arrow shows 46.",
+    "steps": [
+     "The middle is 50.",
+     "46 is less than 50. Look on the left.",
+     "46 is very close to 50.",
+     "So circle B."
+    ],
+    "why": "46 is only 4 less than 50.",
+    "say": [
+     "46 is less than 50.",
+     "46 is close to 50.",
+     "Arrow B shows 46."
+    ],
+    "answer": "Arrow B shows 46.",
+    "pic": {
+     "make": [
+      [
+       "Make a floor line. Stand on 50, the middle.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         50,
+         100
+        ],
+        "pts": [
+         [
+          50,
+          "middle"
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 46 and 50. Is 46 less or more?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           4,
+           6,
+           {
+            "lab": "46"
+           }
+          ],
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "50"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "46 is less than 50. It has 4 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          4,
+          6,
+          {
+           "lab": "46"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Step 4 tens from 0. Say 10, 20, 30 ...",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         50,
+         100
+        ],
+        "jumps": [
+         [
+          0,
+          10,
+          "10"
+         ],
+         [
+          10,
+          20,
+          "10"
+         ],
+         [
+          20,
+          30,
+          "10"
+         ],
+         [
+          30,
+          40,
+          "10"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. Point to arrows A, B and C.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "50 is the middle. Is 46 less or more than 50?",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "path",
+           "M276,70 h48 v66 h-48 Z",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            4,
+            6,
+            {
+             "lab": "46"
+            }
+           ],
+           [
+            "b10",
+            0,
+            5,
+            0,
+            {
+             "lab": "50"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "46 is less than 50. Look on the left side.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          34,
+          74,
+          266,
+          28,
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "Is 46 close to 0, or close to 50?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M14,108 h40 v29 h-40 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M280,108 h40 v29 h-40 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the arrow for 46: A, B or C.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "fp": "1wt4mxw"
+    }
+   },
+   "g3": {
+    "say": "Let's find where 46 goes.",
+    "ask": "Where does 46 go?",
+    "right": "B. 46 is very close to 50.",
+    "mistake": "Chooses A: thinks any number less than 50 goes near 0."
+   },
+   "materials": "1 bead string (0 to 100), 1 counter"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(prompt=\"Hamad says: “82 is to the right of the midpoint.” Is Hamad right?\", svg=nl(0, 100, 10, labels=[0, 50, 100], red=[50], arrows=[(82, \"82\")], W=600, fs=22),\n             work=PICK(\"Yes\", \"No\"), a=\"Yes. 82 is more than 50, so it is right of the middle.\",\n             notes=\"ASK: 'Where is 50? Is 82 more or less than 50?' SAY: 'More than 50 goes on the right half. 82 is closer to 100.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [82, 50]}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad. Is 82 right of the midpoint?</p><h4>Teaching point</h4><p>More than 50 is right of the middle.</p><h4>How to do it</h4><ol><li>More goes right.</li><li>82 is more than 50.</li><li>82 is right of 50.</li><li>Hamad is right.</li></ol><h4>Teacher words</h4><p>“Is 82 more or less than 50?”</p><h4>Students say</h4><p>“More goes right. 82 is more than 50. 82 is right of 50. Hamad is right.”</p><h4>ELL access</h4><p>Students say: “More goes *right*. / 82 is more than 50. | 82 is [right] of 50. / Hamad is [right].” Teach left and right with hands.</p><h4>Tier 2-3 access</h4><p>Choice of 2: left or right? Say 82 is more than 50 first.</p><h4>Watch for</h4><p>Saying no. Response: “Find 50. Is 82 bigger?”</p><h4>If stuck</h4><p>Reteach the prerequisite: less than 50 and more than 50. Put a cone on 50 on a floor line: less is left, more is right.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [82, 50]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a 0 to 100 bead string on your desk.</li><li>Put a counter on 50, the middle.</li><li>Find 82 on the string.</li><li>See which side of 50 it is on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 82}]\"></div><h5>Visual</h5><ol><li>Point to the red mark at 50, the middle.</li><li>Point to the orange arrow at 82.</li><li>See which side of the red mark the arrow is on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [82, 50]}]\"></div><h5>Teacher words</h5><p>“82 is more than 50, so it is right of the middle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [82, 50]}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 100, &quot;show&quot;: 82}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [82, 50]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Hamad right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): Yes. 82 is more than 50, so it is right of the middle.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [82, 50]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 82 right of the midpoint?",
+    "steps": [
+     "The midpoint is 50.",
+     "82 is more than 50.",
+     "More goes right.",
+     "So circle Yes."
+    ],
+    "why": "Numbers more than 50 sit right of the middle.",
+    "say": [
+     "More goes right.",
+     "82 is more than 50.",
+     "Circle Yes."
+    ],
+    "answer": "Yes. 82 is more than 50, so it is right of the middle.",
+    "pic": {
+     "make": [
+      [
+       "Make a floor line. Stand on 50, the middle.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         50,
+         100
+        ],
+        "pts": [
+         [
+          50,
+          "middle"
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 82 and 50. Is 82 less or more?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           8,
+           2,
+           {
+            "lab": "82"
+           }
+          ],
+          [
+           "b10",
+           0,
+           5,
+           0,
+           {
+            "lab": "50"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "82 is more than 50. Step to that side.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 10,
+        "lab": [
+         0,
+         50,
+         100
+        ],
+        "pts": [
+         [
+          50
+         ]
+        ],
+        "jumps": [
+         [
+          50,
+          20,
+          "less"
+         ],
+         [
+          50,
+          80,
+          "more"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. 50 is the middle, the midpoint.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         608,
+         182
+        ],
+        "marks": [
+         [
+          "path",
+          "M276,70 h48 v66 h-48 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Is 82 less or more than 50?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -34,
+          608,
+          182
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            8,
+            2,
+            {
+             "lab": "82"
+            }
+           ],
+           [
+            "b10",
+            0,
+            5,
+            0,
+            {
+             "lab": "50"
+            }
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "82 is more than 50.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -34,
+          608,
+          182
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            8,
+            2,
+            {
+             "lab": "82"
+            }
+           ],
+           [
+            "b10",
+            0,
+            5,
+            0,
+            {
+             "lab": "50"
+            }
+           ]
+          ],
+          [
+           "eq",
+           "82 is more than 50",
+           34
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "More than 50 is on the right side.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         608,
+         182
+        ],
+        "marks": [
+         [
+          "fill",
+          300,
+          74,
+          266,
+          28,
+          "o"
+         ],
+         [
+          "t",
+          167.0,
+          -16,
+          "less than 50",
+          "k",
+          18
+         ],
+         [
+          "t",
+          433.0,
+          -16,
+          "more than 50",
+          "k",
+          18
+         ]
+        ]
+       }
+      ],
+      [
+       "So is Hamad right? Circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -34,
+          608,
+          182
+         ],
+         "h": 150,
+         "marks": [
+          [
+           "t",
+           167.0,
+           -16,
+           "less than 50",
+           "k",
+           18
+          ],
+          [
+           "t",
+           433.0,
+           -16,
+           "more than 50",
+           "k",
+           18
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1orr3pl"
+    }
+   },
+   "g3": {
+    "say": "Let's check Hamad.",
+    "ask": "Is Hamad right?",
+    "right": "Yes.",
+    "mistake": "Says no: thinks bigger numbers go on the left."
+   },
+   "materials": "1 bead string (0 to 100), 1 counter"
+  },
+  {
+   "for": "wedo-2",
+   "k": 10,
+   "item": "dict(prompt=\"Complete the number line in 10s.\", svg=tens(miss=(10, 30, 60, 80)), a=\"10, 30, 60, 80\",\n             notes=\"Choral count in 10s while pointing to each mark. ASK: 'What is in the middle?' (50).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem we count in 10s to 100.</p><h4>Teaching point</h4><p>0 to 100 in 10s; 50 is the middle.</p><h4>Teacher words</h4><p>“What is in the middle?”</p><h4>Students say</h4><p>“It goes up in 10s. 50 is the middle. 10, 30, 60, 80.”</p><h4>ELL access</h4><p>Students say: “It goes up in *10s*. / 50 is the middle. | [10], [30], / [60], [80].” Choral count in 10s.</p><h4>Tier 2-3 access</h4><p>Say it first: count in 10s to 100 aloud. Then write 10 only.</p><h4>Watch for</h4><p>Writing 40 at 30. Response: “Count each mark: 10, 20, 30.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 10s to 100. Lay down ten rods 1 at a time: 10, 20 ... 100.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 10 ten rods end to end.</li><li>Count in 10s at each join.</li><li>Put a counter at 50: the middle.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Point to the line on the slide: 0 to 100, a mark every 10.</li><li>Count in 10s along the marks.</li><li>Write the missing numbers in the boxes.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 20, 40, 50, 70, 90, 100], &quot;marks&quot;: [{&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Each mark is 10 more.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 10}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 60}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 80}]}, {&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 10}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;multiples&quot;: 10, &quot;hide&quot;: [10, 30, 60, 80]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the numbers.&quot;, &quot;frame&quot;: &quot;20, 40, 60, ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 10, 30, 60, 80&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 10, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 10}, {&quot;at&quot;: 30, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 60}, {&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 80}]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. Count in 10s from 0 to 100.",
+    "steps": [
+     "Each mark is 10 more.",
+     "Count in 10s from 0: 10, 20.",
+     "Keep going: 30, 40, 50.",
+     "Keep going: 60, 70, 80, 90, 100.",
+     "So the missing numbers are 10, 30, 60 and 80."
+    ],
+    "why": "Each number is 10 more than the one before. 50 is the middle.",
+    "say": [
+     "It goes up in 10s.",
+     "50 is the middle.",
+     "10, 30, 60, 80."
+    ],
+    "answer": "The missing numbers are 10, 30, 60 and 80."
+   },
+   "g3": {
+    "say": "Let's count in 10s to 100.",
+    "ask": "What numbers are missing?",
+    "right": "10, 30, 60, 80",
+    "mistake": "Writes 21 after 20: counts in 1s, not 10s."
+   },
+   "materials": "10 base 10 rods, 1 counter"
+  }
+ ]
+}

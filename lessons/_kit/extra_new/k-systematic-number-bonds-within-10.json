@@ -1,0 +1,1022 @@
+{
+ "id": "K_Systematic_number_bonds_within_10",
+ "module": "k_systematic_number_bonds_within_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Ali found 4 + 1, 3 + 2, 2 + 3 and 1 + 4 for 5. Color the counters red and yellow to check. Has Ali found them all? Circle yes or no.\", svg=crow(0, 0, 5, write=True), work=yes_no(), a=\"No. Missing 5 + 0 = 5 and 0 + 5 = 5\", notes=\"ASK: 'Start with all red. What bond?' 5 + 0. 'All yellow?' 0 + 5. Ali forgot the 0 bonds. In order: 5 + 0, 4 + 1, 3 + 2, 2 + 3, 1 + 4, 0 + 5.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we check Ali's bonds to 5.</p><h4>Teaching point</h4><p>Do not forget the 0 bonds.</p><h4>How to do it</h4><ol><li>Start with all red: 5 + 0.</li><li>End with all yellow: 0 + 5.</li><li>Ali missed both. Circle no.</li><li>Say: “5 + 0 and 0 + 5 are missing.”</li></ol><h4>Teacher words</h4><p>“Start with all red. What bond?”</p><h4>Students say</h4><p>“All means none missing: all red, all yellow. 5 + 0 and 0 + 5 are missing. I circle No.”</p><h4>ELL access</h4><p>Students say: “*All* means / none missing: / all red, all yellow. | [5 + 0] and [0 + 5] / are missing. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: say all red (5 + 0) and all yellow (0 + 5). Then check Ali's list.</p><h4>Watch for</h4><p>Thinking 0 is not a bond. Response: “0 is a part too. All red and 0 yellow is a bond.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [5, 0]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Line up 5 two-color counters, all red.</li><li>Turn over 1 counter at a time until all are yellow.</li><li>Say the bond each time.</li><li>Find each bond in Ali's list.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5, &quot;rows&quot;: 5}]\"></div><h5>Visual</h5><ol><li>Color the 5 circles on the slide red.</li><li>Say the bond.</li><li>Draw the row again with 1 more yellow each time.</li><li>Check each bond against Ali's 4 bonds.</li></ol><h5>Teacher words</h5><p>“All red is 5 + 0. All yellow is 0 + 5. Ali forgot them.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5, &quot;rows&quot;: 5}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;red&quot;, &quot;yellow&quot;], &quot;rows&quot;: [&quot;turn 0&quot;, &quot;turn 1&quot;, &quot;turn 2&quot;, &quot;turn 3&quot;, &quot;turn 4&quot;, &quot;turn 5&quot;], &quot;data&quot;: [[&quot;?&quot;, &quot;?&quot;], [4, 1], [3, 2], [2, 3], [1, 4], [&quot;?&quot;, &quot;?&quot;]], &quot;answers&quot;: [5, 0, 0, 5]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5, &quot;parts&quot;: [5, 0]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: has Ali found them all?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No. Missing 5 + 0 = 5 and 0 + 5 = 5&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 5, &quot;rows&quot;: 5}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: Ali found 4 + 1, 3 + 2, 2 + 3 and 1 + 4 for 5. Has Ali found them all?",
+    "steps": [
+     "Start with all red: 5 + 0. Ali does not have it.",
+     "Turn over 1: 4 + 1. Ali has it.",
+     "Turn over 1 more each time: 3 + 2, 2 + 3, 1 + 4. Ali has them.",
+     "All yellow: 0 + 5. Ali does not have it.",
+     "So No. Ali is missing 5 + 0 and 0 + 5."
+    ],
+    "why": "There are 6 bonds to 5, and Ali has only 4.",
+    "say": [
+     "All means none missing.",
+     "5 + 0 is missing.",
+     "0 + 5 is missing.",
+     "I circle No."
+    ],
+    "answer": "No. Ali is missing 5 + 0 = 5 and 0 + 5 = 5.",
+    "pic": {
+     "make": [
+      [
+       "Put down Ali’s 4 cards.",
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ]
+       }
+      ],
+      [
+       "Line up 5 counters, all red. What is the bond?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "[?] + [?] = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "It is 5 + 0. Look for it on Ali’s cards.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:5} + {o:0} = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "Turn over 1 each time. Look for each bond.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               4,
+               "r"
+              ],
+              [
+               1,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               3,
+               "r"
+              ],
+              [
+               2,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               2,
+               "r"
+              ],
+              [
+               3,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               1,
+               "r"
+              ],
+              [
+               4,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "Now all are yellow. Look for this bond too.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "[?] + [?] = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 5 empty counters. We color them.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Color all 5 red. What is the bond?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "[?] + [?] = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "It is 5 + 0. Look for it in Ali’s bonds.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:5} + {o:0} = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "Color 1 more yellow each time. What are the bonds?",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               4,
+               "r"
+              ],
+              [
+               1,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               3,
+               "r"
+              ],
+              [
+               2,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               2,
+               "r"
+              ],
+              [
+               3,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               1,
+               "r"
+              ],
+              [
+               4,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "[?] + [?] = 5",
+             36
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "They are 4 + 1, 3 + 2, 2 + 3 and 1 + 4. Ali has them.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "col",
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               4,
+               "r"
+              ],
+              [
+               1,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "{r:4} + {o:1} = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               3,
+               "r"
+              ],
+              [
+               2,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "{r:3} + {o:2} = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               2,
+               "r"
+              ],
+              [
+               3,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "{r:2} + {o:3} = 5",
+             36
+            ]
+           ],
+           [
+            "row",
+            [
+             "cu",
+             [
+              [
+               1,
+               "r"
+              ],
+              [
+               4,
+               "y"
+              ]
+             ],
+             {
+              "per": 11,
+              "d": 34
+             }
+            ],
+            [
+             "eq",
+             "{r:1} + {o:4} = 5",
+             36
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ],
+         "now": [
+          0,
+          1,
+          2,
+          3
+         ]
+        }
+       ]
+      ],
+      [
+       "Color all 5 yellow. Look for this bond too.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "[?] + [?] = 5",
+            36
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        }
+       ]
+      ],
+      [
+       "So has Ali found them all? Circle Yes or No.",
+       [
+        {
+         "k": "cards",
+         "items": [
+          "4 + 1",
+          "3 + 2",
+          "2 + 3",
+          "1 + 4"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             5,
+             "r"
+            ]
+           ],
+           {
+            "per": 11,
+            "d": 34
+           }
+          ],
+          [
+           "eq",
+           "{r:5} + {o:0} = 5",
+           36
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             4,
+             "r"
+            ],
+            [
+             1,
+             "y"
+            ]
+           ],
+           {
+            "per": 11,
+            "d": 34
+           }
+          ],
+          [
+           "eq",
+           "{r:4} + {o:1} = 5",
+           36
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ],
+        "now": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              4,
+              "r"
+             ],
+             [
+              1,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:4} + {o:1} = 5",
+            36
+           ]
+          ],
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              3,
+              "r"
+             ],
+             [
+              2,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:3} + {o:2} = 5",
+            36
+           ]
+          ],
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              2,
+              "r"
+             ],
+             [
+              3,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:2} + {o:3} = 5",
+            36
+           ]
+          ],
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              1,
+              "r"
+             ],
+             [
+              4,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:1} + {o:4} = 5",
+            36
+           ]
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ],
+        "now": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "cu",
+           [
+            [
+             5,
+             "y"
+            ]
+           ],
+           {
+            "per": 11,
+            "d": 34
+           }
+          ],
+          [
+           "eq",
+           "{r:0} + {o:5} = 5",
+           36
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "cards",
+        "items": [
+         "4 + 1",
+         "3 + 2",
+         "2 + 3",
+         "1 + 4"
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "missing:",
+          "k",
+          26
+         ],
+         [
+          "col",
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "r"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:5} + {o:0} = 5",
+            36
+           ]
+          ],
+          [
+           "row",
+           [
+            "cu",
+            [
+             [
+              5,
+              "y"
+             ]
+            ],
+            {
+             "per": 11,
+             "d": 34
+            }
+           ],
+           [
+            "eq",
+            "{r:0} + {o:5} = 5",
+            36
+           ]
+          ]
+         ],
+         [
+          "opt",
+          [
+           "Yes",
+           [
+            "No",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "9x11kk"
+    }
+   },
+   "g3": {
+    "say": "Let's check Ali's bonds to 5.",
+    "ask": "Has Ali found them all?",
+    "right": "No. Missing 5 + 0 = 5 and 0 + 5 = 5",
+    "mistake": "Says Yes: thinks 0 cannot be a part."
+   },
+   "materials": "5 two-color counters"
+  }
+ ]
+}

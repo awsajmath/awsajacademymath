@@ -1,0 +1,187 @@
+{
+ "id": "G4_Numbers_to_100000",
+ "module": "g4_numbers_to_100000",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Write the number the arrow points to.\", svg=nline(70000, 75000, 1000, at=73000), work=fr(bx(\"73,000\")), a=\"73,000\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;step&quot;: 1000}]\"></div><h4>Introduce</h4><p>In this problem we read a number line.</p><h4>Teaching point</h4><p>70,000 to 75,000 has 5 jumps, so each mark is 1,000. The arrow is 3 marks on: 73,000.</p><h4>How to do it</h4><ol><li>75,000 − 70,000 = 5,000.</li><li>There are 5 jumps: 5,000 ÷ 5 = 1,000 each.</li><li>The arrow is 3 jumps from 70,000.</li><li>70,000 + 1,000 + 1,000 + 1,000 = 73,000.</li></ol><h4>Teacher words</h4><p>“What is each mark worth? Count in 1,000s.”</p><h4>ELL access</h4><p>Students say: “5 jumps from / 70,000 to 75,000. / Each mark is *1,000*. | 71,000, 72,000, [73,000]. / The arrow is at [73,000].”</p><h4>Tier 2-3 access</h4><p>Give the first step: each mark is 1,000 is written. Student counts on from 70,000.</p><h4>Watch for</h4><p>Writing 70,003. Response: “What is each mark worth?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 1,000s on a number line: 70,000, 71,000, 72,000, 73,000.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [73000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a paper strip 70,000 to 75,000. Fold into 5 equal parts.</li><li>Each fold is 1,000. Count to the arrow: 71,000, 72,000, 73,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [73000]}]\"></div><h5>Visual</h5><ol><li>Write the number under every mark: 70,000, 71,000 ... 75,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;step&quot;: 1000}]\"></div><h5>Teacher words</h5><p>“5 jumps from 70,000 to 75,000: each jump is 1,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;step&quot;: 1000}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 73000}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 70000, &quot;to&quot;: 75000, &quot;n&quot;: &quot;?&quot;, &quot;at&quot;: 73000, &quot;half&quot;: true, &quot;ticks&quot;: &quot;all&quot;}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We find: the number the arrow points to.",
+    "steps": [
+     "From 70,000 to 75,000 is 5,000. There are 5 intervals.",
+     "5,000 ÷ 5 = 1,000. Each interval is 1,000.",
+     "The arrow is 3 intervals after 70,000.",
+     "3 intervals of 1,000 is 3,000.",
+     "So the arrow points to 70,000 + 3,000 = 73,000."
+    ],
+    "why": "3 intervals of 1,000 after 70,000 is 73,000.",
+    "say": [
+     "Each interval is 1,000.",
+     "Count on 3 intervals.",
+     "The arrow points to 73,000."
+    ],
+    "answer": "The arrow points to 73,000."
+   },
+   "g3": {
+    "say": "Each mark is worth 1,000.",
+    "ask": "What number does the arrow point to?",
+    "right": "73,000",
+    "mistake": "Writes 70,003: counts in 1s."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-4",
+   "k": 1,
+   "item": "dict(prompt=\"Hamad says: “30,060 is 3,060.” Circle True or False.\", work=TF + fr(f\"30,060 = {bx(6)} + 60\"),\n             a=\"False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 30060, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>3,060 is 3 thousands and 6 tens. 30,060 is 3 ten thousands and 6 tens: the 0s hold the thousands and hundreds.</p><h4>How to do it</h4><ol><li>Build 30,060.</li><li>Build 3,060.</li><li>Compare.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Is Hamad right? Build 30,060.”</p><h4>ELL access</h4><p>Students say: “The *0s hold* / the thousands and hundreds. | 30,060 = [30,000] + 60. / I circle [False].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 3,000 and 30,000 in a chart. Ask, where is the 3? Then 30,060.</p><h4>Watch for</h4><p>Circling True. Response: “Is the 3 worth 30,000 or 3,000?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the 0 placeholder. Build 3,060 and 30,060 side by side.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;30,060&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;3,060&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 30,060: 3 counters in TTh, 6 in T.</li><li>Build 3,060: 3 counters in Th, 6 in T.</li><li>The 3 is in a different place.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;30,060&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 2 charts, one above the other.</li><li>30,060: 3 | 0 | 0 | 6 | 0. 3,060: 3 | 0 | 6 | 0.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;30,060&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Teacher words</h5><p>“The 0s hold the places. 30,060 is 10 times as many thousands.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 30060, &quot;show&quot;: &quot;hidden&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 30060, &quot;split&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 30000, &quot;to&quot;: 40000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [30060]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 30,060 the same as 3,060?",
+    "steps": [
+     "In 30,060 the 3 is in the ten thousands. The 6 is in the tens.",
+     "In 3,060 the 3 is in the thousands.",
+     "The 3 is not in the same place. The numbers are not the same.",
+     "So 30,060 = 30,000 + 60. Circle False."
+    ],
+    "why": "The 0s hold the thousands and hundreds places. They keep the 3 in the ten thousands.",
+    "say": [
+     "3 ten thousands and 6 tens.",
+     "The 0s hold empty places.",
+     "The numbers are not the same."
+    ],
+    "answer": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds places.",
+    "pic": {
+     "make": [
+      [
+       "Build 30,060. Put 3 ten thousands and 6 tens.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "T": 6,
+          "TTh": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Build 3,060 in the next row. Put 3 thousands and 6 tens.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "T": 6,
+          "TTh": 3
+         },
+         {
+          "T": 6,
+          "Th": 3
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the 3 counters in each row. Are they in the same column?",
+       {
+        "+": 1,
+        "hl": [
+         "TTh",
+         "Th"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Write both numbers in the chart. Ring each 3.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "rows": [
+         "30,060",
+         "3,060"
+        ],
+        "ring": [
+         [
+          0,
+          "TTh"
+         ],
+         [
+          1,
+          "Th"
+         ]
+        ]
+       }
+      ],
+      [
+       "Mark 3,060 on a line. It is a little after 3,000.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 50000,
+        "step": 5000,
+        "lab": 10000,
+        "pts": [
+         [
+          3060,
+          "3,060"
+         ]
+        ]
+       }
+      ],
+      [
+       "Mark 30,060 on the same line. Are the 2 dots in the same place?",
+       {
+        "+": 1,
+        "pts": [
+         [
+          3060,
+          "3,060"
+         ],
+         [
+          30060,
+          "30,060",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the missing part of 30,060. Then circle True or False.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "30,060 = ? + 60"
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1lp0gsl"
+    },
+    "fill": [
+     "30,000"
+    ]
+   },
+   "g3": {
+    "say": "Find the value of the 3 in 30,060.",
+    "ask": "Is Hamad right?",
+    "right": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds.",
+    "mistake": "Circles True: leaves out a 0."
+   },
+   "materials": "18 place value counters"
+  }
+ ]
+}

@@ -19,11 +19,11 @@
   {"n": 17, "say": "Get to 10 first, then take away the rest.", "ask": "What is 17 − 7?", "look_for": {"right": "True. 17 − 7 = 10, 10 − 1 = 9.", "mistake": "Says False: does not see that 17 − 7 lands on 10."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is 15 − 5?", "look_for": {"right": "1: 10; 8 · 2: 7 · 7 · 7. The answers are all 7. · 3: True. 17 − 7 = 10, 10 − 1 = 9.", "mistake": "1: writes 10: stops at 10 and forgets to take 2 more."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What is 13 − 3?", "look_for": {"right": "1: 8 (13 − 3 = 10, 10 − 2 = 8) · 2: 8 · 3 · 8", "mistake": "Writes 12 for 13 − 5, taking 3 from 5."}},
-  {"n": 20, "say": "Jump back 6 to 10, then 1 more.", "ask": "Where do we land after 16 − 6?", "look_for": {"right": "16 − 6 = 10, 10 − 1 = 9", "mistake": "Writes 10: stops at 10 and forgets the last jump."}},
+  {"n": 20, "say": "Jump back 7 to 10, then 2 more.", "ask": "Where do we land after 17 − 7?", "look_for": {"right": "17 − 7 = 10, 10 − 2 = 8", "mistake": "Writes 10: stops at 10 and forgets the last jump."}},
   {"n": 21, "say": "Partition 4 into 1 and 3.", "ask": "What is 11 − 1?", "look_for": {"right": "10; 10 − 3 = 7", "mistake": "Writes 8: takes away 3 from 11, not from 10."}},
   {"n": 22, "say": "Stop at 10, then jump the rest.", "ask": "What is 14 − 4?", "look_for": {"right": "9", "mistake": "Writes 11, taking 4 from 5."}},
   {"n": 23, "say": "Take the bottom number away from the top number.", "ask": "Which number is on top?", "look_for": {"right": "6 · 7 · 7", "mistake": "Writes 4 for 14 − 8: takes the 4 away from 8."}},
   {"n": 24, "say": "Some fly away, so take away.", "ask": "What is 15 − 7?", "look_for": {"right": "8", "mistake": "Writes 22, adding."}},
   {"n": 25, "say": "Take away, then take away again.", "ask": "What is 12 − 3?", "look_for": {"right": "4 stickers (12 − 3 = 9, 9 − 5 = 4)", "mistake": "Writes 9, stopping after one step."}},
-  {"n": 26, "say": "Let's check each step Joud wrote.", "ask": "What is 10 − 6?", "look_for": {"right": "False. Joud added. 13 − 3 = 10, 10 − 6 = 4.", "mistake": "Agrees with Joud that it is 16."}}
+  {"n": 26, "say": "Let's check each step Sara wrote.", "ask": "What is 10 − 7?", "look_for": {"right": "False. Sara added. 12 − 2 = 10, 10 − 7 = 3.", "mistake": "Agrees with Sara that it is 17."}}
  ]}

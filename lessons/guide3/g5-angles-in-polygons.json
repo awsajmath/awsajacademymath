@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "Which is the sum for a hexagon?",
+   "say": "A nonagon has 9 sides. Count the triangles from 1 vertex.",
+   "ask": "Which is the sum for a nonagon?",
    "look_for": {
-    "right": "b) 720°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "d) 1,260°",
+    "mistake": "Circles 1,620°: multiplies 180 by the 9 sides, not by the 7 triangles."
    }
   },
   {

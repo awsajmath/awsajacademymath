@@ -517,5 +517,25 @@
    ]
   },
   "box": ["LXXI", "LXXIV"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is Lulwa correct?",
+  "steps": [
+   "In XI, I comes after X. 10 + 1 = 11.",
+   "In IX, I comes before X. 10 − 1 = 9.",
+   "XX is 20. Now add XI and IX.",
+   "So 11 + 9 = 20. XI + IX = XX. Circle Yes."
+  ],
+  "why": "The place of the I tells us to add 1 or to take 1 away.",
+  "say": [
+   "XI is 11. IX is 9.",
+   "11 and 9 is 20.",
+   "XX is 20. Lulwa is correct."
+  ],
+  "answer": "Yes. XI = 11 and IX = 9. 11 + 9 = 20, and 20 is XX.",
+  "pic": {"fp": "37ie3t", "make": [["Make XI with cards. I comes after X. Do we add 1 or take 1 away?", {"k": "cards", "items": [["X", "10"], ["I", "1"]]}], ["I comes after X: add. 10 + 1 = 11. Take 11 red counters.", [{"k": "cards", "items": [["X", "10"], ["I", "1"]]}, {"k": "gk", "p": [["col", ["cu", [[11, "r"]], {"per": 11}]]]}]], ["Now make IX. I comes before X. How many counters do you take?", [{"k": "cards", "items": [["I", "1"], ["X", "10"]]}, {"k": "gk", "p": [["col", ["cu", [[11, "r"]], {"per": 11}]]]}]], ["I comes before X: take away. 10 − 1 = 9. Take 9 blue counters.", [{"k": "cards", "items": [["I", "1"], ["X", "10"]]}, {"k": "gk", "p": [["col", ["cu", [[11, "r"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}]]]}]], ["Put the counters together. How many are there? Is it the same as XX?", [{"k": "gk", "p": [["col", ["cu", [[11, "r"]], {"per": 11}], ["cu", [[9, "b"]], {"per": 11}]]]}, {"k": "cards", "items": [["XI", "11"], ["IX", "9"], ["XX", "?"]]}]]], "see": [["Look at the letter cards. Lulwa says XI + IX = XX.", {"k": "own"}], ["Look at XI. X is 10. I comes after X. 10 + 1 = ?", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 452, 74]}, {"k": "rom", "s": "XI", "grp": [["XI", "?"]]}]], ["10 + 1 = 11. XI is 11.", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 452, 74]}, {"k": "rom", "s": "XI", "grp": [["XI", "11"]]}]], ["Look at IX. X is 10. I comes before X. 10 − 1 = ?", [{"k": "own", "marks": [["path", "M168 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 452, 74]}, {"k": "rom", "s": "IX", "grp": [["IX", "?"]]}]], ["10 − 1 = 9. IX is 9.", [{"k": "own", "marks": [["path", "M168 0 h110 v68 h-110 Z", "r"]], "h": 130, "crop": [-3, -3, 452, 74]}, {"k": "rom", "s": "IX", "grp": [["IX", "9"]]}]], ["So add 11 and 9. What is XX? Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["path", "M0 0 h110 v68 h-110 Z", "r"], ["path", "M168 0 h110 v68 h-110 Z", "r"], ["t", 55, 90, "11", "r", 26], ["t", 139, 90, "+", "r", 26], ["t", 223, 90, "9", "r", 26], ["t", 307, 90, "=", "r", 26], ["t", 391, 90, "?", "r", 20]], "h": 170, "crop": [-3, -3, 452, 112]}, {"k": "cards", "items": ["Yes", "No"]}]]]},
+  "fill": [
+   "20"
+  ]
  }
 }

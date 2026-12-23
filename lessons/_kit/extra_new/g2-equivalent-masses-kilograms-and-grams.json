@@ -1,0 +1,527 @@
+{
+ "id": "G2_Equivalent_masses_kilograms_and_grams",
+ "module": "g2_equivalent_masses_kilograms_and_grams",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Complete.\", svg=bar1000([200, 200, 200, 200, 200], whole=\"1 kg = 1,000 g\"), work=big(\"1/5 kg = {B} g\"), a=\"200\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [200, 200, 200, 200, 200], &quot;unit&quot;: &quot;g&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find a fifth of a kilogram.</p><h4>Teaching point</h4><p>1,000 g in 5 equal parts: 200 g each (5 × 200 = 1,000).</p><h4>How to do it</h4><ol><li>1,000 in 5 parts.</li><li>10 hundreds in 5 parts is 2 hundreds each.</li><li>Write 200.</li></ol><h4>ELL access</h4><p>Students say: “1 kg is 1,000 g. / 1 fifth is / 5 *equal parts*. | 1,000 ÷ 5 = [200]. / 1 fifth of 1 kg / = [200] g.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 1,000 is 10 hundreds. Then share 10 hundreds into 5 parts: 2 hundreds each.</p><h4>Watch for</h4><p>Writing 500. Response: “5 equal parts make 1,000.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [200, 200, 200, 200, 200], &quot;unit&quot;: &quot;g&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour 1 kg of rice into 5 bags.</li><li>Make the bags balance on a balance scale.</li><li>Weigh one bag.</li></ol><h5>Visual</h5><ol><li>Point to the 1,000 g bar.</li><li>Point to the 5 equal parts.</li><li>Read one part.</li></ol><h5>Teacher words</h5><p>“10 hundreds ÷ 5 is 2 hundreds.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [190, 200, 210], &quot;answer&quot;: 200, &quot;correct_when&quot;: &quot;Shows 200 (number cards, arrow cards or base ten): 200&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 1000, &quot;parts&quot;: [200, 200, 200, 200, 200], &quot;unit&quot;: &quot;g&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 1/5 kg = ? g.",
+    "steps": [
+     "1 kg = 1,000 g.",
+     "Split 1,000 g into 5 equal parts.",
+     "So 1/5 kg = 1,000 ÷ 5 = 200 g."
+    ],
+    "why": "5 equal parts of 200 g make 1,000 g.",
+    "say": [
+     "1 kg = 1,000 g.",
+     "5 equal parts.",
+     "1/5 kg = 200 g."
+    ],
+    "answer": "1/5 kg = 200 g.",
+    "ask": "Complete. // 1/5 kg = [200] g",
+    "pic": {
+     "fp": "lc8sx",
+     "first": true,
+     "make": [
+      [
+       "Take 1 kg of rice. That is 1,000 g.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1000,
+            "1 kg = 1,000 g",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Share the rice into 5 equal bags.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 g",
+          "n": [
+           5,
+           200,
+           "bag",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Each bag is 1/5 kg. How many grams are in 1 bag?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1,000 g",
+          "n": [
+           5,
+           200,
+           "1/5 kg",
+           "g"
+          ],
+          "under": [
+           [
+            0,
+            0,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top bar. 1 kg = 1,000 g.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,6 H566 V72 H6 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the bottom bar. Count the equal parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,82 H566 V148 H6 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 5 equal parts. 1 part is 1/5 kg.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,82 H118 V148 H6 Z",
+          "r"
+         ],
+         [
+          "t",
+          62,
+          176,
+          "1/5 kg",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         572,
+         204
+        ]
+       }
+      ],
+      [
+       "So read the grams in 1 part. Write the number.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M6,82 H118 V148 H6 Z",
+          "r"
+         ],
+         [
+          "t",
+          62,
+          176,
+          "1/5 kg",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         572,
+         204
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6,6 H566 V72 H6 Z",
+         "r"
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        572,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         62,
+         174,
+         "1",
+         "n",
+         26
+        ],
+        [
+         "t",
+         174,
+         174,
+         "2",
+         "n",
+         26
+        ],
+        [
+         "t",
+         286,
+         174,
+         "3",
+         "n",
+         26
+        ],
+        [
+         "t",
+         398,
+         174,
+         "4",
+         "n",
+         26
+        ],
+        [
+         "t",
+         510,
+         174,
+         "5",
+         "n",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        572,
+        204
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6,82 H118 V148 H6 Z",
+         "b"
+        ],
+        [
+         "t",
+         62,
+         176,
+         "1/5 kg",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        0,
+        572,
+        204
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Share 1,000 g into 5 equal parts.",
+    "ask": "How many grams is 1 fifth of a kilogram?",
+    "right": "200",
+    "mistake": "Writes 5: thinks 1 fifth means 5 grams."
+   },
+   "materials": "1 kg of rice, 5 bags, 1 balance scale per group, 1 kitchen scale per group"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Maryam says: “1 kg = 100 g.” Circle True or False.\", svg=None, work=TF + fr(\"1 kg = {B} g\"), a=\"False; 1,000\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1, &quot;step&quot;: 1, &quot;label&quot;: &quot;kg&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;g&quot;}, &quot;pairs&quot;: [[1, &quot;?&quot;]], &quot;answers&quot;: [1000]}, {&quot;k&quot;: &quot;countingstick&quot;, &quot;step&quot;: 100, &quot;ask&quot;: [10], &quot;answer&quot;: 1000}]\"></div><h4>Introduce</h4><p>In this problem we check Maryam's idea.</p><h4>Teaching point</h4><p>1 kg is 10 hundreds of grams: 1 kg = 1,000 g. 100 g is only 1 hundred.</p><h4>How to do it</h4><ol><li>How many hundreds of grams make 1 kg? 10.</li><li>So 1 kg = 1,000 g.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “1 kg is *heavier* / than 100 g. | 1 kg = [1,000] g. / It is [False].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 1 kg = 1,000 g or 1 kg = 100 g? Ask, which is heavier, 1 kg or 100 g?</p><h4>Watch for</h4><p>Circling True. Response: “Is 100 g as heavy as 1 kg?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Hold a 1 kg bag in one hand.</li><li>Hold a 100 g weight in the other hand.</li><li>Feel which one is heavier.</li><li>Weigh the 1 kg bag on a scale in grams.</li></ol><h5>Visual</h5><ol><li>Draw a big bag for 1 kg.</li><li>Draw a small bag for 100 g.</li><li>Circle the heavier one.</li><li>Write the grams in the big bag.</li></ol><h5>Teacher words</h5><p>“1 kg is 1,000 g.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False; 1,000&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;, &quot;rows&quot;: [1]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 1 kg = 100 g true?",
+    "steps": [
+     "1 kg = 1,000 g.",
+     "100 g is less than 1,000 g.",
+     "So circle False. 1 kg = 1,000 g."
+    ],
+    "why": "10 weights of 100 g make 1,000 g, and 1,000 g = 1 kg.",
+    "say": [
+     "1 kg = 1,000 g.",
+     "100 g is not 1 kg.",
+     "Circle False."
+    ],
+    "answer": "Circle False. 1 kg = 1,000 g.",
+    "ask": "Maryam says: “1 kg = 100 g.” Circle True or False. {True|*False} // 1 kg = [1,000] g",
+    "pic": {
+     "fp": "c5q0ye",
+     "first": true,
+     "make": [
+      [
+       "Hold a 1 kg bag in one hand. Hold a 100 g bag in the other hand.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "em",
+           "🛍️",
+           "1 kg",
+           150
+          ],
+          [
+           "em",
+           "🛍️",
+           "100 g",
+           56
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put them on a balance scale. Which side is heavier?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bal",
+          "1 kg",
+          "100 g",
+          -1
+         ]
+        ]
+       }
+      ],
+      [
+       "Put more 100 g weights on until it is level. How many do you need?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bal",
+          "1 kg",
+          "? × 100 g",
+          0
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 1 kg.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1000,
+            "1 kg",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "10 weights of 100 g make 1 kg. Draw 10 equal parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1 kg",
+          "n": [
+           10,
+           100,
+           "100",
+           "b"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Count up in 100s. How many grams altogether?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1 kg",
+          "n": [
+           10,
+           100,
+           "100",
+           "b"
+          ],
+          "under": [
+           [
+            0,
+            9,
+            "? g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So write the grams in 1 kg. Circle True or False.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "1 kg",
+           "n": [
+            10,
+            100,
+            "100",
+            "b"
+           ],
+           "under": [
+            [
+             0,
+             9,
+             "? g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {
+            "per": 2
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "1 kg = 1,000 g",
+         "n": [
+          10,
+          100,
+          "100",
+          "b"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "1 kg = 1,000 g",
+         "n": [
+          10,
+          100,
+          "100",
+          "b"
+         ],
+         "shade": 1
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "1 kg = 1,000 g",
+          "n": [
+           10,
+           100,
+           "100",
+           "b"
+          ],
+          "shade": 1
+         }
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Read what Maryam says about kilograms and grams.",
+    "ask": "Is Maryam right?",
+    "right": "False; 1,000",
+    "mistake": "Circles True: mixes up 100 and 1,000; 1 kg = 1,000 g."
+   },
+   "materials": "1 bag (1 kg), 1 weight (100 g), 1 kitchen scale per group"
+  }
+ ]
+}

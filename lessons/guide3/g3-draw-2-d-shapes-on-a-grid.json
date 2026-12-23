@@ -19,12 +19,12 @@
   {"n": 17, "say": "In this problem there are 2 answers.", "ask": "What do you do first?", "look_for": {"right": "(1, 1) and (1, 3), or (5, 1) and (5, 3)", "mistake": "Only one way."}},
   {"n": 18, "say": "Let's check your shapes.", "ask": "What do you do first?", "look_for": {"right": "1: a rectangle (4 vertices) · 2: D (6, 2) · 3: (1, 1) and (1, 3), or (5, 1) and (5, 3)", "mistake": "Joins across the shape."}},
   {"n": 19, "say": "In this problem we draw and name.", "ask": "What do you do first?", "look_for": {"right": "a triangle (3 vertices)", "mistake": "Joins out of order. Note it. This shows Plots, joins and names by vertices."}},
-  {"n": 20, "say": "In this problem we find the 4th vertex of a square.", "ask": "What do you do first?", "look_for": {"right": "D (2, 4)", "mistake": "Writes (4, 2)."}},
+  {"n": 20, "say": "A, B and C are 3 vertices of a square.", "ask": "How long is side AB?", "look_for": {"right": "D (3, 5)", "mistake": "Writes (5, 3): goes up first, then across."}},
   {"n": 21, "say": "In this problem we draw a triangle.", "ask": "What do you do first?", "look_for": {"right": "a triangle (3 vertices)", "mistake": "Plots (4, 3) for (3, 4)."}},
   {"n": 22, "say": "In this problem we count vertices.", "ask": "What do you do first?", "look_for": {"right": "5 vertices; a pentagon", "mistake": "Writes 4."}},
   {"n": 23, "say": "Read across, then up, for each vertex.", "ask": "How far up is C?", "look_for": {"right": "A (1, 1), B (4, 1), C (1, 4)", "mistake": "Writes C (4, 1): swaps the numbers."}},
   {"n": 24, "say": "Each side of this square is 2 squares long.", "ask": "Which point is above (1, 1)?", "look_for": {"right": "a) (1, 3)", "mistake": "Circles c) (2, 3): the sides are not equal."}},
   {"n": 25, "say": "Eman says a turned square is not a square.", "ask": "Does it have 4 equal sides and 4 right angles?", "look_for": {"right": "False: it is a square turned, with 4 equal sides and 4 right angles.", "mistake": "Circles True: thinks sides must follow the grid lines."}},
   {"n": 26, "say": "In this problem we find 2 vertices.", "ask": "What do you do first?", "look_for": {"right": "(2, 5) and (4, 5), or (2, 1) and (4, 1)", "mistake": "Wrong length side. Note it. This shows Uses properties to find vertices."}},
-  {"n": 27, "say": "In this problem we check Saad's joining.", "ask": "What do you do first?", "look_for": {"right": "False. Join the vertices in order around the shape: (1, 1), (4, 1), (4, 4), (1, 4) makes a square.", "mistake": "Circles True."}}
+  {"n": 27, "say": "Khalid joins the points in this order: 1, 2, 3, 4.", "ask": "Do the lines cross?", "look_for": {"right": "False. Join the vertices in order around the shape: (1, 2), (6, 2), (6, 5), (1, 5) makes a rectangle.", "mistake": "Circles True: sees 4 vertices but not that the lines cross."}}
  ]}

@@ -1,0 +1,657 @@
+{
+ "id": "G1_Divide_by_10",
+ "module": "g1_divide_by_10",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Use the array. Complete the facts.\", svg=array(3, 10, r=11, gap=30, color=RED),\n             work=eq(\"3 × 10 = {B}\") + eq(\"30 ÷ 10 = {B}\"), a=\"3 × 10 = 30 · 30 ÷ 10 = 3\",\n             notes=\"ASK: 'How many rows? How many in each row?' 3 rows of 10 is 30. SAY: 'Divide goes back: 30 ÷ 10 = 3 rows.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 10, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 10, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 30}]\"></div><h4>Introduce</h4><p>In this problem we use an array of 3 rows of 10.</p><h4>Teaching point</h4><p>× and ÷ are a fact family: 3 × 10 = 30, so 30 ÷ 10 = 3.</p><h4>How to do it</h4><ol><li>3 rows of 10.</li><li>3 × 10 = 30.</li><li>30 ÷ 10 = 3.</li></ol><h4>Teacher words</h4><p>“Divide goes back.”</p><h4>Students say</h4><p>“Divide undoes multiply. 3 × 10 = 30, so 30 ÷ 10 = 3.”</p><h4>ELL access</h4><p>Students say: “*Divide undoes multiply*. | 3 × 10 = [30], / so [30] ÷ 10 = [3].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 3 × 10 = 30 is written. Student says 30 ÷ 10.</p><h4>Watch for</h4><p>Writing 30 ÷ 10 = 10. Response: “How many rows of 10?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 10, &quot;total&quot;: 30}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 3 rows of 10 counters.</li><li>Count all the counters.</li><li>Count the rows of 10.</li></ol><h5>Visual</h5><ol><li>Point to the 3 rows of 10 red dots.</li><li>Count the dots in 10s.</li><li>Count the rows.</li></ol><h5>Teacher words</h5><p>“3 × 10 = 30, so 30 ÷ 10 = 3.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;2 \\u00d7 10 = ___.&quot;, &quot;choices&quot;: [19, 20, 21], &quot;answer&quot;: 20, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;20 \\u00f7 10 = ___.&quot;, &quot;choices&quot;: [1, 2, 3], &quot;answer&quot;: 2, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 3 \\u00d7 10 = 30 \\u00b7 30 \\u00f7 10 = 3 (or holds up the cards): 3 \\u00d7 10 = 30 \\u00b7 30 \\u00f7 10 = 3&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 3 × 10 and 30 ÷ 10 from the array.",
+    "steps": [
+     "The array has 3 rows of 10.",
+     "Count in 10s, 3 times: 10, 20, 30. 3 × 10 = 30.",
+     "30 in rows of 10 makes 3 rows.",
+     "So 3 × 10 = 30 and 30 ÷ 10 = 3."
+    ],
+    "why": "Divide undoes multiply: 3 rows of 10 is 30.",
+    "say": [
+     "3 × 10 = 30.",
+     "So 30 ÷ 10 = 3."
+    ],
+    "answer": "3 × 10 = 30 and 30 ÷ 10 = 3."
+   },
+   "g3": {
+    "say": "Use the times fact to help with the divide fact.",
+    "ask": "What is 3 × 10?",
+    "right": "3 × 10 = 30 · 30 ÷ 10 = 3",
+    "mistake": "Writes 30 ÷ 10 = 30."
+   },
+   "materials": "30 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Maryam has 80 dates. 10 dates fit in a box. How many boxes?\", svg=nline10(80, unit=52),\n             work=eq(\"80 ÷ 10 = {B} boxes\"), a=\"80 ÷ 10 = 8 boxes\",\n             notes=\"ASK: 'What do we know? 80 dates, 10 in each box.' Jump in 10s on the line to 80: 8 jumps. Or: 'I know 8 × 10 = 80.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;groups&quot;: &quot;?&quot;, &quot;each&quot;: 10, &quot;total&quot;: 80}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;10&quot;], [10, 20, &quot;10&quot;], [20, 30, &quot;10&quot;], [30, 40, &quot;10&quot;], [40, 50, &quot;10&quot;], [50, 60, &quot;10&quot;], [60, 70, &quot;10&quot;], [70, 80, &quot;10&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;groups&quot;: &quot;?&quot;, &quot;each&quot;: 10, &quot;total&quot;: 80}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;10&quot;], [10, 20, &quot;10&quot;], [20, 30, &quot;10&quot;], [30, 40, &quot;10&quot;], [40, 50, &quot;10&quot;], [50, 60, &quot;10&quot;], [60, 70, &quot;10&quot;], [70, 80, &quot;10&quot;]]}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem Maryam puts 80 dates in boxes of 10.</p><h4>Teaching point</h4><p>A word problem: “10 in each” means groups of 10, so divide by 10.</p><h4>How to do it</h4><ol><li>Read it two times. Class echo: teacher reads, class says it back.</li><li>Circle 80 and 10.</li><li>Draw an Equal groups bar.</li><li>Write 80 ÷ 10 = ?</li><li>Solve: 80 ÷ 10 = 8.</li><li>Check: 8 × 10 = 80.</li><li>Why? Point to one group.</li></ol><div class=\"wpbar\"><svg viewBox=\"0 0 300 84\" width=\"300\" height=\"84\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"6\" y=\"8\" width=\"288\" height=\"30\" fill=\"#fff1c9\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"150.0\" y=\"28.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#111\">70</text><rect x=\"6\" y=\"46\" width=\"72.0\" height=\"30\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"3\"/><text x=\"42.0\" y=\"66.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#111\">10</text><rect x=\"78.0\" y=\"46\" width=\"216.0\" height=\"30\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"186.0\" y=\"66.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"Lexend\" fill=\"#c0392b\">? groups</text></svg></div><h4>Teacher words</h4><p>“What do we know? What do we find?”</p><h4>Students say</h4><p>“10 in each means groups of 10. 8 × 10 = 80, so 80 ÷ 10 = 8 boxes.”</p><h4>ELL access</h4><p>Students say: “*10 in each* / means groups of 10. | 8 × 10 = 80, / so 80 ÷ 10 = [8] boxes.”</p><h4>Tier 2-3 access</h4><p>Give the fact: 8 × 10 = 80 is written. Student says 80 ÷ 10.</p><h4>Watch for</h4><p>Writing 90 (adding 80 + 10). Response: “10 in EACH box. How many boxes?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 80, &quot;each&quot;: 10, &quot;groups&quot;: 8}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;10&quot;], [10, 20, &quot;10&quot;], [20, 30, &quot;10&quot;], [30, 40, &quot;10&quot;], [40, 50, &quot;10&quot;], [50, 60, &quot;10&quot;], [60, 70, &quot;10&quot;], [70, 80, &quot;10&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take cube sticks of 10 until you have 80 cubes. They are the dates.</li><li>Each stick is 1 box.</li><li>Count the sticks.</li></ol><h5>Visual</h5><ol><li>Point to 0 on the number line.</li><li>Draw jumps of 10 to 80.</li><li>Count the jumps.</li></ol><h5>Teacher words</h5><p>“80 dates, 10 in a box: 8 boxes.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many boxes on your fingers or a card.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;correct_when&quot;: &quot;Shows 8 (fingers or the 8 card): 80 \\u00f7 10 = 8 boxes&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 80, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 10, &quot;10&quot;], [10, 20, &quot;10&quot;], [20, 30, &quot;10&quot;], [30, 40, &quot;10&quot;], [40, 50, &quot;10&quot;], [50, 60, &quot;10&quot;], [60, 70, &quot;10&quot;], [70, 80, &quot;10&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many boxes for 80 dates, 10 in a box.",
+    "steps": [
+     "Maryam has 80 dates. 10 fit in a box.",
+     "Make groups of 10. 1 jump of 10 is 1 box.",
+     "Jump in 10s to 80: 10, 20, 30, 40, 50, 60, 70, 80.",
+     "Count the jumps: 1, 2, 3, 4, 5, 6, 7, 8.",
+     "So 80 ÷ 10 = 8. Maryam needs 8 boxes."
+    ],
+    "why": "8 × 10 = 80.",
+    "say": [
+     "10 in each box.",
+     "80 ÷ 10 = 8.",
+     "There are 8 boxes."
+    ],
+    "answer": "80 ÷ 10 = 8 boxes.",
+    "ask": "Maryam has 80 dates. 10 dates fit in a box. How many boxes? // 80 ÷ 10 = [8] boxes",
+    "pic": {
+     "fp": "1j4f9ol",
+     "first": true,
+     "make": [
+      [
+       "Put 10 counters in a box. They are 10 dates.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          1,
+          10,
+          {
+           "k": "box",
+           "lab": [
+            "10"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Fill 1 more box. Now count the dates: 10, 20.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          2,
+          10,
+          {
+           "k": "box",
+           "lab": [
+            "10",
+            "20"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep going until you count 80 dates.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          8,
+          10,
+          {
+           "k": "box",
+           "lab": [
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count the boxes, not the dates.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          8,
+          10,
+          {
+           "k": "box"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Find 80 on the line.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          416.0,
+          84,
+          44,
+          36
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         474,
+         134
+        ]
+       }
+      ],
+      [
+       "Start at 0. Jump 10. This is 1 box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M23 56Q48 4 73 56",
+          "o"
+         ],
+         [
+          "t",
+          48.0,
+          12,
+          "1",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         464,
+         130
+        ]
+       }
+      ],
+      [
+       "Keep jumping 10 until you land on 80.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M23 56Q48 4 73 56",
+          "o"
+         ],
+         [
+          "path",
+          "M75 56Q100 4 125 56",
+          "o"
+         ],
+         [
+          "path",
+          "M127 56Q152 4 177 56",
+          "o"
+         ],
+         [
+          "path",
+          "M179 56Q204 4 229 56",
+          "o"
+         ],
+         [
+          "path",
+          "M231 56Q256 4 281 56",
+          "o"
+         ],
+         [
+          "path",
+          "M283 56Q308 4 333 56",
+          "o"
+         ],
+         [
+          "path",
+          "M335 56Q360 4 385 56",
+          "o"
+         ],
+         [
+          "path",
+          "M387 56Q412 4 437 56",
+          "o"
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         464,
+         130
+        ]
+       }
+      ],
+      [
+       "So count the jumps. Write how many boxes.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M23 56Q48 4 73 56",
+           "o"
+          ],
+          [
+           "path",
+           "M75 56Q100 4 125 56",
+           "o"
+          ],
+          [
+           "path",
+           "M127 56Q152 4 177 56",
+           "o"
+          ],
+          [
+           "path",
+           "M179 56Q204 4 229 56",
+           "o"
+          ],
+          [
+           "path",
+           "M231 56Q256 4 281 56",
+           "o"
+          ],
+          [
+           "path",
+           "M283 56Q308 4 333 56",
+           "o"
+          ],
+          [
+           "path",
+           "M335 56Q360 4 385 56",
+           "o"
+          ],
+          [
+           "path",
+           "M387 56Q412 4 437 56",
+           "o"
+          ]
+         ],
+         "crop": [
+          0,
+          -10,
+          464,
+          130
+         ],
+         "h": 150
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "80 ÷ 10 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         416.0,
+         84,
+         44,
+         36
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        474,
+        134
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M23 56Q48 4 73 56",
+         "o"
+        ],
+        [
+         "t",
+         48.0,
+         12,
+         "1",
+         "b",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        464,
+        130
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M23 56Q48 4 73 56",
+         "o"
+        ],
+        [
+         "path",
+         "M75 56Q100 4 125 56",
+         "o"
+        ],
+        [
+         "path",
+         "M127 56Q152 4 177 56",
+         "o"
+        ],
+        [
+         "path",
+         "M179 56Q204 4 229 56",
+         "o"
+        ],
+        [
+         "path",
+         "M231 56Q256 4 281 56",
+         "o"
+        ],
+        [
+         "path",
+         "M283 56Q308 4 333 56",
+         "o"
+        ],
+        [
+         "path",
+         "M335 56Q360 4 385 56",
+         "o"
+        ],
+        [
+         "path",
+         "M387 56Q412 4 437 56",
+         "o"
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        464,
+        130
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M23 56Q48 4 73 56",
+         "o"
+        ],
+        [
+         "path",
+         "M75 56Q100 4 125 56",
+         "o"
+        ],
+        [
+         "path",
+         "M127 56Q152 4 177 56",
+         "o"
+        ],
+        [
+         "path",
+         "M179 56Q204 4 229 56",
+         "o"
+        ],
+        [
+         "path",
+         "M231 56Q256 4 281 56",
+         "o"
+        ],
+        [
+         "path",
+         "M283 56Q308 4 333 56",
+         "o"
+        ],
+        [
+         "path",
+         "M335 56Q360 4 385 56",
+         "o"
+        ],
+        [
+         "path",
+         "M387 56Q412 4 437 56",
+         "o"
+        ],
+        [
+         "t",
+         48.0,
+         12,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         100.0,
+         12,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         152.0,
+         12,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         204.0,
+         12,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         256.0,
+         12,
+         "5",
+         "b",
+         30
+        ],
+        [
+         "t",
+         308.0,
+         12,
+         "6",
+         "b",
+         30
+        ],
+        [
+         "t",
+         360.0,
+         12,
+         "7",
+         "b",
+         30
+        ],
+        [
+         "t",
+         412.0,
+         12,
+         "8",
+         "b",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        -10,
+        464,
+        130
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M23 56Q48 4 73 56",
+          "o"
+         ],
+         [
+          "path",
+          "M75 56Q100 4 125 56",
+          "o"
+         ],
+         [
+          "path",
+          "M127 56Q152 4 177 56",
+          "o"
+         ],
+         [
+          "path",
+          "M179 56Q204 4 229 56",
+          "o"
+         ],
+         [
+          "path",
+          "M231 56Q256 4 281 56",
+          "o"
+         ],
+         [
+          "path",
+          "M283 56Q308 4 333 56",
+          "o"
+         ],
+         [
+          "path",
+          "M335 56Q360 4 385 56",
+          "o"
+         ],
+         [
+          "path",
+          "M387 56Q412 4 437 56",
+          "o"
+         ],
+         [
+          "t",
+          48.0,
+          12,
+          "1",
+          "b",
+          30
+         ],
+         [
+          "t",
+          100.0,
+          12,
+          "2",
+          "b",
+          30
+         ],
+         [
+          "t",
+          152.0,
+          12,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          204.0,
+          12,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          256.0,
+          12,
+          "5",
+          "b",
+          30
+         ],
+         [
+          "t",
+          308.0,
+          12,
+          "6",
+          "b",
+          30
+         ],
+         [
+          "t",
+          360.0,
+          12,
+          "7",
+          "b",
+          30
+         ],
+         [
+          "t",
+          412.0,
+          12,
+          "8",
+          "b",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -10,
+         464,
+         130
+        ],
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "80 ÷ 10 = {b:8}",
+          44
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the jumps of 10 on the number line to 80.",
+    "ask": "How many boxes is 80 dates?",
+    "right": "80 ÷ 10 = 8 boxes",
+    "mistake": "Writes 70, taking away 10."
+   },
+   "materials": "80 linking cubes"
+  }
+ ]
+}

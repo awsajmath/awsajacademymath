@@ -1,0 +1,675 @@
+{
+ "id": "K_Use_a_number_line_to_20",
+ "module": "k_use_a_number_line_to_20",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Lulwa says the arrow points to 5. Circle True or False.\", svg=nline(0, 10, 1, w=680, fs=34, arrows=[(7, \"\")], ends_only=True),\n             work=TF, a=\"False. It points to 7.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;marks&quot;: [7]}]\"></div><h4>Introduce</h4><p>In this problem we check Lulwa's idea.</p><h4>Teaching point</h4><p>Count from 0: the arrow is on 7, not 5. 7 is 3 less than 10.</p><h4>How to do it</h4><ol><li>Count from 0.</li><li>Or 3 back from 10.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Count the marks from 0 with me.”</p><h4>ELL access</h4><p>Students say: “Each mark is 1. / I *count* from 0. | Lulwa is [not right]. / It points to [7].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 9 and 8 are said, back from 10. Ask, is it 5?</p><h4>Watch for</h4><p>Circling True. Response: “Count the marks with me.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a number track and count.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;marks&quot;: [7]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay number cards 0 to 10 in a line.</li><li>Put a counter on 0.</li><li>Move it 1 card for each jump on the line, up to the arrow.</li><li>Compare the number with 5.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numcards&quot;, &quot;to&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Point to the line on the slide: 0 to 10.</li><li>Count back from 10 to the arrow.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 0, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 1, &quot;to&quot;: 10}]\"></div><h5>Teacher words</h5><p>“The arrow is 3 before 10: 7, not 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: [0, 10], &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 7}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7], &quot;work&quot;: {&quot;do&quot;: &quot;line&quot;, &quot;max&quot;: 10, &quot;n&quot;: 7, &quot;claim&quot;: 5, &quot;who&quot;: &quot;Lulwa&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Lulwa right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. It points to 7.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;step&quot;: 1, &quot;labels&quot;: [0, 10], &quot;marks&quot;: [{&quot;at&quot;: 7, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 7}]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does the arrow point to 5?",
+    "steps": [
+     "Each mark is 1.",
+     "The arrow is 3 marks before 10.",
+     "Count back from 10: 9, 8, 7.",
+     "So circle False. It points to 7."
+    ],
+    "why": "The arrow is 3 back from 10, so it shows 7.",
+    "say": [
+     "Each mark is 1.",
+     "3 back from 10.",
+     "Circle False."
+    ],
+    "answer": "Circle False. It points to 7.",
+    "pic": {
+     "make": [
+      [
+       "Stand on 0 on a floor number line.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          0,
+          "start"
+         ]
+        ]
+       }
+      ],
+      [
+       "Walk to 5. Say each number.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 10,
+        "step": 1,
+        "pts": [
+         [
+          5,
+          "5"
+         ]
+        ],
+        "jumps": [
+         [
+          0,
+          1,
+          ""
+         ],
+         [
+          1,
+          2,
+          ""
+         ],
+         [
+          2,
+          3,
+          ""
+         ],
+         [
+          3,
+          4,
+          ""
+         ],
+         [
+          4,
+          5,
+          ""
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the card. Is the red arrow at 5?",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 10,
+         "step": 1,
+         "pts": [
+          [
+           5,
+           "5"
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Lulwa says the arrow points to 5. Look at the line.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         688,
+         180
+        ]
+       }
+      ],
+      [
+       "Start at 0. Count each mark: 1, 2, 3 ...",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         688,
+         180
+        ],
+        "marks": [
+         [
+          "path",
+          "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14",
+          "g"
+         ],
+         [
+          "path",
+          "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14",
+          "g"
+         ],
+         [
+          "path",
+          "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14",
+          "g"
+         ],
+         [
+          "t",
+          95.2,
+          110,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          156.4,
+          110,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          217.6,
+          110,
+          "3",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Keep counting. Stop at 5.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         688,
+         180
+        ],
+        "marks": [
+         [
+          "path",
+          "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14",
+          "g"
+         ],
+         [
+          "path",
+          "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14",
+          "g"
+         ],
+         [
+          "path",
+          "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14",
+          "g"
+         ],
+         [
+          "path",
+          "M221.6,46 Q248.2,-2 274.8,45 m0,1 l-13,-5 M274.8,45 l1,-14",
+          "g"
+         ],
+         [
+          "t",
+          95.2,
+          110,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          156.4,
+          110,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          217.6,
+          110,
+          "3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278.8,
+          110,
+          "4",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Here is 5. Is the red arrow on it?",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         688,
+         180
+        ],
+        "marks": [
+         [
+          "t",
+          95.2,
+          110,
+          "1",
+          "b",
+          28
+         ],
+         [
+          "t",
+          156.4,
+          110,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          217.6,
+          110,
+          "3",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278.8,
+          110,
+          "4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          340.0,
+          110,
+          "5",
+          "b",
+          28
+         ],
+         [
+          "path",
+          "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -34,
+          688,
+          180
+         ],
+         "h": 150,
+         "marks": [
+          [
+           "t",
+           95.2,
+           110,
+           "1",
+           "b",
+           28
+          ],
+          [
+           "t",
+           156.4,
+           110,
+           "2",
+           "b",
+           28
+          ],
+          [
+           "t",
+           217.6,
+           110,
+           "3",
+           "b",
+           28
+          ],
+          [
+           "t",
+           278.8,
+           110,
+           "4",
+           "b",
+           28
+          ],
+          [
+           "t",
+           340.0,
+           110,
+           "5",
+           "b",
+           28
+          ],
+          [
+           "path",
+           "M320.0,110 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "“The arrow points to 5.”",
+           34
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -34,
+        688,
+        180
+       ],
+       "marks": [
+        [
+         "path",
+         "M38.0,46 Q64.6,-2 91.2,45 m0,1 l-13,-5 M91.2,45 l1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M99.2,46 Q125.8,-2 152.4,45 m0,1 l-13,-5 M152.4,45 l1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M160.4,46 Q187.0,-2 213.6,45 m0,1 l-13,-5 M213.6,45 l1,-14",
+         "g"
+        ],
+        [
+         "t",
+         95.2,
+         110,
+         "1",
+         "b",
+         28
+        ],
+        [
+         "t",
+         156.4,
+         110,
+         "2",
+         "b",
+         28
+        ],
+        [
+         "t",
+         217.6,
+         110,
+         "3",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -34,
+        688,
+        180
+       ],
+       "marks": [
+        [
+         "path",
+         "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14",
+         "g"
+        ],
+        [
+         "t",
+         462.4,
+         110,
+         "?",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -34,
+        688,
+        180
+       ],
+       "marks": [
+        [
+         "path",
+         "M642.0,46 Q615.4,-2 588.8,45 l13,-4 M588.8,45 l-1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M580.8,46 Q554.2,-2 527.6,45 l13,-4 M527.6,45 l-1,-14",
+         "g"
+        ],
+        [
+         "path",
+         "M519.6,46 Q493.0,-2 466.4,45 l13,-4 M466.4,45 l-1,-14",
+         "g"
+        ],
+        [
+         "t",
+         584.8,
+         110,
+         "9",
+         "b",
+         28
+        ],
+        [
+         "t",
+         523.6,
+         110,
+         "8",
+         "b",
+         28
+        ],
+        [
+         "t",
+         462.4,
+         110,
+         "7",
+         "b",
+         34
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -34,
+         688,
+         180
+        ],
+        "h": 150,
+        "marks": [
+         [
+          "t",
+          95.2,
+          110,
+          "1",
+          "b",
+          30
+         ],
+         [
+          "t",
+          156.4,
+          110,
+          "2",
+          "b",
+          30
+         ],
+         [
+          "t",
+          217.6,
+          110,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          278.8,
+          110,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          340.0,
+          110,
+          "5",
+          "b",
+          30
+         ],
+         [
+          "t",
+          401.2,
+          110,
+          "6",
+          "b",
+          30
+         ],
+         [
+          "t",
+          462.4,
+          110,
+          "7",
+          "b",
+          30
+         ],
+         [
+          "path",
+          "M435.4,110 a27,27 0 1,0 54,0 a27,27 0 1,0 -54,0",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "“The arrow points to 5.”",
+          34
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1dkcn8p"
+    }
+   },
+   "g3": {
+    "say": "Let's check Lulwa's idea.",
+    "ask": "Is Lulwa right?",
+    "right": "False. It points to 7.",
+    "mistake": "Circles True: does not count the marks from 0."
+   },
+   "materials": "1 set of number cards (0 to 10), 1 counter"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"Write the missing numbers.\", svg=__import__(\"re\").sub(r'viewBox=\"0 0 ([\\d.]+) ([\\d.]+)\" width=\"([\\d.]+)\" height=\"([\\d.]+)\"', lambda m: f'viewBox=\"0 0 {m[1]} {float(m[2])+8:g}\" width=\"{m[3]}\" height=\"{float(m[4])+8:g}\"', nline(10, 20, 1, w=900, fs=34, boxes=(13, 16, 19)), count=1), a=\"13, 16, 19\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we write missing numbers.</p><h4>Teaching point</h4><p>Count on along the line: 10, 11, 12 ... Write each number in its box.</p><h4>How to do it</h4><ol><li>Count on.</li><li>Write 13, 16, 19.</li></ol><h4>Teacher words</h4><p>“Say every number. Touch every mark.”</p><h4>ELL access</h4><p>Students say: “I *count on* / 1 for each mark. | [13], [16], [19].”</p><h4>Tier 2-3 access</h4><p>Fewer: write 13 only. Count on from 12.</p><h4>Watch for</h4><p>Writing 31 for 13. Response: “1 ten 3 ones: 13.”</p><h4>If stuck</h4><p>Reteach the prerequisite: say the numbers to 20 in order. Walk a floor number track and say each number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;hide&quot;: [13, 16, 19]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay cards 10 to 20, like the slide.</li><li>Turn the cards for the empty boxes face down.</li><li>Count along.</li><li>Turn each card up.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;hide&quot;: [13, 16, 19]}]\"></div><h5>Visual</h5><ol><li>Point to the line on the slide.</li><li>Write each number as you count on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: [10, 11, 12, 14, 15, 17, 18, 20], &quot;marks&quot;: [{&quot;at&quot;: 13, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;}, {&quot;at&quot;: 19, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Teacher words</h5><p>“Say every number. Touch every mark.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 13, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 13}, {&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 16}, {&quot;at&quot;: 19, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 19}]}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;hide&quot;: [13, 16, 19]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;hide&quot;: [13, 16, 19]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the numbers.&quot;, &quot;frame&quot;: &quot;12, 15, ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 13, 16, 19&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 13, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 13}, {&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 16}, {&quot;at&quot;: 19, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 19}]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers. 10, 11, 12, ?, 14, 15, ?, 17, 18, ?, 20",
+    "steps": [
+     "Each mark is 1 more.",
+     "12, then 13.",
+     "15, then 16.",
+     "18, then 19.",
+     "So the missing numbers are 13, 16 and 19."
+    ],
+    "why": "Counting on in 1s: 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.",
+    "say": [
+     "I count on 1 for each mark.",
+     "13, 16, 19."
+    ],
+    "answer": "The missing numbers are 13, 16 and 19."
+   },
+   "g3": {
+    "say": "Let's write missing numbers.",
+    "ask": "What are the missing numbers?",
+    "right": "13, 16, 19",
+    "mistake": "Writes 31 for 13: mixes up the digits."
+   },
+   "materials": "1 set of number cards (10 to 20)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"What number is the arrow pointing to?\", svg=nline(10, 20, 1, w=680, fs=34, arrows=[(16, \"\")], ends_only=True),\n             work=fr(\"The arrow points to {B}.\"), a=\"16\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;marks&quot;: [16]}]\"></div><h4>Introduce</h4><p>In this problem we read an arrow.</p><h4>Teaching point</h4><p>Only 10 and 20 are shown. Count back from 20: 19, 18, 17, 16. The arrow is on 16.</p><h4>How to do it</h4><ol><li>Put your finger on 20.</li><li>Count back 4 marks: 19, 18, 17, 16.</li><li>The arrow points to 16.</li></ol><h4>Teacher words</h4><p>“It is near 20. Count back.”</p><h4>ELL access</h4><p>Students say: “I *count back* / from 20. | 19, 18, 17, 16. / The arrow / points to [16].”</p><h4>Tier 2-3 access</h4><p>Smaller: count back 1 mark from 20 first (19). Then 4 marks.</p><h4>Watch for</h4><p>Counting on from 10 and losing count. Response: “It is near 20. Count back.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 number for each mark. Put a counter on each mark of a number track and count.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;marks&quot;: [16]}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 16}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay cards 10 to 20.</li><li>Put a counter on 20.</li><li>Move it back 1 card for each jump to the arrow.</li><li>Say the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 10, &quot;k&quot;: &quot;numcards&quot;, &quot;to&quot;: 20}]\"></div><h5>Visual</h5><ol><li>Point to the line on the slide: 10 to 20.</li><li>Write a number on every mark from 10.</li><li>Read the number under the arrow.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 10, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 1, &quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“It is near 20. Count back: 19, 18, 17, 16.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: [10, 20], &quot;marks&quot;: [{&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 16}]}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 16}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;marker&quot;: 16}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Point to the right number.&quot;, &quot;choices&quot;: [15, 16, 17], &quot;answer&quot;: 16, &quot;correct_when&quot;: &quot;Points to or taps 16: 16&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 10, &quot;to&quot;: 20, &quot;step&quot;: 1, &quot;labels&quot;: [10, 20], &quot;marks&quot;: [{&quot;at&quot;: 16, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 16}]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number the arrow points to.",
+    "steps": [
+     "Each mark is 1 more.",
+     "Start at 10. Count on 1 for each mark: 11, 12, 13, ...",
+     "Stop at the arrow: 6 jumps.",
+     "So the arrow points to 16."
+    ],
+    "why": "16 is 6 marks after 10.",
+    "say": [
+     "Each mark is 1 more.",
+     "Start at 10. Count on.",
+     "The arrow points to 16."
+    ],
+    "answer": "The arrow points to 16."
+   },
+   "g3": {
+    "say": "Let's read an arrow.",
+    "ask": "What number is the arrow pointing to?",
+    "right": "16",
+    "mistake": "Counts on from 10 and loses count."
+   },
+   "materials": "1 set of number cards (10 to 20), 1 counter"
+  }
+ ]
+}

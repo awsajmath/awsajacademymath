@@ -1,0 +1,37 @@
+{
+ "id": "G1_Divide_by_2",
+ "module": "g1_divide_by_2",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(prompt=\"Use the array. Complete.\", svg=uniq(array(2, 10, r=15, gap=40, color=RED)),\n             work=frs(\"2 × 10 = {B}\", \"20 ÷ 2 = {B}\"), a=\"2 × 10 = 20. 20 ÷ 2 = 10.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 10, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 20}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 10, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 20}]\"></div><h4>Introduce</h4><p>In this problem we use an array.</p><h4>Teaching point</h4><p>2 rows of 10 is 20, so 20 split into 2 rows is 10 in each row: ÷ 2 undoes × 2.</p><h4>How to do it</h4><ol><li>Count the rows: 2.</li><li>Count 1 row: 10.</li><li>2 × 10 = 20.</li><li>20 ÷ 2 = 10.</li></ol><h4>Teacher words</h4><p>“What is the same? What is different?”</p><h4>ELL access</h4><p>Students say: “*Divide undoes multiply*. | 2 × 10 = [20], / so [20] ÷ 2 = [10].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 2 × 10 = 20 is written. Student says 20 ÷ 2.</p><h4>Watch for</h4><p>Writing 2. Response: “How many in each row?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 20, &quot;groups&quot;: 2, &quot;each&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 2 rows of 10 counters.</li><li>Count all the counters.</li><li>Count the counters in 1 row.</li></ol><h5>Visual</h5><ol><li>Point to the 2 rows of 10 red dots.</li><li>Count all the dots.</li><li>Count the dots in 1 row.</li></ol><h5>Teacher words</h5><p>“2 × 10 = 20, so 20 ÷ 2 = 10.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;2 \\u00d7 5 = ___.&quot;, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;10 \\u00f7 2 = ___.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 2 \\u00d7 10 = 20. 20 \\u00f7 2 = 10. (or holds up the cards): 2 \\u00d7 10 = 20. 20 \\u00f7 2 = 10.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 10, &quot;showTotal&quot;: true}, &quot;choices&quot;: [9, 10, 11], &quot;answer&quot;: 10, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 2 × 10 = ? and 20 ÷ 2 = ?",
+    "steps": [
+     "Count the rows: 2.",
+     "Count 1 row: 10.",
+     "Count in 10s, 2 times: 10, 20.",
+     "20 in 2 rows is 10 in each row.",
+     "So 2 × 10 = 20 and 20 ÷ 2 = 10."
+    ],
+    "why": "2 rows of 10 make 20, so 20 in 2 rows is 10 each.",
+    "say": [
+     "2 rows of 10.",
+     "Count in 10s: 10, 20.",
+     "2 × 10 = 20.",
+     "So 20 ÷ 2 = 10."
+    ],
+    "answer": "2 × 10 = 20 and 20 ÷ 2 = 10."
+   },
+   "g3": {
+    "say": "Multiply and divide use the same numbers.",
+    "ask": "What is 20 ÷ 2?",
+    "right": "2 × 10 = 20. 20 ÷ 2 = 10.",
+    "mistake": "Writes 20 ÷ 2 = 18, taking away 2."
+   },
+   "materials": "20 counters"
+  }
+ ]
+}

@@ -479,5 +479,21 @@
    ]
   },
   "fill": ["4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the parts of 40.",
+  "steps": [
+   "40 is the whole.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "There are no cubes. The other part is 0.",
+   "So the parts are 40 and 0."
+  ],
+  "why": "40 is 4 tens and 0 ones.",
+  "say": [
+   "The whole is 40.",
+   "The tens part is 40.",
+   "The ones part is 0."
+  ],
+  "answer": "The parts are 40 and 0."
  }
 }

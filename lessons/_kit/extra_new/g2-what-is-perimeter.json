@@ -1,0 +1,390 @@
+{
+ "id": "G2_What_is_perimeter",
+ "module": "g2_what_is_perimeter",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Which shapes have a perimeter? Circle all of them.\", svg=labeled([open_closed(\"pentagon\", s=100), open_closed(\"L\", s=100, gap=False), open_closed(\"triangle\", s=100, gap=False), open_closed(\"square\", s=100)], gap=40), work=choices([\"A\", \"B\", \"C\", \"D\"]), a=\"B and C (they are closed)\", notes=\"ASK: “Can you go all the way around?” A gap, B yes, C yes, D gap. Circle B and C.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;pentagon&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;walkedge&quot;, &quot;job&quot;: &quot;closed&quot;, &quot;items&quot;: [{&quot;s&quot;: &quot;pentagon&quot;, &quot;gap&quot;: 1}, {&quot;s&quot;: &quot;L shape&quot;}, {&quot;s&quot;: &quot;triangle&quot;}, {&quot;s&quot;: &quot;square&quot;, &quot;gap&quot;: 1}]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Closed?&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;], &quot;data&quot;: [[&quot;No, a gap&quot;], [&quot;Yes&quot;], [&quot;Yes&quot;], [&quot;?&quot;]], &quot;corner&quot;: &quot;Shape&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Shape&quot;, &quot;Closed?&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;No, a gap&quot;], [&quot;B&quot;, &quot;Yes@1&quot;], [&quot;C&quot;, &quot;Yes@2&quot;], [&quot;D&quot;, &quot;No, a gap@3&quot;]], &quot;hl&quot;: [0, 1, 2, 3], &quot;say&quot;: [&quot;Walk around A. It has |a gap|. We stop. A is open.&quot;, &quot;Walk around B. We get back to the start. B is {closed}.&quot;, &quot;C goes ~all the way around~. C is closed.&quot;, &quot;D has a gap. D is open. Circle [B and C]. // A perimeter goes all the way around. // *B and C* are closed.&quot;], &quot;eq&quot;: [&quot;They have a perimeter:&quot;, &quot;B and C&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we circle all the closed shapes.</p><h4>Teaching point</h4><p>B and C are closed. A and D have gaps.</p><h4>How to do it</h4><ol><li>A perimeter goes all the way around a closed shape.</li><li>B and C are closed.</li><li>A and D have gaps.</li><li>Circle B and C.</li></ol><h4>ELL access</h4><p>Students say: “Only a *closed* shape / has a perimeter. | [B] and [C] are closed. / A and D have gaps.”</p><h4>Tier 2-3 access</h4><p>Fewer: check A and B only. Trace each: gap or no gap?</p><h4>Watch for</h4><p>Circling only one. Response: “All means every closed shape.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;triangle&quot;, &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make the 4 shapes with string.</li><li>Walk a finger around each one.</li><li>Stop at a gap.</li></ol><h5>Visual</h5><ol><li>Trace each shape.</li><li>Put a cross on each gap.</li><li>Circle the shapes with no cross.</li></ol><h5>Teacher words</h5><p>“No gap: closed. It has a perimeter.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to all of them.&quot;, &quot;correct_when&quot;: &quot;Points to B and C (they are closed)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shape&quot;: &quot;pentagon&quot;, &quot;show&quot;: [&quot;sides&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which shapes have a perimeter?",
+    "steps": [
+     "A has a gap.",
+     "B has no gap. It is closed.",
+     "C has no gap. It is closed.",
+     "D has a gap.",
+     "So circle B and C."
+    ],
+    "why": "Only a closed shape has a perimeter. You can go all the way around it.",
+    "say": [
+     "A and D have gaps.",
+     "B and C are closed.",
+     "Circle B and C."
+    ],
+    "answer": "B and C have a perimeter because they are closed.",
+    "pic": {
+     "fp": "x57a7e",
+     "first": true,
+     "make": [
+      [
+       "Make the 4 shapes with string on the table.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "Walk a finger around A. Start at the red dot. Can you get back to the dot?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "dot",
+          34.5,
+          41.4,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "A has a gap. You cannot get back to the dot. Put a counter on the gap.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "path",
+          "M34.5,41.4 L16.4,54.5 L34.6,110.5 L93.4,110.5 L111.6,54.5 L64,20 L45.9,33.1",
+          "r"
+         ],
+         [
+          "dot",
+          40.2,
+          37.3,
+          "b"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "Walk a finger around B, C and D. Put a counter on each gap you find.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          40.2,
+          37.3,
+          "b"
+         ],
+         [
+          "dot",
+          174,
+          10,
+          "r"
+         ],
+         [
+          "dot",
+          386,
+          10,
+          "r"
+         ],
+         [
+          "dot",
+          498,
+          72,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A perimeter goes all the way around. Trace A from the red dot. Do you find a gap?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M2,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "dot",
+          34.5,
+          41.4,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "Trace B. Start at the red dot. Do you find a gap?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M163,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "dot",
+          174,
+          10,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "Trace C. Start at the red dot. Do you find a gap?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M325,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "dot",
+          386,
+          10,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "Trace D. Start at the red dot. Do you find a gap?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M486,-4 h124 v174 h-124 Z",
+          "y"
+         ],
+         [
+          "dot",
+          498,
+          72,
+          "r"
+         ]
+        ],
+        "crop": [
+         -6,
+         -8,
+         626,
+         182
+        ]
+       }
+      ],
+      [
+       "So put a cross on each gap. Circle all the shapes with no gap.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -8,
+          626,
+          182
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "A",
+          "B",
+          "C",
+          "D"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M2,-4 h124 v174 h-124 Z",
+         "y"
+        ],
+        [
+         "dot",
+         34.5,
+         41.4,
+         "r"
+        ]
+       ],
+       "crop": [
+        -6,
+        -8,
+        626,
+        182
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M163,-4 h124 v174 h-124 Z",
+         "y"
+        ],
+        [
+         "dot",
+         174,
+         10,
+         "r"
+        ]
+       ],
+       "crop": [
+        -6,
+        -8,
+        626,
+        182
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M325,-4 h124 v174 h-124 Z",
+         "y"
+        ],
+        [
+         "dot",
+         386,
+         10,
+         "r"
+        ]
+       ],
+       "crop": [
+        -6,
+        -8,
+        626,
+        182
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M486,-4 h124 v174 h-124 Z",
+         "y"
+        ],
+        [
+         "dot",
+         498,
+         72,
+         "r"
+        ]
+       ],
+       "crop": [
+        -6,
+        -8,
+        626,
+        182
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         163,
+         -4,
+         124,
+         174,
+         "b"
+        ],
+        [
+         "ring",
+         325,
+         -4,
+         124,
+         174,
+         "b"
+        ]
+       ],
+       "crop": [
+        -6,
+        -8,
+        626,
+        182
+       ]
+      }
+     ]
+    },
+    "ask": "Which shapes have a perimeter? Circle all of them. {A|*B|*C|D}"
+   },
+   "g3": {
+    "say": "Circle every closed shape.",
+    "ask": "Which shapes have a perimeter?",
+    "right": "B and C (they are closed)",
+    "mistake": "Circles D too: misses the gap in the shape."
+   },
+   "materials": "4 pieces of string"
+  }
+ ]
+}

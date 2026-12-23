@@ -525,5 +525,56 @@
    ]
   },
   "fill": ["950"]
+ },
+ "youdo-9": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 60,000 and 70,000.",
+   "Halfway is 65,000.",
+   "The arrow is a little less than 65,000.",
+   "So the arrow is about 64,500."
+  ],
+  "why": "The arrow is just before 65,000, so the number is a little less than 65,000.",
+  "say": [
+   "It is between 60,000 and 65,000.",
+   "It is a little less than 65,000.",
+   "It is about 64,500."
+  ],
+  "answer": "The arrow is about 64,500.",
+  "note": "The arrow in the picture is at 64,500."
+ },
+ "youdo-10": {
+  "goal": "We find: the midpoint of 800,000 and 900,000.",
+  "steps": [
+   "The difference is 900,000 − 800,000 = 100,000.",
+   "Half of 100,000 is 50,000.",
+   "The midpoint is 50,000 past the start.",
+   "So 800,000 + 50,000 = 850,000. Circle c) 850,000."
+  ],
+  "why": "The midpoint is half the difference past the start.",
+  "say": [
+   "The midpoint is halfway.",
+   "Half of 100,000 is 50,000."
+  ],
+  "answer": "Circle c) 850,000.",
+  "pic": {"fp": "v2f700", "make": [["Make a floor number line. Put 800,000 at the start and 900,000 at the end.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends"}], ["Stand at the 2 ends with a partner. Walk to each other, 1 mark at a time.", {"+": 1, "jumps": [[800000, 810000], [900000, 890000]]}], ["Stop where you meet. It is 5 marks from each end. That is the midpoint.", {"+": 1, "jumps": [], "half": 850000, "ask": [850000]}]], "see": [["Draw the line. The whole gap is 900,000 − 800,000 = 100,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 900000, "100,000"]]}], ["The midpoint cuts the gap in half. Each half is 50,000.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 850000, "50,000"], [850000, 900000, "50,000"]], "half": 850000, "ask": [850000]}], ["Put a) 805,000 on the line. Is it in the middle?", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "half": 850000, "ask": [850000], "pts": [[805000, "a", "r"]]}], ["Put b) 800,500 on the line. Is it in the middle?", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "half": 850000, "ask": [850000], "pts": [[800500, "b", "p"]]}], ["So add 50,000 to 800,000. Circle the midpoint.", {"k": "line", "lo": 800000, "hi": 900000, "step": 10000, "lab": "ends", "jumps": [[800000, 850000, "50,000"]], "half": 850000, "ask": [850000]}]]}
+ },
+ "youdo-11": {
+  "goal": "We decide: does the arrow point to 240,000?",
+  "steps": [
+   "The line goes from 0 to 300,000.",
+   "Count the intervals: 6.",
+   "300,000 ÷ 6 = 50,000. Each interval is 50,000.",
+   "The arrow is 4 intervals after 0.",
+   "So circle False. The arrow points to 200,000."
+  ],
+  "why": "Yousef counted 5 marks, but there are 6 intervals.",
+  "say": [
+   "Count the intervals: 6.",
+   "Each is 50,000.",
+   "Circle False."
+  ],
+  "answer": "Circle False. The arrow points to 200,000.",
+  "pic": {"fp": "l6nkx3", "make": [["Take a paper strip. It is the line from 0 to 300,000.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[6, "", "w"]]}]}], ["Fold it into 6 equal parts, like the 6 spaces on the line. 300,000 ÷ 6 = ?", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "?", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["Each part is 50,000. Write it on part 1.", {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]]}]}], ["The arrow is at the end of part 4. Count in 50,000s to the end of part 4.", [{"k": "own", "marks": [], "h": 120}, {"k": "bar", "rows": [{"top": "300,000", "parts": [[1, "50,000", "o"], [1, "?", "o"], [1, "?", "o"], [1, "?", "o"], [1, "", "w"], [1, "", "w"]]}]}]]], "see": [["Look at the line. It goes from 0 to 300,000. Find the red arrow.", {"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}], ["Count the spaces, not the marks. How many equal spaces are there?", {"k": "own", "marks": [["fill", 68.7, 78, 93.8, 16, "o"]]}], ["There are 6 equal spaces. 300,000 ÷ 6 = ?", {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}], ["Each space is 50,000. Write it under the first mark. What comes next?", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "?", "r", 19]]}], ["Next are 100,000 and 150,000. Jump one more space to the arrow.", {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}], ["So find the number at the arrow. Is it 240,000? Circle True or False.", [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]], "h": 150}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["ring", 423.3, 24, 41, 82]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 115.6, 58, "1", "o", 26], ["t", 209.4, 58, "2", "o", 26], ["t", 303.1, 58, "3", "o", 26], ["t", 396.9, 58, "4", "o", 26], ["t", 490.7, 58, "5", "o", 26], ["t", 584.4, 58, "6", "o", 26], ["t", 162.5, 130, "?", "r", 19]]}, {"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "?", "r", 19]]}, [{"k": "own", "marks": [["t", 162.5, 130, "50,000", "r", 19], ["t", 256.2, 130, "100,000", "r", 19], ["t", 350.0, 130, "150,000", "r", 19], ["t", 443.8, 130, "200,000", "b", 22]]}, {"k": "cards", "items": ["True", "False"]}]]}
  }
 }

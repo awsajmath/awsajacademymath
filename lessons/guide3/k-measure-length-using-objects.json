@@ -19,7 +19,7 @@
   {"n": 17, "say": "Now try this one on your own.", "ask": "How long is the pen?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}},
   {"n": 18, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 · 2: 7 · 3: 5 · 4: 2", "mistake": "Writes 5 (counting a cube twice)."}},
   {"n": 19, "say": "Show me what you learned today.", "ask": "How long is the pencil?", "look_for": {"right": "5", "mistake": "Writes 6: counts a cube twice."}},
-  {"n": 20, "say": "Let's check Joud.", "ask": "Is Joud right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts all 7 cubes, not from the pen's start."}},
+  {"n": 20, "say": "Let's check Noor.", "ask": "Is Noor right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts all 8 cubes, not from the straw's start."}},
   {"n": 21, "say": "Let's find the longer one.", "ask": "Which one is longer?", "look_for": {"right": "the straw (6 cubes is longer than 3 cubes)", "mistake": "Circles the crayon: mixes up longer and shorter."}},
   {"n": 22, "say": "Let's check Asma.", "ask": "Is Asma right?", "look_for": {"right": "No.", "mistake": "Says Yes: counts 5 cubes and misses the gaps."}},
   {"n": 23, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "No.", "mistake": "Says Yes: both are 3, but the units are not the same."}},

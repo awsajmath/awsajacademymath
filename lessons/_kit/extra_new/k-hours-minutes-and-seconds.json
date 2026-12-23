@@ -1,0 +1,308 @@
+{
+ "id": "K_Hours_minutes_and_seconds",
+ "module": "k_hours_minutes_and_seconds",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Who was faster? Circle the name.\", wide=True, svg=table([\"Name\", \"Time\"], [[\"Noor\", \"11 seconds\"], [\"Hamad\", \"8 seconds\"]], cw=[170, 240], fs=36, rh=62), work=choices([\"Noor\", \"Hamad\"]), a=\"Hamad (8 seconds is less time)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Name&quot;, &quot;Seconds&quot;], &quot;rows&quot;: [&quot;Noor&quot;, &quot;Hamad&quot;], &quot;data&quot;: [[11], [8]], &quot;title&quot;: &quot;Race times&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we find the faster child.</p><h4>Teaching point</h4><p>8 seconds is less time than 11 seconds, so Hamad was faster.</p><h4>How to do it</h4><ol><li>Read the times.</li><li>8 is less than 11.</li><li>Circle Hamad.</li></ol><h4>ELL access</h4><p>Students say: “*Less time* / is faster. | 8 is less than 11. / [Hamad] was faster.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 11 or 8, which is less? Then say less time is faster.</p><h4>Watch for</h4><p>Circling Noor (bigger number). Response: “Fast means less time.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Name&quot;, &quot;Seconds&quot;], &quot;rows&quot;: [&quot;Noor&quot;, &quot;Hamad&quot;], &quot;data&quot;: [[11], [8]], &quot;title&quot;: &quot;Race times&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a cube tower for each time: Noor 11, Hamad 8.</li><li>Stand the towers side by side.</li><li>Find the shorter tower.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [11, 8]}]\"></div><h5>Visual</h5><ol><li>Point to Noor's time on the slide: 11 seconds.</li><li>Point to Hamad's time: 8 seconds.</li><li>Find 8 and 11 on a number track.</li><li>Point to the smaller number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12}]\"></div><h5>Teacher words</h5><p>“Faster means the least time. Hamad was faster.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Name&quot;, &quot;Seconds&quot;], &quot;rows&quot;: [&quot;Noor&quot;, &quot;Hamad&quot;], &quot;data&quot;: [[11], [8]], &quot;title&quot;: &quot;Race times&quot;}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;Noor&quot;, &quot;Hamad&quot;], &quot;vals&quot;: [11, 8], &quot;step&quot;: 2, &quot;title&quot;: &quot;Seconds&quot;}, {&quot;k&quot;: &quot;timer&quot;, &quot;minutes&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the answer.&quot;, &quot;correct_when&quot;: &quot;Points to Hamad (8 seconds is less time)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Name&quot;, &quot;Seconds&quot;], &quot;rows&quot;: [&quot;Noor&quot;, &quot;Hamad&quot;], &quot;data&quot;: [[11], [8]], &quot;title&quot;: &quot;Race times&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: who was faster.",
+    "steps": [
+     "Noor took 11 seconds. Hamad took 8 seconds.",
+     "8 is less than 11.",
+     "Faster means less time.",
+     "So Hamad was faster. Circle Hamad."
+    ],
+    "why": "The faster child takes less time.",
+    "say": [
+     "8 is less than 11.",
+     "Less time is faster.",
+     "Hamad was faster."
+    ],
+    "answer": "Hamad was faster. 8 seconds is less time than 11 seconds.",
+    "pic": {
+     "fp": "mmopap",
+     "make": [
+      [
+       "Make a row of cubes for Noor: 11 cubes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Noor",
+          "n": [
+           11,
+           1,
+           "",
+           "b"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Make a row of cubes for Hamad: 8 cubes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Noor",
+          "n": [
+           11,
+           1,
+           "",
+           "b"
+          ]
+         },
+         {
+          "lab": "Hamad",
+          "n": [
+           8,
+           1,
+           "",
+           "g"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "1 cube is 1 second. Which row is less time?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Noor",
+          "n": [
+           11,
+           1,
+           "",
+           "b"
+          ]
+         },
+         {
+          "lab": "Hamad",
+          "n": [
+           8,
+           1,
+           "",
+           "g"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the times. Noor: 11 seconds. Hamad: 8 seconds.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Both start at 0. Mark when Noor stops: 11.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,66 h410 v62 h-410 Z",
+           "b"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 13,
+         "step": 1,
+         "pts": [
+          [
+           11,
+           "Noor",
+           "b"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Mark when Hamad stops: 8.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M4,128 h410 v62 h-410 Z",
+           "b"
+          ]
+         ],
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 13,
+         "step": 1,
+         "pts": [
+          [
+           11,
+           "Noor",
+           "b"
+          ],
+          [
+           8,
+           "Hamad",
+           "g"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Faster means less time. Who stopped first?",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 13,
+         "step": 1,
+         "pts": [
+          [
+           11,
+           "Noor",
+           "b"
+          ],
+          [
+           8,
+           "Hamad",
+           "g"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle the name.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Noor",
+            "Hamad"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own"
+      },
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 13,
+        "step": 1,
+        "pts": [
+         [
+          11,
+          "Noor",
+          "b"
+         ],
+         [
+          8,
+          "Hamad",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 13,
+        "step": 1,
+        "pts": [
+         [
+          11,
+          "Noor",
+          "b"
+         ],
+         [
+          8,
+          "Hamad",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,128 h410 v62 h-410 Z",
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Noor",
+           [
+            "Hamad",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find the faster child.",
+    "ask": "Who was faster?",
+    "right": "Hamad (8 seconds is less time)",
+    "mistake": "Circles Noor: thinks the bigger number is faster."
+   },
+   "materials": "19 linking cubes"
+  }
+ ]
+}

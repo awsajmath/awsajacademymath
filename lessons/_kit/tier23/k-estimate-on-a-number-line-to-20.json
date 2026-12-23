@@ -27,6 +27,8 @@
   "c792a2194d": "Give the first step: 15 is marked. Student says 1 number after 15.",
   "7d4499ba54": "Give the first step: 15 is marked. Ask, is 18 before or after 15? Then draw near 20.",
   "ac0d3df673": "Prerequisite first: halfway on 0 to 10 is 5. Then fold 0 to 20 to find 10.",
-  "668292356f": "Smaller: count on from 10: 11, 12. Then point at the arrow."
+  "668292356f": "Smaller: count on from 10: 11, 12. Then point at the arrow.",
+  "91447549cb": "Smaller: count back from 15: 14, 13. Then point at the arrow.",
+  "7f5ee7ddea": "Give the first step: 15 is marked. Ask, is the arrow on 15?"
  }
 }

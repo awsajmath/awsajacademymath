@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Count the shaded squares on the grid.",
-   "ask": "What is 3/10 + 4/100?",
+   "ask": "What is 5/10 + 3/100?",
    "look_for": {
-    "right": "No. 3/10 + 4/100 = 34/100.",
-    "mistake": "Agrees with Reem: writes 7/110."
+    "right": "No. 5/10 + 3/100 = 53/100.",
+    "mistake": "Agrees with Aisha: writes 8/110."
    }
   },
   {

@@ -16,7 +16,7 @@
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "9 = 6 + 3", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4 + 1 = 5 · 2: 9 = 6 + 3", "mistake": "1: writes 4 or 1 in the box, copies a part."}},
   {"n": 16, "say": "Show me what you learned today.", "ask": "What is the number sentence?", "look_for": {"right": "3 + 4 = 7 (or 4 + 3 = 7)", "mistake": "Writes 34: puts the parts side by side with no + or =."}},
-  {"n": 17, "say": "Let's find 2 ways to make 4.", "ask": "What are 2 ways to make 4?", "look_for": {"right": "Any 2, e.g. 3 + 1 = 4, 2 + 2 = 4, 4 + 0 = 4", "mistake": "Writes 3 + 1 = 4 twice: does not find a new way."}},
+  {"n": 17, "say": "Let's find 2 ways to make 6.", "ask": "What are 2 ways to make 6?", "look_for": {"right": "Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6", "mistake": "Writes 5 + 1 = 6 twice: does not find a new way."}},
   {"n": 18, "say": "Let's find the whole and write the sentence.", "ask": "What is the number sentence?", "look_for": {"right": "The whole is 6. 2 + 4 = 6", "mistake": "Writes 2 + 4 = 4: copies a part as the whole."}},
   {"n": 19, "say": "One part is 0.", "ask": "What is the number sentence?", "look_for": {"right": "9 + 0 = 9", "mistake": "Writes 9 + 0 = 10: thinks adding 0 adds 1."}},
   {"n": 20, "say": "Let's check the sentence 2 + 5 = 8.", "ask": "Is it true or false?", "look_for": {"right": "False. 2 + 5 = 7.", "mistake": "Says true: does not count the parts."}},

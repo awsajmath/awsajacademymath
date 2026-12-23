@@ -1,0 +1,364 @@
+{
+ "id": "K_Count_from_50_to_100",
+ "module": "k_count_from_50_to_100",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Count backwards from 65.\", svg=trk([65, 64, 63, None, None, None], **T), a=\"62, 61, 60\",\n             notes=\"ASK: 'Forwards or backwards?' Point down. Say together: '65, 64, 63, 62, 61, 60.' The numbers get smaller.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 60, &quot;to&quot;: 65, &quot;hide&quot;: [60, 61, 62], &quot;marker&quot;: 65}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [51, 70], &quot;hide&quot;: [60, 61, 62]}]\"></div><h4>Introduce</h4><p>In this problem we count backwards from 65.</p><h4>Teaching point</h4><p>Count backwards from 65: each step back is 1 less, so the numbers get smaller and reach the ten, 60.</p><h4>How to do it</h4><ol><li>Put your finger on 65.</li><li>Count backwards: 64, 63.</li><li>Keep going: 62, 61, 60.</li><li>Write each number in its box.</li></ol><h4>Teacher words</h4><p>“Forwards or backwards?”</p><h4>Students say</h4><p>“Backwards is 1 less each time. 65, 64, 63, 62, 61, 60.”</p><h4>ELL access</h4><p>Students say: “*Backwards* is / 1 less each time. | 65, 64, 63, / [62], [61], [60].” Point down while counting backwards.</p><h4>Tier 2-3 access</h4><p>Smaller: 65 back to 62 first. Then on to 60.</p><h4>Watch for</h4><p>Writing 66, 67. Response: “Backwards: smaller numbers.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count backwards from 45 on a number track: 45, 44, 43. Point down as you go.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 65, &quot;to&quot;: 60, &quot;hide&quot;: [62, 61, 60], &quot;marker&quot;: 65}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 65 with 6 rods and 5 cubes.</li><li>Take 1 cube away each time: 64, 63.</li><li>Keep taking 1 cube away.</li><li>Say each new number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;a&quot;: 65, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;k&quot;: &quot;base10&quot;, &quot;op&quot;: &quot;show&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the track on the slide.</li><li>Jump back 1 box at a time.</li><li>Write the number in each empty box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 65, &quot;hide&quot;: [62, 61, 60], &quot;k&quot;: &quot;numbertrack&quot;, &quot;to&quot;: 60}]\"></div><h5>Teacher words</h5><p>“Backwards, each box is 1 less. We stop at 6 tens: 60.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 60, &quot;to&quot;: 65, &quot;hide&quot;: [60, 61, 62], &quot;marker&quot;: 65}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60, &quot;to&quot;: 65, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 60, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 60}, {&quot;at&quot;: 61, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 61}, {&quot;at&quot;: 62, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 62}]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 60, &quot;to&quot;: 65, &quot;hide&quot;: [60, 61, 62]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Count out loud.&quot;, &quot;frame&quot;: &quot;72, 71, ___&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 62, 61, 60&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 60, &quot;to&quot;: 65, &quot;hide&quot;: [60, 61, 62], &quot;marker&quot;: 65}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the missing numbers when we count back from 65.",
+    "steps": [
+     "Read the track: 65, 64, 63.",
+     "Each box is 1 less. Jump −1.",
+     "Count back: 62, 61, 60.",
+     "So the boxes are 62, 61, 60."
+    ],
+    "why": "Each box is 1 less: 63, then 62, 61, 60.",
+    "say": [
+     "Backwards is 1 less each time.",
+     "65, 64, 63, 62, 61, 60."
+    ],
+    "answer": "The missing numbers are 62, 61 and 60."
+   },
+   "g3": {
+    "say": "Let's count backwards from 65.",
+    "ask": "What numbers do you say?",
+    "right": "62, 61, 60",
+    "mistake": "Writes 66, 67: counts forwards, not backwards."
+   },
+   "materials": "6 base 10 rods, 5 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(prompt=\"Khalid counts from 77 to 82: “77, 78, 79, 81, 82.” What number is missing?\", svg=trk([77, 78, 79, None, 81, 82], **T),\n             work=fr(\"The missing number is {B}.\"), a=\"80\",\n             notes=\"ASK: 'What comes after 79?' Stop at 79 and say 'eighty' together. Khalid skipped the new ten.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80], &quot;marker&quot;: 77}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;window&quot;: [71, 90], &quot;hide&quot;: [80]}]\"></div><h4>Introduce</h4><p>In this problem we find the number Khalid missed. Khalid counts forwards from 77.</p><h4>Teaching point</h4><p>Do not skip the ten: 1 more than 79 is 8 tens, 80, before 81.</p><h4>How to do it</h4><ol><li>Touch 77, 78, 79.</li><li>Say: “The number after 79 is 80.”</li><li>Find the gap on the number track.</li><li>Write 80.</li></ol><h4>Teacher words</h4><p>“What comes after 79?”</p><h4>Students say</h4><p>“1 more than 79 makes a new ten. 77, 78, 79, 80, 81.”</p><h4>ELL access</h4><p>Students say: “1 more than 79 / makes a *new ten*. | 77, 78, 79, / [80], 81.”</p><h4>Tier 2-3 access</h4><p>Pattern first: after 9 is 10, after 19 is 20. Then ask, what comes after 79?</p><h4>Watch for</h4><p>Saying 81. Response: “Count again slowly: 78, 79 ...”</p><h4>If stuck</h4><p>Reteach the prerequisite: cross a ten: 39, 40. Build 39 with rods and cubes, add 1 cube, exchange 10 cubes for a rod.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 9}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80], &quot;marker&quot;: 77}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 79 with 7 rods and 9 cubes.</li><li>Add 1 cube.</li><li>Exchange 10 cubes for a rod.</li><li>Say the number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 79, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the track on the slide.</li><li>Jump 1 box at a time.</li><li>Find the box Khalid missed.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80]}]\"></div><h5>Teacher words</h5><p>“After 79 comes a new ten: 80. Khalid jumped over it.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80], &quot;marker&quot;: 77}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [{&quot;at&quot;: 80, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 80}]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;correct_when&quot;: &quot;Shows the 80 card: 80&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 77, &quot;to&quot;: 82, &quot;hide&quot;: [80], &quot;marker&quot;: 77}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: what number is missing?",
+    "steps": [
+     "Count on: 77, 78, 79.",
+     "Khalid says 81 after 79.",
+     "But 1 more than 79 is not 81. It is a new ten.",
+     "So 79 + 1 = 80. The missing number is 80."
+    ],
+    "why": "80 comes after 79 and before 81.",
+    "say": [
+     "79, then a new ten: 80.",
+     "77, 78, 79, 80, 81, 82."
+    ],
+    "answer": "The missing number is 80.",
+    "pic": {
+     "make": [
+      [
+       "Build 79: 7 rods and 9 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          9,
+          {
+           "lab": "79"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Add 1 cube. How many cubes now?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          9,
+          {
+           "a": [
+            0,
+            0,
+            1
+           ],
+           "lab": "79 and 1 more"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now there are 10 cubes. 9 and 1 make 10.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          9,
+          {
+           "a": [
+            0,
+            0,
+            1
+           ],
+           "lab": "7 rods and 10 cubes"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange 10 cubes for 1 rod. Say the number.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          0,
+          {
+           "a": [
+            0,
+            1,
+            0
+           ],
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to each number.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         388,
+         128
+        ]
+       }
+      ],
+      [
+       "Jump 1 more each time: 77, 78, 79.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         388,
+         128
+        ],
+        "marks": [
+         [
+          "path",
+          "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          66.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          128.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 1 more from 79. Khalid did not say this number.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         388,
+         128
+        ],
+        "marks": [
+         [
+          "path",
+          "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          66.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          128.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          190.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "t",
+          221.0,
+          32.0,
+          "?",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Jump 1 more again. Now we land on 81.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         388,
+         128
+        ],
+        "marks": [
+         [
+          "path",
+          "M41.0,0 Q66.0,-36 91.0,0 M91.0,0 l-11,-4 M91.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          66.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M103.0,0 Q128.0,-36 153.0,0 M153.0,0 l-11,-4 M153.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          128.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M165.0,0 Q190.0,-36 215.0,0 M215.0,0 l-11,-4 M215.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          190.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "path",
+          "M227.0,0 Q252.0,-36 277.0,0 M277.0,0 l-11,-4 M277.0,0 l-2,-12",
+          "b"
+         ],
+         [
+          "t",
+          252.0,
+          -32.4,
+          "+1",
+          "b",
+          22
+         ],
+         [
+          "t",
+          221.0,
+          32.0,
+          "?",
+          "b",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number Khalid missed.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -54,
+         388,
+         128
+        ],
+        "marks": [
+         [
+          "t",
+          221.0,
+          32.0,
+          "?",
+          "b",
+          32
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "1e9kj7n"
+    },
+    "fill": [
+     "80"
+    ]
+   },
+   "g3": {
+    "say": "Let's find the number Khalid missed.",
+    "ask": "What number is missing?",
+    "right": "80",
+    "mistake": "Says 81: skips 80 like Khalid."
+   },
+   "materials": "8 base 10 rods, 10 base 10 unit cubes"
+  }
+ ]
+}
