@@ -789,12 +789,61 @@
 "answer": "6.3 × 6 = 37.8.",
 "goal": "We find: 6.3 × 6 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
+{
+"ans": "__._",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"ans": "__.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
 {
 "ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -802,7 +851,29 @@
 "6.3",
 "6"
 ]
+},
+[
+{
+"ans": "37.8",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"6.3",
+"6"
+]
+},
+{
+"k": "eq",
+"rows": [
+"6.3 × 6 = 37.8"
+]
 }
+]
 ],
 "say": [
 "I start with the tenths.",
@@ -4418,13 +4489,82 @@
 "answer": "3.86 × 3 = 11.58.",
 "goal": "We find: 3.86 × 3 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.86",
+"3"
+]
+},
+{
+"ans": "__._8",
+"carry": {
+"-1": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.86",
+"3"
+]
+},
+{
+"ans": "__.58",
+"carry": {
+"-1": "1",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.86",
+"3"
+]
+},
 {
 "ans": "11.58",
+"carry": {
+"-1": "1",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.86",
+"3"
+]
+},
+{
+"ans": "11.58",
+"carry": {
+"-1": "1",
+"0": "2"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -4432,7 +4572,30 @@
 "3.86",
 "3"
 ]
+},
+[
+{
+"ans": "11.58",
+"carry": {
+"-1": "1",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"3.86",
+"3"
+]
+},
+{
+"k": "eq",
+"rows": [
+"3.86 × 3 = 11.58"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -4459,13 +4622,79 @@
 "answer": "3.09 × 8 = 24.72.",
 "goal": "We find: 3.09 × 8 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"8"
+]
+},
+{
+"ans": "__._2",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"8"
+]
+},
+{
+"ans": "__.72",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"8"
+]
+},
 {
 "ans": "24.72",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"8"
+]
+},
+{
+"ans": "24.72",
+"carry": {
+"-1": "7"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -4473,7 +4702,29 @@
 "3.09",
 "8"
 ]
+},
+[
+{
+"ans": "24.72",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"3.09",
+"8"
+]
+},
+{
+"k": "eq",
+"rows": [
+"3.09 × 8 = 24.72"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -10720,12 +10971,61 @@
 "answer": "5.3 × 5 = 26.5.",
 "goal": "We find: 5.3 × 5 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
+{
+"ans": "__._",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.3",
+"5"
+]
+},
+{
+"ans": "__.5",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.3",
+"5"
+]
+},
 {
 "ans": "26.5",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.3",
+"5"
+]
+},
+{
+"ans": "26.5",
+"carry": {
+"0": "1"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -10733,7 +11033,29 @@
 "5.3",
 "5"
 ]
+},
+[
+{
+"ans": "26.5",
+"carry": {
+"0": "1"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"5.3",
+"5"
+]
+},
+{
+"k": "eq",
+"rows": [
+"5.3 × 5 = 26.5"
+]
 }
+]
 ],
 "say": [
 "I start with the tenths.",
@@ -11880,13 +12202,79 @@
 "answer": "3.09 × 7 = 21.63.",
 "goal": "We find: 3.09 × 7 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"7"
+]
+},
+{
+"ans": "__._3",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"7"
+]
+},
+{
+"ans": "__.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"7"
+]
+},
 {
 "ans": "21.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"3.09",
+"7"
+]
+},
+{
+"ans": "21.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -11894,7 +12282,29 @@
 "3.09",
 "7"
 ]
+},
+[
+{
+"ans": "21.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"3.09",
+"7"
+]
+},
+{
+"k": "eq",
+"rows": [
+"3.09 × 7 = 21.63"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -12265,13 +12675,82 @@
 "answer": "2.19 × 8 = 17.52.",
 "goal": "We find: 2.19 × 8 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.19",
+"8"
+]
+},
+{
+"ans": "__._2",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.19",
+"8"
+]
+},
+{
+"ans": "__.52",
+"carry": {
+"-1": "7",
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.19",
+"8"
+]
+},
 {
 "ans": "17.52",
+"carry": {
+"-1": "7",
+"0": "1"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.19",
+"8"
+]
+},
+{
+"ans": "17.52",
+"carry": {
+"-1": "7",
+"0": "1"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -12279,7 +12758,30 @@
 "2.19",
 "8"
 ]
+},
+[
+{
+"ans": "17.52",
+"carry": {
+"-1": "7",
+"0": "1"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"2.19",
+"8"
+]
+},
+{
+"k": "eq",
+"rows": [
+"2.19 × 8 = 17.52"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -20359,13 +20861,79 @@
 "answer": "5.09 × 7 = 35.63.",
 "goal": "We find: 5.09 × 7 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.09",
+"7"
+]
+},
+{
+"ans": "__._3",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.09",
+"7"
+]
+},
+{
+"ans": "__.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.09",
+"7"
+]
+},
 {
 "ans": "35.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"5.09",
+"7"
+]
+},
+{
+"ans": "35.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -20373,7 +20941,29 @@
 "5.09",
 "7"
 ]
+},
+[
+{
+"ans": "35.63",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"5.09",
+"7"
+]
+},
+{
+"k": "eq",
+"rows": [
+"5.09 × 7 = 35.63"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -34130,13 +34720,82 @@
 "answer": "6.86 × 6 = 41.16.",
 "goal": "We find: 6.86 × 6 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.86",
+"6"
+]
+},
+{
+"ans": "__._6",
+"carry": {
+"-1": "3"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.86",
+"6"
+]
+},
+{
+"ans": "__.16",
+"carry": {
+"-1": "3",
+"0": "5"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.86",
+"6"
+]
+},
 {
 "ans": "41.16",
+"carry": {
+"-1": "3",
+"0": "5"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"6.86",
+"6"
+]
+},
+{
+"ans": "41.16",
+"carry": {
+"-1": "3",
+"0": "5"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -34144,7 +34803,30 @@
 "6.86",
 "6"
 ]
+},
+[
+{
+"ans": "41.16",
+"carry": {
+"-1": "3",
+"0": "5"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"6.86",
+"6"
+]
+},
+{
+"k": "eq",
+"rows": [
+"6.86 × 6 = 41.16"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -39409,13 +40091,82 @@ null,
 "answer": "2.29 × 7 = 16.03.",
 "goal": "We find: 2.29 × 7 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.29",
+"7"
+]
+},
+{
+"ans": "__._3",
+"carry": {
+"-1": "6"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.29",
+"7"
+]
+},
+{
+"ans": "__.03",
+"carry": {
+"-1": "6",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.29",
+"7"
+]
+},
 {
 "ans": "16.03",
+"carry": {
+"-1": "6",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"2.29",
+"7"
+]
+},
+{
+"ans": "16.03",
+"carry": {
+"-1": "6",
+"0": "2"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -39423,7 +40174,30 @@ null,
 "2.29",
 "7"
 ]
+},
+[
+{
+"ans": "16.03",
+"carry": {
+"-1": "6",
+"0": "2"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"2.29",
+"7"
+]
+},
+{
+"k": "eq",
+"rows": [
+"2.29 × 7 = 16.03"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",
@@ -41028,13 +41802,82 @@ null,
 "answer": "1.99 × 8 = 15.92.",
 "goal": "We find: 1.99 × 8 with the column method.",
 "keep": [
-0,
-1,
-2,
-3,
-4,
+{
+"ans": "__.__",
+"end": true,
+"heads": true,
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"1.99",
+"8"
+]
+},
+{
+"ans": "__._2",
+"carry": {
+"-1": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+-2
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"1.99",
+"8"
+]
+},
+{
+"ans": "__.92",
+"carry": {
+"-1": "7",
+"0": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+-1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"1.99",
+"8"
+]
+},
 {
 "ans": "15.92",
+"carry": {
+"-1": "7",
+"0": "7"
+},
+"end": true,
+"heads": true,
+"hi": [
+0,
+1
+],
+"k": "col",
+"nopoint": true,
+"op": "×",
+"rows": [
+"1.99",
+"8"
+]
+},
+{
+"ans": "15.92",
+"carry": {
+"-1": "7",
+"0": "7"
+},
+"end": true,
 "heads": true,
 "k": "col",
 "op": "×",
@@ -41042,7 +41885,30 @@ null,
 "1.99",
 "8"
 ]
+},
+[
+{
+"ans": "15.92",
+"carry": {
+"-1": "7",
+"0": "7"
+},
+"end": true,
+"heads": true,
+"k": "col",
+"op": "×",
+"rows": [
+"1.99",
+"8"
+]
+},
+{
+"k": "eq",
+"rows": [
+"1.99 × 8 = 15.92"
+]
 }
+]
 ],
 "say": [
 "I start with the hundredths.",

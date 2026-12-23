@@ -142,28 +142,31 @@
     const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
       const G = window.AwsajGaps, kp = G && G.data && (G.data(el) || {}).keep;
       if (kp) { const t = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, {}) : null, f = s => x => ({ stage: s, text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }), see = t ? t.see.map(f('see')) : [];
-        if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
+        if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see, t && t.type); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
       if (!(window.AwsajGaps && AwsajGaps.first && AwsajGaps.first(el))) return null; const ty = window.AwsajCPATypes && window.AwsajCPATypes.forProblem(el, {});
       return ty ? { lines: [], fold: [], hold: ty.see.map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always })), mode: 'pill', type: ty.type } : null; }
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
-    if (ty) keepList(el, make, see);
+    if (ty) keepList(el, make, see, ty.type);
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
     return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
   }
   // keep (steps-write, 23 Dec): a typed problem whose Write it picture is not what the written step says names the picture of each written step:
   // a See it picture (its place, from 0), a Make it picture ("m0") or its own picture spec; -1 leaves the type's own. A type that draws its written steps itself wins
-  function keepList(el, make, see) {
-    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d || see.some(x => x.always === 'all')) return;
+  const ownAsk = el => { const A = ((window.LESSON || {}).paper || {}).asks, q = el && el.awsajQ; return !!(A && A[q] && A[q].own); };
+  function keepList(el, make, see, type) {
+    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d) return;
+    // the problem's own pictures (type gaps-g4-g5) have none for the written steps, or an assessment question with its own numbers has its own: these win
+    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
     const own = k => { const f = G.steps([['', k]])[0].pic; return () => { if (G.card) G.card(el); return f(); }; };
     [[make, d.makePics], [see, d.seePics]].forEach(([L, P]) => { if (P && P.length === L.length) L.forEach((x, i) => { if (P[i] !== -1) x.pic = own(P[i]); }); });   // its own pictures for the Make it / See it steps (one spec per step, -1: the type's own)
     if (!K) return;
     const last = see.filter(x => x.pic).pop(); if (!last) return;
     const P = K.map(k => { try { const x = k === -1 ? null : typeof k === 'number' ? see[k] : typeof k === 'string' ? make[+k.slice(1)] : { pic: own(k) }; return x && (x.pic || x.fall) ? (x.pic || x.fall)() : ''; } catch (e) { console.warn('cpa keep', e); return ''; } });
-    last.always = 'all'; last.write = (said, now, o) => o.all.length === P.length ? P[o.k] : '';
+    const w0 = last.always === 'all' ? last.write : null; last.always = 'all'; last.write = (said, now, o) => (o.all.length === P.length ? P[o.k] : '') || (w0 ? w0(said, now, o) : '');
   }
   function foldBtn(st, show) {
     const box = st.box; box.querySelectorAll('.cpa-fold').forEach(x => x.remove());

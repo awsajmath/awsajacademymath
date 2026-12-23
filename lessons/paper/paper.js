@@ -1057,7 +1057,7 @@
       const card = h.card || (g && g.html) || ''; if (!card) return;
       const at = X && !h.ask ? lessonProblem(X, h.q) : { html: h.ask || '' };
       out[it.id] = { card, write: h.write || (h.ask ? null : X && X.write[h.q]) || null,
-        ask: { id: h.id || (X && X.L.id) || '', grade: h.grade || (X && X.L.grade) || '', title: h.title || (X && X.L.title) || '', slug: h.l || '', q: h.q || '', html: at.html, at: at.at || '', i: at.i || 0 } };
+        ask: { id: h.id || (X && X.L.id) || '', grade: h.grade || (X && X.L.grade) || '', title: h.title || (X && X.L.title) || '', slug: h.l || '', q: h.q || '', own: h.ask ? 1 : 0, html: at.html, at: at.at || '', i: at.i || 0 } };
     }));
     return out;
   }
