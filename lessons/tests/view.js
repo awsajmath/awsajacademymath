@@ -46,7 +46,7 @@
   .av-back{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1A1614;border:3px solid #F6C96A;border-radius:8px;padding:6px 13px 6px 9px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 #F6C96A;line-height:1.15;max-width:min(430px,42vw)}
   .av-back svg{flex:0 0 auto}.av-back:hover{background:#FFF4DC}.av-back:focus-visible,.av-sw button:focus-visible,.av-pr:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
   .av-nm{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.15}
-  .av-nm small{font:600 11px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A}
+  .av-nm small{font:600 12px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:#F6C96A}
   .av-nm b{font-weight:800;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .av-sw{display:inline-flex;border:2px solid #fff;border-radius:8px;overflow:hidden;flex:0 0 auto}
   .av-sw button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;font-weight:700;font-size:14px;color:#fff;background:#1A1614;white-space:nowrap}

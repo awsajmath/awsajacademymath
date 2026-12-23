@@ -57,7 +57,7 @@
 
   const css = document.createElement('style');
   css.textContent = `#sfbBtn{position:fixed;right:14px;bottom:14px;z-index:9980;font:600 13px system-ui,sans-serif;padding:7px 12px;border-radius:18px;border:1px solid rgba(0,0,0,.18);background:rgba(255,255,255,.92);color:#333;box-shadow:0 2px 8px rgba(0,0,0,.15);cursor:pointer;opacity:.8}
-#sfbBtn:hover{opacity:1}#sfbBtn .ct[hidden]{display:none}#sfbBtn .ct{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:8px;background:#e8720c;color:#fff;font-size:11px;line-height:16px;text-align:center}
+#sfbBtn:hover{opacity:1}#sfbBtn .ct[hidden]{display:none}#sfbBtn .ct{display:inline-block;min-width:16px;margin-left:5px;padding:0 4px;border-radius:8px;background:#e8720c;color:#fff;font-size:12px;line-height:16px;text-align:center}
 #sfbM{position:fixed;inset:0;z-index:9990;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;font-family:system-ui,sans-serif}
 #sfbM.open{display:flex}#sfbM .box{background:#fff;color:#1a1614;border-radius:14px;width:min(520px,94vw);padding:18px 20px;box-shadow:0 12px 40px rgba(0,0,0,.4);box-sizing:border-box}
 #sfbM h3{margin:0 0 4px;font-size:19px}#sfbM .sub{color:#555;font-size:14px;margin-bottom:10px}

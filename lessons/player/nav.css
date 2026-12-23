@@ -125,7 +125,7 @@ body.navprint #printBtn{display:none}
 #guide .tws-pt{background:#f4ecfa;border-left:5px solid #6a1b9a;border-radius:6px;padding:6px 10px;margin:4px 0 8px;font-size:14.5px;color:#2b1840}
 #guide .tws-pt .tws-pl{color:#6a1b9a}#guide .tws-pt p{display:inline;margin:0}
 #guide .tws-wic{background:#c62828;font-size:14px}#guide .tws-wt{padding-top:3px}#guide .tws-wh{color:#c62828}#guide .tws-wt .rs{color:#c62828}
-#guide .tws-stu .tws-stuh{display:block;font:700 11.5px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1f4e8c;margin-bottom:2px}
+#guide .tws-stu .tws-stuh{display:block;font:700 12px Lexend,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#1f4e8c;margin-bottom:2px}
 #guide .tws-stu{margin:10px 0 4px}
 #guide .tws-more[hidden]{display:none}
 #guide .tws-moreb{font:600 13.5px Lexend,sans-serif;border:1px solid #2e7d32;background:#fff;color:#1e6b28;border-radius:8px;padding:6px 12px;min-height:44px;cursor:pointer;margin:0 0 6px 38px}

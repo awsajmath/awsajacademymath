@@ -234,7 +234,7 @@
 .px-p{display:block;background:#fff}.px-p svg{display:block;width:100%;height:auto}
 .px-p.pg{aspect-ratio:1/1;overflow:hidden;display:flex;align-items:center;justify-content:center;font-weight:700;color:#6B6158}.px-p.pg img{width:100%;height:100%;object-fit:cover;object-position:top}
 .px-n{display:flex;gap:7px;align-items:flex-start;flex:1;padding:8px 10px 10px;border-top:1px solid #dfe4ee;background:#f6f8fc;font-weight:600;font-size:14.5px;line-height:1.3}
-.px-n>span{min-width:0;overflow-wrap:anywhere}.px-n i{flex:none;font-style:normal;font-size:11.5px;font-weight:700;border-radius:4px;padding:2px 5px;background:#EDE8DE;color:#1A1614}
+.px-n>span{min-width:0;overflow-wrap:anywhere}.px-n i{flex:none;font-style:normal;font-size:12px;font-weight:700;border-radius:4px;padding:2px 5px;background:#EDE8DE;color:#1A1614}
 .px-n i[data-g=PK]{background:#F2C8A0}.px-n i[data-g=K]{background:#F6C96A}.px-n i[data-g=G1]{background:#F2A79E}.px-n i[data-g=G2]{background:#B9D0AD}.px-n i[data-g=G3]{background:#A9C3E3}.px-n i[data-g=G4]{background:#DDB8D5}.px-n i[data-g=G5]{background:#B9B0E0}`;
   function css() { if (!document.getElementById('pxCss')) { const s = document.createElement('style'); s.id = 'pxCss'; s.textContent = CSS; document.head.appendChild(s);
     // a page that will not load says PDF
