@@ -198,6 +198,9 @@
       c.querySelectorAll('style, script, .badge, .wtag, .st, .ps-btn, .psb, .pm, .np-strip, .bar').forEach(x => x.remove());
       [...c.querySelectorAll('svg')].filter(v => !v.parentElement || !v.parentElement.closest('svg')).forEach(v => { v.querySelectorAll('text').forEach(t => pic.push(t.textContent.trim())); v.remove(); });
       c.querySelectorAll('.svgx').forEach(v => { pic.push(...(v.dataset.t || '').split('|').filter(Boolean)); v.remove(); });   // (tests: a picture kept as its words)
+      // the ends of a drawn number line come before the sum: "0 1 3 8 + 4 8" is 3/8 + 4/8 on a line from 0 to 1, not 1 3/8
+      const op1 = pic.findIndex(t => /^[+\-−–×÷]$/.test(t));
+      if (op1 >= 4 && pic[0] === '0' && pic[1] === '1' && pic.slice(0, op1).every(t => /^\d+$/.test(t))) pic.splice(0, (op1 - 2) % 2 && pic[2] === '2' ? 3 : 2);
       const an = [...c.querySelectorAll('.answer, .wansv, .a')].filter(x => !x.parentElement || !x.parentElement.closest('.answer, .wansv, .a'));
       const flat = n => {
         n.querySelectorAll('.jbox').forEach(b => { b.textContent = '[' + (b.dataset.an || b.textContent || '').trim() + ']'; });
