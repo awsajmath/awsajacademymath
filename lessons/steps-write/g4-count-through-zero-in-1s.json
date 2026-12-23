@@ -346,7 +346,8 @@
     ["Look at the long jump. Which number has no dot?", {"+": 1, "ask": [0]}],
     ["So check: is every jump 1 long? Circle True or False.", [{"k": "line", "lo": -3, "hi": 4, "step": 1, "pts": [[3, null], [2, null], [1, null], [-1, null], [-2, null]], "jumps": [[3, 2, "1"], [2, 1, "1"], [1, -1, "2"], [-1, -2, "1"]], "ask": [0]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "youdo-5": {
   "goal": "We find: the number that is 6 back from 4.",
@@ -376,7 +377,8 @@
     ["Jump back the 2 that are left. Now you are to the left of 0.", {"+": 1, "jumps": [[4, 0, "back 4"], [0, -2, "back 2"]], "ask": [-2]}],
     ["So circle the number where you land.", [{"k": "line", "lo": -3, "hi": 5, "step": 1, "jumps": [[4, 0, "back 4"], [0, -2, "back 2"]], "ask": [-2]}, {"k": "cards", "items": ["a) −2", "b) 2", "c) −1"]}]]
    ]
-  }
+  },
+  "fill": ["−2"]
  },
  "youdo-6": {
   "goal": "We decide: is each sentence true or false?",
@@ -436,7 +438,8 @@
     ["Look at the left of 0. A number here means money Amira must still pay.", {"+": 1, "shade": [[-3, 0, "y"]]}],
     ["So write the number where you land. Then write what Amira owes.", [{"k": "line", "lo": -3, "hi": 4, "step": 1, "jumps": [[3, 0, "pay 3"], [0, -2, "2 more"]], "pts": [[3, null]], "ask": [-2], "shade": [[-3, 0, "y"]]}, {"k": "eq", "rows": ["Amira owes QR ?"]}]]
    ]
-  }
+  },
+  "fill": ["−2", "2"]
  },
  "pre-0": {
   "goal": "We find: the next number when we count back.",
@@ -458,6 +461,7 @@
     ["Go from 2 to the empty box. Jump back 1 more.", {"k": "own", "marks": [["path", "M45,0 Q74.0,-20 103,0", "r"], ["t", 74.0, -24, "− 1", "r", 18], ["path", "M115,0 Q144.0,-20 173,0", "r"], ["t", 144.0, -24, "− 1", "r", 18], ["path", "M185,0 Q214.0,-20 243,0", "r"], ["t", 214.0, -24, "− 1", "r", 18], ["path", "M255,0 Q284.0,-20 313,0", "r"], ["t", 284.0, -24, "− 1", "r", 18]], "crop": [0, -40, 358, 112]}],
     ["So write the number that is 1 less than 2.", {"k": "own", "marks": [["path", "M45,0 Q74.0,-20 103,0", "r"], ["t", 74.0, -24, "− 1", "r", 18], ["path", "M115,0 Q144.0,-20 173,0", "r"], ["t", 144.0, -24, "− 1", "r", 18], ["path", "M185,0 Q214.0,-20 243,0", "r"], ["t", 214.0, -24, "− 1", "r", 18], ["path", "M255,0 Q284.0,-20 313,0", "r"], ["t", 284.0, -24, "− 1", "r", 18], ["t", 319, 35, "?", "r", 34]], "crop": [0, -40, 358, 112]}]
    ]
-  }
+  },
+  "fill": ["1"]
  }
 }

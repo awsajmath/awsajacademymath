@@ -497,7 +497,8 @@
     ["Test In 4. Start at 4 and jump 2. Do we land on the Out number, 8?", [{"k": "own", "marks": [["ring", 272, 7, 86, 154]], "h": 150}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[4, 6, "+ 2"]], "pts": [[8, "Out", "g"]]}]],
     ["So decide: does add 2 fit every pair? Circle Yes or No. Then finish 3 + 2 = ?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No", "3 + 2 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["5"]
  },
  "youdo-6": {
   "goal": "We decide: is the rule add 6?",
@@ -528,6 +529,12 @@
     ["Test In 4. Start at 4 and jump 6. Do we land on the Out number, 16?", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[4, 10, "+ 6"]], "pts": [[16, "Out", "g"]]}]],
     ["Now look for groups. How many 4s make 16? Do the same for 2 and 8, and 5 and 20.", [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "bar", "rows": [{"lab": "In", "parts": [[4, "4", "o"]]}, {"lab": "Out", "parts": [[4, "4", "o"], [12, "?", "w", "d"]], "top": "16"}]}]],
     ["So circle Yes or No. Finish 4 + 6 = ? and write a rule that fits every pair.", [{"k": "own", "h": 200}, {"k": "cards", "items": ["Yes", "No", "4 + 6 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 92, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[2, 8, "+ 6"]], "pts": [[8, "Out", "g"]]}],
+    [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": 2, "jumps": [[4, 10, "+ 6"]], "pts": [[16, "Out", "g"]]}],
+    [{"k": "own", "marks": [["ring", 182, 7, 86, 154]], "crop": [0, 0, 364, 168], "h": 150}, {"k": "bar", "rows": [{"lab": "In", "parts": [[4, "4", "o"]]}, {"lab": "Out", "n": [4, 4, "4", "o"], "top": "16"}]}],
+    [{"k": "own", "marks": [["t", 234, 206, "multiply", "b", 27], ["t", 234, 238, "by 4", "b", 27]], "h": 200}, {"k": "cards", "items": ["Yes", "No", "4 + 6 = 10"]}]
    ]
   }
  }

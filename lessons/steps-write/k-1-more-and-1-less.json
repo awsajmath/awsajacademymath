@@ -179,7 +179,8 @@
     ["Find 14 on the track. Our number is just before.", {"k": "own", "crop": [0, -50, 646, 118], "marks": [["fill", 181, 7, 52, 52, "w"], ["t", 207.0, 33.0, "?", "b", 26], ["path", "M261.0 0 Q236.0 -40 211.0 0 M222.0 -5 L211.0 0 L212.0 -12", "r"], ["t", 236.0, -34, "back 1", "r", 22]]}],
     ["So write Noor's number.", {"k": "gk", "p": [["eq", "1 more than [?] is 14", 38]]}]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "youdo-0": {
   "goal": "We find: how many children now.",
@@ -315,7 +316,8 @@
     ["Find 15 on the track. Our number is just after.", {"k": "own", "crop": [0, -50, 646, 118], "marks": [["fill", 355, 7, 52, 52, "w"], ["t", 381.0, 33.0, "?", "b", 26], ["path", "M327.0 0 Q352.0 -40 377.0 0 M366.0 -5 L377.0 0 L376.0 -12", "r"], ["t", 352.0, -34, "on 1", "r", 22]]}],
     ["So write Yousef's number.", {"k": "gk", "p": [["eq", "1 less than [?] is 15", 38]]}]
    ]
-  }
+  },
+  "fill": ["16"]
  },
  "exit-1": {
   "goal": "We find: the missing numbers.",
@@ -359,7 +361,8 @@
     ["So write your 2 numbers.", {"k": "gk", "p": [["eq", "1 less than [?] is 1 more than [?]", 32]]}]
    ]
   },
-  "note": "Many answers. The first number is 2 more than the second: 12 and 10, 15 and 13."
+  "note": "Many answers. The first number is 2 more than the second: 12 and 10, 15 and 13.",
+  "fill": ["12", "10"]
  },
  "youdo-7": {
   "goal": "We find: 1 less and 1 more than 15.",

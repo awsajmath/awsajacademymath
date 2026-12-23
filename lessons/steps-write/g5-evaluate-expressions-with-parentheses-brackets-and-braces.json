@@ -404,7 +404,8 @@
     ["Jaber made 3 groups of 2, then added 2. We need 3 groups of the whole [ ].", [{"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "4", "g", 40], ["t", 247.7, 114.6, "?", "r", 36]], "h": 170}, {"k": "bar", "rows": [{"parts": [[2, "2"], [2, "2"], [2, "2"], [2, "+ 2", "g"]], "lab": "Jaber"}, {"parts": [[4, "4"], [4, "4"], [4, "4"]], "lab": "3 × [4]"}]}]],
     ["So find 3 × 4. Is it 8? Circle Yes or No.", [{"k": "own", "marks": [["t", 53.9, 114.6, "2", "b", 40], ["t", 150.8, 114.6, "4", "g", 40], ["t", 247.7, 114.6, "?", "r", 36]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["12"]
  },
  "youdo-5": {
   "goal": "We decide: are (18 − 6) ÷ 3 and 2 × (5 − 3) equal?",
@@ -440,7 +441,8 @@
     ["5 − 3 = 2. Then make 2 groups of 2. How big are the 2 groups?", [{"k": "own", "marks": [["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 150, "crop": [0, 130, 392.8, 112]}, {"k": "bar", "rows": [{"parts": [[2, "2"], [3, "− 3", "w", "x"]], "top": "5"}, {"n": [2, 2, "2", "g"], "under": [[0, 1, "?"]]}]}]],
     ["So write the 2 answers. Circle = if they are the same. Circle ≠ if they are not.", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26], ["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 230}, {"k": "cards", "items": ["=", "≠"]}]]
    ]
-  }
+  },
+  "box": ["4", "4"]
  },
  "youdo-7": {
   "goal": "We find: where the ( ) and [ ] go to make 12.",
@@ -472,6 +474,12 @@
     ["Look at the other numbers: 3 + 4 − 1. Where do you land?", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[0, 3, "3"], [3, 7, "+ 4"], [7, 6, "− 1", "b"]], "ask": [6]}]],
     ["Do this part first, then × 2. ( ) and [ ] tell us what to do first.", [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]],
     ["So draw [ ] with ( ) inside it. Then work it out to check that you get 12.", [{"k": "own", "marks": [], "h": 80}, {"k": "cards", "items": ["(  )", "[  ]"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [], "h": 80}, {"k": "bar", "rows": [{"top": "12", "n": [2, 6, "6"]}]}],
+    [{"k": "own", "marks": [["path", "M77,10 H262 V62 H77 Z", "y"]], "h": 80}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "jumps": [[0, 3, "3"], [3, 7, "+ 4"], [7, 6, "− 1", "b"]], "pts": [[6, "6", "b"]]}],
+    [{"k": "own", "marks": [], "h": 80}, {"k": "cards", "items": ["2 × [(3 + 4) − 1] = ?"], "w": 1}],
+    [{"k": "cards", "items": ["2 × [(3 + 4) − 1] = 12"], "w": 1, "now": [0]}, {"k": "tab", "rows": [["2 × [7 − 1]"], ["2 × 6"], ["12"]]}]
    ]
   },
   "note": "2 × (3 + 4 − 1) = 12 is also right, but the card asks for ( ) and [ ]."

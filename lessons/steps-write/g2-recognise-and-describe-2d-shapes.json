@@ -133,7 +133,8 @@
     ["Now count the vertices. Touch each corner once. How many vertices?", {"k": "own", "marks": [["dot", 18, 78.5, "b"], ["dot", 67.5, 18, "b"], ["t", 37.9, 80.2, "1", "b", 32], ["t", 79.2, 34.2, "2", "b", 32], ["t", 117.0, 86.8, "?", "n", 36]]}],
     ["So write the 2 numbers: sides and vertices.", {"k": "own", "marks": [["dot", 18, 78.5, "b"], ["t", 117.0, 74.75, "sides ?", "r", 30], ["t", 117.0, 102.75, "vertices ?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["6", "6"]
  },
  "wedo-1": {
   "goal": "We find: the name of the shape.",
@@ -262,7 +263,8 @@
     ["Now count the vertices. Touch each corner once. How many vertices?", {"k": "own", "marks": [["dot", 84.6, 18, "b"], ["dot", 151.1, 66.4, "b"], ["t", 84.6, 38.0, "1", "b", 32], ["t", 132.1, 72.6, "2", "b", 32], ["t", 84.6, 88.0, "?", "n", 36]]}],
     ["So write the 2 numbers: sides and vertices.", {"k": "own", "marks": [["dot", 84.6, 18, "b"], ["t", 84.56, 76.0, "sides ?", "r", 30], ["t", 84.56, 104.0, "vertices ?", "b", 30]]}]
    ]
-  }
+  },
+  "fill": ["5", "5"]
  },
  "youdo-2": {
   "goal": "We find: the name of the shape.",

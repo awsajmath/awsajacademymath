@@ -78,7 +78,8 @@
     ["Move the 1 too: tens to hundredths. Look: the ones column is empty.", {"k": "own", "marks": [["ring", 91, 155, 40, 42], ["t", 243, 236, "2", "b", 34], ["t", 309, 236, "?", "r", 34], ["path", "M144,206 H210 V266 H144 Z", "r"], ["arrow", 126, 197, 290, 226, "r"]], "crop": [-2, 0, 358, 302]}],
     ["So fill the empty ones column. Then write the new number.", {"k": "own", "marks": [["t", 243, 236, "2", "b", 34], ["t", 309, 236, "?", "r", 34], ["t", 177, 236, "?", "r", 34]], "crop": [-2, 0, 358, 302]}]
    ]
-  }
+  },
+  "fill": ["1", "0"]
  },
  "wedo-0": {
   "goal": "We find: 43.4 ÷ 100.",
@@ -163,7 +164,8 @@
     ["7.5 ÷ 100: every digit moves 2 places right. Write 0 in the ones and tenths.", {"+": 1, "rows": ["7.5", "0.07?"]}],
     ["So write the 3 answers. Count the places for each one.", {"k": "eq", "rows": [["29 ÷ 10 = ?", "1 place"], ["614 ÷ 1,000 = ?", "3 places"], ["7.5 ÷ 100 = ?", "2 places"]]}]
    ]
-  }
+  },
+  "fill": ["2.9", "0.614", "0.075"]
  },
  "exit-0": {
   "goal": "We find: 506 ÷ 100 and 2.4 ÷ 100.",
@@ -263,7 +265,8 @@
     ["The two 0s and the 6 move 2 places right too. Where does the 6 go?", [{"k": "own", "marks": [], "h": 100}, {"k": "pv", "cols": "Th H T O . t h", "ring": [[0, "O"]], "rows": [["start", "3,006"], ["÷ 100", "3?.??"]]}]],
     ["So circle Yes or No. Then write the correct answer.", [{"k": "cards", "items": ["Yes", "No"]}, {"k": "eq", "rows": ["3,006 ÷ 100 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["30.06"]
  },
  "wedo-2": {
   "goal": "We find: 40.8 ÷ 20.",
@@ -296,7 +299,8 @@
     ["Now ÷ 10. Each digit of 20.4 moves 1 place right. The 2 goes to the ones.", [{"k": "own", "marks": [["t", 246, 88, "20.4", "b", 34], ["ring", 294, 0, 82, 38]], "h": 140, "crop": [0, -8, 484, 150]}, {"k": "pv", "cols": "T O . t h", "move": [0, 1], "rows": ["20.4", "2.??"]}]],
     ["So write the new number in the last box.", {"k": "own", "marks": [["t", 246, 88, "20.4", "b", 34], ["t", 426, 88, "?", "r", 36]], "crop": [0, -8, 484, 150]}]
    ]
-  }
+  },
+  "fill": ["2.04"]
  },
  "wedo-3": {
   "goal": "We decide: <, > or = for 5.7 ÷ 10 and 57 ÷ 100.",
@@ -326,7 +330,8 @@
     ["Write the 2 new numbers under each other. Compare each column.", {"k": "pv", "cols": "T O . t h", "rows": [["5.7 ÷ 10", "0.57"], ["57 ÷ 100", "0.57"]], "hl": ["t", "h"]}],
     ["So circle <, > or =.", [{"k": "pv", "cols": "T O . t h", "rows": [["5.7 ÷ 10", "0.57"], ["57 ÷ 100", "0.57"]]}, {"k": "eq", "rows": ["5.7 ÷ 10 ? 57 ÷ 100"]}]]
    ]
-  }
+  },
+  "fill": ["="]
  },
  "youdo-6": {
   "goal": "We decide: true or false for each one.",
@@ -356,7 +361,8 @@
     ["7 ÷ 1,000: move 3 places right. Write 0.007 from the card under it. Compare.", {"+": 1, "rows": [["7", "7"], ["÷ 1,000", "0.007"], ["card", "0.007"]]}],
     ["So circle True when the 2 numbers are the same. Circle False when they are not.", {"k": "eq", "rows": [["64 ÷ 10 = 6.4", "True or False?"], ["5,400 ÷ 100 = 540", "True or False?"], ["7 ÷ 1,000 = 0.007", "True or False?"]]}]
    ]
-  }
+  },
+  "fill": [": True", ": False", ": True"]
  },
  "youdo-1": {
   "goal": "We find: the one equal to 48 ÷ 100.",
@@ -386,7 +392,8 @@
     ["Now find the place of the 8.", {"+": 1, "ring": [[0, "O"]], "hl": ["h"]}],
     ["So circle the choice with each digit in the right place.", [{"k": "pv", "cols": "T O . t h", "rows": ["48", "0.4?"], "move": [0, 1]}, {"k": "cards", "items": ["a) 4.8", "b) 0.48", "c) 0.048", "d) 4,800"]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-4": {
   "goal": "We find: the missing numbers.",
@@ -491,7 +498,8 @@
     ["× 100: every digit moves 2 places left. The 3 goes to H. The 2 goes to T.", {"k": "pv", "cols": "H T O . t", "rows": ["3.2", "32?"], "move": [0, 1]}],
     ["So write a digit in the empty ones place. Circle the number.", [{"k": "pv", "cols": "H T O . t", "rows": ["3.2", "32?"], "move": [0, 1]}, {"k": "cards", "items": ["32", "320", "3,200"]}]]
    ]
-  }
+  },
+  "fill": ["0"]
  },
  "pre-2": {
   "goal": "We find: 4,200 ÷ 100.",
@@ -514,7 +522,8 @@
     ["÷ 100: every digit moves 2 places right. The 4 goes to T.", {"k": "pv", "cols": "Th H T O . t", "rows": ["4,200", "4?"], "move": [0, 1]}],
     ["So write the 2 in its new place. Circle the number.", [{"k": "pv", "cols": "Th H T O . t", "rows": ["4,200", "4?"], "move": [0, 1], "ring": [[0, "H"]]}, {"k": "cards", "items": ["42", "420", "4.2"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "warm-3": {
   "goal": "We decide: is the triangle right, acute or obtuse?",

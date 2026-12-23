@@ -162,7 +162,8 @@
     ["Shade 4 parts of the second bar. Compare the 2 shaded lengths.", {"k": "own", "marks": [["fill", 63.5, 21.5, 184.0, 44, "r"], ["fill", 63.5, 108.5, 153.3, 44, "b"]], "crop": [-10, 8, 320, 298]}],
     ["So write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 184.0, 44, "r"], ["fill", 63.5, 108.5, 153.3, 44, "b"], ["t", 150, 243, "?", "r", 30]], "crop": [-10, 8, 320, 298]}]
    ]
-  }
+  },
+  "fill": [">"]
  },
  "wedo-2": {
   "goal": "We decide: is Dhiyab right that 5/8 is greater than 5/6?",
@@ -287,7 +288,8 @@
     ["Shade 3 parts of the second bar. Compare the 2 shaded lengths.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "r"], ["fill", 63.5, 108.5, 138.0, 44, "b"]], "crop": [-10, 8, 320, 298]}],
     ["So write < or > in the circle.", {"k": "own", "marks": [["fill", 63.5, 21.5, 172.5, 44, "r"], ["fill", 63.5, 108.5, 138.0, 44, "b"], ["t", 150, 243, "?", "r", 30]], "crop": [-10, 8, 320, 298]}]
    ]
-  }
+  },
+  "fill": [">"]
  },
  "youdo-4": {
   "goal": "We decide: < or > for each pair with the same numerator.",

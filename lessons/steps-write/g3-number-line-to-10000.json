@@ -128,7 +128,8 @@
     ["Put your number on the first jump. Count on from 5,000.", {"k": "own", "marks": [["path", "M40 18Q104.0 -26 168 18", "r"], ["t", 104, -24, "+ ?", "r", 26], ["t", 168, 59, "?", "r", 26]], "crop": [0, -46, 720, 130]}],
     ["So write the missing numbers. Then circle Yes or No.", [{"k": "own", "marks": [["t", 168, 59, "?", "r", 26], ["t", 296, 59, "?", "r", 26], ["t", 424, 59, "?", "r", 26], ["t", 552, 59, "?", "r", 26]], "crop": [0, 0, 720, 92], "h": 110}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["5,100", "5,200", "5,300", "5,400"]
  },
  "wedo-2": {
   "goal": "We decide: where 3,000 and 7,000 go on the number line.",
@@ -356,7 +357,8 @@
     ["So write the 2 missing numbers for the jump you choose.", {"k": "own", "marks": [["path", "M190 16Q115 -40 40 16", "r"], ["path", "M190 16Q265 -40 340 16", "r"], ["t", 115, -28, "− ?", "r", 20], ["t", 265, -28, "+ ?", "r", 20], ["t", 40, 59, "?", "r", 20], ["t", 340, 59, "?", "r", 20]], "crop": [0, -46, 380, 130]}]
    ]
   },
-  "note": "Many answers are right. Check that both jumps are the same: a jump of 200 gives 2,200 and 2,600."
+  "note": "Many answers are right. Check that both jumps are the same: a jump of 200 gives 2,200 and 2,600.",
+  "fill": ["100", "100", "2,300", "2,500"]
  },
  "pre-2": {
   "goal": "We find: how many intervals (gaps) from 0 to 1,000?",

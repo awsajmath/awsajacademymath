@@ -504,6 +504,12 @@
     ["1 is the smallest.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M260,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}]],
     ["Smallest to greatest starts with the smallest. Look at the first card.", [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}]],
     ["So is Luay right? Circle True or False.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]},
+    [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M260,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}],
+    [{"k": "own", "h": 120, "crop": [-6, -4, 376, 106], "marks": [["path", "M4,4 h100 v90 h-100 Z", "y"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "pts": [[9, "", "r"], [4, "", "b"], [1, "", "g"]], "ring": [1]}],
+    [{"k": "own", "marks": [], "h": 100, "crop": [-6, -4, 376, 106]}, {"k": "gk", "p": [["t", "smallest to greatest", "k", 24]]}, {"k": "gk", "p": [["trk", ["1", "4", "9"]]]}, {"k": "cards", "items": ["True", "False"]}]
    ]
   }
  },
@@ -536,6 +542,12 @@
     ["It is shorter than 6. It ends between the 2 lines.", {"k": "own", "marks": [["line", 128, 2, 128, 174, "r"], ["line", 248, 60, 248, 174, "r"], ["t", 188, 88, "?", "b", 34]]}],
     ["Say the numbers after 3 and before 6. Pick one.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["3", "?", "?", "6"]]]}]],
     ["So draw your train in the box. Write how many cubes.", [{"k": "own"}, {"k": "gk", "p": [["eq", "My train has [?] cubes.", 34]]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M8,68 h400 v40 h-400 Z", "y"], ["line", 128, 2, 128, 116, "r"]]},
+    {"k": "own", "marks": [["line", 128, 2, 128, 174, "r"], ["line", 248, 60, 248, 174, "r"], ["t", 188, 88, "?", "b", 34]]},
+    [{"k": "own", "h": 150}, {"k": "gk", "p": [["trk", ["3", "?", "?", "6"]]]}],
+    [{"k": "own", "marks": [["fill", 8.0, 68.0, 40.0, 40.0, "y"], ["fill", 8.0, 68.0, 40.0, 40.0, "y"], ["path", "M8,68 L48,68 L48,108 L8,108 Z", "k"], ["fill", 48.0, 68.0, 40.0, 40.0, "y"], ["fill", 48.0, 68.0, 40.0, 40.0, "y"], ["path", "M48,68 L88,68 L88,108 L48,108 Z", "k"], ["fill", 88.0, 68.0, 40.0, 40.0, "y"], ["fill", 88.0, 68.0, 40.0, 40.0, "y"], ["path", "M88,68 L128,68 L128,108 L88,108 Z", "k"], ["fill", 128.0, 68.0, 40.0, 40.0, "y"], ["fill", 128.0, 68.0, 40.0, 40.0, "y"], ["path", "M128,68 L168,68 L168,108 L128,108 Z", "k"], ["t", 198, 89, "4", "b", 44]]}, {"k": "gk", "p": [["eq", "My train has {b:4} cubes.", 34]]}]
    ]
   },
   "note": "Two answers are right: 4 cubes or 5 cubes."

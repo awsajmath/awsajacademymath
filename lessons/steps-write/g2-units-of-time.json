@@ -126,7 +126,8 @@
     ["Mark the 3 numbers on a number line in seconds. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "60 seconds", "r", 24], ["t", 313, 138, "90 seconds", "r", 24], ["t", 525, 138, "45 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 110, "step": 10, "lab": 20, "pts": [[60, "60", "o"], [90, "90", "o"], [45, "45", "o"]]}]],
     ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "60 seconds", "r", 24], ["t", 313, 138, "90 seconds", "r", 24], ["t", 525, 138, "45 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["C", "A", "B"]
  },
  "wedo-0": {
   "goal": "We decide: the unit for a night of sleep.",
@@ -240,7 +241,8 @@
     ["Mark the 3 numbers on a number line in seconds. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "120 seconds", "r", 24], ["t", 313, 138, "100 seconds", "r", 24], ["t", 525, 138, "60 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "pts": [[120, "120", "o"], [100, "100", "o"], [60, "60", "o"]]}]],
     ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "120 seconds", "r", 24], ["t", 313, 138, "100 seconds", "r", 24], ["t", 525, 138, "60 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["C", "B", "A"]
  },
  "youdo-0": {
   "goal": "We decide: the unit for a shower.",
@@ -439,7 +441,8 @@
     ["Mark the 3 numbers on a number line in minutes. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "60 minutes", "r", 24], ["t", 313, 138, "100 minutes", "r", 24], ["t", 525, 138, "1 minute", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 110, "step": 10, "lab": 20, "pts": [[60, "60", "o"], [100, "100", "o"], [1, "1", "o"]]}]],
     ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "60 minutes", "r", 24], ["t", 313, 138, "100 minutes", "r", 24], ["t", 525, 138, "1 minute", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["C", "A", "B"]
  },
  "youdo-7": {
   "goal": "We decide: is 3 days longer than 70 hours?",
@@ -489,7 +492,8 @@
     ["Mark the 3 numbers on a number line in seconds. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "120 seconds", "r", 24], ["t", 313, 138, "90 seconds", "r", 24], ["t", 525, 138, "100 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "pts": [[120, "120", "o"], [90, "90", "o"], [100, "100", "o"]]}]],
     ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "120 seconds", "r", 24], ["t", 313, 138, "90 seconds", "r", 24], ["t", 525, 138, "100 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]
    ]
-  }
+  },
+  "fill": ["B", "C", "A"]
  },
  "warm-2": {
   "goal": "We find: half of 20.",

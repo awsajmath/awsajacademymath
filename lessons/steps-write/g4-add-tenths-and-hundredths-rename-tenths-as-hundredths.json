@@ -83,7 +83,8 @@
     ["Shade 23 parts: 2 columns of 10 and 3 more.", {"k": "sq100", "n": 23, "names": ["23 hundredths"]}],
     ["So write the shaded parts over all the parts.", [{"k": "sq100", "n": 23}, {"k": "eq", "rows": ["23 hundredths = ?/?"]}]]
    ]
-  }
+  },
+  "fill": ["23", "100"]
  },
  "pre-1": {
   "goal": "We find: how many hundredths are the same as 1/10.",
@@ -106,7 +107,8 @@
     ["The square is 1 whole. Shade 1 of the 10 columns: 1/10. Each small square is 1 hundredth.", {"k": "sq100", "n": 10, "names": ["1/10"]}],
     ["So count the shaded small squares. Write the numerator.", [{"k": "sq100", "n": 10}, {"k": "eq", "rows": ["1/10 = ?/100"]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "pre-2": {
   "goal": "We find: 3/10 + 4/10.",
@@ -128,6 +130,11 @@
     ["Read the sum. The 2 denominators are 10. All the parts are tenths.", {"k": "own"}],
     ["Draw 3/10. Draw 4/10 under it. All the parts are tenths.", {"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"]]}],
     ["So put all the colored tenths in 1 bar. Write the numerator.", [{"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"], [0, 10, "?"]]}, {"k": "eq", "rows": ["3/10 + 4/10 = ?/10"]}]]
+   ],
+   "write": [
+    {"k": "own"},
+    {"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"]]},
+    [{"k": "frac", "items": [[3, 10, "3/10", "o"], [4, 10, "4/10", "g"], [7, 10, "7/10", "b"]]}, {"k": "gk", "p": [["eq", "3/10 + 4/10 = {b:7/10}", 36]]}]
    ]
   }
  },
@@ -169,7 +176,8 @@
     3,
     4
    ]
-  }
+  },
+  "box": ["34"]
  },
  "ido-1": {
   "goal": "We find: 6/10 + 25/100.",
@@ -210,7 +218,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["85"]
  },
  "ido-2": {
   "goal": "We find: 4/100 + 7/10.",
@@ -251,7 +260,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["74"]
  },
  "wedo-0": {
   "goal": "We find: 2/10 + 5/100.",
@@ -291,7 +301,8 @@
     3,
     4
    ]
-  }
+  },
+  "box": ["25"]
  },
  "wedo-1": {
   "goal": "We find: 5/10 + 32/100.",
@@ -332,7 +343,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["82"]
  },
  "wedo-2": {
   "goal": "We find: 9/100 + 1/10.",
@@ -369,7 +381,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["19"]
  },
  "wedo-3": {
   "goal": "We decide: is Reem right?",
@@ -446,7 +459,8 @@
     2,
     3
    ]
-  }
+  },
+  "box": ["16"]
  },
  "youdo-3": {
   "goal": "We find: 8/10 + 11/100.",
@@ -487,7 +501,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["91"]
  },
  "youdo-6": {
   "goal": "We find: 3/10 + 2/10 + 7/100.",
@@ -529,7 +544,8 @@
     5,
     6
    ]
-  }
+  },
+  "fill": ["57"]
  },
  "youdo-1": {
   "goal": "We find: 4/10 + 3/100.",
@@ -570,7 +586,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["43"]
  },
  "youdo-2": {
   "goal": "We find: how many hundredths are the same as 7/10.",
@@ -597,7 +614,8 @@
     ["Look at 1 column. It has 10 small squares. Each small square is 1 hundredth.", {"k": "own", "marks": [["ring", 4, 4, 22, 220]]}],
     ["So find how many small squares are in 7 columns. Write the number.", {"k": "own", "marks": [["path", "M4 4 H158 V224 H4 Z", "r"], ["ring", 392, 2, 62, 56]]}]
    ]
-  }
+  },
+  "box": ["70"]
  },
  "youdo-4": {
   "goal": "We find: 15/100 + 6/10.",
@@ -638,7 +656,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["75"]
  },
  "youdo-5": {
   "goal": "We find: the missing number of hundredths.",
@@ -672,7 +691,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["22"]
  },
  "youdo-7": {
   "goal": "We find: how much of the book Mona reads in all.",
@@ -713,7 +733,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["75"]
  },
  "exit-0": {
   "goal": "We find: 5/10 + 9/100.",

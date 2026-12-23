@@ -209,7 +209,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["12", "6"]
  },
  "wedo-1": {
   "goal": "We find: 3b and b in 3b + 10 = 46.",
@@ -306,7 +307,8 @@
     4,
     5
    ]
-  }
+  },
+  "fill": ["15", "5"]
  },
  "youdo-3": {
   "goal": "We find: 10g and g in 10g − 2 = 46.",
@@ -383,7 +385,8 @@
     ["Now go back to 10. Draw the jump back.", {"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}],
     ["So write what you do to 15 to get back to 10.", [{"k": "line", "lo": 0, "hi": 20, "step": 5, "jumps": [[10, 15, "+ 5"], [15, 10, "?", "b"]], "pts": [[10]]}, {"k": "eq", "rows": ["10 + 5 = 15", "15 ? = 10"]}]]
    ]
-  }
+  },
+  "fill": ["− 5", "− 5"]
  },
  "warm-2": {
   "goal": "We find: 1/4 of 80.",
@@ -405,7 +408,8 @@
     ["The bottom number of 1/4 is 4. Cut the bar into 4 equal parts. Color 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ""], "shade": 1, "top": "80"}]}],
     ["So share 80 into the 4 equal parts. Write how much is in 1 part.", {"k": "bar", "rows": [{"n": [4, 20, ["?", "", "", ""]], "shade": 1, "top": "80", "under": [[0, 0, "1/4"]]}]}]
    ]
-  }
+  },
+  "fill": ["20"]
  },
  "youdo-4": {
   "goal": "We decide: which equations are true when x = 4?",
@@ -469,7 +473,8 @@
     ["Take the 3 away: 15 − 3 = 12. The 2 boxes of n make 12.", {"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"], [3, "3", "g"]], "top": "15", "under": [[0, 1, "12"]]}]}],
     ["So share 12 into 2 equal boxes. Write how much n is.", [{"k": "bar", "rows": [{"parts": [[6, "n"], [6, "n"]], "top": "12"}]}, {"k": "eq", "rows": ["n = ?"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "youdo-7": {
   "goal": "We find: how old Ahmed and Badr are.",
@@ -501,7 +506,8 @@
     ["Take away the extra 3: 25 − 3 = 22. The 2 equal parts make 22.", {"k": "bar", "rows": [{"parts": [[11, "y"], [11, "y"], [3, "3", "g"]], "top": "25", "under": [[0, 1, "22"]]}]}],
     ["So share 22 into 2 equal parts for Ahmed. Then add 3 for Badr.", {"k": "bar", "rows": [{"parts": [[11, "?"]], "lab": "Ahmed"}, {"parts": [[11, "?"], [3, "3", "g"]], "lab": "Badr"}]}]
    ]
-  }
+  },
+  "fill": ["11", "11"]
  },
  "youdo-6": {
   "goal": "We find: x, and the area of the rectangle.",
@@ -534,6 +540,13 @@
     ["40 − 10 = 30. 1 long side is half of 30. 30 ÷ 2 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}]],
     ["30 ÷ 2 = 15. The long side is x, x and 1. Take the 1 away. 15 − 1 = ?", [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}]],
     ["So 2x is 14. Find x. Then multiply 15 by 5 to find the area.", [{"k": "own", "marks": [["t", 286, 125, "area = ?", "r", 34]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M96.8,50 H476.8 V200 H96.8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "2x + 1", "o"], [15, "2x + 1", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[2, 3, "?"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[15, "?", "o"], [15, "?", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "40 cm", "under": [[0, 1, "30"], [2, 3, "10"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "marks": [["line", 96.8, 50, 476.8, 50, "r"], ["t", 286, 86, "15 cm", "b", 30]], "h": 150}, {"k": "bar", "rows": [{"parts": [[7, "x", "o"], [7, "x", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "?"]]}]}],
+    [{"k": "own", "marks": [["t", 286, 125, "area = 75 cm²", "b", 34]], "h": 170}, {"k": "bar", "rows": [{"parts": [[7, "x = 7", "o"], [7, "x = 7", "o"], [1, "1", "g"]], "top": "15 cm", "under": [[0, 1, "14"]]}]}, {"k": "gk", "p": [["eq", "14 ÷ 2 = {b:7}    15 × 5 = {b:75}", 30]]}]
    ]
   }
  }

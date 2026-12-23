@@ -74,7 +74,8 @@
     ["Write the days of each month. Add them all. A leap year has 1 more day.", {"k": "tab", "rows": [["Jan 31", "Feb 28", "Mar 31", "Apr 30"], ["May 31", "Jun 30", "Jul 31", "Aug 31"], ["Sep 30", "Oct 31", "Nov 30", "Dec 31"]]}],
     ["So write the 4 facts.", {"k": "tab", "head": ["1 big unit", "small units"], "rows": [["1 day", "? hours"], ["1 year", "? months"], ["1 year", "? weeks"], ["1 year", "? days"]]}]
    ]
-  }
+  },
+  "fill": ["24", "12", "52", "365"]
  },
  "ido-1": {
   "goal": "We find: 3 weeks in days on the double number line.",
@@ -137,7 +138,8 @@
     ["Make the same jump 2 more times, to 3 years and 4 years.", {"k": "own", "marks": [["path", "M120,114 Q177.5,78 235,114", "r"], ["t", 177.5, 82, "+ 12", "r", 20], ["path", "M235,114 Q292.5,78 350,114", "r"], ["t", 292.5, 82, "+ 12", "r", 20], ["path", "M350,114 Q407.5,78 465,114", "r"], ["t", 407.5, 82, "+ 12", "r", 20], ["path", "M465,114 Q522.5,78 580,114", "r"], ["t", 522.5, 82, "+ 12", "r", 20]]}],
     ["So add 12 to 24 for 3 years. Add 12 again for 4 years.", {"k": "own", "marks": [["path", "M120,114 Q177.5,78 235,114", "r"], ["t", 177.5, 82, "+ 12", "r", 20], ["path", "M235,114 Q292.5,78 350,114", "r"], ["t", 292.5, 82, "+ 12", "r", 20], ["path", "M350,114 Q407.5,78 465,114", "r"], ["t", 407.5, 82, "+ 12", "r", 20], ["path", "M465,114 Q522.5,78 580,114", "r"], ["t", 522.5, 82, "+ 12", "r", 20], ["ring", 411, 136, 106, 44], ["ring", 527, 136, 106, 44]]}]
    ]
-  }
+  },
+  "box": ["36", "48"]
  },
  "wedo-1": {
   "goal": "We find: 5 minutes in seconds.",
@@ -200,7 +202,8 @@
     ["Look at 2 days = 48 hours. Draw 24 hours 2 times. Add 24 + 24.", {"k": "bar", "rows": [{"top": "2 days", "n": [2, 24, "24 hours", "o"], "under": [[0, 1, "?"]]}]}],
     ["So check each sentence. Circle True or False.", {"k": "tab", "head": ["Sentence", "True or False"], "rows": [["1 hour = 100 minutes", "?"], ["2 weeks = 14 days", "?"], ["2 days = 48 hours", "?"]]}]
    ]
-  }
+  },
+  "fill": ["✗", "✓", "✓"]
  },
  "youdo-0": {
   "goal": "We find: 2 days in hours.",
@@ -296,7 +299,8 @@
     ["Joud is right that 52 is not a multiple of 7. Look at the days from 49 to 52.", {"k": "line", "lo": 42, "hi": 54, "step": 1, "lab": [42, 49, 52], "jumps": [[42, 49, "1 week"], [49, 52, "? days"]]}],
     ["So can you write weeks and days? Circle Yes or No. Fill the boxes.", {"k": "eq", "rows": ["52 days = ? weeks and ? days"]}]
    ]
-  }
+  },
+  "fill": ["7", "3"]
  },
  "exit-0": {
   "goal": "We find: 7 minutes in seconds.",
@@ -412,7 +416,8 @@
     ["Add 6 seconds: 300 + 6 = 306. Mark 306 and 298 on a line.", {"k": "line", "lo": 294, "hi": 308, "step": 1, "lab": 2, "pts": [[306, "Mo", "g"], [298, "Eman", "o"]]}],
     ["So compare 306 and 298. Fewer seconds is faster. Write the name.", [{"k": "line", "lo": 294, "hi": 308, "step": 1, "lab": 2, "pts": [[306, "Mo", "g"], [298, "Eman", "o"]]}, {"k": "eq", "rows": ["? is faster"]}]]
    ]
-  }
+  },
+  "fill": ["Eman"]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",

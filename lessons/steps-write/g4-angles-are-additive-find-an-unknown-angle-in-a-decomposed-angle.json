@@ -356,7 +356,8 @@
     ["Make 3 jumps of 10. Say each number you land on.", {"k": "line", "lo": 40, "hi": 80, "step": 5, "lab": 5, "pts": [[45, ""]], "hide": [], "ask": [75], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]]}],
     ["So write the number where the last jump lands.", [{"k": "line", "lo": 40, "hi": 80, "step": 5, "lab": 5, "pts": [[45, ""]], "hide": [], "ask": [75], "jumps": [[45, 55, "+ 10"], [55, 65, "+ 10"], [65, 75, "+ 10"]]}, {"k": "eq", "rows": ["45 + 30 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["75", "75"]
  },
  "wedo-3": {
   "goal": "We decide: is Dhiyab right that the missing angle is 125°?",
@@ -387,7 +388,8 @@
     ["90 + 35 = 125. Look: this bar is longer than the whole, 90.", [{"k": "own", "h": 165, "marks": [["ring", 114, 176, 90, 50]]}, {"k": "bar", "rows": [{"lab": "Whole", "parts": [[90, "90", "y"]]}, {"lab": "Dhiyab", "parts": [[90, "90", "y"], [35, "35", "o"]], "under": [[0, 1, "125"]]}]}]],
     ["So decide: can a part be 125°? Circle Yes or No for Dhiyab. Then find the missing part.", [{"k": "own", "h": 165, "marks": [["ring", 74, 112, 46, 48]]}, {"k": "bar", "rows": [{"top": "90", "parts": [[35, "35", "o"], [55, "?", "w"]]}]}]]
    ]
-  }
+  },
+  "fill": ["55", "55"]
  },
  "pre-2": {
   "goal": "We find: the right angle.",

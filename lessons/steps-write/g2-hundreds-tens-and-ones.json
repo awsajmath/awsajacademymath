@@ -342,7 +342,8 @@
     ["So choose how many tens and how many ones. Write your number.", [{"k": "own", "h": 120, "marks": [["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24]], "crop": [0, 0, 398, 74]}, {"k": "pv", "cols": "H T O", "rows": ["4??"]}]]
    ]
   },
-  "note": "Many answers: 430, 421, 412 or 403."
+  "note": "Many answers: 430, 421, 412 or 403.",
+  "fill": ["10", "10", "10", "0", "3"]
  },
  "youdo-4": {
   "goal": "We find: the tens in 832 and the hundreds in 457.",
@@ -404,6 +405,12 @@
     ["Hamad says 51. Draw 51: 5 tens and 1 one.", [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 1}]}]],
     ["Now draw Hamad’s counters in the right column: 5 hundreds and 1 one.", [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}]],
     ["So circle Yes or No. Write how many hundreds, tens and ones.", [{"k": "own", "h": 170, "marks": [["path", "M480,75 H590 V135 H480 Z", "n"], ["t", 535.0, 105.0, "Yes", "n", 34], ["path", "M480,160 H590 V220 H480 Z", "n"], ["t", 535.0, 190.0, "No", "n", 34]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 155, 41, 144, 200]]},
+    [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 1}]}],
+    [{"k": "own", "h": 170, "marks": [["ring", 155, 41, 144, 200]]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}],
+    [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "O": 1}]}, {"k": "eq", "rows": ["500 + 0 + 1 = 501"], "size": 32}, {"k": "cards", "items": ["Yes", "No"], "now": [1]}]
    ]
   }
  },
@@ -436,7 +443,8 @@
     ["So choose the tens and the ones. Write 1 number. Then choose again.", [{"k": "own", "h": 120, "marks": [["path", "M174,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 196, 35, "?", "r", 24], ["path", "M230,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 252, 28, "?", "r", 24], ["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24]], "crop": [0, 0, 342, 74]}, {"k": "pv", "cols": "H T O", "rows": ["3??"]}]]
    ]
   },
-  "note": "Many answers: any 2 of 330, 321, 312, 303."
+  "note": "Many answers: any 2 of 330, 321, 312, 303.",
+  "fill": ["10", "10", "10", "0", "3"]
  },
  "warm-3": {
   "goal": "We find: how many cards Ali has now.",

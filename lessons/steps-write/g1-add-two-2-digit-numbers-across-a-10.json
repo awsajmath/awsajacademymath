@@ -400,7 +400,8 @@
     ["Now look at the tens: 3 tens, 2 tens and 1 new ten.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 40, 56, 120]]}],
     ["So add the tens. Write the tens digit under the line.", {"k": "own", "marks": [["t", 135, 197, "3", "b", 42], ["t", 60, 54, "1", "r", 32], ["ring", 49, 167, 56, 60]]}]
    ]
-  }
+  },
+  "box": ["6"]
  },
  "youdo-5": {
   "goal": "We find: 28 + 6 = ? and 34 + 50 = ?",
@@ -433,6 +434,7 @@
     ["Look at the tens. Find the new ten.", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["t", 359, 197, "4", "b", 42], ["ring", 49, 40, 56, 120], ["ring", 273, 40, 56, 120]]}],
     ["So add the tens. Write the tens digits under the lines.", {"k": "own", "marks": [["t", 135, 197, "4", "b", 42], ["t", 60, 54, "1", "r", 32], ["t", 359, 197, "4", "b", 42], ["ring", 49, 167, 56, 60], ["ring", 273, 167, 56, 60]]}]
    ]
-  }
+  },
+  "box": ["3", "8"]
  }
 }

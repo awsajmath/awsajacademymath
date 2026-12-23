@@ -385,6 +385,12 @@
     ["Draw a bar for 35 stickers. Cut off 7 for each of the 3 friends.", {"k": "bar", "rows": [{"top": "35", "parts": [[7, "7", "o"], [7, "7", "o"], [7, "7", "o"], [14, "?", "w"]], "under": [[0, 2, "3 friends"]]}]}],
     ["The friends get 3 groups of 7. Write 3 × 7. It is worked out first: 21.", {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]}],
     ["So write one calculation: the start, take away the groups. Then find how many are left.", [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "21", "o", "x"], [14, "?", "w"]]}]}, {"k": "eq", "rows": ["_ − _ × _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
+    {"k": "story", "nums": ["35 stickers", "3 friends", "7 each"], "q": "How many stickers are left?"},
+    {"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o"], [14, "?", "w"]]}]},
+    [{"k": "bar", "rows": [{"top": "35", "parts": [[21, "3 × 7 = 21", "o", "x"], [14, "14 left", "w"]]}]}, {"k": "eq", "rows": ["35 − 3 × 7 = [14]"]}]
    ]
   }
  },
@@ -416,6 +422,13 @@
     ["Draw a bar for all the money: 100 + 25 = 125.", {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]}],
     ["Draw the 7 books under it. Each book costs QR 5: 7 × 5 = 35.", {"k": "bar", "rows": [{"lab": "money", "parts": [[100, "100", "o"], [25, "25", "g"]]}, {"lab": "books", "parts": [[35, "7 × 5", "p"], [90, "?", "w", "d"]]}]}],
     ["So write one calculation: the start, the money added, take away the books. Then find what is left.", [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "?", "w"]]}]}, {"k": "eq", "rows": ["_ + _ − _ × _ = ?"]}]]
+   ],
+   "write": [
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "story", "nums": ["QR 100", "QR 25 more", "7 books", "QR 5 each"], "q": "How much money is left?"},
+    {"k": "bar", "rows": [{"top": "125", "parts": [[100, "100", "o"], [25, "25", "g"]]}]},
+    [{"k": "bar", "rows": [{"top": "125", "parts": [[35, "35", "p", "x"], [90, "90 left", "w"]]}]}, {"k": "eq", "rows": ["100 + 25 − 7 × 5 = [90]"]}]
    ]
   }
  },
@@ -450,7 +463,8 @@
     ["8 − 2 = 6. Then make 3 groups of 6.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34], ["path", "M8,136 H148 V188 H8 Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"n": [3, 6, "6"], "top": "?"}]}]],
     ["So write both answers. Say what the brackets change.", [{"k": "own", "marks": [["t", 295, 37, "?", "r", 34], ["t", 311, 164, "?", "r", 34]], "h": 170}, {"k": "eq", "rows": ["8 − 6 = ?", "6 × 3 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2", "18", "2", "18"]
  },
  "youdo-3": {
   "goal": "We find: where the brackets go.",
@@ -484,6 +498,13 @@
     ["8 ÷ 2 = 4. Yes. Now the bottom row. × is first. 2 × 4 = ?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [4, "4", "o"], [4, "4", "o"]], "under": [[1, 2, "?"]]}]}]],
     ["2 × 4 = 8. Then 3 + 8 = ? Is it 20?", [{"k": "own", "marks": [["path", "M80,102 H180 V150 H80 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [8, "8", "o"]], "top": "?"}]}]],
     ["So 3 + 8 = 11 is not 20. Try + first. Then draw brackets in both rows and check.", [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["3 + 2 = ?", "? × 4 = 20"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[27, "27", "n", "x"], [8, "8", "o"]], "top": "35"}]}],
+    [{"k": "own", "marks": [["path", "M8,16 H148 V64 H8 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [2, 4, "4"], "top": "8"}]}],
+    [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"parts": [[3, "3", "g"], [2, "2", "o"]], "top": "5"}]}],
+    [{"k": "own", "marks": [["path", "M16,102 H112 V150 H16 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"n": [4, 5, "5"], "top": "20"}]}],
+    {"k": "gk", "p": [["eq", "{b:(}35 − 27{b:)} ÷ 2 = 4", 46], ["t", "8 ÷ 2 = 4", "k", 28], ["eq", "{b:(}3 + 2{b:)} × 4 = 20", 46], ["t", "5 × 4 = 20", "k", 28]]}
    ]
   }
  }

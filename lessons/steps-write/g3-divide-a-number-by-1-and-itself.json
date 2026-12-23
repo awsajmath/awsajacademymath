@@ -389,6 +389,7 @@
     ["Noor writes 1 ÷ 14. That means 1 card is shared by 14 children.", {"k": "bar", "rows": [{"top": "1 card", "n": [14, 1, ""], "shade": 1, "under": [[0, 0, "1 child"]]}]}],
     ["So write the whole first. Then write how many each child gets. Explain Noor's mistake.", {"k": "eq", "rows": ["1 ÷ 14 = 14", ["? ÷ ? = ?", "whole ÷ cards for each child"]]}]
    ]
-  }
+  },
+  "fill": ["14", "1", "14"]
  }
 }

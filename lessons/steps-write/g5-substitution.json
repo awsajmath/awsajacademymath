@@ -303,7 +303,8 @@
     ["Draw Khadija's 25 under it, to the same scale. Is 2a as long as 25?", {"k": "bar", "rows": [{"n": [2, 5, "5"], "lab": "2a"}, {"parts": [[25, "25", "w"]], "lab": "25"}]}],
     ["So circle True or False. Then write how much 2 boxes of 5 make.", {"k": "bar", "rows": [{"n": [2, 5, "5"], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "youdo-4": {
   "goal": "We decide: which expressions are 16 when y = 8?",
@@ -365,7 +366,8 @@
     ["Draw Dhiyab's bar under it. Dhiyab used a = 1. Are the bars the same length?", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [1, "1", "g"]], "lab": "a = 4"}, {"parts": [[1, "1"], [1, "1"], [1, "1"], [1, "1", "g"]], "lab": "a = 1"}]}],
     ["So circle True or False. Then add the parts of the a = 4 bar.", {"k": "bar", "rows": [{"parts": [[4, "4"], [4, "4"], [4, "4"], [1, "1", "g"]], "top": "?"}]}]
    ]
-  }
+  },
+  "fill": ["13"]
  },
  "pre-0": {
   "goal": "We find: the total of 3 cubes.",
@@ -388,7 +390,8 @@
     ["There are 3 cubes. Count in fives, 1 cube at a time.", {"k": "own", "marks": [["t", 56, 150, "5", "b", 28], ["t", 176, 150, "10", "b", 28], ["t", 296, 150, "?", "r", 28]], "crop": [0, 0, 368, 172]}],
     ["So write the total: 3 groups of 5.", [{"k": "own", "marks": [["t", 56, 150, "5", "b", 28], ["t", 176, 150, "10", "b", 28], ["t", 296, 150, "?", "r", 28]], "crop": [0, 0, 368, 172], "h": 170}, {"k": "eq", "rows": ["3 × 5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["15", "15"]
  },
  "wedo-1": {
   "goal": "We find: the value of 5a for each a.",

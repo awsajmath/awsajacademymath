@@ -261,7 +261,8 @@
     ["Mark 40,020 on the same line. Are the 2 dots in the same place?", {"+": 1, "pts": [[4020, "4,020"], [40020, "40,020", "g"]]}],
     ["So write the missing part of 40,020. Then circle True or False.", [{"k": "eq", "rows": ["40,020 = ? + 20"]}, {"k": "cards", "items": ["True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["40,000"]
  },
  "youdo-0": {
   "goal": "We find: the number shown in the chart.",
@@ -438,7 +439,8 @@
     3,
     4
    ]
-  }
+  },
+  "fill": ["29,250", "29,250"]
  },
  "youdo-9": {
   "goal": "We find: why 30,500 and 3,500 are not the same.",

@@ -127,7 +127,8 @@
     ["The second jump goes from 500 to 470. Read the jump: −30.", {"k": "own", "marks": [["path", "M92,-2 h66 v38 h-66 Z", "r"]], "crop": [0, -14, 420, 200]}],
     ["So put the 2 jumps together. Write the missing number.", {"k": "own", "marks": [["path", "M40,140 L40,150 L380,150 L380,140", "r"], ["t", 210, 169, "?", "r", 30]], "crop": [0, -14, 420, 200]}]
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "wedo-3": {
   "goal": "We decide: is 728 − 50 = 723 right?",
@@ -396,7 +397,8 @@
     2,
     3
    ]
-  }
+  },
+  "fill": ["60"]
  },
  "pre-0": {
   "goal": "We find: the next two numbers when we count back in 10s.",
@@ -423,7 +425,8 @@
     ["1 hundred is 10 tens. Now you can take 1 ten.", [{"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20]], "crop": [-6, -60, 314, 130], "h": 130}, {"k": "gk", "p": [["row", ["b10", 1, 0, 0, {"lab": "1 hundred"}], ["t", "=", "n", 34], ["b10", 0, 10, 0, {"lab": "10 tens"}]]]}]],
     ["So jump back 10, two more times. Write the 2 numbers.", {"k": "own", "marks": [["path", "M40,0 Q77.0,-52 114,0", "g"], ["path", "M103.0,-9 L114,0 L116.0,-13", "g"], ["t", 77.0, -38, "−10", "g", 20], ["path", "M114,0 Q151.0,-52 188,0", "g"], ["path", "M177.0,-9 L188,0 L190.0,-13", "g"], ["t", 151.0, -38, "−10", "g", 20], ["path", "M188,0 Q225.0,-52 262,0", "g"], ["path", "M251.0,-9 L262,0 L264.0,-13", "g"], ["t", 225.0, -38, "−10", "g", 20], ["t", 188, 35, "?", "r", 30], ["t", 262, 35, "?", "r", 30]], "crop": [-6, -60, 314, 130]}]
    ]
-  }
+  },
+  "fill": ["300", "290"]
  },
  "pre-2": {
   "goal": "We find: the missing part of 80.",
@@ -448,6 +451,7 @@
     ["80 is 8 tens. The part 30 is 3 tens.", [{"k": "own", "marks": [["ring", 2, 80, 64, 64]], "crop": [-4, -4, 154, 154], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"lab": "80 = 8 tens"}], {"gap": 10}], ["row", ["b10", 0, 3, 0, {"lab": "30 = 3 tens"}], {"gap": 10}]]}]],
     ["So take 3 tens from 8 tens. Write the other part.", {"k": "own", "marks": [["t", 112, 112, "?", "r", 32]]}]
    ]
-  }
+  },
+  "fill": ["50"]
  }
 }

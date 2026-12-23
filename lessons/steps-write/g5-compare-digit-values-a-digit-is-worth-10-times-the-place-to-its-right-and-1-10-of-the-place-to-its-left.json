@@ -139,7 +139,8 @@
     ["Draw bars of the same length. Shade 2/4, 1/3 and 3/4.", {"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4", "g"], [1, 3, "1/3", "g"], [3, 4, "3/4", "g"]]}],
     ["So circle the fraction that covers the same length as 1/2.", [{"k": "frac", "items": [[1, 2, "1/2"], [2, 4, "2/4", "g"], [1, 3, "1/3", "g"], [3, 4, "3/4", "g"]]}, {"k": "eq", "rows": ["1/2 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2/4"]
  },
  "youdo-3": {
   "goal": "We find: a 5 worth 10 times the 5 in 345.29.",
@@ -201,7 +202,8 @@
     ["Finding 1/10 is dividing by 10. The 6 moves 1 place right, from H to T.", {"k": "pv", "cols": "H T O", "rows": [["600", "600"], ["÷ 10", "?0"]], "hl": ["T"], "ring": [[0, "H"]]}],
     ["So write how much is in 1 part.", [{"k": "bar", "rows": [{"top": "600", "n": [10, 60, "", "o"], "shade": 1, "under": [[0, 0, "?"]]}]}, {"k": "eq", "rows": ["600 ÷ 10 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["60", "60"]
  },
  "youdo-6": {
   "goal": "We find: 1/10 of 0.5.",
@@ -233,7 +235,8 @@
     ["1/10 is ÷ 10: the 5 moves 1 place right, from tenths to hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["", "0.5"], ["÷ 10", "0.0?"]], "hl": ["h"], "ring": [[0, "t"]]}],
     ["So write how much 1 column is.", [{"k": "arr", "r": 5, "c": 10, "c1": "o", "as": "sq", "hc": [0]}, {"k": "eq", "rows": ["1/10 of 0.5 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0.05"]
  },
  "youdo-7": {
   "goal": "We find: a 6 worth 1/10 of the 6 in 236.45.",
@@ -287,7 +290,8 @@
     ["The line cuts the 90° into 2 parts. One part is 35°. The other part is ?", [{"k": "own", "marks": [["ring", 86.7, 123, 44, 28], ["ring", 48.9, 66, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "bar", "rows": [{"parts": [[35, "35°", "o"], [55, "?", "w"]], "top": "90°"}]}]],
     ["So take 35° away from 90° to find the missing angle.", [{"k": "own", "marks": [["ring", 48.9, 66, 28, 30]], "crop": [-4, -4, 190, 182], "h": 210}, {"k": "eq", "rows": ["90° − 35° = ?"]}]]
    ]
-  }
+  },
+  "fill": ["55", "55"]
  },
  "ido-0": {
   "goal": "We find: how many times 3 the left 3 is worth.",
@@ -317,7 +321,8 @@
     ["Draw a bar for 3 tens. Put groups of 3 under it. How many groups fill it?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "3 tens", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? groups of 3", "w", "d"]]}]}]],
     ["So write the value of the left 3, and how many times 3 it is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 165}, {"k": "eq", "rows": ["? = ? × 3"]}]]
    ]
-  }
+  },
+  "fill": ["10", "30", "10"]
  },
  "ido-1": {
   "goal": "We find: how the two 4s in 0.44 compare.",
@@ -348,7 +353,8 @@
     ["Now go the other way. 0.04 is 1/10 of which number?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 264, -12, "r"], ["arrow", 264, -12, 264, 4, "r"], ["t", 212.0, -40, "1/10 of", "r", 24]], "crop": [-4, -66, 328, 182], "h": 165}, {"k": "bar", "rows": [{"parts": [[10, "?", "o"]]}, {"parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [7, "? parts of 0.04", "w", "d"]], "under": [[0, 0, "0.04"]]}]}]],
     ["So write how many times 0.04 the 0.4 is. Then finish the 1/10 sentence.", [{"k": "own", "marks": [["line", 264, 4, 264, -12, "r"], ["line", 264, -12, 160, -12, "r"], ["arrow", 160, -12, 160, 4, "r"], ["t", 212.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["0.4 is ? times 0.04", "0.04 is 1/10 of ?"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10", "0.4"]
  },
  "ido-2": {
   "goal": "We find: how many times 50 the 500 is.",
@@ -378,7 +384,8 @@
     ["Draw a bar for 500. Put 50s under it. How many 50s fill 500?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "500", "o"]]}, {"parts": [[1, "50", "g"], [1, "50", "g"], [1, "50", "g"], [7, "? groups of 50", "w", "d"]]}]}]],
     ["So write how many times 50 the 500 is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 165}, {"k": "eq", "rows": ["500 is ? times 50"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "wedo-0": {
   "goal": "We find: how many times 20 the 200 is.",
@@ -408,7 +415,8 @@
     ["Draw a bar for 200. Put 20s under it. How many 20s fill 200?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 328, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "200", "o"]]}, {"parts": [[1, "20", "g"], [1, "20", "g"], [1, "20", "g"], [7, "? groups of 20", "w", "d"]]}]}]],
     ["So write the same number in both boxes: how many times 20 is 200?", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 328, 162], "h": 170}, {"k": "eq", "rows": ["200 = ? × 20"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "wedo-1": {
   "goal": "We decide: is 0.6 10 times 6, or 1/10 of 6?",
@@ -470,7 +478,8 @@
     ["Compare the 7s. How many bars of 7 hundreds fill 7 thousands?", [{"k": "own", "marks": [["ring", 66, 44, 52, 46], ["ring", 162, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "bar", "rows": [{"parts": [[10, "A: 7 thousands", "o"]]}, {"parts": [[1, "B", "g"], [1, "B", "g"], [1, "B", "g"], [7, "? times B", "w", "d"]]}]}]],
     ["So write the value of each 7. Then write how many times B the value of A is.", [{"k": "own", "marks": [["ring", 66, 44, 52, 46], ["ring", 162, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "eq", "rows": ["A: ?     B: ?", "A is ? times B"]}]]
    ]
-  }
+  },
+  "fill": ["7,000", "700", "10"]
  },
  "youdo-0": {
   "goal": "We find: the value of each 5 in 55.",
@@ -498,7 +507,8 @@
     ["Look at the right 5. It means 5 ones. Count: 1, 2, 3 ...", [{"k": "own", "marks": [["ring", 197, 66, 64, 62]], "h": 150, "crop": [-2, 0, 312, 146]}, {"k": "bar", "rows": [{"n": [5, 1, "1"], "top": "?"}]}]],
     ["So write the value of each 5 in the chart.", {"k": "own", "marks": [["t", 79, 60, "value: ?", "r", 20], ["t", 229, 60, "value: ?", "r", 20]], "crop": [-2, 0, 312, 146]}]
    ]
-  }
+  },
+  "fill": ["50", "5"]
  },
  "youdo-8": {
   "goal": "We find: the number with a 3 worth 10 times the 3 in 527.31.",
@@ -592,7 +602,8 @@
     ["Compare them. How many groups of 3 hundredths fill 3 tenths?", [{"k": "own", "marks": [["ring", 197, 66, 64, 62], ["ring", 347, 66, 64, 62]], "h": 140, "crop": [-2, 0, 462, 146]}, {"k": "bar", "rows": [{"parts": [[10, "3 tenths", "o"]]}, {"parts": [[1, "3", "g"], [1, "3", "g"], [1, "3", "g"], [7, "? groups of 3 hundredths", "w", "d"]]}]}]],
     ["So write the 2 values. Then write how many times the right one fits in the left one.", {"k": "own", "marks": [["t", 229, 60, "value: ?", "r", 20], ["t", 379, 60, "value: ?", "r", 20], ["line", 379, 4, 379, -12, "r"], ["line", 379, -12, 229, -12, "r"], ["arrow", 229, -12, 229, 4, "r"], ["t", 304, -28, "× ?", "r", 24]], "crop": [-2, -46, 462, 192]}]
    ]
-  }
+  },
+  "fill": ["0.3", "0.03", "10"]
  },
  "youdo-9": {
   "goal": "We decide: is Sami right or wrong?",
@@ -653,7 +664,8 @@
     ["Draw a bar for 4. Put 0.4s under it. How many 0.4s fill 4?", [{"k": "own", "marks": [["ring", 28, 52, 56, 46], ["ring", 132, 52, 56, 46]], "crop": [-4, 0, 224, 116], "h": 130}, {"k": "bar", "rows": [{"parts": [[10, "4", "o"]]}, {"parts": [[1, "0.4", "g"], [1, "0.4", "g"], [1, "0.4", "g"], [7, "? groups of 0.4", "w", "d"]]}]}]],
     ["So write how many times 0.4 the 4 is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 165}, {"k": "eq", "rows": ["4 = ? × 0.4"]}]]
    ]
-  }
+  },
+  "fill": ["10", "10"]
  },
  "exit-0": {
   "goal": "We find: the number with an 8 worth 1/10 of the 8 in 157.82.",

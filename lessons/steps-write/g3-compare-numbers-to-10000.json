@@ -403,7 +403,8 @@
     ["Look at the cards that are left. Put the next greatest card in the hundreds.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "", ""]], {"hl": 1}]]}]],
     ["So go on with the last 2 cards. Write your number.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["?", "?", "?", "?"]]]]}]]
    ]
-  }
+  },
+  "fill": ["7", "5", "4", "1"]
  },
  "pre-2": {
   "goal": "We find: the sign for 145 and 129.",

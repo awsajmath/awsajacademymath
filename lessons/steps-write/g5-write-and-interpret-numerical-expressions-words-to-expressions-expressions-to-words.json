@@ -315,6 +315,12 @@
     ["Then Saad shares all of them. Cut the same bar into 4 equal parts.", {"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}],
     ["The adding comes first, before the sharing. Put ( ) around the adding.", [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}, {"k": "eq", "rows": ["( _ + _ )"]}]],
     ["So write the expression. Then work out 1 of the 4 parts.", [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, ["?", "", "", ""], "w"]}]}, {"k": "eq", "rows": ["( _ + _ ) ?"]}]]
+   ],
+   "write": [
+    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}]}, {"k": "gk", "p": [["eq", "(12 + 8)", 36]]}],
+    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "all the stickers"}, {"n": [4, 5, "", "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4", 36]]}],
+    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "20"}, {"n": [4, 5, "", "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4", 36]]}],
+    [{"k": "bar", "rows": [{"parts": [[12, "12"], [8, "8", "g"]], "top": "20"}, {"n": [4, 5, ["5", "5", "5", "5"], "w"]}]}, {"k": "gk", "p": [["eq", "(12 + 8) ÷ 4 = {b:5}", 36]]}]
    ]
   }
  },
@@ -343,6 +349,11 @@
     ["1,250 + 375 = 1,625. Now add 3. Look closely at the end of the bar: it grows only 3.", [{"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "top": "1,250 + 375"}]}, {"k": "line", "lo": 1620, "hi": 1630, "step": 1, "lab": 5, "pts": [[1625, "1,625"]], "jumps": [[1625, 1628, "+ 3"]]}]],
     ["3 times as large is 3 bars, each the same as the first.", {"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "lab": "1 time"}, {"parts": [[1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"]], "lab": "3 times"}]}],
     ["So circle Yes or No. Then write an expression for the 3 bars together.", [{"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "lab": "1 time"}, {"parts": [[1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"]], "lab": "3 times"}]}, {"k": "eq", "rows": ["expression: ?"]}]]
+   ],
+   "write": [
+    [{"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "top": "1,250 + 375"}]}, {"k": "line", "lo": 1620, "hi": 1630, "step": 1, "lab": 5, "pts": [[1625, "1,625"]], "jumps": [[1625, 1628, "+ 3"]]}],
+    {"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "lab": "1 time"}, {"parts": [[1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"]], "lab": "3 times"}]},
+    [{"k": "bar", "rows": [{"parts": [[1250, "1,250"], [375, "375", "g"]], "lab": "1 time"}, {"parts": [[1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"], [1250, "1,250"], [375, "375", "g"]], "lab": "3 times"}]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "gk", "p": [["eq", "{b:3 × (1,250 + 375)}", 36]]}]
    ]
   }
  },
@@ -470,7 +481,8 @@
     ["Now look outside the ( ). × 2 makes 2 bars, all the same.", [{"k": "own", "h": 120, "marks": [["ring", 192, 14, 76, 50]]}, {"k": "bar", "rows": [{"parts": [[9, "", "o"], [6, "− 6", "n", "x"]], "top": "15"}, {"parts": [[9, "", "o"], [6, "− 6", "n", "x"]]}]}]],
     ["So fill in the 3 boxes. Use the numbers in the expression.", [{"k": "own", "h": 120}, {"k": "eq", "rows": ["Subtract ? from ?", "then multiply by ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["6", "15", "2"]
  },
  "youdo-5": {
   "goal": "We decide: which is larger, A or B?",

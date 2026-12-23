@@ -357,7 +357,8 @@
     ["Jump 2 more from 20. Is it the same as 21?", {"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22], ["path", "M168 78Q218 2 268 78", "r"], ["path", "M260 72L268 78L269 68", "r"], ["t", 218.0, 27.9, "+2", "r", 22], ["fill", 250, 108, 36, 26, "w"], ["t", 268, 121, "?", "g", 24], ["ring", 201, 107, 34, 28]]}],
     ["So write the answer. Then circle Yes or No.", [{"k": "own", "marks": [["path", "M18 78Q93 2 168 78", "r"], ["path", "M160 72L168 78L169 68", "r"], ["t", 93.0, 27.9, "+3", "r", 22], ["path", "M168 78Q218 2 268 78", "r"], ["path", "M260 72L268 78L269 68", "r"], ["t", 218.0, 27.9, "+2", "r", 22], ["fill", 250, 108, 36, 26, "w"], ["t", 268, 121, "?", "g", 24], ["ring", 201, 107, 34, 28]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["22"]
  },
  "youdo-8": {
   "goal": "We find: 76 + 8 = ?",
@@ -434,6 +435,12 @@
     ["5 is the whole. 4 is one part.", {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]}],
     ["Draw 5 cubes. Cut off 4 cubes for the first part.", [{"k": "own", "marks": [["ring", 2, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}]],
     ["So count the other part. Write it in the empty circle.", [{"k": "own", "marks": [["ring", 72, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]},
+    {"k": "own", "marks": [["ring", 37, 2, 56, 56], ["ring", 2, 70, 56, 56]]},
+    [{"k": "own", "marks": [["ring", 2, 70, 56, 56]], "h": 160}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}],
+    [{"k": "own", "marks": [["t", 100, 98, "1", "b", 30]], "h": 190}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}, {"k": "gk", "p": [["eq", "5 is 4 and {b:1}", 32]]}]
    ]
   }
  }

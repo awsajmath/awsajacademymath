@@ -226,7 +226,8 @@
     ["Hundredths: 40 + 8 = 48. Share 48 into 6.", [{"k": "pv", "cols": "T O . t h", "rows": [["all", "18.48"], ["1 of 6", "3.0?"]], "hl": ["h"]}, {"k": "eq", "rows": ["48 ÷ 6 = ?"]}]],
     ["So write the last digit. Circle the card that matches.", [{"k": "pv", "cols": "T O . t h", "rows": [["all", "18.48"], ["1 of 6", "3.0?"]]}, {"k": "cards", "items": ["a) 3.8", "b) 3.08", "c) 30.8", "d) 3.008"]}]]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-6": {
   "goal": "We decide: is Joud right that 4.12 ÷ 2 = 2.6?",
@@ -259,7 +260,8 @@
     ["Check Joud's 2.6. Two parts of 2.6 make 5.2. Compare with 4.12.", {"k": "bar", "rows": [{"lab": "all", "parts": [[4.12, "4.12", "o"]]}, {"lab": "Joud", "parts": [[2.6, "2.6", "g"], [2.6, "2.6", "g"]]}]}],
     ["So circle Yes or No. Write the correct answer.", [{"k": "eq", "rows": ["4.12 ÷ 2 = ?"]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["2.06"]
  },
  "exit-0": {
   "goal": "We find: 7.32 ÷ 3 with short division.",
@@ -479,6 +481,11 @@
     ["Look at 96 ÷ 3. We share 9 tens and 6 ones into 3 equal rows.", [{"k": "own", "marks": [["ring", 50, 50, 76, 36]], "h": 170}, {"k": "pv", "cols": "T O", "cnt": [{"T": 9, "O": 6}]}]],
     ["Share the 9 tens first. Each row gets 3 tens: write 3. The 6 ones wait.", [{"k": "own", "marks": [["ring", 50, 50, 36, 36], ["t", 68, 28, "3", "r", 26]], "h": 170}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3}, {"T": 3}, {"T": 3}, {"O": 6}]}]],
     ["So share the 6 ones into the 3 rows. Write how many ones over the 6.", [{"k": "own", "marks": [["ring", 90, 50, 36, 36], ["t", 68, 28, "3", "r", 26], ["t", 108, 28, "?", "r", 20]], "h": 170}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3}, {"T": 3}, {"T": 3}, {"O": 6}]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 50, 50, 36, 36], ["t", 68, 28, "3", "r", 26]], "h": 170}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3}, {"T": 3}, {"T": 3}, {"O": 6}]}],
+    [{"k": "own", "marks": [["ring", 90, 50, 36, 36], ["t", 68, 28, "3", "r", 26], ["t", 108, 28, "?", "r", 20]], "h": 170}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}]}],
+    [{"k": "own", "marks": [["t", 68, 28, "3", "b", 28], ["t", 108, 28, "2", "b", 28]], "h": 160}, {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 2}, {"T": 3, "O": 2}, {"T": 3, "O": 2}]}, {"k": "gk", "p": [["eq", "96 ÷ 3 = {b:32}", 32]]}]
    ]
   }
  }

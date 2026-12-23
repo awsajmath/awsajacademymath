@@ -391,7 +391,8 @@
     ["Shade 0.15: 15 squares. 0.4 is 4 tenths: 4 columns of 10, 40 more squares.", {"k": "sq100", "n": 15, "n2": 40, "names": ["15 and 40 squares"]}],
     ["So count all the squares. Write the sum. Circle True or False.", [{"k": "sq100", "n": 15, "n2": 40}, {"k": "eq", "rows": ["0.15 + 0.4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["0.55"]
  },
  "youdo-5": {
   "goal": "We find: the sums that equal 0.6.",
@@ -453,6 +454,7 @@
     ["Write 0.63 − 0.1 in columns. The 1 goes under the tenths.", {"k": "col", "op": "−", "rows": ["0.63", "0.1"], "ans": "?", "heads": true, "hi": [-1]}],
     ["So take 1 tenth from 6 tenths. Write the answer. Circle True or False.", "="]
    ]
-  }
+  },
+  "fill": ["0.53"]
  }
 }

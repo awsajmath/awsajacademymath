@@ -135,7 +135,8 @@
     ["Put 1/5 on a number line at the percent you found. Put 25% on it too.", {"k": "line", "lo": 0, "hi": 50, "step": 5, "lab": 10, "u": "%", "pts": [[20, "1/5", "o"], [25, "25%", "g"]], "ask": [20]}],
     ["So circle the one that is farther from 0. Write both as percents to explain.", {"+": 1}]
    ]
-  }
+  },
+  "fill": ["20%"]
  },
  "youdo-0": {
   "goal": "We find: the shaded part 3 ways.",
@@ -200,7 +201,8 @@
     ["Bus is 50%. Put it next to walk: 40% + 50% = 90%.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"]]}]}],
     ["So take 90% away from 100%. Write the percentage that comes by car.", {"k": "bar", "rows": [{"top": "100%", "parts": [[40, "40%", "o"], [50, "50%", "g"], [10, "", "w"]], "under": [[0, 0, "walk"], [1, 1, "bus"], [2, 2, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["10%"]
  },
  "exit-0": {
   "goal": "We find: 1/4 and 9/10 as decimals and percents.",
@@ -263,6 +265,12 @@
     ["Color 1/2 of a hundred square. It is 50 hundredths.", [{"k": "own", "marks": [["ring", 0, 96, 128, 82]], "h": 170}, {"k": "sq100", "n": 50, "names": ["1/2"]}]],
     ["Color 2/5 of a hundred square. It is 40 hundredths.", [{"k": "own", "marks": [["ring", 0, 192, 128, 82]], "h": 170}, {"k": "sq100", "n": 40, "names": ["2/5"]}]],
     ["So find the decimal and the percentage for each fraction. Draw the lines.", [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": []},
+    [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}],
+    [{"k": "own", "marks": [], "h": 220}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}],
+    [{"k": "own", "marks": [["line", 132, 41, 206, 233, "r"], ["line", 342, 233, 416, 137, "r"], ["line", 132, 137, 206, 41, "b"], ["line", 342, 41, 416, 233, "b"], ["line", 132, 233, 206, 137, "g"], ["line", 342, 137, 416, 41, "g"]], "h": 300}, {"k": "sq100", "n": [25, 50, 40], "names": ["1/4", "1/2", "2/5"]}]
    ]
   }
  },
@@ -294,6 +302,12 @@
     ["Read 0.75 in the chart: 7 tenths and 5 hundredths. How many hundredths is that?", {"k": "pv", "cols": "O . t h", "rows": ["0.75"], "hl": ["t", "h"]}],
     ["Percent means out of 100. How many out of 100 are 34% and 75%?", {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "?"], ["34%", "?"], ["75%", "?"], ["75/100", "?"]], "hr": [2, 3]}],
     ["So write how many out of 100 for each card. Circle all that match 3/4.", {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "?"], ["34%", "?"], ["75%", "?"], ["75/100", "?"]], "hr": [0]}]
+   ],
+   "write": [
+    {"k": "bar", "rows": [{"top": "100", "n": [4, 25, "25", "o"], "shade": 3, "under": [[0, 2, "3/4"]]}]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "?"], ["75/100", "?"]], "hr": [1, 2]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "75"], ["75/100", "75"]], "hr": [3, 4]},
+    {"k": "tab", "head": ["Amount", "Out of 100"], "rows": [["3/4", "75"], ["0.75", "75"], ["34%", "34"], ["75%", "75"], ["75/100", "75"]], "ring": [[1, 0], [3, 0], [4, 0]], "hr": [0]}
    ]
   }
  },

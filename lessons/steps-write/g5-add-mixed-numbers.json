@@ -402,7 +402,8 @@
     ["Put the new 1 with the 3 wholes.", {"k": "bar", "rows": [{"parts": [[12, "1"], [12, "1"], [12, "1"], [12, "1", "g"], [5, "?", "g"]], "under": [[0, 2, "3"], [3, 4, "17/12"]]}]}],
     ["So count the wholes and write the twelfths. Is Majid finished? Circle Yes or No.", [{"k": "own", "marks": []}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "box": ["4", "5"]
  },
  "youdo-6": {
   "goal": "We find: the perimeter of the triangle.",
@@ -437,7 +438,8 @@
     ["6 + 8 + 3 = 17 twelfths. 12 of them make 1 whole.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]], "under": [[0, 11, "1 whole"], [12, 16, "?"]], "top": "17/12"}]}],
     ["So add the new whole to 6. Write the twelfths that are left.", [{"k": "shape", "shapes": [{"p": [[0, 0], [3.25, 0], [2.1592, 1.2601]], "sides": ["3 1/4", "1 2/3", "2 1/2    "]}]}, {"k": "eq", "rows": ["6 + 17/12 = ? cm"]}]]
    ]
-  }
+  },
+  "fill": ["7 5/12"]
  },
  "youdo-7": {
   "goal": "We find: the missing mixed number.",
@@ -468,6 +470,7 @@
     ["Jump 1 whole at a time from 1 4/10. How many more wholes can you jump?", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 2.4, "1"], [2.4, 3.4, "1"]]}],
     ["So count all the wholes you jump. Then count the tenths to 4 5/10.", {"k": "line", "lo": 1, "hi": 5, "step": 0.1, "fmt": "f10", "lab": 1, "pts": [[1.4, "1 4/10", "o"], [4.5, "4 5/10", "p"]], "jumps": [[1.4, 4.5, "?", "b"]]}]
    ]
-  }
+  },
+  "fill": ["3 1/10"]
  }
 }

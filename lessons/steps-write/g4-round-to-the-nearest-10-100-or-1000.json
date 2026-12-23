@@ -352,7 +352,8 @@
     ["Shade the numbers that round to 370. Stop at the last whole number before 375.", {"+": 1, "shade": [[365, 374.4]]}],
     ["So write the first and the last whole number in the shaded part.", {"+": 1, "pts": [[365, "?"], [374, "?"]]}]
    ]
-  }
+  },
+  "fill": ["365", "374"]
  },
  "exit-1": {
   "goal": "We find: 8,500 rounded to the nearest 1,000.",

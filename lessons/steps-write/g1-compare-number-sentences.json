@@ -462,7 +462,8 @@
     ["Take 11 from the top bar. Take 24 from the bottom bar.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "45 − 11", "parts": [[34, "?", "o"], [11, "11", "n", "x"]]}, {"lab": "45 − 24", "parts": [[21, "?", "o"], [24, "24", "n", "x"]]}]}]],
     ["So is Ahmed right? Look at what is left. Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "45 − 11", "parts": [[34, "?", "o"], [11, "11", "n", "x"]]}, {"lab": "45 − 24", "parts": [[21, "?", "o"], [24, "24", "n", "x"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["34", "21"]
  },
  "exit-0": {
   "goal": "We find: <, > or = for 13 + 5 and 13 + 9.",

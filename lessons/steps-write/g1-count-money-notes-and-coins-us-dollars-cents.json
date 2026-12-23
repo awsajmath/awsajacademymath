@@ -278,7 +278,8 @@
     ["Put QR 10 and QR 1 together. Is it as long as QR 14?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[10, "QR 10"], [1, "QR 1"]], "top": "QR ?"}, {"lab": "Jassim", "parts": [[14, "QR 14", "b"]]}]}]],
     ["So write the total. Circle True if Jassim is right. Circle False if not.", [{"k": "own", "h": 120}, {"k": "cards", "items": ["Total: QR ?", "True", "False"]}]]
    ]
-  }
+  },
+  "fill": ["11"]
  },
  "youdo-2": {
   "goal": "We find: all the sets that make QR 1.",
@@ -409,7 +410,8 @@
     ["Now Huda gets QR 5. Jump 5 more from 11.", [{"k": "own", "h": 130}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "jumps": [[0, 10, "QR 10"], [10, 11, "QR 1"], [11, 16, "QR 5"]], "lab": [0, 10, 11, 20], "pts": [[16, "?", "b"]]}]],
     ["So count on 5 from 11. Write how much money Huda has now.", "="]
    ]
-  }
+  },
+  "fill": ["QR 16"]
  },
  "pre-1": {
   "goal": "We find: QR 1 = ? dh",
@@ -468,6 +470,11 @@
     ["Read the numbers: 5, 10, 15.", {"k": "own"}],
     ["Jump from 5 to 10. Jump to 15. Each jump is 5 more.", {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26]], "crop": [0, -36, 328, 106]}],
     ["So jump 5 more each time. Write the 2 missing numbers.", {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+5", "r", 26], ["path", "M228 2Q260.0 -30 292 2", "r"], ["t", 260.0, -25, "+5", "r", 26]], "crop": [0, -36, 328, 106]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26]], "crop": [0, -36, 328, 106]},
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+5", "r", 26], ["t", 228, 35, "20", "b", 54]], "crop": [0, -36, 328, 106]},
+    {"k": "own", "marks": [["path", "M36 2Q68.0 -30 100 2", "r"], ["t", 68.0, -25, "+5", "r", 26], ["path", "M100 2Q132.0 -30 164 2", "r"], ["t", 132.0, -25, "+5", "r", 26], ["path", "M164 2Q196.0 -30 228 2", "r"], ["t", 196.0, -25, "+5", "r", 26], ["path", "M228 2Q260.0 -30 292 2", "r"], ["t", 260.0, -25, "+5", "r", 26], ["t", 228, 35, "20", "b", 54], ["t", 292, 35, "25", "b", 54]], "crop": [0, -36, 328, 106]}
    ]
   }
  }

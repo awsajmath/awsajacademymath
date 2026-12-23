@@ -254,6 +254,12 @@
     ["The angle goes down 3° to get to 90°. Its size is 3 more than 90.", {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"], [93, "?", "r"]], "jumps": [[93, 90, "3 smaller", "b"]]}],
     ["Acute angles are on the left of 90°. Obtuse angles are on the right, up to 180°.", {"k": "line", "lo": 0, "hi": 180, "step": 10, "lab": 30, "u": "°", "shade": [[0, 90, "y"], [90, 180, "g"]], "pts": [[45, "acute", "o"], [135, "obtuse", "g"], [90, "right", "b"]]}],
     ["So find Reem's angle: 3 more than 90. Is it on the left or on the right of 90°?", {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "shade": [[80, 90, "y"], [90, 100, "g"]], "pts": [[84, "acute", "o"], [97, "obtuse", "g"], [90, "right", "b"]]}]
+   ],
+   "write": [
+    {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"]]},
+    {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"], [93, "?", "r"]], "jumps": [[93, 90, "3 smaller", "b"]]},
+    {"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "pts": [[90, "right angle", "b"], [93, "?", "r"]], "jumps": [[93, 90, "3 smaller", "b"]]},
+    [{"k": "line", "lo": 80, "hi": 100, "lab": 5, "u": "°", "shade": [[80, 90, "y"], [90, 100, "g"]], "pts": [[90, "right angle", "n"], [93, "93°", "b"]], "jumps": [[90, 93, "+ 3", "b"]]}, {"k": "cards", "items": ["acute", "obtuse"], "now": [1]}]
    ]
   }
  },
@@ -413,6 +419,12 @@
     ["Draw an acute angle. The green square is a square corner. Keep the red line inside it.", {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M186,150 h72 v-72 h-72 Z", "g"], ["path", "M258,78 L186,150 L258,150", "r"]]}],
     ["Start the obtuse angle: draw 1 line. The second line must go past the green corner.", {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M366,150 h72 v-72 h-72 Z", "g"], ["path", "M366,150 L438,150", "r"]]}],
     ["So draw the last line. Write the name under each angle.", [{"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M366,150 L438,150", "r"]]}, {"k": "cards", "items": ["acute", "right", "obtuse"]}]]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"]]},
+    {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M186,150 h72 v-72 h-72 Z", "g"], ["path", "M258,78 L186,150 L258,150", "r"]]},
+    {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M366,150 h72 v-72 h-72 Z", "g"], ["path", "M366,150 L438,150", "r"]]},
+    {"k": "own", "marks": [["path", "M42,78 L42,150 L114,150", "r"], ["path", "M258,78 L186,150 L258,150", "r"], ["path", "M294,78 L366,150 L438,150", "r"], ["t", 78, 169, "right 90°", "b", 23], ["t", 222, 169, "acute 45°", "b", 23], ["t", 372, 169, "obtuse 135°", "b", 23]]}
    ]
   },
   "note": "Many answers are possible. Any acute angle is less than 90°. Any obtuse angle is between 90° and 180°."
@@ -479,6 +491,13 @@
     ["Check 2 corners with a square corner. Is the triangle corner smaller?", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M150,150 h-36 v-36 h36 Z", "g"], ["path", "M42,42 h36 v36 h-36 Z", "g"]]}],
     ["Start shape 2. Draw 1 flat line. Open the next 2 lines past the square corners.", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M258,150 h36 v-36 h-36 Z", "g"], ["path", "M330,150 h-36 v-36 h36 Z", "g"], ["path", "M222,78 L258,150 L330,150 L366,78", "r"]]}],
     ["So draw more lines to close shape 2. Mark the acute and the obtuse angles.", {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M222,78 L258,150 L330,150 L366,78", "r"]]}]
+   ],
+   "write": [
+    [{"k": "own"}, {"k": "angle", "angles": [{"parts": [[45, "", "o"]], "t": "acute"}, {"parts": [[90, "90°", "y"]], "t": "square corner"}, {"parts": [[135, "", "g"]], "t": "obtuse"}]}],
+    {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"]]},
+    {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M150,150 h-36 v-36 h36 Z", "g"], ["path", "M42,42 h36 v36 h-36 Z", "g"]]},
+    {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M258,150 h36 v-36 h-36 Z", "g"], ["path", "M330,150 h-36 v-36 h36 Z", "g"], ["path", "M222,78 L258,150 L330,150 L366,78", "r"]]},
+    {"k": "own", "marks": [["path", "M42,150 L150,150 L42,42 Z", "r"], ["path", "M222,78 L258,150 L330,150 L366,78 L330,6 L258,6 Z", "r"], ["dot", 42, 42, "b"], ["dot", 150, 150, "b"], ["dot", 258, 150, "g"], ["dot", 330, 150, "g"], ["t", 96, 169, "2 acute angles", "b", 22], ["t", 294, 169, "2 obtuse angles", "g", 22]]}
    ]
   },
   "note": "Many answers are possible. Any triangle is right for 1. A parallelogram is also right for 2."

@@ -326,7 +326,8 @@
     ["Now find April. Read across the top row: January, February, March, ...", {"k": "own", "marks": [["ring", 534, 10, 70, 32]]}],
     ["So read the number in the April box. Write the days.", [{"k": "own", "marks": [["path", "M532,4 h176 v70 h-176 Z", "r"]]}, {"k": "eq", "rows": ["April has ? days."]}]]
    ]
-  }
+  },
+  "fill": ["30"]
  },
  "wedo-1": {
   "goal": "We find: how many Mondays are in June.",
@@ -358,6 +359,12 @@
     ["Go down 1 box. What date is the next Monday?", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["arrow", 108, 182, 108, 226, "r"]]}],
     ["The next Monday is 14. This is the 2nd Monday.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["path", "M96,204 h92 v54 h-92 Z", "r"]]}],
     ["So go on down the Mon column. Count all the Mondays. Write how many.", {"k": "own", "marks": [["t", 173, 166, "1st", "b", 15], ["t", 173, 220, "2nd", "b", 15], ["arrow", 108, 236, 108, 350, "r"]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M96,54 h92 v42 h-92 Z", "r"], ["path", "M96,96 h92 v54 h-92 Z", "r"]]},
+    {"k": "own", "marks": [["x", 112, 106, 60, 34], ["path", "M96,150 h92 v54 h-92 Z", "r"], ["t", 173, 166, "1st", "b", 15]]},
+    {"k": "own", "marks": [["path", "M97,151 H187 V365 H97 Z", "r"]]},
+    [{"k": "own", "marks": [["t", 173, 166, "1st", "b", 17], ["t", 173, 220, "2nd", "b", 17], ["t", 173, 274, "3rd", "b", 17], ["t", 173, 328, "4th", "b", 17]]}, {"k": "gk", "p": [["eq", "{b:4} Mondays", 34]]}]
    ]
   }
  },
@@ -391,7 +398,8 @@
     ["Draw a line up from 15 to the top of the column. Go past 8 and 1.", {"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}],
     ["So read the day name at the top. Write the full name of the day.", [{"k": "own", "marks": [["arrow", 273, 240, 273, 98, "r"]]}, {"k": "eq", "rows": ["June 15 is a ? ."]}]]
    ]
-  }
+  },
+  "fill": ["Tue"]
  },
  "exit-0": {
   "goal": "We find: the days in a year and in a leap year.",

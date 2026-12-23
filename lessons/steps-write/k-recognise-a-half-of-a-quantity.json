@@ -76,7 +76,8 @@
     ["Now count all the oranges. How many?", {"k": "own", "crop": [-4, -4, 420, 130], "marks": [["line", 18, 100, 394, 100, "g"], ["t", 206.0, 100, "?", "r", 34]]}],
     ["So circle Yes or No. Then write how many in all.", [{"k": "own", "crop": [-4, -4, 420, 130], "h": 170, "marks": [["line", 18, 100, 394, 100, "g"], ["t", 206.0, 100, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
-  }
+  },
+  "fill": ["6"]
  },
  "wedo-0": {
   "goal": "We decide: are the groups halves?",
@@ -293,7 +294,8 @@
     ["Say 4 for plate 1. Then count on: 5, 6, ...", {"k": "own", "crop": [-4, -4, 262, 168], "marks": [["t", 62, 142, "4", "b", 34], ["t", 175, 45, "5", "k", 26], ["t", 209, 45, "6", "k", 26]]}],
     ["So write how many cookies in all. Each plate is half of them.", {"k": "own", "crop": [-4, -4, 262, 168], "marks": [["line", 18, 142, 236, 142, "g"], ["t", 127.0, 142, "?", "r", 34]]}]
    ]
-  }
+  },
+  "fill": ["8"]
  },
  "youdo-3": {
   "goal": "We decide: which picture shows halves?",
@@ -501,6 +503,11 @@
     ["Touch the first cube. Say 1.", {"k": "own", "marks": [["t", 22, 22, "1", "k", 34]]}],
     ["Touch the next cubes. Say 1 number for each cube.", {"k": "own", "marks": [["t", 22, 22, "1", "k", 34], ["t", 58, 22, "2", "k", 34], ["t", 94, 22, "3", "k", 34], ["t", 130, 22, "?", "r", 34], ["t", 166, 22, "?", "r", 34]]}],
     ["So write the last number you say.", {"k": "own", "marks": [["t", 166, 22, "?", "r", 34]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["t", 22, 22, "1", "k", 34]]},
+    {"k": "own", "marks": [["t", 22, 22, "1", "k", 34], ["t", 58, 22, "2", "k", 34], ["t", 94, 22, "3", "k", 34], ["t", 130, 22, "?", "r", 34], ["t", 166, 22, "?", "r", 34]]},
+    [{"k": "own", "marks": [["t", 22, 22, "1", "k", 34], ["t", 58, 22, "2", "k", 34], ["t", 94, 22, "3", "k", 34], ["t", 130, 22, "4", "k", 34], ["t", 166, 22, "5", "k", 34]]}, {"k": "gk", "p": [["eq", "{b:5} cubes", 40]]}]
    ]
   }
  },

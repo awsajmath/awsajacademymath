@@ -97,7 +97,8 @@
     ["The ones column, O, is the last column on the right.", {"k": "pv", "cols": "Th H T O", "rows": ["5,462"], "hl": ["O"]}],
     ["So write the digit in the ones column.", [{"k": "pv", "cols": "Th H T O", "rows": ["5,462"], "hl": ["O"]}, {"k": "eq", "rows": ["ones digit = ?"]}]]
    ]
-  }
+  },
+  "fill": ["2"]
  },
  "pre-2": {
   "goal": "We find: the digit sum of 801.",
@@ -374,7 +375,8 @@
     ["Look at the last digit of each ringed number. Which 2 digits do you see?", {"k": "own", "marks": [["line", 196, 38, 208, 38, "r"], ["line", 203, 82, 213, 82, "r"], ["line", 203, 126, 213, 126, "r"], ["line", 423, 38, 433, 38, "r"], ["line", 423, 82, 433, 82, "r"], ["line", 423, 126, 433, 126, "r"]]}],
     ["So write the ones digits for ÷ 10 and for ÷ 5.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["÷ 10:  ones digit ?", "÷ 5:  ones digit ? or ?"], "size": 30}]]
    ]
-  }
+  },
+  "fill": ["0", "0", "5"]
  },
  "ido-1": {
   "goal": "We decide: is 513 divisible by 3? Is it divisible by 9?",
@@ -406,7 +408,8 @@
     ["Is 9 divisible by 9? Look at the nines: 0, 9, 18. Is 9 there?", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[9, "digit sum", "r"]]}]],
     ["So write yes or no for ÷ 3 and for ÷ 9.", [{"k": "own", "marks": [["t", 267.4, 48.2, "9", "b", 34]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?"], "rows": [["513", "?", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": [null, null, "Yes", "Yes"]
  },
  "ido-2": {
   "goal": "We decide: is 84 divisible by 6?",
@@ -438,7 +441,8 @@
     ["Is 12 divisible by 3? Start jumps of 3. Do they land on 12?", [{"k": "own", "marks": [["path", "M4,64 H544 V124 H4 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 15, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [12]}]],
     ["So write yes or no for each rule. ÷ 6 is yes only when both are yes.", [{"k": "own", "marks": [["path", "M4,124 H544 V184 H4 Z", "r"]], "h": 150}, {"k": "tab", "head": ["Number", "Even?", "÷ 3?", "÷ 6?"], "rows": [["84", "?", "?", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": [null, null, null, "Yes", "Yes", "Yes"]
  },
  "wedo-0": {
   "goal": "We decide: which numbers are divisible by 9?",
@@ -472,7 +476,8 @@
     ["5 + 7 = 12. Is 12 in the nines: 9, 18?", [{"k": "own", "marks": [["path", "M252,8 H456 V78 H252 Z", "y"], ["t", 178, 46, "9", "b", 30], ["t", 428, 46, "12", "b", 30]], "h": 130}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 9, "pts": [[12, "digit sum", "r"]]}]],
     ["So write yes or no for 63 and for 57.", [{"k": "own", "marks": [["t", 178, 46, "9", "b", 30], ["t", 428, 46, "12", "b", 30]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 9?"], "rows": [["63", "?"], ["57", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": [null, "Yes", "No"]
  },
  "wedo-3": {
   "goal": "We decide: which boxes get a tick for 36 and 93?",
@@ -508,6 +513,14 @@
     ["36 makes 4 parts of 9. 93 makes 4 parts of 23, and 1 is left over.", [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}]],
     ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]}],
     ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["3 + 6 = ?", "9 + 3 = ?"]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V154 H134 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 12, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "ring": [9, 12]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V154 H230 Z", "r"]], "h": 150}, {"k": "bar", "rows": [{"lab": "36", "n": [4, 9, "9"]}, {"lab": "93", "parts": [[23, "23"], [23, "23"], [23, "23"], [23, "23"], [1, "", "r"]], "under": [[4, 4, "1 left over"]]}]}],
+    {"k": "own", "marks": [["path", "M326,54 H422 V154 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"]]},
+    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"]]}
    ]
   }
  },
@@ -544,7 +557,8 @@
     ["Multiples of 5 end in 0 or 5. Look at the ones digit of 7,425.", [{"k": "own", "marks": [["ring", 213, 20, 36, 44], ["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["7,425"], "hl": ["O"]}]],
     ["So write yes or no for ÷ 3, ÷ 9 and ÷ 5.", [{"k": "own", "marks": [["t", 313.6, 40.4, "18", "b", 28]], "h": 130}, {"k": "tab", "head": ["Number", "÷ 3?", "÷ 9?", "÷ 5?"], "rows": [["7,425", "?", "?", "?"]], "first": true}]]
    ]
-  }
+  },
+  "fill": [null, null, null, "Yes", "Yes", "Yes"]
  },
  "youdo-2": {
   "goal": "We decide: is 261 divisible by 9, and why?",
@@ -612,6 +626,14 @@
     ["Look at the halves. Is every number a whole number?", [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "42", "21"], ["156", "78", "39"], ["448", "224", "112"]], "first": true}]],
     ["÷ 12 needs ÷ 3 and ÷ 4. Look along each row.", {"k": "own", "marks": [["path", "M326,54 H422 V204 H326 Z", "r"], ["arrow", 150, 94, 320, 94, "p"], ["arrow", 150, 144, 320, 144, "p"], ["arrow", 150, 194, 320, 194, "p"]]}],
     ["So put a tick in each box that works.", {"k": "own", "marks": []}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M134,54 H230 V204 H134 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 18, "step": 1, "lab": 3, "jumps": [[0, 3, "3"], [3, 6, "3"]], "pts": [[12, "12", "r"], [16, "16", "r"]]}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "?", "?"], ["156", "?", "?"], ["448", "?", "?"]], "first": true}],
+    [{"k": "own", "marks": [["path", "M230,54 H326 V204 H230 Z", "r"]], "h": 160}, {"k": "tab", "head": ["Number", "half", "half again"], "rows": [["84", "42", "21"], ["156", "78", "39"], ["448", "224", "112"]], "first": true}],
+    {"k": "own", "marks": [["path", "M169,80 l9,10 l18,-22", "b"], ["path", "M265,80 l9,10 l18,-22", "b"], ["path", "M361,80 l9,10 l18,-22", "b"], ["path", "M169,130 l9,10 l18,-22", "b"], ["path", "M265,130 l9,10 l18,-22", "b"], ["path", "M361,130 l9,10 l18,-22", "b"], ["path", "M265,180 l9,10 l18,-22", "b"]]}
    ]
   }
  },

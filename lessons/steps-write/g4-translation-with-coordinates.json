@@ -395,6 +395,12 @@
     ["Draw an arrow 4 squares right. Only the x-coordinate changes. The height stays the same.", {"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"]], "arrows": [[3, 2, 7, 2]], "polys": [{"p": [[5.0, 1.5]], "c": "y", "t": "4 right"}]}],
     ["Now draw how to get to Badr's point, (3, 6). Which way does the arrow go?", {"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"], [3, 6, "Badr (3, 6)", "p"]], "arrows": [[3, 2, 7, 2], [3, 2, 3, 5.8]], "polys": [{"p": [[5.0, 1.5]], "c": "y", "t": "4 right"}]}],
     ["So compare the ends of the 2 arrows. Is Badr's point the new point? Circle True or False.", "="]
+   ],
+   "write": [
+    {"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"]]},
+    {"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"]], "arrows": [[3, 2, 7, 2]], "polys": [{"p": [[5, 1.5]], "c": "y", "t": "4 right"}]},
+    {"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"], [3, 6, "Badr (3, 6)", "p"]], "arrows": [[3, 2, 7, 2], [3, 2, 3, 5.8]], "polys": [{"p": [[5, 1.5]], "c": "y", "t": "4 right"}]},
+    [{"k": "grid", "x": [0, 9], "y": [0, 7], "pts": [[3, 2, "(3, 2)"], [3, 6, "Badr (3, 6)", "p"], [7, 2, "(7, 2)", "b"]], "arrows": [[3, 2, 7, 2], [3, 2, 3, 5.8]], "polys": [{"p": [[5, 1.5]], "c": "y", "t": "4 right"}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]
    ]
   }
  },
@@ -424,6 +430,11 @@
     ["Then go 2 down. Now only y changes.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]], "arrows": [[8, 9, 3, 9, "5 left"], [3, 9, 3, 7.4, "2 down"]]}],
     ["Check: go forward from the ? box. 5 right and 2 up must end at (8, 9).", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]], "arrows": [[3.4, 7, 8, 7, "5 right"], [8, 7, 8, 8.7, "2 up"]]}],
     ["So read the point in the ? box. Write x first, then y.", {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]]}]
+   ],
+   "write": [
+    {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"]], "arrows": [[8, 9, 3, 9, "5 left"]]},
+    {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "?"]], "arrows": [[8, 9, 3, 9, "5 left"], [3, 9, 3, 7.4, "2 down"]]},
+    {"k": "grid", "x": [0, 10], "y": [0, 10], "pts": [[8, 9, "(8, 9)"], [3, 7, "(3, 7)", "b"]], "arrows": [[8, 9, 3, 9, "5 left"], [3, 9, 3, 7.3, "2 down"]]}
    ]
   }
  },
@@ -453,7 +464,8 @@
     ["From there, draw an arrow 4 down. The new y is 6 − 4.", {"k": "grid", "x": [0, 14], "y": [0, 7], "pts": [[8, 6, "(8, 6)"], [5, 2, "?"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 2.35, "4 down"]]}],
     ["So read the new point in the ? box. Find it in the choices and circle it.", [{"k": "grid", "x": [0, 14], "y": [0, 7], "pts": [[8, 6, "(8, 6)"], [5, 2, "?"]], "arrows": [[8, 6, 5, 6, "3 left"], [5, 6, 5, 2.35, "4 down"]]}, {"k": "cards", "items": ["a) (11, 2)", "b) (5, 2)", "c) (5, 10)", "d) (2, 5)"]}]]
    ]
-  }
+  },
+  "fill": ["(5, 2)"]
  },
  "youdo-3": {
   "goal": "We find: the new point after the translation.",
@@ -481,7 +493,8 @@
     ["From there, draw an arrow 3 up. The new y is 5 + 3.", {"k": "grid", "x": [0, 14], "y": [0, 9], "pts": [[4, 5, "(4, 5)"], [2, 8, "?"]], "arrows": [[4, 5, 2, 5, "2 left"], [2, 5, 2, 7.65, "3 up"]]}],
     ["So read the new point in the ? box. Find it in the choices and circle it.", [{"k": "grid", "x": [0, 14], "y": [0, 9], "pts": [[4, 5, "(4, 5)"], [2, 8, "?"]], "arrows": [[4, 5, 2, 5, "2 left"], [2, 5, 2, 7.65, "3 up"]]}, {"k": "cards", "items": ["a) (6, 8)", "b) (2, 8)", "c) (2, 2)", "d) (7, 3)"]}]]
    ]
-  }
+  },
+  "fill": ["(2, 8)"]
  },
  "youdo-12": {
   "goal": "We find: why Mona is wrong, and we find the new point.",
@@ -509,7 +522,8 @@
     ["Compare the 2 numbers. Which one changed when we went up: the first or the second?", {"k": "grid", "x": [0, 12], "y": [0, 8], "pts": [[6, 2, "(6, 2)"], [6, 6, "?"]], "arrows": [[6, 2, 6, 5.6, "4 up"]]}],
     ["So write which coordinate up changes. Then read and write the new point.", "="]
    ]
-  }
+  },
+  "fill": ["(6, 6)"]
  },
  "youdo-7": {
   "goal": "We find: why Ahmed is wrong, and we find the new point.",
@@ -537,6 +551,7 @@
     ["Compare the 2 numbers. Which one changed when we went right: the first or the second?", {"k": "grid", "x": [0, 12], "y": [0, 14], "step": 1, "pts": [[3, 8, "(3, 8)"], [8, 8, "?"]], "arrows": [[3, 8, 7.4, 8]], "polys": [{"p": [[5.0, 7.2]], "c": "y", "t": "5 right"}]}],
     ["So write which coordinate right changes. Then read and write the new point.", "="]
    ]
-  }
+  },
+  "fill": ["(8, 8)"]
  }
 }

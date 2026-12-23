@@ -78,7 +78,8 @@
     ["2 × 3 = 6. There are 6 rows of 8.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["8 × [2 × 3] = 8 × 6"]}]],
     ["So multiply 8 × 6. Write the answer to 16 × 3.", [{"k": "arr", "r": 6, "c": 8, "as": "dot", "rcuts": [2, 4], "top": "8", "side": "6 rows"}, {"k": "eq", "rows": ["16 × 3 = 8 × 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["48"]
  },
  "ido-2": {
   "goal": "We find: 14 × 6. We split 14 and change the order.",

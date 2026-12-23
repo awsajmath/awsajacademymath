@@ -413,7 +413,8 @@
     ["You say 4 and 5.", {"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["path", "M230,66 v48", "r"], ["path", "M230,122 v48", "r"], ["t", 250, 90, "4", "r", 24], ["t", 250, 146, "5", "r", 24]]}],
     ["So count on to the start. Write the perimeter. Circle Yes or No.", [{"k": "own", "marks": [["path", "M66,62 h48", "r"], ["path", "M122,62 h48", "r"], ["path", "M178,62 h48", "r"], ["t", 90, 42, "1", "r", 24], ["t", 146, 42, "2", "r", 24], ["t", 202, 42, "3", "r", 24], ["path", "M230,66 v48", "r"], ["path", "M230,122 v48", "r"], ["t", 250, 90, "4", "r", 24], ["t", 250, 146, "5", "r", 24]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "Perimeter = [?] cm", 34]]}]]
    ]
-  }
+  },
+  "fill": ["10"]
  },
  "youdo-7": {
   "goal": "We find: a different shape with a perimeter of 8 cm.",
@@ -447,6 +448,13 @@
     ["Draw 2 cm down. How many cm are left now? 6 − 2 = ?", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}, {"k": "eq", "rows": ["6 − 2 = ?"]}]],
     ["6 − 2 = 4. 4 cm are left.", [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}, {"k": "eq", "rows": ["6 − 2 = 4"]}]],
     ["So use the last 4 cm to close your shape. Count the edge to check: 8 cm.", {"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]]}]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"], ["path", "M196,85 v32", "r"], ["path", "M196,47 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2 + 2", 34]]}],
+    [{"k": "own", "marks": [["path", "M199,44 h32", "r"], ["path", "M237,44 h32", "r"], ["path", "M272,47 v32", "r"], ["path", "M272,85 v32", "r"], ["path", "M237,120 h32", "r"], ["path", "M199,120 h32", "r"], ["path", "M196,85 v32", "r"], ["path", "M196,47 v32", "r"]], "h": 300}, {"k": "gk", "p": [["eq", "2 + 2 + 2 + 2 = {b:8}", 34]]}]
    ]
   }
  }

@@ -78,7 +78,8 @@
     ["Keep counting in 5s, all the way round to 12.", {"k": "own", "marks": [["t", 282, 152, "?", "r", 20], ["t", 152, 282, "?", "r", 20], ["t", 22, 152, "?", "r", 20], ["t", 152, 22, "?", "r", 20]]}],
     ["So write the numbers. The last one is the minutes in 1 hour.", {"k": "own", "marks": [["t", 282, 152, "?", "r", 20], ["t", 152, 282, "?", "r", 20], ["t", 22, 152, "?", "r", 20], ["t", 152, 22, "?", "r", 20], ["ring", 130, 5, 44, 34]]}]
    ]
-  }
+  },
+  "fill": ["15", "30", "45", "60"]
  },
  "ido-1": {
   "goal": "We find: the minutes in half an hour.",
@@ -265,7 +266,8 @@
     ["Start at 60. Jump to 85. How big is the jump?", [{"k": "own", "marks": [["path", "M371 78H524V142H371Z", "r"]], "h": 130}, {"k": "line", "lo": 0, "hi": 90, "step": 5, "lab": 10, "pts": [[60, "1 hour", "r"], [85, "85", "b"]], "jumps": [[60, 85, "?", "b"]]}]],
     ["So write how many minutes are left after 1 hour.", [{"k": "own", "marks": [["path", "M371 78H524V142H371Z", "r"]], "h": 130}, {"k": "eq", "rows": ["85 − 60 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["25", "25"]
  },
  "youdo-5": {
   "goal": "We decide: <, > or = for 1 hour and 50 minutes.",
@@ -326,6 +328,12 @@
     ["Now look at half of the clock. Count the 5s to the 6.", {"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]]}],
     ["1 hour is 60 minutes. Cut 60 into 2 equal parts.", [{"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 170}, {"k": "bar", "rows": [{"lab": "1 hour", "parts": [[60, "60", "o"]]}, {"lab": "2 halves", "parts": [[30, "?", "g"], [30, "?", "g"]]}]}]],
     ["So write the minutes in 1 hour. Then write half of 60.", [{"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 170}, {"k": "eq", "rows": ["1 hour = _ minutes", "half of 60 = ?"]}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 126, 8, 32, 27]], "h": 230}, {"k": "gk", "p": [["eq", "1 hour = 60 minutes", 36]]}],
+    [{"k": "own", "marks": [["fill", 126, 250, 32, 25, "w"], ["t", 142, 262, "?", "r", 20], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 230}, {"k": "gk", "p": [["eq", "half of 60 = ?", 36]]}],
+    {"k": "grp", "n": 2, "each": 3, "as": "txt", "t": "10  10  10"},
+    [{"k": "own", "marks": [["ring", 126, 250, 32, 27], ["path", "M142 142V42A100 100 0 0 1 142 242Z", "r"]], "h": 230}, {"k": "gk", "p": [["eq", "1 hour = 60 minutes", 36], ["eq", "half of 60 = {b:30}", 36]]}]
    ]
   }
  },
@@ -429,6 +437,7 @@
     ["The hand is at 15 minutes. It moves 5 more. How many minutes?", [{"k": "own", "h": 80}, {"k": "gk", "p": [["row", ["clk", 12, 15, {"a": [0, 15], "lab": "15 minutes"}], ["clk", 12, 20, {"a": [15, 20], "lab": "5 more"}], {"gap": 50}]]}]],
     ["So write the next number in the box.", {"k": "own", "marks": [["path", "M36 1Q68.0 -39 100 1", "r"], ["t", 68, -34, "+5", "r", 24], ["path", "M100 1Q132.0 -39 164 1", "r"], ["t", 132, -34, "+5", "r", 24], ["path", "M164 1Q196.0 -39 228 1", "r"], ["t", 196, -34, "+5", "r", 24], ["t", 228, 34, "?", "b", 28]], "crop": [-4, -54, 272, 126]}]
    ]
-  }
+  },
+  "fill": ["20"]
  }
 }

@@ -90,7 +90,8 @@
     ["0.3 is 3 tenths. 3 tenths × 4 = 12 tenths.", {"k": "pv", "cols": "Th H T O . t", "cnt": [{"t": 12}]}],
     ["So write each number. 10 of one counter make 1 in the next place left.", {"k": "eq", "rows": ["12 tens = ?", "12 hundreds = ?", "12 tenths = ?"]}]
    ]
-  }
+  },
+  "fill": ["120", "1,200", "1.2"]
  },
  "youdo-0": {
   "goal": "We find: 70 × 6, 7 × 600 and 0.7 × 6. We use 7 × 6 = 42.",
@@ -121,6 +122,12 @@
     ["600 is 6 hundreds. 7 × 600 = 42 hundreds. The digits move 2 places to the left.", {"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "??_"], ["7 × 600", "??__"]]}],
     ["0.7 is 7 tenths. 0.7 × 6 = 42 tenths. The digits move 1 place to the right.", {"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "??_"], ["7 × 600", "??__"], ["0.7 × 6", "?.?"]]}],
     ["So write 4 and 2 in the gold boxes. Put 0 in each empty whole number place.", "="]
+   ],
+   "write": [
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "??_"]]},
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "??_"], ["7 × 600", "??__"]]},
+    {"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "??_"], ["7 × 600", "??__"], ["0.7 × 6", "?.?"]]},
+    [{"k": "pv", "cols": "Th H T O . t", "rows": [["7 × 6", "42"], ["70 × 6", "420"], ["7 × 600", "4,200"], ["0.7 × 6", "4.2"]]}, {"k": "gk", "p": [["eq", "70 × 6 = {b:420}    7 × 600 = {b:4,200}    0.7 × 6 = {b:4.2}", 24]]}]
    ]
   }
  },
@@ -213,7 +220,8 @@
     ["Look at 60 × 8. 60 is 6 tens. 8 parts of 6 tens make how many tens?", {"k": "bar", "rows": [{"top": "?", "n": [8, 6, "6 tens", "o"]}]}],
     ["So change the tens to numbers. Write the 3 answers.", {"k": "eq", "rows": ["480 ÷ 8 = 6 tens = ?", "480 ÷ 6 = 8 tens = ?", "60 × 8 = 48 tens = ?"], "size": 32}]
    ]
-  }
+  },
+  "fill": ["60", "80", "480"]
  },
  "wedo-2": {
   "goal": "We decide: is each number sentence True or False?",
@@ -245,7 +253,8 @@
     ["Count on from 1,999 to 6,000: first 1, then 4,000. Is this gap 4,000?", {"k": "open", "stops": ["1,999", "2,000", "6,000"], "at": [0, 20, 100], "jumps": [[0, 1, "+ 1"], [1, 2, "+ 4,000"]]}],
     ["So circle True or False for each sentence.", {"k": "cards", "items": [["5,999 − 1,999 = 6,000 − 2,000", "True or False?"], ["6,000 − 1,999 = 4,000", "True or False?"]], "w": 1}]
    ]
-  }
+  },
+  "fill": ["=True", "=False"]
  },
  "youdo-1": {
   "goal": "We find: 360 ÷ 4 and 360 ÷ 9. We use 9 × 4 = 36.",
@@ -275,7 +284,8 @@
     ["Cut the same bar into 9 equal parts. Each part is 4 tens. This is 360 ÷ 9.", {"k": "bar", "rows": [{"top": "360 = 36 tens", "n": [9, 4, "4 tens", "g"]}]}],
     ["So change the tens to numbers. Write the 2 answers.", {"k": "eq", "rows": ["360 ÷ 4 = 9 tens = ?", "360 ÷ 9 = 4 tens = ?"], "size": 32}]
    ]
-  }
+  },
+  "fill": ["90", "40"]
  },
  "youdo-3": {
   "goal": "We find: 48 × 9 and 48 × 11. We use 48 × 10 = 480.",
@@ -395,7 +405,8 @@
     ["That is 1 dirham too much for each pen. This is 8 × QR 0.01, or 8 hundredths.", {"k": "pv", "cols": "O . t h", "rows": [["1 pen", "0.01"], ["8 pens", "0.??"]], "hl": ["h"]}],
     ["So take the 8 dirhams (the thin green part) away from the riyals. Write the price.", {"k": "bar", "rows": [{"lab": "8 pens", "top": "8 × QR 1", "parts": [[792, "", "o"], [8, "", "g"]], "under": [[0, 0, "?"]]}]}]
    ]
-  }
+  },
+  "fill": ["7.92"]
  },
  "youdo-7": {
   "goal": "We find: why Esraa is wrong.",
@@ -457,7 +468,8 @@
     ["225 + 40 = 265. Now add the 5. Where do you land?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "open", "stops": ["225", "265", "?"], "jumps": [[0, 1, "+ 40"], [1, 2, "+ 5"]]}]],
     ["So write the number you add. Then write the answer to 45 × 6.", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["45 × 6 = 225 + ?", "45 × 6 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["270", "45", "270"]
  },
  "wedo-1": {
   "goal": "We find: 64 × 4, using 64 × 5 = 320.",
@@ -488,7 +500,8 @@
     ["320 − 60 = 260. Now take away the 4. Where do you land?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "open", "stops": ["?", "260", "320"], "jumps": [[2, 1, "− 60"], [1, 0, "− 4"]]}]],
     ["So write the number you take away. Then write the answer to 64 × 4.", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["64 × 4 = 320 − ?", "64 × 4 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["256", "64", "256"]
  },
  "youdo-2": {
   "goal": "We find: 25 × 5, using 25 × 4 = 100.",
@@ -517,7 +530,8 @@
     ["It is 1 more box of 25. Start at 100 and jump 25 more. Where do you land?", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "line", "lo": 0, "hi": 125, "step": 25, "lab": [0, 25, 50, 75, 100], "ask": [125], "jumps": [[0, 100, "25 × 4"], [100, 125, "+ 25"]]}]],
     ["So work out 100 + 25. Write the answer to 25 × 5.", [{"k": "own", "marks": [["path", "M350,58 H436 V122 H350 Z", "r"]], "h": 150}, {"k": "eq", "rows": ["100 + 25 = ?"]}]]
    ]
-  }
+  },
+  "fill": ["125", "125"]
  },
  "exit-0": {
   "goal": "We find: 720 ÷ 9 and 720 ÷ 8.",
