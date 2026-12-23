@@ -2,7 +2,7 @@
 
 Built by `lessons/_kit/render_domain_exam.py` from `lessons/_kit/assess/sequence.json`. For each exam: the on-grade standards its block lessons teach, those with no question, and why. Lessons left out of an exam are listed too (off-grade, unpublished, no code).
 
-Totals: 28 exams, 298 questions per form, 148 of 148 taught standards tested.
+Totals: 28 exams, 300 questions per form, 148 of 148 taught standards tested.
 
 ## K CC (Counting and Cardinality): 10 questions, 7 of 7 standards
 
@@ -47,7 +47,7 @@ Pre W09, post W14; blocks W09-W14.
 
 - Every standard taught in the block has a question.
 
-## G1 MD (Measurement and Data): 8 questions, 4 of 4 standards
+## G1 MD (Measurement and Data): 9 questions, 4 of 4 standards
 
 Pre W15, post W19; blocks W15-W19.
 
@@ -125,7 +125,7 @@ Pre W11, post W21; blocks W11-W21.
 
 - Every standard taught in the block has a question.
 
-## G4 G (Geometry): 8 questions, 3 of 3 standards
+## G4 G (Geometry): 9 questions, 3 of 3 standards
 
 Pre W22, post W25; blocks W22-W25.
 

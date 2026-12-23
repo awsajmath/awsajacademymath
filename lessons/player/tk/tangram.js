@@ -610,7 +610,7 @@
         para: 'Move the orange triangle. Make a shape with 4 sides.', turnsq: 'Turn the blue triangle. Drag it into the space.',
         boat: 'Flip the bottom piece. Drag it into the space.', fit: 'Drag the piece that fits into the space.',
         flipfit: 'Drag the piece that fits. Flip it.', sail: 'Tap the triangle to turn it. Drag it onto the sail.' }[sp.sc] || 'Drag each piece into the outline.';
-      if (!Object.keys(T.land).length && !T.hint && !T.last) { const q = left[0], c = cen(polyOf(q.kind, pos[q.id] || q.start)); V.hand = { u: c, dx: 8, dy: 6 }; }
+      if (!Object.keys(T.land).length && !T.hint && !T.last && !/fit$/.test(sp.sc)) { const q = left[0], c = cen(polyOf(q.kind, pos[q.id] || q.start)); V.hand = { u: c, dx: 8, dy: 6 }; }
       return { V, card: [`Step ${stepN} of ${nSteps}: ${msg}`, sp.flip ? 'Flip is under the picture.' : ''], step: stepN };
     }
     if (p.tr.pick) return { V, card: [`Step ${nSteps} of ${nSteps}: ${p.tr.ask}`, 'Pick under the picture.'], step: nSteps, pick: p.tr.pick };

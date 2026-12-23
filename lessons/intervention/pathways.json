@@ -7978,7 +7978,7 @@
         },
         {
          "step": "g3-add-two-4-digit-numbers-more-than-one-exchange",
-         "title": "Add two 4-digit numbers - more than one exchange",
+         "title": "Add two 3-digit numbers - more than one exchange",
          "strand": "addition-subtraction"
         }
        ],
@@ -8359,7 +8359,7 @@
       {
        "step": "g3-add-two-4-digit-numbers-one-exchange",
        "kind": "core",
-       "title": "Add two 4-digit numbers - one exchange",
+       "title": "Add two 3-digit numbers - one exchange",
        "critical": true,
        "ccss": "3.NBT.A.2",
        "unit": "G3.NBT.2",
@@ -8409,7 +8409,7 @@
       {
        "step": "g3-add-two-4-digit-numbers-more-than-one-exchange",
        "kind": "core",
-       "title": "Add two 4-digit numbers - more than one exchange",
+       "title": "Add two 3-digit numbers - more than one exchange",
        "critical": true,
        "ccss": "3.NBT.A.2",
        "unit": "G3.NBT.2",
@@ -8449,7 +8449,7 @@
        "builds_on": [
         {
          "step": "g3-add-two-4-digit-numbers-one-exchange",
-         "title": "Add two 4-digit numbers - one exchange",
+         "title": "Add two 3-digit numbers - one exchange",
          "strand": "addition-subtraction",
          "grade": "G3"
         },
@@ -8466,7 +8466,7 @@
       {
        "step": "g3-subtract-two-4-digit-numbers-one-exchange",
        "kind": "core",
-       "title": "Subtract two 4-digit numbers - one exchange",
+       "title": "Subtract two 3-digit numbers - one exchange",
        "critical": true,
        "ccss": "3.NBT.A.2",
        "unit": "G3.NBT.2",
@@ -8506,7 +8506,7 @@
        "builds_on": [
         {
          "step": "g3-add-two-4-digit-numbers-more-than-one-exchange",
-         "title": "Add two 4-digit numbers - more than one exchange",
+         "title": "Add two 3-digit numbers - more than one exchange",
          "strand": "addition-subtraction",
          "grade": "G3"
         },
@@ -8563,7 +8563,7 @@
        "builds_on": [
         {
          "step": "g3-subtract-two-4-digit-numbers-one-exchange",
-         "title": "Subtract two 4-digit numbers - one exchange",
+         "title": "Subtract two 3-digit numbers - one exchange",
          "strand": "addition-subtraction",
          "grade": "G3"
         },
@@ -8799,7 +8799,7 @@
         },
         {
          "step": "g3-add-two-4-digit-numbers-more-than-one-exchange",
-         "title": "Add two 4-digit numbers - more than one exchange",
+         "title": "Add two 3-digit numbers - more than one exchange",
          "strand": "addition-subtraction",
          "grade": "G3"
         }

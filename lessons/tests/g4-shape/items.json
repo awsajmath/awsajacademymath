@@ -68,6 +68,15 @@
      "tested": true
     },
     {
+     "id": "G4_Sort_shapes_by_lines_and_angles",
+     "title": "Sort shapes by lines and angles",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G4_Lengths_and_angles_in_shapes",
      "title": "Lengths and angles in shapes",
      "week": "W24",
@@ -126,7 +135,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -142,13 +151,19 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Standard pre 5",
+      "where": "G4.G.1 Standard pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Standard pre 7",
+      "where": "G4.G.1 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Calculate_angles_around_a_point as the lesson has it"
      },
@@ -166,13 +181,19 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Standard post 5",
+      "where": "G4.G.1 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 (post) of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Standard post 7",
+      "where": "G4.G.1 Standard post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Calculate_angles_around_a_point as the lesson has it"
      },
@@ -196,7 +217,7 @@
      "paper": "g4-shape/standard-pre.pdf",
      "key": "g4-shape/standard-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_G_1-standard-pre-1",
@@ -324,6 +345,45 @@
        "id": "G4_G_1-standard-pre-4",
        "n": 4,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -347,7 +407,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -363,8 +423,8 @@
        }
       },
       {
-       "id": "G4_G_1-standard-pre-5",
-       "n": 5,
+       "id": "G4_G_1-standard-pre-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -388,7 +448,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -401,8 +461,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-pre-6",
-       "n": 6,
+       "id": "G4_G_1-standard-pre-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -426,7 +486,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -441,8 +501,8 @@
        }
       },
       {
-       "id": "G4_G_1-standard-pre-7",
-       "n": 7,
+       "id": "G4_G_1-standard-pre-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -466,7 +526,7 @@
        "answer_line": "x = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
@@ -479,8 +539,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-pre-8",
-       "n": 8,
+       "id": "G4_G_1-standard-pre-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -504,7 +564,7 @@
        "answer_line": "a = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-8.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-9.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
@@ -521,14 +581,14 @@
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
     },
     "post": {
      "name": "Version B",
      "paper": "g4-shape/standard-post.pdf",
      "key": "g4-shape/standard-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_G_1-standard-post-1",
@@ -651,6 +711,45 @@
        "id": "G4_G_1-standard-post-4",
        "n": 4,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1 (post)",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -674,7 +773,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -690,15 +789,15 @@
        }
       },
       {
-       "id": "G4_G_1-standard-post-5",
-       "n": 5,
+       "id": "G4_G_1-standard-post-6",
+       "n": 6,
        "ccss": [
         "4.MD.C.5"
        ],
        "review": false,
        "ccss_label": "4.MD.C.5",
-       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
+       "prompt": "The minute hand turns from 3 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 3 to 9. How many degrees does it turn? It turns ___ °.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -709,13 +808,13 @@
        "paper_answer": "180°",
        "answer_full": "180°",
        "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -728,8 +827,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-post-6",
-       "n": 6,
+       "id": "G4_G_1-standard-post-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -753,7 +852,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-7.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -768,8 +867,8 @@
        }
       },
       {
-       "id": "G4_G_1-standard-post-7",
-       "n": 7,
+       "id": "G4_G_1-standard-post-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -793,7 +892,7 @@
        "answer_line": "x = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-8.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
@@ -806,8 +905,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-post-8",
-       "n": 8,
+       "id": "G4_G_1-standard-post-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -831,7 +930,7 @@
        "answer_line": "a = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-8.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-9.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
@@ -894,6 +993,15 @@
      "tested": true
     },
     {
+     "id": "G4_Sort_shapes_by_lines_and_angles",
+     "title": "Sort shapes by lines and angles",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G4_Lengths_and_angles_in_shapes",
      "title": "Lengths and angles in shapes",
      "week": "W24",
@@ -934,7 +1042,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
@@ -956,13 +1064,19 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority pre 6",
+      "where": "G4.G.1 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority pre 8",
+      "where": "G4.G.1 Priority pre 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Calculate_angles_around_a_point as the lesson has it"
      },
@@ -986,13 +1100,19 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority post 6",
+      "where": "G4.G.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 (post) of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority post 8",
+      "where": "G4.G.1 Priority post 9",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Calculate_angles_around_a_point as the lesson has it"
      }
@@ -1003,8 +1123,8 @@
      "name": "Version A",
      "paper": "g4-shape/priority-pre.pdf",
      "key": "g4-shape/priority-pre-key.pdf",
-     "pages": 5,
-     "minutes": 8,
+     "pages": 6,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_G_1-priority-pre-1",
@@ -1170,6 +1290,45 @@
        "id": "G4_G_1-priority-pre-5",
        "n": 5,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -1193,7 +1352,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -1209,8 +1368,8 @@
        }
       },
       {
-       "id": "G4_G_1-priority-pre-6",
-       "n": 6,
+       "id": "G4_G_1-priority-pre-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -1234,7 +1393,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1247,8 +1406,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-priority-pre-7",
-       "n": 7,
+       "id": "G4_G_1-priority-pre-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1272,7 +1431,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1287,8 +1446,8 @@
        }
       },
       {
-       "id": "G4_G_1-priority-pre-8",
-       "n": 8,
+       "id": "G4_G_1-priority-pre-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1312,7 +1471,7 @@
        "answer_line": "x = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-8.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-9.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
@@ -1326,14 +1485,14 @@
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
     },
     "post": {
      "name": "Version B",
      "paper": "g4-shape/priority-post.pdf",
      "key": "g4-shape/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 8,
+     "pages": 3,
+     "minutes": 9,
      "items": [
       {
        "id": "G4_G_1-priority-post-1",
@@ -1494,6 +1653,45 @@
        "id": "G4_G_1-priority-post-5",
        "n": 5,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1 (post)",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -1517,7 +1715,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -1533,15 +1731,15 @@
        }
       },
       {
-       "id": "G4_G_1-priority-post-6",
-       "n": 6,
+       "id": "G4_G_1-priority-post-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.5"
        ],
        "review": false,
        "ccss_label": "4.MD.C.5",
-       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
+       "prompt": "The minute hand turns from 3 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 3 to 9. How many degrees does it turn? It turns ___ °.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1552,13 +1750,13 @@
        "paper_answer": "180°",
        "answer_full": "180°",
        "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1571,8 +1769,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-priority-post-7",
-       "n": 7,
+       "id": "G4_G_1-priority-post-8",
+       "n": 8,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1596,7 +1794,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-8.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1611,8 +1809,8 @@
        }
       },
       {
-       "id": "G4_G_1-priority-post-8",
-       "n": 8,
+       "id": "G4_G_1-priority-post-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1636,7 +1834,7 @@
        "answer_line": "x = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-8.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-9.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_around_a_point",
         "title": "Calculate angles around a point",
@@ -1696,6 +1894,15 @@
      "tested": true
     },
     {
+     "id": "G4_Sort_shapes_by_lines_and_angles",
+     "title": "Sort shapes by lines and angles",
+     "week": "W23",
+     "codes": [
+      "4.G.A.2"
+     ],
+     "tested": true
+    },
+    {
      "id": "G4_Lengths_and_angles_in_shapes",
      "title": "Lengths and angles in shapes",
      "week": "W25",
@@ -1718,7 +1925,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -1740,7 +1947,13 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Essential pre 6",
+      "where": "G4.G.1 Essential pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential pre 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
      },
@@ -1770,7 +1983,13 @@
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Essential post 6",
+      "where": "G4.G.1 Essential post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 (post) of G4_Sort_shapes_by_lines_and_angles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      }
@@ -1782,7 +2001,7 @@
      "paper": "g4-shape/essential-pre.pdf",
      "key": "g4-shape/essential-pre-key.pdf",
      "pages": 5,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_G_1-essential-pre-1",
@@ -1948,6 +2167,45 @@
        "id": "G4_G_1-essential-pre-5",
        "n": 5,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -1971,7 +2229,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -1987,8 +2245,8 @@
        }
       },
       {
-       "id": "G4_G_1-essential-pre-6",
-       "n": 6,
+       "id": "G4_G_1-essential-pre-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -2012,7 +2270,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-7.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -2026,14 +2284,14 @@
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 14"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 15"
     },
     "post": {
      "name": "Version B",
      "paper": "g4-shape/essential-post.pdf",
      "key": "g4-shape/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_G_1-essential-post-1",
@@ -2194,6 +2452,45 @@
        "id": "G4_G_1-essential-post-5",
        "n": 5,
        "ccss": [
+        "4.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form_prompt": "Which shape has parallel sides and no right angles? Write the letter.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "paper_answer": "A",
+       "answer_full": "A",
+       "points": 1,
+       "help": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shape has parallel sides and no right angles? Write the letter.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G4_Sort_shapes_by_lines_and_angles",
+        "title": "Sort shapes by lines and angles",
+        "url": "/lessons/g4-sort-shapes-by-lines-and-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1 (post)",
+        "helper": "shapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-post-6",
+       "n": 6,
+       "ccss": [
         "4.MD.A.3"
        ],
        "review": false,
@@ -2217,7 +2514,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -2233,15 +2530,15 @@
        }
       },
       {
-       "id": "G4_G_1-essential-post-6",
-       "n": 6,
+       "id": "G4_G_1-essential-post-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.5"
        ],
        "review": false,
        "ccss_label": "4.MD.C.5",
-       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
+       "prompt": "The minute hand turns from 3 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 3 to 9. How many degrees does it turn? It turns ___ °.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -2252,13 +2549,13 @@
        "paper_answer": "180°",
        "answer_full": "180°",
        "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 3 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-7.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -2506,27 +2803,25 @@
     ],
     "review": false,
     "ccss_label": "1.G.A.1",
-    "prompt": "Kim says it is a square. Circle Yes or No.",
-    "form_prompt": "Kim says it is a square. Is Kim right? Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___. Type the answers in order, with a ; between them.",
-    "form": "as on paper",
+    "prompt": "Khadija says it is a square. Circle Yes or No.",
+    "form_prompt": "Khadija says it is a square. Type Yes or No: (a) ___ It has (b) ___ sides. It is a (c) ___ . Type the answers in order, with a ; between them.",
+    "form": "rephrased",
     "kind": "text",
     "choices": [],
     "answer": "No; 6; hexagon",
     "accept": [
      "No; 6; hexagon",
+     "No;6;hexagon",
      "No, 6, hexagon",
      "no; 6; hexagon",
-     "no, 6, hexagon",
-     "No; 6; a hexagon",
-     "No, 6, a hexagon",
-     "no; 6; a hexagon",
-     "no, 6, a hexagon"
+     "no;6;hexagon",
+     "no, 6, hexagon"
     ],
     "paper_answer": "No",
     "answer_full": "No. It has 6 sides. It is a hexagon.",
     "points": 1,
-    "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
-    "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "help": "Say: \"Khadija says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Khadija says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
     "model_boxes": false,
     "answer_line": "Yes No It has ___ sides. It is a ________.",
     "scoring": "auto",

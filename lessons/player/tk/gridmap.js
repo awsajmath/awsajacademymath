@@ -85,6 +85,71 @@
     const wt = pic('ob', ob, xr, 230, z * 0.95), go = P('ob', wd); S.push({ say: `${c.say1 || `${top ? 'We look from above. ' : ''}Find ${y(the)}.`}`, D: { el: [...all, wt, rg('r0', 'in', C.y[1])] } }, { say: pen ? `In means inside. ${cap(the)} goes ${o('all around')} the square.` : `Now the word: ${o(wd)}. ${ME[wd]}. Go ${W[wd]}.`, D: { el: [...all, wt, card('o'), ...ar] } }, { say: `Put ${g(tt)} in that square.`, D: { el: [...all, go, card('o'), ...(pen ? [] : ar)] } }, { say: fin(c, K.mark(c.words || '') || `${cap(tt)} is ${a(`${wd} ${the}`)}.`, ...RC), D: { el: [...all, go, card('a'), rg('g', wd)] } }); return { kind: 'the word is a move', eq, steps: S };
   };
 })();
+/* GRID-JOBS */
+/* A problem worked on its own grid (23 Dec), drawn by window.AwsajJobs. Used by coordgrid, gridmap and linegraph.
+     grid    { x1, y1, nums: false (squares only, no axes), mx | my: a dashed mirror line, base: [part, ...], steps: [[say, part, ...], ...], eq: [words, answer] }
+             say: {given} |part 1| ~part 2~ [answer]; the last one: 'words // why // sentence with *bold*'. A part stays until a new one has its id (sliding
+             to its new place) or ['-', id, ...] takes it away:
+               ['pt', id, x, y, label, color, side u d l r]   ['sh', id, [[x, y], ...], color, { dash, o, lb, by: [right, up] }]   ['go', id, x, y, x2, y2, color, count | label]
+               ['ln', id, x, y, x2, y2, color, dash]   ['tx', id, x, y, words, color]   ['rg', id, x, y, wide, high, color]   ['jn', id, [[x, y], ...], color]
+             a line graph: ys: how much 1 line is, yn: a number every so much, x0 (the first number) or xl: ['Jan', ...], xt, yt: axis titles, lines: [{ v: [..], c, n }]; y is the graph's own number
+     reflect { pts: [[x, y], ...], x | y: the mirror line, x1, y1, words }     each vertex goes the same distance to the other side of the line
+     move    { pts: [[x, y], ...], by: [right, up], x1, y1, name, nums, words }   a point or a shape slides on squares: 1 vertex first, then all */
+(function () {
+  'use strict';
+  const A = window.AwsajJobs; if (!A) return;
+  const { J, K } = A, { txt, lab, line, pl, upto, eqA, C, INK, BLUE } = K, f1 = v => (+v).toFixed(1), GR = '#c3ccd6', DK = { o: C.o[1], g: C.g[1], y: C.y[1], b: BLUE, a: BLUE, r: '#c02626', n: '#7b8896', k: INK };
+  const mk = t => { const [s, why, ec] = t.replace(/\((\d+), (\d+)\)/g, '($1,\u00a0$2)').split(' // '); return s.replace(/\{(.*?)\}/g, (_, x) => K.y(x)).replace(/\|(.*?)\|/g, (_, x) => K.o(x)).replace(/~(.*?)~/g, (_, x) => K.g(x)).replace(/\[(.*?)\]/g, (_, x) => K.a(x)) + (why ? K.end(why, (ec || '').replace(/\*(.*?)\*/g, '<b>$1</b>')) : ''); };
+  const RANK = { sh: 1, ln: 2, jn: 2, go: 3, rg: 4, pt: 5, tx: 6 }, say = p => `(${p[0]},\u00a0${p[1]})`;
+  // the card takes the key `steps` out of a tool's set-up (tk.js resolve): the grid finds its own steps again in the row of the problem on screen
+  const own = c => { if (Array.isArray(c.steps)) return true; const DEL = ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'], bare = z => JSON.stringify(Object.keys(z).filter(k => !DEL.includes(k)).sort().map(k => [k, z[k]])), me = bare(c);
+    for (const e of document.querySelectorAll('[data-best]')) { let L = []; try { L = JSON.parse(e.dataset.best); } catch (x) { continue; } const r = Array.isArray(L) && L.find(z => z && z.job === 'grid' && Array.isArray(z.steps) && bare(z) === me); if (r) { c.steps = JSON.parse(JSON.stringify(r.steps)); return true; } } return false; };
+  J.grid = c => {
+    if (!own(c)) return null;
+    const n = c.nums !== false, gr = !!(c.lines || c.ys || c.xl), ys = c.ys || 1, nx = c.x1 - (c.x0 && !c.xl ? c.x0 : 0), ny = c.y1 / ys, L = n ? gr ? (c.yt ? 92 : 62) : 44 : 14, B = n ? (c.xt ? 74 : 40) : 14, Tp = n ? c.yt ? 44 : 30 : 14, u = Math.min((n ? 560 : 612) / nx, (gr ? 300 : 370) / ny, 66), ux = gr ? 520 / nx : u, uy = gr ? 290 / ny : u, x0 = c.x0 && !c.xl ? c.x0 : 0, W = L + nx * ux + (n ? 40 : 14), H = Tp + ny * uy + B, X = v => L + (v - x0) * ux, Y = v => Tp + (c.y1 - v) / ys * uy;
+    const fs = gr ? 22 : Math.min(23, u * 0.6), G = [line('gl', upto(nx + 1).map(i => `M${f1(X(x0 + i - 1))} ${f1(Y(0))}V${f1(Y(c.y1))}`).concat(upto(ny + 1).map(j => `M${f1(X(x0))} ${f1(Y((j - 1) * ys))}H${f1(X(c.x1))}`)).join(''), GR, 2.5, { w: 1 })];
+    if (n) { const yn = c.yn || ys; G.push(line('ax', `M${f1(X(x0))} ${f1(Y(c.y1) - 6)}V${f1(Y(0))}H${f1(X(c.x1) + 6)}`, INK, 5, { w: 1 })); upto(nx + 1).forEach(i => { const v = x0 + i - 1; if (v || gr) G.push(txt('x' + v, X(v), Y(0) + fs * 0.95, c.xl ? c.xl[v] : c.xn ? c.xn[i - 1] : v, fs, INK, { w: 1 })); }); for (let v = gr ? 0 : yn; v <= c.y1; v += yn) G.push(txt('y' + v, X(x0) - (gr ? 26 : fs * 0.85), Y(v), v, fs, INK, { w: 1 })); if (!gr) G.push(txt('x0', X(0) - fs * 0.8, Y(0) + fs * 0.9, 0, fs, INK, { w: 1 }), txt('xx', X(c.x1) + 24, Y(0), 'x', 24, INK, { w: 1 }), txt('yy', X(0), Y(c.y1) - 20, 'y', 24, INK, { w: 1 }));
+      if (c.xt) G.push(txt('xt', X((x0 + c.x1) / 2), Y(0) + 54, c.xt, 23, INK, { w: 1 })); if (c.yt) G.push(txt('yt', Math.max(L * 0.5, c.yt.length * 6.4), 16, c.yt, 23, INK, { w: 1 })); }
+    if (c.mx != null) G.push(line('mir', `M${f1(X(c.mx))} ${f1(Y(0))}V${f1(Y(c.y1))}`, DK.r, 6, { dash: 1, w: 1 })); if (c.my != null) G.push(line('mir', `M${f1(X(0))} ${f1(Y(c.my))}H${f1(X(c.x1))}`, DK.r, 6, { dash: 1, w: 1 }));
+    (c.lines || []).forEach((l, i) => { G.push(line('L' + i, l.v.map((v, k) => `${k ? 'L' : 'M'}${f1(X(k))} ${f1(Y(v))}`).join(''), DK[l.c || 'k'], 5, { w: 1 })); l.v.forEach((v, k) => G.push({ i: `L${i}_${k}`, t: 'c', x: X(k), y: Y(v), R: 7, c: 'k', s: DK[l.c || 'k'], w: 1 })); if (l.n) G.push(txt('Ln' + i, X(l.at || l.v.length - 1.5), Y(l.v[Math.floor(l.at || l.v.length - 1.5)]) - 24, l.n, 23, DK[l.c || 'k'], { w: 1 })); });
+    const part = ([t, id, ...z]) => {
+      if (t === 'pt') { const [x, y, lb, k, sd] = z, s = String(lb == null ? '' : lb), w = K.lw(s, 22), px = X(x), py = Y(y), side = sd || 'u', o = { u: [0, -31], d: [0, 31], r: [w / 2 + 17, 0], l: [-w / 2 - 17, 0] }[side]; return [{ i: id, t: 'c', x: px, y: py, R: 11, c: k === 'b' ? 'k' : k || 'y', s: DK[k || 'y'] }].concat(s ? [lab(id + 'l', px + o[0], py + o[1], s, k === 'b' ? 'a' : k || 'y', 22, { w: 1 })] : []); }
+      if (t === 'sh') { const [P, k, q = {}] = z, by = q.by || [0, 0], cx = P.reduce((s, p) => s + X(p[0]), 0) / P.length, cy = P.reduce((s, p) => s + Y(p[1]), 0) / P.length, bx = q.lat ? X(q.lat[0]) : cx, bz = q.lat ? Y(q.lat[1]) : cy, dx = by[0] * ux, dy = -by[1] / ys * uy; return [{ i: id, t: 'p', x: cx + dx, y: cy + dy, p: P.map(p => [X(p[0]) - cx, Y(p[1]) - cy]), c: k === 'b' ? 'k' : k === 'w' ? 'w' : k || 'y', s: DK[k] || (k === 'w' ? GR : INK), nf: k === 'w' ? 1 : undefined, dash: q.dash, o: q.o, ...(q.flip ? { sx: q.flip } : {}) }].concat(q.lb ? [txt(id + 'l', bx + dx, bz + dy, q.lb, 32, INK, { w: 1 })] : []); }
+      if (t === 'ln' || t === 'go') { const [a0, b0, a1, b1, k, q] = z, p = [X(a0), Y(b0)], e = [X(a1), Y(b1)], col = DK[k] || INK; if (t === 'ln') return [line(id, `M${f1(p[0])} ${f1(p[1])}L${f1(e[0])} ${f1(e[1])}`, col, 6, q ? { dash: 1 } : {})];
+        const len = Math.hypot(e[0] - p[0], e[1] - p[1]), hz = Math.abs(e[0] - p[0]) > Math.abs(e[1] - p[1]), ang = Math.atan2(e[0] - p[0], p[1] - e[1]) * 180 / Math.PI, un = [(e[0] - p[0]) / len, (e[1] - p[1]) / len], hd = Math.min(20, len * 0.4), m = Math.round(hz ? Math.abs(a1 - a0) : Math.abs(b1 - b0) / ys), R = [line(id, `M${f1(p[0])} ${f1(p[1])}L${f1(e[0] - un[0] * hd)} ${f1(e[1] - un[1] * hd)}`, col, 7, { ms: 250 + 150 * Math.min(m, 8) }), { i: id + 'h', t: 'p', x: e[0] - un[0] * hd, y: e[1] - un[1] * hd, r: ang, p: [[-hd * 0.6, 2], [hd * 0.6, 2], [0, -hd * 0.95]], c: col, s: col, sw: 3 }];
+        if (q === 'count') upto(m).forEach(j => R.push(txt(`${id}n${j}`, p[0] + (e[0] - p[0]) * (j - 0.5) / m + (hz ? 0 : 19), p[1] + (e[1] - p[1]) * (j - 0.5) / m - (hz ? 17 : 0), j, 24, col))); else if (q) R.push(lab(id + 'n', (p[0] + e[0]) / 2 + (hz ? 0 : K.lw(q, 22) / 2 + 12), (p[1] + e[1]) / 2 - (hz ? 26 : 0), q, k === 'b' ? 'a' : k, 22)); return R; }
+      if (t === 'jn') return [line(id, z[0].map((p, k) => `${k ? 'L' : 'M'}${f1(X(p[0]))} ${f1(Y(p[1]))}`).join(''), DK[z[1]] || INK, 6, { ms: 1100 })];
+      if (t === 'tx') return [lab(id, X(z[0]), Y(z[1]), z[2], z[3] === 'b' ? 'a' : z[3] || 'w', z[4] || 24)];
+      if (t === 'rg') return [{ i: id, t: 'g', x: X(z[0]), y: Y(z[1]), W: z[2] * ux, H: z[3] / ys * uy, s: DK[z[4] || 'b'] }];
+      throw new Error('grid part ' + t); };
+    let now = {}, S = []; const ord = []; const put = q => { if (q[0] === '-') return q.slice(1).forEach(i => { delete now[i]; }); if (!ord.includes(q[1])) ord.push(q[1]); now[q[1]] = q; };
+    (c.base || []).forEach(put); c.steps.forEach(([t, ...P]) => { P.forEach(put); const L2 = ord.filter(i => now[i]).map(i => now[i]).sort((p, q) => RANK[p[0]] - RANK[q[0]]); S.push({ say: mk(t), D: { W, H, el: G.concat(L2.flatMap(part)) } }); });
+    return { kind: c.kind || 'on the grid', eq: eqA(c.eq[0], c.eq[1]), steps: S };
+  };
+  J.reflect = c => {
+    const v = c.x != null, m = v ? c.x : c.y, P = c.pts, im = p => v ? [2 * m - p[0], p[1]] : [p[0], 2 * m - p[1]], ft = p => v ? [m, p[1]] : [p[0], m], ds = p => Math.abs((v ? p[0] : p[1]) - m), w = p => v ? (p[0] < m ? 'left' : 'right') : p[1] < m ? 'below' : 'above', OP = { left: 'right', right: 'left', above: 'below', below: 'above' }, Q = P.map(im), one = P.length === 1, i0 = P.findIndex(ds), p = P[i0], q = Q[i0], ln = v ? 'vertical' : 'horizontal', cx = P.reduce((s, z) => s + z[0], 0) / P.length, cy = P.reduce((s, z) => s + z[1], 0) / P.length, out = (z, img) => { const cx2 = img && v ? 2 * m - cx : cx, cy2 = img && !v ? 2 * m - cy : cy; const nb = (img ? Q : P).find(k => k !== z && k[1] === z[1] && Math.abs(k[0] - z[0]) < 1.7); return nb ? (z[0] > nb[0] ? 'r' : 'l') : !v && Math.abs(z[0] - cx2) >= 0.4 ? (z[0] > cx2 || z[0] < 3 ? 'r' : 'l') : Math.abs(z[1] - cy2) >= 0.4 ? (z[1] > cy2 ? 'u' : 'd') : z[0] < cx2 ? 'l' : 'r'; };
+    const sqs = k => pl(k, 'square'), rest = P.map((z, i) => i).filter(i => i !== i0 && ds(P[i])), stay = P.map((z, i) => i).filter(i => !ds(P[i])), nm = c.name ? c.name + ' ' : '', sh = ['sh', 'A', P, 'y'], ans = Q.map(say).join(', '), chips = Q.map(z => `[${say(z)}]`).join(' '), S = [];
+    S.push([`${one ? `Look at ${nm}{${say(p)}}.` : `Start with 1 vertex: {${say(p)}}.`} The dashed line is the mirror line.`, ...(one ? [] : [sh]), ['pt', 'p', ...p, one ? nm + say(p) : say(p), 'y', one && v ? 'd' : out(p)]]);
+    S.push([`Count from it to the line: |${sqs(ds(p))}|.`, ['go', 'a', ...p, ...ft(p), 'o', 'count']]);
+    S.push([`Count the same on the other side: ~${sqs(ds(p))}~.${one ? '' : ` The image is ${say(q)}.`}`, ['go', 'b', ...ft(p), ...q, 'g', 'count'], ['pt', 'q', ...q, one ? '' : say(q), 'g', out(q, 1)]]);
+    if (!one) S.push([stay.length ? `Do each vertex. The ${stay.length > 1 ? `${stay.length} vertices` : 'vertex'} on the line stay${stay.length > 1 ? '' : 's'} there.` : `Do the same for each vertex. Same distance, other side.`, '-a -b', ...rest.flatMap(i => { const row = P.map((z, k) => k).filter(k => String(ft(P[k])) === String(ft(P[i]))), far = row.every(k => ds(P[k]) <= ds(P[i])); return [...(far ? [['go', 'c' + i, ...ft(P[i]), ...Q[i], 'g', row.length > 1 ? null : String(ds(P[i]))]] : []), ['pt', 'q' + i, ...Q[i], '', 'g']]; }), ...stay.map(i => ['pt', 'q' + i, ...Q[i], '', 'g'])].flatMap(z => z === '-a -b' ? [['-', 'a', 'b', 'pl']] : [z]));
+    if (!one && v) S[S.length - 1].push(['sh', 'I', Q, 'b', { by: [2 * (cx - m), 0], flip: -1, o: 0.01 }]);
+    const last = c.words ? c.words : one ? `The image is [${say(q)}].` : `Join them. The image is ${chips}.`, why = c.why || `The image is the same distance from the line${one ? '' : ', but flipped'}.`, ec = c.echo || `${w(p) === 'left' || w(p) === 'right' ? `${ds(p)} ${w(p)}` : `${ds(p)} ${w(p)}`} the line. *${ds(p)} ${OP[w(p)]}*.`.replace(/(left|right) the line/, '$1 of the line');
+    S.push([`${last} // ${why} // ${ec}`, ['-', ...rest.map(i => 'c' + i)], ...(one ? [] : [['sh', 'I', Q, 'b', { flip: 1 }]]), ...(one ? [['pt', 'q', ...q, say(q), 'b', out(q, 1)]] : Q.map((z, i) => ['pt', i === i0 ? 'q' : 'q' + i, ...z, say(z), 'b', out(z, 1)])), ...(one ? [] : [['pt', 'p', ...p, say(p), 'y', out(p)]])]);
+    return { ...J.grid({ x1: c.x1, y1: c.y1, [v ? 'mx' : 'my']: m, steps: S, eq: c.eq || [one ? 'The image' : 'Image vertices', ans] }), kind: `reflect in a ${ln} line` };
+  };
+  J.move = c => {
+    const P = c.pts, [r, t] = c.by, one = P.length === 1, nm = c.name || 'A', wx = r > 0 ? 'right' : 'left', wy = t > 0 ? 'up' : 'down', MV = [r && `${Math.abs(r)}\u00a0${wx}`, t && `${Math.abs(t)}\u00a0${wy}`].filter(Boolean), mv = MV.join(', '), ch = (a, b) => MV.map(z => a + z + b).join(' '), p = c.pick || P[0], a1 = [p[0] + r, p[1]], q = [p[0] + r, p[1] + t], S = [], sh = ['sh', 'A', P, 'y', { lb: nm, lat: c.lat }];
+    S.push([one ? `Start at the point {${nm}}. It moves ${ch('{', '}')}.` : `Pick 1 vertex of {${nm}}. Every vertex moves ${ch('{', '}')}.`, ...(one ? [] : [sh]), ['pt', 'p', ...p, one ? nm : '', one ? 'y' : 'r', r < 0 ? 'r' : 'l']]);
+    if (r) S.push([`Count ${wx}: |${upto(Math.abs(r)).join(', ')}|.`, ['go', 'a', ...p, ...a1, 'o', 'count'], ['pt', 'q', ...a1, '', 'o']]);
+    if (t) S.push([`Count ${wy}: ~${upto(Math.abs(t)).join(', ')}~.`, ['go', 'b', ...a1, ...q, 'g', 'count'], ['pt', 'q', ...q, '', 'g']]);
+    if (!one) S.push([`Move each vertex the same way: ${ch('|', '|')}.`, ['-', 'an'], ...P.map((z, i) => ['pt', 'v' + i, z[0] + r, z[1] + t, '', 'g'])]);
+    const last = c.words || (one ? `Mark the new point: ${ch('[', ']')} from ${nm}.` : `Join the vertices. ${nm} moved ${ch('[', ']')}.`), S1 = [`${last} // ${c.why || (one ? 'Count the jumps, not the dots.' : 'Every vertex moves the same way. The size stays the same.')} // ${c.echo || `${one ? 'Move the point' : 'Move every vertex'}: *${mv}*.`}`];
+    if (one) S1.push(['pt', 'q', ...q, nm + '′', 'b', r < 0 ? 'l' : 'r']); else { S[S.length - 1].push(['sh', 'M', P, 'y', { o: 0.01 }]); S1.push(['sh', 'M', P, 'b', { by: [r, t], lb: nm + '′', lat: c.lat }], ...P.map((z, i) => ['pt', 'v' + i, z[0] + r, z[1] + t, '', 'b'])); }
+    S.push(S1); return { ...J.grid({ x1: c.x1, y1: c.y1, nums: !!c.nums, steps: S, eq: c.eq || [one ? 'New point' : `${nm} moves`, mv] }), kind: one ? 'move a point' : 'move a shape' };
+  };
+})();
+/* /GRID-JOBS */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W3 = window.AwsajW3; if (!TK || !W3) return;
@@ -411,6 +476,7 @@
       const pl = D.pts || []; pl.forEach((p, i) => { const [x, y2] = at(p[0], p[1]), c = PC[p[3] || 'y'], t = String(p[2]), w = t.length * 15 + 10, lt = x + 16 + w > G.W ? -1 : pl.some((q, k) => k !== i && q[2] !== '' && q[1] === p[1] && q[0] > p[0] && at(q[0], 0)[0] - x < w + 26 + (at(q[0], 0)[0] + 26 + String(q[2]).length * 15 > G.W ? String(q[2]).length * 15 + 20 : 0)) ? 0 : 1, cx2 = lt ? x + lt * (16 + w / 2) : Math.max(w / 2 + 2, x - w / 2 - 4), below = pl.some((q, k) => k !== i && q[0] === p[0] && q[1] > p[1]) || y2 < 40, cy = y2 + (below ? 26 : -24);
         top += `<g data-pt="${i}"><circle cx="${x}" cy="${y2}" r="12" fill="${c[1]}" stroke="#fff" stroke-width="3"/>${t ? halo(cx2, Math.min(cy, y0 - 20), t, 28, p[3] === 'b' ? '#1857b8' : INK) : ''}</g>`; });
     }
+    { const sq = (i, j, w, h) => { const [x, y0] = at(i, j); return [x - w / 2, y0 - h / 2, w, h]; }, st = D.sy || (D.Y > 12 ? 2 : 1), up = (m, k) => Array.from({ length: Math.floor(m / k) + 1 }, (_, q) => q * k); ctx._cells = { cell: (i, j) => sq(i, j, u - 6, u - 6), nx: up(D.X || 0, 1).map(v => { const [x, y0] = at(v, 0); return { id: v, r: [x - 26, y0 + 3, 52, 42] }; }), cross: () => up(D.X, 1).flatMap(x => up(D.Y, st).map(y0 => ({ id: x + ',' + y0, r: sq(x, y0, at(1, 0)[0] - at(0, 0)[0], at(0, 0)[1] - at(0, st)[1]) }))) }; }
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${G.W.toFixed(0)} ${G.H.toFixed(0)}" xmlns="${NS}" role="img" aria-label="Grid">${g}${top}</svg>`; size(ctx, G.W, G.H);
   }
   /* ---- the motion */
@@ -674,5 +740,35 @@
     moveText,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the thing on the map, tap the square where it stops, tap the
+     crossing of a point; the way, the turn and the kind of line are choices. */
+  const AT = window.AwsajDataTap;
+  if (AT) AT.tool(def, c => {
+    if (c.s.job) return AT.job(c);
+    const { D, P, say, i, n, k: kind } = c, S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), T = S.map(AT.plain), low = x => String(x).toLowerCase(), W = [...AT.el(c.html).querySelectorAll('.dm-a')].map(x => x.textContent.trim()), g = () => c.ctx._cells, last = i === n - 1, DIR = ['up', 'right', 'down', 'left'];
+    const dirs = (w, a) => { const m = /^(up|down|left|right)$/i.exec(w); return m && (D.turn || a) ? (D.k === 'ce' && D.R === 1 && !D.turn ? ['left', 'right'] : DIR).map(z => /^[A-Z]/.test(w) ? z[0].toUpperCase() + z.slice(1) : z) : null; };
+    const line = w => { const m = /^(line segment|line|ray) ([A-Z]{2})$/.exec(w); return m ? ['line', 'line segment', 'ray'].map(z => `${z} ${m[2]}`) : null; };
+    const things = D.k === 'ce' ? (D.items || []).filter((p, q, L) => L.findIndex(z => z[2] === p[2]) === q) : [], names = things.map(p => String(p[2])), one = D.k === 'ce' && names.length === (D.items || []).length;
+    const pick = w => { const a = /^(the |a |an )/.exec(w), t = low(w).replace(/^(the|a|an) /, ''); if (!names.some(z => low(z) === t)) return null; const L = [t].concat(AT.rnd(names.map(low).filter(z => z !== t)).slice(0, 3)); return L.length > 1 ? AT.rnd(L).map(z => (a ? a[0] : '') + z) : null; };
+    const own = (w, a) => dirs(w, a) || line(w) || (a ? pick(w) : null);
+    if (D.k === 'ce') {
+      const cell = p => ({ id: p[0] + '_' + p[1], r: g().cell(p[0], p[1]) }), cand = () => D.items.map(cell), hl = z => (z.hl || []).map(q => q[0][0] + '_' + q[0][1] + q[1]), nh = (D.hl || []).filter(q => !(i ? hl(P) : []).includes(q[0][0] + '_' + q[0][1] + q[1])), id = nh.length === 1 ? nh[0][0][0] + '_' + nh[0][0][1] : null, hit = id && D.items && D.items.some(p => p[0] + '_' + p[1] === id), clear = Object.assign(JSON.parse(JSON.stringify(P)), {});
+      if (one && hit && D.items.length > 1) {
+        const it = nh[0][0][2], f = T.findIndex(t => /^(Now )?Find the /.test(t)); if (f >= 0 && AT.reN(it).test(T[f]) && !W.length) return { ask: `${S[f]} Tap it.`, cand, ans: [id], hint: 'Look at each picture.' };
+        const h = say.match(/^Here is (the .*?)\.$/); if (h) return { ask: `Find ${h[1]}. Tap it.`, cand, ans: [id], hint: 'Look at each picture.' };
+        if (last && W.length === 1 && /^(Circle|It is|Cross)/.test(say) && low(W[0]).replace(/^(the|a|an) /, '') === low(it)) { const A = (c.Ds[i - 1].hl || []).map(q => q[0][0] + '_' + q[0][1]); return { ask: `${/^Circle/.test(say) ? 'Which one do we circle?' : 'Which one is it?'} Tap it.`, cand: () => D.items.filter(p => !A.includes(p[0] + '_' + p[1])).length > 1 ? D.items.filter(p => !A.includes(p[0] + '_' + p[1])).map(cell) : cand(), ans: [id], hint: c.all[i - 1] ? c.all[i - 1].split(/(?<=\.) /)[0] : 'Look again.', dm: clear }; }
+      }
+      const m = say.match(/^Move (?:it )?(\d+) squares? (\w+)\./); if (m && D.tok && P.tok && i && (D.tok[0] !== P.tok[0] || D.tok[1] !== P.tok[1])) { const all = Array.from({ length: D.C * D.R }, (_, q) => [q % D.C, Math.floor(q / D.C)]); return { ask: `${T[0]} Tap the square where it stops.`, cand: () => all.map(cell), quiet: all.length > 14, ans: [D.tok[0] + '_' + D.tok[1]], hint: 'Do not count the square it is on. Count each square it goes into.', alt: null }; }
+      const q = say.match(/^(Count the squares \w+): ([\d, ]+)\.$/); if (q) { const N = q[2].split(', ').length; return { ask: `${q[1]}: [[${N}]].`, hint: 'Do not count the square it starts on.' }; }
+    } else if (D.k !== 'ln' && !D.turn) {
+      const nx = i ? P.hx : null, f = T.findIndex(t => /^(Now )?Find /.test(t)); if (D.hx != null && D.hx !== nx && f >= 0 && !W.length) return { ask: `${S[f]} Tap it.`, cand: () => g().nx, ans: [D.hx], dm: Object.assign({}, i ? P : D, { hx: null, hy: null, L: [], pts: [] }), hint: 'Read along the bottom.' };
+      const key = p => p[0] + ',' + p[1], np = (D.pts || []).filter(p => !(P.pts || []).some(z => key(z) === key(p))); if (np.length === 1 && i + 1 <= n && /\bacross\b.*\bup\b/.test(say) && !/It is \(|is at \(|^Start at/.test(say) && !W.length && (i || c.s)) { if (c.m > 1) return null; const p = np[0]; return { ask: `${S.filter(z => !/different place/.test(z)).join(' ')} Tap the place.`, cand: () => g().cross(), ans: [key(p)], quiet: true, dm: i ? P : Object.assign({}, D, { pts: (D.pts || []).filter(z => key(z) !== key(p)), L: [], hx: null, hy: null }), hint: 'Go across first. Then go up.' }; }
+      if (kind === 'read a point' && !W.length) { const m = say.match(/^(Start at 0\. )?(?:Then go|Go) (across|up)(?: to the point)?: (\d+)\.$/); if (m) return { ask: `${m[1] || ''}How far ${m[2]} is the point? [[${m[3]}]]`, hint: m[2] === 'up' ? 'Read the numbers up the side.' : 'Read the numbers along the bottom.' }; }
+      const mk = say.match(/^(Count the jumps \w+): ([\d, ]+)\.(.*)$/); if (mk && !W.length) { const N = mk[2].split(', ').length; return { ask: `${mk[1]}: [[${N}]].`, hint: 'Count the jumps, not the points.' }; }
+    }
+    const q = AT.count(c.html) || AT.words(c.html, own, D); return q ? { ask: q } : null;
+  });
+/*END TRY*/
   TK.define(def);
 })();

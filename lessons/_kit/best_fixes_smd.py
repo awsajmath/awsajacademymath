@@ -7,6 +7,9 @@ before and after it, and a set-up that is not there any more is left alone: runn
 Second list, best_back_smd.json = {slug: [{"q", "pre", "post", "add": [set-up, ...]}]}: tools put back or added after they
 were made to work the problem. They go at the end of the row, never more than 3 tools and never the same tool twice.
 
+Third list, best_new_rows.json = {slug: [{"q", "pre", "post", "row": [set-up, ...]}]}: a row for a problem that had none (the
+player then showed the slide's own tools). It goes between pre and post, which stand side by side in the guide text.
+
     python3 best_fixes_smd.py [slug ...]        # patch the built lessons/<slug>/index.html in place (no re-render)
     python3 best_fixes_smd.py --check [slug]    # count what would change
 
@@ -29,7 +32,10 @@ def fixes(name='best_fixes_smd.json'):
 BACK = 'best_back_smd.json'
 
 
-def slugs(): return sorted(set(fixes()) | set(fixes(BACK)))
+NEW = 'best_new_rows.json'
+
+
+def slugs(): return sorted(set(fixes()) | set(fixes(BACK)) | set(fixes(NEW)))
 
 
 def _forms(s, esc):
@@ -39,11 +45,27 @@ def _forms(s, esc):
     return a | {x.replace('</', '<\\/') for x in a}
 
 
+def _new(text, F, esc):
+    """The rows of problems that had none. A row that is there already is left alone (its pre and post are apart)."""
+    n, miss = 0, []
+    for f in F:
+        d, k0 = _div(f['row']), n
+        for a in _forms(f['pre'] + f['post'], esc):
+            k = next(len(x) for x in _forms(f['pre'], esc) if a.startswith(x)); parts = text.split(a); out = parts[0]
+            for x in parts[1:]:                                                    # the slide note and the problem's own note
+                there = not k and 'gbest' in out[max(0, out.rfind('<div')):]       # it stands there already
+                out += a[:k] + ('' if there else json.dumps(d, ensure_ascii=False)[1:-1] if esc else d) + a[k:] + x; n += not there
+            text = out
+        if n == k0: miss.append(f['q'])
+    return text, n, miss
+
+
 def _sub(text, slug, esc):
     """The corrected set-ups first, then the tools put back."""
     text, a, miss = _pass(text, fixes().get(slug) or [], esc)
     text, b, miss2 = _pass(text, fixes(BACK).get(slug) or [], esc)
-    return text, a + b, miss + miss2
+    text, c, miss3 = _new(text, fixes(NEW).get(slug) or [], esc)
+    return text, a + b + c, miss + miss2 + miss3
 
 
 def _pass(text, F, esc):
@@ -78,11 +100,11 @@ def apply_text(text, slug):
 
 def apply_lesson(L, slug):
     """Every string in the lesson dict, before it is rendered."""
-    if slug not in fixes() and slug not in fixes(BACK): return 0
+    if slug not in fixes() and slug not in fixes(BACK) and slug not in fixes(NEW): return 0
     n, seen = [0], set()
     def walk(o, fn):
         if isinstance(o, str):
-            if 'gbest' not in o: return o
+            if 'gbest' not in o and '<h4>' not in o: return o
             t = fn(o)
             return type(o)(t) if type(o) is not str else t
         if isinstance(o, list):
@@ -92,7 +114,7 @@ def apply_lesson(L, slug):
         return o
     def full(o):
         t, k, miss = _sub(o, slug, False); n[0] += k; m = set(miss)
-        seen.update(f['q'] for F in (fixes(), fixes(BACK)) for f in F.get(slug) or [] if f['q'] not in m)
+        seen.update(f['q'] for F in (fixes(), fixes(BACK), fixes(NEW)) for f in F.get(slug) or [] if f['q'] not in m)
         return t
     walk(L, full)
     # the guide text of a built page is sometimes edited after the render, so its longer context is not in the lesson

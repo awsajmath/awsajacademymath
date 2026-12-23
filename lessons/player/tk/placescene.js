@@ -339,6 +339,35 @@
     },
   };
 
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js): tap the one that is in the box, tap the next place on the road; the place word is a choice.
+     Dragging the thing about stays for a scene with no steps. */
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => {
+    if (c.s.work) { const q = window.AwsajDataTap.words(c.html); return q ? { ask: q } : null; }
+    const AT = window.AwsajDataTap, { say, i, n, s } = c, last = i === n - 1, low = x => String(x).toLowerCase().trim();
+    if (s.m === 'path') {
+      const P = s.places.map(the), cand = P.map((_, k) => ({ id: k, q: `[data-pl="${k}"]` })), m = /^(The first place we pass is|The place before it is|The next place is|The (?:road|path) ends at|First walk to|Next walk to|Then walk to) (.*)\.$/.exec(say); if (!m) return null;
+      const k = P.findIndex(p => low(p) === low(m[2])); if (k < 0) return null; const ways = /walk to$/.test(m[1]);
+      const ask = ways ? `${m[1].startsWith('First') ? 'Where do we walk first?' : 'Where do we walk next?'}` : /first/.test(m[1]) ? 'Which place do we pass first?' : /before/.test(m[1]) ? 'Which place comes before it?' : /next/.test(m[1]) ? 'Which place comes next?' : 'Where does it end?';
+      const oth = P.filter((_, j) => j !== k), three = AT.rnd([P[k], ...oth.slice(-2)]);
+      return { ask: `${ask} Tap it.`, cand, ans: [k], hint: ways || /first|next/.test(m[1]) ? 'Look at the child. Go along the road.' : 'Look along the road.', alt: three.length > 1 ? `${ask} [[${three.map(AT.esc).join('|')}:${AT.esc(P[k])}]]` : null };
+    }
+    if (s.m === 'spot') {
+      const q = /^Look at (?:each|all the) .*? Which (one is|are) (.*)\?$/.exec(say); if (q && s.ans.length === 1) return { ask: `${say.replace(/^.*?\. /, '')} Tap it.`.replace(/^(Which are.*) Tap it\.$/, '$1 Tap them.'), cand: s.things.map((_, k) => ({ id: k, q: `[data-th="${k}"]` })), ans: s.ans.slice(), hint: 'Look at each one again.' };
+      if (last && i && /^Look at (each|all)/.test(c.all[i - 1])) return false;
+      const W = { on: ['on', 'under', 'next to'], under: ['on', 'under', 'next to'], in: ['in', 'on', 'next to'], 'next to': ['next to', 'on', 'under'], behind: ['behind', 'in front of', 'on'], 'in front of': ['in front of', 'behind', 'on'], above: ['above', 'below', 'next to'], below: ['above', 'below', 'next to'], between: ['between', 'on', 'under'] };
+      const z = s.ans.length > 1 && i > 0 && s.ans[i - 1], T = z !== false && s.things[z];
+      if (T) {
+        const same = s.things.map((x, k) => k).filter(k => low(s.things[k].w) === low(T.w)), kids = s.things.every(x => low(x.k) === low(T.k)), r = the(s.refs[T.r]);
+        const L = W[low(T.w)], alt = L ? `Look at the ${last ? 'last' : 'next'} ${AT.esc(T.k)}. It is [[${L.join('|')}:${AT.esc(T.w)}]] ${AT.esc(r)}.` : null;
+        if (same.length === 1 && kids) return { ask: `Which ${AT.esc(T.k)} is ${AT.esc(T.w)} ${AT.esc(r)}? Tap it.`, cand: s.things.map((_, k) => ({ id: k, q: `[data-th="${k}"]` })), ans: [z], hint: 'Look at each one again.', alt };
+        return alt ? { ask: alt } : null;
+      }
+      const w = AT.words(c.html, (x, a) => a && W[low(x)] ? W[low(x)] : null); return w ? { ask: w, hint: 'Look at the picture again.' } : null;
+    }
+    const w = AT.words(c.html, (x, a) => a ? (/^(left|right)$/.test(low(x)) ? ['left', 'right'] : low(x) === 'between' ? ['between', 'next to', 'under'] : null) : null); return w ? { ask: w, hint: /left|right/.test(s.w) ? 'Hold up your left hand. That side is left.' : 'Look at both sides.' } : null;
+  });
+/*END TRY*/
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { placescene: ['🧭 Position scene', c => TK.open('placescene', c)] });
 })();
