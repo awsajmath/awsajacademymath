@@ -961,11 +961,27 @@
     if (own || !window.AwsajProbParts) return null;
     // no plan at all: the problem read again as small sums (probparts.js)
     const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
-    for (const R of window.AwsajProbParts.rules({ g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) })) { const r = fitParts(ctx, null, R); if (r) return r; }
+    const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
+    // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
+    for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { const r = fitParts(ctx, null, R); if (r) return r; }
     return null;
   }
-  // the words with each piece of a picture's writing apart ("238 + 141" "427 + 268", not "238 + 141427 + 268")
-  function picWords(el) { const c = el.cloneNode(true); c.querySelectorAll('svg text').forEach(t => t.after(document.createTextNode(' '))); c.querySelectorAll('span, b, i').forEach(t => { if (!t.closest('.sfrac, .fr, .frac, .prompt')) t.after(document.createTextNode(' ')); }); return textOf(c); }
+  // the words with each piece of a picture's writing apart; a fraction drawn in the picture (a line with a number over and under it) is
+  // read as a/b, with nothing for an empty box ("1/2 = /4")
+  function picWords(el) {
+    const c = el.cloneNode(true), at = (e, k) => +e.getAttribute(k), W = e => e.textContent.trim();
+    c.querySelectorAll('svg').forEach(g => {
+      const own = q => [...g.querySelectorAll(q)].filter(x => x.closest('svg') === g), T = own('text').filter(t => /^\d+$/.test(W(t))), B = own('rect').filter(r => at(r, 'width') < 70 && at(r, 'height') < 64);
+      own('line').forEach(l => {
+        const x1 = at(l, 'x1'), x2 = at(l, 'x2'), y = at(l, 'y1'); if (Math.abs(y - at(l, 'y2')) > 0.5 || x2 - x1 > 90 || x2 - x1 < 8) return; const m = (x1 + x2) / 2;
+        const near1 = up => T.filter(t => !t.used && Math.abs(at(t, 'x') - m) < 5 && (up ? y - at(t, 'y') > 0 && y - at(t, 'y') < 26 : at(t, 'y') - y > 8 && at(t, 'y') - y < 50))[0], box = up => B.some(r => Math.abs(at(r, 'x') + at(r, 'width') / 2 - m) < 5 && (up ? Math.abs(at(r, 'y') + at(r, 'height') - y) < 14 : Math.abs(at(r, 'y') - y) < 14));
+        const n = near1(true), d = near1(false); if (!(n && d || n && box(false) || d && box(true))) return;
+        if (n && d) { n.textContent = W(n) + '/' + W(d); d.textContent = ''; n.used = d.used = 1; } else if (n) { n.textContent = W(n) + '/'; n.used = 1; } else { d.textContent = '/' + W(d); d.used = 1; }
+      });
+    });
+    c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(W), a = p[0] || '', z = p[p.length - 1] || ''; if (p.length > 1 && (!/\d/.test(a) || !/\d/.test(z))) f.textContent = ` ${/\d/.test(a) ? a : ''}/${/\d/.test(z) ? z : ''} `; });
+    c.querySelectorAll('svg text').forEach(t => t.after(document.createTextNode(' '))); c.querySelectorAll('span, b, i').forEach(t => { if (!t.closest('.sfrac, .fr, .frac, .prompt')) t.after(document.createTextNode(' ')); }); return textOf(c);
+  }
   const markFr = t => esc(t).replace(/(\d+|\?)\/(\d+)/g, '<span class="sfrac"><span class="fn">$1</span><span class="fd">$2</span></span>');
   function fitParts(ctx, own, L) {
     if (own && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
@@ -976,7 +992,7 @@
       const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; o.el = e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
-      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c)), as, raw, { k: ctx.key }].map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) ? x : null; }, null);
+      const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) ? x : null; }, null);
       if (!r) return null;
       o.c = r.c;
     }
@@ -998,7 +1014,10 @@
     if (ctx.def.demo && ctx.loaded) { try { p = inPart(ctx.part, () => ctx.def.demo(ctx, probInfo())); } catch (e) { p = null; } }
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
-    if (ctx.dplan && ctx.part && ctx.part.fin) { const z = p.steps[p.steps.length - 1], i = z.say.indexOf('<span class="dm-whyl">'), f = ` <span class="dm-fin">${ctx.part.fin}</span>`; z.say = i < 0 ? z.say + f : z.say.slice(0, i) + f + z.say.slice(i); }
+    if (ctx.dplan && ctx.part && ctx.part.fin) {
+      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
+      p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
+    }
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
       ctx._pl = ctx.loaded; let L = null; try { L = partsOf(ctx, ctx.dplan); } catch (e) { L = null; }
       if (L) { ctx.parts = L; return setPart(ctx, 0, keep); }

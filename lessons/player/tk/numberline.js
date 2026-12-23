@@ -740,9 +740,9 @@
   // numbers below zero on the line: put them all on it, then read it (order, the smallest, < or >, how far apart)
   function belowDemo(S0) {
     const { m, vs } = S0.place, F = v => String(v).replace('-', '−'), L = vs.slice().sort((x, y) => x - y), lo = L[0], hi = L[L.length - 1], n = L.length; if (n < 2 || lo >= 0 && m !== 'diff' || hi - lo > 24 || L.some(v => v < S0.a || v > S0.z)) return null;
-    const on = (S, C) => { S.marks = []; S.jumps = []; S.shown = 0; S.marker = null; S.col = { ['v' + key(0)]: C_P[1] }; L.forEach(v => { S.col['v' + key(v)] = C[v] || C_Y; }); }, all = {}, neg = L.filter(v => v < 0), dn = m === 'down', R = dn ? L.slice().reverse() : L, W = R.map(F), T = [];
+    const on = (S, C) => { S.hide = {}; S.marks = []; S.jumps = []; S.shown = 0; S.marker = null; S.col = { ['v' + key(0)]: C_P[1] }; L.forEach(v => { S.col['v' + key(v)] = C[v] || C_Y; }); }, all = {}, neg = L.filter(v => v < 0), dn = m === 'down', R = dn ? L.slice().reverse() : L, W = R.map(F), T = [];
     const j = (a, b, t) => ({ a, b, t });
-    T.push({ say: `Find ${SP('g', '0')} first. Numbers below 0 are on the left of 0.`, run: S => { S.marks = []; S.col = { ['v' + key(0)]: C_P[1] }; S.marker = 0; } });
+    T.push({ say: `Find ${SP('g', '0')} first. Numbers below 0 are on the left of 0.`, run: S => { S.hide = {}; S.marks = []; S.col = { ['v' + key(0)]: C_P[1] }; S.marker = 0; } });
     T.push({ say: `Find each number: ${vs.map(v => SP('y', F(v))).join(', ')}.`, run: S => on(S, all) });
     if (m === 'diff') { const J = lo < 0 && hi > 0 ? [j(lo, 0, F(-lo)), j(0, hi, F(hi))] : [j(lo, hi, F(hi - lo))], d = hi - lo;
       T.push({ say: J.length > 1 ? `Jump from ${F(lo)} to 0: ${SP('o', F(-lo))}. Jump from 0 to ${F(hi)}: ${SP('g', F(hi))}. ${F(-lo)} + ${F(hi)} = ${SP('a', F(d))}. The difference is ${SP('a', F(d))}.` : `Jump from ${F(lo)} to ${F(hi)}. The difference is ${SP('a', F(d))}.`, run: S => { on(S, all); S.jumps = J; S.shown = J.length; J.forEach((x, i) => { S.col['j' + i] = C_P[i]; }); }, anim: c => hopJ(c, J.map((x, i) => i)), why: 'The difference is how far apart the numbers are.', ec: `From <b>${F(lo)}</b> to <b>${F(hi)}</b> is <b>${F(d)}</b> jumps.` }); }
@@ -1044,7 +1044,7 @@
       const hide = {}; nums(C.hide).forEach(v => { hide[key(v)] = true; });
       const half = D || C.open ? null : halfOf(C, a, z, setVals, marks);
       return { a, z, step, D, open: !!C.open, fixed, setVals, half: C._p && C._p.kind === 'order' ? null : half, lmode: setVals ? 'set' : ['all', 'ends', 'none'].includes(C.labels) ? C.labels : 'all',
-        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
+        marks, jumps, place: C.place && Number.isFinite(+C.place.v) ? { v: +C.place.v, m: String(C.place.m || 'put') } : C.place && Array.isArray(C.place.vs) ? { vs: C.place.vs.map(Number).filter(Number.isFinite), m: String(C.place.m || 'up') } : null, shown: 0, marker: null, hide, flip: {}, jhide: {}, un: C.un || null, names: C._p && C._p.names || null };
     },
     col0: () => ({}),
     fix(ctx) { const s = ctx.s; if (s.half === undefined) s.half = null; s.hide = s.hide || {}; s.flip = s.flip || {}; s.jhide = s.jhide || {}; s.jumps = s.jumps || []; s.marks = s.marks || []; },

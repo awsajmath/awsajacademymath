@@ -426,7 +426,7 @@
     const mxc = (c, d, x) => x && x.dec ? decT(c, d) : x && x.mix && c > d ? mx(c, d) : T(c, d);
     const decT = (c, d) => { const p = d === 10 ? 1 : d === 100 ? 2 : d === 1000 ? 3 : 0; return p ? (c / d).toFixed(p) : String(c / d); };
     function pSub(a, b, o) {
-      o = o || {}; const D = lcm(a.d, b.d); if (D < 2 || D > (o.dec ? 1000 : 60)) return null; const ca = a.c * D / a.d, cb = b.c * D / b.d, S = ca - cb, W = Math.max(1, Math.ceil(ca / D)); if (o.on) return pMiss(b, a, o); if (S < 0 || cb === 0 || W > 8 || W * D > (o.dec ? 3000 : 140)) return null;
+      o = o || {}; const D = lcm(a.d, b.d); if (D < 2 || D > (o.dec ? 1000 : 60)) return null; const ca = a.c * D / a.d, cb = b.c * D / b.d, S = ca - cb, W = Math.max(1, Math.ceil(ca / D)); if (o.on) return pMiss(b, a, o); if (S < 0 || cb === 0 || W > 10 || W * D > (o.dec ? 3000 : 140)) return null;
       const conv = (a.d !== D && a.d !== 1) || (b.d !== D && b.d !== 1), la = conv ? mxc(ca, D, a) : a.t, lb = conv ? mxc(cb, D, b) : b.t, rt = a.pct && b.pct ? S + '%' : o.dec ? decT(S, D) : S % D === 0 ? String(S / D) : S > D ? (o.mixed ? mx(S, D) : `${T(S, D)} = ${mx(S, D)}`) : T(S, D), st = [], R0 = row(D, W, [['o', ca]]);
       if (conv) { st.push({ say: `Show ${O(a.t)} and ${Gr(b.t)}. The parts are not the same size.`, D: { rows: [row(a.d, W, [['o', a.c]], { lab: a.t, lc: 'o' }), row(b.d, W, [['g', b.c]], { lab: b.t, lc: 'g' })] } });
         st.push({ say: `Make the parts the same size: ${U(D, 2)}. ${[[a, ca], [b, cb]].filter(q => q[0].d !== D && q[0].d !== 1).map(q => `${q[0].t} = ${mxc(q[1], D, q[0])}`).join(' and ')}.`, D: { rows: [row(D, W, [['o', ca]], { lab: la, lc: 'o', cut: a.d === D ? 0 : D / a.d }), row(D, W, [['g', cb]], { lab: lb, lc: 'g', cut: b.d === D ? 0 : D / b.d })] } }); }
@@ -479,7 +479,7 @@
     }
     /* sharing wholes: 3 ÷ 4 = 3/4. Every whole is cut into 4, and one person gets 1 part of each */
     function pShare(a, b) {
-      if (a < 1 || a >= b || b > 12 || a > 6) return null; const one = [].concat(...Array.from({ length: a }, () => [['o', 1], ['w', b - 1]])), r = T(a, b);
+      if (a < 1 || a >= b || b > 12 || a > 8) return null; const one = [].concat(...Array.from({ length: a }, () => [['o', 1], ['w', b - 1]])), r = T(a, b);
       return { kind: 'share-wholes', ans: a / b, st: [
         { say: `${a} ÷ ${b} means: share ${O(wh(a))} between ${Bo(b)}. Show ${wh(a)}.`, D: { rows: [row(1, a, [['o', a]])] } },
         { say: `Cut ${a === 1 ? 'the whole' : 'each whole'} into ${Bo(b)} equal parts: ${U(b, 2)}.`, D: { rows: [row(b, a, [['o', a * b]], { cut: b })] } },
