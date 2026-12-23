@@ -2115,6 +2115,13 @@
     requestAnimationFrame(() => { if (p.isConnected) { if (!keep) { const A = area(), h = clamp(naturalH(p, ctx, p.offsetWidth), 260, A.b - A.t); if (h < p.offsetHeight - 4) p.style.height = h + 'px'; } keepOn(p); fit(ctx); } });
     return ctx;
   }
+  // the tool in any box, set up for the problem as openWin does (its sister tool when that one does the job): the Steps tab of an MW4K sheet
+  function embed(key, host, cfgRaw) {
+    let def = DEFS[key], k = key, c = cfgRaw; if (!def) return null;
+    if (def.redirect) { let to = null; try { to = def.redirect(norm(c), probInfo()); } catch (e) { to = null; } if (to && to.k && to.k !== key && DEFS[to.k]) { k = to.k; c = to; } }
+    c = norm(c); delete c._noRedirect; const offer = real(c) ? c : null, r = resolve(k, offer);
+    return mount(k, host, r ? r.cfg : c, { offer, steps: r ? r.steps : null });
+  }
   window.addEventListener('resize', () => LIVE.forEach(ctx => { if (ctx.win) keepOn(ctx.win); fit(ctx); }));
 
   /* ================================================================ registry, switch, settings */
@@ -2153,7 +2160,7 @@
   (function waitMenu() { let n = 0; const iv = setInterval(() => { if (addSettings() || ++n > 120) clearInterval(iv); }, 250); })();
 
   window.AwsajTK = {
-    define: AwsajTool.define, defs: DEFS, open: openWin, mount, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
+    define: AwsajTool.define, defs: DEFS, open: openWin, mount, embed, wants, beta, setBeta: on => LS.set(K_BETA, on ? 1 : 0),
     live: () => [...LIVE], closePops, fbTags: TOOL_FB_TAGS, fbAsk: TOOL_FB_ASK, fbFlush, popup, resetCoach, theme, place: k => (DEFS[k] || {}).place || null,
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
