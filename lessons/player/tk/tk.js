@@ -227,7 +227,7 @@
     ctx.act = fn => { if (ctx.tr && !ctx.tr.move) return false; if (ctx.tr) { ctx.tr.msg = ''; ctx.tr.bad = false; } leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp && !ctx.tr) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; inPart(ctx.part, () => def.draw(ctx)); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -672,9 +672,10 @@
     setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
     return true;
   }
-  function probRec() { const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
+  function probRec() { if (PART) return null; const L = window.LESSON || {}, pk = probKey(); return (L.best && pk && L.best[pk] && typeof L.best[pk] === 'object') ? L.best[pk] : null; }
   // the problem on screen in the lesson (a picked cell, the You Do pop-up, the sheet's problem, else the slide's one problem)
   function probEl() {
+    if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
     // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
@@ -901,11 +902,106 @@
     const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
     return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), work: probWork(el), gives: givensOf(rec), grade: grade() };
   }
+  /* ---------------- a problem with several parts ("36 ÷ 6 =   63 ÷ 9 =", or < > = for 3 pairs): the tool works through every
+     part, one after the other (Tim, 23 Dec: "no errors, bugs, omissions or gaps"). Blue numbers beside the switch pick the
+     part, and the end of a part goes on to the next one. Each part is read as a small problem of its own (PART.el, which
+     probEl gives while a part is loaded, drawn or planned), so a tool needs no code for it. Shown only when the tool can
+     teach EVERY part right (its words have the part's numbers and answer) and its own plan does not cover them already.
+     A.sums(words, work) -> [{ t: '36 ÷ 6 =', n: [36, 6], v: [6], a: '6' }] */
+  let PART = null;
+  const inPart = (p, fn) => { const was = PART; PART = p || null; try { return fn(); } finally { PART = was; } };
+  const PN = '(?:\\d+ \\d+/\\d+|\\d+/\\d+|\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?)', PX = PN + '(?:\\s*[+−×÷]\\s*' + PN + ')+';
+  const partVal = t => {
+    const q = String(t).match(new RegExp(PN + '|[+−×÷]', 'g')) || [], x = [parseNum(q[0])];
+    for (let i = 1; i < q.length; i += 2) { const b = parseNum(q[i + 1]); if (q[i] === '×') x[x.length - 1] *= b; else if (q[i] === '÷') x[x.length - 1] /= b; else x.push(q[i] === '+' ? b : -b); }
+    return x.reduce((a, b) => a + b, 0);
+  };
+  function partList(words, work) {
+    const W = String(words || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' '), K = String(work || '').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − '), kn = numsIn(K), out = [];
+    // sums with their answer left open; a sum that is not one of them ("Find 32 − 5. 32 − 2 =  30 − 3 =") means they are its steps
+    const re = new RegExp('(?<![\\d/.,])(?<![+−×÷(]\\s?)(' + PX + ')(?![\\d/]|[,.]\\d|\\s*[+−×÷)(])(\\s*=)?\\s*(' + PN + '(?!\\s*[+−×÷/\\d]))?', 'g'), bare = []; let m;
+    while ((m = re.exec(W))) {
+      if (!m[2]) { bare.push(m[1]); if (m[3]) re.lastIndex -= m[3].length; } else if (!m[3] && !out.some(o => o.x === m[1])) out.push({ x: m[1] });
+    }
+    const asked = bare.some(x => !out.some(o => o.x === x));
+    if (out.length > 1 && out.length <= 8 && !asked) {
+      let ok = true;
+      out.forEach(o => {
+        const v = partVal(o.x), n = numsIn(o.x), dv = /^\S+ ÷ \S+$/.test(o.x) && !Number.isInteger(v) && n.every(Number.isInteger);
+        o.n = n; o.v = kn.length && dv && !kn.some(k => near(k, v)) ? [Math.floor(n[0] / n[1]), n[0] % n[1]] : [v];
+        if (!Number.isFinite(v) || (kn.length && !o.v.every(a => kn.some(k => near(k, a))))) ok = false;
+        const f = o.v.length === 1 && kn.length ? (K.match(new RegExp(PN, 'g')) || []).find(k => near(parseNum(k), v)) : null;
+        o.a = o.v.length > 1 ? o.v[0] + ' r ' + o.v[1] : f || (Number.isInteger(v) ? v.toLocaleString('en-US') : String(+v.toFixed(6))); o.t = o.x + ' ='; o.lead = 'Work out.';
+      });
+      if (ok) return out;
+    }
+    // pairs to compare: "47 < 91 · 47 > 39 · 47 > 45"
+    const P = K.replace(/\([^)]*\)/g, ' ').split(/\s*[·;]\s*|,\s+|\.\s+/).map(x => x.trim().replace(/\.$/, '')).filter(Boolean).map(x => x.match(new RegExp('^(' + PN + ')\\s*([<>=])\\s*(' + PN + ')$')));
+    if (P.length > 1 && P.length <= 8 && P.every(Boolean) && P.every(p => W.replace(/\s/g, '').includes((p[1] + p[3]).replace(/\s/g, '')))) return P.map(p => ({ x: p[1] + ' ' + p[3], t: p[1] + ' ' + p[3], n: [parseNum(p[1]), parseNum(p[3])], v: [], sg: p[2], a: p[1] + ' ' + p[2] + ' ' + p[3], lead: 'Write <, > or =.' }));
+    return null;
+  }
+  const planText = p => { const d = document.createElement('div'); let e = ''; try { e = p.eq ? p.eq(true) || '' : ''; } catch (x) { /* */ } d.innerHTML = p.steps.map(x => '<p>' + x.say + ' </p>').join('') + '<p>' + e + '</p>'; d.querySelectorAll('.fr, .frac, .sfrac').forEach(f => { const c = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (c.length >= 2) f.textContent = ' ' + c[0] + '/' + c[c.length - 1] + ' '; }); d.querySelectorAll('span, b').forEach(x => x.after(' ')); return d.textContent.replace(/\s+/g, ' '); };
+  const planHas = (p, o) => { const t = planText(p), N = numsIn(t); return o.n.concat(o.v).every(v => N.some(k => near(k, v))) && (!o.sg || new RegExp('[' + o.sg + ']').test(t)); };
+  function planIn(ctx, part, cfg) {
+    const def = ctx.def, keep = { s: ctx.s, start: ctx.start, loaded: ctx.loaded, cfg: ctx.cfg };
+    try {
+      return inPart(part, () => {
+        let c = prepare(ctx.key, Object.assign({}, cfg), null); c.k = c.k || ctx.key; c = fitProb(def, ctx.key, c);
+        const s = fresh(ctx, def.init(c, ctx) || {}); ctx.s = s; ctx.start = snap(s); ctx.loaded = c;
+        const p = def.demo(ctx, probInfo()); return p && Array.isArray(p.steps) && p.steps.length ? { p, c, start: ctx.start } : null;
+      });
+    } catch (e) { return null; } finally { Object.assign(ctx, keep); }
+  }
+  // the parts this tool can work through, each with its own set-up, or null
+  function partsOf(ctx, own) {
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
+    const el = probEl(); if (!el) return null;
+    const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
+    if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    if (own || !window.AwsajProbParts) return null;
+    // no plan at all: the problem read again as small sums (probparts.js)
+    const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
+    for (const R of window.AwsajProbParts.rules({ W: tidy(words), X: tidy(picWords(el)), K: tidy(work) })) { const r = fitParts(ctx, null, R); if (r) return r; }
+    return null;
+  }
+  // the words with each piece of a picture's writing apart ("238 + 141" "427 + 268", not "238 + 141427 + 268")
+  function picWords(el) { const c = el.cloneNode(true); c.querySelectorAll('svg text').forEach(t => t.after(document.createTextNode(' '))); c.querySelectorAll('span, b, i').forEach(t => { if (!t.closest('.sfrac, .fr, .frac, .prompt')) t.after(document.createTextNode(' ')); }); return textOf(c); }
+  function fitParts(ctx, own, L) {
+    if (own && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
+    const raw = ctx.loaded, nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });
+    // the part the set-up was made for: its numbers are changed to each part's own
+    const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
+    for (const o of L) {
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${esc(o.t)}</div><div class="answer">Answer: ${esc(o.a)}</div>`; o.el = e;
+      const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
+      const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
+      const r = [as, raw, { k: ctx.key }].map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) ? x : null; }, null);
+      if (!r) return null;
+      o.c = r.c;
+    }
+    return L;
+  }
+  const nextPartBtn = ctx => `<button type="button" class="dm-next" data-dm="part" data-i="${nextPart(ctx)}">${icon('fwd')}<span>Next: ${nextPart(ctx) + 1}</span></button>`;
+  function setPart(ctx, i, keep) {
+    const o = ctx.parts[i]; stopLoop(ctx); stopAnim(ctx); ctx.tr = null; ctx.stp = null; ctx.part = o; ctx.partI = i; ctx.sel = null; ctx._sideNo = null;
+    inPart(o, () => { const s = fresh(ctx, ctx.def.init(o.c, ctx) || {}); ctx.loaded = ctx._pl = o.c; restore(ctx, JSON.parse(snap(s))); ctx.s.ink = []; ctx.start = snap(ctx.s); if (ctx.def.onReset) ctx.def.onReset(ctx); });
+    replan(ctx, keep);
+  }
+  const partsHTML = ctx => ctx.parts && ctx.parts.length > 1 ? `<div class="wy-parts" role="group" aria-label="The parts of this problem">${ctx.parts.map((o, i) => `<button type="button" data-dm="part" data-i="${i}" aria-pressed="${i === ctx.partI}" aria-label="Part ${i + 1}: ${esc(o.x)}">${i + 1}</button>`).join('')}</div>` : '';
+  // the end of a part: on to the next one
+  const nextPart = ctx => ctx.parts && ctx.partI < ctx.parts.length - 1 ? ctx.partI + 1 : -1;
   function replan(ctx, keep) {
     stopAnim(ctx); if (ctx.tr) { ctx.tr = null; ctx.stp = null; }
     let p = null;
-    if (ctx.def.demo && ctx.loaded) { try { p = ctx.def.demo(ctx, probInfo()); } catch (e) { p = null; } }
+    if (ctx._pl !== ctx.loaded) { ctx.parts = ctx.part = null; ctx.partI = 0; }
+    if (ctx.def.demo && ctx.loaded) { try { p = inPart(ctx.part, () => ctx.def.demo(ctx, probInfo())); } catch (e) { p = null; } }
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
+    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
+    if (ctx.dplan && ctx.part && ctx.part.fin) { const z = p.steps[p.steps.length - 1], i = z.say.indexOf('<span class="dm-whyl">'), f = ` <span class="dm-fin">${ctx.part.fin}</span>`; z.say = i < 0 ? z.say + f : z.say.slice(0, i) + f + z.say.slice(i); }
+    if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
+      ctx._pl = ctx.loaded; let L = null; try { L = partsOf(ctx, ctx.dplan); } catch (e) { L = null; }
+      if (L) { ctx.parts = L; return setPart(ctx, 0, keep); }
+    }
     if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
     // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
     ctx.mode = keep && ctx.mode === 'try' ? 'try' : LS.get(K_PREF + 'mode', 'show') === 'try' ? 'try' : 'show';
@@ -976,7 +1072,7 @@
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
     const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
-    v.mrow.innerHTML = `<div class="wy-eqn">${eq || ''}</div>` +
+    v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
       `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
       (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
@@ -1004,7 +1100,7 @@
       // the last step: All steps sits where Play steps was (17 Dec: three buttons in one row squeezed the card and the
       // picture to a sliver in the side panel)
       (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
-      `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
+      (last && nextPart(ctx) >= 0 ? nextPartBtn(ctx) : `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button>`) + '</div>' +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
@@ -1036,6 +1132,7 @@
     const b = e.target.closest && e.target.closest('button'); if (!b) return;
     if (b.dataset.swap) return doSwap(ctx);
     if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
+    if (b.dataset.dm === 'part' && ctx.parts) { setPart(ctx, +b.dataset.i, true); return ctx.draw(); }
     const t = b.dataset.dm, st = ctx.stp; if (!t) return;
     if (tryClick(ctx, t, b)) return;
     if (t === 'fb') return feedback(ctx, b);
@@ -1083,7 +1180,7 @@
     if (t === false) return { k, html: st.say, slots };
     // what the class knows already: the problem's numbers and the steps before
     const plain = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.dm-whyl, .dm-echo').forEach(x => x.remove()); return d.textContent; };
-    const seen = new Set((String(probInfo().text || '') + ' ' + p.steps.slice(0, k).map(x => plain(x.say)).join(' ')).replace(/[–-](?=\d)/g, '−').match(NUMT) || []);
+    const seen = new Set((String(inPart(ctx.part, probInfo).text || '') + ' ' + p.steps.slice(0, k).map(x => plain(x.say)).join(' ')).replace(/[–-](?=\d)/g, '−').match(NUMT) || []);
     const walk = (n, f) => { [...n.childNodes].forEach(c => c.nodeType === 3 ? f(c) : walk(c, f)); };
     const fill = (node, one) => walk(node, tx => { const h = esc(tx.textContent).replace(NUMT, m => one(m, !!(tx.parentNode.closest && tx.parentNode.closest('.fr')))); if (/data-slot/.test(h)) { const s = document.createElement('span'); s.innerHTML = h; tx.replaceWith(...s.childNodes); } });
     const A = [...el.querySelectorAll('.dm-a, .eq-a')];
@@ -1145,7 +1242,7 @@
     const head = t.done && t.ok ? '<b class="tr-ok">Right!</b> ' : ask && !t.msg && t.slots.length && t.slots.every(s => s.say) ? '<span class="tr-msg">Say your answer. Then Check.</span>' : t.msg ? (t.bad ? `<span class="tr-msg"><b>Not yet.</b> ${t.msg}</span>` : `<span class="tr-msg">${t.msg}</span>`) : '';
     return `<div class="dm-card tr-card${ask && t.bad ? ' bad' : ''}${t.done || (t.read && last) ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${t.done && t.ok ? icon('check') : t.k + 1}</span><span class="dm-t"><span class="tr-of">Step ${t.k + 1} of ${n}</span>${head}${words}</span></div>` + pad +
       `<div class="dm-nav"><button type="button" class="dm-back" data-dm="tback" aria-label="Back a step"${t.k < 1 ? ' disabled' : ''}>${icon('back')}</button>` +
-      (ask ? `<button type="button" class="dm-next tr-check" data-dm="tcheck">${icon('check')}<span>Check</span></button>` : last ? `<button type="button" class="dm-next" data-dm="tagain">${icon('reset')}<span>Again</span></button>` : `<button type="button" class="dm-next" data-dm="tnext">${icon('fwd')}<span>Next step</span></button>`) + '</div>' +
+      (ask ? `<button type="button" class="dm-next tr-check" data-dm="tcheck">${icon('check')}<span>Check</span></button>` : last && nextPart(ctx) >= 0 ? nextPartBtn(ctx) : last ? `<button type="button" class="dm-next" data-dm="tagain">${icon('reset')}<span>Again</span></button>` : `<button type="button" class="dm-next" data-dm="tnext">${icon('fwd')}<span>Next step</span></button>`) + '</div>' +
       (ask && t.tries > 1 ? `<button type="button" class="dm-play tr-show" data-dm="tshow">${icon('play')}<span>Show this step</span></button>` : '');
   }
   function tryClick(ctx, t, b) {
@@ -1961,7 +2058,7 @@
     AP.panel(id, title, body => {
       const p = body.closest('.panel') || body.parentNode;
       p.classList.add('wyp', 'wy'); p.style.width = '860px'; p.style.height = '600px';
-      ctx = mount(key, body, cfg, { win: p, offer, steps });
+      ctx = mount(key, body, cfg, { win: p, offer, steps, as });
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
