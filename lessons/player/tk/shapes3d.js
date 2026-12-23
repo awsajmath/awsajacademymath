@@ -15,7 +15,8 @@
   const D2R = Math.PI / 180, YAW = -32 * D2R, PITCH = 22 * D2R;
   const T3 = () => window.AwsajTools3d || {};
   const MESH = {};
-  const mesh = name => { if (!(name in MESH)) MESH[name] = T3().solid ? T3().solid(name) : null; return MESH[name]; };
+  // 'square cuboid': a cuboid with 2 square ends (its net has 4 rectangles and 2 squares)
+  const mesh = name => { if (!(name in MESH)) { const sq = name === 'square cuboid', m = T3().solid ? T3().solid(sq ? 'cuboid' : name) : null; MESH[name] = sq && m ? Object.assign({}, m, { V: m.V.map(p => [p[0], p[1], p[2] * 1.25]) }) : m; } return MESH[name]; };
   // US name on screen (the solid's key stays 'cuboid'): a cuboid is a rectangular prism
   const US = t => String(t).replace(/\bcuboids\b/gi, 'rectangular prisms').replace(/\bcuboid\b/gi, 'rectangular prism');
   const all = n => Array.from({ length: n }, (_, i) => i);
@@ -182,8 +183,8 @@
       } };
     };
   }
-  const PNT = { cube: 'cubes?', cuboid: 'cuboids?|rectangular prisms?', 'square pyramid': '(?:square-based |square )?pyramids?', 'triangular pyramid': 'triang(?:le-based|ular) pyramids?', 'triangular prism': 'triangular prisms?', 'hexagonal prism': 'hexagonal prisms?', cylinder: 'cylinders?', cone: 'cones?', sphere: 'spheres?' };
-  const isNm = (t, k) => new RegExp('(^|[^a-z-])(?:' + PNT[k] + ')(?![a-z])').test(k === 'square pyramid' ? t.replace(/triang(le-based|ular) pyramid/g, 'x') : t);
+  const PNT = { cube: 'cubes?', cuboid: 'cuboids?|rectangular prisms?', 'square pyramid': '(?:square-based |square )?pyramids?', 'triangular pyramid': 'triang(?:le-based|ular-based|ular) pyramids?', 'triangular prism': 'triangular prisms?', 'hexagonal prism': 'hexagonal prisms?', cylinder: 'cylinders?', cone: 'cones?', sphere: 'spheres?' };
+  const isNm = (t, k) => new RegExp('(^|[^a-z-])(?:' + PNT[k] + ')(?![a-z])').test(k === 'square pyramid' ? t.replace(/triang(le-based|ular-based|ular) pyramid/g, 'x') : t);
   const FACT = { cube: '6 square faces', cuboid: '6 faces, some long', 'square pyramid': '1 square, 4 triangles', 'triangular pyramid': '4 triangles', 'triangular prism': '2 triangles, 3 rectangles', 'hexagonal prism': '2 hexagons, 6 rectangles', cylinder: '2 circles, 1 curved surface', cone: '1 circle, 1 point', sphere: 'round all over' };
   const TELL = { cube: 'A cube has 6 square faces.', cuboid: 'It has 6 faces. Some faces are long.', 'square pyramid': 'It has 1 square face and 4 triangles. They meet at a point.', 'triangular pyramid': 'It has 4 triangle faces.', 'triangular prism': 'It has 2 triangle ends and 3 rectangles.', 'hexagonal prism': 'It has 2 hexagon ends and 6 rectangles.', cylinder: 'A cylinder has 2 circle faces and 1 curved surface.', cone: 'A cone has 1 circle face and 1 point.', sphere: 'A sphere is round all over. It has no flat face.' };
   const CNT = { cube: [6, 12, 8], cuboid: [6, 12, 8], 'square pyramid': [5, 8, 5], 'triangular pyramid': [4, 6, 4], 'triangular prism': [5, 9, 6], 'hexagonal prism': [8, 18, 12], cylinder: [2, 2, 0], cone: [1, 1, 1], sphere: [0, 0, 0] };
@@ -217,7 +218,7 @@
     const last = I.how[I.how.length - 1] || '', tfq = /true|false/.test(Q), ynq = /yes\s*no/.test(Q), verdict = ok => tfq ? (ok ? 'True' : 'False') : ok ? 'Yes' : 'No';
     const said = v => { const t = SM.lower(I.answer); return !/^\W*(true|false|yes|no)\b/.test(t) || new RegExp('^\\W*' + v.toLowerCase() + '\\b').test(t); };
     const howT = SM.lower(I.how.join(' ')), names = k => { const t = A || SM.lower(last); return anyNm(t) ? isNm(t, k) : anyNm(howT) ? isNm(howT, k) : !/[a-z]{4}/.test(A); };
-    const plan = (kind, eq, steps) => ({ kind, eq, steps });
+    const plan = (kind, eq, steps) => ({ kind, eq, steps }), cntL = n => Array.from({ length: n }, (_, i) => i + 1).join(', ');
     const oneD = (x, k) => ({ sh: [Object.assign({ k: k || k0 }, x)] });
     // the solids named in the choices or the words, when the set-up has fewer
     const inWords = Object.keys(PNT).filter(k => isNm(I.opts.length ? SM.lower(I.opts.map(x => x.t).join(' ; ')) : Q, k));
@@ -225,6 +226,22 @@
     // an estimate: about n cubes in a layer, about m layers
     { const m1 = Q.match(/layer (?:of this prism )?is about (\d+) cubes/), m2 = Q.match(/about (\d+) layers/); if (one && m1 && m2) return null; }
     if (/count the cubes|how many cubes/.test(Q)) return null;
+
+    /* a net: count its faces by shape, fold it up, name the solid ("which 3D shape does this net make", "a net has 4 rectangles and
+       2 squares", "the net of a triangular prism", "how many squares in the net of a cube") */
+    if (one && /\bnets?\b/.test(Q) && FOLD[k0]) {
+      const many = /how many squares/.test(Q), tell = /complete the sentence/.test(Q), which = /which 3d shape|which shape/.test(Q); if (!many && !tell && !which || tfq || ynq) return null;
+      const k = k0 === 'cuboid' ? 'square cuboid' : k0, m = mesh(k), N1 = k0 === 'triangular pyramid' && /triangular-based/.test(all) ? 'triangular-based pyramid' : nm(k0), side = f => f.v.map((v, i) => Math.hypot(...V3.sub(m.V[v], m.V[f.v[(i + 1) % f.v.length]]))), sqF = m.F.filter(f => { const L = side(f); return L.length === 4 && Math.max(...L) - Math.min(...L) < 1e-6; }).map(f => f.id), rest = m.F.map(f => f.id).filter(i => !sqF.includes(i));
+      let G = k0 === 'cube' ? [['o', sqF, 'square']] : k0 === 'cuboid' ? [['o', rest, 'rectangle'], ['g', sqF, 'square']] : groupsF(k0).slice().sort((p, q) => (k0 === 'square pyramid' ? 0 : q[1].length - p[1].length)).map((x, i) => ['og'[i], x[1], x[2]]);
+      const kk = G.map(x => pl(x[1].length, x[2])), tot = m.F.length, dd = (i, o2) => ({ sh: [Object.assign({ k, open: 1, fc: ofC(G.slice(0, i)), num: { f: idsC(G.slice(0, i)) } }, o2)] }); if (many && (k0 !== 'cube' || !SM.agrees(I, 6))) return null; if (which && !names(k0)) return null; if (tell && !SM.agrees(I, G.map(x => x[1].length))) return null;
+      const HOW = { cube: 'The squares close up with no gap.', cuboid: 'The rectangles go round. The 2 squares close the ends.', 'square pyramid': 'The triangles go up and meet at a point.', 'triangular pyramid': '3 triangles go up and meet at a point.', 'triangular prism': 'The rectangles make a tube. The triangles close the ends.', 'hexagonal prism': 'The rectangles go round. The hexagons close the ends.' }[k0];
+      const st = many || tell ? [{ say: `This is ${aan(N1)}. Open it out flat to see its ${y('net')}.`, D: { sh: [{ k }] } }] : [{ say: `A ${y('net')} is flat. It folds up to make a 3D shape. Look at each face.`, D: dd(0) }];
+      G.forEach((x, i) => st.push({ say: `Count the ${x[2]}s: ${colr[x[0]](cntL(x[1].length))}.${i && which ? ` That is ${tot} faces in all.` : ''}`, D: Object.assign(dd(i + 1), { note: kk.slice(0, i + 1).join(', ') }) }));
+      if (!tell) st.push({ say: `Fold it up. ${HOW}`, D: { sh: [{ k, fc: ofC(G) }] } });
+      if (which) st.push({ say: `The net makes ${aan(N1).split(' ')[0]} ${a(N1)}.` + E1(`${cap(aan(N1))} has ${wl(kk)}.`, `${wl(kk).replace(/(\d+)/g, '<b>$1</b>')}: ${aan(N1)}.`), D: Object.assign({ sh: [{ k, fc: ofC(G) }] }, { note: cap(aan(N1)), ans: 1 }) });
+      else st.push({ say: many ? `The net of a cube has ${a('6 squares')}.` + E1('A cube has 6 faces. Each face is 1 square.', '<b>6</b> faces, so <b>6</b> squares.') : `The net has ${kk.map(z => a(z)).join(' and ')}.` + E1(HOW, `${wl(kk).replace(/(\d+)/g, '<b>$1</b>')}.`), D: Object.assign(dd(G.length), { note: many ? '6 squares' : wl(kk), ans: 1 }) });
+      return plan('net', d => `${EQt(which ? 'This net makes' : many ? 'Squares in the net' : `Net of ${aan(N1)}`)}${A1(which ? aan(N1) : many ? '6' : wl(kk), d)}`, st);
+    }
 
     /* counting: faces, edges, vertices of one shape */
     const wantAll = /faces, edges|faces\s+edges\s+vertices/.test(Q) || (s.ask === '' && /complete the table/.test(Q)), straw = /straw/.test(Q);
