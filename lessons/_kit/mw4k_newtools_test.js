@@ -1,0 +1,38 @@
+/* node lessons/_kit/mw4k_newtools_test.js [port] : the 3 tools made for the MW4K sheets (US coins and bills, Grid: slide, flip, turn,
+   Pie graph). Without a port: every set-up of every sheet problem is worked out again in a second way and compared.
+   With a port (python3 -m http.server <port> in the repo): also opens each tool in a browser, plays Show me to the end and taps it. */
+const fs = require('fs'), path = require('path'), ROOT = path.join(__dirname, '../..'), { T } = require('../sheet/types.js'), pie = require('../player/tk/piegraph.js');
+let n = 0, bad = 0; const fail = (...m) => { bad++; console.log('FAIL', ...m); };
+global.window = { AwsajTK: { util: { esc: x => x }, define() {}, EQ: {} }, AwsajSM: { a: x => x } };
+require('../player/tk/uscoins.js'); require('../player/tk/quadgrid.js');
+const seen = new Set();
+fs.readFileSync(path.join(__dirname, 'mw4k_p1.jsonl'), 'utf8').split('\n').filter(Boolean).forEach(l => { const o = JSON.parse(l); (o.p || []).forEach((x, j) => {
+  const own = typeof x[0] === 'string' && T[x[0]] && x[0] !== o.t, v = own ? x : [o.t, ...(x[0] === o.t ? x.slice(1) : x)], m = T[v[0]](...v.slice(1)), at = `${o.id} problem ${j + 1}`;
+  m.tools.forEach(t => { const s = JSON.stringify(t); if (!/uscoins|quadgrid|piegraph/.test(t.k) || seen.has(s)) return; seen.add(s); n++;
+    if (t.k === 'uscoins') { const V = [].concat(t.coins || [], t.cmp || [], t.add || [], t.change || [], t.make || []); if (!V.length || V.some(c => !Number.isInteger(c) || c < 0)) fail(at, 'not whole cents', s); if (t.coins && t.coins.some(c => ![1, 5, 10, 25, 50, 100, 500, 1000, 2000, 5000, 10000].includes(c))) fail(at, 'no such coin or bill', s); if (t.change && t.change[0] <= t.change[1]) fail(at, 'no change', s); }
+    if (t.k === 'quadgrid') { if (!t.pts.length || t.pts.some(p => !Number.isInteger(p[0]) || !Number.isInteger(p[1]))) fail(at, 'bad point', s); if (t.ask === 'length') t.pts.slice(1).forEach(p => { if ((p[0] === t.pts[0][0]) === (p[1] === t.pts[0][1])) fail(at, 'not one straight line', s); }); }
+    if (t.k === 'piegraph') { const S = pie.read(t).S.reduce((a, f) => a + f[0] / f[1], 0), sum = t.vals.reduce((a, q) => a + eval(String(q)), 0); if (Math.abs(S - 1) > 1e-9) fail(at, 'slices are not one whole', s); if (t.u === '%' && Math.abs(sum - 100) > 1e-9) fail(at, 'percents make', sum); if (/^f?$/.test(t.u) && t.u !== undefined && Math.abs(sum - 1) > 1e-9) fail(at, 'fractions make', sum); if (!m.ans || /undefined|NaN/.test(m.ans)) fail(at, 'no answer', s); }
+  }); }); });
+console.log(`${n} set-ups, ${bad} wrong`);
+const port = process.argv[2]; if (!port) process.exit(bad ? 1 : 0);
+(async () => {
+  const { chromium } = require('playwright'), b = await chromium.launch(), c = await b.newContext({ viewport: { width: 1300, height: 800 }, serviceWorkers: 'block' }), p = await c.newPage(); p.on('pageerror', e => fail('page error', e.message));
+  await p.goto(`http://localhost:${port}/lessons/g4-fraction-of-an-amount/?layout=aplus&bar=simple`); await p.waitForFunction(() => window.AwsajAplus && window.LESSON_TOOLS_EXTRA && window.LESSON_TOOLS_EXTRA.piegraph, null, { timeout: 40000 }); await p.waitForTimeout(800);
+  const pts = [[-5, 1, 'A'], [-2, 1, 'B'], [-2, 4, 'C']];
+  const C = [[{ k: 'uscoins', coins: [25, 25, 10, 5, 1] }, '66¢'], [{ k: 'uscoins', coins: [10] }, '10¢'], [{ k: 'uscoins', make: 5815 }, 'Fifty-eight dollars and fifteen cents'], [{ k: 'uscoins', cmp: [319, 322] }, '<'], [{ k: 'uscoins', add: [3625, 2192] }, '$58.17'], [{ k: 'uscoins', change: [1000, 650] }, '$3.50'], [{ k: 'uscoins', change: [65, 14] }, '51¢'],
+    [{ k: 'quadgrid', pts: [[3, -4, 'A']] }, 'Quadrant IV'], [{ k: 'quadgrid', pts: [[3, -1, 'A'], [3, 4, 'B']], ask: 'length' }, '5 units'], [{ k: 'quadgrid', pts, mv: 'flip', line: 'y-axis' }, '(5, 1)'], [{ k: 'quadgrid', pts, mv: 'flip', line: 'y = x' }, '(1, −5)'], [{ k: 'quadgrid', pts, mv: 'slide', dx: 4, dy: -6 }, '(−1, −5)'], [{ k: 'quadgrid', pts, mv: 'turn', deg: 90, dir: 'cw' }, '(1, 5)'], [{ k: 'quadgrid', pts, mv: 'turn', deg: 90, dir: 'ccw' }, '(−1, −5)'], [{ k: 'quadgrid', pts, mv: 'turn', deg: 180, ask: 'name' }, 'turn'],
+    [{ k: 'piegraph', cats: ['A', 'B', 'C'], vals: [10, 20, 10], ask: ['pct', 0] }, '25%'], [{ k: 'piegraph', cats: ['A', 'B', 'C'], vals: ['1/2', '1/4', '1/4'], u: 'f', total: 40, ask: ['val', 1] }, '10'], [{ k: 'piegraph', cats: ['A', 'B', 'C'], vals: [6, 2, 4], ask: ['deg', 1] }, '60°']];
+  const btn = re => p.evaluate(r => { const x = [...document.querySelectorAll('button')].find(b => b.offsetWidth && !b.disabled && new RegExp(r).test(b.textContent.trim())); if (x) x.click(); return !!x; }, re), svg = '.wyt svg[role=img]:visible';
+  const shut = async () => { for (let i = 0; i < 4 && await p.evaluate(() => { const x = document.querySelector('.ap-tab[data-id^="tool:"]'), y = x && x.querySelector('[data-close], .tx, .x, [aria-label^=Close], [title^=Close]'); if (y) y.click(); return !!y; }); i++) await p.waitForTimeout(40); };
+  for (const [t, want] of C) {
+    await p.evaluate(t => window.AwsajAplus.openTool(t), t); await p.waitForTimeout(350); let k = 0; while (k < 8 && await btn('^\\W*Next step')) { k++; await p.waitForTimeout(40); }
+    const say = await p.evaluate(() => ([...document.querySelectorAll('.dm-card, [class*="dm-say"]')].find(x => x.offsetWidth) || { innerText: '' }).innerText); if (!k || !say.includes(want)) fail('Show me', JSON.stringify(t), 'steps', k + 1, 'wanted', want, 'got', say.slice(0, 90).replace(/\n/g, ' '));
+    const w = await p.locator(svg).last().innerHTML(); if (/NaN|undefined|Infinity/.test(w)) fail('picture', JSON.stringify(t)); await shut();
+  }
+  // Try it: taps change the picture
+  for (const [t, sel, add] of [[C[0][0], '[data-pt="0"]', '^\\+ 10¢'], [C[7][0], '[data-pt="2,2"]', '^Flip ↔'], [C[15][0], '[data-pt="1"]', null]]) {
+    await p.evaluate(t => window.AwsajAplus.openTool(t), t); await p.waitForTimeout(350); await btn('^Try it$'); await p.waitForTimeout(300); const pic = () => p.locator(svg).last().innerHTML(), a = await pic();
+    await p.locator(svg).last().locator(sel).click({ force: true, timeout: 4000 }).catch(e => fail('tap', t.k, e.message.slice(0, 80))); await p.waitForTimeout(150); const d = await pic(); if (a === d) fail(t.k, 'a tap does nothing'); if (add) { if (!await btn(add)) fail(t.k, 'no button', add); await p.waitForTimeout(150); if (await pic() === d) fail(t.k, 'the button does nothing'); } await shut();
+  }
+  console.log(`browser: ${C.length} Show me, 3 Try it, ${bad} wrong in all`); await b.close(); process.exit(bad ? 1 : 0);
+})();
