@@ -38,7 +38,7 @@ def finish(s, p, fin): p['sum'] = [s.sm[0] + ' = ?', s.sm[1], fin]; p['fig'] = [
 def bars1(s):
     """a bar model of 1 group shows nothing; in a comparison the bar model reads the sum, not the amounts of the question"""
     T = [t for t in s.T if not (t['k'] == 'barmodel' and t.get('groups') == 1)]; T = T if len(T) > 1 else s.T
-    return [dict(t, fits=f'{s.sm[0]} = ?') if t['k'] == 'barmodel' and s.t.startswith('Write <') else t for t in T]
+    return [dict(t, fits=f'{s.sm[0]} = ?') if t['k'] == 'barmodel' and (s.t.startswith('Write <') or 'Use a.m. or p.m.' in s.t) else t for t in T]
 def prob(s, done=0, pic=False):
     s.T = bars1(s); return finish(s, P(s.two if done and s.two else s.t, s.st, s.a, s.T, (s.sy, dot_(s.eqn(f'[{s.a}]'))), (s.mk, s.se), q=s.q, done=done, pic=svg(100, s.pic) if pic and s.pic else ''), dot_(s.fin))
 def right(s, who, ok, done=0):
