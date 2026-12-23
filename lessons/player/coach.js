@@ -325,6 +325,7 @@
       setTimeout(() => { dispatchEvent(new Event('resize')); ringSheet(true); }, 80);
     } else {
       A.ly({ deckW: null, extraR: 0 });
+      const sh = $('#sheet'); if (sh) sh.scrollTop = 0; lastQ = null;
       setTimeout(() => dispatchEvent(new Event('resize')), 60);
     }
     syncView();
@@ -340,7 +341,7 @@
   function ringSheet(force) {
     if (!both || !A.sheetEntry || !P.focusSheet) return;
     let m = null; try { m = A.sheetEntry(); } catch (e) { }
-    if (!m) return;
+    if (!m || !(P.sheetPages && P.sheetPages()[m.p])) return;      // its page is not loaded yet: the next look finds it
     const key = m.q + '/' + m.p + '/' + m.l;
     if (key === lastQ && !force) return; lastQ = key;
     try { P.focusSheet(m); } catch (e) { }
