@@ -181,6 +181,22 @@
     const H = host.getBoundingClientRect(), D = [v, ...v.querySelectorAll('svg, img')].map(e => e.getBoundingClientRect()), h = Math.max(...D.map(r => r.bottom)) - Math.min(...D.map(r => r.top));
     if (H.height > 40 && h > H.height) v.style.zoom = v.style.zoom * H.height / h * 0.97;
   }
+  // a step's own picture grows its edge round a word that would be cut there ("counterclockwise", a jump's number at the top).
+  // Not for gaps-g4-g5: its pictures are cropped on purpose, and a word cut off there belongs to the part left out
+  function fitWords(host, type) {
+    if (type === 'gaps-g4-g5') return;
+    host.querySelectorAll('.cpa-own > svg').forEach(v => {
+      const b = v.viewBox && v.viewBox.baseVal, m = v.getScreenCTM(); if (!b || !b.width || !m) return;
+      const inv = m.inverse(); let x0 = b.x, y0 = b.y, x1 = b.x + b.width, y1 = b.y + b.height;
+      v.querySelectorAll('text').forEach(t => {
+        if (!t.textContent.trim() || t.closest('defs, clipPath, mask') || t.ownerSVGElement !== v) return;
+        const r = t.getBoundingClientRect(); if (!r.width) return;
+        const p = new DOMPoint(r.left, r.top).matrixTransform(inv), q = new DOMPoint(r.right, r.bottom).matrixTransform(inv);
+        x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y);
+      });
+      if (x0 < b.x || y0 < b.y || x1 > b.x + b.width || y1 > b.y + b.height) v.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].map(n => +n.toFixed(1)).join(' '));
+    });
+  }
   function slidePic(st, old) {   // old: the last step's picture, still in the Steps box, counts too
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
     const sec = st.it.el.closest('section'), big = [...st.it.el.querySelectorAll('svg')].filter(v => !v.closest('button, .pm, .ps-btn, .fbb' + (old ? '' : ', .ps-layer')) && v.getBoundingClientRect().width > 120).sort((x, y) => y.getBoundingClientRect().width - x.getBoundingClientRect().width)[0];
@@ -254,7 +270,7 @@
     markQ(box, x.stage === 'see' ? x.text : '');
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0 || (wasAsk && i === st.moAt), was = Mo && fwd ? Mo.shot(host) : null, fresh = !(wasAsk && i === st.moAt) && (i === 0 || L2[i - 1].stage !== x.stage);   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
-    host.innerHTML = pic; fitOwn(host);
+    host.innerHTML = pic; fitOwn(host); fitWords(host, st.pre.type);
     const before = fresh ? [] : st.picTx; if (ask) try { if (!SS._askMask(host, ask, before) && ask.only) ask = st.ask = null; } catch (e) { /* the picture stays as drawn */ }
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -274,7 +290,7 @@
     foldBtn(st, show); stageRow(st, show, x.stage);
     // the picture moves from the step before to this one (tk/motion.js): going forward only
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
-    fitNext(box); st.moAt = i; st.moWas = 'pre';
+    fitNext(box); requestAnimationFrame(() => { if (st.pi === i && host.isConnected) fitOwn(host); }); st.moAt = i; st.moWas = 'pre';
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
     window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, at: i + 1, of: N, stAt: i - L2.findIndex(y => y.stage === x.stage) + 1, stOf: L2.filter(y => y.stage === x.stage).length, text: x.text, ask: ask ? ask.text : '', guide: {} } }));
   }
@@ -290,7 +306,7 @@
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, k + 1).map(s => s.text || '').join(' ') : '';
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
     if (all) st.box.classList.add('cpa-ownpic');
-    host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
+    host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`; fitWords(host, st.pre.type);
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
     if (a && one && qs.length === 1 && last && !fillOf(st) && !window.AWSAJ_FILL_OFF) putQ(qs[0], a[1]);
