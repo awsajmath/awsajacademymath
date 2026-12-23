@@ -957,7 +957,7 @@
     return !v.length || L.some(o => o.n.concat(o.v).some(k => near(k, v[v.length - 1])));
   };
   // every sum the plan says is true ("9 − 2 = 3" in a part about 8 − 5 means the tool read another part)
-  const planTrue = p => [...planText(p).matchAll(new RegExp('(?<![\\d/.,\\w]|[+−×÷=(]\\s*)(' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]|[.,]\\d|\\s*[+−×÷r=])', 'g'))].every(m => { const a = partVal(m[1]), b = parseNum(m[2]); return !Number.isFinite(a) || !Number.isFinite(b) || Math.abs(a - b) < 0.01 * Math.max(1, Math.abs(a) / 100); });
+  const planTrue = p => [...planText(p).matchAll(new RegExp('(?<![\\d/.,\\w]|[+−×÷=(]\\s*)(' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]|[.,]\\d|\\s*[+−×÷r=])', 'g'))].every(m => { const a = partVal(m[1]), b = parseNum(m[2]); return !Number.isFinite(a) || !Number.isFinite(b) || /^\S+ ÷ \S+$/.test(m[1]) && Math.floor(a) === b || Math.abs(a - b) < 0.01 * Math.max(1, Math.abs(a) / 100); });
   const planHas = (p, o) => { const t = planText(p), N = numsIn(t); return o.n.concat(o.v).every(v => N.some(k => near(k, v))) && (!o.sg || new RegExp('[' + o.sg + ']').test(t)); };
   function planIn(ctx, part, cfg) {
     const def = ctx.def, keep = { s: ctx.s, start: ctx.start, loaded: ctx.loaded, cfg: ctx.cfg };
@@ -977,7 +977,7 @@
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
-    const tidy = t => String(t || '').replace(/★+/g, ' ').replace(/(^|\s)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[.?!:”]\s*)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }
@@ -1005,8 +1005,8 @@
     // the tool's own plan works out the whole sum the problem asks for ("2 1/4 − 1 5/8"), and the parts only end with the same answer
     const last = L[L.length - 1].v; if (own && last.length === 1 && !/\bsteps?\b|\bways?\b|method|partition|then by/i.test(W || '') && (String(W || '').match(new RegExp(PX, 'g')) || []).some(x => near(partVal(x), last[0]) && !L.some(o => o.x === x) && planHas(own, { n: numsIn(x), v: last }))) return null;
     // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
-    const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
-    if (E != null && Number.isFinite(E) && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
+    const E = [...String(probWork(probEl())).replace(/QR\s*/g, '').replace(/\s+/g, ' ').matchAll(new RegExp('(?:' + PX + ')\\s*=\\s*(' + PN + ')(?![\\d/%]| \\d|\\s*[+−×÷=])', 'g'))].map(m => parseNum(m[1])).pop();
+    if (E != null && Number.isFinite(E) && !L[0].whole && !L.some(o => o.n.concat(o.v).some(k => near(k, E)))) return null;
     if (own && !endsIn(own, L)) return null;                 // the parts miss the answer the tool's own plan ends with: keep that plan
     // the set-up without _p, the number line's saved plan for the whole problem
     const raw = JSON.parse(JSON.stringify(ctx.loaded, (k, v) => k === '_p' ? undefined : v)), nums = []; JSON.stringify(raw, (k, v) => { if (typeof v === 'number') nums.push(v); return v; });

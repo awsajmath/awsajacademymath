@@ -102,7 +102,7 @@
       const V = +t; if (!Number.isFinite(V) || L.length < 2) return null; const k = nums(Q.K); if (k.length && !k.includes(V)) return null;
       return L.map((x, i) => sum(x, i < L.length - 1 ? '' : `So ${m[1].trim()} = ${b(txt(V))}.${m[2] && num(m[2]) !== V ? ` ${b('False.')} It is not ${m[2]}.` : ''}`)); },
     // 3 or 4 two-digit numbers: one more number at a time
-    Q => { const m = Q.W.match(/\b(?:Find|says|Work out)\b[^\d]*(\d+(?: \+ \d+){2,3})(?! ?[+\d])/); if (!m) return null; const n = m[1].split(' + ').map(Number), L = []; let a = n[0]; for (let i = 1; i < n.length; i++) { L.push(sum(`${a} + ${n[i]}`, i < n.length - 1 ? `Next, add ${b(n[i + 1])}.` : `So ${m[1]} = ${b(a + n[i])}.`)); a += n[i]; } return L; },
+    Q => { const m = Q.W.match(/\b(?:Find|says|Work out)\b[^\d]*(\d+(?: \+ \d+){2,3})(?! ?[+\d])/); if (!m) return null; const n = m[1].split(' + ').map(Number), L = []; let a = n[0]; for (let i = 1; i < n.length; i++) { L.push(sum(`${a} + ${n[i]}`, i < n.length - 1 ? `Next, add ${b(n[i + 1])}.` : `So ${m[1]} = ${b(a + n[i])}.`, { whole: 1 })); a += n[i]; } return L; },
     // "Solve 2s + 2 = 10."
     Q => { const m = Q.W.match(/(\d+)([a-z]) \+ (\d+) = (\d+)/); if (!m || !/solve/i.test(Q.W)) return null; const [k, l, c, t] = [+m[1], m[2], +m[3], +m[4]], u = t - c; if (u % k) return null; return [sum(`${t} − ${c}`, `Take away the ${c} extra. So ${k}${l} = ${b(u)}.`), sum(`${u} ÷ ${k}`, `Share by ${k}. So ${l} = ${b(u / k)}.`)]; },
     // a factor tree: 30 = 2 × 15, 15 = 3 × 5
@@ -135,7 +135,7 @@
       if (!(Z > A)) return null; const inn = v => v >= A && v <= Z;
       if (/left of|to the left|right of/i.test(Q.W)) { all(Q.W, '(?:does|Is|^|\\. |right )\\s*(\\d[\\d,]*) (?:go\\b|is to the left|to the left)').forEach(m => { if (inn(num(m[1]))) L.push(mk(num(m[1]), 'side', A, Z)); }); if (L.length) return L; }
       const w = wordNum(Q.W).match(/(?:which arrow shows|arrows? to estimate|estimate where|arrows? for) ([\d, and]+)/i); if (w) { const V = nums(w[1]).filter(inn); return V.map(v => mk(v, 'put', A, Z)); }
-      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A/i.test(Q.W) && !/True|Yes|same number|protractor|mixed/.test(Q.W)) { const ab = Q.K.match(/\bAbout ([\d,]*\d)/), V = ab ? [num(ab[1])] : uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈|\\b[A-D]) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
+      if (/number.{0,14}arrow|arrow.{0,20}number|values? of A|arrow.*estimate the number/i.test(Q.W) && !/True|Yes|same number|protractor|mixed/.test(Q.W)) { const ab = Q.K.match(/\bAbout ([\d,]*\d)/), V = ab ? [num(ab[1])] : uniq((Q.K.split('(')[0].concat(' ', ...all(Q.K, '(?:about|=|≈|\\b[A-D]) (\\d[\\d,]*)').map(m => m[0] + ' ')).match(/\d[\d,]*\d|\d/g) || []).map(num)).filter(v => v > A && v < Z); return V.length ? V.map(v => mk(v, 'arrow', A, Z)) : null; }
       return null;
     },
     // numbers below zero: order, the coldest, the greater one
@@ -229,7 +229,7 @@
       if (!P) return null; const [a, d, f] = P, r = a % d, q = Math.floor(a / d); return [Object.assign(sum(`${a} ÷ ${d}`, f(r)), r ? { v: [q, r], a: `${q} r ${r}` } : {})]; },
     // a missing part in the middle: 5/7 + _/7 + 5/7 = 2, 1 2/5 + _ = 4 1/2
     Q => { const m = Q.K.match(/^(\d+)\/(\d+) \((\d+) \+ (\d+) \+ (\d+) = (\d+)/); if (!m || m[1] !== m[4] || !new RegExp(`${m[3]}/${m[2]} \\+ ?/${m[2]} \\+ ${m[5]}/${m[2]}|${m[3]}/${m[2]}`).test(Q.W)) return null; const d = m[2]; return [sum(`${m[3]}/${d} + ${m[4]}/${d} + ${m[5]}/${d}`, `So the missing fraction is ${b(`${m[1]}/${d}`)}.`)]; },
-    Q => { const m = /missing mixed number/i.test(Q.W) && Q.W.match(/(\d+ \d+\/\d+) \+ .*?= (\d+ \d+\/\d+)/), k = m && Q.K.match(/^(\d+ \d+\/\d+)/); return k && same(num(m[1]) + num(k[1]), num(m[2])) ? [sum(`${m[1]} + ${k[1]}`, `That is ${m[2]}. So the missing number is ${b(k[1])}.`)] : null; },
+    Q => { const m = /missing mixed number/i.test(Q.W) && Q.W.match(/(\d+ \d+\/\d+) \+ .*?= (\d+ \d+\/\d+)/), k = m && Q.K.match(/^(\d+ \d+\/\d+)/); return k && same(num(m[1]) + num(k[1]), num(m[2])) ? [sum(`${m[1]} + ${k[1]}`, `That is ${m[2]}. So the missing number is ${b(k[1])}.`, { whole: 1 })] : null; },
     // a fraction between two others: "2/9 < _/9 < 6/9", "4/10 < 4/_ < 4/5"
     Q => { const m = Q.W.match(/(\d+)\/(\d+) < (\d*)\/(\d*) < (\d+)\/(\d+)/), k = m && Q.K.match(/^(?:\d+\/\d+|\d+)/); if (!k || (m[3] && m[4])) return null; const f = /\//.test(k[0]) ? k[0] : m[3] ? `${m[3]}/${k[0]}` : `${k[0]}/${m[4]}`, L = `${m[1]}/${m[2]}`, R = `${m[5]}/${m[6]}`; if (!(num(L) < num(f) && num(f) < num(R))) return null; const c = (p, q, fin) => ({ x: `${p}, ${q}`, t: `Compare ${p} and ${q}.`, n: [num(p), num(q)], v: [], a: `${p} < ${q}`, lead: '', fin });
       return [c(L, f, `${f} is more than ${L}.`), c(f, R, `${f} is less than ${R}. So ${b(f)} is one answer.`)]; },
