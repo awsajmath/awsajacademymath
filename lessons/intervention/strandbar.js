@@ -32,7 +32,7 @@
 #maTop .ma-toppw button[aria-pressed=true]{background:#6B4FBB;color:#fff}
 #maTop .ma-pills{display:inline-flex;gap:4px}
 #maTop .sb-st{min-width:50px;height:50px;padding:0 2px;border-radius:10px;border:1px solid rgba(26,22,20,.3);display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-decoration:none;box-sizing:border-box}
-#maTop .sb-st span{font-size:10.5px;font-weight:800;line-height:1.05;white-space:nowrap}
+#maTop .sb-st span{font-size:12px;font-weight:800;line-height:1.05;white-space:nowrap}
 #maTop .sb-st.ma-cur{border:3px solid var(--ink,#1A1614)}
 #maTop .ma-tb{position:relative}
 #maTop .ma-tb.ma-cur::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-9px;width:calc(100% - 12px);min-width:24px;height:5px;border-radius:3px;background:var(--yellow,#F6C96A);box-shadow:0 0 0 1.5px var(--ink,#1A1614)}

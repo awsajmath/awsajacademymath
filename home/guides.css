@@ -26,7 +26,7 @@
 .awg-go{display:inline-block;min-height:46px;border:2px solid var(--ink);border-radius:6px;background:#fff;padding:0 14px;font-weight:700!important;box-shadow:3px 3px 0 var(--ink)}
 .awg-go:hover,.awg-go:focus-visible{background:var(--gold)}.awg-go.sm{min-height:38px;padding:0 10px;font-size:14px!important;box-shadow:2px 2px 0 var(--ink);margin-top:8px}
 .awg-r{background:#fff;border:2px solid var(--ink);border-radius:8px;padding:14px 18px 18px;min-height:240px}
-.awg-cap{font:600 11.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B6158;margin-bottom:10px}
+.awg-cap{font:600 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#6B6158;margin-bottom:10px}
 .awg-r .awg-mini{zoom:1.35}
 .awg-dots{list-style:none;display:flex;gap:6px;margin:0;padding:16px 26px 4px}
 .awg-dots li{flex:1;position:relative}.awg-dots li:not(:last-child):after{content:"";position:absolute;top:17px;left:50%;width:100%;height:2px;background:var(--ink)}
@@ -48,14 +48,14 @@
 .awg-band{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:8px;padding:6px 10px;background:#fff}.awg-band i{width:12px;align-self:stretch;border-radius:3px}
 .awg-band div{display:flex;flex-direction:column}.awg-band b{font-size:16px}.awg-band span{font-size:13.5px;color:#3B322A}
 .awg-band em{margin-left:auto;font-style:normal;font-weight:700;font-size:13px;border:1.5px solid #D6CDBD;border-radius:999px;padding:3px 9px;white-space:nowrap}
-.awg-rq{display:inline-block;font:800 11px/1 "JetBrains Mono",monospace!important;letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:4px;vertical-align:middle}
+.awg-rq{display:inline-block;font:800 12px/1 "JetBrains Mono",monospace!important;letter-spacing:.08em;text-transform:uppercase;padding:5px 7px;border-radius:4px;vertical-align:middle}
 .awg-rq.req{background:var(--ink);color:#fff;border:1.5px solid var(--ink)}.awg-rq.sug{color:#5A524A;border:1.5px solid #8E857A;background:transparent}
 .awg-arow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .awg-chip{font-weight:800;font-size:15px;border:2px solid var(--ink);border-radius:8px;padding:6px 10px;background:#FFF1C9}
 .awg-chip.dm{background:#FADBD5}.awg-chip.qz{background:#DDE8D3}.awg-chip.un{background:#D5E1EF}
 .awg-small{font-size:14px;color:#3B322A}
 .awg-three{display:flex;border:2px solid var(--ink);border-radius:8px;overflow:hidden;align-self:flex-start}
-.awg-three span{display:flex;flex-direction:column;padding:6px 12px;font-weight:800;font-size:14px;color:#fff}.awg-three small{font:700 9.5px "JetBrains Mono",monospace;letter-spacing:.1em;opacity:.95}
+.awg-three span{display:flex;flex-direction:column;padding:6px 12px;font-weight:800;font-size:14px;color:#fff}.awg-three small{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;opacity:.95}
 .awg-three .g{background:#2E7D32}.awg-three .k{background:var(--ink)}.awg-three .p{background:#6A4C93}
 .awg-seg{display:flex;gap:8px}.awg-seg span{flex:1;border:2px solid var(--ink);border-radius:8px;padding:10px 12px;font-weight:800;background:#fff;display:flex;flex-direction:column}
 .awg-seg span.on{background:var(--ink);color:#fff}.awg-seg small{font-weight:500;font-size:13px}
@@ -92,11 +92,11 @@
 .awg-tc[data-awg-at=below] .awg-arrow{display:block;top:-14px}.awg-tc[data-awg-at=above] .awg-arrow{display:block;bottom:-14px;background:var(--cream);border-right:3px solid var(--ink);border-bottom:3px solid var(--ink)}
 .awg-h.sm{position:relative;padding:10px 10px 10px 14px}.awg-h.sm .awg-t b{font-size:20px}
 .awg-tb{padding:14px 16px 6px;font-size:17.5px}.awg-tb p{margin:0 0 8px}
-.awg-tn{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:8px 10px;font-size:16px}.awg-tn b{display:block;font:700 11.5px/1.3 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
-.awg-tf{display:flex;align-items:center;gap:8px;padding:6px 16px 14px;flex-wrap:wrap}
-.awg-td{display:flex;gap:5px;flex:1}.awg-td button{width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-weight:800!important;font-size:13px!important;padding:0}
+.awg-tn{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:8px 10px;font-size:16px}.awg-tn b{display:block;font:700 12px/1.3 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
+.awg-tf{display:flex;align-items:center;gap:6px;padding:6px 16px 14px;flex-wrap:wrap}
+.awg-td{display:flex;gap:3px;flex:1}.awg-td button{width:32px;height:32px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-weight:800!important;font-size:13px!important;padding:0}
 .awg-td button.done{background:var(--ink);color:#fff!important}.awg-td button.now{background:var(--gold)}
-.awg-lk{background:none;border:0;text-decoration:underline;font-weight:600!important;font-size:14px!important;padding:6px}
+.awg-lk{min-height:32px;background:none;border:0;text-decoration:underline;font-weight:600!important;font-size:14px!important;padding:6px 2px}
 .awg-tf .awg-w{min-height:44px;padding:0 14px}.awg-tf .awg-k{min-height:44px;padding:0 18px}
 /* the PDFs (guides.html?print=...): a landscape poster then a portrait checklist for each guide */
 @page awgland{size:A4 landscape;margin:10mm}@page awgport{size:A4 portrait;margin:12mm}
@@ -113,10 +113,10 @@
 .awg-cm{background:#fff;border:1.5px solid #D6CDBD;border-radius:8px;padding:8px;flex:1;min-height:0;overflow:hidden}.awg-cm .awg-mini{zoom:.72}
 .awg-cell p{margin:0;font-size:14px;line-height:1.35}
 .awg-pf{margin:12px 0 0;font-size:14px;border-left:4px solid var(--ink);padding:6px 12px;display:flex;gap:10px;align-items:center}
-.awg-rl{font:800 11px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;background:var(--gold);padding:4px 6px;border-radius:3px}
+.awg-rl{font:800 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;background:var(--gold);padding:4px 6px;border-radius:3px}
 .awg-wr{display:flex;align-items:center;gap:16px;border-bottom:1.5px solid #E5DED1;padding:15px 4px}.awg-wr .awg-cn{width:50px;height:50px;font-size:24px}
 .awg-wt{flex:1;display:flex;flex-direction:column;gap:3px}.awg-wt b{font-size:20px;font-weight:800;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.awg-wt span{font-size:15.5px;line-height:1.4}
-.awg-wh{font:600 11px "JetBrains Mono",monospace!important;letter-spacing:.1em;text-transform:uppercase;color:#6B6158}
+.awg-wh{font:600 12px "JetBrains Mono",monospace!important;letter-spacing:.1em;text-transform:uppercase;color:#6B6158}
 .awg-tick{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px}.awg-tick i{width:24px;height:24px;border:2px solid var(--ink);border-radius:4px}
 .awg-notes{margin-top:16px;border:2px solid var(--ink);border-radius:10px;padding:10px 16px}.awg-notes b{font-weight:800}.awg-notes i{display:block;border-bottom:1.5px solid #D6CDBD;height:32px}
 @media print{.awg-noprint{display:none!important}body{background:#fff!important;margin:0}.awg-sheets{background:none;padding:0;gap:0;display:block}.awg-sheet{box-shadow:none;break-after:page;padding:0}.awg-land{width:auto;height:188mm}.awg-port{width:auto;height:271mm}}

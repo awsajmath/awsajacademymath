@@ -3651,7 +3651,7 @@
     // word: no general model and no steps scripted from one (a cube's faces became "Find 3 on the number line")
     let gp = false;
     try { if (src.from === 'write' && src.write && (src.write.pic || src.write.keep || src.write.seePics || src.write.makePics) && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
-    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
+    try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); src.typed = !!cp && /^(money-calculation|teen-numbers)$/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
     let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
     // a number pattern, "10 o'clock" a clock, "count" numbered the shaded squares, "look across from the top" ringed the title)
@@ -3729,7 +3729,8 @@
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start
     // from the smaller one: those steps are rewritten from the jumps the model draws (the lesson's are kept as src.lesson)
     try { const lf = largerFirst(src, model); if (lf) { src.lesson = src.steps; src.steps = lf; } } catch (e) { }
-    try { const ls = lineScript(src, model); if (ls) { src.lesson = src.lesson || src.steps; src.steps = ls; } } catch (e) { }
+    try { const ls = src.typed ? null : lineScript(src, model); if (ls) {   // money and teen numbers draw their own picture for every written step: they keep their own words
+      src.lesson = src.lesson || src.steps; src.steps = ls; } } catch (e) { }
     it.data = { src, model, plan: plan(model, src.steps), it };
     // strict check (Tim, 11 Dec: "Strict check now, then rebuild"): a number line stays only when every jump it draws is
     // the jump its step says, in the step's direction, every jump a step names is drawn, and the line lands on the answer;
