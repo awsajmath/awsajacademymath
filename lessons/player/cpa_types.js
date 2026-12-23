@@ -21953,39 +21953,6 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
      Make it: counters on both sides of a mirror line, then the same again; ten rods and cubes past 10; counters shared into 2
      equal rows; cubes put in pairs. See it: a double ten frame (top and bottom), 2 equal bars, a bar split into 2 equal parts,
      dots in pairs (past 20: the ones digit). The total is never shown (a ? in the last step). */
-  // a double ten frame: n red on top, n blue below. o.one: the bottom frame empty; o.more: 'top' or 'bot', 1 more gold counter there; o.ask: a ? for the total
-  function dhTwo(n, o) {
-    o = o || {}; const x = 118, y1 = 22, y2 = 22 + 2 * C + 26, W = x + 5 * C + (o.ask ? 110 : 24), H = y2 + 2 * C + 22;
-    const mt = o.more === 'top', mb = o.more === 'bot';
-    let s = frame(x, y1, i => i < n ? { c: RED } : mt && i === n ? { c: '#F2B705', ring: true } : null)
-      + frame(x, y2, i => o.one ? null : i < n ? { c: BLUE } : mb && i === n ? { c: '#F2B705', ring: true } : null);
-    s += box(56, y1 + C, n, RED, 26);
-    if (!o.one) s += box(56, y2 + C, n, BLUE, 26);
-    if (o.more) s += txt(56, (mt ? y1 : y2) + C + 44, '+1', { size: 22, fill: '#8E5B00' });
-    if (o.ask) { const bx = x + 5 * C + 16; s += `<path d="M${bx} ${y1 + 4}Q${bx + 18} ${y1 + 4} ${bx + 18} ${y1 + 30}L${bx + 18} ${(y1 + y2 + 2 * C) / 2 - 12}L${bx + 32} ${(y1 + y2 + 2 * C) / 2}L${bx + 18} ${(y1 + y2 + 2 * C) / 2 + 12}L${bx + 18} ${y2 + 2 * C - 30}Q${bx + 18} ${y2 + 2 * C - 4} ${bx} ${y2 + 2 * C - 4}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(bx + 60, (y1 + y2 + 2 * C) / 2, '?', { size: 40, w: 800, fill: GOLD }); }
-    return svg(W, H, s);
-  }
-  // counters on both sides of a mirror line: n red on the left, the same n blue on the right (o.one: the left side only)
-  function dhMirror(n, o) {
-    o = o || {}; const g = 34, per = 5, cols = Math.ceil(n / per), mid = 40 + cols * g + 40, W = mid * 2, H = 66 + Math.min(n, per) * g + 20;
-    let s = `<line x1="${mid}" x2="${mid}" y1="14" y2="${H - 10}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 7"/>` + box(mid / 2, 32, n, RED, 24);
-    if (!o.one) s += box(mid * 1.5, 32, n, BLUE, 24);
-    for (let i = 0; i < n; i++) { const c = Math.floor(i / per), r = i % per, cy = 80 + r * g, dx = 30 + c * g;
-      s += DOT(mid - dx, cy, 13, RED); if (!o.one) s += DOT(mid + dx, cy, 13, BLUE); }
-    return svg(W, H, s);
-  }
-  // 2 equal bars of n (red, then blue). o.split [a, b]: each bar split into a and b; o.ask: a ? for the whole
-  function dhBars(n, o) {
-    o = o || {}; const x0 = 30, w = 420, h = 56, y1 = 20, y2 = 90, W = x0 + w + (o.ask ? 110 : 30), H = y2 + h + 20;
-    let s = '';
-    [[y1, RED, '#FDECEC'], [y2, BLUE, '#E8F0FB']].forEach(([y, col, bg]) => {
-      s += `<rect x="${x0}" y="${y}" width="${w}" height="${h}" fill="${bg}" stroke="${col}" stroke-width="3"/>`;
-      if (o.split) { const xa = x0 + w * Math.max(.3, Math.min(.75, o.split[0] / n));
-        s += `<line x1="${xa}" x2="${xa}" y1="${y}" y2="${y + h}" stroke="${GOLD}" stroke-width="4"/>` + txt((x0 + xa) / 2, y + h / 2 + 1, o.split[0], { size: 26, fill: col }) + txt((xa + x0 + w) / 2, y + h / 2 + 1, o.split[1], { size: 26, fill: col }); }
-      else s += txt(x0 + w / 2, y + h / 2 + 1, n, { size: 28, fill: col }); });
-    if (o.ask) { const bx = x0 + w + 14; s += `<path d="M${bx} ${y1}Q${bx + 16} ${y1} ${bx + 16} ${y1 + 20}L${bx + 16} ${(y1 + y2 + h) / 2 - 10}L${bx + 28} ${(y1 + y2 + h) / 2}L${bx + 16} ${(y1 + y2 + h) / 2 + 10}L${bx + 16} ${y2 + h - 20}Q${bx + 16} ${y2 + h} ${bx} ${y2 + h}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(bx + 56, (y1 + y2 + h) / 2, '?', { size: 40, w: 800, fill: GOLD }); }
-    return svg(W, H, s);
-  }
   // each number in ns as ten rods and cubes, one row each (red, then blue)
   function dhRods(ns) {
     const rw = 22, rh = 110, cs = 20, rowH = rh + 26, wd = v => Math.floor(v / 10) * (rw + 8) + (v % 10 ? 18 + Math.ceil((v % 10) / 5) * (cs + 4) : 0);
@@ -21999,60 +21966,117 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       for (let k = 0; k < u; k++) s += `<rect x="${ux + Math.floor(k / 5) * (cs + 4)}" y="${y + rh - (k % 5 + 1) * (cs + 2)}" width="${cs}" height="${cs}" rx="2" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; });
     return svg(W, H, s);
   }
-  // n dots in pairs: 2 in each column, one on top and one below (o.ask: a ? after the last column; o.loops: a loop round each pair; o.lab: 'cubes' or 'counters')
-  function dhPairs(n, o) {
-    o = o || {}; const g = 44, cols = Math.ceil(n / 2), W = Math.max(200, 60 + cols * g + (o.ask ? 70 : 20)), H = 150;
-    let s = box(48, 28, n, RED, 24) + (o.lab === '' ? '' : txt(84, 29, o.lab || (n === 1 ? 'dot' : 'dots'), { anchor: 'start', size: 20, w: 500 }));
-    if (o.loops) for (let c = 0; c < Math.floor(n / 2); c++) s += `<rect x="${50 + c * g - 20}" y="54" width="40" height="88" rx="20" fill="none" stroke="${GOLD}" stroke-width="3.5"/>`;
-    for (let i = 0; i < n; i++) s += DOT(50 + Math.floor(i / 2) * g, 76 + (i % 2) * g, 15, i % 2 ? BLUE : RED);
-    if (o.ask) s += txt(50 + cols * g + 20, 98, '?', { size: 40, w: 800, fill: GOLD });
-    return svg(W, H, s);
-  }
-  // a number with its ones digit in a gold box
-  function dhDigit(n) {
-    const d = String(n), W = 60 + d.length * 46 + 40; let s = '';
-    for (let i = 0; i < d.length; i++) { const x = 60 + i * 46, last = i === d.length - 1;
-      if (last) s += `<rect x="${x - 22}" y="14" width="44" height="64" rx="6" fill="#FFF3C4" stroke="${GOLD}" stroke-width="4"/>`;
-      s += txt(x, 47, d[i], { size: 44, w: 800, fill: last ? '#6E4300' : RED }); }
-    s += txt(60 + (d.length - 1) * 46, 100, 'ones', { size: 18, w: 600, fill: '#8E5B00' });
-    return svg(W, 118, s);
-  }
-  // one ten frame for a double up to 5 (the card's picture): n red in the top row, n blue in the bottom row; o.more 'top' or 'bot': 1 more gold there; o.ask: a ? for the total
-  function dhOne(n, o) {
-    o = o || {}; const x = 118, y1 = 22, W = x + 5 * C + (o.ask ? 110 : 24), H = y1 + 2 * C + 22, mt = o.more === 'top', mb = o.more === 'bot';
-    let s = frame(x, y1, i => i < 5 ? (i < n ? { c: RED } : mt && i === n ? { c: '#F2B705', ring: true } : null) : (i - 5 < n ? { c: BLUE } : mb && i - 5 === n ? { c: '#F2B705', ring: true } : null));
-    s += box(56, y1 + C / 2, n, RED, 24) + box(56, y1 + 1.5 * C, n, BLUE, 24);
-    if (o.ask) { const bx = x + 5 * C + 16; s += `<path d="M${bx} ${y1 + 4}Q${bx + 16} ${y1 + 4} ${bx + 16} ${y1 + 24}L${bx + 16} ${y1 + C - 10}L${bx + 28} ${y1 + C}L${bx + 16} ${y1 + C + 10}L${bx + 16} ${y1 + 2 * C - 24}Q${bx + 16} ${y1 + 2 * C - 4} ${bx} ${y1 + 2 * C - 4}" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt(bx + 56, y1 + C, '?', { size: 40, w: 800, fill: GOLD }); }
-    return svg(W, H, s);
-  }
-  // the double's frames: one frame up to 5, 2 frames one under the other for 6 to 10
-  const dhF = (n, o) => n <= 5 && !(o && (o.more || o.fit) && n >= 5) ? dhOne(n, o) : dhTwo(n, o);
   const dhDraw = (n, more) => n <= 5 && !(more && n >= 5) ? `Draw a ten frame. Draw ${n} dot${n === 1 ? '' : 's'} on top and ${n} below.` : `Draw 2 ten frames, one under the other. Draw ${n} dots in each.`;
-  // a box in 2 equal parts with n dots put in, 1 in each part in turn: o.shown dots drawn (a ? for the rest); o.ring: part 1 ringed in gold; o.labs: the part names
-  function dhShare(n, o) {
-    o = o || {}; const sh = o.shown == null ? n : o.shown, per = Math.ceil(n / 2), cols = Math.min(per, 5), rows = Math.ceil(per / cols), g = 34, pw = cols * g + 30, ph = rows * g + 30 + (o.labs ? 26 : 0), x0 = 24, y0 = 16;
-    let s = `<rect x="${x0}" y="${y0}" width="${2 * pw}" height="${ph}" rx="8" fill="#fff" stroke="${INK}" stroke-width="3"/><line x1="${x0 + pw}" x2="${x0 + pw}" y1="${y0}" y2="${y0 + ph}" stroke="${INK}" stroke-width="3"/>`;
-    for (let i = 0; i < sh; i++) { const p = i % 2, k = Math.floor(i / 2); s += DOT(x0 + p * pw + 15 + (k % cols) * g + g / 2, y0 + 15 + (o.labs ? 26 : 0) + Math.floor(k / cols) * g + g / 2, 13, p ? BLUE : RED); }
-    if (o.labs) o.labs.forEach((l, p) => { s += txt(x0 + p * pw + pw / 2, y0 + 18, l, { size: 17, w: 600, fill: '#5F6B7A' }); });
-    if (o.ring) s += `<rect x="${x0 + 4}" y="${y0 + 4}" width="${pw - 8}" height="${ph - 8}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
-    const q = sh > 0 && sh < n; if (q) s += txt(x0 + 2 * pw + 40, y0 + ph / 2, '?', { size: 40, w: 800, fill: GOLD });
-    return svg(x0 + 2 * pw + (q ? 80 : 24), y0 + ph + 16, s);
-  }
-  // n counters in rows of 10 (a label: counters or cubes)
-  function dhRow(n, lab) {
-    const per = Math.min(n, 10), W = Math.max(240, 40 + per * 30), H = 70 + Math.ceil(n / per) * 30 + 10;
-    let s = box(60, 30, n, RED, 26) + txt(110, 31, lab || 'counters', { anchor: 'start', size: 20, w: 500 });
-    for (let k = 0; k < n; k++) s += DOT(40 + (k % per) * 30, 76 + Math.floor(k / per) * 30, 11, RED);
-    return svg(W, H, s);
-  }
-  // numbers in a row, each ones digit in a gold box
-  function dhDigits(ns) {
-    let s = '', x = 30; const parts = [];
-    ns.forEach(n => { const d = String(n); for (let i = 0; i < d.length; i++) { const last = i === d.length - 1;
-      if (last) s += `<rect x="${x - 4}" y="14" width="38" height="56" rx="6" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3.5"/>`;
-      s += txt(x + 15, 43, d[i], { size: 38, w: 800, fill: last ? '#6E4300' : RED }); x += 34; } x += 34; parts.push(x); });
-    return svg(Math.max(200, x), 84, s);
-  }
+  /* the animated steps (23 Dec): one drawing for all the steps of a problem, the dots numbered as they are counted (a ? in the last one until the answer step) */
+  const dhxNum = (x, y, r, s, col) => txt(x, y + 1, s, { size: r * (String(s).length > 1 ? 1.02 : 1.2), w: 800, fill: col || '#fff' });
+  // a number sentence: # is the answer (a gold ? until it is known, then blue)
+  const dhxL = (s, a) => { const A = [].concat(a == null ? [] : a); let i = 0; return s.split(/(#)/).filter(Boolean).map(t => { if (t !== '#') return [t, INK]; const v = A[i++]; return v == null ? ['?', GOLD] : [String(v), BLUE]; }); };
+  function dhxCol(L, now) { const P = L.map(l => fmrLine(l)), Z = P.map(hcxSz), W = Math.max(...Z.map(z => z[0])); let s = ''; P.forEach((p, i) => { if (now === i) s += `<rect x="1" y="${i * 58 + 1}" width="${W - 2}" height="52" rx="8" fill="#FFF3D6"/>`; s += `<g transform="translate(0 ${i * 58})">${fdpIn(p)}</g>`; }); return svg(W, L.length * 58 - 2, s); }
+  function dhxRow(P, gap) { const Z = P.map(hcxSz), H = Math.max(...Z.map(z => z[1])); let x = 0, s = ''; P.forEach((p, i) => { s += `<g transform="translate(${x} ${(H - Z[i][1]) / 2})">${fdpIn(p)}</g>`; x += Z[i][0] + (i < P.length - 1 ? gap == null ? 16 : gap : 0); }); return svg(x, H, s); }
+  const dhxUnder = (p, L) => L && L.length ? hcxStack([p].concat([dhxRow(L.map(l => fmrLine(l)), 10)]), 2) : p;
+  const dhxLeft = (p, L, now) => dhxRow([p, dhxCol(L, now)], 18);
+  // ten frames: n on top, n below. o.top / o.bot dots drawn; o.lab false: no number boxes; o.more 'top'|'bot': 1 more gold dot; o.cnt [first, last, hide]: the dots numbered, a ? in the last one if hide; o.two: always 2 frames; o.move: 'split' | 'moved' (make 10)
+  function dhxF(n, o) { o = o || {}; const two = o.two || n > 5, x = 84, y1 = 8, y2 = y1 + 2 * C + 14, a = o.top == null ? n : o.top, b = o.bot == null ? n : o.bot, D = [], G = '#F2B705', r = C * .36; let s = '';
+    const put = (x0, y0, i, c) => { const [cx, cy] = cellC(x0, y0, i); D.push([cx, cy, c]); }, by = two ? y2 : y1, bo = two ? 0 : 5;
+    s += frame(x, y1, () => null) + (two ? frame(x, y2, () => null) : '');
+    for (let i = 0; i < a; i++) put(x, y1, i, RED); if (o.more === 'top') put(x, y1, n, G);
+    if (o.move === 'moved') { for (let i = 0; i < 10 - n; i++) put(x, y1, n + i, G); for (let i = 10 - n; i < b; i++) put(x, by, i, BLUE); }
+    else for (let i = 0; i < b; i++) put(x, by, bo + i, o.move === 'split' && i < 10 - n ? G : BLUE);
+    if (o.more === 'bot') put(x, by, bo + n, G);
+    if (o.more && o.cnt) { const g = D.findIndex(d => d[2] === G); D.push(D.splice(g, 1)[0]); }
+    D.forEach(d => { s += `<circle cx="${d[0]}" cy="${d[1]}" r="${r}" fill="${d[2]}" stroke="${INK}" stroke-width="1.6"/>`; });
+    if (o.cnt) D.forEach((d, i) => { if (i + 1 >= o.cnt[0] && i + 1 <= o.cnt[1]) s += dhxNum(d[0], d[1], r, o.cnt[2] && i + 1 === o.cnt[1] ? '?' : i + 1, d[2] === G ? INK : '#fff'); });
+    const bx = (cy, v, col) => { const w = 58; return `<rect x="6" y="${cy - 23}" width="${w}" height="46" rx="6" fill="${col === RED ? '#FDECEC' : '#E8F0FB'}" stroke="${col}" stroke-width="3"/>` + txt(35, cy + 1, v, { fill: col, size: 27 }); };
+    if (o.lab !== false) { if (a || !n) s += bx(two ? y1 + C : y1 + C / 2, n, RED); if (b || (!n && o.bot == null)) s += bx(two ? y2 + C : y1 + 1.5 * C, n, BLUE); }
+    if (o.tour) s += two ? fdpG(0, x, y1, 5 * C, 2 * C) + fdpG(1, x, y2, 5 * C, 2 * C) : fdpG(0, x, y1, 5 * C, C) + fdpG(1, x, y1 + C, 5 * C, C);
+    return svg(x + 5 * C + 8, (two ? y2 : y1) + 2 * C + 8, s); }
+  // counters on both sides of a line
+  function dhxM(n, o) { o = o || {}; const g = 42, r = 17, cols = Math.ceil(n / 5), cw = Math.max(cols * g + 22, 96), mid = cw + 4, H = 60 + Math.min(n, 5) * g + 6; let s = `<line x1="${mid}" x2="${mid}" y1="4" y2="${H - 4}" stroke="${MUTE}" stroke-width="3" stroke-dasharray="10 7"/>` + box(mid - cw / 2, 28, n, RED, 26); if (!o.one) s += box(mid + cw / 2, 28, n, BLUE, 26);
+    [[-1, RED], [1, BLUE]].forEach(([d, col], q) => { if (q && o.one) return; for (let i = 0; i < n; i++) { const cx = mid + d * cw / 2 + (Math.floor(i / 5) - (cols - 1) / 2) * g, cy = 80 + (i % 5) * g; s += DOT(cx, cy, r, col); } if (o.cnt) for (let i = 0; i < n; i++) { const cx = mid + d * cw / 2 + (Math.floor(i / 5) - (cols - 1) / 2) * g, cy = 80 + (i % 5) * g, k = q * n + i + 1; s += dhxNum(cx, cy, r, k === 2 * n ? '?' : k); } });
+    return svg(2 * mid, H, s); }
+  // n loose counters in rows of 5 or 10
+  function dhxPile(n, lab) { const per = n > 10 ? 10 : n > 6 ? 5 : n, g = 42; let s = ''; for (let i = 0; i < n; i++) s += DOT(26 + (i % per) * g, 26 + Math.floor(i / per) * g, 17, RED); const W = Math.max(150, 10 + per * g), H = 10 + Math.ceil(n / per) * g; return svg(W, H + 34, (W > 10 + per * g ? `<g transform="translate(${(W - 10 - per * g) / 2} 0)">${s}</g>` : s) + txt(W / 2, H + 18, `${n} ${lab || 'counters'}`, { size: 24 })); }
+  // n dots dealt in turn into 2 equal parts (or onto 2 plates). o.put drawn; o.cnt: part 1 numbered, hide the last; o.ring; o.plates; o.labs; o.tour; o.col: one color
+  function dhxS(n, o) { o = o || {}; const per = Math.ceil(n / 2), cols = per > 6 ? 5 : per > 3 ? Math.ceil(per / 2) : per, rows = Math.ceil(per / cols), g = 42, r = 17, pl = o.plates, pw = Math.max(cols * g + (pl ? 60 : 24), 120), ph = Math.max(rows * g + (pl ? 44 : 22), 82), gap = pl ? 14 : 0, y0 = o.labs ? 34 : 5, x0 = 5, put = o.put == null ? n : o.put, P = i => { const p = i % 2, k = Math.floor(i / 2), rw = Math.floor(k / cols), inR = Math.min(cols, per - rw * cols); return [x0 + p * (pw + gap) + pw / 2 + ((k % cols) - (inR - 1) / 2) * g, y0 + ph / 2 + (rw - (rows - 1) / 2) * g]; }; let s = '';
+    if (pl) [0, 1].forEach(p => { s += `<ellipse cx="${x0 + p * (pw + gap) + pw / 2}" cy="${y0 + ph / 2}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`; });
+    else s += `<rect x="${x0}" y="${y0}" width="${2 * pw}" height="${ph}" rx="8" fill="#fff" stroke="${INK}" stroke-width="3"/><line x1="${x0 + pw}" x2="${x0 + pw}" y1="${y0}" y2="${y0 + ph}" stroke="${INK}" stroke-width="3"/>`;
+    if (o.labs) o.labs.forEach((l, p) => { s += txt(x0 + p * (pw + gap) + pw / 2, 18, l, { size: 22 }); });
+    for (let i = 0; i < put; i++) { const [x, y] = P(i); s += o.cube ? `<rect x="${x - 17}" y="${y - 17}" width="34" height="34" rx="3" fill="${i % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.6"/>` : DOT(x, y, r, i % 2 && !o.col ? BLUE : RED); }
+    if (o.cnt) for (let k = 0; k < per; k++) { const [x, y] = P(2 * k); s += dhxNum(x, y, r, o.cnt === 'hide' && k === per - 1 ? '?' : k + 1); }
+    if (o.ring) s += `<rect x="${x0 + 5}" y="${y0 + 5}" width="${pw - 10}" height="${ph - 10}" rx="8" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`;
+    if (o.tour) [0, 1].forEach(p => { s += fdpG(p, x0 + p * (pw + gap) + 2, y0 + 2, pw - 4, ph - 4); });
+    return svg(x0 * 2 + 2 * pw + gap, y0 + ph + 5, s); }
+  // n dots (or cubes) in pairs: 1 on top, 1 below. o.loops; o.num: loops numbered ('hide': a ? for the last); o.left: the end shown (the dot with no pair ringed); o.rows: the numbers of the top and bottom rows
+  function dhxP(n, o) { o = o || {}; const g = 46, r = 17, cols = Math.ceil(n / 2), full = Math.floor(n / 2), lx = o.rows ? 66 : 0, W = Math.max(110, lx + cols * g + 14), x0 = o.rows ? lx + 7 : (W - cols * g) / 2, x = c => x0 + c * g + g / 2, H = 104 + (o.num ? 32 : 0); let s = '';
+    if (o.loops) for (let c = 0; c < full; c++) s += `<rect x="${x(c) - 21}" y="4" width="42" height="92" rx="21" fill="none" stroke="${GOLD}" stroke-width="3.6"/>`;
+    for (let i = 0; i < n; i++) { const cx = x(Math.floor(i / 2)), cy = 28 + (i % 2) * 44; s += o.cube ? `<rect x="${cx - 17}" y="${cy - 17}" width="34" height="34" rx="3" fill="${o.col ? RED : i % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.6"/>` : DOT(cx, cy, r, i % 2 && !o.col ? BLUE : RED); }
+    if (o.num) for (let c = 0; c < full; c++) s += txt(x(c), 116, o.num === 'hide' && c === full - 1 ? '?' : c + 1, { size: 23, w: 800, fill: o.num === 'hide' && c === full - 1 ? GOLD : '#6E4300' });
+    if (o.left && n % 2) { const cx = x(cols - 1); s += `<rect x="${cx - 21}" y="51" width="42" height="42" rx="21" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 4"/>`; }
+    if (o.left) s += fdpG(0, x(cols - 1) - 22, 3, 44, 94);
+    if (o.rows) s += box(32, 28, o.rows === 'hide' ? '?' : full, RED, 25) + box(32, 76, o.rows === 'hide' ? '?' : full, BLUE, 25);
+    return svg(W, H, s); }
+  const dhxChips = (n, on) => ['odd', 'even'].reduce((s, t, i) => s + `<rect x="${6 + i * 128}" y="6" width="112" height="46" rx="23" fill="${on === t ? '#E8F0FB' : '#fff'}" stroke="${on === t ? BLUE : INK}" stroke-width="${on === t ? 5 : 2.4}"/>` + txt(62 + i * 128, 30, t, { size: 27, w: 700, fill: on === t ? BLUE : INK }), '');
+  const dhxOE = (on, cut) => svg(252, 58, dhxChips(0, on));
+  const dhxRule = () => svg(400, 72, txt(200, 18, 'no dot left over: even', { size: 25 }) + txt(200, 53, '1 dot left over: odd', { size: 25 }));
+  const dhxDigs = on => { let s = ''; [['even', [0, 2, 4, 6, 8]], ['odd', [1, 3, 5, 7, 9]]].forEach(([l, D], j) => { const y = 24 + j * 46; s += txt(36, y, l, { size: 25 }); D.forEach((d, i) => { const q = on === d; s += `<rect x="${84 + i * 50}" y="${y - 20}" width="42" height="40" rx="6" fill="${q ? '#FFE08A' : '#F1F4F8'}" stroke="${q ? GOLD : MUTE}" stroke-width="${q ? 3.5 : 1.6}"/>` + txt(105 + i * 50, y + 1, d, { size: 25 }); }); }); return svg(334, 94, s); };
+  // a whole number in pairs: the digits (the ones digit in gold), then its tens as 2 cubes in each row, then its ones as dots in pairs
+  function dhxW(n, o) { o = o || {}; const d = String(n), u = +d.slice(-1), t = /^\d+$/.test(d) && d.length > 1 ? +d.slice(0, -1) : 1, unk = !(/^\d\d+$/.test(d)), dw = 42; let s = ''; const P = [];
+    for (let i = 0; i < d.length; i++) { const last = i === d.length - 1; if (last && o.ones !== false) s += `<rect x="${4 + i * dw}" y="4" width="${dw}" height="62" rx="6" fill="#FFF3C4" stroke="${GOLD}" stroke-width="4"/>`; s += txt(4 + i * dw + dw / 2, 37, d[i], { size: 44, w: 800, fill: last ? '#6E4300' : INK }); }
+    if (o.ones !== false) s += txt(4 + (d.length - .5) * dw, 84, 'ones', { size: 20 });
+    P.push(svg(Math.max(d.length * dw + 8, 56), 98, s));
+    if (o.tens) { const cs = 20, bw = 2 * cs + 12; let q = ''; for (let k = 0; k < t; k++) for (let j = 0; j < 5; j++) { const X = 6 + k * bw, Y = 4 + j * (cs + 3); q += `<rect x="${X}" y="${Y}" width="${cs}" height="${cs}" rx="2" fill="#F2B705" stroke="${INK}" stroke-width="1.4"/><rect x="${X + cs}" y="${Y}" width="${cs}" height="${cs}" rx="2" fill="#F2B705" stroke="${INK}" stroke-width="1.4"/>`; } P.push(svg(Math.max(t * bw + 4, 130), 148, (t * bw + 4 < 130 ? `<g transform="translate(${(126 - t * bw) / 2} 0)">${q}</g>` : q) + txt(Math.max(t * bw + 4, 130) / 2, 134, unk ? 'each ten' : t === 1 ? '1 ten' : `${t} tens`, { size: 21 })));}
+    if (o.dots && u) P.push(hcxStack([dhxP(u, o)].concat(o.dots === 'cap' ? [svg(110, 30, txt(55, 14, 'ones', { size: 21 }))] : []), 0));
+    return dhxRow(P, 20); }
+  // ten rods and cubes. L [{t, u, col, paired, gap}]; o.pair: each ten broken into 5 pairs
+  function dhxT(v, o) { o = o || {}; const t = Math.floor(v / 10), u = v % 10, cs = 20, col = o.col || RED; let s = '', x = 6; const cu = (X, Y, z) => `<rect x="${X}" y="${Y}" width="${z}" height="${z}" rx="2" fill="${col}" stroke="${INK}" stroke-width="1.5"/>`;
+    const H = 10 * cs + 8; for (let k = 0; k < t; k++) { if (o.pair) { for (let j = 0; j < 5; j++) s += cu(x, H - 4 - (5 - j) * (cs + 5) + 4, cs) + cu(x + cs, H - 4 - (5 - j) * (cs + 5) + 4, cs); x += 2 * cs + 14; } else { s += dhxRod(x, 4, cs + 2, 10 * cs, col); x += cs + 12; } }
+    x += t ? 8 : 0; for (let k = 0; k < u; k++) { if (o.ones) { const rw = Math.floor(k / 2), lone = k === u - 1 && u % 2; s += cu(x + (k % 2) * (cs + 2), H - 4 - (rw + 1) * (cs + 5) + 4, cs + 0); void lone; } else s += cu(x, H - 3 - (k + 1) * (cs + 1), cs); }
+    x += u ? (o.ones || o.room ? 2 * cs + 8 : cs + 6) : 0; return svg(Math.max(x, 40), H, s); }
+  const dhxRod = (x, y, w, h, col) => { let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${col}" stroke="${INK}" stroke-width="1.8"/>`; for (let j = 1; j < 10; j++) s += `<line x1="${x}" x2="${x + w}" y1="${y + j * h / 10}" y2="${y + j * h / 10}" stroke="#fff" stroke-width="1.3"/>`; return s; };
+  // many numbers with rods and cubes, the number under each
+  function dhxMany(ns, o) { const P = ns.map(v => { const p = dhxT(v, Object.assign({ room: true }, o)), [w, h] = hcxSz(p); return svg(Math.max(w, 56), h + 36, `<g transform="translate(${(Math.max(w, 56) - w) / 2} 0)">${fdpIn(p)}</g>` + txt(Math.max(w, 56) / 2, h + 20, v, { size: 28 })); }); const per = ns.length > 5 ? Math.ceil(ns.length / 2) : ns.length, R = []; for (let i = 0; i < P.length; i += per) R.push(dhxRow(P.slice(i, i + per), 26)); return hcxStack(R, 12); }
+  // number cards with the ones digit in gold; o.v {i: 'odd'|'even'} said so far; o.ring: circled; o.dig: the ones digit shown
+  function dhxCards(ns, o) { o = o || {}; const per = ns.length > 5 ? Math.ceil(ns.length / 2) : ns.length, cw = 98, rh = o.v ? 112 : 78, W = per * cw + 8, H = Math.ceil(ns.length / per) * rh; let s = '';
+    ns.forEach((n, i) => { const d = String(n), X = 4 + (i % per) * cw + cw / 2, Y = Math.floor(i / per) * rh + 38, x0 = X - d.length * 15; for (let k = 0; k < d.length; k++) { if (k === d.length - 1 && o.dig !== false) s += `<rect x="${x0 + k * 30 - 1}" y="${Y - 24}" width="32" height="48" rx="6" fill="#FFF3C4" stroke="${GOLD}" stroke-width="3"/>`; s += txt(x0 + k * 30 + 15, Y + 1, d[k], { size: 34, w: 800, fill: INK }); }
+      if (o.ring && o.ring.includes(i)) s += `<rect x="${X - 42}" y="${Y - 33}" width="84" height="66" rx="30" fill="none" stroke="${BLUE}" stroke-width="5"/>`;
+      if (o.v && o.v[i]) s += txt(X, Y + 52, o.v[i], { size: 25, w: 700, fill: o.now && o.now.includes(i) ? '#6E4300' : INK }); });
+    return svg(W, H, s); }
+  // several numbers of dots in pairs, side by side: L [{n, on, v}]
+  function dhxPs(L, o) { o = o || {}; return dhxRow(L.map((q, j) => { const p = dhxP(q.n, Object.assign({}, o, q)), [w, h] = hcxSz(p), W = Math.max(w, 90); return svg(W, h + 78, txt(W / 2, 20, q.n, { size: 30 }) + (q.on === false ? '' : `<g transform="translate(${(W - w) / 2} 38)">${fdpIn(p)}</g>`) + txt(W / 2, h + 56, q.v || '?', { size: 27, w: 800, fill: q.v ? (o.blue ? BLUE : INK) : GOLD })); }), 24); }
+  // tens as rods. L [{n, col}] in groups side by side; o.cnt: count in tens under the rods (from the first), 'hide': ? for the last; o.only: count this group only
+  function dhxR(L, o) { o = o || {}; const w = 26, st = o.st || 46, h = o.h || 140; let x = 8, s = '', c = 0; const all = L.reduce((a, g) => a + g.n, 0); L.forEach((g, q) => { const x0 = x; for (let k = 0; k < g.n; k++) { s += dhxRod(x + (st - w) / 2, 6, w, h, g.col); if (o.cnt && (o.only == null || o.only === q)) { c++; const hide = o.cnt === 'hide' && c === (o.only == null ? all : g.n); s += txt(x + st / 2, h + 26, hide ? '?' : c * 10, { size: c * 10 > 99 ? 20 : 22, w: 800, fill: hide ? GOLD : INK }); } x += st; }
+      if (o.ring === q) s += `<rect x="${x0 - 1}" y="1" width="${x - x0 + 2}" height="${h + 10}" rx="9" fill="none" stroke="${GOLD}" stroke-width="4"/>`; x += q < L.length - 1 ? 24 : 0; }); return svg(x + 8, h + (o.cnt || o.room ? 44 : 14), s); }
+  // 2 equal bars; o.split [tens, ones]; o.dbl [20, 4 | null]: the doubles under the bars
+  function dhxB(n, o) { o = o || {}; const w = 430, h = 54, x0 = 6, sp = o.split, xa = sp ? x0 + w * Math.max(.5, Math.min(.68, sp[0] / n)) : 0; let s = ''; [[6, RED, '#FDECEC'], [66, BLUE, '#E8F0FB']].forEach(([y, c, bg]) => { s += `<rect x="${x0}" y="${y}" width="${w}" height="${h}" fill="${bg}" stroke="${c}" stroke-width="3"/>`; if (sp) s += `<line x1="${xa}" x2="${xa}" y1="${y}" y2="${y + h}" stroke="${GOLD}" stroke-width="4"/>` + txt((x0 + xa) / 2, y + h / 2 + 1, sp[0], { size: 29, fill: c }) + txt((xa + x0 + w) / 2, y + h / 2 + 1, sp[1], { size: 29, fill: c }); else s += txt(x0 + w / 2, y + h / 2 + 1, n, { size: 30, fill: c }); });
+    if (o.dbl) [[x0, xa], [xa, x0 + w]].forEach(([a, b], i) => { s += `<path d="M${a + 5} 127v9H${b - 5}v-9" fill="none" stroke="${GOLD}" stroke-width="3"/>` + txt((a + b) / 2, 157, o.dbl[i] == null ? '?' : o.dbl[i], { size: 31, w: 800, fill: o.dbl[i] == null ? GOLD : INK }); });
+    return svg(w + 12, o.dbl ? 178 : 126, s); }
+  // a story's numbers, the ones to circle in a gold oval
+  const dhxStory = (L, ring) => hcxStack(L.map(t => { const P = t.split(/(\[\d+\]|\?)/).filter(Boolean), z = 34; let x = 14, s = ''; P.forEach(p => { const m = /^\[(\d+)\]$/.exec(p), q = m ? m[1] : p, w = [...q].reduce((a, ch) => a + (ch === ' ' ? .34 : /[.,:il]/.test(ch) ? .3 : /[a-z]/.test(ch) ? .63 : .66) * z, 0) + (m ? 26 : 0); if (m && ring) s += `<rect x="${x}" y="4" width="${w}" height="48" rx="24" fill="#FFF8E1" stroke="${GOLD}" stroke-width="4"/>`; s += txt(x + w / 2, 29, q.trim(), { size: z, fill: q === '?' ? GOLD : INK }); x += w; }); return svg(x + 14, 58, s); }), 8);
+  const dhxCups = o => { o = o || {}; let s = ''; [0, 1].forEach(i => { const x = 14 + i * 150; s += `<path d="M${x} 10L${x + 14} 120H${x + 96}L${x + 110} 10" fill="#fff" stroke="${INK}" stroke-width="3"/><ellipse cx="${x + 55}" cy="12" rx="55" ry="8" fill="#F1F4F8" stroke="${INK}" stroke-width="2.6"/>`; if (o.n) s += txt(x + 55, 148, '0', { size: 32, fill: i ? BLUE : RED }); if (o.n) s += fdpG(i, x, 2, 110, 160); }); return svg(290, 168, s); };
+
+  /* Write it for each kind: the picture of the step whose words are now */
+  const dhwDouble = (n, line, o) => { o = o || {}; const T2 = o.two || n > 5, F = (p, a, l) => dhxUnder(dhxF(n, Object.assign({ two: T2 }, p)), [dhxL(l || line, a)]), tot = 2 * n;
+    if (n === 0) return (said, now, S) => S.k === 0 ? dhxUnder(dhxCups({ n: 1 }), [dhxL('0 + 0 = #')]) : F({ tour: /Look at/.test(now) ? 1 : 0, lab: true }, S.last ? o.ans || 0 : null);
+    if (o.ten) return (said, now, S) => S.last ? F({ move: 'moved' }, tot) : /Then add/.test(now) ? F({ move: 'moved' }, null, `10 + ${tot - 10} = #`) : /Make 10/.test(now) ? F({ move: 'moved' }, null, `${n} + ${10 - n} = 10`) : /Split/.test(now) ? F({ move: 'split' }) : F({});
+    return (said, now, S) => { const kn = /The number that is doubled/.test(said), l0 = kn ? line.replace('#', n) : null, ls = /(\d+)[^\d]*$/.exec(now); if (S.last) return F({ cnt: [1, tot] }, o.ans || tot);
+      if (/Count the group in the picture/.test(now)) return dhxUnder(dhxM(n), [dhxL(line)]);
+      if (/The number that is doubled/.test(now)) return F({ bot: o.first ? 0 : null }, null, line.replace('#', n));
+      if (/count on/i.test(now)) return F({ cnt: [1, tot, !(ls && +ls[1] === tot)] }, null, l0); return F(o.first && /means|Both halves|Count the group|Double \d+ is/.test(now) && !/Draw \d+ more/.test(now) ? { bot: 0 } : {}, null, l0); }; };
+  // dealing into 2 equal parts, then 1 part counted
+  const dhwShare = (n, L, o) => { o = o || {}; const S1 = (p, a) => dhxUnder(dhxS(n, Object.assign({ labs: o.labs }, p)), L.map(l => dhxL(l, a)));
+    return (said, now, S) => S.last ? S1({ cnt: 1, ring: true }, Array(4).fill(n / 2)) : /Read/.test(now) ? dhxStory(o.story || [], false) : /^\s*Circle/.test(now) ? dhxStory(o.story || [], true) : /Count the dots/.test(now) ? S1({ cnt: 'hide', ring: true }) : /Draw the \d+ dots/.test(now) ? S1({}) : S1({ put: 0 }); };
+  // odd or even up to 20
+  const dhwPairs = (n, o) => { const od = n % 2, v = od ? 'odd' : 'even', full = Math.floor(n / 2), S = (p, L) => hcxStack([dhxP(n, p)].concat(L || []), 6), ln = t => fmrLine(t); let f = {};
+    return (said, now, Z) => { const lp = /loop/i.test(said + now); f = { loops: lp || o.quick && !/Put/.test(now) }; const left = od ? '1 dot left over' : 'no dot left over', fact = o.fact ? ln(dhxL(`${n} = # + #`, Z.last ? [full, full] : null)) : null;
+      if (Z.last) return S(Object.assign(f, { num: o.pairs || o.quick ? 1 : 0, left: 0, rows: o.fact ? 1 : 0 }), [dhxOE(v)].concat(fact || []));
+      if (/top row has/.test(now)) return S(Object.assign(f, { rows: 1 }), [ln(`${n} = ? + ?`)]);
+      if (/left over/.test(now)) return S(Object.assign(f, { left: 1, num: o.pairs || o.quick ? 1 : 0 }), [ln(left)]);
+      if (/Count the/.test(now)) return S(Object.assign(f, { num: 1 }), [ln(`${full} pairs`)]);
+      return S(f, [dhxOE()]); }; };
+  // odd or even by the ones digit
+  const dhwOnes = n => { const u = +String(n).slice(-1), v = u % 2 ? 'odd' : 'even', K = { tens: false, dots: false, loops: false }; return (said, now, S) => { const all = said + ' ' + now, k = { tens: /tens are/.test(all), dots: /dots? in pairs/.test(all), loops: /dots? in pairs/.test(all) }; void K; const W = (p, L) => hcxStack([dhxW(n, Object.assign(k, p))].concat(L || []), 6);
+    if (S.last) return W({}, [dhxOE(v)]); if (/left over/.test(now)) return W({ left: 1 }, [fmrLine(u % 2 ? '1 dot left over' : 'no dot left over')]); if (/Read the choices/.test(now)) return W({ ones: false }, [dhxOE()]); return W({}, [dhxOE()]); }; };
+  const dhwList = (ns, od) => { const at = said => { const v = {}; [...said.matchAll(/(\d+) is (odd|even)/g)].forEach(m => ns.forEach((n, i) => { if (n === +m[1]) v[i] = m[2]; })); return v; }; return (said, now, S) => { const v = at(said + ' ' + now), nw = Object.keys(at(now)).map(Number); return dhxCards(ns, { v, now: nw, ring: S.last ? ns.map((n, i) => n % 2 === (od ? 1 : 0) ? i : -1).filter(i => i >= 0) : null }); }; };
   const DH_TAG = /^(Doubles|Odd and even|Number|Doubling|Halving|Doubling and halving)$/;
   T.push({ id: 'doubles-halves', match(t, ctx) {
     ctx = ctx || {};
@@ -22064,29 +22088,31 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     w = w.replace(/★/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
     w = w.replace(/^(Doubles|Odd and even|Number)(?=[A-Z])/, '').replace(/^1\. (.*?) 2\. /, '$1 ');
     w = w.replace(/^(Is \d+ odd or even\?) How do you know\? /, '$1 ');   // the doubles fact is the reason
-    const ret = (kind, make, see, q) => quick ? { type: 'doubles-halves', kind, make: [], see: [q || see[0]] } : { type: 'doubles-halves', kind, make, see };
+    const ret = (kind, make, see, q, wr) => { const r = quick ? { type: 'doubles-halves', kind, make: [], see: [q || see[0]] } : { type: 'doubles-halves', kind, make, see }; return wr ? cuMark(r, wr) : r; };
+    const ln = (l, a) => dhxL(l, a), U = (p, ...L) => dhxUnder(p, L.map(l => ln(l)));
     const nums = (w.match(/\d+/g) || []).map(Number);
     const ten = n => n <= 10, cs = (n, x) => `${n} ${x}${n === 1 ? '' : 's'}`;
     const tensOnes = n => { const tt = Math.floor(n / 10), u = n % 10; return `${tt} ten${tt === 1 ? '' : 's'}${u ? ` and ${u} one${u === 1 ? '' : 's'}` : ''}`; };
     const rule = 'No dot left over: even. 1 dot left over: odd.', dRule = '0, 2, 4, 6 and 8 are even. 1, 3, 5, 7 and 9 are odd.';
     const countOn = 'Count the top row. Then count on along the bottom row.', countOnF = n => n <= 5 ? countOn : 'Count the top frame. Then count on in the bottom frame.';   // 2 frames from 6
     const loopT = `Draw a loop ${/\bround\b/.test(w) ? 'round' : 'around'} each pair.`;   // the card's own word if it says "round"
-    const shareSee = n => [{ text: 'Draw a box with 2 equal parts.', pic: () => dhShare(n, { shown: 0 }) },
-      { text: `Draw the ${n} dots, 1 in each part in turn, until all ${n} are drawn.`, pic: () => dhShare(n, { shown: 2 }) },
-      { text: 'Count the dots in 1 part.', pic: () => dhShare(n, { ring: true }) }];
-    const shareQ = n => ({ text: `Draw ${n} dots in a box with 2 equal parts, 1 in each part in turn. Count the dots in 1 part.`, pic: () => dhShare(n, { ring: true }) });
-    const plates = n => [{ text: `Count out ${n} counters.`, pic: () => dhRow(n) },
-      { text: 'Put out 2 plates. Put 1 counter on each plate, then 1 more on each. Keep going until all are used.', pic: () => platesPic(n, 2, 2) }];
+    const shareSee = (n, L, o) => [{ text: 'Draw a box with 2 equal parts.', pic: () => U(dhxS(n, { put: 0 }), ...L) },
+      { text: `Draw the ${n} dots, 1 in each part in turn, until all ${n} are drawn.`, pic: () => U(dhxS(n, {}), ...L) },
+      { text: 'Count the dots in 1 part.', pic: () => U(dhxS(n, { cnt: 'hide', ring: true }), ...L) }];
+    const shareQ = (n, L) => ({ text: `Draw ${n} dots in a box with 2 equal parts, 1 in each part in turn. Count the dots in 1 part.`, pic: () => U(dhxS(n, { cnt: 'hide', ring: true }), ...L) });
+    const lastS = (n, L, o) => () => U(dhxS(n, Object.assign({ ring: true }, o)), ...L);
+    const plates = n => [{ text: `Count out ${n} counters.`, pic: () => dhxPile(n) },
+      { text: 'Put out 2 plates. Put 1 counter on each plate, then 1 more on each. Keep going until all are used.', pic: () => dhxS(n, { plates: true, col: true }) }];
     let m;
 
     // the times form of a double: "Complete. Double 7 is 7 + 7. Double 7 = × 2 Double 7 ="
     m = /^Complete\. Double (\d) is \1 \+ \1\. Double \1 = × 2 Double \1 =$/.exec(w);
     if (m) {
       const n = +m[1]; if (n < 2) return null;
-      return ret('double', [{ text: `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhMirror(n, { one: true }) },
-        { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhMirror(n) }, { text: 'Count them all.' }],
-        [{ text: `Double ${n} is ${n} + ${n}. Double means × 2.` }, { text: dhDraw(n), pic: () => dhF(n) },
-          { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: `So write the number that is doubled before × 2. Then write double ${n}.` }]);
+      return ret('double', [{ text: `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhxM(n, { one: true }) },
+        { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhxM(n) }, { text: 'Count them all.', pic: () => dhxM(n, { cnt: true }) }],
+        [{ text: `Double ${n} is ${n} + ${n}. Double means × 2.`, pic: () => U(dhxF(n, { bot: 0 }), `${n} + ${n} = #`) }, { text: dhDraw(n), pic: () => U(dhxF(n), `${n} + ${n} = #`) },
+          { text: countOnF(n), pic: () => U(dhxF(n, { cnt: [1, 2 * n, true] }), `${n} + ${n} = #`) }, { text: `So write the number that is doubled before × 2. Then write double ${n}.`, pic: () => U(dhxF(n), '# × 2 = #') }], null, dhwDouble(n, '# × 2 = #', { ans: [n, 2 * n], first: true }));
     }
     if (/\b(True|False|Explain|Why|Which|Match|Choose|correct|right|wrong|always|sometimes|never|know|says?|thinks?|same number of|not the same|not equal)\b|Yes ?No|[a-d]\)|[×÷\/<>−]|\d\.\d|\b(cm|m|mm|km|kg|g|ml|l|QR|dh|hours?|minutes?)\b/.test(w)) return null;
 
@@ -22095,24 +22121,25 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (m && G !== 'K') {
       const ns = m[2].trim().split(' ').map(Number), od = m[1] === 'odd', pl = /numbers\./.test(w);
       const big = ns.some(v => v > 9);
-      return ret('odd-even-list', [{ text: `Make each number with ${big ? 'ten rods and cubes' : 'cubes'}: ${cmdList(ns.map(String))}.` },
-        { text: `Put the ${big ? 'ones ' : ''}cubes in pairs. Which numbers have ${od ? '1 cube' : 'no cube'} left over?` }],
-        [{ text: 'Look at the ones digit of each number. The tens are always in pairs.', pic: () => dhDigits(ns) }, { text: dRule }, { text: `So circle the ${m[1]} number${pl ? 's' : ''}.` }],
-        { text: `Look at the ones digit of each number. Is it ${od ? '1, 3, 5, 7 or 9' : '0, 2, 4, 6 or 8'}?`, pic: () => dhDigits(ns) });
+      return ret('odd-even-list', [{ text: `Make each number with ${big ? 'ten rods and cubes' : 'cubes'}: ${cmdList(ns.map(String))}.`, pic: () => dhxMany(ns, {}) },
+        { text: `Put the ${big ? 'ones ' : ''}cubes in pairs. Which numbers have ${od ? '1 cube' : 'no cube'} left over?`, pic: () => dhxMany(ns, { ones: true }) }],
+        [{ text: 'Look at the ones digit of each number. The tens are always in pairs.', pic: () => dhxCards(ns) }, { text: dRule, pic: () => hcxStack([dhxCards(ns), dhxDigs()], 6) }, { text: `So circle the ${m[1]} number${pl ? 's' : ''}.`, pic: () => hcxStack([dhxCards(ns), fmrLine(`${m[1]}: ?`)], 6) }],
+        { text: `Look at the ones digit of each number. Is it ${od ? '1, 3, 5, 7 or 9' : '0, 2, 4, 6 or 8'}?`, pic: () => dhxCards(ns) }, dhwList(ns, od));
     }
     // odd or even for several numbers: "Circle odd or even. 4 is odd even 9 is odd even 6 is odd even"
     m = /^Circle odd or even\. ((?:\d{1,2} is odd even ?){2,4})$/.exec(w);
     if (m) {
-      const ns = m[1].match(/\d+/g).map(Number); if (ns.some(v => v < 1 || v > 20)) return null;
-      return ret('odd-even', [{ text: `Make ${cmdList(ns.map(String))} with cubes in pairs.` }, { text: 'Look for a cube with no partner.' }],
-        ns.map(v => ({ text: `Draw ${v} dots in pairs. ${loopT}`, pic: () => dhPairs(v, { loops: true }) })).concat([{ text: rule }, { text: 'So circle odd or even for each number.' }]));
+      const ns = m[1].match(/\d+/g).map(Number); let tq = 0; if (ns.some(v => v < 1 || v > 20)) return null;
+      return ret('odd-even', [{ text: `Make ${cmdList(ns.map(String))} with cubes in pairs.`, pic: () => dhxPs(ns.map(v => ({ n: v })), { cube: true, col: true }) }, { text: 'Look for a cube with no partner.', pic: () => dhxPs(ns.map(v => ({ n: v, left: 1 })), { cube: true, col: true }).replace(/ data-tour="0"/g, () => ` data-tour="${tq++}"`) }],
+        ns.map((v, i) => ({ text: `Draw ${v} dots in pairs. ${loopT}`, pic: () => dhxPs(ns.map((z, k) => ({ n: z, on: k <= i })), { loops: true }) })).concat([{ text: rule, pic: () => hcxStack([dhxPs(ns.map(v => ({ n: v })), { loops: true }), dhxRule()], 4) }, { text: 'So circle odd or even for each number.', pic: () => dhxPs(ns.map(v => ({ n: v, left: 1 })), { loops: true }).replace(/ data-tour="0"/g, () => ` data-tour="${tq++}"`) }]), null,
+        (said, now, S) => { const at = S.last ? ns.length : S.k; return dhxPs(ns.map((z, k) => ({ n: z, on: k <= at, left: k <= at ? 1 : 0, v: k <= at ? (z % 2 ? 'odd' : 'even') : null })), { loops: true, blue: S.last }).replace(/<g data-tour="0">.*?<\/g>/g, ''); });
     }
     // the hidden tens digit: "The tens digit is hidden. Is it odd or even? ?6 odd even"
     m = /^The tens digit is hidden\. Is it odd or even\? ?\?(\d) odd even$/.exec(w);
     if (m) {
       const d = +m[1];
-      return ret('odd-even', [{ text: 'Cover the tens digit with your hand.' }, { text: d ? `Take ${cs(d, 'cube')} for the ones. Put them in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }],
-        [{ text: `Look at the ones digit: ${d}. The tens are always in pairs.`, pic: () => dhDigit('?' + d) }].concat(d ? [{ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhPairs(d, { loops: true }) }] : [], [{ text: dRule }, { text: 'So circle odd or even.' }]));
+      return ret('odd-even', [{ text: 'Cover the tens digit with your hand.', pic: () => dhxW('?' + d, {}) }, { text: d ? `Take ${cs(d, 'cube')} for the ones. Put them in pairs.` : 'There are no ones cubes to put in pairs.', pic: () => dhxW('?' + d, { dots: true, cube: true, col: true }) }],
+        [{ text: `Look at the ones digit: ${d}. The tens are always in pairs.`, pic: () => dhxW('?' + d, { tens: true }) }].concat(d ? [{ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhxW('?' + d, { tens: true, dots: true, loops: true }) }] : [], [{ text: dRule, pic: () => hcxStack([dhxW('?' + d, { tens: true, dots: true, loops: true }), dhxDigs()], 6) }, { text: 'So circle odd or even.', pic: () => hcxStack([dhxW('?' + d, { tens: true, dots: true, loops: true }), dhxOE()], 6) }]), null, dhwOnes('?' + d));
     }
 
     // odd or even for 1 number: "Make groups of 2. Is 12 odd or even? odd even", "Circle the pairs. Is 11 odd or even? pairs. left over. 11 is odd even"
@@ -22132,25 +22159,25 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const pairs = /pairs\. left over\./.test(w), fact = /doubles fact/.test(w) || (m && new RegExp(`\\b${m[1]} = \\+`).test(w));
       if (m && (n < 1 || n > 999 || (fact && n % 2) || ((pairs || fact) && n > 20))) return null;
       if (m && n <= 20) {
-        if (quick) return ret('odd-even', [], [{ text: `Put ${n} dots in pairs. Is 1 dot left over?`, pic: () => dhPairs(n, { ask: true }) }]);
-        const lp = o => () => dhPairs(n, Object.assign({ loops: true }, o));
-        const sk = [{ text: `Draw ${n} dots in pairs: 2 in each column.`, pic: () => dhPairs(n) }, { text: loopT, pic: lp() }];
-        if (pairs) sk.push({ text: 'Count the loops: that is the pairs. Count the dots left over.', pic: lp({ ask: true }) }, { text: rule }, { text: 'So write both numbers. Circle odd or even.' });
-        else if (fact) sk.push({ text: rule }, { text: 'Count the top row. Count the bottom row. They are the same.', pic: lp({ ask: true }) }, { text: 'So circle odd or even. Write the doubles fact.' });
-        else sk.push({ text: `Look at the end. ${rule}`, pic: lp({ ask: true }) }, { text: 'So circle odd or even.' });
-        return ret('odd-even', [{ text: `Count out ${n} counters.`, pic: () => dhRow(n) },
-          { text: 'Put them in pairs: 1 on top, 1 below, then the next pair.', pic: () => dhPairs(n, { lab: 'counters' }) }], sk);
+        if (quick) return ret('odd-even', [], [{ text: `Put ${n} dots in pairs. Is 1 dot left over?`, pic: () => hcxStack([dhxP(n, { left: 1 }), dhxOE()], 6) }], null, dhwPairs(n, { quick: true }));
+        const lp = (o, L) => () => hcxStack([dhxP(n, Object.assign({ loops: true }, o))].concat(L ? L() : [dhxOE()]), 6), eqL = fact ? () => [fmrLine(dhxL(`${n} = # + #`))] : null;
+        const sk = [{ text: `Draw ${n} dots in pairs: 2 in each column.`, pic: () => hcxStack([dhxP(n), dhxOE()], 6) }, { text: loopT, pic: lp() }];
+        if (pairs) sk.push({ text: 'Count the loops: that is the pairs. Count the dots left over.', pic: lp({ num: 'hide', left: 1 }, () => [fmrLine('? pairs, ? left over')]) }, { text: rule, pic: lp({ num: 'hide' }, () => [dhxRule()]) }, { text: 'So write both numbers. Circle odd or even.', pic: lp({ num: 'hide' }, () => [fmrLine('? pairs, ? left over'), dhxOE()]) });
+        else if (fact) sk.push({ text: rule, pic: lp({}, () => [dhxRule()]) }, { text: 'Count the top row. Count the bottom row. They are the same.', pic: lp({ rows: 'hide' }, eqL) }, { text: 'So circle odd or even. Write the doubles fact.', pic: lp({ rows: 'hide' }, () => [dhxOE()].concat(eqL())) });
+        else sk.push({ text: `Look at the end. ${rule}`, pic: lp({ left: 1 }, () => [dhxRule()]) }, { text: 'So circle odd or even.', pic: lp({ left: 1 }) });
+        return ret('odd-even', [{ text: `Count out ${n} counters.`, pic: () => dhxPile(n) },
+          { text: 'Put them in pairs: 1 on top, 1 below, then the next pair.', pic: () => dhxP(n, { col: true }) }], sk, null, dhwPairs(n, { pairs, fact }));
       }
       // past 20 (or only the ones digit): the tens are always pairs, so the ones decide
-      if (quick) return ret('odd-even', [], [{ text: `Look at the ones digit: ${d}. Is ${d} odd or even?`, pic: m ? () => dhDigit(n) : null }]);
-      const mk = m ? [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: n < 100 ? () => dhRods([n]) : null },
-        { text: 'Each ten makes 5 pairs, with none left over.' }, { text: d ? `Put the ${d} ones cubes in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }]
-        : [{ text: `Take ${d} cube${d === 1 ? '' : 's'} for the ones.` }, { text: d ? `Put the ${d} cube${d === 1 ? '' : 's'} in pairs.` : 'There are no ones cubes to put in pairs.', pic: d ? () => dhPairs(d, { lab: 'cubes' }) : null }];
+      if (quick) return ret('odd-even', [], [{ text: `Look at the ones digit: ${d}. Is ${d} odd or even?`, pic: () => dhxW(m ? n : '?' + d, {}) }], null, dhwOnes(m ? n : '?' + d));
+      const N0 = m ? n : '?' + d, mk = m ? [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: n < 100 ? () => dhxMany([n], {}) : null },
+        { text: 'Each ten makes 5 pairs, with none left over.', pic: n < 100 ? () => dhxMany([n], { pair: true }) : null }, { text: d ? `Put the ${d} ones cubes in pairs.` : 'There are no ones cubes to put in pairs.', pic: n < 100 ? () => dhxMany([n], { pair: true, ones: true }) : null }]
+        : [{ text: `Take ${d} cube${d === 1 ? '' : 's'} for the ones.`, pic: () => dhxPile(d, 'cubes').replace(/<circle cx="([\d.]+)" cy="([\d.]+)" r="17"/g, (z, x, y) => `<rect x="${x - 17}" y="${y - 17}" width="34" height="34" rx="3"`) }, { text: d ? `Put the ${d} cube${d === 1 ? '' : 's'} in pairs.` : 'There are no ones cubes to put in pairs.', pic: () => dhxP(d, { cube: true, col: true }) }];
       const oBlank = m && /The ones digit is/.test(w);   // the card asks for the ones digit too
-      const sk = [{ text: m ? `Look at the ones digit of ${n}.${oBlank ? '' : ` It is ${d}.`} The tens are always in pairs.` : `The number ends in ${d}. The ones digit is ${d}. The tens are always in pairs.`, pic: m ? () => dhDigit(n) : null }];
-      if (d) sk.push({ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhPairs(d, { loops: true }) });
-      sk.push({ text: dRule }, { text: oBlank ? 'So write the ones digit. Then circle odd or even.' : 'So circle odd or even.' });
-      return ret('odd-even', mk, sk);
+      const sk = [{ text: m ? `Look at the ones digit of ${n}.${oBlank ? '' : ` It is ${d}.`} The tens are always in pairs.` : `The number ends in ${d}. The ones digit is ${d}. The tens are always in pairs.`, pic: () => dhxW(N0, { tens: true }) }], DT = { tens: true, dots: true, loops: true };
+      if (d) sk.push({ text: `Draw ${d} dot${d === 1 ? '' : 's'} in pairs. ${loopT}`, pic: () => dhxW(N0, DT) });
+      sk.push({ text: dRule, pic: () => hcxStack([dhxW(N0, DT), dhxDigs()], 6) }, { text: oBlank ? 'So write the ones digit. Then circle odd or even.' : 'So circle odd or even.', pic: () => hcxStack([dhxW(N0, DT), dhxOE()], 6) });
+      return ret('odd-even', mk, sk, null, dhwOnes(N0));
     }
 
     // a half: "Circle half of the crayons. Half of 6 is .", "Circle half of the counters. Each group is half of 10.", "Share 14 counters into 2 equal groups. Draw them. Write the doubles fact. 14 = +", "18 is even. Write it as a doubles fact. 18 = +"
@@ -22160,19 +22187,21 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const n = m ? +m[3] : +hf[1]; if (n < 2 || n % 2 || n > 20) return null;
       const thing = m && m[2] ? m[2] : 'counters', grp = m && /Each group/.test(w);
       const last = hf ? 'So write it in both boxes.' : m[1] === 'Circle' ? `So circle that many ${thing}.${grp ? '' : ` Write half of ${n}.`}` : `So write half of ${n}.`;
-      return ret(hf ? 'half-fact' : 'half', plates(n), shareSee(n).concat([{ text: last }]), shareQ(n));
+      const L = [hf ? `${n} = # + #` : `half of ${n} = #`];
+      return ret(hf ? 'half-fact' : 'half', plates(n), shareSee(n, L).concat([{ text: last, pic: lastS(n, L) }]), shareQ(n, L), dhwShare(n, L));
     }
 
     // the whole from a half: "Find the missing number. 7 is half of ."
     m = /^Find the missing number\. (\d+) is half of\.$/.exec(w);
     if (m) {
       const n = +m[1]; if (n < 1 || n > 10) return null;
-      const mk = n <= 5 ? [{ text: `Put ${cs(n, 'red counter')} in the top row of a ten frame. That is 1 half.`, pic: () => dhTwo(n, { one: true }) },
-        { text: `The other half is the same. Put ${cs(n, 'blue counter')} in the bottom row.`, pic: () => dhOne(n) }]
-        : [{ text: `Put ${cs(n, 'counter')} on a ten frame. That is 1 half.`, pic: () => dhTwo(n, { one: true }) }, { text: `The other half is the same. Put ${n} more on a second ten frame.`, pic: () => dhTwo(n) }];
+      const f = o => () => dhxF(n, Object.assign({ lab: false }, o)), l = `${n} is half of #`, g = o => () => U(dhxF(n, o), `${n} + ${n} = #`);
+      const mk = n <= 5 ? [{ text: `Put ${cs(n, 'red counter')} in the top row of a ten frame. That is 1 half.`, pic: f({ bot: 0 }) },
+        { text: `The other half is the same. Put ${cs(n, 'blue counter')} in the bottom row.`, pic: f({}) }]
+        : [{ text: `Put ${cs(n, 'counter')} on a ten frame. That is 1 half.`, pic: f({ bot: 0 }) }, { text: `The other half is the same. Put ${n} more on a second ten frame.`, pic: f({}) }];
       return ret('half-missing', mk,
-        [{ text: `Both halves are ${n}. The whole is ${n} + ${n}.` }, { text: dhDraw(n), pic: () => dhF(n) },
-          { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: 'So write the whole.' }]);
+        [{ text: `Both halves are ${n}. The whole is ${n} + ${n}.`, pic: () => U(dhxF(n, { bot: 0, top: 0 }), `${n} + ${n} = #`) }, { text: dhDraw(n), pic: g({}) },
+          { text: countOnF(n), pic: g({ cnt: [1, 2 * n, true] }) }, { text: 'So write the whole.', pic: () => U(dhxF(n), l) }], null, (said, now, S) => S.last ? dhxUnder(dhxF(n, { cnt: [1, 2 * n] }), [dhxL(l, 2 * n)]) : dhwDouble(n, `${n} + ${n} = #`, { first: true })(said, now, S));
     }
 
     // a missing double: "Use counters to help. Complete. Double is 4.", "I double a number. I get 8. Find the number. Double is 8.", "Write the same number in both boxes. + = 8"
@@ -22180,46 +22209,53 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       || /^Write the same number in both boxes\. \+ = (\d+)$/.exec(w) || /^[A-Z][a-z]+ doubles some [a-z]+\. Now there are (\d+)\. How many were there first\? Double is \1\.$/.exec(w);
     if (m) {
       const n = +m[1], boxes = /both boxes/.test(w); if (n < 2 || n % 2 || n > 20) return null;
-      const story = /^[A-Z][a-z]+ doubles some/.test(w) ? [{ text: /^(K|G1)$/.test(G) ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' }, { text: `Circle ${n}.` }] : [];
-      return ret('double-missing', plates(n).concat([{ text: 'Check that the 2 plates have the same number.' }]),
-        story.concat(shareSee(n)).concat([{ text: boxes ? 'So write it in both boxes.' : 'So write the number.' }]), shareQ(n));
+      const story = /^[A-Z][a-z]+ doubles some/.test(w) ? [{ text: /^(K|G1)$/.test(G) ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' }, { text: `Circle ${n}.` }] : [], thg = (/doubles some ([a-z]+)/.exec(w) || [])[1], ST = [`now: [${n}] ${thg}`, 'first: ? '], L = [boxes ? `# + # = ${n}` : `double # = ${n}`];
+      if (story.length) { story[0].pic = () => dhxStory(ST, false); story[1].pic = () => dhxStory(ST, true); }
+      return ret('double-missing', plates(n).concat([{ text: 'Check that the 2 plates have the same number.', pic: () => dhxS(n, { plates: true, col: true, tour: true }) }]),
+        story.concat(shareSee(n, L)).concat([{ text: boxes ? 'So write it in both boxes.' : 'So write the number.', pic: lastS(n, L) }]), shareQ(n, L), dhwShare(n, L, { story: ST }));
     }
     // a story of 2 equal lines: "10 children stand in 2 equal lines. How many in each line? 10 = +"
     m = /^(\d+) ([a-z]+) stand in 2 equal lines\. How many in each line\? \1 = \+$/.exec(w);
     if (m) {
       const n = +m[1]; if (n < 2 || n % 2 || n > 20) return null;
-      const labs = ['Line 1', 'Line 2'], low = /^(K|G1)$/.test(G);
-      return ret('double-missing', [{ text: `Line up ${n} cubes in 2 equal lines, 1 in each line in turn.`, pic: () => dhShare(n, { labs }) }, { text: 'Count one line.' }],
-        [{ text: low ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.' }, { text: `Circle ${n} and 2.` },
-          { text: `Draw 2 lines. Draw the ${n} dots, 1 in each line in turn.`, pic: () => dhShare(n, { labs, shown: 2 }) },
-          { text: 'Count the dots in 1 line.', pic: () => dhShare(n, { labs, ring: true }) }, { text: 'So write the number in both boxes.' }]);
+      const labs = ['Line 1', 'Line 2'], L = [`${n} = # + #`], ST = [`[${n}] ${m[2]}`, '[2] equal lines'], low = /^(K|G1)$/.test(G);
+      return ret('double-missing', [{ text: `Line up ${n} cubes in 2 equal lines, 1 in each line in turn.`, pic: () => dhxS(n, { labs, cube: true }) }, { text: 'Count one line.', pic: () => dhxS(n, { labs, cube: true, ring: true, cnt: 'hide' }) }],
+        [{ text: low ? 'Read it two times. Teacher reads, class says it back.' : 'Read the story two times.', pic: () => dhxStory(ST, false) }, { text: `Circle ${n} and 2.`, pic: () => dhxStory(ST, true) },
+          { text: `Draw 2 lines. Draw the ${n} dots, 1 in each line in turn.`, pic: () => U(dhxS(n, { labs }), ...L) },
+          { text: 'Count the dots in 1 line.', pic: () => U(dhxS(n, { labs, ring: true, cnt: 'hide' }), ...L) }, { text: 'So write the number in both boxes.', pic: lastS(n, L, { labs }) }], null, dhwShare(n, L, { labs, story: ST }));
     }
     // missing numbers: "Find the missing numbers. Double = 14 Half of = 5", "Double = 10 Halve = 10 Double = 20"
     m = /^Find the missing numbers\. ((?:(?:Double|Half of|Halve) = \d+ ?){2,3})$/.exec(w);
     if (m) {
       const it = [...m[1].matchAll(/(Double|Half of|Halve) = (\d+)/g)].map(x => ({ op: x[1], n: +x[2] }));
       if (it.some(x => x.op === 'Double' ? (x.n % 2 || x.n < 2 || x.n > 20) : (x.n < 1 || x.n > 10))) return null;
-      return ret('double-missing', it.map(x => ({ text: x.op === 'Double' ? `Double ☐ = ${x.n}: share ${x.n} counters onto 2 plates, 1 at a time. Count 1 plate.` : `${x.op} ☐ = ${x.n}: make ${x.n} counters twice. Count them all.` })),
-        it.map(x => x.op === 'Double' ? { text: `Double ☐ = ${x.n}. Share ${x.n} dots into 2 equal parts. Count 1 part.`, pic: () => dhShare(x.n, { ring: true }) }
-          : { text: `${x.op} ☐ = ${x.n}. Both halves are ${x.n}. Count ${x.n} dots and ${x.n} more.`, pic: () => dhF(x.n, { ask: true }) }).concat([{ text: 'So write each missing number.' }]));
+      const A = it.map(x => x.op === 'Double' ? x.n / 2 : 2 * x.n), T0 = it.map(x => `${x.op.toLowerCase()} # = ${x.n}`), LL = k => T0.map((l, i) => dhxL(l, k === 'all' ? A[i] : null)), D = (x, c) => x.op === 'Double' ? dhxS(x.n, c ? { cnt: 'hide', ring: true } : {}) : dhxF(x.n, c ? { cnt: [1, 2 * x.n, true] } : {}), MK = (x) => x.op === 'Double' ? dhxS(x.n, { plates: true, col: true, cnt: 'hide' }) : dhxM(x.n, { cnt: true });
+      return ret('double-missing', it.map(x => ({ pic: () => MK(x), text: x.op === 'Double' ? `Double ☐ = ${x.n}: share ${x.n} counters onto 2 plates, 1 at a time. Count 1 plate.` : `${x.op} ☐ = ${x.n}: make ${x.n} counters twice. Count them all.` })),
+        it.map((x, i) => x.op === 'Double' ? { text: `Double ☐ = ${x.n}. Share ${x.n} dots into 2 equal parts. Count 1 part.`, pic: () => dhxLeft(D(x, 1), LL(), i) }
+          : { text: `${x.op} ☐ = ${x.n}. Both halves are ${x.n}. Count ${x.n} dots and ${x.n} more.`, pic: () => dhxLeft(D(x, 1), LL(), i) }).concat([{ text: 'So write each missing number.', pic: () => dhxCol(LL()) }]), null,
+        (said, now, S) => { if (S.last) return dhxCol(LL('all')); let i = -1; const all = said.match(/☐ = \d+/g) || []; i = all.length - 1; const x = it[Math.max(0, i)]; return dhxLeft(D(x, /Count|count/.test(now)), LL(), i); });
     }
     // the doubles facts of several even numbers: "Complete the doubles facts. 4 = + 6 = + 20 = +"
     m = /^Complete the doubles facts\. ((?:\d+ = \+ ?){2,4})$/.exec(w);
     if (m) {
       const ns = m[1].match(/\d+/g).map(Number); if (ns.some(v => v % 2 || v < 2 || v > 20)) return null;
-      return ret('half-fact', [{ text: `Share ${cmdList(ns.map(String))} cubes into 2 equal towers, 1 cube on each tower in turn.` }, { text: 'Count 1 tower each time.' }],
-        ns.map(v => ({ text: `Share ${v}: draw ${v} dots in a box with 2 equal parts, 1 in each part in turn. Count 1 part.`, pic: () => dhShare(v, { shown: 2 }) })).concat([{ text: 'So write each fact: the number in 1 part in both boxes.' }]));
+      const LL = k => ns.map((v, i) => dhxL(`${v} = # + #`, i <= k ? [v / 2, v / 2] : null)), mx = Math.max(...ns) / 2, TW = c => { const cs = Math.min(30, 250 / mx); let q = ''; ns.forEach((v, i) => { const x0 = 20 + i * 150; for (let k = 0; k < v; k++) { const X = x0 + (k % 2) * 52, Y = 6 + (mx - 1 - Math.floor(k / 2)) * cs, h = v / 2; q += `<rect x="${X}" y="${Y}" width="${cs + 8}" height="${cs - 1}" rx="3" fill="${k % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.4"/>`; if (c && !(k % 2)) q += txt(X + cs / 2 + 4, Y + cs / 2, k / 2 + 1 === h ? '?' : k / 2 + 1, { size: cs * .74, w: 800, fill: '#fff' }); } q += txt(x0 + 46, mx * cs + 26, v, { size: 28 }); }); return svg(ns.length * 150 + 6, mx * cs + 46, q); };
+      return ret('half-fact', [{ text: `Share ${cmdList(ns.map(String))} cubes into 2 equal towers, 1 cube on each tower in turn.`, pic: () => TW(false) }, { text: 'Count 1 tower each time.', pic: () => TW(true) }],
+        ns.map((v, i) => ({ text: `Share ${v}: draw ${v} dots in a box with 2 equal parts, 1 in each part in turn. Count 1 part.`, pic: () => dhxLeft(dhxS(v, { cnt: 'hide', ring: true }), LL(-1), i) })).concat([{ text: 'So write each fact: the number in 1 part in both boxes.', pic: () => dhxCol(LL(-1)) }]), null,
+        (said, now, S) => S.last ? dhxCol(LL(9)) : dhxLeft(dhxS(ns[S.k], { cnt: 1, ring: true }), LL(S.k), S.k));
     }
     // double and halve tens: "Work out. Double 20 = Halve 60 = Double 50 ="
     m = /^Work out\. ((?:(?:Double|Halve) \d0 = ?){2,4})$/.exec(w);
     if (m) {
       const it = [...m[1].matchAll(/(Double|Halve) (\d0)/g)].map(x => ({ op: x[1], n: +x[2], t: +x[2] / 10 }));
       if (it.some(x => x.t < 1 || x.t > 9 || (x.op === 'Halve' && x.t % 2))) return null;
-      const ops = [...new Set(it.map(x => x.op))];
-      return ret('double-tens', [{ text: `Make each number with ten rods: ${cmdList(it.map(x => `${x.n} is ${cs(x.t, 'ten rod')}`))}.` },
-        { text: ops.map(o => o === 'Double' ? 'To double, put the same again.' : 'To halve, share the rods into 2 equal groups.').join(' ') }],
-        it.map(x => x.op === 'Double' ? { text: `${x.n} is ${x.t} tens. Double ${x.t} tens: ${x.t} tens and ${x.t} tens more. Count the sticks in tens.`, pic: () => dhRods([x.n, x.n]) }
-          : { text: `${x.n} is ${x.t} tens. Halve ${x.t} tens: share the sticks into 2 equal groups. Count 1 group in tens.`, pic: () => dhRods([x.n]) }).concat([{ text: 'So write each answer.' }]));
+      const ops = [...new Set(it.map(x => x.op))], T0 = it.map(x => x.op === 'Double' ? `${x.n} + ${x.n} = #` : `half of ${x.n} = #`), LL = z => T0.map((l, i) => dhxL(l, z ? (it[i].op === 'Double' ? 2 : .5) * it[i].n : null)), tR = (x, c) => x.op === 'Double' ? dhxR([{ n: x.t, col: RED }, { n: x.t, col: BLUE }], { cnt: c, st: x.t > 3 ? 36 : 46 }) : dhxR([{ n: x.t / 2, col: RED }, { n: x.t / 2, col: BLUE }], { cnt: c, only: 0, ring: 0 });
+      const MK = z => { let q = ''; it.forEach((x, r) => { const y = 6 + r * 92; q += txt(36, y + 39, x.n, { size: 28 }); for (let k = 0; k < x.t; k++) q += dhxRod(84 + k * 28 + (z && x.op === 'Halve' && k >= x.t / 2 ? 30 : 0), y, 20, 78, z && x.op === 'Halve' && k >= x.t / 2 ? BLUE : RED); if (z && x.op === 'Double') for (let k = 0; k < x.t; k++) q += dhxRod(84 + x.t * 28 + 30 + k * 28, y, 20, 78, BLUE); }); return svg(84 + Math.max(...it.map(x => x.op === 'Double' ? 2 * x.t : x.t)) * 28 + 44, it.length * 92, q); };
+      return ret('double-tens', [{ text: `Make each number with ten rods: ${cmdList(it.map(x => `${x.n} is ${cs(x.t, 'ten rod')}`))}.`, pic: () => MK(false) },
+        { text: ops.map(o => o === 'Double' ? 'To double, put the same again.' : 'To halve, share the rods into 2 equal groups.').join(' '), pic: () => MK(true) }],
+        it.map((x, i) => x.op === 'Double' ? { text: `${x.n} is ${x.t} tens. Double ${x.t} tens: ${x.t} tens and ${x.t} tens more. Count the sticks in tens.`, pic: () => hcxStack([tR(x, 'hide'), dhxCol([LL()[i]])], 4) }
+          : { text: `${x.n} is ${x.t} tens. Halve ${x.t} tens: share the sticks into 2 equal groups. Count 1 group in tens.`, pic: () => hcxStack([tR(x, 'hide'), dhxCol([LL()[i]])], 4) }).concat([{ text: 'So write each answer.', pic: () => dhxCol(LL()) }]), null,
+        (said, now, S) => S.last ? dhxCol(LL(1)) : hcxStack([tR(it[S.k], 'hide'), dhxCol([LL()[S.k]])], 4));
     }
 
     // near doubles: "Complete the sentences. 3 + 3 = 3 + 4 =", "2 + 2 = 3 + 2 ="
@@ -22227,11 +22263,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (m) {
       const a = +m[1], x = +m[2], y = +m[3]; if (a < 1 || a > 9 || !((x === a && y === a + 1) || (x === a + 1 && y === a))) return null;
       const where = x > y ? 'top' : 'bot';
-      return ret('near-double', [{ text: `Make double ${a}: ${cs(a, 'red counter')} on top, ${cs(a, 'blue counter')} below.`, pic: () => dhF(a, { fit: true }) },
-        { text: `Add 1 more counter ${where === 'top' ? 'on top' : 'below'}. Now it shows ${x} + ${y}.`, pic: () => dhF(a, { more: where }) }],
-        [{ text: `${dhDraw(a, true)} That is ${a} + ${a}.`, pic: () => dhF(a, { fit: true }) },
-          { text: `${x} + ${y} is double ${a} and 1 more. Draw 1 more dot.`, pic: () => dhF(a, { more: where }) },
-          { text: `Count the dots for double ${a}. Then count on 1 more.`, pic: () => dhF(a, { more: where, ask: true }) }, { text: 'So write both answers.' }]);
+      const N = { two: a >= 5 }, D2 = 2 * a, L = (p, q) => [dhxL(`${a} + ${a} = #`, p), dhxL(`${x} + ${y} = #`, q)], f = (o, p, q) => dhxUnder(dhxF(a, Object.assign({}, N, o)), L(p, q));
+      return ret('near-double', [{ text: `Make double ${a}: ${cs(a, 'red counter')} on top, ${cs(a, 'blue counter')} below.`, pic: () => dhxF(a, N) },
+        { text: `Add 1 more counter ${where === 'top' ? 'on top' : 'below'}. Now it shows ${x} + ${y}.`, pic: () => dhxF(a, Object.assign({ more: where }, N)) }],
+        [{ text: `${dhDraw(a, true)} That is ${a} + ${a}.`, pic: () => f({}) },
+          { text: `${x} + ${y} is double ${a} and 1 more. Draw 1 more dot.`, pic: () => f({ more: where }) },
+          { text: `Count the dots for double ${a}. Then count on 1 more.`, pic: () => f({ more: where, cnt: [1, D2 + 1, true] }) }, { text: 'So write both answers.', pic: () => f({ more: where }) }], null,
+        (said, now, S) => S.last ? f({ more: where, cnt: [1, D2 + 1] }, D2, D2 + 1) : /and 1 more is|[Cc]ount on 1 more/.test(now) ? f({ more: where, cnt: [1, D2 + 1, true] }, D2) : /Draw 1 more/.test(now) ? f({ more: where, cnt: [1, D2] }, D2) : /That is double/.test(now) ? f({ cnt: [1, D2] }, D2) : f({}));
     }
 
     // double the tens: "Double 2 is 4. Find double 20. 2 + 2 = 20 + 20 =", "Double 3. Then double 30. 3 + 3 = 30 + 30 =", "Double 4 is 8. So what is double 40? Double 4 = Double 40 ="
@@ -22239,11 +22277,13 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       || /^Double (\d) is (\d+)\. So what is double (\d0)\? Double \1 = Double \3 =$/.exec(w);
     if (m) {
       const u = +m[1], U = +m[3], given = m[2] ? +m[2] : null; if (u < 1 || U !== u * 10 || (given != null && given !== 2 * u)) return null;
-      return ret('double-tens', [{ text: u <= 5 ? `Make double ${u} on a ten frame: ${u} on top, ${u} below.` : `Put ${cs(u, 'counter')} on a ten frame. Put ${u} more on a second ten frame.`, pic: () => dhF(u) },
+      const L = (p, q) => [dhxL(`${u} + ${u} = #`, p), dhxL(`${U} + ${U} = #`, q)], fr = p => dhxUnder(dhxF(u), [L(p)[0]]), rods = c => dhxR([{ n: u, col: RED }, { n: u, col: BLUE }], { cnt: c, room: true, st: u > 4 ? 40 : 50 }), rd = (c, p) => hcxStack([rods(c), dhxRow(L(p).map(l => fmrLine(l)), 10)], 4);
+      return ret('double-tens', [{ text: u <= 5 ? `Make double ${u} on a ten frame: ${u} on top, ${u} below.` : `Put ${cs(u, 'counter')} on a ten frame. Put ${u} more on a second ten frame.`, pic: () => dhxF(u) },
         { text: `Now make ${U}: ${cs(u, 'ten rod')}. Put ${u} more under ${u === 1 ? 'it' : 'them'}.`, pic: () => dhRods([U, U]) }],
-        [{ text: given != null ? `Double ${u} is ${given}: ${u} + ${u}.` : `Double ${u} is ${u} + ${u}.`, pic: () => dhF(u, { ask: given == null }) },
-          { text: `${U} is ${u} ten${u === 1 ? '' : 's'}. Double ${u} ten${u === 1 ? '' : 's'}: ${u} ten${u === 1 ? '' : 's'} and ${u} ten${u === 1 ? '' : 's'} more.`, pic: () => dhRods([U, U]) },
-          { text: 'Count the sticks in tens.' }, { text: `So write double ${u}. Then write double ${U}.` }]);
+        [{ text: given != null ? `Double ${u} is ${given}: ${u} + ${u}.` : `Double ${u} is ${u} + ${u}.`, pic: () => fr(given) },
+          { text: `${U} is ${u} ten${u === 1 ? '' : 's'}. Double ${u} ten${u === 1 ? '' : 's'}: ${u} ten${u === 1 ? '' : 's'} and ${u} ten${u === 1 ? '' : 's'} more.`, pic: () => rd(0, given) },
+          { text: 'Count the sticks in tens.', pic: () => rd('hide', given) }, { text: `So write double ${u}. Then write double ${U}.`, pic: () => dhxCol(L()) }], null,
+        (said, now, S) => S.last ? hcxStack([rods(1), dhxRow(L(2 * u, 2 * U).map(l => fmrLine(l)), 10)], 4) : S.k === 0 ? fr(given) : /Count/.test(now) ? rd('hide', given) : rd(0, given));
     }
 
     // double a number: "Complete the sentences. Double 5 is . 5 + 5 =", "Draw the double. Complete. 4 + 4 =", "Find double 9. 9 + 9 = Double 9 =", "Double 16 ="
@@ -22259,29 +22299,32 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (!/^\s*$/.test(r) || !fills || !ns.length || ns.some(v => v !== ns[0]) || nums.some(v => v !== ns[0])) return null;
       const n = ns[0]; if (n < 0 || n > 50) return null;
       const soT = fills > 1 ? 'So write the answer in each box.' : `So write double ${n}.`;
-      if (n === 0) return ret('double', [{ text: 'Hold 2 empty cups: no counters in each cup.' }, { text: 'Count them all.' }],
-        [{ text: 'Double 0 means 0 and 0 more.' }, { text: 'Draw a ten frame. Leave it empty: 0 dots on top and 0 below.', pic: () => dhOne(0, { ask: true }) }, { text: soT }]);
-      if (n === 10) return ret('double', [{ text: 'Take 1 ten rod.', pic: () => dhRods([10]) }, { text: 'Take the same again: 1 more ten rod.', pic: () => dhRods([10, 10]) }],
-        [{ text: 'Draw 1 stick for 10. Draw the same again.', pic: () => dhRods([10, 10]) }, { text: 'Count in tens.' }, { text: soT }],
-        { text: 'Double 10 is 1 ten and 1 more ten. Count in tens.', pic: () => dhRods([10, 10]) });
+      if (n === 0) return ret('double', [{ text: 'Hold 2 empty cups: no counters in each cup.', pic: () => dhxCups() }, { text: 'Count them all.', pic: () => dhxCups({ n: 1 }) }],
+        [{ text: 'Double 0 means 0 and 0 more.', pic: () => U(dhxCups({ n: 1 }), '0 + 0 = #') }, { text: 'Draw a ten frame. Leave it empty: 0 dots on top and 0 below.', pic: () => U(dhxF(0), '0 + 0 = #') }, { text: soT, pic: () => U(dhxF(0), 'double 0 = #') }], null, dhwDouble(0, 'double 0 = #'));
+      const tR = (t, o, l, a) => dhxUnder(dhxR([{ n: t, col: RED }].concat(o && o.one ? [] : [{ n: t, col: BLUE }]), Object.assign({ st: t > 3 ? 40 : 56, room: true }, o)), l ? [dhxL(l, a)] : []);
+      if (n === 10) return ret('double', [{ text: 'Take 1 ten rod.', pic: () => tR(1, { one: true }) }, { text: 'Take the same again: 1 more ten rod.', pic: () => tR(1) }],
+        [{ text: 'Draw 1 stick for 10. Draw the same again.', pic: () => tR(1, {}, '10 + 10 = #') }, { text: 'Count in tens.', pic: () => tR(1, { cnt: 'hide' }, '10 + 10 = #') }, { text: soT, pic: () => tR(1, {}, 'double 10 = #') }],
+        { text: 'Double 10 is 1 ten and 1 more ten. Count in tens.', pic: () => tR(1, { cnt: 'hide' }, '10 + 10 = #') }, (said, now, S) => S.last ? tR(1, { cnt: 1 }, 'double 10 = #', 20) : tR(1, { cnt: /Count/.test(now) ? 'hide' : 0 }, '10 + 10 = #'));
       if (ten(n)) {
-        const q = /^G[3-5]$/.test(G) && n >= 6 ? { text: `Double ${n} is ${n} + ${n}. Make 10: ${n} + ${10 - n}, then ${2 * n - 10} more.`, pic: () => dhTwo(n, { ask: true }) }
-          : { text: `Double ${n} is ${n} + ${n}. Count ${n} dots, then ${n} more.`, pic: () => dhF(n, { ask: true }) };
-        return ret('double', [{ text: draw ? `Look at the ${n} in the picture. Make it with ${cs(n, 'red counter')} on one side of a line.` : `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhMirror(n, { one: true }) },
-          { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhMirror(n) },
-          { text: 'Count them all.' }],
-          [{ text: `Double ${n} means ${n} and ${n} more.` }, { text: dhDraw(n), pic: () => dhF(n) },
-            { text: countOnF(n), pic: () => dhF(n, { ask: true }) }, { text: soT }], q);
+        const q = /^G[3-5]$/.test(G) && n >= 6 ? { text: `Double ${n} is ${n} + ${n}. Make 10: ${n} + ${10 - n}, then ${2 * n - 10} more.`, pic: () => U(dhxF(n, { move: 'moved' }), `10 + ${2 * n - 10} = #`) }
+          : { text: `Double ${n} is ${n} + ${n}. Count ${n} dots, then ${n} more.`, pic: () => U(dhxF(n, { cnt: [1, 2 * n, true] }), `${n} + ${n} = #`) }, L1 = `${n} + ${n} = #`, W1 = q.text.includes('Make 10') ? dhwDouble(n, L1, { ten: true }) : dhwDouble(n, L1, { first: true });
+        return ret('double', [{ text: draw ? `Look at the ${n} in the picture. Make it with ${cs(n, 'red counter')} on one side of a line.` : `Put ${cs(n, 'red counter')} on one side of a line.`, pic: () => dhxM(n, { one: true }) },
+          { text: `Put the same again on the other side: ${cs(n, 'blue counter')}.`, pic: () => dhxM(n) },
+          { text: 'Count them all.', pic: () => dhxM(n, { cnt: true }) }],
+          [{ text: `Double ${n} means ${n} and ${n} more.`, pic: () => U(dhxF(n, { bot: 0 }), L1) }, { text: dhDraw(n), pic: () => U(dhxF(n), L1) },
+            { text: countOnF(n), pic: () => U(dhxF(n, { cnt: [1, 2 * n, true] }), L1) }, { text: soT, pic: () => U(dhxF(n), `double ${n} = #`) }], q, W1);
       }
       const tt = Math.floor(n / 10) * 10, u = n % 10;
-      if (quick) return ret('double', [], [{ text: u ? `Double ${n}: double ${tt}, double ${u}, then add.` : `Double ${n}: double ${tt / 10} tens.`, pic: () => dhBars(n, { split: u ? [tt, u] : null, ask: true }) }]);
-      const see = [{ text: `Double ${n} is ${n} + ${n}. Draw 2 equal bars of ${n}.`, pic: () => dhBars(n) }];
-      if (u) see.push({ text: `Split ${n} into ${tt} and ${u}. Double ${tt}. Double ${u}.`, pic: () => dhBars(n, { split: [tt, u] }) }, { text: 'Add the 2 doubles.', pic: () => dhBars(n, { split: [tt, u], ask: true }) });
-      else see.push({ text: `${n} is ${tt / 10} tens. Double ${tt / 10} tens: ${tt / 10} tens and ${tt / 10} tens more.`, pic: () => dhRods([n, n]) });
-      see.push({ text: `So write double ${n}.` });
-      return ret('double', [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: () => dhRods([n]) },
+      const L2 = `${n} + ${n} = #`, bar = (o, l, a) => dhxUnder(dhxB(n, o), [dhxL(l || L2, a)]), sp = { split: [tt, u] }, W2 = u ? (said, now, S) => S.last ? bar({ split: [tt, u], dbl: [2 * tt, 2 * u] }, null, 2 * n) : /Add/.test(now) ? bar({ split: [tt, u], dbl: [2 * tt, 2 * u] }, `${2 * tt} + ${2 * u} = #`) : /Double \d+ is \d+\. Double/.test(now) ? bar({ split: [tt, u], dbl: [2 * tt, 2 * u] }) : bar(/ is \d+ and \d+/.test(now) ? sp : {})
+        : (said, now, S) => { const t = tt / 10; return S.last ? tR(t, { cnt: 1 }, L2, 2 * n) : /tens is/.test(now) ? tR(t, {}, `${t} tens + ${t} tens = ${2 * t} tens`) : /Double/.test(now) ? tR(t, {}, `${t} + ${t} = ${2 * t}`) : tR(t, { one: true }, `${n} = ${t} tens`); };
+      if (quick) return ret('double', [], [{ text: u ? `Double ${n}: double ${tt}, double ${u}, then add.` : `Double ${n}: double ${tt / 10} tens.`, pic: () => u ? bar({ split: [tt, u], dbl: [null, null] }) : tR(tt / 10, { cnt: 'hide' }, L2) }], null, W2);
+      const see = [{ text: `Double ${n} is ${n} + ${n}. Draw 2 equal bars of ${n}.`, pic: () => bar({}) }];
+      if (u) see.push({ text: `Split ${n} into ${tt} and ${u}. Double ${tt}. Double ${u}.`, pic: () => bar({ split: [tt, u], dbl: [2 * tt, 2 * u] }) }, { text: 'Add the 2 doubles.', pic: () => bar({ split: [tt, u], dbl: [2 * tt, 2 * u] }, `${2 * tt} + ${2 * u} = #`) });
+      else see.push({ text: `${n} is ${tt / 10} tens. Double ${tt / 10} tens: ${tt / 10} tens and ${tt / 10} tens more.`, pic: () => tR(tt / 10, { cnt: 'hide' }, L2) });
+      see.push({ text: `So write double ${n}.`, pic: () => see[see.length - 2].pic().replace(/<path[^>]*v9H[^>]*>/g, '') });
+      return ret('double', [{ text: `Make ${n} with ten rods and cubes: ${tensOnes(n)}.`, pic: () => dhxT(n) },
         { text: `Make ${n} again under it.`, pic: () => dhRods([n, n]) },
-        { text: 'Put the tens together and the ones together. Count them all.' }], see);
+        { text: 'Put the tens together and the ones together. Count them all.', pic: () => dhRods([2 * n]).replace(/<rect[^>]*>(<text[^>]*>)\d+<\/text>/, '$1?</text>') }], see, null, W2);
     }
   } });
 
@@ -25338,7 +25381,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const p = svg(x - 0 + 10 - 0, h, s), ln = [].concat(o.line || []);
     return ln.length ? hcxStack([p].concat(ln.map(q => fmrLine(q))), 2) : p; }
   // a number sentence on one line: [[text, color, mark]] or a string (its ? is gold); mark: a gold ground under it
-  function fmrLine(q) { const P = typeof q === 'string' ? q.split(/(\?)/).filter(Boolean).map(t => [t, t === '?' ? GOLD : INK]) : q, z = 34; let x = 12, s = ''; P.forEach(([t, c, m]) => { const w = [...t].reduce((a, ch) => a + (ch === ' ' ? .34 : /[.,]/.test(ch) ? .3 : /[=+−×÷]/.test(ch) ? .66 : /[a-z]/.test(ch) ? .56 : .64) * z, 0); if (m) s += `<rect x="${x - 2}" y="5" width="${w + 3}" height="44" rx="6" fill="#FFE08A"/>`; if (t.trim()) s += txt(x + w / 2, 28, t.trim(), { size: z, w: 800, fill: c || INK }); x += w; }); return svg(x + 12, 54, s); }
+  function fmrLine(q) { const P = typeof q === 'string' ? q.split(/(\?)/).filter(Boolean).map(t => [t, t === '?' ? GOLD : INK]) : q, z = 34; let x = 12, s = ''; P.forEach(([t, c, m]) => { const w = [...t].reduce((a, ch) => a + (ch === ' ' ? .34 : /[.,]/.test(ch) ? .3 : /[=+−×÷]/.test(ch) ? .66 : /[a-z]/.test(ch) ? .62 : .64) * z, 0); if (m) s += `<rect x="${x - 2}" y="5" width="${w + 3}" height="44" rx="6" fill="#FFE08A"/>`; if (t.trim()) s += txt(x + w / 2, 28, t.trim(), { size: z, w: 800, fill: c || INK }); x += w; }); return svg(x + 12, 54, s); }
 
   // the In / Out table. t = {top: {lab, v}, mid, bot}; o.arr [{i, lab, now, up, bad, blue}] , o.top / o.bot / o.mid {i: value filled in}, o.blue: filled values in blue, o.rule, o.tour [columns], o.cap [[text...]] lines under it
   function fmrTab(t, o) { const n = t.top.v.length, lw = Math.max(92, Math.max(t.top.lab.length, t.bot.lab.length) * 15 + 24), all = t.top.v.concat(t.bot.v), cw = Math.max(80, ...all.map(s => s ? String(s).length * 17 + 24 : 0)), H = 58, g = 56, x0 = 8, rows = [t.top].concat(t.mid ? [t.mid] : []).concat([t.bot]), Y = i => 10 + i * (H + g); let s = defs;
