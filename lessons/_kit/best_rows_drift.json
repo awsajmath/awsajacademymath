@@ -20192,6 +20192,125 @@ null
 "note": "<h4>Introduce</h4><p>In this problem we explain Wafa's mistake.</p><h4>Teaching point</h4><p>A ratio stays the same only when we multiply both: 2 : 3 = 4 : 6. Adding 3 changes it.</p><h4>How to do it</h4><ol><li>Try × 2: 4 : 6.</li><li>5 : 6 is not × the same.</li><li>Circle False and write “multipl"
 }
 ],
+"g5-read-and-interpret-pie-charts": [
+{
+"from": [
+{
+"k": "fractionbar",
+"den": 4,
+"shaded": 1
+},
+{
+"k": "fractioncircles",
+"den": 4,
+"shaded": 1
+},
+{
+"k": "fractionstrips",
+"dens": [
+1,
+4
+],
+"shade": {
+"4": 1
+}
+}
+],
+"to": [
+{
+"k": "piegraph",
+"cats": [
+"banana",
+"grapes",
+"apple",
+"orange"
+],
+"fills": [
+"yellow",
+"purple",
+"green",
+"orange"
+],
+"vals": [
+"1/2",
+"1/4",
+"1/8",
+"1/8"
+],
+"u": "",
+"ask": [
+"than",
+2,
+"1/4"
+],
+"fin": {
+"say": "Apple is 1 part. 1 is less than 2. Circle [less than a fourth].",
+"why": "A fourth of 8 parts is 2 parts.",
+"echo": "1 fourth is 2 parts. / 1 is less than 2.",
+"eq": [
+"Apple is",
+"less than a fourth"
+]
+}
+},
+{
+"k": "datatable",
+"cols": [
+"Parts of 8"
+],
+"rows": [
+"1/4",
+"apple"
+],
+"data": [
+[
+"?"
+],
+[
+"1"
+]
+],
+"corner": "Part of the circle",
+"work": {
+"do": "table",
+"head": [
+"Part of the circle",
+"Parts of 8"
+],
+"rows": [
+[
+"1/4",
+"2@1"
+],
+[
+"apple",
+"1"
+]
+],
+"hl": [
+1,
+0,
+[
+0,
+1
+]
+],
+"say": [
+"The circle has 8 equal parts. Apple is {1 part}.",
+"A fourth of 8 parts is |2 parts|.",
+"1 is less than 2. Circle [less than a fourth]. // 8 ÷ 4 = 2, so a fourth is 2 parts. // 1 part, not 2: / *less* than a fourth."
+],
+"eq": [
+"Apple is",
+"less than a fourth"
+]
+}
+}
+],
+"pre": "t;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div>",
+"post": "<h4>Introduce</h4><p>In this problem we compare with a quarter.</p><h4>Teaching point</h4><p>A quarter of 8 parts is 2 parts. Apple is 1 part, so less than a qu"
+}
+],
 "g5-reasoning-tasks": [
 {
 "from": [
@@ -20256,6 +20375,88 @@ null
 ],
 "pre": "er words</h5><p>“1 example that breaks it is enough: 6 × 0.5 = 3.”</p></details>",
 "post": ""
+}
+],
+"g5-reflections": [
+{
+"from": null,
+"to": [
+{
+"k": "quadgrid",
+"pts": [
+[
+-3,
+2,
+""
+]
+],
+"mv": "flip",
+"line": "y-axis",
+"wd": "math"
+},
+{
+"k": "datatable",
+"cols": [
+"Start",
+"New point"
+],
+"rows": [
+"x",
+"y"
+],
+"data": [
+[
+"−3",
+"?"
+],
+[
+"2",
+"?"
+]
+],
+"corner": "",
+"work": {
+"do": "table",
+"head": [
+"",
+"Start",
+"New point"
+],
+"rows": [
+[
+"x",
+"−3",
+"3@1"
+],
+[
+"y",
+"2",
+"2@2"
+]
+],
+"hl": [
+-1,
+0,
+1,
+[
+0,
+1
+]
+],
+"say": [
+"The mirror is the y-axis. The point is at {(−3, 2)}.",
+"In the y-axis, x changes sign: −3 goes to |3|.",
+"y stays the same: ~2~.",
+"The new point is [(3, 2)]. // The point is the same distance from the mirror, on the other side. // *x* changes sign. / *y* stays the same."
+],
+"eq": [
+"New point =",
+"(3, 2)"
+]
+}
+}
+],
+"note": "<h4>Introduce</h4><p>In this problem we reflect a point in the y-axis.</p><h4>Teaching point</h4><p>(3, 2).</p><h4>How to do it</h4><ol><li>x changes sign.</li></ol><h4>ELL access</h4><p>Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Read aloud.</p><h4>Watch for</h4><p>Writing (3, −2). Note "
 }
 ],
 "g5-scale-drawing": [
@@ -21695,186 +21896,38 @@ null
 ],
 "to": [
 {
-"k": "gridmap",
-"job": "grid",
-"x1": 10,
-"y1": 6,
-"nums": false,
-"steps": [
-[
-"Look at the shape. In a translation it moves in a {straight line}.",
-[
-"sh",
-"t",
-[
-[
-1,
-2
+"k": "shapes2d",
+"shapes": [
+"right triangle"
 ],
-[
-3,
-2
-],
-[
-1,
-4
-]
-],
-"y"
-]
-],
-[
-"It does |not turn|. It does |not flip|. It looks the same.",
-[
-"sh",
-"s",
-[
-[
-1,
-2
-],
-[
-3,
-2
-],
-[
-1,
-4
-]
-],
-"w",
-{
-"dash": 1
+"task": {
+"t": "moves"
 }
-],
-[
-"sh",
-"t",
-[
-[
-1,
-2
-],
-[
-3,
-2
-],
-[
-1,
-4
-]
-],
-"y",
-{
-"by": [
-5,
-1
-]
-}
-],
-[
-"go",
-"a",
-3.4,
-2.6,
-5.8,
-3.1,
-"o"
-]
-],
-[
-"A translation is [a slide]. // A flip is a reflection. A turn is a rotation. // Translate means *slide*.",
-[
-"sh",
-"t",
-[
-[
-1,
-2
-],
-[
-3,
-2
-],
-[
-1,
-4
-]
-],
-"b",
-{
-"by": [
-5,
-1
-]
-}
-]
-]
-],
-"eq": [
-"A translation is",
-"a slide"
-]
 },
 {
-"k": "datatable",
-"corner": "Move",
-"cols": [
-"Its math name"
-],
-"rows": [
-"slide",
-"flip",
-"turn"
-],
-"data": [
+"k": "quadgrid",
+"pts": [
 [
-"?"
-],
-[
-"?"
-],
-[
-"?"
-]
-],
-"work": {
-"do": "table",
-"head": [
-"Move",
-"Its math name"
-],
-"rows": [
-[
-"slide",
-"translation@3"
-],
-[
-"flip",
-"reflection@1"
-],
-[
-"turn",
-"rotation@2"
-]
-],
-"say": [
-"There are 3 moves: {slide}, {flip} and {turn}.",
-"A flip is a |reflection|.",
-"A turn is a |rotation|.",
-"A translation is [a slide]. // The shape moves. It does not turn or flip. // Translate means *slide*."
-],
-"eq": [
-"A translation is",
-"a slide"
-],
-"hl": [
--1,
 1,
-2,
-0
+1,
+""
+],
+[
+1,
+4,
+""
+],
+[
+3,
+1,
+""
 ]
-}
+],
+"mv": "slide",
+"dx": 4,
+"dy": 0,
+"ask": "name",
+"plain": true
 }
 ],
 "pre": "",
