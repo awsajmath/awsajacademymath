@@ -7,6 +7,7 @@
    picture). Under the picture: Angle − / +, Part a − / + (split), Turn it − / + (the base arm picked), Protractor, Right
    angle check. Behind the gear: Split into 2 angles / Make one angle, Hide the degrees / Show the degrees. The kind of
    angle (acute, right ...) is a "?" under the picture. Show steps: measure (or add / take away the parts), then the kind.
+   job: the pictures of tk/turns.js (order, onto, facts, lines, angles, house ...): { k: 'angle', job: 'order', items: [{ l: 'A', deg: 130 }], from: 'small' }.
    The protractor reads both ways: outer scale from the left, inner scale from the right, as on a real protractor and the slides; a tick every degree. */
 (function () {
   'use strict';
@@ -234,7 +235,8 @@
     const tw = T => T === 180 ? 'a straight line' : T === 90 ? 'a right angle' : T === 360 ? 'a full turn' : 'the whole angle';
     const mk = (T, ks) => { let at = 0; const sec = ks.map((k, i) => ({ a: at, b: (at += k), c: CS[i], t: dg(k), sq: k === 90 })); return { sec, at, D: (n, last) => { const S = sec.slice(0, n).concat(last || []); return { span: T, rays: [0].concat(sec.map(x => x.b), T < 360 ? [T] : []).filter((x, i, l) => x < 360 && l.indexOf(x) === i), sec: S, whole: [0, T, dg(T)] }; } }; };
     // 2 or 3 parts to add
-    if (addW || /2 equilateral triangles|3 equilateral triangles/.test(Q)) {
+    const meet = /a square and 2 equilateral triangles meet at a point/.test(Q);
+    if (addW || !meet && /2 equilateral triangles|3 equilateral triangles/.test(Q)) {
       const ks = /equilateral/.test(Q) ? [60, 60] : (/turns? (\d+)°/.test(Q) ? K0.slice(0, 2) : K0), sum = ks.reduce((x, z) => x + z, 0); if (ks.length < 2 || ks.length > 3 || !has(sum)) return null;
       let at = 0; const sec = ks.map((k, i) => ({ a: at, b: (at += k), c: CS[i], t: dg(k) })), D = n => ({ span: sum, rays: [0].concat(sec.slice(0, n).map(x => x.b)), sec: sec.slice(0, n) });
       return fan(sec.map((x, i) => ({ say: i ? `Put the next part on: ${cg[x.c](x.t)}. It starts where the last one ends.` : `Start with the first part: ${o(x.t)}.${/equilateral/.test(Q) ? ' Each corner of an equilateral triangle is 60°.' : ''}`, D: D(i + 1), mo: ['ray:' + (i + 1), 'sec:' + i] })).concat({ say: `Add the parts: ${ks.join(' + ')} = ${a(dg(sum))}.` + SM.end('The parts do not overlap. They make the whole.', `The whole angle is <b>${sum}</b> degrees.`), D: { ...D(ks.length), whole: [0, sum, dg(sum)] }, mo: ['whole'] }), 'add parts', eqT(ks.join(' + '), dg(sum)));
@@ -256,8 +258,9 @@
     // reflex from the small angle; 360 = the 4 corners of a quadrilateral
     const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertically/.test(Q);
     const one1 = Q.match(/one (?:part )?is (\d+)°/) || Q.match(/^(\d+)° and [a-z] are on/);
-    let ks = one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
-    if (wh) { T = +wh[1]; ks = ks.filter(x => x !== T); }
+    let ks = meet ? [90, 60, 60] : /circle the fact you use/.test(Q) ? K0.slice(0, 1) : one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
+    if (meet) T = 360;
+    else if (wh) { T = +wh[1]; ks = ks.filter(x => x !== T); }
     else if (refl || quad) T = 360;
     else if (/missing angle/.test(Q) && /^\D*\d+°\s*\?/.test(L) && ks.length > 1 || /^\D*(\d+°)?\s*\?.*\d+°[\s−=]*$/.test(L) && ks.length > 1 && /missing/.test(Q)) T = ks.pop();
     else if (/right angle is split|the right angle is 90/.test(Q)) T = 90;
