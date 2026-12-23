@@ -48,7 +48,7 @@ section.on{display:block}
 .rule{font:700 44px Andika;margin-top:34px}.say{font-size:36px;color:#333;margin-top:16px}
 .pb{position:absolute;left:50px;top:142px}
 .prompt{text-align:center;font:700 50px Andika;margin:38px 90px 0;min-height:70px}
-.pvis{text-align:center;margin-top:24px}.pvis img,.pvis svg{max-width:1250px;max-height:470px;width:auto;height:auto}
+.pvis{text-align:center;margin-top:24px}:is(.pvis,.evis):has(>aw-more.side){white-space:nowrap}:is(.pvis,.evis):has(>aw-more.side)>svg{vertical-align:middle}.pvis img,.pvis svg{max-width:1250px;max-height:470px;width:auto;height:auto}
 .frame{text-align:center;font-size:40px;color:#333;margin-top:22px;line-height:1.5}
 .frame.huge{font-size:66px;margin-top:150px}
 .bignum{text-align:center;font:700 100px Andika;margin-top:170px;word-spacing:40px}

@@ -40,7 +40,8 @@ L = dict(
     ido=[
         dict(prompt="1 part is shaded. Write it as a decimal.", svg=BAR(1), work=fr("1 tenth = 1/10 = {B}"), a="0.1",
              notes="SAY: 'The whole is split into 10 equal parts. 1 part is 1 tenth: 1/10.' 'One tenth has a second name: zero point one, 0.1.' Write 0.1. ASK: 'Is 0.1 more or less than 1 whole?' (Less.)"),
-        dict(prompt="Write the shaded part 3 ways.", svg=BAR(8), work=fr("{S} tenths") + FR + fr("0.{S}"), a="8 tenths, 8/10, 0.8",
+        dict(prompt="Write the shaded part 3 ways.", svg=BAR(8).replace('fill="white"', 'fill="white" data-cell="0"'),   # the white tenths are not answer boxes
+              work=fr("{S} tenths") + FR + fr("0.{S}"), a="8 tenths, 8/10, 0.8",
              notes="THINK ALOUD: 'I count the shaded tenths: 8.' Write 8 tenths, 8/10 and 0.8. SAY: 'Same amount, three ways: words, fraction, decimal.' Students say it three ways."),
         dict(prompt="What number is the arrow pointing to?", svg=NLT(labels={0: "0", 10: "1"}, arrows=(3,)), work=fr("{B}"), a="0.3",
              notes="ASK: 'How many intervals from 0 to 1?' (10: tenths.) Count along: 0.1, 0.2, 0.3. SAY: 'The arrow is at 3 tenths: 0.3.' Not 3: the line only goes to 1."),

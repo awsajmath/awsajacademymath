@@ -47,6 +47,10 @@ def bm(whole, parts, widths=None, W=380, h=46, tag=None):
     return WR(out) if (whole is None or None in parts) else out
 
 
+# a bar that stands for a colored thing (the red ribbon) has a light tint of that color
+TINT = {"red": "#f8cfca", "blue": "#cfe3f8", "green": "#cfeccb", "yellow": "#fdeeb0", "black": "#d9d9d9", "white": "#ffffff"}
+
+
 def cmp(n1, a, n2, b, diff="?", W=380, h=50, lw=92, wa=None, wb=None):
     """comparison bars: n1 has a, n2 has b (b bigger). The gap (difference) is dashed with `diff` in it.
     a or b may be '?' or None; wa / wb = drawn lengths when a value is unknown."""
@@ -54,9 +58,9 @@ def cmp(n1, a, n2, b, diff="?", W=380, h=50, lw=92, wa=None, wb=None):
     wb = wb or (b if isinstance(b, (int, float)) else 1)
     u = W / wb
     body = (f'<text x="4" y="{4+h/2+7}" {F} font-weight="700" font-size="20">{n1}</text>'
-            + _cell(lw, 4, wa * u, h, a, PART)
+            + _cell(lw, 4, wa * u, h, a, TINT.get(n1, PART))
             + f'<text x="4" y="{h+20+h/2+7}" {F} font-weight="700" font-size="20">{n2}</text>'
-            + _cell(lw, h + 20, wb * u, h, b, PART2))
+            + _cell(lw, h + 20, wb * u, h, b, TINT.get(n2, PART2)))
     gx = lw + wa * u
     body += f'<rect x="{gx:.1f}" y="4" width="{W-wa*u:.1f}" height="{h}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>'
     if diff is not None:

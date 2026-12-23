@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'Use 80 + 40 = 120.<p class="big">120 − 80 = {SBOX}</p>', a="40", slide="80 + 40 = 120, so 120 − 80 = ___"),
-        dict(q=f'{bar_model(["30", "?"], "50", w=300, h=44, fs=24)}<p class="frame">50 − 30 = {SBOX}</p>', a="20",
+        dict(q=f'{bar_model(["30", "?"], "50", w=300, h=44, fs=24, sizes=[30, 20])}<p class="frame">50 − 30 = {SBOX}</p>', a="20",
              slide="Whole 50, part 30. The other part is ___"),
         dict(q=f'<p class="big">1,000 − 473 = {SBOX}</p>', a="527", slide="1,000 − 473 = ___"),
     ],
@@ -44,7 +44,7 @@ L = dict(
     ),
     ido=[
         dict(prompt="2,431 + 3,156 = 5,587. Use it to find the missing numbers.",
-             svg=bar_model(["2,431", "3,156"], "5,587", w=440, h=48, fs=24),
+             svg=bar_model(["2,431", "3,156"], "5,587", w=440, h=48, fs=24, sizes=[2431, 3156]),
              work=S("□ + 2,431 = 5,587", "5,587 − 3,156 = □", "5,587 − □ = 3,156"), a="3,156 · 2,431 · 2,431",
              notes="DO: Point to the bar: 'The whole is 5,587. The parts are 2,431 and 3,156.' SAY: 'Part + part = whole. Whole − part = part.' Fill each box by pointing to the bar, not by calculating."),
         dict(prompt="47 + 74 = 46 + □",

@@ -13,7 +13,7 @@ import svg
 
 def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
     """A double number line: two separate lines, the same length, one above the other, lined up at every point.
-    Top line: wholes and mixed numbers (0, 1, 1 1/4, 2). Bottom line: the fractions in d-ths (0/4 ... 8/4).
+    Top line: wholes (0, 1, 2) and a ? at the point to find. Bottom line: the fractions in d-ths (0/4 ... 8/4).
     Dashed links join the points that are equal (each whole, and the point `hit`, drawn in orange)."""
     n, x0 = hi * d, 40
     X = lambda i: x0 + w * i / n
@@ -33,8 +33,7 @@ def dnl(d=4, hi=2, w=560, fs=30, hit=5, gap=130):
         if big:
             b += _t(X(i), y1 - 26, i // d, fs + 4)
         elif i == hit:
-            tk = M(i // d, i % d, d)
-            b += _tok(X(i) - _tok_w(tk, fs) / 2, y1 - 22 - fs * 1.15, tk, fs)
+            b += _t(X(i), y1 - 26, "?", fs + 4, ORANGE)          # the mixed number is the answer
         # bottom: every point in d-ths
         tk = (i, d)
         b += _tok(X(i) - _tok_w(tk, fs * .8) / 2, y2 + 22 + fs * .92, tk, fs * .8)

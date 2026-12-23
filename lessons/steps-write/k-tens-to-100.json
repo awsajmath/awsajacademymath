@@ -340,8 +340,8 @@
    ],
    "see": [
     ["Look at the table. Each yellow rod is 1 ten.", {"k": "own"}],
-    ["Look at 2 rods: 10 and 10 more. How many?", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h134 v11 h-134 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]],
-    ["10 and 10 more is 20.", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h134 v11 h-134 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
+    ["Look at 2 rods: 10 and 10 more. How many?", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h120 v11 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]], "ask": [20]}]],
+    ["10 and 10 more is 20.", [{"k": "own", "h": 120, "crop": [0, 2, 398, 94], "marks": [["path", "M9,45 h120 v11 h-120 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"]]}]],
     ["Row 1: 6 tens. Count 6 jumps of 10. Where do you stop?", [{"k": "own", "h": 200, "marks": [["path", "M5,43 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]],
     ["Row 2: 8 tens. Count 8 jumps of 10. Where do you stop?", [{"k": "own", "h": 200, "marks": [["path", "M5,95 h388 v50 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]]}]],
     ["Row 3: the number is 90. Count the tens up to 90.", [{"k": "own", "h": 200, "marks": [["path", "M5,147 h388 v60 h-388 Z", "b"]]}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"]], "ring": [90]}]],

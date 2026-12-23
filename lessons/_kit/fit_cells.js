@@ -1,6 +1,6 @@
 // Fit the problems that run out of their box on published papers (print audit, 23 Dec), in place, no re-render.
 //   node lessons/_kit/fit_cells.js [--check] <paper.html> ...      then re-print the changed files: reprint_text.py
-// 1. Lettered choices: the letter is already in the blue ring, so a second letter in the words goes ("C  c) 3 tenths" -> "C  3 tenths").
+// 1. Lettered choices: the letter is already in the blue ring, so a second letter in the words goes ("C  c) 3 tenths" -> "C  3 tenths"; never the "a." of "a.m.").
 // 2. A choice too wide for its box gets smaller type (all choices of that problem alike); two columns get room for their widest word.
 // 3. A problem whose answer line, box or picture leaves its box, or whose picture covers the question: first the answer line is
 //    made smaller until it fits (often it then stays on one line), then the picture. Boxes to write in keep their size.
@@ -10,7 +10,7 @@ const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..', '..');
 const TYPE = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf' };
-const DUP = /(<span class="L">([A-H])<\/span><span class="v">(?:<span class="[^"]*">)?)\(?([A-Ha-h])[.)](?:\s|&nbsp;)*(?=[^\s<]|<)/g;
+const DUP = /(<span class="L">([A-H])<\/span><span class="v">(?:<span class="[^"]*">)?)\(?([A-Ha-h])[.)](?!m\.)(?:\s|&nbsp;)*(?=[^\s<]|<)/g;
 
 // runs in the page: fits every problem and returns the edits [{q, cls, n, style}], n = the n-th element of that kind in the problem
 function fitPage() {

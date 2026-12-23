@@ -2883,7 +2883,11 @@
           : T(ax + bs * (cell * 0.3 + 8), (ay + by) / 2 + 8, b, ` text-anchor="${bs < 0 ? 'end' : 'start'}" font-size="24" font-weight="700" fill="${col}"`); });
       const word = axis === 'x' ? (sg < 0 ? 'left ' : 'across ') + N : (sg < 0 ? 'down ' : 'up ') + N;
       const [ex, ey] = pt(N), [sx, sy] = pt(0);
-      const lx = axis === 'x' ? Math.max(110, Math.min(890, (sx + ex) / 2)) : Math.max(110, Math.min(880, sx + bs * (cell * 0.6 + 96))), ly = axis === 'x' ? Math.max(40, sy - cell * 0.7 - 30) : (sy + ey) / 2 + 12;
+      // a short move's label keeps off the axis numbers: "down 1" goes under the x numbers; "across 1" goes under them too, or,
+      // when the point is below the axis, beside the y numbers
+      const row = Y(0) + lf + 48, short = axis === 'x' && N <= 2, under = short && p.y > 0, half = word.length * 8 + 12;
+      const lx = axis === 'x' ? Math.max(110, Math.min(890, short && (!under || y0 < 0) ? X(0) + sg * (half + (sg < 0 ? 48 : 10)) : (sx + ex) / 2)) : Math.max(110, Math.min(880, sx + bs * (cell * 0.6 + 96))), ly = axis === 'x' ? (under ? row : Math.max(40, sy - cell * 0.7 - 30)) : sg < 0 ? Math.max(row, (sy + ey) / 2 + 12) : (sy + ey) / 2 + 12;
+      if (st.final && axis === 'y' && sg < 0 && N <= 2) return h;      // the pair's box is in this place now
       h += now ? tag(lx, ly, word, 'now', 32) : T(lx, ly, word, ` text-anchor="middle" font-size="30" font-weight="700" fill="${col}"`);
       return h;
     };
@@ -2893,12 +2897,14 @@
     const lit = st.reached('point'), px = X(p.x), py = Y(p.y), toRight = px < 760;
     if (lit) s += `<circle cx="${px}" cy="${py}" r="30" fill="${st.final ? '#E3F1E4' : C.nowFill}" stroke="${st.final ? C.res : C.now}" stroke-width="5" class="ps-pt-lit${st.isNow('point') ? ' ps-now' : ''}"/>`;
     s += `<circle cx="${px}" cy="${py}" r="${lit ? 15 : 12}" fill="${lit ? (st.final ? C.res : C.now) : C.done}" class="ps-pt"/>`;
-    if (p.name && !st.final) s += T(px + (toRight ? 36 : -36), py - 26, p.name, ` text-anchor="${toRight ? 'start' : 'end'}" font-size="34" font-weight="700" fill="${lit ? C.line : C.done}"`);
+    const nr = toRight && p.x >= 0;      // left of the y-axis its name goes on the left, off the y numbers
+    if (p.name && !st.final) s += T(px + (nr ? 36 : -36), p.y < 0 ? Math.max(py + 12, Y(0) + lf + 44) : py - 26, p.name, ` text-anchor="${nr ? 'start' : 'end'}" font-size="34" font-weight="700" fill="${lit ? C.line : C.done}"`);
     // the pair, written last: (x blue, y red) in the answer's green box
     if (st.final) {
       const txt = `${p.name ? p.name + ' ' : ''}(${f(p.x)}, ${f(p.y)})`, w = txt.length * 21 + 40, bh = 58;
-      let bx = toRight ? px + 40 : px - 40 - w, by = py - bh + 6;
-      bx = Math.max(6, Math.min(994 - w, bx)); by = Math.max(6, Math.min(H - bh - 6, by));
+      let bx = nr || (toRight && px - 40 - w < 6) ? px + 40 : px - 40 - w, by = py - bh + 6;
+      bx = Math.max(6, Math.min(994 - w, bx)); if (p.y < 0) by = Math.max(py - 10, Y(0) + lf + 20);      // under the x numbers, never on them
+      by = Math.max(6, Math.min(H - bh - 6, by));
       s += `<rect x="${bx}" y="${by}" width="${w}" height="${bh}" rx="12" fill="#fff" stroke="${C.res}" stroke-width="4" class="ps-pair"/>`;
       s += `<text x="${bx + w / 2}" y="${by + 41}" text-anchor="middle" font-size="36" font-weight="700" fill="${C.res}">${p.name ? esc(p.name) + ' ' : ''}(<tspan fill="${XC}">${f(p.x)}</tspan>, <tspan fill="${YC}">${f(p.y)}</tspan>)</text>`;
     }
@@ -4197,10 +4203,197 @@
     const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
   }
+  // boxes whose written answer is a sentence, a letter or a unit too many, read one by one (23 Dec). The key is a hash of the
+  // question, the box and its written answer (boxKey), so a changed or regenerated problem never gets another problem's answer.
+  const boxKey = (P, i, v) => { let h = 5381; for (const c of String(P || '').replace(/\s+/g, ' ').trim() + '|' + i + '|' + v) h = (h * 33 ^ c.codePointAt(0)) >>> 0; return h.toString(36); };
+  const BOX_SAYS = {
+    "12oofo1": "7⁄3",                                     // g3-convert-mixed-numbers-to-improper-fractions:wedo-2 box 1
+    "u6bf1j": "30",                                       // g3-convert-mixed-numbers-to-improper-fractions:youdo-7 box 1
+    "1jflrpg": "4",                                       // pk-conceptual-subitising-to-5:wedo-0 box 1
+    "1tjhmw5": "same",                                    // g1-lines-of-symmetry-on-shapes:ido-0 box 1
+    "1pjxsmd": "match",                                   // g1-lines-of-symmetry-on-shapes:wedo-3 box 1
+    "k6pqyn": "match",                                    // g1-lines-of-symmetry-on-shapes:exit-1 box 1
+    "18vdol4": "3",                                       // pk-bonds-to-10-2-parts:wedo-0 box 1
+    "l05yce": "5",                                        // pk-bonds-to-10-2-parts:wedo-1 box 1
+    "hl96n0": "7",                                        // pk-bonds-to-10-2-parts:wedo-2 box 1
+    "1nniuqj": "pentagon",                                // g2-recognise-and-describe-2d-shapes:ido-0 box 1
+    "1vyhvld": "left",                                    // g3-understand-angles-as-turns:youdo-7 box 1
+    "1xbyspn": "548",                                     // g4-multi-step-addition-and-subtraction-problems:wedo-1 box 1
+    "3y3f1h": "452",                                      // g4-multi-step-addition-and-subtraction-problems:wedo-1 box 2
+    "1jcg8ww": "580",                                     // g4-multi-step-addition-and-subtraction-problems:wedo-3 box 1
+    "7f8mue": "620",                                      // g4-multi-step-addition-and-subtraction-problems:wedo-3 box 2
+    "13s3ntk": "odd",                                     // g3-patterns-on-the-multiplication-table:youdo-5 box 2
+    "ybd5su": "m",                                        // g2-metres-centimetres-and-millimetres:youdo-7 box 1
+    "1ud9tls": "3 wholes is more than 2 wholes",          // g3-compare-and-order-mixed-numbers:wedo-3 box 1
+    "1ixas4l": "45",                                      // g1-estimate-numbers-on-a-number-line:youdo-8 box 1
+    "nkn2ya": "52",                                       // g1-estimate-numbers-on-a-number-line:youdo-8 box 2
+    "vpeuqs": "4",                                        // pk-composition-of-6-7-and-8:wedo-0 box 1
+    "1wn8ixs": "3",                                       // pk-composition-of-4-and-5:wedo-0 box 1
+    "1b31rlo": "3",                                       // pk-composition-of-1-5:wedo-0 box 1
+    "1h3euvw": "to",                                      // g1-tell-the-time-to-5-minutes:youdo-7 box 1
+    "o92793": "2,600",                                    // g3-round-to-the-nearest-10-100-or-1000:youdo-7 box 1
+    "b4ljo8": "43",                                       // g1-10-more-10-less:wedo-1 box 1
+    "11uvdjb": "23",                                      // g1-10-more-10-less:wedo-1 box 2
+    "7k6fwk": "8",                                        // pk-conceptual-subitising:wedo-0 box 1
+    "yd4i4q": "10",                                       // g4-calculate-a-fraction-of-a-quantity:wedo-2 box 1
+    "6j4r92": "35 + 65 = 100",                            // g1-find-change-us-dollars-cents:wedo-3 box 2
+    "yt43oq": "36 + 64 = 100",                            // g1-find-change-us-dollars-cents:youdo-6 box 2
+    "zlswoy": "2 coins can be worth more",                // g1-make-the-same-amount-us-dollars-cents:wedo-3 box 1
+    "18cr5lq": "400,000",                                 // g5-round-any-integer:youdo-4 box 1
+    "uzju8v": "same",                                     // g2-make-3d-shapes:youdo-7 box 1
+    "11qdvys": "2",                                       // pk-composition-to-10:wedo-0 box 1
+    "cv80n9": "many",                                     // g3-lines-of-symmetry:wedo-3 box 1
+    "tsb701": "ten thousands",                            // g5-numbers-to-10000000:pre-2 box 1
+    "1msku04": "0.405",                                   // g4-order-and-compare-any-decimals-with-up-to-3-decimal-places:youdo-6 box 1
+    "18a39ha": "equal",                                   // k-recognise-a-quarter-of-a-quantity:youdo-6 box 1
+    "pg564f": "8",                                        // pk-conceptual-subitising-to-10:wedo-0 box 1
+    "4ife36": "riyals and dirhams are not the same",      // g1-count-money-pounds-and-pence:wedo-3 box 1
+    "2rdkvp": "Huda has more riyals",                     // g1-count-money-pounds-and-pence:youdo-6 box 1
+    "17d3r9p": "50",                                      // k-compare-any-two-numbers:youdo-7 box 1
+    "1mutdsm": "QR 5 is 500 dh",                          // g2-convert-pounds-and-pence-us-dollars-cents:wedo-3 box 2
+    "7nll7v": "horizontal",                               // g2-horizontal-and-vertical:youdo-7 box 1
+    "ch845i": "vertical",                                 // g2-horizontal-and-vertical:youdo-7 box 2
+    "1giofzm": "H",                                       // g2-horizontal-and-vertical:wedo-0 box 4
+    "jjwtfw": "C",                                        // g2-horizontal-and-vertical:ido-0 box 1
+    "1ijmvs3": "C",                                       // g2-horizontal-and-vertical:ido-1 box 1
+    "1hxv3bc": "D",                                       // g2-horizontal-and-vertical:youdo-0 box 1
+    "vtim00": "C",                                        // g2-horizontal-and-vertical:youdo-1 box 1
+    "108jgtm": "smaller",                                 // g2-compare-and-order-unit-fractions:youdo-7 box 1
+    "1fcrhfe": "5",                                       // g1-add-two-2-digit-numbers-not-across-a-10:youdo-5 box 1
+    "r23xjd": "same",                                     // g1-count-vertices-on-2d-shapes:wedo-1 box 1
+    "tt2xhe": "4",                                        // g1-count-vertices-on-2d-shapes:youdo-6 box 1
+    "tz2r91": "square",                                   // g1-count-vertices-on-2d-shapes:youdo-6 box 2
+    "1ypda4k": "8",                                       // g1-count-vertices-on-2d-shapes:youdo-3 box 1
+    "103vkuu": "multiplied by 7",                         // g4-multiples-of-10-100-and-1000:wedo-3 box 1
+    "tqayht": "longer",                                   // k-compare-lengths-and-heights:ido-0 box 1
+    "o68ivu": "longer",                                   // k-compare-lengths-and-heights:wedo-3 box 1
+    "i9dyg2": "shorter",                                  // k-compare-lengths-and-heights:youdo-4 box 1
+    "j3fwfq": "not equal",                                // g1-recognise-a-half:exit-1 box 1
+    "1d9ffmt": "both sides have 5 wholes and 1⁄3 + 1⁄4",  // g5-multi-step-problems:youdo-3 box 1
+    "wni5eg": "2",                                        // g1-introduce-the-multiplication-symbol:youdo-7 box 1
+    "czphx8": "4",                                        // g1-add-two-2-digit-numbers-across-a-10:youdo-6 box 1
+    "18411ff": "4",                                       // g1-sort-2d-shapes:youdo-3 box 1
+    "620ejd": "circles",                                  // g1-sort-2d-shapes:youdo-2 box 1
+    "1o4y1f5": "4",                                       // g1-sort-2d-shapes:ido-1 box 1
+    "7uwqie": "there are 3 parts, so it is 1⁄3",          // g5-ratio-and-fractions:exit-1 box 1
+    "15aegpp": "straight",                                // g1-draw-2d-shapes:wedo-1 box 1
+    "bcipi0": "32",                                       // g5-fraction-of-an-amount-find-the-whole:wedo-2 box 1
+    "95w4i2": "3.1",                                      // g3-compare-decimals:youdo-7 box 1
+    "q8wzeo": "acute",                                    // g3-identify-angles:youdo-7 box 1
+    "1s1qtso": "100",                                     // k-count-from-50-to-100:ido-1 box 1
+    "1qtel7t": "3",                                       // g1-recognise-equal-groups:wedo-1 box 1
+    "1c1pne1": "2",                                       // g1-recognise-equal-groups:youdo-2 box 1
+    "dsm1eq": "3⁄8 is more than 1⁄8",                     // g4-subtract-from-a-mixed-number-breaking-the-whole:youdo-7 box 1
+    "p0ntin": "cuboid",                                   // g1-sort-3d-shapes:ido-1 box 1
+    "11crd7p": "square-based pyramid",                    // g1-sort-3d-shapes:wedo-1 box 1
+    "1o8nkra": "cube",                                    // g1-sort-3d-shapes:youdo-4 box 1
+    "xnjf22": "more",                                     // g1-count-vertices-on-3d-shapes:youdo-4 box 1
+    "xufma4": "fewer",                                    // g1-count-vertices-on-3d-shapes:youdo-5 box 1
+    "1i857xo": "fewer",                                   // g1-count-vertices-on-3d-shapes:exit-1 box 1
+    "8b0e60": "12",                                       // k-order-numbers-to-20:youdo-7 box 1
+    "1u3art8": "4",                                       // pk-doubles-to-10-find-a-double:wedo-0 box 1
+    "atouj2": "2",                                        // g3-convert-improper-fractions-to-mixed-numbers:wedo-0 box 1
+    "lnk4r2": "2",                                        // g3-convert-improper-fractions-to-mixed-numbers:wedo-0 box 2
+    "107qwpv": "different",                               // g3-equivalent-fraction-families:wedo-3 box 1
+    "1uc725o": "2",                                       // g2-tell-the-time-to-5-minutes:youdo-3 box 1
+    "tew3kg": "10",                                       // g2-tell-the-time-to-5-minutes:youdo-7 box 1
+    "uvhv5d": "same",                                     // g3-equivalent-fractions-on-a-number-line:wedo-3 box 1
+    "1lwl500": "they are at different points",            // g3-equivalent-fractions-on-a-number-line:exit-1 box 1
+    "2xmrfh": "5",                                        // g1-multiplication-sentences:youdo-7 box 1
+    "pswre6": "a riyal is worth more than a dirham",      // g1-compare-amounts-of-money:wedo-2 box 1
+    "1ap3lme": "A is 20 dh, B is 35 dh",                  // g1-compare-amounts-of-money:youdo-7 box 1
+    "tm0sbi": "both are QR 20",                           // g1-count-money-pounds-notes-and-coins-us-dollars-cents:wedo-3 box 1
+    "jeqqlr": "3x",                                       // g5-form-equations:wedo-2 box 1
+    "1x1sn90": "3",                                       // g5-form-equations:youdo-7 box 1
+    "1pzi09c": "13",                                      // k-estimate-on-a-number-line-to-20:wedo-2 box 1
+    "1snasxj": "18",                                      // k-estimate-on-a-number-line-to-20:youdo-3 box 1
+    "1o9nnj7": "I",                                       // g3-roman-numerals:youdo-7 box 1
+    "1tngj2s": "4 coins of 25 dh make QR 1",              // g1-count-money-notes-and-coins-us-dollars-cents:wedo-3 box 2
+    "7jeiny": "2,700",                                    // g4-estimate-area:ido-2 box 1
+    "1i1z8jq": "GH",                                      // g4-points-lines-line-segments-and-rays:youdo-3 box 1
+    "12ifvdb": "PQ",                                      // g4-points-lines-line-segments-and-rays:ido-1 box 1
+    "16r6j6u": "thousands",                               // g5-read-and-write-numbers-to-10000000:youdo-9 box 1
+    "1ph2ity": "isosceles",                               // g3-triangles:wedo-1 box 1
+    "1s2fz8b": "equilateral",                             // g3-triangles:wedo-0 box 1
+    "18144p9": "C",                                       // g3-triangles:youdo-4 box 1
+    "1ugoc9k": "2 squares are missing",                   // g3-count-squares:wedo-3 box 1
+    "1rgaspt": "the squares in B are bigger",             // g3-count-squares:youdo-6 box 1
+    "oic81p": "600,000",                                  // g4-number-line-to-1000000:wedo-3 box 1
+    "5ro55t": "sandwich",                                 // pk-identify-a-set:pre-0 box 1
+    "y7sk1s": "6",                                        // g1-count-faces-on-3d-shapes:youdo-0 box 1
+    "c2asfa": "6",                                        // g1-count-faces-on-3d-shapes:youdo-1 box 1
+    "18zg99g": "4",                                       // g1-count-faces-on-3d-shapes:youdo-2 box 1
+    "is2tx": "rectangular prism",                         // g1-count-faces-on-3d-shapes:youdo-3 box 1
+    "1wmv3o2": "A has 30 dh and B has 35 dh",             // g1-count-money-pence-us-dollars-cents:wedo-3 box 1
+    "8bzne9": "its value is more",                        // g1-count-money-pence-us-dollars-cents:exit-1 box 1
+    "k6c37l": "fourth",                                   // g1-recognise-a-quarter:ido-0 box 1
+    "1p3yomd": "rhombus",                                 // g3-quadrilaterals:youdo-5 box 1
+    "1gro2ta": "3",                                       // g2-add-fractions:exit-1 box 1
+    "1y8ptji": "5",                                       // g2-add-fractions:exit-1 box 2
+    "1j0vj8v": "C",                                       // g4-regular-and-irregular-polygons:youdo-3 box 1
+    "rvkzgb": "octagon",                                  // g3-polygons:wedo-0 box 1
+    "d4bxgo": "4,632",                                    // g4-add-whole-numbers-with-more-than-four-digits:wedo-2 box 1
+    "1i9lvs1": "<",                                       // g3-build-a-line-plot-from-inch-measurements:warm-1 box 1
+    "17sft7v": "2",                                       // g2-reasoning-about-multiplication:wedo-3 box 1
+    "14t1ejn": "Thursday",                                // k-months-of-the-year:pre-1 box 1
+    "z973xr": "rhombus",                                  // g5-angles-in-quadrilaterals:youdo-7 box 1
+    "1b3tcae": "6 r 1",                                   // g4-multi-step-word-problems-divide-and-interpret-the-remainder:youdo-2 box 1
+    "1ordhmd": "<",                                       // g1-compare-volume-and-capacity:wedo-1 box 1
+    "2lxetm": "<",                                        // g2-compare-angles:exit-1 box 1
+    "2fzdqw": "4",                                        // g4-multi-step-addition-and-subtraction-problems:warm-1 box 1
+    "1wdphnj": "4 × 3 = 12",                              // g4-area-of-rectangles:wedo-3 box 1
+    "1ql1ge": "2,000",                                    // g4-estimate-capacity:warm-2 box 1
+    "k51tdn": "1,000",                                    // g4-estimate-capacity:pre-0 box 1
+    "1d4czpi": "fourth",                                  // g2-understand-the-denominators-of-unit-fractions:youdo-7 box 1
+    "hpbl56": "2",                                        // g4-efficient-division:youdo-7 box 1
+    "1dlukes": "3",                                       // g4-compare-and-order-numbers-to-100000:youdo-6 box 1
+    "18vxr36": "50 + 25 + 25 = 100 dh",                   // g1-make-a-pound:wedo-3 box 1
+    "tv0mhy": "<",                                        // g3-order-decimals:youdo-1 box 2
+    "1rvfma1": "0, 1, 2, 3 or 4",                         // g5-round-any-integer:youdo-6 box 1
+    "1s6ng9e": "42",                                      // g5-solve-problems-with-division:youdo-5 box 1
+    "a7816t": "32",                                       // g5-solve-problems-with-division:exit-1 box 1
+    "2y9koy": "small",                                    // g1-measure-in-litres:wedo-2 box 1
+    "1sh054w": "3",                                       // g1-mixed-addition-and-subtraction:warm-1 box 1
+    "1ymdcpn": "+",                                       // g1-mixed-addition-and-subtraction:youdo-6 box 1
+    "xagil5": "40 and 90",                                // g2-multiples-of-5-and-10:youdo-3 box 1
+    "ujiphw": "4",                                        // g1-doubling-and-halving:warm-3 box 1
+    "rllxda": "−3",                                       // g4-count-through-zero-in-multiples:youdo-4 box 1
+    "16ocmz": "8",                                        // g5-area-of-a-triangle-counting-squares:ido-0 box 1
+    "1hln5ei": "9",                                       // g5-area-of-a-triangle-counting-squares:ido-1 box 1
+    "17n8i2y": "18",                                      // g5-area-of-a-triangle-counting-squares:wedo-0 box 1
+    "uvr60h": "2",                                        // g5-area-of-a-triangle-counting-squares:wedo-1 box 1
+    "12b6dcm": "1",                                       // g2-compare-numbers-to-1000:youdo-8 box 1
+    "1ayyeym": "0.9",                                     // g3-tenths-on-a-number-line:pre-0 box 1
+    "11i933y": "5,386",                                   // g3-efficient-subtraction:wedo-2 box 2
+    "4wpc40": "28",                                       // g3-efficient-subtraction:youdo-2 box 2
+    "1oqdaq0": "6",                                       // g1-draw-2d-shapes:warm-1 box 1
+    "22l0jv": "11",                                       // g2-use-arrays:warm-3 box 1
+    "17jc3nt": "30",                                      // g3-interpret-line-graphs:youdo-7 box 1
+    "apaw0k": "1",                                        // g5-find-the-area-of-a-rectangle-with-fractional-side-lengths:ido-2 box 1
+    "keklns": "100",                                      // g3-measure-in-kilometres-and-metres:pre-0 box 1
+    "2kipr5": "1 inch ≈ 2.5 cm",                          // g5-imperial-measures:wedo-3 box 1
+    "1gqnj2i": "3",                                       // g1-draw-pictograms-2-5-and-10:warm-2 box 1
+    "g5svnk": "the 4 cm and 3 cm sides meet at the right angle",// g5-area-of-a-right-angled-triangle:ido-2 box 1
+    "192qz6f": "10 + 10 = 20 minutes",                    // g2-hours-and-minutes-use-start-and-end-times:youdo-7 box 1
+    "1n5m382": "23",                                      // g5-introduction-to-long-division:youdo-7 box 1
+    "78u1rm": "3",                                        // g5-factors:pre-1 box 1
+    "tu9v48": "4",                                        // g5-factors:pre-1 box 2
+    "1mlkqi0": "multiply",                                // g5-ratio-problems:youdo-7 box 1
+    "z8dm8z": "same",                                     // g5-similar-shapes:youdo-7 box 1
+    "16n1as3": "square-based pyramid",                    // g4-3d-shapes:ido-2 box 3
+    "1lh25qi": "A",                                       // g4-multiply-a-4-digit-number-by-a-2-digit-number:youdo-6 box 1
+    "1193gz9": "65",                                      // g4-solve-problems-with-multiplication-and-division:wedo-3 box 1
+    "1ga1f02": "8 r 1",                                   // g4-solve-problems-with-multiplication-and-division:wedo-3 box 2
+    "zxymvz": "the dot is at 160°, not 20°",              // g4-draw-lines-and-angles-accurately:youdo-5 box 1
+    "atp5pb": "the path ends at the house",               // g1-describe-movement-and-turns:youdo-7 box 1
+    "1agorg2": "the distance around",                     // g3-calculate-the-perimeter-of-rectilinear-shapes:pre-1 box 1
+    "dxw4n6": "both half turns face the opposite way",    // g1-describe-turns:wedo-3 box 1
+  };
   // the box holds only its own answer, never the sentence said after it: "3. “There are 4 here...”" is 3, "<: the tens are the same"
   // is <, and "No: the winner has the fewest seconds" after "I know because" is the reason
   function inBox(v, P, i) {
-    const t = String(v == null ? '' : v).trim(), at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
+    const t = String(v == null ? '' : v).trim(), own = t && BOX_SAYS[boxKey(P, i, t)]; if (own) return own;
+    const at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
     const say = /^(\d[\d,]*(?:\.\d+)?)\.\s+[“"]/.exec(t) || /^([<>=])\s*[:.]\s+\S/.exec(t); if (say && at) return say[1];
     if (/\bbecause\s*$/i.test(pre)) return t.replace(/^(?:Yes|No)\s*[:.,]\s+(?=\S)/i, '');
     return v;

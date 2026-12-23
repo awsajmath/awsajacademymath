@@ -4,7 +4,7 @@ Pictures: rulers (inches and centimeters) with an object above, data tables, lin
 columns, arrays with a split line. Every picture uses svg._svg (width, height, viewBox)."""
 import svg
 from lessons import BOX, SBOX, _gd
-from defs._g2_w09 import bm, cmp, frame, eqn, vis, pick  # noqa: F401
+from defs._g2_w09 import TINT, bm, cmp, frame, eqn, vis, pick  # noqa: F401
 
 F = 'font-family="Andika, sans-serif"'
 INK = "#222"
@@ -412,8 +412,8 @@ def cmpb(n1, a, n2, b, diff="?", W=250, h=58, lw=96, wa=None, wb=None, fs=30):
         return (f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" fill="{fill}" stroke="{INK}" stroke-width="2.4"/>'
                 f'<text x="{x+w/2:.1f}" y="{y+h/2+fs*0.36:.1f}" {F} font-size="{fs}" font-weight="{700 if v == "?" else 400}" fill="{col}" text-anchor="middle">{v}</text>')
     y2 = h + 22
-    body = (f'<text x="4" y="{4+h/2+8}" {F} font-weight="700" font-size="23">{n1}</text>' + cell(lw, 4, wa * u, a, "#dcebfa")
-            + f'<text x="4" y="{y2+h/2+8}" {F} font-weight="700" font-size="23">{n2}</text>' + cell(lw, y2, wb * u, b, "#e3f3dc"))
+    body = (f'<text x="4" y="{4+h/2+8}" {F} font-weight="700" font-size="23">{n1}</text>' + cell(lw, 4, wa * u, a, TINT.get(n1, "#dcebfa"))
+            + f'<text x="4" y="{y2+h/2+8}" {F} font-weight="700" font-size="23">{n2}</text>' + cell(lw, y2, wb * u, b, TINT.get(n2, "#e3f3dc")))
     gx = lw + wa * u
     body += f'<rect x="{gx:.1f}" y="4" width="{W-wa*u:.1f}" height="{h}" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/>'
     if diff is not None:
