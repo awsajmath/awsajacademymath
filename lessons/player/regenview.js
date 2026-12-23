@@ -304,7 +304,7 @@
       if (slotted) p = Object.assign({}, p, { picture: p.picture.replace(/<foreignObject data-slot="(\d+)"([^>]*?)width="([\d.]+)" height="([\d.]+)"([^>]*)><\/foreignObject>/g, function (m0, i, a, w, h, b) {
         return '<foreignObject data-slot="' + i + '"' + a + 'width="' + w + '" height="' + h + '"' + b + '><div xmlns="http://www.w3.org/1999/xhtml" class="rg-slot">' +
           boxS(p.boxes[+i], p.answerParts[+i], Math.min((+h - 8) / 1.15, (+w - 8) / p.boxes[+i].n) / 37.8, opts.key) + '</div></foreignObject>'; }) });
-      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0 && !(opts.avail && opts.avail < 600 && !opts.paper && p.frame.split('\n').length < 3);   // a small card stacks 2 lines over the picture, so the picture stays big
+      var fr = frameS(p, opts.key, cm * (big ? 1.25 : 1), opts.avail), side = !big && !slotted && String(p.frame).indexOf('\n') >= 0 && !(opts.avail && opts.avail < 600 && !opts.paper && p.frame.split('\n').length < 3) && !((!opts.paper || opts.roomy) && p.frame.split('\n').length < 3 && picShape(p) > 2.4);   // a small card stacks 2 lines over the picture, so the picture stays big
       return '<div class="rgs-in">' + (p.story ? '<div class="rg-story">' + esc(p.story) + '</div>' : '') +
         '<div class="rg-prompt">' + esc(p.prompt) + '</div>' +
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
@@ -328,6 +328,8 @@
   // a wide picture (a number line, a long track): it gets the page's full width, so it prints at its full drawn size
   // (Tim, 6 Dec), 3 problems to a page in one column
   var WIDE = 330, WIDE_PER = 3;
+  // how many times as wide as it is tall: 2 lines go over a wide picture, not beside it, so it is drawn (and prints) big
+  function picShape(p) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String(p.picture || '')); return m ? m[1] / m[2] : 0; }
   function picWidth(p) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String((p && p.picture) || '')); return m ? +m[1] : 0; }
   // word problems (meta.wp): one column, 3 to a page, every problem with all its rows and room to write (Tim, 11 Dec)
   var WP_PER = 3;
@@ -335,6 +337,47 @@
     var out = [];
     for (var i = 0; i < ps.length; i += WP_PER) out.push(ps.slice(i, i + WP_PER));
     return out;
+  }
+  // How many problems go on a page. The page starts at its usual size (2 columns, or 1 column of 3 for a wide picture). When a
+  // picture would print small there (a long question and choices A B C D push it down to almost nothing), the same problems go on
+  // more pages with bigger boxes. It is measured in a hidden copy of the page and its key, so both always get the same plan.
+  var PIC_MIN = 0.6, TEXT_MIN = 9, PLANS = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function plansFor(pg, wide) {
+    var out = [];
+    if (!wide) for (var r = Math.ceil(pg.count / 2); r >= 2; r--) out.push({ cols: 2, rows: r });
+    if (!out.length || pg.count > 2) out.push({ cols: 1, rows: WIDE_PER }, { cols: 1, rows: 2 });
+    return out;
+  }
+  function pageScore(pg, meta, plan, host) {
+    host.innerHTML = sheetsHTML(pg, meta, false, plan) + sheetsHTML(pg, meta, true, plan);
+    fitPictures(host); fitLines(host); fitCells(host);
+    var s = 1;
+    host.querySelectorAll('.rg-pic svg').forEach(function (g) {
+      var v = g.viewBox.baseVal, b = g.getBoundingClientRect(); if (!v || !v.width || !v.height || (g.parentNode.closest && g.parentNode.closest('svg'))) return;
+      var z = Math.min(b.width / v.width, b.height / v.height); s = Math.min(s, z / PIC_MIN);
+      g.querySelectorAll('text').forEach(function (t) { s = Math.min(s, parseFloat(getComputedStyle(t).fontSize) * z / TEXT_MIN); });
+    });
+    host.querySelectorAll('.rg-pc2').forEach(function (c) { if (c.scrollHeight > c.clientHeight + 1) s = Math.min(s, 0.9 * c.clientHeight / c.scrollHeight); });
+    return s;
+  }
+  function planFor(pg, meta) {
+    var wide = pg.problems.some(function (p) { return picWidth(p) > WIDE; }), plans = plansFor(pg, wide);
+    if (typeof document === 'undefined' || !document.body || !document.body.getBoundingClientRect || !pg.problems.some(function (p) { return p.picture; })) return plans[0];
+    if (PLANS && PLANS.has(pg)) return PLANS.get(pg);
+    var host = document.createElement('div'), best = null, bs = -1;
+    host.setAttribute('aria-hidden', 'true');
+    host.style.cssText = 'position:absolute;left:-12000px;top:0;width:900px;visibility:hidden;pointer-events:none;--s:1';
+    document.body.appendChild(host);
+    try {
+      for (var i = 0; i < plans.length; i++) {
+        var s = pageScore(pg, meta, plans[i], host);
+        if (s > bs * 1.1) { bs = s; best = plans[i]; }   // more paper only when the picture gets clearly bigger
+        if (s >= 1) break;
+      }
+    } finally { host.remove(); }
+    best = best || plans[0];
+    if (PLANS) PLANS.set(pg, best);
+    return best;
   }
   function pageHTML(pg, meta, key) {
     if (pg.problems[0] && pg.problems[0].meta && pg.problems[0].meta.wp) {
@@ -350,8 +393,10 @@
           '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
       }).join('');
     }
-    var wide = pg.problems.some(function (p) { return picWidth(p) > WIDE; });
-    var per = wide ? WIDE_PER : pg.count, sheets = [];
+    return sheetsHTML(pg, meta, key, planFor(pg, meta));
+  }
+  function sheetsHTML(pg, meta, key, plan) {
+    var wide = plan.cols === 1, per = plan.cols * plan.rows, sheets = [];
     for (var i = 0; i < pg.problems.length; i += per) sheets.push(pg.problems.slice(i, i + per));
     return sheets.map(function (ps, si) {
       var of = sheets.length > 1 ? ' · page ' + (si + 1) + ' of ' + sheets.length : '';
@@ -360,8 +405,8 @@
         (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
         '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + (meta.heading ? ' problems' : ' problems, easy to hard') + esc(of) + '</div>' +
         (meta.levelLabel ? '<div class="rg-sub rg-lvlname">' + esc(meta.levelLabel) + '</div>' : '') + '<div class="rg-rule"></div>' +
-        '<div class="rg-grid" style="grid-template-rows:repeat(' + (wide ? per : Math.ceil(pg.count / 2)) + ',minmax(0,1fr))">' +
-        ps.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: wide ? 0.85 : 0.7, avail: wide ? 680 : 300, paper: true }) + '</div>'; }).join('') +
+        '<div class="rg-grid" style="grid-template-rows:repeat(' + plan.rows + ',minmax(0,1fr))">' +
+        ps.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: wide ? 0.85 : 0.7, avail: wide ? 680 : 300, paper: true, roomy: wide && plan.rows < WIDE_PER }) + '</div>'; }).join('') +
         '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
     }).join('');
   }
@@ -408,8 +453,12 @@
       for (var i = 0; c.scrollHeight > c.clientHeight + 1 && i < 8; i++) { z *= 0.9; a.style.zoom = z.toFixed(3); }
       return z;
     };
-    (pages[0] || []).forEach(function (c, i) {
-      var twins = pages.map(function (cells) { return cells[i]; }).filter(Boolean), z = Math.min.apply(null, twins.map(fit));
+    // a problem and its key are twins: page k of the problems goes with page k of the keys
+    var els = [].slice.call(root.querySelectorAll('.rg-page')), isKey = function (e) { return !!e.querySelector('.rg-keytag'); };
+    var keys = pages.filter(function (c, k) { return isKey(els[k]); }), plain = pages.filter(function (c, k) { return !isKey(els[k]); }), pairs = [];
+    (plain.length ? plain : keys).forEach(function (cells, k) { cells.forEach(function (c, i) { pairs.push([c].concat(plain.length && keys[k] && keys[k][i] ? [keys[k][i]] : [])); }); });
+    pairs.forEach(function (twins) {
+      var z = Math.min.apply(null, twins.map(fit));
       twins.forEach(function (t) { var a = rowOf(t); if (a) a.style.zoom = z.toFixed(3); });
       // still too tall (several lines of boxes, a tall picture): the whole problem shrinks, the same in both twins
       var zz = Math.min.apply(null, twins.map(function (t) { return shrinkAll(t, ['rg-n', 'rg-stars', 'rg-story', 'rg-prompt'], 0.4); }));
