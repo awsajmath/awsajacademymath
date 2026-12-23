@@ -7,6 +7,17 @@ Built by year batch yb42 in the new design (warm4, intros, tools, calc cells, te
 from defs._yb42 import (_gd, fr, frs, big, calc, Wm, vis, lines, yes_no, mc, tf_rows, choices, sf, warm_guide,
                         big_boxes, finish, W)
 from defs._yb42_dec import pvd, nline
+import re as _re
+
+
+def pvd_wide(counts):
+    """the chart with a wide Thousandths column, so 7 counters (3 across) stay inside it."""
+    s = pvd(counts, cw=100, r=19)
+    i = s.index('<rect data-cell="0" x="303"')
+    t = s[i:].replace('width="100"', 'width="144"').replace('font-size="14.090909090909092"', 'font-size="18"')
+    t = _re.sub(r'(<(?:text|circle)\b[^>]*? c?x=")([0-9.]+)', lambda m: f"{m.group(1)}{float(m.group(2)) + 22:.1f}" if float(m.group(2)) > 300 else m.group(0), t)
+    return s[:i].replace('viewBox="0 0 406 ', 'viewBox="0 0 450 ').replace('width="406"', 'width="450"') + t
+
 import svg
 
 PV = lambda d: {"k": "pvchart", "cols": ["O", "t", "h", "th"], "digits": d}
@@ -46,7 +57,7 @@ L = dict(
              work=fr("A = {B}"), a="0.773"),
     ],
     wedo=[
-        dict(prompt="Partition 0.137. Complete.", svg=pvd([0, 1, 3, 7], cw=100, r=19), work=fr("0.137 = 0.1 + {B} + {B}"), a="0.03 + 0.007"),
+        dict(prompt="Partition 0.137. Complete.", svg=pvd_wide([0, 1, 3, 7]), work=fr("0.137 = 0.1 + {B} + {B}"), a="0.03 + 0.007"),
         dict(prompt="Partition 0.137 another way. Complete.", work=fr("0.137 = 0.1 + 0.02 + {B}"), a="0.017"),
         dict(prompt="Write the sum as a decimal.", work=big(f'{sf(7, 10)} + {sf(3, 100)} + {sf(9, 1000)} = {{B}}'), a="0.739"),
         dict(prompt="Dawood says: “3 ones, 5 tenths and 1 thousandth is 3.51.” Is Dawood right?",

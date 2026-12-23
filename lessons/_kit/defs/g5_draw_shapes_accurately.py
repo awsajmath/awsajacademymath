@@ -7,6 +7,8 @@ label and check (the 3rd angle = 180 − the 2 angles). Test formats: 3-option m
 why", multi-step problems with their own working grid. Pictures are our own. Year build yb60."""
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, tri, space, sqgrid, protractor)
 from defs._yb48 import ruler_mm
+from defs._yb60 import fig
+import math
 
 PR = lambda d: {"k": "protractor", "deg": d, "protractor": True}
 RU = lambda n: {"k": "ruler", "unit": "cm", "length": 15, "start": 0, "end": n}
@@ -21,6 +23,11 @@ GP = '<div class="gridpad" style="--gc:9;--gr:6;--grs:6;--sqx:8mm"></div>'
 
 
 def sketch(A, B, base, fs=46):
+    if A < 33 or B > 62:                 # the real angles (tri() keeps every base angle between 33° and 62°)
+        a, b = math.radians(A), math.radians(B)
+        ls = 320 * math.sin(b) / math.sin(a + b)
+        return fig([(0, 0), (320, 0), (ls * math.cos(a), -ls * math.sin(a))], angs={0: f"{A}°", 1: f"{B}°"},
+                   sides={0: f"{base} cm"}, fs=fs, ar=36, afs=40, afit=True)
     return tri(A, B, labels=(f"{A}°", f"{B}°", ""), sides={0: f"{base} cm"}, fs=fs)
 
 

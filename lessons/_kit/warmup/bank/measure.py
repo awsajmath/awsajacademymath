@@ -602,12 +602,12 @@ def table_q(g, lv, rng, title=''):
 
 
 # ---------------------------------------------------------------- SCALES, MASS, CAPACITY
-def _scale_steps(lo, hi, n, k, unit):
+def _scale_steps(lo, hi, n, k, unit, to='the arrow'):
     step = (hi - lo) / n
     v = lo + k * step
     return [(f'The scale goes from {D.fmt(lo)} to {D.fmt(hi)} in {n} equal intervals.', f'{n} intervals'),
             ('Find 1 interval.', f'{D.fmt(hi - lo)} ÷ {n} = {D.fmt(step)}'),
-            (f'Count {k} intervals to the arrow.', ', '.join(D.fmt(lo + step * i) for i in range(1, k + 1)) if k <= 6 else f'{k} × {D.fmt(step)}'),
+            (f'Count {k} interval{"s" if k > 1 else ""} to {to}.', ', '.join(D.fmt(lo + step * i) for i in range(1, k + 1)) if k <= 6 else f'{k} × {D.fmt(step)}'),
             (f'It shows {D.fmt(v)}{" " + unit if unit else ""}.', D.fmt(v) + (f' {unit}' if unit else ''))]
 
 
@@ -668,7 +668,7 @@ def jug_ml(g, lv, rng, title=''):
               mistakes=f'{k * 10 if maxv // n != 10 else k * 100}: thought each mark is {10 if maxv // n != 10 else 100} mL.',
               say='Find what 1 interval is worth. Count up to the top of the water.', stuck=f'{maxv:,} ÷ {n} = {maxv // n}. Count in {maxv // n}s.',
               ell=f'Say: "There are {v} milliliters."', tier2='Pour water into a real measuring jug and read it at eye level.',
-              steps=_scale_steps(0, maxv, n, k, 'mL'), min_h=40)
+              steps=_scale_steps(0, maxv, n, k, 'mL', 'the top of the water'), min_h=40)
 
 
 def jug_l(g, lv, rng, title=''):
@@ -677,7 +677,7 @@ def jug_l(g, lv, rng, title=''):
         pic = D.jug(k, 5, 5, [1, 2, 3, 4, 5], unit='L')
         return mk('jug_l', g, lv, 'How much water?', dig(k, 'L'), pic, calc=dict(unit='L'),
                   mistakes=f'{k + 1}: read the next mark.', say='Read the mark at the top of the water.', stuck='Count 1 L, 2 L … up the jug.',
-                  ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, 5, 5, k, 'L'), min_h=40)
+                  ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, 5, 5, k, 'L', 'the top of the water'), min_h=40)
     per = rng.choice([2, 4, 5, 10])
     n = 2 * per
     k = rng.choice([x for x in range(1, n) if x % per])
@@ -1171,7 +1171,7 @@ def rv_litres(g, lv, rng, title=''):
     pic = D.jug(k, maxv, n, labs, unit='L')
     return mk('rv_litres', g, lv, 'How many liters?', dig(k, 'L'), pic, calc=dict(unit='L'),
               mistakes=f'{k + 1}: read the next mark.', say='Read the mark at the top of the water.', stuck='Count the marks up from the bottom.',
-              ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, maxv, n, k, 'L'), min_h=40)
+              ell=f'Say: "{k} liters."', tier2='Fill a jug 1 liter at a time.', steps=_scale_steps(0, maxv, n, k, 'L', 'the top of the water'), min_h=40)
 
 
 def rv_oclock(g, lv, rng, title=''):
@@ -1279,7 +1279,7 @@ def _hands(svg):
 
 
 def _scale_read(svg):
-    labs = _texts(svg, 'sl')
+    labs = [t for t in _texts(svg, 'sl') if re.search(r'\d', t[2])]      # not the unit written once at the end
     (x0, _, t0), (x1, _, t1) = labs[0], labs[-1]
     px = float(re.search(r'class="ptr" points="([-\d.]+),', svg).group(1))
     off = re.search(r'<svg x="([-\d.]+)" y="[-\d.]+" width="[\d.]+" height="[\d.]+" viewBox="0 0 [\d.]+ [\d.]+">[^<]*<line x1="50"', svg)

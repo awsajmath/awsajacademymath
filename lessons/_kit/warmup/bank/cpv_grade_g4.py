@@ -278,7 +278,7 @@ def moreless4(grade, level, rng, title=''):
               say=f'{d:,} lives in the {place_name(d)} column. Change that digit by 1.',
               stuck=f'Point to the {place_name(d)} digit. Add or take away 1 there. Use place value counters.',
               steps=[(f'Find the {place_name(d)} digit in {n:,}.', str(n)[p]),
-                     (f'{"Add" if more else "Take away"} 1 there' + (' and exchange.' if cross else '.'), fmt(v))],
+                     (f'{"Add" if more else "Take away"} 1 there' + (' and exchange.' if n // (d * 10) != v // (d * 10) else '.'), fmt(v))],
               calc=dict(n=n, d=d, more=more))
 
 

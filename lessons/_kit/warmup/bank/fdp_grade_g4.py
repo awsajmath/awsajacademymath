@@ -360,7 +360,7 @@ def cmplt1(skill, g, level, rng):
               say=how, stuck='Draw both fractions as bars of the same size. Reteach: compare fractions less than 1.',
               ell='Point to the top numbers, then the bottom numbers: "same" or "different".', t2=T2_STRIP,
               calc=dict(k='cmp', vals=[[0, x, y] for x, y in fr], want=want),
-              steps=[S(how), S('Compare.', ' < '.join(f'{v.numerator * 1}/{v.denominator}' for v in sorted(vals))),
+              steps=[S(how), S('Compare.', ' < '.join(f'{x}/{y}' for x, y in sorted([(x * b // y, b) for x, y in fr] if kind == 'rel' else fr, key=lambda p: Fraction(*p)))),
                      S(f'{fr[right][0]}/{fr[right][1]} is {word}. Circle it.', f'{fr[right][0]}/{fr[right][1]}')])
 
 
@@ -613,6 +613,9 @@ def mixedop(skill, g, level, rng):
         if skill == 'g4sub2mix' and (sup and exch or V(t1) - V(t2) < 1 and not sup and rng.random() < .7): continue
         if skill == 'g4subbreak' and sup and t1[0] > 3: continue
         break
+    if not t1[1] or not t2[1]:                      # "4 1/3 + 2": one fraction, so its denominator stays
+        d = a = b = t1[2] if t1[1] else t2[2]; m = 1
+        t1, t2 = ((t[0], t[1], d if not t[1] else t[2]) for t in (t1, t2))
     op = '+' if add else MINUS
     res = fmt(v, d, True)
     pic = expr([part(t1), op, part(t2), '='], 40 if sup else 44)
@@ -629,12 +632,14 @@ def mixedop(skill, g, level, rng):
     fsum = f1 + f2 if add else f1 - f2
     if add:
         body = [S('Add the wholes.', f'{t1[0]} + {t2[0]} = {t1[0] + t2[0]}'), S('Add the fractions.', fmt(fsum, d, False))]
+        if not f1 or not f2: body[1] = S('The fraction stays.', fmt(fsum, d, False))
         if fsum >= 1: body.append(S(f'{d}/{d} is 1 more whole.', res))
     else:
         if exch: body = [S('Break 1 whole into ' + ORD[d][1] + '.', f'{t1[0]} {int(f1 * d)}/{d} = {t1[0] - 1} {int(f1 * d) + d}/{d}')]
         else: body = []
         body += [S('Subtract the wholes.', f'{t1[0] - (1 if exch else 0)} − {t2[0]} = {t1[0] - (1 if exch else 0) - t2[0]}'),
                  S('Subtract the fractions.', f'{int(f1 * d) + (d if exch else 0)}/{d} − {int(f2 * d)}/{d} = {int((f1 - f2) * d) + (d if exch else 0)}/{d}')]
+        if not f2: body[-1] = S('No fraction to take away. The fraction stays.', fmt(f1, d, False))
     body.append(S('The answer.', res))
     word = 'Add.' if add else 'Subtract.'
     lead = {'g4addtomix': 'the wholes stay', 'g4add2mix': 'add the wholes, then the fractions', 'g4subfrommix': 'subtract the wholes or the fractions',

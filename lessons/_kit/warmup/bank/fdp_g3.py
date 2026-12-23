@@ -268,7 +268,7 @@ def make(skill, g, level, rng):
                   say=how, stuck='Draw the fractions as bars the same size. Reteach: compare and order non-unit fractions.',
                   ell='Point to the top numbers, then the bottom numbers: "same" or "different".', tier2='Use a fraction wall: compare the lengths.',
                   calc=dict(den=ds, num=ns, want=want),
-                  steps=[S(how), S('Put them in order.', ' < '.join(f'{x.numerator}/{x.denominator}' for x in sorted(vals))),
+                  steps=[S(how), S('Put them in order.', ' < '.join(f'{x}/{y}' for x, y in sorted(zip(ns, ds), key=lambda p: Fraction(*p)))),
                          S(f'{ns[right]}/{ds[right]} is the {word}.', f'{ns[right]}/{ds[right]}')])
 
     if skill == 'countb1':

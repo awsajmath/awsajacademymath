@@ -5,6 +5,7 @@ angles on a straight line sum to 180°, a square has 4 equal sides, opposite sid
 angle of an equilateral triangle is 60°. Mark what you know on the shape first: "I know ___, so the missing ___ is
 ___." Test formats: True / False, "Explain why", 3-option multiple choice, 2-step problems with their own working
 grid. Pictures are our own (not to scale). Year build yb60."""
+import re
 from defs._yb60 import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, fig)
 
 S = 3 ** 0.5 / 2
@@ -13,14 +14,22 @@ SQ_DIAG = fig([(0, 0), (240, 0), (240, 240), (0, 240)], right=[0, 2], ticks={0: 
               marks=[((0, 240), (240, 240), (240, 0), "a")], fs=36)
 
 
-def rect_diag(known, lab="a", fs=36):
+def rect_diag(known, lab="a", fs=36, w=340, h=200, ar=50):
     """a rectangle with a diagonal from the bottom left; the bottom part of that corner is `known`, the top part `lab`."""
-    return fig([(0, 0), (340, 0), (340, 200), (0, 200)], right=[0, 1, 2], lines=[((0, 200), (340, 0))],
-               marks=[((0, 200), (340, 200), (340, 0), known), ((0, 200), (340, 0), (0, 0), lab)], fs=fs, ar=50)
+    return fig([(0, 0), (w, 0), (w, h), (0, h)], right=[0, 1, 2], lines=[((0, h), (w, 0))],
+               marks=[((0, h), (w, h), (w, 0), known), ((0, h), (w, 0), (0, 0), lab)], fs=fs, ar=ar)
 
 
-def lshape(top, rv, step, low, bottom, left, fs=44):
+def lshape(top, rv, step, low, bottom, left, fs=44, cm=None):
     """an L shape (y down): top width, the right side of the top part, the step, the lower right side, bottom, left."""
+    if cm:                                                             # to scale: top, notch, bottom, left in cm
+        t, n, w, h, u = cm
+        s = fig([(0, 0), (t * u, 0), (t * u, n * u), (w * u, n * u), (w * u, h * u), (0, h * u)],
+                sides={0: top, 1: rv, 2: step, 3: low, 4: bottom, 5: left}, right=[0, 1, 3, 4, 5], fs=fs)
+        x0, y0 = map(float, s.split('<polygon points="')[1].split()[0].split(","))
+        for lab, x, y in ((rv, t * u + 66, n * u / 2 + 16), (step, (t + w) * u / 2, n * u + 44)):   # rv right of its side, step under its side
+            s = re.sub(rf'<text x="[-0-9.]+" y="[-0-9.]+"([^>]*>{lab}</text>)', rf'<text x="{x0 + x:.1f}" y="{y0 + y:.1f}"\1', s, count=1)
+        return s
     u = 30
     return fig([(0, 0), (6 * u, 0), (6 * u, 5 * u), (12 * u, 5 * u), (12 * u, 9 * u), (0, 9 * u)],   # taller top part: the 2 inner labels never touch
                sides={0: top, 1: rv, 2: step, 3: low, 4: bottom, 5: left}, right=[0, 1, 3, 4, 5], fs=fs)
@@ -98,10 +107,10 @@ L = dict(
         dict(prompt="Bilal says: “Angle a is 40°.” Circle True or False.", svg=SQ_DIAG, work=TF, a="False. The diagonal cuts 90° in half: a = 45°."),
     ],
     youdo=[
-        dict(stars=1, prompt="Find angle a.", svg=rect_diag("60°"), work=fr("a = 90° − 60° = {B}°"), a="30"),
+        dict(stars=1, prompt="Find angle a.", svg=rect_diag("60°", fs=40, w=154, h=267, ar=58), work=fr("a = 90° − 60° = {B}°"), a="30"),
         dict(stars=1, prompt="Find the missing lengths a and b.", svg=rect("12 cm", "5 cm", "a", "b"), work=frs("a = {B} cm", "b = {B} cm"), a="12; 5"),
         dict(stars=1, prompt="Circle the size of angle a.", svg=SQ_DIAG, work=mc(["45°", "90°", "180°"]), a="a) 45°"),
-        dict(stars=2, prompt="Find the missing lengths a and b.", svg=lshape("6 cm", "3 cm", "a", "b", "10 cm", "7 cm"),
+        dict(stars=2, prompt="Find the missing lengths a and b.", svg=lshape("6 cm", "3 cm", "a", "b", "10 cm", "7 cm", cm=(6, 3, 10, 7, 38)),
              work=frs("a = {B} cm", "b = {B} cm"), a="4; 4"),
         dict(stars=2, prompt="The shape is made of 3 equilateral triangles. Find angle a.", svg=trap3(), work=fr("a = {B}°"), a="120"),
         dict(stars=2, prompt="2 squares make a rectangle. Each square has sides of 5 cm. Find the perimeter of the rectangle.",
@@ -113,7 +122,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find angle a.", svg=rect_diag("28°"), work=fr("a = {B}°"), a="62"),
-        dict(wide=True, prompt="Find the missing lengths a and b.", svg=lshape("4 cm", "2 cm", "a", "b", "9 cm", "6 cm"),
+        dict(wide=True, prompt="Find the missing lengths a and b.", svg=lshape("4 cm", "2 cm", "a", "b", "9 cm", "6 cm", cm=(4, 2, 9, 6, 44)),
              work=frs("a = {B} cm", "b = {B} cm"), a="5; 4"),
     ],
 )

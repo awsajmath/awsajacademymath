@@ -58,7 +58,7 @@ def arrow5(fs=30):
     """1 line of symmetry: top 12, point sides 4 and 4 (marked equal), bottom 12, left 7. Labels: 12, 4, 7."""
     dx = math.sqrt(16 - 3.5 ** 2)
     return poly([(0, 0), (12, 0), (12 + dx, 3.5), (12, 7), (0, 7)], [12, 4, None, None, 7], scale=24, fs=fs,
-                ticks=[0, 1, 1, 0, 0])
+                ticks=[2, 1, 1, 2, 0])
 
 
 def lhex(hide_right=True, fs=30, scale=26):
