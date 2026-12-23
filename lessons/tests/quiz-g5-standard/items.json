@@ -433,13 +433,14 @@
         "3,300,000",
         "5,031,284"
        ],
-       "answer": "2,437,105; 5,031,284",
+       "answer": "2,437,105; 8,130,562; 5,031,284",
        "accept": [
         "2,437,105",
+        "8,130,562",
         "5,031,284"
        ],
-       "paper_answer": "2,437,105 and 5,031,284",
-       "answer_full": "2,437,105 and 5,031,284",
+       "paper_answer": "2,437,105, 8,130,562 and 5,031,284",
+       "answer_full": "2,437,105, 8,130,562 and 5,031,284",
        "points": 1,
        "help": "Circle all the numbers with a 3 worth 30,000. Is it 2,437,105, 8,130,562, 3,300,000 or 5,031,284?",
        "read_aloud": "Circle all the numbers with a 3 worth 30,000. Is it 2,437,105, 8,130,562, 3,300,000 or 5,031,284?",
@@ -4411,26 +4412,24 @@
        "ccss": [
         "5.NF.B.7"
        ],
-       "prompt": "Find the answers.",
-       "form_prompt": "Find the answers. 1/6 ÷ 2 = (a) ___ 5/8 ÷ 2 = (b) ___ Type fractions like 2/7. Type the answers in order, with a ; between them.",
+       "prompt": "Split every part into 3.",
+       "form_prompt": "Split every part into 3. 1/2 ÷ 3 = ___ Type the fraction, such as 3/4.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1/12; 5/16",
+       "answer": "1/6",
        "accept": [
-        "1/12; 5/16",
-        "1/12, 5/16",
-        "1/12 and 5/16"
+        "1/6"
        ],
-       "paper_answer": "5/16",
-       "answer_full": "1/12. 5/16.",
+       "paper_answer": "1/6",
+       "answer_full": "1/6",
        "points": 1,
-       "help": "Find the answers. What number is missing in 1/6 divided by 2 equals box /? What number is missing in 5/8 divided by 2 equals box /?",
-       "read_aloud": "Find the answers. What number is missing in 1/6 divided by 2 equals box /? What number is missing in 5/8 divided by 2 equals box /?",
+       "help": "Split every part into 3.",
+       "read_aloud": "Split every part into 3.",
        "model_boxes": false,
-       "answer_line": "1/6 ÷ 2 = ___ / 5/8 ÷ 2 = ___ /",
+       "answer_line": "1/2 ÷ 3 = ___ /",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -4439,11 +4438,11 @@
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "slug": "g5-divide-any-fraction-by-an-integer",
         "week": "W14",
-        "problem": "You Do 3",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "split_bar"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4921,24 +4920,24 @@
        "ccss": [
         "5.NF.B.7"
        ],
-       "prompt": "Circle True or False for each one.",
-       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Split every part into 3.",
+       "form_prompt": "Split every part into 3. 1/2 ÷ 3 = ___ Type the fraction, such as 3/4.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "1/6",
        "accept": [
-        "1"
+        "1/6"
        ],
-       "paper_answer": "True",
-       "answer_full": "True. True. False (1/12).",
+       "paper_answer": "1/6",
+       "answer_full": "1/6",
        "points": 1,
-       "help": "Circle True or False for each one.",
-       "read_aloud": "Circle True or False for each one.",
+       "help": "Split every part into 3.",
+       "read_aloud": "Split every part into 3.",
        "model_boxes": false,
-       "answer_line": "2/5 ÷ 4 = 2/20 True False 3/4 ÷ 3 = 1/4 True False 1/6 ÷ 2 = 1/3 True False",
+       "answer_line": "1/2 ÷ 3 = ___ /",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
@@ -4947,11 +4946,11 @@
         "url": "/lessons/g5-divide-any-fraction-by-an-integer/",
         "slug": "g5-divide-any-fraction-by-an-integer",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "split_bar"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

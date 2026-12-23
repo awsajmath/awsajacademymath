@@ -553,43 +553,44 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "3.NBT.A.3",
-        "3.OA.B.6"
+        "3.NBT.A.3"
        ],
-       "prompt": "I know 8 × 7 = 56. Complete.",
-       "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 800 × 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "form_prompt": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read? ___ pages",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "560; 5,600",
+       "answer": "180",
        "accept": [
-        "560; 5,600",
-        "560; 5600",
-        "560, 5,600"
+        "180"
        ],
-       "paper_answer": "5,600",
-       "answer_full": "560. 5,600.",
+       "paper_answer": "180 pages",
+       "answer_full": "180 pages",
        "points": 1,
-       "help": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
-       "read_aloud": "I know 8 × 7 = 56. Complete. What is 80 times 7? What is 800 times 7?",
+       "help": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
+       "read_aloud": "Omar reads 6 books. Each book has 30 pages. How many pages does Omar read?",
        "model_boxes": false,
-       "answer_line": "80 × 7 = ___ 800 × 7 = ___",
+       "answer_line": "___ pages",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Related_facts_multiplication_and_division",
-        "title": "Related facts - multiplication and division",
-        "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "slug": "g3-related-facts-multiplication-and-division",
+        "id": "G3_Multiply_by_10",
+        "title": "Multiply by 10",
+        "url": "/lessons/g3-multiply-by-10/",
+        "slug": "g3-multiply-by-10",
         "week": "W03",
-        "problem": "You Do 1",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "swapped in for a question above the grade or not taught yet",
+       "numbers_changed": {
+        "7": "6",
+        "40": "30",
+        "280": "180"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3076,25 +3077,25 @@
         "lesson": "G3_7_times_table_and_division_facts"
        },
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.6",
+        "3.OA.C.7"
        ],
-       "prompt": "Use 7 × 4 = 28.",
-       "form_prompt": "Use 7 × 4 = 28. 70 × 4 = (a) ___ 280 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "280; 40",
+       "answer": "1",
        "accept": [
-        "280; 40",
-        "280, 40"
+        "1"
        ],
-       "paper_answer": "40",
-       "answer_full": "280; 40",
+       "paper_answer": "True; False",
+       "answer_full": "True; False (8); True",
        "points": 1,
-       "help": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
-       "read_aloud": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
+       "help": "Circle True or False.",
+       "read_aloud": "Circle True or False.",
        "model_boxes": false,
-       "answer_line": "70 × 4 = ___ 280 ÷ 7 = ___",
+       "answer_line": "7 × 7 = 49 True False 56 ÷ 7 = 7 True False 8 × 7 = 7 × 8 True False",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3105,11 +3106,11 @@
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3290,25 +3291,26 @@
         "lesson": "G3_7_times_table_and_division_facts"
        },
        "ccss": [
-        "3.NBT.A.3"
+        "3.OA.B.6",
+        "3.OA.C.7"
        ],
-       "prompt": "Use 7 × 4 = 28.",
-       "form_prompt": "Use 7 × 4 = 28. 70 × 4 = (a) ___ 280 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Divide by 7.",
+       "form_prompt": "Divide by 7. 14 ÷ 7 = (a) ___ 63 ÷ 7 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "280; 40",
+       "answer": "2; 9",
        "accept": [
-        "280; 40",
-        "280, 40"
+        "2; 9",
+        "2, 9"
        ],
-       "paper_answer": "40",
-       "answer_full": "280; 40",
+       "paper_answer": "9",
+       "answer_full": "2; 9",
        "points": 1,
-       "help": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
-       "read_aloud": "Use 7 × 4 = 28. What is 70 times 4? What is 280 divided by 7?",
+       "help": "Divide by 7.",
+       "read_aloud": "Divide by 7.",
        "model_boxes": false,
-       "answer_line": "70 × 4 = ___ 280 ÷ 7 = ___",
+       "answer_line": "14 ÷ 7 = ___ 63 ÷ 7 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3319,11 +3321,11 @@
         "url": "/lessons/g3-7-times-table-and-division-facts/",
         "slug": "g3-7-times-table-and-division-facts",
         "week": "W10",
-        "problem": "You Do 5",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8617,24 +8619,32 @@
        "ccss": [
         "3.G.A.1"
        ],
-       "prompt": "Write 2 attributes of this shape.",
-       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Luay says: “It has 4 equal sides, so it is a square.” True or False? (a) ___ Explain. It is a (b) ___. It has no right angles. Type the answers in order, with a ; between them.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1",
+       "answer": "False; rhombus",
        "accept": [
-        "4; 1",
-        "4, 1"
+        "False; rhombus",
+        "false; rhombus",
+        "F; rhombus",
+        "False; parallelogram",
+        "false; parallelogram",
+        "False, rhombus",
+        "false, rhombus",
+        "F, rhombus",
+        "False, parallelogram",
+        "false, parallelogram"
        ],
-       "paper_answer": "4 sides; 1 pair of parallel sides",
-       "answer_full": "4 sides; 1 pair of parallel sides",
+       "paper_answer": "False",
+       "answer_full": "False. It is a rhombus.",
        "points": 1,
-       "help": "Write 2 attributes of this shape.",
-       "read_aloud": "Write 2 attributes of this shape.",
+       "help": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Luay says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
        "model_boxes": false,
-       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
-       "scoring": "teacher",
+       "answer_line": "True False It is a ___ . It has no right angles.",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -8647,11 +8657,11 @@
         "url": "/lessons/g3-quadrilaterals/",
         "slug": "g3-quadrilaterals",
         "week": "W32",
-        "problem": "You Do 5",
+        "problem": "You Do 6",
         "helper": "qshape"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "swapped in for a question above the grade or not taught yet",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

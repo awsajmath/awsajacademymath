@@ -1,4 +1,7 @@
-# Questions above the grade (for Tim to decide; not changed)
+# Questions above the grade: swapped on 23 December (Tim: "Swap them all")
+
+Every grade assessment, weekly quiz and step check place below now has a question at the right grade. The list shows what was there before.
+The new questions are in `lessons/_kit/tests/test_swaps.json`. Strand assessment places cover many grades, so they were left.
 
 148 questions in the grade assessments (389 places, 274 assessments). Each is asked after its own lesson, so students have met it; the lesson itself is above the grade in the Common Core.
 
