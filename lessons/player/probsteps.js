@@ -1889,7 +1889,8 @@
       const raw = (s.text || '') + ' ' + (s.change || ''), t = raw.toLowerCase(), last = k === steps.length - 1;
       let a = { type: 'none', objs: [] };
       const cp = colorParts(t);
-      if (/\bcount/.test(t)) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
+      // "Write each count" is about a number already found, not "count these"
+      if (/\bcount/.test(t.replace(/\b(?:each|the|your|its|this|that) counts?\b/g, ''))) { const sh = byKind(t).length ? byKind(t) : /\b(them|these|those)\b/.test(t) && lastRing.length > 1 && !lastP ? lastRing : byShape(t);
         a = cp ? { type: 'count', objs: cp.objs, p: cp.p } : sh.length > 1 ? { type: 'count', objs: sh } : all.length === 1 && PP.length > 1 ? { type: 'count', objs: PP.map((_, i) => i), p: true } : countAll(raw, t); }
       else if (cp && /\b(circle|find|choose|point|tick|ring|pick|look|show|which|where|colou?r)\b/.test(t)) a = { type: 'ring', objs: cp.objs, p: cp.p };
       else if (/\b(circle|find|choose|point to|tick|colou?r|ring|pick|which|match|is it)\b/.test(t)) { const r = target(raw, k); if (r.length) a = { type: 'ring', objs: r }; else if (/\bpoint to the parts|each\b/.test(t)) a = { type: 'all', objs: all }; }
@@ -1927,12 +1928,17 @@
         const f = Math.min(fs * .85, o.h * .4), w = f * (.7 + .62 * String(txt).length), cx = o.x - pad + w * .3, cy = o.y - pad + f * .3;
         return `<rect x="${(cx - w / 2).toFixed(1)}" y="${(cy - f * .62).toFixed(1)}" width="${w.toFixed(1)}" height="${(f * 1.24).toFixed(1)}" rx="${(f * .35).toFixed(1)}" fill="#fff" stroke="${C.now}" stroke-width="${(f * .09).toFixed(1)}"/><text class="ps-cnt" x="${cx.toFixed(1)}" y="${(cy + f * .36).toFixed(1)}" text-anchor="middle" font-size="${f.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; }
       return `<text class="ps-cnt" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="${fs.toFixed(1)}"${roleTxt(role)}>${esc(txt)}</text>`; };
+    // the shapes' names: only on a single shape with no letter of its own, and only when no name would lie on another name
+    // or on another object (a card "A" was named "rectangle", 23 Dec)
+    const named = a => { const N = a.objs.filter(i => O0[i].shape && !O0[i].label && !(O0[i].n > 1)), B = N.map(i => { const o = O0[i], w = fs * .62 * o.shape.length, x = o.x + o.w / 2; return { i, l: x - w / 2, r: x + w / 2, t: o.y + o.h + pad + fs * .2, b: o.y + o.h + pad + fs * 1.25 }; });
+      const hit = (p, l, r, t, b) => p.l < r && p.r > l && p.t < b && p.b > t;
+      return B.some((p, k) => B.some((q, j) => j > k && hit(p, q.l, q.r, q.t, q.b)) || O0.some((o, j) => j !== p.i && hit(p, o.x, o.x + o.w, o.y, o.y + o.h))) ? [] : N; };
     const show = (a, role) => {
       if (!a) return '';
       let h = ''; const O = a.p ? p.pic.parts : O0;
       if (a.type === 'count') a.objs.forEach((i, n) => { h += ring(O[i], role === 'now' ? C.now : C.done, role === 'now' ? sw : sw * 0.6) + under(O[i], (n + 1) * (a.by || 1), role === 'now' ? (n === a.objs.length - 1 ? 'res' : 'now') : 'done'); });
       else if (a.type === 'ring') a.objs.forEach(i => { h += ring(O[i], role === 'res' ? C.res : role === 'now' ? C.now : C.done, role === 'done' ? sw * 0.7 : sw * 1.5); });
-      else if (a.type === 'all' || a.type === 'name') a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (a.type === 'name' && O[i].shape ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); });
+      else if (a.type === 'all' || a.type === 'name') { const NM = a.type === 'name' ? named(a) : []; a.objs.forEach(i => { h += ring(O[i], role === 'now' ? C.now : C.done, sw * 0.6, true) + (NM.includes(i) ? under(O[i], O[i].shape, role === 'now' ? 'now' : 'done') : ''); }); }
       return h;
     };
     // the steps before: muted (only the last ring stays, so the picture does not fill up)
@@ -3556,7 +3562,7 @@
     // a problem with its own checked pictures (type gaps-g4-g5, words + pictures in steps-write) shows its own written steps, word for
     // word: no general model and no steps scripted from one (a cube's faces became "Find 3 on the number line")
     let gp = false;
-    try { if (src.from === 'write' && src.write && src.write.pic && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
+    try { if (src.from === 'write' && src.write && (src.write.pic || src.write.keep) && window.AwsajGaps && AwsajGaps.ready) await AwsajGaps.ready(); } catch (e) { }
     try { const cp = !src.example && src.from === 'write' && window.AwsajCPA && AwsajCPA.pre ? AwsajCPA.pre(it.el) : null; src.pvType = !!cp && /^place-value-/.test(cp.type || ''); gp = !!cp && cp.type === 'gaps-g4-g5' && src.steps.length === src.write.steps.length; } catch (e) { }
     let pvw = null; if (src.pvType && !inv && !dcm && PVLEAD.test(String((src.steps[0] || {}).text || ''))) { try { pvw = pvWrite(src, src.prompt || '', src.answer || ''); } catch (e) { } if (pvw && words) { words = false; delete S.words[it.q]; } }
     // the types whose Write it is read off the card's own picture (spot check, 22 Dec): a guessed drawing went wrong there ("missing" drew
@@ -4188,8 +4194,16 @@
   }
   function ansVal(data, i) {
     const P = data.src.prompt, sg = signAt(P, i); if (sg) return sg;   // 4 × 3 □ 3 × 4: always the true sign, whatever the slide keyed
-    const v = keyVal(data, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
+    const v = inBox(keyVal(data, i), P, i), eq = data.model.kind === 'round' || data.model.kind === 'cmp' ? '' : sumAt(P, i), ns = nums(String(v));
     return eq && !(ns.length === 1 && ns[0] === +eq) ? fmt(+eq) : v;   // 8 × 7 = □ 7 × 8 = □: never the next answer, a tick or nothing
+  }
+  // the box holds only its own answer, never the sentence said after it: "3. “There are 4 here...”" is 3, "<: the tens are the same"
+  // is <, and "No: the winner has the fewest seconds" after "I know because" is the reason
+  function inBox(v, P, i) {
+    const t = String(v == null ? '' : v).trim(), at = [...String(P || '').matchAll(/□/g)][i], pre = at ? P.slice(0, at.index) : '';
+    const say = /^(\d[\d,]*(?:\.\d+)?)\.\s+[“"]/.exec(t) || /^([<>=])\s*[:.]\s+\S/.exec(t); if (say && at) return say[1];
+    if (/\bbecause\s*$/i.test(pre)) return t.replace(/^(?:Yes|No)\s*[:.,]\s+(?=\S)/i, '');
+    return v;
   }
   function keyVal(data, i) {
     const b = (data.src.example ? [] : data.it.boxes || [])[i], m = data.model;
@@ -4806,11 +4820,11 @@
     if (st.cu) { cuTap(st); return state(); }               // the big count-up: Next shows the next fact
     if (st.view === 'all') return state();
     if (st.kn) st.kn = false;                                // Know it (cpa.js) done: all the steps
-    else if (st.k >= M - 1 && st.pre && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
+    else if (st.k >= M - 1 && st.pre && !st.pre.hold && !st.fromAll && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); }   // after Write it: Know it
     if (st.k < M - 1) show(st, st.k + 1, true); else if (!st.fromAll && st.box.classList.contains('ps-new')) { st.view = 'all'; show(st, M - 1); }   // after the answer: all the steps
     return state(); }
   function back() { const st = S.open; if (!st) return state();
-    if (st.view === 'all') { st.view = 'step'; if (st.pre && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
+    if (st.view === 'all') { st.view = 'step'; if (st.pre && !st.pre.hold && window.AwsajCPA && window.AwsajCPA.paintKnow) { showKnow(st); return state(); } show(st, st.data.plan.M - 1); return state(); }
     if (st.kn) { st.kn = false; show(st, st.data.plan.M - 1); return state(); }
     if (st.pi >= 0) { if (st.pi > 0) { st.pi--; showPre(st); } return state(); }   // Make it, See it (cpa.js)
     if (st.k === 0 && st.pre && st.pre.lines.length) { st.pi = st.pre.lines.length - 1; showPre(st); return state(); }
@@ -5068,8 +5082,10 @@
       const it = { q, el: pl.el, kind: pl.kind, ans: pl.ans || '', ansEl: pl.ansEl || null, tpl: pl.tpl || null, m: m || null, guide: guideSteps(q, false, pl), paper: ownPaper(q) };
       S.byQ[q] = it; S.list.push(it);
     });
-    const finish = () => {
-      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
+    const finish = async () => {
+      // no steps in the lesson itself, but checked ones with pictures in steps-write: they are its source (resolve reads them first)
+      for (const it of S.list) if (!(it.m || it.guide || it.paper)) { const w = await writeOf(it.q); it.write = !!(w && w.pic && (w.steps || []).length); }
+      S.list = S.list.filter(it => { if (it.m || it.guide || it.paper || it.write || ownSrc(it)) return true; delete S.byQ[it.q]; return false; });
       S.list.forEach(placeButton);
       window.AwsajSteps.ready = true;
       pruneLater();
