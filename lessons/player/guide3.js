@@ -159,6 +159,41 @@
     const cw = host.querySelector('.np-cw'); return cw ? txt(cw).replace(/^Correct when:\s*/i, '') : '';
   }
 
+  /* ---------- a slide with several problems, one picked (final audit, 23 Dec) ----------
+     The written lines are one set for the whole slide ("What comes after 20 when we count in 10s?", "5: 30 · 6: ... · 7: 16",
+     "Box 4: says 14"), so with Check 7 on screen the Guide asked Check 5's question. Now the picked problem gets its own part:
+     its answer and its mistake by their number, and the question only when it fits this problem best; else the lines made from
+     this problem's own note (already in L) stay. SAY is for the whole slide ("Let's check each box together.") and stays. */
+  const STOP = new Set('what which many much how the are you does did have has can with from this that there they number answer when where'.split(' '));
+  const bagOf = t => { const o = String(t || '').toLowerCase().replace(/(\d),(?=\d{3})/g, '$1');
+    return new Set([...(o.match(/\d+(?:\.\d+)?/g) || []), ...(o.match(/[a-z]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.replace(/s$/, ''))]); };
+  const EXPR = /\d[\d,.]*(?:\s*[+\-−–×÷x*]\s*\d[\d,.]*)+/g, exOf = t => (String(t || '').match(EXPR) || []).map(e => e.replace(/[−–]/g, '-').replace(/[x*]/g, '×').replace(/[\s,]|[.,]$/g, ''));
+  // the one problem the question is about, -1 when none or more than one fits best. The same sum counts most, then its numbers, then its words
+  function askOwner(ask, cells) {
+    const A = [...bagOf(ask)], E = exOf(ask); if (!A.length || cells.length < 2) return -1;
+    const sc = cells.map(c0 => { const c = c0.cloneNode(true); c.querySelectorAll('.answer, .aval, .kd, .badge, style, script').forEach(x => x.remove());
+      const t = txt(c), B = bagOf(t), X = exOf(t);
+      return A.reduce((n, w) => n + (B.has(w) ? (/\d/.test(w) ? 2 : 1) : 0), 0) + (E.some(e => X.includes(e)) ? 6 : 0); });
+    const m = Math.max(...sc); return m >= 2 && sc.filter(x => x === m).length === 1 ? sc.indexOf(m) : -1;
+  }
+  function mineOnly(L, H, k, D) {
+    const cell = (P.probs ? P.probs() : [])[k], num = cell ? (txt(cell.querySelector('.badge, .num')).match(/\d+/) || [])[0] || String(k + 1) : String(k + 1);
+    const lf = H.look_for || {}, part = String(lf.right || '').split(/\s+·\s+(?=(?:Box |Problem )?\d+:\s)/i).find(x => new RegExp('^(?:Box |Problem )?' + num + ':\\s', 'i').test(x));
+    if (H.say) L.say = H.say;
+    // this slide's question, else the one written for the same problems on the answers slide (or the slide before it)
+    const cells = P.probs ? P.probs() : [], cur = N().cur(), sec = i => ((P.slides || [])[i] || { dataset: {} }).dataset.sec;
+    const near = [cur + 1, cur - 1].filter(i => sec(i) === sec(cur) && P.slides[i].querySelectorAll('.badge').length === P.slides[cur].querySelectorAll('.badge').length).map(i => HAND[i + 1]);
+    const mine = [H, ...near].find(e => e && e.ask && askOwner(e.ask, cells) === k);
+    if (mine) { L.ask = mine.ask; L.askFrom = 'hand'; }
+    L.ask = L.ask.replace(/(\d) - (?=\d)/g, '$1 − ');
+    if (part) { L.ok = part.replace(/^[^:]*:\s*/, ''); L.ok2 = ''; L.okFrom = 'hand'; }
+    else if (!L.ok && lf.right) { L.ok = lf.right; L.okFrom = 'hand'; }
+    const m = String(lf.mistake || '').match(/^(?:Box |Problem |For )?(\d+)(?: stars?)?[:,]\s*(.+)$/i);
+    if (m && m[1] === num && !/star/i.test(lf.mistake.slice(0, 14))) L.no = m[2].charAt(0).toUpperCase() + m[2].slice(1);
+    else if (!m && !L.no && lf.mistake) L.no = lf.mistake;
+    L.hand = true;
+  }
+
   /* ---------- the three lines ---------- */
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
@@ -187,7 +222,8 @@
     else { const cw = correctWhen(h.host); if (cw) { L.ok = cw; L.okFrom = 'np'; } else if (stu.length) { L.ok = '“' + stu[0] + '”'; L.okFrom = 'frame'; } }
     L.no = sentences((D.watch.find(w => w.mis) || {}).mis || '')[0] || '';
     const H = !made && slideMode() && N().cur ? HAND[N().cur() + 1] : null;       // the guide3 entry for this slide
-    if (H) { const lf = H.look_for || {};
+    if (H && h.multi && h.picked) mineOnly(L, H, h.k, D);
+    else if (H) { const lf = H.look_for || {};
       if (H.say) L.say = H.say; if (H.ask) { L.ask = H.ask; L.askFrom = 'hand'; }
       if (lf.right) { L.ok = lf.right; L.ok2 = ''; L.okFrom = 'hand'; } if (lf.mistake) L.no = lf.mistake; L.hand = true; }
     ['say', 'ask', 'ok', 'ok2', 'no'].forEach(k => { L[k] = tidy(L[k]); });
