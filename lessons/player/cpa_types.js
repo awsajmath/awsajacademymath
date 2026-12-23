@@ -161,8 +161,180 @@
     s += txt(x0 + w / 2, 170, `${b} equal part${b === 1 ? '' : 's'}`, { size: 22, fill: INK });
     return svg(W, 200, s);
   }
+  /* the written steps of a table fact problem (23 Dec): one picture per step, made from the step's own words (window.AwsajGaps.data).
+     A problem with no picture of its own and more than one fact: the jumps, doubles or sums of the step, over the facts it asks for ("?" until the
+     words give the number). A problem with its own picture: that picture, its empty boxes filled as the words fill them, over the jumps. */
+  const ttaN = s => +String(s).replace(/,/g, ''), ttaW = 640;
+  const ttaClean = s => String(s).replace(/<[^>]+>/g, '').replace(/\u00a0/g, ' ').replace(/(\d),(?=\d{3}(?!\d))/g, '$1');
+  const ttaT = (x, y, s, o) => txt(x, y, s, Object.assign({ size: 24 }, o || {}));
+  // jumps of s from 0: n made, the axis runs to max jumps; o.from: jumps already made (grey), o.num: number the jumps, o.ring: the end that matters
+  function ttaHops(y, s, n, max, o) {
+    o = o || {}; const end = (o.end || s * max), x0 = 34, X = v => x0 + v * (ttaW - 74) / end, dx = X(s) - x0, H = Math.min(40, dx * .5), fs = Math.min(22, Math.max(14, dx / (String(s * max).length * .72))); const Y = y + 74; let g = '';
+    g += `<line x1="${x0 - 12}" x2="${ttaW - 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/><line x1="${x0}" x2="${x0}" y1="${Y - 8}" y2="${Y + 8}" stroke="${INK}" stroke-width="2.4"/>` + ttaT(x0, Y + 27, 0, { size: 20, w: 600 });
+    for (let k = 1; k <= max; k++) { const a = X((k - 1) * s), b = X(k * s), on = k <= n, old = on && (o.hi ? k > o.hi : k <= (o.from || 0)), c = old ? MUTE : GOLD, v = o.names ? o.names[k - 1] : k * s;
+      g += `<line x1="${b}" x2="${b}" y1="${Y - 8}" y2="${Y + 8}" stroke="${on ? INK : MUTE}" stroke-width="2.4"/>`; if (!on) continue;
+      const last = k === (o.hi || n);
+      g += `<path d="M${a} ${Y - 5}Q${(a + b) / 2} ${Y - 5 - H * 2} ${b} ${Y - 5}" fill="none" stroke="${c}" stroke-width="3.4"/>` + ttaT((a + b) / 2, Y - H - 17, o.num ? k : `+${s}`, { size: o.num ? 20 : Math.min(18, dx / 2.4), fill: old ? '#5F6B7A' : '#6E4300' })
+        + (v === '' ? '' : ttaT(b, Y + 27, fmt(v), { size: fs, w: last ? 800 : 600, fill: last ? (o.done ? BLUE : '#6E4300') : INK })); }
+    return [g, 116]; }
+  // a bar of parts with the total over it: parts [[value, words]], tot shown or "?"
+  function ttaBar(y, parts, tot, o) {
+    o = o || {}; const x0 = 40, w = ttaW - 80, sum = parts.reduce((z, p) => z + p[0], 0) || 1; let x = x0, g = `<path d="M${x0} ${y + 46}V${y + 36}H${x0 + w}V${y + 46}" fill="none" stroke="${INK}" stroke-width="2.4"/>` + ttaT(ttaW / 2, y + 16, typeof tot === 'number' ? fmt(tot) : tot, { size: 28, w: 800, fill: o.done && o.res == null ? BLUE : INK });
+    const ws = parts.map(p => Math.max(o.eq ? 0 : 64, p[0] / sum * w)), z = ws.reduce((a, b) => a + b, 0);
+    parts.forEach((p, i) => { const pw = ws[i] * w / z; g += `<rect x="${x}" y="${y + 52}" width="${pw}" height="52" fill="${['#E8F0FB', '#FFF3D6', '#E3F2E4'][o.eq ? 0 : i % 3]}" stroke="${INK}" stroke-width="2.4"/>` + (p[1] === '' ? '' : ttaT(x + pw / 2, y + 79, p[1] == null ? fmt(p[0]) : p[1], { size: Math.min(26, pw / 1.8), fill: o.done && o.res === i ? BLUE : INK })); x += pw; });
+    return [g, 120]; }
+  function ttaRings(y, n, k, o) {   // n circles, k dots in each once o.dots, the running total under each once o.tot
+    o = o || {}; const per = n > 6 ? Math.ceil(n / 2) : n, cw = Math.min(150, (ttaW - 20) / per), r = cw / 2 - 8, x0 = (ttaW - per * cw) / 2, rows = Math.ceil(n / per), rh = 2 * r + 46; let g = '';
+    for (let i = 0; i < n; i++) { const cx = x0 + (i % per) * cw + cw / 2, cy = y + r + 6 + Math.floor(i / per) * rh, q = Math.ceil(Math.sqrt(k)), d = Math.min(26, 1.35 * r / Math.max(1, q)); g += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#fff" stroke="${INK}" stroke-width="3"/>`;
+      if (o.dots) for (let j = 0; j < k; j++) { const rw = Math.ceil(k / q), row = Math.floor(j / q), inRow = Math.min(q, k - row * q); g += DOT(cx + (j % q - (inRow - 1) / 2) * d, cy + (row - (rw - 1) / 2) * d, d * .38, RED); }
+      if (o.tot) g += ttaT(cx, cy + r + 20, (i + 1) * k, { size: 22, fill: i === n - 1 ? (o.done ? BLUE : '#6E4300') : INK }); }
+    return [g, rows * rh + 6]; }
+  const ttaEqRx = /(\d+) ([×÷]) (\d+) = (\d+)(?!\d| [×÷+−])/g, ttaOk = (a, o, b, c) => o === '×' ? a * b === c : b * c === a;
+  const ttaChain = x => x.replace(/(\d+ [×÷] \d+) = \d+ [+−] \d+ = (\d+)/g, '$1 = $2').replace(/(?<![×÷+−] )(\d+) = (\d+ × \d+)(?! [×÷+−=]|\d)/g, (m, c, f, i, z) => /[×÷+−] $/.test(z.slice(0, i)) ? m : `${f} = ${c}`);
+  const ttaFacts = x => [...ttaChain(x).replace(/\d+ × \d+ × \d+[^,.]*/g, ' ').matchAll(ttaEqRx)].map(m => ({ a: +m[1], o: m[2], b: +m[3], c: +m[4], s: `${m[1]} ${m[2]} ${m[3]} = ${m[4]}` })).filter(f => ttaOk(f.a, f.o, f.b, f.c));
+  // the facts the last step gives, as rows: which number the problem leaves out, and when the words give it
+  function ttaRows(S, t, sc) {
+    const L = S.length - 1, tt = t.replace(/ _+ /g, ' '), out = [];
+    const last = ttaChain(S[L]).replace(/\d+ × \d+ × \d+[^,.]*/g, ' ').replace(/(\d+ [×÷] \d+) is \d+: (True|False)/g, (m, f, v) => { const c = new RegExp(f + ' = (\\d+)').exec(t); return c ? `${f} = ${c[1]}: ${v}` : m; });
+    for (const m of last.matchAll(/(\d+) ([×÷]) (\d+) = (\d+(?: [×÷] \d+)?)(?! [×÷]|\d)(?:(?: is|:) (true|false)\b)?/gi)) {
+      const a = m[1], o = m[2], b = m[3], c = m[4], v = m[5] ? m[5][0].toUpperCase() + m[5].slice(1).toLowerCase() : ''; if (out.some(r => r.s === m[0])) continue;
+      const esc = z => z.replace(/[×÷+]/g, '\\$&'), has = z => new RegExp('(?<!\\d |\\d)' + esc(z)).test(tt), full = new RegExp(`(?<!\\d)${a} ${o} ${b} = ${esc(c)}(?!\\d)`).test(tt);
+      if (/[×÷]/.test(c) && /[<>]/.test(t)) continue;
+      const rev = !v && new RegExp(`(?<!\\d)${esc(c)} = ${a} ${o} ${b}(?!\\d)`).test(S[L]); if (rev) { const T2 = z => new RegExp(z).test(tt), hd = T2(`(?<!\\d)${c} = ${o} ${b}(?!\\d)`) ? 'a' : T2(`(?<!\\d)${c} = ${a} ${o}(?! \\d+ ${o})`) && !T2(`= ${a} ${o} ${b}(?!\\d)`) ? 'b' : T2(`(?<!\\d)${c} = ${a} ${o} ${b}(?!\\d)`) ? '' : 'c'; out.push({ s: m[0], a, o, b, c, v: '', hide: hd, rev: 1, tri: [a, b, c].sort().join() }); continue; }
+      const hide = v || full ? '' : !has(`${a} ${o} ${b} =`) && new RegExp(`${o} ${b} = ${esc(c)}(?!\\d)`).test(tt) ? 'a' : new RegExp(`(?<!\\d)${a} ${o} = ${esc(c)}(?!\\d)`).test(tt) ? 'b' : 'c';
+      out.push({ s: m[0], a, o, b, c, v, hide, tri: [a, b, c].sort().join() }); }
+    let vi = 0; const vs = S.map((x, i) => i < L && /\b(true|false)\b/i.test(x) && !/^So\b/.test(x) ? i : -1).filter(i => i >= 0);
+    out.forEach(r => { r.at = L; if (r.v) { r.at = vs.length === out.filter(q => q.v).length ? vs[vi++] : L; return; }
+      for (let k = 0; k < L; k++) { const x = S[k]; if (ttaFacts(x).some(f => [f.a, f.b, f.c].map(String).sort().join() === r.tri) || (sc[k] && sc[k].k === 'hop' && /\d jumps?\b/.test(x) && (r.o === '×' ? [`${r.b},${r.a}`, `${r.a},${r.b}`].includes(`${sc[k].s},${sc[k].hi || sc[k].n}`) : `${r.b},${r.c}` === `${sc[k].s},${sc[k].hi || sc[k].n}`)) || (r.hide === 'c' && new RegExp(`(^|\\D)(${r.a}|${r.b})s\\b.*, ${r.c}\\.`).test(x) && x.split(', ').length >= 2)) { r.at = k; break; } } });
+    out.forEach(r => { if (r.v || r.at < L) return; const g = S.findIndex((x, i) => i < L && (new RegExp(`(?<!\\d)${r.a} groups? of ${r.b} is ${r.c}(?!\\d)`).test(x) || (r.o === '×' && new RegExp(`(?<!\\d)${r.a} × ${r.b}: `).test(x) && new RegExp(`land on ${r.c}(?!\\d)`).test(x)))); if (g >= 0) r.at = g; });
+    return out.length > 6 ? [] : out; }
+  function ttaRowsPic(y, R, k, L) {
+    if (!R.length) return ['', 0]; const two = R.length > 3, h = 40, n = two ? Math.ceil(R.length / 2) : R.length; let g = '';
+    R.forEach((r, i) => { const x = two ? (i < n ? ttaW * .27 : ttaW * .75) : ttaW / 2, yy = y + 22 + (two ? i % n : i) * h, on = k >= r.at, fin = k >= L, f = z => /^\d+$/.test(r[z]) ? fmt(+r[z]) : r[z], q = z => r.hide === z && !on ? '?' : fin && r.hide === z ? `<tspan fill="${BLUE}">${f(z)}</tspan>` : f(z);
+      g += ttaT(x - (r.v ? 40 : 0), yy, r.rev ? `${q('c')} = ${q('a')} ${r.o} ${q('b')}` : `${q('a')} ${r.o} ${q('b')} = ${q('c')}`, { size: 27, fill: on || r.v ? INK : '#5F6B7A' }) + (r.v && on ? ttaT(x + 72, yy, r.v, { size: 24, w: 800, anchor: 'start', fill: fin ? BLUE : '#6E4300' }) : ''); });
+    return [g, n * h + 8]; }
+  // the scene each step's words ask for: hops, a double or half, a sum, rings; null: the picture before it stays
+  function ttaScenes(S, t) {
+    const out = [], L = S.length - 1; let cur = null; const div = /÷/.test(t);
+    S.forEach((x, k) => { let sc = null, m; const F = ttaFacts(x), lists = [...x.matchAll(/(?<![\d.])\d+(?:, \d+)+(?!\d)/g)].map(q => q[0].split(', ').map(Number)).filter(l => l.length > 1 && l.every((v, i) => !i || v - l[i - 1] === l[1] - l[0]) && l[1] > l[0]);
+      const hop = (s, n, o) => { if (!(s > 0 && n > 0 && n <= 12 && Number.isInteger(n))) return null; cur = Object.assign({ k: 'hop', s, n }, o || {}); return cur; };
+      if (k === L) { out.push(null); return; }
+      if ((m = /^Draw (\d+) circles/.exec(x))) { const d = /Draw (\d+) dots? in each/.exec(S.join(' ')); if (d && +m[1] <= 12) { cur = { k: 'ring', n: +m[1], d: +d[1] }; out.push(cur); return; } }
+      if (cur && cur.k === 'ring') { cur = Object.assign({}, cur, { dots: cur.dots || /dots/.test(x), tot: cur.tot || lists.length > 0 }); out.push(cur); return; }
+      if ((m = /\b[Dd]ouble (\d+)(?: is|:|\.)?.*?(?:= |is |: )(\d+)(?!.*\+)/.exec(x)) && +m[2] === 2 * m[1]) sc = cur = { k: 'bar', p: [[+m[1]], [+m[1]]], tot: +m[2], eq: 1 };
+      else if ((m = /\b[Tt]riple (\d+)(?: is|:) (\d+)/.exec(x)) && +m[2] === 3 * m[1]) sc = cur = { k: 'bar', p: [[+m[1]], [+m[1]], [+m[1]]], tot: +m[2], eq: 1 };
+      else if ((m = /(\d+ \+ \d+ \+ [\d +]+) = (\d+)/.exec(x)) && m[1].split(' + ').reduce((z, v) => z + +v, 0) === +m[2]) sc = cur = { k: 'bar', p: m[1].split(' + ').map(v => [+v]), tot: +m[2], eq: new Set(m[1].split(' + ')).size === 1 };
+      else if (!F.length && ((m = /(\d+) (?:is|into) (\d+) and (\d+)(?! \w+s\b)/.exec(x)) ? +m[2] + +m[3] === +m[1] : (m = /(\d+) and (\d+): (\d+)\./.exec(x)) ? (m = [0, m[3], m[1], m[2]], +m[2] + +m[3] === +m[1]) : 0)) sc = cur = { k: 'bar', p: [[+m[2]], [+m[3]]], tot: +m[1], eq: m[2] === m[3] };
+      else if ((m = /(\d+) jumps of (\d+) make (\d+)/.exec(x)) && m[1] * m[2] === +m[3]) sc = hop(+m[2], +m[1], { num: 1 });
+      else if ((m = /= (\d+)\. Take away (\d+): (\d+)/.exec(x)) && m[1] - m[2] === +m[3]) sc = cur = { k: 'bar', p: [[+m[3]], [+m[2]]], tot: +m[1], res: 0 };
+      else if (!F.length && (m = /(\d+) tens = (\d+)/.exec(x)) && m[1] * 10 === +m[2]) sc = hop(10, +m[1], { num: 1 });
+      else if (!F.length && (m = /(\d+) groups of (\d+) = (\d+)/.exec(x)) && m[1] * m[2] === +m[3]) sc = hop(+m[2], +m[1], { num: 1 });
+      else if ((m = /(\d+) \+ (\d+) = (\d+)/.exec(x)) && +m[1] + +m[2] === +m[3] && !(F.length && x.indexOf(F[0].s) > m.index)) sc = cur = { k: 'bar', p: [[+m[1]], [+m[2]]], tot: +m[3], eq: m[1] === m[2] };
+      else if ((m = /(\d+) − (\d+) = (\d+)/.exec(x)) && m[1] - m[2] === +m[3]) sc = cur = { k: 'bar', p: [[+m[3], +m[3] ? null : ''], [+m[2]]], tot: +m[1], res: 0 };
+      else if ((m = /^Halve (\d+): (?:(\d+) and \2|\1 ÷ 2 = (\d+))/.exec(x))) { const h = +(m[2] || m[3]); sc = cur = { k: 'bar', p: [[h], [h]], tot: +m[1], eq: 1 }; }
+      else if (F.length > 1 && F.length < 4 && (F[0].a !== F[1].b || F[0].o !== '×' || F.length > 2)) { const lines = F.map(f => /parts?\b/.test(x) && f.o === '÷' ? { bar: f.b, q: f.c, tot: f.a, lab: f.s } : f.o === '÷' ? { s: f.b, n: f.c, lab: f.s } : f.a <= 12 && f.b <= 12 || f.a <= 12 ? { s: f.b, n: f.a, lab: f.s } : { s: f.a, n: f.b, lab: f.s }).filter(q => q.bar ? q.bar <= 12 : q.n <= 12); if (lines.length === F.length) sc = cur = { k: 'many', lines }; }
+      else { const l = lists[0], c = cur && cur.k === 'hop' ? cur : null, f = F[0]; let j = /(\d+) jumps?/.exec(x) || /jumps:? (\d+)/.exec(x), to = /\bin (\d+)s,? (?:to (\d+)|(\d+) times)/.exec(x);
+        if (l && l[0] === l[1] - l[0]) sc = hop(l[0], l.length);
+        else if (c && l && l[1] - l[0] === c.s && l[0] === c.s * (c.n + 1)) sc = hop(c.s, c.n + l.length, { from: c.n });
+        else if (c && (m = /Keep counting: (\d+)\./.exec(x)) && +m[1] === c.s * (c.n + 1)) sc = hop(c.s, c.n + 1, { from: c.n, num: 1 });
+        else if (c && (m = /One more jump lands on (\d+)/.exec(x)) && +m[1] === c.s * (c.n + 1)) sc = hop(c.s, c.n + 1, { from: c.n, num: 1 });
+        else if (to && +to[1] && (to[3] || to[2] % to[1] === 0)) sc = hop(+to[1], to[3] ? +to[3] : to[2] / to[1], { num: j ? 1 : 0 });
+        else if (c && j) { const n = +j[1]; sc = n === c.n ? hop(c.s, c.n, { num: 1 }) : n < c.n ? (cur = Object.assign({}, c, { num: 1, hi: n, from: 0 })) : hop(c.s, n, { num: 1, from: c.n }); }
+        else if (f) { const mo = /multiple of (\d+)|(\d+)s\b/.exec(t), mn = mo && +(mo[1] || mo[2]), s = f.o === '×' && f.a !== f.b && mn === f.a && f.b <= 12 && /multiple/.test(t) ? f.a : c && (f.o === '×' ? f.a === c.s && f.b <= 12 : 0) && f.b !== c.s ? f.a : f.o === '÷' ? f.b : f.a > 12 ? f.a : f.b, n = f.o === '÷' ? f.c : s === f.b && f.a <= 12 ? f.a : f.b;
+          sc = /parts?\b/.test(x) && f.o === '÷' && f.b <= 12 ? (cur = { k: 'many', lines: [{ bar: f.b, q: f.c, tot: f.a, lab: f.s }] }) : hop(s, n, { num: 1, eq: f.s }); if (!sc && f.o === '÷' && f.b <= 12) sc = cur = { k: 'many', lines: [{ bar: f.b, q: f.c, tot: f.a, lab: f.s }] }; } }
+      if (!sc && F.length) sc = cur = { k: 'txt', L: F.map(f => f.s) };
+      out.push(sc); });
+    return out; }
+  function ttaDraw(sc, o) {   // one scene -> [svg body, height]
+    if (!sc) return ['', 0];
+    if (sc.k === 'txt') return [sc.L.map((z, i) => ttaT(ttaW / 2, 26 + i * 40, z.replace(/\d+/g, n => fmt(+n)), { size: 28, w: 800 })).join(''), sc.L.length * 40 + 10];
+    if (sc.k === 'ring') return ttaRings(6, sc.n, sc.d, Object.assign({ done: o.fin }, sc));
+    if (sc.k === 'bar') return ttaBar(4, sc.p, o.wait ? '?' : sc.tot, { eq: sc.eq, done: o.fin, res: sc.res });
+    if (sc.k === 'many') { let y = 4, g = ''; const mx = Math.max(...sc.lines.map(q => q.bar ? q.tot : q.s * q.n)); sc.lines.forEach(q => { const r = q.bar ? ttaBar(y + 24, Array.from({ length: q.bar }, () => [q.q]), q.tot, { eq: 1 }) : ttaHops(y + 26, q.s, o.wait ? 0 : q.n, q.n, { num: 1, end: q.s * q.n < mx * .3 ? q.s * Math.max(q.n, 6) : mx }); g += r[0] + (q.lab && !o.wait ? ttaT(q.bar ? 40 : 20, y + 12, q.lab, { anchor: 'start', size: 22, fill: '#5F6B7A' }) : ''); y += r[1] + (q.bar ? 34 : 36); }); return [g, y]; }
+    return ttaHops(4, sc.s, o.wait ? 0 : sc.n, Math.max(sc.n, o.max[sc.s] || 0), { from: sc.from, num: sc.num, hi: sc.hi, done: o.fin }); }
+  function ttaPlan(S, t) {
+    const L = S.length - 1, sc = ttaScenes(S, t), R = ttaRows(S, t, sc), max = {}; sc.forEach(q => { if (q && q.k === 'hop') max[q.s] = Math.max(max[q.s] || 0, q.n); });
+    if (!sc.some(Boolean)) return null; const first = sc.findIndex(Boolean); let cur = null;
+    const P = S.map((x, k) => { if (sc[k]) cur = sc[k]; const wait = !cur, q = cur || sc[first], fin = k === L; const d = ttaDraw(q, { wait, fin, max }), r = ttaRowsPic(d[1] + 14, R, k, L); let g = d[0] + r[0], h = d[1] + 14 + r[1];
+      const eq = q.k === 'hop' && !wait && !fin && sc[k] && q.eq && !R.some(z => `${z.a} ${z.o} ${z.b} = ${z.c}` === q.eq) ? q.eq : '';
+      const ans = fin && !R.length ? ((/(?:So |^)(\d+ [×÷+−] \d+(?: [×÷+−] \d+)* [<>=] [\d ×÷+−]*\d)/.exec(x) || [])[1] || '') : ''; if (eq || ans) { g += ttaT(ttaW / 2, h + 20, eq || ans, { size: 28, w: 800, fill: ans ? BLUE : INK }); }
+      return [g, h, eq || ans]; });
+    const H = Math.max(...P.map(p => p[1] + (p[2] ? 44 : 0))); return P.map(p => svg(ttaW, H + 6, p[0])); }
+  function ttaWrite(r, t, ctx) {
+    if (!r || !window.AwsajGaps || !AwsajGaps.data) return r;
+    try { const d = AwsajGaps.data(ctx.el); if (!d || d.keep || d.pic || !Array.isArray(d.steps) || d.steps.length < 2) return r;
+      const S = d.steps.map(x => ttaClean(typeof x === 'string' ? x : (x && x.text) || '')), P = ttaOwn(S, t, ctx.el) || (ttaOwnPic(ctx.el) ? null : ttaMany(S, t) ? ttaPlan(S, t) : null);
+      if (P && P.length === S.length) return cuMark(r, (said, now, o) => o.all.length === P.length ? P[o.k] : '');
+    } catch (e) { console.warn('cpa tta', e); }
+    return r; }
+  const ttaOwnPic = el => el && [...el.querySelectorAll('svg, img, table')].find(x => !x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm') && !(x.parentElement && x.parentElement.closest('svg'))) || null;
+  const ttaMany = (S, t) => / says[:,]? /.test(t) && ttaScenes(S, t).some(Boolean) || new Set(ttaScenes(S, t).filter(q => q && q.k === 'hop' && !q.hi && !q.from).map(q => q.s + ',' + q.n)).size > 1 || new Set(S.flatMap(x => ttaFacts(x).map(f => [f.a, f.b, f.c].sort().join()))).size > 1 || /^Draw \d+ circles/.test(S[0]);
+  /* the problem's own picture kept, its empty places filled as the words fill them, the step's jumps or sum drawn under it */
+  const ttaOwnQ = new Set(('g1-divide-by-10:youdo-1 g3-distributive-and-additive-area:ido-1 g3-distributive-and-additive-area:wedo-0 g3-distributive-and-additive-area:youdo-4 g2-use-arrays:ido-1 g2-use-arrays:youdo-4 g1-use-arrays:ido-1 g1-divide-by-2:youdo-3 g1-the-2-times-table:youdo-1 '
+    + 'g2-years-months-and-days:ido-0 g2-years-months-and-days:wedo-0 g2-years-months-and-days:youdo-2 g3-related-facts-multiplication-and-division:wedo-2 g1-the-10-times-table:wedo-0 g1-the-5-and-10-times-tables:pre-2 g3-12-times-table-and-division-facts:ido-0 g3-perimeter-of-regular-polygons:wedo-2 g3-perimeter-of-regular-polygons:youdo-5 '
+    + 'g4-lengths-and-angles-in-shapes:wedo-0 g1-the-5-times-table:youdo-0 g5-area-of-a-triangle-counting-squares:ido-2 g2-add-and-subtract-100s:warm-3 g1-four-operations-with-volume-and-capacity:ido-2 g1-four-operations-with-volume-and-capacity:wedo-1 g1-four-operations-with-volume-and-capacity:youdo-4 g3-multiply-and-divide-by-9:youdo-3 '
+    + 'g2-multiples-of-5-and-10:ido-0 g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange:wedo-0 g4-square-numbers:ido-0 g4-square-numbers:wedo-0 g4-square-numbers:youdo-0 g3-two-step-word-problems-with-the-four-operations:wedo-3 g4-solve-problems-with-multiplication-and-division:wedo-2 g1-four-operations-with-lengths-and-heights:wedo-3 g2-multiply-by-8:wedo-1 g3-perimeter-of-a-rectangle:wedo-3').split(' '));
+  function ttaOwn(S, t, el) {
+    const sv = ttaOwnPic(el); if (!sv || sv.tagName.toLowerCase() !== 'svg') return null;
+    const slug = (/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), key = `${slug}:${el.awsajQ}`, L = S.length - 1, num = (e, k) => parseFloat(e.getAttribute(k)) || 0;
+    const rects = c => [...c.querySelectorAll('rect')].map(e => ({ e, x: num(e, 'x'), y: num(e, 'y'), w: num(e, 'width'), h: num(e, 'height') })), texts = c => [...c.querySelectorAll('text')].map(e => ({ e, s: e.textContent.trim(), x: num(e, 'x'), y: num(e, 'y') })).filter(z => z.s);
+    const T0 = texts(sv), empt = c => { const T1 = texts(c); return rects(c).filter(q => /^(white|#fff(fff)?)$/i.test(q.e.getAttribute('fill') || '') && q.e.getAttribute('stroke') && q.w >= 24 && q.h >= 24 && !q.e.getAttribute('stroke-dasharray') && !T1.some(z => z.x > q.x - 2 && z.x < q.x + q.w + 2 && z.y > q.y && z.y < q.y + q.h + 4)); };
+    const E0 = empt(sv), all = T0.map(z => z.s).join('|'), sc = ttaScenes(S, t), ansT = S[L], corr = slug === 'g3-correspondence-problems' && /Shirts|\+|honey/.test(all);
+    const kind = /Input/.test(all) && /Output/.test(all) && E0.length === 1 ? 'mach' : corr ? 'corr' : E0.length > 1 && /double|÷/.test(all) && !/\?/.test(all) && sv.querySelectorAll('polygon').length === E0.length ? 'chain'
+      : E0.length && E0.length < 12 && T0.filter(z => /^\d+$/.test(z.s)).length >= 2 && /number line|missing number/i.test(t) && !/partition/i.test(t) ? 'line' : /\? times|\? more/.test(all) ? 'times' : E0.length === 1 && /missing value/.test(t) ? 'one' : ttaOwnQ.has(key) ? 'own' : '';
+    if (!kind) return null;
+    const vb = (sv.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number); if (vb.length !== 4 || vb.some(isNaN)) return null;
+    const put = (c, q, v, col, size) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'text'); const a = { x: q.x + q.w / 2, y: q.y + q.h / 2 + 1, 'text-anchor': 'middle', 'dominant-baseline': 'middle', 'font-family': 'Lexend,Andika,sans-serif', 'font-weight': 800, 'font-size': size || Math.min(q.h * .62, q.w / Math.max(1.4, String(v).length * .66)), fill: col }; for (const k in a) e.setAttribute(k, a[k]); e.textContent = v; q.e ? q.e.parentNode.appendChild(e) : c.appendChild(e); return e; };
+    const add = (c, h) => { const g = new DOMParser().parseFromString(`<svg xmlns="http://www.w3.org/2000/svg">${h}</svg>`, 'image/svg+xml').documentElement; [...g.childNodes].forEach(z => c.appendChild(document.importNode(z, true))); };
+    let fill = () => {}, extra = null, noScene = false, H0 = 210; const said = k => S.slice(0, k + 1).join(' '), at = f => { const i = S.findIndex(f); return i < 0 ? L : i; };
+    const lastN = (/= (\d+)(?!.*= \d)/.exec(ansT) || /(\d+)(?!.*\d)/.exec(ansT) || [])[1];
+    if (kind === 'mach') fill = (c, k) => { if (k === L) put(c, empt(c)[0], (/= (\d+)/.exec(ansT) || [])[1], BLUE); };
+    else if (kind === 'one') fill = (c, k) => { if (k === L) put(c, empt(c)[0], lastN, BLUE); };
+    else if (kind === 'chain') { const V = []; let pv = (T0.find(z => /^\d+$/.test(z.s)) || {}).s; sc.forEach((q, i) => { if (!new RegExp(`(?<!\\d)${pv}(?!\\d)`).test(S[i])) return; const v = q && (q.k === 'bar' ? q.tot : q.k === 'hop' ? (ttaFacts(S[i])[0] || {}).c : q.k === 'many' && q.lines[0].q); if (v && i < L && V.length < E0.length) { V.push([i, v]); pv = v; } }); if (V.length !== E0.length) return null; fill = (c, k) => { const E = empt(c).sort((p, q) => p.x - q.x); E.forEach((q, i) => { if (k >= V[i][0]) put(c, q, V[i][1], k === L ? BLUE : '#6E4300'); }); }; noScene = true; H0 = 260; }
+    else if (kind === 'line') { const N = T0.filter(z => /^\d+$/.test(z.s)).map(z => [z.x, +z.s]).sort((p, q) => p[0] - q[0]), p = N[0], q = N[N.length - 1], val = z => { const v = p[1] + (z.x + z.w / 2 - p[0]) * (q[1] - p[1]) / (q[0] - p[0]); return Math.abs(v - Math.round(v)) < .06 * Math.abs(q[1] - p[1]) / E0.length ? Math.round(v) : NaN; }; if (E0.some(z => isNaN(val(z)))) return null;
+      const st = at(x => /missing numbers|Write \d|Fill the gaps|^Count (up )?in \d+s( from 0)?:/.test(x) && !/Each/.test(x) && (/Write|Fill/.test(x) || !S.some(y => /Write \d|Fill the gaps/.test(y)))), j = /Count the intervals|There are \d+ intervals/; noScene = true; H0 = 300;
+      fill = (c, k) => { if (k >= st) empt(c).forEach(z => put(c, z, val(z), k === L ? BLUE : '#6E4300')); if (j.test(S[k])) { const X = N.map(z => z[0]).concat(E0.map(z => z.x + z.w / 2)).sort((a, b) => a - b), y = Math.min(...[...c.querySelectorAll('line')].map(e => num(e, 'y1'))) - 8; X.slice(1).forEach((x, i) => add(c, ttaT((x + X[i]) / 2, y, i + 1, { size: 20, fill: '#6E4300' }))); } }; if (S.some(x => j.test(x))) { vb[1] -= 24; vb[3] += 24; } }
+    else if (kind === 'times') { const n = (/= (\d+)(?: times|\.)/.exec(ansT.replace(/ = \d+ more/, '')) || [])[1], more = (/= (\d+) more/.exec(ansT) || [])[1]; if (!n) return null; const mk = at(x => /How many more/.test(x)); fill = (c, k) => texts(c).forEach(z => { if (/\? times$/.test(z.s) && k === L) { z.e.textContent = z.s.replace('?', n); z.e.setAttribute('fill', BLUE); } if (/\? more$/.test(z.s) && k >= mk) { z.e.textContent = z.s.replace('?', more); z.e.setAttribute('fill', k === L ? BLUE : '#6E4300'); } }); }
+    else if (kind === 'corr') {
+      const m = /So (\d+) × (\d+) = (\d+)/.exec(ansT); if (!m) return null; const a = +m[1], b = +m[2], cnt = at(x => /(\d+, )+\d+\./.test(x)); noScene = true; H0 = 330;
+      if (/Shirts/.test(all)) { const src = c => { const P = [...c.querySelectorAll('path')].filter(e => (e.getAttribute('fill') || 'none') !== 'none'); return P; }, P = src(sv), sh = P.slice(0, a), cp = P.slice(a, a + b), peak = [...sv.querySelectorAll('rect')].filter(e => num(e, 'height') < 12), go = at(x => /each shirt goes/i.test(x)), scl = .62;   // under the two boxes: each shirt with each cap, one row a shirt
+        const inner = /yellowred|red \+/.test(all.replace(/\|/g, '')) ? rects(sv).filter(q => /Shirts/.test(all) && q.w > 90 && q.h > 90).slice(0, 2) : null, W0 = inner ? Math.max(...inner.map(q => q.x + q.w)) + 6 : vb[2], HB = 126, rowH = 62; if (inner) vb[2] = W0; const y0 = HB + 8, off = i => { const q = /M([\d.]+),([\d.]+)/.exec(sh[i].getAttribute('d')); return [+q[1], +q[2]]; }; vb[3] = y0 + a * rowH + 6; H0 = 380;
+        fill = (c, k) => { if (inner) [...c.children].forEach((z, i) => { if (z.tagName.toLowerCase() === 'svg' ? i > 0 : false) z.remove(); }); if (k < go) return; const step = Math.min(110, (W0 - 60) / b);
+          for (let i = 0; i < a; i++) { for (let j = 0; j < b; j++) { const X = 8 + j * step, Y = y0 + i * rowH, o1 = off(i), q = /M([\d.]+),([\d.]+)/.exec(cp[j].getAttribute('d')), pk = peak[j]; add(c, `<rect x="${X}" y="${Y}" width="${step - 8}" height="${rowH - 8}" rx="6" fill="#fff" stroke="${INK}" stroke-width="1.6"/><g transform="translate(${X + 12 - (o1[0] - 11) * scl} ${Y + 6 - (o1[1] - 4) * scl}) scale(${scl})">${sh[i].outerHTML}</g><g transform="translate(${X + step * .55 - q[1] * scl} ${Y + 34 - q[2] * scl}) scale(${scl})">${cp[j].outerHTML}${pk ? pk.outerHTML : ''}</g>`); }
+            if (k >= cnt) add(c, ttaT(8 + b * step + 20, y0 + i * rowH + 28, (i + 1) * b, { size: 26, w: 800, fill: k === L && i === a - 1 ? BLUE : '#6E4300' })); } }; }
+      else { const T1 = T0.filter(z => !/\+/.test(z.s)), top = Math.min(...T1.map(z => z.y)), cols = T1.filter(z => Math.abs(z.y - top) < 6 && z.x > vb[0] + 60).sort((p, q) => p.x - q.x), rows = T1.filter(z => z.y > top + 10).sort((p, q) => p.y - q.y); if (cols.length !== b || rows.length !== a) return null; const go = at(x => /^Write the|goes with/.test(x)); vb[2] += 56; H0 = 300;
+        fill = (c, k) => { if (k >= go) empt(c).forEach(q => { const r0 = rows.find(z => z.y > q.y && z.y < q.y + q.h), c0 = cols.find(z => z.x > q.x && z.x < q.x + q.w); if (r0 && c0) put(c, q, `${r0.s} + ${c0.s}`, k === L ? BLUE : '#6E4300', Math.min(15, q.w / ((r0.s + c0.s).length + 3) * 1.55)); }); if (k >= cnt) rows.forEach((z, i) => add(c, ttaT(vb[0] + vb[2] - 30, z.y - 4, (i + 1) * b, { size: 22, w: 800, fill: k === L && i === a - 1 ? BLUE : '#6E4300' }))); }; } }
+    else if (/divide-by-10:/.test(key)) { const n = E0.length, tot = +(/There are (\d+)/.exec(S[0]) || [])[1], q = tot / n; noScene = true; H0 = 300; vb[3] += 34;
+      fill = (c, k) => { const d = k < 1 ? 0 : k === 1 ? 1 : q; empt(c).forEach((z, i) => { for (let j = 0; j < d; j++) add(c, DOT(z.x + z.w / 2, z.y + 12 + j * (z.h - 24) / Math.max(1, q - 1), 6.5, RED)); if (k === 0) add(c, ttaT(z.x + z.w / 2, z.y + z.h + 18, i + 1, { size: 16 })); }); if (k >= 1 && k < 3) add(c, ttaT(vb[2] / 2, vb[3] - 12, `${d * n} used`, { size: 20, fill: '#6E4300' })); if (k >= 3) { add(c, `<rect x="${E0[0].x}" y="${E0[0].y}" width="${E0[0].w}" height="${E0[0].h}" fill="none" stroke="${k === L ? BLUE : GOLD}" stroke-width="4"/>` + ttaT(k === L ? 60 : E0[0].x + E0[0].w / 2, vb[3] - 14, k === L ? `${q} in each box` : q, { size: k === L ? 18 : 22, fill: k === L ? BLUE : '#6E4300' })); } }; }
+    else if (/additive-area/.test(key)) { const A = T0.find(z => z.s === 'A'), B = T0.find(z => z.s === 'B'), v = l => +(new RegExp(`Part ${l}: \\d+ × \\d+ = (\\d+)`).exec(said(L)) || [])[1]; if (!A || !B || !v('A') || !v('B')) return null; H0 = 260; const ka = at(x => /^Part A/.test(x)), kb = at(x => /^Part B/.test(x));
+      fill = (c, k) => [[A, 'A', ka], [B, 'B', kb]].forEach(q => { if (k >= q[2]) add(c, `<rect x="${q[0].x - 24}" y="${q[0].y + 8}" width="48" height="32" rx="5" fill="#fff" stroke="${INK}" stroke-width="1.6"/>` + ttaT(q[0].x, q[0].y + 25, v(q[1]), { size: 24, w: 800 })); }); extra = (k) => k >= at(x => /^Add/.test(x)) ? sc[at(x => /^Add/.test(x))] : null; }
+    else if (key === 'g2-use-arrays:youdo-4') { const m = /(\d+) rows of (\d+)/.exec(S[0]), a = +m[1], b = +m[2]; noScene = true; H0 = 300; vb[2] += 46; vb[3] += 34; const F0 = rects(sv)[0], X = j => F0.x + 26 + j * (F0.w - 52) / (b - 1), Y = i => F0.y + 40 + i * (F0.h - 80) / (a - 1), kc = at(x => /columns/.test(x));
+      fill = (c, k) => { for (let i = 0; i < a; i++) { for (let j = 0; j < b; j++) add(c, DOT(X(j), Y(i), 9, RED)); if (k >= 1 && k < kc) add(c, ttaT(F0.x + F0.w + 24, Y(i), (i + 1) * b, { size: 20, fill: '#6E4300' })); } if (k >= kc) for (let j = 0; j < b; j++) add(c, `<rect x="${X(j) - 13}" y="${Y(0) - 16}" width="26" height="${Y(a - 1) - Y(0) + 32}" rx="13" fill="none" stroke="${GOLD}" stroke-width="3"/>` + (k === kc ? ttaT(X(j), F0.y + F0.h + 18, j + 1, { size: 17 }) : ttaT(X(j), F0.y + F0.h + 18, (j + 1) * a, { size: 17, w: j === b - 1 ? 800 : 600, fill: j === b - 1 && k === L ? BLUE : INK }))); }; extra = k => k === 2 ? { k: 'txt', L: [`${a} × ${b}`] } : k === kc ? { k: 'txt', L: [`${b} × ${a}`] } : null; }
+    else if (/column/i.test(said(L)) && sv.querySelectorAll('circle').length > 5) { const C = [...sv.querySelectorAll('circle')].filter(e => num(e, 'r') > 6), xs = [...new Set(C.map(e => Math.round(num(e, 'cx'))))].sort((p, q) => p - q), ys = C.map(e => num(e, 'cy')), r = Math.max(...C.map(e => num(e, 'r'))), y1 = Math.max(Math.min(...ys) - r - 5, vb[1] + 1), y2 = Math.max(...ys) + r + 5, n = xs.length, kt = at(x => /(\d+, )+\d+\.|\+ \d+ = \d+/.test(x)), kc = at(x => /column/i.test(x)), a = C.length / n, k1 = at(x => /Count one column|Each column/.test(x)), row = at(x => /Count 1 row/.test(x)); vb[3] = Math.max(vb[3], y2 - vb[1]) + 34; noScene = true; H0 = 330; const ln = [...sv.querySelectorAll('line')].some(e => num(e, 'stroke-width') >= 2 && Math.abs(num(e, 'y1') - num(e, 'y2')) > 40);
+      fill = (c, k) => { if (k === row && row < kc) { add(c, `<rect x="${xs[0] - r - 4}" y="${Math.min(...ys) - r - 3}" width="${xs[n - 1] - xs[0] + 2 * r + 8}" height="${2 * r + 6}" rx="${r}" fill="none" stroke="${GOLD}" stroke-width="3"/>`); return; } if (k < kc) return; const hi = k === k1 && k1 !== L && k1 !== kc;
+        xs.forEach((x, j) => { if (!hi || j === 0) add(c, `<rect x="${x - r - 3}" y="${y1}" width="${2 * r + 6}" height="${y2 - y1}" rx="${r}" fill="none" stroke="${GOLD}" stroke-width="3"/>`); const v = k >= kt ? (j + 1) * a : hi ? (j ? '' : a) : j + 1; if (v !== '') add(c, ttaT(x, y2 + 18, v, { size: 19, w: j === n - 1 ? 800 : 600, fill: k === L && j === n - 1 ? BLUE : k >= kt || hi ? '#6E4300' : INK })); }); };
+      extra = k => { const z = /\d+(?: \+ \d+){2,}(?: = \d+)?/.exec(S[k]) || (k > kc && /(\d+) × (\d+)(?: = \d+)?/.exec(S[k])); return z ? { k: 'txt', L: [z[0]] } : null; }; }
+    else if (/volume-and-capacity:youdo-4/.test(key)) { const N = T0.filter(z => /^\d+$/.test(z.s)).map(z => [z.y, +z.s]).sort((p, q) => p[1] - q[1]), v = +(/line at (\d+)/.exec(ansT) || [])[1], y = N[0][0] + (v - N[0][1]) * (N[N.length - 1][0] - N[0][0]) / (N[N.length - 1][1] - N[0][1]) - 11.5; H0 = 230; const kb = at(x => /halfway/.test(x));
+      fill = (c, k) => { if (k >= kb) add(c, `<line x1="80" x2="210" y1="${y}" y2="${y}" stroke="${k === L ? BLUE : GOLD}" stroke-width="5"${k === L ? '' : ' stroke-dasharray="8 6"'}/>` + (k === L ? ttaT(168, y - 18, `${v} mL`, { size: 24, fill: BLUE }) : '')); }; }
+    else if (/no-exchange:wedo-0/.test(key)) { const col = q => q.x < vb[2] / 3 ? 0 : 1, one = +(/is (\d+) in each/.exec(said(L)) || [])[1]; noScene = true; H0 = 330;
+      fill = (c, k) => { empt(c).forEach(q => { if (col(q) === 0 && k >= 1) add(c, `<circle cx="${q.x + q.w / 2}" cy="${q.y + q.h / 2}" r="19" fill="#FDECEC" stroke="${RED}" stroke-width="3"/>` + ttaT(q.x + q.w / 2, q.y + q.h / 2 + 1, 10, { size: 17, fill: RED })); if (col(q) === 1 && k >= 2) for (let j = 0; j < one; j++) add(c, `<circle cx="${q.x + q.w / 2 + (j - (one - 1) / 2) * 46}" cy="${q.y + q.h / 2}" r="19" fill="#FFF3D6" stroke="${GOLD}" stroke-width="3"/>` + ttaT(q.x + q.w / 2 + (j - (one - 1) / 2) * 46, q.y + q.h / 2 + 1, 1, { size: 17, fill: '#6E4300' })); });
+        if (k >= 3) { const q = empt(sv).filter(z => col(z) === 0)[0], q2 = rects(sv).filter(z => z.y === q.y).pop(); add(c, `<rect x="${q.x - 1}" y="${q.y}" width="${q2.x + q2.w - q.x + 2}" height="${q.h}" fill="none" stroke="${k === L ? BLUE : GOLD}" stroke-width="5"/>`); } }; extra = k => k === 0 ? { k: 'txt', L: ['48 = 4 tens and 8 ones'] } : k >= 3 ? { k: 'txt', L: ['10 + 2 = 12'], done: k === L } : null; }
+    else if (/square-numbers/.test(key)) { const Q = rects(sv).filter(z => z.w > 10), xs = [...new Set(Q.map(z => z.x))].sort((p, q) => p - q), ys = [...new Set(Q.map(z => z.y))].sort((p, q) => p - q), w = Q[0].w, h = Q[0].h, on = at(x => /rows/.test(x)), n = xs.length, ct = at(x => /Count in/.test(x)); if (xs.length === ys.length) { vb[0] -= w * .8; vb[2] += w * 1.8; vb[1] -= h * .7; vb[3] += h * .7;
+      fill = (c, k) => { if (k < on) return; ys.forEach((y, i) => add(c, ttaT(xs[0] - w * .4, y + h / 2, i + 1, { size: w * .42, fill: '#6E4300' }))); xs.forEach((x, i) => add(c, ttaT(x + w / 2, ys[0] - h * .32, i + 1, { size: w * .42, fill: BLUE }))); if (k >= ct) ys.forEach((y, i) => add(c, ttaT(xs[n - 1] + w * 1.45, y + h / 2, (i + 1) * n, { size: w * .42, w: i === n - 1 ? 800 : 600, fill: k === L && i === n - 1 ? BLUE : INK }))); }; noScene = true; H0 = 300; } }
+    else if (/of-a-rectangle:wedo-3/.test(key)) { const pt = (sv.querySelector('polygon').getAttribute('points') || '').split(/[\s,]+/).map(Number), q = { x: pt[0], y: pt[1], w: pt[2] - pt[0], h: pt[5] - pt[1] }, Z = { t: [0, 0, 1, 0], l: [0, 0, 0, 1], b: [0, 1, 1, 1], r: [1, 0, 1, 1] }, on = ['tblr', 'tl', 'tblr', '', 'tblr']; noScene = true; H0 = 240;
+      fill = (c, k) => { if (k === 3) add(c, `<rect x="${q.x + 3}" y="${q.y + 3}" width="${q.w - 6}" height="${q.h - 6}" fill="#FFE2A8"/>`); [...on[k]].forEach(z => { const [a, b, d, e] = Z[z]; add(c, `<line x1="${q.x + a * q.w}" y1="${q.y + b * q.h}" x2="${q.x + d * q.w}" y2="${q.y + e * q.h}" stroke="${k === L ? BLUE : GOLD}" stroke-width="7" stroke-linecap="round"/>`); }); };
+      extra = k => k === 1 ? { k: 'txt', L: ['10 + 3', '2 × 10 + 3'] } : k === 2 ? { k: 'txt', L: ['2 × 13 = 26'] } : k === 3 ? { k: 'txt', L: ['10 × 3: the area'] } : k === L ? { k: 'txt', L: ['2 × (10 + 3) = 26'], done: 1 } : null; }
+    else if (/two-step-word|division:wedo-2/.test(key)) { const v = /= (\d+)/.exec(said(L))[1], kv = at(x => new RegExp('= ' + v).test(x)); fill = (c, k) => texts(c).forEach(z => { if (/\?/.test(z.s) && k >= kv) { z.e.textContent = z.s.replace('?', v); z.e.setAttribute('fill', '#6E4300'); } }); }
+    else if (/\?/.test(all)) fill = (c, k) => texts(c).forEach(z => { if (z.s === '?' && k === L && lastN) { z.e.textContent = (/= (\d+)/.exec(ansT) || [])[1] || lastN; z.e.setAttribute('fill', BLUE); } });
+    let cur = null; const max = {}; sc.forEach(q => { if (q && q.k === 'hop') max[q.s] = Math.max(max[q.s] || 0, q.n); });
+    const P = S.map((x, k) => { const c = sv.cloneNode(true); fill(c, k); let q = extra ? extra(k) : null; if (!extra && !noScene) { if (sc[k]) cur = sc[k]; q = cur; }
+      const d = q ? q.k === 'txt' ? [q.L.map((z, i) => ttaT(ttaW / 2, 26 + i * 40, z, { size: 28, w: 800, fill: q.done ? BLUE : INK })).join(''), q.L.length * 40 + 10] : ttaDraw(q, { fin: k === L, max }) : ['', 0]; return [c.innerHTML, d]; });
+    const HX = Math.max(...P.map(p => p[1][1])), f = Math.min(ttaW / vb[2], (HX ? H0 : Math.max(H0, 300)) / vb[3]), W1 = vb[2] * f, H1 = vb[3] * f;
+    return P.map(p => svg(ttaW, H1 + (HX ? HX + 16 : 4), `<g transform="translate(${(ttaW - W1) / 2 - vb[0] * f} ${-vb[1] * f}) scale(${f})">${p[0]}</g>` + (p[1][0] ? `<g transform="translate(0 ${H1 + 12})">${p[1][0]}</g>` : ''))); }
+  // tta: end of its written steps
   const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
-  T.push({ id: 'times-table-array', match(t, ctx) {
+  T.push({ id: 'times-table-array', match(t, ctx) { return ttaWrite(ttaMatch(t, ctx), t, ctx); } });
+  function ttaMatch(t, ctx) {
     if (/\d\s*\/\s*\d/.test(t)) return null;   // a fraction (3/8 × 4) is not a times table fact
     if (/\d\.\d/.test(t)) return null;   // a decimal (4.3 × 10, 2.4 ÷ 2) is not a times table fact
     if (/\d,\d{3}\s*[×÷]|[×÷]\s*\d{1,3},\d{3}/.test(t)) return null;   // a number with a comma (1,000 ÷ 4) is not a times table fact
@@ -199,7 +371,7 @@
     return { type: 'times-table-array',
       make: [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Make groups of ${b}.`, pic: () => groupsPic(c, b) }],
       see: [{ text: `Count up in ${b}s to ${c}.`, pic: () => jumpsPic(q, b, true, { total: true }) }, { text: `Count the jumps.`, pic: () => jumpsPic(q, b, false, { total: true, count: true }) }] };
-  } });
+  }
 
   /* ---------------------------------------------------------------- count-sequence: count on, count back, skip count (K-G5)
      Make it: cube towers of the step, added (or taken away) one tower at a time; counting on in 1s: a counter moved
