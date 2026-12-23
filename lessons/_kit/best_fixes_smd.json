@@ -169,6 +169,26 @@
      },
      "new": null,
      "why": "did not fit the problem"
+    },
+    {
+     "old": {
+      "k": "barmodel",
+      "mode": "equal",
+      "groups": 3,
+      "each": 2,
+      "total": "?",
+      "answer": 6
+     },
+     "new": {
+      "k": "cube",
+      "towers": [
+       2,
+       2,
+       2,
+       3
+      ]
+     },
+     "why": "the bar showed 3 groups of 2; the groups are 2, 2, 2 and 3"
     }
    ],
    "pre": "algroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 2, &quot;total&quot;: 6}]\"></div>",
