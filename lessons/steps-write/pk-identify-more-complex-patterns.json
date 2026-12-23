@@ -345,14 +345,14 @@
    "Say each picture.",
    "Find the part that repeats.",
    "Banana is last. What comes next?",
-   "So pear comes next. Circle it."
+   "So a pear comes next. Circle it."
   ],
   "why": "Apple, banana, pear repeats. After banana comes pear.",
   "say": [
    "Apple, banana, pear.",
-   "Pear comes next."
+   "A pear comes next."
   ],
-  "answer": "Pear comes next.",
+  "answer": "A pear comes next.",
   "pic": {
    "fp": "1bp1rv8",
    "first": true,
@@ -361,7 +361,7 @@
     {"k": "own", "crop": [-8, -8, 644, 196]},
     {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["ring", 4, 0, 204, 70]]},
     {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["ring", 490, 4, 68, 64], ["ring", 560, 0, 68, 68]]},
-    {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["fill", 568, 8, 52, 52, "w"], ["paint", "M594 8a6 6 0 0 1 0 0Q606 12 604 24Q620 36 616 48Q612 62 594 62Q576 62 572 48Q568 36 584 24Q582 12 594 8Z", "g", 1], ["line", 594, 8, 596, 2, "k"], ["path", "M412 83h72a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+    {"k": "own", "crop": [-8, -8, 644, 196], "marks": [["fill", 568, 8, 52, 52, "w"], ["paint", "M594 8a6 6 0 0 1 0 0Q606 12 604 24Q620 36 616 48Q612 62 594 62Q576 62 572 48Q568 36 584 24Q582 12 594 8Z", "g"], ["line", 594, 8, 596, 2, "k"], ["path", "M412 83h72a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
  },
@@ -371,12 +371,12 @@
    "Say each picture.",
    "Find the part that repeats.",
    "Ball is last. What comes next?",
-   "So car comes next. Circle it."
+   "So a car comes next. Circle it."
   ],
   "why": "Ball, car, car repeats. After the ball comes a car.",
   "say": [
    "Ball, car, car.",
-   "Car comes next."
+   "A car comes next."
   ],
   "answer": "A car comes next.",
   "pic": {
@@ -387,7 +387,7 @@
     {"k": "own", "crop": [-8, -8, 606, 204]},
     {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["ring", 4, 6, 226, 62]]},
     {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["ring", 448, 4, 64, 64], ["ring", 516, -2, 76, 76]]},
-    {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["fill", 528, 10, 52, 52, "w"], ["paint", "M538 22h30v14h-30Z", "r", 1], ["paint", "M526 34h54v18h-54Z", "r", 1], ["paint", "M532 54a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "k", 1], ["paint", "M562 54a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "k", 1], ["path", "M336 87h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
+    {"k": "own", "crop": [-8, -8, 606, 204], "marks": [["fill", 528, 10, 52, 52, "w"], ["paint", "M538 22h30v14h-30Z", "r", 1], ["paint", "M526 34h54v18h-54Z", "r", 1], ["dot", 538, 53, "k"], ["dot", 568, 53, "k"], ["path", "M336 87h76a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]]}
    ]
   }
  },

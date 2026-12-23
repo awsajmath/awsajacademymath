@@ -429,10 +429,15 @@
     ["Now find the real numbers. Take the extra 40 off. 1,200 − 40 = ?", {"k": "own", "marks": [["x", 322, 74, 40, 54]]}],
     ["1,200 − 40 = 1,160. The 2 equal bars together are 1,160.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}]],
     ["So share 1,160 into 2 for the boys. Add 40 for the girls. Circle True or False.", [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "eq", "rows": ["Boys: 1,160 ÷ 2 = ?", "Girls: ? + 40 = ?", "True or False"], "size": 28}]]
+   ],
+   "write": [
+    [{"k": "own", "marks": [["ring", 404, 48, 96, 42]], "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[600, "600", "b"], [640, "640", "g"]], "top": "1,240"}]}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]]}, {"k": "eq", "rows": ["1,200 − 40 = 1,160"], "size": 28}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "?", "b"], [580, "?", "g"]], "top": "1,160"}]}],
+    [{"k": "own", "marks": [["x", 322, 74, 40, 54]], "h": 150}, {"k": "bar", "rows": [{"parts": [[580, "580", "b"], [580, "580", "g"]], "top": "1,160"}]}],
+    [{"k": "bar", "rows": [{"lab": "Boys", "parts": [[580, "580", "b"]]}, {"lab": "Girls", "parts": [[580, "580", "g"], [40, "40", "y"]]}]}, {"k": "eq", "rows": ["Girls: 580 + 40 = 620", "All: 580 + 620 = 1,200"], "size": 28}, {"k": "gk", "p": [["opt", ["True", "False"], {}]]}]
    ]
-  },
-  "fill": ["580", "580", "580", "580", "620"],
-  "mid": {"4": ["580", "580", null, null]}
+  }
  },
  "youdo-0": {
   "goal": "We find: how many pages are left.",
