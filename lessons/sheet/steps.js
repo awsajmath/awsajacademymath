@@ -196,7 +196,7 @@
     else if (D) D = Object.assign({}, D, { names: D.p.map(() => D.names), at: D.p.map(() => D.at) });
     if (!D || !(only || KINDS[D.kind])) return false;
     const NAME = 'Steps', make = x => { if (!only) return KINDS[D.kind](x); let m = null; try { m = Y.T[x[0]](...x.slice(1)); } catch (e) { } const own = m && root.AwsajSheetOwn && root.AwsajSheetOwn(x[0], x.slice(1));
-      return { q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [] }; };
+      return { only: true, q: esc(m ? m.q : ''), line: own ? own.line : null, w: m && Y.words(x[0], x.slice(1), m), own: own ? own.steps : [], first: !!own && root.AwsajSheetOwn.first(x[0], x.slice(1)), tools: m && m.tools.length ? m.tools : api.best(), mine: !!(m && m.tools.length), steps: [], end: root.AwsajSheetOwn && root.AwsajSheetOwn.end(x[0]), slide: x[0] === 'para', draws: /^(tri|para|cells|ordinal|lines|weigh)$/.test(x[0]) }; };
     const A = () => root.AwsajAplus || {}, nm = (j, i = pg) => (D.names[i] || [])[j] || j + 1;
     let pg = -1, cur = -1, k = 0, M = null;
     const pane = document.createElement('div'); pane.id = 'mwSteps';
@@ -218,6 +218,15 @@
       sp.querySelectorAll('.mw-n').forEach((b, j) => b.classList.toggle('on', on && j === cur)); }); }
     // the tools read the problem's words and answer from here (tk.js probEl), so that they can show it step by step; never on the screen
     function tell() { const w = M && (M.w || { html: M.line(false), ans: M.ans }), d = w && document.createElement('div'); if (d) { d.innerHTML = (w.html || esc(w.text)) + (w.ans == null || w.ans === '' ? '' : ` <div class="answer">Answer: ${esc(w.ans)}</div>`); } root.AwsajSheetProblem = d || null; }
+    /* a tool with no Show me for this problem shows our own steps (tk.js replan): the tool's own picture first (the real thing), then our pictures.
+       before: asked before the tool's own Show me (a parallelogram: its tools only know the rectangle).
+       Only for the problem's own set-ups, never for another tool the teacher opens. */
+    root.AwsajSheetShow = (k, cfg, before) => { if (before && !(M && M.slide)) return null;
+      const o = M && M.only && M.own.length && M.tools.some(t => (t.k === k || t.k === (cfg || {}).k) && Object.keys(t).every(f => f === 'k' || JSON.stringify(t[f]) === JSON.stringify((cfg || {})[f]))) ? M : null; if (!o) return null;
+      const n = o.own.length, chip = (h, z) => `<span class="dm-own${z ? ' z' : ''}">${h}</span>`; let pic = '';
+      return { own: true, eq: d => `<span class="dm-own-eq">${o.line(!!d)}</span>`, steps: o.own.map((x, i) => { pic = x.tp || x.pic || pic; const p = i || o.draws ? pic : '', z = i === n - 1;
+        return { say: chip(x.say, z) + (x.eq ? ` <span class="dm-own-e">${chip(x.eq, z)}</span>` : '') + (z && o.end ? `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${o.end[0]}</span><span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${o.end[1]}</span>` : ''), run: S => { S.own = p; } }; }) };
+    };
     function pick(p, j) { pg = p; cur = j; k = 0; drop(); M = j < 0 ? null : make(D.p[p][j]); tell(); frame(); draw(); if (A().setSheetBest) A().setSheetBest(M ? M.tools : api.best(), M ? `problem ${nm(j)}` : ''); }
     const goTo = () => { const n = (D.p[pg] || []).length; return `<button type="button" data-g="-1"${cur ? '' : ' disabled'}>‹ Back</button><button type="button" class="m" data-g="1"${cur === n - 1 ? ' disabled' : ''}>${cur < n - 1 ? `Problem ${esc(nm(cur + 1))} ›` : 'Done'}</button>`; };
     // the Show me of the problem's own tool, inside the tab: the first tool that can show this problem step by step
@@ -226,7 +235,7 @@
     function embed(nums) {
       const TK = root.AwsajTK; if (!TK || !TK.embed || !M.mine) return false;
       drop(); pane.classList.add('has-tool'); pane.innerHTML = nums + '<div class="tool"></div>'; const at = pane.querySelector('.tool');
-      for (let i = 0; i < M.tools.length && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
+      for (let i = 0; i < M.tools.length && !tool; i++) { let c = null; try { c = TK.embed(M.tools[i].k, at, M.tools[i]); } catch (e) { c = null; } if (c && c.dplan && !c.dplan.own) { tool = c; tool.i = i; } else { if (c) c.destroy(); at.innerHTML = ''; } }
       if (!tool) { drop(); return false; }
       // the problem's other tools are in the Tools tab, so the picture gets the room here
       pane.insertAdjacentHTML('beforeend', `<div class="go">${goTo()}</div>`);
