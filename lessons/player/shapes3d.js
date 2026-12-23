@@ -116,7 +116,9 @@
     return { P, F, grp, color: m.color };
   }
   function polyParts(s) {
-    const g = fromTool(s) || s.build(), P3 = g.P, C3 = mean(P3);
+    // a hexagonal prism is turned a little more: in the shared view its back edges are right behind its front edges
+    const g = fromTool(s) || s.build(), tn = s.name === 'hexagonal prism' ? 15 * R2 : 0;
+    const P3 = tn ? g.P.map(([x, y, z]) => [x * Math.cos(tn) + z * Math.sin(tn), y, z * Math.cos(tn) - x * Math.sin(tn)]) : g.P, C3 = mean(P3);
     // outward normals, seen from the front (+z after the view)
     const faces = g.F.map(f => { const p = f.v.map(i => P3[i]); let n = cross(sub(p[1], p[0]), sub(p[2], p[0]));
       if (dot(n, sub(mean(p), C3)) < 0) n = n.map(x => -x);
@@ -261,6 +263,12 @@
     return '';
   }
 
+  /* each group of edges has its own color, not a number on each edge (Tim, 23 Dec): count one color, then add. The same three
+     colors as See it (S3_COL in cpa_types.js). The green is dark, so a student who cannot tell red from green sees a light and
+     a dark line; the group's word under its number does not need the color at all. */
+  const EDGE_COL = ['#d62828', '#1565C0', '#14532D'];
+  const edgeWords = s => s.kind === 'pyramid' ? ['bottom', 'up to the top'] : s.lying ? ['front', 'back', 'long edges'] : ['top', 'bottom', 'sides'];
+
   /* a solid's parts in the groups we count them in (Tim, 23 Dec: the same groups as See it and the sum we say: 4 + 4 + 4):
      [{t: what to count, L: the parts, the hidden ones last}], or null (round and 2D shapes: one by one) */
   function groupsOf(s, what, list, faces) {
@@ -272,7 +280,7 @@
     let out;
     if (s.kind === 'pyramid') out = what === 'faces' ? [['Count the face on the bottom', G[0]], ['Count the faces that go up to the top', G[2]]] : what === 'edges' ? [['Count the edges around the bottom', G[0]], ['Count the edges that go up to the top', G[2]]] : [['Count the vertices around the bottom', G[0]], ['Count the vertex at the top', G[1]]];
     else if (s.lying) { const front = list.some(x => x.v) ? 0 : (G[0].filter(x => x.hidden).length <= G[1].filter(x => x.hidden).length ? 0 : 1), a = G[front], b = G[1 - front];
-      out = what === 'faces' ? [['Count the 2 triangle faces at the ends', G[0].concat(G[1])], ['Count the faces around the sides', G[2]]] : [[`Count the ${W} of the front triangle`, a], [`Count the ${W} of the back triangle`, b]].concat(what === 'edges' ? [['Count the edges that join the 2 triangles', G[2]]] : []); }
+      out = what === 'faces' ? [['Count the 2 triangle faces at the ends', G[0].concat(G[1])], ['Count the faces around the sides', G[2]]] : [[`Count the ${W} of the front triangle`, a], [`Count the ${W} of the back triangle`, b]].concat(what === 'edges' ? [['Count the long edges that join the 2 triangles', G[2]]] : []); }
     else out = what === 'faces' ? [['Count the top and the bottom', G[1].concat(G[0])], ['Count the faces around the sides', G[2]]] : [[`Count the ${W} ${what === 'edges' ? 'around' : 'on'} the top`, G[1]], [`Count the ${W} ${what === 'edges' ? 'around' : 'on'} the bottom`, G[0]]].concat(what === 'edges' ? [['Count the edges that go up the sides', G[2]]] : []);
     return out.every(g => g[1].length) && out.reduce((t, g) => t + g[1].length, 0) === list.length ? out.map(([t, L]) => ({ t, L })) : null;
   }
@@ -322,6 +330,7 @@
       if (grp) {
         let at = 0; const ks = grp.map(g => g.L.length), sum = ks.join(' + ');
         segs[segs.length - 1].num = grp.flatMap(g => g.L.map((_, i) => i + 1));
+        if (W === 'edges') Object.assign(segs[segs.length - 1], { grp: grp.flatMap((g, i) => g.L.map(() => i)), words: edgeWords(s) });
         grp.forEach((g, i) => { const k = ks[i], from = at; at += k; script.push({ text: `${g.t}: ${k}.`, say: `${g.t}. ${k}.${g.L.some(x => x.hidden) ? ' Some are at the back. They are dashed.' : ''}`, lit: [k] }); views.push({ sg, n: at, from, run: ks.slice(0, i + 1).join(' + ') }); });
         script.push({ text: `Add the ${ks.length} numbers: ${sum}.`, say: `Now we add: ${sum}.`, lit: ks }); views.push({ sg, n: K, from: K, run: `${sum} = ?` });
         script.push({ text: `So ${sum} = ${K}. ${a[0].toUpperCase() + a.slice(1)} ${nm} has ${K} ${Wd}.${wh ? ' Word help: ' + wh : ''}`, say: `${sum} = ${K}. The ${nm} has ${K} ${Wd}.${wh ? ' ' + wh : ''}`, fill: [j], lit: [K] }); views.push({ sg, n: K, final: true, run: `${sum} = ${K}` });
@@ -336,8 +345,32 @@
   }
 
   /* ---------------------------------------------------------------- draw step st.k */
+  // edges in color groups: the solid in pale gray, each counted edge in its group's color (the group counted now is thicker),
+  // and the sum under it with each number in the color of its edges
+  function drawEdges(v, sg, C) {
+    const pr = sg.pr, L = sg.list;
+    let g = (pr.outline || []).map(o => `<path d="${o.d}" fill="#F1F4F8"/>`).join('');
+    const plain = pr.lines.filter(l => !L.slice(0, v.n).includes(l));
+    plain.filter(l => l.hidden).forEach(l => { g += `<path d="${l.d}" fill="none" stroke="#8A95A3" stroke-width="5" stroke-dasharray="14 11" stroke-linecap="round"/>`; });
+    plain.filter(l => !l.hidden).forEach(l => { g += `<path d="${l.d}" fill="none" stroke="#6B7785" stroke-width="7" stroke-linecap="round"/>`; });
+    // the edges at the back first, so that no dashed line runs over a front edge
+    L.map((x, i) => ({ x, i })).filter(o => o.i < v.n).sort((a, b) => !!b.x.hidden - !!a.x.hidden).forEach(({ x, i }) => {
+      const now = v.from != null && i >= v.from && !v.final;
+      g += `<path d="${x.d}" fill="none" stroke="${EDGE_COL[sg.grp[i]]}" stroke-width="${now ? 19 : 14}"${x.hidden ? ' stroke-dasharray="17 13"' : ''} stroke-linecap="${x.hidden ? 'butt' : 'round'}"${now ? ' class="ps-now"' : ''}/>`; });
+    // the sum: a number is as wide as its word needs
+    const w = Math.max(pr.W, 700), x0 = (pr.W - w) / 2, y = pr.H + 74, toks = v.run ? v.run.split(' ') : [];
+    let q = 0, sum = true;
+    const cells = toks.map(t => { if (t === '=') sum = false; const k = sum && /^\d+$/.test(t) ? q++ : -1; return { t, k, w: k >= 0 ? Math.max(96, sg.words[k].length * 17 + 14) : /\d|\?/.test(t) ? 110 : 56 }; });
+    let x = pr.W / 2 - cells.reduce((a, c) => a + c.w, 0) / 2;
+    const run = cells.map(c => { const cx = f1(x + c.w / 2); x += c.w; const col = c.k >= 0 ? EDGE_COL[c.k] : /^\d+$/.test(c.t) ? C.res : '#222';
+      return `<tspan x="${cx}" y="${y}" fill="${col}">${c.t}</tspan>`; }).join(' ');
+    x = pr.W / 2 - cells.reduce((a, c) => a + c.w, 0) / 2;
+    const words = cells.map(c => { const cx = f1(x + c.w / 2); x += c.w; return c.k < 0 ? '' : `<text x="${cx}" y="${y + 40}" text-anchor="middle" font-size="29" font-weight="700" fill="${EDGE_COL[c.k]}">${sg.words[c.k]}</text>`; }).join('');
+    return `<svg class="ps-svg ps-shape" viewBox="${x0} 0 ${w} ${pr.H + 130}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${sg.nm}: count the ${sg.W}" font-family="Lexend, Andika, sans-serif">${g}<text class="ps-run" text-anchor="middle" font-size="80" font-weight="700">${run}</text>${words}</svg>`;
+  }
   function draw(m, st, H) {
     const C = H.C, tag = H.tag, v = m.views[Math.min(st.k, m.views.length - 1)], sg = m.segs[v.sg], pr = sg.pr, s = pr.shape, n = v.n, L = sg.list;
+    if (sg.grp) return drawEdges(v, sg, C);
     // the tool's own colour for the shape (tools3d.js), lighter on top
     const fillC = pr.color || (s.dim === 3 ? '#CDE8C2' : '#D6E6FA'), topC = pr.color ? 'rgba(255,255,255,0.35)' : '#E4F3DD';
     let g = '';
