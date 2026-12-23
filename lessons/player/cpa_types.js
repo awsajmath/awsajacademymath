@@ -2413,7 +2413,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     for (let i = 1; i < 10; i++) { const xx = L0 + i * (R0 - L0) / 10; s += `<line x1="${xx}" x2="${xx}" y1="${Y - 9}" y2="${Y + 9}" stroke="${INK}" stroke-width="2"/>`; }
     const ends = [L0, R0].map(xx => `<line x1="${xx}" x2="${xx}" y1="${Y - 24}" y2="${Y + 24}" stroke="${INK}" stroke-width="3.5"/>`).join('');
     const LY = o.strip ? Y + 58 : Y + 46, lab = (xx, str, col) => txt(xx, LY, str, { size: 26, w: 800, fill: col || INK });
-    s += lab(L0, x.loS) + lab(R0, x.hiS);
+    const upF = x.half || x.n > x.mid; s += lab(L0, x.loS, o.fin && !upF ? BLUE : '') + lab(R0, x.hiS, o.fin && upF ? BLUE : '');
     if (o.cap) { const st = x.u / 10, c = st >= 1 ? fmt(Math.round(st)) : String(+st.toFixed(4)); s += txt(12, 18, `each mark is ${x.pre === 'QR ' && st < 1 ? Math.round(st * 100) + ' dh' : c}`, { size: 17, w: 600, fill: '#5B6770', anchor: 'start' }); }
     if (o.mid) { const xm = X(x.mid);
       s += `<line x1="${xm}" x2="${xm}" y1="${Y - 52}" y2="${Y + 22}" stroke="${SEE}" stroke-width="3.5" stroke-dasharray="7 5"/>` + txt(xm, Y - 66, (o.strip ? 'fold: ' : 'halfway ') + x.midS, { size: 21, fill: SEE }); }
@@ -2429,13 +2429,24 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     return svg(W, drop ? 256 : o.at ? 240 : 200, s);
   }
   // one short number line, y the line: the number in a box over it, halfway dashed, and (go) a green arrow along the line to the nearer end
-  function rnShort(x, y, go) {
+  function rnShort(x, y, go, o) {
+    o = o || {};
     const A = 70, B = 570, X = v => A + (v - x.lo) / (x.hi - x.lo) * (B - A), up = x.half || x.n > x.mid, xn = X(x.n), e = up ? B : A, z = up ? x.hiS : x.loS; let s = `<line x1="${A - 24}" x2="${B + 24}" y1="${y}" y2="${y}" stroke="${INK}" stroke-width="3.5"/>`;
     for (let i = 0; i <= 10; i++) { const q = A + i * 50; s += `<line x1="${q}" x2="${q}" y1="${y - (i % 10 ? 8 : 18)}" y2="${y + (i % 10 ? 8 : 18)}" stroke="${INK}" stroke-width="${i % 10 ? 2 : 3.5}"/>`; }
-    s += `<line x1="320" x2="320" y1="${y - 24}" y2="${y + 24}" stroke="${SEE}" stroke-width="3" stroke-dasharray="6 4"/>` + txt(320, y + 40, x.midS, { size: 20, fill: SEE }) + txt(A, y + 40, x.loS, { size: 25 }) + txt(B, y + 40, x.hiS, { size: 25 });
+    s += `<line x1="320" x2="320" y1="${y - 24}" y2="${y + 24}" stroke="${SEE}" stroke-width="3" stroke-dasharray="6 4"/>` + txt(320, y + 40, x.midS, { size: 20, fill: SEE }) + txt(A, y + 40, x.loS, { size: 25, fill: o.fin && !up ? BLUE : INK }) + txt(B, y + 40, x.hiS, { size: 25, fill: o.fin && up ? BLUE : INK });
     if (go) s += `<path d="M${xn} ${y}H${e + (up ? -12 : 12)}" stroke="#2E7D32" stroke-width="7"/><path d="M${e} ${y}l${up ? -16 : 16} -11v22z" fill="#2E7D32"/><rect x="${e - z.length * 8 - 8}" y="${y + 21}" width="${z.length * 16 + 16}" height="37" rx="7" fill="none" stroke="${BLUE}" stroke-width="3"/>`;
-    const w = x.shown.length * 14 + 18; return s + `<circle cx="${xn}" cy="${y}" r="11" fill="#E07B00" stroke="#fff" stroke-width="2.5"/><rect x="${xn - w / 2}" y="${y - 58}" width="${w}" height="36" rx="6" fill="#FFF1E0" stroke="#E07B00" stroke-width="2.4"/>` + txt(xn, y - 39, x.shown, { size: 24, fill: '#B35500' });
+    const w = x.shown.length * 14 + 18, xb = Math.max(w / 2 + 3, Math.min(637 - w / 2, xn)); return s + `<circle cx="${xn}" cy="${y}" r="11" fill="#E07B00" stroke="#fff" stroke-width="2.5"/><rect x="${xb - w / 2}" y="${y - 58}" width="${w}" height="36" rx="6" fill="#FFF1E0" stroke="#E07B00" stroke-width="2.4"/>` + txt(xb, y - 39, x.shown, { size: 24, fill: '#B35500' });
   }
+  // several roundings on one card, Write it: a number line for each, one under the other; each comes on its own step, the rounded numbers turn blue on the last
+  function rnManyW(its0) {
+    const its = its0.map(y => y.e < 0 ? Object.assign({}, y, { loS: y.loS.replace(/0$/, ''), hiS: y.hiS.replace(/0$/, '') }) : y);   // 12.2 and 12.3, as the words say
+    const n = its.length, cap = its.some((y, i) => i && (y.e !== its[0].e || y.raw === its[0].raw)), side = cap && n > 3, G = cap && !side ? 146 : 122, X = side ? 150 : 0, nm = y => `nearest ${rnName(y.e)}`;
+    return (said, now, o) => { const T = o.all.map(z => z.replace(/\u00a0/g, ' ')).slice(0, o.k + 1), on = its.map(() => false), go = its.map(() => false); let c = -1;
+      T.forEach((z, i) => { const m = /^(?:Nearest |(?=Whole number:))([^:]+):/i.exec(z), j = m ? its.findIndex(y => rnName(y.e) === m[1].toLowerCase()) : its.findIndex((y, q) => z.startsWith(`${y.shown} is `) && (its[0].raw !== its[1].raw || q === c)); if (j >= 0) c = j; if (c >= 0) { on[c] = true; if (/nearer|closer|rounds up/.test(z)) go[c] = true; } });
+      return svg(640 + X, n * G + 4, its.map((y, i) => { const y0 = i * G + (cap && !side ? 88 : 64), act = o.last || on[i]; return (cap && (act || side) ? side ? txt(4, y0, 'nearest', { size: 20, anchor: 'start', w: 600, fill: '#5B6770' }) + txt(4, y0 + 26, rnName(y.e), { size: 23, anchor: 'start' }) : txt(320, y0 - 76, nm(y), { size: 21, fill: '#5B6770' }) : '') + (act ? `<g transform="translate(${X} 0)">${rnShort(y, y0, o.last || go[i], { fin: o.last })}</g>` : ''); }).join('')); };
+  }
+  // one price: the line with its two ends, then halfway, then the jump
+  const rnOneW = x => (said, now, o) => rnLine(x, { at: true, mid: o.last || /halfway/i.test(said), jump: o.last || /nearer|closer|rounds up/i.test(said), fin: o.last });
   // an estimate, Write it: both numbers on their own number lines, each jumps to its rounded number on its own step, then the rounded sum (and the exact one)
   function rnEstW(a, b, sg) {
     const L = [a, b], r = y => y.half || y.n > y.mid ? y.hi : y.lo, R = L.map(r), sum = (x, y) => sg === '+' ? x + y : x - y, E = sum(R[0], R[1]), X = sum(a.n, b.n), sh = `${fmt(R[0])} ${sg === '+' ? '+' : '−'} ${fmt(R[1])}`, xs = `${a.shown} ${sg === '+' ? '+' : '−'} ${b.shown}`;
@@ -2493,8 +2504,9 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         make.push({ text: tx, pic: more(true) }); see.push({ text: tx, pic: more(false) });
       }
     }
-    if (ctx.mode === 'quick') return { type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loSW} to ${x.hiSW}, halfway is ${x.midSW}. ${x.half ? `${x.shownW} is right on halfway. Which way does halfway go?` : `Is ${x.shownW} ${nr} ${x.loSW} or ${x.hiSW}?`}`, pic: () => rnLine(x, { mid: true, at: true }) }] };
-    return { type: 'rounding', make, see };
+    const rnW = its.length > 1 ? rnManyW(its) : x.pre === 'QR ' && !tasks[0].unit ? rnOneW(x) : null, rnD = r => rnW ? cuMark(r, rnW) : r;
+    if (ctx.mode === 'quick') return rnD({ type: 'rounding', make: [], see: [{ text: `On a number line from ${x.loSW} to ${x.hiSW}, halfway is ${x.midSW}. ${x.half ? `${x.shownW} is right on halfway. Which way does halfway go?` : `Is ${x.shownW} ${nr} ${x.loSW} or ${x.hiSW}?`}`, pic: () => rnLine(x, { mid: true, at: true }) }] });
+    return rnD({ type: 'rounding', make, see });
   } });
 
   /* ---------------------------------------------------------------- quick-fact: one + or − fact in a Warm-up or Check box (K-G5)
