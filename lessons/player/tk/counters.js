@@ -246,9 +246,44 @@
     if (el && TK.textOf(el) === t) { const s = slideEl() || el; return clean(s); }
     return { q: t.replace(/Feedback[\s\S]*$/, ''), at: ((P && P.ans) || []).join(' | '), ans: [] };
   }
+  /* more kinds (22 Dec), read only when the reader above has no job: first and now (how many went away?), the missing tower,
+     a teen number built from 10 and some more, empty boxes, tenths that make 1, a letter that stands for a number (2a + 1),
+     factors as rows, thirds that make wholes, every pair that makes a number, a multiplication for a total, rows and columns */
+  function moreJobs(R, H) {
+    const q = noNo(String(R.q || '').replace(/[−–]/g, '-').replace(/[_□]+/g, ' □ ').replace(/\s+/g, ' ')), at = String(R.at || '').replace(/[−–]/g, '-'), an = numsOf(at).concat((R.ans || []).map(x => +x)).filter(Number.isFinite), known = an.length > 0, ok = v => !known || an.some(x => Math.abs(x - v) < 1e-9), qn = numsOf(q), J = []; let m;
+    const h = H || {}, tot = h.a > 0 && h.b > 0 ? h.a + h.b : h.n || 0, tf = /\btrue\b.*\bfalse\b|\byes\b.*\bno\b/i.test(q);
+    // first 8, now 5
+    if ((m = q.match(/\bfirst\D{0,24}(\d+)\D.*?\bnow\D{0,16}(\d+)/i)) && /how many|taken away|got (?:on|off|in|out)|went/i.test(q)) { const a = +m[1], b = +m[2]; if (a !== b && b > 0 && a <= 20 && b <= 20 && ok(Math.abs(a - b))) { J.push(a > b ? { kind: 'sum', a, op: '-', b: a - b, r: b, role: 'b' } : { kind: 'sum', a, op: '+', b: b - a, r: b, role: 'b' }); return J; } }
+    // the missing tower or card; "16 comes after □ and before □"
+    if ((m = q.match(/\b(\d+) comes after □? ?and before/i)) && ok(+m[1] - 1)) { J.push({ kind: 'one', n: +m[1], w: 'both', r: +m[1] + 1 }); return J; }
+    if (/\bmissing\b|takes a (?:different )?tower/i.test(q) && tot > 1 && tot <= 20 && known && an.includes(tot) && !/[+=×÷]/.test(q) && !/part/i.test(q)) { J.push({ kind: 'nb', n: tot - 1, dir: 1, r: tot }); return J; }
+    // a teen number: 10 and some more
+    if (tot > 10 && tot <= 20 && !tf && qn.length && /\b(build|match|color|find|which|show|circle|draw)\b/i.test(q) && !/each|arrow|before|after|[+=×÷<>]/i.test(q) && (qn.every(x => x === tot || x === 10 || x === tot - 10) || (/^\W*circle (?:the number|\d+)\b/i.test(q) && qn.includes(tot) && (known ? an.includes(tot) : +(q.match(/circle (\d+)/i) || [])[1] === tot)))) { J.push(h.a === 10 ? { kind: 'sum', a: 10, op: '+', b: tot - 10, r: tot, role: 'r', teen: 1 } : { kind: 'count', n: tot }); return J; }
+    if (/empty (?:box|space|place)/i.test(q) && h.n > 0 && h.n < 10 && ok(10 - h.n)) { J.push({ kind: 'sum', a: h.n, op: '+', b: 10 - h.n, r: 10, role: 'b' }); return J; }
+    // tenths: 0.7 + 0.5, 0.8 + □ = 1
+    if (/0\.\d(?!\d)/.test(q) && !/0\.\d\d/.test(q.replace(/= 0\.\d+/, ''))) { const T = x => Math.round(+x * 10), g = q.match(/(0\.\d) \+ □? ?= ?1\b(?!\.)/), s2 = [...q.matchAll(/(0\.\d) \+ (0\.\d)(?!\d)/g)].map(x => [T(x[1]), T(x[2])]).sort((x, y) => y[0] + y[1] - x[0] - x[1]), D = (q.match(/\b0\.\d(?!\d)/g) || []).map(T);
+      const z = s2.find(x => ok((x[0] + x[1]) / 10)); if (z) J.push({ kind: 'tenth', a: z[0], b: z[1], r: z[0] + z[1], role: 'r', cl: (q.match(/says\W.*?= (0\.\d+)/) || [])[1] }); else if (g && ok((10 - T(g[1])) / 10)) J.push({ kind: 'tenth', a: T(g[1]), b: 10 - T(g[1]), r: 10, role: 'b' }); else if (!/[+=×÷-]/.test(q) && D.length === 2 && known && ok((D[0] + D[1]) / 10)) J.push({ kind: 'tenth', a: D[0], b: D[1], r: D[0] + D[1], role: 'r' }); if (J.length) return J; }
+    // a letter that stands for a number: a = 5, 2a + 1; m = 6, 20 - 2m
+    if ((m = q.match(/\b([a-z]) = (\d+)\b/))) { const L = m[1], v = +m[2], p = q.match(new RegExp(`(?<!\\d)(\\d)${L} ?([+-]) ?(\\d+)(?!\\d)`)), n = q.match(new RegExp(`(?<!\\d)(\\d+) - (\\d)${L}(?![a-z])`)); if (p && v <= 10 && +p[1] * v <= 40) { const k = +p[1], c = +p[3], r = p[2] === '+' ? k * v + c : k * v - c; if (r > 0 && ok(r) && c <= 10) J.push({ kind: 'letter', L, v, k, c, op: p[2], r }); } else if (n) { const k = +n[2], a = +n[1], r = a - k * v; if (r > 0 && ok(r) && a <= 40) J.push({ kind: 'letter', L, v, k, c: a, op: 'r', r }); } if (J.length) return J; }
+    // factors as rows
+    if ((m = q.match(/factors? (?:of|does) (\d+)/i) || q.match(/\bis (\d+) (?:a )?prime/i)) && +m[1] >= 1 && +m[1] <= 30) { const n = +m[1], f = []; for (let d = 1; d <= n; d++) if (n % d === 0) f.push(d); if (!known || f.every(d => an.includes(d)) || an.includes(f.length)) J.push({ kind: 'factor', n, f, pr: /prime/i.test(q) }); if (J.length) return J; }
+    // thirds that make wholes
+    if ((m = q.match(/groups? of (\d) (thirds|fourths|quarters|fifths|sixths)/i)) && h.n > +m[1] && h.n % +m[1]) { const d = +m[1], nm = m[2].toLowerCase(), g = Math.floor(h.n / d); if (g <= 10 && ok(g) && ok(h.n % d)) { J.push({ kind: 'whole', n: h.n, d, nm, g, o: h.n % d }); return J; } }
+    // every pair that makes a number; one letter given
+    if ((m = q.match(/\b([a-z]) \+ ([a-z]) = (\d+)\b/)) && +m[3] <= 10) { const n = +m[3], g = q.match(new RegExp(`\\b${m[1]} = (\\d+)`)); if (/every (?:pair|whole)/i.test(q)) J.push({ kind: 'pairs', n, x: m[1], y: m[2] }); else if (g && +g[1] < n && ok(n - +g[1])) J.push({ kind: 'sum', a: +g[1], op: '+', b: n - +g[1], r: n, role: 'b' }); if (J.length) return J; }
+    if ((m = q.match(/\b[a-z] \+ (\d+) = (\d+)\b/)) && +m[2] > +m[1] && +m[2] <= 20 && ok(+m[2] - +m[1])) { J.push({ kind: 'sum', a: +m[2] - +m[1], op: '+', b: +m[1], r: +m[2], role: 'a' }); return J; }
+    // a multiplication for a total
+    if ((m = q.match(/\b(?:total|answer) is (\d+)\b.*multiplication/i)) && +m[1] <= 40) { const n = +m[1], c = [...at.matchAll(/(\d+) ?× ?(\d+)/g)].map(x => [+x[1], +x[2]]).concat([2, 3, 4, 5].map(k => [k, n / k])).find(([k, d]) => k * d === n && Number.isInteger(d) && k > 1 && d > 1 && k <= 10 && d <= 10); if (c) { J.push({ kind: 'mult', n, k: c[0], m: c[1] }); return J; } }
+    // rows and columns of an array; equal groups named in the answer
+    if (h.n > 1) { const n = h.n, w = /\bcolumns?\b/i.test(q) ? 'column' : /\brows?\b/i.test(q) ? 'row' : '', g = at.match(/(\d+) (?:equal )?(?:rows?|columns?|groups?)\D{1,4}of (\d+)/i) || at.match(/(\d+) equal groups?\. *(?:each group has )?(\d+)/i), one = at.match(/each group has (\d+)/i), A = (R.ans || []).map(Number); let k = 0, d = 0; if (g) { k = +g[1]; d = +g[2]; } else if (one && !/\bnot equal|unequal/i.test(at.replace(/^No\./, ''))) { d = +one[1]; k = n / d; } else if (A.length >= 2 && A[0] * A[1] === n) { k = A[0]; d = A[1]; } else if (w && A.length === 1 && n % A[0] === 0) { k = A[0]; d = n / k; } else if (!known && h.per && w && n % h.per === 0 && /there are|sentences/i.test(q)) { k = w === 'row' ? n / h.per : h.per; d = n / k; }
+      if (Number.isInteger(k) && k > 1 && d > 1 && k * d === n && k <= 10 && d <= 10 && /\b(rows?|columns?|groups?|array)\b/i.test(q) && !/\bwhich\b|circle (?:the array|all)/i.test(q)) { J.push(w ? { kind: 'rows', by: w, k, m: d, n } : { kind: 'groups', k, m: d, n, eqs: /groups are equal/i.test(at) }); return J; }
+      if ((m = at.match(/^\W*no\b.*rows are not equal \((\d+) and (\d+)\)/i)) && +m[1] + +m[2] === n) { J.push({ kind: 'match', a: +m[1], b: +m[2], eq: 1, yes: false }); return J; } }
+    if ((m = q.match(/\b(\d+) (?:is )?(?:odd or even|even|odd)\b/i)) && +m[1] > 0 && +m[1] <= 40 && qn.every(x => x === +m[1] || x < +m[1] && /\d \+ \d/.test(q))) { const n = +m[1], o = n % 2 ? 'odd' : 'even'; if (!at || new RegExp(`${n} is ${o}`, 'i').test(at) || new RegExp(`^\\W*${o}\\b`, 'i').test(at)) J.push({ kind: 'even', n, r: o }); }
+    return J;
+  }
   const jobs = (P, H) => { try { const R = window.AwsajCount.read(P), L = jobsOf(R); const M = L.length || !H ? L : setJobs(R, H); // "First 3. Now 5. How many got in?": the number that was added is the one to find
     const fix = J => { if (J.kind !== 'sum' || J.op !== '+' || J.role !== 'r' || J.same || J.tf != null || J.a === J.b) return J; const n = numsOf(noNo(R.q).replace(/\b2 (?=groups|plates|parts|cards|dominoes|ways)/gi, '')), an = numsOf(R.at).concat((R.ans || []).map(Number)), q = v => n.includes(v); return q(J.r) && !q(J.b) && !/[+=]/.test(R.q) && (q(J.a) ? an.includes(J.b) : an[0] === J.b) ? Object.assign({}, J, { role: 'b' }) : J; };
-    return M.filter(J => !off(J, R)).map(fix); } catch (e) { return []; } };
+    const F = /\b[a-z] \+ [a-z] = \d/.test(R.q || '') ? [] : M.filter(J => !off(J, R)).map(fix); return F.length ? F : moreJobs(R, H); } catch (e) { return []; } };
 
   /* ---------------- words */
   const E = TK.EQ, B = E.b, SP = (c, x) => `<span class="dm-${c}">${x}</span>`, W = x => `<span class="eq-w">${x}</span>`, EO = '<span class="eq-op">=</span>';
@@ -264,6 +299,14 @@
       if (J.same) return d => `${g(J.a)}${E.op('+')}${g(J.b)}${EO}${J.same[2] ? g(J.same[0]) + E.op('+') + E.a(J.same[1], d) : E.a(J.same[0], d) + E.op('+') + g(J.same[1])}`;
       return d => l.replace('@', E.a(J[J.role], d)) + (J.role === 'r' ? E.a(J.r, d) : g(J.r));
     }
+    if (k === 'words') return null;
+    if (k === 'tenth') { const x = v => v === 10 ? '1' : (v / 10).toFixed(1); return d => `${g(x(J.a))}${E.op('+')}${J.role === 'b' ? E.a(x(J.b), d) : g(x(J.b))}${EO}${J.role === 'r' ? E.a(x(J.r), d) : g(x(J.r))}`; }
+    if (k === 'letter') return d => `${W(`${J.L} = ${J.v}`)}${W(J.op === 'r' ? `${J.c} − ${J.k}${J.L}` : `${J.k}${J.L} ${SG[J.op]} ${J.c}`)}${EO}${E.a(J.r, d)}`;
+    if (k === 'factor') return d => `${W('Factors of')}${g(J.n)}${d ? E.a(J.f.join(', '), 1) : ''}`;
+    if (k === 'whole') return d => `${g(J.n)}${W(J.nm)}${EO}${E.a(J.g, d)}${W('wholes')}${E.a(J.o, d)}${W(J.o === 1 ? J.nm.replace(/s$/, '') : J.nm)}`;
+    if (k === 'pairs') return () => `${W(J.x)}${E.op('+')}${W(J.y)}${EO}${g(J.n)}`;
+    if (k === 'mult') return d => `${E.a(J.k, d)}${E.op('*')}${E.a(J.m, d)}${EO}${g(J.n)}`;
+    if (k === 'rows') return d => `${E.a(J.k, d)}${W(`${J.by}s of`)}${E.a(J.m, d)}`;
     if (k === 'add3') return d => J.n.map(g).join(E.op('+')) + EO + E.a(J.r, d);
     if (k === 'times' && J.w === '+') return d => Array(J.k).fill(g(J.m)).join(E.op('+')) + EO + E.a(J.r, d);
     if (k === 'times') return J.w === 'x' ? d => `${J.role === 'k' ? E.a(J.k, d) : g(J.k)}${E.op('*')}${J.role === 'm' ? E.a(J.m, d) : g(J.m)}${EO}${J.role === 'r' ? E.a(J.r, d) : g(J.r)}` : d => `${g(J.k)}${W('groups of')}${g(J.m)}${EO}${E.a(J.r, d)}`;
@@ -299,6 +342,7 @@
   }
   // [why, class echo]
   function end(J) {
+    if (J.kind === 'words') return J.end;
     const k = J.kind, ans = (x, r) => J.role === r ? B(x) : x;
     if (k === 'sum') {
       if (J.tf != null) return [J.tf === J.r ? `${J.a} ${SG[J.op]} ${J.b} is ${J.r}.` : `${J.a} ${SG[J.op]} ${J.b} is ${J.r}, not ${J.tf}.`, `${J.a} ${SG[J.op]} ${J.b} is ${B(J.r)}.`];
@@ -306,6 +350,14 @@
       if (J.op === '+') return [J.role === 'a' ? `Check: ${J.r} − ${J.b} = ${J.a}.` : `Check: ${J.r} − ${J.role === 'b' ? J.a : J.b} = ${J.role === 'b' ? J.b : J.a}.`, `${ans(J.a, 'a')} and ${ans(J.b, 'b')} make ${ans(J.r, 'r')}.`];
       return [`Check: ${J.r} + ${J.b} = ${J.a}.`, `${ans(J.a, 'a')} take away ${ans(J.b, 'b')} is ${ans(J.r, 'r')}.`];
     }
+    if (k === 'tenth') { const x = v => v === 10 ? '1' : (v / 10).toFixed(1); return ['10 tenths make 1 whole.', `${x(J.a)} and ${J.role === 'b' ? B(x(J.b)) : x(J.b)} make ${J.role === 'r' ? B(x(J.r)) : x(J.r)}.`]; }
+    if (k === 'letter') return [`${J.k}${J.L} means ${J.k} × ${J.L}.`, `Put ${J.v} for ${J.L}. The answer is ${B(J.r)}.`];
+    if (k === 'factor' && J.n === 1) return ['A prime number has exactly 2 factors.', `1 has only ${B('1 factor')}.`];
+    if (k === 'factor') return [J.f.length === 2 ? 'A prime number has only 2 factors.' : 'Factors make equal rows with none left over.', J.f.length === 2 ? `${J.n} is ${B('prime')}.` : `${J.n} has ${B(J.f.length)} factors.`];
+    if (k === 'whole') return [`${J.d} ${J.nm} make 1 whole.`, `${J.n} ${J.nm} is ${B(J.g)} and ${B(J.o)} ${J.o === 1 ? J.nm.replace(/s$/, '') : J.nm}.`];
+    if (k === 'pairs') return [`Every pair makes ${J.n}.`, 'One goes up 1. One goes down 1.'];
+    if (k === 'mult') return ['Other ways can work too.', `${B(J.k)} times ${B(J.m)} is ${J.n}.`];
+    if (k === 'rows') return [`Every ${J.by} has the same number.`, `${B(J.k)} ${J.by}s of ${B(J.m)} make ${J.n}.`];
     if (k === 'add3') return ['We can add in any order.', `${J.n[0]}, ${J.n[1]} and ${J.n[2]} make ${B(J.r)}.`];
     if (k === 'times') return ['Every group has the same number.', `${ans(J.k, 'k')} groups of ${ans(J.m, 'm')} make ${ans(J.r, 'r')}.`];
     if (k === 'share' && J.dq) return [`Check: ${J.r} + ${J.r} = ${J.w}.`, `Double ${B(J.r)} is ${J.w}.`];
@@ -478,6 +530,31 @@
         go(`Count the rest: ${upto(1, e, 1, 1)}.<br>${S}`, d => { d.it.forEach(t => { if (t.at >= c) { t.c = 'g'; t.n = t.at - c + 1; } }); }); return st; }
       go(b <= 10 && r <= 20 ? `Count on from ${a}: ${upto(a + 1, r, 1, 1)}.<br>${S}` : b > 10 && r % 10 && r > 20 ? `Count the tens and ones: ${Math.floor(r / 10)} tens and ${r % 10} ${r % 10 === 1 ? 'one' : 'ones'}. That is ${SP('a', r)}.<br>${S}`: `${a} and ${b} make ${SP('a', r)}.<br>${S}`, d => { if (b <= 10 && r <= 20) num(d, a, r); }); return st;
     }
+    if (k === 'tenth') { const { a, b, r } = J, x = v => v === 10 ? '1' : (v / 10).toFixed(1), th = v => `${v} ${v === 1 ? 'tenth' : 'tenths'}`; if (a < 1 || b < 1 || r > 20) return null;
+      go(`Each counter is 1 tenth. ${x(a)} is ${SP('o', th(a))}.`, () => ({ lay: 'tens', cap: r > 10 ? 20 : 10, it: mk(a, 'o') }));
+      if (J.role === 'b') { go('A full frame is 10 tenths. That is 1 whole.'); go(`Fill the frame. Count: ${upto(1, b, 1, 1)}.<br>So ${x(a)} + ${SP('a', x(b))} = 1.`, d => { d.it.push(...mk(b, 'g', a, a)); d.it.forEach(t => { if (t.c === 'g') t.n = t.at - a + 1; }); }); return st; }
+      if (r > 10 && a < 10) { const f = 10 - a, e = b - f; go(`${x(b)} is ${SP('g', th(b))}. Put them out.`, d => { d.it.push(...mk(b, 'g', 10, a)); }); go(`Fill the first frame. It needs ${SP('p', th(f))}.`, d => { d.it.forEach(t => { if (t.at >= 10 + e) t.c = 'p'; }); }); go(`${x(a)} + ${x(f)} = 1. There ${e === 1 ? 'is' : 'are'} ${SP('g', th(e))} more.`, d => { d.it.forEach(t => { if (t.at >= 10 + e) t.at = a + (t.at - 10 - e); }); }); go(`1 + ${x(e)} = ${SP('a', x(r))}.<br>So ${x(a)} + ${x(b)} = ${SP('a', x(r))}.${J.cl ? `<br>The claim is ${SP('a', +J.cl === r / 10 ? 'true' : 'false')}.` : ''}`); return st; }
+      go(`Put in ${SP('g', th(b))} more.`, d => { d.it.push(...mk(b, 'g', a, a)); }); go(`${th(a)} and ${th(b)} make ${th(r)}.<br>So ${x(a)} + ${x(b)} = ${SP('a', x(r))}.`); return st; }
+    if (k === 'letter') { const { L, v, k: g, c, op, r } = J, t = g * v; if (g < 2 || g > 6 || v < 1) return null;
+      if (op === 'r') { go(`Put out ${SP('y', c)}.`, () => ({ lay: 'tens', cap: Math.ceil(c / 10) * 10, it: mk(c) })); go(`${L} is ${v}. ${g}${L} means ${g} × ${v}. That is ${SP('g', t)}.`); go(`Take away ${SP('g', t)}.`, d => { d.it.forEach(x => { if (x.at >= r) { x.x = 1; x.xc = 'g'; } }); }); go(`${c} − ${t} = ${SP('a', r)}.`, d => { if (r <= 10) num(d, 0, r); }); return st; }
+      const all = []; for (let i = 0; i < g; i++) all.push(...mk(v, 'o', 0, i * v).map(x => Object.assign(x, { g: i }))); const K = op === '+' ? g + 1 : g, W1 = Math.max(v, op === '+' ? c : 0), lb = d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [L, 'o']; };
+      go(`${g}${L} means ${g} groups of ${L}.`, () => ({ lay: 'groups', k: K, m: W1, cap: t + c, gs: g, it: [], lab: Object.fromEntries(Array.from({ length: g }, (_, i) => [i, [L, 'o']])) })); go(`${L} is ${v}. Put ${SP('o', v)} in each group.`, d => { d.it = all; lb(d); });
+      go(`${g} × ${v} = ${SP('o', t)}.${op === '+' ? ` Then add ${SP('g', c)} more.` : ` Then take away ${SP('g', c)}.`}`, d => { if (op === '+') { d.gs = K; d.lab[g] = ['+ ' + c, 'g']; d.it.push(...mk(c, 'g', 0, 900).map(x => Object.assign(x, { g }))); } else d.it.slice(-c).forEach(x => { x.x = 1; x.xc = 'g'; }); });
+      go(`${t} ${SG[op]} ${c} = ${SP('a', r)}.<br>So ${g}${L} ${SG[op]} ${c} = ${SP('a', r)}.`); return st; }
+    if (k === 'factor') { const { n, f } = J, half = f.filter(d => d * d <= n), rowsOf = (d, c) => ({ lay: 'rows', k: d, m: n / d, lab: {}, it: mk(n, c).map((t, i) => Object.assign(t, { at: i % (n / d), g: Math.floor(i / (n / d)) })) }), nm = d => `${d} ${d === 1 ? 'row' : 'rows'} of ${n / d}: ${SP('g', `${d} × ${n / d}`)}.`; if (n > 30 || half.length > 4) return null;
+      if (n === 1) { go('Put out 1 counter.', () => rowsOf(1, 'y')); go(nm(1), () => rowsOf(1, 'o')); go(`No other rows can be made.<br>1 has ${SP('a', 1)} factor: ${SP('a', 1)}.${J.pr ? `<br>So 1 is ${SP('a', 'not prime')}.` : ''}`, () => rowsOf(1, 'a')); return st; }
+      go(nm(1), () => rowsOf(1, 'o')); if (f.length === 2 && n > 3) { const w = Math.ceil(n / 2); go(`Try 2 rows. 1 is left over.${n > 8 ? ' 3 rows and more do not fit too.' : ''}`.replace(/ 3 rows.*$/, n > 8 ? ' No other rows are equal.' : ''), d => { d.k = 2; d.m = w; d.it.forEach((t, i) => { t.g = Math.floor(i / w); t.at = i % w; }); d.it[n - 1].c = n % 2 ? 'p' : 'o'; if (n % 2) { d.it[w - 1].c = 'p'; d.it[n - 1].c = 'o'; } }); }
+      half.slice(1).forEach((h, i) => go(nm(h), () => rowsOf(h, i % 2 ? 'o' : 'g'))); go(`The factors are ${f.map(x => SP('a', x)).join(', ')}.${J.pr ? `<br>${n} is ${SP('a', f.length === 2 ? 'prime' : 'not prime')}.` : ''}`, () => rowsOf(half[half.length - 1], 'o')); return st.length > 2 ? st : null; }
+    if (k === 'whole') { const { n, d: z, nm, g, o } = J, one = nm.replace(/s$/, ''), K = g + 1; go(`Each counter is 1 ${one}. There are ${SP('y', n)}.`, () => ({ lay: 'groups', k: K, m: z, cap: n, pile: 1, gs: 0, it: mk(n) })); go(`${z} ${nm} make 1 whole. Make groups of ${SP('o', z)}.`, d => { d.gs = K; d.it.forEach((t, i) => { t.g = Math.floor(i / z); t.at = i % z; t.c = i < g * z ? 'o' : 'g'; }); });
+      go(`Count the wholes: ${upto(1, g, 1)}.<br>${SP('g', o)} ${o === 1 ? one + ' is' : nm + ' are'} left.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [i + 1, 'o']; }); go(`${n} ${nm} is ${SP('a', g)} wholes and ${SP('a', o)} ${o === 1 ? one : nm}.`); return st; }
+    if (k === 'pairs') { const { n, x, y } = J, at0 = (d, i) => d.it.forEach(t => { t.g = t.at0 < i ? 0 : 1; t.at = t.at0 < i ? t.at0 : t.at0 - i; t.c = t.g ? 'g' : 'o'; }), sc = (i) => ({ lab: { 0: [`${x} = ${i}`, 'o'], 1: [`${y} = ${n - i}`, 'g'] } }), all = []; for (let i = 0; i <= n; i++) all.push(`${i} and ${n - i}`);
+      go(`${x} can be 0. Then ${y} is ${SP('g', n)}.`, () => { const d = Object.assign({ lay: 'groups', k: 2, m: n, cap: n, it: mk(n).map(t => Object.assign(t, { at0: t.at })) }, sc(0)); at0(d, 0); return d; }); go(`Move 1. Now ${x} is ${SP('o', 1)} and ${y} is ${SP('g', n - 1)}.`, d => { at0(d, 1); Object.assign(d, sc(1)); }); if (n > 2) go(`Move 1 more. ${x} is ${SP('o', 2)} and ${y} is ${SP('g', n - 2)}.`, d => { at0(d, 2); Object.assign(d, sc(2)); });
+      { const up = Array.from({ length: n + 1 }, (_, i) => i); void all; go(`Go on until ${y} is 0.<br>${x}: ${SP('a', up.join(', '))}<br>${y}: ${SP('a', up.slice().reverse().join(', '))}`, d => { at0(d, n); Object.assign(d, sc(n)); }); } return st; }
+    if (k === 'mult') { const { n, k: g, m } = J; go(`Put out ${SP('y', n)}.`, () => ({ lay: 'groups', k: g, m, cap: n, pile: 1, gs: 0, it: mk(n) })); go(`Try ${SP('g', g)} equal groups.`, d => { d.gs = g; d.it.forEach((t, i) => { t.g = i % g; t.at = Math.floor(i / g); t.c = 'o'; }); }); go(`Every group has ${m}. None are left over.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [m, 'g']; }); go(`So ${SP('a', g)} × ${SP('a', m)} = ${n}.`); return st; }
+    if (k === 'rows') { const { by, k: a, m: b, n } = J, R = by === 'row', kk = R ? a : b, mm = R ? b : a, tint = d => d.it.forEach(t => { t.c = (R ? t.g : t.at) % 2 ? 'g' : 'o'; }); if (mm > 10 || kk > 8) return null;
+      go(`Look at the array. ${R ? 'A row goes across.' : 'A column goes up and down.'}`, () => ({ lay: 'rows', k: kk, m: mm, lab: {}, it: mk(n).map((t, i) => Object.assign(t, { at: i % mm, g: Math.floor(i / mm) })) }));
+      go(`Count the ${by}s: ${upto(1, a, 1)}.`, d => { tint(d); if (R) for (let i = 0; i < a; i++) d.lab[i] = [i + 1, i % 2 ? 'g' : 'o']; else d.it.forEach(t => { if (!t.g) t.n = t.at + 1; }); }); go(`Count 1 ${by}: ${upto(1, b, 1)}.`, d => { d.it.forEach(t => { delete t.n; const on = R ? !t.g : !t.at; if (on) t.n = (R ? t.at : t.g) + 1; else t.c = ''; }); });
+      go(`${SP('a', a)} ${by}s of ${SP('a', b)}. There are ${SP('a', n)} in all.`, d => { d.it.forEach(t => { delete t.n; }); tint(d); }); return st; }
     if (k === 'add3') {
       const { n, r } = J; if (r > 30 || r < 3) return null; let ix = [0, 1, 2]; const P2 = [[0, 1], [1, 2], [0, 2]], t = P2.find(([i, j]) => n[i] + n[j] === 10) || P2.find(([i, j]) => n[i] === n[j]) || [0, 1]; ix = t.concat(3 - t[0] - t[1]);
       const c = ['o', 'g', 'p'], [x, y, z] = ix.map(i => n[i]), s = x + y, cap = r <= 10 ? 10 : r <= 20 ? 20 : 30;
@@ -504,14 +581,14 @@
       let g = J.k, m = J.m, n = J.r; if (k === 'skip') { m = J.d; n = J.n; g = n / m; } if (k === 'groups') n = g * m;
       if (!(g >= 1 && g <= 10 && m >= 1 && m <= 10 && n <= 100)) return null;
       const all = c => { const l = []; for (let i = 0; i < g; i++) l.push(...mk(m, c, 0, i * m).map(t => Object.assign(t, { g: i }))); return l; };
-      if (k === 'groups') { go('Look at the groups.', () => ({ lay: 'groups', k: g, m, cap: n, it: all('') })); go(`Count the groups: ${upto(1, g, 1)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [i + 1, 'o']; }); go(`Count 1 group: ${upto(1, m, 1)}. They all have ${m}.`, d => { d.it.forEach(t => { if (t.g === 0) { t.c = 'g'; t.n = t.at + 1; } }); }); go(`There are ${SP('a', g)} groups of ${SP('a', m)}.`); return st; }
+      if (k === 'groups') { go('Look at the groups.', () => ({ lay: 'groups', k: g, m, cap: n, it: all('') })); go(`Count the groups: ${upto(1, g, 1)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [i + 1, 'o']; }); go(`Count 1 group: ${upto(1, m, 1)}. They all have ${m}.`, d => { d.it.forEach(t => { if (t.g === 0) { t.c = 'g'; t.n = t.at + 1; } }); }); go(`There are ${SP('a', g)} groups of ${SP('a', m)}.` + (J.eqs ? `<br>The groups are ${SP('a', 'equal')}.` : '')); return st; }
       if (k === 'skip') { go(`Make groups of ${SP('o', m)}.`, () => ({ lay: 'groups', k: g, m, cap: n, it: all('o') })); if (g > 1) go(`Count in ${m}s: ${upto(m, n - m, m)}${g > 2 ? '' : ' ...'}`.replace(/$/, g > 2 ? ', ...' : ''), d => { d.lab = {}; for (let i = 0; i < g - 1; i++) d.lab[i] = [(i + 1) * m, 'g']; }); go(`The last number is ${SP('a', n)}.`, d => { d.lab = d.lab || {}; d.lab[g - 1] = [n, 'a']; }); return st; }
       go(`Make 1 group of ${SP('o', m)}.`, () => ({ lay: 'groups', k: g, m, cap: n, gs: 1, it: mk(m, 'o').map(t => Object.assign(t, { g: 0 })) }));
       go(`Make ${SP('g', g)} groups. Each has ${SP('o', m)}.`, d => { d.gs = g; d.it = all('o'); });
       go(J.role === 'r' ? `Count in ${m}s: ${upto(m, n, m, 1)}.` : J.role === 'k' ? `Count in ${m}s to ${n}: ${upto(m, n, m)}. That is ${SP('a', g)} groups.` : `${g} groups make ${n}. Each group has ${SP('a', m)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [(i + 1) * m, i === g - 1 && J.role === 'r' ? 'a' : 'g']; }); return J.role === 'r' ? st : null; }
     if (k === 'nb' || k === 'inv') { const up = k === 'nb' ? J.dir > 0 : !J.up, n = J.n; if (n < 1 || n > 99) return null; const cap = n + 1 <= 5 ? 5 : Math.ceil((n + 1) / 10) * 10;
       go(`Here ${n === 1 ? 'is' : 'are'} ${SP('y', n)}.`, () => ({ lay: 'tens', cap, it: mk(n) })); go(up ? 'The next number is 1 more.' : 'The number before is 1 less.', d => { if (up) d.it.push(...mk(1, 'g', n, n)); else d.it[n - 1].x = 1; }); go(k === 'nb' ? `${SP('a', J.r)} comes ${up ? 'after' : 'before'} ${n}.` : `The number is ${SP('a', J.r)}.`); return st; }
-    if (k === 'even') { const n = J.n; if (n < 1 || n > 20) return null; go(`Put out ${SP('y', n)}.`, () => ({ lay: 'tens', cap: n <= 10 ? 10 : 20, it: mk(n) })); go('Give each one a partner. Make pairs.', d => { d.lay = 'pairs'; d.cap = n + n % 2; d.it.forEach((t, i) => { t.c = i === n - 1 && n % 2 ? 'o' : 'g'; }); }); go(n % 2 ? `1 has no partner. So ${n} is ${SP('a', 'odd')}.` : `Every one has a partner. So ${n} is ${SP('a', 'even')}.`); return st; }
+    if (k === 'even') { const n = J.n; if (n < 1 || n > 40) return null; go(`Put out ${SP('y', n)}.`, () => ({ lay: 'tens', cap: Math.ceil(n / 10) * 10, it: mk(n) })); go('Give each one a partner. Make pairs.', d => { d.lay = 'pairs'; d.cap = n + n % 2; d.it.forEach((t, i) => { t.c = i === n - 1 && n % 2 ? 'o' : 'g'; }); }); go(n % 2 ? `1 has no partner. So ${n} is ${SP('a', 'odd')}.` : `Every one has a partner. So ${n} is ${SP('a', 'even')}.`); return st; }
     if (k === 'more') { const { a, b, r } = J, m = Math.min(a, b), M = Math.max(a, b); if (m < 1 || M > 50) return null;
       const fin = M === m ? `They are the same. ${a} is ${SP('a', 'equal')} to ${b}.` : J.sg ? `So ${a} is ${SP('a', J.sg === '<' ? 'less' : 'greater')} than ${b}.` : `So ${SP('a', r)} is ${J.lo ? 'less' : 'greater'}.`;
       if (M > 10) { const w1 = Math.ceil(M / 10) * 10, tO = n => n < 10 ? `${n} has no ten.` : n % 10 ? `${n} is ${Math.floor(n / 10)} ${n < 20 ? 'ten' : 'tens'} and ${n % 10}.` : `${n} is ${n / 10} ${n < 20 ? 'ten' : 'tens'}.`;
@@ -615,7 +692,7 @@
     swatches: [['#e53935', 'Red'], ['#fdd835', 'Yellow']].concat(TK.util.COLORS.filter(c => !/E53935|FDD835/i.test(c[0]))),
     demo(ctx, P) {
       const C = window.AwsajCount, s0 = ctx.start ? JSON.parse(ctx.start) : ctx.s, n = s0.it.length, r = NC(s0, 1), y = NC(s0, 2);
-      return C.things(ctx, P, ['counter', 'counters'], J => J.kind === 'count' ? n === J.n : J.kind === 'groups' ? n === J.n : J.kind === 'skip' ? n && !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : r + y > 0, { set: y && r ? { a: r, b: y } : { n } });
+      return C.things(ctx, P, ['counter', 'counters'], J => J.kind === 'count' ? n === J.n : J.kind === 'groups' ? n === J.n : J.kind === 'skip' ? n && !(n % J.d) && (!J.last || J.last === n) && (J.n = n) : r + y > 0, { set: y && r ? { a: r, b: y } : { n, per: s0.per } });
     },
     // the problem's own numbers on the mat (the answer stays off it): 7 + 3 is 7 red and 3 yellow, 9 - 4 is 9, half of 8 is 8
     fromProb(c, P) { const C = window.AwsajCount; return C && C.load(P, c, 'things'); },
@@ -752,5 +829,6 @@
       HELPBTN],
     geo, NC,
   };
+  (TK.again || (d => { (TK.againQ = TK.againQ || []).push(d); }))(def);      // a problem no plan reads, read once more as the sum it asks for (pvchart.js)
   TK.define(def);
 })();
