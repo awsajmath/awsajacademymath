@@ -76,7 +76,7 @@ L = dict(
         dict(stars=2, prompt="Draw counters to fill the ten frame.", svg=tf1(7, cell=60, empty_write=True), work=fr("7 and {B} make 10."), a="3"),
         dict(stars=2, prompt="Count the cubes in the ten.", svg=rod10(s=46), work=fr("There are {B} ones in 1 ten."), a="10"),
         dict(stars=3, prompt="Circle all the sets that show 10.",
-             svg=labeled([tf1(10, cell=36), scatter(10, r=16, w=200, h=120, seed=7), tf1(9, cell=36)], gap=12),
+             svg=labeled([tf1(10, cell=36), scatter(10, r=16, w=200, h=120, seed=27), tf1(9, cell=36)], gap=12),
              work=choices(["A", "B", "C"]), a="A and B"),
         dict(stars=3, prompt="Tariq rolls 3 dice. Tariq says: “I made 10.” Circle True or False.", svg=dice3(5, 3, 2),
              work=TF + fr("The total is {B}."), a="True. 5, 3 and 2 make 10."),

@@ -91,7 +91,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”", svg=side(NC(8, 1.3), plates(3, 4, 5, 2, r=22, step=50), gap=40), work="", multistep=False,
-             a="3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)"),
+             a="3 and 5"),
     ],
 )
 L["warm"] = [dict(low=w, high=w) for w in L["warm4"]]
@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Says only one part:</b> “What is the other part?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each prompt aloud. Dot plates, counters and ten frames on the tables. Check every child's first ★ problem within 2 minutes.</p>
 <h4>Skip if overloaded</h4><p>Protect: two plates that make a whole to 6. Leave 10 (★★) and drawing 8 two ways (★★★) until wholes to 6 are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child finds two plates that make 8: “The whole is 8. I see 3 and 5.”</li><li>“The whole is 6 and one part is 4. What is the other part?” (2)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes, one child at a time)</h4><ul><li>Child finds two plates that make 8: “The whole is 8. I see 3 and 5.”</li><li>If time, out loud: “The whole is 6 and one part is 4. What is the other part?” (2)</li></ul>
 <h4>Show call</h4><p>Show 5 and 2 for a whole of 8. “Is that right? How do you know?” Count all: 7.</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Page 2: You Do from ★, and the exit ticket with the teacher. Learn, I Do and We Do are on the slides only.</p>
 <h4>Sentence stems</h4><p>“The whole is ___.” “___ and ___ make ___.” “If ___ is a part, then the other part must be ___.”</p>
@@ -205,7 +205,7 @@ for p, g in zip(L["exit"], [
     _gd(intro="Find 2 plates that make 8.",
         steps=["Say the whole: 8.", "Find two plates.", "Count all to check.", "Say: “The whole is 8. I see 3 and 5.”"],
         tools=[PW(8, 3, 5), dict(PW(6, 4, "?"), answer=2)],
-        point="Compose a whole from two parts; find a missing part by counting on.", reveals="Finds 3 and 5 and uses the stem; finds the missing 2 of 6. Note who picks any two plates.",
+        point="Find two parts that make a whole.", reveals="Finds 3 and 5 and uses the stem. Note who picks any two plates.",
         ell="Frame: “The whole is ___. I see ___ and ___.”", tier2="Allow counters.",
         watch="Picking any two plates. Note it; do not correct during the exit ticket."),
 ]): p["guide"] = g
@@ -265,9 +265,9 @@ _add26(L, {
               _S(["Count out 8 counters.", "Put some on one side of a paper domino, the rest on the other side.", "Count all: 8. Move 1 across: still 8."],
                  ["Draw 8 dots in a ten frame in 2 colors, for example 5 and 3.", "Count all: 8."],
                  "“The whole is 8. 5 and 3 make 8. 4 and 4 make 8 too.”", [PW(8, 5, 3), PW(8, 4, 4), {"k": "dotcards", "n": 8, "layout": "domino", "parts": [5, 3]}])],
-    "exit": [_S(["Put dot plates on the table, like the picture.", "Say the whole: 8.", "Push 2 plates together: 3 and 5. Count all: 8.", "Then: 6 counters, cover 4. How many are hidden? 2."],
-                ["Color 3 boxes red and 5 yellow on a ten frame: 8.", "Draw 6 dots: 4 and 2."],
-                "“The whole is 8. I see 3 and 5.” “The whole is 6. 4 is a part, so the other part is 2.”",
+    "exit": [_S(["Put dot plates on the table, like the picture.", "Say the whole: 8.", "Push 2 plates together: 3 and 5. Count all: 8."],
+                ["Color 3 boxes red and 5 yellow on a ten frame: 8."],
+                "“The whole is 8. I see 3 and 5.”",
                 [PW(8, 3, 5), dict(PW(6, 4, "?"), answer=2), {"k": "dotcards", "n": 8, "layout": "frame", "parts": [3, 5]}])],
 })
 
@@ -357,7 +357,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Put counters on both sides.', correct_when='Builds it: any two parts that make 8, for example 4 and 4, 5 and 3, 6 and 2', tool={'k': 'partmat', 'whole': 8, 'parts': [5, 3], 'start': 'whole'}),
     ],
     "exit": [
-        dict(mode='say', prompt='Say: “The whole is 8?', frame='The whole is 8. I see ___ and ___.', correct_when='Says it (or points while the adult says it): 3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, 5]}),
+        dict(mode='say', prompt='Say: “The whole is 8?', frame='The whole is 8. I see ___ and ___.', correct_when='Says it (or points while the adult says it): 3 and 5', tool={'k': 'partwhole', 'whole': 8, 'parts': [3, 5]}),
     ],
 })
 

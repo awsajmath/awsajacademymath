@@ -44,7 +44,7 @@ L = dict(
         dict(prompt="Find 2/3 of 15.", svg=fbar(3, 15, parts=["5", "5", "5"], shade=2, w=420), work=fr(f"2/3 of 15 = {BOX}"),
              a="15 ÷ 3 = 5. 2 × 5 = 10. 2/3 of 15 = 10.",
              notes="SAY: “Divided into 3 equal parts. 15 ÷ 3 = 5. Each part is 5.” Write 5 in each part. “Take 2 parts: 5 and 5. 2 × 5 = 10.”"),
-        dict(prompt="Find 3/5 of 40. Each part holds tens.", svg=fbar(5, 40, parts=["10", "", "", "", ""], shade=3, w=470), work=fr(f"3/5 of 40 = {BOX}"),
+        dict(prompt="Find 3/5 of 40. Is 10 in each part right?", svg=fbar(5, 40, parts=["10", "", "", "", ""], shade=3, w=470), work=fr(f"3/5 of 40 = {BOX}"),
              a="40 ÷ 5 = 8. 3 × 8 = 24. 3/5 of 40 = 24.",
              notes="ASK: “Is 10 in one part right?” (No: 5 × 10 = 50, not 40.) “40 ÷ 5 = 8. One part is 8.” Take 3 parts: 8, 16, 24. Bigger numbers, same 2 steps."),
     ],

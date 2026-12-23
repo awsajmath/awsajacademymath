@@ -48,7 +48,7 @@ L = dict(
         vocab=[("ones", "the column on the right: each counter is 1"), ("digit", "one of the numbers 0 to 9 in a number: 125 has 3 digits"),
                ("column", "the hundreds, tens or ones part of the chart")],
         svg=pvs(1, 2, 5, add=(0, 0, 2), r=18),
-        rule="Add or subtract 1s: only the ones digit changes. I know 5 + 2 = 7, so 125 + 2 = 127.",
+        rule="Add or subtract 1s: only the ones digit changes when you do not cross a 10. I know 5 + 2 = 7, so 125 + 2 = 127.",
         stem="___ ones plus ___ ones is equal to ___ ones.",
     ),
     ido=[

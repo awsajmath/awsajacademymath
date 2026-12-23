@@ -17,7 +17,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3 and 2", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2 and 4", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Which 2 plates make 6?", "look_for": {"right": "1: 3 and 2 · 2: 2 and 4", "mistake": "Circles only 1 plate."}},
-  {"n": 18, "say": "Find 2 plates that make 8.", "ask": "Which 2 plates make 8?", "look_for": {"right": "3 and 5; then 4 and 2 make 6.", "mistake": "Picks 3 and 4: that makes 7."}},
+  {"n": 18, "say": "Find 2 plates that make 8.", "ask": "Which 2 plates make 8?", "look_for": {"right": "3 and 5.", "mistake": "Picks 3 and 4: that makes 7."}},
   {"n": 19, "say": "Find 2 plates that make 7.", "ask": "Which 2 plates make 7?", "look_for": {"right": "3 and 4.", "mistake": "Circles only 1 plate."}},
   {"n": 20, "say": "The whole is 6, and one part is 4.", "ask": "How many dots will you draw?", "look_for": {"right": "2 dots drawn on the empty side.", "mistake": "Draws 6 dots."}},
   {"n": 21, "say": "Find 2 plates that make 10.", "ask": "Which 2 plates make 10?", "look_for": {"right": "7 and 3.", "mistake": "Circles 5 and 3: that makes 8."}},

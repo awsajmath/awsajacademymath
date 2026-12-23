@@ -35,7 +35,7 @@ L = dict(
     intro=dict(
         vocab=[("tens", "groups of 10: 20 is 2 tens"), ("increase", "go up: 342 + 20 = 362"), ("decrease", "go down: 275 − 30 = 245")],
         svg=pvs(3, 4, 2, kind="b", add=(0, 2, 0)),
-        rule="Add or subtract 10s: only the tens digit changes. The hundreds and the ones stay the same.",
+        rule="Add or subtract 10s: the tens digit changes. The ones digit stays the same.",
         stem="___ tens plus ___ tens is ___ tens.",
     ),
     ido=[

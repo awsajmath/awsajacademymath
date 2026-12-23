@@ -85,7 +85,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
-             work=vis(bm(None, [None, None], W=300)) + eqn("{B} {S} {B} = ?") + eqn("? = {B}"), a="Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35"),
+             work=vis(bm(None, [None, None], W=300)) + eqn("{B} − {B} = ?") + eqn("? = {B}"), a="Bar: 63 on top, 28 and ? below. 63 − 28 = ? · ? = 35"),
         dict(prompt="There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?",
              work=vis(bm(61, ["?", 25], W=300)) + eqn("? + 25 = 61") + eqn("? = {B}"), a="? + 25 = 61 · ? = 36"),
     ],
