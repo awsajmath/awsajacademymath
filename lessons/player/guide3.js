@@ -2,7 +2,7 @@
    "No writing access switch"; pictures handoff/simplify/02-guide*.png, handoff/simplify/supports/C.png).
    The guide panel, top to bottom:
      1. the best TOOL buttons (.gbest-top, one tap opens the tool; player.js bestTop builds them)
-     2. SAY       one sentence the teacher says (the note's teacher words, else the Point, first sentence)
+     2. SAY       one sentence the teacher says (the note's teacher words, else The Essential Point, first sentence)
         ASK       one question (a "?" sentence from Say / Watch for Say, else the slide's question; else made from the
                   slide: "What is 6,058 + 30?", "<the task> How do you know?", "What do we do first?")
         LOOK FOR  ✓ the answer (.aval, .answer, the answers slide) and / or what students say, else No writing access
@@ -93,7 +93,7 @@
   function noteParts(host) {
     const D = { point: '', say: [], student: [], steps: [], watch: [], stu: '' };
     if (host.querySelector('.tws')) {
-      D.point = own(host, '.tws-pt').map(e => txt(e).replace(/^Point:\s*/i, '')).join(' ');
+      D.point = own(host, '.tws-pt').map(e => txt(e).replace(/^(The Essential )?Point:\s*/i, '')).join(' ');
       D.say = own(host, '.tws-say').map(txt);
       D.student = own(host, '.tws-st').map(e => txt(e).replace(/^Students say:\s*/i, ''));
       D.steps = own(host, '.tws-step').map(txt);
@@ -163,7 +163,7 @@
   function lines(h, made) {           // made: the lines made from the lesson's data only (no guide3 file), for the coverage counts
     const D = noteParts(h.host), S = slideBits(h.multi ? h.k : -1);
     const L = { say: '', ask: '', askFrom: '', ok: '', ok2: '', okFrom: '', no: '' };
-    // SAY: the teacher words (a sentence that is not a question), else the Point, first sentence
+    // SAY: the teacher words (a sentence that is not a question), else The Essential Point, first sentence
     const sayS = D.say.flatMap(sentences).filter(s => !isQ(s));
     L.say = sayS[0] || sentences(D.point)[0] || '';
     // ASK: a question in the teacher words, the Watch for Say, the slide's question
@@ -314,7 +314,7 @@
   // [key, name, group]
   const SECS = [
     ['best', 'Best tools', 'cls'],
-    ['point', 'Point', 'teach'], ['say', 'Teacher words', 'teach'], ['steps', 'Steps', 'teach'], ['students', 'Students say', 'teach'],
+    ['point', 'The Essential Point', 'teach'], ['say', 'Teacher words', 'teach'], ['steps', 'Steps', 'teach'], ['students', 'Students say', 'teach'],
     ['watch', 'Watch for', 'check'], ['stuck', 'If stuck', 'check'],
     ['ell', 'ELL access', 'access'], ['tier2', 'Tier 2-3 access', 'access'], ['np', 'No writing access', 'access'], ['cv', 'Concrete/visual', 'access'],
     ['stu', 'For the class', 'cls'], ['tools', 'Tools', 'cls']];
@@ -553,7 +553,7 @@
 
   /* ---------- A+: one Teach it box (Tim, 15 Dec; mockups /mnt/project-files/teach-it/mockups/, option B) ----------
      Guide, top to bottom: Best tools (with the tools that are not in it after Class echo), Materials, then Teach it, always open and with
-     no switches: This problem + Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
+     no switches: This problem + The Essential Point, Say (+ Teacher words, Students say), Ask, Steps, Look for · Watch for (a Watch for
      mistake that repeats the Look for mistake shows once, its Say under the ✗), Class echo. Class and tools is split up:
      This problem goes to Teach it, Tools to the Best tools row, Prerequisite check to Support (Access, Ready check), the lesson's
      notes (Teaching route, Student sheet, ...) to This lesson under Teach it. No wording is left out. */
@@ -587,9 +587,9 @@
   }
   function teachFill(card, C, best, top, bestUp, matH, L) {
     const q = x => card.querySelector(x);
-    // This problem (from For the class) and Point
+    // This problem (from For the class) and The Essential Point
     const idea = q('.g3idea'), probStu = C.stu.filter(it => it.tag === PROB);
-    [['This problem', probStu, 'stu'], ['Point', C.point, 'point']].forEach(([n, items, k]) => {
+    [['This problem', probStu, 'stu'], ['The Essential Point', C.point, 'point']].forEach(([n, items, k]) => {
       const d = sub(n, 'g3t-' + k); if (fill(k, d.lastChild, items, best)) idea.appendChild(d); });
     if (!idea.children.length) idea.remove();
     // Say + Teacher words + Students say (one box, Say big on top)

@@ -3905,24 +3905,33 @@
   {
    "sig": "aedf141623ed",
    "q": "Circle True or False. 77 − 20 = 37 + 20",
-   "seen_in": "domain-g1-nbt/post 11",
-   "why": "The key did not mark True, and the accepted online answer was not one of the choices.",
-   "mark": [
-    "True"
+   "seen_in": "quiz-path-addition-subtraction-g1/w06 4",
+   "why": "Taking away from a 2-digit number like this is Grade 2 work (2.NBT.B.5).",
+   "student": [
+    [
+     "77 − 20 =",
+     "47 + 10 ="
+    ]
    ],
+   "prompt": "Circle True or False. 47 + 10 = 37 + 20",
+   "line": "False True 47 + 10 = ___ 37 + 20 = ___",
    "online": {
-    "form_prompt": "True or False? 77 − 20 = 37 + 20. Type True or False. (a) ___ 77 − 20 = (b) ___ 37 + 20 = (c) ___ Type the answers in order, with a ; between them.",
+    "form_prompt": "True or False? 47 + 10 = 37 + 20. Type True or False. (a) ___ 47 + 10 = (b) ___ 37 + 20 = (c) ___ Type the answers in order, with a ; between them.",
     "kind": "text",
     "answer": "True; 57; 57",
     "accept": [
      "True; 57; 57",
-     "true; 57; 57",
+     "True;57;57",
      "True, 57, 57",
+     "true; 57; 57",
+     "true;57;57",
      "true, 57, 57"
     ],
     "scoring": "auto",
-    "choices": []
-   }
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "dde8063e6825"
   },
   {
    "sig": "96861c71ac5f",
@@ -10860,7 +10869,8 @@
     ],
     "scoring": "auto",
     "choices": []
-   }
+   },
+   "note": ""
   },
   {
    "sig": "8f823ba83dca",
@@ -13628,46 +13638,11 @@
   {
    "sig": "f9c842ca52d8",
    "q": "A boat takes 8. 60 people ride. How many trips are needed?",
-   "seen_in": "quiz-g4-essential/w37 1",
-   "why": "The key and the online answer left out the remainder of 60 ÷ 8, and Round up was not circled on the key. The last choice, Share it, was cut off at the edge of the card.",
-   "online": {
-    "form_prompt": "A boat takes 8. 60 people ride. How many trips are needed? 60 ÷ 8 = (a) ___. Answer: (b) ___ trips. Type r for the remainder. Type the answers in order, with a ; between them.",
-    "kind": "text",
-    "answer": "7 r 4; 8",
-    "accept": [
-     "7 r 4; 8",
-     "7 r 4, 8",
-     "7 r4; 8",
-     "7 r4, 8",
-     "7r4; 8",
-     "7r4, 8",
-     "7 R 4; 8",
-     "7 R 4, 8",
-     "7 R4; 8",
-     "7 R4, 8",
-     "7R4; 8",
-     "7R4, 8",
-     "7 remainder 4; 8",
-     "7 remainder 4, 8"
-    ],
-    "scoring": "auto",
-    "choices": []
-   },
+   "seen_in": "quiz-path-operations-algebra-g4/w02 5",
+   "why": "The key said 4 trips; 7 trips leave 4 people, so 8 trips.",
    "fill": [
     "7 r 4",
-    null
-   ],
-   "student_key": [
-    [
-     "<span style=\"border:1px solid #7a8794;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm\">Round up</span>",
-     "<span style=\"border:2.5px solid #c62828;border-radius:3mm;padding:0.2mm 1.6mm;margin:0 0.5mm;color:#c62828;font-weight:700\">Round up</span>"
-    ]
-   ],
-   "student": [
-    [
-     "white-space:nowrap;font-size:9pt;line-height:10mm",
-     "white-space:nowrap;font-size:8pt;line-height:10mm"
-    ]
+    "8"
    ]
   },
   {
@@ -17099,7 +17074,14 @@
     ],
     "scoring": "auto",
     "choices": []
-   }
+   },
+   "fill": [
+    "6,100",
+    "6,100",
+    "61",
+    "6,039"
+   ],
+   "note": ""
   },
   {
    "sig": "7cd5f4a43fbc",
@@ -23342,6 +23324,2461 @@
     "20"
    ],
    "full": "2 × 5 = 10. 10 × 2 = 20."
+  },
+  {
+   "sig": "80f462a90026",
+   "q": "Circle True or False. Round to the nearest 1,000.",
+   "seen_in": "rung-addition-subtraction-g4/rung-pre 6",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "True"
+   ],
+   "online": {
+    "form_prompt": "True or False? Round to the nearest 1,000. 4,821 + 3,109 is about 8,000. Type True or False.",
+    "kind": "text",
+    "answer": "True",
+    "accept": [
+     "True",
+     "true",
+     "T",
+     "t"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "1699eb031f1e",
+   "q": "Draw an isosceles triangle.",
+   "seen_in": "rung-geometry-g3/rung-pre 3",
+   "why": "\"Isosceles\" is Grade 4 and 5 work (4.G.A.2).",
+   "student": [
+    [
+     "Draw an isosceles triangle.",
+     "Draw a triangle with 2 equal sides."
+    ]
+   ],
+   "prompt": "Draw a triangle with 2 equal sides.",
+   "online": {
+    "form_prompt": "Draw a triangle with 2 equal sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "kind": "number",
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "paper"
+   },
+   "sig_now": "73314e5964e5"
+  },
+  {
+   "sig": "cda884b85518",
+   "q": "Draw 4 different right triangles.",
+   "seen_in": "rung-geometry-g3/rung-pre 4",
+   "why": "Right angles in triangles are Grade 4 work (4.G.A.2).",
+   "student": [
+    [
+     "Draw 4 different right triangles.",
+     "Draw 4 different triangles."
+    ]
+   ],
+   "prompt": "Draw 4 different triangles.",
+   "note": "4 triangles, each with 3 straight sides, different sizes or sides",
+   "online": {
+    "form_prompt": "Draw 4 different triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "kind": "number",
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "paper"
+   },
+   "full": "4 triangles, each with 3 straight sides, different sizes or sides",
+   "sig_now": "64a046b53847"
+  },
+  {
+   "sig": "540962a09fbd",
+   "q": "Find the total water in all 6 cups.",
+   "seen_in": "rung-measurement-g5/rung-pre 13",
+   "why": "Online only accepted the working, not the answer.",
+   "online": {
+    "form_prompt": "Find the total water in all 6 cups. ___ liters",
+    "kind": "number",
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "d62f97009d94",
+   "q": "In a picture graph, 1 circle = 1 child. How many circles show 4 children?",
+   "seen_in": "rung-statistics-data-g2/rung-post 2",
+   "why": "Online accepted 1, not the number of circles.",
+   "online": {
+    "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 4 children? ___ circles",
+    "kind": "number",
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "ada14ac94a62",
+   "q": "In a picture graph, 1 circle = 1 child. How many circles show 6 children?",
+   "seen_in": "rung-statistics-data-g2/rung-postb 2",
+   "why": "Online accepted 1, not the number of circles.",
+   "online": {
+    "form_prompt": "In a picture graph, 1 circle = 1 child. How many circles show 6 children? ___ circles",
+    "kind": "number",
+    "answer": "6",
+    "accept": [
+     "6"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "3c8fcf86866f",
+   "q": "The whole is 9. The parts are 3 and 6. Finish the subtract facts.",
+   "seen_in": "quiz-path-addition-subtraction-g1/w01 1",
+   "why": "Online only accepted the working, not the answer.",
+   "online": {
+    "form_prompt": "The whole is 9. The parts are 3 and 6. 9 − 3 = (a) ___ 9 − 6 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "6; 3",
+    "accept": [
+     "6; 3",
+     "6;3",
+     "6, 3"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "33414bf62f6e",
+   "q": "Look at the ones. Circle Yes or No for an exchange.",
+   "seen_in": "quiz-path-addition-subtraction-g1/w07 3",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "1:No",
+    "2:Yes"
+   ],
+   "online": {
+    "form_prompt": "Look at the ones. Is there an exchange? Type Yes or No. 43 + 21: (a) ___ 27 + 35: (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "No; Yes",
+    "accept": [
+     "No; Yes",
+     "No;Yes",
+     "No, Yes",
+     "no; yes",
+     "no;yes",
+     "no, yes"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "1300d7b73ac4",
+   "q": "Eman makes this number. Eman takes away 4 tens. Complete.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w01 3",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "Eman makes this number. Eman takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "463; 423",
+    "accept": [
+     "463; 423",
+     "463;423",
+     "463, 423"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "4fd253acb496",
+   "q": "Work out 50 − 7. Use 10 − 7 to help.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w02 3",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "Work out 50 − 7. Use 10 − 7 to help. 10 − 7 = (a) ___ 50 − 7 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "3; 43",
+    "accept": [
+     "3; 43",
+     "3;43",
+     "3, 43"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "fb652548c68b",
+   "q": "Work out 36 − 8. Show the 2 steps.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w02 5",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "Work out 36 − 8. Show the 2 steps. 8 = (a) ___ and (b) ___ 36 − (c) ___ = (d) ___ (e) ___ − (f) ___ = (g) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "6; 2; 6; 30; 30; 2; 28",
+    "accept": [
+     "6; 2; 6; 30; 30; 2; 28",
+     "6;2;6;30;30;2;28",
+     "6, 2, 6, 30, 30, 2, 28"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "15f1b3d5a478",
+   "q": "Find the missing part. Check by adding.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w05 2",
+   "why": "The missing part was not in the circle on the key.",
+   "pic": [
+    {
+     "x": "112",
+     "y": 120.0,
+     "t": "30",
+     "size": 22
+    }
+   ]
+  },
+  {
+   "sig": "ad8c856c5f4c",
+   "q": "Dana says 325 − 231 is more than 100. Is Dana right? Circle Yes or No.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w06 4",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "No"
+   ],
+   "online": {
+    "form_prompt": "Dana says 325 − 231 is more than 100. Is Dana right? Type Yes or No: (a) ___ 325 − 231 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "No; 94",
+    "accept": [
+     "No; 94",
+     "No;94",
+     "No, 94",
+     "no; 94",
+     "no;94",
+     "no, 94"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "f0997c424099",
+   "q": "Saad says 85 − 32 = 63. Check it. Fix it.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w07 1",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "No"
+   ],
+   "pic": [
+    {
+     "x": "118",
+     "y": 127.2,
+     "t": "53",
+     "size": 22
+    }
+   ],
+   "online": {
+    "form_prompt": "Saad says 85 − 32 = 63. Check it. 63 + 32 = (a) ___ Is Saad correct? Type Yes or No: (b) ___ Fix it. 85 − 32 = (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "95; No; 53",
+    "accept": [
+     "95; No; 53",
+     "95;No;53",
+     "95, No, 53",
+     "95; no; 53",
+     "95;no;53",
+     "95, no, 53"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "13580e7382cc",
+   "q": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence.",
+   "seen_in": "quiz-path-addition-subtraction-g2/w07 6",
+   "why": "The key showed 27 66 27 = 93.",
+   "student": [
+    [
+     "<span class=\"box dstrip\" data-an=\"66\" data-nd=\"2\" style=\"height:14.55mm;width:29.10mm;--dsq:14.55mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span>",
+     "<span class=\"box\" style=\"height:14.55mm;width:14.55mm\"></span>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<span class=\"box dstrip\" data-an=\"66\" data-nd=\"2\" style=\"height:14.55mm;width:29.10mm;--dsq:14.55mm\"><span class=\"dc\"><span class=\"kd\">6</span></span><span class=\"dc\"><span class=\"kd\">6</span></span></span>",
+     "<span class=\"box\" style=\"height:14.55mm;width:14.55mm\"></span>"
+    ]
+   ],
+   "mark": [
+    "add"
+   ],
+   "fill": [
+    "66",
+    "+",
+    "27",
+    "93"
+   ],
+   "pic": [
+    {
+     "x": 154,
+     "y": 35,
+     "t": "93",
+     "size": 24
+    },
+    {
+     "x": 79,
+     "y": 81,
+     "t": "66",
+     "size": 24
+    },
+    {
+     "x": 229,
+     "y": 81,
+     "t": "27",
+     "size": 24
+    }
+   ],
+   "online": {
+    "form_prompt": "A machine packs 66 boxes, then 27 more. Do you need to add or subtract? Type add or subtract: (a) ___ How many boxes in all? (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "add; 93",
+    "accept": [
+     "add; 93",
+     "add;93",
+     "add, 93"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "12942d41757d"
+  },
+  {
+   "sig": "7e75d17df678",
+   "q": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have?",
+   "seen_in": "quiz-path-addition-subtraction-k/w02 1",
+   "why": "The answer line said \"sweets\"; the question says candies.",
+   "student": [
+    [
+     " sweets.",
+     " candies."
+    ]
+   ],
+   "line": "Mo has ___ candies.",
+   "online": {
+    "form_prompt": "10 candies. Saad has 3. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
+    "kind": "number",
+    "answer": "7",
+    "accept": [
+     "7"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "4b08c1b2ca54"
+  },
+  {
+   "sig": "4dcba01d753b",
+   "q": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have?",
+   "seen_in": "quiz-path-addition-subtraction-k/w02 2",
+   "why": "The answer line said \"sweets\"; the question says candies.",
+   "student": [
+    [
+     " sweets.",
+     " candies."
+    ]
+   ],
+   "line": "Mo has ___ candies.",
+   "online": {
+    "form_prompt": "10 candies. Saad has 2. Mo has the rest. How many candies does Mo have? Mo has ___ candies.",
+    "kind": "number",
+    "answer": "8",
+    "accept": [
+     "8"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "76aaa8af1c13"
+  },
+  {
+   "sig": "de5746cd31a0",
+   "q": "How many candies in total?",
+   "seen_in": "quiz-path-addition-subtraction-k/w03 2",
+   "why": "The answer line said \"sweets\"; the question says candies. The key boxes were empty.",
+   "student": [
+    [
+     "</span> sweets</span>",
+     "</span> candies</span>"
+    ]
+   ],
+   "line": "___ + ___ = ___ candies",
+   "fill": [
+    "8",
+    "2",
+    "10"
+   ],
+   "online": {
+    "form_prompt": "How many candies in total? Majid has 8. Joud has 2. (a) ___ + (b) ___ = (c) ___ candies Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "8; 2; 10",
+    "accept": [
+     "8; 2; 10",
+     "8;2;10",
+     "8, 2, 10",
+     "2; 8; 10",
+     "2;8;10",
+     "2, 8, 10"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "0e84a245d1e2"
+  },
+  {
+   "sig": "8744e0e8e613",
+   "q": "Draw an X on 2 buns. Circle how many are left.",
+   "seen_in": "quiz-path-addition-subtraction-pk/w02 8",
+   "why": "Online asked for left, middle or right, not how many are left.",
+   "note": "X on 2 buns. 7 are left.",
+   "online": {
+    "form_prompt": "9 buns. Draw an X on 2 buns. How many are left? Type the number.",
+    "kind": "number",
+    "answer": "7",
+    "accept": [
+     "7"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "X on 2 buns. 7 are left."
+  },
+  {
+   "sig": "7e85f6104220",
+   "q": "Write <, > or =.",
+   "seen_in": "quiz-path-counting-place-value-g2/w04 5",
+   "why": "The key box was empty.",
+   "fill": [
+    "="
+   ]
+  },
+  {
+   "sig": "381c7b166a10",
+   "q": "Khadija says each interval is 10. Is Khadija correct?",
+   "seen_in": "quiz-path-counting-place-value-g3/w01 5",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "No"
+   ],
+   "online": {
+    "form_prompt": "The number line goes from 0 to 200 in 10 equal intervals. Khadija says each interval is 10. Is Khadija correct? Type Yes or No: (a) ___ 200 ÷ 10 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "No; 20",
+    "accept": [
+     "No; 20",
+     "No;20",
+     "No, 20",
+     "no; 20",
+     "no;20",
+     "no, 20"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "308b530ec0bd",
+   "q": "Write the numbers the arrows point to.",
+   "seen_in": "quiz-path-counting-place-value-g3/w01 6",
+   "why": "The numbers at the arrows were not on the key or asked online.",
+   "note": "420, 450, 480",
+   "online": {
+    "form_prompt": "Write the numbers the 3 arrows point to, from left to right. (a) ___ (b) ___ (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "420; 450; 480",
+    "accept": [
+     "420; 450; 480",
+     "420;450;480",
+     "420, 450, 480"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "ebf5b1eec5ee",
+   "q": "How many tens? What number?",
+   "seen_in": "quiz-path-counting-place-value-k/w07 3",
+   "why": "Tens and ones are Grade 1 work (1.NBT.B.2); the picture and the lesson stay.",
+   "student": [
+    [
+     "How many tens? What number?",
+     "Count in tens. How many counters?"
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"></span></span> tens = <span class=\"box dstrip\" data-an=\"40\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"40\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> counters</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"4\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span></span> tens = <span class=\"box dstrip\" data-an=\"40\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"40\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> counters</span></p>"
+    ]
+   ],
+   "prompt": "Count in tens. How many counters?",
+   "line": "___ counters",
+   "fill": [
+    "40"
+   ],
+   "online": {
+    "form_prompt": "Count in tens. How many counters? ___ counters",
+    "kind": "number",
+    "answer": "40",
+    "accept": [
+     "40"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "40",
+   "sig_now": "c800ebb9998d"
+  },
+  {
+   "sig": "33ce0f358587",
+   "q": "Complete the sentences.",
+   "seen_in": "quiz-path-counting-place-value-k/w07 4",
+   "why": "Tens and ones are Grade 1 work (1.NBT.B.2); the picture and the lesson stay.",
+   "student": [
+    [
+     "Complete the sentences.",
+     "How many counters?"
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"20\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> ones</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"20\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> counters</span></p>"
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"></span></span> tens</span></p>",
+     ""
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"20\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">2</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span> ones</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"20\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> counters</span></p>"
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">2</span></span></span> tens</span></p>",
+     ""
+    ]
+   ],
+   "prompt": "How many counters?",
+   "line": "___ counters",
+   "fill": [
+    "20"
+   ],
+   "online": {
+    "form_prompt": "How many counters? ___ counters",
+    "kind": "number",
+    "answer": "20",
+    "accept": [
+     "20"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "20",
+   "sig_now": "5a1f11d67dda"
+  },
+  {
+   "sig": "a25d819a8816",
+   "q": "How many tens? What number?",
+   "seen_in": "quiz-path-counting-place-value-k/w07 8",
+   "why": "Tens and ones are Grade 1 work (1.NBT.B.2); the picture and the lesson stay.",
+   "student": [
+    [
+     "How many tens? What number?",
+     "Count in tens. How many cubes?"
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(10.67mm * var(--k))\"><span class=\"u wd\">There <span class=\"nw\">are <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"></span></span></span> tens. This is equal <span class=\"nw\">to <span class=\"box dstrip\" data-an=\"50\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span>.</span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"50\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cubes</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(10.67mm * var(--k))\"><span class=\"u wd\">There <span class=\"nw\">are <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:20.00mm;width:20.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">5</span></span></span></span> tens. This is equal <span class=\"nw\">to <span class=\"box dstrip\" data-an=\"50\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"><span class=\"kd\">5</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span>.</span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(14.81mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"50\" data-nd=\"2\" style=\"height:20.00mm;width:40.00mm;--dsq:20.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cubes</span></p>"
+    ]
+   ],
+   "prompt": "Count in tens. How many cubes?",
+   "line": "___ cubes",
+   "fill": [
+    "50"
+   ],
+   "online": {
+    "form_prompt": "Count in tens. How many cubes? ___ cubes",
+    "kind": "number",
+    "answer": "50",
+    "accept": [
+     "50"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "50",
+   "sig_now": "4ddebd558803"
+  },
+  {
+   "sig": "458a06f0ae69",
+   "q": "Circle the picture that shows 0.",
+   "seen_in": "quiz-path-counting-place-value-pk/w04 3",
+   "why": "Online asked the teacher to check a choice.",
+   "online": {
+    "form_prompt": "Which picture shows 0? A: an empty five frame. B: a hand. C: a dot card. Type A, B or C.",
+    "kind": "text",
+    "answer": "A",
+    "accept": [
+     "A",
+     "a"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "note": "A, the empty five frame"
+  },
+  {
+   "sig": "23ba67d2f60c",
+   "q": "Is half of the square shaded? Circle 2 answers.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g1/w01 5",
+   "why": "The second answer was not circled; online accepted one.",
+   "mark": [
+    "Yes",
+    "equal"
+   ],
+   "online": {
+    "answer": "Yes; equal",
+    "accept": [
+     "Yes",
+     "equal"
+    ],
+    "multi": true
+   }
+  },
+  {
+   "sig": "0c77438da00e",
+   "q": "Circle the cake that is cut in half.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g1/w01 6",
+   "why": "Online asked the teacher to check a choice.",
+   "online": {
+    "form_prompt": "Which cake is cut in half? Type A or B.",
+    "kind": "text",
+    "answer": "A",
+    "accept": [
+     "A",
+     "a"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "4e2f809c5ca9",
+   "q": "Circle the bar split into quarters.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g1/w02 4",
+   "why": "Online asked the teacher to check a choice.",
+   "online": {
+    "form_prompt": "Which bar is split into quarters? Type A or B.",
+    "kind": "text",
+    "answer": "B",
+    "accept": [
+     "B",
+     "b"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "025a02b613b0",
+   "q": "Find half of 16. Draw or share if it helps.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g1/w03 1",
+   "why": "The fraction in numbers is Grade 3 work (3.NF.A.1); the picture and the lesson stay.",
+   "student": [
+    [
+     "<span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> of 16 = ",
+     "Half of 16 is "
+    ]
+   ],
+   "line": "Half of 16 is ___",
+   "online": {
+    "form_prompt": "Find half of 16. Half of 16 is ___",
+    "kind": "number",
+    "answer": "8",
+    "accept": [
+     "8"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "17dcf0ec32ba"
+  },
+  {
+   "sig": "2c3e22063798",
+   "q": "Find half of 6.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g1/w03 2",
+   "why": "The fraction in numbers is Grade 3 work (3.NF.A.1); the picture and the lesson stay.",
+   "student": [
+    [
+     "<span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">2</span></span> of 6</span> <span class=\"nw\">= ",
+     "Half of 6</span> <span class=\"nw\">is "
+    ]
+   ],
+   "line": "Half of 6 is ___",
+   "online": {
+    "form_prompt": "Find half of 6. Half of 6 is ___",
+    "kind": "number",
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "406122e5b563"
+  },
+  {
+   "sig": "f06026bf925c",
+   "q": "Circle the greater fraction.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g3/w01 4",
+   "why": "Grade 3 uses halves, thirds, fourths, sixths and eighths (3.NF).",
+   "student": [
+    [
+     "<span class=\"fd\">42</span>",
+     "<span class=\"fd\">4</span>"
+    ],
+    [
+     "<span class=\"fd\">41</span>",
+     "<span class=\"fd\">3</span>"
+    ]
+   ],
+   "mark": [
+    "1/3"
+   ],
+   "online": {
+    "kind": "choice",
+    "choices": [
+     "1/4",
+     "1/3"
+    ],
+    "answer": "1/3",
+    "accept": [
+     "1/3"
+    ]
+   },
+   "full": "1/3",
+   "line": "1/4 1/3",
+   "sig_now": "622a427a29c3"
+  },
+  {
+   "sig": "971ae0d7f165",
+   "q": "Count on in fifths. Complete the number line.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g3/w03 1",
+   "why": "Grade 3 uses halves, thirds, fourths, sixths and eighths (3.NF).",
+   "student": [
+    [
+     "Count on in fifths.",
+     "Count on in fourths."
+    ],
+    [
+     "<svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 748 135\" width=\"748\" height=\"135\" style=\"max-height:none !important;max-width:none !important;width:669.874px;height:120.900px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:14.4mm\"><line x1=\"20\" y1=\"34\" x2=\"728.0\" y2=\"34\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"16\" x2=\"34.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"102.0\" y1=\"22\" x2=\"102.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"90.4\" y1=\"81.3\" x2=\"113.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"102.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"102.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"170.0\" y1=\"22\" x2=\"170.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"158.4\" y1=\"81.3\" x2=\"181.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"170.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"238.0\" y1=\"22\" x2=\"238.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"226.4\" y1=\"81.3\" x2=\"249.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"238.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"238.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"306.0\" y1=\"22\" x2=\"306.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"294.4\" y1=\"81.3\" x2=\"317.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"306.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"306.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"374.0\" y1=\"16\" x2=\"374.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"374.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"442.0\" y1=\"22\" x2=\"442.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"413.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"510.0\" y1=\"22\" x2=\"510.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"481.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"578.0\" y1=\"22\" x2=\"578.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"549.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"646.0\" y1=\"22\" x2=\"646.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"617.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"714.0\" y1=\"16\" x2=\"714.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"714.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+     "<svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 748 135\" width=\"748\" height=\"135\" style=\"max-height:none !important;max-width:none !important;width:669.874px;height:120.900px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:14.4mm\"><line x1=\"20\" y1=\"34\" x2=\"728\" y2=\"34\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34\" y1=\"16\" x2=\"34\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"34\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">0</text><line x1=\"119\" y1=\"22\" x2=\"119\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"107.4\" y1=\"81.3\" x2=\"130.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"119\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">1</text><text x=\"119\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"204\" y1=\"22\" x2=\"204\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"192.4\" y1=\"81.3\" x2=\"215.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"204\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">2</text><text x=\"204\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"289\" y1=\"22\" x2=\"289\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"277.4\" y1=\"81.3\" x2=\"300.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"289\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">3</text><text x=\"289\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"374\" y1=\"16\" x2=\"374\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"374\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"459\" y1=\"22\" x2=\"459\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"430\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"544\" y1=\"22\" x2=\"544\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"515\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"629\" y1=\"22\" x2=\"629\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"600\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"714\" y1=\"16\" x2=\"714\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"714\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 748 135\" width=\"748\" height=\"135\" style=\"max-height:none !important;max-width:none !important;width:669.874px;height:120.900px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:14.4mm\"><line x1=\"20\" y1=\"34\" x2=\"728.0\" y2=\"34\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34.0\" y1=\"16\" x2=\"34.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"34.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><line x1=\"102.0\" y1=\"22\" x2=\"102.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"90.4\" y1=\"81.3\" x2=\"113.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"102.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"102.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"170.0\" y1=\"22\" x2=\"170.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"158.4\" y1=\"81.3\" x2=\"181.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"170.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">2</text><text x=\"170.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"238.0\" y1=\"22\" x2=\"238.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"226.4\" y1=\"81.3\" x2=\"249.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"238.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"238.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"306.0\" y1=\"22\" x2=\"306.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><line x1=\"294.4\" y1=\"81.3\" x2=\"317.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"306.0\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"306.0\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">5</text><line x1=\"374.0\" y1=\"16\" x2=\"374.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"374.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><line x1=\"442.0\" y1=\"22\" x2=\"442.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"413.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"510.0\" y1=\"22\" x2=\"510.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"481.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"578.0\" y1=\"22\" x2=\"578.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"549.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"646.0\" y1=\"22\" x2=\"646.0\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"617.0\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"714.0\" y1=\"16\" x2=\"714.0\" y2=\"52\" stroke=\"#222\" stroke-width=\"3.4\"/><text x=\"714.0\" y=\"86.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+     "<svg data-wp=\"1\" data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 748 135\" width=\"748\" height=\"135\" style=\"max-height:none !important;max-width:none !important;width:669.874px;height:120.900px;min-height:0 !important;margin-left:auto !important;margin-right:auto !important;min-height:14.4mm\"><line x1=\"20\" y1=\"34\" x2=\"728\" y2=\"34\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"34\" y1=\"16\" x2=\"34\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"34\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">0</text><line x1=\"119\" y1=\"22\" x2=\"119\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"107.4\" y1=\"81.3\" x2=\"130.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"119\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">1</text><text x=\"119\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"204\" y1=\"22\" x2=\"204\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"192.4\" y1=\"81.3\" x2=\"215.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"204\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">2</text><text x=\"204\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"289\" y1=\"22\" x2=\"289\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"277.4\" y1=\"81.3\" x2=\"300.6\" y2=\"81.3\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"289\" y=\"75.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">3</text><text x=\"289\" y=\"102.86\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"400\" text-anchor=\"middle\">4</text><line x1=\"374\" y1=\"16\" x2=\"374\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"374\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">1</text><line x1=\"459\" y1=\"22\" x2=\"459\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"430\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"544\" y1=\"22\" x2=\"544\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"515\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"629\" y1=\"22\" x2=\"629\" y2=\"46\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"600\" y=\"54\" width=\"58\" height=\"57.2\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"714\" y1=\"16\" x2=\"714\" y2=\"52\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"714\" y=\"86\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">2</text></svg>"
+    ]
+   ],
+   "prompt": "Count on in fourths. Complete the number line.",
+   "note": "1 1/4, 1 2/4, 1 3/4 (or 5/4, 6/4, 7/4)",
+   "full": "1 1/4, 1 2/4, 1 3/4",
+   "online": {
+    "form_prompt": "Count on in fourths: 0, 1/4, 2/4, 3/4, 1, (a) ___ , (b) ___ , (c) ___ , 2. Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "1 1/4; 1 2/4; 1 3/4",
+    "accept": [
+     "1 1/4; 1 2/4; 1 3/4",
+     "1 1/4;1 2/4;1 3/4",
+     "1 1/4, 1 2/4, 1 3/4",
+     "5/4; 6/4; 7/4",
+     "5/4;6/4;7/4",
+     "5/4, 6/4, 7/4",
+     "1 1/4; 1 1/2; 1 3/4",
+     "1 1/4;1 1/2;1 3/4",
+     "1 1/4, 1 1/2, 1 3/4"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "345a08f32d79"
+  },
+  {
+   "sig": "56c4a597e7e5",
+   "q": "Count on in tenths. Write the next 2 numbers.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g3/w03 2",
+   "why": "Grade 3 uses halves, thirds, fourths, sixths and eighths (3.NF).",
+   "student": [
+    [
+     "Count on in tenths.",
+     "Count on in eighths."
+    ],
+    [
+     "<text x=\"52.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">8</text>",
+     "<text x=\"52.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">6</text>"
+    ],
+    [
+     "<text x=\"52.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">10</text>",
+     "<text x=\"52.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">8</text>"
+    ],
+    [
+     "<text x=\"158.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">9</text>",
+     "<text x=\"158.0\" y=\"40.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">7</text>"
+    ],
+    [
+     "<text x=\"158.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">10</text>",
+     "<text x=\"158.0\" y=\"69.52\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" text-anchor=\"middle\">8</text>"
+    ]
+   ],
+   "prompt": "Count on in eighths. Write the next 2 numbers.",
+   "note": "1 1/8, 1 2/8 (or 9/8, 10/8)",
+   "full": "1 1/8, 1 2/8",
+   "online": {
+    "form_prompt": "Count on in eighths: 6/8, 7/8, 1, (a) ___ , (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "1 1/8; 1 2/8",
+    "accept": [
+     "1 1/8; 1 2/8",
+     "1 1/8;1 2/8",
+     "1 1/8, 1 2/8",
+     "9/8; 10/8",
+     "9/8;10/8",
+     "9/8, 10/8",
+     "1 1/8; 1 1/4",
+     "1 1/8;1 1/4",
+     "1 1/8, 1 1/4"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "160e051657a3"
+  },
+  {
+   "sig": "97cf6ecc3e79",
+   "q": "Find 2 − 2/3.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w04 4",
+   "why": "Online did not accept the answer as numbers, or the key ran the whole number into the fraction.",
+   "note": "1 1/3",
+   "online": {
+    "answer": "1 1/3",
+    "accept": [
+     "1 1/3",
+     "4/3"
+    ]
+   },
+   "full": "1 1/3"
+  },
+  {
+   "sig": "a1a86f5ec1b1",
+   "q": "Add. Keep the whole.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w05 1",
+   "why": "Online did not accept the answer as numbers, or the key ran the whole number into the fraction.",
+   "note": "2 9/10",
+   "online": {
+    "answer": "2 9/10",
+    "accept": [
+     "2 9/10",
+     "29/10"
+    ]
+   },
+   "full": "2 9/10"
+  },
+  {
+   "sig": "9fa7d69146f9",
+   "q": "Add. Make a whole first.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w05 2",
+   "why": "Online did not accept the answer as numbers, or the key ran the whole number into the fraction.",
+   "note": "2 2/5",
+   "online": {
+    "answer": "2 2/5",
+    "accept": [
+     "2 2/5",
+     "12/5"
+    ]
+   },
+   "full": "2 2/5"
+  },
+  {
+   "sig": "27b78d70eb9c",
+   "q": "Find 4 1/3 − 2.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w05 3",
+   "why": "Online did not accept the answer as numbers, or the key ran the whole number into the fraction.",
+   "note": "2 1/3",
+   "online": {
+    "answer": "2 1/3",
+    "accept": [
+     "2 1/3",
+     "7/3"
+    ]
+   },
+   "full": "2 1/3"
+  },
+  {
+   "sig": "8c165e6897c2",
+   "q": "Find 2 5/8 − 2.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w05 4",
+   "why": "Online accepted 1, not the fraction.",
+   "online": {
+    "form_prompt": "Find 2 5/8 − 2. Type the answer as a fraction.",
+    "kind": "fraction",
+    "answer": "5/8",
+    "accept": [
+     "5/8",
+     "5 / 8"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "c6d5e6ef00a9",
+   "q": "Circle all the numbers greater than 2.5.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g4/w09 3",
+   "why": "The right numbers were not circled on the key.",
+   "mark": [
+    "2.52",
+    "3.1",
+    "2.6"
+   ]
+  },
+  {
+   "sig": "1285639084c1",
+   "q": "Order in ascending order: 0.369, 0.309, 0.593, 0.152",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g5/w08 1",
+   "why": "\"Ascending order\" is hard English; the last online answer was cut to 0.",
+   "student": [
+    [
+     "Order in ascending order:",
+     "Order from least to greatest:"
+    ]
+   ],
+   "prompt": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152",
+   "online": {
+    "form_prompt": "Order from least to greatest: 0.369, 0.309, 0.593, 0.152 (a) ___ , (b) ___ , (c) ___ , (d) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "0.152; 0.309; 0.369; 0.593",
+    "accept": [
+     "0.152; 0.309; 0.369; 0.593",
+     "0.152;0.309;0.369;0.593",
+     "0.152, 0.309, 0.369, 0.593"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "15834cf705b5"
+  },
+  {
+   "sig": "93f4dd630773",
+   "q": "Order the distances. Start with the shortest.",
+   "seen_in": "quiz-path-fractions-decimals-percentages-g5/w08 2",
+   "why": "Online only accepted the list with km after each number.",
+   "online": {
+    "form_prompt": "Order the distances. Start with the shortest. 2.002 km, 1.685 km, 2.214 km, 2.212 km. Type the 4 numbers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "1.685; 2.002; 2.212; 2.214",
+    "accept": [
+     "1.685; 2.002; 2.212; 2.214",
+     "1.685;2.002;2.212;2.214",
+     "1.685, 2.002, 2.212, 2.214",
+     "1.685 km; 2.002 km; 2.212 km; 2.214 km",
+     "1.685 km;2.002 km;2.212 km;2.214 km",
+     "1.685 km, 2.002 km, 2.212 km, 2.214 km"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "52647c3b2f0d",
+   "q": "How many faces?",
+   "seen_in": "quiz-path-geometry-g1/w02 6",
+   "why": "Online only accepted the working, not the answer.",
+   "online": {
+    "form_prompt": "How many faces? ___ faces",
+    "kind": "number",
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "a2ea2511a820",
+   "q": "How many edges?",
+   "seen_in": "quiz-path-geometry-g1/w03 2",
+   "why": "\"Cuboid\" is a UK word.",
+   "student": [
+    [
+     "A cuboid <span class=\"nw\">has ",
+     "It <span class=\"nw\">has "
+    ]
+   ],
+   "line": "It has ___ edges.",
+   "online": {
+    "form_prompt": "How many edges does a rectangular prism have? It has ___ edges.",
+    "kind": "number",
+    "answer": "12",
+    "accept": [
+     "12"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "12 edges",
+   "sig_now": "59b318fab801"
+  },
+  {
+   "sig": "dbb2b66be55e",
+   "q": "Circle the odd one out.",
+   "seen_in": "quiz-path-geometry-g1/w03 6",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "C"
+   ],
+   "online": {
+    "form_prompt": "A is a cube, B is a rectangular prism, C is a sphere. Which is the odd one out? Type A, B or C: (a) ___ It is the only one with a (b) ___ . Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "C; curved surface",
+    "accept": [
+     "C; curved surface",
+     "C;curved surface",
+     "C, curved surface",
+     "C; curved face",
+     "C;curved face",
+     "C, curved face",
+     "C; round surface",
+     "C;round surface",
+     "C, round surface",
+     "C; curve",
+     "C;curve",
+     "C, curve",
+     "c; curved surface",
+     "c;curved surface",
+     "c, curved surface",
+     "c; curved face",
+     "c;curved face",
+     "c, curved face",
+     "c; round surface",
+     "c;round surface",
+     "c, round surface",
+     "c; curve",
+     "c;curve",
+     "c, curve"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "55ad7923d8c9",
+   "q": "Circle the shapes that have a line of symmetry.",
+   "seen_in": "quiz-path-geometry-g4/w05 1",
+   "why": "The right shapes were not circled on the key.",
+   "mark": [
+    "A",
+    "C"
+   ],
+   "online": {
+    "answer": "A; C",
+    "accept": [
+     "A",
+     "C"
+    ],
+    "multi": true
+   }
+  },
+  {
+   "sig": "ab4319eb6ade",
+   "q": "1. Count the sides. 2. Circle the shape.",
+   "seen_in": "quiz-path-geometry-k/w02 3",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "square"
+   ],
+   "online": {
+    "form_prompt": "Count the sides: (a) ___ sides Is the shape a square or a triangle? (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "4; square",
+    "accept": [
+     "4; square",
+     "4;square",
+     "4, square"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "87c367e3a1b6",
+   "q": "Circle the rectangle.",
+   "seen_in": "quiz-path-geometry-pk/w01 5",
+   "why": "Online asked the teacher to check a choice.",
+   "note": "C, the tall rectangle",
+   "online": {
+    "form_prompt": "Which shape is the rectangle? Type A, B or C.",
+    "kind": "text",
+    "answer": "C",
+    "accept": [
+     "C",
+     "c"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "ed858bbff88c",
+   "q": "Circle the time.",
+   "seen_in": "quiz-path-measurement-g1/w02 1",
+   "why": "Online asked how many are circled.",
+   "mark": [
+    "11 o’clock"
+   ],
+   "online": {
+    "form_prompt": "Circle the time.",
+    "kind": "choice",
+    "choices": [
+     "11 o’clock",
+     "12 o’clock"
+    ],
+    "answer": "11 o’clock",
+    "accept": [
+     "11 o’clock"
+    ],
+    "scoring": "auto",
+    "form": "as on paper"
+   }
+  },
+  {
+   "sig": "581ce6270081",
+   "q": "Which line is longer? Circle.",
+   "seen_in": "quiz-path-measurement-g2/w01 1",
+   "why": "B was not circled; the online answer was not one of the choices.",
+   "mark": [
+    "B (red)"
+   ],
+   "online": {
+    "answer": "B (red)",
+    "accept": [
+     "B (red)",
+     "B",
+     "b"
+    ]
+   }
+  },
+  {
+   "sig": "0b7c2339e8a1",
+   "q": "The green ribbon is 19 cm. The black ribbon is 54 cm. Find how much longer the black ribbon is.",
+   "seen_in": "quiz-path-measurement-g2/w03 6",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "−"
+   ],
+   "online": {
+    "form_prompt": "The green ribbon is 19 cm. The black ribbon is 54 cm. How much longer is the black ribbon? Which sign do you need, + or −? (a) ___ The difference is (b) ___ cm. Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "−; 35",
+    "accept": [
+     "−; 35",
+     "−;35",
+     "−, 35",
+     "-; 35",
+     "-;35",
+     "-, 35",
+     "–; 35",
+     "–;35",
+     "–, 35"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "dc888add812a",
+   "q": "Circle past or to. Write the hour.",
+   "seen_in": "quiz-path-measurement-g2/w08 2",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "quarter to"
+   ],
+   "online": {
+    "form_prompt": "What time is it? Type past or to: quarter (a) ___ Type the hour: (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "to; 2",
+    "accept": [
+     "to; 2",
+     "to;2",
+     "to, 2",
+     "quarter to; 2",
+     "quarter to;2",
+     "quarter to, 2"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "11a700d53577",
+   "q": "Write the time on the digital clock.",
+   "seen_in": "quiz-path-measurement-g2/w09 4",
+   "why": "Online did not accept 10:30.",
+   "online": {
+    "form_prompt": "Write the time on the digital clock.",
+    "kind": "text",
+    "answer": "10:30",
+    "accept": [
+     "10:30",
+     "10; 30",
+     "10, 30",
+     "10.30",
+     "10 30"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "d7fc266864de",
+   "q": "You eat breakfast at 8:00. Circle a.m. or p.m.",
+   "seen_in": "quiz-path-measurement-g2/w09 6",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "a.m."
+   ],
+   "online": {
+    "answer": "a.m.",
+    "accept": [
+     "a.m.",
+     "a.m",
+     "am",
+     "AM",
+     "A.M."
+    ]
+   }
+  },
+  {
+   "sig": "a9a954ad8a4b",
+   "q": "A book is 2 kg 300 g. A bag is 1 kg 500 g. Find the total mass.",
+   "seen_in": "quiz-path-measurement-g3/w05 6",
+   "why": "Grade 3 adds and subtracts in one unit (3.MD.A.2); mixed units are Grade 4 work.",
+   "student": [
+    [
+     "A book is 2 kg 300 g. A bag is 1 kg 500 g. Find the total mass.",
+     "A book is 300 g. A bag is 500 g. Find the total mass."
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(10.82mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:10.95mm;width:10.95mm;--dsq:10.95mm\"><span class=\"dc\"></span></span> kg <span class=\"box dstrip\" data-an=\"800\" data-nd=\"3\" style=\"height:10.95mm;width:32.86mm;--dsq:10.95mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> g</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(10.82mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"800\" data-nd=\"3\" style=\"height:11.00mm;width:33.00mm;--dsq:11.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> g</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(10.82mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-nd=\"1\" style=\"height:10.95mm;width:10.95mm;--dsq:10.95mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span> kg <span class=\"box dstrip\" data-nd=\"3\" style=\"height:10.95mm;width:32.86mm;--dsq:10.95mm\"><span class=\"dc\"><span class=\"kd\">8</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span> g</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(10.82mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"800\" data-nd=\"3\" style=\"height:11.00mm;width:33.00mm;--dsq:11.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> g</span></p>"
+    ]
+   ],
+   "prompt": "A book is 300 g. A bag is 500 g. Find the total mass.",
+   "line": "___ g",
+   "fill": [
+    "800"
+   ],
+   "online": {
+    "form_prompt": "A book is 300 g. A bag is 500 g. Find the total mass. ___ g",
+    "kind": "number",
+    "answer": "800",
+    "accept": [
+     "800"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "800 g",
+   "sig_now": "6106ac5274ac"
+  },
+  {
+   "sig": "1cd012a8796e",
+   "q": "Add 2 L 600 mL and 1 L 300 mL.",
+   "seen_in": "quiz-path-measurement-g3/w06 1",
+   "why": "Grade 3 adds and subtracts in one unit (3.MD.A.2); mixed units are Grade 4 work.",
+   "student": [
+    [
+     "Add 2 L 600 mL and 1 L 300 mL.",
+     "Add 600 mL and 300 mL."
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> L <span class=\"box dstrip\" data-an=\"900\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mL</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"900\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mL</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span> L <span class=\"box dstrip\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">9</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span> mL</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"900\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mL</span></p>"
+    ]
+   ],
+   "prompt": "Add 600 mL and 300 mL.",
+   "line": "___ mL",
+   "fill": [
+    "900"
+   ],
+   "online": {
+    "form_prompt": "Add 600 mL and 300 mL. ___ mL",
+    "kind": "number",
+    "answer": "900",
+    "accept": [
+     "900"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "900 mL",
+   "sig_now": "a928110a23c2"
+  },
+  {
+   "sig": "4beae16f4d5b",
+   "q": "Find 1 L − 450 mL.",
+   "seen_in": "quiz-path-measurement-g3/w06 2",
+   "why": "Grade 3 adds and subtracts in one unit (3.MD.A.2); mixed units are Grade 4 work.",
+   "student": [
+    [
+     "Find 1 L − 450 mL.",
+     "Find 1,000 mL − 450 mL."
+    ]
+   ],
+   "prompt": "Find 1,000 mL − 450 mL.",
+   "online": {
+    "form_prompt": "Find 1,000 mL − 450 mL. ___ mL",
+    "kind": "number",
+    "answer": "550",
+    "accept": [
+     "550"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "aea25e769dc3"
+  },
+  {
+   "sig": "0703142c1761",
+   "q": "Convert.",
+   "seen_in": "quiz-path-measurement-g4/w02 5",
+   "why": "Changing a small unit to a bigger one, and decimals of a meter, are Grade 5 work (5.MD.A.1).",
+   "student": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">47,500 mm = <span class=\"box dstrip\" data-an=\"47.5\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dpt\"></span><span class=\"dc\"></span><span class=\"dpt\"></span><span class=\"dc\"></span></span> m</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">47 m = <span class=\"box dstrip\" data-an=\"47,000\" data-nd=\"5\" style=\"height:12.00mm;width:60.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mm</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">47,500 mm = <span class=\"box dstrip\" data-an=\"47.5\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span><span class=\"dpt\"></span><span class=\"dc\"><span class=\"kd\">7</span></span><span class=\"dpt on\"></span><span class=\"dc\"><span class=\"kd\">5</span></span></span> m</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">47 m = <span class=\"box dstrip\" data-an=\"47,000\" data-nd=\"5\" style=\"height:12.00mm;width:60.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mm</span></p>"
+    ]
+   ],
+   "prompt": "Convert.",
+   "line": "47 m = ___ mm",
+   "fill": [
+    "47,000"
+   ],
+   "online": {
+    "form_prompt": "Convert. 47 m = ___ mm",
+    "kind": "number",
+    "answer": "47,000",
+    "accept": [
+     "47,000",
+     "47000"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "47,000",
+   "sig_now": "128fbdcc4c53"
+  },
+  {
+   "sig": "deff265bd15a",
+   "q": "Convert.",
+   "seen_in": "quiz-path-measurement-g4/w02 6",
+   "why": "Changing a small unit to a bigger one, and decimals of a meter, are Grade 5 work (5.MD.A.1).",
+   "student": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">3,000 mm = <span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span> m</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">3 m = <span class=\"box dstrip\" data-an=\"3,000\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mm</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">3,000 mm = <span class=\"box dstrip\" data-an=\"3\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">3</span></span></span> m</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.11mm\"><span class=\"u nu\">3 m = <span class=\"box dstrip\" data-an=\"3,000\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span> mm</span></p>"
+    ]
+   ],
+   "prompt": "Convert.",
+   "line": "3 m = ___ mm",
+   "fill": [
+    "3,000"
+   ],
+   "online": {
+    "form_prompt": "Convert. 3 m = ___ mm",
+    "kind": "number",
+    "answer": "3,000",
+    "accept": [
+     "3,000",
+     "3000"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "3,000",
+   "sig_now": "490299e56719"
+  },
+  {
+   "sig": "81d9369538af",
+   "q": "Complete.",
+   "seen_in": "quiz-path-measurement-g4/w03 4",
+   "why": "Grade 4 changes a big unit to a smaller one (4.MD.A.1).",
+   "student": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(11.11mm * var(--k))\"><span class=\"u wd ns\">60 months <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"></span></span></span> years</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.11mm * var(--k))\"><span class=\"u wd ns\">5 years <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"60\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span> months</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:calc(11.11mm * var(--k))\"><span class=\"u wd ns\">60 months <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"5\" data-nd=\"1\" style=\"height:12.00mm;width:12.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">5</span></span></span></span> years</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.11mm * var(--k))\"><span class=\"u wd ns\">5 years <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"60\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span></span> months</span></p>"
+    ]
+   ],
+   "line": "6 weeks = ___ days 5 years = ___ months",
+   "fill": [
+    "42",
+    "60"
+   ],
+   "full": "42; 60",
+   "online": {
+    "form_prompt": "Complete. 6 weeks = (a) ___ days 5 years = (b) ___ months Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "42; 60",
+    "accept": [
+     "42; 60",
+     "42;60",
+     "42, 60"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "70b999dcc3d0"
+  },
+  {
+   "sig": "dc795433765b",
+   "q": "Count the cups. Circle the one that holds the most.",
+   "seen_in": "quiz-path-measurement-pk/w02 7",
+   "why": "Online only accepted a whole sentence.",
+   "online": {
+    "form_prompt": "Count the cups. Glass: 2 cups. Jug: 4 cups. Bottle: 3 cups. Which one holds the most? Type glass, jug or bottle.",
+    "kind": "text",
+    "answer": "jug",
+    "accept": [
+     "jug",
+     "the jug",
+     "Jug",
+     "The jug"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "4f979c4137f9",
+   "q": "Circle the one that holds more.",
+   "seen_in": "quiz-path-measurement-pk/w02 8",
+   "why": "Online asked the teacher to check a choice.",
+   "online": {
+    "form_prompt": "Which one holds more? Type jug or bucket.",
+    "kind": "text",
+    "answer": "bucket",
+    "accept": [
+     "bucket",
+     "the bucket",
+     "Bucket"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "13f2c01d68f2",
+   "q": "Majid says half of 12 is 10. Is Majid correct? Circle Yes or No.",
+   "seen_in": "quiz-path-multiplication-division-operations-g1/w01 6",
+   "why": "The ÷ sign is Grade 3 work (3.OA.A.2). No was not circled or asked online.",
+   "student": [
+    [
+     "12 ÷ 2</span> <span class=\"nw\">= ",
+     "Half of 12</span> <span class=\"nw\">is "
+    ],
+    [
+     "width:189.846px;height:189.846px;",
+     "width:150px;height:150px;"
+    ],
+    [
+     "font-size:13.33mm",
+     "font-size:9mm"
+    ],
+    [
+     "height:15.00mm;width:15.00mm;--dsq:15.00mm",
+     "height:13.00mm;width:13.00mm;--dsq:13.00mm"
+    ]
+   ],
+   "line": "Yes No Half of 12 is ___",
+   "mark": [
+    "No"
+   ],
+   "online": {
+    "form_prompt": "Majid says half of 12 is 10. Is Majid correct? Type Yes or No: (a) ___ Half of 12 is (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "No; 6",
+    "accept": [
+     "No; 6",
+     "No;6",
+     "No, 6",
+     "no; 6",
+     "no;6",
+     "no, 6"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "0415c81a2a15"
+  },
+  {
+   "sig": "6f13f0975447",
+   "q": "Draw an array to show 4 × 10. Write both facts.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w01 3",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "On paper, draw an array to show 4 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "4; 10; 40; 10; 4; 40",
+    "accept": [
+     "4; 10; 40; 10; 4; 40",
+     "4;10;40;10;4;40",
+     "4, 10, 40, 10, 4, 40",
+     "10; 4; 40; 4; 10; 40",
+     "10;4;40;4;10;40",
+     "10, 4, 40, 4, 10, 40"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "a4d4187af106",
+   "q": "Draw an array to show 5 × 10. Write both facts.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w01 4",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "On paper, draw an array to show 5 × 10. Write both facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "5; 10; 50; 10; 5; 50",
+    "accept": [
+     "5; 10; 50; 10; 5; 50",
+     "5;10;50;10;5;50",
+     "5, 10, 50, 10, 5, 50",
+     "10; 5; 50; 5; 10; 50",
+     "10;5;50;5;10;50",
+     "10, 5, 50, 5, 10, 50"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "1cf559c3bb15",
+   "q": "An array has 4 rows of 5. Write two × facts.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w05 1",
+   "why": "The online answer was garbled.",
+   "online": {
+    "form_prompt": "An array has 4 rows of 5. Write two × facts. (a) ___ × (b) ___ = (c) ___ (d) ___ × (e) ___ = (f) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "4; 5; 20; 5; 4; 20",
+    "accept": [
+     "4; 5; 20; 5; 4; 20",
+     "4;5;20;5;4;20",
+     "4, 5, 20, 5, 4, 20",
+     "5; 4; 20; 4; 5; 20",
+     "5;4;20;4;5;20",
+     "5, 4, 20, 4, 5, 20"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "78ef4052043e",
+   "q": "Count in 3s. Write the missing numbers. Then complete 6 × 3.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w04 4",
+   "why": "The missing numbers were not on the key or asked online.",
+   "note": "9, 12, 15, 18",
+   "online": {
+    "form_prompt": "Count in 3s: 0, 3, 6, (a) ___ , (b) ___ , (c) ___ , (d) ___ . 6 × 3 = (e) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "9; 12; 15; 18; 18",
+    "accept": [
+     "9; 12; 15; 18; 18",
+     "9;12;15;18;18",
+     "9, 12, 15, 18, 18"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "01e98f5bd1b4",
+   "q": "Double it twice to find 6 × 4.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w05 2",
+   "why": "The two doubles were not on the key or asked online.",
+   "note": "6, 12, 24",
+   "online": {
+    "form_prompt": "Double it twice to find 6 × 4. Double 6 = (a) ___ Double again = (b) ___ 6 × 4 = (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "12; 24; 24",
+    "accept": [
+     "12; 24; 24",
+     "12;24;24",
+     "12, 24, 24"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "29c3e963ef80",
+   "q": "Share 10 slices into 5 bowls, or onto 2 plates. Circle which has more: a bowl or a plate.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w05 5",
+   "why": "The plate was not circled; online accepted one number.",
+   "mark": [
+    "plate"
+   ],
+   "online": {
+    "form_prompt": "Share 10 slices into 5 bowls, or onto 2 plates. 10 ÷ 5 = (a) ___ 10 ÷ 2 = (b) ___ Which has more, a bowl or a plate? (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "2; 5; plate",
+    "accept": [
+     "2; 5; plate",
+     "2;5;plate",
+     "2, 5, plate",
+     "2; 5; a plate",
+     "2;5;a plate",
+     "2, 5, a plate"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "64371f64e628",
+   "q": "Share 20 slices into 5 bowls, or onto 4 plates. Circle which has more: a bowl or a plate.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w05 6",
+   "why": "The plate was not circled; online accepted one number.",
+   "mark": [
+    "plate"
+   ],
+   "online": {
+    "form_prompt": "Share 20 slices into 5 bowls, or onto 4 plates. 20 ÷ 5 = (a) ___ 20 ÷ 4 = (b) ___ Which has more, a bowl or a plate? (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "4; 5; plate",
+    "accept": [
+     "4; 5; plate",
+     "4;5;plate",
+     "4, 5, plate",
+     "4; 5; a plate",
+     "4;5;a plate",
+     "4, 5, a plate"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "df145e04d3f2",
+   "q": "Complete.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w08 6",
+   "why": "Online asked the teacher to check two numbers.",
+   "online": {
+    "form_prompt": "Complete. 31 × 1 = (a) ___ 31 × 0 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "31; 0",
+    "accept": [
+     "31; 0",
+     "31;0",
+     "31, 0"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "33525ea45ea3",
+   "q": "Find the missing numbers.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w09 2",
+   "why": "Online asked the teacher to check two numbers.",
+   "online": {
+    "form_prompt": "Find the missing numbers. (a) ___ ÷ 1 = 48 45 ÷ (b) ___ = 1 Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "48; 45",
+    "accept": [
+     "48; 45",
+     "48;45",
+     "48, 45"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "c3275d166cd2",
+   "q": "Circle True or False.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w10 6",
+   "why": "Dividing by a 2-digit number is Grade 5 work (5.NBT.B.6).",
+   "student": [
+    [
+     "240 ÷ 80 = 30",
+     "24 ÷ 8 = 4"
+    ]
+   ],
+   "line": "24 ÷ 8 = 4 True False",
+   "mark": [
+    "False"
+   ],
+   "note": "False. 24 ÷ 8 = 3.",
+   "full": "False. 24 ÷ 8 = 3.",
+   "online": {
+    "form_prompt": "True or False? 24 ÷ 8 = 4. Type True or False.",
+    "kind": "text",
+    "answer": "False",
+    "accept": [
+     "False",
+     "false",
+     "F",
+     "f"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "943c886ffc26"
+  },
+  {
+   "sig": "16855c9620a2",
+   "q": "I know 8 × 6 = 48. Complete.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w10 7",
+   "why": "Grade 3 multiplies by tens, not hundreds (3.NBT.A.3).",
+   "student": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 600</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"4,800\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 60</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"480\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 600</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"4,800\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">4</span></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"><span class=\"kd\">8</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 60</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"480\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>"
+    ]
+   ],
+   "line": "80 × 6 = ___ 8 × 60 = ___",
+   "fill": [
+    "480",
+    "480"
+   ],
+   "full": "480; 480",
+   "online": {
+    "form_prompt": "I know 8 × 6 = 48. Complete. 80 × 6 = (a) ___ 8 × 60 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "480; 480",
+    "accept": [
+     "480; 480",
+     "480;480",
+     "480, 480"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "89c0497d1668"
+  },
+  {
+   "sig": "32909f127ac6",
+   "q": "I know 8 × 7 = 56. Complete.",
+   "seen_in": "quiz-path-multiplication-division-operations-g3/w10 8",
+   "why": "Grade 3 multiplies by tens, not hundreds (3.NBT.A.3).",
+   "student": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">800 × 7</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"5,600\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 70</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"560\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">800 × 7</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"5,600\" data-nd=\"4\" style=\"height:12.00mm;width:48.00mm;--dsq:12.00mm\"><span class=\"dc\"><span class=\"kd\">5</span></span><span class=\"dsep\" data-c=\",\">,</span><span class=\"dc\"><span class=\"kd\">6</span></span><span class=\"dc\"><span class=\"kd\">0</span></span><span class=\"dc\"><span class=\"kd\">0</span></span></span></span></span></p>",
+     "<p class=\"ans frame\" style=\"font-size:11.85mm\"><span class=\"u wd ns\"><span class=\"nw\">8 × 70</span> <span class=\"nw\">= <span class=\"box dstrip\" data-an=\"560\" data-nd=\"3\" style=\"height:12.00mm;width:36.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span><span class=\"dc\"></span></span></span></span></p>"
+    ]
+   ],
+   "line": "80 × 7 = ___ 8 × 70 = ___",
+   "fill": [
+    "560",
+    "560"
+   ],
+   "full": "560; 560",
+   "online": {
+    "form_prompt": "I know 8 × 7 = 56. Complete. 80 × 7 = (a) ___ 8 × 70 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "560; 560",
+    "accept": [
+     "560; 560",
+     "560;560",
+     "560, 560"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "a15b7065f846"
+  },
+  {
+   "sig": "55945ff44a6c",
+   "q": "Rashid has 6 bananas. Ebtisam has 7 times as many. Find how many Ebtisam has.",
+   "seen_in": "quiz-path-multiplication-division-operations-g4/w04 1",
+   "why": "The key said 76 bananas, and the name was cut off at the edge.",
+   "student": [
+    [
+     "Ebtisam",
+     "Huda"
+    ],
+    [
+     "data-an=\"76\"",
+     "data-an=\"42\""
+    ]
+   ],
+   "prompt": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has.",
+   "fill": [
+    "42"
+   ],
+   "online": {
+    "form_prompt": "Rashid has 6 bananas. Huda has 7 times as many. Find how many Huda has. ___ bananas",
+    "kind": "number",
+    "answer": "42",
+    "accept": [
+     "42"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "7 × 6 = 42 bananas",
+   "sig_now": "c0e05e83fd4c"
+  },
+  {
+   "sig": "c781e9a119ee",
+   "q": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.",
+   "seen_in": "quiz-path-multiplication-division-operations-g4/w04 3",
+   "why": "The shading was not on the key.",
+   "note": "Maha: shade 1 box (7). Luay: shade 3 boxes (7 each)."
+  },
+  {
+   "sig": "19d29d8a84b6",
+   "q": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.",
+   "seen_in": "quiz-path-multiplication-division-operations-g4/w04 6",
+   "why": "The key said n = 42.",
+   "fill": [
+    "42",
+    "6",
+    "7"
+   ],
+   "online": {
+    "form_prompt": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? (a) ___ = n × (b) ___ n = (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "42; 6; 7",
+    "accept": [
+     "42; 6; 7",
+     "42;6;7",
+     "42, 6, 7"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "743acf2c082f",
+   "q": "Tamim says: “To find 4,320 ÷ 15, I divide by 5, then by 10.” Is Tamim correct? Circle it.",
+   "seen_in": "quiz-path-multiplication-division-operations-g5/w02 2",
+   "why": "b was not circled; the online answer was not one of the choices.",
+   "mark": [
+    "b) No: 15 = 3 × 5, so divide by 3, then by 5"
+   ],
+   "online": {
+    "answer": "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+    "accept": [
+     "b) No: 15 = 3 × 5, so divide by 3, then by 5",
+     "b",
+     "B"
+    ]
+   }
+  },
+  {
+   "sig": "69b94a23e55c",
+   "q": "List the factors. Ring the common factors of 6 and 15.",
+   "seen_in": "quiz-path-multiplication-division-operations-g5/w04 5",
+   "why": "Online only accepted the list of 6.",
+   "online": {
+    "form_prompt": "List the factors of 6 and 15 on paper. Type the common factors in order, with a ; between them.",
+    "kind": "text",
+    "answer": "1; 3",
+    "accept": [
+     "1; 3",
+     "1;3",
+     "1, 3",
+     "1 and 3",
+     "1,3"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "cd4ea010d67f",
+   "q": "Find the common factors of 20 and 32.",
+   "seen_in": "quiz-path-multiplication-division-operations-g5/w04 6",
+   "why": "Online only accepted one way to write the list.",
+   "online": {
+    "form_prompt": "Find the common factors of 20 and 32. Type them in order, with a ; between them.",
+    "kind": "text",
+    "answer": "1; 2; 4",
+    "accept": [
+     "1; 2; 4",
+     "1;2;4",
+     "1, 2, 4",
+     "1, 2 and 4",
+     "1,2,4"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "fb231377e4a1",
+   "q": "Write the first three common multiples of 3 and 6.",
+   "seen_in": "quiz-path-multiplication-division-operations-g5/w05 2",
+   "why": "Online only accepted one way to write the list.",
+   "online": {
+    "form_prompt": "Write the first three common multiples of 3 and 6. Type them in order, with a ; between them.",
+    "kind": "text",
+    "answer": "6; 12; 18",
+    "accept": [
+     "6; 12; 18",
+     "6;12;18",
+     "6, 12, 18",
+     "6, 12 and 18",
+     "6,12,18"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "046f58cf4bf1",
+   "q": "Complete the part-whole model. Then find the missing number.",
+   "seen_in": "quiz-path-operations-algebra-g2/w02 2",
+   "why": "The missing part was not in the circle on the key.",
+   "pic": [
+    {
+     "x": "134",
+     "y": 127.2,
+     "t": "3",
+     "size": 22
+    }
+   ]
+  },
+  {
+   "sig": "ea7187463885",
+   "q": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether?",
+   "seen_in": "quiz-path-operations-algebra-g2/w02 6",
+   "why": "The key boxes were empty.",
+   "mark": [
+    "1:+",
+    "2:+"
+   ],
+   "fill": [
+    "18",
+    "+",
+    "9",
+    "27",
+    "18",
+    "+",
+    "27",
+    "45"
+   ],
+   "online": {
+    "form_prompt": "Tariq has 18 marbles. Khadija has 9 more than Tariq. How many do they have altogether? Show your work on paper. Type the total.",
+    "kind": "number",
+    "answer": "45",
+    "accept": [
+     "45"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "4d6cb38ce35e",
+   "q": "Three layers. Work from the inside out.",
+   "seen_in": "quiz-path-operations-algebra-g5/w01 4",
+   "why": "Online only accepted the whole line with brackets.",
+   "online": {
+    "form_prompt": "Find {50 − [4 × (2 + 3)]} ÷ 3. Work from the inside out. ( ) = (a) ___ [ ] = (b) ___ { } = (c) ___ Answer = (d) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "5; 20; 30; 10",
+    "accept": [
+     "5; 20; 30; 10",
+     "5;20;30;10",
+     "5, 20, 30, 10"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "d1fbc9384ca7",
+   "q": "Asma saves QR 5 each week. Write the pairs (week, riyals).",
+   "seen_in": "quiz-path-operations-algebra-g5/w02 4",
+   "why": "The pairs were not on the key; online asked for one number but wanted the pairs.",
+   "note": "(0, 0), (1, 5), (2, 10), (3, 15), (4, 20)",
+   "online": {
+    "form_prompt": "Asma saves QR 5 each week. Write the pairs (week, riyals) on paper. Each y is ___ times x.",
+    "kind": "number",
+    "answer": "5",
+    "accept": [
+     "5"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "20ee2961a5b2",
+   "q": "Find the input. × 5, then − 4, output 51.",
+   "seen_in": "quiz-path-operations-algebra-g5/w03 2",
+   "why": "The steps back were not on the key.",
+   "note": "51 + 4 = 55, 55 ÷ 5 = 11"
+  },
+  {
+   "sig": "a5cc0c863d48",
+   "q": "Find the output.",
+   "seen_in": "quiz-path-operations-algebra-g5/w03 3",
+   "why": "Online only accepted a sentence.",
+   "online": {
+    "form_prompt": "The input is 2. × 5 = (a) ___ , then + 2 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "10; 12",
+    "accept": [
+     "10; 12",
+     "10;12",
+     "10, 12"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "d962c2ba7f2a",
+   "q": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed?",
+   "seen_in": "quiz-path-operations-algebra-g5/w05 1",
+   "why": "Online only accepted all the working.",
+   "online": {
+    "form_prompt": "A car travels 13 miles in 15 minutes. How far does it go in 3 hours at the same speed? ___ miles",
+    "kind": "number",
+    "answer": "156",
+    "accept": [
+     "156"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "f0dd709a313c",
+   "q": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. Is that enough money?",
+   "seen_in": "quiz-path-operations-algebra-g5/w05 2",
+   "why": "The right choice was not circled on the key and not asked online.",
+   "mark": [
+    "No"
+   ],
+   "online": {
+    "form_prompt": "Pens cost QR 3. Pencils cost QR 1. Jassim buys 7 pens and 6 pencils. Jassim has QR 20. The total is QR (a) ___ . Is that enough money? Type Yes or No: (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "27; No",
+    "accept": [
+     "27; No",
+     "27;No",
+     "27, No",
+     "27; no",
+     "27;no",
+     "27, no"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "41407fcc02cd",
+   "q": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks?",
+   "seen_in": "quiz-path-operations-algebra-g5/w05 3",
+   "why": "Online only accepted all the working.",
+   "online": {
+    "form_prompt": "Rashid saves QR 3 every week. Mo saves QR 4 every week. How much do they save altogether in 13 weeks? QR ___",
+    "kind": "number",
+    "answer": "91",
+    "accept": [
+     "91"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "afeb87450cb3",
+   "q": "Make a tally chart for the shapes.",
+   "seen_in": "quiz-path-statistics-data-g2/w01 2",
+   "why": "Online asked the teacher to check two numbers.",
+   "online": {
+    "form_prompt": "Make a tally chart for the shapes on paper. How many circles? (a) ___ How many stars? (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "7; 6",
+    "accept": [
+     "7; 6",
+     "7;6",
+     "7, 6"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "52ba99fb4318",
+   "q": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
+   "seen_in": "quiz-path-statistics-data-g4/w01 6",
+   "why": "Online also takes 7:12.",
+   "online": {
+    "accept": [
+     "07:12",
+     "7:12"
+    ]
+   }
+  },
+  {
+   "sig": "372143c5bc46",
+   "q": "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
+   "seen_in": "quiz-path-statistics-data-g5/w01 3",
+   "why": "The question spoke of a graph that is not there. No was not circled.",
+   "student": [
+    [
+     "Can you read the exact heart rate at 2 and a half minutes? Circle Yes or No. Explain why.",
+     "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Circle. Explain why."
+    ]
+   ],
+   "prompt": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Circle. Explain why.",
+   "mark": [
+    "No"
+   ],
+   "online": {
+    "form_prompt": "A graph shows heart rate at 2 and 3 minutes. Can you read the exact rate at 2 and a half minutes? Type Yes or No.",
+    "kind": "text",
+    "answer": "No",
+    "accept": [
+     "No",
+     "no"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "220d7143d42b"
+  },
+  {
+   "sig": "eb98f9c71527",
+   "q": "Count each group. Find the total.",
+   "seen_in": "quiz-path-statistics-data-k/w01 3",
+   "why": "Online only accepted one way to write the answer.",
+   "online": {
+    "form_prompt": "Count each group. Apples: (a) ___ Balls: (b) ___ Total: (c) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "3; 2; 5",
+    "accept": [
+     "3; 2; 5",
+     "3;2;5",
+     "3, 2, 5"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   }
+  },
+  {
+   "sig": "351166eea3b3",
+   "q": "Find the answers.",
+   "seen_in": "quiz-path-addition-subtraction-g1/w05 2",
+   "why": "Taking away from a 2-digit number like this is Grade 2 work (2.NBT.B.5).",
+   "student": [
+    [
+     "78 − 6",
+     "72 + 6"
+    ],
+    [
+     "data-an=\"72\"",
+     "data-an=\"78\""
+    ]
+   ],
+   "line": "34 + 5 = ___ 72 + 6 = ___",
+   "fill": [
+    "39",
+    "78"
+   ],
+   "full": "39; 78",
+   "online": {
+    "form_prompt": "Find the answers. 34 + 5 = (a) ___ 72 + 6 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "39; 78",
+    "accept": [
+     "39; 78",
+     "39;78",
+     "39, 78"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "94875d7ffb13"
+  },
+  {
+   "sig": "1b650e6081c6",
+   "q": "Use base 10. Add and subtract the tens.",
+   "seen_in": "quiz-path-addition-subtraction-g1/w06 3",
+   "why": "Taking away from a 2-digit number like this is Grade 2 work (2.NBT.B.5).",
+   "student": [
+    [
+     "Add and subtract the tens.",
+     "Add the tens."
+    ],
+    [
+     "57 −&nbsp;20",
+     "57 +&nbsp;20"
+    ],
+    [
+     "data-an=\"37\"",
+     "data-an=\"77\""
+    ]
+   ],
+   "prompt": "Use base 10. Add the tens.",
+   "line": "24 + 20 = ___ 57 + 20 = ___",
+   "fill": [
+    "44",
+    "77"
+   ],
+   "full": "44 · 77",
+   "online": {
+    "form_prompt": "Use base 10. Add the tens. 24 + 20 = (a) ___ 57 + 20 = (b) ___ Type the answers in order, with a ; between them.",
+    "kind": "text",
+    "answer": "44; 77",
+    "accept": [
+     "44; 77",
+     "44;77",
+     "44, 77"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "599248bfcd7b"
+  },
+  {
+   "sig": "0e57ab14a583",
+   "q": "Complete.",
+   "seen_in": "quiz-path-measurement-g2/w02 1",
+   "why": "Changing meters to centimeters is Grade 4 work (4.MD.A.1); Grade 2 needs 1 m = 100 cm.",
+   "student": [
+    [
+     "9 m = ",
+     "1 m = "
+    ]
+   ],
+   "line": "1 m = ___ cm",
+   "fill": [
+    "100"
+   ],
+   "full": "100 cm",
+   "online": {
+    "form_prompt": "Complete. 1 m = ___ cm",
+    "kind": "number",
+    "answer": "100",
+    "accept": [
+     "100"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "sig_now": "d52d42bc7a3a"
+  },
+  {
+   "sig": "42fe69e8663b",
+   "q": "Complete.",
+   "seen_in": "quiz-path-measurement-g2/w02 2",
+   "why": "Changing centimeters to meters is Grade 5 work (5.MD.A.1).",
+   "student": [
+    [
+     "Complete.",
+     "One rope is 65 cm. One rope is 20 cm. Find the total length."
+    ],
+    [
+     "<p class=\"ans frame\" style=\"font-size:12.59mm\"><span class=\"u nu\">265 cm = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:15.00mm;width:15.00mm;--dsq:15.00mm\"><span class=\"dc\"></span></span> m <span class=\"box dstrip\" data-an=\"65\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cm</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"85\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cm</span></p>"
+    ]
+   ],
+   "student_key": [
+    [
+     "<p class=\"ans frame\" style=\"font-size:12.59mm\"><span class=\"u nu\">265 cm = <span class=\"box dstrip\" data-an=\"2\" data-nd=\"1\" style=\"height:15.00mm;width:15.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">2</span></span></span> m <span class=\"box dstrip\" data-an=\"65\" data-nd=\"2\" style=\"height:15.00mm;width:30.00mm;--dsq:15.00mm\"><span class=\"dc\"><span class=\"kd\">6</span></span><span class=\"dc\"><span class=\"kd\">5</span></span></span> cm</span></p>",
+     "<p class=\"ans frame\" style=\"font-size:calc(11.85mm * var(--k))\"><span class=\"u\"><span class=\"box dstrip\" data-an=\"85\" data-nd=\"2\" style=\"height:12.00mm;width:24.00mm;--dsq:12.00mm\"><span class=\"dc\"></span><span class=\"dc\"></span></span> cm</span></p>"
+    ]
+   ],
+   "prompt": "One rope is 65 cm. One rope is 20 cm. Find the total length.",
+   "line": "___ cm",
+   "fill": [
+    "85"
+   ],
+   "online": {
+    "form_prompt": "One rope is 65 cm. One rope is 20 cm. Find the total length. ___ cm",
+    "kind": "number",
+    "answer": "85",
+    "accept": [
+     "85"
+    ],
+    "scoring": "auto",
+    "choices": [],
+    "form": "rephrased"
+   },
+   "full": "85 cm",
+   "sig_now": "ab793680643f"
   }
  ]
 }

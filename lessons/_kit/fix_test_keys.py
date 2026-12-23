@@ -147,18 +147,43 @@ def note(c, t):
     return c[:-6] + row + c[-6:]
 
 
+SIZE = re.compile(r'width:([\d.]+)px;height:([\d.]+)px;$')
+
+
+def shrink(c, w, h, nw, nh):
+    """the builder drew the same picture (same shape) at another size this time: still never wider than the size that fits."""
+    def one(m):
+        x, y = float(m.group(1)), float(m.group(2))
+        return m.group(0) if abs(x / y - w / h) > .02 * w / h or x <= nw + .5 else f'width:{nw:.3f}px;height:{nh:.3f}px;'
+    return re.sub(r'width:([\d.]+)px;height:([\d.]+)px;', one, c)
+
+
 def student(c, pairs, strict=True):
     for old, new in pairs or []:
         if old in new and new in c: continue                           # already added
         if old in c: c = c.replace(old, new)
+        elif SIZE.match(old) and SIZE.match(new): c = shrink(c, *map(float, SIZE.match(old).groups()), *map(float, SIZE.match(new).groups()))
         elif strict and new not in c and not re.match(r'(width|height|font-size)\b', old): raise ValueError(f'not on the page: {old[:80]}')
     return c
+
+
+def same_pictures(s, k):
+    """a key picture drawn less than a quarter as wide as the student's (too small to see) takes the student's size."""
+    A, B = (list(re.finditer(r'(<svg data-wp[^>]*?)width:([\d.]+)px;height:([\d.]+)px;', x)) for x in (s, k))
+    if len(A) != len(B): return k
+    for a, b in reversed(list(zip(A, B))):
+        if float(b.group(2)) * 4 < float(a.group(2)):
+            k = k[:b.start()] + f'{b.group(1)}width:{a.group(2)}px;height:{a.group(3)}px;' + k[b.end():]
+            k = re.sub(r'<div class="gapb"[^>]*></div>', '', k)
+            k = re.sub(r'(<span class="ch[^"]*")>', r'\1 style="font-size:calc(20pt * var(--fs) * var(--k) * .8);min-width:0 !important;min-height:0 !important">', k)      # the ring makes a choice wider: they still fit side by side
+    return k
 
 
 def key_cell(c, e, done=False):
     if not done:                                                       # the page already has the new wording: its key too
         c = student(c, e.get('student'), False)
         c = student(c, e.get('student_key'), False)
+    else: c = student(c, [p for p in e.get('student') or [] if SIZE.match(p[0])], False)     # only the size, which the builder may have changed
     if 'mark' in e: c = mark(c, e['mark'])
     if e.get('fill'): c = fill(c, e['fill'])
     if e.get('pic'): c = pic(c, e['pic'])
@@ -262,6 +287,8 @@ def fix_dir(d, table, write=True, log=print):
         g, h = (open(p, encoding='utf-8').read() for p in (bf, kf)); g0, h0 = g, h
         cg, ch = cells(g), cells(h)
         if len(cg) != len(ch): raise ValueError(f'{kf}: {len(ch)} questions, the student page has {len(cg)}')
+        for (a, z), (ka, kz) in list(zip(cg, ch))[::-1]: h = h[:ka] + same_pictures(g[a:z], h[ka:kz]) + h[kz:]
+        ch = cells(h)
         if len(cg) > len(its): its = p1 + its
         for it in its: circle_all(it); say_blanks(it)
         rows = []
@@ -284,6 +311,7 @@ def fix_dir(d, table, write=True, log=print):
             tg = J.get('grade') or (re.search(r'-(pk|k|g\d)$', os.path.basename(d)) or re.search(r'^(pk|k|g\d)-', os.path.basename(d)) or ['', ''])[1]
             g, h, ids = S.swap_form(g, h, its, places, os.path.basename(d), tg)
             swapped += ids
+        h = re.sub(r'(<span class="mixw">\d+</span>)(?=\d)', r'\1&nbsp;', h)                                       # "1 5/7" on the key, not "15/7"
         if 'class="pick kc"' in h and '.pick.kc' not in h: h = h.replace('</head>', PICK_CSS + '</head>', 1)   # the ring was in the page, not drawn
         for p, t, t0 in ((bf, g, g0), (kf, h, h0)):
             if t != t0:
