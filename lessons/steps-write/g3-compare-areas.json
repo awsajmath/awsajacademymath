@@ -358,7 +358,7 @@
    "A has 6 squares. The first sentence is true.",
    "B has 5 squares. 6 is greater than 5. A > B is true.",
    "B has 5 squares, not 6. The last sentence is false.",
-   "So circle True, True, False."
+   "So circle: True. True. False."
   ],
   "why": "The number of squares tells the area. Count, then read each sentence.",
   "say": [
