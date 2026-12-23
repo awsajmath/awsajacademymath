@@ -380,20 +380,20 @@ def _read(t, o, sec, at, wedo=False):
     """read base 10 in a Tens | Ones chart (the I Do 1 type). wedo: partly worked, the tens and ones sentence is written."""
     n = 10 * t + o
     if wedo:
-        prob = dict(wide=True, prompt="Complete the sentences.", svg=chart(t, o), work=fr(f"{t} tens and {o} ones") + fr(NUM), a=f"{t} tens and {o} ones. {n}.",
-                    notes=f"Partly worked: the tens and ones are counted ({t} tens and {o} ones). Students write the number {n}.")
-        note = dict(intro="In this problem we finish the last step.", say=f"“{t} tens and {o} ones is done. Tens digit first. What is the number?”",
-                    student=f"“There are {t} tens and {o} ones. The number is {n}.”")
+        prob = dict(wide=True, prompt="Complete the sentences.", svg=chart(t, o), work=fr(f"{t} tens and {o} {'one' if o == 1 else 'ones'}") + fr(NUM), a=f"{t} tens and {o} {'one' if o == 1 else 'ones'}. {n}.",
+                    notes=f"Partly worked: the tens and ones are counted ({t} tens and {o} {'one' if o == 1 else 'ones'}). Students write the number {n}.")
+        note = dict(intro="In this problem we finish the last step.", say=f"“{t} tens and {o} {'one' if o == 1 else 'ones'} is done. Tens digit first. What is the number?”",
+                    student=f"“There are {t} tens and {o} {'one' if o == 1 else 'ones'}. The number is {n}.”")
     else:
-        prob = dict(stars=1, prompt="Complete the sentences.", svg=chart(t, o), work=frs(TO, NUM), a=f"{t} tens and {o} ones. {n}.")
+        prob = dict(stars=1, prompt="Complete the sentences.", svg=chart(t, o), work=frs(TO, NUM), a=f"{t} tens and {o} {'one' if o == 1 else 'ones'}. {n}.")
         note = dict(intro="In this problem we read a chart.", tell="“Count the rods first.”")
     note.update(point=("★ " if not wedo else "") + f"{t} {'rod' if t == 1 else 'rods'} in Tens and {o} {'cube' if o == 1 else 'cubes'} in Ones: {n}.",
                 steps=[f"Count the rods in Tens: {t}.", f"Count the cubes in Ones: {o}.", f"Write {n}."],
-                ell=f"Frame: “There are {t} tens and {o} ones.”", tier2="Chart mat and base 10.",
+                ell=f"Frame: “There are {t} tens and {o} {'one' if o == 1 else 'ones'}.”", tier2="Chart mat and base 10.",
                 watch=f"Writing {o}{t}. Response: “Tens first: how many rods?”", stuck=_RD, tools=[BU(t, o), PV(n)])
     add_problem(L, sec, prob, note, _pv(t, o), best=[PV(n), BU(t, o)], tools=(BU(t, o), PV(n)),
                 nopencil=dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=sorted({n, n + 1, 10 * o + t}), answer=n,
-                              correct_when=f'Shows {n} (the number cards): {t} tens and {o} ones. {n}.', tool=BU(t, o)), at=at)
+                              correct_when=f'Shows {n} (the number cards): {t} tens and {o} {'one' if o == 1 else 'ones'}. {n}.', tool=BU(t, o)), at=at)
 
 
 _read(3, 8, "wedo", 0, wedo=True)   # decision 7: a partly worked We Do 1 (the I Do 1 type)
