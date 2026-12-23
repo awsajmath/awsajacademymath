@@ -516,6 +516,14 @@
    "It is a multiple of 5."
   ],
   "answer": "Yes, 90 is a multiple of 5 and of 10. The ones digit is 0.",
-  "keep": [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "line", "lo": 50, "hi": 100, "step": 10, "lab": 10, "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"]], "ring": [90]}, {"k": "line", "lo": 70, "hi": 95, "step": 5, "lab": 5, "jumps": [[70, 75, "+5"], [75, 80, "+5"], [80, 85, "+5"], [85, 90, "+5"]], "ring": [90]}, [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "gk", "p": [["row", ["t", "Multiple of 5?", "k", 26], ["opt", [["Yes", "now"], "No"]]], ["row", ["t", "Multiple of 10?", "k", 26], ["opt", [["Yes", "now"], "No"]]]]}]]
+  "keep": [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "line", "lo": 50, "hi": 100, "step": 10, "lab": 10, "jumps": [[50, 60, "+10"], [60, 70, "+10"], [70, 80, "+10"], [80, 90, "+10"]], "ring": [90]}, {"k": "line", "lo": 70, "hi": 95, "step": 5, "lab": 5, "jumps": [[70, 75, "+5"], [75, 80, "+5"], [80, 85, "+5"], [85, 90, "+5"]], "ring": [90]}, [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "gk", "p": [["row", ["t", "Multiple of 5?", "k", 26], ["opt", [["Yes", "now"], "No"]]], ["row", ["t", "Multiple of 10?", "k", 26], ["opt", [["Yes", "now"], "No"]]]]}]],
+  "pic": {"fp": "96pmhp", "make": [
+    ["Build 90 with ten rods. Do you need any loose cubes?", [{"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "90"}]]}, {"k": "eq", "rows": ["? loose cubes"]}]],
+    ["Each row is 1 rod of 10. Is 90 made of only 10s?", {"k": "arr", "r": 9, "c": 10, "as": "cube", "rcuts": [1, 2, 3, 4, 5, 6, 7, 8]}],
+    ["Break each rod into two 5s. Is 90 made of only 5s?", {"k": "arr", "r": 9, "c": 10, "as": "cube", "cuts": [5]}]], "see": [
+    ["Find 90. What is its ones digit?", {"k": "sq100", "nums": true, "shade": [], "ring": [90]}],
+    ["Shade the 10s: 10, 20, 30 ... They end in 0. Is 90 next?", {"k": "sq100", "nums": true, "shade": [10, 20, 30, 40, 50, 60, 70, 80], "ring": [90]}],
+    ["Shade the 5s. They end in 5 or 0. Is 90 next?", {"k": "sq100", "nums": true, "shade": [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85], "ring": [90]}],
+    ["So look at the end of 90. Circle Yes or No.", [{"k": "pv", "cols": "T O", "rows": ["90"], "hl": ["O"]}, {"k": "gk", "p": [["row", ["t", "Multiple of 5?", "k", 26], ["opt", ["Yes", "No"]]], ["row", ["t", "Multiple of 10?", "k", 26], ["opt", ["Yes", "No"]]]]}, {"k": "eq", "rows": ["The ones digit is ?"]}]]]}
  }
 }

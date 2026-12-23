@@ -365,7 +365,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     + 'g2-multiples-of-5-and-10:ido-0 g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange:wedo-0 g4-square-numbers:ido-0 g4-square-numbers:wedo-0 g4-square-numbers:youdo-0 g3-two-step-word-problems-with-the-four-operations:wedo-3 g4-solve-problems-with-multiplication-and-division:wedo-2 g1-four-operations-with-lengths-and-heights:wedo-3 g2-multiply-by-8:wedo-1 g3-perimeter-of-a-rectangle:wedo-3').split(' '));
   function ttaOwn(S, t, el) {
     const sv = ttaOwnPic(el); if (!sv || sv.tagName.toLowerCase() !== 'svg') return null;
-    const slug = (/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), key = `${slug}:${el.awsajQ}`, L = S.length - 1, num = (e, k) => parseFloat(e.getAttribute(k)) || 0;
+    const A = el.awsajAsk, slug = A ? A.slug : (/lessons\/([^/]+)\//.exec(location.pathname) || [])[1] || String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), key = `${slug}:${A ? A.q : el.awsajQ}`, L = S.length - 1, num = (e, k) => parseFloat(e.getAttribute(k)) || 0;
     const rects = c => [...c.querySelectorAll('rect')].map(e => ({ e, x: num(e, 'x'), y: num(e, 'y'), w: num(e, 'width'), h: num(e, 'height') })), texts = c => [...c.querySelectorAll('text')].map(e => ({ e, s: e.textContent.trim(), x: num(e, 'x'), y: num(e, 'y') })).filter(z => z.s);
     const T0 = texts(sv), empt = c => { const T1 = texts(c); return rects(c).filter(q => /^(white|#fff(fff)?)$/i.test(q.e.getAttribute('fill') || '') && q.e.getAttribute('stroke') && q.w >= 24 && q.h >= 24 && !q.e.getAttribute('stroke-dasharray') && !T1.some(z => z.x > q.x - 2 && z.x < q.x + q.w + 2 && z.y > q.y && z.y < q.y + q.h + 4)); };
     const E0 = empt(sv), all = T0.map(z => z.s).join('|'), sc = ttaScenes(S, t), ansT = S[L], corr = slug === 'g3-correspondence-problems' && /Shirts|\+|honey/.test(all);
@@ -14270,11 +14270,15 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       let T = aswEqs(end).pop(); const res = C.terms.reduce((p, f, i) => p + (i && C.op !== '+' ? -1 : 1) * f[0] * C.Lc / f[1], 0);
       if (!T || !T.some(t => t.k === 'o' && t.s !== '=')) T = aswTok(`${C.terms.map(f => `${f[0] * C.Lc / f[1]}/${C.Lc}`).join(` ${C.op} `)} = ${/\d+ [a-z]+ths?\b|\d+ (?:thirds?|halves|half)\b/.test(end) && !/\//.test(end) ? `${res} ${asfPl(C.Lc).replace(/^/, '')}` : `${res}/${C.Lc}`}`);
       S.T = T;
+      // steps in other words ("Change all the fractions to twelfths.", "Take away 3/12: ..."): the bars are shaded from the start, not left empty
+      const SHD = /\bShade\b|^Change (?:all |both |each |the |two |three |2 |3 |of |them |fractions? )*to\b|^Each whole is/, tk = all.reduce((p, t, j) => /^(?:Take away|Subtract) \d/.test(t) ? j : p, -1);
+      if (!all.some(t => SHD.test(t))) S.sh = N;
       for (let j = 0; j <= K; j++) { const t = all[j], c = j === K; if (j === all.length - 1 && last) { S.ans = true; S.eq = 4; S.cnt = null; if (S.ring || /\bfull bar/.test(t)) S.ring = true; if (kind === 'diff' && C.op !== '+' && !C.cmp) S.x = true; break; }
-        if (/\bShade\b|^Change to|^Each whole is/.test(t) && (kind !== 'same' || S.sh < N)) { const b4 = S.sh; S.sh = kind !== 'same' || C.op !== '+' || /and then|\bmore\b/.test(t) ? N : 1; if (c && !/^Change|^Each whole/.test(t)) S.nsh = kind === 'whole' ? 'whole' : b4; }
+        if (SHD.test(t) && (kind !== 'same' || S.sh < N)) { const b4 = S.sh; S.sh = kind !== 'same' || C.op !== '+' || /and then|\bmore\b/.test(t) ? N : 1; if (c && !/^Change|^Each whole/.test(t)) S.nsh = kind === 'whole' ? 'whole' : b4; }
         if (/\b[Ww]holes? (?:is|are) \d+\/\d+/.test(t)) S.wl = true;
-        if (kind === 'diff' && (/[Ss]plit each/.test(t) || /^Change to/.test(t))) { S.split = true; if (c && !/^Change/.test(t)) S.nsplit = true; }
-        if (kind === 'diff') { const v = C.terms.map((f, i) => t.includes(`${f[0]}/${f[1]} = `) ? i : -1).filter(i => i >= 0); S.conv = S.conv.concat(v); if (c && v.length) S.nconv = v; }
+        if (kind === 'diff' && (/[Ss]plit each/.test(t) || /^Change\b/.test(t) && SHD.test(t))) { S.split = true; if (c && !/^Change/.test(t)) S.nsplit = true; }
+        if (kind === 'diff') { const v = C.terms.map((f, i) => t.includes(`${f[0]}/${f[1]} = `) ? i : -1).filter(i => i >= 0); S.conv = S.conv.concat(v); if (v.length) S.split = true; if (c && v.length) S.nconv = v; }
+        if (C.op !== '+' && j === tk) S.x = true;
         S.tabs = c && /times tables/.test(t);
         if (/Cross out/.test(t) || /Subtract the numerators/.test(t)) { S.x = true; S.eq = Math.max(S.eq, kind === 'same' && !/Subtract/.test(t) ? 0 : 1); }
         if (/(?:Add|Subtract) the numerators/.test(t)) { S.eq = 2; S.neq = c; if (kind === 'diff' && C.op === '+') { S.join = true; S.njoin = c; } }
@@ -35547,15 +35551,15 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         s += `<rect x="${x}" y="${y}" width="${cw[j]}" height="${ch[i]}" fill="${ghf(cols[(i * o.w.length + j) % 6])}" fill-opacity=".55" stroke="${INK}" stroke-width="3"/>`; if (hi) s += `<rect x="${x + 5}" y="${y + 5}" width="${cw[j] - 10}" height="${ch[i] - 10}" fill="none" stroke="${GOLD}" stroke-width="5"/>`; if (t != null && t !== '') s += ghL(x + cw[j] / 2, y + ch[i] / 2, t, { size: 27, max: cw[j] - 14 }); x += cw[j]; }); y += ch[i]; });
     return [y + 8, s]; } };
 
-  /* col: a written method in columns, digits lined up (the decimal points too). op "+", "−", "×"; rows ["4,958", "26"]; ans: "?" (an empty dashed box), "" or digits ("_" for a place still empty); ex: small exchange digits over the first row {place: "13"} with the old digit crossed out (place: 0 ones, 1 tens, -1 tenths); hi: [place] shaded columns; heads: true (place names over the columns); more: ["128", "1,280"] rows under the line, then ans */
-  GH.col = { keys: 'op rows ans ex hi heads more ring carry', draw(o) { const all = o.rows.concat(o.more || [], o.ans && o.ans !== '?' ? [o.ans] : []).map(v => String(v).replace(/,/g, '')), I = Math.max(...all.map(v => v.split('.')[0].length)), Dn = Math.max(...all.map(v => (v.split('.')[1] || '').length)), CW = Math.min(64, 520 / (I + Dn + 1)), pt = Dn ? 18 : 0, W = (I + Dn) * CW + pt + 56, x0 = (640 - W) / 2 + 56, X = p => p >= 0 ? x0 + (I - 1 - p) * CW + CW / 2 : x0 + I * CW + pt + (-p - 1) * CW + CW / 2, z = Math.min(42, CW * .8), RH = z + 14; let y = 8, s = '', b = '';
+  /* col: a written method in columns, digits lined up (the decimal points too). op "+", "−", "×"; rows ["4,958", "26"]; ans: "?" (an empty dashed box), "" or digits ("_" for a place still empty); ex: small exchange digits over the first row {place: "13"} with the old digit crossed out (place: 0 ones, 1 tens, -1 tenths); hi: [place] shaded columns; heads: true (place names over the columns); more: ["128", "1,280"] rows under the line, then ans; end: true: a whole number stands under the last digit, not under the ones (5.09 × 7); nopoint: true: the answer's decimal point is not written yet */
+  GH.col = { keys: 'op rows ans ex hi heads more ring carry end nopoint', draw(o) { const all = o.rows.concat(o.more || [], o.ans && o.ans !== '?' ? [o.ans] : []).map(v => String(v).replace(/,/g, '')), I = Math.max(...all.map(v => v.split('.')[0].length)), Dn = Math.max(...all.map(v => (v.split('.')[1] || '').length)), CW = Math.min(64, 520 / (I + Dn + 1)), pt = Dn ? 18 : 0, W = (I + Dn) * CW + pt + 56, x0 = (640 - W) / 2 + 56, X = p => p >= 0 ? x0 + (I - 1 - p) * CW + CW / 2 : x0 + I * CW + pt + (-p - 1) * CW + CW / 2, z = Math.min(42, CW * .8), RH = z + 14; let y = 8, s = '', b = '';
     if (o.heads) { for (let p = I - 1; p >= -Dn; p--) { const c = Object.keys(GH_PV).find(k => GH_PV[k] === p); b += txt(X(p), y + 14, c, { size: 21, fill: GH_PC[c] }); } y += 34; }
-    if (o.ex) y += 30; const top = y; const digits = (v, yy, cross) => { const [a, d] = String(v).replace(/,/g, '').split('.'); [...a].reverse().forEach((q, i) => { if (q === '?') b += ghQ(X(i), yy, CW - 10, z + 6); else if (q !== '_') b += txt(X(i), yy, q, { size: z, w: 600 }); if (cross && cross[i] != null) b += `<line x1="${X(i) - 14}" x2="${X(i) + 14}" y1="${yy + 16}" y2="${yy - 16}" stroke="${RED}" stroke-width="3.5"/>`; }); [...(d || '')].forEach((q, i) => { if (q === '?') b += ghQ(X(-i - 1), yy, CW - 10, z + 6); else if (q !== '_') b += txt(X(-i - 1), yy, q, { size: z, w: 600 }); if (cross && cross[-i - 1] != null) b += `<line x1="${X(-i - 1) - 14}" x2="${X(-i - 1) + 14}" y1="${yy + 16}" y2="${yy - 16}" stroke="${RED}" stroke-width="3.5"/>`; }); if (d) b += `<circle cx="${x0 + I * CW + pt / 2}" cy="${yy + z * .3}" r="4.5" fill="${INK}"/>`; };
+    if (o.ex) y += 30; const top = y; const digits = (v, yy, cross, f = {}) => { const [a, d] = String(v).replace(/,/g, '').split('.'); [...a].reverse().forEach((q, i) => { if (f.end) i -= Dn; if (q === '?') b += ghQ(X(i), yy, CW - 10, z + 6); else if (q !== '_') b += txt(X(i), yy, q, { size: z, w: 600 }); if (cross && cross[i] != null) b += `<line x1="${X(i) - 14}" x2="${X(i) + 14}" y1="${yy + 16}" y2="${yy - 16}" stroke="${RED}" stroke-width="3.5"/>`; }); [...(d || '')].forEach((q, i) => { if (q === '?') b += ghQ(X(-i - 1), yy, CW - 10, z + 6); else if (q !== '_') b += txt(X(-i - 1), yy, q, { size: z, w: 600 }); if (cross && cross[-i - 1] != null) b += `<line x1="${X(-i - 1) - 14}" x2="${X(-i - 1) + 14}" y1="${yy + 16}" y2="${yy - 16}" stroke="${RED}" stroke-width="3.5"/>`; }); if (d && !f.nopoint) b += `<circle cx="${x0 + I * CW + pt / 2}" cy="${yy + z * .3}" r="4.5" fill="${INK}"/>`; };
     if (o.ex) Object.keys(o.ex).forEach(p => { b += txt(X(+p), top - 14, o.ex[p], { size: 25, fill: RED }); });
-    o.rows.forEach((v, i) => { digits(v, y + RH / 2, i === 0 ? o.ex : null); if (i === o.rows.length - 1) b += txt(x0 - 26, y + RH / 2, o.op || '', { size: z }); y += RH; }); b += `<line x1="${x0 - 46}" x2="${x0 + W - 52}" y1="${y + 2}" y2="${y + 2}" stroke="${INK}" stroke-width="3.5"/>`; y += 8;
+    o.rows.forEach((v, i) => { digits(v, y + RH / 2, i === 0 ? o.ex : null, { end: o.end && i && !String(v).includes('.') }); if (i === o.rows.length - 1) b += txt(x0 - 26, y + RH / 2, o.op || '', { size: z }); y += RH; }); b += `<line x1="${x0 - 46}" x2="${x0 + W - 52}" y1="${y + 2}" y2="${y + 2}" stroke="${INK}" stroke-width="3.5"/>`; y += 8;
     if (o.carry) { Object.keys(o.carry).forEach(p => { b += txt(X(+p), y + 12, o.carry[p], { size: 23, fill: RED }); }); y += 26; }
     if (o.more) { o.more.forEach(v => { digits(v, y + RH / 2); y += RH; }); b += `<line x1="${x0 - 46}" x2="${x0 + W - 52}" y1="${y + 2}" y2="${y + 2}" stroke="${INK}" stroke-width="3.5"/>`; y += 8; }
-    if (o.ans === '?') { b += `<rect x="${x0}" y="${y + 3}" width="${W - 56}" height="${RH}" rx="8" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>` + txt(x0 + (W - 56) / 2, y + 3 + RH / 2, '?', { size: 28, fill: '#6E4300' }); y += RH + 8; } else if (o.ans) { digits(o.ans, y + RH / 2); y += RH; }
+    if (o.ans === '?') { b += `<rect x="${x0}" y="${y + 3}" width="${W - 56}" height="${RH}" rx="8" fill="#FFF8E1" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>` + txt(x0 + (W - 56) / 2, y + 3 + RH / 2, '?', { size: 28, fill: '#6E4300' }); y += RH + 8; } else if (o.ans) { digits(o.ans, y + RH / 2, null, { nopoint: o.nopoint }); y += RH; }
     (o.hi || []).forEach(p => { s += `<rect x="${X(p) - CW / 2}" y="${top - (o.ex ? 28 : 2)}" width="${CW}" height="${y - top + (o.ex ? 28 : 2)}" rx="6" fill="#FFF3C4"/>`; });
     return [y + 6, s + b]; } };
 
@@ -35707,20 +35711,20 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   }
   const ghFp = t => { let h = 5381; for (const c of String(t).toLowerCase().replace(/[^a-z0-9]/g, '')) h = (h * 33 + c.charCodeAt(0)) % 4294967291; return h.toString(36); };
   // the lesson's entries: the same file the Write it steps come from (probsteps.js), read once
-  let ghData = window.AWSAJ_STEPS_WRITE || null;
+  let ghData = window.AWSAJ_STEPS_WRITE || ((window.LESSON || {}).paper || {}).write || null;   // an assessment with help on carries its questions' entries (lessons/paper/paper.js)
   (function () { if (ghData || !/^(PK\d?|K|G[1-5])$/.test(String((window.LESSON || {}).grade || '').toUpperCase()) || typeof fetch !== 'function') return; const slug = (/\/lessons\/([^/]+)\//.exec(location.pathname) || [])[1], sc = document.currentScript; if (!slug || !sc) return;
     ghReady = fetch(sc.src.slice(0, sc.src.lastIndexOf('/') + 1) + '../steps-write/' + slug + '.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { ghData = d; }); })();
   var ghReady;
   window.AwsajGaps = { pic: ghPic, near: ghNear, steps: ghSteps, fp: ghFp, kinds: GH, ready: () => ghReady || Promise.resolve(), card: el => { ghEl = el; }, data: el => ghData && el && ghData[el.awsajQ] || null, first: el => { const p = ghData && el && ghData[el.awsajQ] && ghData[el.awsajQ].pic; return !!(p && p.first); } };
   T.push({ id: 'gaps-g4-g5', match(t, ctx) {   // K to G3 too (22 Dec): any problem no type above claims, once its steps are in its steps-write file
     if (!ghData) return null; ghEl = ctx && ctx.el || null; const f = ghFp(t);
-    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures
-    for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && p.fp === f) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w, p.write) }; }
+    const q0 = ghEl && ghEl.awsajQ;   // which problem it is (probsteps.js): two cards can have the same words and other numbers in their pictures. An assessment question's entry is for that question only: no fp
+    for (const q in ghData) { if (q0 && ghData[q0] && q !== q0) continue; const p = ghData[q] && ghData[q].pic; if (p && (p.fp === f || (!p.fp && q === q0))) return { type: 'gaps-g4-g5', make: ghSteps(p.make), see: ghWrite(ghSteps(p.see), p.w, p.write) }; }
     return null;
   } });
 
   function words(el) {
-    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, button, svg, .pm, style, script').forEach(x => x.remove());
+    const c = el.cloneNode(true); c.querySelectorAll('.ps-layer, .cpa-pill, .cpa-chips, .answer, .kd, .bar, .badge, .pp-n, button, svg, .pm, style, script').forEach(x => x.remove());
     c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = ` ${n.textContent.trim()}/${d.textContent.trim()} `; });   // 3/8, not 38
     c.querySelectorAll('div, p, br, li, .jbox').forEach(x => x.after(' '));
     return c.textContent.replace(/\s+/g, ' ').trim();
@@ -35731,7 +35735,17 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
   // They are not the card's picture, so the templates must not see them: take them out while the templates read the
   // problem and draw its pictures, then put them back (same nodes, so their clicks still work).
   const RUNTIME_UI = '.pm, .ps-layer, .cpa-pill, .cpa-chips, .fbb, .ps-btn, .wansv';
+  // an assessment question with help on (lessons/paper/paper.js): the types read the problem as its lesson shows it (LESSON.paper.asks:
+  // the lesson's id, grade and title, and the problem in the lesson's own words), then the page's own values go back
   function forProblem(el, ctx) {
+    const L = window.LESSON || {}, a = L.paper && L.paper.asks && el && window.AwsajAsk ? window.AwsajAsk((el.dataset || {}).q || el.awsajQ) : null;
+    if (!a) return forProblemHere(el, ctx);
+    const was = { id: L.id, grade: L.grade, title: L.title };
+    a.el.awsajQ = el.awsajQ; a.el.awsajAsk = a;
+    Object.assign(L, { id: a.id || L.id, grade: a.grade || L.grade, title: a.title || L.title });
+    try { return forProblemHere(a.el, Object.assign({}, ctx, { grade: L.grade })); } finally { Object.assign(L, was); }
+  }
+  function forProblemHere(el, ctx) {
     const out = [];
     if (el && el.querySelectorAll) el.querySelectorAll(RUNTIME_UI).forEach(n => { if (!out.some(o => o.n.contains(n))) out.push({ n, p: n.parentNode, s: n.nextSibling }); });
     out.forEach(o => o.n.remove());

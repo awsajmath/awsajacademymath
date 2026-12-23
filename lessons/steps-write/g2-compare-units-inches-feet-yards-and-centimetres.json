@@ -516,6 +516,15 @@
    "5 inches is about 13 cm."
   ],
   "answer": "5 inches and about 13 cm.",
-  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]]
+  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]],
+  "pic": {"fp": "13mrahz", "make": [
+    ["Cut a paper strip as long as the brush.", [{"k": "own", "crop": [19, 4, 286, 30]}, {"k": "bar", "rows": [{"parts": [[280, "strip", "y"]]}]}]],
+    ["Put the strip at 0 on the inch ruler. Read its end.", {"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "strip"]}],
+    ["Put the strip at 0 on the cm ruler. Which mark is nearest?", {"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12.7, "strip"]}]], "see": [
+    ["How long is the brush? There are 2 rulers.", {"k": "own"}],
+    ["Look at the start. It is at 0 on both rulers.", {"k": "own", "marks": [["line", 22, 19, 22, 126, "b"], ["ring", 10, 66, 24, 28], ["ring", 10, 126, 24, 24]]}],
+    ["Look at the end on the inch ruler. What number is it?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["ring", 288, 65, 28, 30]]}, {"k": "eq", "rows": ["? inches"]}]],
+    ["Look at the end on the cm ruler. Which number is nearest?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"], ["ring", 274, 125, 48, 25]]}, {"k": "eq", "rows": ["? cm"]}]],
+    ["So write the inches and the nearest centimeter.", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"]]}, {"k": "eq", "rows": ["? inches", "? cm"]}]]]}
  }
 }

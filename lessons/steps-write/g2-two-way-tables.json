@@ -446,6 +446,15 @@
    "12 − 7 = 5."
   ],
   "answer": "12 − 7 = 5.",
-  "keep": [{"k": "story", "nums": ["row total 12", "one part 7"], "q": "What is the missing part?"}, {"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "5", "g"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = 5"]}]]
+  "keep": [{"k": "story", "nums": ["row total 12", "one part 7"], "q": "What is the missing part?"}, {"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}]}, [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "?", "w"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = ?"]}], [{"k": "bar", "rows": [{"parts": [[7, "7", "b"], [5, "5", "g"]], "top": "12"}], "h": 210}, {"k": "eq", "rows": ["12 − 7 = 5"]}]],
+  "pic": {"fp": "64lsmm", "make": [
+    ["Count out 12 cubes. This is the row total.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "top": "12"}],
+    ["One part is 7. Slide 7 cubes away.", {"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [5], "top": "12"}],
+    ["Take the 7 away. How many cubes are left?", [{"k": "arr", "r": 1, "c": 12, "as": "cube", "cuts": [5], "xo": 7, "top": "12"}, {"k": "eq", "rows": ["12 − 7 = ?"]}]]], "see": [
+    ["Look at the row. The total is 12. One part is 7.", {"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]]}],
+    ["Draw a bar for the whole: 12.", [{"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]], "ring": [[0, 2]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}]}]],
+    ["Mark one part: 7. What is the other part?", [{"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]], "ring": [[0, 0]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b"], [5, "?", "w"]]}]}]],
+    ["Cross out the 7. The other part is what is left.", [{"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b", "x"], [5, "?", "w"]]}]}]],
+    ["So take the part from the whole. Write what is left.", [{"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b", "x"], [5, "?", "w"]]}]}, {"k": "eq", "rows": ["12 − 7 = ?"]}]]]}
  }
 }

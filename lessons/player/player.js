@@ -10,7 +10,10 @@
     [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
     [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
     [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
-    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }],
+    // assessments (lessons/_kit/publish.py bundle_files): the help of a folder's questions; a weekly quiz folder's question list and pages
+    [new RegExp('/lessons/tests/help/([^/]+)\\.json$'), function () { return 'help'; }, 'help-'],
+    [new RegExp('/lessons/tests/(quiz-[^/]+)/(items\\.json|(?!.*-key\\.html)[^/]+\\.html)$'), function (m) { return m[2]; }]
   ];
   // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
   var TINF_OK = 0;
@@ -293,7 +296,7 @@
     var p = decodeURIComponent(u.pathname);
     for (var i = 0; i < RULES.length; i++) {
       var m = RULES[i][0].exec(p);
-      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + (RULES[i][2] || '') + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
     }
     return null;
   }
@@ -311,7 +314,8 @@
       var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
       if (t) return load(t.bundle).then(function (d) {
         if (d && Object.prototype.hasOwnProperty.call(d, t.key))
-          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+          return typeof d[t.key] === 'string' ? new Response(d[t.key], { status: 200, headers: { 'Content-Type': 'text/html' } })
+            : new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
         return real.apply(self, args);
       });
     } catch (e) { }

@@ -681,6 +681,8 @@
   function probEl() {
     if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
+    // an assessment question with help on (lessons/paper/paper.js): the problem as its lesson shows it, words, picture and answer, as the Steps read it
+    if (window.AwsajAsk && ((window.LESSON || {}).paper || {}).asks) { const on = document.querySelector('#stage section.on[data-q]'), a = on && window.AwsajAsk(on.dataset.q); if (a && a.el) return a.el; }
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
     // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
     // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
@@ -713,7 +715,7 @@
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
     // (nor are the steps and the work block of a Mastery Practice problem: mastery.js)
-    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
+    c.querySelectorAll('style, script, .badge, .pp-n, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     // the slide's color bar (I Do, the lesson's title) is not the problem's words
     [...c.children].forEach(x => { if (x.classList.contains('bar')) x.remove(); });
     if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());

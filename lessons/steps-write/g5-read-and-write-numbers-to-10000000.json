@@ -93,7 +93,17 @@
   ],
   "answer": "Digits: 2,083,012. Half a million: 500,000.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,???,???"], "hl": ["M"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,???"], "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": ["H", "T", "O"]}, {"k": "bar", "rows": [{"n": [2, 500000, "?", "b"], "top": "1,000,000"}]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": [], "h": 150}, {"k": "bar", "rows": [{"n": [2, 500000, "500,000", "b"], "top": "1,000,000"}], "h": 180}]]
+  "keep": [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,???,???"], "hl": ["M"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,???"], "hl": ["HTh", "TTh", "Th"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": ["H", "T", "O"]}, {"k": "bar", "rows": [{"n": [2, 500000, "?", "b"], "top": "1,000,000"}]}, [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["2,083,012"], "hl": [], "h": 150}, {"k": "bar", "rows": [{"n": [2, 500000, "500,000", "b"], "top": "1,000,000"}], "h": 180}]],
+  "pic": {"fp": "i08w1n", "make": [
+    ["Two million: put 2 counters in the millions.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 2}]}],
+    ["Eighty-three thousand: put 8 ten thousands and 3 thousands.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 2, "TTh": 8, "Th": 3}]}],
+    ["Twelve: put 1 ten and 2 ones. Which columns are empty?", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 2, "TTh": 8, "Th": 3, "T": 1, "O": 2}]}],
+    ["Now half a million. Exchange 1 million for 10 hundred thousands. Take half. How many?", [{"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"HTh": 10}]}, {"k": "eq", "rows": ["half of 10 hundred thousands = ?"], "size": 30}]]], "see": [
+    ["Read the number in 3 parts: millions, thousands, ones.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["two", "eighty-three", "twelve"], ["?", "?", "?"]]}],
+    ["Two million: write 2. The next parts need 3 digits each.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["two", "eighty-three", "twelve"], ["2", "_ _ _", "_ _ _"]]}],
+    ["Eighty-three has 2 digits. Put a 0 first: 083. Now do twelve.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["two", "eighty-three", "twelve"], ["2", "083", "?"]]}],
+    ["Half a million is halfway from 0 to 1,000,000. What number is it?", {"k": "line", "lo": 0, "hi": 1000000, "step": 100000, "lab": [0, 1000000], "ask": [500000]}],
+    ["So write both numbers in digits.", [{"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["two", "eighty-three", "twelve"], ["2", "083", "?"]]}, {"k": "line", "lo": 0, "hi": 1000000, "step": 100000, "lab": [0, 1000000], "ask": [500000]}]]]}
  },
  "exit-1": {
   "goal": "We find: 4,505,604 in words.",

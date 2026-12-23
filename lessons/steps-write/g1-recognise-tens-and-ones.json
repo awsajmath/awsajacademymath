@@ -333,6 +333,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key text starts with the card text (for example \"1★Write the number.7 tens 2 ones · 72\")."
  },
  "exit-0": {
+  "fill": ["45"],
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",
@@ -346,7 +347,15 @@
    "4 tens and 5 ones is 45."
   ],
   "answer": "4 tens and 5 ones is 45.",
-  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide.",
+  "pic": {"fp": "13gicn3", "make": [
+    ["Take 1 ten rod for each yellow rod.", {"k": "gk", "p": [["b10", 0, 4, 0]]}],
+    ["Take 1 cube for each red cube.", {"k": "gk", "p": [["b10", 0, 4, 5]]}],
+    ["Count the rods in tens. Then count on the cubes.", {"k": "gk", "p": [["b10", 0, 4, 5, {"lab": "10, 20, 30, ... ?"}]]}]], "see": [
+    ["What number is this? Yellow rods are tens. Red cubes are ones.", {"k": "own", "crop": [-6, -26, 166, 200], "h": 320}],
+    ["Count the rods in tens. What comes after 30?", {"k": "own", "marks": [["ring", 1.5, 1, 21, 166], ["ring", 24.5, 1, 21, 166], ["ring", 47.5, 1, 21, 166], ["ring", 70.5, 1, 21, 166], ["t", 12, -12, "10", "k", 20], ["t", 35, -12, "20", "k", 20], ["t", 58, -12, "30", "k", 20], ["t", 93, -13, "?", "b", 32]], "crop": [-6, -26, 166, 200], "h": 320}],
+    ["That is 40. Count on 1 for each cube. What comes after 44?", [{"k": "own", "marks": [["t", 12, -12, "10", "k", 20], ["t", 35, -12, "20", "k", 20], ["t", 58, -12, "30", "k", 20], ["t", 81, -12, "40", "k", 20], ["ring", 101, 99, 48, 70, "b"]], "crop": [-6, -26, 166, 200], "h": 300}, {"k": "gk", "p": [["trk", ["40", "41", "42", "43", "44", "?"], {"now": 5}]]}]],
+    ["So write the number where you stop.", [{"k": "own", "marks": [["t", 12, -12, "10", "k", 20], ["t", 35, -12, "20", "k", 20], ["t", 58, -12, "30", "k", 20], ["t", 81, -12, "40", "k", 20]], "crop": [-6, -26, 166, 200], "h": 300}, {"k": "eq", "rows": ["The number is ?"]}]]]}
  },
  "youdo-3": {
   "goal": "We find: how many straws?",

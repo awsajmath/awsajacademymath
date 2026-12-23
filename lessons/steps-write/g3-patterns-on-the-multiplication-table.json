@@ -563,6 +563,15 @@
    "16 + 4 = 20."
   ],
   "answer": "The missing numbers are 16 and 20.",
-  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}]
+  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}],
+  "pic": {"fp": "1eu6lsy", "make": [
+    ["Build 3 towers of 4 cubes. 3 × 4 = 12.", [{"k": "arr", "r": 4, "c": 3, "as": "cube", "cuts": [1, 2], "top": "12"}, {"k": "eq", "rows": ["3 × 4 = 12"]}]],
+    ["Add 1 more tower of 4. How many cubes now?", [{"k": "arr", "r": 4, "c": 4, "as": "cube", "cuts": [1, 2, 3], "top": "?"}, {"k": "eq", "rows": ["12 + 4 = ?"]}]],
+    ["Add 1 more tower of 4. Count on 4 again. How many now?", [{"k": "arr", "r": 4, "c": 5, "as": "cube", "cuts": [1, 2, 3, 4], "top": "?"}, {"k": "eq", "rows": ["? + 4 = ?"]}]]], "see": [
+    ["Look down the 4 column. Two numbers are missing.", {"k": "own", "marks": [["path", "M136 4h44v220h-44Z", "r"]]}],
+    ["Read down: 8, then 12. How many more is each row?", [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]], "h": 230}, {"k": "eq", "rows": ["8 + ? = 12"]}]],
+    ["Each row adds 4. Jump 4 from 12. Where do you land?", [{"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16], "hide": [20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"]]}]],
+    ["Jump 4 more for the next row. Where do you land?", [{"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16, 20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"]]}]],
+    ["So write the 2 numbers you land on.", {"k": "own", "marks": [["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]]}]]}
  }
 }

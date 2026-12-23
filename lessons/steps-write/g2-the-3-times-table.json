@@ -537,7 +537,17 @@
    "18 ÷ 3 = 6."
   ],
   "answer": "6 × 3 = 18 and 18 ÷ 3 = 6.",
-  "keep": [{"k": "own"}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]]}, [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["6 × 3 = 18"]}], [{"k": "grp", "n": 6, "each": 3, "done": 6, "ring": [0, 1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["18 ÷ 3 = 6"]}], [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["6 × 3 = 18", "18 ÷ 3 = 6"]}]]
+  "keep": [{"k": "own"}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]]}, [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["6 × 3 = 18"]}], [{"k": "grp", "n": 6, "each": 3, "done": 6, "ring": [0, 1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["18 ÷ 3 = 6"]}], [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5], "h": 210}, {"k": "eq", "rows": ["6 × 3 = 18", "18 ÷ 3 = 6"]}]],
+  "pic": {"fp": "1bwzrki", "make": [
+    ["Build 6 columns. Put 3 counters in each column.", {"k": "arr", "r": 3, "c": 6}],
+    ["Slide the columns apart. Count in 3s. How many counters?", [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["6 groups of 3 = ?"]}]],
+    ["3, 6, 9, 12, 15, 18. There are 18 counters.", [{"k": "arr", "r": 3, "c": 6, "cuts": [1, 2, 3, 4, 5]}, {"k": "eq", "rows": ["6 groups of 3 = 18"]}]],
+    ["Now put the 18 counters in cups, 3 in each. How many cups?", [{"k": "grp", "n": 6, "each": 3}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}]]], "see": [
+    ["Look at the array. Each column has 3 dots.", {"k": "own", "marks": [["path", "M14,3 h28 v88 h-28 Z", "n"]], "crop": [0, -34, 206, 170]}],
+    ["Count the columns in 3s. How many dots are there?", {"k": "own", "marks": [["path", "M14,3 h28 v88 h-28 Z", "n"], ["path", "M44,3 h28 v88 h-28 Z", "n"], ["path", "M74,3 h28 v88 h-28 Z", "n"], ["path", "M104,3 h28 v88 h-28 Z", "n"], ["path", "M134,3 h28 v88 h-28 Z", "n"], ["path", "M164,3 h28 v88 h-28 Z", "n"], ["t", 28, -14, "3", "b", 27], ["t", 58, -14, "6", "b", 27], ["t", 88, -14, "9", "b", 27], ["t", 178, -14, "?", "r", 27]], "crop": [0, -34, 206, 170]}],
+    ["3, 6, 9, 12, 15, 18. There are 18 dots.", {"k": "own", "marks": [["path", "M14,3 h28 v88 h-28 Z", "n"], ["path", "M44,3 h28 v88 h-28 Z", "n"], ["path", "M74,3 h28 v88 h-28 Z", "n"], ["path", "M104,3 h28 v88 h-28 Z", "n"], ["path", "M134,3 h28 v88 h-28 Z", "n"], ["path", "M164,3 h28 v88 h-28 Z", "n"], ["t", 28, -14, "3", "b", 27], ["t", 58, -14, "6", "b", 27], ["t", 88, -14, "9", "b", 27], ["t", 118, -14, "12", "b", 27], ["t", 148, -14, "15", "b", 27], ["t", 178, -14, "18", "b", 27]], "crop": [0, -34, 206, 170]}],
+    ["Start with 18. Make groups of 3. How many groups?", [{"k": "own", "marks": [["path", "M14,3 h28 v88 h-28 Z", "n"], ["path", "M44,3 h28 v88 h-28 Z", "n"], ["path", "M74,3 h28 v88 h-28 Z", "n"], ["path", "M104,3 h28 v88 h-28 Z", "n"], ["path", "M134,3 h28 v88 h-28 Z", "n"], ["path", "M164,3 h28 v88 h-28 Z", "n"]], "h": 210}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}]],
+    ["So write groups × 3 = total. Then write total ÷ 3 = groups.", [{"k": "own", "marks": [["path", "M14,3 h28 v88 h-28 Z", "n"], ["path", "M44,3 h28 v88 h-28 Z", "n"], ["path", "M74,3 h28 v88 h-28 Z", "n"], ["path", "M104,3 h28 v88 h-28 Z", "n"], ["path", "M134,3 h28 v88 h-28 Z", "n"], ["path", "M164,3 h28 v88 h-28 Z", "n"]], "h": 210}, {"k": "eq", "rows": ["? × ? = ?", "? ÷ ? = ?"]}]]]}
  },
  "exit-1": {
   "goal": "We find: 14 × 3, using 12 × 3 = 36.",

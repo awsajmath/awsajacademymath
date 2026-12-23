@@ -37,7 +37,7 @@
       fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'weekly-quizzes.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU, F, W, D]) => { paperDirs(T); ROOT = root; return { T, IU, F, W, D }; });
+    ]).then(([T, IU, F, W, D]) => { paperDirs([T, W, D]); ROOT = root; return { T, IU, F, W, D }; });
     return P;
   }
   let ROOT = '';
@@ -198,10 +198,10 @@
         else if (v && typeof v === 'object') walk(v); }
     })(T);
   }
-  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list)
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have)
   function slidesHref(h) {
     const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
-    return m && DIRS.has(m[1]) && !/^(pre|post)(-key)?\.pdf$/i.test(m[2]) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+    return m && DIRS.has(m[1]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
   }
   const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';

@@ -670,6 +670,15 @@
    "Eight is 8. Three is 3."
   ],
   "answer": "eight 8, three 3",
-  "keep": [{"k": "gk", "p": [["tbl", [["eight", "?"], ["three", "?"]]]]}, {"k": "gk", "p": [["row", ["t", "eight", "k", 28], ["cu", [[8, "r"]], {"per": 11}], {"gap": 16}], ["row", ["t", "three", "k", 28], ["cu", [[3, "b"]], {"per": 11}], {"gap": 16}]]}, {"k": "gk", "p": [["tbl", [["eight", "8"], ["three", "3"]]]]}]
+  "keep": [{"k": "gk", "p": [["tbl", [["eight", "?"], ["three", "?"]]]]}, {"k": "gk", "p": [["row", ["t", "eight", "k", 28], ["cu", [[8, "r"]], {"per": 11}], {"gap": 16}], ["row", ["t", "three", "k", 28], ["cu", [[3, "b"]], {"per": 11}], {"gap": 16}]]}, {"k": "gk", "p": [["tbl", [["eight", "8"], ["three", "3"]]]]}],
+  "pic": {"fp": "11udmyw", "make": [
+    ["Read the 2 word cards.", {"k": "cards", "items": ["eight", "three"]}],
+    ["Say the numbers. Put 1 counter for each number. Stop at three.", {"k": "gk", "p": [["col", ["row", ["t", "eight", "k", 32], ["tf", 0, 0, {"f": 1}], ["eq", "[?]", 34], {"gap": 20}], ["row", ["t", "three", "k", 32], ["tf", 3, 0, {"f": 1}], ["eq", "[?]", 34], {"gap": 20}]]]}],
+    ["Do it again. Stop at eight. Count each ten frame.", {"k": "gk", "p": [["col", ["row", ["t", "eight", "k", 32], ["tf", 8, 0, {"f": 1}], ["eq", "[?]", 34], {"gap": 20}], ["row", ["t", "three", "k", 32], ["tf", 3, 0, {"f": 1}], ["eq", "[?]", 34], {"gap": 20}]]]}]], "see": [
+    ["Read the words. We need a number for each word.", {"k": "gk", "p": [["col", ["row", ["t", "eight", "k", 40], ["eq", "[?]", 36]], ["row", ["t", "three", "k", 40], ["eq", "[?]", 36]]]]}],
+    ["Say the words in order. Touch each one. Find three.", {"k": "gk", "p": [["trk", ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"], {"per": 5, "now": 2}]]}],
+    ["Keep going. Find eight.", {"k": "gk", "p": [["trk", ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"], {"per": 5, "now": 7}]]}],
+    ["Draw 1 dot for each word you say. Count the dots.", {"k": "gk", "p": [["col", ["row", ["t", "eight", "k", 30], ["cu", [[8, "r"]], {"per": 11}], {"gap": 20}], ["row", ["t", "three", "k", 30], ["cu", [[3, "b"]], {"per": 11}], {"gap": 20}]]]}],
+    ["So write the number for each word.", {"k": "gk", "p": [["col", ["row", ["t", "eight", "k", 30], ["cu", [[8, "r"]], {"per": 11}], ["eq", "[?]", 36], {"gap": 20}], ["row", ["t", "three", "k", 30], ["cu", [[3, "b"]], {"per": 11}], ["eq", "[?]", 36], {"gap": 20}]]]}]]}
  }
 }
