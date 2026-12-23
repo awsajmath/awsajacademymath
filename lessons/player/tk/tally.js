@@ -9,7 +9,7 @@
 /* AwsajTap (23 Dec): Try it, one step at a time, for the data and position tools: tally, line plot, rule table, function machine,
    sorter, bar and picture graph, table, pattern maker, grid map, order cards, action pattern, line graph, match and compare.
    The step's picture is drawn as in Show me; the student taps on it. This file is loaded before those tools.
-     AwsajTap.tool(def, gen)   gen(c) gives a step's own task, or null for the automatic box. c: { i, n, k (kind), say (words, no Why), html,
+     AwsajTap.tool(def, gen, { max })   gen(c) gives a step's own task, or null for the automatic box. c: { i, n, k (kind), say (words, no Why), html,
                                D (the step's picture), P (the picture before it; the first step: D with nothing lit), D1 (the next one), s (the set-up), ctx, all }
        a tap task              { ask, cand: [{ id, q (css) | r: [x, y, w, h] }] or svg => [..], ans: [ids], any (one of them is enough), ok (picks) => true | false,
                                  hint, dm (the picture to tap on), quiet (one dashed place around all of them) }
@@ -78,13 +78,13 @@
         if (!T.any && A.length > 1 && !T.ok) return p.pk.every(x => A.includes(x)) ? 'These fit. Look for more.' : `Look again at ${p.pk.length > 1 ? 'each one you tapped' : 'the one you tapped'}. ${h || ''}`; return h || 'Look at the picture again.';
       } };
   }
-  function tool(def, gen) {
+  function tool(def, gen, opt) {
     const dm = def.demo, dr = def.draw;
     def.demo = function (ctx, P) {
       const p = dm.apply(this, arguments); if (!p || !p.steps || !gen) return p; let L = null;
       const plan = c0 => { if (L) return L; let s = null; try { s = JSON.parse(ctx.start || 'null'); } catch (e) { /* none */ } const X = s ? JSON.parse(ctx.start) : { rev: {} }, was = ctx._anim, n = p.steps.length; ctx._anim = false; const Ds = p.steps.map(x => { try { x.run && x.run(X); } catch (e) { /* the picture as it is */ } return JSON.parse(JSON.stringify(X.dm || {})); }); ctx._anim = was;
         let m = 0; const all = p.steps.map(x => plain(x.say)); L = p.steps.map((x, i) => { let T = null; const c = { i, n, k: p.kind, say: all[i], html: x.say, D: Ds[i], P: i ? Ds[i - 1] : bare(Ds[0]), D1: Ds[i + 1], Ds, s: s || {}, ctx: c0, all, m }; try { T = gen(c); } catch (e) { console.warn('try it', def.key, e); }
-          if (!i) c0._first = T && T.dm && !T.cand && !T.add ? T.dm : null; if (T === false) return false; if (!T || !T.ask) return null; if (T.cand || T.add) { if (m > 1 || T.cand && !T.ans.length && !T.ok) return T.alt ? { ask: T.alt } : null; m++; return moveOf(T, c); } return { ask: T.ask, hint: T.hint }; }); return L; };
+          if (!i) c0._first = T && T.dm && !T.cand && !T.add ? T.dm : null; if (T === false) return false; if (!T || !T.ask) return null; if (T.cand || T.add) { if (m >= ((opt && opt.max) || 2) || T.cand && !T.ans.length && !T.ok) return T.alt ? { ask: T.alt } : null; m++; return moveOf(T, c); } return { ask: T.ask, hint: T.hint }; }); return L; };
       p.steps.forEach((x, i) => { if (x.try === undefined) x.try = c => plan(c || ctx)[i]; }); return p;
     };
     def.draw = function (ctx) { ctx.v.box.querySelectorAll('.tap-g').forEach(e => e.remove()); const t0 = ctx.tr; if (t0 && !t0.k && !t0.move && !t0.read && !t0.done && ctx.mode === 'show' && ctx._first && ctx.s && !ctx.s.dm) ctx.s.dm = JSON.parse(JSON.stringify(ctx._first)); if (!on(ctx)) return dr.apply(this, arguments); ctx.mode = 'show'; try { dr.apply(this, arguments); } finally { ctx.mode = 'try'; } try { overlay(ctx); } catch (e) { console.warn('try it', def.key, e); } };

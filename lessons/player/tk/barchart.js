@@ -506,6 +506,7 @@
     const { D, P, say, s, i, n, k: kind } = c, cats = s.cats, F = AT.fresh, bar = view === 'bar', pic = view === 'pic', one = bar ? 'bar' : 'row', ids = L => L.map(String), S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), last = i === n - 1, dual2 = bar && !!(s.names && s.v2 || (s.B && s.B.length) || Object.keys(Object.assign({}, D.col, D.lab)).some(z => z[0] === '1')), ic = s.icon || 'circle', key = s.key || 1, nf = DQ.nf;
     const G = () => c.ctx._cells, cat = () => cats.map((_, j) => ({ id: '0_' + j, r: bar ? G().cat(j) : pic ? G().cat(j) : G()[j] })), bars = () => cats.flatMap((_, j) => [0, 1].map(q => ({ id: q + '_' + j, r: G().bar(q, j) }))), cand = dual2 ? bars : cat, nc = F(D.col, P.col), ring = F(D.ring, P.ring), v = id => D.set && D.set[id] != null ? D.set[id] : view === 'tally' ? s.cnt[+id.slice(2)] : DQ.valOf(s, +id[0], +id.slice(2));
     const Cap = t => { t = String(t); return AT.esc(t.charAt(0).toUpperCase() + t.slice(1)); }, pl = (m, w) => `${m} ${w}${m === 1 ? '' : w === 'box' ? 'es' : 's'}`, low = t => String(t).toLowerCase();
+    if (/^Find the /.test(say) && nc.length === 1 && cats.length > 1 && !String(cats[+nc[0].slice(2)] || '').trim()) return false;
     if (/^Find the /.test(say) && nc.length === 1 && cats.length > 1) return { ask: `${S[0]} Tap it.`, cand, ans: nc, hint: `Read the names ${bar ? 'under the bars' : 'at the start of the rows'}.` };
     if (kind === 'most' && !i && cats.length > 1) { const w = (c.Ds[n - 1].ring || [])[0], m = say.match(/The (tallest|shortest|longest) (bar|row) has/), g = say.match(/Find the (greatest|smallest)/); if (w && (m || g)) return { ask: m ? `Which ${m[2]} is the ${m[1]}? Tap it.` : `Which ${one} has the ${g[1] === 'greatest' ? 'most' : 'least'}? Tap it.`, cand, ans: [w], hint: bar ? 'Look at the tops of the bars.' : 'Look at each row.' }; }
     if (kind === 'most' && i === 1 && n === 3) { const m = say.match(/^(The (?:greatest|smallest) is) ([\d,.]+)\.$/); if (m) return { ask: `${m[1]} [[${m[2]}]].`, hint: bar ? 'Go from the top of the bar to the scale.' : 'Look at that row again.' }; }
@@ -529,7 +530,7 @@
     }
     if (pic && /^Count in \d+s?:/.test(say) && !W.length) { const z = (D.runs || [])[0], N = z && v(z), w = Math.floor(N / key + 1e-9); if (N) return { ask: `Count the ${N % key ? 'whole ' : ''}${ic}s in this row. There ${w === 1 ? 'is' : 'are'} [[${w}]].`, hint: 'Touch each one as you count.' }; }
     { const m = say.match(/^(.*?): (?:count |draw )?(?:count in ([\d,]+)s: )?[\d,]+(?:, [\d,]+)*(?: \.\.\. [\d,]+)?\. That is ([\d,]+)\.$/); if (m && !(kind === 'draw' && draws)) return { ask: `${Cap(m[1])}: ${pic ? `count in ${m[2] || nf(key)}s` : 'count in 5s, then in 1s'}. That is [[${m[3]}]].` }; }
-    const q = AT.boxes(c.html, (w, a) => a && cats.some(x => low(x) === low(w)) && cats.length > 1 ? AT.rnd([w].concat(cats.filter(x => low(x) !== low(w)).slice(0, 3))) : null); return q ? { ask: q } : null;
+    const q = AT.boxes(c.html, (w, a) => a && cats.some(x => low(x) === low(w)) && cats.length > 1 ? AT.rnd([w].concat(cats.filter(x => low(x) !== low(w)).slice(0, 3))) : null); return q ? { ask: q.replace(/^\s*:\s*/, 'It is ') } : null;
   };
   DQ.valOf = (s, k, i) => val(s, k, i);
   // the set-up field `work`, kind bars: find the bar, the bars that are the answer
