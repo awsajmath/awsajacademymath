@@ -10606,7 +10606,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       if (S.extra) q.extra = S.extra; if (S.pth) q.pth = true;
       o += arwShape(c, ox, oy, s, q);
       if (S.under && S.under[k]) { const u = S.under[k], t = txt(cx + w / 2, oy + b.j1 * s + (lb9 ? 52 : 26), u.t, { size: 23, fill: u.ans ? BLUE : ARW_N, w: 800 }); o += u.b != null ? fdpAt(u.b, t) : t; }
-      if (S.ring && S.ring.includes(k)) o += `<rect x="${cx - (ll9 ? 44 : 14)}" y="${cy - pT + 3}" width="${w + (ll9 ? 62 : 28)}" height="${(b.j1 - b.j0) * s + pT + pB - 6}" rx="16" fill="none" stroke="${BLUE}" stroke-width="5"/>`; });
+      if (S.ring && S.ring.includes(k)) o += `<rect x="${cx - (ll9 ? 44 : 14)}" y="${cy - pT + 3}" width="${w + (ll9 ? 44 : 14) + ((q.rows || []).some(r => r.end != null) ? 48 : ll9 ? 18 : 14)}" height="${(b.j1 - b.j0) * s + pT + pB - 6}" rx="16" fill="none" stroke="${BLUE}" stroke-width="5"/>`; });
     let y = H2; if (S.line) { o += arwLine(S.line.n, S.line.b, y + 62, S.line); y += 104; } else if (S.hasLine) y += 104;
     if (S.around) { o += arwAround(S.around.v, C.LU, y + 6, S.around); y += 80; }
     (S.eq || []).forEach(T => { if (T) o += aswLine(T, y + 26, { size: 30, max: 620 }); y += 52; });
@@ -10659,7 +10659,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
         Q.cellN = arwCells(c0, K === 0 ? nx : null); if (K >= 1 || last) { Q.halfB = c0.halves.map(() => K === 1 && !last ? nx() : null); Q.halfN = true; }
         S.eq = [K >= 1 ? arwT(`2 half squares = 1 whole square`) : null, last ? arwT(`${W} + ${hv} = ${AT(W + hv)}`, true) : K >= 1 ? arwT(`${W} + ${hv} = ?`) : null]; return arwPic(C, S); }
       if (k9 === 'more') { const rs = arwRows(c0).map(r => r.is.length), n = c0.cells.size, N = C.N, Q = S.q[0]; S.H = 370; S.low = 52; Q.rows = arwQ(c0, { tour: K === 0 ? nx : null, end: rs });
-        S.eq = [last ? arwT(`${N} − ${n} = ${N - n} more`, true) : K ? arwT(`${N} − ${n} = ?`) : null]; if (last) { S.extra = {}; arwGrow(c0, N - n, C.gridBox).forEach((k, i) => { S.extra[k] = { v: i + 1, b: nx() }; }); } return arwPic(C, S); }
+        S.eq = [last ? arwT(`${N} − ${n} = ${N - n} more`, true) : K ? arwT(`${N} − ${n} = ?`) : null]; if (last) { S.extra = {}; arwGrow(c0, N - n, C.gridBox).forEach((k, i) => { S.extra[k] = { v: i + 1, b: nx() }; }); const ad = {}; Object.keys(S.extra).forEach(k => { const j = k.split(',')[1]; ad[j] = (ad[j] || 0) + 1; }); Q.rows.forEach(r => { const j = r.cells[0][1]; if (ad[j] && r.end != null) r.end += ad[j]; }); } return arwPic(C, S); }   // the count beside a row grows with the squares shaded in it
       if (k9 === 'split' || k9 === 'cut') { const cut = k9 === 'cut', P = cut ? [{ i0: c0.box0.i0, j0: c0.box0.j0, w: c0.box0.w, h: c0.box0.h, name: 'whole' }, c0.cut] : c0.regions, Q = S.q[0]; S.H = 322; S.low = 104;
         const at = cut ? [all.findIndex(x => /^The whole rectangle: /.test(x)), 0] : P.map(r => all.findIndex(x => x.startsWith(r.name + ' is '))); if (cut) at[1] = all.findIndex((x, i) => i > at[0] && /\d+ × \d+ = \d+/.test(x));
         const mi = all.findIndex(x => /missing (?:length|side)/.test(x) && /=/.test(x)), F = P.map((r, i) => at[i] >= 0 && K >= at[i] ? (fx(all[at[i]])[0] || '') : ''), V = P.map(r => r.w * r.h);
@@ -13529,9 +13529,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       b += `<line x1="${L}" y1="${py(ay)}" x2="${px(x1) + 18}" y2="${py(ay)}" stroke="${BLUE}" stroke-width="3.2"/><path d="M${px(x1) + 26} ${py(ay)}l-11 -6v12z" fill="${BLUE}"/>` + txt(px(x1) + 34, py(ay) - 14, 'x', { size: 20, fill: BLUE });
       b += `<line x1="${px(ax)}" y1="${py(y0)}" x2="${px(ax)}" y2="${T - 14}" stroke="${RED}" stroke-width="3.2"/><path d="M${px(ax)} ${T - 22}l-6 11h12z" fill="${RED}"/>` + txt(px(ax) + 16, T - 16, 'y', { size: 20, fill: RED });
       const fs = s < 33 ? 14 : 17, hl = t => t.replace('<text ', '<text stroke="#fff" stroke-width="4" paint-order="stroke" ');
+      const nd = (a, v) => (o.nudge || {})[a + v] || [0, 0];   // an axis number that a cross or an arrow would cover stands a little to the side
       const c0 = (o.counters || []).some(p => p[0] === 0 && p[1] === 0);   // a counter on 0: the 0 moves down and left, clear of it
-      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0), py(ay) + (x === 0 && c0 ? 24 : 18), coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
-      for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8, py(y) + 1, coF(y), { size: fs, fill: RED, anchor: 'end' }));
+      for (let x = x0; x <= x1; x++) if (!(quad && x === 0)) labs += hl(txt(px(x) - (x === 0 ? (c0 ? 20 : 8) : 0) + nd('x', x)[0], py(ay) + (x === 0 && c0 ? 24 : 18) + nd('x', x)[1], coF(x), { size: fs, fill: x === 0 ? INK : BLUE }));
+      for (let y = y0; y <= y1; y++) if (y !== 0) labs += hl(txt(px(ax) - 8 + nd('y', y)[0], py(y) + 1 + nd('y', y)[1], coF(y), { size: fs, fill: RED, anchor: 'end' }));
       if (quad) labs += hl(txt(px(0) - (c0 ? 20 : 8), py(0) + (c0 ? 22 : s < 33 ? 13 : 16), '0', { size: fs - 2 })); }
     if (o.mirror) b += o.mirror.dir === 'v' ? `<line x1="${px(o.mirror.at)}" y1="${T - 6}" x2="${px(o.mirror.at)}" y2="${py(y0) + 6}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`
       : `<line x1="${L - 6}" y1="${py(o.mirror.at)}" x2="${px(x1) + 6}" y2="${py(o.mirror.at)}" stroke="${CO_GREEN}" stroke-width="4.5" stroke-dasharray="12 8"/>`;
@@ -13609,6 +13610,10 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // ---- draw
     const cols = x1 - x0, rowsN = y1 - y0, s = Math.max(20, Math.min(56, Math.floor(Math.min(470 / cols, 400 / rowsN)))), L = G.lab ? 46 : 24, TT = 34, PW = st.rows.length || C.eqs ? (C.wide || 206) : 0, W0 = L + cols * s + 44, H = TT + rowsN * s + (G.lab ? 44 : 20), W = W0 + PW;
     const px = x => L + (x - x0) * s, py = y => TT + (y1 - y) * s, f1 = v => (+v).toFixed(1), at = (i, q) => i == null || i < 0 ? q : fdpAt(i, q), ax = x0 <= 0 && x1 >= 0 ? 0 : x0, ay = y0 <= 0 && y1 >= 0 ? 0 : y0, reg = {};
+    const nudge = {}, nz = (a, v) => nudge[a + v] || [0, 0]; if (G.lab) {
+      (C.kind === 'plot' || C.kind === 'read' ? C.P || [] : [C.start, C.B]).forEach(p => { if (!p) return; const cr = C.kind === 'plot'; if (p.x === ax && p.y) nudge['y' + p.y] = [cr ? -9 : -5, 0]; if (p.y === ay && p.x) nudge['x' + p.x] = [0, cr ? 6 : 3]; });
+      const a = C.start, e = !a ? null : C.B ? [C.B.x, C.B.y] : C.d && !C.shape ? [a.x + C.d[0], a.y + C.d[1]] : null, over = (p, q, z) => Math.min(p, q) < z && Math.max(p, q) > z - 1;
+      if (e && /^(?:describe|move|mark)$/.test(C.kind)) { const xv = C.upFirst ? a.x : e[0], yr = C.upFirst ? e[1] : a.y; if (xv && over(a.y, e[1], ay)) nudge['x' + xv] = [-16, 0]; if (yr && over(a.x, e[0], ax)) nudge['y' + yr] = [0, 13]; } }
     const dl = .55, gap = T.length ? Math.min(T.length > 7 ? 600 : 850, 12000 / T.length) / 1000 : 0;
     const go = (g, dx, dy, up, d) => { const a = Math.abs(dx) / (Math.abs(dx) + Math.abs(dy) || 1), w = (x, y, st, du, q) => `<g class="coGo" style="--x:${x * s}px;--y:${-y * s}px;--s:${st.toFixed(2)}s;--d:${Math.max(.01, du).toFixed(2)}s">${q}</g>`; return w(dx, 0, dl + (up ? d * (1 - a) : 0), d * a, w(0, dy, dl + (up ? 0 : d * a), d * (1 - a), g)); };
     let u = CO_MK + CO_CSS, o = '';
@@ -13627,7 +13632,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     const cz = s < 33 ? 17 : 20, ob = C.pts.map(p => [px(p.x), py(p.y), 8, 8]), mv = C.kind === 'move' ? 4 : 0, cat = (c, q) => [px(c.c[0]) + (c.h ? 0 : (17 + mv) * q), py(c.c[1]) - (c.h ? (16 + mv) * q : 0)], sd = {};
     C.pts.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -17 : 17), py(p.y) + (p.y < 0 ? 19 : -18), 9, 12]); }); st.cross.forEach(p => { if (p.n) ob.push([px(p.x) + (p.x < 0 ? -20 : 20), py(p.y) - 16, 10, 13]); });
     C.shapes.forEach(z => { if (z.n) ob.push([px(z.v.reduce((t, p) => t + p[0], 0) / z.v.length), py(z.v.reduce((t, p) => t + p[1], 0) / z.v.length), 9, 10]); });
-    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x), py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y), 8, s / 2]); }
+    if (G.lab) { for (let x = x0; x <= x1; x++) if (x) ob.push([px(x) + nz('x', x)[0], py(ay) + 18, Math.max(9, s / 2 - 5), 7]); for (let y = y0; y <= y1; y++) if (y) ob.push([px(ax) - 16, py(y) + nz('y', y)[1], 8, nz('y', y)[1] ? 7 : s / 2]); }
     const ck = c => c.a.join() + c.h; st.counts.forEach(c => { if (sd[ck(c)]) return; const g = st.counts.filter(z => ck(z) === ck(c));
       const bad = q => g.reduce((t, z) => { const [X, Y] = cat(z, q); return t + ob.filter(o => Math.abs(o[0] - X) < o[2] + 6 && Math.abs(o[1] - Y) < o[3] + cz * .4).length + (X > px(x1) + 30 || X < 8 || Y < 10 ? 2 : 0); }, 0); sd[ck(c)] = bad(1) <= bad(-1) ? 1 : -1; g.forEach(z => ob.push([...cat(z, sd[ck(c)]), 6, 9])); });
     if (st.vd && C.shape) C.shape.A.v.forEach((p, i) => { top += at(st.vd[i], `<ellipse cx="${px(p[0])}" cy="${py(p[1])}" rx="7" ry="7" fill="${INK}"/>`); });
@@ -13652,7 +13657,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       else if (t === 'C') { const [X, Y] = cat(b[1], sd[ck(b[1])]); z = [X - 12, Y - 13, 24, 26]; } else if (t === 'R') z = reg['R' + b[1] + (b[2] || '')]; else if (t === 'E') z = reg['E' + b[1]];
       else if (t === 'B') z = [Math.min(px(b[1]), px(b[3])) - 14, Math.min(py(b[2]), py(b[4])) - 14, Math.abs(px(b[3]) - px(b[1])) + 28, Math.abs(py(b[4]) - py(b[2])) + 28];
       if (z) top += fdpG(i, ...z.map(v => +f1(v))); }));
-    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top });
+    return coDraw(G, { s, L, T: TT, W, H, pts: C.pts, shapes: C.shapes, mirror: C.mir, under: u, over: o, top, nudge });
   }
   // two number lines for a move with big numbers: x, then y (no grid holds them)
   function coBig(C, run, k) {
@@ -13904,7 +13909,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       const v = [...r[2].matchAll(new RegExp(CO_PT, 'g'))].map(z => [coNum(z[1]), coNum(z[2])]); if (v.length < 3 || CO_SH[r[1]] && v.length !== CO_SH[r[1]]) return null;
       m = mv(r[3], r[4], r[5], r[6]); if (!m) return null;
       shape = { A: { v, n: '' }, word: r[1] }; given = true; tail = /Write/.test(r[7]) ? 'write' : 'draw';
-      G = coOwn(v); kind = 'shape-co';
+      const dv = [0, 1].map(j => m.reduce((q, z) => q + D[z[1]][j] * z[0], 0)); G = coOwn(v.concat(v.map(p => [p[0] + dv[0], p[1] + dv[1]]))) || coOwn(v); kind = 'shape-co';   // the grid holds the new shape too
     } else if ((r = /^(?:Reflect (?:point )?([A-Z]) in the (dashed line|y-axis|x-axis|vertical line|horizontal line)\.(?: Mark it ([A-Z])\.)? Write the (?:coordinates of (?:the image|[A-Z])|new coordinates)\.|(?:The (triangle|rectangle|square|shape) touches the line\. )?Reflect (?:the (triangle|rectangle|square|shape)|it) in the (dashed line|y-axis|x-axis|vertical line|horizontal line)\.( Draw it\.| Write the new vertices\.)?)$/.exec(w2))) {
       if (!gr || gr.odd) return null;
       const where = r[2] || r[6];
