@@ -938,7 +938,7 @@
       const all = {}; pr.forEach((x, i) => { all[i] = C_A; }); const z = pr[pr.length - 1]; fin(pr.map(x => `${tn(x)} is at ${Aa(x.n)}`).join('. ') + '.', 'Numbers get greater as we go right.', `${tn(z)} is at ${Bb(z.n)}.`, { J: [], hi: { [S0.a]: C_Y, [S0.z]: C_Y }, mc: all }); hint = 'Find the two marks. Then find the arrow.';
     } else return null;
     const ess = []; rows.forEach(r => { Object.keys(r.V.hi || {}).concat(r.V.w || []).forEach(v => { if (!has(ess, +v)) ess.push(+v); }); });
-    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last), try: last ? null : tryJump(r, was, S0, F) }); });
+    rows.forEach((r, i) => { const was = i ? rows[i - 1].V : null, last = i === rows.length - 1; out.push({ say: st(r.say), run: S => { S.ess = ess; put(S, r.V); }, anim: c => go(c, r.V, was, last), try: last ? (T.any ? false : null) : tryJump(r, was, S0, F) }); });
     return { eq: eq && (done => st(eq(done))), steps: out, hint, kind: T.kind };
   }
   /* Try it: a step that adds a jump is the student's own jump. The dot stands where the jumps so far end; drag it (or tap a
