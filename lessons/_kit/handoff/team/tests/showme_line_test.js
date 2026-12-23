@@ -7,6 +7,11 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
 const PORT = process.argv[2] || 8000, W = +(process.env.W || 1366), H = +(process.env.H || 768);
 // [tool, kind, lesson:problem, the blue answers (checked by hand against the lesson)]
 const CASES = [
+  // a note in brackets is not the answer (23 Dec): "7 (halfway between 6 and 8)" is 7, "about 41 (accept 41 or 42)" is 41
+  ["numberline", "read", "g2-interpret-bar-charts:wedo-2", ["7"]],
+  ["numberline", "read", "g1-interpret-pictograms-2-5-and-10:ido-0", ["8"]],
+  ["numberline", "read", "k-estimate-on-a-number-line-to-50:exit-1", ["41"]],
+  ["numberline", "read", "k-count-in-10s:exit-0", ["30", "20"]],
   ["numberline", "sub", "g5-1-step-function-machines:youdo-0", ["43"]],
   ["numberline", "sub", "g2-the-8-times-table:warm-3", ["37"]],
   ["numberline", "count", "g1-minutes-in-an-hour:ido-0", ["15", "30", "45", "60"]],
