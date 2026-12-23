@@ -155,7 +155,8 @@
    "16.5 m = 1,650 cm."
   ],
   "answer": "16.5 m = 1,650 cm.",
-  "note": "The Exit key is empty; the answer is worked out from the guide."
+  "note": "The Exit key is empty; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["1 m = 100 cm", "16.5 m = 16.5 × 100 cm"], "size": 32}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"]]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "165?"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "1,650"]], "ring": [[1, "O"]]}, [{"k": "pv", "cols": "Th H T O . t", "rows": [["m", "16.5"], ["cm", "1,650"]]}, {"k": "eq", "rows": ["16.5 m = 1,650 cm"]}]]
  },
  "exit-1": {
   "goal": "We find: 52,000 mm = ? m.",

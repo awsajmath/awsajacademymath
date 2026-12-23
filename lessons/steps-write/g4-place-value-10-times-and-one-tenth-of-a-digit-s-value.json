@@ -734,5 +734,22 @@
     5
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the number with a 4 worth 1/10 of the 4 in 32,427.",
+  "steps": [
+   "The 4 in 32,427 is in the hundreds. It is worth 400.",
+   "1/10 of 400 is 40. We need a 4 in the tens.",
+   "Write the 4 choices in a chart. Look down the tens.",
+   "So circle b) 19,542. Its 4 is worth 40."
+  ],
+  "why": "Each place is worth 1/10 of the place to its left.",
+  "say": [
+   "This 4 is worth 400.",
+   "1/10 of 400 is 40.",
+   "19,542 has 4 tens."
+  ],
+  "answer": "b) 19,542",
+  "keep": [{"k": "pv", "cols": "TTh Th H T O", "rows": ["32,427"], "ring": [[0, "H"]]}, [{"k": "eq", "rows": ["1/10 of 400 = 40"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": ["4?"], "hl": ["T"]}], {"k": "pv", "cols": "TTh Th H T O", "rows": [["a)", "43,803"], ["b)", "19,542"], ["c)", "24,170"], ["d)", "51,409"]], "hl": ["T"]}, {"k": "pv", "cols": "TTh Th H T O", "rows": [["a)", "43,803"], ["b)", "19,542"], ["c)", "24,170"], ["d)", "51,409"]], "hl": ["T"], "ring": [[1, "T"]]}]
  }
 }

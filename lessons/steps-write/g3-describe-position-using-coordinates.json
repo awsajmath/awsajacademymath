@@ -180,7 +180,8 @@
    "Do each vertex."
   ],
   "answer": "(1, 6), (3, 9), (5, 6)",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"]], "arrows": [[0, 0, 1, 0, "across 1"], [1, 0, 1, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"]], "arrows": [[0, 0, 3, 0, "across 3"], [3, 0, 3, 9, "up 9"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": [[0, 0, 5, 0, "across 5"], [5, 0, 5, 6, "up 6"]]}, {"k": "grid", "x": [0, 10], "y": [0, 10], "polys": [{"p": [[1, 6], [3, 9], [5, 6]], "c": "b"}], "pts": [[1, 6, "(1, 6)", "r"], [3, 9, "(3, 9)", "r"], [5, 6, "(5, 6)", "r"]], "arrows": []}]
  },
  "warm-2": {
   "goal": "We decide: <, > or = to compare 1/3 and 1/5.",

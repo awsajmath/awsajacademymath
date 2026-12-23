@@ -278,7 +278,8 @@
    "2 parts are 40%."
   ],
   "answer": "40% is shaded.",
-  "note": "Empty Exit key; the answer is worked out from the guide."
+  "note": "Empty Exit key; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "", "b"], [1, "", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "20%", "w"], [1, "20%", "w"], [1, "20%", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["100% ÷ 5 = 20%"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20%, ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "20%", "b"], [1, "20%", "b"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "100%"}]}, {"k": "eq", "rows": ["20% + 20% = 40%"]}]]
  },
  "youdo-1": {
   "goal": "We find: the percent that is shaded.",

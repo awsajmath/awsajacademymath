@@ -279,7 +279,8 @@
    "1/8 = 0.125."
   ],
   "answer": "1/8 = 1 ÷ 8 = 0.125.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["1/8 = 1 ÷ 8"]}, {"k": "tab", "rows": [["answer", "", ".", "", "", ""], ["8 )", "1", ".", "0", "0", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "", ""], ["8 )", "1", ".", "10", "0", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "2", ""], ["8 )", "1", ".", "10", "20", "0"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "tab", "rows": [["answer", "0", ".", "1", "2", "?"], ["8 )", "1", ".", "10", "20", "40"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, [{"k": "tab", "rows": [["answer", "0", ".", "1", "2", "5"], ["8 )", "1", ".", "10", "20", "40"]], "head": ["", "O", ".", "t", "h", "th"], "first": true}, {"k": "eq", "rows": ["1/8 = 0.125"]}]]
  },
  "pre-2": {
   "goal": "We find: 3/4 as a decimal.",

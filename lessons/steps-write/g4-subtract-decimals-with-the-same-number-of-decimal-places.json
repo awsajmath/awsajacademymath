@@ -93,7 +93,8 @@
    "QR 2.75 is left."
   ],
   "answer": "QR 2.75",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "?", "y"]], "top": "QR 4.50"}]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"]], "at": [0, 2, 8, 11]}, {"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, [{"k": "open", "stops": ["QR 1.75", "QR 2.00", "QR 4.00", "QR 4.50"], "jumps": [[0, 1, "25 dh"], [1, 2, "QR 2"], [2, 3, "50 dh"]], "at": [0, 2, 8, 11]}, {"k": "eq", "rows": ["25 dh + 50 dh = 75 dh", "QR 2 + 75 dh = ?"], "size": 30}], {"k": "bar", "rows": [{"parts": [[175, "QR 1.75", "r"], [275, "QR 2.75", "g"]], "top": "QR 4.50"}]}]
  },
  "wedo-2": {
   "goal": "We find: how much money Mona has left.",

@@ -654,5 +654,22 @@
     ["So write how many times 0.4 the 4 is.", [{"k": "own", "marks": [["line", 160, 4, 160, -12, "r"], ["line", 160, -12, 56, -12, "r"], ["arrow", 56, -12, 56, 4, "r"], ["t", 108.0, -28, "× ?", "r", 24]], "crop": [-4, -46, 224, 162], "h": 165}, {"k": "eq", "rows": ["4 = ? × 0.4"]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: the number with an 8 worth 1/10 of the 8 in 157.82.",
+  "steps": [
+   "The 8 in 157.82 is in the tenths. It is worth 0.8.",
+   "1/10 of 0.8 is 0.08. We need an 8 in the hundredths.",
+   "Write the 4 choices in a chart. Look down the hundredths.",
+   "So circle b) 3.08. Its 8 is worth 0.08."
+  ],
+  "why": "Each place is worth 1/10 of the place to its left.",
+  "say": [
+   "This 8 is worth 0.8.",
+   "1/10 of 0.8 is 0.08.",
+   "3.08 has 8 hundredths."
+  ],
+  "answer": "b) 3.08",
+  "keep": [-1, {"k": "pv", "cols": "H T O . t h", "rows": ["157.82"], "ring": [[0, "t"]]}, [{"k": "eq", "rows": ["1/10 of 0.8 = 0.08"]}, {"k": "pv", "cols": "H T O . t h", "rows": ["0.08"], "hl": ["h"]}], {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"]}, {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"], "ring": [[1, "h"]]}]
  }
 }

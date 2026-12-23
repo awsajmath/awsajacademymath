@@ -61,7 +61,9 @@
    "The book, the ball, the can.",
    "Circle book and can."
   ],
-  "answer": "The ball is between the book and the can. Circle book and can."
+  "answer": "The ball is between the book and the can. Circle book and can.",
+  "keep": [{"k": "own", "marks": [["ring", 108, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["ring", -2, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 190, -16, 260, -16], ["ring", 218, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["ring", -2, 4, 96, 122.0], ["ring", 218, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 108, 4, 96, 122.0]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16]], "crop": [-6.0, -40, 324.0, 174.0]}, {"k": "own", "marks": [["arrow", 122, -16, 52, -16], ["arrow", 190, -16, 260, -16], ["t", 156.0, 146.5, "? and ?", "r", 30]], "crop": [-6.0, -40, 324.0, 198.9]}]
  },
  "ido-0": {
   "goal": "We find: the shape just to the left of the square.",
@@ -110,7 +112,10 @@
    "The cup, the car, the bucket.",
    "Circle cup and bucket."
   ],
-  "answer": "The car is between the cup and the bucket. Circle cup and bucket."
+  "answer": "The car is between the cup and the bucket. Circle cup and bucket.",
+  "keep": [{"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["ring", 1, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 199, -16, 275, -16], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16], ["t", 165.0, 153.2, "? and ?", "r", 30]], "crop": [-6.0, -40, 342.0, 206.3]}],
+  "makePics": [{"k": "own", "marks": [], "crop": [0.0, 0.0, 330.0, 136.0]}, {"k": "own", "marks": [["arrow", 131, -16, 55, -16], ["arrow", 199, -16, 275, -16]], "crop": [-6.0, -40, 342.0, 180.0]}]
  },
  "pre-1": {
   "goal": "We decide: is the cat on or under the table.",
@@ -190,7 +195,9 @@
    "The apple is left of the ball.",
    "Circle the apple."
   ],
-  "answer": "the apple"
+  "answer": "the apple",
+  "keep": [[{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "↑ your finger", "k", 26]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left of the ball: apple", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["opt", [["apple", "now"], "car"], {"per": 2}]]}]],
+  "seePics": [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["t", "← left of the ball: ?", "b", 28]]}], [{"k": "gk", "p": [["row", ["em", "🍎", "apple"], ["em", "⚽", "ball"], ["em", "🚗", "car"], {"gap": 40}]]}, {"k": "gk", "p": [["opt", ["apple", "car"], {"per": 2}]]}]]
  },
  "youdo-2": {
   "goal": "We find: the animal between the cat and the frog.",
@@ -206,7 +213,9 @@
    "Cat, bird, frog.",
    "Circle the bird."
   ],
-  "answer": "the bird"
+  "answer": "the bird",
+  "keep": [{"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0], ["t", 165, -20, "in the middle", "b", 26]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["ring", 117, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}],
+  "seePics": [{"k": "own", "marks": [["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["ring", 1, 4, 96, 128.0], ["ring", 233, 4, 96, 128.0]], "crop": [-6.0, -40, 342.0, 180.0]}, {"k": "own", "marks": [["arrow", 165, -36, 165, 4], ["t", 165.0, 153.2, "the ?", "r", 30]], "crop": [-6.0, -40, 342.0, 206.3]}]
  },
  "youdo-4": {
   "goal": "We decide: is the cat below or behind the table.",

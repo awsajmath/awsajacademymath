@@ -172,7 +172,9 @@
    "are a factor pair.",
    "2 and 8 are factors of 16."
   ],
-  "answer": "2 and 8 are both factors of 16."
+  "answer": "2 and 8 are both factors of 16.",
+  "keep": [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2"}, {"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8", "hr": [0]}, [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8"}, {"k": "eq", "rows": ["2 × 8 = ?"]}], [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "2", "top": "8"}, {"k": "eq", "rows": ["2 × 8 = 16"]}]],
+  "seePics": [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?"}, {"k": "arr", "r": 2, "c": 8, "c1": "b", "top": "?", "hr": [0]}, [{"k": "arr", "r": 2, "c": 8, "c1": "b", "side": "?", "top": "?"}, {"k": "eq", "rows": ["? × ? = 16"]}]]
  },
  "youdo-3": {
   "goal": "We find: the factor pairs of 40, and list all the factors.",

@@ -289,7 +289,8 @@
    "0.6 ÷ 0.2 = 3."
   ],
   "answer": "There are 3 groups of 0.2 in 0.6. 0.6 ÷ 0.2 = 3.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": 0, "hi": 0.6, "step": 0.1, "lab": [0, 0.2, 0.4, 0.6]}, [{"k": "frac", "items": [[6, 10, "0.6", "r"], [2, 10, "0.2", "b"]]}], [{"k": "frac", "items": [[6, 10, "6 tenths", "r"], [2, 10, "2 tenths", "b"]]}, {"k": "eq", "rows": ["6 ÷ 2 = ?"]}], {"k": "line", "lo": 0, "hi": 0.6, "step": 0.1, "lab": [0, 0.2, 0.4, 0.6], "jumps": [[0.0, 0.2, "0.2"], [0.2, 0.4, "0.2"], [0.4, 0.6, "0.2"]]}, [{"k": "line", "lo": 0, "hi": 0.6, "step": 0.1, "lab": [0, 0.2, 0.4, 0.6], "jumps": [[0.0, 0.2, "0.2"], [0.2, 0.4, "0.2"], [0.4, 0.6, "0.2"]]}, {"k": "eq", "rows": ["0.6 ÷ 0.2 = 3"]}]]
  },
  "pre-0": {
   "goal": "We find: how many 2s are in 10.",

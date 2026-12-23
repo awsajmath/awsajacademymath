@@ -78,7 +78,9 @@
    "Ones with ones.",
    "Add the numbers in front of y."
   ],
-  "answer": "3y + 4 + 2y = 5y + 4."
+  "answer": "3y + 4 + 2y = 5y + 4.",
+  "keep": [0, 1, 1, [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}, {"k": "eq", "rows": ["3y + 4 + 2y = 5y + 4"]}]],
+  "makePics": [-1, [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}], [{"k": "cards", "items": ["y", "y", "y", "y", "y"], "w": 5}, {"k": "cards", "items": ["1", "1", "1", "1"], "w": 5}, {"k": "tab", "rows": [["?", "?"]], "head": ["cubes", "ones"]}]]
  },
  "youdo-4": {
   "goal": "We find: 4b + 1 + 2b in its simplest form.",
@@ -94,7 +96,9 @@
    "The 1 stays apart.",
    "Add the numbers in front of b."
   ],
-  "answer": "4b + 1 + 2b = 6b + 1."
+  "answer": "4b + 1 + 2b = 6b + 1.",
+  "keep": [0, 1, 1, [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}, {"k": "eq", "rows": ["4b + 1 + 2b = 6b + 1"]}]],
+  "makePics": [-1, [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}], [{"k": "cards", "items": ["b", "b", "b", "b", "b", "b"], "w": 6}, {"k": "cards", "items": ["1"], "w": 6}, {"k": "tab", "rows": [["?", "?"]], "head": ["cubes", "ones"]}]]
  },
  "pre-1": {
   "goal": "We find: 3 more than 10.",

@@ -199,7 +199,8 @@
    "The area is 42 square cm."
   ],
   "answer": "The area is 42 square cm.",
-  "note": "The answer key is empty. The answer (42 square cm) is worked out from the card's numbers."
+  "note": "The answer key is empty. The answer (42 square cm) is worked out from the card's numbers.",
+  "keep": [{"k": "arr", "r": 6, "c": 7, "as": "sq", "top": "7 cm", "side": "6 cm"}, [{"k": "arr", "r": 6, "c": 7, "as": "sq", "top": "7 cm", "side": "6 cm"}, {"k": "eq", "rows": ["7 × 6 = ?"]}], {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": [0, 7, 14, 21, 28, 35], "jumps": [[0, 7, "+7"], [7, 14, "+7"], [14, 21, "+7"], [21, 28, "+7"], [28, 35, "+7"], [35, 42, "+7"]], "ask": [42]}, [{"k": "arr", "r": 6, "c": 7, "as": "sq", "top": "7 cm", "side": "6 cm"}, {"k": "eq", "rows": ["7 × 6 = 42"]}]]
  },
  "exit-1": {
   "goal": "We find: the area of the garden.",

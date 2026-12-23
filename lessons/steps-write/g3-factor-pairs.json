@@ -31,7 +31,9 @@
    "I stop when a pair repeats.",
    "24 has 4 factor pairs."
   ],
-  "answer": "The factor pairs of 24 are 1 × 24, 2 × 12, 3 × 8 and 4 × 6."
+  "answer": "The factor pairs of 24 are 1 × 24, 2 × 12, 3 × 8 and 4 × 6.",
+  "keep": [{"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × ? = 24", ""], ["3 × ? = 24", ""], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [0]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × ? = 24", ""], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [1]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × ? = 24", ""]], "head": ["pair", "works?"], "hr": [2]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × 6 = 24", "yes"]], "head": ["pair", "works?"], "hr": [3]}, {"k": "tab", "rows": [["1 × 24 = 24", "yes"], ["2 × 12 = 24", "yes"], ["3 × 8 = 24", "yes"], ["4 × 6 = 24", "yes"], ["5 × ☐ = 24", "no"]], "head": ["pair", "works?"], "hr": [4]}, {"k": "open", "stops": ["1", "2", "3", "4", "6", "8", "12", "24"], "jumps": [[0, 7, null], [1, 6, null], [2, 5, null], [3, 4, null]]}],
+  "makePics": [-1, {"k": "arr", "r": 1, "c": 24}, -1, [{"k": "arr", "r": 3, "c": 8}, {"k": "arr", "r": 4, "c": 6}], [{"k": "arr", "r": 4, "c": 6}, {"k": "arr", "r": 6, "c": 4}]]
  },
  "ido-2": {
   "goal": "We find: how many factor pairs and factors 18 has.",

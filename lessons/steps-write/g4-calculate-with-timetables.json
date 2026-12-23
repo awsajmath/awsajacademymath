@@ -102,7 +102,8 @@
    "It is 1 h 17 min."
   ],
   "answer": "The journey is 1 h 17 min.",
-  "note": "Exit answer key is empty; 1 h 17 min is from the guide."
+  "note": "Exit answer key is empty; 1 h 17 min is from the guide.",
+  "keep": [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"]], "at": [0, 3, 9, 10.5]}, {"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["12 + 5 = 17 min", "1 h + 17 min = ?"], "size": 30}], [{"k": "open", "stops": ["10:48", "11:00", "12:00", "12:05"], "jumps": [[0, 1, "12 min"], [1, 2, "1 hour"], [2, 3, "5 min"]], "at": [0, 3, 9, 10.5]}, {"k": "eq", "rows": ["1 h 17 min"]}]]
  },
  "youdo-2": {
   "goal": "We find: the duration from 13:50 to 15:05.",

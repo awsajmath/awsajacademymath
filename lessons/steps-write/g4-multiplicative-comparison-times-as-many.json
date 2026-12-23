@@ -185,7 +185,8 @@
    "The big dog weighs 36 pounds."
   ],
   "answer": "d = 4 × 9 = 36. The big dog weighs 36 pounds.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "eq", "rows": ["puppy: 9 pounds", "big dog: 4 times as much"], "size": 30}, {"k": "story", "nums": ["9 pounds", "4 times"], "q": "How much does the big dog weigh?"}, {"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[36, "?", "w", "d"]]}]}, {"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["d = 4 × 9"]}], [{"k": "bar", "rows": [{"lab": "puppy", "parts": [[9, "9", "r"]]}, {"lab": "big dog", "parts": [[9, "9", "b"], [9, "9", "b"], [9, "9", "b"], [9, "9", "b"]], "top": "36"}]}, {"k": "eq", "rows": ["d = 4 × 9 = 36"]}]]
  },
  "ido-2": {
   "goal": "We find: the equation for 24 is 6 times as many as 4.",

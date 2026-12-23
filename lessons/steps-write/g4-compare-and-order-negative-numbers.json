@@ -109,7 +109,8 @@
    "−6 < −2."
   ],
   "answer": "−6 < −2",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]]}, {"k": "gk", "p": [["row", ["t", "← less", "r", 30], ["t", "greater →", "b", 30], {"gap": 220}]]}], {"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, [{"k": "line", "lo": -8, "hi": 0, "step": 1, "lab": 1, "pts": [[-6, "", "r"], [-2, "", "b"]], "ring": [-6]}, {"k": "eq", "rows": ["−6 < −2"]}]]
  },
  "ido-0": {
   "goal": "We find: < or > for −7 and −4.",
@@ -173,7 +174,9 @@
    "Further left is less.",
    "One sign for each pair."
   ],
-  "answer": "−2 < 1 · −6 > −9"
+  "answer": "−2 < 1 · −6 > −9",
+  "keep": [0, 1, [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130, "ring": [-2]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130, "ring": [-9]}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130, "ring": [-2]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130, "ring": [-9]}, {"k": "eq", "rows": ["−2 < 1", "−6 > −9"]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}], [{"k": "line", "lo": -3, "hi": 2, "step": 1, "lab": 1, "pts": [[-2, "−2", "r"], [1, "1", "b"]], "h": 130}, {"k": "line", "lo": -10, "hi": 1, "step": 1, "lab": 1, "pts": [[-6, "−6", "r"], [-9, "−9", "b"]], "h": 130}, {"k": "eq", "rows": ["−2 ? 1", "−6 ? −9"]}]]
  },
  "youdo-0": {
   "goal": "We find: < or > for −5 and −2.",
@@ -206,7 +209,9 @@
    "Further left is less.",
    "One sign for each pair."
   ],
-  "answer": "−3 < 2 · 0 > −4"
+  "answer": "−3 < 2 · 0 > −4",
+  "keep": [0, 1, [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130, "ring": [-3]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130, "ring": [-4]}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130, "ring": [-3]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130, "ring": [-4]}, {"k": "eq", "rows": ["−3 < 2", "0 > −4"]}]],
+  "seePics": [-1, -1, [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "gk", "p": [["t", "← less          greater →", "b", 24]]}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}], [{"k": "line", "lo": -4, "hi": 3, "step": 1, "lab": 1, "pts": [[-3, "−3", "r"], [2, "2", "b"]], "h": 130}, {"k": "line", "lo": -5, "hi": 1, "step": 1, "lab": 1, "pts": [[0, "0", "r"], [-4, "−4", "b"]], "h": 130}, {"k": "eq", "rows": ["−3 ? 2", "0 ? −4"]}]]
  },
  "youdo-2": {
   "goal": "We decide: which temperature is warmer.",

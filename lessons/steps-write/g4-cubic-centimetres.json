@@ -168,7 +168,8 @@
    "The volume is 6 cm³."
   ],
   "answer": "The volume is 6 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["5 + 1 = ?"]}, [{"k": "own", "marks": [], "crop": [0.0, 0.0, 181.0, 110.0], "h": 250}, {"k": "eq", "rows": ["5 + 1 = 6"]}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid in cm³.",

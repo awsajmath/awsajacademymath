@@ -109,7 +109,8 @@
    "1 share is 1/27."
   ],
   "answer": "1 ninth ÷ 3 = 1/27.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "frac", "items": [[1, 9, "1/9"]]}, {"k": "frac", "items": [[1, 9, "1/9", "o", 3]]}, {"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1 share", "b"]]}, [{"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1 share", "b"]]}, {"k": "eq", "rows": ["9 × 3 = ?"]}], [{"k": "frac", "items": [[1, 9, "1/9", "o", 3], [1, 27, "1/27", "b"]]}, {"k": "eq", "rows": ["1/9 ÷ 3 = 1/27"]}]]
  },
  "ido-0": {
   "goal": "We find: 6/7 ÷ 2.",

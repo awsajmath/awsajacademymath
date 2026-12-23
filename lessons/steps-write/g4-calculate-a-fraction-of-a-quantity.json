@@ -97,202 +97,16 @@
   "pic": {
    "fp": "18x4sll",
    "make": [
-    [
-     "Put 4 of the 1/8 strips under a 1/2 strip. They are the same length.",
-     {
-      "k": "frac",
-      "items": [
-       [
-        1,
-        2,
-        "1/2",
-        "g"
-       ],
-       [
-        4,
-        8,
-        "4/8"
-       ]
-      ]
-     }
-    ],
-    [
-     "4/8 is 1/2. Take 20 counters. Share them into 2 equal groups.",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 10,
-      "names": "1/2"
-     }
-    ],
-    [
-     "Count the counters in 1 group. Is it 5?",
-     {
-      "k": "grp",
-      "n": 2,
-      "each": 10,
-      "names": "1/2",
-      "ring": [
-       0
-      ]
-     }
-    ]
+    ["Put 4 of the 1/8 strips under a 1/2 strip. They are the same length.", {"k": "frac", "items": [[1, 2, "1/2", "g"], [4, 8, "4/8"]]}],
+    ["4/8 is 1/2. Take 20 counters. Share them into 2 equal groups.", {"k": "grp", "n": 2, "each": 10, "names": "1/2"}],
+    ["Count the counters in 1 group. Is it 5?", {"k": "grp", "n": 2, "each": 10, "names": "1/2", "ring": [0]}]
    ],
    "see": [
-    [
-     "Draw a bar for 20. Cut it into 8 equal parts. Shade 4 parts. That is 4/8 of 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         2.5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "lab": "4/8",
-        "shade": 4
-       }
-      ]
-     }
-    ],
-    [
-     "Cut the same bar into 2 equal parts. 1/2 is as long as 4/8.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         2.5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "lab": "4/8",
-        "shade": 4
-       },
-       {
-        "n": [
-         2,
-         10,
-         "",
-         "g"
-        ],
-        "lab": "1/2",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Half of 20 is as much as 4/8 of 20. How much is it?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         2.5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "lab": "4/8",
-        "shade": 4
-       },
-       {
-        "n": [
-         2,
-         10,
-         [
-          "?",
-          ""
-         ],
-         "g"
-        ],
-        "lab": "1/2",
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "Draw Rashid's 5 under it. Is it as long as the shaded part?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         2.5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "lab": "4/8",
-        "shade": 4
-       },
-       {
-        "n": [
-         2,
-         10,
-         [
-          "?",
-          ""
-         ],
-         "g"
-        ],
-        "lab": "1/2",
-        "shade": 1
-       },
-       {
-        "lab": "Rashid",
-        "parts": [
-         [
-          5,
-          "5",
-          "p"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle Yes or No. Then write half of 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         8,
-         2.5,
-         "",
-         "o"
-        ],
-        "top": "20",
-        "lab": "4/8",
-        "shade": 4
-       },
-       {
-        "n": [
-         2,
-         10,
-         [
-          "?",
-          ""
-         ],
-         "g"
-        ],
-        "lab": "1/2",
-        "shade": 1
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 20. Cut it into 8 equal parts. Shade 4 parts. That is 4/8 of 20.", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}]}],
+    ["Cut the same bar into 2 equal parts. 1/2 is as long as 4/8.", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, "", "g"], "lab": "1/2", "shade": 1}]}],
+    ["Half of 20 is as much as 4/8 of 20. How much is it?", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, ["?", ""], "g"], "lab": "1/2", "shade": 1}]}],
+    ["Draw Rashid's 5 under it. Is it as long as the shaded part?", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, ["?", ""], "g"], "lab": "1/2", "shade": 1}, {"lab": "Rashid", "parts": [[5, "5", "p"]]}]}],
+    ["So circle Yes or No. Then write half of 20.", {"k": "bar", "rows": [{"n": [8, 2.5, "", "o"], "top": "20", "lab": "4/8", "shade": 4}, {"n": [2, 10, ["?", ""], "g"], "lab": "1/2", "shade": 1}]}]
    ]
   }
  },
@@ -312,186 +126,17 @@
   "pic": {
    "fp": "1f12sgi",
    "make": [
-    [
-     "Share 10 counters into 5 cups. Each cup gets 2.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 2,
-      "names": "1/5"
-     }
-    ],
-    [
-     "Lift 3 cups for 3/5. Count. Is it 2?",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 2,
-      "names": "1/5",
-      "ring": [
-       0,
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "Share 30 counters into 6 cups. Each cup gets 5.",
-     {
-      "k": "grp",
-      "n": 6,
-      "each": 5,
-      "names": "1/6"
-     }
-    ],
-    [
-     "Lift 1 cup for 1/6. Count. Is it 5?",
-     {
-      "k": "grp",
-      "n": 6,
-      "each": 5,
-      "names": "1/6",
-      "ring": [
-       0
-      ]
-     }
-    ]
+    ["Share 10 counters into 5 cups. Each cup gets 2.", {"k": "grp", "n": 5, "each": 2, "names": "1/5"}],
+    ["Lift 3 cups for 3/5. Count. Is it 2?", {"k": "grp", "n": 5, "each": 2, "names": "1/5", "ring": [0, 1, 2]}],
+    ["Share 30 counters into 6 cups. Each cup gets 5.", {"k": "grp", "n": 6, "each": 5, "names": "1/6"}],
+    ["Lift 1 cup for 1/6. Count. Is it 5?", {"k": "grp", "n": 6, "each": 5, "names": "1/6", "ring": [0]}]
    ],
    "see": [
-    [
-     "First one: draw a bar for 10 in 5 equal parts. 10 ÷ 5 = 2. Shade 3 parts for 3/5.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         2,
-         "2",
-         "o"
-        ],
-        "top": "10",
-        "under": [
-         [
-          0,
-          2,
-          "3/5"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "The card says 2. Draw 2 under it. Is it as long as 3 parts?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         2,
-         "2",
-         "o"
-        ],
-        "top": "10",
-        "under": [
-         [
-          0,
-          2,
-          "3/5"
-         ]
-        ],
-        "shade": 3
-       },
-       {
-        "parts": [
-         [
-          2,
-          "2",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "Next one: draw a bar for 30 in 6 equal parts. 30 ÷ 6 = 5. Shade 1 part for 1/6.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         6,
-         5,
-         "5",
-         "o"
-        ],
-        "top": "30",
-        "under": [
-         [
-          0,
-          0,
-          "1/6"
-         ]
-        ],
-        "shade": 1
-       }
-      ]
-     }
-    ],
-    [
-     "The card says 5. Draw 5 under it. Is it as long as 1 part?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         6,
-         5,
-         "5",
-         "o"
-        ],
-        "top": "30",
-        "under": [
-         [
-          0,
-          0,
-          "1/6"
-         ]
-        ],
-        "shade": 1
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False for each one.",
-     {
-      "k": "cards",
-      "items": [
-       [
-        "3/5 of 10 = 2",
-        "2 + 2 + 2"
-       ],
-       [
-        "1/6 of 30 = 5",
-        "1 part"
-       ]
-      ]
-     }
-    ]
+    ["First one: draw a bar for 10 in 5 equal parts. 10 ÷ 5 = 2. Shade 3 parts for 3/5.", {"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "top": "10", "under": [[0, 2, "3/5"]], "shade": 3}]}],
+    ["The card says 2. Draw 2 under it. Is it as long as 3 parts?", {"k": "bar", "rows": [{"n": [5, 2, "2", "o"], "top": "10", "under": [[0, 2, "3/5"]], "shade": 3}, {"parts": [[2, "2", "g"]]}]}],
+    ["Next one: draw a bar for 30 in 6 equal parts. 30 ÷ 6 = 5. Shade 1 part for 1/6.", {"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "30", "under": [[0, 0, "1/6"]], "shade": 1}]}],
+    ["The card says 5. Draw 5 under it. Is it as long as 1 part?", {"k": "bar", "rows": [{"n": [6, 5, "5", "o"], "top": "30", "under": [[0, 0, "1/6"]], "shade": 1}, {"parts": [[5, "5", "g"]]}]}],
+    ["So circle True or False for each one.", {"k": "cards", "items": [["3/5 of 10 = 2", "2 + 2 + 2"], ["1/6 of 30 = 5", "1 part"]]}]
    ]
   }
  },
@@ -561,187 +206,26 @@
   "pic": {
    "fp": "52sv5",
    "make": [
-    [
-     "Take 6 notes of QR 10. That is all of Noor's money.",
-     {
-      "k": "money",
-      "items": [
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10",
-       "QR 10"
-      ]
-     }
-    ],
-    [
-     "The bottom number is 3. Share the notes into 3 equal groups.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 1,
-      "as": "txt",
-      "t": "10 + 10",
-      "names": "1/3"
-     }
-    ],
-    [
-     "Noor spends 2 groups. Move them away. Count what is left.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 1,
-      "as": "txt",
-      "t": "10 + 10",
-      "names": [
-       "spent",
-       "spent",
-       "left"
-      ],
-      "ring": [
-       2
-      ]
-     }
-    ]
+    ["Take 6 notes of QR 10. That is all of Noor's money.", {"k": "money", "items": ["QR 10", "QR 10", "QR 10", "QR 10", "QR 10", "QR 10"]}],
+    ["The bottom number is 3. Share the notes into 3 equal groups.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "10 + 10", "names": "1/3"}],
+    ["Noor spends 2 groups. Move them away. Count what is left.", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "10 + 10", "names": ["spent", "spent", "left"], "ring": [2]}]
    ],
    "see": [
-    [
-     "Read the story two times. Circle QR 60 and 2/3.",
-     {
-      "k": "story",
-      "nums": [
-       "QR 60",
-       "2/3"
-      ],
-      "q": "How much money does Noor have left?"
-     }
-    ],
-    [
-     "Draw one bar for all the money. Cut it into 3 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         20,
-         "",
-         "o"
-        ],
-        "top": "QR 60",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Share 60 into the 3 parts. Each part is 60 ÷ 3 = 20.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         3,
-         20,
-         "20",
-         "o"
-        ],
-        "top": "QR 60",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Noor spends 2 parts. Cross them out.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "QR 60",
-        "parts": [
-         [
-          20,
-          "20",
-          "o",
-          "x"
-         ],
-         [
-          20,
-          "20",
-          "o",
-          "x"
-         ],
-         [
-          20,
-          "",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "spent"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So write how much is in the part that is left.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "top": "QR 60",
-        "parts": [
-         [
-          20,
-          "20",
-          "o",
-          "x"
-         ],
-         [
-          20,
-          "20",
-          "o",
-          "x"
-         ],
-         [
-          20,
-          "",
-          "w"
-         ]
-        ],
-        "under": [
-         [
-          0,
-          1,
-          "spent"
-         ],
-         [
-          2,
-          2,
-          "?"
-         ]
-        ]
-       }
-      ]
-     }
-    ]
+    ["Read the story two times. Circle QR 60 and 2/3.", {"k": "story", "nums": ["QR 60", "2/3"], "q": "How much money does Noor have left?"}],
+    ["Draw one bar for all the money. Cut it into 3 equal parts.", {"k": "bar", "rows": [{"n": [3, 20, "", "o"], "top": "QR 60", "shade": 0}]}],
+    ["Share 60 into the 3 parts. Each part is 60 ÷ 3 = 20.", {"k": "bar", "rows": [{"n": [3, 20, "20", "o"], "top": "QR 60", "shade": 0}]}],
+    ["Noor spends 2 parts. Cross them out.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"]]}]}],
+    ["So write how much is in the part that is left.", {"k": "bar", "rows": [{"top": "QR 60", "parts": [[20, "20", "o", "x"], [20, "20", "o", "x"], [20, "", "w"]], "under": [[0, 1, "spent"], [2, 2, "?"]]}]}]
    ]
   }
  },
  "exit-0": {
   "goal": "We find: 2/5 of 15.",
   "steps": [
-   "1/5 of 15 = 3. That is 1 part.",
+   "The whole is 15. We want 2/5 of 15.",
    "Draw a bar for 15 in 5 equal parts.",
-   "Find 1 part: 15 ÷ 5 = 3.",
-   "2/5 is 2 parts: 2 × 3 = 6.",
+   "1 part is 1/5 of 15: 15 ÷ 5 = 3.",
+   "2/5 is 2 parts: 2 × 3.",
    "So 2/5 of 15 = 6."
   ],
   "why": "1 part is 3, and 2/5 is 2 parts: 2 × 3 = 6.",
@@ -751,7 +235,8 @@
    "2/5 of 15 is 6."
   ],
   "answer": "2/5 of 15 = 6.",
-  "note": "Exit answer key is empty; 6 is worked out (2 × 3)."
+  "note": "Exit answer key is empty; 6 is worked out (2 × 3).",
+  "keep": [{"k": "eq", "rows": ["1/5 of 15 = 3"]}, {"k": "bar", "rows": [{"parts": [[1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"], [1, "?", "w"]], "top": "15"}]}, [{"k": "bar", "rows": [{"parts": [[1, "3", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "15"}]}, {"k": "eq", "rows": ["15 ÷ 5 = 3"]}], [{"k": "bar", "rows": [{"parts": [[1, "3", "r"], [1, "3", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "15"}]}, {"k": "eq", "rows": ["2 × 3 = ?"]}], [{"k": "bar", "rows": [{"parts": [[1, "3", "r"], [1, "3", "r"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "top": "15"}]}, {"k": "eq", "rows": ["2/5 of 15 = 6"]}]]
  },
  "youdo-2": {
   "goal": "We find: 1/5 of 35.",
@@ -786,135 +271,15 @@
   "pic": {
    "fp": "94r2hk",
    "make": [
-    [
-     "Take 21 counters.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 7
-     }
-    ],
-    [
-     "The bottom number is 7. Share the counters into 7 cups. Each cup gets 3.",
-     {
-      "k": "grp",
-      "n": 7,
-      "each": 3,
-      "names": "1/7"
-     }
-    ],
-    [
-     "The top number is 2. Lift 2 cups. Count the counters in them.",
-     {
-      "k": "grp",
-      "n": 7,
-      "each": 3,
-      "names": "1/7",
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["Take 21 counters.", {"k": "arr", "r": 3, "c": 7}],
+    ["The bottom number is 7. Share the counters into 7 cups. Each cup gets 3.", {"k": "grp", "n": 7, "each": 3, "names": "1/7"}],
+    ["The top number is 2. Lift 2 cups. Count the counters in them.", {"k": "grp", "n": 7, "each": 3, "names": "1/7", "ring": [0, 1]}]
    ],
    "see": [
-    [
-     "Draw a bar for 21. Cut it into 7 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         7,
-         3,
-         "",
-         "o"
-        ],
-        "top": "21",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Share 21 into the 7 parts. Each part is 21 ÷ 7 = 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         7,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "21",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "2/7 is 2 parts. Shade 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         7,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "21",
-        "under": [
-         [
-          0,
-          1,
-          "2/7"
-         ]
-        ],
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So add the 2 shaded parts. Circle that number.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "n": [
-          7,
-          3,
-          "3",
-          "o"
-         ],
-         "top": "21",
-         "under": [
-          [
-           0,
-           1,
-           "?"
-          ]
-         ],
-         "shade": 2
-        }
-       ]
-      },
-      {
-       "k": "cards",
-       "items": [
-        "a) 3",
-        "b) 6",
-        "c) 7",
-        "d) 14"
-       ]
-      }
-     ]
-    ]
+    ["Draw a bar for 21. Cut it into 7 equal parts.", {"k": "bar", "rows": [{"n": [7, 3, "", "o"], "top": "21", "shade": 0}]}],
+    ["Share 21 into the 7 parts. Each part is 21 ÷ 7 = 3.", {"k": "bar", "rows": [{"n": [7, 3, "3", "o"], "top": "21", "shade": 0}]}],
+    ["2/7 is 2 parts. Shade 2 parts.", {"k": "bar", "rows": [{"n": [7, 3, "3", "o"], "top": "21", "under": [[0, 1, "2/7"]], "shade": 2}]}],
+    ["So add the 2 shaded parts. Circle that number.", [{"k": "bar", "rows": [{"n": [7, 3, "3", "o"], "top": "21", "under": [[0, 1, "?"]], "shade": 2}]}, {"k": "cards", "items": ["a) 3", "b) 6", "c) 7", "d) 14"]}]]
    ]
   }
  },
@@ -952,216 +317,17 @@
   "pic": {
    "fp": "1vmbqek",
    "make": [
-    [
-     "Share 20 counters into 4 cups. Each cup gets 5.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 5,
-      "names": "1/4"
-     }
-    ],
-    [
-     "Lift 3 cups for 3/4. Count the counters. Write the number down.",
-     {
-      "k": "grp",
-      "n": 4,
-      "each": 5,
-      "names": "1/4",
-      "ring": [
-       0,
-       1,
-       2
-      ]
-     }
-    ],
-    [
-     "Share 24 counters into 3 cups. Each cup gets 8.",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 8,
-      "names": "1/3"
-     }
-    ],
-    [
-     "Lift 2 cups for 2/3. Count the counters. Which number is more?",
-     {
-      "k": "grp",
-      "n": 3,
-      "each": 8,
-      "names": "1/3",
-      "ring": [
-       0,
-       1
-      ]
-     }
-    ]
+    ["Share 20 counters into 4 cups. Each cup gets 5.", {"k": "grp", "n": 4, "each": 5, "names": "1/4"}],
+    ["Lift 3 cups for 3/4. Count the counters. Write the number down.", {"k": "grp", "n": 4, "each": 5, "names": "1/4", "ring": [0, 1, 2]}],
+    ["Share 24 counters into 3 cups. Each cup gets 8.", {"k": "grp", "n": 3, "each": 8, "names": "1/3"}],
+    ["Lift 2 cups for 2/3. Count the counters. Which number is more?", {"k": "grp", "n": 3, "each": 8, "names": "1/3", "ring": [0, 1]}]
    ],
    "see": [
-    [
-     "Draw a bar for 20 and a bar for 24. The 24 bar is longer.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "lab": "20",
-        "parts": [
-         [
-          20,
-          "",
-          "w"
-         ]
-        ]
-       },
-       {
-        "lab": "24",
-        "parts": [
-         [
-          24,
-          "",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "3/4 of 20: cut into 4 equal parts. 20 ÷ 4 = 5. Shade 3 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "5",
-         "o"
-        ],
-        "lab": "20",
-        "shade": 3
-       },
-       {
-        "lab": "24",
-        "parts": [
-         [
-          24,
-          "",
-          "w"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "2/3 of 24: cut into 3 equal parts. 24 ÷ 3 = 8. Shade 2 parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "5",
-         "o"
-        ],
-        "lab": "20",
-        "shade": 3
-       },
-       {
-        "n": [
-         3,
-         8,
-         "8",
-         "g"
-        ],
-        "lab": "24",
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "Find each shaded amount: 3 × 5 and 2 × 8.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         4,
-         5,
-         "5",
-         "o"
-        ],
-        "lab": "20",
-        "under": [
-         [
-          0,
-          2,
-          "?"
-         ]
-        ],
-        "shade": 3
-       },
-       {
-        "n": [
-         3,
-         8,
-         "8",
-         "g"
-        ],
-        "lab": "24",
-        "under": [
-         [
-          0,
-          1,
-          "?"
-         ]
-        ],
-        "shade": 2
-       }
-      ]
-     }
-    ],
-    [
-     "So write both amounts. Circle the one that is more.",
-     [
-      {
-       "k": "bar",
-       "rows": [
-        {
-         "n": [
-          4,
-          5,
-          "5",
-          "o"
-         ],
-         "lab": "20",
-         "shade": 3
-        },
-        {
-         "n": [
-          3,
-          8,
-          "8",
-          "g"
-         ],
-         "lab": "24",
-         "shade": 2
-        }
-       ]
-      },
-      {
-       "k": "eq",
-       "rows": [
-        "3 × 5 = ?",
-        "2 × 8 = ?"
-       ]
-      }
-     ]
-    ]
+    ["Draw a bar for 20 and a bar for 24. The 24 bar is longer.", {"k": "bar", "rows": [{"lab": "20", "parts": [[20, "", "w"]]}, {"lab": "24", "parts": [[24, "", "w"]]}]}],
+    ["3/4 of 20: cut into 4 equal parts. 20 ÷ 4 = 5. Shade 3 parts.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "lab": "20", "shade": 3}, {"lab": "24", "parts": [[24, "", "w"]]}]}],
+    ["2/3 of 24: cut into 3 equal parts. 24 ÷ 3 = 8. Shade 2 parts.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "lab": "20", "shade": 3}, {"n": [3, 8, "8", "g"], "lab": "24", "shade": 2}]}],
+    ["Find each shaded amount: 3 × 5 and 2 × 8.", {"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "lab": "20", "under": [[0, 2, "?"]], "shade": 3}, {"n": [3, 8, "8", "g"], "lab": "24", "under": [[0, 1, "?"]], "shade": 2}]}],
+    ["So write both amounts. Circle the one that is more.", [{"k": "bar", "rows": [{"n": [4, 5, "5", "o"], "lab": "20", "shade": 3}, {"n": [3, 8, "8", "g"], "lab": "24", "shade": 2}]}, {"k": "eq", "rows": ["3 × 5 = ?", "2 × 8 = ?"]}]]
    ]
   }
  },
@@ -1183,159 +349,16 @@
   "pic": {
    "fp": "mgt31h",
    "make": [
-    [
-     "Take 15 counters.",
-     {
-      "k": "arr",
-      "r": 3,
-      "c": 5
-     }
-    ],
-    [
-     "The bottom number is 5. Share the counters into 5 cups. Each cup gets 3.",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 3,
-      "names": "1/5"
-     }
-    ],
-    [
-     "The top number is 3. Lift 3 cups. Count the counters in them. Is it 5?",
-     {
-      "k": "grp",
-      "n": 5,
-      "each": 3,
-      "names": "1/5",
-      "ring": [
-       0,
-       1,
-       2
-      ]
-     }
-    ]
+    ["Take 15 counters.", {"k": "arr", "r": 3, "c": 5}],
+    ["The bottom number is 5. Share the counters into 5 cups. Each cup gets 3.", {"k": "grp", "n": 5, "each": 3, "names": "1/5"}],
+    ["The top number is 3. Lift 3 cups. Count the counters in them. Is it 5?", {"k": "grp", "n": 5, "each": 3, "names": "1/5", "ring": [0, 1, 2]}]
    ],
    "see": [
-    [
-     "Draw a bar for 15. Cut it into 5 equal parts.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         3,
-         "",
-         "o"
-        ],
-        "top": "15",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Share 15 into the 5 parts. Each part is 15 ÷ 5 = 3.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "15",
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "3/5 is 3 parts. Shade 3 parts. How much is that?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "15",
-        "under": [
-         [
-          0,
-          2,
-          "?"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "Draw 5 under it. Is it as long as the 3 shaded parts?",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "15",
-        "under": [
-         [
-          0,
-          2,
-          "?"
-         ]
-        ],
-        "shade": 3
-       },
-       {
-        "parts": [
-         [
-          5,
-          "5",
-          "g"
-         ]
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     "So circle True or False. Then write how much 3 parts make.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         3,
-         "3",
-         "o"
-        ],
-        "top": "15",
-        "under": [
-         [
-          0,
-          2,
-          "?"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ]
+    ["Draw a bar for 15. Cut it into 5 equal parts.", {"k": "bar", "rows": [{"n": [5, 3, "", "o"], "top": "15", "shade": 0}]}],
+    ["Share 15 into the 5 parts. Each part is 15 ÷ 5 = 3.", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "shade": 0}]}],
+    ["3/5 is 3 parts. Shade 3 parts. How much is that?", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "under": [[0, 2, "?"]], "shade": 3}]}],
+    ["Draw 5 under it. Is it as long as the 3 shaded parts?", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "under": [[0, 2, "?"]], "shade": 3}, {"parts": [[5, "5", "g"]]}]}],
+    ["So circle True or False. Then write how much 3 parts make.", {"k": "bar", "rows": [{"n": [5, 3, "3", "o"], "top": "15", "under": [[0, 2, "?"]], "shade": 3}]}]
    ]
   }
  },
@@ -1449,71 +472,9 @@
   "pic": {
    "fp": "agkwoe",
    "see": [
-    [
-     "Draw a bar. Cut it into fifths. All the parts are equal.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         1,
-         "",
-         "o"
-        ],
-        "shade": 0
-       }
-      ]
-     }
-    ],
-    [
-     "Shade 3 parts. 3 is the numerator: the parts we have.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         1,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          2,
-          "3 = numerator"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ],
-    [
-     "So count all the equal parts in the whole bar. That number is the denominator.",
-     {
-      "k": "bar",
-      "rows": [
-       {
-        "n": [
-         5,
-         1,
-         "",
-         "o"
-        ],
-        "under": [
-         [
-          0,
-          4,
-          "?"
-         ]
-        ],
-        "shade": 3
-       }
-      ]
-     }
-    ]
+    ["Draw a bar. Cut it into fifths. All the parts are equal.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "shade": 0}]}],
+    ["Shade 3 parts. 3 is the numerator: the parts we have.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "under": [[0, 2, "3 = numerator"]], "shade": 3}]}],
+    ["So count all the equal parts in the whole bar. That number is the denominator.", {"k": "bar", "rows": [{"n": [5, 1, "", "o"], "under": [[0, 4, "?"]], "shade": 3}]}]
    ]
   }
  }

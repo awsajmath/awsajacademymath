@@ -80,12 +80,12 @@
  "exit-1": {
   "goal": "We find: the volume of the solid in cm³.",
   "steps": [
-   "Take the solid apart into layers. Put them side by side. Now the hidden cubes show.",
-   "Bottom layer: 4 cubes.",
-   "Middle layer: 2 cubes.",
-   "Top layer: 1 cube.",
-   "Add the layers: 4 + 2 + 1.",
-   "So 4 + 2 + 1 = 7. The volume is 7 cm³."
+   "Look at the solid. It has 2 layers. 1 cube is hidden at the back.",
+   "Take the layers apart. Put them side by side.",
+   "Bottom layer: 4 cubes. The hidden cube is here.",
+   "Top layer: 3 cubes.",
+   "Add the layers: 4 + 3.",
+   "So 4 + 3 = 7. The volume is 7 cm³."
   ],
   "why": "Each cube is counted once, layer by layer. The hidden cubes hold up the top ones. They count too.",
   "say": [
@@ -94,7 +94,8 @@
    "The volume is 7 cm³."
   ],
   "answer": "The volume is 7 cm³.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer", "k", 22]], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, [{"k": "gk", "p": [["row", ["col", ["grid", 2, 2, {"f": [[0, 0, "y"], [1, 0, "y"], [0, 1, "y"], [1, 1, "y"]]}], ["t", "bottom layer: 4", "k", 22]], ["col", ["grid", 2, 2, {"f": [[0, 0, "o"], [1, 0, "o"], [0, 1, "o"]]}], ["t", "top layer: 3", "k", 22]], {"gap": 60}]]}, {"k": "eq", "rows": ["4 + 3 = ?"]}], [{"k": "own"}, {"k": "eq", "rows": ["4 + 3 = 7"]}]]
  },
  "ido-0": {
   "goal": "We find: the volume of the cuboid in cm³.",

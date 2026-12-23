@@ -254,7 +254,8 @@
    "Write 0 in the ones.",
    "8 × 1,000 = 8,000."
   ],
-  "answer": "8 × 1,000 = 8,000."
+  "answer": "8 × 1,000 = 8,000.",
+  "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["8"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8???"]], "hl": ["Th"]}, {"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["8", ["× 1,000", "8,000"]]}, {"k": "eq", "rows": ["8 × 1,000 = 8,000"]}]]
  },
  "wedo-3": {
   "goal": "We find: the missing number in 26 × ? = 2,600.",

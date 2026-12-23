@@ -581,5 +581,22 @@
     ["So finish the numbers and the titles. Draw a dot for every hour. Join the dots.", {"k": "own", "marks": [["t", 404, 285.2, "0", "n", 13], ["t", 404, 259.32, "5", "n", 13], ["t", 404, 233.44, "10", "n", 13], ["t", 404, 26.399999999999977, "50", "n", 13], ["t", 670.85, 350, "?", "n", 18], ["t", 352, 155, "?", "n", 18], ["dot", 428.5, 26.399999999999977, "r"]], "crop": [-53, 0, 1052, 378]}]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We decide: the best scale for 4, 7, 9 and 12.",
+  "steps": [
+   "The numbers are 4, 7, 9 and 12. The biggest is 12.",
+   "Try 10s. The numbers fall between the marks. This is hard to read. 100s are even bigger.",
+   "Try 1s. Each number has its own mark.",
+   "So circle a) 1s."
+  ],
+  "why": "The numbers are small, so each one can sit on its own mark.",
+  "say": [
+   "The biggest is 12.",
+   "Count in 1s.",
+   "1s is the best scale."
+  ],
+  "answer": "a) 1s",
+  "keep": [-1, [{"k": "eq", "rows": ["4,  7,  9,  12"]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"]}], {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": 10, "pts": [[4, "4", "r"], [7, "7", "r"], [9, "9", "r"], [12, "12", "r"]]}, {"k": "line", "lo": 0, "hi": 14, "step": 1, "lab": 1, "pts": [[4, "", "r"], [7, "", "r"], [9, "", "r"], [12, "", "r"]]}, {"k": "cards", "items": ["a) 1s", "b) 10s", "c) 100s"], "now": [0], "dim": [1, 2]}]
  }
 }

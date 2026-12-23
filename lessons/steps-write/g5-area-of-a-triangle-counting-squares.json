@@ -43,7 +43,8 @@
    "Count in 6s, 3 jumps.",
    "The area is 18 square cm."
   ],
-  "answer": "The area is 18 square cm."
+  "answer": "The area is 18 square cm.",
+  "keep": [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6 cm", "side": "3 cm"}, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6 cm", "side": "3 cm"}, {"k": "eq", "rows": ["6 × 3 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6 cm", "side": "3 cm"}, {"k": "eq", "rows": ["6 × 3 = 18", "Area = 18 square cm"], "size": 32}]]
  },
  "pre-0": {
   "goal": "We find: how many squares.",
@@ -58,7 +59,8 @@
    "Count in 4s, 3 jumps.",
    "There are 12 squares."
   ],
-  "answer": "There are 12 squares."
+  "answer": "There are 12 squares.",
+  "keep": [[{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], 0, [{"k": "arr", "r": 3, "c": 4, "as": "sq", "top": "4", "side": "3"}, {"k": "eq", "rows": ["4 × 3 = 12", "12 squares"], "size": 32}]]
  },
  "warm-0": {
   "goal": "We find: 9 × 8 = ?",
