@@ -62,6 +62,15 @@ WARM4 = [
          when="last term", calc=False),
 ]
 
+
+def _one_and_none():
+    """4 plates with 1 strawberry (4 × 1 = 4) over 4 empty plates (4 × 0 = 0): both rules of the lesson in one picture"""
+    inner = lambda pic: pic[pic.index(">") + 1:pic.rindex("</svg>")]
+    words = lambda y, t: f'<text x="665" y="{y}" font-family="Andika, sans-serif" font-weight="700" font-size="44">{t}</text>'
+    return nc(svg._svg(860, 260, f'<g transform="translate(0,-10)">{inner(plates(4, 1))}</g>{words(82, "4 × 1 = 4")}'
+                                 f'<g transform="translate(0,130)">{inner(plates(4, 0))}</g>{words(222, "4 × 0 = 0")}'))
+
+
 L = dict(
     id="G3_Multiply_by_1_and_0", warm_h=30, check_h=46,
     tools=["equalgroups", "array", "multchart", "counters"],
@@ -77,7 +86,7 @@ L = dict(
     ],
     intro=dict(
         vocab=[("factor", "a number we multiply"), ("product", "the answer when we multiply"), ("zero", "0, none")],
-        svg=plates(4, 1),
+        svg=_one_and_none(),
         rule="Any number × 1 = the same number. Any number × 0 = 0.",
         stem="___ lots of 1 = ___. ___ lots of 0 = 0.",
     ),
