@@ -151,7 +151,7 @@ attach(L, {
     "ido": [
         N("In this problem we find a cost.", "Each of 24 students gets 1 juice: 24 × QR 2.50. 24 × 2 = 48, 24 × 0.50 = 12. QR 60.",
           ["24 × 2 = 48.", "24 × 0.50 = 12.", "48 + 12 = 60."], "Frame: “The juice costs QR 60.”", "Play money: 2 lots of QR 2.50 is QR 5.",
-          "Writing 26.50 (24 + 2.50). Response: “Each student gets 1. How many lots?”", say="“What is our question?”",
+          "Writing 26.50 (24 + 2.50). Response: “Each student gets 1. How many groups?”", say="“What is our question?”",
           tools=[{"k": "column", "op": "x", "a": "24", "b": "2.50"}]),
         N("In this problem we use the budget.", "Budget left: 200 − 60 = 140. 140 ÷ 35 = 4 pizzas. Check: 4 × 35 = 140.", ["200 − 60 = 140.", "140 ÷ 35 = 4.", "Check: 4 × 35 = 140."],
           "Frame: “We can buy 4 pizzas.”", "Count up in 35s: 35, 70, 105, 140.", "Dividing 200 by 35. Response: “Did we spend some money already?”",

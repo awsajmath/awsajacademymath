@@ -213,7 +213,7 @@
    "say": "Noor drinks milk and water, so we add.",
    "ask": "What is 1/5 + 3/4?",
    "look_for": {
-    "right": "4/20 + 15/20 = 19/20 liter",
+    "right": "4/20 + 15/20 = 19/20 Liter",
     "mistake": "Writes 4/9 liter: adds the tops and adds the bottoms."
    }
   },

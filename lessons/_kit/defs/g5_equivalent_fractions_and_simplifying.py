@@ -75,7 +75,7 @@ L = dict(
         dict(stars=2, prompt="Simplify 10/15.", svg=col(flist(10, [1, 2, 5, 10], fs=30), flist(15, [1, 3, 5, 15], fs=30),
                                                           E((10, 15), "=", (None, None), fs=40), gap=6), a="÷ 5: 10/15 = 2/3"),
         dict(stars=2, prompt="Simplify 18/24.", svg=E((18, 24), "=", (None, None), fs=44), a="÷ 6: 18/24 = 3/4"),
-        dict(stars=2, prompt="Simplify 4 12/16.", svg=E(("m", 4, 12, 16), "=", ("m", None, None, None), fs=44), a="4 3/4 (keep the 4; 12/16 ÷ 4 = 3/4)"),
+        dict(stars=2, prompt="Simplify 4 12/16.", svg=E(("m", 4, 12, 16), "=", ("m", None, None, None), fs=44), a="4 3/4 (keep the 4; ÷ 4 top and bottom: 12/16 = 3/4)"),
         dict(stars=3, prompt="Circle the fraction in its simplest form.", work=choices(["6/8", "5/9", "4/6", "10/12"]), a="5/9 (5 and 9 have no common factor but 1)"),
         dict(stars=3, prompt="Write 2 fractions that simplify to 2/5.", svg=E((None, None), "and", (None, None), "=", (2, 5), fs=44), a="for example 4/10 and 6/15"),
     ],

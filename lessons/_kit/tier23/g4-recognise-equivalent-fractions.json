@@ -22,7 +22,7 @@
   "a7d24fc677": "Give the first step: 4 × 2 = 8 is written. Student checks 7 × ? = 21.",
   "e1267009d9": "Give the first step: 3 ÷ 3 = 1 is written. Student checks 21 ÷ 3.",
   "e755dbfa6d": "Fewer: check 4/32 and 3/10 only. Ask, is the bottom 8 times the top?",
-  "6aa23c08b2": "Give the first step: 16/20 ÷ 4 = 4/5 is written. Student does 20/25 ÷ 5.",
+  "6aa23c08b2": "Give the first step: 16/20 = 4/5 (÷ 4 top and bottom) is written. Student does 20/25, ÷ 5 top and bottom.",
   "bb559c851b": "Give the first step: 9/12 = 3/4 is written. Student checks 18/24 and 12/15 only.",
   "289acdba90": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "242576c770": "Choice of 2: show only 10/14 and 6/8. Ask, which is both × 2?"

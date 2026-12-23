@@ -183,7 +183,7 @@
   },
   {
    "n": 21,
-   "say": "The number of lots is the integer.",
+   "say": "The number of groups is the integer.",
    "ask": "What are the missing numbers?",
    "look_for": {
     "right": "2. 8/11.",
