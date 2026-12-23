@@ -9,6 +9,7 @@ B5, O5 = '#5AA2E8', '#F2A45C'
 
 def T(s):
     s = re.sub(r'\{([boyrg]):([^{}]*)\}', r'<span class="ms-\1">\2</span>', s)
+    s = re.sub(r'(<span class="ms-[boyrg]">[^<>]{1,14}</span>[.,:?](?: ✓)?)', r'<span style="white-space:nowrap">\1</span>', s)   # its full stop stays on the line
     return re.sub(r'(?<![\d/])(\d+)/(\d+)(?![\d/])', r'<span class="sfrac"><span class="fn">\1</span><span class="fd">\2</span></span>', s)
 
 
