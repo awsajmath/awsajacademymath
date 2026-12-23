@@ -178,8 +178,8 @@ def speech(name, words, w=300, fs=20):
     b += f'<line x1="31" y1="{h+3}" x2="43" y2="{h+3}" stroke="#eef6fb" stroke-width="4"/>'
     for i, t in enumerate(lines_):
         b += f'<text x="{4+w/2}" y="{4+16+fs*0.8+i*(fs+6)}" {F} font-size="{fs}" text-anchor="middle">{t}</text>'
-    b += f'<text x="52" y="{h+24}" {F} font-size="{fs}" font-weight="700">{name}</text>'
-    return svg._svg(w + 8, h + 32, b)
+    b += f'<text x="52" y="{h+4+fs}" {F} font-size="{fs}" font-weight="700">{name}</text>'
+    return svg._svg(w + 8, h + 12 + fs, b)
 
 
 # ---------------------------------------------------------------- tens

@@ -27,7 +27,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'How long is the pencil?<div class="vis">{table(["Object", "Length (in)"], [["pencil", 6], ["crayon", 3]], w=(100, 140))}</div><p class="big">{SBOX} in</p>', a="6 inches", slide="Read the table. How long is the pencil?"),
-        dict(q=f'Write the number at the arrow.<div class="vis">{nl_arrow(2, 7, 1, 5, unit=44)}</div><p class="big">{SBOX}</p>', a="5", slide="Which number is the arrow at?"),
+        dict(q=f'Write the number at the arrow.<div class="vis">{nl_arrow(2, 7, 1, 5, unit=44)}</div><p class="big">{SBOX}</p>', a="5"),
         dict(q=f'Count the 4s.<p class="big">4, 6, 4, 5, 4</p><p class="big">{SBOX}</p>', a="3", slide="How many 4s? 4, 6, 4, 5, 4"),
     ],
     intro=dict(

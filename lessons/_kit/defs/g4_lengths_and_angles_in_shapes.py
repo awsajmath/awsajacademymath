@@ -38,8 +38,10 @@ def lshape(top, rv, step, low, bottom, left, fs=44, cm=None):
 def rhombus2(lab="a", fs=36):
     s = 200
     h = s * S
-    return fig([(0, h), (s, h), (1.5 * s, 0), (0.5 * s, 0)], lines=[((0.5 * s, 0), (s, h))], angs={0: "60°", 1: lab},
-               ticks={0: 1, 1: 1, 2: 1, 3: 1}, fs=fs, ar=40)
+    v = fig([(0, h), (s, h), (1.5 * s, 0), (0.5 * s, 0)], lines=[((0.5 * s, 0), (s, h))], angs={0: "60°", 1: lab},
+            ticks={0: 1, 1: 1, 2: 1, 3: 1}, fs=fs, ar=40)
+    # the letter sits on the middle line (angle a is both triangles' corners together): a small gap in the line behind it
+    return re.sub(rf'<text x="([-0-9.]+)" y="([-0-9.]+)"[^>]*>{lab}</text>', lambda m: f'<circle cx="{m[1]}" cy="{float(m[2]) - fs * .27:.1f}" r="{fs * .42:.1f}" fill="white"/>' + m[0], v, count=1)
 
 
 def trap3(lab="a", fs=36):
@@ -92,7 +94,7 @@ L = dict(
              notes="The corner of a square is 90°. The diagonal makes 2 equal parts: 90 ÷ 2 = 45."),
         dict(prompt="Find angle a.", svg=rect_diag("35°"), work=fr("a = 90° − 35° = {B}°"), a="55",
              notes="The rectangle's corner is a right angle: 90°. The diagonal splits it into 35° and a. 90 − 35 = 55."),
-        dict(prompt="Find the missing lengths a and b.", svg=lshape("5 cm", "4 cm", "a", "b", "10 cm", "8 cm"),
+        dict(prompt="Find the missing lengths a and b.", svg=lshape("5 cm", "4 cm", "a", "b", "10 cm", "8 cm", cm=(5, 4, 10, 8, 36)),
              work=frs("a = 10 − 5 = {B} cm", "b = 8 − 4 = {B} cm"), a="5; 4",
              notes="The bottom is 10 cm. The top is 5 cm, so the step a is 10 − 5 = 5 cm. The left is 8 cm. The upper right is 4 cm, so b = 8 − 4 = 4 cm."),
     ],

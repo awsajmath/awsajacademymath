@@ -105,7 +105,7 @@ def dayline(marks=(), w=460, fs=30):
         b += f'<line x1="{X(hh):.1f}" y1="{y}" x2="{X(hh):.1f}" y2="{y + (18 if big_ else 9)}" stroke="{INK}" stroke-width="{3 if big_ else 1.6}"/>'
     for hh, lab in ((0, "12 midnight"), (12, "12 noon"), (24, "12 midnight")):
         b += T(X(hh), y + 22 + fs, lab, fs - 2, anchor="start" if hh == 0 else "end" if hh == 24 else "middle")
-    b += _sun(x0 + w / 2, 26 + lift, 13)
+    b += _sun(x0 + w / 2, 26 + lift - (16 if lift else 0), 13)      # higher when the times have labels, so it covers none
     for m in marks:
         hh, lab = m[0], m[1]
         up = (m[2] if len(m) > 2 else 0) * (fs + 4)

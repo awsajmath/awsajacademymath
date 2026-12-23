@@ -30,7 +30,7 @@ def DIFF(d, a, b, w=440, h=50, gap=46):
              f'<polygon points="{x1:.1f},{yb} {x1 + 12:.1f},{yb - 7} {x1 + 12:.1f},{yb + 7}" fill="{BLUE}"/>'
              f'<polygon points="{x2:.1f},{yb} {x2 - 12:.1f},{yb - 7} {x2 - 12:.1f},{yb + 7}" fill="{BLUE}"/>'
              f'<line x1="{x2:.1f}" y1="6" x2="{x2:.1f}" y2="{6 + 2 * h + gap}" stroke="{BLUE}" stroke-width="2" stroke-dasharray="6 5"/>'
-             + _t((x1 + x2) / 2, yb - 8, "?", 26, BLUE))
+             + _t((x1 + x2) / 2, yb - 5, "?", 20, BLUE))
     return svg._svg(round(w + 2 * x0), round(12 + 2 * h + gap), body)
 
 

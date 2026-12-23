@@ -22,14 +22,14 @@ def _brace(x1, x2, y, up=True):
             f'fill="none" stroke="#222" stroke-width="2.5"/>')
 
 
-def bar_model(parts, total=None, under=None, w=520, h=50, fs=26, fills=None):
+def bar_model(parts, total=None, under=None, w=520, h=50, fs=26, fills=None, sizes=None):
     """A bar model. parts = labels of the cells ('…' = a gap cell, '?' = the unknown in orange).
     total = label over the whole bar ('?' allowed). under = label under the whole bar, such as '32 teams'.
-    fills = list of colors per cell (default blue; '…' cells white)."""
+    fills = list of colors per cell (default blue; '…' cells white). sizes = the true size of each cell, to draw it to scale."""
     n = len(parts)
     top = 46 if total is not None else 6
     x0, body = 8, ""
-    weights = [0.6 if p == "…" else 1 for p in parts]
+    weights = sizes or [0.6 if p == "…" else 1 for p in parts]
     unit = w / sum(weights)
     x = x0
     for i, p in enumerate(parts):
