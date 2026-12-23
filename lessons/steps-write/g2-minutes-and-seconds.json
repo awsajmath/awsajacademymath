@@ -436,7 +436,7 @@
   "steps": [
    "Add the tens: 60 + 10 = 70.",
    "Add the ones: 0 + 7 = 7.",
-   "Put them together: 70 + 7 = 77.",
+   "Put them together: 70 + 7.",
    "So 60 + 17 = 77."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -444,7 +444,8 @@
    "Add the tens.",
    "60 + 17 = 77."
   ],
-  "answer": "60 + 17 = 77."
+  "answer": "60 + 17 = 77.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 10 = {b:70}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "0 + 7 = {b:7}", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 7 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "0"], ["1", "7"], ["7", "7"]], {"names": [" ", "+", "="]}], ["eq", "70 + 7 = {b:77}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: 10, 20, 30, 40, 50, ?",
@@ -467,13 +468,14 @@
    "1 second is about 1 clap.",
    "1 minute is 60 seconds.",
    "1 is less than 60.",
-   "So 1 second is shorter."
+   "So circle 1 second. 1 second is shorter."
   ],
   "why": "1 minute is 60 seconds long.",
   "say": [
    "1 minute is 60 seconds.",
    "1 second is shorter."
   ],
-  "answer": "1 second is shorter."
+  "answer": "1 second is shorter.",
+  "keep": [{"k": "gk", "p": [["opt", ["1 second", "1 minute"], {}]]}, 0, {"k": "gk", "p": [["bar", [["1 minute", [[60, "60 seconds", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["eq", "1 < 60", 38]]}, {"k": "gk", "p": [["bar", [["1 second", [[1, "", "r"]]], ["1 minute", [[60, "60 seconds", "b"]]]], {}], ["opt", ["1 second", "1 minute"], {}]]}]
  }
 }

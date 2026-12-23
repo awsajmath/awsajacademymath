@@ -94,7 +94,8 @@
    "A finger is a part.",
    "A shoe is not a part."
   ],
-  "answer": "The parts of a hand are finger, thumb and nail."
+  "answer": "The parts of a hand are finger, thumb and nail.",
+  "keep": [{"k": "gk", "p": [["em", "✋", "the whole: a hand", 110]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 84], ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 100], ["em", "👟", "shoe: not on the hand", 100], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], ["em", "👟", "shoe", 72], {"gap": 30}], ["opt", ["finger", "thumb", "nail", "shoe"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: 4 + 3 + 2 = ?",

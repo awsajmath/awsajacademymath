@@ -432,7 +432,8 @@
    "That makes 33.",
    "33 is greater than 30."
   ],
-  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30."
+  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}], ["eq", "33 {b:>} 30", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: the greater amount, 9 tens or 9 ones.",

@@ -62,7 +62,8 @@
    "15 + 30 = 45 minutes.",
    "The time is 4:45."
   ],
-  "answer": "30 minutes after 4:15 is 4:45."
+  "answer": "30 minutes after 4:15 is 4:45.",
+  "keep": [0, 1, {"k": "gk", "p": [["clk", 4, 15, {"a": [15, 45]}], ["eq", "15 + 30 = {b:45} minutes", 30]]}, {"k": "gk", "p": [["row", ["clk", 4, 15, {"lab": "4:15"}], ["clk", 4, 45, {"lab": "4:45"}], {"gap": 50}], ["eq", "30 minutes after 4:15 is {b:4:45}", 26]]}]
  },
  "pre-0": {
   "goal": "We find: 4 × 10 = ?",

@@ -1,0 +1,432 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 6 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 dots."
+  ],
+  "answer": "There are 6 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 28], ["t", 105.4, 32.6, "2", "k", 28], ["t", 32.6, 69, "3", "k", 28], ["t", 105.4, 69, "4", "k", 28], ["t", 32.6, 105.4, "5", "k", 28], ["t", 105.4, 105.4, "?", "k", 24]]},
+    {"k": "own", "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 28], ["t", 105.4, 32.6, "2", "k", 28], ["t", 32.6, 69, "3", "k", 28], ["t", 105.4, 69, "4", "k", 28], ["t", 32.6, 105.4, "5", "k", 28], ["t", 105.4, 105.4, "6", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the full cup.",
+  "steps": [
+   "Look at the 3 cups.",
+   "Look at the water. Which is at the top?",
+   "So the middle cup is full. Circle it."
+  ],
+  "why": "Full means the water is at the top.",
+  "say": [
+   "Look at the water.",
+   "It is at the top.",
+   "This cup is full."
+  ],
+  "answer": "The cup in the middle is full.",
+  "pic": {
+   "fp": "ogezk5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 34, 420, 116]},
+    {"k": "own", "crop": [-6, 34, 420, 116], "marks": [["oval", 0, 38, 96, 22], ["oval", 150, 38, 96, 22], ["oval", 300, 38, 96, 22]]},
+    {"k": "own", "crop": [-6, 34, 420, 116], "marks": [["path", "M163 39h83a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-83a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples.",
+   "Touch each apple. Count. How many?",
+   "So there are 7 apples. Circle 7."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 apples."
+  ],
+  "answer": "There are 7 apples.",
+  "pic": {
+   "fp": "g0lnmn",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 31, 73, "1", "k", 26], ["t", 93, 73, "2", "k", 26], ["t", 155, 73, "3", "k", 26], ["t", 217, 73, "4", "k", 26], ["t", 279, 73, "5", "k", 26], ["t", 341, 73, "6", "k", 26], ["t", 403, 73, "?", "k", 22]]},
+    {"k": "own", "crop": [0, 0, 434, 178], "marks": [["t", 31, 73, "1", "k", 26], ["t", 93, 73, "2", "k", 26], ["t", 155, 73, "3", "k", 26], ["t", 217, 73, "4", "k", 26], ["t", 279, 73, "5", "k", 26], ["t", 341, 73, "6", "k", 26], ["t", 403, 73, "7", "b", 34], ["path", "M194 86h46a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the cat in the box.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at each cat. Which is in?",
+   "So this cat is in the box. Circle it."
+  ],
+  "why": "In means inside. The box is all around the cat.",
+  "say": [
+   "In means inside.",
+   "The cat is in the box."
+  ],
+  "answer": "The cat on the right is in the box.",
+  "pic": {
+   "fp": "1xmhhyi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 432, 182]},
+    {"k": "own", "crop": [-8, -8, 432, 182], "marks": [["oval", 16, 72, 80, 78], ["oval", 278, 58, 82, 50]]},
+    {"k": "own", "crop": [-8, -8, 432, 182], "marks": [["path", "M231 -3h174a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-174a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the long ribbon.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "Look at the ends. Which sticks out?",
+   "So the blue ribbon is long. Circle it."
+  ],
+  "why": "Long means it goes far from end to end.",
+  "say": [
+   "Look at the ends.",
+   "Blue goes far.",
+   "The blue ribbon is long."
+  ],
+  "answer": "The blue ribbon is long.",
+  "pic": {
+   "fp": "dpimo2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 4, 358, 134]},
+    {"k": "own", "crop": [-6, 4, 358, 134], "marks": [["line", 156, 10, 156, 132, "o"]]},
+    {"k": "own", "crop": [-6, 4, 358, 134], "marks": [["path", "M12 80h318a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-318a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the 2 ends of the worm.",
+  "steps": [
+   "Look at the worm.",
+   "Touch 1 end. Slide to the other end.",
+   "So here are the 2 ends. Circle both."
+  ],
+  "why": "A worm starts at 1 end and stops at the other end.",
+  "say": [
+   "1 end is here.",
+   "1 end is there.",
+   "A worm has 2 ends."
+  ],
+  "answer": "The worm has 2 ends, and both are circled.",
+  "pic": {
+   "fp": "1ej41h2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, 18, 340, 92]},
+    {"k": "own", "crop": [-14, 18, 340, 92], "marks": [["arrow", 10, 98, 302, 98], ["dot", 10, 98, "o"]]},
+    {"k": "own", "crop": [-14, 18, 340, 92], "marks": [["oval", -6, 32, 46, 62, "b"], ["oval", 264, 32, 54, 62, "b"]]}
+   ]
+  },
+  "note": "The student circles the head end and the tail end."
+ },
+ "ido-0": {
+  "goal": "We find: the longer ribbon.",
+  "steps": [
+   "Look. Both ribbons start at the line.",
+   "Look at the other ends. Which sticks out?",
+   "So the blue ribbon is longer. Circle it."
+  ],
+  "why": "The longer one goes further from the line.",
+  "say": [
+   "Both start at the line.",
+   "The blue ribbon sticks out.",
+   "The blue ribbon is longer."
+  ],
+  "answer": "The blue ribbon is longer than the green ribbon.",
+  "pic": {
+   "fp": "pp6qgp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 416, 142], "marks": [["ring", 12, 2, 30, 138]]},
+    {"k": "own", "crop": [4, 0, 416, 142], "marks": [["line", 254, 6, 254, 138, "o"]]},
+    {"k": "own", "crop": [4, 0, 416, 142], "marks": [["path", "M30 80h368a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the shorter ribbon.",
+  "steps": [
+   "Look. Both ribbons start at the line.",
+   "Look at the other ends. Which stops first?",
+   "So the pink ribbon is shorter. Circle it."
+  ],
+  "why": "The shorter one does not go as far from the line.",
+  "say": [
+   "Both start at the line.",
+   "The pink ribbon stops first.",
+   "The pink ribbon is shorter."
+  ],
+  "answer": "The pink ribbon is shorter than the green ribbon.",
+  "pic": {
+   "fp": "vrkqtq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 390, 142], "marks": [["ring", 12, 2, 30, 138]]},
+    {"k": "own", "crop": [4, 0, 390, 142], "marks": [["line", 224, 6, 224, 138, "o"]]},
+    {"k": "own", "crop": [4, 0, 390, 142], "marks": [["path", "M30 10h188a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-188a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the longer pencil.",
+  "steps": [
+   "Look. Both pencils start at the line.",
+   "Look at the other ends. Which sticks out?",
+   "So the red pencil is longer. Circle it."
+  ],
+  "why": "The longer one goes further from the line.",
+  "say": [
+   "Both start at the line.",
+   "The red pencil sticks out.",
+   "The red pencil is longer."
+  ],
+  "answer": "The red pencil is longer than the blue pencil.",
+  "pic": {
+   "fp": "oc0piw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["ring", 12, 2, 30, 126]]},
+    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["line", 235, 6, 235, 126, "o"]]},
+    {"k": "own", "crop": [4, 0, 378, 130], "marks": [["path", "M30 75h329a14 14 0 0 1 14 14v16a14 14 0 0 1 -14 14h-329a14 14 0 0 1 -14 -14v-16a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the longer worm.",
+  "steps": [
+   "Look. Both worms start at the line.",
+   "Look at the other ends. Which sticks out?",
+   "So the pink worm is longer. Circle it."
+  ],
+  "why": "The longer one goes further from the line.",
+  "say": [
+   "Both start at the line.",
+   "The pink worm sticks out.",
+   "The pink worm is longer."
+  ],
+  "answer": "The pink worm is longer than the orange worm.",
+  "pic": {
+   "fp": "5hfdqa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 416, 150], "marks": [["ring", 12, 2, 30, 146]]},
+    {"k": "own", "crop": [4, 0, 416, 150], "marks": [["line", 234, 6, 234, 146, "o"]]},
+    {"k": "own", "crop": [4, 0, 416, 150], "marks": [["path", "M30 10h368a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-368a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the shorter pencil.",
+  "steps": [
+   "Look. Both pencils start at the line.",
+   "Look at the other ends. Which stops first?",
+   "So the purple pencil is shorter. Circle it."
+  ],
+  "why": "The shorter one does not go as far from the line.",
+  "say": [
+   "Both start at the line.",
+   "The purple pencil stops first.",
+   "The purple pencil is shorter."
+  ],
+  "answer": "The purple pencil is shorter than the green pencil.",
+  "pic": {
+   "fp": "10qxmka",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 370, 130], "marks": [["ring", 12, 2, 30, 126]]},
+    {"k": "own", "crop": [4, 0, 370, 130], "marks": [["line", 214.5, 6, 214.5, 126, "o"]]},
+    {"k": "own", "crop": [4, 0, 370, 130], "marks": [["path", "M30 75h178a14 14 0 0 1 14 14v16a14 14 0 0 1 -14 14h-178a14 14 0 0 1 -14 -14v-16a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: which one is longer.",
+  "steps": [
+   "Look. Both start at the line.",
+   "Look at the other ends. Which sticks out?",
+   "So the ribbon is longer. Circle it."
+  ],
+  "why": "The longer one goes further from the line.",
+  "say": [
+   "Both start at the line.",
+   "The ribbon sticks out.",
+   "The ribbon is longer."
+  ],
+  "answer": "The ribbon is longer than the pencil.",
+  "pic": {
+   "fp": "t9s8xf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["ring", 12, 2, 30, 132]]},
+    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["line", 251, 6, 251, 132, "o"]]},
+    {"k": "own", "crop": [4, 0, 362, 136], "marks": [["path", "M30 74h314a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-314a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the longer pencil.",
+  "steps": [
+   "Look at the left ends. Do they match?",
+   "No. Slide the red pencil back.",
+   "Look at the other ends. Which sticks out?",
+   "So the blue pencil is longer. Circle it."
+  ],
+  "why": "We can only compare when both start at the same place.",
+  "say": [
+   "Line up the ends.",
+   "The blue pencil sticks out.",
+   "The blue pencil is longer."
+  ],
+  "answer": "The blue pencil is longer than the red pencil.",
+  "pic": {
+   "fp": "1hqdj0f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 2, 392, 126], "marks": [["ring", -1, 13, 30, 40], ["ring", 149, 77, 30, 40]]},
+    {"k": "own", "crop": [-6, 2, 392, 126], "marks": [["fill", 150, 76, 234, 44, "w"], ["path", "M6 6L6 124", "o"], ["paint", "M14 83h13v28h-13a8 8 0 0 1 -8 -8v-12a8 8 0 0 1 8 -8Z", "r"], ["paint", "M22.5 82h12v30h-12Z", "n"], ["paint", "M187 82L227 97L187 112Z", "y"], ["paint", "M213 91.8L227 97L213 102.2Z", "r", 1], ["paint", "M34.5 82h152.5v30h-152.5Z", "r", 1], ["arrow", 372, 97, 246, 97]]},
+    {"k": "own", "crop": [-6, 2, 392, 126], "marks": [["fill", 150, 76, 234, 44, "w"], ["path", "M6 6L6 124", "o"], ["paint", "M14 83h13v28h-13a8 8 0 0 1 -8 -8v-12a8 8 0 0 1 8 -8Z", "r"], ["paint", "M22.5 82h12v30h-12Z", "n"], ["paint", "M187 82L227 97L187 112Z", "y"], ["paint", "M213 91.8L227 97L213 102.2Z", "r", 1], ["paint", "M34.5 82h152.5v30h-152.5Z", "r", 1], ["line", 227, 8, 227, 122, "o"]]},
+    {"k": "own", "crop": [-6, 2, 392, 126], "marks": [["fill", 150, 76, 234, 44, "w"], ["path", "M6 6L6 124", "o"], ["paint", "M14 83h13v28h-13a8 8 0 0 1 -8 -8v-12a8 8 0 0 1 8 -8Z", "r"], ["paint", "M22.5 82h12v30h-12Z", "n"], ["paint", "M187 82L227 97L187 112Z", "y"], ["paint", "M213 91.8L227 97L213 102.2Z", "r", 1], ["paint", "M34.5 82h152.5v30h-152.5Z", "r", 1], ["path", "M13 11h288a14 14 0 0 1 14 14v16a14 14 0 0 1 -14 14h-288a14 14 0 0 1 -14 -14v-16a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: if the ribbons are the same length.",
+  "steps": [
+   "Look. Both ribbons start at the line.",
+   "Look at the other ends. Do they match?",
+   "So the ribbons are the same length."
+  ],
+  "why": "Both ends match, so no ribbon sticks out.",
+  "say": [
+   "Both start at the line.",
+   "Both stop at the same place.",
+   "They are the same length."
+  ],
+  "answer": "The yellow ribbon and the purple ribbon are the same length.",
+  "pic": {
+   "fp": "1v0c5bt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 354, 142], "marks": [["ring", 12, 2, 30, 138]]},
+    {"k": "own", "crop": [4, 0, 354, 142], "marks": [["ring", 320, 2, 30, 138]]},
+    {"k": "own", "crop": [4, 0, 354, 142], "marks": [["line", 24, 4, 24, 138, "b"], ["line", 344, 4, 344, 138, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the order from longest to shortest.",
+  "steps": [
+   "Look at the ends. Which is longest?",
+   "Pink is longest. Which is shortest?",
+   "Blue is shortest. Where does green go?",
+   "So the order is pink, green, blue."
+  ],
+  "why": "The longest goes furthest. The shortest stops first.",
+  "say": [
+   "Pink is longest.",
+   "Green is in the middle.",
+   "Blue is shortest."
+  ],
+  "answer": "Pink is the longest, then green, and blue is the shortest.",
+  "pic": {
+   "fp": "133pu48",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 440, 212]},
+    {"k": "own", "crop": [4, 0, 440, 212], "marks": [["ring", 18, 80, 392, 52], ["t", 424, 106, "1", "k", 40]]},
+    {"k": "own", "crop": [4, 0, 440, 212], "marks": [["t", 424, 106, "1", "k", 40], ["ring", 18, 150, 162, 52], ["t", 424, 176, "3", "k", 40], ["t", 424, 36, "?", "k", 40]]},
+    {"k": "own", "crop": [0, 3000, 624, 297], "marks": [["line", 33.6, 3005, 33.6, 3291, "n"], ["paint", "M33.6 3025.2h532.0l-17 25l17 25h-532.0l17 -25Z", "r"], ["paint", "M33.6 3123.2h364.0l-17 25l17 25h-364.0l17 -25Z", "g", 1], ["paint", "M33.6 3221.2h210.0l-17 25l17 25h-210.0l17 -25Z", "b", 1], ["t", 594, 3050, "1", "b", 40], ["t", 594, 3148, "2", "b", 40], ["t", 594, 3246, "3", "b", 40]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the 2 ribbons that are the same length.",
+  "steps": [
+   "Look. All 3 ribbons start at the line.",
+   "Look at the other ends. Which 2 match?",
+   "So red and green are the same. Circle both."
+  ],
+  "why": "The same length means both ends match.",
+  "say": [
+   "Red and green stop here.",
+   "Their ends match.",
+   "They are the same length."
+  ],
+  "answer": "The red ribbon and the green ribbon are the same length.",
+  "pic": {
+   "fp": "1btapbs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [4, 0, 336, 212], "marks": [["ring", 12, 2, 30, 208]]},
+    {"k": "own", "crop": [4, 0, 336, 212], "marks": [["oval", 306, 12, 32, 48], ["oval", 206, 82, 32, 48], ["oval", 306, 152, 32, 48]]},
+    {"k": "own", "crop": [4, 0, 336, 212], "marks": [["path", "M30 10h288a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-288a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"], ["path", "M30 150h288a14 14 0 0 1 14 14v24a14 14 0 0 1 -14 14h-288a14 14 0 0 1 -14 -14v-24a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw a longer worm.",
+  "steps": [
+   "Look at the yellow worm. Where does it stop?",
+   "Start at the line. Go past the end.",
+   "So here is 1 way: a longer worm."
+  ],
+  "why": "A longer worm goes past the end of the yellow worm.",
+  "say": [
+   "Start at the line.",
+   "Go past the end.",
+   "My worm is longer."
+  ],
+  "answer": "The green worm is longer than the yellow worm.",
+  "pic": {
+   "fp": "1r05bm0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 420, 180], "marks": [["ring", 166, 12, 34, 52]]},
+    {"k": "own", "crop": [0, 0, 420, 180], "marks": [["line", 24, 6, 24, 168, "o"], ["line", 194, 6, 194, 168, "o"], ["arrow", 24, 138, 300, 138]]},
+    {"k": "own", "crop": [0, 0, 420, 180], "marks": [["line", 24, 6, 24, 168, "o"], ["paint", "M44 118h308a20 20 0 0 1 0 40h-308a20 20 0 0 1 0 -40Z", "g", 1], ["paint", "M349 131a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "w"], ["paint", "M353.6 131a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z", "k"], ["path", "M342 144Q351 152 361 145", "k"]]}
+   ]
+  },
+  "note": "Any worm that starts at the line and goes past the end of the yellow worm is right."
+ }
+}

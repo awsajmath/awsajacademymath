@@ -60,6 +60,30 @@ const { chromium } = require(['/opt/node22/lib/node_modules/playwright','/opt/no
   }
   await ctx.close();
  }
+ // re-audit 23 Dec (S08 A): the title stays on one line with "…" and its whole text in the hover tip; the top bar keeps one height
+ // (64 px) on every lesson; Back names its target (the site's view in awsaj_route, or the strand in pw=, or awsajReturn.label)
+ const LONG=['g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern','g3-find-the-rule-in-an-input-output-table',slug];
+ const backCases=[['null','Back to Home'],['{"g":"G3"}','Back to Grade 3'],['{"p":"assess"}','Back to Assessments']];
+ for (const [W,H] of [[1440,900],[1100,800]]) for (let i=0;i<LONG.length;i++) {
+  const s=LONG[i], [route,want]=backCases[i%backCases.length];
+  const ctx=await b.newContext({viewport:{width:W,height:H}}); const p=await ctx.newPage(); await p.route(/workers\.dev/,r=>r.abort());
+  await ctx.addInitScript(([port,route])=>{ localStorage.setItem('awsajReturn',JSON.stringify({href:`http://127.0.0.1:${port}/index.html`,y:0,t:Date.now()})); localStorage.setItem('awsaj_route',route); },[port,route]);
+  await p.goto(`http://127.0.0.1:${port}/lessons/${s}/index.html?layout=aplus&bar=simple#slides`); await p.waitForTimeout(4000);
+  const v=await p.evaluate(()=>{const t=document.querySelector('#aphdr .ttl b'), r=t.getBoundingClientRect(), vw=document.querySelector('#aphdr .ly-view'), lh=parseFloat(getComputedStyle(t).lineHeight)||20;
+    return {h:Math.round(document.getElementById('aphdr').getBoundingClientRect().height), oneLine:r.height<=lh*1.3, ws:getComputedStyle(t).whiteSpace, tip:(t.title||t.dataset.awtip||''), full:(window.LESSON||{}).title, clear:!vw||r.right<=vw.getBoundingClientRect().left+1,
+      back:(document.querySelector('#apBack')||{}).textContent.trim(), backTip:(document.querySelector('#apBack')||{}).title||''};});
+  ok(v.h===64 && v.oneLine && v.ws==='nowrap' && v.clear, `${W} ${s.slice(0,30)}: top bar 64 px, title one line, clear of VIEW `+JSON.stringify([v.h,v.oneLine,v.ws,v.clear]));
+  ok(v.tip.split('\n').pop()===v.full, `${W} ${s.slice(0,30)}: the whole title is in the hover tip`);
+  ok((v.back===want)||(v.back===''&&v.backTip.startsWith(want)), `${W}: Back names its target (${route}): "${v.back||v.backTip}"`);
+  await ctx.close();
+ }
+ { // a strand page opens the lesson with &pw=<strand> and no referrer: Back goes to the strand page
+  const ctx=await b.newContext({viewport:{width:1440,height:900}}); const p=await ctx.newPage(); await p.route(/workers\.dev/,r=>r.abort());
+  await p.goto(`http://127.0.0.1:${port}/lessons/k-count-in-5s/index.html?layout=aplus&bar=simple#slides&pw=multiplication-division-operations`); await p.waitForTimeout(4000);
+  const t=await p.evaluate(()=>document.querySelector('#apBack').textContent.trim()); ok(t==='Back to Multiplication and Division','strand: '+t);
+  await p.click('#apBack'); await p.waitForTimeout(1500); ok(/\/lessons\/intervention\/multiplication-division-operations\/$/.test(new URL(p.url()).pathname),'strand Back lands on the strand page: '+p.url());
+  await ctx.close();
+ }
  // classic and the old layout still load
  for (const q of ['?layout=classic','?layout=aplus&bar=simple&ly=old','?layout=aplus&bar=full']) {
   const ctx=await b.newContext({viewport:{width:1440,height:900}}); const p=await ctx.newPage(); await p.route(/workers\.dev/,r=>r.abort());

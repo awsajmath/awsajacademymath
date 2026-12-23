@@ -58,7 +58,8 @@
    "The ones stay the same.",
    "46 − 20 = 26."
   ],
-  "answer": "46 − 20 = 26."
+  "answer": "46 − 20 = 26.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "4 tens − 2 tens = 2 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "The ones stay: {r:6}", 30]]}, {"k": "gk", "p": [["nl", 20, 50, 10, {"j": [[46, 36, "−10"], [36, 26, "−10"]], "m": {"46": "r", "26": "b"}, "l": 1}], ["eq", "46 − 20 = {b:26}", 38]]}]
  },
  "youdo-3": {
   "goal": "We find: the odd one out.",
@@ -66,7 +67,7 @@
    "A is a flat square with 4 sides.",
    "B and D are flat squares too.",
    "C is a cube. It is not flat. It has faces.",
-   "So C is the odd one out. It is the only 3D shape."
+   "So circle C. The cube is the odd one out. It is the only 3D shape."
   ],
   "why": "2D shapes are flat. 3D shapes are solid.",
   "say": [
@@ -74,7 +75,8 @@
    "C is a cube.",
    "C is the odd one out."
   ],
-  "answer": "C, the cube, is the odd one out. It is the only 3D shape."
+  "answer": "C, the cube, is the odd one out. It is the only 3D shape.",
+  "keep": [{"k": "gk", "p": [["sh", "square", {"c": "g", "lab": "A", "n": 1, "z": 150}]]}, 1, {"k": "gk", "p": [["sol", "cube", "C: a cube"]]}, {"k": "gk", "p": [["row", ["sh", "square", {"c": "g"}], ["sh", [[50, 2], [98, 50], [50, 98], [2, 50]], {"c": "y"}], ["sol", "cube", ""], ["sh", "square", {"c": "r", "z": 84}], {"gap": 40}], ["row", ["opt", ["A"], {}], ["opt", ["B"], {}], ["opt", ["C"], {}], ["opt", ["D"], {}], {"gap": 94}]]}]
  },
  "youdo-6": {
   "goal": "We find: the flat shape with 5 sides.",
@@ -83,7 +85,7 @@
    "A has 6 sides.",
    "D has 4 sides.",
    "C is flat and has 5 sides.",
-   "So Jaber’s shape is C, the pentagon."
+   "So circle C. Jaber’s shape is the pentagon."
   ],
   "why": "A pentagon is a flat shape with 5 sides.",
   "say": [
@@ -91,7 +93,8 @@
    "A pentagon has 5 sides.",
    "Jaber’s shape is C."
   ],
-  "answer": "Jaber’s shape is C, the pentagon."
+  "answer": "Jaber’s shape is C, the pentagon.",
+  "keep": [{"k": "gk", "p": [["sol", "pyramid", "B: not flat"]]}, {"k": "gk", "p": [["sh", "hexagon", {"c": "p", "lab": "A", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["sh", "square", {"c": "p", "lab": "D", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["sh", [[10, 18], [66, 4], [98, 50], [60, 96], [8, 74]], {"c": "p", "lab": "C", "n": 1, "z": 170}]]}, {"k": "gk", "p": [["row", ["col", ["sh", "hexagon", {"c": "p"}], ["opt", ["A"], {}]], ["col", ["sol", "pyramid"], ["opt", ["B"], {}]], ["col", ["sh", [[10, 18], [66, 4], [98, 50], [60, 96], [8, 74]], {"c": "p"}], ["opt", ["C"], {}]], ["col", ["sh", "square", {"c": "p"}], ["opt", ["D"], {}]], {"gap": 30}]]}]
  },
  "pre-0": {
   "goal": "We find: the triangle.",

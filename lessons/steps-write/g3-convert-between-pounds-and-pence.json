@@ -174,7 +174,8 @@
    "250 dh: QR 2 and 50 dh.",
    "QR 5 and 50 dh."
   ],
-  "answer": "Ali has QR 5 and 50 dh."
+  "answer": "Ali has QR 5 and 50 dh.",
+  "keep": [{"k": "gk", "p": [["mon", ["n1", "n1", "n1"], {}], ["eq", "QR 3", 36]]}, {"k": "gk", "p": [["mon", ["c50", "c50", "c50", "c50", "c50"], {}], ["eq", "250 dh = QR 2 and 50 dh", 32]]}, 3, {"k": "gk", "p": [["bar", [["", [[300, "QR 3", "r"], [100, "QR 1", "b"], [100, "QR 1", "b"], [50, "50 dh", "b"]]]], {"top": "QR 5 and 50 dh"}], ["eq", "QR 3 + QR 2 and 50 dh = {b:QR 5 and 50 dh}", 26]]}]
  },
  "exit-0": {
   "goal": "We find: QR 3 and 65 dh in dirhams.",
@@ -254,7 +255,8 @@
    "Add 5: 405.",
    "It is false."
   ],
-  "answer": "False. QR 4 and 5 dh = 400 dh + 5 dh = 405 dh."
+  "answer": "False. QR 4 and 5 dh = 400 dh + 5 dh = 405 dh.",
+  "keep": [0, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "0"], ["", "", "5"], ["4", "0", "5"]], {"names": ["QR 4", "5 dh", "total"]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "5"], ["4", "5", "0"]], {"names": ["QR 4 and 5 dh", "450 dh"], "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "0", "5"], ["4", "5", "0"]], {"names": ["QR 4 and 5 dh", "450 dh"], "hl": [1, 2]}], ["eq", "{b:405 dh} is not 450 dh", 28], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-5": {
   "goal": "We find: all the amounts equal to 120 dh.",
@@ -271,7 +273,8 @@
    "100 dh is QR 1.",
    "Two of them match."
   ],
-  "answer": "Circle 100 dh + 20 dh and QR 1 and 20 dh."
+  "answer": "Circle 100 dh + 20 dh and QR 1 and 20 dh.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["QR 12", ["100 dh + 20 dh", "now"], ["QR 1 and 20 dh", "now"], "QR 1 and 2 dh"], {"per": 2}], ["eq", "100 dh + 20 dh = {b:120 dh}", 28], ["eq", "QR 1 and 20 dh = {b:120 dh}", 28]]}]
  },
  "youdo-7": {
   "goal": "We find: the amounts in order, smallest first.",
@@ -287,7 +290,8 @@
    "305, 315, 350.",
    "Smallest is QR 3 and 5 dh."
   ],
-  "answer": "QR 3 and 5 dh (305 dh), 315 dh, QR 3 and 50 dh (350 dh)."
+  "answer": "QR 3 and 5 dh (305 dh), 315 dh, QR 3 and 50 dh (350 dh).",
+  "keep": [2, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["3", "1", "5"], ["3", "5", "0"], ["3", "0", "5"]], {"names": ["315 dh", "QR 3 and 50 dh", "QR 3 and 5 dh"]}]]}, {"k": "gk", "p": [["nl", 290, 360, 5, {"j": [], "m": {"305": "b", "315": "b", "350": "b"}, "l": [290, 360]}]]}, {"k": "gk", "p": [["tbl", [["smallest", "next", "greatest"], ["QR 3 and 5 dh", "315 dh", "QR 3 and 50 dh"], ["305 dh", "315 dh", "350 dh"]], {}], ["eq", "{b:305} < {b:315} < {b:350}", 32]]}]
  },
  "pre-2": {
   "goal": "We find: how many dirhams make QR 1.",

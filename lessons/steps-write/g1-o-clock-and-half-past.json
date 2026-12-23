@@ -278,7 +278,8 @@
    "The short hand shows the hour.",
    "The long hand shows the minutes."
   ],
-  "answer": "The hour hand is short."
+  "answer": "The hour hand is short.",
+  "keep": [{"k": "gk", "p": [["row", ["clk", 3, 0, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 3, 0, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}], ["bar", [["minute hand", [[10, "long", "r"]]], ["hour hand", [[6, "?", "b"]]]], {}]]}, {"k": "gk", "p": [["row", ["clk", 3, 0, {}], ["col", ["t", "red: minute hand", "r", 26], ["t", "blue: hour hand", "b", 26]], {"gap": 40}], ["bar", [["minute hand", [[10, "long", "r"]]], ["hour hand", [[6, "short", "b"]]]], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: the 3 times in order, earliest first.",
@@ -294,7 +295,8 @@
    "Then 3 o’clock.",
    "Last, half past 3."
   ],
-  "answer": "The order is 2 o’clock, 3 o’clock, half past 3."
+  "answer": "The order is 2 o’clock, 3 o’clock, half past 3.",
+  "keep": [{"k": "gk", "p": [["clk", 2, 0, {"lab": "2 o’clock", "r": 80}]]}, {"k": "gk", "p": [["row", ["clk", 2, 0, {"lab": "2 o’clock", "r": 80}], ["clk", 3, 0, {"lab": "3 o’clock", "r": 80}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "3 o’clock", "r": 80}], ["clk", 3, 30, {"lab": "half past 3", "r": 80, "a": [0, 30]}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 2, 0, {"lab": "2 o’clock", "r": 80}], ["clk", 3, 0, {"lab": "3 o’clock", "r": 80}], ["clk", 3, 30, {"lab": "half past 3", "r": 80}], {"gap": 24}], ["t", "2 o’clock  →  3 o’clock  →  half past 3", "b", 26]]}]
  },
  "pre-2": {
   "goal": "We find: the number at the bottom of the clock.",

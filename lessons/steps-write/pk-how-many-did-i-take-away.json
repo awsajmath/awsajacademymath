@@ -1,0 +1,436 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Look at the red counters.",
+   "Touch and count. How many?",
+   "So there are 9 counters."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "6, 7, 8, 9.",
+   "9 counters."
+  ],
+  "answer": "There are 9 counters.",
+  "pic": {
+   "fp": "1fxwjev",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 366, 156]},
+    {"k": "own", "crop": [-4, -4, 366, 156], "marks": [["t", 39, 39, "1", "k", 34], ["t", 109, 39, "2", "k", 34], ["t", 179, 39, "3", "k", 34], ["t", 249, 39, "4", "k", 34], ["t", 319, 39, "5", "k", 34], ["t", 39, 109, "6", "k", 34], ["t", 109, 109, "7", "k", 34], ["t", 179, 109, "8", "k", 34], ["t", 249, 109, "?", "k", 34]]},
+    {"k": "own", "crop": [-4, -4, 366, 156], "marks": [["t", 39, 39, "1", "k", 34], ["t", 109, 39, "2", "k", 34], ["t", 179, 39, "3", "k", 34], ["t", 249, 39, "4", "k", 34], ["t", 319, 39, "5", "k", 34], ["t", 39, 109, "6", "k", 34], ["t", 109, 109, "7", "k", 34], ["t", 179, 109, "8", "k", 34], ["t", 249, 109, "9", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the longer ribbon.",
+  "steps": [
+   "Look at the 2 ribbons.",
+   "Look at the ends. Which sticks out?",
+   "So the red ribbon is longer. Circle it."
+  ],
+  "why": "The longer ribbon sticks out at the ends.",
+  "say": [
+   "Look at the ends.",
+   "The red ribbon sticks out.",
+   "It is longer."
+  ],
+  "answer": "The red ribbon is longer.",
+  "pic": {
+   "fp": "1uw7zr5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -8, 386, 186]},
+    {"k": "own", "crop": [-10, -8, 386, 186], "marks": [["line", 93, 12, 93, 156, "o"], ["line", 273, 12, 273, 156, "o"]]},
+    {"k": "own", "crop": [-10, -8, 386, 186], "marks": [["path", "M11 95h344a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-344a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the cylinder.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Look at the tops. Which is a circle?",
+   "So this shape is the cylinder. Circle it."
+  ],
+  "why": "A cylinder has 2 flat circles and can roll.",
+  "say": [
+   "A cylinder has 2 circles.",
+   "It can roll.",
+   "This is a cylinder."
+  ],
+  "answer": "The green shape is the cylinder.",
+  "pic": {
+   "fp": "irlyn3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 696, 190]},
+    {"k": "own", "crop": [-4, -8, 696, 190], "marks": [["oval", 82, 18, 93, 44], ["oval", 338, 12, 44, 42], ["oval", 542, 20, 126, 54]]},
+    {"k": "own", "crop": [-4, -8, 696, 190], "marks": [["path", "M72 -4h113a14 14 0 0 1 14 14v151a14 14 0 0 1 -14 14h-113a14 14 0 0 1 -14 -14v-151a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number that comes after 20.",
+  "steps": [
+   "Point and say: 18, 19, 20.",
+   "Say 1 more. What comes after 20?",
+   "So 21 comes next. Circle 21."
+  ],
+  "why": "When we count, each next number is 1 more.",
+  "say": [
+   "18, 19, 20, 21.",
+   "21 comes after 20."
+  ],
+  "answer": "21 comes after 20.",
+  "pic": {
+   "fp": "de1qp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -26, 300, 260]},
+    {"k": "own", "crop": [-6, -26, 300, 260], "marks": [["path", "M161 9h36a12 12 0 0 1 12 12v36a12 12 0 0 1 -12 12h-36a12 12 0 0 1 -12 -12v-36a12 12 0 0 1 12 -12Z", "y"], ["path", "M179 4Q214.0 -26 249 4M245.6 -6.5L249 4L238.1 2.3", "o"]]},
+    {"k": "own", "crop": [-6, -26, 300, 260], "marks": [["fill", 221, 11, 56, 56, "w"], ["t", 249, 42, "21", "b", 62], ["path", "M179 4Q214.0 -26 249 4M245.6 -6.5L249 4L238.1 2.3", "o"], ["path", "M28 112h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "First 7. We take away 3.",
+   "Count the red. How many are left?",
+   "So 4 are left. Circle 4."
+  ],
+  "why": "We take away, so the group gets smaller.",
+  "say": [
+   "First 7. Take away 3.",
+   "4 are left."
+  ],
+  "answer": "4 counters are left.",
+  "pic": {
+   "fp": "n15ofs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 348, 288], "marks": [["oval", 268, 8, 56, 56], ["oval", 12, 72, 56, 56], ["oval", 76, 72, 56, 56]]},
+    {"k": "own", "crop": [-6, -4, 348, 288], "marks": [["t", 40, 36, "1", "k", 28], ["t", 104, 36, "2", "k", 28], ["t", 168, 36, "3", "k", 28], ["t", 232, 36, "?", "k", 28]]},
+    {"k": "own", "crop": [-6, -4, 348, 288], "marks": [["t", 40, 36, "1", "k", 28], ["t", 104, 36, "2", "k", 28], ["t", 168, 36, "3", "k", 28], ["t", 232, 36, "4", "b", 32], ["path", "M134 170h68a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-68a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many shells there are.",
+  "steps": [
+   "Count the top shells. How many?",
+   "5 on top. Count on. How many now?",
+   "So there are 10 shells. Circle 10."
+  ],
+  "why": "5 shells and 5 more shells make 10.",
+  "say": [
+   "5 shells on top.",
+   "6, 7, 8, 9, 10.",
+   "10 shells."
+  ],
+  "answer": "There are 10 shells.",
+  "pic": {
+   "fp": "1zvioz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 4, 344, 270], "marks": [["t", 32, 68, "1", "k", 22], ["t", 100, 68, "2", "k", 22], ["t", 168, 68, "3", "k", 22], ["t", 236, 68, "4", "k", 22], ["fill", 296.0, 60.0, 16, 16, "w"], ["t", 304, 68, "? ", "o", 24]]},
+    {"k": "own", "crop": [-4, 4, 344, 270], "marks": [["t", 32, 68, "1", "k", 22], ["t", 100, 68, "2", "k", 22], ["t", 168, 68, "3", "k", 22], ["t", 236, 68, "4", "k", 22], ["t", 304, 68, "5", "k", 22], ["t", 32, 137, "6", "k", 22], ["t", 100, 137, "7", "k", 22], ["t", 168, 137, "8", "k", 22], ["t", 236, 137, "9", "k", 22], ["fill", 296.0, 129.0, 16, 16, "w"], ["t", 304, 137, "? ", "o", 24]]},
+    {"k": "own", "crop": [-4, 4, 344, 270], "marks": [["t", 32, 68, "1", "k", 22], ["t", 100, 68, "2", "k", 22], ["t", 168, 68, "3", "k", 22], ["t", 236, 68, "4", "k", 22], ["t", 304, 68, "5", "k", 22], ["t", 32, 137, "6", "k", 22], ["t", 100, 137, "7", "k", 22], ["t", 168, 137, "8", "k", 22], ["t", 236, 137, "9", "k", 22], ["t", 304, 137, "10", "b", 26], ["path", "M135 161h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many shells were taken away.",
+  "steps": [
+   "First there were 10 shells. Find 10.",
+   "Now 5 are left. Count the red.",
+   "Count the empty circles. How many?",
+   "So 5 shells were taken away."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "First 10. Now 5.",
+   "5 were taken away."
+  ],
+  "answer": "5 shells were taken away.",
+  "pic": {
+   "fp": "dh7o8l",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M11 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M515 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 176, 49.4, "1", "k", 28], ["t", 240, 49.4, "2", "k", 28], ["t", 304, 49.4, "3", "k", 28], ["t", 368, 49.4, "4", "k", 28], ["t", 432, 49.4, "5", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 176, 113.4, "1", "k", 28], ["t", 240, 113.4, "2", "k", 28], ["t", 304, 113.4, "3", "k", 28], ["t", 368, 113.4, "4", "k", 28], ["t", 432, 113.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 176, 113.4, "1", "k", 28], ["t", 240, 113.4, "2", "k", 28], ["t", 304, 113.4, "3", "k", 28], ["t", 368, 113.4, "4", "k", 28], ["t", 432, 113.4, "5", "b", 32], ["oval", 148.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 212.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 276.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 340.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 404.48, 85.88000000000001, 55.04, 55.04, "b"], ["t", 304, 167.4, "5 taken away", "b", 32]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how much fruit was taken away.",
+  "steps": [
+   "First there were 8. Find 8.",
+   "Now 3 are left. Count the red.",
+   "Count the empty circles. How many?",
+   "So 5 were taken away."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "First 8. Now 3.",
+   "5 were taken away."
+  ],
+  "answer": "5 pieces of fruit were taken away.",
+  "pic": {
+   "fp": "3wthm1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M11 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M515 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 176, 49.4, "1", "k", 28], ["t", 240, 49.4, "2", "k", 28], ["t", 304, 49.4, "3", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 368, 49.4, "1", "k", 28], ["t", 432, 49.4, "2", "k", 28], ["t", 176, 113.4, "3", "k", 28], ["t", 240, 113.4, "4", "k", 28], ["t", 304, 113.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 368, 49.4, "1", "k", 28], ["t", 432, 49.4, "2", "k", 28], ["t", 176, 113.4, "3", "k", 28], ["t", 240, 113.4, "4", "k", 28], ["t", 304, 113.4, "5", "b", 32], ["oval", 340.48, 21.88, 55.04, 55.04, "b"], ["oval", 404.48, 21.88, 55.04, 55.04, "b"], ["oval", 148.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 212.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 276.48, 85.88000000000001, 55.04, 55.04, "b"], ["t", 304, 167.4, "5 taken away", "b", 32]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many cubes were taken away.",
+  "steps": [
+   "First there were 6 cubes. Find 6.",
+   "Now 4 are left. Count the red.",
+   "Count the empty circles. How many?",
+   "So 2 cubes were taken away."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "First 6. Now 4.",
+   "2 were taken away."
+  ],
+  "answer": "2 cubes were taken away.",
+  "pic": {
+   "fp": "1l5ygqa",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M11 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M515 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 176, 49.4, "1", "k", 28], ["t", 240, 49.4, "2", "k", 28], ["t", 304, 49.4, "3", "k", 28], ["t", 368, 49.4, "4", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 432, 49.4, "1", "k", 28], ["t", 176, 113.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 432, 49.4, "1", "k", 28], ["t", 176, 113.4, "2", "b", 32], ["oval", 404.48, 21.88, 55.04, 55.04, "b"], ["oval", 148.48, 85.88000000000001, 55.04, 55.04, "b"], ["t", 304, 167.4, "2 taken away", "b", 32]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters were taken away.",
+  "steps": [
+   "First there were 9. Find 9.",
+   "Now 7 are left. Count the red.",
+   "Count the empty circles. How many?",
+   "So 2 were taken away."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "First 9. Now 7.",
+   "2 were taken away."
+  ],
+  "answer": "2 counters were taken away.",
+  "pic": {
+   "fp": "qx92gk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M11 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["path", "M515 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 176, 49.4, "1", "k", 28], ["t", 240, 49.4, "2", "k", 28], ["t", 304, 49.4, "3", "k", 28], ["t", 368, 49.4, "4", "k", 28], ["t", 432, 49.4, "5", "k", 28], ["t", 176, 113.4, "6", "k", 28], ["t", 240, 113.4, "7", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 304, 113.4, "1", "k", 28], ["t", 368, 113.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 616, 204], "marks": [["t", 304, 113.4, "1", "k", 28], ["t", 368, 113.4, "2", "b", 32], ["oval", 276.48, 85.88000000000001, 55.04, 55.04, "b"], ["oval", 340.48, 85.88000000000001, 55.04, 55.04, "b"], ["t", 304, 167.4, "2 taken away", "b", 32]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many counters were taken away.",
+  "steps": [
+   "First there were 5. Find 5.",
+   "Now 2 are left. Count the red.",
+   "Count the empty circles. How many?",
+   "So 3 were taken away. Circle 3."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "First 5. Now 2.",
+   "3 were taken away."
+  ],
+  "answer": "3 counters were taken away.",
+  "pic": {
+   "fp": "1yp2vyf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 654, 312], "marks": [["path", "M11 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 654, 312], "marks": [["path", "M553 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 183, 46.4, "1", "k", 28], ["t", 253, 46.4, "2", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 654, 312], "marks": [["t", 323, 46.4, "1", "k", 28], ["t", 393, 46.4, "2", "k", 28], ["t", 463, 46.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 654, 312], "marks": [["t", 323, 46.4, "1", "k", 28], ["t", 393, 46.4, "2", "k", 28], ["t", 463, 46.4, "3", "b", 32], ["path", "M286 184.8h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many children got on the train.",
+  "steps": [
+   "First there were 8 children. Count them.",
+   "Now 5 are left. Find the 5.",
+   "The others got on. How many?",
+   "So 3 children got on the train."
+  ],
+  "why": "The ones who are gone got on the train.",
+  "say": [
+   "First 8. Now 5.",
+   "3 got on."
+  ],
+  "answer": "3 children got on the train.",
+  "pic": {
+   "fp": "1ha5qd5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 646, 204], "marks": [["t", 44, 58, "1", "k", 26], ["t", 106, 58, "2", "k", 26], ["t", 168, 58, "3", "k", 26], ["t", 230, 58, "4", "k", 26], ["t", 44, 120, "5", "k", 26], ["t", 106, 120, "6", "k", 26], ["t", 168, 120, "7", "k", 26], ["t", 230, 120, "8", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 646, 204], "marks": [["path", "M29 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M91 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M153 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M215 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M29 78h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["t", 408, 58, "1", "k", 26], ["t", 470, 58, "2", "k", 26], ["t", 532, 58, "3", "k", 26], ["t", 594, 58, "4", "k", 26], ["t", 408, 120, "5", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 646, 204], "marks": [["path", "M29 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M91 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M153 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M215 15h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["path", "M29 78h30a12 12 0 0 1 12 12v38a12 12 0 0 1 -12 12h-30a12 12 0 0 1 -12 -12v-38a12 12 0 0 1 12 -12Z", "y"], ["t", 106, 121, "1", "k", 26], ["t", 168, 121, "2", "k", 26], ["fill", 218.0, 109.0, 24, 24, "w"], ["t", 230, 121, "? ", "o", 28]]},
+    {"k": "own", "crop": [-4, -4, 646, 204], "marks": [["x", 84, 80, 44, 52], ["x", 146, 80, 44, 52], ["x", 208, 80, 44, 52], ["t", 106, 121, "1", "k", 26], ["t", 168, 121, "2", "k", 26], ["t", 230, 121, "3", "b", 30]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many ducks swam away.",
+  "steps": [
+   "First there were 4 ducks. Count them.",
+   "Now 1 is left. Find 1 duck.",
+   "Count the other ducks. How many?",
+   "So 3 ducks swam away."
+  ],
+  "why": "The ducks that are gone swam away.",
+  "say": [
+   "First 4. Now 1.",
+   "3 swam away."
+  ],
+  "answer": "3 ducks swam away.",
+  "pic": {
+   "fp": "o1ojx7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 366, 223], "marks": [["t", 43, 58, "1", "k", 24], ["t", 115, 58, "2", "k", 24], ["t", 43, 130, "3", "k", 24], ["t", 115, 130, "4", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 366, 223], "marks": [["path", "M24 23h48a12 12 0 0 1 12 12v31a12 12 0 0 1 -12 12h-48a12 12 0 0 1 -12 -12v-31a12 12 0 0 1 12 -12Z", "y"], ["t", 303, 94, "1", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 366, 223], "marks": [["path", "M24 23h48a12 12 0 0 1 12 12v31a12 12 0 0 1 -12 12h-48a12 12 0 0 1 -12 -12v-31a12 12 0 0 1 12 -12Z", "y"], ["t", 118, 84, "1", "k", 24], ["t", 46, 157, "2", "k", 24], ["fill", 110.0, 149.0, 16, 16, "w"], ["t", 118, 157, "? ", "o", 26]]},
+    {"k": "own", "crop": [-4, -4, 366, 223], "marks": [["x", 92, 26, 56, 48], ["x", 20, 98, 56, 48], ["x", 92, 98, 56, 48], ["t", 118, 84, "1", "k", 24], ["t", 46, 157, "2", "k", 24], ["t", 118, 157, "3", "b", 28]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many apples were taken away.",
+  "steps": [
+   "First there were 5 apples. Count them.",
+   "Now 3 are left. Find the 3.",
+   "Count the other apples. How many?",
+   "So 2 were taken away. Circle 2."
+  ],
+  "why": "The apples that are gone were taken away.",
+  "say": [
+   "First 5. Now 3.",
+   "2 were taken away."
+  ],
+  "answer": "2 apples were taken away.",
+  "pic": {
+   "fp": "10odf8f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 546, 376], "marks": [["t", 51, 56, "1", "k", 26], ["t", 127, 56, "2", "k", 26], ["t", 203, 56, "3", "k", 26], ["t", 51, 132, "4", "k", 26], ["t", 127, 132, "5", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 546, 376], "marks": [["path", "M32 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["path", "M108 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["path", "M184 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["t", 335, 94, "1", "k", 26], ["t", 411, 94, "2", "k", 26], ["t", 487, 94, "3", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 546, 376], "marks": [["path", "M32 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["path", "M108 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["path", "M184 16h38a12 12 0 0 1 12 12v44a12 12 0 0 1 -12 12h-38a12 12 0 0 1 -12 -12v-44a12 12 0 0 1 12 -12Z", "y"], ["t", 51, 132, "1", "k", 26], ["fill", 115.0, 120.0, 24, 24, "w"], ["t", 127, 132, "? ", "o", 28]]},
+    {"k": "own", "crop": [-4, -4, 546, 376], "marks": [["x", 25, 104, 52, 52], ["x", 101, 104, 52, 52], ["t", 51, 132, "1", "k", 26], ["t", 127, 132, "2", "b", 30], ["path", "M232 251h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many fish were taken away.",
+  "steps": [
+   "First there were 10 fish. Count them.",
+   "Now 4 are left. Find the 4.",
+   "Count the other fish. How many?",
+   "So 6 were taken away. Circle 6."
+  ],
+  "why": "The fish that are gone were taken away.",
+  "say": [
+   "First 10. Now 4.",
+   "6 were taken away."
+  ],
+  "answer": "6 fish were taken away.",
+  "pic": {
+   "fp": "bktldc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["t", 62, 45, "1", "k", 20], ["t", 124, 45, "2", "k", 20], ["t", 186, 45, "3", "k", 20], ["t", 248, 45, "4", "k", 20], ["t", 310, 45, "5", "k", 20], ["t", 62, 107, "6", "k", 20], ["t", 124, 107, "7", "k", 20], ["t", 186, 107, "8", "k", 20], ["t", 248, 107, "9", "k", 20], ["t", 310, 107, "10", "k", 20]]},
+    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["path", "M48 22h216a12 12 0 0 1 12 12v21a12 12 0 0 1 -12 12h-216a12 12 0 0 1 -12 -12v-21a12 12 0 0 1 12 -12Z", "y"], ["t", 93, 270, "1", "k", 20], ["t", 155, 270, "2", "k", 20], ["t", 217, 270, "3", "k", 20], ["t", 279, 270, "4", "k", 20]]},
+    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["path", "M48 22h216a12 12 0 0 1 12 12v21a12 12 0 0 1 -12 12h-216a12 12 0 0 1 -12 -12v-21a12 12 0 0 1 12 -12Z", "y"], ["t", 312, 73, "1", "k", 20], ["t", 64, 135, "2", "k", 20], ["t", 126, 135, "3", "k", 20], ["t", 188, 135, "4", "k", 20], ["t", 250, 135, "5", "k", 20], ["fill", 301.0, 124.0, 22, 22, "w"], ["t", 312, 135, "? ", "o", 22]]},
+    {"k": "own", "crop": [-34, -6, 442, 514], "marks": [["x", 289, 31, 42, 26], ["x", 41, 93, 42, 26], ["x", 103, 93, 42, 26], ["x", 165, 93, 42, 26], ["x", 227, 93, 42, 26], ["x", 289, 93, 42, 26], ["t", 312, 73, "1", "k", 20], ["t", 64, 135, "2", "k", 20], ["t", 126, 135, "3", "k", 20], ["t", 188, 135, "4", "k", 20], ["t", 250, 135, "5", "k", 20], ["t", 312, 135, "6", "b", 24], ["path", "M150 386h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters were taken away.",
+  "steps": [
+   "Find the empty circles.",
+   "Count the empty circles. How many?",
+   "So 2 were taken away. Circle 2."
+  ],
+  "why": "The empty circles are the ones that are gone.",
+  "say": [
+   "Count the empty circles.",
+   "2 were taken away."
+  ],
+  "answer": "2 counters were taken away.",
+  "pic": {
+   "fp": "9411k2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 386, 312], "marks": [["oval", 84, 81, 62, 62], ["oval", 156, 81, 62, 62]]},
+    {"k": "own", "crop": [-6, -4, 386, 312], "marks": [["t", 115, 112, "1", "k", 28], ["t", 187, 112, "?", "k", 28]]},
+    {"k": "own", "crop": [-6, -4, 386, 312], "marks": [["t", 115, 112, "1", "k", 28], ["t", 187, 112, "2", "b", 32], ["path", "M12 186h74a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which counters to take away.",
+  "steps": [
+   "First there were 8. Count them.",
+   "Now there are 6. Count 6 to keep.",
+   "Look at the others. How many?",
+   "So draw an X on 2 counters."
+  ],
+  "why": "We cross out until 6 are left.",
+  "say": [
+   "First 8. Now 6.",
+   "2 were taken away."
+  ],
+  "answer": "2 counters have an X. 2 were taken away.",
+  "pic": {
+   "fp": "1ucn1m8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 572, 204], "marks": [["t", 162, 51.4, "1", "k", 28], ["t", 222, 51.4, "2", "k", 28], ["t", 282, 51.4, "3", "k", 28], ["t", 342, 51.4, "4", "k", 28], ["t", 402, 51.4, "5", "k", 28], ["t", 162, 111.4, "6", "k", 28], ["t", 222, 111.4, "7", "k", 28], ["t", 282, 111.4, "8", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 572, 204], "marks": [["path", "M471 -1h82a12 12 0 0 1 12 12v98a12 12 0 0 1 -12 12h-82a12 12 0 0 1 -12 -12v-98a12 12 0 0 1 12 -12Z", "y"], ["t", 162, 51.4, "1", "k", 28], ["t", 222, 51.4, "2", "k", 28], ["t", 282, 51.4, "3", "k", 28], ["t", 342, 51.4, "4", "k", 28], ["t", 402, 51.4, "5", "k", 28], ["t", 162, 111.4, "6", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 572, 204], "marks": [["oval", 195, 84.4, 54, 54], ["oval", 255, 84.4, 54, 54], ["t", 222, 111.4, "1", "k", 28], ["t", 282, 111.4, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -6, 572, 204], "marks": [["x", 202, 91.4, 40, 40], ["x", 262, 91.4, 40, 40], ["t", 282, 168, "2 taken away", "b", 32]]}
+   ]
+  },
+  "note": "The student may cross out any 2 counters."
+ }
+}

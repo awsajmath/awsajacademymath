@@ -297,7 +297,8 @@
    "Same tens and same ones.",
    "Both totals are 63."
   ],
-  "answer": "16 + 47 = 63 and 46 + 17 = 63. The totals are the same."
+  "answer": "16 + 47 = 63 and 46 + 17 = 63. The totals are the same.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + 7 = [?]", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["1", "6"], ["4", "7"], ["6", "3"]], {"names": ["new ten", "16", "+ 47", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["1", "7"], ["6", "3"]], {"names": ["new ten", "46", "+ 17", "="], "hl": 0}]]}, {"k": "gk", "p": [["row", ["pv", ["Tens", "Ones"], [["1", "6"], ["4", "7"], ["6", "3"]], {"names": ["16", "+ 47", "="]}], ["pv", ["Tens", "Ones"], [["4", "6"], ["1", "7"], ["6", "3"]], {"names": ["46", "+ 17", "="]}], {"gap": 40}], ["row", ["eq", "16 + 47 = {b:63}", 32], ["eq", "46 + 17 = {b:63}", 32], {"gap": 60}]]}]
  },
  "youdo-6": {
   "goal": "We find the missing tens digits: ?9 + ?3 = 62.",
@@ -332,7 +333,8 @@
    "46 + 27 = 73.",
    "Reem is not right."
   ],
-  "answer": "No. It works with an exchange: 46 + 27 = 73."
+  "answer": "No. It works with an exchange: 46 + 27 = 73.",
+  "keep": [0, {"k": "gk", "p": [["tf", 6, 4], ["eq", "6 + 4 = 10", 38]]}, {"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + {b:7} = 13", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["7", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 0}]]}, {"k": "gk", "p": [["eq", "46 + 2{b:7} = 7{b:3}", 46], ["opt", ["Yes", "No"], {}]]}]
  },
  "wedo-2": {
   "goal": "We find: 28 + 19, and how Khadija knows.",

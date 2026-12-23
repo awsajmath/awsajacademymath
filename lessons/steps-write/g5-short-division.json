@@ -341,7 +341,8 @@
     ["So write the last digit. Compare it with 209. Circle True or False.", [{"k": "own", "marks": [["t", 274, 112, "3", "r", 22], ["t", 100, 64, "2", "b", 34], ["t", 164, 64, "0", "b", 34], ["t", 228, 64, "0", "b", 34], ["t", 292, 64, "?", "r", 34]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   },
-  "fill": ["9"]
+  "fill": ["9"],
+  "mid": {"4": ["9"]}
  },
  "warm-1": {
   "goal": "We find: 4,562,318 rounded to the nearest million.",

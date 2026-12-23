@@ -386,7 +386,8 @@
     ["So write both outputs. Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "fill": ["3", "4"]
+  "fill": ["3", "4"],
+  "mid": {"4": ["4", "4", null]}
  },
  "youdo-5": {
   "goal": "We decide: is Talal correct? Are the outputs the same?",
@@ -424,7 +425,8 @@
     ["So write both outputs. Is Talal correct? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "fill": ["7", "15"]
+  "fill": ["7", "15"],
+  "mid": {"4": ["15", "15", null]}
  },
  "wedo-3": {
   "goal": "We find: both outputs, and one step that does the same.",

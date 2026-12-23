@@ -1,18 +1,445 @@
 {
  "pre-0": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
-   "Look at each shape.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is on the right. Circle it."
+   "Look at the 3 shapes.",
+   "A square has 4 sides. Which is it?",
+   "So circle the orange square."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 sides that are all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "4 sides.",
+   "All the same.",
+   "This is a square."
   ],
-  "answer": "I circle the square on the right."
+  "answer": "The orange shape is the square.",
+  "pic": {
+   "fp": "lopcka",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 626, 148]},
+    {"k": "own", "crop": [-4, -8, 626, 148], "marks": [["path", "M67.2 -3h110a14 14 0 0 1 14 14v110a14 14 0 0 1 -14 14h-110a14 14 0 0 1 -14 -14v-110a14 14 0 0 1 14 -14Z", "y"], ["path", "M277.3 0.5h116a14 14 0 0 1 14 14v103.1a14 14 0 0 1 -14 14h-116a14 14 0 0 1 -14 -14v-103.1a14 14 0 0 1 14 -14Z", "y"], ["path", "M494.2 -1h106a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 626, 148], "marks": [["path", "M494.2 -1h106a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many fingers there are.",
+  "steps": [
+   "Look at the fingers that are up.",
+   "Touch each finger. Count. How many?",
+   "So there are 3 fingers."
+  ],
+  "why": "We count each finger 1 time. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "The last number is 3.",
+   "3 fingers."
+  ],
+  "answer": "There are 3 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -22, 144, 200]},
+    {"k": "own", "crop": [-6, -22, 144, 200], "marks": [["t", 40, 2, "1", "k", 30], ["t", 67, -6, "2", "k", 30], ["t", 98, 2, "? ", "o", 36]]},
+    {"k": "own", "crop": [-6, -22, 144, 200], "marks": [["t", 40, 2, "1", "k", 30], ["t", 67, -6, "2", "k", 30], ["t", 98, 2, "3", "b", 38]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "There were 5 balloons. 1 pops.",
+   "Count the balloons left. How many?",
+   "So 4 balloons are left."
+  ],
+  "why": "1 balloon pops, and that makes 1 less.",
+  "say": [
+   "5 balloons. 1 pops.",
+   "4 balloons are left."
+  ],
+  "answer": "4 balloons are left.",
+  "pic": {
+   "fp": "18qytb6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 296, 196], "marks": [["oval", 101, 97, 86, 92, "y"]]},
+    {"k": "own", "crop": [-4, -4, 296, 196], "marks": [["t", 43, 36, "1", "k", 32], ["t", 143, 36, "2", "k", 32], ["t", 243, 36, "3", "k", 32], ["t", 43, 136, "? ", "o", 38]]},
+    {"k": "own", "crop": [-4, -4, 296, 196], "marks": [["t", 43, 36, "1", "k", 32], ["t", 143, 36, "2", "k", 32], ["t", 243, 36, "3", "k", 32], ["t", 43, 136, "4", "b", 40]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Point and say: 11, 12.",
+   "What number comes after 12?",
+   "So 13 is the missing number."
+  ],
+  "why": "When we count, 13 comes after 12 and before 14.",
+  "say": [
+   "11, 12, 13, 14, 15.",
+   "13 comes after 12."
+  ],
+  "answer": "13 is the missing number.",
+  "pic": {
+   "fp": "108p9kq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 386, 90]},
+    {"k": "own", "crop": [-4, -4, 386, 90], "marks": [["path", "M96 8h38a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-38a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 386, 90], "marks": [["fill", 158, 10, 62, 62, "w"], ["t", 189, 45, "13", "b", 64]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Which side goes down? Point to it.",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side of the balance goes down.",
+  "say": [
+   "Look for the low side.",
+   "The brick goes down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier. Its side goes down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 54, 376, 158]},
+    {"k": "own", "crop": [-6, 54, 376, 158], "marks": [["path", "M15 66h118a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M230 108h118a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, 54, 376, 158], "marks": [["path", "M230 108h118a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the same shape.",
+  "steps": [
+   "Look at the shape on top.",
+   "Which one below is the same?",
+   "So the middle one matches. Circle it."
+  ],
+  "why": "The same shape has the same sides and corners.",
+  "say": [
+   "It has 6 sides.",
+   "This one has 6 sides too.",
+   "They are the same."
+  ],
+  "answer": "The shape in the middle is the same. It has 6 sides.",
+  "pic": {
+   "fp": "1c948ci",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 612, 306], "marks": [["path", "M235.6 -2h128a14 14 0 0 1 14 14v113.30000000000001a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-113.30000000000001a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 612, 306], "marks": [["path", "M64 161.2h100a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "y"], ["path", "M264.9 158.3h119a14 14 0 0 1 14 14v105.69999999999999a14 14 0 0 1 -14 14h-119a14 14 0 0 1 -14 -14v-105.69999999999999a14 14 0 0 1 14 -14Z", "y"], ["path", "M484.2 159.2h104a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 612, 306], "marks": [["path", "M264.9 158.3h119a14 14 0 0 1 14 14v105.69999999999999a14 14 0 0 1 -14 14h-119a14 14 0 0 1 -14 -14v-105.69999999999999a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how to make the triangle fit.",
+  "steps": [
+   "Look at the space and the triangle.",
+   "Look at the points. Are they the same?",
+   "No. Turn the triangle. Point it down.",
+   "So it fits. Put it in the space."
+  ],
+  "why": "The space has its point down, so the triangle needs its point down.",
+  "say": [
+   "The space points down.",
+   "I need to turn the shape.",
+   "Now it fits."
+  ],
+  "answer": "The triangle fits when we turn it so its point is down.",
+  "pic": {
+   "fp": "7549sy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 434, 232]},
+    {"k": "own", "crop": [-6, -4, 434, 232], "marks": [["oval", 112, 190, 32, 32, "y"], ["oval", 348, 90, 32, 32, "y"]]},
+    {"k": "own", "crop": [-6, -4, 434, 232], "marks": [["fill", 308, 93, 112, 98, "w"], ["paint", "M314 98.6L414 98.6L364 185.2Z", "g", 1]]},
+    {"k": "own", "crop": [-6, -4, 434, 232], "marks": [["fill", 306, 0, 142, 226, "w"], ["paint", "M68 111.9L188 111.9L128 215.8Z", "g", 1], ["path", "M68 111.9L188 111.9L128 215.8Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how to make the square fit the kite.",
+  "steps": [
+   "Look at the kite and the square.",
+   "Look at the bottom. Are they the same?",
+   "No. Turn the square onto its corner.",
+   "So it fits. Put it on the kite."
+  ],
+  "why": "It is still a square when we turn it.",
+  "say": [
+   "The space is on a corner.",
+   "Turn the square.",
+   "It is still a square."
+  ],
+  "answer": "The square fits the kite when we turn it onto its corner. It is still a square.",
+  "pic": {
+   "fp": "efmd5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 394, 322]},
+    {"k": "own", "crop": [-6, -4, 394, 322], "marks": [["oval", 82, 164, 32, 32, "y"], ["line", 256, 242, 352, 242, "y"]]},
+    {"k": "own", "crop": [-6, -4, 394, 322], "marks": [["fill", 236, 117, 130, 130, "w"], ["fill", 248, 130, 114, 114, "w"], ["paint", "M304 115.8L374.7 186.5L304 257.2L233.3 186.5Z", "o", 1]]},
+    {"k": "own", "crop": [-6, -4, 394, 322], "marks": [["fill", 246, 0, 144, 316, "w"], ["paint", "M98 8L188 98L98 188L8 98Z", "o", 1], ["path", "M98 8L188 98L98 188L8 98Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how to make the roof fit.",
+  "steps": [
+   "Look at the house and the roof.",
+   "Look at the points. Are they the same?",
+   "No. Turn the roof. Point it up.",
+   "So it fits. Put it on the house."
+  ],
+  "why": "The top of the house has its point up, so the roof needs its point up.",
+  "say": [
+   "The roof points down.",
+   "Turn it. Point it up.",
+   "Now it fits."
+  ],
+  "answer": "The roof fits when we turn it so its point is up.",
+  "pic": {
+   "fp": "1wgf3bw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 506, 272]},
+    {"k": "own", "crop": [-4, -4, 506, 272], "marks": [["oval", 96, 3, 32, 32, "y"], ["oval", 370, 183, 32, 32, "y"]]},
+    {"k": "own", "crop": [-4, -4, 506, 272], "marks": [["fill", 276, 108, 220, 108, "w"], ["paint", "M282 210L490 210L386 114Z", "r", 1]]},
+    {"k": "own", "crop": [-4, -4, 506, 272], "marks": [["fill", 274, 0, 250, 266, "w"], ["paint", "M8 104L216 104L112 8Z", "r", 1], ["path", "M8 104L216 104L112 8Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how to make the sail fit.",
+  "steps": [
+   "Look at the boat and the sail.",
+   "Look at the tall sides. Are they the same?",
+   "No. Turn the sail upside down.",
+   "So it fits. Put it on the boat."
+  ],
+  "why": "The tall side of the sail goes next to the pole.",
+  "say": [
+   "The tall side goes here.",
+   "Turn the sail.",
+   "Now it fits."
+  ],
+  "answer": "The sail fits when we turn it so its tall side is next to the pole.",
+  "pic": {
+   "fp": "gw3o3i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 418, 240]},
+    {"k": "own", "crop": [-4, -4, 418, 240], "marks": [["line", 136, 20, 136, 150, "y"], ["line", 402, 80, 402, 208, "y"]]},
+    {"k": "own", "crop": [-4, -4, 418, 240], "marks": [["fill", 308, 72, 100, 150, "w"], ["paint", "M314 78L314 214L402 214Z", "y", 1]]},
+    {"k": "own", "crop": [-4, -4, 418, 240], "marks": [["fill", 306, 0, 130, 234, "w"], ["paint", "M136 16L136 152L224 152Z", "y", 1], ["path", "M136 16L136 152L224 152Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how to make the bottom of the boat fit.",
+  "steps": [
+   "Look at the boat and the red shape.",
+   "Look at the long sides. Are they the same?",
+   "No. Turn it. Long side on top.",
+   "So it fits. Put it on the boat."
+  ],
+  "why": "The space has its long side on top, so the shape needs its long side on top.",
+  "say": [
+   "The long side is on top.",
+   "Turn the red shape.",
+   "Now it fits."
+  ],
+  "answer": "The red shape fits when we turn it so its long side is on top.",
+  "pic": {
+   "fp": "14jbf19",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 570, 240]},
+    {"k": "own", "crop": [-4, -4, 570, 240], "marks": [["line", 10, 168, 246, 168, "y"], ["line", 318, 174, 550, 174, "y"]]},
+    {"k": "own", "crop": [-4, -4, 570, 240], "marks": [["fill", 308, 112, 252, 68, "w"], ["paint", "M314 118L554 118L514 174L354 174Z", "r", 1]]},
+    {"k": "own", "crop": [-4, -4, 570, 240], "marks": [["fill", 306, 0, 282, 234, "w"], ["paint", "M8 168L248 168L208 224L48 224Z", "r", 1], ["path", "M8 168L248 168L208 224L48 224Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how to draw the turned triangle.",
+  "steps": [
+   "Look at the rocket and the triangle.",
+   "Look at the points. Are they the same?",
+   "No. Turn the triangle. Point it up.",
+   "So draw it here with its point up."
+  ],
+  "why": "The space on the rocket has its point up.",
+  "say": [
+   "The space points up.",
+   "Turn the triangle.",
+   "Draw it with its point up."
+  ],
+  "answer": "The triangle is drawn at the top of the rocket with its point up.",
+  "pic": {
+   "fp": "lgrk6r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 324, 284]},
+    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["oval", 75, 7, 26, 26, "y"], ["oval", 251, 181, 26, 26, "y"]]},
+    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["fill", 218, 120, 92, 92, "w"], ["paint", "M224 206L304 206L264 126Z", "o", 1]]},
+    {"k": "own", "crop": [-6, -6, 324, 284], "marks": [["fill", 216, 0, 122, 278, "w"], ["paint", "M48 88L128 88L88 8Z", "o", 1], ["path", "M48 88L128 88L88 8Z", "b"]]}
+   ]
+  },
+  "note": "Any color is right."
+ },
+ "wedo-2": {
+  "goal": "We find: the same shape when it is turned.",
+  "steps": [
+   "Look at my shape. It is turned.",
+   "Count its corners. How many?",
+   "3 corners. Which one has 3 too?",
+   "So the triangle is the same. Circle it."
+  ],
+  "why": "A triangle has 3 corners. It is a triangle when we turn it too.",
+  "say": [
+   "It has 3 corners.",
+   "It is a triangle.",
+   "It is turned."
+  ],
+  "answer": "It is the triangle. It is turned.",
+  "pic": {
+   "fp": "16mi70r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 818, 172], "marks": [["path", "M13 -1h115.30000000000001a14 14 0 0 1 14 14v130a14 14 0 0 1 -14 14h-115.30000000000001a14 14 0 0 1 -14 -14v-130a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -8, 818, 172], "marks": [["t", 26, 37, "1", "k", 28], ["t", 104, 78, "2", "k", 28], ["t", 26, 120, "? ", "o", 34]]},
+    {"k": "own", "crop": [-6, -8, 818, 172], "marks": [["path", "M249.5 10h108a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M460.7 11.7h118a14 14 0 0 1 14 14v104.6a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-104.6a14 14 0 0 1 14 -14Z", "y"], ["path", "M682.9 10h108a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -8, 818, 172], "marks": [["path", "M460.7 11.7h118a14 14 0 0 1 14 14v104.6a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-104.6a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the shape that fits the space.",
+  "steps": [
+   "Look at the empty space.",
+   "Count its corners. How many?",
+   "3 corners. Which one has 3 too?",
+   "So the triangle fits. Circle it."
+  ],
+  "why": "The space has 3 corners, and the triangle has 3 corners.",
+  "say": [
+   "The space has 3 corners.",
+   "A triangle has 3 corners.",
+   "Turn it to fit."
+  ],
+  "answer": "The triangle fits the space when we turn it.",
+  "pic": {
+   "fp": "19va5u3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 578, 332], "marks": [["path", "M282.1 85.9L192.1 85.9L237.1 8Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 578, 332], "marks": [["t", 236, 22, "1", "k", 28], ["t", 208, 76, "2", "k", 28], ["t", 262, 76, "? ", "o", 34]]},
+    {"k": "own", "crop": [-4, -6, 578, 332], "marks": [["path", "M62.8 194.9h96a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "y"], ["path", "M256.5 194.9h96a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "y"], ["path", "M449.2 196.6h104a14 14 0 0 1 14 14v92.7a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-92.7a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 578, 332], "marks": [["path", "M449.2 196.6h104a14 14 0 0 1 14 14v92.7a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-92.7a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the same shape when it is turned.",
+  "steps": [
+   "Look at the shape on top.",
+   "It is long and thin. Trace it.",
+   "Which one below is long and thin?",
+   "So the tall one is the same. Circle it."
+  ],
+  "why": "A rectangle is still a rectangle when we turn it.",
+  "say": [
+   "It is long and thin.",
+   "This one is too.",
+   "It is turned."
+  ],
+  "answer": "The tall rectangle in the middle is the same shape. It is turned.",
+  "pic": {
+   "fp": "2jsmt2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 554, 336], "marks": [["path", "M105 -2h330a14 14 0 0 1 14 14v106a14 14 0 0 1 -14 14h-330a14 14 0 0 1 -14 -14v-106a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 554, 336], "marks": [["path", "M116 23L424 23L424 107L116 107Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 554, 336], "marks": [["path", "M64 174.6h100a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-100a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "y"], ["path", "M272 153h53.599999999999994a14 14 0 0 1 14 14v143.2a14 14 0 0 1 -14 14h-53.599999999999994a14 14 0 0 1 -14 -14v-143.2a14 14 0 0 1 14 -14Z", "y"], ["path", "M422.9 177.3h106a14 14 0 0 1 14 14v94.5a14 14 0 0 1 -14 14h-106a14 14 0 0 1 -14 -14v-94.5a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 554, 336], "marks": [["path", "M272 153h53.599999999999994a14 14 0 0 1 14 14v143.2a14 14 0 0 1 -14 14h-53.599999999999994a14 14 0 0 1 -14 -14v-143.2a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the shape that fits the door.",
+  "steps": [
+   "Look at the space for the door.",
+   "Count its corners. How many?",
+   "4 corners. Which one has 4 too?",
+   "So the brown shape fits. Circle it."
+  ],
+  "why": "The door space has 4 corners. The brown shape has 4 corners, and we turn it to fit.",
+  "say": [
+   "The space has 4 corners.",
+   "This shape has 4 too.",
+   "Turn it to fit."
+  ],
+  "answer": "The brown rectangle fits the door when we turn it.",
+  "pic": {
+   "fp": "1j6x9me",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 876, 274], "marks": [["path", "M120 148L168 148L168 256L120 256Z", "y"]]},
+    {"k": "own", "crop": [-6, -4, 876, 274], "marks": [["t", 106, 146, "1", "k", 28], ["t", 183, 146, "2", "k", 28], ["t", 183, 246, "3", "k", 28], ["t", 106, 246, "? ", "o", 34]]},
+    {"k": "own", "crop": [-6, -4, 876, 274], "marks": [["path", "M322 85h126a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-126a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "y"], ["path", "M549 69h98a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "y"], ["path", "M746.3 71.8h104a14 14 0 0 1 14 14v92.5a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-92.5a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -4, 876, 274], "marks": [["path", "M322 85h126a14 14 0 0 1 14 14v66a14 14 0 0 1 -14 14h-126a14 14 0 0 1 -14 -14v-66a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the 3 triangles.",
+  "steps": [
+   "Look at all the shapes.",
+   "A triangle has 3 corners. Which have 3?",
+   "So here are the 3 triangles. Circle them."
+  ],
+  "why": "A triangle has 3 corners. It is a triangle when we turn it too.",
+  "say": [
+   "Look for 3 corners.",
+   "1, 2, 3 triangles."
+  ],
+  "answer": "The 3 green shapes are triangles. They are turned different ways.",
+  "pic": {
+   "fp": "1e7wuxc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 430, 294]},
+    {"k": "own", "crop": [-6, -6, 430, 294], "marks": [["path", "M24 3.4000000000000004h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "y"], ["path", "M306 -2h87.3a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-87.3a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "y"], ["path", "M148 156h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "y"], ["path", "M170 3h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"], ["path", "M12 155.7h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "y"], ["path", "M294 144h111.30000000000001a14 14 0 0 1 14 14v111.30000000000001a14 14 0 0 1 -14 14h-111.30000000000001a14 14 0 0 1 -14 -14v-111.30000000000001a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 430, 294], "marks": [["path", "M24 3.4000000000000004h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "b"], ["path", "M306 -2h87.3a14 14 0 0 1 14 14v98a14 14 0 0 1 -14 14h-87.3a14 14 0 0 1 -14 -14v-98a14 14 0 0 1 14 -14Z", "b"], ["path", "M148 156h98a14 14 0 0 1 14 14v87.3a14 14 0 0 1 -14 14h-98a14 14 0 0 1 -14 -14v-87.3a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

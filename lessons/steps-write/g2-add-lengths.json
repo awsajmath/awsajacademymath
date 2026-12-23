@@ -314,7 +314,8 @@
    "The ones stay the same.",
    "47 + 30 = 77."
   ],
-  "answer": "47 + 30 = 77."
+  "answer": "47 + 30 = 77.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 3, 0]}], ["eq", "4 tens + 3 tens = 7 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 7, {"a": [0, 3, 0]}], ["eq", "7 tens and {r:7} ones", 30]]}, {"k": "gk", "p": [["nl", 40, 80, 1, {"j": [[47, 57, "+10"], [57, 67, "+10"], [67, 77, "+10"]], "m": {"47": "r", "77": "b"}, "l": [40, 50, 60, 70, 80]}], ["eq", "47 + 30 = {b:77}", 38]]}]
  },
  "wedo-2": {
   "goal": "We decide: True or False for each row.",
@@ -330,7 +331,8 @@
    "2 cm + 10 cm = 12 cm.",
    "100 cm is 1 m."
   ],
-  "answer": "False (it is 12 cm). Then True."
+  "answer": "False (it is 12 cm). Then True.",
+  "keep": [{"k": "gk", "p": [["ruler", 15, {"o": [[0, 2, "20 mm"], [2, 12, "10 cm"]]}], ["eq", "2 cm + 10 cm = {b:12} cm", 32]]}, {"k": "gk", "p": [["bar", [["", [[80, "80 cm", "b"], [20, "20 cm", "g"]]]], {"top": "100 cm = 1 m"}]]}, {"k": "gk", "p": [["bar", [["", [[100, "1 m", "r"], [80, "80 cm", "b"], [20, "20 cm", "g"]]]], {"top": "2 m"}], ["eq", "1 m + 1 m = 2 m", 32]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "20 mm + 10 cm = 30 cm", 28], {"gap": 40}], ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "1 m 80 cm + 20 cm = 2 m", 28], {"gap": 40}]], ["eq", "20 mm + 10 cm = {b:12} cm", 26]]}]
  },
  "youdo-5": {
   "goal": "We find: 60 cm + 50 cm.",
@@ -370,7 +372,7 @@
   "steps": [
    "Red: 9 + 9 + 9 = 27 cm.",
    "Blue: 12 + 12 = 24 cm.",
-   "Both: 27 + 24. 27 + 20 = 47, then 4 more is 51.",
+   "Both: 27 + 24. 27 + 20 = 47, then add 4 more.",
    "So the total length is 51 cm."
   ],
   "why": "The pattern is the red part and the blue part.",
@@ -379,7 +381,8 @@
    "Blue: 24 cm.",
    "27 + 24 = 51 cm."
   ],
-  "answer": "The total length is 51 cm."
+  "answer": "The total length is 51 cm.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[9, "9 cm", "r"], [9, "9 cm", "r"], [9, "9 cm", "r"]]]], {"top": "red"}], ["eq", "9 + 9 + 9 = {r:27} cm", 32]]}, {"k": "gk", "p": [["bar", [["", [[12, "12 cm", "b"], [12, "12 cm", "b"]]]], {"top": "blue"}], ["eq", "12 + 12 = {b:24} cm", 32]]}, {"k": "gk", "p": [["bar", [["", [[27, "27 cm", "r"], [24, "24 cm", "b"]]]], {"top": "?"}], ["nl", 25, 55, 1, {"j": [[27, 47, "+20"], [47, 51, "+4"]], "m": {"27": "r", "47": "b", "51": "?"}, "l": [30, 40]}]]}, {"k": "gk", "p": [["bar", [["", [[27, "27 cm", "r"], [24, "24 cm", "b"]]]], {"top": "51 cm"}], ["eq", "27 + 24 = {b:51} cm", 38]]}]
  },
  "youdo-1": {
   "goal": "We find: the total length in cm.",
@@ -413,6 +416,7 @@
     ["So add the tens: 4, 3 and the small 1. Write the total in cm.", {"k": "own", "marks": [["t", 189, 175, "3", "b", 30], ["t", 135, 215, "1", "r", 20], ["t", 135, 175, "?", "r", 28]]}]
    ]
   },
-  "fill": ["8"]
+  "fill": ["8"],
+  "mid": {"2": ["8"]}
  }
 }

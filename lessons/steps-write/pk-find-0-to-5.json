@@ -1,18 +1,467 @@
 {
  "warm-2": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
-   "Look at the 3 shapes.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is in the middle. Circle it."
+   "Look at each shape. Trace it.",
+   "Count the sides here. How many?",
+   "So this one is the square. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 straight sides, all the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "1, 2, 3, 4 sides.",
+   "All the same.",
+   "It is a square."
   ],
-  "answer": "I circle the square in the middle."
+  "answer": "The square is in the middle.",
+  "pic": {
+   "fp": "1k1pd5u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 146]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M373 22L421 108L325 108Z", "y"], ["t", 341, 58, "1", "k", 30], ["t", 405, 58, "2", "k", 30], ["t", 373, 108, "?", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 454, 146], "marks": [["path", "M170 -4h98a20 20 0 0 1 20 20v98a20 20 0 0 1 -20 20h-98a20 20 0 0 1 -20 -20v-98a20 20 0 0 1 20 -20Z", "b"], ["t", 219, 17, "1", "k", 28], ["t", 267, 65, "2", "k", 28], ["t", 219, 113, "3", "k", 28], ["t", 171, 65, "4", "b", 34]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures. What do you see?",
+   "Here is the sun. It is day.",
+   "So B is night: moon and stars. Circle it."
+  ],
+  "why": "At night the sky is dark. We see the moon and stars.",
+  "say": [
+   "Sun: day.",
+   "Moon and stars: night."
+  ],
+  "answer": "The night picture is on the right.",
+  "pic": {
+   "fp": "1kd466d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -8, 450, 138]},
+    {"k": "own", "crop": [-4, -8, 450, 138], "marks": [["path", "M70 -3h112a20 20 0 0 1 20 20v88a20 20 0 0 1 -20 20h-112a20 20 0 0 1 -20 -20v-88a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-4, -8, 450, 138], "marks": [["path", "M309 -3h112a20 20 0 0 1 20 20v88a20 20 0 0 1 -20 20h-112a20 20 0 0 1 -20 -20v-88a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the plate. Find the dots.",
+   "Touch and count. How many dots?",
+   "So there are 4 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4.",
+   "There are 4 dots."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "1ceni1n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 148, 148]},
+    {"k": "own", "crop": [0, 0, 148, 148], "marks": [["t", 50.9, 68.9, "1", "k", 30], ["t", 97.1, 68.9, "2", "k", 30], ["t", 50.9, 115.1, "3", "k", 30], ["t", 97.1, 115.1, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 148, 148], "marks": [["t", 50.9, 68.9, "1", "k", 30], ["t", 97.1, 68.9, "2", "k", 30], ["t", 50.9, 115.1, "3", "k", 30], ["t", 97.1, 115.1, "4", "b", 38]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at each side of the scale.",
+   "This side is up. Which side is down?",
+   "So the teddy is heavier. Circle it."
+  ],
+  "why": "The heavier one pushes its side down.",
+  "say": [
+   "The teddy side is down.",
+   "The teddy is heavier."
+  ],
+  "answer": "The teddy is heavier. Its side is down.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 20, 363, 190]},
+    {"k": "own", "crop": [0, 20, 363, 190], "marks": [["arrow", 128, 100, 128, 44]]},
+    {"k": "own", "crop": [0, 20, 363, 190], "marks": [["arrow", 346, 84, 346, 144, "b"], ["path", "M257 54h62a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-62a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the card that shows zero.",
+  "steps": [
+   "Zero means none. Look at each card.",
+   "This card has 2 dots. Is that zero?",
+   "So this card has 0 dots. Circle it."
+  ],
+  "why": "Zero means none. An empty card has no dots.",
+  "say": [
+   "No dots.",
+   "Zero means none."
+  ],
+  "answer": "The card in the middle shows zero.",
+  "pic": {
+   "fp": "13svq7f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 400, 124]},
+    {"k": "own", "crop": [-8, -8, 400, 124], "marks": [["path", "M18 -2h72a20 20 0 0 1 20 20v72a20 20 0 0 1 -20 20h-72a20 20 0 0 1 -20 -20v-72a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 400, 124], "marks": [["path", "M156 -2h72a20 20 0 0 1 20 20v72a20 20 0 0 1 -20 20h-72a20 20 0 0 1 -20 -20v-72a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Look at the hand. Find the fingers up.",
+   "Touch and count. How many are up?",
+   "So 3 fingers are up."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 fingers are up."
+  ],
+  "answer": "3 fingers are up.",
+  "pic": {
+   "fp": "9jeyx3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -32, 144, 190]},
+    {"k": "own", "crop": [-14, -32, 144, 190], "marks": [["t", 34, 0, "1", "k", 32], ["t", 60, -8, "2", "k", 32], ["t", 88, 0, "?", "k", 26]]},
+    {"k": "own", "crop": [-14, -32, 144, 190], "marks": [["t", 34, 0, "1", "k", 32], ["t", 60, -8, "2", "k", 32], ["t", 88, 0, "3", "b", 40]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the plate. Find the dots.",
+   "Touch each dot and count. How many?",
+   "So I can see 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "I can see 5."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "s4xe5r",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 238, 238]},
+    {"k": "own", "crop": [0, 0, 238, 238], "marks": [["t", 70.7, 63.8, "1", "k", 30], ["t", 70.7, 112.1, "2", "k", 30], ["t", 70.7, 160.4, "3", "k", 30], ["t", 125.9, 160.4, "4", "k", 30], ["t", 174.2, 160.4, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 238, 238], "marks": [["t", 70.7, 63.8, "1", "k", 30], ["t", 70.7, 112.1, "2", "k", 30], ["t", 70.7, 160.4, "3", "k", 30], ["t", 125.9, 160.4, "4", "k", 30], ["t", 174.2, 160.4, "5", "b", 38]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many strawberries there are.",
+  "steps": [
+   "Count the top row. How many?",
+   "2 on top. Keep counting. How many?",
+   "So I can see 4 strawberries."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2. 3, 4.",
+   "I can see 4."
+  ],
+  "answer": "There are 4 strawberries.",
+  "pic": {
+   "fp": "xdck5g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "?", "k", 26]]},
+    {"k": "own", "crop": [0, 0, 278, 270], "marks": [["t", 74, 129, "1", "k", 30], ["t", 202, 129, "2", "k", 30], ["t", 74, 250, "3", "k", 30], ["t", 202, 250, "4", "b", 38]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many balls there are.",
+  "steps": [
+   "Touch and count: 1, 2, 3.",
+   "Touch the last ball. What number comes next?",
+   "So the last ball is 4. I see 4 balls."
+  ],
+  "why": "We say one number for each ball. The last one tells how many.",
+  "say": [
+   "1, 2, 3, 4.",
+   "I can see 4."
+  ],
+  "answer": "There are 4 balls.",
+  "pic": {
+   "fp": "543eas",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 508, 162]},
+    {"k": "own", "crop": [-4, -4, 508, 162], "marks": [["oval", 408, 6, 86, 86]]},
+    {"k": "own", "crop": [-4, -4, 508, 162], "marks": [["fill", 424, 102, 54, 50, "w"], ["t", 451, 131, "4", "b", 62]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: which cards show 0.",
+  "steps": [
+   "0 means none. Look at each card.",
+   "This card is empty. Draw a line to 0.",
+   "No fingers are up. Draw a line to 0.",
+   "So 2 and 3 go to not 0."
+  ],
+  "why": "Zero means none. An empty card and a closed hand both show none.",
+  "say": [
+   "Empty card: 0.",
+   "Closed hand: 0.",
+   "2 and 3 are not 0."
+  ],
+  "answer": "The empty card and the closed hand show 0. The 2 card and the 3 fingers do not show 0.",
+  "pic": {
+   "fp": "1hb4d0m",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, -2, 592, 354]},
+    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["path", "M127 6h32a20 20 0 0 1 20 20v42a20 20 0 0 1 -20 20h-32a20 20 0 0 1 -20 -20v-42a20 20 0 0 1 20 -20Z", "y"], ["line", 111, 60, 58, 226, "b"]]},
+    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["path", "M326 28h28a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["line", 336, 92, 222, 230, "b"]]},
+    {"k": "own", "crop": [-2, -2, 592, 354], "marks": [["line", 111, 60, 58, 226, "b"], ["line", 336, 92, 222, 230, "b"], ["line", 242, 84, 350, 228, "b"], ["path", "M470 62Q580 100 536 232", "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many bean bags are in each bucket.",
+  "steps": [
+   "Count the bean bags here. How many?",
+   "2 bean bags here. How many are here?",
+   "So 2 are here and 0 are here."
+  ],
+  "why": "No bean bags means zero.",
+  "say": [
+   "2 bean bags.",
+   "0 bean bags.",
+   "Zero means none."
+  ],
+  "answer": "There are 2 bean bags in one bucket. There are 0 in the other bucket.",
+  "pic": {
+   "fp": "16ervqk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [8, 0, 444, 206], "marks": [["t", 60, 28, "1", "k", 32], ["t", 100, 28, "?", "k", 26]]},
+    {"k": "own", "crop": [8, 0, 444, 206], "marks": [["t", 60, 28, "1", "k", 32], ["t", 100, 28, "2", "k", 32], ["path", "M290 58h140a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-140a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "y"], ["t", 360, 28, "?", "k", 28]]},
+    {"k": "own", "crop": [8, 0, 444, 206], "marks": [["t", 80, 26, "2", "b", 46], ["t", 360, 26, "0", "b", 46]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the cards with the same amount.",
+  "steps": [
+   "Look at the first card. What number?",
+   "It is 3. Count the dots. How many?",
+   "3 dots. Count the fingers. How many?",
+   "So they all show 3. They are partners."
+  ],
+  "why": "The number, the dots and the fingers show the same amount.",
+  "say": [
+   "3 dots. 3 fingers.",
+   "The same amount."
+  ],
+  "answer": "The number 3, the 3 dots and the 3 fingers are partners.",
+  "pic": {
+   "fp": "1m9ffdr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -26, 402, 200], "marks": [["path", "M18 6h62a20 20 0 0 1 20 20v82a20 20 0 0 1 -20 20h-62a20 20 0 0 1 -20 -20v-82a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-6, -26, 402, 200], "marks": [["paint", "M149.2 36.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M180 67a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M210.8 97.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 162.2, 36.2, "1", "k", 24], ["t", 193, 67, "2", "k", 24], ["t", 223.8, 97.8, "?", "k", 20]]},
+    {"k": "own", "crop": [-6, -26, 402, 200], "marks": [["paint", "M149.2 36.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M180 67a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M210.8 97.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 162.2, 36.2, "1", "k", 24], ["t", 193, 67, "2", "k", 24], ["t", 223.8, 97.8, "3", "k", 24], ["t", 313, -4, "1", "k", 28], ["t", 337, -13, "2", "k", 28], ["t", 371, -3, "?", "k", 24]]},
+    {"k": "own", "crop": [-6, -26, 402, 200], "marks": [["paint", "M149.2 36.2a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M180 67a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M210.8 97.8a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 162.2, 36.2, "1", "k", 24], ["t", 193, 67, "2", "k", 24], ["t", 223.8, 97.8, "3", "k", 24], ["t", 313, -4, "1", "k", 28], ["t", 337, -13, "2", "k", 28], ["t", 371, -3, "3", "k", 28], ["t", 49, 152, "3", "b", 44], ["t", 193, 152, "3", "b", 44], ["t", 340, 152, "3", "b", 44], ["line", 72, 152, 170, 152, "b"], ["line", 216, 152, 317, 152, "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many balls there are.",
+  "steps": [
+   "Look at the balls. Then count.",
+   "Touch and count. How many balls?",
+   "So there are 2 balls. Circle 2."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2.",
+   "There are 2 balls."
+  ],
+  "answer": "There are 2 balls.",
+  "pic": {
+   "fp": "op8e09",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 4, 276, 204]},
+    {"k": "own", "crop": [-4, 4, 276, 204], "marks": [["t", 79, 54, "1", "k", 36], ["t", 189, 54, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, 4, 276, 204], "marks": [["t", 79, 54, "1", "k", 36], ["t", 189, 54, "2", "b", 44], ["path", "M116 114h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many ducks there are.",
+  "steps": [
+   "Look at the ducks. Then count.",
+   "Touch and count. How many ducks?",
+   "So there are 4 ducks. Circle 4."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4.",
+   "There are 4 ducks."
+  ],
+  "answer": "There are 4 ducks.",
+  "pic": {
+   "fp": "f0mr7z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-2, 6, 368, 190]},
+    {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "?", "k", 26]]},
+    {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "4", "b", 38], ["path", "M164 104h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the card that shows zero.",
+  "steps": [
+   "Zero means none. Look at each card.",
+   "Count here: 4 dots. Is that zero?",
+   "So this card has 0 dots. Circle it."
+  ],
+  "why": "Zero means none. An empty card has no dots.",
+  "say": [
+   "4 dots. 2 fingers.",
+   "No dots: zero."
+  ],
+  "answer": "The empty card in the middle shows zero.",
+  "pic": {
+   "fp": "13svq7f",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -4, 500, 152]},
+    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M18 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "y"]]},
+    {"k": "own", "crop": [-8, -4, 500, 152], "marks": [["path", "M206 6h92a20 20 0 0 1 20 20v92a20 20 0 0 1 -20 20h-92a20 20 0 0 1 -20 -20v-92a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the plate. Find the dots.",
+   "Touch and count. How many dots?",
+   "So there are 5 dots. Circle 5."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "There are 5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "1w9sbo3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 0, 280, 272]},
+    {"k": "own", "crop": [-6, 0, 280, 272], "marks": [["t", 107, 72, "1", "k", 26], ["t", 161, 72, "2", "k", 26], ["t", 134, 99, "3", "k", 26], ["t", 107, 128, "4", "k", 26], ["t", 161, 129, "? ", "o", 29]]},
+    {"k": "own", "crop": [-6, 0, 280, 272], "marks": [["t", 107, 72, "1", "k", 26], ["t", 161, 72, "2", "k", 26], ["t", 134, 99, "3", "k", 26], ["t", 107, 128, "4", "k", 26], ["t", 161, 129, "5", "b", 29], ["path", "M214 180h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the plate with 0 dates.",
+  "steps": [
+   "Look at each plate. Find the dates.",
+   "Count the dates here. Is that 0?",
+   "So this plate has 0 dates. Circle it."
+  ],
+  "why": "0 means none. This plate is empty.",
+  "say": [
+   "No dates here.",
+   "Zero means none."
+  ],
+  "answer": "The empty plate in the middle has 0 dates.",
+  "pic": {
+   "fp": "j93her",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -2, 240, 396]},
+    {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 0, 220, 120], ["t", 66, 93, "1", "k", 24], ["t", 110, 97, "2", "k", 24], ["t", 154, 93, "3", "k", 24]]},
+    {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 136, 220, 120, "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the cards with the same amount.",
+  "steps": [
+   "Count the fingers. How many?",
+   "2 fingers. Draw a line to 2.",
+   "Look at this card. How many dots?",
+   "So it has 0 dots. Draw a line to 0."
+  ],
+  "why": "We count, then we find the number.",
+  "say": [
+   "2 fingers go with 2.",
+   "Empty goes with 0."
+  ],
+  "answer": "The 2 fingers go with 2. The empty card goes with 0.",
+  "pic": {
+   "fp": "5xga0q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -32, 374, 336], "marks": [["t", 48, -13, "1", "k", 28], ["t", 84, -13, "?", "k", 22]]},
+    {"k": "own", "crop": [-6, -32, 374, 336], "marks": [["t", 48, -13, "1", "k", 28], ["t", 84, -13, "2", "k", 28], ["line", 134, 70, 254, 236, "b"]]},
+    {"k": "own", "crop": [-6, -32, 374, 336], "marks": [["line", 134, 70, 254, 236, "b"], ["path", "M37 191h40a20 20 0 0 1 20 20v50a20 20 0 0 1 -20 20h-40a20 20 0 0 1 -20 -20v-50a20 20 0 0 1 20 -20Z", "y"], ["t", 57, 236, "?", "k", 28]]},
+    {"k": "own", "crop": [-6, -32, 374, 336], "marks": [["line", 134, 70, 254, 236, "b"], ["line", 134, 236, 254, 70, "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many fish there are.",
+  "steps": [
+   "Look in the bowl. Do you see fish?",
+   "No fish. What number means none?",
+   "So there are 0 fish. Circle 0."
+  ],
+  "why": "Zero means none. The bowl has no fish.",
+  "say": [
+   "No fish.",
+   "Zero means none."
+  ],
+  "answer": "There are 0 fish in the bowl.",
+  "pic": {
+   "fp": "199stys",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, 8, 280, 252]},
+    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M92 16h84a30 30 0 0 1 30 30v72a30 30 0 0 1 -30 30h-84a30 30 0 0 1 -30 -30v-72a30 30 0 0 1 30 -30Z", "y"], ["t", 134, 84, "?", "k", 34]]},
+    {"k": "own", "crop": [-6, 8, 280, 252], "marks": [["path", "M18 166h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
+   ]
+  }
  }
 }

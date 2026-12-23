@@ -404,7 +404,8 @@
     ["So take 2 hundreds from 7 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "3", "b", 30], ["t", 121, 198, "3", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "7 − 2 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
    ]
   },
-  "fill": ["5", "5"]
+  "fill": ["5", "5"],
+  "mid": {"3": ["5", null]}
  },
  "youdo-2": {
   "goal": "We find: 975 − 605.",
@@ -438,7 +439,8 @@
     ["So take 6 hundreds from 9 hundreds. Write the answer.", {"k": "own", "marks": [["path", "M42,34 h50 v189 h-50 Z", "o"], ["t", 175, 198, "0", "b", 30], ["t", 121, 198, "7", "b", 30], ["t", 67, 198, "?", "r", 26], ["t", 292, 93, "9 − 6 = ?", "n", 34]], "crop": [0, -4, 380, 237]}]
    ]
   },
-  "fill": ["3", "3"]
+  "fill": ["3", "3"],
+  "mid": {"3": ["3", null]}
  },
  "youdo-6": {
   "goal": "We find: the 2 missing digits, and check with addition.",

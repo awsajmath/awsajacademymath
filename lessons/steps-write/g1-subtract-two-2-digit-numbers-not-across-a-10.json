@@ -323,7 +323,8 @@
    "The ones are 3 apart.",
    "45 − 22 = 23."
   ],
-  "answer": "One answer is 45 − 22 = 23. Any ones digits 3 apart work, from 43 − 20 to 49 − 26."
+  "answer": "One answer is 45 − 22 = 23. Any ones digits 3 apart work, from 43 − 20 to 49 − 26.",
+  "keep": [0, 1, {"k": "gk", "p": [["bar", [["top ones", [[5, "5", "r"]]], ["bottom ones", [[2, "2", "b"], [3, "3 more", "y"]]]], {}], ["eq", "2 + 3 = 5", 38]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"x": [0, 2, 2]}], ["eq", "45 − 22 = 23", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["2", "2"], ["2", "3"]], {"names": ["have", "take away", "left"]}], ["eq", "4{b:5} − 2{b:2} = 23", 38], ["t", "also: 43 − 20, 44 − 21, 46 − 23,", "k", 22], ["t", "47 − 24, 48 − 25, 49 − 26", "k", 22]]}]
  },
  "ido-1": {
   "goal": "We find: Bilal's mistake, and 45 − 13.",

@@ -231,7 +231,8 @@
     ["So write y for each line: 10 take away x.", {"k": "tab", "head": ["x", "y", "x + y"], "rows": [["3", "?", "10"], ["7", "?", "10"]]}]
    ]
   },
-  "fill": ["7", "3"]
+  "fill": ["7", "3"],
+  "mid": {"3": ["7", null]}
  },
  "youdo-3": {
   "goal": "We decide: which pairs make p − q = 5?",

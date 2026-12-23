@@ -300,7 +300,8 @@
    "Deal 1 to each child.",
    "Each child gets 10 riyals."
   ],
-  "answer": "Each child gets 10 riyals."
+  "answer": "Each child gets 10 riyals.",
+  "keep": [1, 0, {"k": "gk", "p": [["grp", 5, 1, {"lab": "child"}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], {"gap": 30}]]}, {"k": "gk", "p": [["grp", 5, 10, {"t": "10", "c": ["b"], "lab": "child"}], ["eq", "50 ÷ 5 = {b:10}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: 6 × 5 = ? and 30 ÷ 5 = ?",

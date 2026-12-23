@@ -260,7 +260,8 @@
    "It stops right.",
    "A quarter turn clockwise."
   ],
-  "answer": "It did a quarter turn clockwise."
+  "answer": "It did a quarter turn clockwise.",
+  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 0, {"k": "gk", "p": [["turn", 0, 90, "clockwise"]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "1 quarter"], ["turn", 0, 360, "all the way round"], {"gap": 40}]]}, {"k": "gk", "p": [["turn", 0, 90, "Up to right"], ["opt", ["half turn clockwise", ["quarter turn clockwise", "now"]], {"z": 24}]]}]
  },
  "youdo-6": {
   "goal": "We decide: did the car do a quarter turn clockwise?",
@@ -277,7 +278,8 @@
    "The car points left.",
    "It turned counterclockwise."
   ],
-  "answer": "False. It did a quarter turn counterclockwise."
+  "answer": "False. It did a quarter turn counterclockwise.",
+  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 1, 2, 3, {"k": "gk", "p": [["row", ["turn", 0, -90, "The car"], ["turn", 0, 90, "clockwise"], {"gap": 40}], ["eq", "quarter turn {b:counterclockwise}", 26], ["opt", ["True", "False"], {}]]}]
  },
  "warm-3": {
   "goal": "We find: the next 2 numbers when we count in 5s.",

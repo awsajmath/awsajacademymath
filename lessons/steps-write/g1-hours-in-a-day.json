@@ -453,7 +453,8 @@
    "The ones stay the same.",
    "24 − 10 = 14."
   ],
-  "answer": "24 − 10 = 14."
+  "answer": "24 − 10 = 14.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 2, 4, {"x": [0, 1, 0]}], ["eq", "2 tens − 1 ten = 1 ten", 30]]}, {"k": "gk", "p": [["b10", 0, 2, 4, {"x": [0, 1, 0]}], ["eq", "1 ten and {r:4} ones", 30]]}, {"k": "gk", "p": [["nl", 10, 30, 1, {"j": [[24, 14, "−10", 0]], "m": {"24": "r", "14": "b"}, "l": [10, 20, 30]}], ["eq", "24 − 10 = {b:14}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: what is up at night.",
@@ -467,7 +468,8 @@
    "Sun up: day.",
    "Moon up: night."
   ],
-  "answer": "Yes, it is night when the moon is up. Circle moon up."
+  "answer": "Yes, it is night when the moon is up. Circle moon up.",
+  "keep": [{"k": "gk", "p": [["em", "☀️", "sun up: day", 100]]}, {"k": "gk", "p": [["row", ["em", "☀️", "sun up: day", 100], ["em", "🌙", "moon up: night", 100], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["em", "☀️", "day", 90], ["em", "🌙", "night", 90], {"gap": 70}], ["opt", ["sun up", "moon up"], {}]]}]
  },
  "warm-1": {
   "goal": "We find: how many minutes are in 1 hour.",

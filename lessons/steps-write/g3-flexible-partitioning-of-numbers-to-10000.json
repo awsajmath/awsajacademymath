@@ -271,7 +271,7 @@
    "4,000 + 600 = 4,600: yes.",
    "3 thousands and 16 hundreds = 3,000 + 1,600 = 4,600: yes.",
    "460 ones = 460: no.",
-   "So circle the first 3 cards."
+   "So circle 46 hundreds, 4,000 + 600, and 3 thousands and 16 hundreds."
   ],
   "why": "Find the value of each card, then match it to 4,600.",
   "say": [
@@ -280,7 +280,8 @@
    "460 ones is 460."
   ],
   "answer": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460).",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["opt", [["46 hundreds", "now"], "4,000 + 600", "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", ["4,000 + 600", "now"], "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[4000, "4,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", "4,000 + 600", ["3 thousands and 16 hundreds", "now"], "460 ones"], {"w": 700}], ["bar", [["", [[3000, "3,000", "r"], [1600, "1,600", "b"]]]], {"top": "4,600"}]]}, 3, {"k": "gk", "p": [["opt", [["46 hundreds", "now"], ["4,000 + 600", "now"], ["3 thousands and 16 hundreds", "now"], ["460 ones", "dim"]], {"w": 700}], ["eq", "46 hundreds = {b:4,600}", 28], ["eq", "4,000 + 600 = {b:4,600}", 28], ["eq", "3,000 + 1,600 = {b:4,600}", 28]]}]
  },
  "youdo-5": {
   "goal": "We decide: true or false for each one.",
@@ -382,7 +383,8 @@
    "12 + 3 = 15.",
    "15:45."
   ],
-  "answer": "3:45 pm is 15:45."
+  "answer": "3:45 pm is 15:45.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r", "15": "b"}, "j": [[12, 15, "+3", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "12 + 3 = {b:15}", 36]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "3:45 pm"}], ["dig", "15:45"], {"gap": 70}], ["eq", "3:45 pm = {b:15:45}", 36]]}]
  },
  "warm-1": {
   "goal": "We decide: is this a right angle?",
