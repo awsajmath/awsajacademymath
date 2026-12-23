@@ -579,7 +579,7 @@
       if (J.grp) { if (wh > 100 || J.r > 10 || J.k > 10) return null; const z = J.k, ng = J.r;
         go(`Put out ${SP('y', wh)}.`, () => ({ lay: 'groups', k: ng, m: z, cap: wh, pile: wh <= 40 ? 1 : 0, gs: wh <= 40 ? 0 : ng, it: mk(wh).map((t, i) => wh <= 40 ? t : Object.assign(t, { g: Math.floor(i / z), at: i % z })) }));
         go(`Make groups of ${SP('o', z)}.`, d => { d.gs = ng; d.it.forEach((t, i) => { t.g = Math.floor(i / z); t.at = i % z; t.c = 'o'; }); });
-        go(`Count the groups: ${upto(1, ng, 1, 1)}.<br>${wh} is ${SP('a', ng)} groups of ${z}.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < ng; i++) d.lab[i] = [i + 1, i === ng - 1 ? 'a' : 'g']; }); return st; }
+        go(`Count the groups: ${upto(1, ng, 1, 1)}.<br>${wh} is ${SP('a', ng)} ${ng === 1 ? 'group' : 'groups'} of ${z}.`, d => { d.pile = 0; d.lab = {}; for (let i = 0; i < ng; i++) d.lab[i] = [i + 1, i === ng - 1 ? 'a' : 'g']; }); return st; }
       if (J.role === 'w') { go(`${u} 1 group has ${SP('o', r)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, it: mk(r, 'o').map(t => Object.assign(t, { g: 0 })) })); go(`Every group has ${SP('o', r)}.`, d => { for (let i = 1; i < g; i++) d.it.push(...mk(r, 'o', 0, i * r).map(t => Object.assign(t, { g: i }))); }); go(`${g} groups of ${r} make ${SP('a', wh)}.`, d => { d.lab = {}; for (let i = 0; i < g; i++) d.lab[i] = [(i + 1) * r, i === g - 1 ? 'a' : 'g']; }); return st; }
       go(`Put out ${SP('y', wh)}.`, () => ({ lay: 'groups', k: g, m: r, cap: wh, pile: 1, gs: 0, it: mk(wh) })); go(u, d => { d.gs = g; });
       go('Share: 1 to each group, again and again.', d => { d.it.forEach((t, i) => { t.g = i % g; t.at = Math.floor(i / g); t.c = 'o'; }); });
