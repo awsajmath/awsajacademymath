@@ -463,9 +463,9 @@
  "youdo-4": {
   "goal": "We decide: is Khawla right?",
   "steps": [
-   "The sphere and the cylinder have a curved surface. They roll.",
+   "The ball has a curved surface. It rolls.",
+   "The cylinder has a curved surface. The cube has only flat faces.",
    "The pyramid and the cuboid have flat faces. They do not roll.",
-   "The cube has only flat faces.",
    "So No. The cube does not roll. It is in the wrong group."
   ],
   "why": "A shape needs a curved surface to roll.",
@@ -491,6 +491,12 @@
     ["Look at the other 2 shapes in this group. Do they both have a curved surface?", {"k": "own", "marks": [["t", 66, 97, "rolls", "r", 19], ["ring", 111, 101, 62, 84], ["ring", 181, 101, 80, 84]]}],
     ["Look at the other group. Do these shapes have only flat faces?", {"k": "own", "marks": [["t", 66, 97, "rolls", "r", 19], ["ring", 361, 104, 82, 78], ["ring", 442, 108, 80, 70]]}],
     ["So is Khawla right? Circle Yes or No. Write the name of the wrong shape.", [{"k": "own", "marks": [["t", 66, 97, "rolls", "r", 19]], "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
    ]
   }
  },

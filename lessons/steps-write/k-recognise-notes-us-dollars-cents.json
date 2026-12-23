@@ -504,9 +504,10 @@
  "youdo-5": {
   "goal": "We find: the notes in order, greatest first.",
   "steps": [
-   "The greatest number is 50.",
-   "Next is 5.",
-   "So 1 is last. The order is 50, 5, 1."
+   "Read the numbers: 5, 50, 1.",
+   "QR 50 is the greatest. Write 50 first.",
+   "Cross out QR 50. 5 and 1 are left.",
+   "So 5 is next and 1 is last. The order is 50, 5, 1."
   ],
   "why": "We order notes by the number, not the color.",
   "say": [
@@ -529,6 +530,12 @@
     ["QR 50 is the greatest. Write 50 first.", [{"k": "own", "h": 170, "marks": [["path", "M142,4 h120 v64 h-120 Z", "b"]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
     ["Cross it out. Which is the greatest now?", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]],
     ["So write the numbers that are left. The greatest goes next.", [{"k": "own", "h": 170, "marks": [["x", 142, 4, 120, 64]]}, {"k": "gk", "p": [["trk", ["50", "?", "?"], {}]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -595,8 +602,8 @@
  "exit-1": {
   "goal": "We find: the notes in order, smallest first.",
   "steps": [
-   "The smallest number is 1.",
-   "Next is 10.",
+   "The smallest number is 1. Write 1 first.",
+   "Cross out 1. The smallest now is 10.",
    "So 50 is last. The order is 1, 10, 50."
   ],
   "why": "We order notes by the number, not the color.",
@@ -620,6 +627,11 @@
     ["QR 1 is the smallest. Write 1 first.", [{"k": "own", "h": 170, "marks": [["path", "M152,4 h130 v70 h-130 Z", "b"]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]],
     ["Cross it out. Which is the smallest now?", [{"k": "own", "h": 170, "marks": [["x", 152, 4, 130, 70]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]],
     ["So write the numbers that are left. The smallest goes next.", [{"k": "own", "h": 170, "marks": [["x", 152, 4, 130, 70]]}, {"k": "gk", "p": [["trk", ["1", "?", "?"], {}]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  }

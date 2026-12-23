@@ -308,8 +308,8 @@
   "steps": [
    "Count the squares in the net: 5.",
    "A cube has 6 faces.",
-   "1 face is missing. The net makes an open box.",
-   "So circle False."
+   "6 − 5 = 1. The net needs 1 more square.",
+   "So circle False. A cube has 6 faces, but the net has only 5 squares."
   ],
   "why": "A net needs one square for every face of the cube.",
   "say": [
@@ -331,6 +331,12 @@
     ["There are 5 squares. Now look at a real cube. How many faces does it have? Count the hidden faces too.", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["A cube has 6 faces: top, bottom, front, back, left, right. Are there enough squares in the net?", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 200}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["So circle True or False. Say why.", [{"k": "own", "marks": [["t", 128, 48, "1", "k", 32], ["t", 48, 128, "2", "k", 32], ["t", 128, 128, "3", "k", 32], ["t", 208, 128, "4", "k", 32], ["t", 128, 208, "5", "k", 32]], "h": 250}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    3,
+    4
    ]
   }
  },

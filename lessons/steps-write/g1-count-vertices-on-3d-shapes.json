@@ -287,9 +287,10 @@
  "wedo-2": {
   "goal": "We find: the shape in the wrong place.",
   "steps": [
-   "Count the vertices: A 0, B 8, C 5, D 6.",
-   "The numbers must get bigger each time.",
-   "0, 8, 5, 6: 5 comes after 8, but 5 is smaller.",
+   "A has 0 vertices. B has 4 + 4 = 8.",
+   "C has 1 + 4 = 5.",
+   "D has 3 + 3 = 6.",
+   "The numbers are 0, 8, 5, 6. They must get bigger each time.",
    "So the cube is in the wrong place. Circle B. It goes last."
   ],
   "why": "8 is the most, so the cube goes last.",
@@ -312,6 +313,13 @@
     ["C has 1 vertex at the top. Count the bottom ones too.", {"k": "own", "marks": [["dot", 470, 63, "r"], ["dot", 410, 160.8, "r"], ["t", 483.2, 63, "1", "r", 26], ["t", 399.2, 169.2, "2", "r", 26]], "crop": [370, -2, 200, 194]}],
     ["D has 3 vertices at each end. Count them all.", {"k": "own", "marks": [["path", "M627.3 102.6L598 144.9L656.6 169.5Z", "b"], ["dot", 627.3, 102.6, "r"], ["dot", 598, 144.9, "r"], ["dot", 656.6, 169.5, "r"], ["t", 614.1, 96.6, "1", "r", 26], ["t", 588.4, 154.5, "2", "r", 26], ["t", 665.0, 180.3, "3", "r", 26]], "crop": [558, -2, 200, 194]}],
     ["So write the numbers. Circle the shape that is in the wrong place.", [{"k": "own", "h": 170}, {"k": "tab", "head": ["A", "B", "C", "D"], "rows": [["0", "?", "?", "?"]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  },
@@ -441,9 +449,9 @@
  "youdo-2": {
   "goal": "We find: another shape with 0 vertices.",
   "steps": [
-   "A cone has a point at the top: 1 vertex.",
-   "A cube has 8 vertices.",
-   "A sphere is round all over. It has no corner points.",
+   "A, the cone, comes to a point: 1 vertex.",
+   "C, the cube, has corner points: 8 vertices.",
+   "B, the sphere, is round all over. It has no corner points.",
    "So the sphere has 0 vertices. Circle B."
   ],
   "why": "No corner points means 0 vertices.",
@@ -466,6 +474,12 @@
     ["Look at A. Does it come to a point?", {"k": "own", "marks": [["path", "M78.2 54A11 11 0 1 1 100.2 54A11 11 0 1 1 78.2 54Z", "r"]], "crop": [0, -2, 178, 186]}],
     ["Look at C. Do edges meet at a corner point?", {"k": "own", "marks": [["path", "M443.1 92.9A14 14 0 1 1 471.1 92.9A14 14 0 1 1 443.1 92.9Z", "r"], ["path", "M457.1 122L457.1 92.9L425 85.4", "b"], ["path", "M457.1 92.9L480 79.2", "b"]], "crop": [356, -2, 178, 186]}],
     ["So look at B too. Circle the shape with no corner points.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

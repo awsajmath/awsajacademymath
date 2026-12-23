@@ -335,15 +335,15 @@
  "wedo-3": {
   "goal": "We find: 2,950 + 100.",
   "steps": [
-   "Add 1 hundred: 9 hundreds become 10 hundreds.",
-   "Exchange 10 hundreds for 1 thousand: 2 thousands become 3.",
-   "Now 0 hundreds, 5 tens, 0 ones.",
-   "So 2,950 + 100 = 3,050."
+   "The chart shows 2,950. Add 100 in 2 jumps.",
+   "2,950 + 50 = 3,000.",
+   "50 + 50 = 100. Jump 50 more.",
+   "So 3,000 + 50 = 3,050. 2,950 + 100 = 3,050."
   ],
-  "why": "10 hundreds make 1 thousand.",
+  "why": "100 is 50 and 50. The first 50 goes to 3,000: 10 hundreds make 1 thousand.",
   "say": [
-   "9 hundreds and 1 more.",
-   "10 hundreds is 1 thousand.",
+   "Jump 50 to 3,000.",
+   "Jump 50 more.",
    "3,050."
   ],
   "answer": "3,050: 10 hundreds make 1 thousand.",
@@ -361,6 +361,12 @@
     ["We land on 3,000. 50 + ? = 100", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 2900, "hi": 3100, "step": 10, "lab": [2900, 2950, 3000, 3100], "jumps": [[2950, 3000, "50"], [3000, 3050, "?"]]}]],
     ["50 + 50 = 100. Jump 50 more. Where do you land?", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 2900, "hi": 3100, "step": 10, "lab": [2900, 2950, 3000, 3100], "jumps": [[2950, 3000, "50"], [3000, 3050, "50"]], "ask": [3050]}]],
     ["So write the number where you land.", [{"k": "own", "marks": [], "h": 130}, {"k": "line", "lo": 2900, "hi": 3100, "step": 10, "lab": [2900, 2950, 3000, 3100], "jumps": [[2950, 3000, "50"], [3000, 3050, "50"]], "ask": [3050]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    4
    ]
   }
  },
@@ -459,15 +465,15 @@
  "youdo-7": {
   "goal": "We find: 6,904 + 100.",
   "steps": [
-   "Add 1 hundred: 9 hundreds become 10 hundreds.",
-   "Exchange 10 hundreds for 1 thousand: 6 thousands become 7.",
-   "Now 0 hundreds, 0 tens, 4 ones.",
-   "So 6,904 + 100 = 7,004."
+   "6,904 is 4 after 6,900.",
+   "6,900 + 100 = 7,000.",
+   "Jump 100 from 6,904. It lands 4 after 7,000.",
+   "So 7,000 + 4 = 7,004. 6,904 + 100 = 7,004."
   ],
-  "why": "10 hundreds make 1 thousand.",
+  "why": "6,904 is 4 more than 6,900, so the answer is 4 more than 7,000.",
   "say": [
-   "9 hundreds and 1 more.",
-   "10 hundreds is 1 thousand.",
+   "6,900 and 100 is 7,000.",
+   "6,904 is 4 more.",
    "7,004."
   ],
   "answer": "7,004",
@@ -484,6 +490,12 @@
     ["Try 6,900 first. 100 more than 6,900 is 7,000.", {"k": "line", "lo": 6900, "hi": 7100, "step": 10, "lab": [6900, 7000, 7100], "jumps": [[6900, 7000, "+ 100"]]}],
     ["Now jump 100 from 6,904. It starts a little after 6,900. Where does it land?", {"k": "line", "lo": 6900, "hi": 7100, "step": 10, "lab": [6900, 7000, 7100], "pts": [[6904, "6,904"], [7004, "?"]], "jumps": [[6904, 7004, "+ 100", "b"]]}],
     ["So write the number where the jump lands.", [{"k": "line", "lo": 6900, "hi": 7100, "step": 10, "lab": [6900, 7000, 7100], "pts": [[6904, "6,904"], [7004, "?"]], "jumps": [[6904, 7004, "+ 100", "b"]]}, {"k": "eq", "rows": ["6,904 + 100 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

@@ -449,6 +449,11 @@
     ["Look at the top numbers. They go up 1 each time.", {"k": "own", "marks": [["ring", 22, 16, 34, 34], ["ring", 108, 16, 34, 34], ["ring", 194, 16, 34, 34]]}],
     ["Each bar has 1 more colored part. Add 1 more to 3/4.", [{"k": "own", "h": 130}, {"k": "frac", "items": [[1, 4, "1/4"], [2, 4, "2/4"], [3, 4, "3/4"]]}]],
     ["So circle the card that comes next.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["4/4", "3/5", "5/4"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    4
    ]
   }
  },

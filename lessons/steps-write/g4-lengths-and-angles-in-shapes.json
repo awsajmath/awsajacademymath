@@ -171,8 +171,8 @@
   "goal": "We find: 4,682 to the nearest 100.",
   "steps": [
    "4,682 is between 4,600 and 4,700.",
-   "Halfway is 4,650. 4,682 is past halfway.",
-   "The tens digit is 8. 5 or more rounds up.",
+   "Halfway is 4,650.",
+   "4,682 is past halfway.",
    "So 4,682 to the nearest 100 is 4,700."
   ],
   "why": "We round to the hundred that is closer on the number line.",
@@ -188,6 +188,12 @@
     ["4,682 is between 4,600 and 4,700. Mark it on the number line.", {"k": "line", "lo": 4600, "hi": 4700, "step": 10, "lab": "ends", "pts": [[4682, "4,682"]]}],
     ["Halfway is 4,650. Look: which side of halfway is 4,682?", {"+": 1, "lab": [4600, 4650, 4700], "half": 4650}],
     ["So write the hundred that is closer to 4,682.", {"+": 1}]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  },

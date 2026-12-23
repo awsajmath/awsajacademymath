@@ -449,9 +449,10 @@
  "youdo-7": {
   "goal": "We decide: is Wafa right about odd numbers and squares?",
   "steps": [
-   "Test the odd number 9.",
-   "9 squares make 3 rows of 3.",
-   "3 rows and 3 columns make a square.",
+   "Test 9. Make pairs. 1 is left over, so 9 is odd.",
+   "Shade 2 rows of 3: 3 + 3 = 6.",
+   "Row 3 has 3 more: 6 + 3 = 9.",
+   "The red outline has 3 rows. Each row has 3 squares. It is a square.",
    "So Wafa is not right. Circle No."
   ],
   "why": "One example is enough to show that Wafa is wrong.",
@@ -477,6 +478,13 @@
     ["Shade row 2. 3 more squares are left for row 3.", {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"]]}],
     ["Look at the red outline. Count the rows. Count the squares in a row. Are they the same?", {"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]]}],
     ["So ask: is Wafa right? Circle Yes or No. Then write why.", [{"k": "own", "marks": [["fill", 4, 4, 34, 34, "b"], ["fill", 38, 4, 34, 34, "b"], ["fill", 72, 4, 34, 34, "b"], ["fill", 4, 38, 34, 34, "b"], ["fill", 38, 38, 34, 34, "b"], ["fill", 72, 38, 34, 34, "b"], ["path", "M4 4 h102 v102 h-102 Z", "r"]], "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    6
    ]
   },
   "note": "1 and 25 are also odd numbers that make a square."

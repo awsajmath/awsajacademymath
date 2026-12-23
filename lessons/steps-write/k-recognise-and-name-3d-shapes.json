@@ -124,6 +124,11 @@
     ["Trace A. Is it flat, like a drawing on paper?", {"k": "own", "marks": [["path", "M26.8,47.8 h68 v68 h-68 Z", "r"]]}],
     ["Trace the faces of B. Can you see more than 1 face?", {"k": "own", "marks": [["path", "M221.4,104.4 L221.4,53.0 L192.0,70.6 L192.0,122.0 Z", "r"], ["path", "M145.0,111.0 L192.0,122.0 L192.0,70.6 L145.0,59.6 Z", "r"], ["path", "M174.4,42.0 L221.4,53.0 L192.0,70.6 L145.0,59.6 Z", "r"]]}],
     ["So circle the solid shape. You can hold it.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },
@@ -352,15 +357,22 @@
     ["Look at C. Point to the top. Trace a face. Is it a triangle?", {"k": "own", "marks": [["path", "M311.1,76.0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0", "b"], ["path", "M332.9,127.9 L290.0,123.1 L320.1,74.0 Z", "b"]]}],
     ["Look at D. Does it have a point at the top?", {"k": "own", "marks": [["path", "M438.6,42.0 L489.1,53.8 L457.5,72.8 L407.0,60.9 Z", "r"]]}],
     ["So circle all the pyramids. They can be big or small.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    6
    ]
   }
  },
  "ido-1": {
   "goal": "We find: the thing that matches each shape.",
   "steps": [
-   "The sphere is round all over, like the ball.",
-   "The cylinder has 2 circle ends, like the can.",
-   "The cuboid has flat faces, like the box.",
+   "The sphere is round all over. Find a round thing.",
+   "The cylinder has 2 circle ends. Find a thing with circle ends.",
+   "The cuboid has flat faces. Find a thing with flat faces.",
    "So match sphere to ball, cylinder to can, cuboid to box."
   ],
   "why": "Things around us have the same shapes as the solids.",
@@ -385,6 +397,12 @@
     ["Look at the cylinder. It has 2 circle ends. What else has them?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M183.0,17.3 a33.1,11.3 0 1,0 66.2,0 a33.1,11.3 0 1,0 -66.2,0", "r"], ["path", "M183.0,92.7 a33.1,11.3 0 1,0 66.2,0 a33.1,11.3 0 1,0 -66.2,0", "r"], ["line", 216, 134, 216, 152, "b"], ["t", 216, 170, "?", "b", 24]]}],
     ["Look at the cuboid. It has flat faces. What else has them?", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["path", "M406.0,89.2 L406.0,54.1 L384.9,69.0 L384.9,104.0 Z", "r"], ["path", "M314.0,89.9 L384.9,104.0 L384.9,69.0 L314.0,54.8 Z", "r"], ["path", "M335.1,40.0 L406.0,54.1 L384.9,69.0 L314.0,54.8 Z", "r"], ["line", 360, 134, 360, 152, "b"], ["t", 360, 170, "?", "b", 24]]}],
     ["So draw a line from each shape to its match.", {"k": "own", "crop": [0, -8, 432, 350], "marks": [["line", 72, 134, 72, 152, "b"], ["line", 216, 134, 216, 152, "b"], ["line", 360, 134, 360, 152, "b"]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

@@ -408,19 +408,18 @@
  "youdo-5": {
   "goal": "We find: 4 groups of 2 in the array.",
   "steps": [
-   "Each column has 2 counters. It is a group of 2.",
-   "Circle 4 columns.",
-   "2 + 2 = 4.",
-   "Count on in 2s for the other two groups.",
-   "So 2 + 2 + 2 + 2 = 8."
+   "1 counter and the one under it make a group of 2.",
+   "Circle 2 groups. 2 + 2 = 4.",
+   "Circle 1 more group. 4 + 2 = 6.",
+   "So circle the last group. 6 + 2 = 8. 2 + 2 + 2 + 2 = 8."
   ],
-  "why": "An array is made of equal groups. Each column here is a group of 2.",
+  "why": "An array is made of equal groups. Each group here has 2 counters.",
   "say": [
    "4 groups of 2.",
    "2, 4, 6, 8.",
    "8 altogether."
   ],
-  "answer": "Circle each column of 2. 2 + 2 + 2 + 2 = 8.",
+  "answer": "Circle 4 groups of 2. 2 + 2 + 2 + 2 = 8.",
   "pic": {
    "fp": "1xeej62",
    "make": [
@@ -434,6 +433,12 @@
     ["Circle 1 group of 2. Then circle the next group. 2 + 2 = ?", {"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "?", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}],
     ["2 + 2 = 4. There are 4 counters in 2 groups.", {"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "4", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}],
     ["So circle 2 more groups of 2. Count on 2 each time. Write the total.", [{"k": "own", "marks": [["ring", 3, 2, 42, 92], ["ring", 51, 2, 42, 92], ["t", 24, 112, "2", "b", 30], ["t", 72, 112, "4", "b", 30], ["t", 168, 112, "?", "b", 30]], "crop": [-3, -2, 198, 130], "h": 330}, {"k": "eq", "rows": ["2 + 2 + 2 + 2 = ?"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    3
    ]
   },
   "note": "4 groups of 2 can also be circled along the rows: 2 pairs in each row. The total is the same."

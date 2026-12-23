@@ -484,8 +484,9 @@
   "goal": "We find: how many dirhams are in QR 1.",
   "steps": [
    "4 coins of 25 dirhams make QR 1.",
-   "Count 4 groups of 25.",
-   "So 4 × 25 = 100. QR 1 = 100 dirhams."
+   "Count 2 coins: 25 + 25 = 50.",
+   "Count 1 more coin: 50 + 25 = 75.",
+   "So 75 + 25 = 100, or 4 × 25 = 100. QR 1 = 100 dirhams."
   ],
   "why": "1 riyal is 100 dirhams, in the same way that 1 whole is 100 hundredths.",
   "say": [
@@ -499,6 +500,12 @@
     ["QR 1 has the same value as 4 coins of 25 dirhams.", [{"k": "money", "items": ["QR 1"]}, {"k": "money", "items": ["25 dh", "25 dh", "25 dh", "25 dh"]}]],
     ["Count the coins: 25, 50, 75 and 1 more jump of 25.", {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 25, 50, 75], "jumps": [[0, 25, "+ 25"], [25, 50, "+ 25"], [50, 75, "+ 25"], [75, 100, "+ 25"]], "ask": [100]}],
     ["So write how many dirhams are in QR 1.", {"k": "bar", "rows": [{"top": "QR 1 = ? dirhams", "n": [4, 25, "25 dh", "o"]}]}]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  }

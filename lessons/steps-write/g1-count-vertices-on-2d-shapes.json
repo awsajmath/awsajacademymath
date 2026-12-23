@@ -506,6 +506,11 @@
     ["Look at the square. Find the red line.", {"k": "own", "crop": [-6, -6, 138, 138]}],
     ["The blue lines are straight edges. They are sides.", {"k": "own", "marks": [["line", 18, 108, 18, 18, "b"], ["line", 18, 18, 108, 18, "b"], ["line", 108, 18, 108, 108, "b"]], "crop": [-6, -6, 138, 138]}],
     ["So is the red line a straight edge too? Circle Yes or No.", [{"k": "own", "crop": [-6, -6, 138, 138], "h": 250}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    1,
+    2
    ]
   }
  }

@@ -358,7 +358,7 @@
   "goal": "We find: the last digit of every product in the 10 column.",
   "steps": [
    "The 10 column is 10, 20, 30, 40.",
-   "These are 1 ten, 2 tens, 3 tens, 4 tens. There are no extra ones.",
+   "Look at the last digits. They are all the same.",
    "So every product ends in 0."
   ],
   "why": "A number of tens has no ones left over. The ones digit is always the same.",
@@ -380,6 +380,11 @@
     ["Look at 10. Its last digit is the digit at the right. What is it?", {"k": "own", "marks": [["line", 466, 85, 481, 85, "r"]]}],
     ["Now look at the last digits of 20, 30 and 40. Are they the same?", {"k": "own", "marks": [["line", 466, 85, 481, 85, "r"], ["line", 466, 129, 481, 129, "r"], ["line", 466, 173, 481, 173, "r"], ["line", 466, 217, 481, 217, "r"]]}],
     ["So write the last digit of every product.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["Every product ends in ?."]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3
    ]
   }
  },
@@ -487,7 +492,7 @@
   "steps": [
    "The 5 column is 5, 10, 15, 20.",
    "The even products are 10 and 20.",
-   "2 groups of 5 make 1 ten. 4 groups of 5 make 2 tens.",
+   "Look at the last digits of 10 and 20. They are the same.",
    "So an even product in the 5 column ends in 0."
   ],
   "why": "An even number of fives makes tens with no ones left over.",
@@ -510,6 +515,12 @@
     ["10 and 20 are even. Find them in the column.", {"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]]}],
     ["Look at the last digit of 10 and of 20. Are they the same?", {"k": "own", "marks": [["line", 246, 129, 261, 129, "r"], ["line", 246, 217, 261, 217, "r"]]}],
     ["So write the digit that an even product ends in.", [{"k": "own", "marks": [["ring", 226, 94, 40, 40], ["ring", 226, 182, 40, 40]], "h": 170}, {"k": "eq", "rows": ["It ends in ?."]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  }

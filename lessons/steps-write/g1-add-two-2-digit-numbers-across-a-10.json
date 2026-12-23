@@ -333,9 +333,9 @@
   "goal": "We find: 28 + 19, and how Khadija knows.",
   "steps": [
    "Ones: 8 + 9 = 17. This is more than 10.",
-   "Exchange 10 ones for 1 new ten. 7 ones stay.",
-   "Tens: add 2, 1 and the new ten.",
-   "So 2 + 1 + 1 = 4 tens. 28 + 19 = 47."
+   "10 ones make 1 new ten. 7 ones are left.",
+   "Tens: 2 + 1 + 1 new ten = 4 tens.",
+   "So Khadija needs an exchange. 28 + 19 = 47."
   ],
   "why": "17 ones is more than 10, so Khadija needs an exchange.",
   "say": [
@@ -357,6 +357,12 @@
     ["Draw a line around 10 ones. Are some ones left?", {"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"]]}],
     ["10 ones make 1 new ten. Draw it with the tens.", {"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"], ["fill", 41, 128, 160, 16, "g"], ["t", 121, 152, "1 new ten", "n", 24]]}],
     ["So write 8 + 9. Is it more than 10? Then write the total.", [{"k": "own", "marks": [["path", "M218 33H362V63H305V93H277V132H218Z", "g"], ["fill", 41, 128, 160, 16, "g"]], "h": 165}, {"k": "eq", "rows": ["8 + 9 = ?", "28 + 19 = ?"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3
    ]
   }
  },

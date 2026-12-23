@@ -452,10 +452,10 @@
  "youdo-8": {
   "goal": "We decide: is one million, seventy thousand, twelve written 1,700,012?",
   "steps": [
-   "Millions: 1.",
-   "Seventy thousand: 070 in the thousands part.",
-   "Twelve: 012.",
-   "So Ali is wrong: circle False. The number is 1,070,012."
+   "The number has 3 parts: one million, seventy thousand, twelve.",
+   "Ali's 7 means seven hundred thousand: 700,000.",
+   "The words say seventy thousand: 70,000.",
+   "So circle False. Write 070 and 012. The number is 1,070,012."
   ],
   "why": "Seventy thousand is 7 ten thousands, not 7 hundred thousands.",
   "say": [
@@ -476,6 +476,12 @@
     ["Write Ali's number in the chart. Ali's 7 is in HTh: seven hundred thousand.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["Ali", "1,700,012"]], "ring": [[0, "HTh"]]}],
     ["Write seventy thousand under it: 70,000. Its 7 is in TTh.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["Ali", "1,700,012"], ["words", "70,000"]], "ring": [[0, "HTh"], [1, "TTh"]]}],
     ["So circle True or False. Write 3 digits in each empty part to make the correct number.", {"k": "tab", "head": ["millions", "thousands", "ones"], "rows": [["one million", "seventy thousand", "twelve"], ["1", "?", "?"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

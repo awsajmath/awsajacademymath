@@ -376,18 +376,19 @@
  "wedo-2": {
   "goal": "We decide: is 8 × 42 = 326 right?",
   "steps": [
-   "2 × 8 = 16. Write 6 and exchange 1 ten.",
-   "4 tens × 8 = 32 tens.",
-   "Add the exchanged ten: 32 + 1 = 33 tens.",
-   "So 8 × 42 = 336, not 326. Circle Disagree."
+   "Split 42 into 40 and 2. 2 × 8 = 16.",
+   "40 × 8 = 320.",
+   "Both parts are ready: 320 and 16.",
+   "Add the parts to check Amal's answer: 320 + 16.",
+   "So 320 + 16 = 336. 8 × 42 = 336, not 326. Circle Disagree."
   ],
-  "why": "Amal did not add the exchanged ten.",
+  "why": "16 has 1 ten in it. Amal did not add this ten.",
   "say": [
-   "Exchange 10 ones for 1 ten.",
-   "32 tens and 1 more ten.",
-   "Add the exchanged ten."
+   "Split 42 into 40 and 2.",
+   "The parts are 320 and 16.",
+   "8 × 42 = 336, not 326."
   ],
-  "answer": "Disagree. 8 × 42 = 336, because we must add the exchanged ten.",
+  "answer": "Disagree. 320 + 16 = 336, so 8 × 42 = 336, not 326.",
   "pic": {
    "fp": "7iex46",
    "make": [
@@ -404,6 +405,13 @@
     ["40 × 8 = 320. Both parts are ready.", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "area", "w": [40, 2], "h": [8], "cells": [["320", "16"]]}]],
     ["Add the parts. Is the total the same as Amal's answer?", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 150}, {"k": "eq", "rows": ["320 + 16 = ?"]}]],
     ["So circle Agree or Disagree.", [{"k": "own", "marks": [["t", 76, 182, "3", "r", 26], ["t", 132, 182, "2", "r", 26], ["t", 188, 182, "6", "r", 26]], "h": 170}, {"k": "cards", "items": ["Agree", "Disagree"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   }
  }

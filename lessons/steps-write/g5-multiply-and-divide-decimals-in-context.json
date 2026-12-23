@@ -326,7 +326,7 @@
   "steps": [
    "Shop A: 23.40 ÷ 5 = 4.68. One can is QR 4.68.",
    "Shop B: 14.01 ÷ 3 = 4.67. One can is QR 4.67.",
-   "The ones and tenths are the same. Compare hundredths: 7 is less than 8.",
+   "Mark both prices on a number line. The smaller price is on the left.",
    "So 4.67 < 4.68. Shop B is cheaper for one can."
   ],
   "why": "Find the price of one can. Then we can compare.",
@@ -350,6 +350,12 @@
     ["Shop A: QR 23.40 ÷ 5 = QR 4.68 for one can.", {"k": "bar", "rows": [{"lab": "A", "n": [5, 4.68, "4.68", "o"], "top": "QR 23.40"}, {"lab": "B", "n": [3, 4.67, "", "g"], "top": "QR 14.01"}]}],
     ["Shop B: QR 14.01 ÷ 3 = QR 4.67 for one can.", {"k": "bar", "rows": [{"lab": "A", "n": [5, 4.68, "4.68", "o"], "top": "QR 23.40"}, {"lab": "B", "n": [3, 4.67, "4.67", "g"], "top": "QR 14.01"}]}],
     ["So write the shop with the smaller price.", {"k": "line", "lo": 4.64, "hi": 4.7, "step": 0.01, "fmt": "d2", "pts": [[4.68, "Shop A"], [4.67, "Shop B", "g"]]}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

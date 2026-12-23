@@ -385,16 +385,16 @@
  "wedo-3": {
   "goal": "We decide: can we make a cone from cubes?",
   "steps": [
-   "Cubes have flat faces and straight edges.",
-   "A cone has a curved surface.",
-   "Cubes make steps, not a smooth curve.",
+   "The cone has 1 point and a round bottom.",
+   "The cone has a curved surface.",
+   "A cube has only flat faces.",
    "So we can not make a cone from cubes. Circle False."
   ],
   "why": "Flat faces do not make a curved surface.",
   "say": [
    "Cubes have flat faces.",
    "A cone has a curved surface.",
-   "Cubes make steps."
+   "Circle False."
   ],
   "answer": "False. Cubes have flat faces, but a cone has a curved surface.",
   "pic": {
@@ -409,6 +409,12 @@
     ["The red line goes round the cone. This is a curved surface.", {"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]]}],
     ["Look at a cube. All its faces are flat. No face is curved.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["sol", "cube", "cube"]]}]],
     ["So can flat faces make the curved surface? Circle True or False.", [{"k": "own", "marks": [["path", "M30,85 C45,98 84,98 99,85", "r"]], "h": 200}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

@@ -134,9 +134,9 @@
  "pre-0": {
   "goal": "We find: the area of the blue rectangle.",
   "steps": [
-   "Area is the number of squares inside.",
-   "There are 2 rows of 3 squares.",
-   "So 2 × 3 = 6. The area is 6 cm²."
+   "Each square is 1 cm².",
+   "Count the blue squares: 3 in the top row and 3 in the bottom row.",
+   "So 3 + 3 = 6. The area is 6 cm²."
   ],
   "why": "Each square is 1 cm². We count the squares inside the shape.",
   "say": [
@@ -150,6 +150,11 @@
     ["Look at the blue rectangle. Each square is 1 cm wide and 1 cm tall.", {"k": "own", "marks": [["ring", 71, 37, 46, 46]]}],
     ["Write a number in each blue square. Count each square once.", {"k": "own", "marks": [["t", 134, 60, "1", "k"], ["t", 174, 60, "2", "k"]]}],
     ["So count all the blue squares. Write the area in cm².", {"k": "own", "marks": [["t", 134, 60, "1", "k"], ["t", 174, 60, "2", "k"], ["path", "M114,40H234V120H114Z", "o"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  },

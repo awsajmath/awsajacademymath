@@ -234,8 +234,8 @@
  "pre-2": {
   "goal": "We find: the best estimate for a class.",
   "steps": [
-   "3 students is only 1 small table. That is too few.",
-   "500 students is a whole big school. That is too many.",
+   "3 students are only 3 squares. That is too few for a class.",
+   "500 students are 5 full squares of 100. That is too many.",
    "So the best estimate is 25 students."
   ],
   "why": "A good estimate is close to what we see in real life.",
@@ -250,6 +250,11 @@
     ["Each colored square is 1 student. Here are 3 students and 25 students.", {"k": "sq100", "n": [3, 25], "names": ["3 students", "25 students"]}],
     ["Put 25 students next to 500 students. 500 is 5 full squares of 100.", {"k": "sq100", "n": [25, 100, 100, 100, 100, 100], "names": ["25", "100", "100", "100", "100", "100"]}],
     ["So picture the desks in our class. Circle the number that is closest.", {"k": "cards", "items": [["3", "1 small table"], ["25", "5 tables of 5"], ["500", "a whole big school"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  },

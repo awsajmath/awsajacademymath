@@ -278,8 +278,9 @@
  "exit-1": {
   "goal": "We decide: are 2 tens, 6 ones and 3 hundreds the number 263?",
   "steps": [
-   "Put each count in its place: hundreds 3, tens 2, ones 6.",
-   "The biggest place goes on the left.",
+   "Nouf's number is 263. It has 2 hundreds.",
+   "The counters show 3 hundreds, 2 tens and 6 ones.",
+   "3 hundreds is not the same as 2 hundreds.",
    "So Nouf is not right: circle No. The number is 326."
   ],
   "why": "Each digit goes in its own place, whatever order the counts are said in.",
@@ -301,6 +302,12 @@
     ["Write Nouf’s number, 263, in the chart. It has 2 hundreds.", [{"k": "own"}, {"k": "pv", "cols": "H T O", "rows": [["Nouf", "263"]], "hl": ["H"]}]],
     ["Draw the counters: 3 hundreds, 2 tens, 6 ones. Compare the hundreds.", [{"k": "pv", "cols": "H T O", "rows": [["Nouf", "263"]], "hl": ["H"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 6}], "hl": ["H"]}]],
     ["So circle Yes or No. Write how many hundreds, tens and ones.", [{"k": "own", "marks": [["path", "M110,62 H180 V98 H110 Z", "n"], ["t", 145.0, 80.0, "Yes", "n", 20], ["path", "M200,62 H270 V98 H200 Z", "n"], ["t", 235.0, 80.0, "No", "n", 20]], "crop": [0, 0, 386, 102]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 3, "T": 2, "O": 6}]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
    ]
   }
  },

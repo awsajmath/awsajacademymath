@@ -494,10 +494,11 @@
  "youdo-7": {
   "goal": "We find: 2 parts that make 6.",
   "steps": [
-   "The whole is 6.",
-   "Color some counters red.",
-   "Color more counters yellow. Stop at 6 in all.",
-   "So write your parts. One way is 2 + 4 = 6."
+   "The whole is 6. We use 6 boxes.",
+   "Color 1 or more boxes red.",
+   "Color the other boxes yellow. Fill all 6 boxes.",
+   "Count the red. Count the yellow.",
+   "So write your 2 parts. One way is 2 + 4 = 6."
   ],
   "why": "Many pairs of parts make the same whole.",
   "say": [
@@ -519,6 +520,13 @@
     ["Color box 6 yellow. Fill the ? boxes: red first, then yellow.", {"k": "own", "marks": [["path", "M4,4 H204 V44 H44 V84 H4 Z", "b"], ["fill", 5, 5, 38, 38, "r"], ["fill", 5, 45, 38, 38, "y"], ["t", 64, 24, "?", "b", 24], ["t", 104, 24, "?", "b", 24], ["t", 144, 24, "?", "b", 24], ["t", 184, 24, "?", "b", 24]]}],
     ["Count the red. Count the yellow.", [{"k": "own", "marks": [["path", "M4,4 H204 V44 H44 V84 H4 Z", "b"], ["fill", 5, 5, 38, 38, "r"], ["fill", 5, 45, 38, 38, "y"], ["t", 64, 24, "?", "b", 24], ["t", 104, 24, "?", "b", 24], ["t", 144, 24, "?", "b", 24], ["t", 184, 24, "?", "b", 24]]}, {"k": "gk", "p": [["pw", "6", ["?", "?"]]]}]],
     ["So write your 2 parts.", [{"k": "own", "marks": [["path", "M4,4 H204 V44 H44 V84 H4 Z", "b"], ["fill", 5, 5, 38, 38, "r"], ["fill", 5, 45, 38, 38, "y"], ["t", 64, 24, "?", "b", 24], ["t", 104, 24, "?", "b", 24], ["t", 144, 24, "?", "b", 24], ["t", 184, 24, "?", "b", 24]], "h": 150}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 44]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   },
   "note": "Many answers are possible: any 2 parts that make 6."

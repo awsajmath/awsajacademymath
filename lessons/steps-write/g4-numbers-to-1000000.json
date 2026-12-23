@@ -157,8 +157,9 @@
  "pre-2": {
   "goal": "We find: 60,000 + 20 = ?",
   "steps": [
-   "60,000 is 6 ten thousands. 20 is 2 tens.",
-   "No thousands, hundreds and ones: write 0 there.",
+   "60,000: write 6 in the ten thousands.",
+   "20: write 2 in the tens.",
+   "There are no thousands, hundreds or ones. Write 0 there.",
    "So 60,000 + 20 = 60,020."
   ],
   "why": "Each part fills one place; 0 holds the thousands, hundreds and ones.",
@@ -174,6 +175,12 @@
     ["Write 60,000 in the chart. The 6 is in the ten thousands.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"]], "hl": ["TTh"]}],
     ["Write 20 under it. The 2 is in the tens.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"], ["+", "20"]], "hl": ["TTh", "T"]}],
     ["So put the 2 parts together. Write 0 in each place that is empty.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["", "60,000"], ["+", "20"], ["=", "??,???"]], "hl": ["TTh", "T"]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },

@@ -541,6 +541,7 @@
   "steps": [
    "Both numbers have 1 ten, 2 ones and 3 tenths.",
    "12.30 has 0 hundredths. 0 hundredths add nothing.",
+   "30 hundredths and 3 tenths fill the same space.",
    "So circle Yes. 12.30 is the same as 12.3."
   ],
   "why": "A 0 at the end after the decimal point does not change the value.",
@@ -555,6 +556,12 @@
     ["Write 12.30 and 12.3 in the chart. Look at the hundredths column.", {"k": "pv", "cols": "T O . t h", "hl": ["h"], "rows": ["12.30", "12.3"]}],
     ["Shade 30 hundredths. Then shade 3 tenths, 3 full columns.", {"k": "sq100", "n": [30, 30], "names": ["30 hundredths", "3 tenths"]}],
     ["So look at the two shaded parts. Are they the same size? Circle Yes or No.", "="]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  },

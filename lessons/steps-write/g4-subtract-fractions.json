@@ -335,6 +335,7 @@
  "pre-1": {
   "goal": "We find: 3/4 in eighths.",
   "steps": [
+   "1/4 = 2/8. 1 fourth is 2 eighths.",
    "4 × 2 = 8. The bottom is multiplied by 2.",
    "Multiply the top by 2 too.",
    "So 3 × 2 = 6. 3/4 = 6/8."
@@ -352,6 +353,12 @@
     ["Draw a bar for 3/4. Under it, cut 1 fourth into eighths. How many eighths fit?", [{"k": "own", "marks": [["ring", 42, 128, 56, 50], ["ring", 192, 128, 56, 50]], "h": 170}, {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "eighths", "parts": [[2, "?", "w", "d"]]}]}]],
     ["2 eighths fit under 1 fourth. That is why the arrows say × 2.", [{"k": "own", "marks": [["ring", 112, 14, 66, 40], ["ring", 112, 186, 66, 40]], "h": 170}, {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "eighths", "parts": [[1, "1/8", "g"], [1, "1/8", "g"]]}]}]],
     ["So multiply the 3 by 2 too. Write the top number.", [{"k": "own", "marks": [["ring", 42, 72, 56, 42], ["ring", 112, 14, 66, 40]], "h": 170}, {"k": "bar", "rows": [{"lab": "3/4", "parts": [[2, "1/4", "o"], [2, "1/4", "o"], [2, "1/4", "o"], [2, "", "w"]]}, {"lab": "eighths", "parts": [[1, "1/8", "g"], [1, "1/8", "g"], [4, "?", "w", "d"]]}]}]]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3
    ]
   }
  },

@@ -233,9 +233,9 @@
  "youdo-1": {
   "goal": "We decide: which word fits the glass?",
   "steps": [
-   "Find the water level.",
-   "There is nothing inside.",
-   "So circle empty."
+   "Look inside the glass.",
+   "Go down to the bottom. There is no water.",
+   "So circle empty. The glass is empty."
   ],
   "why": "Nothing inside is empty.",
   "say": [
@@ -255,6 +255,11 @@
     ["Point to the top of the glass.", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["line", 6, 14, 140, 14, "r"]]}],
     ["Go down to the bottom. Is there any water?", {"k": "own", "crop": [-4, -6, 158, 222], "marks": [["arrow", 73.0, 2, 73.0, 190, "r"]]}],
     ["So circle the word that fits.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["empty", "full"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3
    ]
   }
  },

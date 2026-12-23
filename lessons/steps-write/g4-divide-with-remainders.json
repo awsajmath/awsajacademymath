@@ -432,9 +432,10 @@
  "warm-3": {
   "goal": "We find: the total of the 5 coins.",
   "steps": [
-   "0.50 + 0.25 = 0.75.",
-   "0.10 + 0.05 + 0.05 = 0.20.",
-   "So 0.75 + 0.20 = 0.95. The total is QR 0.95."
+   "0.50 is 50 dirhams. 0.25 is 25 dirhams.",
+   "Add the 2 biggest coins: 50 + 25 = 75 dirhams.",
+   "Add the 3 small coins: 10 + 5 + 5 = 20 dirhams.",
+   "So 75 + 20 = 95 dirhams. The total is QR 0.95."
   ],
   "why": "Start with the biggest coins. Then add the small ones.",
   "say": [
@@ -449,6 +450,12 @@
     ["Add the 2 biggest coins. 50 + 25 = ?", [{"k": "own", "marks": [["path", "M2,1 L148,1 L148,69 L2,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 100], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"]], "ask": [75]}]],
     ["50 + 25 = 75 dirhams.", [{"k": "own", "marks": [["path", "M2,1 L148,1 L148,69 L2,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75, 100], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"]]}]],
     ["So add the 3 small coins to 75. Then write the total in riyals.", [{"k": "own", "marks": [["path", "M155,1 L354,1 L354,69 L155,69 Z", "y"]], "h": 110}, {"k": "line", "lo": 0, "hi": 100, "step": 5, "lab": [0, 50, 75], "u": " dh", "jumps": [[0, 50, "50"], [50, 75, "25"], [75, 85, "10"], [85, 90, "5"], [90, 95, "5"]], "ask": [95]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    3
    ]
   }
  },

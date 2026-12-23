@@ -380,8 +380,9 @@
  "wedo-2": {
   "goal": "We find: the ones digit, and 456 + 134.",
   "steps": [
-   "Ones: 6 + 4 = 10. Exchange all 10 ones for 1 ten.",
-   "No ones are left. Write 0 in the ones.",
+   "Ones: 6 + 4 = 10.",
+   "The ten frame is full. 10 ones are 1 ten.",
+   "Write a small 1 in the tens. No ones are left.",
    "Tens: 5 + 3 + 1 = 9. Hundreds: 4 + 1 = 5.",
    "So there are 0 ones. 456 + 134 = 590."
   ],
@@ -405,6 +406,13 @@
     ["The frame is full. 6 + 4 = 10. 10 ones are 1 ten.", [{"k": "own", "h": 160, "marks": [["path", "M148,33 H202 V141 H148 Z", "r"]], "crop": [0, 0, 240, 143]}, {"k": "gk", "p": [["tf", 6, 4], ["eq", "6 + 4 = 10"]]}]],
     ["Write a small 1 in the tens. It is the new ten. Look at the empty ones box.", {"k": "own", "marks": [["t", 175, 168, "?", "r", 28], ["t", 121, 208, "1", "r", 22]]}],
     ["So write what is left in the ones. Then add the tens and the hundreds.", {"k": "own", "marks": [["t", 67, 168, "?", "r", 28], ["t", 121, 168, "?", "r", 28], ["t", 175, 168, "?", "r", 28], ["t", 121, 208, "1", "r", 22]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    3
    ]
   }
  },

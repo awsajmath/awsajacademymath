@@ -535,6 +535,7 @@
   "steps": [
    "Hundreds: 5 and 5. They are the same.",
    "Tens: 4 tens is less than 5 tens.",
+   "On the number line, 543 is further left.",
    "So 543 < 554."
   ],
   "why": "Start at the greatest place. The first place that is different decides.",
@@ -550,6 +551,12 @@
     ["Write both numbers in a chart. The hundreds are the same. Look at the tens.", {"k": "pv", "cols": "H T O", "rows": ["543", "554"], "hl": ["T"], "ring": [[0, "T"], [1, "T"]]}],
     ["Mark both numbers on a number line. Which one is further left?", {"k": "line", "lo": 540, "hi": 560, "step": 1, "lab": 5, "pts": [[543, "543"], [554, "554"]]}],
     ["So write < or > between the numbers. The open side faces the greater number.", {"k": "eq", "rows": ["543 ? 554"]}]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  }

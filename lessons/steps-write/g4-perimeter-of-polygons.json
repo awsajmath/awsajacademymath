@@ -237,15 +237,16 @@
  "pre-2": {
   "goal": "We find: 90 ÷ 5.",
   "steps": [
-   "Tens: 9 ÷ 5 = 1 r 4. Exchange 4 tens for 40 ones.",
-   "Ones: 40 ÷ 5 = 8.",
-   "So 90 ÷ 5 = 18."
+   "Cut 90 into 50 and 40.",
+   "50 ÷ 5 = 10.",
+   "40 ÷ 5 = 8.",
+   "So 10 + 8 = 18. 90 ÷ 5 = 18."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "50 and 40 are easy to divide by 5. Then we add the 2 answers.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Cut 90 into 50 and 40.",
+   "Divide each part by 5.",
+   "Add 10 and 8."
   ],
   "answer": "90 ÷ 5 = 18.",
   "pic": {
@@ -254,6 +255,109 @@
     ["Draw a bar for 90. Split it into 50 and 40. Both are easy to divide by 5.", {"k": "bar", "rows": [{"top": "90", "parts": [[50, "50", "o"], [40, "40", "g"]]}]}],
     ["Draw 5 equal rows. Put the 50 in first. 50 ÷ 5 = 10 in each row.", {"k": "area", "w": [10, 8], "h": [5], "wl": ["10", ""], "cells": [["50", "40"]], "hi": [[0, 0]]}],
     ["So find 40 ÷ 5. Add it to 10. Write how many are in each row.", {"+": 1, "wl": ["10", "?"], "hi": [[0, 1]]}]
+   ],
+   "write": [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "90",
+       "parts": [
+        [
+         50,
+         "50",
+         "o"
+        ],
+        [
+         40,
+         "40",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "area",
+     "w": [
+      10,
+      8
+     ],
+     "h": [
+      5
+     ],
+     "wl": [
+      "10",
+      ""
+     ],
+     "cells": [
+      [
+       "50",
+       "40"
+      ]
+     ],
+     "hi": [
+      [
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "k": "area",
+     "w": [
+      10,
+      8
+     ],
+     "h": [
+      5
+     ],
+     "wl": [
+      "10",
+      "?"
+     ],
+     "cells": [
+      [
+       "50",
+       "40"
+      ]
+     ],
+     "hi": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    [
+     {
+      "k": "area",
+      "w": [
+       10,
+       8
+      ],
+      "h": [
+       5
+      ],
+      "wl": [
+       "10",
+       "8"
+      ],
+      "cells": [
+       [
+        "50",
+        "40"
+       ]
+      ],
+      "hi": []
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "10 + 8 = ?"
+      ]
+     }
+    ]
    ]
   }
  },

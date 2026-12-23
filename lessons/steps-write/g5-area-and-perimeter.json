@@ -385,7 +385,7 @@
    "Half of 20 is 10: length + width = 10 m.",
    "9 by 1: 9 × 1 = 9 square m.",
    "7 by 3: 7 × 3 = 21 square m.",
-   "A rectangle closer to a square has more space. Try 5 by 5.",
+   "The rectangle closer to a square has more squares inside.",
    "So 2 ways are 9 by 1 and 7 by 3. The greatest area is 5 by 5: 5 × 5 = 25 square m."
   ],
   "why": "The fence stays 20 m. The space inside grows when the sides get closer to equal.",
@@ -409,6 +409,13 @@
     ["List lengths and widths that make 10. Multiply to find each area.", {"k": "tab", "first": true, "head": ["Length (m)", "9", "8", "7", "6", "5"], "rows": [["Width (m)", "1", "2", "3", "4", "5"], ["Area (square m)", "9", "16", "?", "?", "?"]]}],
     ["Draw some of them. Each one is closer to a square. Count the squares inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [9, 1], [0, 1]], "c": "o", "grid": true, "t": "9 by 1"}, {"p": [[0, 0], [8, 0], [8, 2], [0, 2]], "c": "g", "grid": true, "t": "8 by 2"}, {"p": [[0, 0], [7, 0], [7, 3], [0, 3]], "c": "p", "grid": true, "t": "7 by 3"}]}],
     ["So write 2 ways. Then finish the areas and circle the greatest one.", {"k": "tab", "first": true, "head": ["Length (m)", "9", "8", "7", "6", "5"], "rows": [["Width (m)", "1", "2", "3", "4", "5"], ["Area (square m)", "9", "16", "?", "?", "?"]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3,
+    4
    ]
   },
   "note": "Many answers: any 2 of 9 by 1, 8 by 2, 7 by 3, 6 by 4, 5 by 5. The greatest of the student's own 2 ways is right for them; 5 by 5 is the greatest of all."

@@ -305,8 +305,8 @@
  "pre-0": {
   "goal": "We find: the number of equal parts from 0 to 1.",
   "steps": [
-   "Put a finger on 0.",
-   "Count each space, not each mark: 1, 2, 3, ...",
+   "Find 0 and 1 on the line.",
+   "Start at 0. Count each space, not each mark: 1, 2, 3, ...",
    "Stop at 1.",
    "So there are 6 equal parts from 0 to 1."
   ],
@@ -323,6 +323,12 @@
     ["Look at the line. Find 0 and 1.", {"k": "own", "marks": [["ring", 13, 60, 34, 38], ["ring", 223, 60, 34, 38]]}],
     ["Start at 0. Color each space as you count: 1, 2, ... Go on to 1.", {"k": "own", "marks": [["fill", 31.5, 24, 32.0, 20, "o"], ["fill", 66.5, 24, 32.0, 20, "o"], ["t", 47.5, 6, "1", "b", 20], ["t", 82.5, 6, "2", "b", 20], ["t", 117.5, 6, "?", "b", 20]], "crop": [0, -14, 270, 160]}],
     ["So count all the spaces from 0 to 1. Do not count the marks.", {"k": "own", "marks": [["fill", 31.5, 24, 32, 20, "o"], ["fill", 66.5, 24, 32, 20, "g"], ["fill", 101.5, 24, 32, 20, "o"], ["fill", 136.5, 24, 32, 20, "g"], ["fill", 171.5, 24, 32, 20, "o"], ["fill", 206.5, 24, 32, 20, "g"]], "crop": [0, -14, 270, 160]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },

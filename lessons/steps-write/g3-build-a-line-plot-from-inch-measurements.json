@@ -306,15 +306,15 @@
   "goal": "We find: where to draw an X for each leaf.",
   "steps": [
    "There are 6 leaves. We need 6 X marks.",
-   "Length 2 is in the list 1 time. Length 3 is there 1 time.",
-   "Length 3 1/2 is in the list 1 time.",
-   "Length 2 1/2 is in the list again and again. Its X marks go up in a column.",
-   "So draw 1 X above 2, 3 X above 2 1/2, 1 X above 3 and 1 X above 3 1/2."
+   "The first length is 2. Draw 1 X above 2.",
+   "The next length is 2 1/2. Draw 1 X above 2 1/2.",
+   "Draw 1 X above 3. Then 2 1/2 comes again. Put its X on top.",
+   "So draw the last 2 X marks. In all: 1 X above 2, 3 X above 2 1/2, 1 X above 3 and 1 X above 3 1/2."
   ],
-  "why": "Each X is 1 leaf. The same length goes in the same column.",
+  "why": "Each X is 1 leaf. The same length goes above the same number.",
   "say": [
    "One X for each leaf.",
-   "Same length, same column.",
+   "Same length: X goes on top.",
    "6 leaves, 6 X marks."
   ],
   "answer": "2: 1 X. 2 1/2: 3 X. 3: 1 X. 3 1/2: 1 X.",
@@ -332,6 +332,13 @@
     ["Cross out 2 in the list. The next length is 2 1/2. Draw an X.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["ring", 211.0, 44, 98, 78]], "crop": [87.6, 0, 974.4, 289]}],
     ["Cross out 2 1/2. Next is 3. Then 2 1/2 comes again. Put the X on top.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["x", 224.0, 53, 72, 60], ["t", 810, 143, "X", "b", 40], ["x", 325.59999999999997, 53, 72, 60], ["t", 700, 105, "X", "b", 40], ["ring", 109.39999999999998, 129, 98, 78]], "crop": [87.6, 0, 974.4, 289]}],
     ["So draw an X for each of the last 2 lengths. Check: 6 leaves, 6 X marks.", {"k": "own", "marks": [["t", 590, 143, "X", "b", 40], ["x", 122.39999999999998, 53, 72, 60], ["t", 700, 143, "X", "b", 40], ["x", 224.0, 53, 72, 60], ["t", 810, 143, "X", "b", 40], ["x", 325.59999999999997, 53, 72, 60], ["t", 700, 105, "X", "b", 40], ["x", 122.39999999999998, 138, 72, 60]], "crop": [87.6, 0, 974.4, 289]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -339,14 +346,15 @@
   "goal": "We find: where to draw an X for each ribbon.",
   "steps": [
    "There are 6 ribbons. We need 6 X marks.",
-   "Lengths 1, 2 and 2 1/2 are each in the list 1 time.",
-   "Length 1 1/2 is in the list again and again. Its X marks go up in a column.",
-   "So draw 1 X above 1, 3 X above 1 1/2, 1 X above 2 and 1 X above 2 1/2."
+   "The first length is 1. Draw 1 X above 1.",
+   "The next length is 1 1/2. Draw 1 X above 1 1/2.",
+   "1 1/2 comes again. Put its X on top.",
+   "So draw the last 3 X marks. In all: 1 X above 1, 3 X above 1 1/2, 1 X above 2 and 1 X above 2 1/2."
   ],
-  "why": "Each X is 1 ribbon. The same length goes in the same column.",
+  "why": "Each X is 1 ribbon. The same length goes above the same number.",
   "say": [
    "One X for each ribbon.",
-   "Same length, same column.",
+   "Same length: X goes on top.",
    "6 ribbons, 6 X marks."
   ],
   "answer": "1: 1 X. 1 1/2: 3 X. 2: 1 X. 2 1/2: 1 X.",
@@ -364,6 +372,13 @@
     ["Cross out 1. The next length is 1 1/2. It is halfway from 1 to 2.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["ring", 231.0, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
     ["The next length is 1 1/2 again. Put the new X on top of the first X.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["ring", 332.59999999999997, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
     ["So draw an X for each of the last 3 lengths. Check: 6 ribbons, 6 X marks.", {"k": "own", "marks": [["t", 630, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 750, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 345.59999999999997, 53, 72, 60]], "crop": [107.6, 0, 1034.4, 289]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -402,15 +417,16 @@
  "youdo-4": {
   "goal": "We find: where to draw an X for each key.",
   "steps": [
-   "There are 6 keys. We need 6 X marks.",
-   "Lengths 1 1/2, 1 3/4 and 2 are each in the list 1 time.",
-   "Length 1 1/4 is in the list again and again. Its X marks go up in a column.",
-   "So draw 3 X above 1 1/4, 1 X above 1 1/2, 1 X above 1 3/4 and 1 X above 2."
+   "There are 6 keys. We need 6 X marks. The line goes up in fourths.",
+   "The first length is 1 1/4. Draw 1 X above 1 1/4.",
+   "The next length is 1 1/2. Draw 1 X above 1 1/2.",
+   "1 1/4 comes again. Put its X on top.",
+   "So draw the last 3 X marks. In all: 3 X above 1 1/4, 1 X above 1 1/2, 1 X above 1 3/4 and 1 X above 2."
   ],
-  "why": "Each X is 1 key. The same length goes in the same column.",
+  "why": "Each X is 1 key. The same length goes above the same number.",
   "say": [
    "One X for each key.",
-   "Same length, same column.",
+   "Same length: X goes on top.",
    "6 keys, 6 X marks."
   ],
   "answer": "1 1/4: 3 X. 1 1/2: 1 X. 1 3/4: 1 X. 2: 1 X.",
@@ -428,6 +444,13 @@
     ["Cross out 1 1/4. The next length is 1 1/2. Draw an X above it.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["ring", 231.0, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
     ["Next is 1 1/4 again. Put the new X on top of the first X.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["ring", 332.59999999999997, 44, 98, 78]], "crop": [107.6, 0, 1034.4, 289]}],
     ["So draw an X for each of the last 3 lengths. Check: 6 keys, 6 X marks.", {"k": "own", "marks": [["t", 750, 143, "X", "b", 40], ["x", 142.39999999999998, 53, 72, 60], ["t", 870, 143, "X", "b", 40], ["x", 244.0, 53, 72, 60], ["t", 750, 105, "X", "b", 40], ["x", 345.59999999999997, 53, 72, 60]], "crop": [107.6, 0, 1034.4, 289]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

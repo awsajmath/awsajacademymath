@@ -109,11 +109,11 @@
  "ido-0": {
   "goal": "We find: how much longer the red ribbon is.",
   "steps": [
-   "The ? box is the gap. Take blue away from red: 45 − 28.",
-   "Exchange 1 ten for 10 ones. 45 is 3 tens and 15 ones.",
-   "Ones: 15 − 8 = 7.",
-   "Tens: 30 − 20 = 10.",
-   "So 45 − 28 = 17. The red ribbon is 17 cm longer."
+   "The ? box is the gap. Find 45 − 28.",
+   "Count on from 28. Jump to 30.",
+   "The first jump is 2: 28 + 2 = 30.",
+   "The second jump is 15: 30 + 15 = 45.",
+   "So 2 + 15 = 17. 45 − 28 = 17. The red ribbon is 17 cm longer."
   ],
   "why": "The gap is the part of the red ribbon past the blue ribbon. Check: 28 + 17 = 45.",
   "say": [
@@ -138,17 +138,24 @@
     ["Find 45 − 28 = ? Count on. Jump from 28 to 30. How far is it?", [{"k": "own", "marks": [["ring", 253.6, 6, 90.4, 54]], "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [28, 30, 45], "jumps": [[28, 30, "?"]]}]],
     ["The first jump is 2. Now jump from 30 to 45. How far is it?", [{"k": "own", "marks": [["ring", 253.6, 6, 90.4, 54]], "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [28, 30, 45], "jumps": [[28, 30, "2"], [30, 45, "?"]]}]],
     ["So add the 2 jumps, 2 and 15. Write how many cm.", [{"k": "own", "marks": [["ring", 253.6, 6, 90.4, 54]], "h": 130}, {"k": "line", "lo": 25, "hi": 50, "step": 1, "lab": [28, 30, 45], "jumps": [[28, 30, "2"], [30, 45, "15"]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },
  "wedo-0": {
   "goal": "We find: how much longer Omar's stick is.",
   "steps": [
-   "The ? box is the gap. Take 36 away from 52. Circle −.",
-   "Exchange 1 ten for 10 ones. 52 is 4 tens and 12 ones.",
-   "Ones: 12 − 6 = 6.",
-   "Tens: 40 − 30 = 10.",
-   "So 52 − 36 = 16. Omar's stick is 16 cm longer."
+   "The ? box is the gap. Find 52 − 36. Circle −.",
+   "Count on from 36. Jump to 40.",
+   "The first jump is 4: 36 + 4 = 40.",
+   "The second jump is 12: 40 + 12 = 52.",
+   "So 4 + 12 = 16. 52 − 36 = 16. Omar's stick is 16 cm longer."
   ],
   "why": "The gap is the part of Omar's stick past Sara's stick. Check: 36 + 16 = 52.",
   "say": [
@@ -173,17 +180,24 @@
     ["Find 52 − 36 = ? Count on. Jump from 36 to 40. How far is it?", [{"k": "own", "marks": [["ring", 271.1, 6, 72.9, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 55, "step": 1, "lab": [36, 40, 52], "jumps": [[36, 40, "?"]]}]],
     ["The first jump is 4. Now jump from 40 to 52. How far is it?", [{"k": "own", "marks": [["ring", 271.1, 6, 72.9, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 55, "step": 1, "lab": [36, 40, 52], "jumps": [[36, 40, "4"], [40, 52, "?"]]}]],
     ["So add the 2 jumps, 4 and 12. Write how many cm.", [{"k": "own", "marks": [["ring", 271.1, 6, 72.9, 54]], "h": 130}, {"k": "line", "lo": 35, "hi": 55, "step": 1, "lab": [36, 40, 52], "jumps": [[36, 40, "4"], [40, 52, "12"]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },
  "youdo-4": {
   "goal": "We find: how much longer Noor's rope is.",
   "steps": [
-   "The ? box is the gap. Take 34 away from 61. Circle −.",
-   "Exchange 1 ten for 10 ones. 61 is 5 tens and 11 ones.",
-   "Ones: 11 − 4 = 7.",
-   "Tens: 50 − 30 = 20.",
-   "So 61 − 34 = 27. Noor's rope is 27 inches longer."
+   "The ? box is the gap. Find 61 − 34. Circle −.",
+   "Count on from 34. Jump to 40.",
+   "The first jump is 6: 34 + 6 = 40.",
+   "The second jump is 21: 40 + 21 = 61.",
+   "So 6 + 21 = 27. 61 − 34 = 27. Noor's rope is 27 inches longer."
   ],
   "why": "The gap is the part of Noor's rope past Ali's rope. Check: 34 + 27 = 61.",
   "say": [
@@ -208,17 +222,25 @@
     ["Find 61 − 34 = ? Count on. Jump from 34 to 40. How far is it?", [{"k": "own", "marks": [["ring", 237.3, 6, 106.7, 54]], "h": 130}, {"k": "line", "lo": 30, "hi": 65, "step": 1, "lab": [34, 40, 61], "jumps": [[34, 40, "?"]]}]],
     ["The first jump is 6. Now jump from 40 to 61. How far is it?", [{"k": "own", "marks": [["ring", 237.3, 6, 106.7, 54]], "h": 130}, {"k": "line", "lo": 30, "hi": 65, "step": 1, "lab": [34, 40, 61], "jumps": [[34, 40, "6"], [40, 61, "?"]]}]],
     ["So add the 2 jumps, 6 and 21. Write how many inches.", [{"k": "own", "marks": [["ring", 237.3, 6, 106.7, 54]], "h": 130}, {"k": "line", "lo": 30, "hi": 65, "step": 1, "lab": [34, 40, 61], "jumps": [[34, 40, "6"], [40, 61, "21"]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },
  "wedo-3": {
   "goal": "We find: how much longer the table is.",
   "steps": [
-   "Write 48 in the desk bar and 60 in the table bar. The gap is 60 − 48. Circle −.",
-   "Exchange 1 ten for 10 ones. 60 is 5 tens and 10 ones.",
-   "Ones: 10 − 8 = 2.",
-   "Tens: 50 − 40 = 10.",
-   "So 60 − 48 = 12. The table is 12 inches longer."
+   "Write 48 in the desk bar. Write 60 in the table bar.",
+   "The ? box is the gap. Find 60 − 48. Circle −.",
+   "Count on from 48. Jump to 50.",
+   "The first jump is 2: 48 + 2 = 50.",
+   "The second jump is 10: 50 + 10 = 60.",
+   "So 2 + 10 = 12. 60 − 48 = 12. The table is 12 inches longer."
   ],
   "why": "The gap is the part of the table past the desk. Check: 48 + 12 = 60.",
   "say": [
@@ -244,6 +266,14 @@
     ["Find 60 − 48 = ? Count on. Jump from 48 to 50. How far is it?", [{"k": "own", "marks": [["t", 196, 34, "48", "n", 30], ["t", 221, 110, "60", "n", 30], ["ring", 298, 6, 46, 54]], "h": 130}, {"k": "line", "lo": 45, "hi": 65, "step": 1, "lab": [48, 50, 60], "jumps": [[48, 50, "?"]]}]],
     ["The first jump is 2. Now jump from 50 to 60. How far is it?", [{"k": "own", "marks": [["t", 196, 34, "48", "n", 30], ["t", 221, 110, "60", "n", 30], ["ring", 298, 6, 46, 54]], "h": 130}, {"k": "line", "lo": 45, "hi": 65, "step": 1, "lab": [48, 50, 60], "jumps": [[48, 50, "2"], [50, 60, "?"]]}]],
     ["So add the 2 jumps, 2 and 10. Write how many inches.", [{"k": "own", "marks": [["t", 196, 34, "48", "n", 30], ["t", 221, 110, "60", "n", 30], ["ring", 298, 6, 46, 54]], "h": 130}, {"k": "line", "lo": 45, "hi": 65, "step": 1, "lab": [48, 50, 60], "jumps": [[48, 50, "2"], [50, 60, "10"]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    6
    ]
   }
  },
@@ -381,9 +411,9 @@
   "goal": "We find: how long the yellow ribbon is.",
   "steps": [
    "Yellow is as long as green, and 18 more. Circle +.",
-   "Ones: 4 + 8 = 12. Exchange 10 ones for 1 ten.",
-   "Tens: 20 + 10 = 30.",
-   "So 30 + 12 = 42. 24 + 18 = 42. The yellow ribbon is 42 cm."
+   "Start at 24. Jump 10: 24 + 10 = 34.",
+   "18 is 10 and 8. Now jump 8 from 34.",
+   "So 34 + 8 = 42. 24 + 18 = 42. The yellow ribbon is 42 cm."
   ],
   "why": "The long bar is the short bar and the gap together. Check: 42 − 18 = 24.",
   "say": [
@@ -406,6 +436,12 @@
     ["Yellow is longer. It is as long as green, and 18 more. Put the 2 parts together.", [{"k": "own", "marks": [["path", "M238.9,2 V140", "r"]]}, {"k": "eq", "rows": ["24 + 18 = ?"]}]],
     ["Start at 24. Jump 10. Where do you land?", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24], "jumps": [[24, 34, "10"]], "ask": [34]}]],
     ["So jump the last 8 from 34. Write how many cm.", [{"k": "own", "h": 130}, {"k": "line", "lo": 20, "hi": 50, "step": 1, "lab": [24, 34], "jumps": [[24, 34, "10"], [34, 42, "8"]], "ask": [42]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
    ]
   }
  },
@@ -413,9 +449,10 @@
   "goal": "We find: how long the red rope is.",
   "steps": [
    "Red is as long as blue, and 17 more. Circle +.",
-   "Ones: 6 + 7 = 13. Exchange 10 ones for 1 ten.",
-   "Tens: 50 + 10 = 60.",
-   "So 60 + 13 = 73. 56 + 17 = 73. The red rope is 73 inches."
+   "Start at 56. Jump 10: 56 + 10 = 66.",
+   "Now jump 4: 66 + 4 = 70.",
+   "17 is 10, 4 and 3. Jump the last 3 from 70.",
+   "So 70 + 3 = 73. 56 + 17 = 73. The red rope is 73 inches."
   ],
   "why": "The long bar is the short bar and the gap together. Check: 73 − 17 = 56.",
   "say": [
@@ -439,6 +476,13 @@
     ["Start at 56. Jump 10. Where do you land?", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56], "jumps": [[56, 66, "10"]], "ask": [66]}]],
     ["You land on 66. Now jump 4. Where do you land?", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56, 66], "jumps": [[56, 66, "10"], [66, 70, "4"]], "ask": [70]}]],
     ["So jump the last 3 from 70. Write how many inches.", [{"k": "own", "marks": [["t", 221, 110, "?", "r", 30]], "h": 130}, {"k": "line", "lo": 55, "hi": 80, "step": 1, "lab": [56, 66, 70], "jumps": [[56, 66, "10"], [66, 70, "4"], [70, 73, "3"]], "ask": [73]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },
@@ -576,16 +620,16 @@
  "youdo-3": {
   "goal": "We find: how far Ali runs.",
   "steps": [
-   "17 + ? = 54. The missing part is how far Ali runs. Find 54 − 17.",
-   "Exchange 1 ten for 10 ones. 54 is 4 tens and 14 ones.",
-   "Ones: 14 − 7 = 7.",
-   "Tens: 40 − 10 = 30.",
-   "So 54 − 17 = 37. 17 + 37 = 54. Ali runs 37 m."
+   "17 + ? = 54. The missing part is how far Ali runs.",
+   "Count on from 17. Jump to 20.",
+   "The first jump is 3: 17 + 3 = 20.",
+   "The second jump is 34: 20 + 34 = 54.",
+   "So 3 + 34 = 37. 17 + 37 = 54. Ali runs 37 m."
   ],
   "why": "How far is the gap between the start and the stop.",
   "say": [
    "Start at 17. Stop at 54.",
-   "54 − 17 = 37.",
+   "17 + 37 = 54.",
    "Ali runs 37 meters."
   ],
   "answer": "17 + 37 = 54. Ali runs 37 m.",
@@ -604,6 +648,13 @@
     ["Count on. Jump from 17 to 20. How far is it?", [{"k": "own", "h": 150}, {"k": "line", "lo": 15, "hi": 55, "step": 1, "lab": [17, 20, 54], "jumps": [[17, 20, "?"]]}]],
     ["The first jump is 3. Now jump from 20 to 54. How far is it?", [{"k": "own", "h": 150}, {"k": "line", "lo": 15, "hi": 55, "step": 1, "lab": [17, 20, 54], "jumps": [[17, 20, "3"], [20, 54, "?"]]}]],
     ["So add the 2 jumps, 3 and 34. Write how many meters Ali runs.", [{"k": "own", "h": 150}, {"k": "line", "lo": 15, "hi": 55, "step": 1, "lab": [17, 20, 54], "jumps": [[17, 20, "3"], [20, 54, "34"]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  }

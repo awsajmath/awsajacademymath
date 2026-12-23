@@ -250,13 +250,13 @@
  "youdo-2": {
   "goal": "We find: the amount, and circle it.",
   "steps": [
-   "Count the notes: QR 5.",
-   "Count the coins: 25, 50 dh.",
+   "Read the note: QR 5.",
+   "Count the coins: 25 + 25 = 50 dh.",
    "So circle QR 5 and 50 dh."
   ],
   "why": "The note makes QR 5 and the coins make 50 dh.",
   "say": [
-   "Notes: QR 5.",
+   "Note: QR 5.",
    "Coins: 50 dh.",
    "QR 5 and 50 dh."
   ],
@@ -274,6 +274,11 @@
     ["Read the note. How many riyals?", {"k": "own", "marks": [["path", "M1 12H157V98H1Z", "b"]]}],
     ["Count the coins: 25, and 25 more. How many dirhams?", {"k": "own", "marks": [["t", 221, 126, "25", "b", 22], ["t", 339, 128, "?", "o", 22], ["path", "M166 1H392V109H166Z", "b"]], "crop": [0, -2, 394, 150]}],
     ["So circle the choice with the same riyals and dirhams.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["QR 5 and 50 dh", "QR 55", "55 dh", "QR 5 and 25 dh"], {"per": 2}]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },
@@ -420,6 +425,11 @@
     ["Look at the 2 kinds of money.", {"k": "own"}],
     ["Read the word on each one.", {"k": "own", "marks": [["path", "M38 66H120V83H38Z", "b"], ["path", "M198 62H234V82H198Z", "g"]]}],
     ["So circle the one that says riyals.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    1,
+    2
    ]
   }
  }

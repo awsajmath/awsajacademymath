@@ -53,12 +53,12 @@
  "ido-0": {
   "goal": "We find: the number of sides of each shape.",
   "steps": [
-   "Put a finger on a corner. Trace and count each side.",
+   "Start at the dot. Trace and count each side.",
    "Square: 4 sides.",
    "Pentagon: 5 sides.",
    "Triangle: 3 sides.",
    "Hexagon: 6 sides.",
-   "So square 4, pentagon 5, triangle 3, hexagon 6 sides."
+   "So square 4, pentagon 5, triangle 3. A hexagon has 6 sides."
   ],
   "why": "We counted each straight side once, and 6 sides names the hexagon.",
   "say": [
@@ -81,6 +81,14 @@
     ["Pentagon: start at the dot. Trace each side and count.", {"k": "own", "marks": [["line", 225.0, 10.9, 285.0, 54.5, "r"], ["line", 285.0, 54.5, 262.1, 125.1, "r"], ["t", 264.4, 19.8, "1", "r", 28], ["t", 288.8, 94.7, "2", "r", 28], ["dot", 225.0, 10.9, "n"]], "crop": [-14, -24, 628, 226]}],
     ["Do the same for the triangle and the hexagon.", {"k": "own", "marks": [["line", 375.0, 16.0, 435.0, 120.0, "r"], ["t", 418.9, 60.0, "1", "r", 28], ["dot", 375.0, 16.0, "n"], ["line", 495.0, 16.0, 555.0, 16.0, "r"], ["t", 525.0, 0.0, "1", "r", 28], ["dot", 495.0, 16.0, "n"]], "crop": [-14, -24, 628, 226]}],
     ["So write each number in its box. Then finish the sentence.", [{"k": "own", "marks": [["ring", 49, 135, 52, 52], ["ring", 199, 135, 52, 52], ["ring", 349, 135, 52, 52], ["ring", 499, 135, 52, 52]]}, {"k": "eq", "rows": ["A _ has _ sides."], "size": 34}]]
+   ],
+   "w": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

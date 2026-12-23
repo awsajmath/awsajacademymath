@@ -123,7 +123,7 @@
   "steps": [
    "A sphere is round like a ball. It has no flat faces.",
    "A has flat faces. It is a cube.",
-   "C has 2 flat circles. It is a cylinder.",
+   "C has a flat circle on top. It is a cylinder.",
    "So circle B. It is round all over."
   ],
   "why": "A sphere is round all over, like a ball.",
@@ -141,6 +141,12 @@
     ["Yes, A has flat faces. Does C have a flat face?", {"k": "own", "marks": [["path", "M11.2 86.4L44.2 94.1L44.2 58.0L11.2 50.3Z", "r"], ["path", "M170.9 44.2A19.1 6.5 0 0 1 209.1 44.2A19.1 6.5 0 0 1 170.9 44.2", "r"]]}],
     ["Yes, C has a flat circle on top. Now look at B.", {"k": "own", "marks": [["path", "M11.2 86.4L44.2 94.1L44.2 58.0L11.2 50.3Z", "r"], ["path", "M170.9 44.2A19.1 6.5 0 0 1 209.1 44.2A19.1 6.5 0 0 1 170.9 44.2", "r"], ["ring", 78, 30, 72, 72]]}],
     ["So circle the sphere. A sphere has no flat faces.", {"k": "own"}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    4
    ]
   }
  },
@@ -338,9 +344,9 @@
  "wedo-3": {
   "goal": "We decide: is Esraa right that this is a square?",
   "steps": [
+   "Each face of the shape is a square.",
    "A square is flat. It is 2D.",
    "This shape is solid. It is 3D.",
-   "Each face of the shape is a square.",
    "So circle No. It is a cube."
   ],
   "why": "A cube has square faces, but it is a solid shape.",
@@ -365,6 +371,12 @@
     ["A square is flat. Is this shape flat or solid?", [{"k": "own", "h": 230}, {"k": "gk", "p": [["t", "flat or solid?", "b", 30]]}]],
     ["The shape is solid. It has more than 1 face.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["t", "solid", "b", 30]]}]],
     ["So circle Yes or No. Then write the shape’s name.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "It is a [?]", 32]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
    ]
   }
  },

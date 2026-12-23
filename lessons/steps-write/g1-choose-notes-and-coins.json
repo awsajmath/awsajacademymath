@@ -518,6 +518,11 @@
     ["Point to the big number on the coin.", {"k": "own", "marks": [["ring", 40, 46, 48, 36]]}],
     ["The word dh means dirhams.", {"k": "own", "marks": [["ring", 44, 82, 40, 24]]}],
     ["So circle the value with the same number as the coin.", [{"k": "own", "h": 165, "marks": [["ring", 40, 46, 48, 36]]}, {"k": "gk", "p": [["opt", ["25 dh", "5 dh"], {}]]}]]
+   ],
+   "w": [
+    0,
+    0,
+    2
    ]
   }
  }

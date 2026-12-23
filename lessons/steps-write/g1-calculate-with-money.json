@@ -407,14 +407,14 @@
   "goal": "We decide: is 25 dh + 25 dh = 50 dh true?",
   "steps": [
    "25 is 20 and 5.",
-   "Add the tens: 20 + 20 = 40.",
-   "Add the ones: 5 + 5 = 10.",
+   "Put the 20s together: 20 + 20 = 40.",
+   "Put the 5s together: 5 + 5 = 10.",
    "So 40 + 10 = 50. It is True."
   ],
   "why": "Both sides have the same value.",
   "say": [
-   "Add the tens.",
-   "Add the ones.",
+   "Put the 20s together.",
+   "Put the 5s together.",
    "Both sides are the same."
   ],
   "answer": "True. 25 dh + 25 dh = 50 dh.",
@@ -430,6 +430,12 @@
     ["25 is 20 and 5. Show it two times.", [{"k": "own", "h": 130, "marks": [["t", 73, 35, "+", "n", 24]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20", "o"], [5, "5", "g"], [20, "20", "o"], [5, "5", "g"]], "under": [[0, 1, "25"], [2, 3, "25"]]}]}]],
     ["Put the 20s together. Put the 5s together.", [{"k": "own", "h": 130, "marks": [["t", 73, 35, "+", "n", 24]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[20, "20", "o"], [20, "20", "o"], [5, "5", "g"], [5, "5", "g"]], "top": "50 dh?", "under": [[0, 1, "?"], [2, 3, "?"]]}]}]],
     ["So add the 2 parts. Is it 50? Circle True or False.", [{"k": "own", "h": 130, "marks": [["t", 73, 35, "+", "n", 24]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "o"], [20, "20", "o"], [5, "5", "g"], [5, "5", "g"]]]], {"top": "50 dh?"}], ["opt", ["True", "False"], {}]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
    ]
   }
  },

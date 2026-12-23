@@ -366,9 +366,9 @@
   "goal": "We decide: how can Asma check?",
   "steps": [
    "The glasses are different shapes.",
-   "A is taller, but B is wider.",
-   "Looking at which is taller is not enough.",
-   "So circle pour one into the other."
+   "A is taller than B.",
+   "B is wider than A.",
+   "So looking is not enough. Circle pour one into the other."
   ],
   "why": "Different shapes can trick our eyes. Pouring shows which holds more.",
   "say": [
@@ -389,6 +389,12 @@
     ["Look how high. A is taller than B.", {"k": "own", "marks": [["arrow", 96, 200, 96, 12, "r"], ["arrow", 292, 200, 292, 102, "r"]]}],
     ["Look how wide. B is wider than A.", {"k": "own", "marks": [["arrow", 16, 212, 72, 212, "r"], ["arrow", 136, 212, 282, 212, "r"]]}],
     ["So can Asma just look? Circle the way to check.", [{"k": "own"}, {"k": "cards", "items": ["pour one into the other", "look at which is taller"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

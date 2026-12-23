@@ -398,9 +398,9 @@
  "youdo-6": {
   "goal": "We find: the numbers in the 10 times-table.",
   "steps": [
-   "Numbers in the 10 times-table end in 0.",
-   "35 ends in 5. No.",
-   "15 ends in 5 and 64 ends in 4. No.",
+   "10, 20 and 30 end in 0.",
+   "Top row: 35 ends in 5. 40 and 70 end in 0.",
+   "Next row: 15 ends in 5. 100 ends in 0. 64 ends in 4.",
    "So circle 40, 70 and 100. They end in 0."
   ],
   "why": "A number in the 10 times-table is all tens. It has 0 ones.",
@@ -426,6 +426,12 @@
     ["Look at the top row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 63, 68.6, 63, "r"], ["line", 177.9, 63, 195.9, 63, "r"], ["line", 305.1, 63, 323.1, 63, "r"]]}],
     ["Look at the next row. Read each ones digit.", {"k": "own", "marks": [["line", 50.6, 125, 68.6, 125, "r"], ["line", 188, 125, 206, 125, "r"], ["line", 305.1, 125, 323.1, 125, "r"]], "crop": [0, 0, 354, 134]}],
     ["So circle each number that ends in 0.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
    ]
   }
  }

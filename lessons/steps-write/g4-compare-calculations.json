@@ -392,14 +392,14 @@
  "youdo-4": {
   "goal": "We decide: how 789 − 593 and 889 − 593 compare.",
   "steps": [
-   "593 is taken away from both.",
-   "789 is less than 889. The first one starts with less.",
+   "789 is less than 889. The first bar is shorter.",
+   "Take away 593 from both bars. The first bar has less left.",
    "So 789 − 593 < 889 − 593."
   ],
   "why": "Take away the same number: start with less, less is left.",
   "say": [
-   "593 is the same.",
    "789 is less than 889.",
+   "593 is the same.",
    "Start with less, less is left."
   ],
   "answer": "789 − 593 < 889 − 593",
@@ -414,6 +414,11 @@
     ["Draw a bar for 789 and a bar for 889. The second bar is 100 longer.", {"k": "bar", "rows": [{"parts": [[789, "789", "w"]], "lab": "789 − 593"}, {"parts": [[889, "889", "w"]], "lab": "889 − 593"}]}],
     ["Cross out the same 593 on both bars. Compare the parts that are left.", {"k": "bar", "rows": [{"parts": [[593, "", "w", "x"], [196, "left"]], "lab": "789 − 593", "under": [[0, 0, "593"]]}, {"parts": [[593, "", "w", "x"], [296, "left"]], "lab": "889 − 593", "under": [[0, 0, "593"]]}]}],
     ["So write <, > or =. Compare the parts that are left.", [{"k": "bar", "rows": [{"parts": [[593, "", "w", "x"], [196, "left"]], "lab": "789 − 593", "under": [[0, 0, "593"]]}, {"parts": [[593, "", "w", "x"], [296, "left"]], "lab": "889 − 593", "under": [[0, 0, "593"]]}]}, {"k": "eq", "rows": ["789 − 593 ? 889 − 593"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  },

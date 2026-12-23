@@ -325,9 +325,10 @@
  "youdo-4": {
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
-   "Change each to a percent first.",
-   "0.03 = 3%. 0.33 = 33%. 13% and 30% stay.",
-   "Order the percents, smallest first.",
+   "13% and 30% are percents already.",
+   "0.03 is 3 hundredths. 0.03 = 3%.",
+   "0.33 is 33 hundredths. 0.33 = 33%.",
+   "33% is after 30% on the line.",
    "So the order is 0.03, 13%, 30%, 0.33."
   ],
   "why": "As percents they are 3%, 13%, 30% and 33%.",
@@ -352,6 +353,13 @@
     ["Look at 0.33. It is 33 hundredths. 0.33 = ?%", [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]],
     ["0.33 = 33%. Is it before 30% or after 30%?", [{"k": "own", "marks": [["ring", 460, 4, 130, 86], ["t", 221, 114, "= 3%", "g", 28], ["t", 525, 114, "= 33%", "b", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]],
     ["So put 33% on the line too. Write the 4 cards from left to right.", [{"k": "own", "marks": [["t", 221, 114, "= 3%", "g", 28], ["t", 525, 114, "= 33%", "b", 28]], "h": 160, "crop": [0, -2, 594, 136]}, {"k": "line", "lo": 0, "hi": 40, "step": 1, "lab": [0, 10, 20, 40], "u": "%", "pts": [[3, "3%", "g"], [13, "13%", "o"], [30, "30%", "o"]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    4,
+    5
    ]
   }
  },

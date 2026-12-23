@@ -458,9 +458,10 @@
  "youdo-7": {
   "goal": "We find: the missing digits.",
   "steps": [
-   "Ones: the number and 9 make 16. 16 − 9 = 7.",
-   "Write 6. Exchange 10 ones for 1 ten.",
-   "Tens: 5, the missing digit and 1 make 10. 10 − 5 − 1 = 4.",
+   "Ones: a number and 9 end in 6. They make 16.",
+   "Count on from 9 to 16. The jump is 7.",
+   "16 ones is 1 ten and 6 ones. Write a small 1 under T.",
+   "Tens: 5, the missing digit and 1 make 10. 5 + 4 + 1 = 10.",
    "Hundreds: 3 + 1 = 4.",
    "So the missing digits are 7 and 4. 357 + 49 = 406."
   ],
@@ -485,6 +486,14 @@
     ["16 ones is 1 ten and 6 ones. Write a small 1 under T for the new ten.", {"k": "own", "marks": [["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}],
     ["Tens: 5, the missing number and 1 make 10 tens.", [{"k": "own", "h": 170, "marks": [["ring", 96, 35, 50, 160], ["t", 121, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}, {"k": "bar", "rows": [{"top": "10 tens", "parts": [[5, "5", "b"], [4, "?", "w"], [1, "1", "g"]]}]}]],
     ["So write the two missing digits. Check: 3 hundreds and 1 more make 4.", {"k": "own", "marks": [["t", 175, 60, "?", "r", 26], ["t", 121, 114, "?", "r", 26], ["t", 121, 212, "1", "r", 20], ["t", 67, 212, "1", "r", 20]], "crop": [0, 0, 210, 228]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  }

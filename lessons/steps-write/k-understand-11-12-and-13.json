@@ -367,6 +367,12 @@
     ["B shows 1 ten and 3 ones.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M222,8 h92 v186 h-92 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22]]}],
     ["Look at C. Read the parts: 10 and 2.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["path", "M355,0 h208 v192 h-208 Z", "b"], ["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22], ["t", 459, 254, "10 and 2", "g", 22]]}],
     ["So circle all the pictures that show 13.", {"k": "own", "crop": [-6, -6, 580, 282], "marks": [["t", 93, 254, "1 ten 3 ones", "g", 22], ["t", 268, 254, "1 ten 3 ones", "g", 22], ["t", 459, 254, "10 and 2", "g", 22]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    6
    ]
   }
  },

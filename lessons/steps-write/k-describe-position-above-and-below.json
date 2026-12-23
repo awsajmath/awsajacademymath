@@ -316,8 +316,9 @@
  "pre-0": {
   "goal": "We find: the higher balloon.",
   "steps": [
-   "Look at the blue balloon. It is closer to the ground.",
-   "Look at the red balloon. It is further up.",
+   "Look at the red balloon and the blue balloon.",
+   "Draw a line across the top of each balloon.",
+   "Look at the 2 lines. Which is further up?",
    "So the red balloon is higher. Circle it."
   ],
   "why": "Higher means further up.",
@@ -332,6 +333,12 @@
     ["Look at the 2 balloons.", {"k": "own", "crop": [-10, -6, 300, 318]}],
     ["Draw a line across the top of each balloon.", {"k": "own", "crop": [-10, -6, 300, 318], "marks": [["line", 20, 14, 260, 14, "r"], ["line", 20, 124, 260, 124, "b"]]}],
     ["So circle the balloon that is further up.", {"k": "own", "crop": [-10, -6, 300, 318]}]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  },

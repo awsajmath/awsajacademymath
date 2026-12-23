@@ -301,6 +301,11 @@
     ["Find a triangle at the back too.", {"k": "own", "marks": [["path", "M14.0 119.3L92.1 152.0L53.0 62.8Z", "r"], ["path", "M95.9 70.5L174.0 103.2L135.0 14.0Z", "b"]]}],
     ["Now trace a rectangle. Find more. Some are hidden.", {"k": "own", "marks": [["path", "M92.1 152.0L53.0 62.8L135.0 14.0L174.0 103.2Z", "g"]]}],
     ["So write how many triangles and rectangles.", [{"k": "own"}, {"k": "eq", "rows": ["? triangles and ? rectangles"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },
@@ -456,14 +461,14 @@
  "exit-1": {
   "goal": "We decide: does a square-based pyramid have 4 faces?",
   "steps": [
-   "The sides are 4 triangles.",
    "The bottom is 1 square. It is a face too.",
-   "So 4 + 1 = 5 faces, not 4. Circle False."
+   "The sides are 4 triangles.",
+   "So 1 + 4 = 5 faces, not 4. Circle False."
   ],
   "why": "The face on the bottom counts too.",
   "say": [
-   "4 triangles.",
    "1 square.",
+   "4 triangles.",
    "5 faces, not 4."
   ],
   "answer": "False. It has 5 faces: 1 square and 4 triangles.",
@@ -479,6 +484,11 @@
     ["Open the pyramid flat. Find the square.", [{"k": "own", "h": 150, "crop": [-10, 0, 188, 153]}, {"k": "grid", "x": [-2, 12], "y": [0, 6], "noax": true, "polys": [{"p": [[4, 2], [6, 2], [5, 0.2]], "c": "g"}, {"p": [[6, 2], [6, 4], [7.8, 3]], "c": "g"}, {"p": [[6, 4], [4, 4], [5, 5.8]], "c": "g"}, {"p": [[4, 4], [4, 2], [2.2, 3]], "c": "g"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y"}]}]],
     ["Now count the triangles. Add the square.", [{"k": "own", "h": 150, "crop": [-10, 0, 188, 153]}, {"k": "grid", "x": [-2, 12], "y": [0, 6], "noax": true, "polys": [{"p": [[4, 2], [6, 2], [5, 0.2]], "c": "g"}, {"p": [[6, 2], [6, 4], [7.8, 3]], "c": "g"}, {"p": [[6, 4], [4, 4], [5, 5.8]], "c": "g"}, {"p": [[4, 4], [4, 2], [2.2, 3]], "c": "g"}, {"p": [[4, 2], [6, 2], [6, 4], [4, 4]], "c": "y"}]}]],
     ["So is it 4 faces? Circle True or False.", [{"k": "own", "crop": [-10, 0, 188, 153]}, {"k": "cards", "items": ["True", "False"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  }

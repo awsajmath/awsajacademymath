@@ -338,8 +338,9 @@
  "wedo-0": {
   "goal": "We find: the value of each letter.",
   "steps": [
-   "Start small. I is one line. V is one hand of fingers.",
-   "X is two hands of fingers.",
+   "I comes just before 2 and 3.",
+   "V comes between 4 and 6.",
+   "X comes between 9 and 11.",
    "L comes between 40 and 60 when we count in tens.",
    "C comes between 90 and 110 when we count in tens.",
    "So I = 1, V = 5, X = 10, L = 50 and C = 100."
@@ -367,6 +368,14 @@
     ["Find X. IX is 9 and XI is 11. What is X?", [{"k": "own", "marks": [["path", "M210 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["IX", "X", "XI"], "rows": [["9", "?", "11"]], "hc": [1]}]],
     ["Find L. Count in tens. XL is 40 and LX is 60. What is L?", [{"k": "own", "marks": [["path", "M314 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["XL", "L", "LX"], "rows": [["40", "?", "60"]], "hc": [1]}]],
     ["So find C. Count in tens. XC is 90 and CX is 110. Write all 5 values.", [{"k": "own", "marks": [["path", "M418 2 h104 v108 h-104 Z", "r"]], "h": 130, "crop": [-3, -3, 530, 118]}, {"k": "tab", "head": ["XC", "C", "CX"], "rows": [["90", "?", "110"]], "hc": [1]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },

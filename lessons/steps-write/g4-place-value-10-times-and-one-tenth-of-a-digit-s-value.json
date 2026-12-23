@@ -698,10 +698,11 @@
  "youdo-9": {
   "goal": "We find: the 2 missing numbers in the chain.",
   "steps": [
-   "× 10 moves each digit 1 place to the left.",
-   "The first box: 30 × 10 = 300.",
-   "The second box is 10 times the first box.",
-   "So 300 × 10 = 3,000. The missing numbers are 300 and 3,000."
+   "Start with 30. Each arrow is × 10.",
+   "First box: the 3 moves 1 place to the left, to the hundreds.",
+   "Second box: the 3 moves 1 more place, to the thousands.",
+   "Write 0 in each empty place.",
+   "So 30 × 10 = 300 and 300 × 10 = 3,000. The missing numbers are 300 and 3,000."
   ],
   "why": "Each place to the left is 10 times as much.",
   "say": [
@@ -724,6 +725,13 @@
     ["Second arrow: × 10 again. Where does the 3 go now?", [{"k": "own", "marks": [["ring", 432, 32, 108, 70]], "crop": [-2, -4, 552, 112], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["30", "3??", ""], "hl": ["H"]}]],
     ["The 3 moves 1 more place to the left.", [{"k": "own", "marks": [["ring", 432, 32, 108, 70]], "crop": [-2, -4, 552, 112], "h": 130}, {"k": "pv", "cols": "Th H T O", "rows": ["30", "3??", "3???"], "hl": ["Th"]}]],
     ["So write the 2 missing numbers in the chain.", {"k": "own", "marks": [["ring", 218, 32, 108, 70], ["ring", 432, 32, 108, 70]], "crop": [-2, -4, 552, 112]}]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    4,
+    5
    ]
   }
  }

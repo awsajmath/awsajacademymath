@@ -120,8 +120,9 @@
  "wedo-0": {
   "goal": "We find: how many sides, and the name of the shape.",
   "steps": [
-   "Put a finger on one side. Mark it.",
-   "Touch each side one time. Stop at the start.",
+   "Start at the top. Number the sides: 1, 2.",
+   "Go round. Number each side one time.",
+   "Look at the table. The number of sides tells the name.",
    "So count 1, 2, 3, 4, 5, 6, 7, 8. It has 8 sides. It is an octagon."
   ],
   "why": "The number of straight sides tells the name.",
@@ -144,6 +145,12 @@
     ["Go round. Number each side one time.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["dot", 147.3, 82.7, "r"], ["t", 120.3, 82.7, "3", "r", 26], ["dot", 128.4, 128.4, "r"], ["t", 109.3, 109.3, "4", "r", 26], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 120.3, "5", "r", 26], ["t", 56.0, 109.3, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
     ["Look at the names. The number of sides tells the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]], "hc": [0]}]],
     ["So write how many sides. Find this number in the table. Write the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -232,8 +239,9 @@
  "youdo-0": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Put a finger on one side. Mark it.",
-   "Touch each side one time. Stop at the start.",
+   "Each small line marks one side.",
+   "Start at the top. Number the sides: 1, 2, 3. Go on.",
+   "Look at the table. The number of sides tells the name.",
    "So count 1, 2, 3, 4, 5. A shape with 5 straight sides is a pentagon."
   ],
   "why": "The number of straight sides tells the name.",
@@ -255,6 +263,12 @@
     ["Start at the top. Number each side one time.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["t", 114.5, 69.9, "1", "r", 26], ["dot", 155.64999999999998, 118.0, "r"], ["t", 127.1, 108.7, "2", "r", 26], ["dot", 94.1, 162.7, "r"], ["t", 94.1, 132.7, "3", "r", 26], ["t", 61.1, 108.7, "?", "r", 20]], "crop": [-14, 0, 216, 186]}],
     ["The number of sides tells the name. Look at the table.", [{"k": "own", "crop": [-14, 0, 216, 186], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}]],
     ["So count all the sides. Find the number in the table. Write the name.", [{"k": "own", "crop": [-14, 0, 216, 186], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -291,8 +305,9 @@
  "youdo-2": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Put a finger on one side. Mark it.",
-   "Turn at each corner. Count each side one time.",
+   "Start at the top. Number the sides: 1, 2.",
+   "Turn at each corner. Number the next sides: 3, 4. Go on.",
+   "Look at the table. The number of sides tells the name.",
    "So count 1, 2, 3, 4, 5, 6. A shape with 6 straight sides is a hexagon."
   ],
   "why": "It has 6 straight sides. It is a hexagon, even if it looks like an L.",
@@ -315,6 +330,12 @@
     ["Go on. The short sides count too.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["t", 50, 34, "1", "r", 26], ["dot", 82.0, 50.0, "r"], ["t", 66, 50, "2", "r", 26], ["dot", 118.0, 82.0, "r"], ["t", 118, 98, "3", "r", 26], ["dot", 154.0, 110.0, "r"], ["t", 138, 110, "4", "r", 26], ["t", 86, 122, "?", "r", 16]], "crop": [0, 0, 172, 156]}],
     ["The number of sides tells the name. Look at the table.", [{"k": "own", "crop": [0, 0, 172, 156], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]], "hc": [0]}]],
     ["So count all the sides. Find the number in the table. Write the name.", [{"k": "own", "crop": [0, 0, 172, 156], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["4", "quadrilateral"], ["5", "pentagon"], ["6", "hexagon"]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

@@ -386,9 +386,8 @@
  "youdo-6": {
   "goal": "We find: the 4 partner squares on the other side of the diagonal line.",
   "steps": [
-   "Count squares across to the line. Count the same number down.",
+   "Row 2, first square: 2 across to the line, then 2 down. Shade it.",
    "Row 1: 2 across, then 2 down.",
-   "Row 2, first square: 2 across, then 2 down.",
    "Row 2, last square: 4 across, then 4 down.",
    "Row 4: 1 across, then 1 down.",
    "So shade 4 squares: column 1 row 3, column 2 row 4, column 2 row 6 and column 4 row 5."
@@ -414,6 +413,237 @@
     ["Shade the square where you stop. This is the partner square.", {"k": "own", "marks": [["ring", 142, 54, 40, 40], ["fill", 52, 140, 44, 44, "o"], ["arrow", 162, 74, 78, 74, "r"], ["arrow", 74, 78, 74, 156, "r"]]}],
     ["Do the top square. Go 2 across to the line. How many squares do you go down?", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"], ["ring", 98, 10, 40, 40], ["arrow", 118, 30, 34, 30, "r"], ["t", 30, 82, "?", "r", 24]]}],
     ["So do the same for each blue square. Shade 4 partner squares in all.", {"k": "own", "marks": [["fill", 52, 140, 44, 44, "o"]]}]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       142,
+       54,
+       40,
+       40
+      ],
+      [
+       "arrow",
+       162,
+       74,
+       78,
+       74,
+       "r"
+      ],
+      [
+       "arrow",
+       74,
+       78,
+       74,
+       148,
+       "r"
+      ],
+      [
+       "t",
+       74,
+       165,
+       "?",
+       "r",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       52,
+       140,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "ring",
+       98,
+       10,
+       40,
+       40
+      ],
+      [
+       "arrow",
+       118,
+       30,
+       34,
+       30,
+       "r"
+      ],
+      [
+       "arrow",
+       30,
+       34,
+       30,
+       104,
+       "r"
+      ],
+      [
+       "t",
+       30,
+       121,
+       "?",
+       "r",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       52,
+       140,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "fill",
+       8,
+       96,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "ring",
+       230,
+       54,
+       40,
+       40
+      ],
+      [
+       "arrow",
+       250,
+       74,
+       78,
+       74,
+       "r"
+      ],
+      [
+       "arrow",
+       74,
+       78,
+       74,
+       236,
+       "r"
+      ],
+      [
+       "t",
+       74,
+       253,
+       "?",
+       "r",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       52,
+       140,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "fill",
+       8,
+       96,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "fill",
+       52,
+       228,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "ring",
+       186,
+       142,
+       40,
+       40
+      ],
+      [
+       "arrow",
+       206,
+       162,
+       166,
+       162,
+       "r"
+      ],
+      [
+       "arrow",
+       162,
+       166,
+       162,
+       186,
+       "r"
+      ],
+      [
+       "t",
+       162,
+       209,
+       "?",
+       "r",
+       24
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       52,
+       140,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "fill",
+       8,
+       96,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "fill",
+       52,
+       228,
+       44,
+       44,
+       "o"
+      ],
+      [
+       "t",
+       162,
+       206,
+       "?",
+       "r",
+       24
+      ]
+     ]
+    }
    ]
   },
   "note": "Count columns from the left and rows from the top, starting at 1."

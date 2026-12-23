@@ -415,6 +415,12 @@
     ["Look at 0 and 1 on each line. Do the 0s line up? Do the 1s line up?", {"k": "own", "marks": [["ring", 12, 47, 36, 37], ["ring", 492, 47, 36, 37], ["ring", 92, 159, 36, 37], ["ring", 412, 159, 36, 37]]}],
     ["Put both fractions on one line from 0 to 1. Now the whole is the same.", [{"k": "own", "h": 170}, {"k": "line", "lo": 0, "hi": 1, "step": 0.08333333333333333, "lab": [0, 1], "pts": [[0.6666666666666666, "2/3", "o"], [0.75, "3/4", "g"]]}]],
     ["So circle Yes or No. Then finish the sentence about the length of the lines.", [{"k": "own", "h": 200}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "The lines are not the [?] length.", 30]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

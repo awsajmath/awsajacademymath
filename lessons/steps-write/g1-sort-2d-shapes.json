@@ -242,9 +242,10 @@
  "wedo-3": {
   "goal": "We find: which shapes have straight sides and which have curved sides.",
   "steps": [
-   "Run your finger round each edge.",
-   "B and D: straight sides only. They go in straight.",
-   "A, C and E: each has a curve. They go in curved.",
+   "A has a curved edge. It goes in curved.",
+   "B has 4 straight sides. It goes in straight.",
+   "C has 1 straight side and 1 curved side. It goes in curved.",
+   "D has only straight sides. E has a curved edge.",
    "So straight: B and D. Curved: A, C and E."
   ],
   "why": "B and D have only straight sides; A, C and E each have a curved side.",
@@ -272,6 +273,13 @@
     ["All 4 sides of B are straight. Write B in straight.", {"k": "own", "marks": [["t", 350, 270, "A", "b", 30], ["path", "M213 40L213 121L132 121L132 40Z", "b"], ["t", 70, 270, "B", "b", 30]]}],
     ["Look at C. The blue side is straight. What is the red side?", {"k": "own", "marks": [["t", 350, 270, "A", "b", 30], ["t", 70, 270, "B", "b", 30], ["line", 247, 100.8, 328, 100.8, "b"], ["path", "M247 100.8A40.5 40.5 0 0 1 328 100.8", "r"]]}],
     ["So sort C, D and E. One curve puts a shape in curved.", {"k": "own", "marks": [["t", 350, 270, "A", "b", 30], ["t", 70, 270, "B", "b", 30]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    6,
+    6
    ]
   }
  },

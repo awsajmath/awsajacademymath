@@ -121,8 +121,8 @@
   "goal": "We find: the numbers we say when we count in 5s.",
   "steps": [
    "Start at 5. Count 5 more each time.",
-   "Color where you stop: 5, 10, 15, 20, 25.",
-   "Look at the ones digits. They are 5 or 0.",
+   "Color where you stop: 5, 10, 15, 20.",
+   "Look at the colored numbers. They end in 5 or 0.",
    "So we color 5, 10, 15, 20, 25, 30, 35, 40, 45 and 50."
   ],
   "why": "Every number in the 5s count ends in 5 or 0.",
@@ -146,6 +146,12 @@
     ["Count 5 more squares: 6, 7, 8, 9, 10. Color 10.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30]]}],
     ["Count 5 more. Color 15. Then color 20.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}],
     ["So keep counting in 5s to 50. Color each number you say.", {"k": "own", "marks": [["fill", 138, 2, 34, 34, "y"], ["t", 155, 19, "5", "n", 30], ["fill", 308, 2, 34, 34, "y"], ["t", 325, 19, "10", "n", 30], ["fill", 138, 36, 34, 34, "y"], ["t", 155, 53, "15", "n", 30], ["fill", 308, 36, 34, 34, "y"], ["t", 325, 53, "20", "n", 30]]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

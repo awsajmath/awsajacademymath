@@ -417,7 +417,7 @@
   "goal": "We decide: which bar is longer, a or b?",
   "steps": [
    "The first part of a is as long as b.",
-   "The bar of a has 5 more.",
+   "Bar a has 5 more.",
    "So bar a is longer than bar b. Circle a."
   ],
   "why": "\"5 more than b\" means: the same as b, and then 5 more.",
@@ -434,6 +434,11 @@
     ["Cover the 5 with your hand. Are the other 2 parts the same length?", {"k": "own", "marks": [["path", "M43.8,4 H193.8 V66 H43.8 Z", "r"], ["path", "M43.8,86 H193.8 V148 H43.8 Z", "r"]]}],
     ["They are the same length. Now look at the 5. Which letter is beside this bar?", {"k": "own", "marks": [["ring", 196, 7, 95, 56]]}],
     ["So circle the letter of the longer bar.", [{"k": "own", "marks": [["ring", 196, 7, 95, 56]], "h": 150}, {"k": "cards", "items": ["a", "b"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },

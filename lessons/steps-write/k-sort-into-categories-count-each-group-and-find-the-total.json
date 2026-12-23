@@ -484,8 +484,8 @@
  "pre-1": {
   "goal": "We find: the one that is not an apple.",
   "steps": [
-   "Say each name: apple, apple ...",
-   "3 of them are apples.",
+   "The first one is an apple.",
+   "The others are an apple, a car and an apple.",
    "So the car is not an apple. Circle the car."
   ],
   "why": "The car does not match the others.",
@@ -503,6 +503,11 @@
     ["Yes. It is an apple.", {"k": "own", "crop": [0, -4, 218, 76], "marks": [["ring", 8, -1, 36, 47], ["t", 26, 59, "apple", "k", 24]]}],
     ["Look at the others. Is each one an apple?", {"k": "own", "crop": [0, -4, 218, 76], "marks": [["ring", 58, -1, 36, 47], ["ring", 113, 11, 42, 33], ["ring", 174, -1, 36, 47], ["t", 26, 59, "apple", "k", 24], ["t", 76, 59, "?", "b", 30], ["t", 134, 59, "?", "b", 30], ["t", 192, 59, "?", "b", 30]]}],
     ["So circle the one that is not an apple.", {"k": "own", "crop": [0, -4, 218, 76]}]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  }

@@ -332,12 +332,13 @@
  "ido-0": {
   "goal": "We decide: who made the greater number?",
   "steps": [
-   "Omar has 1 ten and 7 ones: 17.",
-   "Hamad has 1 ten and 3 ones: 13.",
-   "The tens are the same. Compare the ones.",
+   "Top ten frames: Omar has 10. Hamad has 10.",
+   "Omar: 10 and 7 more is 17.",
+   "Hamad: 10 and 3 more is 13.",
+   "Find 17 and 13 on the line. Which is further along?",
    "So 17 is greater than 13. Circle Omar."
   ],
-  "why": "The tens are the same. 7 ones is more than 3 ones.",
+  "why": "17 is further along the number line than 13.",
   "say": [
    "Omar has 17.",
    "Hamad has 13.",
@@ -358,18 +359,26 @@
     ["Count on from 10 for Hamad.", {"k": "own", "marks": [["path", "M180,118 h144 v60 h-144 Z", "b"], ["t", 22.0, 134.0, "11", "w", 26], ["t", 50.0, 134.0, "12", "w", 26], ["t", 78.0, 134.0, "13", "w", 26], ["t", 106.0, 134.0, "14", "w", 26], ["t", 134.0, 134.0, "15", "w", 26], ["t", 22.0, 162.0, "16", "w", 26], ["t", 50.0, 162.0, "17", "w", 26], ["t", 196.0, 134.0, "11", "w", 26], ["t", 224.0, 134.0, "12", "w", 26], ["t", 252.0, 134.0, "13", "w", 26]]}],
     ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[17, "Omar", "r"], [13, "Hamad", "b"]]}]],
     ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Omar", "Hamad"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
  "wedo-0": {
   "goal": "We decide: who made the greater number?",
   "steps": [
-   "Aisha has 1 full ten and 5 ones: 15.",
-   "Khalid has 2 full tens: 20.",
-   "2 tens is more than 1 ten and 5 ones.",
+   "Top ten frames: Aisha has 10. Khalid has 10.",
+   "Aisha: 10 and 5 more is 15.",
+   "Khalid: 10 and 10 more is 20.",
+   "Find 15 and 20 on the line. Which is further along?",
    "So 20 is greater than 15. Circle Khalid."
   ],
-  "why": "2 full tens is more than 1 full ten and some ones.",
+  "why": "20 is further along the number line than 15.",
   "say": [
    "Aisha has 15.",
    "Khalid has 20.",
@@ -390,6 +399,13 @@
     ["Count on from 10 for Khalid.", {"k": "own", "marks": [["path", "M160,110 h124 v52 h-124 Z", "b"], ["t", 20.0, 124.0, "11", "w", 26], ["t", 44.0, 124.0, "12", "w", 26], ["t", 68.0, 124.0, "13", "w", 26], ["t", 92.0, 124.0, "14", "w", 26], ["t", 116.0, 124.0, "15", "w", 26], ["t", 174.0, 124.0, "11", "w", 26], ["t", 198.0, 124.0, "12", "w", 26], ["t", 222.0, 124.0, "13", "w", 26], ["t", 246.0, 124.0, "14", "w", 26], ["t", 270.0, 124.0, "15", "w", 26], ["t", 174.0, 148.0, "16", "w", 26], ["t", 198.0, 148.0, "17", "w", 26], ["t", 222.0, 148.0, "18", "w", 26], ["t", 246.0, 148.0, "19", "w", 26], ["t", 270.0, 148.0, "20", "w", 26]]}],
     ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[15, "Aisha", "r"], [20, "Khalid", "b"]]}]],
     ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Aisha", "Khalid"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -428,12 +444,13 @@
  "youdo-0": {
   "goal": "We decide: who made the greater number?",
   "steps": [
-   "Ali has 1 ten and 1 one: 11.",
-   "Noor has 1 ten and 8 ones: 18.",
-   "The tens are the same. Compare the ones.",
+   "Top ten frames: Ali has 10. Noor has 10.",
+   "Ali: 10 and 1 more is 11.",
+   "Noor: 10 and 8 more is 18.",
+   "Find 11 and 18 on the line. Which is further along?",
    "So 18 is greater than 11. Circle Noor."
   ],
-  "why": "The tens are the same. 8 ones is more than 1 one.",
+  "why": "18 is further along the number line than 11.",
   "say": [
    "Ali has 11.",
    "Noor has 18.",
@@ -454,18 +471,26 @@
     ["Count on from 10 for Noor.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25], ["t", 195.0, 114.0, "13", "w", 25], ["t", 215.0, 114.0, "14", "w", 25], ["t", 235.0, 114.0, "15", "w", 25], ["t", 155.0, 134.0, "16", "w", 25], ["t", 175.0, 134.0, "17", "w", 25], ["t", 195.0, 134.0, "18", "w", 25]]}],
     ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[11, "Ali", "r"], [18, "Noor", "b"]]}]],
     ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Ali", "Noor"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
  "youdo-1": {
   "goal": "We decide: who made the greater number?",
   "steps": [
-   "Mona has 1 ten and 4 ones: 14.",
-   "Rami has 1 ten and 9 ones: 19.",
-   "The tens are the same. Compare the ones.",
+   "Top ten frames: Mona has 10. Rami has 10.",
+   "Mona: 10 and 4 more is 14.",
+   "Rami: 10 and 9 more is 19.",
+   "Find 14 and 19 on the line. Which is further along?",
    "So 19 is greater than 14. Circle Rami."
   ],
-  "why": "The tens are the same. 9 ones is more than 4 ones.",
+  "why": "19 is further along the number line than 14.",
   "say": [
    "Mona has 14.",
    "Rami has 19.",
@@ -486,18 +511,26 @@
     ["Count on from 10 for Rami.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25], ["t", 195.0, 114.0, "13", "w", 25], ["t", 215.0, 114.0, "14", "w", 25], ["t", 235.0, 114.0, "15", "w", 25], ["t", 155.0, 134.0, "16", "w", 25], ["t", 175.0, 134.0, "17", "w", 25], ["t", 195.0, 134.0, "18", "w", 25], ["t", 215.0, 134.0, "19", "w", 25]]}],
     ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[14, "Mona", "r"], [19, "Rami", "b"]]}]],
     ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Mona", "Rami"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
  "youdo-2": {
   "goal": "We decide: who made the greater number?",
   "steps": [
-   "Salma has 1 ten and 6 ones: 16.",
-   "Yousef has 1 ten and 2 ones: 12.",
-   "The tens are the same. Compare the ones.",
+   "Top ten frames: Salma has 10. Yousef has 10.",
+   "Salma: 10 and 6 more is 16.",
+   "Yousef: 10 and 2 more is 12.",
+   "Find 16 and 12 on the line. Which is further along?",
    "So 16 is greater than 12. Circle Salma."
   ],
-  "why": "The tens are the same. 6 ones is more than 2 ones.",
+  "why": "16 is further along the number line than 12.",
   "say": [
    "Salma has 16.",
    "Yousef has 12.",
@@ -518,6 +551,13 @@
     ["Count on from 10 for Yousef.", {"k": "own", "marks": [["path", "M143,102 h104 v44 h-104 Z", "b"], ["t", 19.0, 114.0, "11", "w", 25], ["t", 39.0, 114.0, "12", "w", 25], ["t", 59.0, 114.0, "13", "w", 25], ["t", 79.0, 114.0, "14", "w", 25], ["t", 99.0, 114.0, "15", "w", 25], ["t", 19.0, 134.0, "16", "w", 25], ["t", 155.0, 114.0, "11", "w", 25], ["t", 175.0, 114.0, "12", "w", 25]]}],
     ["Find both numbers on the line. Which is further along?", [{"k": "own", "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "pts": [[16, "Salma", "r"], [12, "Yousef", "b"]]}]],
     ["So circle the name with the greater number.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Salma", "Yousef"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

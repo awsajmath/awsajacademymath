@@ -419,18 +419,20 @@
  "wedo-3": {
   "goal": "We decide: is Amal right that we cannot work out 3,150 ÷ 7?",
   "steps": [
-   "3 thousands is less than 7. Exchange them: 31 hundreds.",
+   "3 thousands and 1 hundred make 31 hundreds. 31 is more than 7.",
+   "Count in 7s: 4 jumps make 28. 31 − 28 = 3.",
    "31 ÷ 7 = 4 r 3. Write 4 in the hundreds place.",
-   "Exchange 3 hundreds for 30 tens. Now there are 35 tens.",
+   "The 3 left and the 5 make 35 tens.",
    "35 ÷ 7 = 5. Write 5 in the tens place.",
    "So the answer is No. 0 ÷ 7 = 0, and 3,150 ÷ 7 = 450."
   ],
-  "why": "When the first digit is too small, exchange it and look at 2 digits.",
+  "why": "When the first digit is too small, look at the first 2 digits.",
   "say": [
-   "Exchange 3 thousands for 30 hundreds.",
-   "31 hundreds can go into 7 groups."
+   "3,150 has 31 hundreds.",
+   "31 is more than 7.",
+   "We can divide 31 by 7."
   ],
-  "answer": "No. We can exchange the 3 thousands. 3,150 ÷ 7 = 450.",
+  "answer": "No. 3,150 has 31 hundreds, and 31 is more than 7. 3,150 ÷ 7 = 450.",
   "pic": {
    "fp": "1q0c6n6",
    "make": [
@@ -450,6 +452,14 @@
     ["How many 7s fit in 31? 31 ÷ 7 = ?", {"k": "own", "marks": [["t", 578, 58, "?", "b", 30], ["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}],
     ["31 ÷ 7 = 4 r 3. Write 4 on top. The 3 left and the 5 make 35 tens.", {"k": "own", "marks": [["t", 578, 58, "4", "b", 30], ["t", 631, 102, "3", "b", 20], ["path", "M515,86 L617,86 L617,134 L515,134 Z", "y"]], "crop": [444, 0, 290, 142]}],
     ["So is Amal right? Circle Yes or No. Then divide 35 tens by 7, and 0 ones by 7.", [{"k": "own", "marks": [["t", 578, 58, "4", "b", 30], ["t", 631, 102, "3", "b", 20], ["t", 630, 58, "?", "b", 30], ["t", 682, 58, "?", "b", 30]], "crop": [444, 0, 290, 142]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    5,
+    5,
+    6,
+    6
    ]
   }
  },

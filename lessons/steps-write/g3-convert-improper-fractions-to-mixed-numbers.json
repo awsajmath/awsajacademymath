@@ -530,6 +530,13 @@
     ["Look at b) 13/4. Are all the bars full?", [{"k": "own", "marks": [["ring", 182, 0, 132, 100]], "crop": [-6, -6, 328, 228], "h": 170}, {"k": "frac", "items": [[13, 4, "13/4"]]}]],
     ["Look at c) 15/5 and d) 20/6. Are all the bars full?", [{"k": "own", "marks": [["ring", 2, 108, 132, 100], ["ring", 182, 108, 132, 100]], "crop": [-6, -6, 328, 228], "h": 150}, {"k": "frac", "items": [[15, 5, "15/5"], [20, 6, "20/6"]]}]],
     ["So circle each fraction with only full bars.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

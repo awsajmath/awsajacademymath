@@ -198,8 +198,9 @@
  "wedo-2": {
   "goal": "We decide: which number has a 6 in the thousands place?",
   "steps": [
-   "16,520: 4th from the right is 6: yes.",
-   "61,520: 1. 15,620: 5. 15,260: 5.",
+   "Every number has a 6. Find its place.",
+   "Count from the right: ones, tens, hundreds, thousands.",
+   "The thousands digits are 6, 1, 5 and 5.",
    "So circle 16,520."
   ],
   "why": "The thousands place is the 4th digit from the right.",
@@ -222,6 +223,12 @@
     ["Every number has a 6. Ring each 6.", {"+": 1, "ring": [[0, "Th"], [1, "TTh"], [2, "H"], [3, "T"]]}],
     ["Count from the right: ones, tens, hundreds, thousands. Shade the thousands.", {"+": 1, "hl": ["Th"]}],
     ["So circle the number with its 6 in the shaded column.", "="]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
    ]
   }
  },
@@ -397,16 +404,16 @@
  "youdo-8": {
   "goal": "We find: 28,950 + 300.",
   "steps": [
-   "9 hundreds and 3 hundreds make 12 hundreds.",
-   "Exchange 10 hundreds for 1 thousand. 2 hundreds are left.",
-   "8 thousands and 1 more make 9 thousands. The other digits stay.",
-   "So 28,950 + 300 = 29,250."
+   "Cut 300 into 50 and 250.",
+   "28,950 + 50 = 29,000.",
+   "Now jump the 250 that are left.",
+   "So 29,000 + 250 = 29,250. 28,950 + 300 = 29,250."
   ],
-  "why": "10 hundreds make 1 thousand.",
+  "why": "300 is 50 and 250. First we go to 29,000. Then we add the rest.",
   "say": [
-   "We have 12 hundreds.",
-   "Exchange 10 for 1 thousand.",
-   "2 hundreds are left."
+   "Cut 300 into 50 and 250.",
+   "Jump 50 to 29,000.",
+   "Then jump 250 more."
   ],
   "answer": "28,950 + 300 = 29,250.",
   "pic": {
@@ -423,6 +430,12 @@
     ["Jump 50 to 29,000.", {"k": "line", "lo": 28900, "hi": 29300, "step": 50, "lab": 100, "jumps": [[28950, 29000, "+ 50"]]}],
     ["Then jump the 250 that are left.", {"+": 1, "jumps": [[28950, 29000, "+ 50"], [29000, 29250, "+ 250"]], "ask": [29250], "lab": [28900, 29000, 29100]}],
     ["So write the number where you land.", [{"k": "line", "lo": 28900, "hi": 29300, "step": 50, "lab": [28900, 29000, 29100], "jumps": [[28950, 29000, "+ 50"], [29000, 29250, "+ 250"]], "ask": [29250]}, {"k": "eq", "rows": ["28,950 + 300 = ?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

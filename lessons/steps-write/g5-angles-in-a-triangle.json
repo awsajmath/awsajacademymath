@@ -347,6 +347,13 @@
     ["Look at c). Is it too long, too short or exact?", {"k": "bar", "rows": [{"parts": [[180, "180°", "n"]]}, {"parts": [[100, "100°", "o"], [50, "50°", "g"], [40, "40°", "p"]]}]}],
     ["Look at d). Is it too long, too short or exact?", {"k": "bar", "rows": [{"parts": [[180, "180°", "n"]]}, {"parts": [[30, "30°", "o"], [30, "30°", "g"], [30, "30°", "p"]]}]}],
     ["So circle the set that adds to exactly 180°.", {"k": "cards", "items": ["a) 60°, 60°, 70°", "b) 90°, 45°, 45°", "c) 100°, 50°, 40°", "d) 30°, 30°, 30°"], "w": 2}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

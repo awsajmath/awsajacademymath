@@ -138,8 +138,9 @@
  "wedo-0": {
   "goal": "We decide: the best unit for a football field.",
   "steps": [
-   "Think of a real football field.",
-   "It is much longer than a meter stick.",
+   "A real football field is very long.",
+   "1 cm is too small. 1 mm is even smaller.",
+   "1 m is 1 big step. The field is about 100 big steps.",
    "So circle m."
   ],
   "why": "A field is very long, so meters fit.",
@@ -164,6 +165,12 @@
     ["Try 1 m. It is 1 big step. How many big steps is the field?", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "u": " m", "jumps": [[0, 100, "?"]]}]],
     ["The field is about 100 big steps. We can count them.", [{"k": "own", "h": 140}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "u": " m", "jumps": [[0, 100, "about 100 big steps"]]}]],
     ["So which unit fits a very long field? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
    ]
   }
  },

@@ -431,10 +431,10 @@
  "wedo-3": {
   "goal": "We decide: is Luay right?",
   "steps": [
-   "The parts are tenths. They do not change size.",
-   "The denominator stays 10. Luay subtracted the denominators and got 0.",
-   "Subtract only the numerators.",
-   "So 7 − 4 = 3, and 7/10 − 4/10 = 3/10. Luay is not right. Circle No."
+   "Start with 7 tenths. Cross out 4 tenths.",
+   "Subtract only the numerators: 7 − 4 = 3.",
+   "Each part is still 1/10. The denominator stays 10, not 0.",
+   "So 7/10 − 4/10 = 3/10. Luay is not right. Circle No."
   ],
   "why": "The denominator tells the size of the parts. We do not subtract it.",
   "say": [
@@ -457,6 +457,12 @@
     ["Look at the parts that are left. What is the size of each part?", [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 0, "?"]]}]}]],
     ["Each part is still 1/10. Now look at the bottom number of Luay's answer.", [{"k": "own", "marks": [["ring", 258, 95, 40, 40]]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "", "o", "x"], [1, "1/10", "w"], [1, "1/10", "w"], [1, "1/10", "w"]]}]}]],
     ["So circle Yes or No. Write why. Then write the right answer.", [{"k": "own"}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
    ]
   }
  },

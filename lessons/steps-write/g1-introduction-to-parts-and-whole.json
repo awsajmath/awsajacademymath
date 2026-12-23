@@ -219,8 +219,9 @@
  "pre-1": {
   "goal": "We find: how many cubes there are.",
   "steps": [
-   "3 blue cubes are one part. 2 red cubes are the other part.",
-   "Put the parts together.",
+   "There are 3 blue cubes.",
+   "Count on for the 2 red cubes. The next cube is 4.",
+   "Count on 1 more.",
    "So 3 + 2 = 5. There are 5 cubes."
   ],
   "why": "The 2 parts join to make the whole.",
@@ -237,6 +238,12 @@
     ["There are 3 blue cubes. Now count on for the red.", {"k": "own", "marks": [["path", "M5 3H101V39H5Z", "o"], ["t", 53, 58, "3", "b", 24], ["t", 137, 58, "?", "b", 24]], "crop": [0, 0, 190, 76]}],
     ["The next cube is 4. Count on 1 more.", {"k": "own", "marks": [["t", 53, 58, "3", "b", 24], ["t", 137, 58, "4", "r", 24], ["t", 167, 58, "?", "b", 24]], "crop": [0, 0, 190, 76]}],
     ["So write how many cubes there are.", {"k": "own", "marks": [["t", 53, 58, "3", "b", 24], ["t", 137, 58, "4", "r", 24], ["t", 167, 58, "?", "b", 24]], "crop": [0, 0, 190, 76]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

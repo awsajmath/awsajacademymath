@@ -66,11 +66,10 @@
  "youdo-6": {
   "goal": "We find: the total cost, then the change.",
   "steps": [
-   "QR 9.99 is QR 10 less 1 dh.",
-   "10 + 2.50 = 12.50. Take away 1 dh: the total is QR 12.49.",
-   "Count on from the total to QR 20.",
-   "Jump 1 dh to 12.50, 50 dh to 13, then QR 7 to 20.",
-   "So 20 − 12.49 = 7.51. The total is QR 12.49 and the change is QR 7.51."
+   "10 + 2.50 = 12.50.",
+   "QR 9.99 is 1 dh less than QR 10. Go back 1 dh to the total.",
+   "Count on from the total to 20: 1 dh, 50 dh, then QR 7.",
+   "So 12.50 − 0.01 = 12.49 and 20 − 12.49 = 7.51. The total is QR 12.49 and the change is QR 7.51."
   ],
   "why": "The change is the money paid minus the total cost.",
   "say": [
@@ -92,6 +91,12 @@
     ["Total: 9.99 is 1 dh less than 10. Add 10 + 2.50. Then go back 1 dh.", {"k": "open", "stops": ["0", "?", "12.50"], "jumps": [[0, 2, "10 + 2.50"], [2, 1, "back 1 dh", "b"]], "at": [0, 8, 12.5]}],
     ["Change: count on from the total to QR 20.", {"k": "open", "stops": ["total", "12.50", "13", "20"], "jumps": [[0, 1, "1 dh"], [1, 2, "50 dh"], [2, 3, "QR 7"]]}],
     ["So write the total. Then count on from the total to 20. Write the change.", {"k": "eq", "rows": ["9.99 + 2.50 = ?", "20 − total = ?"]}]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    4
    ]
   }
  },

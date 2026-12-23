@@ -287,14 +287,15 @@
  "youdo-0": {
   "goal": "We find: 5 miles ≈ ? km.",
   "steps": [
-   "Look at the bars: 5 miles and the km below.",
-   "Count the km blocks that fill the same length.",
+   "1 mile is about 1 km and a bit more.",
+   "Jump 5 miles on the km line.",
+   "Count the km marks from 0 to the end.",
    "So 5 miles ≈ 8 km."
   ],
   "why": "5 mile blocks and 8 km blocks are the same length.",
   "say": [
-   "Look at the bars.",
-   "Count the km.",
+   "Jump 5 miles.",
+   "Count the km marks.",
    "5 miles ≈ 8 km."
   ],
   "answer": "5 miles ≈ 8 km.",
@@ -310,6 +311,12 @@
     ["Draw a line in km. Jump 1 mile.", {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3], "u": "", "jumps": [[0, 1.6, "1 mile"]]}],
     ["Jump 5 miles. Count the km marks to the end.", {"k": "line", "lo": 0, "hi": 9, "step": 1, "lab": [0, 1, 2, 3], "ask": [8], "jumps": [[0.0, 1.6, "1 mile"], [1.6, 3.2, "1 mile"], [3.2, 4.8, "1 mile"], [4.8, 6.4, "1 mile"], [6.4, 8.0, "1 mile"]]}],
     ["So write the number of km for 5 miles.", [{"k": "bar", "rows": [{"lab": "miles", "n": [5, 8, "1", "o"]}, {"lab": "km", "n": [8, 5, "1", "g"]}]}, {"k": "eq", "rows": ["5 miles ≈ ? km"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3
    ]
   }
  },

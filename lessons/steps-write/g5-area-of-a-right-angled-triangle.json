@@ -141,15 +141,16 @@
  "pre-2": {
   "goal": "We find: 30 ÷ 2.",
   "steps": [
-   "Tens: 3 ÷ 2 = 1 r 1. Exchange 1 ten for 10 ones.",
-   "Ones: 10 ÷ 2 = 5.",
-   "So 30 ÷ 2 = 15."
+   "30 is 3 tens: 10 + 10 + 10.",
+   "Give 1 ten to each half. 1 ten is left in the middle.",
+   "Cut the middle ten in 2: 10 ÷ 2 = 5.",
+   "So 10 + 5 = 15. 30 ÷ 2 = 15."
   ],
-  "why": "Share one place at a time from the left; any left over is exchanged for 10 of the next place.",
+  "why": "The 2 halves are equal. Each half has 1 ten and 5 more.",
   "say": [
-   "Start at the left.",
-   "Exchange what is left over.",
-   "Write each answer on top."
+   "Each half gets 1 ten.",
+   "Half of 10 is 5.",
+   "10 plus 5 is 15."
   ],
   "answer": "30 ÷ 2 = 15.",
   "pic": {
@@ -158,6 +159,12 @@
     ["Draw a bar for 30. It is 3 tens.", {"k": "bar", "rows": [{"top": "30", "parts": [[10, "10", "o"], [10, "10", "y"], [10, "10", "g"]]}]}],
     ["Make 2 equal halves. Give 1 ten to each half. Cut the middle ten into 5 and 5.", {"k": "bar", "rows": [{"top": "30", "parts": [[10, "10", "o"], [5, "5", "o"], [5, "5", "g"], [10, "10", "g"]]}]}],
     ["So write how much is in 1 half.", {"k": "bar", "rows": [{"top": "30", "parts": [[10, "10", "o"], [5, "5", "o"], [5, "5", "g"], [10, "10", "g"]], "under": [[0, 1, "?"], [2, 3, "?"]]}]}]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  },

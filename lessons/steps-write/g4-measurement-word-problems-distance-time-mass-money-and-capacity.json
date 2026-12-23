@@ -350,8 +350,8 @@
  "warm-3": {
   "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Each row has 7 squares. There are 4 rows.",
-   "Multiply the length and the width.",
+   "The first row has 7 squares.",
+   "There are 4 rows of 7 squares. Multiply 7 by 4.",
    "So 7 × 4 = 28. The area is 28 m²."
   ],
   "why": "Area is the squares inside. 4 rows of 7 squares fill the rectangle.",
@@ -369,6 +369,11 @@
     ["The first row has 7 squares. How many rows are there?", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 4, "c": 7, "as": "sq", "on": 7, "top": "7 m", "side": "4 m"}]],
     ["There are 4 rows. Count in 7s: 7, 14, ...", [{"k": "own", "marks": [], "h": 150}, {"k": "arr", "r": 4, "c": 7, "as": "sq", "on": 14, "top": "7 m", "side": "4 m"}]],
     ["So multiply the 2 sides. Write the area in m².", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["7 × 4 = ? m²"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  },

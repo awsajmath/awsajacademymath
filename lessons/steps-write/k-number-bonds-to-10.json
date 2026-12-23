@@ -449,6 +449,13 @@
     ["1 square is empty.", {"k": "own", "crop": [-6, -6, 290, 80], "marks": [["path", "M124,34 h30 v30 h-30 Z", "g"], ["t", 218, 34, "empty: 1", "k", 22]]}],
     ["Fill it with yellow. 5 red and how many yellow now?", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 160, "marks": [["fill", 125.5, 35.5, 27, 27, "y"], ["path", "M4,34 h150 v30 h-150 Z", "g"]]}, {"k": "gk", "p": [["eq", "{r:5} + [?] = 10", 44]]}]],
     ["So circle Yes or No for 5 + 4 = 10. Write the missing number.", [{"k": "own", "crop": [-6, -6, 170, 80], "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"]], ["eq", "5 + [?] = 10", 38]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3,
+    4
    ]
   }
  },

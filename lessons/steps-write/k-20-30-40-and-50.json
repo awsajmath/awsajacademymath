@@ -344,8 +344,8 @@
  "youdo-3": {
   "goal": "We find: how many straws?",
   "steps": [
-   "Each bundle is 10 straws. Count the bundles in 10s.",
-   "Touch each bundle: 3 bundles.",
+   "1 bundle is 10 straws.",
+   "Jump 10 for each bundle: 3 jumps.",
    "There are no loose straws.",
    "So there are 3 tens and 0 ones: 30 straws."
   ],
@@ -368,15 +368,21 @@
     ["Point to 1 bundle. It is 10 straws.", {"k": "own", "marks": [["ring", 1, 1, 57, 111.6]]}],
     ["Jump 10 for each bundle. Count in 10s.", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 30, "step": 10, "lab": 10, "jumps": [[0, 10, "1 bundle"], [10, 20, "1 bundle"], [20, 30, "1 bundle"]], "ask": [30]}]],
     ["So write how many straws.", [{"k": "own"}, {"k": "gk", "p": [["eq", "[?] straws", 38]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },
  "youdo-4": {
   "goal": "We find: 2 full frames in ones and in tens.",
   "steps": [
-   "Each full frame has 10 counters. Count the counters in 10s.",
-   "A full frame is 1 ten. Count the frames.",
-   "Each frame is 10 ones and also 1 ten.",
+   "1 full frame has 10 ones. That is 1 ten.",
+   "Count the ones. Jump 10 for each frame.",
+   "Count the tens. Each full frame is 1 ten.",
    "So 2 full frames is 20 ones. It is also 2 tens."
   ],
   "why": "10 ones make 1 ten. 20 ones make 2 tens.",
@@ -399,6 +405,12 @@
     ["Count the ones. Jump 10 for each frame.", [{"k": "own", "h": 120}, {"k": "line", "lo": 0, "hi": 20, "step": 10, "lab": 10, "jumps": [[0, 10, "1 frame"], [10, 20, "1 frame"]], "ask": [20]}]],
     ["Now count the tens. Point to each full frame.", {"k": "own", "marks": [["ring", 2, 2, 134, 56], ["ring", 146, 2, 134, 56]]}],
     ["So write how many ones and how many tens.", [{"k": "own", "h": 120}, {"k": "gk", "p": [["eq", "[?] ones", 38], ["eq", "[?] tens", 38]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -436,10 +448,10 @@
  "youdo-6": {
   "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Each box is 10 more. Jump +10.",
-   "10, then +10.",
-   "30, then +10.",
-   "So the track is 10, 20, 30, 40, 50."
+   "Read the track: 10, 30, 50.",
+   "Start at 10. Jump on 10.",
+   "Start at 30. Jump on 10.",
+   "So the missing numbers are 20 and 40."
   ],
   "why": "Counting in tens adds 1 ten each time.",
   "say": [
@@ -461,6 +473,12 @@
     ["Start at 10. Jump on 10.", {"k": "own", "crop": [0, -50, 338, 116], "marks": [["fill", 73, 7, 60, 50, "w"], ["t", 103.0, 32.0, "?", "b", 26], ["ring", 7, 6, 60, 52], ["path", "M41.0 0 Q70.0 -40 99.0 0 M88.0 -5 L99.0 0 L98.0 -12", "r"], ["t", 70.0, -34, "10 more", "r", 18]]}],
     ["Start at 30. Jump on 10.", {"k": "own", "crop": [0, -50, 338, 116], "marks": [["fill", 205, 7, 60, 50, "w"], ["t", 235.0, 32.0, "?", "b", 26], ["ring", 139, 6, 60, 52], ["path", "M173.0 0 Q202.0 -40 231.0 0 M220.0 -5 L231.0 0 L230.0 -12", "r"], ["t", 202.0, -34, "10 more", "r", 18]]}],
     ["So write the 2 missing numbers.", {"k": "own", "marks": [["ring", 72, 6, 62, 52], ["ring", 204, 6, 62, 52]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -471,7 +489,7 @@
    "A: 4 full tens, no ones left over. Yes.",
    "B: only loose cubes. No.",
    "C: 4 full tens, no ones left over. Yes.",
-   "D: not 4 full tens. No.",
+   "D: 3 full tens and some loose straws. No.",
    "So circle A and C. B is 4. D is 39."
   ],
   "why": "40 has 4 full tens and 0 ones. B and D do not.",
@@ -495,6 +513,14 @@
     ["Look at C. Count the full tens.", {"k": "own", "crop": [0, 186, 309.3, 170]}],
     ["Look at D. Are any ones left over?", {"k": "own", "crop": [325.3, 186, 309.3, 170]}],
     ["So circle each picture with 4 full tens.", {"k": "own"}]
+   ],
+   "w": [
+    4,
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

@@ -445,6 +445,12 @@
     ["Write both numbers in a chart. Look at Th and H. They are the same.", {"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": ["Th", "H"]}],
     ["Look at the tens. The digits are not the same: 5 tens and 0 tens.", {"+": 1, "hl": ["T"], "ring": [[0, "T"], [1, "T"]]}],
     ["So circle the smaller number. On the line, the smaller number is on the left.", [{"k": "pv", "cols": "Th H T O", "rows": ["7,050", "7,005"], "hl": ["T"]}, {"k": "line", "lo": 7000, "hi": 7060, "step": 5, "lab": 10, "pts": [[7050, "7,050"], [7005, "7,005"]]}]]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  }

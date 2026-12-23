@@ -264,17 +264,16 @@
  "youdo-4": {
   "goal": "We find: 1,000 times the size of 85.",
   "steps": [
-   "1,000 times the size means × 1,000.",
-   "Write 85 in a place value chart: 8 tens and 5 ones.",
-   "× 1,000: every digit moves 3 places to the left.",
-   "8 tens become 8 ten thousands. 5 ones become 5 thousands.",
-   "Write 0 in each empty place up to the ones.",
+   "1,000 times the size is × 10 three times.",
+   "× 10 one time: 85 × 10 = 850.",
+   "× 10 two times: 850 × 10 = 8,500.",
+   "× 10 one more time: every digit moves 1 more place left.",
    "So 1,000 times the size of 85 is 85,000."
   ],
   "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 85,000 ÷ 1,000 = 85.",
   "say": [
-   "× 1,000: 3 places left.",
-   "Write 0 in the ones.",
+   "Do × 10 three times.",
+   "The digits move 3 places left.",
    "85 × 1,000 = 85,000."
   ],
   "answer": "1,000 times the size of 85 is 85,000.",
@@ -291,6 +290,13 @@
     ["× 10 one time: every digit moves 1 place left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["85", "850"], "move": [0, 1]}],
     ["× 10 two times: 1 more place left.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["85", "850", "8,500"], "move": [1, 2]}],
     ["So do × 10 one more time. Write the number and circle it.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["85", "850", "8,500", "?????"], "move": [2, 3]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    3
    ]
   }
  },

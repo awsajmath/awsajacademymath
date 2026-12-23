@@ -345,9 +345,10 @@
  "wedo-3": {
   "goal": "We decide: is Tariq correct?",
   "steps": [
-   "The parts are tenths. They stay tenths when we add.",
-   "Add only the top numbers: 4 + 5.",
-   "Tariq added the bottom numbers too: 10 + 10 = 20. This is a mistake.",
+   "Tariq added the bottom numbers: 10 + 10 = 20. This is a mistake.",
+   "Each part is 1 tenth. The parts stay tenths when we add.",
+   "9/20 is shorter than 4/10 and 5/10 together.",
+   "Add only the top numbers: 4 + 5. Keep the tenths.",
    "So 4/10 + 5/10 = 9/10, not 9/20. Circle No."
   ],
   "why": "The bottom number tells the size of the parts. The size does not change when we add.",
@@ -370,6 +371,13 @@
     ["Draw 4/10 and 5/10 on one bar. Each part is 1 tenth.", [{"k": "own", "h": 130, "marks": [["ring", 18, 54, 44, 62], ["ring", 92, 54, 44, 62]]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"]], "under": [[0, 3, "4/10"], [4, 8, "5/10"]]}]}]],
     ["Now draw Tariq's answer, 9/20, under it. Is the colored part the same length?", [{"k": "own", "h": 130, "marks": [["ring", 166, 54, 44, 62]]}, {"k": "bar", "rows": [{"parts": [[1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "o"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "1/10", "g"], [1, "", "w"]], "lab": "4/10 + 5/10"}, {"lab": "9/20", "n": [20, 0.5, "", "p"], "shade": 9}]}]],
     ["So add the top numbers: 4 and 5. Keep the tenths. Write the sum. Circle Yes or No.", [{"k": "eq", "rows": ["4/10 + 5/10 = ?/10"]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

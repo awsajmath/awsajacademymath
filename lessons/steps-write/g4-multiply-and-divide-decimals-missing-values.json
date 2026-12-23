@@ -264,6 +264,7 @@
  "pre-1": {
   "goal": "We find: which way the digits move for ÷ 10.",
   "steps": [
+   "45 is 4 tens and 5 ones.",
    "45 ÷ 10 = 4.5. The number gets smaller.",
    "The 4 moves from the tens to the ones.",
    "So the digits move right. Circle right."
@@ -280,6 +281,12 @@
     ["Write 45 in the chart: 4 tens and 5 ones.", {"k": "pv", "cols": "T O . t", "rows": ["45", ""]}],
     ["÷ 10 makes it smaller. 45 ÷ 10 = 4.5. Write 4.5 under it.", {"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"]}],
     ["So find the 4 in both rows. Circle which way it moved: left or right.", [{"k": "pv", "cols": "T O . t", "rows": ["45", "4.5"], "ring": [[0, "T"], [1, "O"]]}, {"k": "cards", "items": ["left", "right"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },

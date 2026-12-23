@@ -143,6 +143,12 @@
     ["The other part must be left. We do not know yet if it is right.", {"k": "bar", "rows": [{"top": "9,895", "parts": [[5485, "?", "o"], [4410, "4,410", "g", "x"]]}]}],
     ["Subtract in columns, ones first. Every top digit is big enough.", {"k": "col", "op": "−", "rows": ["9,895", "4,410"], "ans": "?", "heads": true}],
     ["So write the answer. Is it the same as the other part, 5,485?", {"k": "eq", "rows": ["9,895 − 4,410 = ?", "5,485 + 4,410 = 9,895"]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

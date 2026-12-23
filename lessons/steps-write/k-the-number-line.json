@@ -196,9 +196,10 @@
  "ido-2": {
   "goal": "We find: how many jumps from 8 to 5.",
   "steps": [
-   "Put your finger on 8.",
-   "Jump and count when you land: 7, 6, 5.",
-   "So from 8 to 5 is 3 jumps."
+   "Start at 8. Do not count 8.",
+   "Jump to 7. Count 1.",
+   "Jump to 6. Count 2.",
+   "So jump to 5 and count 3. From 8 to 5 is 3 jumps."
   ],
   "why": "We count each landing, not the start.",
   "say": [
@@ -219,6 +220,12 @@
     ["You land on 7. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["t", 478.0, 16, "1", "g", 28]]}],
     ["You land on 6. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28]]}],
     ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -254,9 +261,10 @@
  "wedo-3": {
   "goal": "We decide: does the arrow point to 5?",
   "steps": [
-   "Put your finger on 0.",
-   "Count the marks to the arrow: 1, 2, 3, 4, 5.",
-   "So circle True."
+   "Start at 0.",
+   "Count the marks: 1, 2.",
+   "Count on: 3, 4. The arrow is next.",
+   "So the arrow points to 5. Circle True."
   ],
   "why": "The arrow is 5 marks from 0.",
   "say": [
@@ -276,6 +284,12 @@
     ["Start at 0. Count the marks: 1, 2 ...", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28]]}],
     ["Count on: 3, 4. The arrow is next.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "?", "b", 30]]}],
     ["So does the arrow point to 5? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["t", 93.2, 120, "1", "g", 28], ["t", 152.4, 120, "2", "g", 28], ["t", 211.6, 120, "3", "g", 28], ["t", 270.8, 120, "4", "g", 28], ["t", 330.0, 120, "?", "b", 30]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -410,9 +424,11 @@
  "youdo-6": {
   "goal": "We find: how many jumps from 1 to 5.",
   "steps": [
-   "Put your finger on 1.",
-   "Jump and count when you land: 2, 3, 4, 5.",
-   "So from 1 to 5 is 4 jumps."
+   "Start at 1. Do not count 1.",
+   "Jump to 2. Count 1.",
+   "Jump to 3. Count 2.",
+   "Jump to 4. Count 3.",
+   "So jump to 5 and count 4. From 1 to 5 is 4 jumps."
   ],
   "why": "We count each landing, not the start.",
   "say": [
@@ -433,6 +449,13 @@
     ["You land on 2. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28]]}],
     ["You land on 3. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["path", "M152.4,68 Q182.0,12 211.6,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28], ["t", 182.0, 16, "2", "g", 28]]}],
     ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M93.2,68 Q122.80000000000001,12 152.4,68", "g"], ["path", "M152.4,68 Q182.0,12 211.6,68", "g"], ["t", 122.80000000000001, 16, "1", "g", 28], ["t", 182.0, 16, "2", "g", 28], ["t", 241.2, 10, "?", "b", 28], ["t", 300.4, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    4
    ]
   }
  },
@@ -470,9 +493,12 @@
  "youdo-8": {
   "goal": "We decide: is it 6 jumps from 8 to 2?",
   "steps": [
-   "Put your finger on 8.",
-   "Jump and count when you land: 7, 6, 5, 4, 3, 2.",
-   "So it is 6 jumps. Circle True."
+   "Start at 8. Do not count 8.",
+   "Jump to 7. Count 1.",
+   "Jump to 6. Count 2.",
+   "Jump to 5. Count 3.",
+   "Jump to 4, then to 3. Count 4, 5.",
+   "So jump to 2 and count 6. It is 6 jumps. Circle True."
   ],
   "why": "We count each landing, not the start.",
   "say": [
@@ -495,15 +521,24 @@
     ["You land on 6. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28]]}],
     ["You land on 5. Count 3. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28]]}],
     ["So count all the jumps. Is it 6? Circle True or False.", [{"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M507.6,68 Q478.0,12 448.4,68", "g"], ["path", "M448.4,68 Q418.79999999999995,12 389.2,68", "g"], ["path", "M389.2,68 Q359.6,12 330.0,68", "g"], ["t", 478.0, 16, "1", "g", 28], ["t", 418.79999999999995, 16, "2", "g", 28], ["t", 359.6, 16, "3", "g", 28], ["t", 300.4, 10, "?", "b", 28], ["t", 241.2, 10, "?", "b", 28], ["t", 182.0, 10, "?", "b", 28]], "h": 160}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    5
    ]
   }
  },
  "exit-1": {
   "goal": "We find: how many jumps from 3 to 6.",
   "steps": [
-   "Put your finger on 3.",
-   "Jump and count when you land: 4, 5, 6.",
-   "So from 3 to 6 is 3 jumps."
+   "Start at 3. Do not count 3.",
+   "Jump to 4. Count 1.",
+   "Jump to 5. Count 2.",
+   "So jump to 6 and count 3. From 3 to 6 is 3 jumps."
   ],
   "why": "We count each landing, not the start.",
   "say": [
@@ -524,6 +559,12 @@
     ["You land on 4. Count 1. Follow the next jump.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["t", 241.2, 16, "1", "g", 28]]}],
     ["You land on 5. Count 2. Keep going.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["path", "M270.8,68 Q300.4,12 330.0,68", "g"], ["t", 241.2, 16, "1", "g", 28], ["t", 300.4, 16, "2", "g", 28]]}],
     ["So count all the jumps. Write how many.", {"k": "own", "crop": [-6, -22, 672, 176], "marks": [["path", "M211.6,68 Q241.2,12 270.8,68", "g"], ["path", "M270.8,68 Q300.4,12 330.0,68", "g"], ["t", 241.2, 16, "1", "g", 28], ["t", 300.4, 16, "2", "g", 28], ["t", 359.6, 10, "?", "b", 28]]}]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  },

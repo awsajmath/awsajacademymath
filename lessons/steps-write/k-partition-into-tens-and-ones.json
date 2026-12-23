@@ -241,9 +241,9 @@
  "ido-1": {
   "goal": "We find: the whole when the parts are 1 and 30.",
   "steps": [
-   "Which part is the tens? 30 is 3 tens.",
-   "Which part is the ones? 1 one.",
-   "Write the tens digit, then the ones digit.",
+   "3 rods are 30.",
+   "The other part is 1 cube.",
+   "Start at 30. Jump on 1.",
    "So 30 and 1 make 31. 31 is the whole."
   ],
   "why": "3 tens and 1 one is 31.",
@@ -267,6 +267,12 @@
     ["The other part is 1 cube.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["ring", 93, 159, 32, 32], ["t", 109, 212, "1", "b", 34], ["ring", 176.0, 124.7, 124, 124]]}],
     ["Start at 30. Jump on 1. Where do you land?", [{"k": "own", "crop": [-8, -6, 480, 266], "h": 160, "marks": [["t", 319.2, 62, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 31, "1"]], "ask": [31]}]],
     ["So write the whole in the top circle.", {"k": "own", "crop": [-8, -6, 480, 266], "marks": [["t", 319.2, 62, "?", "r", 34]]}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -367,9 +373,9 @@
  "exit-1": {
   "goal": "We find: the whole.",
   "steps": [
-   "Find the tens part: 3 rods, 30.",
-   "Find the ones part: 4 cubes.",
-   "Write the tens digit, then the ones digit.",
+   "Look at 30. It is 3 tens.",
+   "The other part is 4 ones.",
+   "Start at 30. Jump on 4.",
    "So 30 and 4 make 34. The whole is 34."
   ],
   "why": "3 tens and 4 ones is 34.",
@@ -393,6 +399,12 @@
     ["30 is 3 tens. The other part is 4 ones.", [{"k": "own", "h": 150, "marks": [["ring", 1, 108, 106, 106]]}, {"k": "gk", "p": [["b10", 0, 3, 4]]}]],
     ["Start at 30. Jump on 4. Where do you land?", [{"k": "own", "h": 150, "marks": [["t", 124, 54, "?", "r", 34]]}, {"k": "line", "lo": 28, "hi": 36, "step": 1, "lab": [30], "pts": [[30, "", "o"]], "jumps": [[30, 34, "4"]], "ask": [34]}]],
     ["So write the whole in the top circle.", {"k": "own", "marks": [["t", 124, 54, "?", "r", 34]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

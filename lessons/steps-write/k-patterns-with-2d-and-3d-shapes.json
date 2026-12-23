@@ -246,8 +246,8 @@
  "pre-1": {
   "goal": "We find: the name of the shape.",
   "steps": [
-   "Look at the faces. They are flat squares.",
-   "A sphere is round. A cone has a point.",
+   "Count the sides of one face: 4. It is a square.",
+   "Look at the other faces. No face is round.",
    "So the shape is a cube."
   ],
   "why": "A cube has 6 square faces.",
@@ -264,6 +264,11 @@
     ["It has 4 sides. This face is a square.", {"k": "own", "crop": [-8, 0, 140, 128], "marks": [["path", "M14,100.2 L72.8,114 L72.8,49.8 L14,36 Z", "r"], ["t", 9, 68, "1", "b", 34], ["t", 43, 113, "2", "b", 34], ["t", 80, 82, "3", "b", 34], ["t", 43, 37, "4", "b", 34]]}],
     ["Look at the other faces. Is any face round?", {"k": "own", "marks": [["path", "M72.8,49.8 L109.5,27.8 L109.5,92 L72.8,114 Z", "r"], ["path", "M50.7,14 L109.5,27.8 L72.8,49.8 L14,36 Z", "g"]]}],
     ["So circle the name of this shape.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["cube", "sphere", "cone"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  },

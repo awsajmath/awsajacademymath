@@ -281,6 +281,11 @@
     ["Go across first. Count the steps to the line under P.", {"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"]]}],
     ["Then go up to P. Count the steps up.", {"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"], ["arrow", 140, 300, 140, 108, "b"]]}],
     ["So write the across number first. Then write the up number.", [{"k": "own", "marks": [["arrow", 60, 300, 138, 300, "r"], ["arrow", 140, 300, 140, 108, "b"]], "h": 250}, {"k": "eq", "rows": ["P = (? , ?)"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },

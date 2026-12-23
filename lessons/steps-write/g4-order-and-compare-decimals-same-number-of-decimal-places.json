@@ -340,17 +340,16 @@
  "wedo-3": {
   "goal": "We find: A, B, C and D in descending order.",
   "steps": [
-   "A = 3.628, B = 3.631, C = 3.639, D = 3.624.",
-   "Line up the decimal points.",
-   "Hundredths: 2, 3, 3 and 2.",
-   "3.628 and 3.624: thousandths 8 and 4.",
-   "3.631 and 3.639: thousandths 1 and 9.",
+   "Descending order starts with the greatest. Start at the right.",
+   "C is furthest right. C = 3.639.",
+   "Move left. B is next. B = 3.631.",
+   "A and D are left. A = 3.628 and D = 3.624.",
    "So greatest first: 3.639, 3.631, 3.628, 3.624."
   ],
   "why": "Numbers further right on the line are greater.",
   "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
+   "Start at the right.",
+   "Move left along the line.",
    "Greatest first."
   ],
   "answer": "From greatest to smallest: 3.639, 3.631, 3.628, 3.624.",
@@ -368,6 +367,13 @@
     ["C is furthest right. C = 3.639. Move left. Which letter is next?", {"k": "own", "marks": [["ring", 609, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24]], "crop": [0, 0, 700, 170]}],
     ["B is next. B = 3.631. Two letters are left.", {"k": "own", "marks": [["ring", 361, 24, 40, 64], ["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24]], "crop": [0, 0, 700, 170]}],
     ["So write all 4 numbers. Go from right to left.", {"k": "own", "marks": [["t", 629, 150, "3.639", "r", 24], ["t", 381, 150, "3.631", "r", 24]], "crop": [0, 0, 700, 170]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

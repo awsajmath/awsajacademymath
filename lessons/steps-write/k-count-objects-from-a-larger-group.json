@@ -194,10 +194,10 @@
  "ido-1": {
   "goal": "We find: how to circle 3 cars.",
   "steps": [
+   "Look at all the cars.",
    "Touch the first car: 1.",
-   "Touch the next ones: 2, 3.",
-   "Stop at 3. Draw a ring around them.",
-   "So 3 cars are circled. The last number I said was 3."
+   "Touch and count the next cars. Stop at 3.",
+   "So circle 3 cars with 1 ring. The last number I said was 3."
   ],
   "why": "We stopped at 3, so the ring holds 3 cars.",
   "say": [
@@ -218,6 +218,12 @@
     ["Touch the first car. Say 1.", {"k": "own", "crop": [-8, -8, 690, 150], "marks": [["t", 43, 111, "1", "b", 28]]}],
     ["Touch the next cars. Stop when you say 3.", {"k": "own", "crop": [-8, -8, 690, 150], "marks": [["t", 43, 111, "1", "b", 28], ["t", 127, 111, "2", "b", 28], ["t", 211, 111, "?", "b", 28]]}],
     ["So draw 1 ring around the 3 cars. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -241,10 +247,10 @@
  "youdo-3": {
   "goal": "We find: how to circle 4 balls.",
   "steps": [
+   "Look at all the balls.",
    "Touch the first ball: 1.",
-   "Touch the next ones: 2, 3, 4.",
-   "Stop at 4. Draw a ring around them.",
-   "So 4 balls are circled. The last number I said was 4."
+   "Touch and count the next balls. Stop at 4.",
+   "So circle 4 balls with 1 ring. The last number I said was 4."
   ],
   "why": "We stopped at 4, so the ring holds 4 balls.",
   "say": [
@@ -265,16 +271,22 @@
     ["Touch the first ball. Say 1.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28]]}],
     ["Touch the next balls. Stop when you say 4.", {"k": "own", "crop": [-8, -8, 616, 148], "marks": [["t", 42, 109, "1", "b", 28], ["t", 128, 109, "2", "b", 28], ["t", 214, 109, "3", "b", 28], ["t", 300, 109, "?", "b", 28]]}],
     ["So draw 1 ring around the 4 balls. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
  "youdo-5": {
   "goal": "We find: how to circle 6 cars.",
   "steps": [
+   "Look at all the cars.",
    "Touch the first car: 1.",
-   "Touch the next ones: 2, 3, 4, 5, 6.",
-   "Stop at 6. Draw a ring around them.",
-   "So 6 cars are circled. The last number I said was 6."
+   "Touch and count the next cars. Stop at 6.",
+   "So circle 6 cars with 1 ring. The last number I said was 6."
   ],
   "why": "We stopped at 6, so the ring holds 6 cars.",
   "say": [
@@ -295,6 +307,12 @@
     ["Touch the first car. Say 1.", {"k": "own", "crop": [-8, -8, 704, 144], "marks": [["t", 40, 105, "1", "b", 28]]}],
     ["Touch the next cars. Stop when you say 6.", {"k": "own", "crop": [-8, -8, 704, 144], "marks": [["t", 40, 105, "1", "b", 28], ["t", 116, 105, "2", "b", 28], ["t", 192, 105, "3", "b", 28], ["t", 268, 105, "4", "b", 28], ["t", 344, 105, "5", "b", 28], ["t", 420, 105, "?", "b", 28]]}],
     ["So draw 1 ring around the 6 cars. Write the last number you said.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "last number: [?]", 36]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

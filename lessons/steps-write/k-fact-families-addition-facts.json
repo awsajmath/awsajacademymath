@@ -25,8 +25,9 @@
  "warm-1": {
   "goal": "We find: the row with more.",
   "steps": [
-   "Match the top and bottom counters 1 to 1.",
-   "The top row has some left over.",
+   "Look at the top row and the bottom row.",
+   "Match them 1 to 1. Draw 4 lines.",
+   "Which row has some left over?",
    "So the top row has more. Circle it."
   ],
   "why": "The top row has counters left over after matching.",
@@ -42,6 +43,12 @@
     ["Look at the top row. Look at the bottom row.", {"k": "own"}],
     ["Match them 1 to 1. Draw 4 lines.", {"k": "own", "marks": [["line", 24, 44, 24, 56, "n"], ["line", 70, 44, 70, 56, "n"], ["line", 116, 44, 116, 56, "n"], ["line", 162, 44, 162, 56, "n"]]}],
     ["So find the row with some left over. Circle it.", {"k": "own", "marks": [["line", 24, 44, 24, 56, "n"], ["line", 70, 44, 70, 56, "n"], ["line", 116, 44, 116, 56, "n"], ["line", 162, 44, 162, 56, "n"]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },

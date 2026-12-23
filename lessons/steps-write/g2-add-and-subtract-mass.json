@@ -382,14 +382,14 @@
   "goal": "We find: the total mass.",
   "steps": [
    "Both masses are in grams. Add 450 and 300.",
-   "Hundreds: 400 + 300 = 700.",
-   "Then add the 50.",
-   "So 450 + 300 = 750. The total is 750 g."
+   "Start at 450. Jump on 100. 450 + 100 = 550.",
+   "Jump on 100 again. 550 + 100 = 650.",
+   "So jump on 100 one more time. 650 + 100 = 750. The total is 750 g."
   ],
-  "why": "300 is only hundreds, so the 5 tens stay the same.",
+  "why": "300 is 3 hundreds, so we make 3 jumps of 100.",
   "say": [
-   "400 + 300 = 700.",
-   "700 + 50 = 750.",
+   "Start at 450.",
+   "Make 3 jumps of 100.",
    "The total is 750 g."
   ],
   "answer": "The total mass is 750 g.",
@@ -405,6 +405,12 @@
     ["Start at 450. Jump on 100 to 550.", [{"k": "own", "h": 150, "marks": [["ring", 6, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 700, 800], "jumps": [[450, 550, "+100"]]}]],
     ["Jump on 100 again, from 550 to 650.", [{"k": "own", "h": 150, "marks": [["ring", 146, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 650, 700, 800], "jumps": [[450, 550, "+100"], [550, 650, "+100"]]}]],
     ["So draw 1 more jump of 100. Write the total mass.", [{"k": "own", "h": 150, "marks": [["ring", 146, 112, 100, 48]]}, {"k": "line", "lo": 400, "hi": 800, "step": 50, "lab": [400, 450, 500, 550, 600, 650, 700, 800], "jumps": [[450, 550, "+100"], [550, 650, "+100"]], "ring": [650]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

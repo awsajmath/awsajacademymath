@@ -135,8 +135,9 @@
   "goal": "We find: 3/10 + 4/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 3/10 = 30/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 3 × 10 = 30.",
+   "3 columns have 30 small squares: 3/10 = 30/100.",
+   "4/100 is 4 orange small squares. Now both are hundredths.",
    "So 30/100 + 4/100 = 34/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -160,6 +161,13 @@
     ["3 × 10 = 30. 3 columns have 30 small squares. Write 30.", {"k": "own", "marks": [["path", "M55 4 H127 V244 H55 Z", "r"], ["t", 446, 119, "30", "b", 30]]}],
     ["Orange is 4 small squares: 4/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 127, 4, 24, 96], ["t", 446, 119, "30", "b", 30]]}],
     ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "30", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -167,8 +175,9 @@
   "goal": "We find: 6/10 + 25/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 6/10 = 60/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 6 × 10 = 60.",
+   "6 columns have 60 small squares: 6/10 = 60/100.",
+   "25/100 is 25 small squares. Now both are hundredths.",
    "So 60/100 + 25/100 = 85/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -193,6 +202,13 @@
     ["6 × 10 = 60. 6 columns have 60 small squares.", {"k": "sq100", "n": 60, "names": ["6/10 = 60/100"]}],
     ["Shade 25 small squares on a new big square for 25/100.", {"k": "sq100", "n": [60, 25], "names": ["60/100", "25/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [60, 25], "names": ["60/100", "25/100"]}, {"k": "eq", "rows": ["60/100 + 25/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -200,8 +216,9 @@
   "goal": "We find: 4/100 + 7/10.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 7/10 = 70/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 7 × 10 = 70.",
+   "7 columns have 70 small squares: 7/10 = 70/100.",
+   "4/100 is 4 small squares. Now both are hundredths.",
    "So 4/100 + 70/100 = 74/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -226,6 +243,13 @@
     ["7 × 10 = 70. 7 columns have 70 small squares.", {"k": "sq100", "n": 70, "names": ["7/10 = 70/100"]}],
     ["Shade 4 small squares on a new big square for 4/100. The order does not change the total.", {"k": "sq100", "n": [70, 4], "names": ["70/100", "4/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [70, 4], "names": ["70/100", "4/100"]}, {"k": "eq", "rows": ["4/100 + 70/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -233,8 +257,9 @@
   "goal": "We find: 2/10 + 5/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 2/10 = 20/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 2 × 10 = 20.",
+   "2 columns have 20 small squares: 2/10 = 20/100.",
+   "5/100 is 5 orange small squares. Now both are hundredths.",
    "So 20/100 + 5/100 = 25/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -258,6 +283,13 @@
     ["2 × 10 = 20. 2 columns have 20 small squares. Write 20.", {"k": "own", "marks": [["path", "M55 4 H103 V244 H55 Z", "r"], ["t", 446, 119, "20", "b", 30]]}],
     ["Orange is 5 small squares: 5/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 103, 4, 24, 120], ["t", 446, 119, "20", "b", 30]]}],
     ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "20", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -265,8 +297,9 @@
   "goal": "We find: 5/10 + 32/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 5/10 = 50/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 5 × 10 = 50.",
+   "5 columns have 50 small squares: 5/10 = 50/100.",
+   "32/100 is 32 small squares. Now both are hundredths.",
    "So 50/100 + 32/100 = 82/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -291,6 +324,13 @@
     ["5 × 10 = 50. 5 columns have 50 small squares.", {"k": "sq100", "n": 50, "names": ["5/10 = 50/100"]}],
     ["Shade 32 small squares on a new big square for 32/100.", {"k": "sq100", "n": [50, 32], "names": ["50/100", "32/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [50, 32], "names": ["50/100", "32/100"]}, {"k": "eq", "rows": ["50/100 + 32/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -298,8 +338,8 @@
   "goal": "We find: 9/100 + 1/10.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 1/10 = 10/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares: 1/10 = 10/100.",
+   "9/100 is 9 small squares. Now both are hundredths.",
    "So 9/100 + 10/100 = 19/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -322,15 +362,22 @@
     ["Count the small squares in the column: 10. 1/10 is the same as 10/100.", {"k": "sq100", "n": 10, "names": ["1/10 = 10/100"]}],
     ["Shade 9 small squares on a new big square for 9/100.", {"k": "sq100", "n": [10, 9], "names": ["10/100", "9/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [10, 9], "names": ["10/100", "9/100"]}, {"k": "eq", "rows": ["9/100 + 10/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  },
  "wedo-3": {
   "goal": "We decide: is Reem right?",
   "steps": [
-   "Reem adds the denominators: 10 + 100 = 110. No whole here has 110 parts.",
-   "Exchange 3 tenths for 30 hundredths: 3/10 = 30/100.",
-   "7/110 is less than 3/10. The total must be more than 3/10.",
+   "1 column has 10 small squares. 3 × 10 = 30.",
+   "3 columns have 30 small squares: 3/10 = 30/100.",
+   "4/100 is 4 orange small squares. The whole has 100 parts, not 110.",
+   "Reem's 7/110 is less than 3/10. The total must be more than 3/10.",
    "So circle No. 30/100 + 4/100 = 34/100."
   ],
   "why": "The denominator tells the size of the parts. We make the parts the same size. We do not add denominators.",
@@ -355,6 +402,13 @@
     ["Orange is 4 small squares: 4/100. The whole still has 100 parts, not 110.", {"k": "own", "marks": [["ring", 82, 4, 26, 104]]}],
     ["Draw the 2 shaded parts in 1 bar. Draw Reem's answer, 7/110, under it.", [{"k": "own", "h": 160}, {"k": "bar", "rows": [{"parts": [[30, "3/10", "b"], [4, "", "o"], [66, "", "w"]], "top": "1 whole", "under": [[1, 1, "4/100"]]}, {"parts": [[6.363636363636363, "", "p"], [93.63636363636364, "", "w"]], "under": [[0, 0, "7/110"]]}]}]],
     ["So compare the 2 bars. Are they the same? Circle Yes or No.", [{"k": "bar", "rows": [{"parts": [[30, "3/10", "b"], [4, "", "o"], [66, "", "w"]], "top": "1 whole", "under": [[1, 1, "4/100"]]}, {"parts": [[6.363636363636363, "", "p"], [93.63636363636364, "", "w"]], "under": [[0, 0, "7/110"]]}]}, {"k": "cards", "items": ["Yes", "No"], "w": 2}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -362,8 +416,8 @@
   "goal": "We find: 1/10 + 6/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 1/10 = 10/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "The blue column has 10 small squares: 1/10 = 10/100.",
+   "6/100 is 6 orange small squares. Now both are hundredths.",
    "So 10/100 + 6/100 = 16/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -385,6 +439,12 @@
     ["The blue column has 10 small squares. 1/10 is the same as 10/100. Write 10.", {"k": "own", "marks": [["path", "M55 4 H79 V244 H55 Z", "r"], ["t", 446, 119, "10", "b", 30]]}],
     ["Orange is 6 small squares: 6/100. Now all the parts are hundredths.", {"k": "own", "marks": [["ring", 79, 4, 24, 144], ["t", 446, 119, "10", "b", 30]]}],
     ["So put the blue and the orange squares together. Write how many hundredths.", {"k": "own", "marks": [["t", 446, 119, "10", "b", 30], ["ring", 643, 95, 60, 47]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -392,8 +452,9 @@
   "goal": "We find: 8/10 + 11/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 8/10 = 80/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 8 × 10 = 80.",
+   "8 columns have 80 small squares: 8/10 = 80/100.",
+   "11/100 is 11 small squares. Now both are hundredths.",
    "So 80/100 + 11/100 = 91/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -418,6 +479,13 @@
     ["8 × 10 = 80. 8 columns have 80 small squares.", {"k": "sq100", "n": 80, "names": ["8/10 = 80/100"]}],
     ["Shade 11 small squares on a new big square for 11/100.", {"k": "sq100", "n": [80, 11], "names": ["80/100", "11/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [80, 11], "names": ["80/100", "11/100"]}, {"k": "eq", "rows": ["80/100 + 11/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -425,8 +493,9 @@
   "goal": "We find: 3/10 + 2/10 + 7/100.",
   "steps": [
    "Add the tenths first: 3/10 + 2/10 = 5/10.",
-   "Exchange the tenths for hundredths: 5/10 = 50/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 5 × 10 = 50.",
+   "5 columns have 50 small squares: 5/10 = 50/100.",
+   "7/100 is 7 small squares. Now both are hundredths.",
    "So 50/100 + 7/100 = 57/100."
   ],
   "why": "Tenths go with tenths first. Then we make all the parts hundredths.",
@@ -452,6 +521,13 @@
     ["5 × 10 = 50. 5 columns have 50 small squares.", {"k": "sq100", "n": 50, "names": ["5/10 = 50/100"]}],
     ["Shade 7 small squares on a new big square for 7/100.", {"k": "sq100", "n": [50, 7], "names": ["50/100", "7/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [50, 7], "names": ["50/100", "7/100"]}, {"k": "eq", "rows": ["50/100 + 7/100 = ?/100"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4,
+    5,
+    6
    ]
   }
  },
@@ -459,8 +535,9 @@
   "goal": "We find: 4/10 + 3/100.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 4/10 = 40/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 4 × 10 = 40.",
+   "4 columns have 40 small squares: 4/10 = 40/100.",
+   "3/100 is 3 small squares. Now both are hundredths.",
    "So 40/100 + 3/100 = 43/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -485,6 +562,13 @@
     ["4 × 10 = 40. 4 columns have 40 small squares.", {"k": "sq100", "n": 40, "names": ["4/10 = 40/100"]}],
     ["Shade 3 small squares on a new big square for 3/100.", {"k": "sq100", "n": [40, 3], "names": ["40/100", "3/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [40, 3], "names": ["40/100", "3/100"]}, {"k": "eq", "rows": ["40/100 + 3/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
@@ -519,8 +603,9 @@
   "goal": "We find: 15/100 + 6/10.",
   "steps": [
    "The parts are not the same size: tenths and hundredths.",
-   "Exchange tenths for hundredths: 6/10 = 60/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 6 × 10 = 60.",
+   "6 columns have 60 small squares: 6/10 = 60/100.",
+   "15/100 is 15 small squares. Now both are hundredths.",
    "So 15/100 + 60/100 = 75/100."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -545,13 +630,20 @@
     ["6 × 10 = 60. 6 columns have 60 small squares.", {"k": "sq100", "n": 60, "names": ["6/10 = 60/100"]}],
     ["Shade 15 small squares on a new big square for 15/100.", {"k": "sq100", "n": [60, 15], "names": ["60/100", "15/100"]}],
     ["So put both parts on 1 big square. Write how many hundredths.", [{"k": "sq100", "n": [60, 15], "names": ["60/100", "15/100"]}, {"k": "eq", "rows": ["15/100 + 60/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
  "youdo-5": {
   "goal": "We find: the missing number of hundredths.",
   "steps": [
-   "Exchange the tenths for hundredths: 3/10 = 30/100.",
+   "3 columns have 30 small squares: 3/10 = 30/100.",
    "The total is 52/100. Now 30 + ? = 52.",
    "So 52 − 30 = 22. The missing fraction is 22/100."
   ],
@@ -574,6 +666,11 @@
     ["Shade 3 columns for 3/10. That is 30 small squares: 30/100.", {"k": "sq100", "n": 30, "names": ["3/10 = 30/100"]}],
     ["The total is 52/100. Shade 52 small squares on a new big square.", {"k": "sq100", "n": [30, 52], "names": ["3/10 = 30/100", "total: 52/100"]}],
     ["So find how many more small squares the total has. Write the missing number.", [{"k": "sq100", "n": [30, 52], "names": ["3/10 = 30/100", "total: 52/100"]}, {"k": "eq", "rows": ["30/100 + ?/100 = 52/100"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },
@@ -581,8 +678,9 @@
   "goal": "We find: how much of the book Mona reads in all.",
   "steps": [
    "Monday and Tuesday are the 2 parts. Add them: 4/10 + 35/100.",
-   "Exchange tenths for hundredths: 4/10 = 40/100.",
-   "Now both are hundredths. Add only the numerators.",
+   "1 column has 10 small squares. 4 × 10 = 40.",
+   "4 columns have 40 small squares: 4/10 = 40/100.",
+   "35/100 is 35 small squares. Now both are hundredths.",
    "So 40/100 + 35/100 = 75/100. Mona reads 75/100 of the book."
   ],
   "why": "Each tenth is 10 hundredths. We can add when all the parts are the same size.",
@@ -607,6 +705,13 @@
     ["4 × 10 = 40. 4 columns have 40 small squares.", {"k": "sq100", "n": 40, "names": ["4/10 = 40/100"]}],
     ["Shade 35 small squares on a new big square for Tuesday: 35/100.", {"k": "sq100", "n": [40, 35], "names": ["40/100", "35/100"]}],
     ["So put both parts on 1 big square. Write how much of the book Mona reads.", [{"k": "sq100", "n": [40, 35], "names": ["40/100", "35/100"]}, {"k": "eq", "rows": ["40/100 + 35/100 = ?/100"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4,
+    5
    ]
   }
  }

@@ -402,6 +402,12 @@
     ["Read the day line: before school, school, after school.", [{"k": "own", "h": 170, "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 1}]]}]],
     ["Which one happens first in the day?", [{"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]],
     ["So circle the word: before or after.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "I eat breakfast ? school.", "k", 30], ["opt", ["before", "after"]]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    2,
+    3
    ]
   }
  },

@@ -254,7 +254,7 @@
  "ido-1": {
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
-   "Count the cubes: 2 cubes are 2 groups of x. We write 2x.",
+   "Count the cubes: 2 cubes are x + x. We write 2x.",
    "Count the red squares: 3 ones.",
    "So there are 2 cubes and 3 ones. The expression is 2x + 3."
   ],
@@ -278,6 +278,11 @@
     ["There are 2 cubes: x + x. Now count the red squares. How many ones?", {"k": "own", "marks": [["ring", 108.9, 86.5, 81.15, 32], ["t", 50, 60, "2 cubes", "r", 19], ["t", 150, 74, "? ones", "r", 19]]}],
     ["There are 3 ones.", {"k": "own", "marks": [["t", 50, 60, "2 cubes", "r", 19], ["t", 150, 74, "3 ones", "r", 19]]}],
     ["So fill in the cubes and the ones. Then write x + x the short way and add the ones.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["x + x + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
    ]
   }
  },
@@ -314,7 +319,7 @@
  "wedo-1": {
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
-   "Count the cubes: 3 cubes are 3 groups of x. We write 3x.",
+   "Count the cubes: 3 cubes are x + x + x. We write 3x.",
    "Count the red squares: 3 ones.",
    "So there are 3 cubes and 3 ones. The expression is 3x + 3."
   ],
@@ -338,6 +343,11 @@
     ["There are 3 cubes: x + x + x. Now count the red squares. How many ones?", {"k": "own", "marks": [["ring", 157.5, 86.5, 81.15, 32], ["t", 75, 60, "3 cubes", "r", 19], ["t", 200, 74, "? ones", "r", 19]]}],
     ["There are 3 ones.", {"k": "own", "marks": [["t", 75, 60, "3 cubes", "r", 19], ["t", 200, 74, "3 ones", "r", 19]]}],
     ["So fill in the cubes and the ones. Then write x + x + x the short way and add the ones.", [{"k": "own", "marks": [], "h": 200}, {"k": "eq", "rows": ["x + x + x + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
    ]
   }
  },
@@ -377,9 +387,9 @@
  "youdo-0": {
   "goal": "We find: an expression for the cubes and ones.",
   "steps": [
-   "3 cubes are 3 groups of x. We write 3x.",
+   "3 cubes are x + x + x. We write 3x.",
    "There are 5 red squares. That is 5 ones.",
-   "So we add them: 3x + 5."
+   "So there are 3 cubes and 5 ones. The expression is 3x + 5."
   ],
   "why": "The number in front of x counts the cubes. The number after + counts the ones.",
   "say": [
@@ -401,6 +411,11 @@
     ["There are 3 cubes: x + x + x. Now count the red squares. How many ones?", [{"k": "own", "marks": [["ring", 157.5, 20, 133.25, 34]], "crop": [-4, -7, 302, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 cubes"], [3, 7, "? ones"]]}]}]],
     ["There are 5 ones.", [{"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}, {"k": "bar", "rows": [{"parts": [[3, "x", "g"], [3, "x", "g"], [3, "x", "g"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"], [1, "1", "r"]], "under": [[0, 2, "3 cubes"], [3, 7, "5 ones"]]}]}]],
     ["So write the cubes the short way first. Then add the ones.", [{"k": "own", "marks": [], "crop": [-4, -7, 302, 64]}, {"k": "eq", "rows": ["x + x + x + 1 + 1 + 1 + 1 + 1 = ?"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4
    ]
   }
  },
@@ -530,9 +545,9 @@
  "youdo-7": {
   "goal": "We find: the perimeter, first the long way, then the short way.",
   "steps": [
-   "Add all 4 sides: a, b, a and b.",
-   "2 groups of a is 2a.",
-   "2 groups of b is 2b.",
+   "Write all 4 sides in a line: a, b, a, b.",
+   "Put the a's together: a + a = 2a.",
+   "Put the b's together: b + b = 2b.",
    "So a + b + a + b = 2a + 2b."
   ],
   "why": "We can put the same letters together. a and b can be different lengths, so we keep them apart.",
@@ -557,6 +572,12 @@
     ["Put the same letters together. How many a's? How many b's?", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "? a's"], [2, 3, "? b's"]]}]}]],
     ["There are 2 a's and 2 b's.", [{"k": "own", "marks": [], "h": 180}, {"k": "bar", "rows": [{"parts": [[190, "a", "o"], [190, "a", "o"], [100, "b", "g"], [100, "b", "g"]], "under": [[0, 1, "2 a's"], [2, 3, "2 b's"]]}]}]],
     ["So write all 4 sides with +. Then write the a's and the b's the short way.", [{"k": "own", "marks": [], "h": 180}, {"k": "eq", "rows": ["a + b + ? + ? = ?"]}]]
+   ],
+   "w": [
+    3,
+    5,
+    5,
+    6
    ]
   }
  }

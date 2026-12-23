@@ -340,15 +340,17 @@
  "youdo-5": {
   "goal": "We find: 0.236 + ? = 1 in the bar model.",
   "steps": [
-   "0.236 is 236 thousandths. 1 whole is 1,000 thousandths.",
-   "Count on from 236 to 240, then to 300.",
-   "Then count on in 100s from 300 to 1,000.",
-   "So 0.236 + 0.764 = 1."
+   "The whole is 1. One part is 0.236.",
+   "Jump to the next hundredth: 0.236 + 0.004 = 0.24.",
+   "Jump to the next tenth: 0.24 + 0.06 = 0.3.",
+   "Jump to 1: 1 − 0.3 = 0.7.",
+   "So 0.004 + 0.06 + 0.7 = 0.764, and 0.236 + 0.764 = 1."
   ],
-  "why": "236 + 764 = 1,000, so 0.236 + 0.764 = 1.",
+  "why": "The 3 jumps from 0.236 to 1 make the missing part.",
   "say": [
-   "The whole is 1,000 thousandths.",
-   "236 and 764 make 1,000."
+   "I jump from 0.236 to 1.",
+   "I add the 3 jumps.",
+   "0.236 and 0.764 make 1."
   ],
   "answer": "0.236 + 0.764 = 1.",
   "pic": {
@@ -368,6 +370,13 @@
     ["Now jump to the next tenth, 0.3. How long is the jump?", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "?"]]}]],
     ["The jump is 0.06.", [{"k": "own", "h": 130, "marks": [["path", "M6,90 H147.6 V164 H6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"]]}]],
     ["So find the jump from 0.3 to 1. Add the 3 jumps. Write the missing part.", [{"k": "own", "h": 130, "marks": [["path", "M147.6,90 H606 V164 H147.6 Z", "r"]]}, {"k": "open", "stops": ["0.236", "0.24", "0.3", "1"], "at": [0, 2, 4.4, 10], "jumps": [[0, 1, "0.004"], [1, 2, "0.06"], [2, 3, "?"]]}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5,
+    5
    ]
   }
  },

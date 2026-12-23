@@ -236,8 +236,7 @@
   "goal": "We decide: is Hamad correct to write 70 in the Tens column?",
   "steps": [
    "Count the rods: 7 rods. That is 7 tens.",
-   "In the chart, the Tens column takes one digit.",
-   "The 7 under Tens means 7 tens.",
+   "70 under Tens means 70 tens. There are only 7 rods.",
    "Count the cubes: 5 ones.",
    "So circle No. Write 7 in Tens, not 70. The number is 75."
   ],
@@ -264,6 +263,12 @@
     ["There are 7 rods. That is 7 tens.", [{"k": "own", "marks": [["path", "M20 60H178V212H20Z", "o"]], "h": 230}, {"k": "eq", "rows": ["7 tens"]}]],
     ["70 under Tens means 70 tens. Do you see 70 rods?", [{"k": "own", "marks": [["path", "M20 60H178V212H20Z", "o"]], "h": 230}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["70", ""]], {"hl": 0}]]}]],
     ["So circle Yes or No. Write the digits in the chart.", [{"k": "own", "h": 230}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["pv", ["Tens", "Ones"], [["?", "?"]], {}]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

@@ -145,11 +145,11 @@
  "wedo-0": {
   "goal": "We find: the shapes with acute angles and the shapes with parallel lines.",
   "steps": [
-   "Paper corner test: smaller than it is acute. Parallel lines never meet.",
-   "A: acute angle, yes. Parallel lines, yes.",
-   "B: acute angle, no. Parallel lines, no.",
-   "C: acute angle, yes. Parallel lines, no.",
-   "D: acute angle, yes. Parallel lines, yes.",
+   "A and C: an angle is smaller than the paper corner. Acute.",
+   "D: an angle is smaller too. Acute. B: not smaller.",
+   "A: the top and bottom lines never meet. Parallel.",
+   "C: the 2 lines meet. Not parallel.",
+   "D: the top and bottom lines never meet. B has no parallel lines.",
    "So circle A, C and D. Box A and D."
   ],
   "why": "A, C and D each have an angle smaller than a right angle; only A and D have parallel lines.",
@@ -176,6 +176,197 @@
     ["Parallel lines never meet. Make the top and bottom lines of A longer. Do they meet?", {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"]], "crop": [-4, -14, 658, 192]}],
     ["They never meet. Now make 2 sides of C longer. Do they meet?", {"k": "own", "marks": [["line", 0, 56, 150, 56, "r"], ["line", 0, 123.2, 150, 123.2, "r"], ["line", 366, 122.9, 422.5, 25, "r"], ["line", 456, 122.9, 399.5, 25, "r"]], "crop": [-4, -14, 658, 192]}],
     ["So test every shape. Write the letters for acute angles and for parallel lines.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["", "A", "B", "C", "D"], "rows": [["acute angle", "yes", "?", "yes", "?"], ["parallel lines", "yes", "?", "?", "?"]], "first": true}]]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M14,123.2 L54,123.2 L54,83.2 L14,83.2 Z",
+       "g"
+      ],
+      [
+       "path",
+       "M366,122.9 L406,122.9 L406,82.9 L366,82.9 Z",
+       "g"
+      ]
+     ],
+     "crop": [
+      -4,
+      -14,
+      658,
+      192
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M217.8,120.5 L257.8,120.5 L257.8,80.5 L217.8,80.5 Z",
+       "g"
+      ],
+      [
+       "path",
+       "M510,122.8 L550,122.8 L550,82.8 L510,82.8 Z",
+       "g"
+      ]
+     ],
+     "crop": [
+      -4,
+      -14,
+      658,
+      192
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       0,
+       56,
+       150,
+       56,
+       "r"
+      ],
+      [
+       "line",
+       0,
+       123.2,
+       150,
+       123.2,
+       "r"
+      ]
+     ],
+     "crop": [
+      -4,
+      -14,
+      658,
+      192
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "line",
+       0,
+       56,
+       150,
+       56,
+       "r"
+      ],
+      [
+       "line",
+       0,
+       123.2,
+       150,
+       123.2,
+       "r"
+      ],
+      [
+       "line",
+       366,
+       122.9,
+       422.5,
+       25,
+       "r"
+      ],
+      [
+       "line",
+       456,
+       122.9,
+       399.5,
+       25,
+       "r"
+      ]
+     ],
+     "crop": [
+      -4,
+      -14,
+      658,
+      192
+     ]
+    },
+    {
+     "k": "own",
+     "crop": [
+      -4,
+      -14,
+      658,
+      192
+     ],
+     "marks": [
+      [
+       "line",
+       0,
+       56,
+       150,
+       56,
+       "r"
+      ],
+      [
+       "line",
+       0,
+       123.2,
+       150,
+       123.2,
+       "r"
+      ],
+      [
+       "line",
+       500.0,
+       63.0,
+       645.0,
+       63.0,
+       "r"
+      ],
+      [
+       "line",
+       500.0,
+       122.8,
+       645.0,
+       122.8,
+       "r"
+      ]
+     ]
+    },
+    [
+     {
+      "k": "own",
+      "marks": [],
+      "h": 170
+     },
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "A",
+       "B",
+       "C",
+       "D"
+      ],
+      "rows": [
+       [
+        "acute angle",
+        "yes",
+        "?",
+        "yes",
+        "?"
+       ],
+       [
+        "parallel lines",
+        "yes",
+        "?",
+        "?",
+        "?"
+       ]
+      ],
+      "first": true
+     }
+    ]
    ]
   }
  },
@@ -441,8 +632,9 @@
  "warm-1": {
   "goal": "We find: how many minutes are in 1 hour.",
   "steps": [
-   "In 1 hour the minute hand goes round the clock one time.",
-   "From one number to the next is 5 minutes. There are 12 jumps.",
+   "From 12 to 1 is 5 minutes.",
+   "From 12 to 6 is 6 jumps: 6 × 5 = 30 minutes.",
+   "All the way round is 12 jumps of 5 minutes.",
    "So 12 × 5 = 60. There are 60 minutes in 1 hour."
   ],
   "why": "One full turn of the minute hand is 1 hour.",
@@ -457,6 +649,12 @@
     ["Start at 3:00. The minute hand moves from 12 to 1. That is 5 minutes.", {"k": "clock", "times": ["3:05"], "shade": [0, 5]}],
     ["Count in 5s round the clock: 5, 10, 15, 20, 25, 30. At the 6 it is only half way.", {"k": "clock", "times": ["3:30"], "shade": [0, 30]}],
     ["So keep counting in 5s, all the way back to 12. Write how many minutes.", {"k": "line", "lo": 0, "hi": 60, "step": 5, "lab": [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55], "jumps": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""], [50, 55, ""], [55, 60, ""]], "ask": [60]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  },

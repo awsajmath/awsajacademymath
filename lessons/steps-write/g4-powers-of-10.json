@@ -185,12 +185,11 @@
  "youdo-5": {
   "goal": "We find: 100 times the size of 35.",
   "steps": [
-   "100 times the size means × 100.",
-   "Write 35 in a place value chart: 3 tens and 5 ones.",
-   "× 100: every digit moves 2 places to the left.",
-   "3 tens become 3 thousands. 5 ones become 5 hundreds.",
+   "100 times is × 10, then × 10 again.",
+   "35 × 10 = 350. Every digit moves 1 place left.",
+   "× 10 again: every digit moves 1 more place left.",
    "Write 0 in each empty place up to the ones.",
-   "So 100 times the size of 35 is 3,500."
+   "So 350 × 10 = 3,500. 100 times the size of 35 is 3,500."
   ],
   "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,500 ÷ 100 = 35.",
   "say": [
@@ -211,6 +210,13 @@
     ["× 10: every digit moves 1 place left. A 0 fills the ones.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["35", "350"], "move": [0, 1]}],
     ["× 10 again: every digit moves 1 more place left. That is 2 places in all.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["35", "350", "????"], "move": [1, 2]}],
     ["So write the new number. Circle it in the list.", [{"k": "pv", "cols": "TTh Th H T O", "rows": ["35", "????"], "move": [0, 1]}, {"k": "cards", "items": ["a) 350", "b) 3,500", "c) 35,000", "d) 135"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2,
+    3
    ]
   }
  },

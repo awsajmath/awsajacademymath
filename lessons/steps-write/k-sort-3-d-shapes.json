@@ -149,9 +149,9 @@
  "ido-0": {
   "goal": "We find: how to sort the objects.",
   "steps": [
+   "B is a box. It has only flat faces. Write B.",
+   "C is a can. It has a curved surface. Write C.",
    "A is a ball. It has a curved surface.",
-   "B is a box. It has only flat faces.",
-   "C is a can. It has a curved surface.",
    "D is a dice. It has only flat faces.",
    "So only flat faces: B, D. Curved surface: A, C."
   ],
@@ -178,15 +178,22 @@
     ["Point to C. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["t", 93, 305, "B", "b", 34]]}],
     ["C has a curved surface. Write C.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", 320, -3, 97, 178], ["path", "M330,61.0 Q368.5,88.6 407,61.0", "g"], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}],
     ["So check A and D. Write them in.", {"k": "own", "crop": [-6, -6, 582, 404], "marks": [["ring", -3, -3, 128, 178], ["ring", 449, -3, 124, 178], ["t", 93, 305, "B", "b", 34], ["t", 369, 305, "C", "b", 34]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    5
    ]
   }
  },
  "youdo-3": {
   "goal": "We find: how to sort the shapes.",
   "steps": [
+   "B is a cube. It has only flat faces. Write B.",
+   "C is a cylinder. It has a curved surface. Write C.",
    "A is a cone. It has a curved surface.",
-   "B is a cube. It has only flat faces.",
-   "C is a cylinder. It has a curved surface.",
    "D is a pyramid. It has only flat faces.",
    "So only flat faces: B, D. Curved surface: A, C."
   ],
@@ -213,6 +220,13 @@
     ["Point to C. Only flat faces, or curved?", {"k": "own", "crop": [-6, -6, 554, 373], "marks": [["ring", 266, 2, 78, 136], ["t", 93, 274, "B", "b", 34]]}],
     ["C has a curved surface. Write C.", {"k": "own", "crop": [-6, -6, 554, 373], "marks": [["ring", 266, 2, 78, 136], ["path", "M276,84.60000000000001 Q304.8,104.2 333.6,84.60000000000001", "g"], ["t", 93, 274, "B", "b", 34], ["t", 369, 274, "C", "b", 34]]}],
     ["So check A and D. Write them in.", {"k": "own", "crop": [-6, -6, 554, 373], "marks": [["ring", 17, 2, 88, 136], ["ring", 377, 2, 100, 136], ["t", 93, 274, "B", "b", 34], ["t", 369, 274, "C", "b", 34]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    5
    ]
   }
  },
@@ -474,16 +488,21 @@
     ["Yes. Each one has a point. They are cones.", {"k": "own", "marks": [["dot", 346, 105, "r"], ["dot", 412, 105, "r"]]}],
     ["Now check the spheres hoop. Any flat faces?", {"k": "own", "marks": [["path", "M52,62 H194 V202 H52 Z", "g"]]}],
     ["So circle the shape that is not a sphere.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
  "youdo-4": {
   "goal": "We find: the object that is a cone.",
   "steps": [
-   "A cone has a point and 1 flat circle face.",
-   "A is a tent. Its bottom is a square. Not a cone.",
-   "C is a box. It has no point. Not a cone.",
-   "B is a party hat. It has a point and a round bottom.",
+   "C is a box. Its top is flat. Not a cone.",
+   "A is a tent. It has a point, but its bottom is a square. Not a cone.",
+   "B is a party hat. It has a point and its bottom is a circle.",
    "So B is the cone. Circle B."
   ],
   "why": "The party hat has a point and a round bottom, like a cone.",
@@ -506,16 +525,22 @@
     ["No. The top of C is flat. Not a cone.", {"k": "own", "crop": [-4, -6, 432, 184], "marks": [["path", "M333.2,39.0 L418.0,55.9 L392.8,73.6 L308.0,56.8 Z", "r"]]}],
     ["A and B have a point. Look at each bottom.", {"k": "own", "crop": [-4, -6, 432, 184], "marks": [["dot", 61, 18, "r"], ["dot", 212, 10, "r"], ["path", "M116,94.8 L84.3,116.4 L6,107.7 L37.7,86.1 Z", "r"], ["path", "M168,104.9 A44,8.6 0 1 0 256,104.9 A44,8.6 0 1 0 168,104.9 Z", "r"]]}],
     ["So which bottom is a circle? Circle the cone.", {"k": "own", "crop": [-4, -6, 432, 184]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
  "youdo-5": {
   "goal": "We find: which shapes are flat and which are solid.",
   "steps": [
-   "A is a circle. It is flat.",
-   "B is a cube. It is solid.",
-   "C is a triangle: flat. D is a cylinder: solid.",
-   "E is a square: flat. F is a cone: solid.",
+   "A is a circle. It is flat. Color it blue.",
+   "B is a cube. It is solid. Color it red.",
+   "C is a triangle. E is a square. They are flat.",
+   "D is a cylinder. F is a cone. They are solid.",
    "So color A, C, E blue. Color B, D, F red."
   ],
   "why": "Flat shapes lie on the page. Solid shapes are thick: we can hold them.",
@@ -540,6 +565,13 @@
     ["Point to B. Flat or solid?", {"k": "own", "crop": [-4, 0, 710, 135], "marks": [["line", 34.5, 63.5, 34.5, 99.5, "b"], ["line", 42.5, 56.122844919100956, 42.5, 106.87715508089904, "b"], ["line", 50.5, 52.58633541039808, 50.5, 110.41366458960192, "b"], ["line", 58.5, 51.5, 58.5, 111.5, "b"], ["line", 66.5, 52.58633541039808, 66.5, 110.41366458960192, "b"], ["line", 74.5, 56.122844919100956, 74.5, 106.87715508089904, "b"], ["line", 82.5, 63.5, 82.5, 99.5, "b"], ["ring", 121, 4, 108, 126]]}],
     ["B is solid. Color it red.", {"k": "own", "crop": [-4, 0, 710, 135], "marks": [["line", 34.5, 63.5, 34.5, 99.5, "b"], ["line", 42.5, 56.122844919100956, 42.5, 106.87715508089904, "b"], ["line", 50.5, 52.58633541039808, 50.5, 110.41366458960192, "b"], ["line", 58.5, 51.5, 58.5, 111.5, "b"], ["line", 66.5, 52.58633541039808, 66.5, 110.41366458960192, "b"], ["line", 74.5, 56.122844919100956, 74.5, 106.87715508089904, "b"], ["line", 82.5, 63.5, 82.5, 99.5, "b"], ["line", 146, 68, 146, 104, "r"], ["line", 154, 70, 154, 106, "r"], ["line", 162, 72, 162, 108, "r"], ["line", 170, 73, 170, 110, "r"], ["line", 178, 75, 178, 112, "r"], ["line", 190, 72, 190, 108, "r"], ["line", 198, 67, 198, 103, "r"], ["line", 206, 62, 206, 99, "r"]]}],
     ["So color C, D, E and F. Flat blue, solid red.", {"k": "own", "crop": [-4, 0, 710, 135], "marks": [["line", 34.5, 63.5, 34.5, 99.5, "b"], ["line", 42.5, 56.122844919100956, 42.5, 106.87715508089904, "b"], ["line", 50.5, 52.58633541039808, 50.5, 110.41366458960192, "b"], ["line", 58.5, 51.5, 58.5, 111.5, "b"], ["line", 66.5, 52.58633541039808, 66.5, 110.41366458960192, "b"], ["line", 74.5, 56.122844919100956, 74.5, 106.87715508089904, "b"], ["line", 82.5, 63.5, 82.5, 99.5, "b"], ["line", 146, 68, 146, 104, "r"], ["line", 154, 70, 154, 106, "r"], ["line", 162, 72, 162, 108, "r"], ["line", 170, 73, 170, 110, "r"], ["line", 178, 75, 178, 112, "r"], ["line", 190, 72, 190, 108, "r"], ["line", 198, 67, 198, 103, "r"], ["line", 206, 62, 206, 99, "r"]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    5
    ]
   }
  },
@@ -581,9 +613,9 @@
   "goal": "We find: all the spheres.",
   "steps": [
    "A is a ball. It is round all over: a sphere.",
-   "B is a dice. It has flat faces: a cube.",
-   "C is a ball. It is round all over: a sphere.",
-   "D is a can. It has flat faces: a cylinder.",
+   "D is a can. It has a flat top. Not a sphere.",
+   "B is a dice. It has flat faces. Not a sphere.",
+   "C is a ball. It is round all over.",
    "So A and C are spheres. Ring A and C."
   ],
   "why": "A sphere is round all over, like a ball.",
@@ -608,6 +640,13 @@
     ["Point to D. Any flat faces?", {"k": "own", "crop": [-4, -4, 530, 180], "marks": [["path", "M6,61 Q61,110.5 116,61", "g"], ["ring", 430, -2, 94, 174]]}],
     ["Yes. D has a flat top. Not a sphere.", {"k": "own", "crop": [-4, -4, 530, 180], "marks": [["path", "M6,61 Q61,110.5 116,61", "g"], ["path", "M439.0,19.9 A38.5,13.8 0 1 0 516.0,19.9 A38.5,13.8 0 1 0 439.0,19.9 Z", "r"]]}],
     ["So check B and C. Ring all the spheres.", {"k": "own", "crop": [-4, -4, 530, 180], "marks": [["path", "M6,61 Q61,110.5 116,61", "g"], ["path", "M439.0,19.9 A38.5,13.8 0 1 0 516.0,19.9 A38.5,13.8 0 1 0 439.0,19.9 Z", "r"]]}]
+   ],
+   "w": [
+    2,
+    4,
+    5,
+    5,
+    5
    ]
   }
  }

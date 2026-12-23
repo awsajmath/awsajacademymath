@@ -243,9 +243,9 @@
  "wedo-2": {
   "goal": "We find: 2 ways to make 4",
   "steps": [
-   "Color 3 counters red.",
-   "Color the rest yellow. That is 1 way.",
-   "Now color 2 red and 2 yellow.",
+   "Way 1. Color 3 circles red.",
+   "Color the rest yellow. 1 is yellow.",
+   "Way 2. Color a different number red, like 2.",
    "So 3 + 1 = 4 and 2 + 2 = 4."
   ],
   "why": "The parts change, but the whole stays 4. Any 2 bonds to 4 are right.",
@@ -270,6 +270,12 @@
     ["Color the rest yellow. How many yellow?", [{"k": "own", "crop": [-4, -4, 200, 56], "h": 120}, {"k": "gk", "p": [["cu", [[3, "r"], [1, "y"]], {"per": 11}], ["eq", "{r:3} + [?] = 4", 44]]}]],
     ["Way 2. Color a different number red.", [{"k": "own", "crop": [-4, -4, 200, 56], "h": 120}, {"k": "gk", "p": [["cu", [[4, "e"]], {"per": 11}], ["eq", "[?] + [?] = 4", 44]]}]],
     ["So write your 2 ways.", [{"k": "own", "crop": [-4, -4, 200, 56], "h": 120}, {"k": "gk", "p": [["eq", "[?] + [?] = 4", 36], ["eq", "[?] + [?] = 4", 36]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   },
   "note": "Many answers. Any 2 different bonds to 4 are right. Starting with 3 red is only an example."
@@ -379,9 +385,9 @@
  "youdo-2": {
   "goal": "We find: 2 ways to make 6",
   "steps": [
-   "Color 5 counters red.",
-   "Color the rest yellow. That is 1 way.",
-   "Now color 4 red and 2 yellow.",
+   "Way 1. Color 5 circles red.",
+   "Color the rest yellow. 1 is yellow.",
+   "Way 2. Color a different number red, like 4.",
    "So 5 + 1 = 6 and 4 + 2 = 6."
   ],
   "why": "The parts change, but the whole stays 6. Any 2 bonds to 6 are right.",
@@ -406,6 +412,12 @@
     ["Color the rest yellow. How many yellow?", [{"k": "own", "crop": [-4, -4, 296, 56], "h": 120}, {"k": "gk", "p": [["cu", [[5, "r"], [1, "y"]], {"per": 11}], ["eq", "{r:5} + [?] = 6", 44]]}]],
     ["Way 2. Color a different number red.", [{"k": "own", "crop": [-4, -4, 296, 56], "h": 120}, {"k": "gk", "p": [["cu", [[6, "e"]], {"per": 11}], ["eq", "[?] + [?] = 6", 44]]}]],
     ["So write your 2 ways.", [{"k": "own", "crop": [-4, -4, 296, 56], "h": 120}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 36], ["eq", "[?] + [?] = 6", 36]]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   },
   "note": "Many answers. Any 2 different bonds to 6 are right. Starting with 5 red is only an example."

@@ -248,10 +248,10 @@
  "warm-2": {
   "goal": "We decide: is it a quarter turn or a half turn?",
   "steps": [
-   "The arrow starts up.",
-   "It ends down. It points the other way.",
-   "It makes 2 quarter turns.",
-   "So it is a half turn."
+   "The arrow starts up. It ends down.",
+   "From up to the right side is 1 quarter turn.",
+   "From the right side to the bottom is 1 more quarter turn.",
+   "So 2 quarter turns make a half turn. It is a half turn."
   ],
   "why": "2 quarter turns make a half turn.",
   "say": [
@@ -268,6 +268,12 @@
     ["This is 1 quarter turn. Did the arrow stop here?", {"k": "own", "marks": [["line", 64, 64, 122, 64, "g"], ["line", 64, 64, 64, 6, "g"], ["t", 94, 38, "1", "g", 34]], "crop": [-4, -4, 140, 136]}],
     ["It goes on, down to the bottom. How many quarter turns?", {"k": "own", "marks": [["line", 64, 64, 122, 64, "g"], ["line", 64, 6, 64, 122, "g"], ["t", 94, 38, "1", "g", 34], ["t", 94, 90, "?", "b", 20]], "crop": [-4, -4, 140, 136]}],
     ["So choose: quarter turn or half turn?", [{"k": "own", "h": 190}, {"k": "cards", "items": ["quarter turn", "half turn"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    4
    ]
   }
  },

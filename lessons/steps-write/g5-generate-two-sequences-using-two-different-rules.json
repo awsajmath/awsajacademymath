@@ -405,9 +405,9 @@
   "goal": "We find: the wheels for each number of cars, and the rule.",
   "steps": [
    "Cars: add 1 each time. 0, 1, 2, 3, 4.",
-   "Wheels: add 4 each time. 0, 4, 8, 12, 16.",
-   "Compare a column. 2 cars have 8 wheels. 3 cars have 12 wheels.",
-   "So 8 ÷ 2 = 4 and 12 ÷ 3 = 4. Wheels = 4 × cars."
+   "Wheels: add 4 each time. 0, 4, 8.",
+   "2 cars have 8 wheels. 4 bars of 2 make 8.",
+   "So 8 + 4 = 12 and 12 + 4 = 16. Wheels = 4 × cars."
   ],
   "why": "Each car has 4 wheels, and 1 more car is 4 more wheels.",
   "say": [
@@ -429,6 +429,12 @@
     ["Fill in the Wheels row. Add 4 each time: 0, 4, 8.", {"k": "own", "marks": [["ring", 153, 111, 282, 58], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}],
     ["Compare 2 cars and 8 wheels. How many bars of 2 make 8?", [{"k": "own", "h": 170, "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}, {"k": "bar", "rows": [{"lab": "cars", "parts": [[2, "2", "o"]]}, {"lab": "wheels", "parts": [[2, "2", "g"], [2, "2", "g"], [2, "2", "g"], [2, "2", "g"]], "under": [[0, 3, "8"]]}]}]],
     ["So finish the Wheels row. Then write the times number.", {"k": "own", "marks": [["ring", 265, 55, 58, 114], ["t", 350, 85, "3", "b", 24], ["t", 406, 85, "4", "b", 24], ["t", 294, 141, "8", "b", 24], ["t", 350, 141, "?", "r", 24], ["t", 406, 141, "?", "r", 24]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

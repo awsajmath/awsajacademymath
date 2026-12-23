@@ -277,8 +277,8 @@
  "pre-1": {
   "goal": "We find: how many squares long the rectangle is.",
   "steps": [
-   "Look at the long side.",
-   "Put a finger on the first square.",
+   "Look at the red line. It is the long side.",
+   "Start at the first square. Say 1.",
    "So count along the side: 1, 2, 3, 4. It is 4 squares long."
   ],
   "why": "The length is the number of squares along one long side, in one row.",
@@ -294,6 +294,11 @@
     ["Look at the blue rectangle. The red line shows its long side.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"]]}],
     ["Start at the first square on the long side. Say 1.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["fill", 38, 38, 34, 34, "y"], ["t", 55, 55, "1", "r", 22]]}],
     ["So count on to the end of the long side. Write how many squares.", {"k": "own", "marks": [["line", 38, 38, 174, 38, "r"], ["arrow", 76, 55, 168, 55, "r"], ["t", 55, 55, "1", "r", 22], ["t", 106, 20, "?", "r", 22]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  },

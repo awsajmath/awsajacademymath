@@ -510,9 +510,9 @@
  "youdo-2": {
   "goal": "We decide: which unit is best for a bucket, mL, L or kg?",
   "steps": [
-   "kg is a unit of mass, not of capacity.",
+   "kg tells how heavy. It is a unit of mass, not of capacity.",
    "1 mL is only about 20 drops. It is too small.",
-   "So circle L. A bucket holds about 8 big bottles of 1 L."
+   "So circle L. Big bottles of 1 L are best to fill a bucket."
   ],
   "why": "A bucket holds a big amount, so we use the big unit of capacity.",
   "say": [
@@ -534,6 +534,11 @@
     ["kg tells how heavy. It is a unit of mass. Two units are left.", [{"k": "own", "marks": [], "crop": [-60, -4, 250, 136], "h": 150}, {"k": "cards", "items": [["1 mL", "about 20 drops"], ["1 L", "a big bottle"], ["1 kg", "a bag of sugar"]], "dim": [2]}]],
     ["Think: is it better to fill the bucket with drops or with big bottles?", [{"k": "own", "marks": [], "crop": [-60, -4, 250, 136], "h": 150}, {"k": "cards", "items": [["1 mL", "about 20 drops"], ["1 L", "a big bottle"]]}]],
     ["So circle the best unit for the bucket.", [{"k": "own", "marks": [], "crop": [-60, -4, 250, 136], "h": 150}, {"k": "cards", "items": ["mL", "L", "kg"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  },

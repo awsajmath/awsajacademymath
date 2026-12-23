@@ -321,7 +321,7 @@
   "steps": [
    "600 + 100 = 700.",
    "700 + 100 = 800.",
-   "Each number is 100 more. Only the hundreds digit goes up.",
+   "Each number is 100 more. We count in 100s.",
    "So 800 + 100 = 900. Write 900."
   ],
   "why": "We count in 100s, so each number is 1 hundred more.",
@@ -338,6 +338,12 @@
     ["It is 100 more. Go from 700 to 800. How much more?", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164, -26, "?", "r", 20]], "crop": [0, -46, 328, 116]}],
     ["It is 100 more again. We count in 100s.", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164.0, -24.7, "+100", "r", 21]], "crop": [0, -46, 328, 116]}],
     ["So make one more jump of 100. Write the next number.", {"k": "own", "marks": [["path", "M50,4 Q84.0,-24 118,4", "r"], ["t", 84.0, -24.7, "+100", "r", 21], ["path", "M130,4 Q164.0,-24 198,4", "r"], ["t", 164.0, -24.7, "+100", "r", 21], ["path", "M210,4 Q244.0,-24 278,4", "r"], ["t", 244.0, -24.7, "+100", "r", 21], ["t", 284, 34, "?", "r", 26]], "crop": [0, -46, 328, 116]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  },

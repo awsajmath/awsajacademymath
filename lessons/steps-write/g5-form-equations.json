@@ -313,7 +313,7 @@
  "pre-0": {
   "goal": "We find: an expression for 2 cubes and 3 counters.",
   "steps": [
-   "1 cube is x. 2 cubes are 2 groups of x. We write 2x.",
+   "1 cube is x. 2 cubes are x + x. We write 2x.",
    "1 counter is 1. 3 counters are 3.",
    "So we add them: 2x + 3."
   ],
@@ -331,13 +331,18 @@
     ["There are 2 cubes. That is x + x. Now count the counters. How many ones?", [{"k": "own", "marks": [["ring", 248, 38, 195, 68]], "h": 150}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "? ones"]]}]}]],
     ["There are 3 counters. They make 3.", [{"k": "own", "marks": [], "h": 150}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
     ["So write x + x the short way. Then add the ones.", [{"k": "own", "marks": [], "h": 150}, {"k": "eq", "rows": ["x + x + 1 + 1 + 1", "= ?"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3
    ]
   }
  },
  "ido-0": {
   "goal": "We find: an equation for the cubes and counters.",
   "steps": [
-   "2 cubes are 2 groups of x. We write 2x.",
+   "2 cubes are x + x. We write 2x.",
    "3 counters are 3 ones. We add them: + 3.",
    "The = sign and 11 tell us the whole.",
    "So the equation is 2x + 3 = 11."
@@ -364,6 +369,12 @@
     ["There are 3 ones.", [{"k": "own", "marks": [], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
     ["The = 11 tells us the whole bar. The cubes and the ones make 11.", [{"k": "own", "marks": [["ring", 448, 28, 150, 70]], "h": 140}, {"k": "bar", "rows": [{"parts": [[4, "x"], [4, "x"], [3, "", "g"]], "top": "11", "under": [[0, 1, "2 cubes"], [2, 2, "3 ones"]]}]}]],
     ["So write the cubes the short way, add the ones, and write = 11.", [{"k": "own", "marks": [], "h": 140}, {"k": "eq", "rows": ["x + x + 3 = 11", "? = 11"]}]]
+   ],
+   "w": [
+    1,
+    3,
+    4,
+    5
    ]
   }
  },

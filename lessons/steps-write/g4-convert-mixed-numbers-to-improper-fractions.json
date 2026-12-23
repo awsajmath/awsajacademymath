@@ -48,6 +48,12 @@
     ["Write each number in the chart. Line up the ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "40,000", "5,000", "20"]}],
     ["Look down the H and O columns. There are no hundreds and no ones. Each place needs a 0.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "40,000", "5,000", "20"], "hl": ["H", "O"]}],
     ["So write one digit for each column. Read the number.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["300,000", "40,000", "5,000", "20", "??????"]}]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2
    ]
   }
  },

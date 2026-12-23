@@ -94,6 +94,12 @@
     ["No. A has flat faces.", {"k": "own", "crop": [0, 0, 342, 162], "marks": [["ring", 15, 35, 83, 86], ["t", 57, 142, "flat", "k", 26]]}],
     ["Look at B and C. Which is round all over?", {"k": "own", "crop": [0, 0, 342, 162], "marks": [["ring", 129, 36, 84, 84], ["ring", 248, 36, 75, 85], ["t", 57, 142, "flat", "k", 26], ["t", 171, 142, "?", "b", 30], ["t", 285, 142, "?", "b", 30]]}],
     ["So circle the shape that is round all over.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -119,6 +125,11 @@
     ["It is flat. All the faces of A are flat.", {"k": "own", "crop": [0, 0, 236, 176], "marks": [["path", "M21,116 L68,127 L68,75.6 L21,64.6 Z", "r"], ["t", 59, 152, "flat", "k", 30]]}],
     ["Trace the side of B. Is it flat or curved?", {"k": "own", "crop": [0, 0, 236, 176], "marks": [["path", "M148,51.8 L148,117.4 A28.8,9.8 0 0 0 205.6,117.4 L205.6,51.8", "r"], ["t", 59, 152, "flat", "k", 30], ["t", 177, 152, "?", "b", 30]]}],
     ["So circle the shape with a curved surface.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    4
    ]
   }
  },
@@ -214,9 +225,9 @@
  "youdo-1": {
   "goal": "We find: the odd one out.",
   "steps": [
-   "A, C and D are spheres.",
-   "A sphere is round all over.",
-   "One shape has flat faces.",
+   "A and C are spheres. They match.",
+   "D is a sphere too. It is round all over.",
+   "B has flat faces.",
    "So B is the odd one out. Circle B, the cube."
   ],
   "why": "The odd one out does not match the others.",
@@ -240,15 +251,20 @@
     ["Yes. A and C are spheres.", {"k": "own", "marks": [["ring", 15, 36, 96, 96], ["ring", 15, 192, 96, 96], ["t", 112, 20, "sphere", "k", 23], ["t", 112, 176, "sphere", "k", 23]]}],
     ["Look at B and D. Which one is not a sphere?", {"k": "own", "marks": [["ring", 142, 35, 94, 98], ["ring", 141, 192, 96, 96], ["t", 229, 20, "?", "b", 30], ["t", 229, 176, "?", "b", 30]]}],
     ["So circle the shape that does not match.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
  "ido-1": {
   "goal": "We find: the hoop for each shape.",
   "steps": [
-   "A is a cube. It has only flat faces.",
-   "B is a sphere. It has a curved surface.",
-   "C is a pyramid. It has only flat faces.",
+   "B is a sphere. It has a curved surface. Write B.",
+   "A is a cube. C is a pyramid. They have only flat faces.",
    "D is a cylinder. It has a curved surface.",
    "So only flat faces: A, C. Curved surface: B, D."
   ],
@@ -272,6 +288,12 @@
     ["B has a curved surface. Write B in this hoop.", {"k": "own", "marks": [["ring", 163, 41, 96, 96], ["path", "M484.0,212 A125,85 0 1,1 334.0,212", "y"], ["t", 360, 275, "B", "b", 40]]}],
     ["Look at A, C and D. Flat or curved?", {"k": "own", "marks": [["ring", 44, 40, 94, 98], ["ring", 282, 49, 98, 89], ["ring", 417, 38, 69, 96], ["t", 360, 275, "B", "b", 40]]}],
     ["So write A, C and D in the hoops.", {"k": "own", "marks": [["t", 360, 275, "B", "b", 40]]}]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -306,6 +328,13 @@
     ["A has a curved surface. B has only flat faces.", {"k": "own", "crop": [-6, 0, 280, 212], "marks": [["ring", 15, 42, 100, 100], ["ring", 146, 41, 98, 102], ["t", 112, 20, "curved", "k", 25], ["t", 242, 20, "flat", "k", 25]]}],
     ["Look at C and D. Flat faces or a curved surface?", {"k": "own", "crop": [-6, 220, 280, 212], "marks": [["ring", 26.5, 257, 77.5, 116], ["ring", 144, 272, 102, 93], ["t", 96, 242, "?", "k", 30], ["t", 226, 242, "?", "k", 30]]}],
     ["So tick each shape with a curved surface.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -374,6 +403,13 @@
     ["A has a flat top. B has a curved top.", {"k": "own", "crop": [-6, -16, 282, 214], "marks": [["ring", 16, 35, 98, 102], ["ring", 145, 36, 100, 100], ["t", 105, 20, "flat", "k", 25], ["t", 235, 20, "curved", "k", 25]]}],
     ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 204, 282, 214], "marks": [["ring", 14, 278, 102, 75], ["ring", 151, 252, 88, 101], ["t", 96, 236, "?", "k", 30], ["t", 226, 236, "?", "k", 30]]}],
     ["So tick each shape with a flat top.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -408,6 +444,13 @@
     ["B has a flat top. A has a curved top.", {"k": "own", "crop": [-6, -16, 258, 200], "marks": [["ring", 15, 36, 86, 86], ["ring", 131.5, 35, 84.5, 88], ["t", 98, 20, "curved", "k", 25], ["t", 214, 20, "flat", "k", 25]]}],
     ["Look at the top of C and D. Is it flat?", {"k": "own", "crop": [-6, 190, 258, 200], "marks": [["ring", 20, 238, 76, 85], ["ring", 130, 260, 88, 66], ["t", 89, 222, "?", "k", 30], ["t", 205, 222, "?", "k", 30]]}],
     ["So tick each shape with a flat top.", {"k": "own"}]
+   ],
+   "w": [
+    2,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -446,9 +489,9 @@
  "youdo-5": {
   "goal": "We find: how the shapes are sorted.",
   "steps": [
+   "The second hoop has red, yellow and blue shapes. It is not one color.",
    "The first hoop: a sphere, a cylinder and a cone. They all have a curved surface.",
    "The second hoop: a cube, a cuboid and a pyramid. They have only flat faces.",
-   "The colors in each hoop are mixed.",
    "So the rule is curved or flat. Circle “curved or flat”."
   ],
   "why": "The rule is what is the same in every hoop.",
@@ -472,6 +515,12 @@
     ["No. They are red, yellow and blue.", {"k": "own", "crop": [0, 20, 522, 245], "marks": [["path", "M274,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0", "y"], ["t", 394, 242, "red, yellow, blue", "k", 26]]}],
     ["Look at the shapes in each hoop. Flat or curved?", {"k": "own", "crop": [0, 20, 522, 245], "marks": [["path", "M8,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0", "y"], ["path", "M274,126 a120,90 0 1,0 240,0 a120,90 0 1,0 -240,0", "y"], ["t", 128, 242, "?", "b", 30], ["t", 394, 242, "?", "b", 30]]}],
     ["So what is the same in each hoop? Circle it.", [{"k": "own", "crop": [0, 20, 522, 208]}, {"k": "gk", "p": [["opt", ["curved or flat", "by color"]]]}]]
+   ],
+   "w": [
+    2,
+    3,
+    3,
+    4
    ]
   }
  },
@@ -542,10 +591,10 @@
  "youdo-7": {
   "goal": "We find: which shapes roll and which do not roll.",
   "steps": [
-   "A, the sphere, has a curved surface. B, the cube, has only flat faces.",
-   "C, the cylinder, has a curved surface. D, the pyramid, has only flat faces.",
-   "E, the cone, has a curved surface. F, the cuboid, has only flat faces.",
-   "A curved surface can roll.",
+   "D is a pyramid. It has only flat faces. It does not roll. Write D.",
+   "C is a cylinder. E is a cone. They have a curved surface.",
+   "A is a sphere. It has a curved surface.",
+   "B is a cube. F is a cuboid. They have only flat faces.",
    "So rolls: A, C, E. Does not roll: B, D, F."
   ],
   "why": "A shape with a curved surface can roll. A shape with only flat faces does not roll.",
@@ -568,6 +617,13 @@
     ["Only flat faces. It does not roll. Write D here.", {"k": "own", "marks": [["ring", 11, 201, 90, 82], ["path", "M860.0,89 A125,85 0 1,1 710.0,89", "y"], ["t", 735, 150, "D", "b", 40]]}],
     ["Look at C and E. Flat or curved?", {"k": "own", "crop": [0, -56, 918, 402], "marks": [["ring", 249, 39, 62, 87], ["ring", 129, 194, 78, 88], ["t", 735, 150, "D", "b", 40], ["t", 280, -26, "?", "b", 30], ["t", 168, 316, "?", "b", 30]]}],
     ["So write each letter in its hoop.", {"k": "own", "marks": [["t", 735, 150, "D", "b", 40]]}]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    4,
+    4
    ]
   }
  },

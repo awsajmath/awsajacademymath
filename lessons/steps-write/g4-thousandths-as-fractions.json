@@ -185,12 +185,12 @@
  "wedo-3": {
   "goal": "We find: the missing thousandths.",
   "steps": [
-   "245/1000 is 2 tenths, 4 hundredths and 5 thousandths.",
-   "Use 3 hundredths. Exchange 1 hundredth for 10 thousandths.",
-   "Put the 10 thousandths with the 5 thousandths.",
+   "245 thousandths is 200 + 40 + 5.",
+   "Now use 3 hundredths. That is 30 thousandths, not 40.",
+   "40 − 30 = 10. Put the 10 thousandths with the 5.",
    "So 5 + 10 = 15. 245/1000 = 2/10 + 3/100 + 15/1000."
   ],
-  "why": "When you exchange, the amount stays the same.",
+  "why": "The bar stays the same length, so the amount stays the same.",
   "say": [
    "1 hundredth is 10 thousandths.",
    "5 and 10 make 15."
@@ -208,6 +208,12 @@
     ["Draw 245 thousandths. The parts are 200, 40 and 5.", {"k": "bar", "rows": [{"top": "245 thousandths", "parts": [[200, "200", "o"], [40, "40", "g"], [5, "", "p"]]}]}],
     ["Now use only 3 hundredths: 30 thousandths. The bar must stay the same length.", {"k": "bar", "rows": [{"top": "245 thousandths", "parts": [[200, "200", "o"], [40, "40", "g"], [5, "", "p"]]}, {"parts": [[200, "200", "o"], [30, "30", "g"], [15, "?", "p"]]}]}],
     ["So find the missing part of the new bar. Write how many thousandths.", [{"k": "bar", "rows": [{"top": "245 thousandths", "parts": [[200, "200", "o"], [30, "30", "g"], [15, "?", "p"]]}]}, {"k": "eq", "rows": ["245/1000 = 2/10 + 3/100 + ?/1000"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3
    ]
   }
  },
@@ -240,6 +246,13 @@
     ["Look at the tenths column. How many tenths are there?", {"k": "pv", "cols": "O . t h th", "rows": ["0.685"], "hl": ["t"]}],
     ["Look at the hundredths and the thousandths columns. How many are in each?", {"k": "pv", "cols": "O . t h th", "rows": ["0.685"], "hl": ["h", "th"]}],
     ["So write one digit over each bottom number.", [{"k": "pv", "cols": "O . t h th", "rows": ["0.685"]}, {"k": "eq", "rows": ["685/1000 = ?/10 + ?/100 + ?/1000"]}]]
+   ],
+   "w": [
+    0,
+    2,
+    3,
+    3,
+    4
    ]
   }
  },

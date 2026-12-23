@@ -223,8 +223,8 @@
  "youdo-2": {
   "goal": "We find: the coin worth the most.",
   "steps": [
-   "Read the values: 5, 1, 25, 10.",
-   "Put them in order from small to big: 1, 5, 10, 25.",
+   "Read the numbers: 5, 1, 25, 10.",
+   "Draw a bar for each number. Look for the longest bar.",
    "So 25 is the biggest number. Circle 25 dh."
   ],
   "why": "The number on the coin is its value. Size does not matter.",
@@ -246,6 +246,11 @@
     ["The number tells how much the coin is worth.", {"k": "own", "marks": [["ring", 34, 36, 32, 31.5], ["ring", 139, 36, 30, 30.5], ["ring", 241, 39, 46, 29.5], ["ring", 355, 39, 47, 28.5]]}],
     ["Draw a bar for each coin. The bar shows how much it is worth.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "5", "r"]]}, {"lab": "1 dh", "parts": [[1, "", "g"]]}, {"lab": "25 dh", "parts": [[25, "25", "b"]]}, {"lab": "10 dh", "parts": [[10, "10", "p"]]}]}]],
     ["So circle the coin with the biggest number.", {"k": "own"}]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },

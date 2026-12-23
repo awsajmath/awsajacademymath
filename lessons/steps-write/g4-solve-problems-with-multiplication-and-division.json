@@ -318,6 +318,11 @@
     ["Read the story two times. Circle 4 bags and 6 candies.", {"k": "story", "nums": ["4 bags", "6 candies in each"], "q": "How many candies?"}],
     ["Draw 4 bags with 6 candies in each. The groups are equal.", {"k": "grp", "n": 4, "each": 6, "names": "1 bag"}],
     ["So write × or ÷ to find the total of 4 equal groups.", [{"k": "bar", "rows": [{"top": "?", "n": [4, 6, "6", "o"]}]}, {"k": "eq", "rows": ["4 _ 6"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2
    ]
   }
  },

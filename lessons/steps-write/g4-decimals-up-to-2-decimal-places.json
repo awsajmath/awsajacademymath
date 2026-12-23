@@ -227,16 +227,16 @@
  "wedo-1": {
   "goal": "We find: how many hundredths go with 7 tenths to make 0.83.",
   "steps": [
-   "0.83 is 8 tenths and 3 hundredths.",
-   "We want 7 tenths. Exchange 1 tenth for 10 hundredths.",
-   "Put the 10 hundredths with the 3 hundredths.",
-   "So 10 + 3 = 13. 0.83 = 7 tenths and 13 hundredths."
+   "0.83 is 8 full columns and 3 more squares: 8 tenths and 3 hundredths.",
+   "Keep 7 columns orange. That is 7 tenths, or 70 hundredths.",
+   "The green part is 1 full column and 3 more squares: 10 + 3 hundredths.",
+   "So 10 + 3 = 13. 83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths."
   ],
   "why": "1 tenth is the same as 10 hundredths. The total does not change.",
   "say": [
-   "Exchange 1 tenth.",
-   "It makes 10 hundredths.",
-   "Now there are 13 hundredths."
+   "Keep 7 tenths orange.",
+   "1 green column is 10 hundredths.",
+   "10 and 3 make 13 hundredths."
   ],
   "answer": "83 hundredths = 70 hundredths + 13 hundredths. 0.83 = 7 tenths and 13 hundredths.",
   "pic": {
@@ -250,6 +250,12 @@
     ["Shade 0.83. It is 83 squares: 8 full columns and 3 more.", {"k": "sq100", "n": 83, "names": ["0.83"]}],
     ["Keep 7 columns orange. That is 7 tenths, or 70 hundredths. Color the rest green.", {"k": "sq100", "n": 70, "n2": 13, "names": ["0.83"]}],
     ["So count the green squares. Write that number in both boxes.", [{"k": "sq100", "n": 70, "n2": 13, "names": ["0.83"]}, {"k": "eq", "rows": ["83 hundredths = 70 hundredths + ? hundredths", "0.83 = 7 tenths and ? hundredths"], "size": 22}]]
+   ],
+   "w": [
+    0,
+    1,
+    1,
+    2
    ]
   }
  },

@@ -387,8 +387,8 @@
   "goal": "We find: the missing digits.",
   "steps": [
    "Ones: 6 + 1 = 7.",
-   "Tens: 4 + 8 = 12. Write 2. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 3 + 2 + 1 = 6. This is right.",
+   "Tens: 4 + 8 = 12. That is 12 tens.",
+   "10 tens make 1 hundred. Write a small 1 under H. 3 + 2 + 1 = 6.",
    "So the missing digits are 4 and 1. 346 + 281 = 627."
   ],
   "why": "We work back from the total, one column at a time.",
@@ -410,6 +410,12 @@
     ["Look at the tens: ? + 8 ends in 2. 2 is less than 8. The total must be 12 tens.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "12", "parts": [[8, "8", "o"], [4, "?", "w"]]}]}]],
     ["10 of the 12 tens make 1 hundred. The small 1 goes under the hundreds: 3 + 2 + 1 = 6.", {"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}],
     ["So write the 2 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 28], ["t", 175, 114, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },
@@ -417,8 +423,8 @@
   "goal": "We find: the missing digits.",
   "steps": [
    "Ones: 6 + 3 = 9.",
-   "Tens: 6 + 5 = 11. Write 1. Exchange 10 tens for 1 hundred.",
-   "Hundreds: 4 + 2 + 1 = 7.",
+   "Tens: 6 + 5 = 11. That is 11 tens.",
+   "10 tens make 1 hundred. Write a small 1 under H. 4 + 2 + 1 = 7.",
    "So the missing digits are 6, 5 and 7. 466 + 253 = 719."
   ],
   "why": "We work back from the total, one column at a time.",
@@ -441,6 +447,12 @@
     ["Look at the tens: 6 + ? ends in 1. 1 is less than 6. The total must be 11 tens.", [{"k": "own", "marks": [["path", "M94,33 H148 V195 H94 Z", "r"], ["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28]], "crop": [0, 0, 240, 232]}, {"k": "bar", "rows": [{"top": "11", "parts": [[6, "6", "o"], [5, "?", "w"]]}]}]],
     ["10 of the 11 tens make 1 hundred. Put a small 1 under the hundreds. Add 4, 2 and 1.", {"k": "own", "marks": [["path", "M40,33 H94 V195 H40 Z", "r"], ["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28], ["t", 67, 168, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}],
     ["So write the 3 missing digits. Then add again to check.", {"k": "own", "marks": [["t", 175, 60, "?", "r", 28], ["t", 121, 114, "?", "r", 28], ["t", 67, 168, "?", "r", 28], ["t", 67, 214, "1", "r", 24]], "crop": [0, 0, 240, 232]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

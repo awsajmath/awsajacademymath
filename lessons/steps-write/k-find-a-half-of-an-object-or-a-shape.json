@@ -58,9 +58,8 @@
    "Find the middle of each circle.",
    "Circle 1: draw a line up and down through the middle.",
    "Circle 2: draw a line across through the middle.",
-   "Circle 3: draw a line on a slant through the middle.",
-   "Check each one: 2 parts, the same size.",
-   "So up and down, across and on a slant each show a half."
+   "Circle 3: this line misses the middle. It is not a half.",
+   "So draw 3 lines through the middle: up and down, across and on a slant."
   ],
   "why": "Every line through the middle of a circle makes 2 equal parts, so each one shows a half.",
   "say": [
@@ -84,6 +83,13 @@
     ["Draw a line across. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"]]}],
     ["Look at circle 3. This line misses the middle. Not a half.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["line", 205, 170, 205, 280, "k"]]}],
     ["So draw a new line in circle 3. Go through the middle.", {"k": "own", "marks": [["dot", 85, 71, "r"], ["dot", 255, 71, "r"], ["dot", 170, 225, "r"], ["line", 85, 6, 85, 136, "r"], ["line", 190, 71, 320, 71, "r"], ["t", 170, 196, "?", "b", 30]]}]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -340,9 +346,9 @@
   "steps": [
    "Square 1: draw a line up and down the middle.",
    "Square 2: draw a line across the middle.",
-   "Square 3: draw a line from corner to corner.",
-   "Check each one: 2 parts, the same size.",
-   "So up and down, across and corner to corner each show a half."
+   "Check squares 1 and 2. Each has 2 parts, the same size.",
+   "Look at the corners of square 3.",
+   "So draw a line from corner to corner. Up and down, across and corner to corner each show a half."
   ],
   "why": "Each line goes through the middle of the square, so each makes 2 equal parts.",
   "say": [
@@ -366,6 +372,13 @@
     ["Square 2: draw a line across the middle.", {"k": "own", "marks": [["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"]]}],
     ["Color 1 part. Are the 2 parts the same size?", {"k": "own", "marks": [["fill", 20, 6, 55, 110, "b"], ["fill", 170, 6, 110, 55, "b"], ["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"]]}],
     ["So draw a new line in square 3. Look at the corners.", {"k": "own", "marks": [["fill", 20, 6, 55, 110, "b"], ["fill", 170, 6, 110, 55, "b"], ["line", 75, 6, 75, 116, "r"], ["line", 170, 61, 280, 61, "r"], ["dot", 95, 140, "r"], ["dot", 205, 140, "r"], ["dot", 205, 250, "r"], ["dot", 95, 250, "r"], ["t", 150, 195, "?", "b", 34]]}]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  },

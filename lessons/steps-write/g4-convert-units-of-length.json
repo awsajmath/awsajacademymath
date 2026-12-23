@@ -461,13 +461,14 @@
  "warm-2": {
   "goal": "We decide: <, > or = for 0.63 and 0.7.",
   "steps": [
-   "Look at the ones: 0 and 0. They are the same.",
+   "0.63 is 63 hundredths. 0.7 is 70 hundredths.",
+   "On the line, 0.63 is to the left of 0.7.",
    "Look at the tenths: 6 tenths and 7 tenths.",
    "So 6 tenths is less than 7 tenths: 0.63 < 0.7."
   ],
   "why": "0.7 is 70 hundredths, and 63 is less than 70.",
   "say": [
-   "Compare the tenths first.",
+   "63 hundredths and 70 hundredths.",
    "6 tenths is less.",
    "0.63 is less than 0.7."
   ],
@@ -478,6 +479,12 @@
     ["Shade 0.63 and 0.7. 0.63 is 63 hundredths. 0.7 is 70 hundredths.", {"k": "sq100", "n": [63, 70], "names": ["0.63", "0.7"]}],
     ["Mark both on a number line. Which one is farther right?", {"k": "line", "lo": 0.6, "hi": 0.8, "step": 0.01, "lab": [0.6, 0.65, 0.75, 0.8], "fmt": "d2", "pts": [[0.63, "0.63", "o"], [0.7, "0.7", "g"]]}],
     ["So compare the tenths: 6 tenths and 7 tenths. Write the sign.", [{"k": "pv", "cols": "O . t h", "rows": ["0.63", "0.7"], "hl": ["t"]}, {"k": "eq", "rows": ["0.63 ? 0.7"]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2,
+    2
    ]
   }
  }

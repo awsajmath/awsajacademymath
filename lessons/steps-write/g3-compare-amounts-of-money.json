@@ -386,9 +386,9 @@
  "youdo-2": {
   "goal": "We decide: <, > or = for box A and box B.",
   "steps": [
-   "Count A: QR 10, and 50 + 5 = 55. A is QR 10 and 55 dh.",
-   "Count the notes in B: 5 + 5 = 10. This is QR 10.",
-   "Count the coins in B: 50 + 5 = 55. This is 55 dh.",
+   "A has QR 10. Count the notes in B: 5 + 5 = 10.",
+   "Count the coins in A: 50 + 5 = 55.",
+   "Count the coins in B: 50 + 5 = 55.",
    "So both boxes have QR 10 and 55 dh. Write A = B."
   ],
   "why": "2 notes of QR 5 have the same value as 1 note of QR 10.",
@@ -412,6 +412,12 @@
     ["50 + 5 = 55. A has 55 dh.", [{"k": "own", "marks": [["path", "M146 42 H238 V134 H88 V212 H14 V138 H146 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", ""]], "first": true}]],
     ["Now count the coins in B. Start with the 50.", [{"k": "own", "marks": [["path", "M296 130 H468 V220 H296 Z", "y"]], "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", "?"]], "first": true}]],
     ["So write the dirhams for B. Then write <, > or =.", [{"k": "own", "h": 190}, {"k": "tab", "head": ["", "QR", "dh"], "rows": [["A", "10", "55"], ["B", "10", "?"]], "first": true}]]
+   ],
+   "w": [
+    0,
+    2,
+    4,
+    5
    ]
   }
  },

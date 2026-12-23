@@ -221,6 +221,11 @@
     ["Draw the radius on to the other side. Now the line goes from edge to edge: a diameter.", {"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"], ["dot", 208, 208, "n"], ["t", 140, 215, "4 cm", "b", 28]], "crop": [74, 74, 268, 268]}],
     ["Draw a bar with 2 equal parts. Each part is 1 radius.", [{"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "bar", "rows": [{"top": "diameter: ?", "parts": [[4, "4 cm", "o"], [4, "4 cm", "b"]], "under": [[0, 0, "radius"], [1, 1, "radius"]]}]}]],
     ["So multiply the radius by 2. Write the diameter.", [{"k": "own", "marks": [["line", 208, 208, 311.9, 148, "r"], ["line", 208, 208, 104.1, 268, "b"]], "h": 165, "crop": [74, 74, 268, 268]}, {"k": "eq", "rows": ["2 × 4 cm = ? cm"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3
    ]
   }
  },

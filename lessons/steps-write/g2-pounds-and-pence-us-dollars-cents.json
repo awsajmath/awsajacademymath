@@ -479,10 +479,10 @@
   "goal": "We find: the coin with the greater value.",
   "steps": [
    "Read each coin: 5 dirhams and 50 dirhams.",
-   "5 is 5 ones. 50 is 5 tens.",
+   "The bar for 5 dh is short. The bar for 50 dh is long.",
    "So 50 is more than 5. Circle the 50 dh coin."
   ],
-  "why": "5 tens is more than 5 ones.",
+  "why": "The longer bar shows the greater value.",
   "say": [
    "Read the number on each coin.",
    "50 is more than 5.",
@@ -495,6 +495,11 @@
     ["Look at the 2 coins. Read the number on each coin.", {"k": "own"}],
     ["Draw 1 bar for each coin. Start the bars at the same place.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "", "o"]]}, {"lab": "50 dh", "parts": [[50, "", "g"]]}]}]],
     ["So look at the 2 bars. The longer bar is the greater value. Circle that coin.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "5 dh", "parts": [[5, "", "o"]]}, {"lab": "50 dh", "parts": [[50, "", "g"]]}]}]]
+   ],
+   "w": [
+    0,
+    1,
+    2
    ]
   }
  }

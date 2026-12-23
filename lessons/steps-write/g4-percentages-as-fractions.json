@@ -170,9 +170,10 @@
  "wedo-3": {
   "goal": "We find: the numbers in order, smallest first.",
   "steps": [
-   "Change each to a percent first.",
-   "4/10 = 40%. 42/100 = 42%. 35% and 43% stay.",
-   "Order the percents, smallest first.",
+   "35% and 43% are percents already.",
+   "4/10 = 40/100 = 40%.",
+   "42/100 = 42%.",
+   "42% is after 40% and before 43% on the line.",
    "So the order is 35%, 4/10, 42/100, 43%."
   ],
   "why": "As percents they are 35%, 40%, 42% and 43%.",
@@ -197,6 +198,13 @@
     ["Look at 42/100. Percent means out of 100. 42/100 = ?%", [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]],
     ["42/100 = 42%. Is it before 43% or after 43%?", [{"k": "own", "marks": [["ring", 4, 4, 130, 100], ["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]],
     ["So put 42% on the line too. Write the 4 cards from left to right.", [{"k": "own", "marks": [["t", 377, 128, "= 40%", "g", 28], ["t", 69, 128, "= 42%", "b", 28]], "h": 165, "crop": [0, -2, 600, 150]}, {"k": "line", "lo": 30, "hi": 45, "step": 1, "lab": [30, 45], "u": "%", "pts": [[35, "35%", "o"], [40, "40%", "g"], [43, "43%", "o"]]}]]
+   ],
+   "w": [
+    0,
+    1,
+    3,
+    4,
+    5
    ]
   }
  },

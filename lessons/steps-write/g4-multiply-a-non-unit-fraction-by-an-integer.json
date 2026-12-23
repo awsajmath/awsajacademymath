@@ -332,8 +332,10 @@
  "wedo-3": {
   "goal": "We find: the fraction equal to 3/4 × 3.",
   "steps": [
-   "Multiply the top number: 3 × 3 = 9.",
-   "The parts are still fourths. The bottom number stays 4.",
+   "Draw 3/4 three times: 3 × 3 = 9 parts.",
+   "Every part is 1 fourth. The bottom number stays 4.",
+   "a) and c) are twelfths. Their parts are too small.",
+   "d) has only 2 groups of 3/4.",
    "So 3/4 × 3 = 9/4. Circle b)."
   ],
   "why": "3 groups of 3 fourths is 9 fourths. The size of the parts does not change.",
@@ -354,6 +356,13 @@
     ["Look at a) and c). They are twelfths. The parts are much smaller.", {"k": "bar", "rows": [{"lab": "3/4 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "a) 9/12", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"]]}, {"lab": "c) 3/12", "parts": [[0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"], [0.3333333333333333, "", "y"]]}]}],
     ["Look at d). The parts are fourths. How many groups of 3/4 does it have?", {"k": "bar", "rows": [{"lab": "3/4 × 3", "parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}, {"lab": "d) 6/4", "parts": [[1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"], [1, "", "y"]]}]}],
     ["So count the fourths in 3/4 × 3. Circle the fraction that is equal.", [{"k": "bar", "rows": [{"parts": [[1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "o"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "g"], [1, "1/4", "p"], [1, "1/4", "p"], [1, "1/4", "p"]], "top": "?"}]}, {"k": "cards", "items": ["a) 9/12", "b) 9/4", "c) 3/12", "d) 6/4"]}]]
+   ],
+   "w": [
+    0,
+    0,
+    1,
+    2,
+    3
    ]
   }
  },

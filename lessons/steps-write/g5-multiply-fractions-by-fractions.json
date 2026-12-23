@@ -328,10 +328,10 @@
  "wedo-3": {
   "goal": "We decide: is Nasser right?",
   "steps": [
-   "Multiply the tops: 2 × 3 = 6.",
-   "Multiply the bottoms: 3 × 4 = 12. The product is 6/12.",
-   "Divide the top by 6: 6 ÷ 6 = 1.",
-   "Divide the bottom by 6: 12 ÷ 6 = 2.",
+   "Multiply the bottoms: 3 × 4 = 12 parts in all.",
+   "Multiply the tops: 2 × 3 = 6 green parts.",
+   "6 of 12 parts is 6/12. The product is correct.",
+   "Look at the 2 bars. 6 is half of 12.",
    "So 6/12 = 1/2. Circle Yes."
   ],
   "why": "6 is half of 12, so 6 of 12 equal parts is half of the square.",
@@ -355,6 +355,13 @@
     ["There are 12 parts. How many parts have 2 colors (green)?", {"k": "own", "crop": [2000, 0, 640, 346], "marks": [["fill", 2185.0, 6, 180.0, 270, "y"], ["fill", 2185.0, 6, 270, 202.5, "b"], ["fill", 2185.0, 6, 180.0, 202.5, "w"], ["fill", 2185.0, 6, 180.0, 202.5, "g"], ["line", 2275.0, 6, 2275.0, 276, "k"], ["line", 2365.0, 6, 2365.0, 276, "k"], ["line", 2185.0, 73.5, 2455.0, 73.5, "k"], ["line", 2185.0, 141.0, 2455.0, 141.0, "k"], ["line", 2185.0, 208.5, 2455.0, 208.5, "k"], ["path", "M2185.0,6 H2455.0 V276 H2185.0 Z", "k"], ["t", 2275.0, 314, "2/3", "k", 28], ["t", 2139.0, 107.25, "3/4", "k", 28]]}],
     ["6 of 12 parts: 6/12 is correct. Now check 1/2. Draw a bar for each. Are the colored parts the same length?", {"k": "frac", "items": [[6, 12, "6/12"], [1, 2, "1/2", "g"]]}],
     ["So circle Yes or No. Use the 2 bars to say why.", [{"k": "frac", "items": [[6, 12, "6/12"], [1, 2, "1/2", "g"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    2,
+    3,
+    4
    ]
   }
  },
@@ -423,11 +430,11 @@
  "youdo-7": {
   "goal": "We find: the area of the flowers.",
   "steps": [
-   "Garden: 3/4 × 1/2 = 3/8 square meter.",
-   "Flowers are 2/3 of the garden. Tops: 2 × 3 = 6.",
-   "Bottoms: 3 × 8 = 24. The product is 6/24.",
-   "Divide the top and the bottom by 6.",
-   "So 6/24 = 1/4. The flowers cover 1/4 m²."
+   "The garden is 3 of 8 parts: 3/4 × 1/2 = 3/8.",
+   "Cut the garden into thirds: 3 parts ÷ 3 = 1 part.",
+   "Flowers cover 2 thirds: 2 × 1 part = 2 parts.",
+   "2 of the 8 parts is 2/8. Divide the top and the bottom by 2.",
+   "So 2/8 = 1/4. The flowers cover 1/4 m²."
   ],
   "why": "“Of” a fraction means multiply. First find the garden, then find 2/3 of it.",
   "say": [
@@ -450,6 +457,13 @@
     ["There are 8 parts. 3 are garden: 3/8 of a square meter. Now cut the garden into thirds. 3 parts ÷ 3 = ?", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28]]}, {"k": "eq", "rows": ["3 parts ÷ 3 = ?"]}]],
     ["Each red part is 1 third of the garden. How many parts do 2 thirds make?", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28], ["path", "M2200.0,13 H2242.5 V108.0 H2200.0 Z", "r"], ["path", "M2252.5,13 H2295.0 V108.0 H2252.5 Z", "r"], ["path", "M2305.0,13 H2347.5 V108.0 H2305.0 Z", "r"]]}, {"k": "eq", "rows": ["2 × 1 part = ?"]}]],
     ["So color the flowers. Write them as a fraction of the 8 parts. Make it simpler.", [{"k": "own", "crop": [2000, 0, 640, 296], "marks": [["fill", 2195, 8, 157.5, 105.0, "g"], ["line", 2247.5, 8, 2247.5, 218, "k"], ["line", 2300.0, 8, 2300.0, 218, "k"], ["line", 2352.5, 8, 2352.5, 218, "k"], ["line", 2195, 113.0, 2405, 113.0, "k"], ["path", "M2195,8 H2405 V218 H2195 Z", "k"], ["line", 2198, 231, 2349.5, 231, "g"], ["line", 2182, 11, 2182, 110.0, "g"], ["t", 2273.75, 266, "3/4 m", "k", 28], ["t", 2127, 60.5, "1/2 m", "k", 28], ["t", 2467, 113.0, "1 m", "r", 28], ["path", "M2200.0,13 H2242.5 V108.0 H2200.0 Z", "r"], ["path", "M2252.5,13 H2295.0 V108.0 H2252.5 Z", "r"], ["path", "M2305.0,13 H2347.5 V108.0 H2305.0 Z", "r"]]}, {"k": "eq", "rows": ["?/8 = ?/?"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    4
    ]
   }
  }

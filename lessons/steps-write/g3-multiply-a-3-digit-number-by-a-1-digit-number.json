@@ -332,16 +332,17 @@
  "ido-2": {
   "goal": "We decide: is 150 × 3 = 45 right?",
   "steps": [
-   "Ones: 0 × 3 = 0. Write 0 in the ones place.",
-   "Tens: 5 × 3 = 15. Write 5 and exchange 1 hundred.",
-   "Hundreds: 1 × 3 = 3. Then add the exchanged 1.",
-   "So 150 × 3 = 450, not 45. Circle No."
+   "Split 150 into 100 and 50. 100 × 3 = 300.",
+   "50 × 3 = 150.",
+   "Both parts are ready: 300 and 150.",
+   "Saad's 45 is too small. One part is 300 already.",
+   "So 300 + 150 = 450. 150 × 3 = 450, not 45. Circle No."
   ],
   "why": "The 0 holds the ones place. Saad left it out.",
   "say": [
-   "Write 0 in the ones place.",
-   "Exchange 10 tens for 1 hundred.",
-   "Add the exchanged hundred."
+   "Split 150 into 100 and 50.",
+   "The parts are 300 and 150.",
+   "150 × 3 = 450, not 45."
   ],
   "answer": "No. 150 × 3 = 450.",
   "pic": {
@@ -359,22 +360,30 @@
     ["50 × 3 = 150. Both parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}]],
     ["Look at Saad's 45. One part is 300 already. Can the answer be 45?", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": [["45", "Saad's answer"]]}]],
     ["So add the 2 parts. Circle Yes or No. Write the right answer.", [{"k": "area", "w": [100, 50], "h": [3], "cells": [["300", "150"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   }
  },
  "wedo-2": {
   "goal": "We decide: is 152 × 5 = 550 right?",
   "steps": [
-   "Ones: 2 × 5 = 10. Write 0 and exchange 1 ten.",
-   "Tens: 5 × 5 = 25. Then add the exchanged 1.",
-   "25 + 1 = 26. Write 6 and exchange 2 hundreds.",
-   "Hundreds: 1 × 5 = 5. Then add the exchanged 2.",
-   "So 152 × 5 = 760, not 550. Circle No."
+   "Moe wrote the exchanges 2 and 1, but did not add them.",
+   "Check with parts. 100 × 5 = 500. 50 × 5 = 250.",
+   "2 × 5 = 10.",
+   "Add the 3 parts: 500 + 250 + 10.",
+   "So 500 + 250 + 10 = 760. 152 × 5 = 760, not 550. Circle No."
   ],
   "why": "Moe wrote the exchanges but did not add them.",
   "say": [
-   "Multiply first.",
-   "Then add the exchange."
+   "Split 152 into 3 parts.",
+   "The parts are 500, 250 and 10.",
+   "152 × 5 = 760, not 550."
   ],
   "answer": "No. 152 × 5 = 760, because we must add the exchanges.",
   "pic": {
@@ -393,16 +402,23 @@
     ["2 × 5 = 10. All 3 parts are ready.", [{"k": "own", "h": 150}, {"k": "area", "w": [100, 50, 2], "h": [5], "cells": [["500", "250", "10"]]}]],
     ["Add the 3 parts. Is the total the same as Moe's 550?", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["500 + 250 + 10 = ?"]}]],
     ["So circle Yes or No. Write the right answer.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    1,
+    2,
+    3,
+    5,
+    6
    ]
   }
  },
  "youdo-4": {
   "goal": "We decide: is 301 × 3 = 933 right?",
   "steps": [
-   "Ones: 1 × 3 = 3.",
-   "Tens: 0 × 3 = 0. Amal wrote 3, but it is 0.",
-   "Hundreds: 3 × 3 = 9.",
-   "So 301 × 3 = 903, not 933. Circle No."
+   "Tens: 0 × 3 = 0. Amal wrote 3 tens.",
+   "Check with parts: 300 × 3 = 900.",
+   "1 × 3 = 3.",
+   "So 900 + 3 = 903, not 933. Circle No."
   ],
   "why": "0 tens × 3 is still 0 tens.",
   "say": [
@@ -426,6 +442,12 @@
     ["300 × 3 = 900. Now 1 × 3 = ?", [{"k": "own", "h": 150}, {"k": "area", "w": [300, 1], "h": [3], "cells": [["900", "?"]]}]],
     ["1 × 3 = 3. Add the parts. Is the total 933?", [{"k": "own", "h": 150}, {"k": "eq", "rows": ["900 + 3 = ?"]}]],
     ["So circle Yes or No. Write the right answer.", [{"k": "own", "h": 170}, {"k": "cards", "items": ["Yes", "No"]}]]
+   ],
+   "w": [
+    2,
+    3,
+    4,
+    6
    ]
   }
  }
