@@ -217,7 +217,7 @@ def T(t, o, things="straws"):
     """support card: make t tens and o ones from real things."""
     tens = ", ".join(str(10 * i) for i in range(1, t + 1))
     on = ", ".join(str(10 * t + i) for i in range(1, o + 1))
-    conc = [f"Count out 10 {things}. Put a band round them: 1 ten.", f"Make {t} bundles like that." if t > 1 else "That is 1 bundle.",
+    conc = [f"Count out 10 {things}. Put a band around them: 1 ten.", f"Make {t} bundles like that." if t > 1 else "That is 1 bundle.",
             f"Put {o} loose {things} beside them." if o else "No loose ones.", f"Count the bundles: {tens}." + (f" Count on: {on}." if o else "")]
     vis = [f"Draw {t} long rods (one for each ten).", f"Draw {o} small dots for the ones." if o else "No dots: no ones.",
            f"Write 10 on each rod. Count: {tens}" + (f", then {on}." if o else ".")]
@@ -244,7 +244,7 @@ _support(L, {
                "“A ten must have 10. Count every group.”", [{"k": "counters", "n": 23}, {"k": "bundles", "tens": 2, "ones": 3}])],
     "youdo": [T(2, 5, "stars"), T(3, 0, "apples"), T(4, 3, "pencils"), T(3, 2, "cubes"), T(2, 7, "cubes"), T(3, 5, "cubes"),
               S(["Fill 3 ten frames: 10 each.", "Put 6 on the last frame.", "Count the full frames: 10, 20, 30. Count on: 31 to 36."],
-                ["Draw a ring round each full frame.", "Write 10 on each full frame and 6 on the last.", "10, 20, 30, then 36."],
+                ["Draw a ring around each full frame.", "Write 10 on each full frame and 6 on the last.", "10, 20, 30, then 36."],
                 "“Only a full frame is a ten.”", [{"k": "bundles", "tens": 3, "ones": 6}, {"k": "tenframe", "count": 6}]),
               T(4, 5, "straws")],
     "exit": [T(3, 4, "crayons"),

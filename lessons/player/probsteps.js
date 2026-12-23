@@ -3784,7 +3784,7 @@
     // question in the problem's own words ("So 7 children chose strawberry.")
     try { src.why = whyFit(it, whyOf(it.data)); if (src.steps.some(x => /\bwhy\?/i.test(x.text || ''))) src.why = null;   // the lesson asks its own Why
       const L = src.steps[src.steps.length - 1]; if (src.why && L && !L.ask && !/\bwhy\?/i.test(L.text || '')) askKnow(L, src.why.replace(/^Why\? /, '')); } catch (e) { }
-    try { src.goal = model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
+    try { src.goal = msGoal(it, src) || (model.kind === 'round' || (model.inv && model.goal) ? model.goal : goalOf(src)); const L = src.steps[src.steps.length - 1], so = msSo(it, src, L) || soOf(it.data);
       const flat = t => String(t || '').toLowerCase().replace(/^so\s+/, '').replace(/[^a-z0-9=+−×÷]+/g, ' ').trim();
       if (so && L && flat(L.text).includes(flat(so))) { /* the last step already says it ("1 more than 14 is 15."; round 4) */ }
       else if (so && L) {
@@ -4040,8 +4040,24 @@
     if (imp) return 'We ' + lowF(imp).replace(/□/g, '?').replace(/[.]$/, '') + '.';
     return box ? 'We find the missing number' + ((box.match(/□/g) || []).length > 1 ? 's.' : '.') : '';
   }
+  // a Mastery Practice task of one sentence is its own goal: "We write 10.186 in expanded form.", "We find 10 times 5,000."
+  function msGoal(it, src) {
+    if (!/^mastery/.test(it.q) || src.example) return '';
+    const P = (src.prompt || '').trim(), low = t => t.charAt(0).toLowerCase() + t.slice(1); let m;
+    if ((m = /^(Write the next 2 numbers|Find the missing number): /.exec(P))) return `We ${low(m[1])}.`;
+    if ((m = /^(What is|Write|Round) (?!<)([^?!:]+?)[.?]?$/.exec(P)) && !/[.] [A-Z]/.test(m[2])) return `We ${m[1] === 'What is' ? 'find' : low(m[1])} ${m[2]}.`;
+    // "How many parts does Ali walk?" is "find how many parts Ali walks", "How many cups can it fill?" "how many cups it can fill"
+    if ((m = /(?:^|[.] )How (many|much|far|long)( [a-z ]+?)? (does|do|did|can) (it|they|[A-Z][a-z]+|each [a-z]+|the [a-z]+) ([a-z]+)([^?.]*)\?$/.exec(P))) {
+      const v = m[5], w = m[3] === 'does' ? (v === 'have' ? 'has' : v.replace(/([^aeiou])y$/, '$1ie').replace(/(s|sh|ch|x|o)$/, '$1e') + 's') : v;
+      if (m[3] !== 'did' && !/^(do|does|is|are)$/.test(v)) return `We find how ${m[1]}${m[2] || ''} ${m[4]} ${m[3] === 'can' ? 'can ' : ''}${w}${m[6]}.`;
+    }
+    if ((m = /(?:^|[.] )How (long|far|heavy|tall) is ((?:it|[A-Z][a-z]+|each [a-z]+|the [a-z]+))( [a-z ]+)?\?$/.exec(P))) return `We find how ${m[1]} ${m[2]} is${m[3] || ''}.`;
+    if ((m = /(?:^|[.] )How (many [a-z ]+?|much [a-z ]+?) (are|is) there( [^?.]*)?\?$/.exec(P))) return `We find how ${m[1]} there ${m[2]}${m[3] || ''}.`;
+    return '';
+  }
   // a Mastery Practice word problem ends in one plain sentence that always reads right: "So the answer is 4 3/8 km."
   function msSo(it, src, L) {
+    if (/^Write: [^=]+$/.test(L && L.text || '') && L.text.includes(ansCore(src.answer))) return '';
     if (!/^mastery/.test(it.q) || src.example || !L || !/\?\s*$/.test(src.prompt || '') || /^Answer:|(^|[.!?]\s+)So\b/.test(L.text || '') || YESNO.test(qParts(src.prompt).q || '')) return '';
     const a = ansCore(src.answer); return /\d/.test(a) ? `So the answer is ${a}.` : '';
   }

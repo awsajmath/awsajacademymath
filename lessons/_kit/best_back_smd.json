@@ -2571,7 +2571,7 @@
       "say": [
        "An {edge} is where 2 surfaces meet. On a cylinder the edges are curved.",
        "The top circle meets the curved surface: |1 edge|.",
-       "The bottom circle too: 1 more. A cylinder has [2] edges. // Each circle has 1 curved edge round it. // A cylinder has *2* curved edges."
+       "The bottom circle too: 1 more. A cylinder has [2] edges. // Each circle has 1 curved edge around it. // A cylinder has *2* curved edges."
       ],
       "eq": [
        "Edges:",
@@ -6631,7 +6631,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it can not be a triangle.”</p></details>",
+   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it cannot be a triangle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -7463,7 +7463,7 @@
       ],
       "ask": "The clock shows [8 o'clock]. Think about each time.",
       "fin": "Circle [8 in the morning] and [8 at night].",
-      "why": "The short hand goes round 2 times in 1 day.",
+      "why": "The short hand goes around 2 times in 1 day.",
       "echo": "1 clock, <b>2</b> times a day.",
       "eq": [
        "The clock shows:",
@@ -22178,7 +22178,7 @@
         "j": 0
        },
        {
-        "say": "The long hand is on 9. It went 3 quarters round. Jump [o:15] minutes 3 times.",
+        "say": "The long hand is on 9. It went 3 quarters around. Jump [o:15] minutes 3 times.",
         "p": 3,
         "j": 3
        },
@@ -24947,7 +24947,7 @@
       "say": [
        "Picture a {clock}. Count its numbers from 1.",
        "1, 2, 3 ... 10. We do not stop: |11 and 12| come next.",
-       "24 is the hours in ~1 day~. The short hand goes round 2 times.",
+       "24 is the hours in ~1 day~. The short hand goes around 2 times.",
        "The last number on the clock is 12. Circle [12]. // The numbers go from 1 to 12. // A clock face has *12* numbers."
       ],
       "eq": [
@@ -33605,7 +33605,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "></div><h5>Teacher words</h5><p>“The hour hand goes round 2 times in a day.”</p></details>",
+   "pre": "></div><h5>Teacher words</h5><p>“The hour hand goes around 2 times in a day.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -42775,7 +42775,7 @@
         "p": 5,
         "j": 0,
         "on": 3,
-        "why": "The short hand goes round 2 times in 1 day.",
+        "why": "The short hand goes around 2 times in 1 day.",
         "echo": "7:00 comes *2* times a day."
        }
       ],
@@ -46193,7 +46193,7 @@
         "j": 0
        },
        {
-        "say": "The thin hand goes round 1 time. That is [o:1 minute]: [g:60 seconds].",
+        "say": "The thin hand goes around 1 time. That is [o:1 minute]: [g:60 seconds].",
         "p": 2,
         "j": 1
        },
@@ -46201,7 +46201,7 @@
         "say": "100 seconds is 40 seconds more than 1 minute. It is [a:False]. 1 minute = [a:60 seconds].",
         "p": 3,
         "j": 2,
-        "why": "The thin hand goes round 60 small marks.",
+        "why": "The thin hand goes around 60 small marks.",
         "echo": "1 minute is *60* seconds."
        }
       ],
@@ -50867,7 +50867,7 @@
         "j": 0
        },
        {
-        "say": "The long hand is on 9. It went 3 quarters round. Jump [o:15] minutes 3 times.",
+        "say": "The long hand is on 9. It went 3 quarters around. Jump [o:15] minutes 3 times.",
         "p": 3,
         "j": 3
        },
@@ -78602,7 +78602,7 @@
       ],
       "say": [
        "A rectangle has 4 sides. Opposite sides are {the same}.",
-       "6 + 4 = |10 m|. This is halfway round.",
+       "6 + 4 = |10 m|. This is halfway around.",
        "The next side is 6 m too: 10 + 6 = ~16 m~.",
        "The last side is 4 m: 16 + 4 = 20. The perimeter is [20 m]. // Perimeter is all the way around. // All the way around: *20 m*."
       ],
@@ -97808,7 +97808,7 @@
   },
   {
    "q": "smd-back-22dec pre-0",
-   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all round.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -105537,7 +105537,7 @@
       "say": [
        "Here are 2 balls. Check the {color}, then the {shape}.",
        "Color: yellow and yellow. |The same|.",
-       "Shape: round and round. They are [the same]. // Everything we check is the same. // They are *the same*."
+       "Shape: around and around. They are [the same]. // Everything we check is the same. // They are *the same*."
       ],
       "eq": [
        "The balls are",
@@ -109112,7 +109112,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“The box is all round teddy: in.”</p></details>",
+   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“The box is all around teddy: in.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
    "add": [
     {
@@ -117182,7 +117182,7 @@
   },
   {
    "q": "smd-back-22dec youdo-1",
-   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Round and round. No corners.”</p></details>",
+   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Around and around. No corners.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -119329,7 +119329,7 @@
       "say": [
        "Here are 2 buttons. Check the {color}, then the {shape}.",
        "Color: purple and purple. |The same|.",
-       "Shape: round and round. Circle [same]. // Everything we check is the same. // They are *the same*."
+       "Shape: around and around. Circle [same]. // Everything we check is the same. // They are *the same*."
       ],
       "eq": [
        "The buttons are",

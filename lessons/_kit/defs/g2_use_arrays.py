@@ -378,7 +378,7 @@ _add_support(L, {
               _arr(2, 4), _arr(5, 3, False, "Each 3 in the addition is one row."), _arr(3, 10),
               _S(["Build 4 rows of 5 counters.", "Hold each card next to it: does it give 20?", "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match."],
                  ["Draw the array. Ring rows, then columns.", "Write the total on each card that matches."], "“More than 1 card matches.”", [AR(4, 5)]),
-              _S(["Build Asma's shape: 14 counters round the edge.", "Fill the middle: 6 more.", "4 rows of 5 is 20."], ["Draw 4 rows of 5 dots. Shade the empty middle ones."],
+              _S(["Build Asma's shape: 14 counters around the edge.", "Fill the middle: 6 more.", "4 rows of 5 is 20."], ["Draw 4 rows of 5 dots. Shade the empty middle ones."],
                  "“An array is full: every row has 5.”", [AR(4, 5)]),
               _S(["Count out 8 counters, then 10 more: 18.", "Try 2 rows: 9 each. Try 3 rows: 6 each.", "Try 4 rows: not equal."], ["Draw 2 rows of 9 and 3 rows of 6.", "Write 2 × 9 = 18 and 3 × 6 = 18."],
                  "“Use all 18. Every row the same.”", [{"k": "counters", "n": 18, "rows": 6}, AR(2, 9), AR(3, 6)])],

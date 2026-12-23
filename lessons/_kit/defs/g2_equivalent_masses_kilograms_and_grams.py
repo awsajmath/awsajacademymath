@@ -230,7 +230,7 @@ close_gaps(L, {
          ell="Frame: “2 groups of 8 is ___.”", tier2="Use 2 ten frames of 8.", watch="Writing 10 (adds). Response: “2 groups of 8.”", tools=[EQG(2, 8)],
          support=S(["Make 2 towers of 8 cubes. Count all: 16."], ["Draw 2 rows of 8 dots."], "“Double 8 is 16.”", [ARR(2, 8)])),
     dict(intro="In this box we read the time.", steps=["The short hand is just past 11: 11.", "The long hand is on 1: 5 minutes.", "Write 11:05."], point="The long hand on 1 is 5 minutes past.",
-         ell="Frame: “It is ___ in the morning.”", tier2="Count in 5s round a clock.", watch="Writing 1:55. Response: “Which hand is short?”", tools=[CLK("11:05")],
+         ell="Frame: “It is ___ in the morning.”", tier2="Count in 5s around a clock.", watch="Writing 1:55. Response: “Which hand is short?”", tools=[CLK("11:05")],
          support=S(["Set a clock to 11:00. Move the long hand to 1: 5 minutes."], ["Draw the clock. Write 5 by the 1."], "“Long hand on 1: 5 past.”", [CLK("11:05")])),
     dict(intro="In this box we add 300 + 400.", steps=["3 hundreds and 4 hundreds.", "7 hundreds: 700."], point="Add hundreds like ones: 3 + 4 = 7.",
          ell="Frame: “3 hundreds and 4 hundreds is ___.”", tier2="Use flats.", watch="Writing 7. Response: “7 hundreds. Write 700.”", tools=[PV(700)],

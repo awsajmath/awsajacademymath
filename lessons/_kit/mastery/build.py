@@ -6,7 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
-import column, fracadd, fracmul, fraccmp, decimals, percent
+import column, fracadd, fracmul, fraccmp, decimals, percent, place
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -46,7 +46,7 @@ def page(h):
 
 def main():
     stale = []
-    for m in (column, fracadd, fracmul, fraccmp, decimals, percent): LESSONS.update(m.lessons())
+    for m in (column, fracadd, fracmul, fraccmp, decimals, percent, place): LESSONS.update(m.lessons())
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'

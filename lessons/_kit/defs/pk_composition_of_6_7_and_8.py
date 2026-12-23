@@ -113,7 +113,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each star; add a real counter; pour water between real containers; use a real ball and box.")
 L["learn_guide"] = _gd(intro="In this lesson we will find 2 parts that make 6, 7 or 8.",
                        point="2 parts make the whole. The whole stays the same when the parts change.",
-                       ell="Pre-teach 3 words: part (cover one wing), whole (sweep the whole ladybug), in all (arms round all of it).",
+                       ell="Pre-teach 3 words: part (cover one wing), whole (sweep the whole ladybug), in all (arms around all of it).",
                        student="“___ is a part and ___ is a part. The whole is ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real counters on a big ladybug. Count the whole again after every move.")
 attach(L,

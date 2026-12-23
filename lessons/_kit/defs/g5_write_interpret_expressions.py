@@ -118,7 +118,7 @@ L["guide"] = {
 L["warm_guide"] = _gd(point="Warm-up is review, not new learning. Students choose one side.", tier2="Read the ★ questions aloud. Allow a place value chart and a times table square.")
 for p, g in zip(L["prereq"], [
     _gd(point="Parentheses first.", say="“What is inside the parentheses? Do that first.”",
-        ell="Cup two hands round 5 + 7 and say “parentheses first”.",
+        ell="Cup two hands around 5 + 7 and say “parentheses first”.",
         tier2="Two towers of 12 cubes (5 + 7 each).",
         watch="5 + 14 = 19 (× first). Say: “Parentheses beat ×. What is 5 + 7?”"),
     _gd(point="double = × 2.", ell="Gesture: two hands, the same amount in each.",
@@ -174,7 +174,7 @@ for p, g in zip(L["youdo"], [
         watch="(2 − 9) × 6: “from 9” means start at 9."),
     _gd(point="★ “double it” = × 2 of the whole sum.",
         steps="1. Sum of 20 and 30: (20 + 30). 2. Double it: 2 × the whole thing. 3. Match: B, 2 × (20 + 30).",
-        tell="““It” means the whole sum. Look for the choice with parentheses round 20 + 30.”",
+        tell="““It” means the whole sum. Look for the choice with parentheses around 20 + 30.”",
         ell="Pre-teach “sum” = add and “double” = × 2. Frame: “Double the sum is 2 × (20 + 30).”",
         tier2="Forced choice between A and B only. Ask: “Is only 20 doubled, or both?”",
         watch="2 × 20 + 30 (only the 20 is doubled)."),
@@ -270,7 +270,7 @@ def _two(a, op, b, op2, n):
     t2 = EQ(n, first) if op2 == "×" else {"k": "barmodel", "mode": "share", "total": first, "groups": n, "each": "?", "answer": tot}
     con = [f"Build the first step with cubes: {inner} makes a tower of {first}.",
            (f"Then multiply by {n}: build {n} towers the same." if op2 == "×" else f"Then divide by {n}: share the tower into {n} equal parts."),
-           f"The cup or ring round the first tower is the ( ): {expr_}."]
+           f"The cup or ring around the first tower is the ( ): {expr_}."]
     vis = [f"Draw one bar for {inner}.", (f"Draw {n} of the same bar under it." if op2 == "×" else f"Cut the bar into {n} equal parts."), f"Write {expr_}."]
     return _S(con, vis, "“The first step goes in ( ). Then the second step goes outside.”", [t1, t2]), [t1, t2]
 

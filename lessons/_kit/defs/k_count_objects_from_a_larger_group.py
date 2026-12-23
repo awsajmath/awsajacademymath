@@ -15,7 +15,7 @@ def row(kind, n, s=70, per=None, gap=14):
 
 
 def ringed(kind, n, ring, s=70, gap=12):
-    """n pictures in one row with a red ring drawn round the pictures at the 1-based places in `ring`
+    """n pictures in one row with a red ring drawn around the pictures at the 1-based places in `ring`
     (picture fixes, 4 Dec: shows what the character circled, so the claim can be checked)."""
     import svg
     from defs._cc_b1 import obj
@@ -104,7 +104,7 @@ L["guide_url"] = ""
 L["guide"] = guide(
     one="We count out a set number from a bigger group: touch each one once, stop at the number, and “The last number I said was ___, so there are ___.”",
     dnm="stop at the number: do not count the whole group. “Circle 3” means a group of 3, not the 3rd one. Keep the counted ones apart from the rest.",
-    model="Real cubes and counters slid onto a mat; in pictures, a ring drawn round the counted ones.",
+    model="Real cubes and counters slid onto a mat; in pictures, a ring drawn around the counted ones.",
     avoid="Recounting the whole group to answer “how many?”. Letting counted objects mix back into the pile.",
     strands=["addition (fluency)", "shape (earlier grade)", "length (earlier grade)", "mass (earlier grade)"],
     checks=["Count 5 balls.", "6 comes after 5.", "Count 4 cubes."],
@@ -157,7 +157,7 @@ attach(L, {
           "Counting all 7 cubes. Response: “Only the red ones. Is this one red?”",
           say="“Did we count all the cubes? No, only the red ones.”", student="“There are 4 red cubes.”", tools=[CUBES(4, 3)]),
         N("In this problem we circle 3 cars.", "“Circle 3” means a group of 3 cars. We count 1, 2, 3 as the ring goes around them, then stop.",
-          ["Touch the first car: 1.", "Touch the next: 2, 3.", "Stop at 3.", "Draw a ring round the 3 cars."],
+          ["Touch the first car: 1.", "Touch the next: 2, 3.", "Stop at 3.", "Draw a ring around the 3 cars."],
           "Gesture: a ring with your arms. Frame: “I circled 3 cars.”", "Move 3 toy cars onto a mat first, then circle on the sheet.",
           "Circling only the 3rd car. Response: “3 cars inside the ring. Count them.”", tools=[OB("car", 8)]),
     ],
@@ -253,14 +253,14 @@ _support(L, {
     "ido": [ONLY(4, "red", "yellow", 7, CUBES(4, 3)), OUT(3, 8, "cars", OB("car", 8))],
     "wedo": [ONLY(5, "yellow", "red", 9, CUBES(4, 5)), OUT(3, 8, "apples", OB("apple", 8), left=True),
              S(["5 children stand inside a hoop on the floor.", "Count them: 1 to 5.", "1 child in the hoop is not 5."],
-               ["Count 5 frogs: 1 to 5.", "Draw 1 ring round all 5.", "Count inside the ring: 5."], "“Circle 5 means 5 inside the ring.”",
+               ["Count 5 frogs: 1 to 5.", "Draw 1 ring around all 5.", "Count inside the ring: 5."], "“Circle 5 means 5 inside the ring.”",
                [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 5}]),
              ALL(6, "bears", OB("teddy", 6))],
     "youdo": [OUT(4, 7, "balls", OB("ball", 7)), ONLY(5, "red", "yellow", 8, CUBES(5, 3)), ALL(7, "apples", OB("apple", 7)),
               S(["Fill a ten frame: 6 red and 3 yellow counters.", "Lift off only the yellow ones: 1, 2, 3."], ["Put a tick on each yellow counter.", "Count the ticks: 3."],
                 "“Only yellow. Skip the red.”", [{"k": "dotcards", "n": 9, "parts": [6, 3], "layout": "frame"}]),
               OUT(6, 9, "cars", OB("car", 9)), OUT(2, 6, "frogs", CT(6), left=True),
-              S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Noor takes 7: too many."], ["Draw a ring round 4 cubes.", "Cross out the 3 Noor did not need."],
+              S(["Put 7 cubes on the table.", "Count out 4: 1, 2, 3, 4. Stop.", "Noor takes 7: too many."], ["Draw a ring around 4 cubes.", "Cross out the 3 Noor did not need."],
                 "“Count out 4 means stop at 4.”", [CT(7), {"k": "numbertrack", "from": 1, "to": 7, "marker": 4}])],
     "exit": [OUT(5, 7, "apples", OB("apple", 7)), OUT(4, 9, "balls", OB("ball", 9), left=True)],
 })

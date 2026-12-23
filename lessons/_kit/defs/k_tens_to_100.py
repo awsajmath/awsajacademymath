@@ -244,7 +244,7 @@ add_support(L, {
         S(["Lay out 4 bundles of 10 straws: 10, 20, 30, 40.", "Add 1 more bundle: 50."], ["Draw jumps of 10 on a line: 10, 20, 30, 40.", "1 more jump of 10: 50."], "“1 more ten after 40 is 50, not 41.”",
           [BU(5), NL10(50, jumps=[[10 * i, 10 * i + 10, ""] for i in range(5)])]),
         S(["Fill a ten frame with 10 counters, 1 at a time.", "No space is empty: 10."], ["Draw a ten frame. Draw a dot in each box.", "Count: 10."], "“A full ten frame is 10.”", [{"k": "tenframe", "count": 10}]),
-        S(["Lay 10 loose cubes next to a ten rod.", "They are the same length: 10 ones is 1 ten."], ["Draw 10 small squares in a row.", "Draw a ring round them: 1 ten."], "“10 ones make 1 ten.”", [BU(1), BU(0, 10)]),
+        S(["Lay 10 loose cubes next to a ten rod.", "They are the same length: 10 ones is 1 ten."], ["Draw 10 small squares in a row.", "Draw a ring around them: 1 ten."], "“10 ones make 1 ten.”", [BU(1), BU(0, 10)]),
     ],
     "ido": [
         TENS(4, "“Each bundle is 10. 4 tens is equal to 40.”"),

@@ -492,7 +492,7 @@ add_support(L, {
     ],
     "wedo": [
         SD(6, None, IRR("hexagon"), "bow shape"),
-        S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side round the edge."],
+        S(["Make the plus shape from 5 squares of paper.", "Put a counter on each outside edge.", "Count the counters: 12."], ["Draw the shape on grid paper.", "Number each side around the edge."],
           "“Every side has a mark. 12 sides.”", [{"k": "counters", "n": 12, "rows": 6}, {"k": "grid", "cols": 6, "rows": 6}]),
         S(["Make Majid's shape with 6 straws.", "Put a counter on each straw Majid marked: 5.", "1 straw has no counter."], ["Draw the shape.", "Color the side Majid missed."],
           "“6 sides, not 5. It is not a pentagon.”", [IRR("hexagon"), {"k": "counters", "n": 6, "rows": 6}]),

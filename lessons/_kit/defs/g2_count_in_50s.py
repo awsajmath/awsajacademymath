@@ -472,7 +472,7 @@ close_gaps(L, {
          support=S(["Put 9 and 6 counters in 2 ten frames.", "Move 1 over: 10 and 5."], ["Draw 2 ten frames. Move 1 dot."], "“9 and 1 make 10.”", [TF(9, 6)])),
     dict(intro="In this box we read the clock.", steps=["The long hand is on 6: half past.", "The short hand is past 4.", "Circle half past 4."], point="Long hand on 6: half past the hour the short hand has passed.",
          ell="Frame: “It is half past ___.”", tier2="Move the hands on a clock.", watch="Circling 4 o'clock. Response: “Where is the long hand?”", tools=[CLK("4:30")],
-         support=S(["Set a clock to 4:00. Move the long hand half way round to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("4:30")])),
+         support=S(["Set a clock to 4:00. Move the long hand half way around to 6."], ["Draw the clock. Shade the half."], "“Long hand on 6: half past.”", [CLK("4:30")])),
     dict(intro="In this box we write a number with 0 tens.", steps=["3 hundreds: 3.", "0 tens: 0.", "7 ones: 7. 307."], point="0 holds the tens place.",
          ell="Frame: “3 hundreds, 0 tens, 7 ones is ___.”", tier2="Build it with base 10.", watch="Writing 37. Response: “No tens: write 0.”", tools=[PV(307)],
          support=S(["Build 3 flats and 7 cubes. No rods."], ["Write 3, 0, 7 in the H T O chart."], "“0 tens: write a 0.”", [PV(307)])),

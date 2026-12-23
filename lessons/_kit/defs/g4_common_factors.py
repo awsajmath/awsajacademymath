@@ -281,7 +281,7 @@ def _cf(a, b, common, extra=None):
     """support card for a common-factor problem with numbers a and b."""
     return _S([f"Take {a} counters. Make every array you can (1 row, 2 rows, 3 rows ...). Each row count that works is a factor.",
                f"Do the same with {b} counters.", f"Put a cube on each number that worked for both: {common}."],
-              [f"Draw 2 lists in 2 colors: factors of {a}, factors of {b}.", "Draw a ring round each number in both lists."],
+              [f"Draw 2 lists in 2 colors: factors of {a}, factors of {b}.", "Draw a ring around each number in both lists."],
               f"“A common factor makes equal rows for {a} AND for {b}.”", [AR(1, a), MC(b if b <= 12 else a if a <= 12 else 12)], extra)
 
 

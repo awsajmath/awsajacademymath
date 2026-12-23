@@ -88,7 +88,7 @@ L = dict(
         dict(prompt="Find the cat. Explain: can you see it?",
              svg=side(view([("cat", 120, 170, 56), ("box", 130, 190, 150)], "front"), view([("box", 130, 170, 140), ("cat", 120, 195, 70)], "back"), gap=40),
              a="From the front: “I can't see the cat.” From the back: “I can see the cat. It is in front of the box.”",
-             notes="Hide a toy cat behind a box. ASK the front group: 'Can you see the cat?' (no) Children walk round to the back: "
+             notes="Hide a toy cat behind a box. ASK the front group: 'Can you see the cat?' (no) Children walk around to the back: "
                    "'I can see the cat now.' All say: 'If I move, now I can see the cat.'"),
         dict(prompt="Match each thing to its top view.", svg=match2([side_view("cup", 120), side_view("box", 120)], [top_view("box", 120), top_view("cup", 120)], gap=80),
              a="the cup goes to the circle; the box goes to the square",
@@ -185,7 +185,7 @@ for p, g in zip(L["wedo"], [
         watch="Copying the other side's answer. Response: “Look from YOUR place.”"),
     _gd(intro="In this problem we find the cat behind the box.",
         steps=["Look from the front: no cat.", "Move to the back.", "Say: “If I move, now I can see the cat.”"],
-        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="The box is in the way from the front. Walk round to the back and we see the cat.", say="“Can you see the cat from the front?”", student="“If I move, now I can see the cat.”",
+        tools=[{"k": "position", "obj": "teddy", "hide": True}], point="The box is in the way from the front. Walk around to the back and we see the cat.", say="“Can you see the cat from the front?”", student="“If I move, now I can see the cat.”",
         ell="Frame: “I can't see ___. Now I can see ___.”", tier2="Hide a real toy cat behind a real box.",
         watch="Saying the box is empty. Response: “Walk around. Look from the back.”"),
     _gd(intro="In this problem we look from the top. We match each thing to its shape.",
@@ -256,7 +256,7 @@ _P = lambda obj="teddy": {"k": "position", "obj": obj, "hide": True}
 
 def _SIDES(thing, obstacle, near, far, say):
     """a real small-world scene seen from 2 sides."""
-    return _S([f"Put a toy {thing} and a {obstacle} on a tray.", f"Sit on one side: the {thing} is {near} the {obstacle}.", f"Walk round to the other side: now it is {far} the {obstacle}."],
+    return _S([f"Put a toy {thing} and a {obstacle} on a tray.", f"Sit on one side: the {thing} is {near} the {obstacle}.", f"Walk around to the other side: now it is {far} the {obstacle}."],
               [f"Point to the {thing} in each picture.", f"Is anything in the way? Say in front of or behind."], say, [_P()])
 
 
@@ -281,7 +281,7 @@ _add26(L, {
     ],
     "youdo": [
         _SIDES("teddy", "log", "in front of", "behind", "“In front of: nothing is in the way, so I see all of the teddy.”"),
-        _S(["Put a ball behind a box.", "Look from the front, then walk round to the back."], ["Point to each picture.", "Circle the one where the ball shows."],
+        _S(["Put a ball behind a box.", "Look from the front, then walk around to the back."], ["Point to each picture.", "Circle the one where the ball shows."],
            "“The box is in the way on one side. From the back I can see the ball.”", [_P("ball")]),
         _S(["Hold a real box and a ball low. Look down from the top.", "Trace the top of each one."], ["Point to the box: from the top, a square.", "Point to the ball: from the top, a circle."],
            "“From the top the box is a square and the ball is a circle.”", [{"k": "shapes3d", "shapes": ["cube", "sphere"], "show": ["faces2d"]}]),

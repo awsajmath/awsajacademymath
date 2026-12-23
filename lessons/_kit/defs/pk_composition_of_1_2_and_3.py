@@ -251,7 +251,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the small teddy.", steps=["Look at both teddies.", "Find the one that takes less space.", "Circle it."],
         point="Small takes up less space than big.", ell="Frame: “This teddy is small.” Hands close for “small”.", tier2="Hold a big and a small teddy.",
         watch="Circling the big teddy. Response: “Which one is small?”", tools=[{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}],
-        support=_S(["Stand a big and a small teddy side by side.", "Touch the one that takes less space."], ["Draw round both teddies.", "Point to the smaller drawing."],
+        support=_S(["Stand a big and a small teddy side by side.", "Touch the one that takes less space."], ["Draw around both teddies.", "Point to the smaller drawing."],
                    "“The small teddy takes up less space.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown"}, {"kind": "teddy", "n": 1, "color": "brown", "size": "small"}]}])),
     _gd(intro="In this box we count the chicks.", steps=["Touch each chick.", "Count: 1, 2, 3.", "Circle 3."],
         point="One number for each chick. The last number is how many: 3.", ell="Frame: “There are 3 chicks.”", tier2="Put a counter on each chick.",

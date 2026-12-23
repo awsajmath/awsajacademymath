@@ -234,7 +234,7 @@ def _whole(d, part):
 
 _add_support(L, {
     "prereq": [SC(["Deal 12 counters onto 4 plates.", "Count 1 plate: 3."], ["Draw 4 rings. Share 12 dots."], "“12 shared into 4 equal groups is 3 each.”", [EG(4, 3)]),
-               SC(["Deal 12 counters onto 3 paper plates, 1 at a time.", "Count each plate: 4."], ["Draw 3 plates. Draw dots round and round until 12."], "“Equal groups: the same on each plate.”", [EG(3, 4)]),
+               SC(["Deal 12 counters onto 3 paper plates, 1 at a time.", "Count each plate: 4."], ["Draw 3 plates. Draw dots around and around until 12."], "“Equal groups: the same on each plate.”", [EG(3, 4)]),
                SC(["Fold a paper strip in half, then half again: 4 parts.", "Point to 1 part: 1 quarter."], ["Draw a bar in 4 equal parts. Shade 1."], "“Quarters: 4 equal parts.”",
                   [{"k": "fractionbar", "den": 4, "shaded": 1}])],
     "ido": [_of(4, 12), _of(3, 12),

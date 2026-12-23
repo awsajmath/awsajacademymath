@@ -162,7 +162,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Sorting by color or size. A group with no rule. Formal Venn or Carroll diagrams.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Subtract facts, name a shape, count in 5s, subtract 2-digit numbers.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a cone.</li><li>Faces of a cube: 6.</li><li>Vertices of a square-based pyramid: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name cube, cuboid, sphere, cylinder, cone and pyramid, or point to a face and a vertex, re-teach with real shapes first (instructional assistant pre-teach: 3 cuboids and a cone, find the odd one out).</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups by a rule</li><li><b>curved surface</b> = a round surface, not flat</li><li><b>odd one out</b> = the one that is different</li></ul>
 <h4>Teacher words</h4><ul><li>“How can you sort these shapes?”</li><li>“Which group does this shape go in? How do you know?”</li><li>“Which shape is the odd one out? Why?”</li><li>“Is there another way to sort them?”</li></ul>
 <h4>Routine</h4><p>Hold it, feel or count, place it, say the rule, check.</p>""",

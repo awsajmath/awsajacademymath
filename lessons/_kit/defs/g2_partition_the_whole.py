@@ -114,7 +114,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     watch="Students who stop at box 1. Response: “Do box 2 next. Then try box 3.”")
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: whole, partition, denominator.",
     point="1 whole is all its equal parts, so the numerators of the parts add to the denominator: 3 sevenths + 4 sevenths is 7 sevenths, 1 whole.",
-    ell="Pre-teach: whole (hands round the full bar), partition (cut the bar with your hand), denominator (point to the bottom number).",
+    ell="Pre-teach: whole (hands around the full bar), partition (cut the bar with your hand), denominator (point to the bottom number).",
     student="“I have 3 sevenths, so I need 4 more sevenths to make 1 whole.” Choral, partner, alone.",
     tier2="A paper strip folded into 7: color 3 parts one color and 4 parts another.")
 
@@ -133,7 +133,7 @@ for p, g in zip(L["prereq"], [
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem all the parts are shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts: 4.", "Write 4 over 4.", "4 quarters is 1 whole."], tools=[FBT(4, 4)],
         point="Numerator and denominator the same: we have every part, so it is 1 whole.", say="“What do you notice when the numerator and denominator are the same?”",
-        student="“4/4 is 1 whole.”", ell="Gesture: hands round the full bar: “the whole”.", tier2="Fold a strip in 4 and color all 4.",
+        student="“4/4 is 1 whole.”", ell="Gesture: hands around the full bar: “the whole”.", tier2="Fold a strip in 4 and color all 4.",
         watch="Saying 4/4 is 4. Response: “Is it more than the bar? It is the whole bar: 1.”"),
     _gd(intro="In this problem we split 1 whole into thirds.", steps=["1 third is yellow.", "Count the other parts: 2 thirds.", "Write 2 over 3.", "Say it both ways round."], tools=[FBT(3, 1)],
         point="1 = 1/3 + 2/3 because the 3 parts together are the whole bar.", say="“1 whole is 1 third and 2 thirds.”",

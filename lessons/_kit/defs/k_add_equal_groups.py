@@ -60,7 +60,7 @@ L = dict(
              a="B", notes="3 + 3 is 2 groups of 3. B has 2 plates with 3 on each."),
         dict(prompt="Add the groups. Count in 2s.", svg=P([2, 2, 2, 2, 2], kind="ball", s=30), work=fr("2 + 2 + 2 + 2 + 2 = {B}"), a="10",
              notes="5 groups of 2. Count in 2s: 2, 4, 6, 8, 10."),
-        dict(prompt="Jassim says: “Each plate has 2. There are 8 sweets.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
+        dict(prompt="Jassim says: “Each plate has 2. There are 8 candies.” Circle True or False.", svg=P([2, 3, 2, 2]), work=TF,
              a="False. The groups are not equal. 2 + 3 + 2 + 2 = 9.",
              notes="One plate has 3, so not every plate has 2. The groups are not equal. The total is 9, not 8."),
     ],

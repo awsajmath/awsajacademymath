@@ -1112,8 +1112,8 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Find a part | `K_Find_a_part` | W24 | K.OA.A.3 | sampled | sampled |
 | Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W25 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
 | Subtraction - find a part | `K_Subtraction_find_a_part` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away cross out (How many left ) | `K_Subtraction_take_away_cross_out` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away (How many left ) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W25 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 | Subtraction on a number line | `K_Subtraction_on_a_number_line` | W26 | K.OA.A.1 | sampled | sampled |
 | Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W26 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
@@ -1134,8 +1134,8 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Find a part | `K_Find_a_part` | W25 | K.OA.A.3 | sampled | sampled |
 | Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W25 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | 6 (K.OA.A.1; You Do 2; numbers changed) | 6 (You Do 2) |
 | Subtraction - find a part | `K_Subtraction_find_a_part` | W25 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away cross out (How many left ) | `K_Subtraction_take_away_cross_out` | W26 | K.OA.A.1 | sampled | sampled |
-| Subtraction - take away (How many left ) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W26 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away (How many left) | `K_Subtraction_take_away_How_many_left` | W26 | K.OA.A.2 | 7 (K.OA.A.2; You Do 1; numbers changed) | 7 (You Do 1) |
 | Subtraction on a number line | `K_Subtraction_on_a_number_line` | W26 | K.OA.A.1 | sampled | sampled |
 | Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W26 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
@@ -1155,7 +1155,7 @@ Pre Part 1 (all pacings): grades PK; 4 questions; thin; gate 0 FAIL, 3 WARN.
 | Find a part | `K_Find_a_part` | W25 | K.OA.A.3 | 6 (K.OA.A.3; You Do 2; numbers changed) | 6 (You Do 2) |
 | Fact families - the eight facts | `K_Fact_families_the_eight_facts` | W26 | K.OA.A.1, 1.OA.B.3, 1.OA.B.4 | sampled | sampled |
 | Subtraction - find a part | `K_Subtraction_find_a_part` | W26 | K.OA.A.1 | 7 (K.OA.A.1; You Do 4; numbers changed) | 7 (You Do 4) |
-| Subtraction - take away cross out (How many left ) | `K_Subtraction_take_away_cross_out` | W27 | K.OA.A.1 | sampled | sampled |
+| Subtraction - take away cross out (How many left) | `K_Subtraction_take_away_cross_out` | W27 | K.OA.A.1 | sampled | sampled |
 | Add or subtract 1 or 2 | `K_Add_or_subtract_1_or_2` | W27 | K.OA.A.5 | 8 (K.OA.A.5; You Do 2; numbers changed) | 8 (You Do 2) |
 
 ## K.OA.2 Addition and Subtraction within 20

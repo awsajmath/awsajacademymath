@@ -86,7 +86,7 @@ L["guide_url"] = "https://drive.google.com/file/d/10VKG4hmTW2CNgzBLRfSSEdnvdF4Ul
 L["guide"] = guide(
     one="When a whole group is split into 4 EQUAL groups, each group is a quarter: “There are 4 equal groups. Each group is a quarter of ___.”",
     dnm="quarters need 4 groups AND equal groups (3, 3, 2, 4 is not quarters; 2 equal groups are halves, not quarters).",
-    model="Rings round groups, 4 plates, a bar split into 4 equal parts with counters in each part.",
+    model="Rings around groups, 4 plates, a bar split into 4 equal parts with counters in each part.",
     avoid="The ¼ symbol. Finding a quarter by sharing (next step). Calling any 4 groups quarters.",
     strands=["counting (fluency)", "shapes (last term)", "compare numbers (last month)", "count in 2s (last month)"],
     checks=["Halves: 3 and 3.", "Half of 8 is 4.", "Count the groups: 4."],
@@ -337,7 +337,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do the groups show quarters?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 4 equal groups of 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
-        dict(mode='point', prompt='Point to the shows that quarters.', at=2, correct_when='Points to B: 4 equal groups of 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
+        dict(mode='point', prompt='Point to the picture that shows quarters.', at=2, correct_when='Points to B: 4 equal groups of 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A quarter of 16 is 4.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 16, 'parts': [4, 4, 4, 4]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 20 is 5.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [5, 5, 5, 5]}),
     ],
@@ -346,7 +346,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do the groups show quarters?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 4 equal groups.', tool={'k': 'equalgroups', 'groups': 4, 'each': 3, 'total': 12, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): A quarter of 8 is 2.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'cookies'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are these quarters?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. 2 groups are halves, not quarters.', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': 4, 'item': 'counters'}),
-        dict(mode='point', prompt='Point to the shows that quarters.', at=1, correct_when='Points to A: 4 equal groups of 3.', tool={'k': 'equalgroups', 'groups': 4, 'each': 3, 'total': 12, 'item': 'counters'}),
+        dict(mode='point', prompt='Point to the picture that shows quarters.', at=1, correct_when='Points to A: 4 equal groups of 3.', tool={'k': 'equalgroups', 'groups': 4, 'each': 3, 'total': 12, 'item': 'counters'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): A quarter of 12 is 3.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 12, 'parts': [3, 3, 3, 3]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: are these quarters?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The groups are not equal.', tool={'k': 'sharemat', 'mode': 'fair', 'start': [3, 3, 2, 4], 'total': 12, 'groups': 4, 'item': 'counter'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. A quarter of 8 is 2. Half of 8 is 4.', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'counters'}),

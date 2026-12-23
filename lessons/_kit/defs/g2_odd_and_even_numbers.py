@@ -32,7 +32,7 @@ def _obj(cx, cy, r, kind, color):
 
 
 def pairs(n, per_row=8, r=17, gap=50, kind="counter", color=BLUE, rings=False):
-    """n objects in rows, spaced so pairs can be circled. rings=True draws a green ring round each pair and a red
+    """n objects in rows, spaced so pairs can be circled. rings=True draws a green ring around each pair and a red
     dashed ring with 'left over' round an odd one out. rings=False leaves them for students to circle (data-write)."""
     rows = (n + per_row - 1) // per_row
     rowh = 2 * r + 34

@@ -367,7 +367,7 @@ _SUP = {
           ["Look at each bar.", "Count the parts and multiply by 12.", "Which bar makes 84?"],
           "“Each part is 12. The parts must make 84.”", "Check bar C first: 6 × 12 = 72. Too small.", [_B(84, 12)]),
         S(["Make 4 tens and 8 ones with place value counters.", "Move 1 ten and 2 ones into a group.", "Again until none are left: 4 groups."],
-          ["Draw a ring round 1 ten and 2 ones.", "Ring again.", "Count the rings."],
+          ["Draw a ring around 1 ten and 2 ones.", "Ring again.", "Count the rings."],
           "“12 is 1 ten and 2 ones. How many 12s in 48?”", "Use 2 ones from the ones row for each ten.", [_B(48, 12), {"k": "pvchart", "cols": ["T", "O"], "digits": 48}]),
         S(["Build 7 rows of 10, 1, 1.", "Count the tens: 70.", "Count the ones: 14.", "70 + 14 = 84, not 72."],
           ["Draw an array of 7 rows of 12.", "Draw a line after 10 columns.", "Write 7 × 10 and 7 × 2."],

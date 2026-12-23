@@ -311,7 +311,7 @@ L["warm4_guides"] = [
        point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”",
        tier2="Trace each shape with a finger. Feel for corners.", watch="Circling the square. Response: “Does it have corners?”",
        tools=[{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "hideNames": True}],
-       support=S(["Hold a square, a circle and a triangle block.", "Roll each one. Only the circle rolls all the way."], ["Draw a circle.", "Run a finger round it: no corners."],
+       support=S(["Hold a square, a circle and a triangle block.", "Roll each one. Only the circle rolls all the way."], ["Draw a circle.", "Run a finger around it: no corners."],
                  "“A circle is round with no corners.”", [{"k": "shapes2d", "shapes": ["square", "circle", "triangle"], "show": ["vertices"]}])),
     gd(intro="In this box 1 more frog comes.", steps=["Count the frogs: 4.", "Add 1 more.", "Say the next number: 5. Write 5."],
        point="1 more is the next number when we count.", ell="Frame: “4 and 1 more is 5.”",

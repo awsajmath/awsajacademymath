@@ -1,7 +1,7 @@
 """Kindergarten · Compare numbers to 20.
 Sources: WRM Y1 Spring Block 1 (Place value within 20) Step 11 teaching slides, worksheet, answers, true or false,
 instructional assistant pre-teach, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: named ten-frame panels to 20,
-a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of sweets."""
+a 0 to 20 number line with ringed numbers, big write-in comparison circles and jars of candies."""
 import svg
 from defs.k_number_bonds_to_10 import wshapes, wtowers
 from lessons import SBOX, choices, yes_no

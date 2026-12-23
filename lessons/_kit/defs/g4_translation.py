@@ -228,7 +228,7 @@ def _add_support(L, sup):
 def TS(shape, move):
     """slide a cut-out shape: the concrete steps for one translation."""
     return [f"Cut out the {shape} (or trace it) and put it on the grid on A.", f"Slide it {move}. Count each square out loud.",
-            "Do not turn or flip it. Draw round it."]
+            "Do not turn or flip it. Draw around it."]
 
 
 def TV(move):

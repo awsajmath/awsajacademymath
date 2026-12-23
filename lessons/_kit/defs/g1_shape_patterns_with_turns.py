@@ -162,7 +162,7 @@ attach(L, {
           "Drawing the triangle the same way as before. Response: “Does it turn each time?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, PM("AB")]),
     ],
     "youdo": [
-        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points down.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
+        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points up.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
           "Frame: “The arrow makes a half turn each time.”", "Turn a cut-out arrow.", "Drawing it down. Response: “Turn the last arrow.”",
           tell="“Look at the LAST shape. Turn it.”", tools=[{"k": "turns", "start": "down", "turn": "half"}]),
         N("In this problem we choose the next half circle.", "Quarter turns clockwise: up, right, down, then left: A.", ["Find the rule.", "Turn the last one once more.", "Circle A."],

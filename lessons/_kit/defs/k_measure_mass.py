@@ -156,7 +156,7 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem the bottle is level with 4 cubes.", "★ Level: 4 cubes.", ["Is it level?", "Count the cubes.", "Write 4."],
-          "Frame: “The mass of the bottle is 4 cubes.”", "Real scale and cubes.", "Counting the cup. Response: “Only the cubes.”",
+          "Frame: “The mass of the bottle is 4 cubes.”", "Real scale and cubes.", "Counting the bottle. Response: “Only the cubes.”",
           tell="“Count only the cubes.”", tools=[SC(["cup"], ["cube"] * 4)]),
         N("In this problem the ball is level with 2 cubes.", "★ Level: 2 cubes.", ["Is it level?", "Count: 2."], "Frame: “The mass of the ball is 2 cubes.”",
           "Count with a finger.", "Writing 1. Response: “Touch each cube.”", tell="“Check it is level.”", tools=[SC(["cup"], ["cube"] * 2)]),

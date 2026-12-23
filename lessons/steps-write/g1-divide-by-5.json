@@ -155,7 +155,7 @@
   "goal": "We find: how many in each group when we share 10 into 5.",
   "steps": [
    "Draw 5 groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Stop at 10. Count 1 group: 2.",
    "So there are 2 in each group. 10 ÷ 5 = 2."
   ],
@@ -290,7 +290,7 @@
   "steps": [
    "We know: 50 riyals. 5 children share equally.",
    "Share, so we deal onto 5 children.",
-   "Deal 1 riyal to each child, round and round.",
+   "Deal 1 riyal to each child, around and around.",
    "Stop at 50. Count 1 child: 10.",
    "So each child gets 10 riyals."
   ],
@@ -398,7 +398,7 @@
   "steps": [
    "We know: 40 pencils. 5 children share them.",
    "Shared, so we deal onto 5 children.",
-   "Deal 1 pencil to each child, round and round.",
+   "Deal 1 pencil to each child, around and around.",
    "Stop when all 40 are used. Count the pencils of 1 child.",
    "So each child gets 8 pencils. 40 ÷ 5 = 8."
   ],

@@ -113,7 +113,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Children point first, then circle. Help: touch each dot; cover the 2 and say 3; look out of the window; use a real table and a toy cat.")
 L["learn_guide"] = _gd(intro="In this lesson we will find 6, 7 and 8.",
                        point="We count to find how many. The last number tells how many.",
-                       ell="Pre-teach 3 words: how many (open hands, shrug), in all (sweep arms round all of them), same (two hands level).",
+                       ell="Pre-teach 3 words: how many (open hands, shrug), in all (sweep arms around all of them), same (two hands level).",
                        student="“There are ___.” Rehearse: choral, partner, on your own.",
                        tier2="Real objects to touch and move. Say “six”, “seven”, “eight” before showing the numeral card.")
 attach(L,

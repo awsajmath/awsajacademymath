@@ -182,7 +182,7 @@ for p, g in zip(L["youdo"], [
         steps=["Find one group.", "Draw a loop around it.", "Draw a loop around the other group."],
         tools=[{"k": "counters", "n": 4}],
         point="A loop shows a part: each group of 2 is a part. Together they make the whole.", ell="Frame: “2 is a part and 2 is a part.”", tier2="Trace the loop with a finger first.",
-        tell="“One loop for each part.”", watch="One loop round all. Response: “One loop round all is the whole. Make 2 loops for the parts.”"),
+        tell="“One loop for each part.”", watch="One loop around all. Response: “One loop around all is the whole. Make 2 loops for the parts.”"),
     _gd(intro="In this problem we color the parts.",
         steps=["Color 1 circle red.", "Color 4 circles yellow.", "Say: “The whole is 5.”"],
         tools=[{"k": "counters", "n": 5}],

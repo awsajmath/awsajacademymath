@@ -310,7 +310,7 @@ warm(L, [
          "“Vertical: straight up and down.”", [GRID(9, 5)])),
     Wn("In this box we say how many seconds are in 1 minute.", ["Watch the second hand go around once.", "That is 1 minute.", "It counts 60 seconds."],
        "1 minute is 60 seconds.", "Frame: “1 minute = 60 seconds.”", "Count in 10s with a clock: 10, 20 ... 60.",
-       "Writing 100. Response: “Count the seconds round the clock: 60.”", [CV("min-s", [1, 2])],
+       "Writing 100. Response: “Count the seconds around the clock: 60.”", [CV("min-s", [1, 2])],
        S(["Watch a timer for 1 minute. Count in 5s on the clock marks: 5, 10 ... 60."], ["Draw a clock. Write 5, 10 ... 60 round it."],
          "“The second hand goes around once: 60 seconds.”", [CV("min-s", [1, 2]), NL(0, 60, 10, marks=[60])])),
 ])

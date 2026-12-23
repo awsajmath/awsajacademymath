@@ -297,7 +297,7 @@ _sup(L["ido"][0], concrete=["Cut a paper circle in half along a fold.", "Join th
      say="“The straight sides match, so 2 half circles make a circle.”", tools=[SH("semicircle", "semicircle", "circle")])
 _sup(L["ido"][1], **_cubes(4, "Put 3 cubes in a row and 1 on top of the end cube.", 3))
 _sup(L["ido"][2], concrete=["Join 2 blue squares: a rectangle.", "Join 2 pink squares: a rectangle.", "Push the 2 rectangles together: a big square."],
-     visual=["Draw a box round the blue rectangle and the pink rectangle.", "Trace around the outside: 4 equal sides, a square."],
+     visual=["Draw a box around the blue rectangle and the pink rectangle.", "Trace around the outside: 4 equal sides, a square."],
      say="“2 rectangles, each made of 2 squares, make a bigger square.”", tools=[PB("square", "square", "square", "square", outline="square"), SH("square", "rectangle")])
 _sup(L["wedo"][0], concrete=["Hold 2 trapezoid pattern blocks.", "Join the 2 long sides.", "Count the sides of the new shape: 6."],
      visual=["Draw the 2 trapezoids touching on the long sides.", "Trace around the outside and tally the sides: 6, a hexagon."],
@@ -332,7 +332,7 @@ _sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "
      visual=["Trace the dashed line across the middle.", "In the other half, trace 2 lines from the center.", "Count: 1 trapezoid, 3 triangles."],
      say="“3 triangles make 1 trapezoid. Half stays a trapezoid, half is 3 triangles.”", tools=[PB("trapezoid", "triangle", "triangle", "triangle", outline="hexagon"), SH("hexagon", "trapezoid")])
 _sup(L["youdo"][7], concrete=["Join 2 yellow triangles: a square.", "Join 2 orange triangles: a square.", "Push the 2 squares together: a rectangle."],
-     visual=["Draw a box round each square.", "Trace around the outside: 2 long and 2 short sides."],
+     visual=["Draw a box around each square.", "Trace around the outside: 2 long and 2 short sides."],
      say="“Each square is 2 triangles. 2 squares make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("right triangle", "square", "rectangle")])
 _sup(L["youdo"][8], concrete=["Cut a paper square corner to corner: 2 triangles.", "Join them one way: a square.", "Join them the other way: a big triangle."],
      visual=["Trace around Lulwa's shape.", "Tally the sides: 3. It is a triangle."],

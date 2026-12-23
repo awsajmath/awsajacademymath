@@ -17917,7 +17917,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round the clock, 12 marks, the end ? (60)"
+    "add countingstick: count in 5s around the clock, 12 marks, the end ? (60)"
    ],
    "by": "helper"
   },
@@ -28768,7 +28768,7 @@
    "src": "best",
    "ctx": [
     "In this problem we count in 5s.",
-    "5s are the minutes round the clock."
+    "5s are the minutes around the clock."
    ],
    "old": [
     {
@@ -30991,7 +30991,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 1 quarter shaded = from 12 round to 3",
+    "add fractioncircles: 1 quarter shaded = from 12 around to 3",
     "add partition: the clock face cut in 4 quarters, the first quarter (12 to 3) shaded",
     "add turns: a quarter turn clockwise from 12 lands on 3 (right side)"
    ],
@@ -83095,7 +83095,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round 12 marks to 60 (answer hidden)"
+    "add countingstick: count in 5s around 12 marks to 60 (answer hidden)"
    ],
    "by": "helper"
   },
@@ -93461,7 +93461,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round the hour, the 12th mark (60) is ?"
+    "add countingstick: count in 5s around the hour, the 12th mark (60) is ?"
    ],
    "by": "helper"
   },
@@ -95457,7 +95457,7 @@
    "src": "best",
    "ctx": [
     "In this problem we count in 5s.",
-    "The minute hand counts in 5s round the c"
+    "The minute hand counts in 5s around the c"
    ],
    "old": [
     {
@@ -97465,7 +97465,7 @@
    "src": "tools",
    "ctx": [
     "In this box we read the time.",
-    "Count the minutes in 5s round the clock."
+    "Count the minutes in 5s around the clock."
    ],
    "old": [
     {
@@ -135819,7 +135819,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round 12 numbers, 12th mark ? (60)",
+    "add countingstick: count in 5s around 12 numbers, 12th mark ? (60)",
     "add convert: 1 hour = ? minutes"
    ],
    "by": "helper"
@@ -156918,7 +156918,7 @@
     }
    ],
    "why": [
-    "add countingstick: count the 5s round the clock, 5 ... 60 at the ?",
+    "add countingstick: count the 5s around the clock, 5 ... 60 at the ?",
     "add convert: 1 hour = ? minutes, tap to show 60"
    ],
    "by": "helper"
@@ -171846,7 +171846,7 @@
     }
    ],
    "why": [
-    "add geoboard: a square with 5-unit sides, walk round it, perimeter tap-to-show"
+    "add geoboard: a square with 5-unit sides, walk around it, perimeter tap-to-show"
    ],
    "by": "helper"
   },
@@ -235190,7 +235190,7 @@
     }
    ],
    "why": [
-    "add geoboard: an L with 1-square and 2-square sides on a big board; students go round it and build the doubled L",
+    "add geoboard: an L with 1-square and 2-square sides on a big board; students go around it and build the doubled L",
     "add ruletable: 1 → 2 and 2 → 4, every side × 2"
    ],
    "by": "helper"

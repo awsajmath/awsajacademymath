@@ -155,7 +155,7 @@ attach(L, {
           "Frame: “First I find the total. Then I subtract.”", "Bar model: 1,008 whole, 450 part, ? part.", "Writing 1,458 (added). Response: “Gives out: more or less left?”",
           tell="“Plan the 2 steps on the grid.”", reveals="Solves a 2-step problem.", tools=[COL("x", 28, 36)]),
         N("In this problem we place parentheses.", "5 + 3 × 4 = 17. To make 32, add first: (5 + 3) × 4 = 8 × 4 = 32.",
-          ["Try 5 + 3 × 4 = 17.", "Try (5 + 3) × 4 = 32.", "Write the parentheses."], "Frame: “I put parentheses round 5 + 3.”",
+          ["Try 5 + 3 × 4 = 17.", "Try (5 + 3) × 4 = 32.", "Write the parentheses."], "Frame: “I put parentheses around 5 + 3.”",
           "Try each place with a pencil.", "Putting (3 × 4). Response: “Does that change the answer?”", tell="“Try both places. Check each.”",
           reveals="Knows how parentheses change the value."),
         N("In this problem we add decimals.", "Write 6.4 as 6.40 so the places line up. 6.40 + 2.75 = 9.15. Estimate 6 + 3 = 9.",

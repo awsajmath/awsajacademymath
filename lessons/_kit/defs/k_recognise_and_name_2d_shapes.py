@@ -319,7 +319,7 @@ add_support(L, {
           "“The flat end of the can is a circle.”", [{"k": "shapes3d", "shapes": ["cylinder"], "show": ["faces2d"]}, sh("circle")]),
     ],
     "youdo": [
-        S(["Hold a paper circle.", "Run a finger round it: no corners, no straight sides."], ["Draw around a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
+        S(["Hold a paper circle.", "Run a finger around it: no corners, no straight sides."], ["Draw around a circle card.", "Write circle."], "“Round all the way: a circle.”", [sh("circle")]),
         S(["Lay 2 long and 2 short sticks on the shape.", "Count: 4 sides."], ["Draw the shape.", "Mark the 2 long sides and the 2 short sides."], "“4 sides, 2 long and 2 short: a rectangle.”", [sh("rectangle")]),
         FIND("triangle", "3 sticks: a triangle.", "A and C", [sh("triangle", "square", "right triangle", "circle")]),
         S(["Give cut-out shapes like the picture.", "Lay sticks on each one and count the sides.", "Put each one on its color in the key."], ["Draw the key: 4 shapes, 4 colors.", "Write the number of sides in each shape, then color."],
@@ -368,7 +368,7 @@ L["warm4_guides"] = [
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Naming 2D shapes by their sides and corners (not by how they are turned): the 2D shapes tool with the problem's shapes
-# (tap to number sides, turn them) first; the geoboard (planned: stretch a band round the shape, the virtual twin of
+# (tap to number sides, turn them) first; the geoboard (planned: stretch a band around the shape, the virtual twin of
 # laying sticks on each side) second; sorting the shapes into hoops by name (sorter) or pattern-block pieces third.
 # Faces of solids: the 3D shape with its flat faces shown as 2D shapes.
 from lessons import set_best, set_support_tools  # noqa: E402
