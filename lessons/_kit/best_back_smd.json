@@ -86724,7 +86724,8 @@
        "Opposite sides are",
        "equal"
       ]
-     }
+     },
+     "ex": 1
     }
    ]
   }
@@ -102598,12 +102599,15 @@
     {
      "k": "actionpattern",
      "pattern": "AB",
-     "actions": [
-      "clap",
-      "stamp"
+     "things": [
+      "red circle",
+      "blue circle"
      ],
-     "repeats": 2,
-     "blanks": 2
+     "len": 5,
+     "actions": [
+      "red circle",
+      "blue circle"
+     ]
     }
    ]
   }

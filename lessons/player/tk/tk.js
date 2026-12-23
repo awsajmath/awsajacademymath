@@ -1050,6 +1050,12 @@
     // an MW4K sheet's problem that this tool has no Show me for: the sheet's own steps (lessons/sheet/steps.js)
     if (!(p && Array.isArray(p.steps) && p.steps.length)) p = own();
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
+    // set-up field ex: the problem has no numbers, so the steps use an example and say so. ex: { say: the first step's words, eq: [question, answer] } or 1
+    const ex = ctx.dplan && ctx.loaded && ctx.loaded.ex;
+    if (ex) {
+      const z = p.steps[0], w = ex.say || z.say; p.steps = [Object.create(z, { say: { value: /^For example/.test(w) ? w : `<b>For example:</b> ${w}`, enumerable: true } })].concat(p.steps.slice(1));
+      if (ex.eq) p.eq = d => `${window.AwsajTK.EQ.op(ex.eq[0])}${window.AwsajTK.EQ.a(ex.eq[1], d)}`;
+    }
     // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
     if (ctx.dplan && ctx.part && ctx.part.fin) {
       const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
