@@ -68,6 +68,20 @@
   // (the Sheet view: the same pens and toolbar), never a new tab.
   const viewBtn = v => v === 'pdf' ? pick('#apViews [data-v="sheet"]', '#modeSheet')() : pick('#apViews [data-v="slides"]', '#modeSlides')();
   function setView(v) { if ((v === 'pdf') !== (mode() === 'sheet')) press(viewBtn(v)); }
+  const KEYSVG = '<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M16 7l3.5 3.5M13.5 9.5l2 2"/></svg>';
+  function openKey() {
+    const L = window.LESSON || {}, back = document.activeElement; if (document.getElementById('sbKey')) return;
+    const ms = L.masteryHtml ? L.masteryHtml + '&key' : '', c = (() => { try { return P().slides[P().nav.cur()]; } catch (e) { return null; } })();
+    const first = c && c.dataset.ms != null && ms ? ms : c && c.dataset.sec === 'XP' && L.extraHtml ? 'extra.html?key' : 'sheet.html?key';
+    const o = document.createElement('div'); o.id = 'sbKey'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true'); o.setAttribute('aria-label', 'Answer key');
+    o.innerHTML = '<div class="sbk"><header>' + KEYSVG + '<b>Answer key</b>' + (ms ? '<button type="button" data-k="sheet.html?key">Lesson</button><button type="button" data-k="' + esc(ms) + '">Mastery Practice</button>' : '') + '<button type="button" class="x" data-x="1">Close</button></header><iframe aria-label="Answer key"></iframe></div>';
+    const f = o.querySelector('iframe'), show = u => { f.src = u; o.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', String((b.dataset.k === ms) === (u === ms)))); };
+    const shut = () => { document.removeEventListener('keydown', esc1, true); o.remove(); if (back && back.isConnected) back.focus({ preventScroll: true }); };
+    const esc1 = e => { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); shut(); } };      // the lesson's own keys rest while the key is open
+    o.addEventListener('click', e => { if (e.target === o || e.target.closest('[data-x]')) return shut(); const b = e.target.closest('[data-k]'); if (b) show(b.dataset.k); });
+    f.addEventListener('load', () => { try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape') shut(); }); } catch (e) { } });
+    document.addEventListener('keydown', esc1, true); document.body.appendChild(o); show(first); o.querySelector('.x').focus({ preventScroll: true });
+  }
   const CORE = [
     { id: 'fs', label: 'Full screen', ic: 'maximize', run: fullTab, avail: () => true, title: 'Open the lesson full screen in a new tab' },
     { id: 'view', special: 'seg' },
@@ -90,7 +104,10 @@
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
       // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then
       active: () => ansOn(), word: () => ansWord(), icw: () => ansOn() ? 'eye-off' : 'eye',
-      tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' }
+      tip: () => ansOn() ? 'Hide the answer (A)' : 'Show the answer to the problem on screen (A)' },
+    // Key (Tim, 23 Dec): the answer key, in the PDF view only (the lesson rows have Mastery Practice where Answer key was).
+    // It opens over the lesson: the student sheet with its answers, or the Extra Practice or Mastery key when that part is open
+    { id: 'key', label: 'Key', svg: KEYSVG, run: openKey, avail: () => mode() === 'sheet' && !!(window.LESSON || {}).sheet, gone: true, title: 'Answer key: the answers in red, to look at or print', cls: 'key' }
     // Tools is not on the bottom bar (Tim, 5 Dec, night): the tools stay in More, the guide's best tools and the lesson menu
   ];
   // a lesson Warm-up slide (warmans.js): its boxes' answers
@@ -145,7 +162,7 @@
   const RAILW = { pkup: 'Back', pkdn: 'Next', colors: 'Colors', mgans: 'Answer', big: 'Big', xp: 'Extra', lesson: 'Menu', stimer: 'Timer', ican: 'I can', sayit: 'Echo', regen: 'Buttons', settings: 'Settings', fb: 'Feedback', tour: 'Tour', np: 'No writing' };   // short rail words (the rail is 72 px)
   // the pinned buttons as rail buttons (word under the icon, like Pointer and Pen); aplus.js puts them under Undo / Redo
   const railPinsHtml = () => pinRail.length ? '<hr><i class="ap-rg" aria-hidden="true">Pinned</i>' + pinRail.map(it => `<button type="button" class="ap-ib ap-rb sb-rp" data-sb="${it.id}" data-w="${esc(RAILW[it.id] || it.short || it.label)}" title="${esc(it.title || it.label)}" aria-label="${esc(it.label)}">${icon(it.ic)}</button>`).join('') : '';
-  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
+  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${it.svg || icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
       bar = document.createElement('div'); bar.id = 'sbar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Lesson toolbar');
@@ -301,6 +318,7 @@
     // a button this layout does not have at all (A+ only: Lesson menu, Tidy) is left out of the menu
     if (!onBar) { const mi = b.closest('.sb-mi'); if (mi) mi.hidden = !it.special && !it.avail && !el; }
     if (onBar && !ok && b.classList.contains('pinned')) b.hidden = true; else b.hidden = false;
+    if (it.gone) { const was = b.dataset.gone; b.hidden = !ok; b.dataset.gone = ok ? '' : '1'; if (was !== b.dataset.gone) fitBar(); }   // Key: only in the PDF view
     b.classList.toggle('on', ok && active(it));
     b.setAttribute('aria-pressed', String(ok && active(it)));
     if (it.tip) { const t = it.tip(); if (b.title !== t) { b.title = t; b.setAttribute('aria-label', t); } }
