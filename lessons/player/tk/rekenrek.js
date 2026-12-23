@@ -76,8 +76,29 @@
       go(k === 'share' ? `Count the rows: ${up(1, g, 1, 1)}.` : k === 'groups' ? `There are ${bl(g)} groups of ${bl(m)}.` : `Count in ${m}s: ${up(m, n, m, 1)}.`, S => { for (let i = 0; i < g; i++) S.rl[i] = [k === 'share' || k === 'groups' ? i + 1 : (i + 1) * m, i === g - 1 ? 'a' : 'g']; }); return st; }
     return null;
   }
+  /* Try it: the student slides the beads (tap a bead: it goes with every bead before it; or drag), or touches the beads to
+     count them. The next bead to touch has the blue dashed ring; Check looks at how many are on the left */
+  const cp = x => JSON.parse(JSON.stringify(x)), sumR = r => r.reduce((a, b) => a + b, 0);
+  function moveOf(C) {
+    return (A, B, say, i, last) => {
+      if (last) return null; const R0 = A ? A.rows : B.rows.map(() => 0), n0 = sumR(R0), n1 = sumR(B.rows), pick = (S, m) => { S.rows = R0.slice(); S.mk = A ? cp(A.mk || {}) : {}; S.rl = A ? cp(A.rl || {}) : {}; S.cm = m; };
+      const own = /on top|below|\brows?\b/i.test(say) && B.rows.length === 2 || /\brows? of\b/i.test(say), nw = Object.keys(B.mk || {}).filter(k => B.mk[k][1] && !((A && A.mk[k]) || [])[1]);
+      if (/\bslide\b/i.test(say) && R0.join() !== B.rows.join() && Math.abs(n1 - n0) <= 100) {
+        const up = n1 > n0, cl = own || n1 === n0, ask = C.doSay(say).replace(/Now there are \d+\.?/, '').trim() + ' Tap or drag a bead.';
+        return { w: n1 === n0 ? 5 : n1 < n0 ? 4 : A ? 3 : 2, task: { move: true, ask, start: S => pick(S, { t: 'slide', up, n0 }),
+          check: S => { const t = sumR(S.rows); if (cl ? S.rows.join() === B.rows.join() : t === n1) return true; if (t === n0 && S.rows.join() === R0.join()) return 'Tap a bead to slide it.';
+            if (cl) { const r = S.rows.findIndex((x, j) => x !== B.rows[j]); return S.rows.length === 2 ? `${r ? 'Bottom' : 'Top'} row: ${S.rows[r]} on the left.` : `Look at row ${r + 1}. It has ${S.rows[r]}.`; }
+            return !A || /\bto make\b|\bleave\b/i.test(say) ? `Now ${t} ${t === 1 ? 'is' : 'are'} on the left.` : t > n0 === up ? `You slid ${Math.abs(t - n0)}.` : 'Go the other way.'; } } }; }
+      if (nw.length && nw.length <= 10 && A && R0.join() === B.rows.join()) { const L = nw.map(k => B.mk[k][1]).sort((a, b) => a - b); if (L.some((x, j) => j && x !== L[j - 1] + 1)) return null; const f = /count on from|the top row|count on:/i.test(say) ? (n1 > 10 && nw.every(k => k[0] === '1') ? 10 : n1 > 5 && n1 <= 10 ? 5 : 0) : 0, c = B.mk[nw[0]][0];
+        return { w: 3, task: { move: true, ask: f ? `Start at ${f}. Touch each bead. Count on.` : 'Touch each bead. Count.', start: S => pick(S, { t: 'num', ids: nw, L: L.map((x, j) => f + j + 1), c }), check: S => S.cm.ids.every(k => (S.mk[k] || [])[1]) || 'Touch the beads with no number.' } }; }
+      const rl = Object.keys(B.rl || {}).filter(k => !((A && A.rl) || {})[k]).map(Number);
+      if (A && rl.length > 1 && R0.join() === B.rows.join()) return { w: 3, task: { move: true, ask: `Touch each full row. Count${B.rl[rl[0]][0] > 1 ? ` in ${B.rl[rl[0]][0]}s` : ''}.`, start: S => pick(S, { t: 'row', ids: rl, L: rl.map(k => B.rl[k][0]) }), check: S => S.cm.ids.every(k => S.rl[k]) || 'Touch the next full row.' } };
+      const on = say.match(/^Count on(?: the (?:white|ones))?:/i); if (on) { const k = Object.keys(B.mk).length - Object.keys((A && A.mk) || {}).length, z = n1 > 20 ? n1 % 10 : k; return { w: 0, ask: { ask: `How many more beads? [[${z}]]` } }; }
+      return null;
+    };
+  }
   const def = {
-    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const S0 = ctx.start ? JSON.parse(ctx.start) : ctx.s; for (const J of C.jobs(P, { n: total(S0) })) { const st = plan(C, J); if (st) return C.plan(J, st, { hint: J.kind === 'count' ? 'Touch each bead once. Count.' : 'Now you try. Slide the beads.' }); } return null; },
+    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const S0 = ctx.start ? JSON.parse(ctx.start) : ctx.s; for (const J of C.jobs(P, { n: total(S0) })) { const st = plan(C, J); if (st) C.own(st, moveOf(C)); if (st) return C.plan(J, st, { hint: J.kind === 'count' ? 'Touch each bead once. Count.' : 'Now you try. Slide the beads.' }); } return null; },
     // the problem's own first number on the left (the answer stays off the beads)
     fromProb(c, P) { const C = window.AwsajCount, J = C && C.jobs(P)[0], v = J && C.given(J); if (!v || J.kind === 'count' || J.kind === 'tens' || !(v.a >= 0) || v.a > 100) return null; const top = J.kind === 'sum' ? Math.max(J.a, J.r) : v.a; if (+c.show === v.a && (+c.beads >= 100) === (top > 20)) return null; return { beads: top > 20 ? 100 : 20, show: v.a }; },
     key: 'rekenrek', title: 'Rekenrek', icon: '🧮', place: 'band', kit: 'Counting', ctrlAt: 'under', headH: 0, winId: 'p-rekenrek', fluid: 'both',
@@ -111,7 +132,7 @@
     },
     summary: ctx => ({ rows: ctx.s.rows.slice(), total: total(ctx.s), beads: ctx.s.rows.length * 10, coloured: Object.keys(ctx.s.col).length, ink: ctx.s.ink.length }),
     draw(ctx) {
-      const show = ctx.mode === 'show' && ctx.stp && ctx.stp.demo; if (!show) { delete ctx.s.mk; delete ctx.s.rl; ctx._rk0 = ctx._rk1 = null; }
+      const C = window.AwsajCount, tm = C && C.moving(ctx) ? ctx.s.cm : null, show = tm || ctx.mode === 'show' && ctx.stp && ctx.stp.demo; if (!show) { delete ctx.s.cm; delete ctx.s.mk; delete ctx.s.rl; ctx._rk0 = ctx._rk1 = null; }
       else { const k = { rows: ctx.s.rows.slice(), mk: Object.assign({}, ctx.s.mk), rl: Object.assign({}, ctx.s.rl) }, j = JSON.stringify(k); if (!ctx._rk1 || ctx._rk1.j !== j) { ctx._rk0 = ctx._rk1; ctx._rk1 = Object.assign(k, { j }); } }
       const MK = ctx.s.mk || {}, RL = ctx.s.rl || {};
       const { s, v } = ctx, sel = ctx.sel || {}, rm = ctx.room(), big = s.rows.length > 2;
@@ -128,6 +149,15 @@
         for (let j = 0; j < 10; j++) g += `<circle class="rk-b ${j < 5 ? 'r' : 'w'}" data-bead="${i}:${j}" cx="${bx(G, j, c)}" cy="${y}" r="${G.r}"${j < 5 && col ? ` style="fill:${col}"` : ''}/>`;
         for (let j = 0; j < 10; j++) { const m = MK[i + ':' + j]; if (!m) continue; const x = bx(G, j, c), r = G.r; g += `<g data-mk="${i}:${j}" pointer-events="none"><circle cx="${x}" cy="${y}" r="${r - r * 0.13}" fill="none" stroke="${RC[m[0]]}" stroke-width="${r * 0.26}"/>` + (m[1] ? `<circle cx="${x}" cy="${y}" r="${r * 0.66}" fill="#fff"/><text x="${x}" y="${y + 1}" font-size="${r * (m[1] > 9 ? 0.82 : 1)}" font-weight="800" fill="#1d2733" text-anchor="middle" dominant-baseline="central">${m[1]}</text>` : '') + '</g>'; }
       });
+      if (tm) {
+        const ring = (x, y) => `<circle cx="${x}" cy="${y}" r="${G.r + 5}" ${C.HALO.replace('stroke-width="5"', 'stroke-width="4"')} pointer-events="none"/>`;
+        s.rows.forEach((c, i) => { const y = 15 + i * G.rh + G.rh / 2;
+          if (tm.t === 'slide') for (let j = 0; j < 10; j++) g += `<rect data-bead="${i}:${j}" x="${bx(G, j, c) - G.D / 2}" y="${y - G.rh / 2}" width="${G.D}" height="${G.rh}" fill="transparent" style="cursor:pointer"/>`;
+          if (tm.t === 'row' && tm.ids.includes(i) && !RL[i]) g += C.hit('r' + i, X0 - 8, y - G.rh / 2 + 2, 10 * G.D + 26, G.rh - 4, { r: 16, l: 'Count this row' }); });
+        if (tm.t === 'slide') { const n = total(s); if (tm.up || n > tm.n0) { const i = s.rows.findIndex(c => c < 10); if (i >= 0) g += ring(bx(G, s.rows[i], s.rows[i]), 15 + i * G.rh + G.rh / 2); } else { let i = s.rows.length - 1; while (i > 0 && !s.rows[i]) i--; if (s.rows[i]) g += ring(bx(G, s.rows[i] - 1, s.rows[i]), 15 + i * G.rh + G.rh / 2); } }
+        if (tm.t === 'num') tm.ids.forEach(k => { if ((MK[k] || [])[1]) return; const [i, j] = k.split(':').map(Number), x = bx(G, j, s.rows[i]), y = 15 + i * G.rh + G.rh / 2; g += C.hit('b' + k, x - G.D / 2, y - G.D / 2, G.D, G.D, { r: G.D / 2, l: 'Count this bead' }); });
+        if (tm.t === 'slide') C.taps(ctx, Object.assign(() => false, { free: 1 })); else C.taps(ctx, a => { const k = a.slice(1); if (a[0] === 'r') { s.rl[k] = [tm.L[tm.ids.filter(z => s.rl[z]).length], 'g']; return; } s.mk[k] = [tm.c, tm.L[tm.ids.filter(z => (s.mk[z] || [])[1]).length]]; });
+      }
       v.box.innerHTML = `<svg viewBox="0 0 ${W} ${G.H}" xmlns="${NS}" role="img" aria-label="Rekenrek, ${total(s)} on the left">${g}</svg>`;
       size(ctx, W, G.H);
     },

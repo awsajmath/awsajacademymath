@@ -70,9 +70,30 @@
     if (s.hb && s.hb[h]) g += `<g data-hb="${h}" pointer-events="none"><rect x="${x0 + HW / 2 - 17}" y="98" width="34" height="30" rx="8" fill="#fff" stroke="${FC[s.hb[h][1]]}" stroke-width="3"/><text x="${x0 + HW / 2}" y="113.5" font-size="22" font-weight="800" fill="${FC[s.hb[h][1]]}" text-anchor="middle" dominant-baseline="central">${s.hb[h][0]}</text></g>`;
     return g + '</g>';
   }
+  /* Try it: tap a hand to put 1 finger up (or down, when the step takes some away), or touch each finger to count it. Check
+     looks at how many fingers are up */
+  function moveOf(C) {
+    const F = n => `${n} ${n === 1 ? 'finger is' : 'fingers are'} up.`;
+    return (A, B, say, i, last) => {
+      if (last) return null; const U0 = A ? A.up : new Array(10).fill(false), n0 = U0.filter(Boolean).length, n1 = B.up.filter(Boolean).length, c2 = (u, h) => u.slice(h * 5, h * 5 + 5).filter(Boolean).length;
+      const set = (S, m) => { S.up = U0.slice(); S.bd = A ? JSON.parse(JSON.stringify(A.bd || {})) : {}; S.hb = {}; S.cnt = 0; S.cm = m; };
+      if (n0 !== n1 && /\bput\b/i.test(say)) { const up = n1 > n0, two = /same on the other hand/i.test(say);
+        return { w: up ? A ? 3 : 2 : 4, task: { move: true, ask: C.doSay(say) + (up ? ' Tap a hand.' : ' Tap a hand to put 1 down.'), start: S => { set(S, { t: up ? 'up' : 'dn', h0: [c2(U0, 0), c2(U0, 1)] }); if (!up) S.bd = {}; },
+          check: S => { const n = N(S); if (two && c2(S.up, 0) !== c2(S.up, 1)) return 'The 2 hands are not the same.'; return n === n1 || (n === n0 ? up ? 'Tap a hand to put 1 finger up.' : 'Tap a hand to put 1 finger down.' : F(n)); } } }; }
+      const nw = Object.keys(B.bd || {}).filter(k => B.bd[k][0] && !((A && A.bd[k]) || [])[0]).map(Number).sort((a, b) => a - b); if (!A || !nw.length || n0 !== n1) return null; const L = nw.map(k => B.bd[k][0]), f = n1 > 5 && nw[0] === 5 ? 5 : 0;
+      return { w: 3, task: { move: true, ask: f ? 'Start at 5. Touch each finger. Count on.' : 'Touch each finger. Count.', start: S => { set(S, { t: 'num', ids: nw, L: L.map((x, j) => f + j + 1), c: B.bd[nw[0]][1] }); }, check: S => S.cm.ids.every(k => (S.bd[k] || [])[0]) || 'Touch the fingers with no number.' } };
+    };
+  }
+  function overOf(ctx, C) {
+    const s = ctx.s, m = s.cm; let g = '';
+    if (m.t === 'num') [0, 1].forEach(h => (TIP[cntH(s, h)] || []).forEach(([tx, ty], i) => { const k = h * 5 + i; if (!m.ids.includes(k) || (s.bd[k] || [])[0]) return; g += C.hit('f' + k, HX[h] + (h ? HW - tx : tx) - 12, ty - 11, 24, 30, { r: 12, l: 'Count this finger' }).replace('stroke-width="5" stroke-dasharray="13 9"', 'stroke-width="1.8" stroke-dasharray="4.5 3"'); }));
+    else [0, 1].forEach(h => { g += C.hit('h' + h, HX[h] + 2, 2, HW - 4, HH - 4, { r: 12, l: m.t === 'up' ? 'Put 1 finger up' : 'Put 1 finger down' }).replace('stroke-width="5" stroke-dasharray="13 9"', 'stroke-width="1.8" stroke-dasharray="5 3.5"').replace('.1)', '.04)'); });
+    C.taps(ctx, a => { const k = +a.slice(1); if (a[0] === 'f') { s.bd[k] = [m.L[m.ids.filter(z => (s.bd[z] || [])[0]).length], m.c]; return; } const c = cntH(s, k), z = m.h0[k]; setH(s, k, m.t === 'up' ? (c >= 5 ? z : c + 1) : (c <= 0 ? z : c - 1)); if (m.t === 'up') Object.keys(s.bd).forEach(q => { if (!s.up[q]) delete s.bd[q]; }); });
+    return g;
+  }
   const handName = h => h ? 'The right hand' : 'The left hand';
   const def = {
-    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const S0 = ctx.start ? JSON.parse(ctx.start) : ctx.s; for (const J of C.jobs(P, { n: N(S0) })) { const st = plan(C, J); if (st) return C.plan(J, st, { hint: J.kind === 'count' ? 'Touch each finger once. Count.' : 'Now you try. Tap the hands.' }); } return null; },
+    demo(ctx, P) { const C = window.AwsajCount; if (!C) return null; const S0 = ctx.start ? JSON.parse(ctx.start) : ctx.s; for (const J of C.jobs(P, { n: N(S0) })) { const st = plan(C, J); if (st) C.own(st, moveOf(C)); if (st) return C.plan(J, st, { hint: J.kind === 'count' ? 'Touch each finger once. Count.' : 'Now you try. Tap the hands.' }); } return null; },
     // the problem's first number on the hands (never the answer): 7 - 3 opens with 7 up, 4 + 3 with 4 up
     fromProb(c, P) { const C = window.AwsajCount, J = C && C.jobs(P)[0], v = J && C.given(J); return !v || J.kind === 'count' || J.kind === 'tens' || v.a > 10 || v.a < 0 || int(c.n, -1) === v.a ? null : { n: v.a, flash: c.flash }; },
     key: 'fingers', title: 'Fingers', icon: '✋', place: 'tab', kit: 'Counting', headH: 0, winId: 'p-fingers',
@@ -121,11 +142,11 @@
     summary: ctx => { const s = ctx.s; return { n: N(s), up: s.up.map(x => x ? 1 : 0).join(''), left: cntH(s, 0), right: cntH(s, 1), tone: s.tone, covered: !!ctx.cov, ink: s.ink.length }; },
     draw(ctx) {
       const { v } = ctx;
-      if (!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete ctx.s.bd; delete ctx.s.hb; ctx._fg0 = ctx._fg1 = null; }
+      const C = window.AwsajCount, tm = C && C.moving(ctx); if (!tm && !(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete ctx.s.cm; delete ctx.s.bd; delete ctx.s.hb; ctx._fg0 = ctx._fg1 = null; }
       else { const k = { up: ctx.s.up.map(x => x ? 1 : 0), bd: Object.assign({}, ctx.s.bd), hb: Object.assign({}, ctx.s.hb) }, j = JSON.stringify(k); if (!ctx._fg1 || ctx._fg1.j !== j) { ctx._fg0 = ctx._fg1; ctx._fg1 = Object.assign(k, { j }); } }
       let g = hand(ctx, 0) + hand(ctx, 1);
       if (ctx.cov) g += `<g data-cover="1"><rect class="w2-cover" x="2" y="2" width="${W - 4}" height="${H - 4}" rx="12"/><text class="w2-cover-t" x="${W / 2}" y="70" font-size="20" text-anchor="middle" dominant-baseline="middle">How many fingers?</text><text class="w2-cover-t" x="${W / 2}" y="98" font-size="12" text-anchor="middle" dominant-baseline="middle">Tap to see them again</text></g>`;
-      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Two hands: the left hand shows ${cntH(ctx.s, 0)}, the right hand shows ${cntH(ctx.s, 1)}">${g}</svg>`;
+      v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Two hands: the left hand shows ${cntH(ctx.s, 0)}, the right hand shows ${cntH(ctx.s, 1)}">${g}${tm ? overOf(ctx, C) : ''}</svg>`;
       size(ctx, W, H);
     },
     flash(ctx) { clearTimeout(ctx._fl); ctx.cov = false; ctx.draw(); ctx._fl = setTimeout(() => { if (!ctx.root.isConnected) return; ctx.cov = true; ctx.draw(); }, ctx.s.flash * 1000); ctx.toast(`Look! The hands hide in ${ctx.s.flash} seconds`); },

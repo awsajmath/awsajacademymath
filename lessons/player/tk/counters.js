@@ -426,7 +426,7 @@
   }
   const txt = (x, y, t, fs, fill, o) => `<text x="${x}" y="${y}" text-anchor="${(o && o.a) || 'middle'}" dominant-baseline="central" font-size="${fs}" font-weight="800" fill="${fill}"${o && o.h ? ' stroke="#fff" stroke-width="7" paint-order="stroke"' : ''} style="pointer-events:none">${t}</text>`;
   // G: { pic(c, it) -> the thing drawn round (0, 0), about 80 wide; plain: true (counters, dots: the part colour fills it) }
-  function draw(ctx, D, G) {
+  function draw(ctx, D, G, over) {
     const L = lays(D, ctx.room ? ctx.room() : null), now = { it: {}, el: {} }; let g = '';
     const mark = (id, h) => { now.el[id] = 1; return `<g data-x="${id}">${h}</g>`; };
     if (D.lay === 'tens') {
@@ -441,7 +441,7 @@
       const l = D.lab && D.lab[i]; if (l) g += mark(`l${i}:${l[0]}`, txt(x + w / 2, y + h + 32, l[0], 46, COL[l[1]] || '#1d2733')); }
     if (D.lay === 'rows') for (let r = 0; r < D.k; r++) { const l = D.lab && D.lab[r], [x, y] = L.row(r); if (l) g += mark(`l${r}:${l[0]}`, txt(x + 40, y, l[0], 60, COL[l[1]] || '#1d2733')); }
     if (D.lines) for (let i = 0; i < D.lines; i++) { const [x, y] = L.at(i, 0), [, y2] = L.at(i, 1); g += mark('ln' + i, `<line x1="${x}" x2="${x}" y1="${y + 45}" y2="${y2 - 45}" stroke="#8b8272" stroke-width="5" stroke-linecap="round"/>`); }
-    if (D.lay === 'pairs') { const n = D.it.length; for (let p = 0; p * 2 < n; p++) { const [x, y] = L.at(p * 2), full = p * 2 + 1 < n; g += mark('p' + p, `<rect x="${x - 54}" y="${y - 58}" width="108" height="${full ? 216 : 116}" rx="50" fill="none" stroke="${full ? '#8b8272' : COL.o}" stroke-width="${full ? 4.5 : 8}"${full ? '' : ' stroke-dasharray="14 9"'}/>`); } }
+    if (D.lay === 'pairs') { const n = D.it.length; for (let p = 0; p * 2 < (D.pr != null ? D.pr * 2 : n); p++) { const [x, y] = L.at(p * 2), full = p * 2 + 1 < n; g += mark('p' + p, `<rect x="${x - 54}" y="${y - 58}" width="108" height="${full ? 216 : 116}" rx="50" fill="none" stroke="${full ? '#8b8272' : COL.o}" stroke-width="${full ? 4.5 : 8}"${full ? '' : ' stroke-dasharray="14 9"'}/>`); } }
     (D.box || []).forEach(([a, b, c]) => { const [x1, y1] = L.at(a), [x2, y2] = L.at(b), rows = Math.floor((b % 10) / 5) !== Math.floor((a % 10) / 5), xa = rows ? L.at(a - a % 5)[0] : x1, xb = rows ? L.at(a - a % 5 + 4)[0] : x2; g += mark(`b${a}-${b}`, `<rect x="${xa - 43}" y="${y1 - 43}" width="${xb - xa + 86}" height="${y2 - y1 + 86}" rx="20" fill="none" stroke="${COL[c]}" stroke-width="6"/>`); });
     D.it.forEach(t => {
       const [x, y] = L.at(t.at, t.g); now.it[t.id] = [x, y, t.x ? 1 : 0, t.c || '', t.n || 0];
@@ -451,8 +451,9 @@
       if (t.n) g += `<g class="cn-n" data-cn="${t.id}">` + (G.plain ? txt(x, y + 1, t.n, (G.fs && G.fs(D)) || (t.n > 9 ? 40 : 46), '#fff') : `<circle cx="${x + 26}" cy="${y + 26}" r="25" fill="#1d2733" stroke="#fff" stroke-width="3"/>${txt(x + 26, y + 27, t.n, t.n > 9 ? 27 : 32, '#fff')}`) + '</g>';
     });
     now.key = JSON.stringify(D); if (!ctx._cn1 || ctx._cn1.key !== now.key) ctx._cn0 = ctx._cn1 || null; ctx._cn1 = now;
-    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${L.W} ${L.H}" xmlns="${NS}" role="img" aria-label="${D.it.filter(t => !t.x).length}">${g}</svg>`;
-    size(ctx, L.W, L.H);
+    const ov = over ? over(L) : ['', 0], LH = L.H + ov[1];
+    ctx.v.box.innerHTML = `<svg viewBox="0 0 ${L.W} ${LH}" xmlns="${NS}" role="${over ? 'group' : 'img'}" aria-label="${over ? 'Work on the picture' : D.it.filter(t => !t.x).length}">${g}${ov[0]}</svg>`;
+    size(ctx, L.W, LH);
   }
   // the moves from the scene before to this one: frames, things that move, new things one at a time, cross-outs, the count
   function anim(ctx) {
@@ -602,7 +603,168 @@
       go(`Here ${p === 1 ? 'is' : 'are'} ${SP(all ? 'a' : 'y', p)}.`, () => ({ lay: 'tens', cap, it: mk(p) })); go(up ? 'Each time put in 1 more.' : 'Each time take 1 away.', d => { hs.forEach((h, i) => { if (up) d.it.push(...mk(1, 'g', p + i, p + i)); else d.it[p - 1 - i].x = 1; }); }); go(`Count ${up ? 'on' : 'back'}: ${all ? SP('a', p) : p}, ${hs.map(h => SP('a', h)).join(', ')}.`, d => { if (up) num(d, p, last); }); return st; }
     return null;
   }
-  const fromScenes = (J, sc, o) => plan(J, sc.map((x, i) => { const j = JSON.stringify(x.D); return { say: x.say, run: S => { S.cn = JSON.parse(j); }, anim: i ? anim : null }; }), o);
+  /* ---------------- Try it (Tim, 23 Dec: one step at a time): the step's own move, done by hand. A scene step that puts things
+     in, takes away, counts, shares or moves is worked on the picture; the move is read from the scene before (A) and the
+     scene after (B), so every tool on these scenes has it. At most 2 moves a problem; the other steps keep their box.
+     In a move S.cn is the student's own scene and S.cm = { t: the move }; the thing to touch has the blue dashed line
+     (data-mv="go": it goes on, "back": it takes 1 back). taps(): one touch on a [data-mv] part, before the tool's own touch */
+  const MB = '#1857b8', HALO = `fill="rgba(24,87,184,.1)" stroke="${MB}" stroke-width="5" stroke-dasharray="13 9"`;
+  const moving = ctx => !!(ctx.mode === 'try' && ctx.tr && ctx.tr.move && !ctx.tr.done && ctx.s.cm);
+  const hit = (a, x, y, w, h, o) => { o = o || {}; return `<g data-mv="${o.back ? 'back' : 'go'}" data-a="${a}" tabindex="0" role="button" aria-label="${o.l || 'Touch'}" style="cursor:pointer;outline-offset:3px"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r == null ? 18 : o.r}" ${o.bare ? 'fill="transparent"' : HALO}/>${o.t ? `<text x="${x + w / 2}" y="${y + h / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-size="${o.fs || 62}" font-weight="800" fill="${MB}" style="pointer-events:none">${o.t}</text>` : ''}</g>`; };
+  function taps(ctx, fn) {
+    const b = ctx.v.box; b._mvf = fn; if (b._mv) return; b._mv = 1;
+    const at = e => { const el = e.target.closest && e.target.closest('[data-mv]'); return el && b.contains(el) ? el : null; };
+    const go = (e, el) => { e.preventDefault(); const f = b._mvf, a = el.dataset.a, back = el.dataset.mv === 'back'; ctx.act(() => f(a, back)); };
+    ['pointerdown', 'pointerup', 'click'].forEach(k => b.addEventListener(k, e => { if (!moving(ctx) || !b._mvf || b._mvf.free) return; e.stopPropagation(); const el = at(e); if (k === 'pointerdown' && el && !e.button) go(e, el); }, true));
+    b.addEventListener('keydown', e => { if (!moving(ctx) || !b._mvf || (e.key !== 'Enter' && e.key !== ' ')) return; const el = at(e); if (el) { e.stopPropagation(); const a = el.dataset.a; go(e, el); const n = b.querySelector(`[data-a="${a}"]`) || b.querySelector('[data-mv="go"]'); if (n) n.focus(); } }, true);
+  }
+  // a step's words as a task: a count that says every number ("Count on from 7: 8, 9, 10") leaves them for the student
+  const ends = h => h.replace(/<span class="dm-(?:whyl|echo|rhyme)">[\s\S]*$/, '');
+  const LISTN = /:\s*(?:<b>)?(?:\d+, )*(?:\d+, )(?:(?:\.\.\.|…),? )?<span class="dm-a">(\d+)<\/span>(?:<\/b>)?/, slotsOf = h => h.replace(/<span class="(?:dm-a|eq-a)">([^<]*)<\/span>/g, (m, x) => /^−?\d[\d,.]*$/.test(x) ? `[[${x}]]` : /^(yes|no)$/i.test(x) ? `[[Yes|No:${x}]]` : /^(true|false)$/i.test(x) ? `[[True|False:${x[0].toUpperCase() + x.slice(1).toLowerCase()}]]` : /^(odd|even)$/.test(x) ? `[[odd|even:${x}]]` : /^(less|greater)$/.test(x) ? `[[less|greater:${x}]]` : /^(more|less)$/.test(x) ? `[[more|less:${x}]]` : m);
+  function listAsk(say) {
+    const h = ends(say), m = h.match(LISTN); if (!m) return null; const t = h.replace(LISTN, ''), more = /class="dm-a"/.test(t);
+    return { ask: slotsOf(t) + (more ? '' : ` How many? [[${m[1]}]]`) };
+  }
+  const SENT = /^(?:Now there|Count\b|Stop at|None are|Every one|Every group has|That is|\d+ \+ \d+ =)/;
+  const doSay = say => ends(say).split('<br>')[0].split(/(?<=[.!?]) /).filter((x, i) => !i || !SENT.test(x)).join(' ').replace(/: (?:\d+, )*(?:\.\.\., )?\d+\./g, '.');
+  const MOVES = {
+    // things go in, 1 at a time (over 10: a ten or a one). R: the rows that get them
+    put: {
+      of(A, B, say) {
+        const old = new Set(A ? A.it.map(t => t.id) : []), nw = B.it.filter(t => !old.has(t.id)); if (!nw.length || B.it.some(t => t.x) || !/\b(put|fill|need|slide|draw)\b/i.test(say) || B.pile && A) return null;
+        if (A && A.it.some(t => { const u = B.it.find(z => z.id === t.id); return !u || u.at !== t.at || u.g !== t.g; })) return null;
+        const G = [...new Set(nw.map(t => t.g == null ? '' : t.g))]; if (B.lay === 'groups' && !(B.pile && !A) || G.length > 2 || nw.length > (B.lay === 'tens' ? 60 : 10) * G.length) return null;
+        if (B.lay === 'tens' && !A && new Set(nw.map(t => t.c)).size > 1) return null;
+        return { t: 'put', w: A ? 3 : 2, need: G.map(g => [g, nw.filter(t => (t.g == null ? '' : t.g) === g).length]) }; },
+      start(S, A, B, M) { const D = JSON.parse(JSON.stringify(B)), old = new Set(A ? A.it.map(t => t.id) : []); M.nw = B.it.filter(t => !old.has(t.id)); D.it = D.it.filter(t => old.has(t.id)); D.box = null; if (!A) D.lab = {}; else D.lab = A.lab; D.lines = 0; if (D.lay === 'rows') D.m = Math.min(10, D.m + 1); if (D.pile) { D.lay = 'tens'; D.cap = Math.ceil(D.cap / 10) * 10; delete D.pile; } S.cn = D; S.cm.u = []; },
+      next(D, M, g) { const nw = M.nw.filter(t => (t.g == null ? '' : String(t.g)) === String(g)), mine = D.it.filter(t => t.mine && (t.g == null ? '' : String(t.g)) === String(g)), used = new Set(D.it.filter(t => (t.g == null ? '' : String(t.g)) === String(g)).map(t => t.at)), a0 = nw[0].at, cap = D.lay === 'rows' ? D.m : D.lay === 'free' ? D.pts.length : D.cap;
+        const src = nw[mine.length]; let at = src ? src.at : Math.max(a0 - 1, ...mine.map(t => t.at)) + 1; while (used.has(at)) at++; if (at >= cap) return null; return Object.assign({}, src || nw[0], { id: src ? src.id : 7000 + at + (g ? 100 * g : 0), at, mine: 1, n: src ? src.n : 0 }); },
+      foot: (D, M) => D.lay === 'tens' && (D.cap > 20 || M.need[0][1] > 10),
+      over(D, L, M) { let h = ''; const ft = this.foot(D, M); M.need.forEach(([g]) => { const t = this.next(D, M, g); if (t && !ft) { const [x, y] = L.at(t.at, t.g); h += hit('+' + g, x - 47, y - 47, 94, 94, { t: '+', l: 'Put in 1', fs: 78, r: 47 }); } const mine = D.it.filter(u => u.mine && (u.g == null ? '' : u.g) === g); if (mine.length && !ft) { const u = mine[mine.length - 1], [x, y] = L.at(u.at, u.g); h += hit('-' + g, x - 48, y - 48, 96, 96, { back: 1, bare: 1, l: 'Take 1 back' }); } });
+        if (ft) { const y = L.H + 24, w = Math.min(300, L.W / 3 - 24), hh = w * 0.42, F = M.need[0][1] > 10 ? [['T', '+ 10'], ['+', '+ 1'], ['-', '− 1']] : [['+', '+ 1'], ['-', '− 1']], x0 = L.W / 2 - (F.length * (w + 24) - 24) / 2; F.forEach(([a, t], i) => { h += hit(a, x0 + i * (w + 24), y, w, hh, { t, back: a === '-', fs: hh * 0.5, l: t }); }); return [h, hh + 40]; } return [h, 0]; },
+      tap(D, a, M) { const g = a.slice(1); if (a[0] === '-') { let i = -1; D.it.forEach((t, k) => { if (t.mine && (t.g == null ? '' : String(t.g)) === g) i = k; }); if (i < 0) return false; D.it.splice(i, 1); return; } for (let k = 0; k < (a === 'T' ? 10 : 1); k++) { const t = this.next(D, M, a === 'T' ? '' : g); if (!t) return k ? undefined : false; D.it.push(t); } },
+      check(D, M, J) { const c = M.need.map(([g, n]) => [g, n, D.it.filter(t => t.mine && (t.g == null ? '' : t.g) === g).length]), b = c.find(x => x[1] !== x[2]); if (!b) return true; if (c.length > 1) return `${b[0] ? 'Bottom' : 'Top'} row: you put ${b[2]}.`; return !b[2] ? 'Tap + to put 1 in.' : /\bto make\b/.test(M.say) ? `Now there are ${D.it.length}.` : M.go1 ? `You put ${b[2]}. We need ${b[1]}.` : `You put in ${b[2]}.`; },
+      ask: (M, say) => doSay(say) + ' Tap +.',
+    },
+    // things are crossed out
+    take: {
+      of(A, B, say) { if (!A) return null; const n = B.it.filter(t => t.x && !(A.it.find(u => u.id === t.id) || {}).x).length; return n && n <= (B.cap > 20 ? 30 : 12) && B.it.length === A.it.length ? { t: 'take', w: 4, n, leave: /\bleave\b/i.test(say) } : null; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); S.cn.it.forEach(t => { delete t.n; }); },
+      over(D, L, M) { let h = ''; if (D.lay === 'tens' && D.cap > 20) { const y = L.H + 24, w = Math.min(300, L.W / 3 - 24), hh = w * 0.42, F = M.n > 9 ? [['T', '− 10'], ['1', '− 1'], ['b', '+ 1']] : [['1', '− 1'], ['b', '+ 1']], x0 = L.W / 2 - (F.length * (w + 24) - 24) / 2; F.forEach(([a, t], i) => { h += hit(a, x0 + i * (w + 24), y, w, hh, { t, back: a === 'b', fs: hh * 0.5, l: t }); }); return [h, hh + 40]; }
+        D.it.slice().reverse().forEach(t => { if (t.x && !t.mine) return; const [x, y] = L.at(t.at, t.g); h += hit('i' + t.id, x - 47, y - 47, 94, 94, { back: t.x, bare: t.x, r: 47, l: t.x ? 'Put 1 back' : 'Take 1 away' }); }); return [h, 0]; },
+      tap(D, a) { const last = f => { for (let i = D.it.length - 1; i >= 0; i--) if (f(D.it[i])) return D.it[i]; }; if (a[0] === 'i') { const t = D.it.find(u => u.id === +a.slice(1)); if (t.x) { delete t.x; delete t.mine; } else { t.x = 1; t.mine = 1; t.xc = 'g'; } return; }
+        if (a === 'b') { const t = D.it.find(u => u.mine); if (!t) return false; delete t.x; delete t.mine; return; } for (let k = 0; k < (a === 'T' ? 10 : 1); k++) { const t = last(u => !u.x); if (!t) return k ? undefined : false; t.x = 1; t.mine = 1; t.xc = 'g'; } },
+      check(D, M) { const n = D.it.filter(t => t.mine).length; return n === M.n || (n ? M.leave ? `Now ${D.it.filter(t => !t.x).length} are left.` : `You took away ${n}.` : 'Tap 1 to take it away.'); },
+      ask: (M, say) => doSay(say) + ' Tap to take 1 away.',
+    },
+    // touch each one once: it gets its number (a full ten: its last one)
+    num: {
+      of(A, B) { if (!A || B.it.length !== A.it.length || B.it.some(t => { const u = A.it.find(z => z.id === t.id); return !u || u.at !== t.at || u.g !== t.g || !!u.x !== !!t.x; })) return null; const L = B.it.filter(t => t.n && !(A.it.find(u => u.id === t.id) || {}).n).sort((a, b) => a.n - b.n); if (!L.length || Object.keys(B.lab || {}).length > Object.keys(A.lab || {}).length) return null;
+        const d = L.length > 1 ? L[1].n - L[0].n : L[0].n, ten = B.lay === 'tens' && L.every(t => t.at % 10 === 9) && L.length <= B.it.length / 10, one = L.every((t, i) => !i || t.n === L[i - 1].n + 1); if (!ten && !one || L.length > 12 || !ten && B.lay === 'tens' && B.cap > 40) return null;
+        return { t: 'num', w: 3.5, L: L.map(t => t.n), ten, from: ten ? 0 : L[0].n - 1, by: ten ? d : 1, ids: L.map(t => t.id) }; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); S.cm.k = 0; },
+      over(D, L, M) { let h = ''; M.ids.forEach((id, i) => { const t = D.it.find(u => u.id === id); if (t.n) return; const [x, y] = L.at(t.at, t.g); if (M.ten) { const [x0, y0] = L.at(t.at - 9); h += hit('n' + id, x0 - 56, y0 - 56, x - x0 + 112, y - y0 + 112, { r: 24, l: 'Count this ten' }); } else h += hit('n' + id, x - 47, y - 47, 94, 94, { r: 47, l: 'Count this one' }); }); return [h, 0]; },
+      tap(D, a, M) { const id = +a.slice(1), t = D.it.find(u => u.id === id), k = M.ids.filter(i => D.it.find(u => u.id === i).n).length; t.n = M.L[k]; if (M.ten) D.it.forEach(u => { if (Math.floor(u.at / 10) === Math.floor(t.at / 10)) u.c = 'o'; }); else t.c = M.from ? 'g' : t.c || 'o'; },
+      check(D, M) { return M.ids.every(id => D.it.find(u => u.id === id).n) || (M.ten ? 'Touch the next ten.' : 'Touch the ones with no number.'); },
+      ask: M => M.ten ? `Touch each ten. Count${M.by === 10 ? ' in 10s' : ' the tens'}.` : M.from ? `Start at ${M.from}. Touch each one. Count on.` : 'Touch each one. Count.',
+    },
+    // a pile goes into equal groups: 1 to a group with each tap (over 12: 1 to each group), or a full group with each tap
+    share: {
+      of(A, B, say, J) { if (!A || B.lay !== 'groups' || !A.it.every(t => t.g == null) || !B.it.every(t => t.g != null) || B.it.length !== A.it.length || B.it.length > 40) return null; const all = B.it.length, one = B.it[1] && B.it[1].g !== B.it[0].g; return { t: 'share', w: 5, k: B.k, m: B.m, one, round: one && all > 12, all }; },
+      start(S, A, B, M) { const D = JSON.parse(JSON.stringify(A)); D.pile = 1; D.gs = M.one ? M.k : 0; if (M.one && !M.round) D.m = M.m + 1; if (!M.one && M.k < 10) D.k = M.k; D.lab = {}; S.cn = D; },
+      over(D, L, M) { let h = ''; const pile = D.it.filter(t => t.g == null).length;
+        if (M.round) { if (pile) { const xs = D.it.filter(t => t.g == null).map(t => L.at(t.at)), x0 = Math.min(...xs.map(p => p[0])), x1 = Math.max(...xs.map(p => p[0])), y0 = Math.min(...xs.map(p => p[1])), y1 = Math.max(...xs.map(p => p[1])); h += hit('r', x0 - 54, y0 - 54, x1 - x0 + 108, y1 - y0 + 108, { l: 'Give 1 to each group', r: 26 }); } return [h, 0]; }
+        if (!M.one) { const g = Math.max(-1, ...D.it.map(t => t.g == null ? -1 : t.g)) + 1; if (pile && g < D.k) { const [x, y, w, hh] = L.F(g); h += hit('g', x, y, w, hh, { t: '+', fs: 90, r: 34, l: `Make a group of ${M.m}` }); } if (g > 0) { const [x, y, w, hh] = L.F(g - 1); h += hit('u', x, y, w, hh, { back: 1, bare: 1, l: 'Put this group back' }); } return [h, 0]; }
+        for (let i = 0; i < M.k; i++) { const [x, y, w, hh] = L.F(i); if (pile) h += hit('p' + i, x, y, w, hh, { r: 34, l: 'Put 1 here' }); } if (!pile) D.it.forEach(t => { const [x, y] = L.at(t.at, t.g); h += hit('b' + t.id, x - 48, y - 48, 96, 96, { back: 1, bare: 1, l: 'Take 1 back' }); }); return [h, 0]; },
+      tap(D, a, M) { const P = () => D.it.filter(t => t.g == null).sort((x, y) => y.at - x.at)[0], into = (t, g) => { t.at = D.it.filter(u => u.g === g).length; t.g = g; t.c = 'o'; }, n = +a.slice(1);
+        if (a === 'r') { for (let g = 0; g < M.k; g++) { const t = P(); if (t) into(t, g); } return; } if (a === 'g') { const g = Math.max(-1, ...D.it.map(t => t.g == null ? -1 : t.g)) + 1; for (let i = 0; i < M.m; i++) { const t = P(); if (t) into(t, g); } D.gs = g + 1; return; }
+        const back = t => { const at = D.it.filter(u => u.g == null).map(u => u.at); let i = 0; while (at.includes(i)) i++; const g = t.g; t.g = null; t.at = i; t.c = ''; D.it.filter(u => u.g === g).sort((x, y) => x.at - y.at).forEach((u, k) => { u.at = k; }); };
+        if (a === 'u') { const g = Math.max(...D.it.map(t => t.g == null ? -1 : t.g)); D.it.filter(t => t.g === g).forEach(back); D.gs = g; return; } if (a[0] === 'b') return back(D.it.find(t => t.id === n)); const c = D.it.filter(t => t.g === n).length; if (c >= D.m) return false; into(P(), n); },
+      check(D, M) { if (D.it.some(t => t.g == null)) return M.one && !M.round ? 'Some are not in a group yet.' : 'Some are left. Tap again.'; const c = Array.from({ length: M.k }, (_, g) => D.it.filter(t => t.g === g).length); return !M.one || c.every(x => x === c[0]) || 'The groups are not the same. Move 1.'; },
+      ask: (M, say) => (M.one ? M.round ? 'Share. Tap the pile. Each group gets 1.' : 'Share. Tap a group to put 1 in it. Make them the same.' : doSay(say) + ' Tap +.'),
+    },
+    // more groups of the same size
+    grp: {
+      of(A, B, say) { if (!A || B.lay !== 'groups' || A.lay !== 'groups' || !/\b(make|every group|put)\b/i.test(say)) return null; const c = D => { const o = {}; D.it.forEach(t => { if (t.g != null && !t.x) o[t.g] = (o[t.g] || 0) + 1; }); return Object.values(o); }, a = c(A), b = c(B); if (b.length <= a.length || new Set(b).size !== 1 || a.length && a[0] !== b[0] || B.it.some(t => t.g == null)) return null; return { t: 'grp', w: 4, k: b.length, m: b[0] }; },
+      start(S, A, B, M) { const D = JSON.parse(JSON.stringify(A)); D.k = Math.min(10, M.k + 1); D.gs = new Set(D.it.map(t => t.g)).size; D.lab = {}; M.g0 = D.gs; M.c = (B.it[0] || {}).c; S.cn = D; },
+      over(D, L, M) { let h = ''; if (D.gs < D.k) { const [x, y, w, hh] = L.F(D.gs); h += hit('g', x, y, w, hh, { t: '+', fs: 90, r: 34, l: `Make a group of ${M.m}` }); } if (D.gs > M.g0) { const [x, y, w, hh] = L.F(D.gs - 1); h += hit('u', x, y, w, hh, { back: 1, bare: 1, l: 'Take this group away' }); } return [h, 0]; },
+      tap(D, a, M) { if (a === 'u') { D.gs--; D.it = D.it.filter(t => t.g !== D.gs); return; } for (let i = 0; i < M.m; i++) D.it.push({ id: 8000 + D.gs * 20 + i, at: i, g: D.gs, c: M.c || 'o' }); D.gs++; },
+      check: (D, M) => D.gs === M.k || (D.gs ? `You have ${D.gs} ${D.gs === 1 ? 'group' : 'groups'}.` : 'Tap + to make a group.'),
+      ask: (M, say) => doSay(say) + ' Tap +.',
+    },
+    // some things move to a new place (make a ten)
+    move: {
+      of(A, B) { if (!A || A.lay !== B.lay || A.lay !== 'tens' || A.it.length !== B.it.length) return null; const ids = B.it.filter(t => { const u = A.it.find(z => z.id === t.id); return u && u.at !== t.at; }).map(t => t.id); return ids.length && ids.length <= 9 ? { t: 'move', w: 5, ids, to: ids.map(i => B.it.find(t => t.id === i).at) } : null; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); },
+      over(D, L, M) { let h = ''; const left = M.to.filter(x => !D.it.some(t => t.at === x)); left.forEach(x => { const [cx, cy] = L.at(x); h += `<circle cx="${cx}" cy="${cy}" r="43" ${HALO} pointer-events="none"/>`; }); M.ids.forEach(id => { const t = D.it.find(u => u.id === id), [x, y] = L.at(t.at), in1 = M.to.includes(t.at); if (!in1) h += hit('m' + id, x - 47, y - 47, 94, 94, { r: 47, l: 'Move this one' }); }); return [h, 0]; },
+      tap(D, a, M) { const t = D.it.find(u => u.id === +a.slice(1)), x = M.to.find(z => !D.it.some(u => u.at === z)); if (x == null) return false; t.at = x; },
+      check: (D, M) => M.to.every(x => D.it.some(t => t.at === x)) || 'The first ten is not full yet.',
+      ask: (M, say) => doSay(say) + ' Tap them.',
+    },
+    // match 1 to 1: a line for each pair
+    line: {
+      of(A, B) { return A && B.lines && !A.lines ? { t: 'line', w: 4, n: B.lines } : null; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); S.cn.lines = 0; },
+      over(D, L) { const i = D.lines || 0, a = D.it.find(t => !t.g && t.at === i), b = D.it.find(t => t.g && t.at === i); if (!a || !b) return ['', 0]; const [x, y] = L.at(i, 0), [, y2] = L.at(i, 1); return [hit('l', x - 48, y - 48, 96, y2 - y + 96, { r: 48, l: 'Match these 2' }), 0]; },
+      tap(D) { D.lines = (D.lines || 0) + 1; },
+      check: (D, M) => D.lines === M.n || 'More can have a partner.',
+      ask: () => 'Tap 2 to match them.',
+    },
+    // pairs: tap a pair to join it
+    pair: {
+      of(A, B) { return A && B.lay === 'pairs' && B.it.length > 1 && B.it.length <= 20 ? { t: 'pair', w: 5, n: Math.floor(B.it.length / 2) } : null; },
+      start(S, A, B) { const D = JSON.parse(JSON.stringify(B)); D.it.forEach(t => { t.c = ''; }); D.pr = 0; S.cn = D; },
+      over(D, L, M) { let h = ''; for (let p = D.pr; p < M.n; p++) { const [x, y] = L.at(p * 2); h += hit('q' + p, x - 54, y - 58, 108, 216, { r: 50, l: 'Make a pair' }); } return [h, 0]; },
+      tap(D, a) { const p = +a.slice(1), q = D.pr, sw = (i, j) => { const x = D.it.find(t => t.at === i), y = D.it.find(t => t.at === j); if (x && y && x !== y) { x.at = j; y.at = i; } }; if (p !== q) { sw(p * 2, q * 2); sw(p * 2 + 1, q * 2 + 1); } D.it.forEach(t => { if (Math.floor(t.at / 2) === q) t.c = 'g'; }); D.pr++; },
+      check: (D, M) => D.pr === M.n || 'Some have no partner yet.',
+      ask: () => 'Make pairs. Tap 2 at a time.',
+    },
+    // one part gets its color
+    part: {
+      of(A, B, say, J) { if (!A || J.kind !== 'part' || A.it.length !== B.it.length || B.it.length > 20) return null; const n = B.it.filter(t => t.c && !(A.it.find(u => u.id === t.id) || {}).c).length; return n && B.it.every(t => !t.n && !t.x) ? { t: 'part', w: 3, n } : null; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); },
+      over(D, L) { let h = ''; D.it.forEach(t => { const [x, y] = L.at(t.at, t.g); h += hit('i' + t.id, x - 47, y - 47, 94, 94, { back: !!t.c, bare: !!t.c, r: 47, l: 'Color this one' }); }); return [h, 0]; },
+      tap(D, a) { const t = D.it.find(u => u.id === +a.slice(1)); t.c = t.c ? '' : 'o'; },
+      check(D, M) { const n = D.it.filter(t => t.c).length; return n === M.n || `You have ${n}.`; },
+      ask: (M, say) => doSay(say) + ' Tap to color them.',
+    },
+    // touch each group (or row): it gets its number
+    lab: {
+      of(A, B) { if (!A || B.lay !== 'groups' && B.lay !== 'rows' || A.it.length !== B.it.length || A.lay !== B.lay) return null; const K = Object.keys(B.lab || {}).filter(k => !(A.lab || {})[k]).map(Number); if (K.length < 2 || K.some(k => !/^\d+$/.test(B.lab[k][0])) || B.it.some(t => { const u = A.it.find(z => z.id === t.id); return !u || u.g !== t.g; })) return null; const v = K.map(k => +B.lab[k][0]), d = v[1] - v[0]; if (d < 1 || v.some((x, i) => i && x !== v[i - 1] + d) || v[0] !== d) return null; return { t: 'lab', w: 2.5, K, v, d }; },
+      start(S, A) { S.cn = JSON.parse(JSON.stringify(A)); S.cn.lab = S.cn.lab || {}; },
+      over(D, L, M) { let h = ''; M.K.forEach(k => { if (D.lab[k]) return; if (D.lay === 'rows') { const [, y] = L.row(k); h += hit('k' + k, 4, y - 56, L.W - 8, 112, { l: 'Count this row' }); } else { const [x, y, w, hh] = L.F(k); h += hit('k' + k, x, y, w, hh, { r: 34, l: 'Count this group' }); } }); return [h, 0]; },
+      tap(D, a, M) { D.lab[+a.slice(1)] = [M.v[M.K.filter(k => D.lab[k]).length], 'g']; },
+      check: (D, M) => M.K.every(k => D.lab[k]) || 'Touch the ones with no number.',
+      ask(M, say, B) { const w = B.lay === 'rows' ? 'row' : 'group'; return `Touch each ${w}. Count${M.d > 1 ? ` in ${M.d}s` : ''}.`; },
+    },
+  };
+  // the 2 best moves of a problem: L = [weight, 0: none] for each step -> the steps that keep theirs
+  const best2 = W => W.map((w, i) => [w, i]).filter(x => x[0]).sort((a, b) => b[0] - a[0] || a[1] - b[1]).slice(0, 2).map(x => x[1]);
+  // a tool's own plan (st: steps with say and run(S)) as tasks: of(A, B, words, i) reads the move between two states
+  function own(st, of) {
+    const S = {}, Z = [], cp = x => JSON.parse(JSON.stringify(x)); st.forEach(x => { x.run(S); Z.push(cp(S)); });
+    const M = st.map((x, i) => { const w = ends(x.say).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); let m = null; try { m = of(i ? Z[i - 1] : null, Z[i], w, i, i === st.length - 1); } catch (e) { m = null; } return m; }), K = best2(M.map(m => (m && m.w) || 0));
+    st.forEach((x, i) => { const m = K.includes(i) ? M[i] : null; if (m) { x.try = m.task; const an = x.anim; if (an) x.anim = c => c.tr && c.tr.move && c.tr.done ? null : an(c); } else if (x.try === undefined) x.try = (M[i] && M[i].ask) || listAsk(x.say); });
+    return st;
+  }
+  // the plan's steps as tasks: the 2 best moves, the lists of numbers kept for the student, the first picture with no answer on it
+  function tasks(J, sc, given) {
+    const C = sc.map((x, i) => { const A = i ? sc[i - 1].D : null, B = x.D; let b = null; if (i === sc.length - 1 && i) return null; Object.keys(MOVES).forEach(k => { let m = null; try { m = MOVES[k].of(A, B, ends(x.say).replace(/<[^>]+>/g, ''), J); } catch (e) { m = null; } if (m && (!b || m.w > b.w)) b = m; }); return b; });
+    const keep = best2(C.map((m, i) => m && !sc[i].q ? m.w + (J.kind === 'count' && m.t === 'num' ? 1 : 0) : 0));
+    return sc.map((x, i) => {
+      const A = i ? sc[i - 1].D : null, B = x.D, M = keep.includes(i) ? C[i] : null;
+      if (M) { const T = MOVES[M.t]; M.say = ends(x.say).replace(/<[^>]+>/g, ''); M.go1 = !A || !/\bto make\b/.test(M.say); return { move: true, ask: T.ask(M, x.say, B), start: (S, ctx) => { ctx._cm = { T, M, B }; S.cm = { t: M.t }; T.start(S, A, B, M); ctx._cn0 = ctx._cn1 = null; }, check: S => T.check(S.cn, M, J) }; }
+      if (J.kind === 'bond' && i === 1) return false;
+      // the tool's own question about this step's picture
+      if (x.q) return { move: true, ask: x.q, hint: 'Count them again.', start: (S, ctx) => { ctx._cm = null; const D = JSON.parse(JSON.stringify(B)); D.it.forEach(t => { delete t.n; }); S.cn = D; S.cm = { t: 'still' }; ctx._cn0 = ctx._cn1 = null; }, check: () => true };
+      if (x.ask) return { ask: x.ask };
+      const L = J.kind === 'seq' ? null : listAsk(x.say); if (L) return L;
+      // the first step's number is on the picture already: the things with no color and no count
+      if (!i) return () => { const q = new Set(((given && given()) || '').match(/\d+(?:\.\d+)?/g) || []), nw = []; const h = ends(x.say).replace(/<span class="dm-([ogp])">(\d+)<\/span>/g, (m, c, v) => { if (q.has(v)) return m; nw.push(v); return `[[${v}]]`; }); if (!nw.length) return null; const D = JSON.parse(JSON.stringify(B)); D.it.forEach(t => { delete t.n; delete t.x; }); D.box = D.lab = null; return { move: true, ask: h, start: (S, ctx) => { ctx._cm = null; S.cn = D; S.cm = { t: 'still' }; ctx._cn0 = ctx._cn1 = null; }, check: () => true }; };
+      return null;
+    });
+  }
+  const fromScenes = (J, sc, o) => { const T = tasks(J, sc, () => { const el = slideEl() || TK.probEl(); return el ? clean(el).q : ''; }); return plan(J, sc.map((x, i) => { const j = JSON.stringify(x.D); return { say: x.say, run: S => { S.cn = JSON.parse(j); }, anim: i ? c => c.tr && c.tr.move && c.tr.done && c._cm ? null : anim(c) : null, try: T[i] }; }), o); };
   // steps one after another for a tool's own picture: const st = [], go = C.goer(st, anim); go(say, S => {...})
   const goer = (st, an) => (say, run) => { st.push({ say, run: run || (() => {}), anim: st.length ? an : null }); };
   // a plan with things for the first job that fits; ok(job): the tool's own check (the set-up's numbers)
@@ -613,7 +775,11 @@
   // Show me's scene, when the tool is in Show me (true: drawn)
   function scene(ctx, G) {
     const s = ctx.s; if (!s.cn) { ctx._cn1 = null; return false; }
-    if (!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete s.cn; ctx._cn1 = null; return false; }
+    if (moving(ctx)) {
+      const m = ctx._cm; draw(ctx, s.cn, G, m && (L => m.T.over(s.cn, L, m.M)));
+      if (m) taps(ctx, a => m.T.tap(s.cn, a, m.M)); else taps(ctx, () => false); return true;
+    }
+    if (!(ctx.mode === 'show' && ctx.stp && ctx.stp.demo)) { delete s.cn; delete s.cm; ctx._cn1 = null; return false; }
     draw(ctx, s.cn, G); return true;
   }
   /* the set-up with the problem's own numbers: { a, b } (b: the second number of a sum, when it is given). how 'things': a
@@ -636,7 +802,7 @@
     }
     return v;
   }
-  window.AwsajCount = { scene, given, load, jobsOf, off, jobs, read, clean, eq, end, plan, so, SP, W, upto, two, COL, SOFT, draw, anim, scenes, fromScenes, things, WORDS, goer, ordn };
+  window.AwsajCount = { scene, given, load, jobsOf, off, jobs, read, clean, eq, end, plan, so, SP, W, upto, two, COL, SOFT, draw, anim, scenes, fromScenes, things, WORDS, goer, ordn, own, best2, taps, hit, moving, listAsk, slotsOf, doSay, ends, HALO };
 })();
 /* Kit tool: counters (Two-colour counters). Key and set-up keys as before: { k: 'counters', n, color: 'red' | 'yellow', rows, red, yellow }
    (+ n: "?" with answer: that many counters, "How many?" hidden until shown). n counters (1 to 100) in rows of `rows`

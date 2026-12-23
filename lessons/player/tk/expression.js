@@ -98,6 +98,10 @@
         const echo = (hasBr ? 'Brackets first. Then the rest. ' : mixed ? 'Multiply first. Then add or subtract. ' : 'Left to right. ') + `The answer is ${B(fmt(ans))}.`;
         steps.push({ say: `${lead(d, i)}: ${eqs}.` + (last ? TK.EQ.end(why, echo) : ''), run: S => { S.k = i + 1; S.lit = i + 1 < D.length ? i + 1 : -1; }, anim: c => def.line(c, i + 1) });
       });
+      // Try it: the student taps the sign of the part to do first; then each step's value is a box
+      if (D.length > 1) steps[0].try = { move: true, ask: 'Which part do we do first? Tap its sign.', start: S => { S.lit = -1; S.k = 0; S.cm = { t: 'sign', pk: -1 }; },
+        check: S => { const i = S.cm.pk; if (i < 0) return 'Tap a sign.'; const d = D[0], L = s0.sol.lines[0]; if (i === d.k) return true; let n = 0; for (let j = 0; j < i; j++) n += L[j].t === '(' ? 1 : L[j].t === ')' ? -1 : 0;
+          return d.inBr && !n ? 'Look for brackets.' : d.inBr && n && L.slice(0, d.k).filter(x => x.t === '(').length - L.slice(0, d.k).filter(x => x.t === ')').length > n ? 'Look at the inside brackets.' : (d.op === '×' || d.op === '÷') && (L[i].v === '+' || L[i].v === '−') ? '× and ÷ come before + and −.' : 'Work left to right.'; } };
       return { eq: dn => `<span class="eq-op">${esc(s0.expr)} =</span>${TK.EQ.a(fmt(ans), dn)}`, steps, hint: 'Tap the sign of the step to do first.', hidden: true };
     },
     // Show me: the 2 numbers of this step slide down and become 1 number; the rest of the line comes down with them
@@ -114,6 +118,7 @@
       if (!s.sol) { ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} 160" xmlns="${NS}"><text x="${W / 2}" y="90" text-anchor="middle" font-size="30" font-weight="800" fill="${INK}">${esc(s.expr)}</text></svg>`; return size(ctx, W, 160); }
       const L = s.sol.lines, n = Math.min(L.length, (s.all ? L.length - 1 : s.k) + 1), maxC = Math.max(...L.map(l => text(l).length));
       const fs = Math.max(26, Math.min(52, (W - 40) / (maxC * 0.6))), lh = fs * 1.75, H = 30 + L.length * lh + 20;
+      const C = window.AwsajCount, tm = !!(C && C.moving(ctx)); if (!tm) delete s.cm; else C.taps(ctx, a => { s.cm.pk = +a.slice(1); });
       let g = '';
       for (let r = 0; r < n; r++) {
         const line = L[r], cur = r === n - 1, done = r === L.length - 1, old = !cur;
@@ -123,7 +128,7 @@
         const wOf = p => p.x.t === '(' || p.x.t === ')' ? fs * 0.36 : p.x.t === 'o' ? fs * 0.62 : p.s.length * fs * 0.6;
         const tot = parts.reduce((a, p, i) => a + wOf(p) + (i < parts.length - 1 ? gapAfter(i) * fs : 0), 0);
         let x = (W - tot) / 2; const y = 30 + r * lh + fs;
-        const D = s.sol.did[r], hl = cur && D && (s.lit === r || ctx.mode !== 'show') ? [D.k - 1, D.k + 1] : null;
+        const D = s.sol.did[r], pk = tm ? s.cm.pk : -1, nb = i => line[i] && line[i].t === 'n', hl = tm ? pk >= 0 ? nb(pk - 1) && nb(pk + 1) ? [pk - 1, pk + 1] : null : null : cur && D && (s.lit === r || ctx.mode !== 'show') ? [D.k - 1, D.k + 1] : null;
         g += `<g data-ln="${r}" data-h="${lh}">`;
         parts.forEach((p, i) => {
           const w = wOf(p), inHl = hl && i >= hl[0] && i <= hl[1];
@@ -133,7 +138,8 @@
           if (fresh && !done) g += `<rect data-fr="1" x="${x - 6}" y="${y - fs * 0.92}" width="${w + 12}" height="${fs * 1.22}" rx="10" fill="${C_O}" opacity="${old ? 0.4 : 1}"/>`;
           if (done && line.length === 1) g += `<rect data-fr="1" x="${x - 10}" y="${y - fs * 0.95}" width="${w + 20}" height="${fs * 1.3}" rx="12" fill="#fff" stroke="${BLUE}" stroke-width="4"/>`;
           g += `<text ${fresh || (done && line.length === 1) ? 'data-fr="1" ' : ''}${p.x.t === 'o' && cur ? `data-op="${i}" ` : ''}x="${x + w / 2}" y="${y}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${s.bad === i && cur ? '#c0392b' : fill}" font-family="Lexend, Andika, sans-serif">${esc(p.s)}</text>`;
-          if (p.x.t === 'o' && cur && ctx.mode !== 'show') g += `<rect data-op="${i}" class="w2-hit" x="${x - fs * 0.35}" y="${y - fs}" width="${w + fs * 0.7}" height="${fs * 1.4}" fill="transparent"/>`;
+          if (tm && p.x.t === 'o' && cur) g += C.hit('o' + i, x + w / 2 - fs * 0.5, y - fs * 0.98, fs, fs * 1.32, { r: 14, l: 'This part first', bare: false }).replace('stroke-width="5"', `stroke-width="${i === pk ? 5 : 3}"`).replace(/ stroke-dasharray="[^"]*"/, m => i === pk ? '' : m);
+          else if (p.x.t === 'o' && cur && ctx.mode !== 'show') g += `<rect data-op="${i}" class="w2-hit" x="${x - fs * 0.35}" y="${y - fs}" width="${w + fs * 0.7}" height="${fs * 1.4}" fill="transparent"/>`;
           x += w + (i < parts.length - 1 ? gapAfter(i) * fs : 0);
         });
         g += '</g>';
