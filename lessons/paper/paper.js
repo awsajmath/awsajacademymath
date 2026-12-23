@@ -801,7 +801,7 @@
       // the answer is written in the picture (or nowhere on the paper): the key gives it under the picture
       const ka = key && !hasAns ? (kd ? digitBox(0, kd, true) : wideBox(String(o.paper_answer || o.answer || ''))) : '';
       return `<div class="pp-card pp-wide pp-f${Math.min(figs, 3)}${hasAns ? '' : ' pp-noans'}"><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(o.prompt)}${o.lead || ''}</span></div>` +
-        body + (ka ? `<div class="pp-aline pp-konly">${ka}</div>` : '') + '</div>';
+        body + (ka ? `<div class="pp-aline pp-konly${ka.replace(/<[^>]*>/g, '').length > 14 ? ' klong' : ''}">${ka}</div>` : '') + '</div>';
     }
     // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
     const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
@@ -1119,7 +1119,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pp-box i+i{border-left:2px dashed #888}
 .pp-wbox i{width:auto;min-width:calc(var(--dw) * 3);padding:0 2mm;font-size:calc(var(--dw) * .55)}
 .pp-kd{visibility:hidden}.pkey .pp-kd{visibility:visible}
-.pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly .pp-box{border-style:dashed}
+.pp-konly{display:none}.pkey .pp-konly{display:flex}.pkey .pp-konly.klong{display:none}.pkey .pp-konly .pp-box{border-style:dashed}
 .pp-choices{list-style:none;margin:0;padding:0;font:400 var(--lf) Andika,sans-serif}
 .pp-choices li{display:flex;align-items:center;gap:3mm;margin:.8mm 0}
 .pp-choices b{flex:none;width:7mm;height:7mm;border-radius:50%;border:0.5mm solid #1F4E8C;color:#1F4E8C;font:700 10pt Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
