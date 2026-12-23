@@ -410,6 +410,13 @@
      this paper; nothing else on the page changes, and the page is fitted again. */
   const FKEY = g => 'awsajFluency:' + g + ':' + (Q.get('class') || 'my class');
   const fOffset = g => { try { return parseInt(localStorage.getItem(FKEY(g)) || '0', 10) || 0; } catch (e) { return 0; } };
+  // the level a lesson's homework was last opened or printed at (Tim, 23 Dec: yesterday's homework, checked today, has the facts
+  // that went home, also when the class has moved to another level since): lesson -> steps from its own level, on this device
+  const HKEY = () => 'awsajHwLevel:' + (Q.get('class') || 'my class'), CHECK = Q.get('hwcheck') === '1';
+  const hwLevels = () => { try { return JSON.parse(localStorage.getItem(HKEY()) || '{}') || {}; } catch (e) { return {}; } };
+  const lessonSlug = F => (String((F.generic || {}).lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1] || '';
+  function hwGiven(slug, g) { if (!slug || CHECK) return; const m = hwLevels(), v = fOffset(g); if (m[slug] === v) return; m[slug] = v; try { localStorage.setItem(HKEY(), JSON.stringify(m)); } catch (e) { } }
+  const hwOffset = (g, slug) => { const v = CHECK ? hwLevels()[slug] : null; return Number.isInteger(v) ? v : fOffset(g); };
   // the grade's ladder: paper.fluency.ladder, else lessons/papers/fluency/<grade>.json (warmups-all, awsaj-fluency/1) for a
   // warm-up or homework with a fluency row
   function ladderUrl(F) {
@@ -419,12 +426,12 @@
   }
   function applyFluency(F, ladder) {
     const P = F.generic || {}; if (!ladder || !Array.isArray(ladder.levels) || !ladder.levels.length) return null;
-    const max = ladder.levels.length, slug = (String(P.lesson || '').match(/lessons\/([a-z0-9-]+)/) || [])[1];
+    const max = ladder.levels.length, slug = lessonSlug(F);
     // the lesson's own level: paper.fluency.level, else the ladder's lessons map, else from the paper's fluency week
     const own = (P.fluency && +P.fluency.level) || (ladder.lessons && slug && +ladder.lessons[slug]) || (P.fluency_week && Math.ceil(P.fluency_week / 2)) || 0;
     if (!own) return null;
     const g = String(ladder.grade || P.grade || ''), base = Math.max(1, Math.min(max, own));
-    const lv = Math.max(1, Math.min(max, base + fOffset(g))), L = ladder.levels[lv - 1] || {};
+    const lv = Math.max(1, Math.min(max, base + hwOffset(g, slug))), L = ladder.levels[lv - 1] || {};
     const info = { grade: g, base, level: lv, max, name: L.name || '' };
     const row = F.items.map((it, i) => it.fluency ? i : -1).filter(i => i >= 0);
     // Support keeps the Support pool (its pictures and number ranges)
@@ -441,8 +448,8 @@
   }
   const fluencyBar = (info, print, small) => !info ? '' : `<div class="pp-flu${print ? ' ptools-flu' : ''}${small ? ' pp-flu-s' : ''}" data-grade="${esc(info.grade)}" data-base="${info.base}" data-level="${info.level}" data-max="${info.max}">` +
     `<span>${small ? `Level ${info.level}` : `<b>Fluency row</b> level ${info.level} of ${info.max}`}${small ? '' : info.level === info.base ? ' (the lesson\'s level)' : ` (${Math.abs(info.level - info.base)} ${info.level < info.base ? 'easier' : 'harder'})`}</span>` +
-    `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
-    `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`;
+    (CHECK ? '</div>' : `<button type="button" data-flu="-1"${info.level <= 1 ? ' disabled' : ''}>Easier</button><button type="button" data-flu="0"${info.level === info.base ? ' disabled' : ''}>Same</button>` +
+    `<button type="button" data-flu="1"${info.level >= info.max ? ' disabled' : ''}>Harder</button></div>`);
   // a press: one more level (from where it is now), or back to the lesson's level; then the page is built and fitted again
   document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-flu]'); if (!b) return;
     const bar = b.closest('.pp-flu'), g = bar.dataset.grade, step = +b.dataset.flu, base = +bar.dataset.base, max = +bar.dataset.max;
@@ -1086,7 +1093,7 @@
      One page where it fits (A4 and Letter: the page is 210 x 279 mm, the size both share; @page margin 0), else two.
      Joined digit boxes at the grade's size (DESIGN_RULES 1), choices and words circled in place, the key's answers in
      red. The drawings share the room left by the words and answer lines. Print or Save as PDF: no PDF is committed. */
-  const printUrl = (src, F, isKey) => DIR + '?src=' + encodeURIComponent(src) + (F.id ? '&form=' + encodeURIComponent(F.id) : '') + (isKey ? '&view=key' : '') + '&print=sheet.html';
+  const printUrl = (src, F, isKey) => DIR + '?src=' + encodeURIComponent(src) + (F.id ? '&form=' + encodeURIComponent(F.id) : '') + (isKey ? '&view=key' : '') + (CHECK ? '&hwcheck=1' : '') + '&print=sheet.html';
   const DIGIT_MM = { PK: 20, K: 20, G1: 15, G2: 15, G3: 12, G4: 12, G5: 12 };
   const PRINT_CSS = f => `@font-face{font-family:Andika;src:url(${f}andika-400.woff) format('woff');font-weight:400}
 @font-face{font-family:Andika;src:url(${f}andika-700.woff) format('woff');font-weight:700}
@@ -1641,7 +1648,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
   // build a question's words and nothing else runs. No page sets window.__paperCheck.
   if (typeof window.__paperCheck === 'function') { window.__paperCheck({ forms, pickItem, card, plain }); return; }
   // a lesson page (lessons/player/homework.js): the homework's questions become slides of the lesson; nothing else runs
-  if (typeof window.__paperEmbed === 'function') { window.__paperEmbed({ forms, build, applyFluency, ladderUrl, fOffset, afterPlayer, site }); return; }
+  if (typeof window.__paperEmbed === 'function') { window.__paperEmbed({ forms, build, applyFluency, ladderUrl, hwOffset, hwGiven, afterPlayer, site }); return; }
   // second run, at the end of the written page: the player is loaded
   if (document.currentScript && document.currentScript.dataset.after) {
     const L = window.LESSON || {};
@@ -1661,6 +1668,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     if (!F || !F.items.length) return fail('This paper has no questions yet.');
     let flu = null;
     if (ladderUrl(F)) { try { const x = new XMLHttpRequest(); x.open('GET', site(ladderUrl(F)), false); x.send(); if (x.status === 200) flu = applyFluency(F, JSON.parse(x.responseText)); } catch (e) { flu = null; } }
+    if (flu && !isKey && Q.get('seen') !== '0' && /home/i.test((F.generic || {}).kind || '')) hwGiven(lessonSlug(F), flu.grade);
     printPage(d, F, isKey, flu);
     return;
   }

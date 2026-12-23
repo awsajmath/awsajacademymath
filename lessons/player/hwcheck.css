@@ -1,0 +1,16 @@
+/* Yesterday's homework (hwcheck.js): the button before Warm-up, the frame over the lesson, and the frame's own row */
+.pb-hwy,.pb-hwback{display:inline-flex;align-items:center;gap:6px;flex:none;white-space:nowrap;cursor:pointer;font:700 15px Archivo,Lexend,sans-serif;border-radius:8px}
+.pb-hwy{min-height:36px;padding:0 10px;margin-right:8px;border:2px solid #1E6B2E;background:#fff;color:#1E6B2E}
+.pb-hwy:hover,.pb-hwy:focus-visible{background:#1E6B2E;color:#fff}
+.pb-hwy svg{width:17px;height:17px;stroke-width:3}.pb-hws{display:none}
+/* the row gets tight (coach.js fitRow) */
+#partbar.ly-t2 .pb-hwy{padding:0 7px;margin-right:4px;font-size:14px}#partbar.ly-t5 .pb-hwl{display:none}#partbar.ly-t5 .pb-hws{display:inline}
+#partbar.ly-t6 .pb-hwy{font-size:13px;padding:0 5px}#partbar.ly-t6 .pb-hwy svg{display:none}
+#hwcheck{position:fixed;inset:0;z-index:2147483000;background:#F3EEE3}#hwcheck[hidden]{display:none}
+#hwcheck iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#F3EEE3;opacity:0}#hwcheck.ok iframe{opacity:1}
+.hwc-wait{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;font:700 26px Archivo,Lexend,sans-serif;color:#111;z-index:1}#hwcheck.ok .hwc-wait{display:none}
+.hwc-wait button,.pb-hwback{min-height:40px;padding:0 16px;border:2px solid #111;border-radius:9px;background:#F4C863;color:#111;box-shadow:3px 3px 0 #111;font:700 17px Archivo,Lexend,sans-serif;cursor:pointer}
+.pb-hwback svg{width:20px;height:20px}.pb-hwt{white-space:nowrap;font:600 17px Archivo,Lexend,sans-serif;color:#111;margin:0 18px;overflow:hidden;text-overflow:ellipsis}.pb-hwt b{color:#1E6B2E}
+/* in the frame: only what the homework needs */
+html.hwcheck #apBack,html.hwcheck #lyUnit,html.hwcheck .sq-row,html.hwcheck #aphdr .ly-gl>*:has(.fl-nf),html.hwcheck #flFin,html.hwcheck #stChip,html.hwcheck #coachChip,html.hwcheck #coachTopT,html.hwcheck #wwnote,html.hwcheck #partbar .pb-lab{display:none!important}
+html.hwcheck #coachRow{background:#FFF3D1}

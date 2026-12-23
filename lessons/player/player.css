@@ -20,6 +20,10 @@ section.on{display:block}
 /* ---------- slide content ---------- */
 .bar{margin:28px 0 0;height:84px;border-radius:6px;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px;font-family:Lexend,sans-serif}
 .bar span{font-size:40px;font-weight:700}.bar small{font-size:22px;opacity:.9}
+/* a long lesson title stays on one line and ends in "...", so the part's name and the Make it / See it buttons keep their size */
+.bar>span{white-space:nowrap;flex:none}.bar>small{flex:0 1 auto;min-width:0;margin-left:24px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.5}
+.bar .cpa-chips{flex:none}.bar .cpa-chip{white-space:nowrap}
+.bar>small .sfrac{display:inline;margin:0;line-height:inherit}.bar>small .sfrac>.fn,.bar>small .sfrac>.fd{display:inline;padding:0;border:0}.bar>small .sfrac>.fd::before{content:'/'}
 .badge{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#1F4E8C;color:#fff;font:700 26px Lexend,sans-serif;flex:none}
 .titlebox{margin:230px -50px 0;min-height:190px;padding:10px 90px;box-sizing:border-box;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;font:700 84px Lexend,sans-serif}
 .titlebox.long{font-size:60px;margin-top:190px}.titlebox.xlong{font-size:48px;margin-top:170px}
@@ -529,6 +533,10 @@ body.fill .fillin.fillside > *{grid-column:1;justify-self:center}
 body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis){grid-column:2;grid-row:1 / span 9;align-self:center;margin:0!important}
 body.fill .fillin.fillside > :is(.pvis, .evis, .cvis, .wvis, .avis, .lvis) :is(svg, img){max-width:none;max-height:none}
 /* a picture with its choice cards (.wside) in the side layout: the cards join the words' column, the picture alone on the right */
+body.fill .fillin.fillline{display:flex;align-items:center;justify-content:space-evenly;gap:20px}
+body.fill .fillin.fillline > .wside{display:contents}
+body.fill .fillin.fillline > *,body.fill .fillin.fillline > .wside > *{flex:none;margin:0!important}
+body.fill .fillin.fillline :is(.pvis, .wvis, .avis) :is(svg, img){max-width:none;max-height:none}
 body.fill .fillin.fillside.wsplit > .wside{display:contents}
 body.fill .fillin.fillside.wsplit > .wside > *{grid-column:1;justify-self:center}
 body.fill .fillin.fillside.wsplit > .wside > .wvis{grid-column:2;grid-row:1 / span 9;align-self:center;margin:0!important}
