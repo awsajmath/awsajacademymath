@@ -31286,6 +31286,102 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
       while (p && p !== S[0]) { const m = /translate\(\s*([-\d.]+)[ ,]+([-\d.]+)?/.exec(p.getAttribute && p.getAttribute('transform') || ''); if (m) { dx += +m[1]; dy += +(m[2] || 0); } p = p.parentElement; }
       return { s: x.textContent.trim(), x: (+x.getAttribute('x') || 0) + dx, y: (+x.getAttribute('y') || 0) + dy }; }).filter(x => x.s);
   }
+  /* the pictures of roman-numerals for See it and Write it (23 Dec): one picture for all the steps. To read: the letters as cards (the value on a card
+     when the words say it), a bracket and its sum under each part, then the parts and "= ?". To write: the number, its parts, the sum under each part,
+     a box for its letters, the key. The answer comes in blue on the last step; a table is drawn at the end when the card asks for one */
+  const RNV_Q = '#6E4300', RNV_EX = '#5F6B7A';
+  const rnvWords = n => { const a = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '), b = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split(' '); return n < 20 ? a[n] : n < 100 ? b[Math.floor(n / 10)] + (n % 10 ? '-' + a[n % 10] : '') : ''; };
+  // a box for a result: st 0 not yet, 1 empty, 2 a ?, 3 the result in black, 4 in blue
+  const rnvBox = (cx, y, w, h, v, st, rom, z) => { if (!st) return ''; const t = st < 2 ? '' : st === 2 ? '?' : v, c = st === 4 ? BLUE : st === 2 ? RNV_Q : INK;
+    return `<rect x="${cx - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="8" fill="${st === 2 ? '#FFF3CC' : '#fff'}" stroke="${st === 4 ? BLUE : st === 2 ? GOLD : '#8A94A3'}" stroke-width="${st === 4 || st === 2 ? 3.6 : 2.4}"/>` + (t ? rom && st > 2 ? romT(cx, y + 1, t, { size: z || 32, fill: c }) : txt(cx, y + 1, t, { size: z || 30, w: 800, fill: c }) : ''); };
+  const rnvBr = (a, b, y) => mqLn(`M${a} ${y}v8H${b}v-8`, '#5F6B7A', 2.4);
+  function rnvRead(R, S, D) {   // one numeral; S: {vals, ex: Set of groups, parts, tot, fin}
+    const G = romGroups(R), solo = G.length === 1 || G.every(g => g.length === 1) && !D.asked.length, cw = 56, V = g => romFrom(g), v = romFrom(R), asked = g => D.asked.includes(g), pr = D.prow; let x = 8, s = '';
+    G.forEach((g, i) => { const e = romExpr(g), cs = g.length * (cw + 4) - 4, w = Math.max(cs, bmTw(e, 24) + 4), cx = x + w / 2, on = S.ex.has(g);
+      [...g].forEach((c, k) => { const X = cx - cs / 2 + k * (cw + 4), val = S.vals.has(c) || on;
+        s += `<rect x="${X}" y="8" width="${cw}" height="80" rx="8" fill="#FDECEC" stroke="${RED}" stroke-width="2.6"/>` + romT(X + cw / 2, 38, c, { size: 36, fill: RED }) + (val ? txt(X + cw / 2, 72, fmt(ROM_V[c]), { size: 18, w: 700, fill: RNV_EX }) : ''); });
+      if (S.split || on) s += rnvBr(cx - cs / 2 + 2, cx + cs / 2 - 2, 95);
+      if (on) s += txt(cx, 126, e, { size: 24 });
+      if (S.parts && !solo && !D.wide) s += asked(g) ? rnvBox(cx, 172, Math.max(56, bmTw(fmt(V(g)), 30) + 20), 46, fmt(V(g)), S.fin ? 4 : 2) : txt(cx, 173, fmt(V(g)), { size: 30, w: 800 });
+      x += w; if (i < G.length - 1) { if (on && S.ex.has(G[i + 1])) s += txt(x + 19, 126, '+', { size: 26, fill: GOLD }); if (S.parts && !solo && !D.wide) s += txt(x + 19, 173, '+', { size: 28, fill: GOLD }); x += 38; } });
+    if (D.wide) {   // 2 numerals, one under the other: the parts and the result beside the cards
+      const ps = solo ? [] : G.map(g => fmt(V(g))), y = solo ? 126 : 48; let X = x + (solo ? 0 : 46); ps.forEach((p, i) => { const w = bmTw(p, 32) + 4; if (S.parts) s += (i ? txt(X - 17, y + 1, '+', { size: 28, fill: GOLD }) : '') + txt(X + w / 2, y + 1, p, { size: 32, w: 800 }); X += w + (i < ps.length - 1 ? 34 : 0); });
+      const bw = Math.max(58, bmTw(fmt(v), 32) + 24); if (S.tot) s += txt(X + 24, y + 1, '=', { size: 30 }) + rnvBox(X + 46 + bw / 2, y, bw, 50, fmt(v), S.tot, 0, 32); return { s, w: X + 46 + bw + 8, h: 158 }; }
+    const y = solo ? 126 : 172, bw = Math.max(58, bmTw(fmt(v), 32) + 24); if (S.tot) s += txt(x + 24, y + 1, '=', { size: 30 }) + rnvBox(x + 46 + bw / 2, y, bw, 48, fmt(v), S.tot, 0, 32);
+    return { s, w: x + 46 + bw + 8, h: pr ? 204 : 158 };
+  }
+  function rnvReadAll(D, S, O) {
+    let B = D.rs.map((r, i) => rnvRead(r, S[i], D)); const side = B.reduce((p, b) => p + b.w, 0) + 40 * (B.length - 1) <= 640; if (!side && !D.asked.length) { D.wide = 1; B = D.rs.map((r, i) => rnvRead(r, S[i], D)); } let w = 0, h = 0, s = '';
+    B.forEach(b => { if (side) { s += `<g transform="translate(${w} 0)">${b.s}</g>`; w += b.w + 40; h = b.h; } else { s += `<g transform="translate(0 ${h})">${b.s}</g>`; w = Math.max(w, b.w); h += b.h + 8; } });
+    if (side) w -= 40; if (!side) h -= 8;
+    if (D.kind === 'compare') { const y = h + 34, vs = D.rs.map(romFrom), sg = vs[0] < vs[1] ? '&lt;' : vs[0] > vs[1] ? '&gt;' : '=', cx = w / 2, Z = 34; h += 66;
+      if (O.cmp) s += O.nums ? txt(cx - 44, y, fmt(vs[0]), { size: Z, w: 800, anchor: 'end' }) + txt(cx + 44, y, fmt(vs[1]), { size: Z, w: 800, anchor: 'start' }) + rnvBox(cx, y, 58, 50, sg, O.cmp, 0, 36)
+        : romT(cx - 44, y, D.rs[0], { size: Z, fill: RED, anchor: 'end' }) + romT(cx + 44, y, D.rs[1], { size: Z, fill: RED, anchor: 'start' }) + rnvBox(cx, y, 58, 50, sg, O.cmp, 0, 36); }
+    return { s, w: Math.round(w), h };
+  }
+  const rnvPs = (n, D) => D.small ? [{ v: n, e: romParts(n).map(p => p.e || p.v).join(' + ') }] : romParts(n);
+  function rnvWriteAll(D, S, O) {   // the numbers side by side; S: {split, ex: Set of values, hint: Set, let, tot}
+    const P = D.ns.map(n => rnvPs(n, D)), multi = P.some(p => p.length > 1), hints = D.hints, yP = 84, yE = multi ? 122 : 78, yH = yE + 24, yL = (hints ? yH : yE) + 36, yR = multi ? yL + 66 : yL, one = D.ns.length === 1, gap = one ? 44 : 26; let x = 8, s = '';
+    D.ns.forEach((n, i) => { const t = S[i], ps = P[i], solo = ps.length === 1, X0 = x, C = [], numr = romTo(n), rw = Math.max(62, numr.length * 25 + 30);
+      const ws = ps.map(p => Math.max(64, bmTw(fmt(p.v), 28) + 24, bmTw(p.e, 22) + 4, romTo(p.v).length * 24 + 24, hints && p.e ? bmTw('smaller first', 17) + 2 : 0)), tot = Math.max(ws.reduce((a, b) => a + b, 0) + gap * (ps.length - 1), rw + 8, 76), off = (tot - ws.reduce((a, b) => a + b, 0) - gap * (ps.length - 1)) / 2, cx = X0 + tot / 2; x += off;
+      ps.forEach((p, k) => { const w = ws[k], c = x + w / 2; C.push(c);
+        if (!solo && t.split) s += mqLn(`M${cx} 52L${c} ${yP - 22}`, MUTE, 2.4) + box(c, yP, fmt(p.v), BLUE, 28) + (k ? txt(x - gap / 2, yP + 1, '+', { size: 26, fill: GOLD }) : '');
+        if (p.e && t.ex.has(p.v)) s += (solo && multi ? mqLn(`M${cx} 54V${yE - 18}`, MUTE, 2.4) : '') + txt(c, yE, p.e, { size: 22 });
+        if (p.e && t.hint.has(p.v)) s += txt(c, yH, /−/.test(p.e) ? 'smaller first' : 'smaller after', { size: 17, fill: RNV_Q });
+        if (!solo && t.let) s += rnvBox(c, yL, Math.max(56, romTo(p.v).length * 24 + 20), 46, romTo(p.v), t.fin && D.asked.includes(p.v) ? 4 : D.asked.includes(p.v) || O.see ? 2 : 3, 1, 30);
+        x += w + gap; });
+      s += box(cx, 30, fmt(n), RED, 30);
+      if (t.tot) s += (solo ? '' : rnvBr(C[0] - 24, C[C.length - 1] + 24, yL + 28)) + (solo ? '' : mqLn(`M${cx} ${yL + 36}V${yR - 24}`, '#5F6B7A', 2.4)) + rnvBox(cx, yR, rw, 48, numr, t.tot, 1, 32);
+      x = X0 + tot; if (i < D.ns.length - 1) { s += `<line x1="${x + 20}" x2="${x + 20}" y1="8" y2="${yR + 24}" stroke="#D5DAE1" stroke-width="2"/>`; x += 40; } });
+    const top = Math.max(...D.ns.map(romTop)), L = [...ROM_L.slice(0, top + 1)], kw = 50 + L.length * 62, w = Math.max(x + 8, kw + 16), used = D.ns.map(romTo).join(''), ky = yR + 32; let kx = (w - kw) / 2;
+    if (w > x + 8) s = `<g transform="translate(${(w - x - 8) / 2} 0)">${s}</g>`;
+    s += txt(kx, ky + 32, 'Key', { size: 20, anchor: 'start', fill: RNV_EX }); kx += 50;
+    L.forEach(c => { const on = O.key && used.includes(c); s += `<rect x="${kx}" y="${ky}" width="56" height="64" rx="7" fill="${on ? '#FFE9A8' : '#fff'}" stroke="${on ? GOLD : INK}" stroke-width="${on ? 3.4 : 2}"/>` + romT(kx + 28, ky + 23, c, { size: 27 }) + txt(kx + 28, ky + 49, fmt(ROM_V[c]), { size: 16, w: 700, fill: RNV_EX }); kx += 62; });
+    return { s, w: Math.round(w), h: ky + 67 };
+  }
+  function rnvTable(D, fin) {
+    const it = D.items, wd = it.every(q => rnvWords(q.v || q.n)), hd = wd ? ['Number', 'Words', 'Roman numeral'] : ['Number', 'Roman numeral'], ws = wd ? [130, 220, 230] : [180, 260], W = ws.reduce((a, b) => a + b, 0), rh = 76; let s = '', x = 8;
+    hd.forEach((h, c) => { s += `<rect x="${x}" y="8" width="${ws[c]}" height="52" fill="#E3ECF8" stroke="${INK}" stroke-width="2"/>` + txt(x + ws[c] / 2, 35, h, { size: 24 });
+      it.forEach((q, r) => { const n = q.v || q.n, y = 60 + r * rh, cx = x + ws[c] / 2, cy = y + rh / 2, rom = h === 'Roman numeral', t = rom ? romTo(n) : h === 'Words' ? rnvWords(n) : fmt(n), ask = rom ? q.dir === 'write' : q.dir === 'read' && (h === 'Number' || q.words);
+        s += `<rect x="${x}" y="${y}" width="${ws[c]}" height="${rh}" fill="#fff" stroke="${INK}" stroke-width="2"/>` + (ask ? rnvBox(cx, cy, fin ? ws[c] - 20 : 58, 50, t, fin ? 4 : 2, rom, rom ? 32 : h === 'Words' ? 28 : 32) : rom ? romT(cx, cy + 1, t, { size: 32 }) : txt(cx, cy + 1, t, { size: h === 'Words' ? 27 : 32 })); });
+      x += ws[c]; });
+    return { s, w: W + 16, h: 68 + rh * it.length };
+  }
+  function rnvPic(D0, L, i, z) {
+    const rs = D0.items.filter(q => q.r).map(q => q.r), ns = D0.items.filter(q => q.n && !q.r).map(q => q.n), small = ns.length > 0 && ns.every(n => n <= 12), all = L.join(' '), end = z.end || '', num = x => +x.replace(/,/g, '');
+    const D = { kind: D0.kind, items: D0.items, rs, ns, small, hints: /smaller letter/.test(all) };
+    const fin = z.last && !z.see, so = z.last && z.see && L.length > 1, tab = D0.kind === 'table';
+    if (tab && z.last) return romOut([rnvTable(D, fin)]);
+    D.asked = tab ? [] : [].concat(...rs.map(r => romGroups(r).filter(g => !rs.includes(g) && new RegExp(`\\b${g} = \\d`).test(end))), ...ns.map(n => romParts(n).map(p => p.v).filter(v => !ns.includes(v) && new RegExp(`(?:^|[^\\d,])${fmt(v)} = [IVXLCDM]`).test(end))));
+    D.prow = rs.some(r => { const g = romGroups(r); return g.length > 1 && (D.asked.length || g.some(q => q.length > 1)); });
+    const R = rs.map(() => ({ vals: new Set(), ex: new Set(), split: 0, parts: 0, tot: 0, fin })), N = ns.map(() => ({ split: 0, ex: new Set(), hint: new Set(), let: 0, tot: 0, fin })), O = { see: z.see, key: 0, cmp: 0, nums: 0 }; let cur = -1, ncur = -1, side = ns.length ? 'w' : 'r';
+    L.slice(0, i + 1).forEach(t => { let m;
+      if (ns.length) {
+        if ((m = /Split ([\d,]+)/.exec(t))) { ncur = ns.indexOf(num(m[1])); side = 'w'; if (ncur >= 0) { N[ncur].split = 1; if (small) N[ncur].ex.add(ns[ncur]); } }
+        const sc = [];
+        for (const q of t.matchAll(/([\d,]+) is ((?:[\d,]+)(?: [+−] [\d,]+)+)/g)) { const v = num(q[1]), k = ns.indexOf(v); if (k >= 0) { N[k].ex.add(v); N[k].split = 1; sc.push(v); } else ns.forEach((n, j) => { if ((ncur < 0 || j === ncur) && romParts(n).some(p => p.v === v)) { N[j].ex.add(v); sc.push(v); } }); }
+        if ((m = /smaller letter (first|after)/.exec(t))) ns.forEach((n, j) => rnvPs(n, D).forEach(p => { if (p.e && (sc.length ? sc.includes(p.v) && (n === p.v || j === ncur || ncur < 0) : 1) && (m[1] === 'first') === /−/.test(p.e)) N[j].hint.add(p.v); }));
+        if (/on the key|with the key/.test(t)) { O.key = 1; N.forEach(q => { q.let = 1; }); if (!/Join/.test(all)) N.forEach(q => { q.tot = 1; }); }
+        if (/Join/.test(t)) N.forEach(q => { q.tot = 1; });
+      }
+      if (rs.length) {
+        if ((m = /(?:Split )?\b([IVXLCDM]{2,}): /.exec(t))) { const k = rs.indexOf(m[1]); if (k >= 0) { cur = k; if (/Split/.test(t)) { R[k].split = 1; side = 'r'; } } }
+        const put = (g, f) => { const hit = cur >= 0 && romGroups(rs[cur]).includes(g) ? [cur] : rs.map((r, k) => romGroups(r).includes(g) ? k : -1).filter(k => k >= 0); hit.forEach(f); return hit.length; };
+        for (const q of t.matchAll(/\b(Each )?([IVXLCDM]+) is ([\d,]+(?: [+−] [\d,]+)*)/g)) { if (!put(q[2], k => R[k].ex.add(q[2])) && q[2].length === 1) R.forEach(o => o.vals.add(q[2])); }
+        if (/\b(?:after|before) [IVXLCDM]\b/.test(t)) { m = /^([IVXLCDM]+): /.exec(t); const g = m && m[1]; if (g && !rs.includes(g)) put(g, k => R[k].ex.add(g)); else rs.forEach((r, k) => { if (!g || r === g) romGroups(r).forEach(q => R[k].ex.add(q)); }); if (!g && /Add: /.test(t) && !/^Add |Work out/m.test(L.join('\n'))) R.forEach(o => { o.tot = 1; }); }
+        if ((m = /^([IVXLCDM]+): add the parts/.exec(t))) { const k = rs.indexOf(m[1]); if (k >= 0) { R[k].parts = 1; R[k].tot = 1; } }
+        else if (side === 'r' && /^(?:Work out|Add )/.test(t)) R.forEach(o => { o.parts = 1; o.tot = D.kind === 'compare' && !z.see ? 3 : 1; });
+        if (D.kind === 'compare' && /Compare/.test(t)) { O.cmp = 1; O.nums = !z.see; }
+      } });
+    if (fin || so) { R.forEach((o, k) => { o.parts = 1; o.split = 1; romGroups(rs[k]).forEach(g => o.ex.add(g)); o.tot = D.kind === 'compare' ? fin ? 3 : 1 : fin ? 4 : 2; }); N.forEach((o, k) => { o.let = 1; o.split = 1; o.tot = fin ? 4 : 2; }); O.cmp = fin ? 4 : 2; O.nums = O.nums || fin; }
+    return romOut([tab && side === 'r' ? rnvReadAll(D, R, O) : ns.length ? rnvWriteAll(D, N, O) : rnvReadAll(D, R, O)]);
+  }
+  function rnvDraw(r, items, el) {
+    if (!r || items.length > 3 || items.some(q => /^[IVXLCDM]$/.test(q.r || romTo(q.n)))) return r;
+    const G = window.AwsajGaps, nb = x => String(x && x.text || x).replace(/\u00a0/g, ' '), dd = () => { const d = G && G.data ? G.data(el) : null; return d && d.steps ? d.steps.map(nb) : []; }, S = r.see.map(nb), D = { kind: r.kind, items };
+    r.see.forEach((x, i) => { x.pic = () => { const W = dd(); return rnvPic(D, S, i, { see: true, last: i === S.length - 1, end: W[W.length - 1] || '' }); }; });
+    return cuMark(r, (said, now, o) => { const L = o.all.map(nb); return rnvPic(D, L, o.k, { last: o.last, end: L[L.length - 1] }); });
+  }
   T.push({ id: 'roman-numerals', match(t, ctx) {
     ctx = ctx || {};
     const quick = ctx.mode === 'quick', el = ctx.el, L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
@@ -31297,7 +31393,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     if (/True|False|Circle|Explain|Which|\bsays?\b|correct|wrong|\bYes\b|\bNo\b|missing|machine|o’clock|o'clock|half past|clock/i.test(w)) return null;
     const R = '[IVXLCDM]+', N = '\\d{1,3}(?:,\\d{3})?|\\d{1,4}', num = s => +String(s).replace(/,/g, '');
     const one = s => /^[IVXLCDM]$/.test(s) || /^(1|5|10|50|100|500|1,?000)$/.test(String(s));   // one key letter: only beside a numeral that is not (the key gives it)
-    const ret = (kind, make, see) => ({ type: 'roman-numerals', kind, make: quick ? [] : make, see });
+    const ret = (kind, make, see) => rnvDraw({ type: 'roman-numerals', kind, make: quick ? [] : make, see }, items, el);
     const items = [];   // {dir: 'read', r, v} | {dir: 'write', n}
     let kind = null, so = null, add = null, parts = false, pick = false, m;
     const addR = r => { const v = romFrom(r); if (v == null) return false; items.push({ dir: 'read', r, v }); return true; };
@@ -31412,8 +31508,7 @@ const by = z.el || z.g; g += (z.t != null ? (by ? '' : k) + fdpG(z.t, x + 4, y +
     // table: one row to write, one to read; one picture with both
     if (Ns.length !== 1 || Rs.length !== 1) return null;
     const seeT = writeSee(st => () => romOut(romWriteAll(Ns, st).concat(romReadAll(Rs, [0])))).concat(readSee(st => () => romOut(romWriteAll(Ns, [3]).concat(romReadAll(Rs, st)))));
-    const blank = b => ({ s: '', w: b.w, h: b.h });
-    const makeT = writeMake(k => () => romOut(romMakeW(Ns, k, small).concat([blank(romSticks(Rs, 3))]))).concat(readMake(k => () => romOut(romMakeW(Ns, 3, small).concat([romSticks(Rs, k)]))));
+    const makeT = writeMake(k => () => romOut(romMakeW(Ns, k, small))).concat(readMake(k => () => romOut([romSticks(Rs, k)])));
     return ret('table', makeT, last(seeT, 'So complete the table.'));
   } });
 
