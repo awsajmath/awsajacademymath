@@ -335,9 +335,71 @@
     return [{ k: 0, say: `${sh(a)} × ${b}: the ${t} is ${t} tens, ${t * 10}.` }, { k: L[n].k, say: `The ones line: ${sh(a)} × ${o} = ${sh(a * o)}.` }, { k: L[n + 1].k, say: `The tens line: multiply by ${t * 10}, not ${t}.<br>Write 0 in the ones place first.` },
       { k: L[2 * n + 1].k, fin: 1, say: `${sh(a)} × ${t * 10} = ${AN(sh(a * t * 10))}, not ${sh(m[3])}. So it is ${AN('False')}.` + E0().end(`The ${t} is in the tens place, so it is worth ${t * 10}.`, `Times ${E0().b('tens')}: write the ${E0().b('0')} first.`) }];
   }
-  const setTo = (S, s) => { S.more = []; S.op = s.op; S.a = String(s.a); S.b = String(s.b); S.mode = 'steps'; S.vals = {}; S.sel = null; S.hid = {}; delete S.hold; if (s.op === '÷') S.layout = 'short'; };
+  /* "Find the missing digits" (23 Dec): the sum in the problem's own chart with some digits left out. One place a step, ones
+     first; every box is a small sum of its own place, with the exchange said. The digits left out are read from the chart
+     (its headings and rows), the whole sum from the answer line. S.md: which digits are the found ones (blue). */
+  function readMiss() {
+    const el = TK.probEl && TK.probEl(); if (!el || !/missing digits?/i.test(el.textContent)) return null;
+    const an = el.querySelector('.answer'), K = String(an ? an.textContent : '').replace(/(\d),(?=\d{3})/g, '$1').replace(/[−–]/g, '-').replace(/\s+/g, ' ');
+    for (const svg of el.querySelectorAll('svg')) {
+      const T0 = [...svg.querySelectorAll('text')].map(t => ({ t: t.textContent.trim(), x: +t.getAttribute('x'), y: +t.getAttribute('y') })), hd = T0.filter(t => /^(Th|H|T|O|Tens|Ones)$/.test(t.t));
+      const xs = hd.map(t => t.x).sort((a, b) => b - a), dg = T0.filter(t => /^\d$/.test(t.t)); if (xs.length < 2 || xs.length > 4 || !dg.length || dg.length !== T0.filter(t => /\d/.test(t.t)).length) continue;
+      const ys = []; dg.forEach(t => { if (!ys.some(y => Math.abs(y - t.y) < 12)) ys.push(t.y); }); ys.sort((a, b) => a - b); if (ys.length !== 3) continue;
+      const G = dg.map(t => ({ d: +t.t, r: ys.findIndex(y => Math.abs(y - t.y) < 12), p: xs.findIndex(x => Math.abs(x - t.x) < 14) })); if (G.some(g => g.p < 0)) continue;
+      for (const m of K.matchAll(/(?<!\d)(\d+) ([-+]) (\d+) = (\d+)(?!\d)/g)) {
+        const V = [m[1], m[3], m[4]], op = m[2]; if (calc(op, +V[0], +V[1]) !== +V[2] || V.some(v => v.length > xs.length)) continue;
+        if (!G.every(g => DG(V[g.r], g.p) === g.d) || G.length !== new Set(G.map(g => g.r + ',' + g.p)).size) continue;
+        const miss = []; V.forEach((v, r) => { for (let p = 0; p < v.length; p++) if (!G.some(g => g.r === r && g.p === p)) miss.push({ r, p }); });
+        if (miss.length && miss.length < 5 && new Set(miss.map(x => x.p)).size === miss.length) return { op, a: V[0], b: V[1], r: V[2], miss };
+      }
+    }
+    return null;
+  }
+  function demoMiss() {
+    const z = readMiss(); if (!z) return null; const S1 = { op: z.op, a: z.a, b: z.b, more: [], mode: 'steps', layout: 'long', carry: 'below' }, m = model({ s: S1 }); if (!m || m.answer.replace(/,/g, '') !== z.r) return null;
+    const E = E0(), n = Math.max(z.a.length, z.b.length, z.r.length), Q = '□', add = z.op === '+', big = m.items.map((it, i) => ({ it, i })).filter(x => !x.it.pre && m.rows[x.it.r].h === 'big' && x.it.c >= 0 && ['given', 'ans'].includes(x.it.k));
+    const gr = [...new Set(big.filter(x => x.it.k === 'given').map(x => x.it.r))].sort((x, y) => x - y), rA = Math.max(...big.filter(x => x.it.k === 'ans').map(x => x.it.r)), at = (r, p) => { const f = big.find(x => x.it.c === m.pv.indexOf(p) && x.it.r === (r === 2 ? rA : gr[r])); return f ? f.i : -1; };
+    const mi = z.miss.map(x => ({ p: x.p, i: at(x.r, x.p) })); if (mi.some(x => x.i < 0)) return null;
+    const L = [], pn = p => PV[p][1], md = {}; mi.forEach(x => { md[x.i] = 1; }); let c = 0, k0 = 0;
+    for (let p = 0; p < n; p++) {
+      const a = DG(z.a, p), b = DG(z.b, p), r = DG(z.r, p), x = z.miss.find(q => q.p === p), w = x ? x.r : -1, ri = at(2, p); let say, d = null, nc = 0;
+      const N = cap(pn(p)), one = pn(p + 1 > 3 ? 3 : p + 1) && one1(p + 1);
+      if (add) {
+        if (a == null && b == null) continue;                                       // the 1 of a new place is written with the place before
+        const ds = [a, b].filter(v => v != null), t = ds.reduce((u, v) => u + v, 0) + c, last = p === Math.max(z.a.length, z.b.length) - 1, ex = `Exchange 10 ${pn(p)} for 1 ${one}: ${q1(1)}.`; nc = t > 9 ? 1 : 0; const cc = c ? ' + 1' : '';
+        if (w === 0 || w === 1) { d = w ? b : a; const o = w ? a : b; if (o == null) { say = `${N}: ${c ? `${Q} + 1` : Q} = ${r}. The missing digit is ${AN(d)}.`; } else say = nc ? `${N}: ${o}${cc} + ${Q} ends in ${r}. It makes ${t}, because ${r} is less than ${o + c}.<br>${o}${cc} + ${AN(d)} = ${t}.` : `${N}: ${o}${cc} + ${Q} = ${r}.<br>${o}${cc} + ${AN(d)} = ${r}.`; if (nc && r >= o + c) return null; }
+        else if (w === 2) { d = r; say = `${N}: ${ds.join(' + ')}${cc} = ${t}.<br>Write ${AN(d)}.`; }
+        else say = `${N}: ${ds.join(' + ')}${cc} = ${t}. No box here.`;
+        if (nc && !last) say += ` ${ex}`; else if (nc && z.miss.some(q => q.p > p)) return null;
+      } else {
+        if (a == null) continue; const top = a - c, bd = b || 0; if (top < 0) return null; const need = top < bd, T1 = need ? top + 10 : top; nc = need ? 1 : 0; const from = c ? `${a} − 1 = ${top}. ` : '';
+        if (w === 1) { d = b; say = `${N}: ${from}${need ? `${top} − ${Q} = ${r} does not work. ${top} is less than ${r}. Exchange 1 ${one}: ${T1}.` : `${top} − ${Q} = ${r}.`}<br>${T1} − ${AN(d)} = ${r}.`; if (need && top >= r) return null; }
+        else if (w === 0) { d = a; const u = r + bd; say = `${N}: ${Q}${c ? ' − 1' : ''}${b == null ? '' : ` − ${b}`} = ${r}. Add back: ${[r].concat(b == null ? [] : b, c ? 1 : []).join(' + ')} = ${u + c}.<br>` + (need ? `Write ${AN(d)}. The other 10 ${pn(p)} came from 1 ${one}.` : `Write ${AN(d)}.`); }
+        else if (w === 2) { d = r; say = `${N}: ${from}${need ? `We can't take ${bd} from ${top}. Exchange 1 ${one}: ${T1}.` : ''}<br>${T1} − ${bd} = ${r}. Write ${AN(d)}.`; }
+        else say = `${N}: ${from}${need ? `We can't take ${bd} from ${top}. Exchange 1 ${one}: ${T1}.<br>` : ''}${b == null ? `Nothing to take away: ${r}.` : `${T1} − ${bd} = ${r}.`} No box here.`;
+      }
+      const k = ri >= 0 ? m.items[ri].s : k0; k0 = Math.max(k0, k); L.push({ p, k: k0, say, d, w, i: x ? at(x.r, p) : -1, r, a, b }); c = nc;
+    }
+    const hidAt = j => { const h = {}; L.forEach((s, q) => { if (q >= j && s.i >= 0) h[s.i] = true; }); return h; }, f = sh, line = `${f(z.a)} ${SYM[z.op]} ${f(z.b)} = ${f(z.r)}`;
+    const set = (S, k, j) => { S.more = []; S.op = z.op; S.a = z.a; S.b = z.b; S.layout = 'long'; S.carry = 'below'; S.mode = 'steps'; S.vals = {}; S.sel = null; S.k = k; S.md = md; S.hid = hidAt(j); };
+    if (new Set(L.filter(s => s.i >= 0).map(s => s.i)).size !== z.miss.length) return null;
+    const steps = L.map((s, j) => ({ say: s.say, run: S => set(S, s.k, j + 1), try: s.d == null ? false : { ask: `${cap(pn(s.p))}: find the missing digit. [[${s.d}]]`, hint: 'Use the 2 digits in this place, and any small 1.' }, anim: ctx => {
+      const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'); if (!Mo || !svg) return null; const q = Mo.seq(svg), from = j ? L[j - 1].k : 0, el = i => svg.querySelector(`[data-it="${i}"] text`), cc = m.pv.indexOf(s.p);
+      const R = big.filter(x => x.it.c === cc && x.i !== s.i).map(x => svg.querySelector(`[data-it="${x.i}"] .hit`)).filter(Boolean); if (R.length) q.ring(R, { gap: 380, pad: -2 });
+      const X = m.items.map((it, i) => it.x != null && it.x > from && it.x <= s.k ? svg.querySelector(`[data-x="${i}"]`) : null).filter(Boolean); if (X.length) q.draw(X);
+      const sm = m.items.map((it, i) => it.s > from && it.s <= s.k && (it.pre || m.rows[it.r].h === 'small') ? el(i) : null).filter(Boolean); if (sm.length) q.appear(sm, { gap: 260 });
+      if (s.i >= 0 && el(s.i)) q.appear([el(s.i)]); return q.play(); } }));
+    if (!steps.length) return null;
+    steps.unshift({ say: `${z.miss.length > 1 ? `${z.miss.length} digits are` : 'One digit is'} missing. Read each place, top to bottom.<br>Start with the ones.`, run: S => set(S, 0, 0), try: false, anim: ctx => { const Mo = window.AwsajMotion, svg = ctx.v.box.querySelector('svg'), R = svg && mi.map(x => svg.querySelector(`[data-it="${x.i}"] .hit`)).filter(Boolean); return Mo && R && R.length ? Mo.seq(svg).ring(R, { gap: 380, pad: -2 }).play() : null; } });
+    const e = E.end(add ? `Check: ${f(z.r)} − ${f(z.b)} = ${f(z.a)}.` : `Check: ${f(z.r)} + ${f(z.b)} = ${f(z.a)}.`, `Start with the ones. ${E.b('One place')} at a time.`);
+    steps[steps.length - 1].say += `<br>So ${line}.` + e;
+    const M = (v, r) => [...v].map((d, i) => (v.length === 4 && i === 1 ? ',' : '') + (z.miss.some(q => q.r === r && q.p === v.length - 1 - i) ? Q : d)).join('');
+    return { guide: 1, eq: done => { const F = done ? f : M; return `${E.g(F(z.a, 0))}${E.op(SYM[z.op])}${E.g(F(z.b, 1))}<span class="eq-op">=</span>${E.g(F(z.r, 2))}`; }, steps };
+  }
+  const setTo = (S, s) => { delete S.md; S.more = []; S.op = s.op; S.a = String(s.a); S.b = String(s.b); S.mode = 'steps'; S.vals = {}; S.sel = null; S.hid = {}; delete S.hold; if (s.op === '÷') S.layout = 'short'; };
   const endOf = (S0, s) => { const m = model({ s: Object.assign({}, S0, { op: s.op, a: String(s.a), b: String(s.b), mode: 'steps' }, s.op === '÷' ? { layout: 'short' } : {}) }); return m ? m.steps.length - 2 : null; };
   function demo(ctx, P) {
+    try { const z = demoMiss(); if (z) return z; } catch (e) { }
     const d = demo0(ctx, P); if (d || !ctx.start) return d;
     try {
       if (/missing digits?/i.test(String((P && P.text) || ''))) return null; const S0 = JSON.parse(ctx.start), t = tensLine(S0), base = s => ({ op: s.op, a: s.a, b: s.b });
@@ -461,7 +523,7 @@
       if (ctx.dplan) return [];                    // the answer box is in the equation: the picture keeps its room
       return [{ k: 'r', label: 'Answer', val: m ? m.answer : '?', big: true }];
     },
-    rebuild(s) { Object.assign(s, { k: 0, vals: {}, marks: null, crossed: {}, showAns: false, sel: null, hdr: null, typed: 0, note: '', hid: {} }); },
+    rebuild(s) { delete s.md; Object.assign(s, { k: 0, vals: {}, marks: null, crossed: {}, showAns: false, sel: null, hdr: null, typed: 0, note: '', hid: {} }); },
     controls(ctx) {
       const s = ctx.s, m = model(ctx), N = m ? m.steps.length : 0, int = v => Math.round(+v || 0);
       const nb = k => ({ t: 'step', k, label: k === 'a' ? 'First number' : 'Second number', val: int(s[k]), html: esc(s[k] || '?'), min: 0, max: 99999, opt: true,
@@ -536,9 +598,9 @@
       this.fitRows(ctx, m);
       const g = geom(m), { Y, H, X } = g, last = m.steps.length - 1, manual = s.mode === 'manual', K = manual ? (s.showAns || s.all ? last : -1) : clamp(s.k, 0, last);
       if (!manual && s.k > last) s.k = last;
-      const vis = it => manual ? (GIVEN.has(it.k) || s.showAns || s.all) : it.s <= K;
+      const vis = it => manual ? (GIVEN.has(it.k) || s.showAns || s.all) : it.s <= K || (s.md && it.k === 'ans');
       // Show me: the digits written so far in black, the small exchanged digits orange, the answer blue (boxed) at the end
-      const dm = ctx.mode === 'show' && !!ctx.dplan, end = dm && K === last, dmC = it => !dm ? null : it.k === 'ans' || it.k === 'rlbl' ? (end ? 'var(--dm-blue)' : 'var(--ink)') : it.k === 'work' ? (it.pre || m.rows[it.r].h === 'small' ? '#c25400' : 'var(--ink)') : null;
+      const dm = ctx.mode === 'show' && !!ctx.dplan, end = dm && K === last, dmC = (it, i) => !dm ? null : s.md ? (s.md[i] ? 'var(--dm-blue)' : it.k === 'work' && (it.pre || m.rows[it.r].h === 'small') ? '#c25400' : 'var(--ink)') : it.k === 'ans' || it.k === 'rlbl' ? (end ? 'var(--dm-blue)' : 'var(--ink)') : it.k === 'work' ? (it.pre || m.rows[it.r].h === 'small' ? '#c25400' : 'var(--ink)') : null;
       if (manual && !s.sel && !s.showAns && !Object.keys(s.vals).length) { const f = m.items.filter(it => ['ans', 'work'].includes(it.k) && !it.pre && m.rows[it.r].h === 'big').sort((x, y) => x.s - y.s)[0]; if (f) s.sel = keyOf(f.r, f.c, false); }       // the first square to write in is picked
       let o = '';
       const sp = !manual && m.steps[K], bodyTop = Y[1], bodyBot = Y[Y.length - 1] + H[H.length - 1];
@@ -559,7 +621,7 @@
       const selI = ctx.sel && ctx.sel.i;
       m.items.forEach((it, i) => {
         if (!vis(it)) return;
-        const t = textOf(it, g, preAt), b = boxOf(it, g), hid = s.hid[i] && !s.all, c = s.col['i' + i] || dmC(it);
+        const t = textOf(it, g, preAt), b = boxOf(it, g), hid = s.hid[i] && !s.all, c = s.col['i' + i] || dmC(it, i);
         o += `<g class="cm-d${selI === i ? ' sel' : ''}" data-it="${i}"><rect class="hit" x="${r1(b[0])}" y="${r1(b[1])}" width="${r1(b[2])}" height="${r1(b[3])}" rx="6"/>` +
           (hid ? `<rect class="qbox" x="${r1(b[0] + 4)}" y="${r1(b[1] + 4)}" width="${r1(b[2] - 8)}" height="${r1(b[3] - 8)}" rx="6"/>` + T(t[0], t[1], '?', t[2] * 0.8, 'qtxt')
             : T(t[0], t[1], it.t, t[2], 'cm-' + (['given', 'sign', 'ph', 'work', 'ans', 'rlbl'].includes(it.k) ? it.k : 'given')).replace('class="cm-', c ? `style="fill:${esc(c)}" class="cm-` : 'class="cm-')) + '</g>';
@@ -574,7 +636,7 @@
         });
         if (m.cross) m.items.forEach(it => { if (it.k === 'given' && it.c >= 0) { const b = boxOf(it, g), kk = 'g' + keyOf(it.r, it.c, false); if (s.sel === kk) o += `<rect x="${r1(b[0] + 2)}" y="${r1(b[1] + 2)}" width="${r1(b[2] - 4)}" height="${r1(b[3] - 4)}" rx="5" fill="none" stroke="var(--q)" stroke-width="3" pointer-events="none"/>`; o += `<rect class="cm-slot" data-slot="${kk}" x="${r1(b[0] + C * 0.4)}" y="${r1(b[1])}" width="${r1(b[2] - C * 0.4)}" height="${r1(b[3])}"/>`; } });
       }
-      if (end) { const an = m.items.filter(it => it.k === 'ans' || it.k === 'rlbl'); if (an.length) { const r = an[0].r, c0 = Math.min(...an.map(it => it.c)), c1 = Math.max(...an.map(it => it.c)); o += `<rect class="cm-ansbox" x="${r1(X(c0) + 1)}" y="${r1(Y[r] + 3)}" width="${r1((c1 - c0 + 1) * C - 2)}" height="${r1(H[r] - 6)}" rx="10" fill="none" stroke="var(--dm-blue)" stroke-width="4.5" pointer-events="none"/>`; } }
+      if (end && !s.md) { const an = m.items.filter(it => it.k === 'ans' || it.k === 'rlbl'); if (an.length) { const r = an[0].r, c0 = Math.min(...an.map(it => it.c)), c1 = Math.max(...an.map(it => it.c)); o += `<rect class="cm-ansbox" x="${r1(X(c0) + 1)}" y="${r1(Y[r] + 3)}" width="${r1((c1 - c0 + 1) * C - 2)}" height="${r1(H[r] - 6)}" rx="10" fill="none" stroke="var(--dm-blue)" stroke-width="4.5" pointer-events="none"/>`; } }
       // bring-down arrows: the head's tip is the line's end, along the line (straight down)
       m.arrows.forEach(a => {
         if (!(manual ? (s.showAns || s.all) : a.s <= K)) return;
