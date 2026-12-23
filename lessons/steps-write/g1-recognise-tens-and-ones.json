@@ -333,6 +333,7 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide. Card fault: the key text starts with the card text (for example \"1★Write the number.7 tens 2 ones · 72\")."
  },
  "exit-0": {
+  "fill": ["45"],
   "goal": "We find: the number the rods and cubes show.",
   "steps": [
    "Count the tens in 10s: 10, 20, 30, 40.",

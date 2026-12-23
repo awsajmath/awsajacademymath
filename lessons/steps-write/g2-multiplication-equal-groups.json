@@ -99,6 +99,7 @@
   "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
  },
  "youdo-0": {
+  "fill": ["4", "3"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the plates: 4.",

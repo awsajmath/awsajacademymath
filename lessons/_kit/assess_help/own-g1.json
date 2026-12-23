@@ -2067,7 +2067,12 @@
 "C: 5, 4, 3. The groups are not equal. No.",
 "So circle A and B."
 ],
-"why": "Shared equally means each group has the same number."
+"why": "Shared equally means each group has the same number.",
+"fill": [
+"5",
+"4",
+"3"
+]
 }
 },
 "0556af21d377": {
@@ -27755,7 +27760,12 @@
 "C: 5, 4, 3. The groups are not equal. No.",
 "So circle A and B."
 ],
-"why": "Shared equally means each group has the same number."
+"why": "Shared equally means each group has the same number.",
+"fill": [
+"5",
+"4",
+"3"
+]
 }
 },
 "57e58b54d84d": {
@@ -37964,7 +37974,89 @@
 "Count the rings. || There are 5.",
 "So there are 5 groups of 2: 10 ÷ 2 = 5."
 ],
-"why": "Each ring holds 2. The rings are the groups."
+"why": "Each ring holds 2. The rings are the groups.",
+"makePics": [
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": []
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+}
+],
+"seePics": [
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+[
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+{
+"k": "eq",
+"rows": [
+"? groups of 2"
+]
+}
+]
+]
 }
 },
 "834aec1dbe5e": {
@@ -40428,7 +40520,89 @@
 "Count the rings. || There are 5.",
 "So there are 5 groups of 2: 10 ÷ 2 = 5."
 ],
-"why": "Each ring holds 2. The rings are the groups."
+"why": "Each ring holds 2. The rings are the groups.",
+"makePics": [
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": []
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+}
+],
+"seePics": [
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+[
+{
+"k": "arr",
+"r": 5,
+"c": 2,
+"hr": [
+0,
+1,
+2,
+3,
+4
+]
+},
+{
+"k": "eq",
+"rows": [
+"? groups of 2"
+]
+}
+]
+]
 }
 },
 "909fba7e1c9c": {
@@ -44127,7 +44301,93 @@
 "Count the rings. || There are 6.",
 "So there are 6 groups of 5: 30 ÷ 5 = 6."
 ],
-"why": "Each ring holds 5. The rings are the groups."
+"why": "Each ring holds 5. The rings are the groups.",
+"makePics": [
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": []
+},
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+}
+],
+"seePics": [
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0
+]
+},
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+},
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+},
+[
+{
+"k": "arr",
+"r": 6,
+"c": 5,
+"hr": [
+0,
+1,
+2,
+3,
+4,
+5
+]
+},
+{
+"k": "eq",
+"rows": [
+"? groups of 5"
+]
+}
+]
+]
 }
 },
 "a12fce74bad7": {
@@ -44499,7 +44759,12 @@
 "There are 2 single marks. Count on: || 11, 12.",
 "So the total for red is 12."
 ],
-"why": "The marks and the total show the same number in 2 ways."
+"why": "The marks and the total show the same number in 2 ways.",
+"fill": [
+"12",
+"12",
+"12"
+]
 }
 },
 "a475874f82ab": {
@@ -46380,7 +46645,11 @@
 "With no tens, the number is only the ones.",
 "So there are 0 tens and 8 ones. The number is 8."
 ],
-"why": "With no tens, the number is just the ones: 8."
+"why": "With no tens, the number is just the ones: 8.",
+"fill": [
+"8",
+"8"
+]
 }
 },
 "ad77a164ba06": {
@@ -48518,7 +48787,12 @@
 "There are 3 single marks. Count on: || 6, 7, 8.",
 "So the total for apple is 8."
 ],
-"why": "The marks and the total show the same number in 2 ways."
+"why": "The marks and the total show the same number in 2 ways.",
+"fill": [
+"8",
+"8",
+"8"
+]
 }
 },
 "b2abc867a778": {
@@ -70741,7 +71015,11 @@
 "With no tens, the number is only the ones.",
 "So there are 0 tens and 7 ones. The number is 7."
 ],
-"why": "With no tens, the number is just the ones: 7."
+"why": "With no tens, the number is just the ones: 7.",
+"fill": [
+"7",
+"7"
+]
 }
 },
 "f70dadb96d39": {

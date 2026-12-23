@@ -129,6 +129,7 @@
   "answer": "There are 18 counters."
  },
  "exit-0": {
+  "fill": ["18", "19"],
   "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
   "steps": [
    "Each box is 1 more.",

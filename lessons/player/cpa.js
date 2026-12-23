@@ -372,6 +372,16 @@
     const own = fillOf(st), Q = own ? qMarks(host) : [];
     if (own && Q.length === own.length) { putAll(Q, own); return; }
     try { fillAll(host, said); } catch (e) { console.warn('cpa fill', e); }
+    try { fillOne(host, st); } catch (e) { console.warn('cpa fill', e); }
+  }
+  // one or two ? left (a part-whole circle, the total of a tally chart drawn twice) and one number as the answer: that number goes in. Assessments only: every one was looked at
+  function fillOne(host, st) {
+    if (!((window.LESSON || {}).paper || {}).help) return; const Q = [...host.querySelectorAll('svg text')].filter(e => e.textContent.trim() === '?'), all = qMarks(host); if (!Q.length || Q.length > 2 || all.length !== Q.length) return;
+    const A = txt(String((st.data.src || {}).answer || '')), N = [...new Set(A.match(/\d[\d,]*(?:\.\d+)?(?![\d\/])/g) || [])], m = /=\s*(\d[\d,]*(?:\.\d+)?)\b[^=]*$/.exec(A); if (/\d\s*\/\s*\d/.test(A)) return;
+    const v = N.length === 1 ? N[0] : m && N.indexOf(m[1]) >= 0 ? m[1] : null; if (!v) return;
+    // a ? that stands for one digit of a chart ("4 ? 5 6") never gets the whole number
+    const T = [...host.querySelectorAll('svg text')], cell = e => { const r = e.getBoundingClientRect(), row = T.filter(t => { const q = t.getBoundingClientRect(); return t !== e && Math.abs(q.top + q.height / 2 - r.top - r.height / 2) < r.height * .4; }).map(t => t.textContent.trim()); return row.filter(s => /^\d$/.test(s)).length > 1 && !row.some(s => /^[+−×÷]$/.test(s)); };
+    if (v.length > 1 && Q.some(cell)) return; Q.forEach(e => putQ(e, v));
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it

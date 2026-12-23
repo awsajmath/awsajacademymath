@@ -1090,7 +1090,85 @@
 "Read the digits from the left. || 6, 4, 6.",
 "So the whole is 646."
 ],
-"why": "Each part is one column's value. Together they make 646."
+"why": "Each part is one column's value. Together they make 646.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 6
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 40 + 6"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"646"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"646"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"646"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 40 + 6 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "0149f643cf38": {
@@ -6298,7 +6376,85 @@
 "Read the digits from the left. || 6, 2, 8.",
 "So the numeral for 20 + 8 + 600 is 628."
 ],
-"why": "Each part is one column's value. Together they make 628."
+"why": "Each part is one column's value. Together they make 628.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 8 + 600"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"628"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"628"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"628"
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 8 + 600 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "102c7313cd10": {
@@ -9793,7 +9949,85 @@
 "Read the digits from the left. || 7, 1, 9.",
 "So the whole is 719."
 ],
-"why": "Each part is one column's value. Together they make 719."
+"why": "Each part is one column's value. Together they make 719.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 9
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 10 + 9"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 9
+}
+],
+"rows": [
+"719"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 9
+}
+],
+"rows": [
+"719"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 9
+}
+],
+"rows": [
+"719"
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 10 + 9 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "18e58aff253e": {
@@ -17149,7 +17383,85 @@
 "Read the digits from the left. || 8, 2, 8.",
 "So the numeral for 20 + 8 + 800 is 828."
 ],
-"why": "Each part is one column's value. Together they make 828."
+"why": "Each part is one column's value. Together they make 828.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 2,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 8 + 800"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"828"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"828"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 2,
+"O": 8
+}
+],
+"rows": [
+"828"
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 8 + 800 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "2addcb59ee41": {
@@ -23094,7 +23406,85 @@
 "Read the digits from the left. || 6, 3, 8.",
 "So the whole is 638."
 ],
-"why": "Each part is one column's value. Together they make 638."
+"why": "Each part is one column's value. Together they make 638.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 8"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"638"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"638"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"638"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 8 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "39bcbf19f12a": {
@@ -26398,7 +26788,85 @@
 "Read the digits from the left. || 6, 3, 9.",
 "So the whole is 639."
 ],
-"why": "Each part is one column's value. Together they make 639."
+"why": "Each part is one column's value. Together they make 639.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 9"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 9 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "40e681f834ad": {
@@ -27889,7 +28357,85 @@
 "Read the digits from the left. || 7, 1, 8.",
 "So the numeral for 10 + 8 + 700 is 718."
 ],
-"why": "Each part is one column's value. Together they make 718."
+"why": "Each part is one column's value. Together they make 718.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 8 + 700"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"718"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"718"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"718"
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 8 + 700 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "43c1942ca316": {
@@ -29067,7 +29613,85 @@
 "Read the digits from the left. || 8, 3, 6.",
 "So the whole is 836."
 ],
-"why": "Each part is one column's value. Together they make 836."
+"why": "Each part is one column's value. Together they make 836.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 6
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"800 + 30 + 6"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 6
+}
+],
+"rows": [
+"836"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 6
+}
+],
+"rows": [
+"836"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 6
+}
+],
+"rows": [
+"836"
+]
+},
+{
+"k": "eq",
+"rows": [
+"800 + 30 + 6 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "453f479b562c": {
@@ -42946,7 +43570,85 @@
 "Read the digits from the left. || 7, 1, 5.",
 "So the whole is 715."
 ],
-"why": "Each part is one column's value. Together they make 715."
+"why": "Each part is one column's value. Together they make 715.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 10 + 5"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 10 + 5 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "6b718ee93653": {
@@ -47134,7 +47836,85 @@
 "Read the digits from the left. || 6, 4, 8.",
 "So the whole is 648."
 ],
-"why": "Each part is one column's value. Together they make 648."
+"why": "Each part is one column's value. Together they make 648.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 40 + 8"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 8
+}
+],
+"rows": [
+"648"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 8
+}
+],
+"rows": [
+"648"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 4,
+"O": 8
+}
+],
+"rows": [
+"648"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 40 + 8 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "73c74fbd9b96": {
@@ -49662,7 +50442,85 @@
 "Read the digits from the left. || 7, 1, 6.",
 "So the numeral for 10 + 6 + 700 is 716."
 ],
-"why": "Each part is one column's value. Together they make 716."
+"why": "Each part is one column's value. Together they make 716.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 6
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 6 + 700"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 6
+}
+],
+"rows": [
+"716"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 6
+}
+],
+"rows": [
+"716"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 6
+}
+],
+"rows": [
+"716"
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 6 + 700 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "7ad65bb24717": {
@@ -53160,7 +54018,85 @@
 "Read the digits from the left. || 7, 3, 5.",
 "So the whole is 735."
 ],
-"why": "Each part is one column's value. Together they make 735."
+"why": "Each part is one column's value. Together they make 735.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 3,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 30 + 5"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 3,
+"O": 5
+}
+],
+"rows": [
+"735"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 3,
+"O": 5
+}
+],
+"rows": [
+"735"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 3,
+"O": 5
+}
+],
+"rows": [
+"735"
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 30 + 5 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "853d4a546aa1": {
@@ -53181,7 +54117,85 @@
 "Read the digits from the left. || 6, 3, 9.",
 "So the whole is 639."
 ],
-"why": "Each part is one column's value. Together they make 639."
+"why": "Each part is one column's value. Together they make 639.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 9"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"639"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 30 + 9 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "85a2906f0a36": {
@@ -59499,7 +60513,85 @@
 "Read the digits from the left. || 6, 1, 8.",
 "So the whole is 618."
 ],
-"why": "Each part is one column's value. Together they make 618."
+"why": "Each part is one column's value. Together they make 618.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 10 + 8"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"618"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"618"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 8
+}
+],
+"rows": [
+"618"
+]
+},
+{
+"k": "eq",
+"rows": [
+"600 + 10 + 8 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "9970ee9ea26f": {
@@ -62017,7 +63109,85 @@
 "Read the digits from the left. || 6, 1, 5.",
 "So the numeral for 10 + 5 + 600 is 615."
 ],
-"why": "Each part is one column's value. Together they make 615."
+"why": "Each part is one column's value. Together they make 615.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 5 + 600"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"615"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"615"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"615"
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 5 + 600 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "9c82be68df8f": {
@@ -62133,7 +63303,85 @@
 "Read the digits from the left. || 7, 4, 6.",
 "So the whole is 746."
 ],
-"why": "Each part is one column's value. Together they make 746."
+"why": "Each part is one column's value. Together they make 746.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 6
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 40 + 6"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"746"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"746"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 6
+}
+],
+"rows": [
+"746"
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 40 + 6 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "9fa35dd0150f": {
@@ -62580,7 +63828,85 @@
 "Read the digits from the left. || 7, 1, 5.",
 "So the numeral for 10 + 5 + 700 is 715."
 ],
-"why": "Each part is one column's value. Together they make 715."
+"why": "Each part is one column's value. Together they make 715.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 5 + 700"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 1,
+"O": 5
+}
+],
+"rows": [
+"715"
+]
+},
+{
+"k": "eq",
+"rows": [
+"10 + 5 + 700 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "a0ea51afbef4": {
@@ -67855,7 +69181,85 @@
 "Read the digits from the left. || 8, 3, 8.",
 "So the numeral for 30 + 8 + 800 is 838."
 ],
-"why": "Each part is one column's value. Together they make 838."
+"why": "Each part is one column's value. Together they make 838.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 8
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"30 + 8 + 800"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"838"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"838"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 8
+}
+],
+"rows": [
+"838"
+]
+},
+{
+"k": "eq",
+"rows": [
+"30 + 8 + 800 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "a8a198f9130d": {
@@ -74393,7 +75797,10 @@
 "Count the shaded parts. || There is 1.",
 "So 1 part is shaded: a third. Circle a third."
 ],
-"why": "The whole has 3 equal parts, so 1 part is 1 third."
+"why": "The whole has 3 equal parts, so 1 part is 1 third.",
+"fill": [
+"a third"
+]
 }
 },
 "b630c3f0e25b": {
@@ -76451,7 +77858,85 @@
 "Read the digits from the left. || 7, 4, 5.",
 "So the whole is 745."
 ],
-"why": "Each part is one column's value. Together they make 745."
+"why": "Each part is one column's value. Together they make 745.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 40 + 5"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 5
+}
+],
+"rows": [
+"745"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 5
+}
+],
+"rows": [
+"745"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 4,
+"O": 5
+}
+],
+"rows": [
+"745"
+]
+},
+{
+"k": "eq",
+"rows": [
+"700 + 40 + 5 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "bf65d50f6664": {
@@ -78398,7 +79883,85 @@
 "Read the digits from the left. || 8, 3, 9.",
 "So the numeral for 30 + 9 + 800 is 839."
 ],
-"why": "Each part is one column's value. Together they make 839."
+"why": "Each part is one column's value. Together they make 839.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 9
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"30 + 9 + 800"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"839"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"839"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 8,
+"T": 3,
+"O": 9
+}
+],
+"rows": [
+"839"
+]
+},
+{
+"k": "eq",
+"rows": [
+"30 + 9 + 800 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "c691d2cdfea4": {
@@ -88771,7 +90334,10 @@
 "Count the shaded parts. || There is 1.",
 "So 1 part is shaded: a quarter. Circle a quarter."
 ],
-"why": "The whole has 4 equal parts, so 1 part is 1 quarter."
+"why": "The whole has 4 equal parts, so 1 part is 1 quarter.",
+"fill": [
+"a quarter"
+]
 }
 },
 "ddcefc2ee36f": {
@@ -93616,7 +95182,85 @@
 "Read the digits from the left. || 7, 2, 6.",
 "So the numeral for 20 + 6 + 700 is 726."
 ],
-"why": "Each part is one column's value. Together they make 726."
+"why": "Each part is one column's value. Together they make 726.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 2,
+"O": 6
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 6 + 700"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 2,
+"O": 6
+}
+],
+"rows": [
+"726"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 2,
+"O": 6
+}
+],
+"rows": [
+"726"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 7,
+"T": 2,
+"O": 6
+}
+],
+"rows": [
+"726"
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 6 + 700 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "eabe7bc9d827": {
@@ -96898,7 +98542,80 @@
 "2 + 1 = 3. Now the whole bar is shaded.",
 "So I shade 1 more third."
 ],
-"why": "3 thirds make 1 whole and 2 are shaded, so 1 more fills the whole."
+"why": "3 thirds make 1 whole and 2 are shaded, so 1 more fills the whole.",
+"keep": [
+1,
+2,
+{
+"k": "own",
+"marks": [
+[
+"ring",
+186.3,
+13,
+80.7,
+106
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"fill",
+189.3,
+16,
+74.7,
+100,
+"o"
+],
+[
+"t",
+53.3,
+66,
+"1",
+"k",
+30
+],
+[
+"t",
+140.0,
+66,
+"2",
+"k",
+30
+],
+[
+"t",
+226.7,
+66,
+"3",
+"k",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"fill",
+189.3,
+16,
+74.7,
+100,
+"o"
+],
+[
+"ring",
+186.3,
+13,
+80.7,
+106
+]
+]
+}
+]
 }
 },
 "f544117d9bf9": {
@@ -99633,7 +101350,88 @@
 "3 + 1 = 4. Now the whole bar is shaded.",
 "So I shade 1 more quarter."
 ],
-"why": "4 quarters make 1 whole and 3 are shaded, so 1 more fills the whole."
+"why": "4 quarters make 1 whole and 3 are shaded, so 1 more fills the whole.",
+"keep": [
+1,
+2,
+{
+"k": "own",
+"marks": [
+[
+"ring",
+208.0,
+13,
+59.0,
+106
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"fill",
+211.0,
+16,
+53.0,
+100,
+"o"
+],
+[
+"t",
+42.5,
+66,
+"1",
+"k",
+30
+],
+[
+"t",
+107.5,
+66,
+"2",
+"k",
+30
+],
+[
+"t",
+172.5,
+66,
+"3",
+"k",
+30
+],
+[
+"t",
+237.5,
+66,
+"4",
+"k",
+30
+]
+]
+},
+{
+"k": "own",
+"marks": [
+[
+"fill",
+211.0,
+16,
+53.0,
+100,
+"o"
+],
+[
+"ring",
+208.0,
+13,
+59.0,
+106
+]
+]
+}
+]
 }
 },
 "f97513de33d2": {
@@ -100992,7 +102790,85 @@
 "Read the digits from the left. || 6, 2, 5.",
 "So the numeral for 20 + 5 + 600 is 625."
 ],
-"why": "Each part is one column's value. Together they make 625."
+"why": "Each part is one column's value. Together they make 625.",
+"keep": [
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 5
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 5 + 600"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 5
+}
+],
+"rows": [
+"625"
+]
+},
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 5
+}
+],
+"rows": [
+"625"
+],
+"hl": [
+"H",
+"T",
+"O"
+]
+},
+[
+{
+"k": "pv",
+"cols": "H T O",
+"cnt": [
+{
+"H": 6,
+"T": 2,
+"O": 5
+}
+],
+"rows": [
+"625"
+]
+},
+{
+"k": "eq",
+"rows": [
+"20 + 5 + 600 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "fc3e65132afd": {

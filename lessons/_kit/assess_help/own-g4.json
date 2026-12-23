@@ -244,7 +244,55 @@
 "Count by tens: 6 × 10 = 60.",
 "So 6/10 = 60/100."
 ],
-"why": "Each tenth is 10 hundredths. The shaded part stays the same size."
+"why": "Each tenth is 10 hundredths. The shaded part stays the same size.",
+"keep": [
+{
+"k": "sq100",
+"n": 10,
+"names": [
+"1 column: 10 small squares"
+]
+},
+{
+"k": "sq100",
+"n": 60,
+"names": [
+"6 columns"
+]
+},
+[
+{
+"k": "sq100",
+"n": 60,
+"names": [
+"6 columns of 10"
+]
+},
+{
+"k": "eq",
+"rows": [
+"6 × 10 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "sq100",
+"n": 60
+},
+{
+"k": "eq",
+"rows": [
+"6/10 = ?/100"
+],
+"size": 32
+}
+]
+],
+"fill": [
+"60"
+]
 }
 },
 "020b7d7295f8": {
@@ -1704,7 +1752,12 @@
 "Take away less, and more is left.",
 "So 5,560 − 927 > 5,560 − 1,370."
 ],
-"why": "Both start at the same number. The smaller take-away leaves more."
+"why": "Both start at the same number. The smaller take-away leaves more.",
+"fill": [
+"4,633",
+"4,190",
+">"
+]
 }
 },
 "0c04073e4514": {
@@ -2147,7 +2200,17 @@
 "Make the same jump: 2.82 + 0.13 = 2.95.",
 "So the rule is add 0.13. The next term is 2.95."
 ],
-"why": "A rule makes the same jump every time. We make that jump again for the next term."
+"why": "A rule makes the same jump every time. We make that jump again for the next term.",
+"fill": [
+"0.13",
+"0.13",
+"0.13",
+"2.95",
+"2.95",
+"0.13",
+"0.13",
+"0.13"
+]
 }
 },
 "0f0cbe591d60": {
@@ -2659,7 +2722,17 @@
 "Make the same jump: 2.82 + 0.13 = 2.95.",
 "So the rule is add 0.13. The next term is 2.95."
 ],
-"why": "A rule makes the same jump every time. We make that jump again for the next term."
+"why": "A rule makes the same jump every time. We make that jump again for the next term.",
+"fill": [
+"0.13",
+"0.13",
+"0.13",
+"2.95",
+"2.95",
+"0.13",
+"0.13",
+"0.13"
+]
 }
 },
 "101f6a8057a0": {
@@ -2832,7 +2905,121 @@
 "Thousands: 7 + 1 = 8.",
 "So 7,904 + 100 = 8,004."
 ],
-"why": "10 hundreds is the same as 1 thousand, so the thousands get 1 more."
+"why": "10 hundreds is the same as 1 thousand, so the thousands get 1 more.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 7,
+"H": 10,
+"O": 4
+}
+],
+"add": {
+"H": 1
+},
+"rows": [
+"7,904"
+],
+"hl": [
+"H"
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 7,
+"H": 10,
+"O": 4
+}
+],
+"add": {
+"H": 1
+},
+"hl": [
+"H"
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 1 = ?"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 8,
+"O": 4
+}
+],
+"add": {
+"Th": 1
+},
+"rows": [
+"_0__"
+],
+"hl": [
+"Th",
+"H"
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 8,
+"O": 4
+}
+],
+"add": {
+"Th": 1
+},
+"rows": [
+"?004"
+],
+"hl": [
+"Th"
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 8,
+"O": 4
+}
+],
+"rows": [
+"8,004"
+]
+},
+{
+"k": "eq",
+"rows": [
+"7,904 + 100 = ?"
+],
+"size": 32
+}
+]
+],
+"mid": {
+"4": [
+"8"
+]
+}
 }
 },
 "10fdcf142020": {
@@ -3966,7 +4153,15 @@
 "× 1,000: digits move 3 places left. || 8 × 1,000 = 8,000.",
 "So the answers are 80, 800 and 8,000."
 ],
-"why": "× moves the digits left: 1, 2 or 3 places for × 10, × 100 or × 1,000."
+"why": "× moves the digits left: 1, 2 or 3 places for × 10, × 100 or × 1,000.",
+"fill": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0"
+]
 }
 },
 "199806eb1bd7": {
@@ -4164,7 +4359,17 @@
 "Next: 28 − 4 = 24.",
 "So the rule is subtract 4. The next number is 24."
 ],
-"why": "Every jump takes away 4, so after 28 comes 24."
+"why": "Every jump takes away 4, so after 28 comes 24.",
+"fill": [
+"24",
+"4",
+"4",
+"4",
+"4"
+],
+"box": [
+"24"
+]
 }
 },
 "1a24289bfb07": {
@@ -4454,7 +4659,12 @@
 "Take away less, and more is left.",
 "So 5,560 − 717 > 5,560 − 2,380."
 ],
-"why": "Both start at the same number. The smaller take-away leaves more."
+"why": "Both start at the same number. The smaller take-away leaves more.",
+"fill": [
+"4,843",
+"3,180",
+">"
+]
 }
 },
 "1a48649168e8": {
@@ -4928,7 +5138,12 @@
 "Ones: 17 ÷ 3 is 5. 2 ones are left.",
 "So 437 ÷ 3 = 145 r 2."
 ],
-"why": "We share each place in turn. 2 is less than 3, so it cannot be shared: it is the remainder."
+"why": "We share each place in turn. 2 is less than 3, so it cannot be shared: it is the remainder.",
+"fill": [
+"5",
+"5",
+"2"
+]
 }
 },
 "1e2df60a5b25": {
@@ -6830,7 +7045,11 @@
 "− 100: 1 hundred becomes 0 hundreds. || 4,170 − 100 = 4,070.",
 "So the answers are 4,270 and 4,070."
 ],
-"why": "Adding or subtracting 100 changes the hundreds. The other digits stay the same."
+"why": "Adding or subtracting 100 changes the hundreds. The other digits stay the same.",
+"fill": [
+"2",
+"0"
+]
 }
 },
 "2b27cd81f7ff": {
@@ -7237,7 +7456,10 @@
 "Count the jumps: 7 jumps.",
 "So 21 ÷ 3 = 7. 21 is 7 times as many as 3."
 ],
-"why": "7 × 3 = 21, so 7 copies of 3 make 21."
+"why": "7 × 3 = 21, so 7 copies of 3 make 21.",
+"fill": [
+"7"
+]
 }
 },
 "2f55babe4f94": {
@@ -8016,7 +8238,11 @@
 "Whole − part = the other part: 3,000 − 1,400 = 1,600.",
 "So the missing numbers are 3,000 and 1,600."
 ],
-"why": "Adding and subtracting are opposites. The same 3 numbers make both facts."
+"why": "Adding and subtracting are opposites. The same 3 numbers make both facts.",
+"fill": [
+"3,000",
+"1,600"
+]
 }
 },
 "3431d9d7a98f": {
@@ -8957,7 +9183,10 @@
 "Each digit of 280 moves 2 places right.",
 "So 280 ÷ 100 = 2.8. Circle b)."
 ],
-"why": "÷ 100 takes us back to the start number."
+"why": "÷ 100 takes us back to the start number.",
+"fill": [
+"2.8"
+]
 }
 },
 "3a0478272353": {
@@ -9519,7 +9748,12 @@
 "Ones: 26 ÷ 4 is 6. 2 ones are left.",
 "So 586 ÷ 4 = 146 r 2."
 ],
-"why": "We share each place in turn. 2 is less than 4, so it cannot be shared: it is the remainder."
+"why": "We share each place in turn. 2 is less than 4, so it cannot be shared: it is the remainder.",
+"fill": [
+"6",
+"6",
+"2"
+]
 }
 },
 "3b5f87d53ff6": {
@@ -10524,7 +10758,84 @@
 "Take away 60: 6,100 − 60 = 6,040. Then 1 more.",
 "So 6,100 − 61 = 6,039. 61 × 99 = 6,039."
 ],
-"why": "99 groups of 61 is 1 group of 61 less than 100 groups."
+"why": "99 groups of 61 is 1 group of 61 less than 100 groups.",
+"keep": [
+0,
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"61",
+"6,100"
+]
+},
+2,
+{
+"hi": 6100,
+"k": "line",
+"lo": 6030,
+"step": 1,
+"lab": [
+6030,
+6040,
+6100
+],
+"jumps": [
+[
+6100,
+6040,
+"− 60",
+"b"
+]
+],
+"pts": [
+[
+6040,
+"?"
+]
+]
+},
+{
+"hi": 6100,
+"k": "line",
+"lo": 6030,
+"step": 1,
+"lab": [
+6030,
+6040,
+6100
+],
+"jumps": [
+[
+6100,
+6040,
+"− 60",
+"b"
+],
+[
+6040,
+6039,
+"− 1",
+"b"
+]
+],
+"pts": [
+[
+6039,
+"?"
+]
+]
+}
+],
+"mid": {
+"4": [
+"6,040"
+]
+}
 }
 },
 "4204be364f4c": {
@@ -14311,7 +14622,11 @@
 "− 100: 1 hundred becomes 0 hundreds. || 2,150 − 100 = 2,050.",
 "So the answers are 2,250 and 2,050."
 ],
-"why": "Adding or subtracting 100 changes the hundreds. The other digits stay the same."
+"why": "Adding or subtracting 100 changes the hundreds. The other digits stay the same.",
+"fill": [
+"2",
+"0"
+]
 }
 },
 "5850d36009c9": {
@@ -15015,7 +15330,17 @@
 "Next: 28 − 4 = 24.",
 "So the rule is subtract 4. The next number is 24."
 ],
-"why": "Every jump takes away 4, so after 28 comes 24."
+"why": "Every jump takes away 4, so after 28 comes 24.",
+"fill": [
+"24",
+"4",
+"4",
+"4",
+"4"
+],
+"box": [
+"24"
+]
 }
 },
 "60c672603141": {
@@ -17602,7 +17927,11 @@
 "Side b is opposite the 7 cm side.",
 "So a = 42 cm and b = 7 cm."
 ],
-"why": "A rectangle has 2 pairs of equal sides."
+"why": "A rectangle has 2 pairs of equal sides.",
+"fill": [
+"42",
+"7"
+]
 }
 },
 "69c10010de6b": {
@@ -17770,7 +18099,10 @@
 "Count the jumps: 4 jumps.",
 "So 12 ÷ 3 = 4. 12 is 4 times as many as 3."
 ],
-"why": "4 × 3 = 12, so 4 copies of 3 make 12."
+"why": "4 × 3 = 12, so 4 copies of 3 make 12.",
+"fill": [
+"4"
+]
 }
 },
 "6af6a18962b5": {
@@ -18086,7 +18418,13 @@
 "450 × 10 = 4,500. Each digit moves 1 more place.",
 "So 100 times the size of 45 is 4,500. Circle b) 4,500."
 ],
-"why": "2 places left is worth 10 × 10 = 100 times as much."
+"why": "2 places left is worth 10 × 10 = 100 times as much.",
+"fill": [
+"4",
+"5",
+"0",
+"0"
+]
 }
 },
 "6dbfec06d984": {
@@ -18458,7 +18796,121 @@
 "Thousands: 8 + 1 = 9.",
 "So 8,904 + 100 = 9,004."
 ],
-"why": "10 hundreds is the same as 1 thousand, so the thousands get 1 more."
+"why": "10 hundreds is the same as 1 thousand, so the thousands get 1 more.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 8,
+"H": 10,
+"O": 4
+}
+],
+"add": {
+"H": 1
+},
+"rows": [
+"8,904"
+],
+"hl": [
+"H"
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 8,
+"H": 10,
+"O": 4
+}
+],
+"add": {
+"H": 1
+},
+"hl": [
+"H"
+]
+},
+{
+"k": "eq",
+"rows": [
+"9 + 1 = ?"
+],
+"size": 32
+}
+],
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 9,
+"O": 4
+}
+],
+"add": {
+"Th": 1
+},
+"rows": [
+"_0__"
+],
+"hl": [
+"Th",
+"H"
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 9,
+"O": 4
+}
+],
+"add": {
+"Th": 1
+},
+"rows": [
+"?004"
+],
+"hl": [
+"Th"
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"cnt": [
+{
+"Th": 9,
+"O": 4
+}
+],
+"rows": [
+"9,004"
+]
+},
+{
+"k": "eq",
+"rows": [
+"8,904 + 100 = ?"
+],
+"size": 32
+}
+]
+],
+"mid": {
+"4": [
+"9"
+]
+}
 }
 },
 "7228a37156d3": {
@@ -19928,7 +20380,55 @@
 "Count by tens: 5 × 10 = 50.",
 "So 5/10 = 50/100."
 ],
-"why": "Each tenth is 10 hundredths. The shaded part stays the same size."
+"why": "Each tenth is 10 hundredths. The shaded part stays the same size.",
+"keep": [
+{
+"k": "sq100",
+"n": 10,
+"names": [
+"1 column: 10 small squares"
+]
+},
+{
+"k": "sq100",
+"n": 50,
+"names": [
+"5 columns"
+]
+},
+[
+{
+"k": "sq100",
+"n": 50,
+"names": [
+"5 columns of 10"
+]
+},
+{
+"k": "eq",
+"rows": [
+"5 × 10 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "sq100",
+"n": 50
+},
+{
+"k": "eq",
+"rows": [
+"5/10 = ?/100"
+],
+"size": 32
+}
+]
+],
+"fill": [
+"50"
+]
 }
 },
 "81b90bf75681": {
@@ -20126,7 +20626,13 @@
 "250 × 10 = 2,500. Each digit moves 1 more place.",
 "So 100 times the size of 25 is 2,500. Circle b) 2,500."
 ],
-"why": "2 places left is worth 10 × 10 = 100 times as much."
+"why": "2 places left is worth 10 × 10 = 100 times as much.",
+"fill": [
+"2",
+"5",
+"0",
+"0"
+]
 }
 },
 "8381a9a3dfd1": {
@@ -21691,12 +22197,120 @@
 ],
 "steps": [
 "+ 1,000 is 1 more thousand.",
-"Thousands: 3 + 1 = 4. 3,382 + 1,000 = 4,382.",
+"Thousands: 3 + 1 = 4. That makes 4,382.",
 "+ 10 is 1 more ten.",
-"Tens: 8 + 1 = 9. 3,382 + 10 = 3,392.",
+"Tens: 8 + 1 = 9. That makes 3,392.",
 "So the numbers are 4,382 and 3,392."
 ],
-"why": "When you add 1 to a place, only that digit changes here."
+"why": "When you add 1 to a place, only that digit changes here.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th"
+],
+"rows": [
+[
+"",
+"3,382"
+],
+[
+"+",
+"1,000"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th"
+],
+"rows": [
+[
+"",
+"3,382"
+],
+[
+"+",
+"1,000"
+],
+[
+"=",
+"?,382"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"T"
+],
+"rows": [
+[
+"",
+"3,382"
+],
+[
+"+",
+"10"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"T"
+],
+"rows": [
+[
+"",
+"3,382"
+],
+[
+"+",
+"10"
+],
+[
+"=",
+"3,3?2"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th",
+"T"
+],
+"rows": [
+[
+"",
+"3,382"
+],
+[
+"+ 1,000",
+"4,382"
+],
+[
+"+ 10",
+"3,392"
+]
+]
+}
+],
+"mid": {
+"2": [
+"4"
+],
+"4": [
+"9"
+]
+}
 }
 },
 "91cfb32496f5": {
@@ -22037,7 +22651,17 @@
 "Make the same jump: 20.8 − 0.6 = 20.2.",
 "So the rule is subtract 0.6. The next term is 20.2."
 ],
-"why": "A rule makes the same jump every time. We make that jump again for the next term."
+"why": "A rule makes the same jump every time. We make that jump again for the next term.",
+"fill": [
+"0.6",
+"0.6",
+"0.6",
+"20.2",
+"20.2",
+"0.6",
+"0.6",
+"0.6"
+]
 }
 },
 "94e8da68b382": {
@@ -23152,7 +23776,165 @@
 "Compare the numerators. From least: 3, 7, 8, 10.",
 "So the order is 1/4, 7/12, 2/3, 5/6."
 ],
-"why": "All the parts are twelfths now, so the numerators show which is greater."
+"why": "All the parts are twelfths now, so the numerators show which is greater.",
+"keep": [
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+2,
+3,
+"2/3 = 8/12",
+"o",
+4
+],
+[
+5,
+6,
+"5/6",
+"o"
+],
+[
+1,
+4,
+"1/4",
+"o"
+],
+[
+7,
+12,
+"7/12",
+"b"
+]
+]
+},
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+2,
+3,
+"2/3 = 8/12",
+"o",
+4
+],
+[
+5,
+6,
+"5/6 = 10/12",
+"o",
+2
+],
+[
+1,
+4,
+"1/4",
+"o"
+],
+[
+7,
+12,
+"7/12",
+"b"
+]
+]
+},
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+2,
+3,
+"2/3 = 8/12",
+"o",
+4
+],
+[
+5,
+6,
+"5/6 = 10/12",
+"o",
+2
+],
+[
+1,
+4,
+"1/4 = 3/12",
+"o",
+3
+],
+[
+7,
+12,
+"7/12",
+"b"
+]
+]
+},
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+3,
+12,
+"3/12",
+"o"
+],
+[
+7,
+12,
+"7/12",
+"b"
+],
+[
+8,
+12,
+"8/12",
+"o"
+],
+[
+10,
+12,
+"10/12",
+"o"
+]
+]
+},
+{
+"k": "frac",
+"as": "bar",
+"items": [
+[
+1,
+4,
+"1/4",
+"o"
+],
+[
+7,
+12,
+"7/12",
+"b"
+],
+[
+2,
+3,
+"2/3",
+"o"
+],
+[
+5,
+6,
+"5/6",
+"o"
+]
+]
+}
+]
 }
 },
 "9ca12a4a62bf": {
@@ -23350,7 +24132,17 @@
 "Next: 18 − 4 = 14.",
 "So the rule is subtract 4. The next number is 14."
 ],
-"why": "Every jump takes away 4, so after 18 comes 14."
+"why": "Every jump takes away 4, so after 18 comes 14.",
+"fill": [
+"14",
+"4",
+"4",
+"4",
+"4"
+],
+"box": [
+"14"
+]
 }
 },
 "9edeeeb32676": {
@@ -23495,7 +24287,107 @@
 "The thousands, tens and ones stay the same.",
 "So 4,256 − 100 = 4,156. Circle hundreds."
 ],
-"why": "− 100 takes 1 hundred, so only the hundreds digit changes here."
+"why": "− 100 takes 1 hundred, so only the hundreds digit changes here.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"_?__"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th",
+"T",
+"O"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"4,156"
+]
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"4,156"
+]
+]
+},
+{
+"k": "cards",
+"items": [
+"thousands",
+"hundreds",
+"tens",
+"ones"
+]
+}
+]
+],
+"mid": {
+"2": [
+"1"
+]
+}
 }
 },
 "9f12e9415e26": {
@@ -24225,7 +25117,10 @@
 "Count the jumps: 6 jumps.",
 "So 30 ÷ 5 = 6. 30 is 6 times as many as 5."
 ],
-"why": "6 × 5 = 30, so 6 copies of 5 make 30."
+"why": "6 × 5 = 30, so 6 copies of 5 make 30.",
+"fill": [
+"6"
+]
 }
 },
 "a053e2b98a48": {
@@ -24846,7 +25741,84 @@
 "Take away 60: 6,100 − 60 = 6,040. Then 1 more.",
 "So 6,100 − 61 = 6,039. 61 × 99 = 6,039."
 ],
-"why": "99 groups of 61 is 1 group of 61 less than 100 groups."
+"why": "99 groups of 61 is 1 group of 61 less than 100 groups.",
+"keep": [
+0,
+{
+"cols": "Th H T O",
+"k": "pv",
+"move": [
+0,
+1
+],
+"rows": [
+"61",
+"6,100"
+]
+},
+2,
+{
+"hi": 6100,
+"k": "line",
+"lo": 6030,
+"step": 1,
+"lab": [
+6030,
+6040,
+6100
+],
+"jumps": [
+[
+6100,
+6040,
+"− 60",
+"b"
+]
+],
+"pts": [
+[
+6040,
+"?"
+]
+]
+},
+{
+"hi": 6100,
+"k": "line",
+"lo": 6030,
+"step": 1,
+"lab": [
+6030,
+6040,
+6100
+],
+"jumps": [
+[
+6100,
+6040,
+"− 60",
+"b"
+],
+[
+6040,
+6039,
+"− 1",
+"b"
+]
+],
+"pts": [
+[
+6039,
+"?"
+]
+]
+}
+],
+"mid": {
+"4": [
+"6,040"
+]
+}
 }
 },
 "a5a8500be376": {
@@ -25912,7 +26884,107 @@
 "The thousands, tens and ones stay the same.",
 "So 4,256 − 100 = 4,156. Circle hundreds."
 ],
-"why": "− 100 takes 1 hundred, so only the hundreds digit changes here."
+"why": "− 100 takes 1 hundred, so only the hundreds digit changes here.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"_?__"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th",
+"T",
+"O"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"4,156"
+]
+]
+},
+[
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"H"
+],
+"rows": [
+[
+"",
+"4,256"
+],
+[
+"−",
+"100"
+],
+[
+"=",
+"4,156"
+]
+]
+},
+{
+"k": "cards",
+"items": [
+"thousands",
+"hundreds",
+"tens",
+"ones"
+]
+}
+]
+],
+"mid": {
+"2": [
+"1"
+]
+}
 }
 },
 "b0b79eb5f4da": {
@@ -26494,7 +27566,10 @@
 "Count the jumps to 6: 8 − 3 = 5.",
 "So 6 − 5 3/8 = 5/8."
 ],
-"why": "8 eighths make 1 whole, and 3/8 is there already."
+"why": "8 eighths make 1 whole, and 3/8 is there already.",
+"fill": [
+"5"
+]
 }
 },
 "b18bbd3233ab": {
@@ -26646,7 +27721,11 @@
 "Whole − part = the other part: 3,100 − 1,400 = 1,700.",
 "So the missing numbers are 3,100 and 1,700."
 ],
-"why": "Adding and subtracting are opposites. The same 3 numbers make both facts."
+"why": "Adding and subtracting are opposites. The same 3 numbers make both facts.",
+"fill": [
+"3,100",
+"1,700"
+]
 }
 },
 "b2247026012a": {
@@ -28862,7 +29941,13 @@
 "Then: 11 + 3 = 14.",
 "So the next 2 numbers are 11 and 14."
 ],
-"why": "The rule makes the same jump every time."
+"why": "The rule makes the same jump every time.",
+"fill": [
+"11",
+"14",
+"11",
+"14"
+]
 }
 },
 "c2b78bd0466b": {
@@ -29025,12 +30110,120 @@
 ],
 "steps": [
 "+ 1,000 is 1 more thousand.",
-"Thousands: 2 + 1 = 3. 2,382 + 1,000 = 3,382.",
+"Thousands: 2 + 1 = 3. That makes 3,382.",
 "+ 10 is 1 more ten.",
-"Tens: 8 + 1 = 9. 2,382 + 10 = 2,392.",
+"Tens: 8 + 1 = 9. That makes 2,392.",
 "So the numbers are 3,382 and 2,392."
 ],
-"why": "When you add 1 to a place, only that digit changes here."
+"why": "When you add 1 to a place, only that digit changes here.",
+"keep": [
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th"
+],
+"rows": [
+[
+"",
+"2,382"
+],
+[
+"+",
+"1,000"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th"
+],
+"rows": [
+[
+"",
+"2,382"
+],
+[
+"+",
+"1,000"
+],
+[
+"=",
+"?,382"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"T"
+],
+"rows": [
+[
+"",
+"2,382"
+],
+[
+"+",
+"10"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"T"
+],
+"rows": [
+[
+"",
+"2,382"
+],
+[
+"+",
+"10"
+],
+[
+"=",
+"2,3?2"
+]
+]
+},
+{
+"k": "pv",
+"cols": "Th H T O",
+"hl": [
+"Th",
+"T"
+],
+"rows": [
+[
+"",
+"2,382"
+],
+[
+"+ 1,000",
+"3,382"
+],
+[
+"+ 10",
+"2,392"
+]
+]
+}
+],
+"mid": {
+"2": [
+"3"
+],
+"4": [
+"9"
+]
+}
 }
 },
 "c2ba9f81f193": {
@@ -29711,7 +30904,11 @@
 "Side b is opposite the 6 cm side.",
 "So a = 22 cm and b = 6 cm."
 ],
-"why": "A rectangle has 2 pairs of equal sides."
+"why": "A rectangle has 2 pairs of equal sides.",
+"fill": [
+"22",
+"6"
+]
 }
 },
 "c437e4265f15": {
@@ -29763,7 +30960,10 @@
 "Count the jumps: 7 jumps.",
 "So 42 ÷ 6 = 7. 42 is 7 times as many as 6."
 ],
-"why": "7 × 6 = 42, so 7 copies of 6 make 42."
+"why": "7 × 6 = 42, so 7 copies of 6 make 42.",
+"fill": [
+"7"
+]
 }
 },
 "c51a06030bde": {
@@ -31421,7 +32621,17 @@
 "Next: 28 − 4 = 24.",
 "So the rule is subtract 4. The next number is 24."
 ],
-"why": "Every jump takes away 4, so after 28 comes 24."
+"why": "Every jump takes away 4, so after 28 comes 24.",
+"fill": [
+"24",
+"4",
+"4",
+"4",
+"4"
+],
+"box": [
+"24"
+]
 }
 },
 "d9dda8885a6d": {
@@ -32124,7 +33334,10 @@
 "Count the jumps to 4: 8 − 2 = 6.",
 "So 4 − 3 2/8 = 6/8."
 ],
-"why": "8 eighths make 1 whole, and 2/8 is there already."
+"why": "8 eighths make 1 whole, and 2/8 is there already.",
+"fill": [
+"6"
+]
 }
 },
 "e2fd003377aa": {
@@ -33503,7 +34716,175 @@ null
 "Add the 2 costs: 14 + 18 = 32.",
 "So the cost is QR 32."
 ],
-"why": "Each food has its own price, so we multiply each one, then add."
+"why": "Each food has its own price, so we multiply each one, then add.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+63,
+324,
+50
+],
+[
+"ring",
+7,
+175,
+324,
+50
+]
+]
+},
+[
+{
+"h": 170,
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+63,
+324,
+50
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"2 × 7 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"h": 170,
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+175,
+324,
+50
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 × 6 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"o"
+],
+[
+7,
+"7",
+"o"
+],
+[
+6,
+"6",
+"g"
+],
+[
+6,
+"6",
+"g"
+],
+[
+6,
+"6",
+"g"
+]
+],
+"top": "QR ?",
+"under": [
+[
+0,
+1,
+"QR 14"
+],
+[
+2,
+4,
+"QR 18"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"14 + 18 = ?"
+],
+"size": 32
+}
+],
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+7,
+"7",
+"o"
+],
+[
+7,
+"7",
+"o"
+],
+[
+6,
+"6",
+"g"
+],
+[
+6,
+"6",
+"g"
+],
+[
+6,
+"6",
+"g"
+]
+],
+"top": "QR 32",
+"under": [
+[
+0,
+1,
+"QR 14"
+],
+[
+2,
+4,
+"QR 18"
+]
+]
+}
+]
+}
+]
 }
 },
 "e6306e11621b": {
@@ -34618,7 +35999,175 @@ null
 "Add the 2 costs: 24 + 10 = 34.",
 "So the cost is QR 34."
 ],
-"why": "Each food has its own price, so we multiply each one, then add."
+"why": "Each food has its own price, so we multiply each one, then add.",
+"keep": [
+{
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+63,
+324,
+50
+],
+[
+"ring",
+7,
+119,
+324,
+50
+]
+]
+},
+[
+{
+"h": 170,
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+63,
+324,
+50
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"3 × 8 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"h": 170,
+"k": "own",
+"marks": [
+[
+"ring",
+7,
+119,
+324,
+50
+]
+]
+},
+{
+"k": "eq",
+"rows": [
+"2 × 5 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"o"
+],
+[
+8,
+"8",
+"o"
+],
+[
+8,
+"8",
+"o"
+],
+[
+5,
+"5",
+"g"
+],
+[
+5,
+"5",
+"g"
+]
+],
+"top": "QR ?",
+"under": [
+[
+0,
+2,
+"QR 24"
+],
+[
+3,
+4,
+"QR 10"
+]
+]
+}
+]
+},
+{
+"k": "eq",
+"rows": [
+"24 + 10 = ?"
+],
+"size": 32
+}
+],
+{
+"k": "bar",
+"rows": [
+{
+"parts": [
+[
+8,
+"8",
+"o"
+],
+[
+8,
+"8",
+"o"
+],
+[
+8,
+"8",
+"o"
+],
+[
+5,
+"5",
+"g"
+],
+[
+5,
+"5",
+"g"
+]
+],
+"top": "QR 34",
+"under": [
+[
+0,
+2,
+"QR 24"
+],
+[
+3,
+4,
+"QR 10"
+]
+]
+}
+]
+}
+]
 }
 },
 "f0705ec0e8a0": {
@@ -35551,7 +37100,17 @@ null
 "Next: 18 − 4 = 14.",
 "So the rule is subtract 4. The next number is 14."
 ],
-"why": "Every jump takes away 4, so after 18 comes 14."
+"why": "Every jump takes away 4, so after 18 comes 14.",
+"fill": [
+"14",
+"4",
+"4",
+"4",
+"4"
+],
+"box": [
+"14"
+]
 }
 },
 "f6975c83796a": {
@@ -36960,7 +38519,55 @@ null
 "Count by tens: 8 × 10 = 80.",
 "So 8/10 = 80/100."
 ],
-"why": "Each tenth is 10 hundredths. The shaded part stays the same size."
+"why": "Each tenth is 10 hundredths. The shaded part stays the same size.",
+"keep": [
+{
+"k": "sq100",
+"n": 10,
+"names": [
+"1 column: 10 small squares"
+]
+},
+{
+"k": "sq100",
+"n": 80,
+"names": [
+"8 columns"
+]
+},
+[
+{
+"k": "sq100",
+"n": 80,
+"names": [
+"8 columns of 10"
+]
+},
+{
+"k": "eq",
+"rows": [
+"8 × 10 = ?"
+],
+"size": 32
+}
+],
+[
+{
+"k": "sq100",
+"n": 80
+},
+{
+"k": "eq",
+"rows": [
+"8/10 = ?/100"
+],
+"size": 32
+}
+]
+],
+"fill": [
+"80"
+]
 }
 }
 }

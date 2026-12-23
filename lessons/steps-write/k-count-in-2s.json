@@ -286,6 +286,7 @@
   "fill": ["14", "18"]
  },
  "exit-0": {
+  "fill": ["12", "14", "18"],
   "goal": "We find: the missing numbers on the track.",
   "steps": [
    "Start at 8. Jump +2 each time.",

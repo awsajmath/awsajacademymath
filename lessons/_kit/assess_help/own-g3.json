@@ -170,7 +170,10 @@
 "Jump on 15 more minutes from 5:00. || It is 5:15.",
 "So 40 minutes after 4:35 p.m. is 5:15 p.m."
 ],
-"why": "25 + 15 = 40, so the 2 jumps make 40 minutes."
+"why": "25 + 15 = 40, so the 2 jumps make 40 minutes.",
+"fill": [
+"5:15"
+]
 }
 },
 "0213e3356fb3": {
@@ -6450,7 +6453,10 @@
 "The minutes stay the same: 30.",
 "So 8:30 a.m. is 08:30."
 ],
-"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour."
+"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+"fill": [
+"0"
+]
 }
 },
 "1e7b18dcfbb3": {
@@ -9794,7 +9800,10 @@
 "Jump on 20 more minutes from 3:00. || It is 3:20.",
 "So 35 minutes after 2:45 p.m. is 3:20 p.m."
 ],
-"why": "15 + 20 = 35, so the 2 jumps make 35 minutes."
+"why": "15 + 20 = 35, so the 2 jumps make 35 minutes.",
+"fill": [
+"3:20"
+]
 }
 },
 "298b8cb31a8f": {
@@ -22350,7 +22359,10 @@
 "4 equal intervals make 1 whole. || Each one is 1 of 4 equal parts.",
 "So there are 4 equal intervals. Each interval is 1/4."
 ],
-"why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth."
+"why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth.",
+"fill": [
+"1/4"
+]
 }
 },
 "5e5fc0d77a10": {
@@ -22539,7 +22551,10 @@
 "4 equal intervals make 1 whole. || Each one is 1 of 4 equal parts.",
 "So there are 4 equal intervals. Each interval is 1/4."
 ],
-"why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth."
+"why": "The whole from 0 to 1 is split into 4 equal parts. Each part is 1 fourth.",
+"fill": [
+"1/4"
+]
 }
 },
 "5e8881ca23bb": {
@@ -27150,7 +27165,10 @@
 "The minutes stay the same: 30.",
 "So 7:30 a.m. is 07:30."
 ],
-"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour."
+"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+"fill": [
+"0"
+]
 }
 },
 "6c49c58be616": {
@@ -37225,7 +37243,10 @@
 "8 equal intervals make 1 whole. || Each one is 1 of 8 equal parts.",
 "So there are 8 equal intervals. Each interval is 1/8."
 ],
-"why": "The whole from 0 to 1 is split into 8 equal parts. Each part is 1 eighth."
+"why": "The whole from 0 to 1 is split into 8 equal parts. Each part is 1 eighth.",
+"fill": [
+"1/8"
+]
 }
 },
 "a97e1ee2ebff": {
@@ -42384,7 +42405,11 @@
 "Count on 1 more eighth. || It is 1 2/8.",
 "So the next 2 numbers are 1 1/8 and 1 2/8."
 ],
-"why": "8 eighths make 1 whole. After 1 we keep the 1 and count eighths again."
+"why": "8 eighths make 1 whole. After 1 we keep the 1 and count eighths again.",
+"fill": [
+"1 1/8",
+"1 2/8"
+]
 }
 },
 "c362d00ed49b": {
@@ -52739,7 +52764,12 @@
 "Count on again. || 1 2/4, then 1 3/4. Next is 2.",
 "So the boxes are 1 1/4, 1 2/4 and 1 3/4."
 ],
-"why": "4 fourths make 1 whole. After 1 we keep the 1 and count fourths again."
+"why": "4 fourths make 1 whole. After 1 we keep the 1 and count fourths again.",
+"fill": [
+"1 1/4",
+"1 2/4",
+"1 3/4"
+]
 }
 },
 "eb33bd498bcb": {
@@ -53872,7 +53902,10 @@
 "The minutes stay the same: 10.",
 "So 7:10 a.m. is 07:10."
 ],
-"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour."
+"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+"fill": [
+"0"
+]
 }
 },
 "ef171073ab2f": {
@@ -54401,7 +54434,10 @@
 "The minutes stay the same: 10.",
 "So 8:10 a.m. is 08:10."
 ],
-"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour."
+"why": "Before 12 noon the hour stays the same. The 24-hour clock uses 2 digits for the hour.",
+"fill": [
+"0"
+]
 }
 },
 "f47462544b32": {
@@ -55441,17 +55477,12 @@
 [
 "Draw 1 big circle. It is 1 group.",
 {
-"k": "gk",
-"p": [
-[
-"sh",
-"circle",
-{
-"c": "w",
-"lab": "1 group",
-"z": 150
-}
-]
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 0,
+"names": [
+"1 group"
 ]
 }
 ],
@@ -55493,7 +55524,42 @@
 "All 43 go in the 1 group. || The group has 43.",
 "So 43 ÷ 1 = 43."
 ],
-"why": "Check with ×: 1 × 43 = 43. A number divided by 1 stays the same."
+"why": "Check with ×: 1 × 43 = 43. A number divided by 1 stays the same.",
+"keep": [
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 0,
+"names": [
+"1 group"
+]
+},
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 43,
+"names": [
+"43 in the group"
+]
+},
+[
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 43
+},
+{
+"k": "eq",
+"rows": [
+"43 ÷ 1 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "f6ffc82b2861": {
@@ -57651,17 +57717,12 @@
 [
 "Draw 1 big circle. It is 1 group.",
 {
-"k": "gk",
-"p": [
-[
-"sh",
-"circle",
-{
-"c": "w",
-"lab": "1 group",
-"z": 150
-}
-]
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 0,
+"names": [
+"1 group"
 ]
 }
 ],
@@ -57703,7 +57764,42 @@
 "All 43 go in the 1 group. || The group has 43.",
 "So 43 ÷ 1 = 43."
 ],
-"why": "Check with ×: 1 × 43 = 43. A number divided by 1 stays the same."
+"why": "Check with ×: 1 × 43 = 43. A number divided by 1 stays the same.",
+"keep": [
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 0,
+"names": [
+"1 group"
+]
+},
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 43,
+"names": [
+"43 in the group"
+]
+},
+[
+{
+"as": "dot",
+"k": "grp",
+"n": 1,
+"each": 43
+},
+{
+"k": "eq",
+"rows": [
+"43 ÷ 1 = ?"
+],
+"size": 32
+}
+]
+]
 }
 },
 "fdb1cf7ee500": {
