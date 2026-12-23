@@ -129,7 +129,8 @@
    "500 + 300 = 800.",
    "Circle 800."
   ],
-  "answer": "The best estimate is b) 800."
+  "answer": "The best estimate is b) 800.",
+  "keep": [0, 1, 2, [{"k": "line", "lo": 400, "hi": 500, "step": 10, "lab": "ends", "pts": [[498, "498", "r"]], "ring": [500]}, {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": "ends", "pts": [[307, "307", "r"]], "ring": [300]}, {"k": "gk", "p": [["eq", "{b:500} + {b:300} = {b:800}", 34], ["opt", [["a) 700", "dim"], ["b) 800", "now"], ["c) 900", "dim"], ["d) 1,000", "dim"]]]]}]]
  },
  "wedo-2": {
   "goal": "We decide: whose estimate of 3,456 + 2,389 is closer to 5,845?",
@@ -197,7 +198,8 @@
    "1,500 + 2,300 = 3,800.",
    "There are 3,794 books."
   ],
-  "answer": "The estimate is 3,800 books. The exact number is 3,794 books."
+  "answer": "The estimate is 3,800 books. The exact number is 3,794 books.",
+  "keep": [2, 2, 3, {"k": "gk", "p": [["bar", [["", [[1476, "1,476", "r"], [2318, "2,318", "b"]]]], {"top": "3,794 books"}], ["eq", "Estimate: 1,500 + 2,300 = 3,800", 28], ["eq", "Exact: 1,476 + 2,318 = {b:3,794}", 28]]}]
  },
  "youdo-6": {
   "goal": "We decide: which have an answer of about 600?",

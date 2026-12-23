@@ -210,7 +210,8 @@
    "7,000 ÷ 100 = 70.",
    "Ali is not right."
   ],
-  "answer": "No. 7,000 ÷ 100 = 70. Ali moved the digits only 1 place."
+  "answer": "No. 7,000 ÷ 100 = 70. Ali moved the digits only 1 place.",
+  "keep": [1, 1, 2, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["7", "0", "0", "0"], ["", "", "7", "0"], ["", "7", "0", "0"]], {"names": ["7,000", "÷ 100", "Ali"]}], ["eq", "7,000 ÷ 100 = {b:70}", 34], ["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]
  },
  "exit-0": {
   "goal": "We find: 2,300 ÷ 100.",
@@ -273,7 +274,8 @@
    "8 thousands become 8 tens.",
    "Circle 80."
   ],
-  "answer": "Circle b) 80."
+  "answer": "Circle b) 80.",
+  "keep": [1, 1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["8", "0", "0", "0"], ["", "", "8", "0"]], {"names": ["8,000", "÷ 100"]}], ["opt", [["a) 8", "dim"], ["b) 80", "now"], ["c) 800", "dim"], ["d) 8,000", "dim"]]]]}]
  },
  "youdo-3": {
   "goal": "We decide: true or false for each one.",
@@ -289,7 +291,8 @@
    "3,000 ÷ 100 = 30.",
    "True, false, true."
   ],
-  "answer": "True. False (3,000 ÷ 100 = 30). True."
+  "answer": "True. False (3,000 ÷ 100 = 30). True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["", "True or False"], ["600 ÷ 100 = 6", "True"], ["3,000 ÷ 100 = 300", "False"], ["4,700 ÷ 100 = 47", "True"]], {"hl": [[1, 1], [2, 1], [3, 1]]}]]}]
  },
  "youdo-5": {
   "goal": "We find: the missing numbers.",

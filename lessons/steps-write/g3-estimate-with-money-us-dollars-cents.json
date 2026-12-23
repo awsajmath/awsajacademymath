@@ -267,7 +267,8 @@
    "4 + 6 = 10.",
    "Circle QR 10."
   ],
-  "answer": "The best estimate is b) QR 10."
+  "answer": "The best estimate is b) QR 10.",
+  "keep": [0, 1, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[4, "QR 4", "r"], [6, "QR 6", "b"]], "top": "about QR 10"}]}, {"k": "gk", "p": [["opt", ["a) QR 9", ["b) QR 10", "now"], "c) QR 11"], {"per": 4}]]}]]
  },
  "youdo-3": {
   "goal": "We find: about how much is QR 3 and 10 dh + QR 4 and 95 dh?",
@@ -333,7 +334,8 @@
    "6 + 2 + 4 = 12.",
    "Yes, it is enough."
   ],
-  "answer": "The total is about QR 12. Yes, QR 12 is enough."
+  "answer": "The total is about QR 12. Yes, QR 12 is enough.",
+  "keep": [1, 2, 3, {"k": "bar", "rows": [{"lab": "Omar has", "parts": [[12, "QR 12", "p"]]}, {"lab": "exact", "parts": [[11.85, "QR 11 and 85 dh", "g"]]}]}, {"k": "gk", "p": [["bar", [["Omar has", [[12, "QR 12", "p"]]], ["prices", [[6, "QR 6", "r"], [2, "QR 2", "b"], [4, "QR 4", "g"]]]]], ["eq", "about QR {b:12}", 36], ["opt", [["yes", "now"], ["no", "dim"]]]]}]
  },
  "youdo-7": {
   "goal": "We find: about how much change does Huda get?",

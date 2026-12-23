@@ -78,7 +78,8 @@
    "The school has 663 books now."
   ],
   "answer": "425 + 238 = 663. The school has 663 books.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["425 books", "238 more"], "q": "How many books does it have now?"}, {"k": "story", "nums": ["425 books", "238 more"], "q": "How many books does it have now?"}, {"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "?"}]}, {"k": "gk", "p": [["eq", "425 + 238 = [?]", 36]]}], {"k": "col", "op": "+", "rows": ["425", "238"], "ans": "???", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[425, "425", "b"], [238, "238", "o"]], "top": "663"}]}, {"k": "gk", "p": [["eq", "425 + 238 = {b:663} books", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: how many children there are.",
@@ -373,7 +374,8 @@
    "375 people are children."
   ],
   "answer": "760 − 385 = 375 children.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, -1, -1, -1, {"k": "gk", "p": [["bar", [["", [[385, "385 adults", "b"], [375, "375 children", "y"]]]], {"top": "760 people"}], ["eq", "760 − 385 = {b:375}", 38]]}]
  },
  "pre-1": {
   "goal": "We find: 600 − 250 = ?",

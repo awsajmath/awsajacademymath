@@ -43,7 +43,8 @@
    "The whole is 70°."
   ],
   "answer": "The whole angle is 70°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [-1, -1, [{"k": "own", "h": 330, "marks": [["fill", 213, 84, 40, 40, "w"], ["t", 250, 105, "70°", "b", 48]]}, {"k": "gk", "p": [["eq", "45° + 25° = {b:70°}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: the missing angle.",
@@ -59,7 +60,8 @@
    "90° − 30° = 60°."
   ],
   "answer": "The missing angle is 60°.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "own", "marks": [["ring", 84, 108, 38, 46], ["ring", 120, 184, 78, 44]]}, {"k": "own", "marks": [["ring", 162, 50, 88, 46]]}, {"k": "own", "marks": [["ring", 162, 50, 88, 46], ["ring", 120, 184, 78, 44]]}, {"k": "own", "marks": [["fill", 84, 108, 38, 46, "w"], ["t", 102, 133, "60°", "b", 50]]}]
  },
  "ido-0": {
   "goal": "We find: the whole angle made by 30° and 45°.",

@@ -501,6 +501,7 @@
    "13 + 2 = 15.",
    "15 − 2 = 13."
   ],
-  "answer": "The missing part is 2."
+  "answer": "The missing part is 2.",
+  "keep": [2, 0, -1, {"k": "gk", "p": [["eq", "13 + {b:2} = 15", 44], ["eq", "15 − {b:2} = 13", 44]]}]
  }
 }

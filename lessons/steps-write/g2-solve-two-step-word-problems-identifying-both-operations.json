@@ -62,7 +62,8 @@
    "Step 2: 43 − 9 = 34.",
    "34 children are on the bus now."
   ],
-  "answer": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34 children."
+  "answer": "Step 1: add, 28 + 15 = 43. Step 2: subtract, 43 − 9 = 34 children.",
+  "keep": [-1, 2, -1, -1, -1, {"k": "gk", "p": [["t", "Step 1"], ["bar", [["", [[28, "28", "r"], [15, "15", "b"]]]], {"top": "43"}], ["t", "Step 2"], ["bar", [["", [[9, "9", "e"], [34, "34", "g"]]]], {"top": "43"}], ["eq", "43 − 9 = {b:34}", 32]]}]
  },
  "youdo-0": {
   "goal": "We find: how many children are left in the gym.",
@@ -80,7 +81,8 @@
    "Step 2: 35 − 10 = 25.",
    "25 children are left."
   ],
-  "answer": "21 + 14 = 35. 35 − 10 = 25 children are left."
+  "answer": "21 + 14 = 35. 35 − 10 = 25 children are left.",
+  "keep": [-1, -1, -1, -1, -1, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[21, "21", "b"], [14, "14", "g"]], "top": "35"}]}, {"k": "gk", "p": [["eq", "21 + 14 = 35", 30]]}, {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[10, "10", "b"], [25, "25", "g"]], "top": "35"}]}, {"k": "gk", "p": [["eq", "35 − 10 = {b:25} children", 30]]}]]
  },
  "youdo-2": {
   "goal": "We find: how many marbles Tariq and Khadija have altogether.",
@@ -220,7 +222,8 @@
    "53 books are on the shelf."
   ],
   "answer": "−, +. 46 − 18 = 28. 28 + 25 = 53 books.",
-  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
+  "keep": [{"k": "story", "nums": ["46 books", "18 taken", "25 put back"], "q": "How many books now?"}, {"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, [{"k": "bar", "rows": [{"lab": "Step 1", "parts": [[18, "18", "r"], [28, "?", "b"]], "top": "46"}]}, {"k": "eq", "rows": ["46 − 18 = ?"]}], {"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["28 + 25 = ?"]}], [{"k": "bar", "rows": [{"lab": "Step 2", "parts": [[28, "28", "b"], [25, "25", "g"]], "top": "53"}]}, {"k": "eq", "rows": ["46 − 18 = 28", "28 + 25 = 53"]}]]
  },
  "exit-1": {
   "goal": "We find: how many beads Sara and Amy have altogether.",

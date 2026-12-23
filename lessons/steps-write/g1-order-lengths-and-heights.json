@@ -295,7 +295,8 @@
    "B is half of A.",
    "Half of 22 is 11."
   ],
-  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m)."
+  "answer": "B is 11 m. The order is A (22 m), C (14 m), B (11 m).",
+  "keep": [1, 2, {"k": "bar", "rows": [{"lab": "A", "parts": [[11, "11 m", "r"], [11, "11 m", "r"]], "top": "22 m"}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}]}, [{"k": "bar", "rows": [{"lab": "A", "parts": [[22, "22 m", "r"]]}, {"lab": "C", "parts": [[14, "14 m", "g"]]}, {"lab": "B", "parts": [[11, "11 m", "b"]]}]}, {"k": "gk", "p": [["eq", "A, C, B", 40]]}]]
  },
  "youdo-4": {
   "goal": "We decide: is 15 cm longer than 1 m?",

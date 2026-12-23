@@ -317,7 +317,8 @@
    "6 ÷ 10 = 0.6.",
    "True, false, true."
   ],
-  "answer": "True, False (6 ÷ 10 = 0.6), True."
+  "answer": "True, False (6 ÷ 10 = 0.6), True.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["row", ["eq", "4 ÷ 10 = 0.4", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}], ["row", ["eq", "6 ÷ 10 = 60", 34], ["opt", [["True", "dim"], ["False", "now"]]], {"gap": 26}], ["row", ["eq", "1 ÷ 10 = 0.1", 34], ["opt", [["True", "now"], ["False", "dim"]]], {"gap": 26}]]}]
  },
  "youdo-5": {
   "goal": "We decide: <, > or = for each pair.",

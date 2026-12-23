@@ -137,7 +137,8 @@
    "9 is less than 20.",
    "Write the sign <."
   ],
-  "answer": "QR 10 and 9 dh < QR 10 and 20 dh."
+  "answer": "QR 10 and 9 dh < QR 10 and 20 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["tbl", [["", "Riyals", "Dirhams"], ["A", "10", "9"], ["B", "10", "20"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "{r:QR 10 and 9 dh}  <  {b:QR 10 and 20 dh}", 32]]}]
  },
  "youdo-3": {
   "goal": "We find: <, > or = for the two amounts.",
@@ -153,7 +154,8 @@
    "20 is less than 27.",
    "Write the sign <."
   ],
-  "answer": "QR 3 and 20 dh < QR 3 and 27 dh."
+  "answer": "QR 3 and 20 dh < QR 3 and 27 dh.",
+  "keep": [1, 2, 2, {"k": "gk", "p": [["row", ["opt", ["QR 3 and 20 dh"], {"z": 28}], ["eq", "{b:<}", 50], ["opt", ["QR 3 and 27 dh"], {"z": 28}], {"gap": 16}]]}]
  },
  "wedo-2": {
   "goal": "We decide: who has more, Bilal or Amal?",

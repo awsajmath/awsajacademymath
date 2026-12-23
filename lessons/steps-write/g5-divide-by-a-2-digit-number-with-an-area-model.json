@@ -125,15 +125,7 @@
    "24 times 3 tens is 72 tens."
   ],
   "answer": "24 × 30 = 720.",
-  "pic": {
-   "fp": "u22ylv",
-   "see": [
-    ["30 is 3 tens. First find 24 × 3. Split 24 into 20 and 4.", [{"k": "area", "w": [20, 4], "h": [3], "cells": [["?", "?"]]}, {"k": "eq", "rows": ["20 × 3 = ?", "4 × 3 = ?"]}]],
-    ["20 × 3 = 60 and 4 × 3 = 12. Now add: 60 + 12 = ?", [{"k": "area", "w": [20, 4], "h": [3], "cells": [["60", "12"]]}, {"k": "eq", "rows": ["24 × 3 = ?", "24 × 3 tens = ? tens"]}]],
-    ["60 + 12 = 72. 24 × 3 is 72, and 24 × 3 tens is 72 tens.", [{"k": "area", "w": [20, 4], "h": [3], "cells": [["60", "12"]]}, {"k": "eq", "rows": ["24 × 3 = 72", "24 × 3 tens = 72 tens"]}]],
-    ["So move each digit of 72 one place left to make 72 tens. Write the number.", {"k": "pv", "cols": "H T O", "rows": [["× 3", "72"], ["× 30", "???"]], "move": [0, 1]}]
-   ]
-  }
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "30"}], ["eq", "30 = 3 × 10", 34]]}, [{"k": "area", "w": [20, 4], "h": [3], "cells": [["60", "12"]]}, {"k": "eq", "rows": ["60 + 12 = ?"]}], [{"k": "pv", "cols": "H T O", "rows": [["× 3", "72"], ["× 30", "720"]], "move": [0, 1]}, {"k": "eq", "rows": ["24 × 30 = 720"]}]]
  },
  "ido-0": {
   "goal": "We find: 1,035 ÷ 23.",

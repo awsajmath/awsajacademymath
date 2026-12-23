@@ -259,7 +259,8 @@
    "17 is greater than 15.",
    "10 is less than 13."
   ],
-  "answer": "Any number less than 17 works, like 15. Any number less than 13 works, like 10."
+  "answer": "Any number less than 17 works, like 15. Any number less than 13 works, like 10.",
+  "keep": [0, 1, 2, 2, {"k": "gk", "p": [["nl", 0, 20, 1, {"m": {"15": "b", "17": "r"}, "l": 5}], ["eq", "{r:17} is greater than {b:15}", 32], ["nl", 0, 20, 1, {"m": {"10": "b", "13": "r"}, "l": 5}], ["eq", "{b:10} is less than {r:13}", 32]]}]
  },
  "warm-2": {
   "goal": "We find: how many counters are left.",

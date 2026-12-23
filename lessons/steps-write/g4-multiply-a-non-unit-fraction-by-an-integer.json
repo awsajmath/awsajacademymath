@@ -286,7 +286,7 @@
   ],
   "answer": "2 + 2 + 2 is 3 groups of 2.",
   "pic": {
-   "fp": "11v2yxq",
+   "fp": "zxpqub",
    "see": [
     ["Draw 2 dots for each 2 in 2 + 2 + 2.", {"k": "arr", "r": 1, "c": 6, "cuts": [2, 4]}],
     ["Put a ring around each group of 2.", {"k": "grp", "n": 3, "each": 2, "names": "2"}],
