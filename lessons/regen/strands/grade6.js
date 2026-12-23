@@ -191,7 +191,7 @@
       var g = gcd(v.a, v.b), ua = v.a / g, ub = v.b / g;
       return out({
         prompt: 'Find the missing number in the equivalent ratios.', frame: fr,
-        steps: [{ text: 'Simplify ' + v.a + ' : ' + v.b + '.', change: v.a + ' : ' + v.b + ' = ' + ua + ' : ' + ub, say: 'Find the unit ratio.' },
+        steps: [g === 1 ? { text: v.a + ' : ' + v.b + ' is already simple.', change: v.a + ' : ' + v.b, say: 'Start with this ratio.' } : { text: 'Simplify ' + v.a + ' : ' + v.b + '.', change: v.a + ' : ' + v.b + ' = ' + ua + ' : ' + ub, say: 'Find the simplest ratio.' },
           { text: 'Find the scale factor.', change: v.blank === 'c' ? v.d + ' ÷ ' + ub + ' = ' + v.d / ub : v.c + ' ÷ ' + ua + ' = ' + v.c / ua, say: 'How many times bigger?' },
           { text: 'Multiply the other number by it.', change: (v.blank === 'c' ? ua : ub) + ' × ' + (v.blank === 'c' ? v.d / ub : v.c / ua) + ' = ' + ans, say: 'The missing number is ' + ans + '.' }],
         mistake: add + ' = added the same number to both, not multiplied.'
@@ -249,8 +249,8 @@
       var x = v.b + SUP[v.e], rep = []; for (var i = 0; i < v.e; i++) rep.push(v.b);
       return out({
         prompt: 'Find ' + x + '.', frame: x + ' = []',
-        steps: [{ text: 'The exponent says how many times to multiply.', change: x + ' = ' + rep.join(' × '), say: v.b + ' times itself, ' + v.e + ' times.' },
-          { text: 'Multiply step by step.', change: rep.join(' × '), say: 'Multiply two at a time.' },
+        steps: [{ text: 'The exponent says how many times to multiply.', change: x + ' = ' + rep.join(' × '), say: 'Multiply ' + v.e + ' ' + v.b + 's.' },
+          { text: 'Multiply step by step.', change: rep.slice(1).map(function (z, i) { return fmt(Math.pow(v.b, i + 1)) + ' × ' + v.b + ' = ' + fmt(Math.pow(v.b, i + 2)); }).slice(-3).join(', '), say: 'Multiply by ' + v.b + ' each time.' },
           { text: 'Write the answer.', change: x + ' = ' + fmt(v.v), say: 'The answer is ' + fmt(v.v) + '.' }],
         mistake: fmt(v.b * v.e) + ' = multiplied ' + v.b + ' by ' + v.e + '.'
       }, num(fmt(v.v)));
@@ -317,14 +317,15 @@
 
   // ---------------------------------------------------------------- 6.G.A.1 area of a triangle
   function triangle(b, h, kind) {
-    var W = 360, H = 220, s = Math.min(300 / b, 170 / h), bw = b * s, hh = h * s, x0 = 30, y0 = 190, apex = kind === 'right' ? x0 : kind === 'out' ? x0 + bw * 1.15 : x0 + bw * 0.4;
+    var W = 360, H = 220, s = Math.min(300 / b, 170 / h), bw = b * s, hh = h * s, x0 = kind === 'right' ? 100 : 30, y0 = 190, apex = kind === 'right' ? x0 : kind === 'out' ? x0 + bw * 1.15 : x0 + bw * 0.4;
     var right = Math.max(x0 + bw, apex) + 30;
     var body = '<polygon points="' + x0 + ',' + y0 + ' ' + (x0 + bw).toFixed(1) + ',' + y0 + ' ' + apex.toFixed(1) + ',' + (y0 - hh).toFixed(1) + '" fill="#cfe5f7" stroke="#222" stroke-width="2.5"/>';
     if (kind !== 'right') body += '<line x1="' + apex.toFixed(1) + '" y1="' + (y0 - hh).toFixed(1) + '" x2="' + apex.toFixed(1) + '" y2="' + y0 + '" stroke="#c62828" stroke-width="2" stroke-dasharray="6 4"/>' +
       (kind === 'out' ? '<line x1="' + (x0 + bw).toFixed(1) + '" y1="' + y0 + '" x2="' + apex.toFixed(1) + '" y2="' + y0 + '" stroke="#555" stroke-width="1.5" stroke-dasharray="4 4"/>' : '');
     body += '<rect x="' + (apex - (kind === 'right' ? 0 : 0)).toFixed(1) + '" y="' + (y0 - 14) + '" width="14" height="14" fill="none" stroke="#222" stroke-width="1.5"/>';
     body += '<text x="' + (x0 + bw / 2).toFixed(1) + '" y="' + (y0 + 26) + '" text-anchor="middle" font-size="22" font-weight="700" font-family="Andika,sans-serif">' + b + ' cm</text>';
-    body += '<text x="' + (apex + 8).toFixed(1) + '" y="' + (y0 - hh / 2).toFixed(1) + '" font-size="22" font-weight="700" fill="#c62828" font-family="Andika,sans-serif">' + h + ' cm</text>';
+    // the height label never crosses a side: a right triangle has it on the left, the others beside the dashed line near the base
+    body += '<text x="' + (kind === 'right' ? apex - 10 : apex + 8).toFixed(1) + '" y="' + (kind === 'right' ? y0 - hh / 2 + 8 : kind === 'in' ? y0 - Math.max(20, hh * 0.2) : y0 - hh / 2).toFixed(1) + '"' + (kind === 'right' ? ' text-anchor="end"' : '') + ' font-size="22" font-weight="700" fill="#c62828" font-family="Andika,sans-serif">' + h + ' cm</text>';
     return svgWrap(Math.max(W, right + 60), H + 26, body, 'triangle with base and height');
   }
   reg('g6_triangle', '6.G.A.1', 'area of a triangle', {
@@ -332,6 +333,8 @@
     pick: function (r, t) {
       for (var i = 0; i < 200; i++) {
         var b = ri(r, 3, t.hi), h = ri(r, 3, t.hi);
+        if (t.kind === 'in' && (b < h || h < 0.3 * b)) continue; // wide enough for the height label inside
+        if (t.kind === 'out' && b < 0.6 * h) continue; // not a thin line
         if ((b * h) % 2 || b === h) continue;
         return { b: b, h: h, kind: t.kind };
       }

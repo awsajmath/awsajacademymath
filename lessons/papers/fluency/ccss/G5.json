@@ -8,7 +8,7 @@
   "per_level": 40,
   "per_level_support": 24,
   "skills": {
-    "G5-c-rh": {"name": "Hardest × and ÷ facts: 6s to 9s (review)", "ccss": "3.OA.C.7", "strand": "muldiv", "review": true, "gen": {"kind": "muldiv", "tables": [6, 7, 8, 9], "from": 6}},
+    "G5-c-rh": {"name": "Hardest × and ÷ facts: 6s to 9s (review)", "ccss": "3.OA.C.7", "strand": "muldiv", "review": true, "gen": {"kind": "muldiv", "tables": [6, 7, 8, 9], "from": 6, "to": 9}},
     "G5-c-r21": {"name": "2-digit × 1-digit (review)", "ccss": "4.NBT.B.5", "strand": "muldiv", "review": true, "gen": {"kind": "nb_m21", "thin": true}},
     "G5-c-rdec": {"name": "Tenths and hundredths as decimals (review)", "ccss": "4.NF.C.6", "strand": "fdp", "review": true, "gen": {"kind": "nb_tenths", "mode": "dec"}},
     "G5-c-p10": {"name": "Powers of 10 (10³ = 1,000)", "ccss": "5.NBT.A.2", "strand": "muldiv", "gen": {"kind": "nb_pow10"}, "lessons": ["g5-powers-of-10", "g5-multiply-by-10-100-and-1000", "g5-divide-by-10-100-and-1000"]},

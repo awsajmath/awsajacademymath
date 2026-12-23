@@ -117,7 +117,8 @@
     if (f.p || f.d || f.f === 'bracket') return 30;
     if (f.f === 'bar') return 28;
     const t = promptOf(f).replace(FRT, (m, n, d) => n === '□' || d === '□' ? '□' : n.length >= d.length ? n : d).replace('□', ''), fa = isFrA(String(f.a)) ? String(f.a).split('/').sort((x, y) => y.length - x.length)[0] : String(f.a), dig = isCmp(f) ? 0 : fa.replace(/,/g, '').length;
-    let w = 0; for (const ch of t) w += CW[ch] || (/[A-Z]/.test(ch) ? 3.0 : 2.75);
+    let w = 1.1 * (promptOf(f).match(FRT) || []).length + (isFrA(String(f.a)) ? 2 : 0);   // a stacked fraction has a little room on each side
+    for (const ch of t) w += CW[ch] || (/[A-Z]/.test(ch) ? 3.0 : 2.75);
     const v = fa;
     return w + (isCmp(f) ? 11.6 : /^[\d,]+$/.test(v) ? dig * 6.3 + 3.5 : Math.max(11, v.length * 3.4 + 4) + 2);
   }
@@ -164,7 +165,8 @@
   const units = (fs, cols) => fs.reduce((t, f) => t + spanOf(f, cols), 0) / fs.length;
 
   /* ---------------------------------------------------------------- drawing facts from the picks */
-  const keyOf = f => f.t + '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
+  const keyOf = f => (f.d || f.p ? 'How many?' : f.t.replace(/ = □$/, '')) +   // as it prints: "3 + 3" and "3 + 3 = □" are one fact
+     '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
   // n facts taking turns across pools, random, no fact twice while the pools allow, no two the same answer in a row
   // Tim 20 Dec: no fact more than twice on one sheet. build() opens a sheet count (SHEET) that every draw shares;
   // a pool with nothing left under the cap gives its turn to another pool, and when no pool has room the sheet is short.
@@ -290,7 +292,8 @@
   const WORDS = { 3: ['SUN', 'FUN', 'JOY', 'WIN', 'TOP', 'ACE', 'YES'], 4: ['STAR', 'COOL', 'HERO', 'GOAL', 'KIND', 'BEST', 'GLOW'], 5: ['SMILE', 'HAPPY', 'BRAVE', 'SUPER', 'GREAT', 'SHINE', 'PROUD', 'SMART'], 6: ['BRIGHT', 'STRONG', 'WINNER', 'LEADER', 'FRIEND', 'THINKS'] };
   function secretPick(list, r) {
     const ok = list.map((f, i) => ({ i, a: String(f.a) })).filter(x => x.a.length <= 6 && !/\s/.test(x.a));
-    const byA = new Map(); shuffle(ok, r).forEach(x => { if (!byA.has(x.a)) byA.set(x.a, x); });
+    const val = a => { const m = /^(\d+)\/(\d+)$/.exec(a); return m ? +m[1] / +m[2] : isFinite(num(a)) ? num(a) : a; }, vs = new Set();   // two answers of the same size (3/4 and 9/12) never get two letters
+    const byA = new Map(); shuffle(ok, r).forEach(x => { const v = val(x.a); if (!vs.has(v)) { vs.add(v); byA.set(x.a, x); } });
     const k = Math.min(6, byA.size); if (k < 3) return null;
     const pick = [...byA.values()].slice(0, k).sort((a, b) => a.i - b.i), ws = WORDS[k], word = ws[Math.floor(r() * ws.length)];
     const used = new Set(pick.map(x => x.a)), spare = 'BCDFGJKMPQVXZ'.split('').filter(c => !word.includes(c));
@@ -376,7 +379,7 @@
       return { ok: true, n: rows * 5, rows: R, div: uniq, short: rows < 6, note: rows < 6 ? 'Short sheet: these picks have ' + uniq.length + ' different division facts, so the page has ' + rows * 5 + ' (each fact at most twice).' : uniq.length < 30 ? 'Some facts come back in a new way.' : '' };
     }
     if (type === 'pics') {
-      const by = {}; all.forEach(f => { const k = picKind(f); if (k) (by[k] = by[k] || []).push(Object.assign({ kind: k }, f)); });
+      const by = {}; all.forEach(f => { const k = picKind(f), m = /^Double (\d+)$/.exec(f.t); if (k) (by[k] = by[k] || []).push(Object.assign({ kind: k }, f, k === 'double' && m ? { t: m[1] + ' + ' + m[1] } : {})); });   // "Double 5" prints as 5 + 5, so it counts as the same fact
       const kinds = PICKINDS.filter(k => by[k[0]] && by[k[0]].length).sort((a, b) => by[b[0]].length - by[a[0]].length).slice(0, 3);
       if (!kinds.length) return { ok: false, why: 'Needs small facts with a picture: counting, make 10, doubles, add or take away within 10, small arrays.' };
       PICKINDS.forEach(k => { if (!kinds.includes(k)) delete by[k[0]]; });
@@ -402,14 +405,15 @@
     const r = rng((opt.code || 1000) * 7919 + setNo * 104729 + type.length * 31);
     const names = picks.map(p => p.name), one = picks.length === 1;
     const sk = names.filter(n => !/^Level \d+$/.test(n));   // a ladder level is told by the level pill
-    const tags = sk.slice(0, 4).concat(sk.length > 4 ? ['and ' + (sk.length - 4) + ' more'] : []);
+    const mt = sk.length > 2 && (opt.timer || type === 'sprint' || type === 'div3') ? 2 : 4;   // beside the time box, or over tall rows, long skill names must not push the problems off the page
+    const tags = sk.slice(0, mt).concat(sk.length > mt ? ['and ' + (sk.length - mt) + ' more'] : []);
     const lt = levelTag(picks); if (lt) tags.push(lt);
     if (pl.short) tags.push('Short sheet');
     if (opt.sets > 1) tags.push(opt.week && opt.sets === 5 ? DAYS[setNo - 1] : 'Set ' + setNo + ' of ' + opt.sets);   // a week pack names the days
     const time = opt.timer ? TIMES[opt.timer] : '';
     const space = BODY - xH(type, opt);
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : opt.beat ? BEAT : '';
-    const go = opt.timer ? ' Start at 1. Go across each row.' : '';
+    const go = !opt.timer ? '' : type === 'sections' || type === 'div3' ? ' Start at 1.' : ' Start at 1. Go across each row.';   // a second line of words would take the room of the problems
     const used = [];
     if (EXT[type]) {
       const B = EXT[type].build({ picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }, K);
@@ -467,13 +471,16 @@
         const cells = rw.flat(), list = cells.map(x => x.f); used.push(...list); const start = n0; n0 += list.length; return { s, rw, list, cells, start }; });
       const mins = parts.map(p => p.rw.map(rowH)), all_ = mins.flat().reduce((t, x) => t + x, 0), k = Math.min(1.9, (space - parts.length * 11.5) / all_);
       secs = parts.map((p, i) => ({ L: 'ABCDEF'[i], name: names[i], from: p.start, to: p.start + p.list.length }));
+      const nm = names.join(', '), secFoot = 'Sections · ' + (nm.length > 70 ? names.length + ' parts' : nm);   // long names would push the code off the page
       const byS = picks.every(p => p.hint);   // Sections by strategy (numfluency.js stratPicks): each band has its strategy's hint and example
-      o = byS ? { title: 'Strategy sections', instr: 'One strategy in each section. Read the example at the top, then use it.' + go, foot: 'Sections · ' + names.join(', ') } : { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
+      o = byS ? { title: 'Strategy sections', instr: 'One strategy in each section. Read the example at the top, then use it.' + go, foot: secFoot } : { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: secFoot };
       mk = key => parts.map((p, i) => { const h = k >= 1.9 ? mins[i].map(x => x * 1.9) : mins[i].map(x => x + 'fr');
         return sec('ABCDEF'[i], names[i], picks[i].hint || 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), width(x.f) > 177 ? 'wrap' : '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
     } else if (type === 'div3') {
       // each fact at most twice on the sheet (Tim 20 Dec): the facts once in a new order, then once more
-      const seq = shuffle(pl.div, r).concat(shuffle(pl.div, r)), per = pl.rows.map(x => x * 5);
+      // twin sets: the facts the earlier sets did not use come first
+      const was = new Set(avoid), old = x => was.has(keyOf({ t: x[0] + ' ÷ ' + x[1], a: x[2] })), d1 = shuffle(pl.div, r);
+      const seq = d1.filter(x => !old(x)).concat(d1.filter(old), shuffle(pl.div, r)), per = pl.rows.map(x => x * 5);
       let at = 0; const [A, B, C] = per.map(n => { const s = seq.slice(at, at + n); at += n; return s; });
       [A, B, C].forEach((s, j) => s.forEach(x => used.push(Object.assign({ t: x[0] + ' ÷ ' + x[1], a: x[2] }, j ? { f: j === 1 ? 'bracket' : 'bar', x: [x[0], x[1]] } : {}))));
       const PARTS = [['A', 'With the ÷ sign', 'Divide.'], ['B', 'With the bracket', 'How many times does the small number go in? Write on top.'], ['C', 'With the fraction bar', 'The bar means divide.']];
@@ -599,7 +606,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .g.v7 .vf{font-size:20pt}.g.v7 .vf .ans{height:9.5mm}
 .h{font-size:13.5pt;text-align:center;padding:4.5mm 1mm 0 7mm;word-spacing:.3mm;line-height:1.35;white-space:nowrap}
 .g .c.wrap .h{white-space:normal}
-.h.stk{padding:6mm 1mm 0;line-height:1.5}.h.stk .db{margin-top:1mm}
+.h.stk{padding:5mm 1mm 0;line-height:1.3}.h.stk .db{margin-top:.6mm}.h.stk .db i{height:8.2mm;line-height:8mm}.h.stk .bigfr{font-size:16pt}
 .h .db,.h .cmp{margin:0 1mm;vertical-align:middle}
 .db{display:inline-flex;border:2px solid var(--ink);border-radius:1.6mm;background:#fff;vertical-align:middle;overflow:hidden;flex:none}
 .db i{font-style:normal;width:6.3mm;height:9.6mm;font:700 15pt/9.4mm Andika;text-align:center;color:var(--red)}
@@ -609,7 +616,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .fr{display:inline-flex;flex-direction:column;align-items:center;font-size:.78em;line-height:1.05;vertical-align:middle;margin:0 .5mm}
 .fr b{font-weight:400;padding:0 .8mm}.fr b:first-child{border-bottom:1.6px solid currentColor}
 .bigfr{font-size:18pt}
-.long .bigfr{font-size:14pt}.long .h{font-size:12pt}.long .ld{font-size:14pt}
+.long .h.stk .bigfr{font-size:13pt}.long .h.stk{font-size:11.5pt;padding-top:7mm;line-height:1.15}.long .ld{font-size:11.5pt}
 .ld{display:flex;flex-direction:column;align-items:flex-end;font-size:17pt;padding-top:3mm}
 .ld .q{height:8.5mm;color:var(--red);font-weight:700;padding-right:1.5mm;min-width:12mm;text-align:right;border:1.4px dashed #9AA3AE;border-radius:1.2mm;margin-bottom:1mm;line-height:8mm}
 .key .ld .q{border-color:transparent}

@@ -110,7 +110,7 @@
         ans = ds.map(String); prompt = 'Complete the sentence.';
         places.forEach(function (x) { steps.push({ text: 'The ' + PLACE[x[1]] + ' digit is ' + x[0] + '.', change: x[0] + ' ' + unitWord(x[1], x[0]), say: 'Look at the ' + PLACE[x[1]] + ' place. ' + x[0] + ' ' + unitWord(x[1], x[0]) + '.' }); });
         steps.push({ text: 'Write the digits in the boxes.', change: ans.join(', '), say: fmt(n) + ' has ' + say + '.' });
-        mistake = D === 2 && ds[0] !== ds[1] ? 'Writing ' + ds[1] + ' tens and ' + ds[0] + ' ones: the tens and ones swapped.' : 'Reading the digits in the wrong places.';
+        mistake = D === 2 && ds[0] !== ds[1] ? 'Writing ' + ds[1] + ' ' + unitWord(1, ds[1]) + ' and ' + ds[0] + ' ' + unitWord(0, ds[0]) + ': the tens and ones swapped.' : 'Reading the digits in the wrong places.';
       } else if (ask === 'ones') {
         frame = fmt(n) + ' is ' + unitsText(places.slice(0, -1)).replace(/ and ([^,]*)$/, ', $1').replace(/^(.*)$/, '$1') + ' and [] ' + unitWord(0, ds[D - 1]) + '.';
         if (D === 2) frame = fmt(n) + ' is ' + ds[0] + ' ' + unitWord(1, ds[0]) + ' and [] ' + unitWord(0, ds[1]) + '.';
@@ -126,7 +126,7 @@
         if (sign === '=') frame = frame.replace(/\.$/, '');
         ans = [fmt(n)]; prompt = ask === 'swap' ? 'Complete. The ones come first.' : 'Write the number.';
         if (ask === 'swap') steps.push({ text: 'Put the biggest place first.', change: say, say: 'Say the ' + PLACE[D - 1] + ' first, then the rest.' });
-        places.filter(function (x) { return x[1] > 0; }).forEach(function (x) { steps.push({ text: x[0] + ' ' + unitWord(x[1], x[0]) + ' is ' + fmt(x[0] * P10(x[1])) + '.', change: fmt(x[0] * P10(x[1])), say: x[0] + ' ' + unitWord(x[1], x[0]) + ' make ' + fmt(x[0] * P10(x[1])) + '.' }); });
+        places.filter(function (x) { return x[1] > 0; }).forEach(function (x) { steps.push({ text: x[0] + ' ' + unitWord(x[1], x[0]) + ' is ' + fmt(x[0] * P10(x[1])) + '.', change: fmt(x[0] * P10(x[1])), say: x[0] + ' ' + unitWord(x[1], x[0]) + (x[0] === 1 ? ' makes ' : ' make ') + fmt(x[0] * P10(x[1])) + '.' }); });
         steps.push({ text: 'Write the number.', change: fmt(n), say: say + ' is ' + fmt(n) + '.' });
         if (ask === 'swap') mistake = ds.slice().reverse().join('') !== String(n) ? 'Writing ' + ds[D - 1] + ds.slice(0, D - 1).join('') + ': the digits in the order they were said.' : 'Writing the digits in the order they were said.';
         else mistake = places.some(function (x) { return x[0] === 0 && x[1] > 0; }) ? 'Leaving out the 0 that holds the empty place.' : (D === 2 && ds[0] !== ds[1] ? 'Writing ' + ds[1] + ds[0] + ': the tens and ones swapped.' : 'Writing the digits in the wrong places.');
@@ -135,8 +135,8 @@
         frame = words + ' ' + sign + ' []' + (sign === '=' ? '' : '.');
         ans = [fmt(n)]; prompt = 'Write the number.';
         var o = pr[pr.length - 1][0];
-        if (o >= 10) steps.push({ text: o + ' ones is 1 ten and ' + (o - 10) + ' ones.', change: '10 ones → 1 ten', say: 'Exchange 10 ones for 1 ten.' });
-        if (pr.length === 3 && pr[1][0] >= 10) steps.push({ text: pr[1][0] + ' tens is 1 hundred and ' + (pr[1][0] - 10) + ' tens.', change: '10 tens → 1 hundred', say: 'Exchange 10 tens for 1 hundred.' });
+        if (o >= 10) steps.push({ text: o + ' ones is 1 ten and ' + (o - 10) + ' ' + unitWord(0, o - 10) + '.', change: '10 ones → 1 ten', say: 'Exchange 10 ones for 1 ten.' });
+        if (pr.length === 3 && pr[1][0] >= 10) steps.push({ text: pr[1][0] + ' tens is 1 hundred and ' + (pr[1][0] - 10) + ' ' + unitWord(1, pr[1][0] - 10) + '.', change: '10 tens → 1 hundred', say: 'Exchange 10 tens for 1 hundred.' });
         steps.push({ text: 'Add the parts.', change: pr.map(function (x) { return fmt(x[0] * P10(x[1])); }).join(' + '), say: 'Add the value of each part.' });
         steps.push({ text: 'Write the number.', change: fmt(n), say: words + ' is ' + fmt(n) + '.' });
         mistake = 'Writing ' + pr.map(function (x) { return x[0]; }).join('') + ': writing the counts side by side with no exchange.';
@@ -209,7 +209,7 @@
         steps.push({ text: 'Find the place of each part.', change: parts.map(function (x) { return fmt(x) + ': ' + PLACE[nd(x) - 1]; }).join(', '), say: 'Each part is one place.' });
         if (/0/.test(s.slice(1))) steps.push({ text: 'No part for a place? Write 0 there.', change: '0 holds the place', say: 'Zero holds the empty place.' });
         steps.push({ text: 'Write the digits in place.', change: fmt(n), say: parts.map(fmt).join(' + ') + ' = ' + fmt(n) + '.' });
-        mistake = /0/.test(s.slice(1)) ? 'Writing ' + parts.map(function (x) { return String(x).replace(/0+$/, ''); }).join('') + ': no 0 for the empty place.' : 'Adding the digits, not the parts.';
+        mistake = /0/.test(s.slice(1)) ? 'Writing ' + parts.map(function (x) { return String(x).replace(/0+$/, ''); }).join('').replace(/\B(?=(\d{3})+$)/g, ',') + ': no 0 for the empty place.' : 'Adding the digits, not the parts.';
       } else if (ask === 'part') {
         var gap = v.gap, miss = parts[gap], shown = parts.map(function (x, i) { return i === gap ? '[]' : fmt(x); }).join(' + ');
         frame = right ? shown + ' = ' + fmt(n) : fmt(n) + ' = ' + shown;
@@ -255,7 +255,7 @@
       if (P.ask === 'in') {
         // N has D digits; its nonzero digits sit at the unit's place and above, nz + 1 of them (2,000; 5,200; 2,340)
         if (t.nz + 1 > t.D - k) throw new Error('pv_units: no such number');
-        for (var tries = 0; tries < 300; tries++) {
+        for (var tries = 0; tries < 4000; tries++) {   // Grade 1 has only 110 and 120: 300 tries could miss both
           var top = t.D - 1, low = top - t.nz, ok = low >= k, n = 0;
           if (!ok) break;
           for (var j = top; j >= low; j--) n += ri(r, 1, 9) * P10(j);
@@ -279,7 +279,7 @@
         var frame = q === 'there' ? 'There are [] ' + word + ' in ' + fmt(n) + '.' : q === 'eq' ? fmt(n) + ' = [] ' + word : '[] ' + word;
         steps.push({ text: '1 ' + PLACE1[k] + ' is ' + fmt(u) + '.', change: '1 ' + PLACE1[k] + ' = ' + fmt(u), say: 'How many groups of ' + fmt(u) + ' make ' + fmt(n) + '?' });
         if (k < nd(n) - 1) steps.push({ text: 'Cover the digits to the right of the ' + word + '.', change: fmt(n) + ' → ' + fmt(a), say: 'The digits from the ' + word + ' place to the left tell how many ' + word + '.' });
-        steps.push({ text: fmt(n) + ' ÷ ' + fmt(u) + ' = ' + fmt(a) + '.', change: fmt(a) + ' ' + word, say: 'There are ' + fmt(a) + ' ' + word + ' in ' + fmt(n) + '.' });
+        steps.push({ text: fmt(n) + ' ÷ ' + fmt(u) + ' = ' + fmt(a) + '.', change: fmt(a) + ' ' + unitWord(k, a), say: (a === 1 ? 'There is ' : 'There are ') + fmt(a) + ' ' + unitWord(k, a) + ' in ' + fmt(n) + '.' });
         var dig = digitAt(n, k);
         out = { prompt: q === 'how' ? 'How many ' + word + ' are in ' + fmt(n) + '?' : 'Complete.', frame: frame, picture: '', ans: [fmt(a)], steps: steps,
           mistake: a !== dig ? 'Writing ' + dig + ', the ' + word + ' digit only. Every ' + PLACE1[k] + ' to the left counts too.' : 'Counting the wrong place.', meta: { n: n, max: n } };
@@ -348,12 +348,12 @@
         steps.push({ text: 'The last number tells how many.', change: fmt(val), say: 'There are ' + fmt(val) + '.' });
       } else if (ask === 'tens') {
         prompt = 'How many ' + word + '?'; frame = '[] ' + word; ans = [String(c)];
-        steps.push({ text: 'Count the ' + thing + 's.', change: c + ' ' + unitWord(k, c), say: 'There are ' + c + ' ' + unitWord(k, c) + '.' });
+        steps.push({ text: 'Count the ' + thing + 's.', change: c + ' ' + unitWord(k, c), say: (c === 1 ? 'There is ' : 'There are ') + c + ' ' + unitWord(k, c) + '.' });
       } else {
         prompt = 'How many ' + word + '? What number?';
         frame = P.q === 'there' ? 'There are [] ' + word + '. This is equal to [].' : '[] ' + word + ' = []';
         ans = [String(c), fmt(val)];
-        steps.push({ text: 'Count the ' + thing + 's.', change: c + ' ' + unitWord(k, c), say: 'There are ' + c + ' ' + unitWord(k, c) + '.' });
+        steps.push({ text: 'Count the ' + thing + 's.', change: c + ' ' + unitWord(k, c), say: (c === 1 ? 'There is ' : 'There are ') + c + ' ' + unitWord(k, c) + '.' });
         steps.push({ text: 'Count in ' + fmt(u) + 's.', change: seq.join(', '), say: c + ' ' + unitWord(k, c) + ' is ' + fmt(val) + '.' });
         steps.push({ text: 'Write both numbers.', change: c + ', ' + fmt(val), say: c + ' ' + unitWord(k, c) + ' = ' + fmt(val) + '.' });
       }
@@ -490,6 +490,7 @@
     // kd 0: different first digits; 1: one number has fewer digits but the biggest first digit; 2: all share the first digit
     pick: function (r, t, P) {
       var max = GMAX[P.grade] === 1000 ? 999 : GMAX[P.grade], count = P.form === 'list' ? 4 : 3, lo = t.D === 1 ? 1 : P10(t.D - 1), hi = Math.min(P10(t.D) - 1, max);
+      if (P.grade === 'K' && t.D === 2 && t.kd === 1) hi = 20;   // K: 12, 7, 15 (numbers to 20)
       if (lo > hi || (t.kd && t.D < 2)) throw new Error('cmp_most: too big');
       for (var tries = 0; tries < 400; tries++) {
         var ns = [], lead = +String(randIn(r, lo, hi))[0];
@@ -517,7 +518,7 @@
         return great ? 'compare the ' + PLACE[a.length - 1 - j] + ': ' + a[j] + ' is less than ' + b[j] : 'compare the ' + PLACE[a.length - 1 - j] + ': ' + a[j] + ' is greater than ' + b[j];
       });
       var steps = [];
-      steps.push({ text: 'Count the digits in each number.', change: mixed ? 'not all the same' : 'all ' + D + ' digits', say: mixed ? 'More digits means a greater number.' : 'They all have ' + D + (D === 1 ? ' digit.' : ' digits.') });
+      steps.push({ text: 'Count the digits in each number.', change: mixed ? 'not all the same' : 'all ' + D + (D === 1 ? ' digit' : ' digits'), say: mixed ? 'More digits means a greater number.' : 'They all have ' + D + (D === 1 ? ' digit.' : ' digits.') });
       if (D > 1) steps.push({ text: 'Compare the biggest place first.', change: ns.map(function (x) { return String(x)[0]; }).join(', '), say: 'Start with the ' + PLACE[D - 1] + '. If they match, go to the next place.' });
       steps.push({ text: 'The ' + word + ' is ' + fmt(best) + '.', change: fmt(best), say: fmt(best) + ' is the ' + word + ' number.' });
       var out = { prompt: 'Circle the ' + word + ' number.', frame: '', picture: '', ans: [fmt(best)], steps: steps, mistake: '', meta: { ns: ns, max: Math.max.apply(null, ns) } };
@@ -586,7 +587,7 @@
         if (P.q === 'ten') prompt = many ? 'Do the ten frames show ' + full + '?' : 'Does the ten frame show 10?';
         else prompt = many ? 'Are ' + fr + ' full?' : 'Is the ten frame full?';
         steps.push({ text: 'Look for empty boxes.', change: truth ? 'no empty boxes' : (full - v.n) + ' empty', say: 'A full ten frame has a counter in every box.' });
-        steps.push({ text: truth ? 'Every box has a counter.' : 'Some boxes are empty.', change: v.n + ' counters', say: truth ? 'It is full: ' + full + '.' : (full - v.n) + ' more make ' + full + '.' });
+        steps.push({ text: truth ? 'Every box has a counter.' : 'Some boxes are empty.', change: v.n + ' counters', say: truth ? 'It is full: ' + full + '.' : (full - v.n) + (full - v.n === 1 ? ' more makes ' : ' more make ') + full + '.' });
         mistake = truth ? 'Choosing No without checking every box.' : 'Not seeing the empty boxes: there are ' + v.n + ', not ' + full + '.';
       }
       var right = truth ? 0 : 1, why = ['', ''];
@@ -700,7 +701,9 @@
           { text: 'Start at the ones. Count 3 digits.', change: groups[groups.length - 1], say: 'Count from the right: ones, tens, hundreds.' },
           { text: 'Put a comma. Count 3 more.', change: groups.slice(-2).join(','), say: 'A comma after every 3 digits, from the right.' },
           { text: 'Write the number with its commas.', change: f, say: 'The number is ' + K.words(v.n) + '.' }],
-        mistake: 'Counting the 3 digits from the left: ' + s.slice(0, 3) + ',' + s.slice(3) + '.', meta: { n: v.n, max: v.n }
+        // 876,031: 3 digits from the left is right too; there the mistake is a comma after 2 digits
+        mistake: s.length === 6 ? 'Putting the comma after 2 digits: ' + s.slice(0, 2) + ',' + s.slice(2) + '. Count 3 from the right.'
+          : 'Counting the 3 digits from the left: ' + s.slice(0, 3) + ',' + s.slice(3) + '. Count from the right.', meta: { n: v.n, max: v.n }
       };
     }
   }, true);
@@ -775,18 +778,18 @@
         steps.push({ text: 'Write the word.', change: w, say: n + ' is written ' + w + '.' });
         mistake = 'Writing the digit ' + n + ', not the word.';
       } else if (n < 20) {
-        steps.push({ text: n + ' is 1 ten and ' + (n - 10) + ' ones.', change: '1 ten, ' + (n - 10) + ' ones', say: n + ' is a teen number.' });
+        steps.push({ text: n + ' is 1 ten and ' + (n - 10) + ' ' + unitWord(0, n - 10) + '.', change: '1 ten, ' + (n - 10) + ' ' + unitWord(0, n - 10), say: n + ' is a teen number.' });
         steps.push({ text: 'Write the teen word.', change: w, say: n + ' is written ' + w + '.' });
-        mistake = 'Writing ' + K.words(n - 10) + '-ten: the teens have their own word.';
+        mistake = 'Writing ten-' + K.words(n - 10) + ': ' + n + ' has its own word.';
       } else if (n < 100) {
         var t = Math.floor(n / 10), o = n % 10;
-        steps.push({ text: t + ' tens is ' + K.words(10 * t) + '.', change: K.words(10 * t), say: n + ' is ' + t + ' tens' + (o ? ' and ' + o + ' ones.' : '.') });
-        if (o) steps.push({ text: o + ' ones is ' + K.words(o) + '.', change: K.words(o), say: 'Then the ones.' });
+        steps.push({ text: t + ' tens is ' + K.words(10 * t) + '.', change: K.words(10 * t), say: n + ' is ' + t + ' tens' + (o ? ' and ' + o + ' ' + unitWord(0, o) + '.' : '.') });
+        if (o) steps.push({ text: o + ' ' + unitWord(0, o) + ' is ' + K.words(o) + '.', change: K.words(o), say: 'Then the ones.' });
         steps.push({ text: o ? 'Join them with a hyphen.' : 'Write the word.', change: w, say: n + ' is written ' + w + '.' });
         mistake = o ? K.words(t) + '-' + K.words(o) + ' = the tens said as ones.' : 'Writing ' + K.words(t) + ': the tens said as ones.';
       } else if (n < 1000) {
         var h = Math.floor(n / 100), rest = n % 100;
-        steps.push({ text: h + ' hundreds is ' + K.words(100 * h) + '.', change: K.words(100 * h), say: 'Start with the hundreds.' });
+        steps.push({ text: h + ' ' + unitWord(2, h) + ' is ' + K.words(100 * h) + '.', change: K.words(100 * h), say: 'Start with the hundreds.' });
         if (rest) steps.push({ text: rest + ' is ' + K.words(rest) + '.', change: K.words(rest), say: 'Then the tens and ones.' });
         steps.push({ text: 'Write the words in order.', change: w, say: fmt(n) + ' is written ' + w + '.' });
         mistake = /0/.test(String(n).slice(1)) ? 'Saying zero for the empty place.' : 'Saying the digits one by one.';
