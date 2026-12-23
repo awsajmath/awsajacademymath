@@ -202,6 +202,12 @@ def sig(d):
     return tuple(re.sub(r'\s+', ' ', re.sub(r'id="[^"]*"|url\(#[^)]*\)', '', str(d.get(k) or ''))) for k in ('prompt', 'work', 'svg'))
 
 
+def repeats(sl):
+    """After A and After B of a skill ask the same question"""
+    a, b = ({sig(vs[i][0]) for _l, vs in sl} for i in (1, 2))
+    return bool(a & b)
+
+
 def slots(uid, good, k, nf):
     """k items for one skill: [(lesson, [(d, info, P)] one per form)]. Numbered problems first (new numbers on every
     form); then problems with no number to change, a different problem on each form where the lesson has enough."""
@@ -309,7 +315,7 @@ def earlier_steps(R):
     want = []
     for st in R['steps']:
         for q in (st.get('requires') or []) + [c['step'] for c in st.get('chain') or []]:
-            if q not in here and q not in want and q in _STEPS and GR.index(_STEPS[q][0]) < gi: want.append(q)
+            if q not in here and q not in want and q in _STEPS and _STEPS[q][1].get('short') and GR.index(_STEPS[q][0]) < gi: want.append(q)
     want.sort(key=lambda q: -GR.index(_STEPS[q][0]))
     return [_STEPS[q][1] for q in want]
 
@@ -354,8 +360,11 @@ def plan(R, drop=()):
         for st in group:
             good, left = step_lessons(uid, st, g, drop)
             sl = slots(uid, good, 2, 3) if good else []
-            if len(sl) == 2: ok.append(dict(step=st, role=role, slots=sl))
+            if len(sl) == 2: ok.append(dict(step=st, role=role, slots=sl, thin=repeats(sl)))
             else: notes.append(dict(step=st['step'], role=role, why='; '.join(f'{a}: {b}' for a, b in left) or 'only one problem makes an item'))
+        for x in [x for x in ok if x['thin']]:        # its After A and After B would ask the same question: another step of the same standard instead
+            if len(ok) > min(limit, 3) and any(not y['thin'] and base_code(y['step'], g) == base_code(x['step'], g) for y in ok):
+                ok.remove(x); notes.append(dict(step=x['step']['step'], role=role, why='too few questions for three different forms'))
         return spread(ok, limit, lambda s: base_code(s['step'], g))
     skills = take(crit, 'key skill', MAX_SKILLS[g])
     n_crit = len(skills)
@@ -797,6 +806,20 @@ def write_report(deleted=()):
     open(os.path.join(OUT, 'STRAND_RUNG_REPORT.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
 
 
+def same_questions(r, R):
+    """--changed: the step check on disk already asks what the builder would ask now (words, answer and picture)"""
+    try: v = list(json.load(open(os.path.join(OUT, R['slug'], 'items.json'), encoding='utf-8'))['versions'].values())[0]['forms']
+    except Exception: return False
+    for f, _, _ in FORMS:
+        a = [(it['prompt'], str(it['source']), str(it['svg'] or '')) for it in r['P']['forms'][f]]
+        h = open(os.path.join(OUT, R['slug'], f'rung-{f}.html'), encoding='utf-8').read()
+        b = [(x['prompt'], str(x['source_lesson']['problem'])) for x in v[f]['items']]
+        if len(a) != len(b) or any(x[1] != y[1] or RU.plain(x[0]) != RU.plain(y[0]) for x, y in zip(a, b)): return False
+        texts = re.findall(r'<text [^>]*>[^<]*</text>', ''.join(x[2] for x in a))
+        if any(x not in h for x in texts): return False
+    return True
+
+
 def main(argv):
     if '--page' in argv: print(write_page()); return 0
     if '--report' in argv: write_report(argv[argv.index('--report') + 1:]); return 0
@@ -810,6 +833,7 @@ def main(argv):
     report, res = [], []
     t0 = time.time()
     for R in rungs(arg('--strand'), arg('--grade')):
+        if '--changed' in argv and same_questions(run(R, True, fc, []), R): print('same questions', R['slug'], flush=True); continue
         res.append(run(R, check_only, fc, report))
     nf = sum(r['fail'] for r in res)
     if AGAIN: print('asked again (the lesson has no other question):', sorted(AGAIN))

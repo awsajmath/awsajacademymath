@@ -727,6 +727,10 @@ def result_of_prompt(prompt, a_full):
 def make_item(uid, tr, form, n, l, P, d, info, g, tw):
     from tests import lesson_items as LI
     d = verb_prompt(dict(d, work=frame_giveaway(d.get('work'))))
+    import name_fit                                # a long name beside its bar or stars, small enough to fit (23 Dec)
+    d.update({k: name_fit.fit(d[k]) for k in ('svg', 'work') if d.get(k)})
+    if not any('<svg' in str(d.get(k) or '') for k in ('svg', 'work', 'prompt')) and not d.get('img') and not d.get('calc'):
+        d['prompt'] = re.sub(r' on the (?:dot )?grid\b', '', str(d.get('prompt') or ''))      # no grid is printed (23 Dec)
     a_full = plain(d.get('a'))
     ans = LI.main_answer(d.get('a'))
     ch = choices_of(d)
