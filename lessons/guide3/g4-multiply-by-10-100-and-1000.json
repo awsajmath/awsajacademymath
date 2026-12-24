@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "Find 83 times 10.",
+   "ask": "How many places does each digit move?",
+   "look_for": {
+    "right": "830",
+    "mistake": "Writes 8,300: moves the digits 2 places."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find 204 times 100. Watch the 0.",
+   "ask": "Where does the 0 tens move?",
+   "look_for": {
+    "right": "20,400",
+    "mistake": "Writes 2,400: loses the 0 in the middle."
+   }
+  },
+  {
+   "n": 25,
    "say": "Times as tall means multiply.",
    "ask": "How tall is the tree?",
    "look_for": {

@@ -25,6 +25,8 @@
   "e56f591e6e": "Give the first step: 10 squared = 100 is written. Student does 100 × 10, then subtracts.",
   "8d3b93bef1": "Give the first step: 11 × 11 = 121 is written. Student tries 12, 13, 14.",
   "310019770f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "9222f8ca26": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "9222f8ca26": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b7580ea884": "Give the first step: 9² = 9 × 9 is written. Student finds the answer.",
+  "9c6a76b9d7": "Give the first step: 25 and 27 are written under the first line. Student writes the signs."
  }
 }

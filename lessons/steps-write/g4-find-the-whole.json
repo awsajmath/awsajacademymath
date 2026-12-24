@@ -484,5 +484,38 @@
     ["So circle the number that makes full rows, with no empty places.", {"k": "cards", "items": ["5", "7", "8"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the whole when 1/7 of it is 6.",
+  "steps": [
+   "1/7 is 1 of 7 equal parts. 1 part is 6.",
+   "All 7 parts are equal. Each part is 6.",
+   "So 6 × 7 = 42. The whole is 42."
+  ],
+  "why": "The whole is 7 equal parts of 6.",
+  "say": [
+   "1 part is 6.",
+   "There are 7 equal parts.",
+   "The whole is 42."
+  ],
+  "answer": "The whole is 42.",
+  "pic": {"first": true, "make": [["Make 1 stick of 6 cubes. This is 1/7 of the whole.", {"k": "arr", "r": 1, "c": 6, "as": "cube"}], ["The whole is 7 equal sticks. Make 6 more sticks.", {"k": "arr", "r": 7, "c": 6, "as": "cube", "side": "7"}], ["Count all the cubes in the 7 sticks.", {"k": "eq", "rows": ["6 × 7 = ?"]}]], "see": [["Draw a bar with 7 equal parts. Color 1 part. It is 6.", {"k": "bar", "rows": [{"n": [7, 6, ["6", "", "", "", "", "", ""], "o"], "shade": 1, "top": "?"}]}], ["All the parts are equal. Write 6 in every part.", {"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}], ["So find 7 groups of 6. Write the whole.", [{"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, {"k": "eq", "rows": ["6 × 7 = ?"]}]]], "write": [{"k": "bar", "rows": [{"n": [7, 6, ["6", "", "", "", "", "", ""], "o"], "shade": 1, "top": "?"}]}, {"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, [{"k": "bar", "rows": [{"n": [7, 6, "6", "o"], "shade": 1, "top": "?"}]}, {"k": "eq", "rows": ["6 × 7 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the whole when 3/5 of it is 24.",
+  "steps": [
+   "3/5 is 3 of 5 equal parts. 3 parts are 24.",
+   "Find 1 part: 24 ÷ 3 = 8.",
+   "The whole is 5 parts: 8 × 5.",
+   "So 1 part is 8 and the whole is 40."
+  ],
+  "why": "First find 1 part. Then find all 5 parts.",
+  "say": [
+   "3 parts are 24.",
+   "1 part is 8.",
+   "5 parts are 40."
+  ],
+  "answer": "1 part = 8. The whole is 40.",
+  "pic": {"first": true, "make": [["Take 24 cubes. This is 3/5 of the whole. Share them into 3 equal sticks.", {"k": "arr", "r": 3, "c": 8, "as": "cube", "side": "3"}], ["The whole is 5 equal sticks. Make 2 more sticks.", {"k": "arr", "r": 5, "c": 8, "as": "cube", "side": "5"}], ["Count the cubes in 1 stick. Count the cubes in all 5 sticks.", {"k": "eq", "rows": ["1 stick = ?", "5 sticks = ?"]}]], "see": [["Draw a bar with 5 equal parts. Color 3 parts. They are 24.", {"k": "bar", "rows": [{"n": [5, 8, "", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}], ["Share 24 into the 3 parts. 24 ÷ 3 = 8.", [{"k": "bar", "rows": [{"n": [5, 8, ["8", "8", "8", "", ""], "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["24 ÷ 3 = 8"]}]], ["All the parts are equal. Write 8 in every part.", {"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}], ["So find 5 groups of 8. Write the whole.", [{"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]]], "write": [{"k": "bar", "rows": [{"n": [5, 8, "", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, [{"k": "bar", "rows": [{"n": [5, 8, ["8", "8", "8", "", ""], "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["24 ÷ 3 = 8"]}], {"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, [{"k": "bar", "rows": [{"n": [5, 8, "8", "o"], "shade": 3, "top": "?", "under": [[0, 2, "24"]]}]}, {"k": "eq", "rows": ["8 × 5 = ?"]}]]}
  }
 }
