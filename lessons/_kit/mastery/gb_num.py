@@ -27,8 +27,7 @@ class Fac(Q):
     def sum(s): return [f'Factors of {s.n}', s.a, s.fin()]
     def fin(s): return f'The factors of {s.n} are {s.a}.'
     def how(s):
-        f = lambda p, i: f'{p[0]} × {p[1]}' if i == 0 else f'{p[0]} × [[{p[1]}]]'; T_ = [f(p, i) for i, p in enumerate(s.p)]; k = 2
-        return [('Pairs: ' if not i else 'Next: ') + ', '.join(T_[i:i + k]) for i in range(0, len(T_), k)] + [f'In order: [[w|{s.a}]]']
+        f = lambda p: f'{p[0]} × [[{p[1]}]]'; return [f'Start with 1: 1 × [[{s.n}]]', 'Go on in order: ' + ', '.join(f(p) for p in s.p[1:]), f'Stop and list: [[w|{s.a}]]']
     def say(s): return 'I start with 1. / I try 2, 3, 4 and go on in order. / I stop when the pairs meet.', f'The factors of {s.n} are [{s.a}].'
     def cv(s): return ([f'Take {s.n} counters.', 'Make rows of 1, then 2, then 3, and go on.', 'Full rows with none left over make a factor pair.'], ['Write the factor pairs in 2 columns.', f'Start with 1 × {s.n}.', 'Read down one side and up the other side.'])
     def tools(s): a, b = s.p[-1]; return [TL('factorpairs', n=s.n), TL('array', rows=a, cols=b)] + ([TL('multchart', hit=[a, b])] if b < 13 else [])
@@ -36,10 +35,10 @@ class Fac(Q):
     def cards(s):
         a, b = s.p[1]; no = [k for k in range(2, s.p[-1][0] + 1) if s.n % k]
         return [('Start with 1', f'{{b:1}} × {{o:{s.n}}} = {s.n}. So 1 and {s.n} are factors.', row1(s.n)),
-                ('Try 2, 3, 4 ...', f'{{b:{a}}} × {{o:{b}}} = {s.n}. ' + (f'{no[0]} does not work. ' if no else '') + 'Go on in order.', ladder(s.n)),
+                ('Go on in order', f'{{b:{a}}} × {{o:{b}}} = {s.n}. ' + (f'{no[0]} does not work. ' if no else '') + 'Try each next number.', ladder(s.n)),
                 ('Stop and list', 'The pairs meet. Write every factor one time: {y:small to big}. {g:✓}', chips(s.L, 36, s.L, 19))], f'Do not forget 1 and {s.n}.', f'“1 times {s.n}, {a} times {b}. I go on until the pairs meet.”'
     def claim(s, v): return f'the factors of {s.n} are {v}'
-    def solve(s): return s.how()[:-1]
+    def solve(s): return [f'Solve it yourself: [[w|{s.a}]]']
     def wrong(s): m = s.p[-1] if s.p[-1][0] != s.p[-1][1] else s.p[-1][:1]; return lst([x for x in s.L if x not in m]), f'forgot {AND(m)}'
 
 
@@ -50,16 +49,16 @@ class Is(Q):
     def ok(s): return s.k > 1 and s.c > 1 and s.k * 13 > s.n
     def sum(s): return [f'{s.n} ÷ {s.k} = ?', tri(s.n, s.k).split(' = ')[1], s.a]
     def last(s): return (f'{s.k} is' + ('' if s.y else ' not') + f' a factor of {s.n}') if s.w == 'f' else (f'{s.n} is' + ('' if s.y else ' not') + f' a multiple of {s.k}')
-    def how(s): return [f'Divide: {s.n} ÷ {s.k} = [[{tri(s.n, s.k).split(" = ")[1]}]]', f'Is anything left over? [[{"No" if s.y else "Yes"}]]', f'Is it a {"factor" if s.w == "f" else "multiple"}? [[{"Yes" if s.y else "No"}]]']
-    def say(s): return f'I count in {s.k}s. / None left over means yes.', f'[{"Yes" if s.y else "No"}]. / {s.last()}.'
-    def cv(s): return ([f'Take {s.n} counters.', f'Make rows of {s.k}.', 'Look: is any row not full?'], [f'Draw a number line. Jump in {s.k}s.', f'Look for {s.n}.', f'Do you land on {s.n}?'])
+    def how(s): return [f'Divide: {s.n} ÷ {s.k} = [[{tri(s.n, s.k).split(" = ")[1]}]]', f'Look for a remainder: is any left over? [[{"No" if s.y else "Yes"}]]', f'Say yes or no: [[{"Yes" if s.y else "No"}]]']
+    def say(s): return f'I divide by {s.k}. / None left over means yes.', f'[{"Yes" if s.y else "No"}]. / {s.last()}.'
+    def cv(s): return ([f'Take {s.n} counters.', f'Make rows of {s.k}.', 'Look: is any row not full?'], [f'Draw a number line. Jump by {s.k}s.', f'Look for {s.n}.', f'Do you land on {s.n}?'])
     def tools(s): return [TL('factorpairs', n=s.n) if s.w == 'f' else TL('hundred', multiples=s.k), TL('multchart', col=s.k), TL('column', op='÷', a=s.n, b=s.k, layout='short')]
     def line(s, two): L = [s.k * i for i in range(s.c + (1 if s.y else 2))]; return hops(L, 66, ends=(len(L) - 1,) if two and s.y else (), marks=(s.n,) if not s.y and two else (), show=[0, s.k] + ([s.c * s.k, (s.c + 1) * s.k] if two and not s.y else [s.n] if two else []), z=16)
     def figs(s): return s.line(False), s.line(True)
     def cards(s):
         N_ = 'factor' if s.w == 'f' else 'multiple'
-        return [(f'Count in {s.k}s', f'Count in {{b:{s.k}}}s until you get to {{o:{s.n}}} or go past it.', s.line(True)), ('Look for a remainder', (f'{{o:{s.n}}} ÷ {{b:{s.k}}} = {s.c}. {{y:None left over.}}' if s.y else f'{{o:{s.n}}} ÷ {{b:{s.k}}} = {s.c} r {s.n % s.k}. {{r:{s.n % s.k} left over.}}'), array(s.c + (0 if s.y else 1), s.k, 6, 128, 200, colors=lambda i, j: '#fff' if i * s.k + j >= s.n else B5)),
-                ('Say yes or no', f'None left over: {{g:yes}}. Some left over: {{r:no}}. So {{y:{s.last()}}}. {{g:✓}}', lines((tri(s.n, s.k), '#111'), ('Yes' if s.y else 'No', GR if s.y else RE, 1), z=30, y=54, g=52))], (f'A factor is not bigger than its number. {s.n} is a <b>multiple</b> of {s.k}.' if s.y else 'A remainder means it is not a factor.') if s.w == 'f' else f'The multiples of {s.k} do not stop at {s.k * 10}. You can always add {s.k} more.', f'“I count in {s.k}s. {up(s.last())}.”'
+        return [('Divide', (f'{{o:{s.n}}} ÷ {{b:{s.k}}} = {s.c}. ' if s.y else f'{{o:{s.n}}} ÷ {{b:{s.k}}} = {s.c} r {s.n % s.k}. ') + f'Count by {{b:{s.k}}}s to {{o:{s.n}}}' + ('.' if s.y else ', or stop before you pass it.'), s.line(True)), ('Look for a remainder', f'Make rows of {{b:{s.k}}}. ' + ('Every row is full. {y:None left over.}' if s.y else f'The last row is not full. {{r:{s.n % s.k} left over.}}'), array(s.c + (0 if s.y else 1), s.k, 6, 128, 200, colors=lambda i, j: '#fff' if i * s.k + j >= s.n else B5)),
+                ('Say yes or no', f'None left over: {{g:yes}}. Some left over: {{r:no}}. So {{y:{s.last()}}}. {{g:✓}}', lines((tri(s.n, s.k), '#111'), ('Yes' if s.y else 'No', GR if s.y else RE, 1), z=30, y=54, g=52))], (f'A factor is not bigger than its number. {s.n} is a <b>multiple</b> of {s.k}.' if s.y else 'A remainder means it is not a factor.') if s.w == 'f' else f'The multiples of {s.k} do not stop at {s.k * 10}. You can always add {s.k} more.', f'“{s.n} divided by {s.k} is {s.c}' + ('' if s.y else f' with {s.n % s.k} left over') + f'. {up(s.last())}.”'
 
 
 # ------------------------------------------------------------------ 2 numbers: common factors
@@ -85,22 +84,22 @@ class CF(Q):
     def key(s): return 'C', s.x, s.y
     def ok(s): return 2 < len(s.C) < 7 and s.y % s.x and len(s.A) > 3 and len(s.B) > 3 and len(s.B) < 10 and len(s.A) < 10
     def sum(s): return [f'Common factors of {s.x} and {s.y}', s.a, f'The common factors are {s.a}.']
-    def how(s): return [f'Factors of {s.x}: [[w|{lst(s.A)}]]', f'Factors of {s.y}: [[w|{lst(s.B)}]]', f'In both lists: [[w|{s.a}]]']
+    def how(s): return [f'List factors of {s.x}: [[w|{lst(s.A)}]]', f'List factors of {s.y}: [[w|{lst(s.B)}]]', f'Write the matches: [[w|{s.a}]]']
     def say(s): return 'I list the factors of both numbers. / Common means in both lists.', f'The common factors are [{s.a}].'
     def cv(s): return ([f'Write the factors of {s.x} on cards. Do the same for {s.y}.', 'Put the same numbers together.', 'Those are the common factors.'], ['Draw 2 circles that cross.', 'Write the factors in the circles.', 'Numbers in both go in the middle.'])
     def tools(s): return [TL('venn', rules=[f'factor of {s.x}', f'factor of {s.y}'], items=sorted(set(s.A + s.B))), TL('factorpairs', n=s.x)] + ([TL('multchart', row=s.g)] if s.y <= 12 * s.g and s.y <= 144 and 1 < s.g < 13 else [])
     def figs(s): return two_lists(s.A, s.B, s.x, s.y), two_lists(s.A, s.B, s.x, s.y, s.C)
     def cards(s):
-        return [('List both', f'Write the factors of {{b:{s.x}}}. Write the factors of {{o:{s.y}}}.', two_lists(s.A, s.B, s.x, s.y)), ('Match them', 'Look for numbers in {y:both} lists.', two_lists(s.A, s.B, s.x, s.y, s.C)), ('Write them', f'The common factors are {{y:{s.a}}}. {{g:✓}}', venn(s.x, s.y, s.A, s.B, 'all'))], '1 is a common factor of every pair of numbers. Do not forget it.', f'“{s.a} are in both lists.”'.replace(s.a, AND(s.C))
+        return [(f'List factors of {s.x}', f'Start with 1 × {{b:{s.x}}}. Write all the factors of {{b:{s.x}}}.', ladder(s.x)), (f'List factors of {s.y}', f'Start with 1 × {{o:{s.y}}}. Write all the factors of {{o:{s.y}}}.', ladder(s.y)), ('Write the matches', f'{{y:{s.a}}} are in {{y:both}} lists. They are the common factors. {{g:✓}}', two_lists(s.A, s.B, s.x, s.y, s.C))], '1 is a common factor of every pair of numbers. Do not forget it.', f'“{s.a} are in both lists.”'.replace(s.a, AND(s.C))
 class IsCF(CF):
     title = 'Is it a common factor?'
     def __init__(s, k, a, b): CF.__init__(s, a, b); s.k = k; s.yes = s.x % k == 0 and s.y % k == 0; s.t = f'Is {k} a common factor of {s.x} and {s.y}?'; bad = s.x if s.x % k else s.y; s.a = f'Yes. {tri(s.x, k)} and {tri(s.y, k)}.' if s.yes else f'No. {tri(bad, k)}.'; s.bad = bad
     def key(s): return 'i', s.k, s.x, s.y
     def ok(s): return s.x > s.k and s.y > s.k and s.k > 2 and (s.yes or (s.x % s.k == 0) != (s.y % s.k == 0)) and s.y // s.k < 13 and s.x != s.y
     def sum(s): n = s.y if s.yes else s.bad; return [f'{n} ÷ {s.k} = ?', tri(n, s.k).split(' = ')[1], s.a]
-    def how(s): r = lambda n: tri(n, s.k).split(' = ')[1]; return [f'First: {s.x} ÷ {s.k} = [[{r(s.x)}]]', f'Second: {s.y} ÷ {s.k} = [[{r(s.y)}]]', f'Common factor? [[{"Yes" if s.yes else "No"}]]']
+    def how(s): r = lambda n: tri(n, s.k).split(' = ')[1]; return [f'Divide the first number: {s.x} ÷ {s.k} = [[{r(s.x)}]]', f'Divide the second number: {s.y} ÷ {s.k} = [[{r(s.y)}]]', f'Say yes or no: [[{"Yes" if s.yes else "No"}]]']
     def say(s): return f'I divide both numbers by {s.k}. / A common factor leaves none left over.', f'[{"Yes" if s.yes else "No"}]. / {s.k} is {"" if s.yes else "not "}a common factor.'
-    def cv(s): return ([f'Make {s.x} with counters in rows of {s.k}.', f'Make {s.y} with counters in rows of {s.k}.', 'Are all the rows full?'], [f'Count in {s.k}s.', f'Look for {s.x} and {s.y}.', 'Both must be there.'])
+    def cv(s): return ([f'Make {s.x} with counters in rows of {s.k}.', f'Make {s.y} with counters in rows of {s.k}.', 'Are all the rows full?'], [f'Count by {s.k}s.', f'Look for {s.x} and {s.y}.', 'Both must be there.'])
     def tools(s): n = s.y if s.yes else s.bad; return [TL('multchart', col=s.k), TL('column', op='÷', a=n, b=s.k, layout='short')][0 if s.k < 13 else 1:]
     def pic(s, two): return ''.join(tx(110, 46 + 50 * i, f'{n} ÷ {s.k} = ' + (tri(n, s.k).split(' = ')[1] if two else '?'), 24, c) + (tx(206, 46 + 50 * i, '✗' if n % s.k else '✓', 22, RE if n % s.k else GR) if two else '') for i, (n, c) in enumerate(((s.x, BL), (s.y, OR))))
     def figs(s): return s.pic(0), s.pic(1)
@@ -113,22 +112,22 @@ class GCF(CF):
     def key(s): return 'G', s.x, s.y
     def ok(s): return CF.ok(s) and s.g > 2
     def sum(s): return [f'Greatest common factor of {s.x} and {s.y}', s.a, f'The greatest common factor is {s.a}.']
-    def how(s): return [f'Factors of {s.x}: [[w|{lst(s.A)}]]', f'Factors of {s.y}: [[w|{lst(s.B)}]]', f'In both: [[w|{lst(s.C)}]]', f'Greatest: [[{s.g}]]']
+    def how(s): return [f'List factors of {s.x}: [[w|{lst(s.A)}]]', f'List factors of {s.y}: [[w|{lst(s.B)}]]', f'Take the greatest in both: [[{s.g}]]']
     def say(s): return 'I find the common factors. / Greatest means the biggest one.', f'The greatest common factor is [{s.g}].'
     def tools(s): return [TL('venn', rules=[f'factor of {s.x}', f'factor of {s.y}'], items=sorted(set(s.A + s.B))), TL('factorpairs', n=s.y)]
     def figs(s): return two_lists(s.A, s.B, s.x, s.y), two_lists(s.A, s.B, s.x, s.y, [s.g])
     def cards(s):
-        return [('List both', f'Write the factors of {{b:{s.x}}} and of {{o:{s.y}}}.', two_lists(s.A, s.B, s.x, s.y)), ('Find the common factors', f'{lst(s.C)} are in {{y:both}} lists.', two_lists(s.A, s.B, s.x, s.y, s.C)), ('Take the greatest', f'The biggest one is {{y:{s.g}}}. {{g:✓}}', venn(s.x, s.y, s.A, s.B, s.g))], f'Do not stop at {s.C[-2]}. Look for the <b>biggest</b> number in both lists.', f'“The common factors are {AND(s.C)}. The greatest is {s.g}.”'
+        return [(f'List factors of {s.x}', f'Start with 1 × {{b:{s.x}}}. Write all the factors of {{b:{s.x}}}.', ladder(s.x)), (f'List factors of {s.y}', f'Start with 1 × {{o:{s.y}}}. Write all the factors of {{o:{s.y}}}.', ladder(s.y)), ('Take the greatest', f'{AND(s.C)} are in both lists. The greatest is {{y:{s.g}}}. {{g:✓}}', two_lists(s.A, s.B, s.x, s.y, [s.g]))], f'Do not stop at {s.C[-2]}. Look for the <b>biggest</b> number in both lists.', f'“The common factors are {AND(s.C)}. The greatest is {s.g}.”'
 class GCFs(St, GCF):
     """how many equal bags"""
     title = 'Solve a story'
     def __init__(s, a, b, st): GCF.__init__(s, a, b); s.st = st; s.p, s.z = (a, b); s.nums = {'a': ('b', str(a)), 'b': ('o', str(b))}; s.a = unit(s.g, st[2])
-    def how(s): return [f'Factors of {s.x}: [[w|{lst(s.A)}]]', f'Factors of {s.y}: [[w|{lst(s.B)}]]', f'Greatest in both: [[{s.a}]]']
+    def how(s): return [f'Read and color {s.p} and {s.z}.', f'Find the greatest: [[{s.g}]]', f'Answer the question: [[{s.a}]]']
     def say(s): return 'Equal bags with none left over: / I need a common factor. / Greatest number: the biggest one.', f'The greatest common factor is {s.g}. / The answer is [{s.a}].'
     def sum(s): return [f'Greatest common factor of {s.x} and {s.y}', str(s.g), f'The answer is {s.a}.']
     def cards(s):
         u = s.st[2]; k = s.g; w = min(44, 208 / min(k, 4) - 4); n = min(k, 4)
-        return [('Read and color', 'Color the 2 {b:amo}{o:unts}. {y:None left over} means find factors.'.replace('{b:amo}{o:unts}', '{o:amounts}'), lines((str(s.p), BL), (str(s.z), OR), z=40, y=56, g=56)), ('Find the greatest common factor', f'In both lists: {lst(s.C)}. The greatest is {{y:{s.g}}}.', two_lists(s.A, s.B, s.x, s.y, [s.g])),
+        return [('Read and color', 'Color the 2 {b:amo}{o:unts}. {y:None left over} means find factors.'.replace('{b:amo}{o:unts}', '{o:amounts}'), lines((str(s.p), BL), (str(s.z), OR), z=40, y=56, g=56)), ('Find the greatest', f'List the factors of both. In both lists: {lst(s.C)}. The greatest is {{y:{s.g}}}.', two_lists(s.A, s.B, s.x, s.y, [s.g])),
                 ('Answer the question', f'There are {{y:{s.a}}}. Each one gets {{b:{s.p // k}}} and {{o:{s.z // k}}}. {{g:✓}}', lines((s.a, '#111', 1), (f'{s.p} ÷ {k} = {s.p // k}', BL), (f'{s.z} ÷ {k} = {s.z // k}', OR), z=24, y=34, g=42))], f'The answer is <b>not</b> how many are in each one. The question asks how many {u}.', f'“Both amounts share by {k} with none left over.”'
 GS = [('Huda has {a} dates and {b} apricots. Huda makes bags that are all the same. None are left over.', 'How many bags can Huda make at most?', 'bags'), ('A teacher puts {a} pens and {b} pencils in equal packs. None are left over.', 'How many packs at most?', 'packs'),
       ('Ali puts {a} red and {b} blue beads in equal bags. None are left.', 'How many bags at most?', 'bags'), ('A class has {a} boys and {b} girls. They make teams that are all the same. Everyone is in a team.', 'How many teams can they make at most?', 'teams'),
@@ -142,22 +141,22 @@ class First(Q):
     def __init__(s, k): s.k = k; s.L = [k * i for i in range(1, 6)]; s.a = lst(s.L); s.t = f'Write the first 5 multiples of {k}.'
     def key(s): return 'M', s.k
     def sum(s): return [f'Multiples of {s.k}', s.a, f'The first 5 multiples of {s.k} are {s.a}.']
-    def how(s): k = s.k; return [f'Start: 1 × {k} = [[{k}]]', f'Add {k}: {k} + {k} = [[{2 * k}]]', f'Next 3: [[{3 * k}]], [[{4 * k}]], [[{5 * k}]]']
+    def how(s): k = s.k; return [f'Start here: 1 × {k} = [[{k}]]', f'Add {k} each time: {k} + {k} = [[{2 * k}]]', f'Write 5 multiples: {k}, {2 * k}, [[{3 * k}]], [[{4 * k}]], [[{5 * k}]]']
     def say(s): return f'I start at {s.k}. / I add {s.k} each time.', f'The multiples are [{s.a}].'
     def cv(s): return ([f'Put {s.k} counters in a row.', f'Add a row of {s.k}. Say how many now.', 'Do it until you have 5 rows.'], [f'Draw a number line from 0.', f'Jump {s.k} each time.', 'Write each number you land on.'])
     def tools(s): return [TL('hundred', multiples=s.k)] * (s.k * 5 <= 100) + [TL('countingstick', step=s.k, ask=[1, 2, 3, 4, 5])] + ([TL('multchart', col=s.k)] if s.k < 13 else [])
     def figs(s): return hops([0] + s.L, 66, f'+{s.k}', show=[0, s.k]), hops([0] + s.L, 66, f'+{s.k}', ends=range(1, 6))
     def cards(s):
-        k = s.k; return [('Start here', f'1 × {k} = {k}. The first multiple is {{b:{k}}}.', hops([0] + s.L, 72, f'+{k}', show=[0, k], ends=(1,))), (f'Add {k} each time', f'{{b:{k}}} + {{o:{k}}} = {2 * k}. Then add {{o:{k}}} again.', hops([0] + s.L, 72, f'+{k}', ends=(2,), show=[0, k, 2 * k])), ('Write 5 multiples', f'{{y:{s.a}}}. Check: 5 × {k} = {5 * k}. {{g:✓}}', hops([0] + s.L, 72, f'+{k}', ends=range(1, 6)))], f'The first multiple of {k} is {k}. It is <b>not</b> {2 * k}.', f'“Count in {k}s: {s.a}.”'
+        k = s.k; return [('Start here', f'1 × {k} = {k}. The first multiple is {{b:{k}}}.', hops([0] + s.L, 72, f'+{k}', show=[0, k], ends=(1,))), (f'Add {k} each time', f'{{b:{k}}} + {{o:{k}}} = {2 * k}. Then add {{o:{k}}} again.', hops([0] + s.L, 72, f'+{k}', ends=(2,), show=[0, k, 2 * k])), ('Write 5 multiples', f'{{y:{s.a}}}. Check: 5 × {k} = {5 * k}. {{g:✓}}', hops([0] + s.L, 72, f'+{k}', ends=range(1, 6)))], f'The first multiple of {k} is {k}. It is <b>not</b> {2 * k}.', f'“Count by {k}s: {s.a}.”'
 class Between(Q):
     title = 'Multiples between 2 numbers'
     def __init__(s, k, lo, hi): s.k, s.lo, s.hi = k, lo, hi; s.L = [v for v in range(lo + 1, hi) if v % k == 0]; s.a = lst(s.L); s.t = f'Write all the multiples of {k} between {lo} and {hi}.'
     def key(s): return 'B', s.k
     def ok(s): return 3 <= len(s.L) <= 4 and s.lo % s.k and s.hi % s.k
     def sum(s): return [f'Multiples of {s.k} between {s.lo} and {s.hi}', s.a, f'The multiples are {s.a}.']
-    def how(s): c = s.L[0] // s.k; return [f'First one: {s.k} × {c} = [[{s.L[0]}]]', f'Add {s.k}: ' + ', '.join(f'[[{v}]]' for v in s.L[1:]), f'Stop. The next one is {s.L[-1] + s.k}. Is it past {s.hi}? [[Yes]]']
+    def how(s): c = s.L[0] // s.k; return [f'Find the first one: {s.k} × {c} = [[{s.L[0]}]]', f'Add {s.k} each time: ' + ', '.join(f'[[{v}]]' for v in s.L[1:]), f'Stop in time: {s.L[-1] + s.k} is past [[{s.hi}]]']
     def say(s): return f'I find the first multiple after {s.lo}. / Then I add {s.k}. / I stop before {s.hi}.', f'The multiples are [{s.a}].'
-    def cv(s): return ([f'Use a hundred square or number cards.', f'Count in {s.k}s from {s.L[0]}.', f'Stop before {s.hi}.'], [f'Draw a number line from {s.lo} to {s.hi}.', f'Mark {s.L[0]}.', f'Jump {s.k} each time.'])
+    def cv(s): return ([f'Use a hundred square or number cards.', f'Count by {s.k}s from {s.L[0]}.', f'Stop before {s.hi}.'], [f'Draw a number line from {s.lo} to {s.hi}.', f'Mark {s.L[0]}.', f'Jump {s.k} each time.'])
     def tools(s): L = [s.L[0] - s.k] + s.L; return ([TL('hundred', multiples=s.k)] if s.hi <= 100 else []) + [TL('countingstick', **{'from': s.L[0] - s.k}, step=s.k, ask=list(range(1, len(s.L) + 1))), TL('numberline', **{'from': L[0]}, to=L[-1], step=s.k, labels='all', jumps=[[u, u + s.k, f'+{s.k}'] for u in L[:-1]])]
     def line(s, two, y=70):
         X = lambda v: 16 + 188 * (v - s.lo) / (s.hi - s.lo); o = f'<path d="M6 {y}H214" stroke="#222" stroke-width="2.2"/>'
@@ -173,20 +172,20 @@ class LCM(Q):
     def key(s): return 'L', s.x, s.y
     def ok(s): return s.y % s.x and len(s.A) < 9 and s.x > 1 and s.g < 121
     def sum(s): return [f'First common multiple of {s.x} and {s.y}', s.a, f'The first common multiple is {s.a}.']
-    def how(s): f = lambda L: lst(L[:-1]) + f', [[{L[-1]}]]' if len(L) > 1 else f'[[{L[0]}]]'; h = lambda L: ', '.join(str(v) if i < 1 else f'[[{v}]]' for i, v in enumerate(L)) if len(L) < 5 else lst(L[:-3]) + ', ' + ', '.join(f'[[{v}]]' for v in L[-3:]); return [f'Count in {s.x}s: {h(s.A)}', f'Count in {s.y}s: {h(s.B)}', f'First number in both: [[{s.g}]]']
-    def say(s): return f'I count in {s.x}s. I count in {s.y}s. / Common means in both counts.', f'The first common multiple is [{s.g}].'
+    def how(s): f = lambda L: lst(L[:-1]) + f', [[{L[-1]}]]' if len(L) > 1 else f'[[{L[0]}]]'; h = lambda L: ', '.join(str(v) if i < 1 else f'[[{v}]]' for i, v in enumerate(L)) if len(L) < 5 else lst(L[:-3]) + ', ' + ', '.join(f'[[{v}]]' for v in L[-3:]); return [f'Count by {s.x}s: {h(s.A)}', f'Count by {s.y}s: {h(s.B)}', f'Find the first match: [[{s.g}]]']
+    def say(s): return f'I count by {s.x}s. I count by {s.y}s. / Common means in both counts.', f'The first common multiple is [{s.g}].'
     def cv(s): return ([f'Make a tower of {s.x}s with cubes. Make a tower of {s.y}s.', 'Add to the shorter tower each time.', 'Stop when they are the same height.'], [f'Write the multiples of {s.x}.', f'Write the multiples of {s.y} under them.', 'Circle the first number in both lists.'])
     def tools(s): L = sorted(set(s.A + s.B)); o = ([TL('hundred', shade=[s.g], window=[1, -(-s.g // 10) * 10])] if s.g < 60 else []) + [TL('venn', rules=[f'multiple of {s.x}', f'multiple of {s.y}'], items=L)] + ([TL('multchart', col=s.x)] if s.y < 13 and s.g // s.x < 13 else []); return o if len(o) > 1 else o + [TL('numberline', **{'from': 0}, to=s.g, step=s.x, labels='all', jumps=[[v - s.x, v, f'+{s.x}'] for v in s.A])]
     def figs(s): return two_lists(s.A, s.B, s.x, s.y), two_lists(s.A, s.B, s.x, s.y, [s.g])
     def cards(s):
-        return [('Count in both', f'Count in {{b:{s.x}}}s. Count in {{o:{s.y}}}s.', two_lists(s.A, s.B, s.x, s.y)), ('Find the first match', f'{{y:{s.g}}} is the first number in both counts.', two_lists(s.A, s.B, s.x, s.y, [s.g])), ('Check', f'{{y:{s.g}}} ÷ {{b:{s.x}}} = {s.g // s.x} and {{y:{s.g}}} ÷ {{o:{s.y}}} = {s.g // s.y}. None left over. {{g:✓}}', lines((f'{s.x} × {s.g // s.x} = {s.g}', BL), (f'{s.y} × {s.g // s.y} = {s.g}', OR), z=28, y=56, g=48))], (f'Do not just multiply {s.x} × {s.y}. {s.x * s.y} is a common multiple, but it is not the first one.' if s.g != s.x * s.y else 'Do not stop at the first number in one list. It must be in <b>both</b> lists.'), f'“{s.g} is in the {s.x}s and in the {s.y}s.”'
+        return [(f'Count by {s.x}s', f'Write the multiples of {{b:{s.x}}}: {lst(s.A[:3])}' + (' ...' if len(s.A) > 3 else '.'), two_lists(s.A, [], s.x, '', y=40)), (f'Count by {s.y}s', f'Write the multiples of {{o:{s.y}}} under them.', two_lists(s.A, s.B, s.x, s.y)), ('Find the first match', f'{{y:{s.g}}} is the first number in both lists. {{g:✓}}', two_lists(s.A, s.B, s.x, s.y, [s.g]))], (f'Do not just multiply {s.x} × {s.y}. {s.x * s.y} is a common multiple, but it is not the first one.' if s.g != s.x * s.y else 'Do not stop at the first number in one list. It must be in <b>both</b> lists.'), f'“{s.g} is in the {s.x}s and in the {s.y}s.”'
 class LCM3(LCM):
     title = 'Write common multiples'
     def __init__(s, a, b): LCM.__init__(s, a, b); s.L = [s.g, 2 * s.g, 3 * s.g]; s.A = [s.x * i for i in range(1, 3 * s.g // s.x + 1)]; s.B = [s.y * i for i in range(1, 3 * s.g // s.y + 1)]; s.a = lst(s.L); s.t = f'Write the first 3 common multiples of {s.x} and {s.y}.'
     def key(s): return 'L3', s.x, s.y
     def ok(s): return len(s.A) < 19 and s.x > 1 and s.y % s.x and s.g < 41
     def sum(s): return [f'Common multiples of {s.x} and {s.y}', s.a, f'The common multiples are {s.a}.']
-    def how(s): g = s.g; return [f'First number in the {s.x}s and in the {s.y}s: [[{g}]]', f'Add {g}: {g} + {g} = [[{2 * g}]]', f'Add {g} again: {2 * g} + {g} = [[{3 * g}]]']
+    def how(s): g = s.g; return [f'Find the first one in the {s.x}s and the {s.y}s: [[{g}]]', f'Add {g} each time: {g}, [[{2 * g}]], [[{3 * g}]]', f'Check: {3 * g} ÷ {s.x} = [[{3 * g // s.x}]], {3 * g} ÷ {s.y} = [[{3 * g // s.y}]]']
     def say(s): return f'I find the first common multiple. / Then I add it each time.', f'The common multiples are [{s.a}].'
     def tools(s): return ([TL('hundred', shade=s.L, window=[1, -(-s.L[-1] // 10) * 10])] if s.L[-1] <= 100 else []) + [TL('venn', rules=[f'multiple of {s.x}', f'multiple of {s.y}'], items=sorted(set(s.A + s.B)))] + ([TL('multchart', col=s.x)] if s.y < 13 and len(s.A) < 13 else [TL('countingstick', step=s.g, ask=[1, 2, 3])])
     def fence(s, lit, y=20):
@@ -198,7 +197,7 @@ class LCM3(LCM):
         return o
     def figs(s): return s.fence([]), s.fence(s.L)
     def cards(s):
-        g = s.g; return [('Find the first one', f'Count in {{b:{s.x}}}s and in {{o:{s.y}}}s. {{y:{g}}} is the first number in both.', s.fence([g])), (f'Add {g} each time', f'{{y:{g}}} + {g} = {{y:{2 * g}}}. {{y:{2 * g}}} + {g} = {{y:{3 * g}}}.', s.fence(s.L)), ('Check', f'{3 * g} ÷ {{b:{s.x}}} = {3 * g // s.x} and {3 * g} ÷ {{o:{s.y}}} = {3 * g // s.y}. None left over. {{g:✓}}', chips(s.L, 50, s.L, 24))], 'A common multiple is in <b>both</b> times tables, not only in one.', f'“{AND(s.L)} are in both counts.”'
+        g = s.g; return [('Find the first one', f'Count by {{b:{s.x}}}s and by {{o:{s.y}}}s. {{y:{g}}} is the first number in both.', s.fence([g])), (f'Add {g} each time', f'{{y:{g}}} + {g} = {{y:{2 * g}}}. {{y:{2 * g}}} + {g} = {{y:{3 * g}}}.', s.fence(s.L)), ('Check', f'{3 * g} ÷ {{b:{s.x}}} = {3 * g // s.x} and {3 * g} ÷ {{o:{s.y}}} = {3 * g // s.y}. None left over. {{g:✓}}', lines((f'{3 * g} ÷ {s.x} = {3 * g // s.x}', BL), (f'{3 * g} ÷ {s.y} = {3 * g // s.y}', OR), z=28, y=56, g=48))], 'A common multiple is in <b>both</b> times tables, not only in one.', f'“{AND(s.L)} are in both counts.”'
 class IsCM(Q):
     title = 'Is it a common multiple?'
     def __init__(s, n, a, b): s.n, s.x, s.y = n, min(a, b), max(a, b); s.yes = n % a == 0 and n % b == 0; bad = s.x if n % s.x else s.y; s.bad = bad; s.t = f'Is {n} a common multiple of {s.x} and {s.y}?'; s.a = f'Yes. {tri(n, s.x)} and {tri(n, s.y)}.' if s.yes else f'No. {tri(n, bad)}.'
@@ -206,9 +205,9 @@ class IsCM(Q):
     def ok(s): return 2 < s.x < s.y < 13 and s.n > 2 * s.y and s.n <= 12 * s.x and (s.yes or (s.n % s.x == 0) != (s.n % s.y == 0))
     def k(s): return s.y if s.yes else s.bad
     def sum(s): return [f'{s.n} ÷ {s.k()} = ?', tri(s.n, s.k()).split(' = ')[1], s.a]
-    def how(s): r = lambda k: tri(s.n, k).split(' = ')[1]; return [f'{s.n} ÷ {s.x} = [[{r(s.x)}]]', f'{s.n} ÷ {s.y} = [[{r(s.y)}]]', f'Common multiple? [[{"Yes" if s.yes else "No"}]]']
+    def how(s): r = lambda k: tri(s.n, k).split(' = ')[1]; return [f'Try the first number: {s.n} ÷ {s.x} = [[{r(s.x)}]]', f'Try the second number: {s.n} ÷ {s.y} = [[{r(s.y)}]]', f'Say yes or no: [[{"Yes" if s.yes else "No"}]]']
     def say(s): return f'I divide {s.n} by both numbers. / None left over two times means yes.', f'[{"Yes" if s.yes else "No"}]. / {s.n} is {"" if s.yes else "not "}a common multiple.'
-    def cv(s): return ([f'Take {s.n} counters. Make rows of {s.x}.', f'Now make rows of {s.y}.', 'Are all the rows full both times?'], [f'Count in {s.x}s. Look for {s.n}.', f'Count in {s.y}s. Look for {s.n}.', f'{s.n} must be in both counts.'])
+    def cv(s): return ([f'Take {s.n} counters. Make rows of {s.x}.', f'Now make rows of {s.y}.', 'Are all the rows full both times?'], [f'Count by {s.x}s. Look for {s.n}.', f'Count by {s.y}s. Look for {s.n}.', f'{s.n} must be in both counts.'])
     def tools(s): return [TL('multchart', col=s.k()), TL('column', op='÷', a=s.n, b=s.k(), layout='short')]
     def pic(s, two): return ''.join(tx(104, 50 + 48 * i, f'{s.n} ÷ {k} = ' + (tri(s.n, k).split(' = ')[1] if two else '?'), 24, c) + (tx(206, 50 + 48 * i, '✗' if s.n % k else '✓', 22, RE if s.n % k else GR) if two else '') for i, (k, c) in enumerate(((s.x, BL), (s.y, OR))))
     def figs(s): return s.pic(0), s.pic(1)
@@ -219,10 +218,10 @@ class LCMs(St, LCM):
     title = 'Solve a story'
     def __init__(s, a, b, st): LCM.__init__(s, a, b); s.st = st; s.nums = {'a': ('b', str(a)), 'b': ('o', str(b))}; s.a = unit(s.g, st[2])
     def ok(s): return s.x > 1 and s.y % s.x and len(s.A) < 6 and s.g < 121
-    def how(s): return [x.replace('Count in', 'In') for x in LCM.how(s)[:2]] + [f'First in both: [[{s.a}]]']
+    def how(s): return [f'Read and color {s.nums["a"][1]} and {s.nums["b"][1]}.', f'Find the first match: [[{s.g}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return 'The same thing happens again and again. / I need the first common multiple.', f'The first common multiple is {s.g}. / The answer is [{s.a}].'
     def sum(s): return [f'First common multiple of {s.x} and {s.y}', str(s.g), f'The answer is {s.a}.']
-    def cards(s): return [('Read and color', 'Color the 2 numbers. {y:Both} or {y:the same} means find a common multiple.', lines((f'every {s.x}', BL), (f'every {s.y}', OR), z=32, y=56, g=52) if 'very' in s.st[0] else lines((f'packs of {s.x}', BL), (f'packs of {s.y}', OR), z=30, y=56, g=52)), ('Count in both', f'{{y:{s.g}}} is the first number in both counts.', two_lists(s.A, s.B, s.x, s.y, [s.g])), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=36, y=82))], f'Do not add {s.x} and {s.y}. Count in {s.x}s and in {s.y}s.', f'“{s.g} is in both counts. The answer is {s.a}.”'
+    def cards(s): return [('Read and color', 'Color the 2 numbers. {y:Both} or {y:the same} means find a common multiple.', lines((f'every {s.x}', BL), (f'every {s.y}', OR), z=32, y=56, g=52) if 'very' in s.st[0] else lines((f'packs of {s.x}', BL), (f'packs of {s.y}', OR), z=30, y=56, g=52)), ('Find the first match', f'Count by {{b:{s.x}}}s and by {{o:{s.y}}}s. {{y:{s.g}}} is the first number in both.', two_lists(s.A, s.B, s.x, s.y, [s.g])), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=36, y=82))], f'Do not add {s.x} and {s.y}. Count by {s.x}s and in {s.y}s.', f'“{s.g} is in both counts. The answer is {s.a}.”'
 DAY = [('Noor swims every {a} days. Ali swims every {b} days. Both swim today.', 'How many days until both swim again?', 'days'), ('A red bus comes every {a} minutes. A blue bus comes every {b} minutes. Both are here.', 'How many minutes until both come again?', 'minutes'),
        ('One light flashes every {a} seconds. Another flashes every {b} seconds. Both flash.', 'How many seconds until both flash again?', 'seconds'), ('Sara bakes every {a} days, Ali every {b} days. Both bake now.', 'How many days until both bake again?', 'days'),
        ('A cook makes soup every {a} days and fish every {b} days. The cook makes both today.', 'How many days until the cook makes both again?', 'days'), ('A bell rings every {a} minutes. Another rings every {b} minutes. Both ring.', 'How many minutes until both ring again?', 'minutes'),
@@ -241,7 +240,7 @@ class Prime(Q):
     def sum(s): return [f'Is {s.n} prime or composite?', str(s.n), s.a]
     def tries(s): return [k for k in (2, 3, 5, 7) if k * k <= s.n]
     def how(s):
-        o = [f'Pair: 1 × [[{s.n}]]', (f'Another pair: {s.d} × [[{s.n // s.d}]]' if not s.p else f'Try {AND(s.tries()) if s.tries() else "2"}. Is there another pair? [[No]]'), f'How many factors? [[{len(s.L) if len(s.L) < 5 else "more than 2"}]]', f'So [[w|{s.a[:-1]}]]']
+        o = [f'Write the first pair: 1 × [[{s.n}]]', (f'Try more pairs: {s.d} × [[{s.n // s.d}]]' if not s.p else f'Try more pairs: {lst(s.tries()) if s.tries() else "2"}. Any? [[No]]'), f'Count the factors: [[{len(s.L)}]]. It is [[{"prime" if s.p else "composite"}]].']
         return o
     def say(s): return 'A prime number has only 2 factors: / 1 and itself.', f'[{s.a[:-1]}].'
     def cv(s): return ([f'Take {s.n} counters.', 'Try to make rows of 2, then 3, then 5.', 'If only 1 row works, the number is prime.'], [f'Write 1 × {s.n}.', 'Look for another factor pair.', 'No other pair means prime.'])
@@ -258,7 +257,7 @@ class Prime(Q):
     def claim(s, v): return f'{s.n} is {v}' if v in ('prime', 'composite') else s.a[:-1]
     def truth(s): return s.a[:-1]
     def val(s): return 'prime' if s.p else 'composite'
-    def solve(s): return ([f'Find a pair: {s.d} × {s.n // s.d} = [[{s.n}]]'] if not s.p else [f'Pairs: only 1 × [[{s.n}]]'])
+    def solve(s): return ([f'Solve it yourself: {s.d} × {s.n // s.d} = [[{s.n}]]'] if not s.p else [f'Solve it yourself: only 1 × [[{s.n}]]'])
     def wrong(s): return ('prime', f'forgot that {s.d} × {s.n // s.d} = {s.n}') if not s.p else ('composite', 'did not check the factors')
 class Primes(Q):
     title = 'Find the prime numbers'
@@ -267,7 +266,8 @@ class Primes(Q):
     def ok(s): return 1 < len(s.L) < 5
     def sum(s): return [f'Prime numbers between {s.lo} and {s.hi}', s.a, f'The prime numbers are {s.a}.']
     def left(s, *k): return [n for n in s.R if n > 1 and all(n % j or n == j for j in k)]
-    def how(s): A = s.left(2, 5); gone = [n for n in A if n not in s.L]; return ['Cross out the even numbers and the 5s.' if s.lo > 4 else 'Cross out 1 and the even numbers after 2.', f'Left: [[w|{lst(A)}]]', (f'Not prime: ' + ', '.join(f'{n} = {fac(n)[1]} × [[{n // fac(n)[1]}]]' for n in gone) if gone else 'Try 3 and 7. Does any number have a pair? [[No]]'), f'Primes: [[w|{s.a}]]']
+    def how(s): A = s.left(2, 5); gone = [n for n in A if n not in s.L]; return ['Cross out easy ones: ' + ('even numbers and 5s' if s.lo > 4 else '1 and even numbers after 2'), ('Look for more pairs: ' + ', '.join(f'{n} = {fac(n)[1]} × [[{n // fac(n)[1]}]]' for n in gone) if gone else 'Look for more pairs: try 3 and 7. Any? [[No]]'), f'Write the primes: [[w|{s.a}]]']
+    def drawn(s): A = s.left(2, 5); return chips(s.R, 6, (), 19, cross=[n for n in s.R if n not in A], per=5), 74 if len(s.R) > 5 else 40
     def say(s): return 'I cross out the numbers with more than 2 factors. / The ones that are left are prime.', f'The prime numbers are [{s.a}].'
     def cv(s): return ([f'Take number cards from {s.R[0]} to {s.R[-1]}.', 'Take away every number with another factor pair.', 'The cards that are left are prime.'], [f'Write the numbers from {s.R[0]} to {s.R[-1]}.', 'Cross out multiples of 2, 3, 5 and 7.', 'Circle what is left.'])
     def tools(s): return [TL('hundred', start=1, end=100, window=[s.lo // 10 * 10 + 1, -(-s.hi // 10) * 10], shade=s.L)]
@@ -293,15 +293,15 @@ class Sq(Q):
     def __init__(s, n): s.n = n; s.v = n * n; s.a = N(s.v); s.t = f'{n}{S2} ='
     def key(s): return 'S', s.n
     def sum(s): return [f'{s.n} × {s.n} = ?', s.a, f'{s.n}{S2} = {s.a}.']
-    def how(s): n = s.n; return [f'{n}{S2} means {n} × [[{n}]]', (f'Split: {n} × 10 = [[{n * 10}]], {n} × {n - 10} = [[{n * (n - 10)}]]' if n > 10 else f'Multiply: {n} × {n} = [[{s.v}]]'), f'Write: {n}{S2} = [[{s.v}]]']
+    def how(s): n = s.n; return [f'Read the small 2: {n}{S2} is {n} × [[{n}]]', f'Make a square: {n} rows of [[{n}]]', f'Multiply: {n} × {n} = [[{s.v}]]']
     def say(s): return f'{s.n} squared means {s.n} times {s.n}. / It is not {s.n} times 2.', f'{s.n}{S2} = [{s.v}].'
-    def cv(s): n = s.n; return ([f'Make {n} rows of {n} with tiles or counters.', 'Look: it is a square.', f'Count in {n}s.'], [f'Draw a square with {n} rows of {n}.', f'Count in {n}s.', f'Write {n}{S2} = {s.v}.'])
+    def cv(s): n = s.n; return ([f'Make {n} rows of {n} with tiles or counters.', 'Look: it is a square.', f'Count by {n}s.'], [f'Draw a square with {n} rows of {n}.', f'Count by {n}s.', f'Write {n}{S2} = {s.v}.'])
     def tools(s): n = s.n; return [TL('areatiles', cols=n, rows=n)] * (n < 13) + [TL('array', rows=n, cols=n)] + ([TL('multchart', hit=[n, n])] if n < 13 else [TL('barmodel', mode='equal', groups=n, each=n, total='?', answer=s.v)])
     def sqr(s, y=12, H=108, x=110, c=LB): return array(s.n, s.n, y, H, H, x, fill=c, shape='sq')
     def figs(s): return s.sqr(x=70) + tx(170, 74, '?', 34), s.sqr(x=66) + lines((f'{s.n} × {s.n}', '#111'), (f'= {s.v}', '#111', 1), z=24, y=58, g=36, x=170, W=84)
     def cards(s):
         n = s.n; return [('Read the small 2', f'{{b:{n}}}{S2} means {{b:{n}}} × {{b:{n}}}. We say “{n} squared”.', tx(92, 88, n, 64, BL) + hl(92 + 20 * len(str(n)), 22, 28, 34) + tx(106 + 20 * len(str(n)), 50, 2, 30, RE)), ('Make a square', f'{{b:{n} rows}} of {{o:{n}}} make a square.', s.sqr(6, 110) + tx(110, 136, f'{n} rows of {n}', 17, BL)), ('Multiply', f'{n} × {n} = {{y:{s.v}}}. So {n}{S2} = {{y:{s.v}}}. {{g:✓}}', lines((f'{n} × {n}', '#111'), (f'= {s.v}', '#111', 1), z=34, y=58, g=52))], f'{n}{S2} is <b>not</b> {n} × 2 = {2 * n}. It is {n} × {n}.' if n > 2 else f'The small 2 does not mean × 2.', f'“{n} squared is {n} times {n}. That is {s.v}.”'
-    def solve(s): return [f'Solve: {s.n} × {s.n} = [[{s.v}]]']
+    def solve(s): return [f'Solve it yourself: {s.n} × {s.n} = [[{s.v}]]']
     def wrong(s): return str(2 * s.n), f'did {s.n} × 2, not {s.n} × {s.n}'
 class IsSq(Q):
     title = 'Is it a square number?'
@@ -309,24 +309,27 @@ class IsSq(Q):
     def key(s): return 'iS', s.v
     def ok(s): return s.n > 1
     def sum(s): n = s.n if s.yes else s.n + 1; return [f'{n} × {n} = ?', str(n * n), s.a]
-    def how(s): n = s.n; return ([f'Try {n - 1} × {n - 1} = [[{(n - 1) ** 2}]]', f'Try {n} × {n} = [[{n * n}]]'] if s.yes else [f'Try {n} × {n} = [[{n * n}]]', f'Try {n + 1} × {n + 1} = [[{(n + 1) ** 2}]]']) + [f'Is {s.v} a square number? [[{"Yes" if s.yes else "No"}]]']
+    def how(s): n = s.n; m = n - 1 if s.yes else n; return [f'Try a number: {m} × {m} = [[{m * m}]]', f'Try the next number: {m + 1} × {m + 1} = [[{(m + 1) ** 2}]]', f'Say yes or no: [[{"Yes" if s.yes else "No"}]]']
     def say(s): return 'I look for a number times itself.', f'[{"Yes" if s.yes else "No"}]. / {s.v} is {"" if s.yes else "not "}a square number.'
     def cv(s): return ([f'Take {s.v} counters.', 'Try to make a square: the same number of rows and columns.', 'Are any counters left over?'], ['Write the square numbers: 1, 4, 9, 16, 25 and go on.', f'Look for {s.v}.', 'Is it in the list?'])
     def tools(s): n = s.n if s.yes else s.n + 1; return [TL('array', rows=n, cols=n)] + ([TL('multchart', hit=[n, n])] if n < 13 else [TL('areamodel', a=n, b=n)])
     def pic(s, n, x, H=84, y=10): return array(n, n, y, H, H, x, shape='sq', colors=lambda i, j: LB if i * n + j < s.v else '#fff')
     def figs(s): n = s.n; return lines((f'? × ? = {s.v}', '#111'), z=30, y=74), (s.pic(n, 70, 108, 12) + lines((f'{n} × {n}', '#111'), (f'= {n * n}', '#111', 1), z=24, y=58, g=36, x=170, W=84) if s.yes else s.pic(n, 56) + s.pic(n + 1, 164) + tx(56, 120, f'{n} × {n} = {n * n}', 15) + tx(164, 120, f'{n + 1} × {n + 1} = {(n + 1) ** 2}', 15))
     def cards(s):
-        n = s.n; L = [i * i for i in range(max(1, n - 3), n + 3)]
-        return [('Think: same × same', 'A square number is a number times {y:itself}.', array(3, 3, 14, 84, 84, 60, fill=LB, shape='sq') + array(4, 4, 14, 84, 84, 160, fill=LB, shape='sq') + tx(60, 124, '3 × 3 = 9', 17) + tx(160, 124, '4 × 4 = 16', 17)), ('List square numbers', f'Write them in order. Look for {{o:{s.v}}}.', chips(L, 30, [s.v], 21, per=3)), ('Say yes or no', (f'{{b:{n}}} × {{b:{n}}} = {{y:{s.v}}}. Yes. {{g:✓}}' if s.yes else f'{s.v} is {{r:between}} {n * n} and {(n + 1) ** 2}. No. {{g:✓}}'), s.figs()[1])], 'Even numbers are not always square numbers. Look for a number times itself.', f'“{s.v} is {"" if s.yes else "not "}a square number.”'
+        n = s.n; m = n - 1 if s.yes else n
+        return [('Try a number', f'A square number is a number times {{y:itself}}. {{b:{m}}} × {{b:{m}}} = {m * m}. ' + ('Too small.' if m * m < s.v else ''), array(m, m, 6, 100, 100, fill=LB, shape='sq') + tx(110, 132, f'{m} × {m} = {m * m}', 21, BL)),
+                ('Try the next number', f'{{b:{m + 1}}} × {{b:{m + 1}}} = {(m + 1) ** 2}. ' + (f'It is the same as {{o:{s.v}}}.' if s.yes else f'It is bigger than {{o:{s.v}}}.'), array(m + 1, m + 1, 6, 100, 100, fill=LB, shape='sq') + tx(110, 132, f'{m + 1} × {m + 1} = {(m + 1) ** 2}', 21, BL)),
+                ('Say yes or no', (f'{{y:{s.v}}} = {{b:{n}}} × {{b:{n}}}. Yes, it is a square number. {{g:✓}}' if s.yes else f'{s.v} is {{r:between}} {n * n} and {(n + 1) ** 2}. No. {{g:✓}}'), lines((f'{n} × {n} = {s.v}', '#111', 1), ('Yes' if s.yes else 'No', GR if s.yes else RE), z=34, y=58, g=56))], 'Even numbers are not always square numbers. Look for a number times itself.', f'“{s.v} is {"" if s.yes else "not "}a square number.”'
 class SqS(St, Sq):
     title = 'Solve a story'
     def __init__(s, n, st): s.n = n; s.v = n * n; s.st = st; s.a = unit(s.v, st[2]); s.nums = {'a': ('b', str(n))}
     def key(s): return 'SS', s.n
     def tools(s): return Sq.tools(s)[1:]
     def sum(s): return [f'{s.n} × {s.n} = ?', str(s.v), f'The answer is {s.a}.']
-    def how(s): return ['Read. Draw the square.', f'Multiply: {s.n} × {s.n} = [[{s.v}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Read and draw a square: {s.n} by {s.n}', f'Multiply: {s.n} × {s.n} = [[{s.v}]]', f'Write the unit: [[{s.a}]]']
+    def drawn(s): return array(s.n, s.n, 4, 100, 100, fill=LB, shape='sq') + tx(110, 124, s.n, 19, BL) + tx(110 - min(50, 12 * s.n) - 14, 60, s.n, 19, BL), 128
     def say(s): return f'It is a square: {s.n} rows of {s.n}. / I multiply {s.n} times {s.n}.', f'{s.n} × {s.n} = [{s.v}]. / The answer is [{s.a}].'
-    def cards(s): n = s.n; return [('Read and draw', f'Both sides are {{b:{n}}}. Draw a square.', s.sqr(8, 104) + tx(110, 134, f'{n}', 20, BL) + tx(40, 66, f'{n}', 20, BL)), ('Multiply', f'{{b:{n}}} rows of {{b:{n}}}: {n} × {n} = {{y:{s.v}}}.', lines((f'{n} × {n}', '#111'), (f'= {s.v}', '#111', 1), z=34, y=58, g=52)), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not add {n} + {n}. That is only 2 sides.', f'“{n} times {n} is {s.v}. The answer is {s.a}.”'
+    def cards(s): n = s.n; return [('Read and draw', f'Both sides are {{b:{n}}}. Draw a square.', s.sqr(8, 104) + tx(110, 134, f'{n}', 20, BL) + tx(44, 66, f'{n}', 20, BL)), ('Multiply', f'{{b:{n}}} rows of {{b:{n}}}: {n} × {n} = {{y:{s.v}}}.', lines((f'{n} × {n}', '#111'), (f'= {s.v}', '#111', 1), z=34, y=58, g=52)), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not add {n} + {n}. That is only 2 sides.', f'“{n} times {n} is {s.v}. The answer is {s.a}.”'
 SQS = [('A square garden is {a} m long and {a} m wide.', 'How many square meters does it cover?', 'square meters'), ('A square floor has {a} rows of tiles. Each row has {a} tiles.', 'How many tiles are there?', 'tiles'), ('A hall has {a} rows of chairs. Each row has {a} chairs.', 'How many chairs are there?', 'chairs'), ('A square room is {a} m long and {a} m wide.', 'How many square meters does it cover?', 'square meters'),
        ('A farmer plants {a} rows of trees. Each row has {a} trees.', 'How many trees are there?', 'trees'), ('A square box holds {a} rows of dates. Each row has {a} dates.', 'How many dates are there?', 'dates'), ('A game board has {a} rows. Each row has {a} squares.', 'How many squares are there?', 'squares')]
 class Cu(Q):
@@ -334,24 +337,24 @@ class Cu(Q):
     def __init__(s, n): s.n = n; s.m = n * n; s.v = n ** 3; s.a = N(s.v); s.t = f'{n}{S3} ='
     def key(s): return 'U', s.n
     def sum(s): return [f'{s.n} × {s.n} × {s.n} = ?', s.a, f'{s.n}{S3} = {s.a}.']
-    def how(s): n = s.n; return [f'{n}{S3} means {n} × {n} × [[{n}]]', f'First: {n} × {n} = [[{s.m}]]', f'Then: {s.m} × {n} = [[{s.a}]]']
+    def how(s): n = s.n; return [f'Read the small 3: {n}{S3} is {n} × {n} × [[{n}]]', f'Find 1 layer: {n} × {n} = [[{s.m}]]', f'Multiply by {n} layers: {s.m} × {n} = [[{s.a}]]']
     def say(s): return f'{s.n} cubed means {s.n} times {s.n} times {s.n}. / I multiply 2 times.', f'{s.n}{S3} = [{s.a}].'
     def cv(s): n = s.n; return ([f'Make 1 layer: {n} rows of {n} cubes.', f'Put {n} layers on top of each other.', 'Count the cubes in all the layers.'], [f'Draw a cube with {n} layers.', f'1 layer has {s.m} cubes.', f'Multiply {s.m} by {n}.'])
     def tools(s): n = s.n; return ([TL('volume', l=n, w=n, h=n, unit='cubes', layers=True)] if n < 9 else []) + [TL('functionmachine', input=n, rules=[f'× {n}', f'× {n}'], output='?', answer=s.v), TL('barmodel', mode='equal', groups=n, each=s.m, total='?', answer=s.v)][:3 if n > 8 else 1 if n < 3 else 2]
     def figs(s): n = s.n; return cube(n, 1, 6, 14) + lines(('1 layer:', '#111'), (f'{s.m}', BL), z=22, y=58, g=34, x=170, W=80), cube(n, None, 6, 14) + lines((f'{n} layers', '#111'), (f'{s.m} × {n}', BL), (f'= {s.a}', '#111', 1), z=20, y=42, g=34, x=170, W=80)
     def cards(s):
         n = s.n; return [('Read the small 3', f'{{b:{n}}}{S3} means {n} × {n} × {n}. We say “{n} cubed”.', tx(92, 88, n, 64, BL) + hl(92 + 20 * len(str(n)), 22, 28, 34) + tx(106 + 20 * len(str(n)), 50, 3, 30, RE)), ('Find 1 layer', f'{{b:{n}}} × {{b:{n}}} = {{o:{s.m}}} cubes in 1 layer.', cube(n, 1, 62, 12)), (f'Multiply by {n} layers', f'{{o:{s.m}}} × {{b:{n}}} = {{y:{s.a}}}. So {n}{S3} = {{y:{s.a}}}. {{g:✓}}', cube(n, None, 62, 12))], f'{n}{S3} is <b>not</b> {n} × 3 = {3 * n}. Multiply {n} × {n} × {n}.', f'“{n} times {n} is {s.m}. {s.m} times {n} is {s.a}.”'
-    def solve(s): return [f'Solve: {s.m} × {s.n} = [[{s.a}]]']
+    def solve(s): return [f'Solve it yourself: {s.m} × {s.n} = [[{s.a}]]']
     def wrong(s): return (str(3 * s.n), f'did {s.n} × 3') if s.n % 2 else (str(s.m), f'stopped at {s.n} × {s.n}')
 class CuS(St, Cu):
     title = 'Solve a story'
     def __init__(s, n, st): Cu.__init__(s, n); s.st = st; s.a = unit(N(s.v), st[2]); s.nums = {'a': ('b', str(n))}
     def key(s): return 'US', s.n
     def sum(s): return [f'{s.n} × {s.n} × {s.n} = ?', N(s.v), f'The answer is {s.a}.']
-    def how(s): return [f'1 layer: {s.n} × {s.n} = [[{s.m}]]', f'All layers: {s.m} × {s.n} = [[{N(s.v)}]]', f'Unit: [[{s.a}]]']
+    def how(s): return [f'Find 1 layer: {s.n} × {s.n} = [[{s.m}]]', f'Multiply by {s.n} layers: {s.m} × {s.n} = [[{N(s.v)}]]', f'Write the unit: [[{s.a}]]']
     def say(s): return f'I find 1 layer first. / There are {s.n} layers.', f'{s.m} × {s.n} = [{N(s.v)}]. / The answer is [{s.a}].'
     def figs(s): n = s.n; return cube(n, 1, 6, 14) + lines(('1 layer:', '#111'), (f'{s.m}', BL), z=22, y=58, g=34, x=170, W=80), cube(n, None, 6, 14) + lines((f'{n} layers', '#111'), (f'{s.m} × {n}', BL), (f'= {N(s.v)}', '#111', 1), z=20, y=42, g=34, x=170, W=80)
-    def cards(s): n = s.n; return [('Find 1 layer', f'{{b:{n}}} rows of {{b:{n}}}: {n} × {n} = {{o:{s.m}}}.', cube(n, 1, 62, 12)), ('Count the layers', f'There are {{b:{n}}} layers: {{o:{s.m}}} × {n} = {{y:{N(s.v)}}}.', cube(n, None, 62, 12)), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not stop at {s.m}. That is only 1 layer.', f'“1 layer is {s.m}. {n} layers are {N(s.v)}.”'
+    def cards(s): n = s.n; return [('Find 1 layer', f'{{b:{n}}} rows of {{b:{n}}}: {n} × {n} = {{o:{s.m}}}.', cube(n, 1, 62, 12)), (f'Multiply by {n} layers', f'There are {{b:{n}}} layers: {{o:{s.m}}} × {n} = {{y:{N(s.v)}}}.', cube(n, None, 62, 12)), ('Write the unit', f'Look at the question again. The answer is {{y:{s.a}}}. {{g:✓}}', lines((s.a, '#111', 1), z=32, y=82))], f'Do not stop at {s.m}. That is only 1 layer.', f'“1 layer is {s.m}. {n} layers are {N(s.v)}.”'
 CUS = [('A box is a cube. 1 layer has {a} rows of {a} small cubes. There are {a} layers.', 'How many small cubes are in the box?', 'cubes'), ('A shop stacks boxes. 1 layer has {a} rows of {a} boxes. There are {a} layers.', 'How many boxes are there?', 'boxes'), ('A puzzle is a cube. It is {a} small cubes long, {a} wide and {a} tall.', 'How many small cubes does it have?', 'cubes'), ('A crate has {a} layers of oranges. Each layer has {a} rows of {a} oranges.', 'How many oranges are there?', 'oranges'),
        ('A building has {a} floors. Each floor has {a} rows of {a} rooms.', 'How many rooms are there?', 'rooms'), ('Reem builds a cube with blocks. It is {a} blocks long, {a} wide and {a} tall.', 'How many blocks does Reem use?', 'blocks'), ('A truck carries {a} layers of cartons. Each layer has {a} rows of {a} cartons.', 'How many cartons are there?', 'cartons')]
 class Two(Q):
@@ -362,14 +365,14 @@ class Two(Q):
     def ok(s): return s.v > 3 and s.A < 400 and s.B < 400
     def sum(s): return [f'{s.e} = ?', s.a, f'{s.L} {s.S} {s.R} = {s.a}.']
     def ex(s, n, k): return ' × '.join([str(n)] * k)
-    def how(s): k = 3 if s.c else 2; return [f'{s.L} = {s.ex(s.i, k)} = [[{s.A}]]', f'{s.R} = {s.ex(s.j, 5 - k)} = [[{s.B}]]', f'{"Add" if s.o == "+" else "Subtract"}: {s.e} = [[{s.a}]]']
+    def how(s): k = 3 if s.c else 2; return [f'Find the first number: {s.L} = {s.ex(s.i, k)} = [[{s.A}]]', f'Find the second number: {s.R} = {s.ex(s.j, 5 - k)} = [[{s.B}]]', f'Add or subtract: {s.e} = [[{s.a}]]']
     def say(s): return 'I find the powers first. / Then I ' + ('add.' if s.o == '+' else 'subtract.'), f'{s.e} = [{s.a}].'
     def cv(s): return ([f'Make {s.L} with cubes.', f'Make {s.R} with cubes.', 'Put them together and count.' if s.o == '+' else 'Take the second amount away.'], [f'Write {s.L} as a multiplication.', f'Write {s.R} as a multiplication.', 'Write the 2 answers. Then ' + ('add.' if s.o == '+' else 'subtract.')])
     def tools(s): return [TL('column', op=s.o, a=s.A, b=s.B, mode='steps'), TL('barmodel', mode='partwhole', whole='?', parts=[s.A, s.B], answer=s.v) if s.o == '+' else TL('barmodel', mode='partwhole', whole=s.A, parts=[s.B, '?'], answer=s.v), TL('base10', a=s.A, b=s.B, op=s.o)]
     def pic(s, two): k = 3 if s.c else 2; return tx(58, 44, s.L, 32, BL) + tx(110, 44, s.S, 28) + tx(162, 44, s.R, 32, OR) + (arr(58, 52, 58, 76) + arr(162, 52, 162, 76) + tx(58, 100, s.A, 28, BL) + tx(110, 100, s.S, 26) + tx(162, 100, s.B, 28, OR) if two else '')
     def figs(s): return s.pic(0), s.pic(1).replace('<path', '<path') + tx(110, 126, f'= {s.a}', 20)
     def cards(s):
-        k = 3 if s.c else 2; return [('Find the first number', f'{{b:{s.L}}} = {s.ex(s.i, k)} = {{b:{s.A}}}.', lines((s.L, BL), (s.ex(s.i, k), BL), (f'= {s.A}', BL), z=28, y=40, g=42)), ('Find the second number', f'{{o:{s.R}}} = {s.ex(s.j, 5 - k)} = {{o:{s.B}}}.', lines((s.R, OR), (s.ex(s.j, 5 - k), OR), (f'= {s.B}', OR), z=28, y=40, g=42)), ('Add' if s.o == '+' else 'Subtract', f'{{b:{s.A}}} {s.S} {{o:{s.B}}} = {{y:{s.a}}}. {{g:✓}}', lines((s.e, '#111'), (f'= {s.a}', '#111', 1), z=34, y=58, g=52))], f'Do not {"add" if s.o == "+" else "subtract"} {s.i} and {s.j} first. Find {s.L} and {s.R} first.', f'“{s.L} is {s.A}. {s.R} is {s.B}. The answer is {s.a}.”'
+        k = 3 if s.c else 2; return [('Find the first number', f'{{b:{s.L}}} = {s.ex(s.i, k)} = {{b:{s.A}}}.', lines((s.L, BL), (s.ex(s.i, k), BL), (f'= {s.A}', BL), z=28, y=40, g=42)), ('Find the second number', f'{{o:{s.R}}} = {s.ex(s.j, 5 - k)} = {{o:{s.B}}}.', lines((s.R, OR), (s.ex(s.j, 5 - k), OR), (f'= {s.B}', OR), z=28, y=40, g=42)), ('Add or subtract', f'The sign is {s.S}, so {"add" if s.o == "+" else "subtract"}. {{b:{s.A}}} {s.S} {{o:{s.B}}} = {{y:{s.a}}}. {{g:✓}}', lines((s.e, '#111'), (f'= {s.a}', '#111', 1), z=34, y=58, g=52))], f'Do not {"add" if s.o == "+" else "subtract"} {s.i} and {s.j} first. Find {s.L} and {s.R} first.', f'“{s.L} is {s.A}. {s.R} is {s.B}. The answer is {s.a}.”'
 
 
 # ------------------------------------------------------------------ rules of divisibility
@@ -384,10 +387,10 @@ class Div(Q):
     def sum(s): return [f'{N(s.n)} ÷ {s.d} = ?', tri(s.n, s.d).split(' = ')[1], s.a]
     def how(s):
         n, d = s.n, s.d
-        if d in (2, 5, 10): return [f'Last digit of {N(n)}: [[{s.l}]]', 'Rule: it must end in ' + ('[[0, 2, 4, 6 or 8]]' if d == 2 else '[[0 or 5]]' if d == 5 else '[[0]]'), f'Divisible by {d}? [[{s.Y}]]']
-        if d == 4: return [f'Last 2 digits of {N(n)}: [[{s.two:02d}]]', f'Divide: {s.two} ÷ 4 = [[{tri(s.two, 4).split(" = ")[1]}]]', f'Divisible by 4? [[{s.Y}]]']
-        if d in (3, 9): return [f'Add: {s.add} = [[{s.s}]]', f'Is {s.s} in the {d}s? [[{s.Y}]]', f'Divisible by {d}? [[{s.Y}]]']
-        return [f'Is {n} even? [[{"No" if n % 2 else "Yes"}]]', f'Add: {s.add} = [[{s.s}]]', f'Is {s.s} in the 3s? [[{"No" if s.s % 3 else "Yes"}]]', f'Divisible by 6? [[{s.Y}]]']
+        if d in (2, 5, 10): return [f'Look at the end: {N(n)} ends in [[{s.l}]]', 'Use the rule: it must end in ' + ('[[0, 2, 4, 6 or 8]]' if d == 2 else '[[0 or 5]]' if d == 5 else '[[0]]'), f'Say yes or no: [[{s.Y}]]']
+        if d == 4: return [f'Look at the end: the last 2 digits are [[{s.two:02d}]]', f'Use the rule: {s.two} ÷ 4 = [[{tri(s.two, 4).split(" = ")[1]}]]', f'Say yes or no: [[{s.Y}]]']
+        if d in (3, 9): return [f'Add the digits: {s.add} = [[{s.s}]]', f'Use the rule: is {s.s} in the {d}s? [[{s.Y}]]', f'Say yes or no: [[{s.Y}]]']
+        return [f'Is it even? [[{"No" if n % 2 else "Yes"}]]', f'Add the digits: {s.add} = [[{s.s}]]. In the 3s? [[{"No" if s.s % 3 else "Yes"}]]', f'Both work? [[{s.Y}]]']
     def say(s): return ('I look at the last digit.' if s.d in (2, 5, 10) else 'I look at the last 2 digits.' if s.d == 4 else 'I add the digits.' if s.d in (3, 9) else 'Divisible by 6 means / divisible by 2 and by 3.'), f'[{s.Y}]. / {N(s.n)} is {"" if s.yes else "not "}divisible by {s.d}.'
     def cv(s): return ([f'Make {s.n} with place value cards.', 'Look at the ones card.' if s.d in (2, 5, 10) else 'Look at the tens and ones cards.' if s.d == 4 else 'Add the digits on the cards.', 'Use the rule.'], [f'Write {s.n} big.', 'Circle the digits you need.', 'Say yes or no with the rule.'])
     def tools(s): t = [TL('column', op='÷', a=s.n, b=s.d, layout='short'), TL('areamodel', mode='divide', area=s.n, b=s.d, a='?', answer=s.n // s.d)]; return t + ([TL('barmodel', mode='group', total=s.n, each=s.d, groups='?', answer=s.n // s.d)] if s.yes else [])
@@ -398,12 +401,20 @@ class Div(Q):
     def figs(s): return s.big([]), s.big(s.lit(), 52) + (s.verdict() if s.d in (2, 5, 10) else tx(110, 88, tri(s.two, 4) if s.d == 4 else f'{s.add} = {s.s}', 21) + s.verdict(120))
     def cards(s):
         n, d = s.n, s.d; no = '' if s.yes else 'not '
-        if d in (2, 5, 10): return [('Find the last digit', f'The last digit of {n} is {{y:{s.l}}}.', s.big(s.lit(), 84)), ('Use the rule', {2: 'By 2: it ends in {o:0, 2, 4, 6 or 8}.', 5: 'By 5: it ends in {o:0 or 5}.', 10: 'By 10: it ends in {o:0}.'}[d], lines(('By 2: 0, 2, 4, 6, 8', '#111', *([1] if d == 2 else [])), ('By 5: 0 or 5', '#111', *([1] if d == 5 else [])), ('By 10: 0', '#111', *([1] if d == 10 else [])), z=20, y=36, g=40)), ('Say yes or no', f'{n} is {{y:{no}divisible}} by {d}. {{g:✓}}', s.figs()[1])], 'Look at the <b>last</b> digit, not the first digit.', f'“{n} ends in {s.l}, so it is {no}divisible by {d}.”'
+        if d in (2, 5, 10): return [('Look at the end', f'The last digit of {n} is {{y:{s.l}}}. For 4, look at the last 2 digits.', s.big(s.lit(), 84)), ('Use the rule', {2: 'By 2: it ends in {o:0, 2, 4, 6 or 8}.', 5: 'By 5: it ends in {o:0 or 5}.', 10: 'By 10: it ends in {o:0}.'}[d], lines(('By 2: ends in 0, 2, 4, 6, 8', '#111', *([1] if d == 2 else [])), ('By 5: ends in 0 or 5', '#111', *([1] if d == 5 else [])), ('By 10: ends in 0', '#111', *([1] if d == 10 else [])), ('By 4: last 2 digits ÷ 4', '#111'), z=17, y=26, g=33)), ('Say yes or no', f'{n} is {{y:{no}divisible}} by {d}. {{g:✓}}', s.figs()[1])], 'Look at the <b>end</b> of the number, not at the first digit.', f'“{n} ends in {s.l}, so it is {no}divisible by {d}.”'
         if d in (3, 9): return [('Add the digits', f'{s.add} = {{y:{s.s}}}. This is the digit sum.', s.big(s.lit(), 60) + tx(110, 112, f'{s.add} = {s.s}', 24)), ('Use the rule', f'Is {{y:{s.s}}} in the {{o:{d}}} times table? ' + (f'Yes: {s.s // d} × {d} = {s.s}.' if s.yes else f'No: {tri(s.s, d)}.'), chips([d * i for i in range(1, 4)] if d == 9 else [3 * i for i in range(1, 10)], 24, [s.s], 21)), ('Say yes or no', f'{n} is {{y:{no}divisible}} by {d}. {{g:✓}}', s.figs()[1])], f'Do not look at the last digit for {d}. Add <b>all</b> the digits.', f'“The digit sum is {s.s}, so {n} is {no}divisible by {d}.”'
         return [('Is it even?', f'{n} ends in {{y:{s.l}}}. It is {"even" if n % 2 == 0 else "odd"}.' + (' So 2 works.' if n % 2 == 0 else ''), s.big(s.lit(), 84)), ('Add the digits', f'{s.add} = {{y:{s.s}}}. {s.s // 3} × 3 = {s.s}, so 3 works.', s.big(range(len(str(n))), 60) + tx(110, 112, f'{s.add} = {s.s}', 24)), ('Both work?', f'2 works {{y:and}} 3 works. So {n} is divisible by 6. {{g:✓}}', lines(('by 2 ✓', GR), ('by 3 ✓', GR), ('by 6 ✓', '#111', 1), z=26, y=36, g=42))], 'An even number is not always divisible by 6. It must be divisible by 3 too.', f'“{n} is divisible by 2 and by 3, so it is divisible by 6.”'
 
 
 # ------------------------------------------------------------------ the lessons
+class Pick(Pick):
+    """the first Finish it shows its ticked drawing: s.drawn() = (picture, height)"""
+    def __call__(p, *a): s = super().__call__(*a); p.log = getattr(p, 'log', []) + [s]; return s
+    def pics(p, t, s):
+        if hasattr(s, 'drawn'): b, h, *w = s.drawn(); t['finish'][0]['pic'] = svg(h, b, *w)
+        return t
+    def three(p, *a, **k): t = super().three(*a, **k); f = p.log[-6:-4]; return p.pics(t, min(f, key=k['order']) if k.get('order') else f[0])
+    def stories(p, *a, **k): t = super().stories(*a, **k); return p.pics(t, p.log[-6])
 def bal(p, z, w='Yes'):
     """2 to 4 of the 6 answers are yes"""
     old = set(p.seen)
