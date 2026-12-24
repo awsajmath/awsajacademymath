@@ -4,7 +4,7 @@ Is it right? (a mistake students really make), word problems. A number = (w, n, 
 import random
 from math import gcd
 from draw import *
-from content import P, M, bl, og
+from content import Pn as P, M, bl, og
 from column import WHO, two, index
 
 PN = {2: 'halves', 3: 'thirds', 4: 'fourths', 5: 'fifths', 6: 'sixths', 7: 'sevenths', 8: 'eighths', 9: 'ninths', 10: 'tenths', 12: 'twelfths', 14: 'fourteenths', 15: 'fifteenths', 18: 'eighteenths', 20: 'twentieths', 21: 'twenty-firsts', 24: 'twenty-fourths'}
@@ -26,6 +26,7 @@ class N:
         s.e = f'{S(a)} {SG[o]} {S(b)}'; s.r = S(s.R); s.eD = f'{S(s.A)} {SG[o]} {S(s.B)}'
         s.over = s.A[1] + s.B[1] >= s.D if o == '+' else s.A[1] < s.B[1]
         s.mix = bool(a[0] or b[0]); s.whole = not a[1]; s.diff = not s.whole and a[2] != b[2]
+        s.two = False          # two: this lesson adds and subtracts
         s.ch = [(x, y) for x, y in ((a, s.A), (b, s.B)) if x[2] != s.D] if s.diff else []
 
     def broken(s): return (s.A[0] - 1, s.A[1] + s.D, s.D)
@@ -58,22 +59,22 @@ def tools(n):
     return [dict(k='fractionbar', den=D, shaded=n.t), line, dict(k='fractionlines', dens=sorted({n.a[2], n.b[2]}) if n.diff else [D], to=W)]
 
 
+def verb(n, rest=' parts'): return 'Work it out' if n.two else ('Add' if n.o == '+' else 'Subtract') + rest
+
+
 def how(n):
-    out = [f'Change: {S(x)} = [[{S(y)}]]' for x, y in n.ch] if len(n.ch) < 2 else [f'Make {PN[n.D]}: [[{S(n.A)}]] and [[{S(n.B)}]]']; sg = SG[n.o]; w = 'Add' if n.o == '+' else 'Subtract'
+    """3 steps, one for each card of chartA"""
+    sg = SG[n.o]; same = [f'Same parts: {S(n.ch[0][0])} = [[{S(n.ch[0][1])}]]' if len(n.ch) == 1 else f'Same parts: [[{S(n.A)}]] and [[{S(n.B)}]]'] if n.ch else []
     if n.o == '-' and (n.whole or (n.over and n.mix)):
-        k = n.broken(); out += [f'Break a whole: {S(n.A)} = [[{S(k)}]]', f'Subtract: {S(k)} {M} {S(n.B)} = [[{n.r}]]']
+        k = n.broken(); look = [f'Look: {n.A[0]} has no [[{PN[n.D]}]]' if n.whole else f'Look at the parts: {n.A[1]} is [[not enough]] to take away {n.B[1]}']
+        out = (same or look) + [f'Break a whole: {S(n.A)} = [[{S(k)}]]', f'Subtract: {S(k)} {M} {S(n.B)} = [[{n.r}]]']
     elif n.mix:
-        g = lambda p: f'{n.A[p]} {sg} {n.B[p]}'; pt = n.A[1] + n.B[1] if n.o == '+' else n.A[1] - n.B[1]; wt = n.A[0] + n.B[0] if n.o == '+' else n.A[0] - n.B[0]
-        ps = f'Parts: {n.A[1]}/{n.D} {sg} {n.B[1]}/{n.D} = [[{pt}/{n.D}]]'
-        if not out and n.A[0] and n.B[0]: out.append(f'Wholes: {g(0)} = [[{wt}]]')
-        out += [ps, f'Together: {wt} + {pt}/{n.D} = [[{n.r}]]' if wt else f'Answer: [[{n.r}]]']
+        add = n.o == '+'; pt = n.A[1] + n.B[1] if add else n.A[1] - n.B[1]; wt = n.A[0] + n.B[0] if add else n.A[0] - n.B[0]; v = 'Add' if add else 'Subtract'; both = n.A[0] and n.B[0]
+        ps = f'{n.A[1]}/{n.D} {sg} {n.B[1]}/{n.D} = [[{pt}/{n.D}]]'
+        out = (same + [f'{v} parts: {ps}'] if same else [f'{v} the wholes: {n.A[0]} {sg} {n.B[0]} = [[{wt}]]' if both else f'Keep the wholes: [[{wt}]]', f'{v} parts: {ps}']) + [f'Put together: {wt} + {pt}/{n.D} = [[{n.r}]]' if wt else f'Put together: [[{n.r}]]']
     else:
-        t = f'{n.t}/{n.D}'; out.append(f'{w}: {n.eD} = [[{t}]]')
-        if n.t > n.D: out.append(f'Make a whole: {t} = [[{n.r}]]')
-    if len(out) < 3:
-        out.append(f'Check: {n.r} + {S(n.B)} = [[{S(n.A)}]]' if n.o == '-' else f'Check: more than {S(max(n.A, n.B, key=top))}? [[Yes]]')
-    if len(out) < 3: out.insert(0, f'Look: the parts are the same. They are [[{PN[n.D]}]].')
-    assert len(out) <= 3, (n.e, out); return out
+        t = f'{n.t}/{n.D}'; out = (same or [f'Look: all the parts are [[{PN[n.D]}]]']) + [f'{verb(n)}: {n.eD} = [[{t}]]', f'Check for a whole: {t} = [[{n.r}]]' if n.t > n.D else f'Check for a whole: {t} [[<]] 1']
+    assert len(out) == 3, (n.e, out); return out
 
 
 def say(n):
@@ -92,13 +93,14 @@ def cv(n):
 
 def bar_pic(n):
     k = max(top(n.A), n.t); W = -(-k // n.D); h = 40; cl = bl(top(n.A)); cr = ()
+    if n.whole: return svg(120, eq(28, [(*n.A, BL), SG[n.o], (*n.B, OR)], 28) + wholes(66, h, 1, [B5] * n.A[0], n.A[0]), 220)
     if W > 3: return ''
     if n.o == '-': cr = range(n.t, top(n.A))
     return svg(120, eq(28, [(*n.A, BL), SG[n.o], (*n.B, OR)], 28) + wholes(66, h, n.D, cl if n.o == '-' else [], W), 220)
 
 
 def calc(n, done=0, pic=False):
-    return P(n.e + ' =', how(n), n.r, tools(n), (say(n), f'{n.e} = [{n.r}].'), cv(n), done=done, pic=bar_pic(n) if pic and not n.ch else '')
+    return P(n.e + ' =', how(n), n.r, tools(n), (say(n), f'{n.e} = [{n.r}].'), cv(n), done=done, pic=same_pic(n) if done and n.ch else keep_pic(n, 124) if done and n.mix and not (n.o == '-' and n.over) else bar_pic(n) if pic and not n.ch else '')
 
 
 # ------------------------------------------------------------------ Is it right?
@@ -123,16 +125,16 @@ def okwrong(n):
 
 def right(n, who, ok, done=0):
     v, why, _ = wrong(n); C = n.r if ok else S(v); y = 'My answer is the same.' if ok else f'{who} {why}.'
-    return P(f'{who} says {n.e} = {C}. Is {who} right?', [f'Solve: {n.e} = [[{n.r}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
-             f'Yes. {n.e} = {n.r}.' if ok else f'No. {n.e} = {n.r}. {y}', tools(n), ('I solve it myself. / Then I compare.', f'{n.e} = [{n.r}]. / {who} is [{"right" if ok else "not right"}].'), cv(n), q=True, done=done)
+    return P(f'{who} says {n.e} = {C}. Is {who} right?', [f'Solve it: {n.e} = [[{n.r}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
+             f'Yes. {n.e} = {n.r}.' if ok else f'No. {n.e} = {n.r}. {y}', tools(n), ('I solve it myself. / Then I compare.', f'{n.e} = [{n.r}]. / {who} is [{"right" if ok else "not right"}].'), cv(n), q=True, done=done, pic=solved(n) if done else '')
 
 
 # ------------------------------------------------------------------ word problems
-WP = {'+': [('A jug has {a} L of juice. Mariam adds {b} L.', 'How much juice is there now?', 'L'), ('Hamad walks {a} km. Then Hamad walks {b} km.', 'How far in all?', 'km'),
+WP = {'+': [('A pitcher has {a} L of juice. Mariam adds {b} L.', 'How much juice is there now?', 'L'), ('Hamad walks {a} km. Then Hamad walks {b} km.', 'How far in all?', 'km'),
             ('A ribbon is {a} m long. Another ribbon is {b} m long.', 'How long are they in all?', 'm'), ('One bag has {a} kg of rice. Another bag has {b} kg.', 'How much rice in all?', 'kg'),
             ('Reem reads for {a} hours. Then Reem reads for {b} hours.', 'How many hours in all?', 'hours'), ('Khalid pours {a} L of water. Then Khalid pours {b} L.', 'How much water in all?', 'L'),
             ('Huda uses {a} kg of flour. Then Huda uses {b} kg.', 'How much flour in all?', 'kg'), ('A tree is {a} m tall. It grows {b} m.', 'How tall is it now?', 'm')],
-      '-': [('A jug has {a} L of juice. Ali drinks {b} L.', 'How much juice is left?', 'L'), ('A rope is {a} m long. Omar cuts off {b} m.', 'How much rope is left?', 'm'),
+      '-': [('A pitcher has {a} L of juice. Ali drinks {b} L.', 'How much juice is left?', 'L'), ('A rope is {a} m long. Omar cuts off {b} m.', 'How much rope is left?', 'm'),
             ('A bag has {a} kg of rice. A cook uses {b} kg.', 'How much rice is left?', 'kg'), ('Noor walks {a} km. Reem walks {b} km.', 'How much farther does Noor walk?', 'km'),
             ('A plank is {a} m long. A worker cuts off {b} m.', 'How long is it now?', 'm'), ('A path is {a} km long. Sara has walked {b} km.', 'How far is left?', 'km'),
             ('Yusuf has {a} kg of dates. Yusuf gives away {b} kg.', 'How much is left?', 'kg'), ('A tank has {a} L of water. {b} L are used.', 'How much water is left?', 'L')]}
@@ -145,8 +147,8 @@ def word(n, s_, done=0):
     if done: pr = s.replace('{a} ' + un, '{b:' + a + ' ' + un + '}').replace('{b} ' + un, '{o:' + b + ' ' + un + '}') + ' {y:' + q + '}'
     else: pr = s.replace('{a}', a).replace('{b}', b) + ' ' + q
     pr = HR(pr, n.a, n.b)
-    return P(pr, ['Read and color.', f'{"Add" if n.o == "+" else "Subtract"}: {n.e} = [[{n.r}]]', f'Unit: [[{ans}]]'], ans, tools(n),
-             ('I put 2 amounts together, / so I add.' if n.o == '+' else 'I find the difference, / so I subtract.' if 'farther' in q else 'I know the whole and 1 part, / so I subtract.', f'{n.e} = [{n.r}]. / The answer is [{ans}].'), cv(n), q=True, done=done)
+    return P(pr, ['Read and color: draw a bar', f'{verb(n, "")}: {n.e} = [[{n.r}]]', f'Write the unit: [[{ans}]]'], ans, tools(n),
+             ('I put 2 amounts together, / so I add.' if n.o == '+' else 'I find the difference, / so I subtract.' if 'farther' in q else 'I know the whole and 1 part, / so I subtract.', f'{n.e} = [{n.r}]. / The answer is [{ans}].'), cv(n), q=True, done=done, pic=svg(112, word_bar(n)) if done else '')
 
 
 # ------------------------------------------------------------------ the charts
@@ -156,6 +158,24 @@ def change(y, x, D, c, light):
     return fr(58, y, x[1], x[2], 26, c) + tx(110, y + 9, '=', 26) + fr(162, y, b[1], D, 26, c, light, YE) + arc(68, 150, y - 30, True, f'× {k}') + arc(68, 150, y + 30, False, f'× {k}')
 
 
+def same_pic(n):
+    """step 1 when the denominators are not the same: the change of 1 fraction with its bars, or both number lists and both changes"""
+    D = n.D
+    if len(n.ch) == 1:
+        x = n.ch[0][0]; c, lt, col = (BL, LB, B5) if x == n.a else (OR, LO, O5); return svg(150, change(52, (0, x[1], x[2]), D, c, lt) + parts(20, 100, 180, 18, x[2], [col] * x[1]) + parts(20, 124, 180, 18, D, [col] * (x[1] * (D // x[2]))))
+    p, q = n.a[2], n.b[2]; rows = ''
+    for i, (d, col) in enumerate(((p, BL), (q, OR))):
+        ms = list(range(d, D + 1, d)); st = min(32, 186 / len(ms)); yy = 40 + i * 44
+        for j, m in enumerate(ms): rows += (hl(14 + j * st, yy - 20, st + (4 if m > 9 else 0), 26) if m == D else '') + tx(14 + j * st + st / 2, yy, m, min(21, st * .72), col)
+    return svg(150, rows + eq(120, [(0, n.a[1], p, BL), '=', (0, n.A[1], D, BL, LB, YE)], 20, 58, 100) + eq(120, [(0, n.b[1], q, OR), '=', (0, n.B[1], D, OR, LO, YE)], 20, 164, 100))
+
+
+def keep_pic(n, H=150):
+    """step 1 of a mixed number with parts of 1 size: the wholes"""
+    A, B, D, add = n.A, n.B, n.D, n.o == '+'; w = A[0] + B[0] if add else A[0] - B[0]
+    return svg(H, eq(38, [(*A, BL, None, None, YE), SG[n.o], (*B, OR, None, None, YE)], 27) + wholes(H - 58, 34, 1, bl(A[0]) + og(B[0]) if add else bl(A[0]), None, cross=() if add else range(w, A[0])))
+
+
 def chartA(n):
     D, A, B, R, sg = n.D, n.A, n.B, n.R, SG[n.o]; add = n.o == '+'; pn = PN[D]; H = 150
     cb, co = bl(top(A)), og(top(B)); W = -(-max(top(A), n.t) // D); c = []; bad, sy = '', ''
@@ -163,16 +183,8 @@ def chartA(n):
     both = lambda y: wholes(y, 30, D, (cb + co) if add else cb, W, cross=() if add else range(n.t, top(A)))
     # step 1: the same parts
     if n.diff:
-        x, y = n.ch[0]; cl = BL if x == n.a else OR; lt = LB if x == n.a else LO
-        if len(n.ch) == 1:
-            k = D // x[2]; f = (0, x[1], x[2])
-            c.append(('Make the parts the same', f'{x[2]} {{r:× {k}}} = {D}, so make {{y:{pn}}}. Multiply top <b>and</b> bottom by {{r:{k}}}.', svg(H, change(52, f, D, cl, lt) + parts(20, 100, 180, 18, x[2], [cl == BL and B5 or O5] * x[1]) + parts(20, 124, 180, 18, D, [cl == BL and B5 or O5] * (x[1] * k)))))
-        else:
-            p, q = n.a[2], n.b[2]; rows = ''
-            for i, (d, col) in enumerate(((p, BL), (q, OR))):
-                ms = list(range(d, D + 1, d)); st = min(32, 186 / len(ms)); yy = 40 + i * 44
-                for j, m in enumerate(ms): rows += (hl(14 + j * st, yy - 20, st + (4 if m > 9 else 0), 26) if m == D else '') + tx(14 + j * st + st / 2, yy, m, min(21, st * .72), col)
-            c.append(('Make the parts the same', f'Count in {{b:{p}s}} and in {{o:{q}s}}. The first number in both is {{y:{D}}}. Make {{y:{pn}}}.', svg(H, rows + eq(120, [(0, n.a[1], p, BL), '=', (0, A[1], D, BL, LB, YE)], 20, 58, 100) + eq(120, [(0, n.b[1], q, OR), '=', (0, B[1], D, OR, LO, YE)], 20, 164, 100))))
+        if len(n.ch) == 1: x = n.ch[0][0]; c.append(('Same parts', f'{x[2]} {{r:× {D // x[2]}}} = {D}, so make {{y:{pn}}}. Multiply top <b>and</b> bottom by {{r:{D // x[2]}}}.', same_pic(n)))
+        else: p, q = n.a[2], n.b[2]; c.append(('Same parts', f'Count by {{b:{p}s}} and by {{o:{q}s}}. The first number in both is {{y:{D}}}. Make {{y:{pn}}}.', same_pic(n)))
     if not add and (n.whole or (n.mix and n.over)):
         k = n.broken(); nr = '' if n.diff else ''
         if n.whole: look = ('Look', f'{A[0]} has no {pn}. We must take away {{o:{S(B)}}}, so we need parts.', svg(H, eq(38, [(A[0], 0, D, BL, None, None, LB), sg, (*B, OR, LO, YE)], 30) + wholes(92, 34, 1, [B5] * A[0], A[0])))
@@ -187,23 +199,23 @@ def chartA(n):
     elif n.mix:
         w = A[0] + B[0] if add else A[0] - B[0]; t = A[1] + B[1] if add else A[1] - B[1]; v = 'Add' if add else 'Subtract'; both_w = A[0] and B[0]
         ws = f'{A[0]} {sg} {B[0]} = {w}'
-        cw = (f'{v} the wholes' if both_w else 'Keep the wholes', (f'{{b:{A[0]}}} {sg} {{o:{B[0]}}} = {{y:{w}}}. ' if both_w else f'There {"is" if w == 1 else "are"} {{y:{w}}} whole{"" if w == 1 else "s"}. The other number has only parts. '), svg(H, eq(38, [(*A, BL, None, None, YE), sg, (*B, OR, None, None, YE)], 27) + wholes(92, 34, 1, bl(A[0]) + og(B[0]) if add else bl(A[0]), None, cross=() if add else range(w, A[0]))))
+        cw = (f'{v} the wholes' if both_w else 'Keep the wholes', (f'{{b:{A[0]}}} {sg} {{o:{B[0]}}} = {{y:{w}}}. ' if both_w else f'There {"is" if w == 1 else "are"} {{y:{w}}} whole{"" if w == 1 else "s"}. The other number has only parts. '), keep_pic(n))
         pw = f'{{b:{A[1]}}} {sg} {{o:{B[1]}}} = {t}. The parts are still {pn}: {{y:{t}/{D}}}.'
         pb = wholes(92, 34, D, bl(A[1]) + og(B[1]) if add else bl(A[1]), None, cross=() if add else range(t, A[1]))
-        cp = (f'{v} the parts', pw, svg(H, eq(38, [(0, A[1], D, BL, LB, YE), sg, (0, B[1], D, OR, LO, YE), '=', (0, t, D, '#111', None, YE)], 26) + pb))
+        cp = (f'{v} parts', pw, svg(H, eq(38, [(0, A[1], D, BL, LB, YE), sg, (0, B[1], D, OR, LO, YE), '=', (0, t, D, '#111', None, YE)], 26) + pb))
         big = f'{t}/{D} is {{r:1 whole}} and {t - D}/{D}. ' if add and n.over else ''
-        cl = ('Put them together', big + f'{w} + {t}/{D} = {{y:{n.r}}}. {{g:✓}}', svg(H, eq(38, [(w, 0, D), '+', (0, t, D), '=', (*R, '#111', YE, YE, YE)], 26) + wholes(92, 34, D, (bl(top(A)) + og(top(B))) if add else bl(top(A)), W, cross=() if add else range(n.t, top(A)))))
-        if n.diff: c += [(f'{v} wholes and parts', (f'Wholes: {ws}. ' if both_w else '') + f'Parts: {{b:{A[1]}}} {sg} {{o:{B[1]}}} = {t}. They are {pn}: {{y:{t}/{D}}}.', cp[2]), cl]
+        cl = ('Put together', (f'Wholes: {ws}. ' if n.diff and both_w else '') + big + f'{w} + {t}/{D} = {{y:{n.r}}}. {{g:✓}}', svg(H, eq(38, [(w, 0, D), '+', (0, t, D), '=', (*R, '#111', YE, YE, YE)], 26) + wholes(92, 34, D, (bl(top(A)) + og(top(B))) if add else bl(top(A)), W, cross=() if add else range(n.t, top(A)))))
+        if n.diff: c += [(f'{v} parts', f'{{b:{A[1]}}} {sg} {{o:{B[1]}}} = {t}. They are {pn}: {{y:{t}/{D}}}.', cp[2]), cl]
         else: c += [cw, cp, cl]
         x = wrong(n); bad = f'{n.e} is <b>not</b> {S(x[0])}. {x[2]}'
         sy = f'“{v} the wholes. {v} the parts. {n.e} = {n.r}.”' if both_w else f'“{v} the parts. Keep the wholes. {n.e} = {n.r}.”'
     else:
         t = f'{n.t}/{D}'; v = 'Add' if add else 'Subtract'; ta, tb = top(A), top(B)
         if not n.diff: c.append(('Look', f'The denominators are {{y:the same}}. All the parts are {{y:{pn}}}.', svg(H, eq(40, [(0, ta, D, BL, None, YE), sg, (0, tb, D, OR, None, YE)], 30) + (wholes(82, 26, D, bl(ta), max(W, 1)) + (wholes(116, 26, D, og(tb), max(W, 1)) if add else '')))))
-        c.append((f'{v} the parts', (f'{{b:{ta} parts}} and {{o:{tb} parts}} make {ta + tb} parts. ' if add else f'Start with {{b:{ta} parts}}. Take away {{o:{tb}}}. {n.t} {"is" if n.t == 1 else "are"} left. ').replace('{b:1 parts}', '{b:1 part}').replace('{o:1 parts}', '{o:1 part}') + f'They are still {pn}: {{y:{D} stays {D}}}.',
+        c.append((verb(n), (f'{{b:{ta} parts}} and {{o:{tb} parts}} make {ta + tb} parts. ' if add else f'Start with {{b:{ta} parts}}. Take away {{o:{tb}}}. {n.t} {"is" if n.t == 1 else "are"} left. ').replace('{b:1 parts}', '{b:1 part}').replace('{o:1 parts}', '{o:1 part}') + f'They are still {pn}: {{y:{D} stays {D}}}.',
                   svg(H, eq(40, [(0, ta, D, BL, LB, YE), sg, (0, tb, D, OR, LO, YE), '=', (0, n.t, D, '#111', None, YE)], 26) + both(96))))
-        if n.t > D: c.append(('Make a whole', f'{{r:{D}/{D}}} is 1 whole. {n.t - D}/{D} {"is" if n.t - D == 1 else "are"} left. So {t} = {{y:{n.r}}}. {{g:✓}}', svg(H, eq(40, [(0, n.t, D), '=', (*R, '#111', YE, YE, YE)], 28) + both(92) + f'<rect x="7" y="88" width="{(200 - 8 * (W - 1)) / W + 6:.1f}" height="38" rx="5" fill="none" stroke="{RE}" stroke-width="3"/>' + tx(10 + (200 - 8 * (W - 1)) / W / 2, 144, '1 whole', 16, RE))))
-        elif len(c) < 3: c.append(('Check', (f'{t} is more than {S(A)} and less than 1. It makes sense. {{g:✓}}' if add else f'Add back: {t} + {S(B)} = {{y:{S(A)}}}. {{g:✓}}'), svg(H, eq(40, [(0, ta, D, BL), '<', (0, n.t, D, '#111', YE, YE), '<', (1, 0, D)] if add else [(0, n.t, D), '+', (0, tb, D, OR), '=', (0, ta, D, '#111', YE, YE)], 27) + wholes(96, 30, D, (bl(ta) + og(tb)) if add else bl(n.t) + og(tb), max(W, 1)))))
+        if n.t > D: c.append(('Check for a whole', f'{{r:{D}/{D}}} is 1 whole. {n.t - D}/{D} {"is" if n.t - D == 1 else "are"} left. So {t} = {{y:{n.r}}}. {{g:✓}}', svg(H, eq(40, [(0, n.t, D), '=', (*R, '#111', YE, YE, YE)], 28) + both(92) + f'<rect x="7" y="88" width="{(200 - 8 * (W - 1)) / W + 6:.1f}" height="38" rx="5" fill="none" stroke="{RE}" stroke-width="3"/>' + tx(10 + (200 - 8 * (W - 1)) / W / 2, 144, '1 whole', 16, RE))))
+        else: c.append(('Check for a whole', f'{t} is less than {D}/{D}. It is {{y:less than 1 whole}}, so we stop. {{g:✓}}', svg(H, eq(40, [(0, n.t, D, '#111', YE, YE), '&lt;', (1, 0, D)], 28) + wholes(96, 30, D, (bl(ta) + og(tb)) if add else bl(n.t), 1))))
         x = wrong(n); bad = f'{n.e} is <b>not</b> {S(x[0])}. {x[2]}'
         sy = f'“{ta} {pn} {"and" if add else "take away"} {tb} {"more " if add else ""}{"make" if add else "leaves"} {n.t} {pn if n.t != 1 else pn[:-1]}.”'
     v = 'Add' if add else 'Subtract'
@@ -211,25 +223,36 @@ def chartA(n):
     return chart(f'{v} {"mixed numbers" if n.mix and (n.a[0] and n.b[0]) else ("to" if add else "from") + " a mixed number" if n.mix and not n.whole else "from a whole number" if n.whole else "fractions"}', n.e, c, bad, sy)
 
 
+def solved(n, raw=False):
+    """the sum worked out, as on the chart"""
+    sg = SG[n.o]; z = 20 if n.diff else 26; p1 = eq(24 if n.diff else 34, [(*n.a, BL), sg, (*n.b, OR)], z) + (eq(75, ['=', (*n.A, BL, LB, YE), sg, (*n.B, OR, LO, YE)], z) if n.diff else '') + eq(126 if n.diff else 100, ['=', (*n.R, '#111', YE, YE, YE)], z); return p1 if raw else svg(150 if n.diff else 124, p1)
+
+
 def chartB(n):
     D = n.D; v, why, fix = wrong(n); sg = SG[n.o]; W = max(1, -(-max(top(n.R), top(v) * D // v[2] + (top(v) * D % v[2] > 0)) // D))
     st = how(n); ln = [x for x in st if not x.startswith(('Check', 'Look'))][-1]
-    z = 20 if n.diff else 26; p1 = eq(24 if n.diff else 34, [(*n.a, BL), sg, (*n.b, OR)], z) + (eq(75, ['=', (*n.A, BL, LB, YE), sg, (*n.B, OR, LO, YE)], z) if n.diff else '') + eq(126 if n.diff else 100, ['=', (*n.R, '#111', YE, YE, YE)], z)
+    p1 = solved(n, True)
     if W > 5: W = 5
     fits = v[2] <= 24
     p2 = tx(30, 48, 'Omar', 17) + mx(94, 42, *v, 24, RE, TT, TT, TT) + tx(30, 112, 'Me', 17) + mx(94, 106, *n.R, 24, BL, TT, TT, TT) + tx(176, 86, '✗', 34, RE)
-    c = [('Solve it yourself', 'Use the steps. Do not look at Omar’s answer first.', svg(150, p1)),
+    c = [('Solve it', 'Use the steps. Do not look at Omar’s answer first.', svg(150, p1)),
          ('Compare', 'Look at each number. The {y:answers} do not match.', svg(150, p2)),
          ('Say why', f'Find the step that went wrong. {{r:Omar {why}.}} {fix}', svg(150 if len(why + fix) < 46 else 122, '<rect x="4" y="16" width="212" height="96" rx="8" fill="#FFF8DC" stroke="#999"/>' + tx(28, 50, 'No.', 18, '#0D47A1') + eq(44, [(*n.a, '#0D47A1'), sg, (*n.b, '#0D47A1'), '=', (*n.R, '#0D47A1')], 19, 128, 168) + ''.join(tx(110, 84 + 20 * i, t, 15, '#0D47A1') for i, t in enumerate(two('', f'Omar {why}.')[1:]))))]
     return chart('Is it right?', f'Omar says {n.e} = {S(v)}.', c, 'Do not only write “no”. Show the right answer and say why.', f'“Omar is not right. Omar {why}.”')
 
 
-def chartC(n, s_):
-    x = word(n, s_, 1); add = n.o == '+'; sg = SG[n.o]; a, b = S(n.a), S(n.b); un = s_[2]; ta, tb = top(n.A), top(n.B)
+def word_bar(n):
+    add = n.o == '+'; ta, tb = top(n.A), top(n.B)
     k = max(52, min(148, 200 * (ta if add else tb) / ((ta + tb) if add else ta))); z = 19
     l, m = ((n.a, BL, '#CFE3FA'), (n.b, OR, '#FFDDBD')) if add else ((n.b, OR, '#FFDDBD'), None)
     bar = f'<rect x="10" y="54" width="{k:.1f}" height="50" fill="{l[2]}" stroke="#222" stroke-width="1.6"/><rect x="{10 + k:.1f}" y="54" width="{200 - k:.1f}" height="50" fill="{m[2] if m else YE}" stroke="#222" stroke-width="1.6"/>' + mx(10 + k / 2, 79, *l[0], z, l[1]) + (mx(10 + k + (200 - k) / 2, 79, *m[0], z, m[1]) if m else tx(10 + k + (200 - k) / 2, 87, '?', 23))
     bar += brace(10, 210, 46) if add else '<path d="M10 50 v-6 h200 v6" fill="none" stroke="#111" stroke-width="1.8"/>' + mx(110, 21, *n.a, z, BL)
+    return bar
+
+
+def chartC(n, s_):
+    x = word(n, s_, 1); add = n.o == '+'; sg = SG[n.o]; a, b = S(n.a), S(n.b); un = s_[2]; ta, tb = top(n.A), top(n.B)
+    bar = word_bar(n)
     B = '-' if not add and (n.whole or (n.mix and n.over)) else ''
     lines = [[(*n.a, BL, LB), sg, (*n.b, OR, LO)]]
     if n.diff: lines.append(['=', (*n.A, BL), sg, (*n.B, OR)])
@@ -239,8 +262,8 @@ def chartC(n, s_):
     pic = ''.join(eq(4 + st * (i + .5), l_, {2: 24, 3: 19, 4: 15}[len(lines)]) for i, l_ in enumerate(lines))
     why = ('We put 2 amounts together, so we add.' if add else 'We want the {y:difference}, so we subtract.' if 'farther' in s_[1] else 'We know the whole and one part, so we subtract.')
     u = 'hour' if un == 'hours' and n.t < n.D else un; k = mxw(*n.R, 32); uw = len(u) * 17 + 12; x0 = 110 - (k + uw + 6) / 2
-    return chart('Solve a word problem', x['prompt'], [('Read and color', ('Color the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.' if add else 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.'), svg(120, bar)),
-                 ('Add' if add else 'Subtract', why, svg(H, pic)), ('Write the unit', f'The question asks for {{y:{UN[un]}}}. {{g:✓}}', svg(120, mx(x0 + k / 2, 60, *n.R, 32) + hl(x0 + k + 6, 42, uw, 36) + tx(x0 + k + 6 + uw / 2, 70, u, 27)))],
+    return chart('Solve a word problem', x['prompt'], [('Read and color', ('Color the {b:first amount} and the {o:second amount}. Draw a bar with 2 parts.' if add else 'Color the {b:bigger amount} and the {o:smaller amount}. Draw a bar.' if 'farther' in s_[1] else 'Color the {b:whole amount} and the {o:part} we know. Draw a bar.'), svg(120, bar)),
+                 (verb(n, ''), why + ((' A part taken away: {y:subtract}.' if add else ' 2 amounts together: {y:add}.') if n.two else ''), svg(H, pic)), ('Write the unit', f'The question asks for {{y:{UN[un]}}}. {{g:✓}}', svg(120, mx(x0 + k / 2, 60, *n.R, 32) + hl(x0 + k + 6, 42, uw, 36) + tx(x0 + k + 6 + uw / 2, 70, u, 27)))],
                  f'Do not stop at the number. Write {n.r} <b>{u}</b>.', f'“The answer is {n.r} {u}.”')
 
 
@@ -275,7 +298,7 @@ def lesson(slug, L, info):
         o = op or L['op'][k[0] % len(L['op'])]
         while True:
             n = pick(rng, L, seen, o)
-            if f(n): k[0] += 1; return n
+            if f(n): k[0] += 1; n.two = two_; return n
             seen.discard(n.e)
     mixb = L['form'][0] == 'm' and L.get('over') is None                 # some with a new whole (or a broken one), some without
     neat = lambda n: n.D <= 12 and max(top(n.A), n.t) <= (4 if L['form'] == 'mm' and n.o == '+' else 3) * n.D and (not n.whole or n.a[0] in (2, 3)) and (not mixb or n.over)

@@ -4,7 +4,7 @@ and numbers; the numbers are picked by the lesson's own name (always the same on
 import random
 from math import gcd
 from draw import *
-from content import P, F
+from content import Pn as P, F
 from column import WHO, two, index
 from fracadd import PN
 from fraccmp import change
@@ -71,9 +71,9 @@ class Conv:
         return [pv] + ([dict(k='thousandgrid', shaded=n)] if n < 1000 else []) + ([] if s.back else [dict(k='numberline', **{'from': float(dec((n // 10, 2)))}, to=float(dec((n // 10 + 1, 2))), decimals=3, labels='ends', marks=[dict(at=float(s.dec), show='?', answer=s.dec)])])
     def how(s):
         r = s.n % s.d; N = NAME[s.p]
-        if not s.back: return [f'Make {N}: {s.src} = [[{s.fr}]]' if s.src else f'Bottom: {s.d} means [[{N}]]', f'Digits after the point: [[{s.p}]]', f'Write: {s.q} = [[{s.a}]]']
-        if s.simple: return [f'Last place: [[{N}]]', f'Write: {s.dec} = [[{s.fr}]]', f'Simplify: {s.fr} = [[{s.a}]]']
-        return [f'Last place: [[{N}]]', f'Top: [[{r}]]', f'Write: {s.dec} = [[{s.fr}]]']
+        if not s.back: return [f'Make tenths or hundredths: {s.src} = [[{s.fr}]]' if s.src else f'Look at the bottom: {s.d:,} means [[{N}]]', f'Put the digits in: [[{s.n % 10}]] in the {N}', f'Write the decimal: {s.q} = [[{s.a}]]']
+        if s.simple: return [f'Look at the last place: [[{N}]]', f'Count the parts: {s.dec} = [[{s.fr}]]', f'Simplify: {s.fr} = [[{s.a}]]']
+        return [f'Look at the last place: [[{N}]]', f'Count the parts: write [[{r}]] on top', f'Write the fraction: {s.dec} = [[{s.fr}]]']
     def say(s): return (f'The last place is {NAME[s.p]}. / The bottom is {s.d}.' if s.back else f'{s.d} means {NAME[s.p]}. / I write {s.p} digit{"s" * (s.p > 1)} after the point.')
     def cv(s):
         if s.p == 1: return ([f'Make {s.dec} with strips cut in 10 equal parts.', 'Count the colored tenths.', 'Say the number 2 ways.'], ['Draw a bar with 10 equal parts for each whole.', f'Shade {s.fr}.', 'Write the fraction and the decimal.'])
@@ -89,13 +89,13 @@ class Conv:
     def cards(s):
         n, p, d = s.x[0], s.p, s.d; N = NAME[p]; r = n % d; y = '. {g:✓}'
         if not s.back:
-            if s.src: a, b = map(int, s.src.split('/')); c1 = (f'Make {N}', f'Change the bottom to {{y:{d}}}. Multiply top <b>and</b> bottom by {{r:{d // b}}}.', svg(150, change(74, (0, a, b), (0, n, d), BL, LB)))
-            else: c1 = ('Look at the bottom', f'{{y:{d}}} means {{y:{N}}}. We have {{b:{nparts(n, p)}}}.' if not s.w else f'{{y:{d}}} means {{y:{N}}}. We have {s.w} whole and {{b:{nparts(r, p)}}}.', svg(150, fr(30, 74, r, d, 26, BL, None, YE) + (f'<g transform="translate(52,34) scale(.76)">{show(s.x, 0)}</g>' if p == 1 else grid(92, 24, 104, r)) if p < 3 else fr(110, 56, r, d, 30, BL, None, YE) + tx(110, 122, nparts(r, p), 22, BL)))
+            if s.src: a, b = map(int, s.src.split('/')); c1 = ('Make tenths or hundredths', f'Change the bottom to {{y:{d}}}. Multiply top <b>and</b> bottom by {{r:{d // b}}}.', svg(150, change(74, (0, a, b), (0, n, d), BL, LB)))
+            else: c1 = ('Look at the bottom', f'{{y:{d:,}}} means {{y:{N}}}. We have {{b:{nparts(n, p)}}}.' if not s.w else f'{{y:{d:,}}} means {{y:{N}}}. We have {s.w} whole and {{b:{nparts(r, p)}}}.', svg(150, fr(30, 74, r, d, 26, BL, None, YE) + (f'<g transform="translate(52,34) scale(.76)">{show(s.x, 0)}</g>' if p == 1 else grid(92, 24, 104, r)) if p < 3 else fr(110, 56, r, d, 30, BL, None, YE) + tx(110, 122, nparts(r, p), 22, BL)))
             return ([c1, ('Put the digits in', f'{N.capitalize()} is the last place. The last digit goes there.', svg(150, table([s.x], 40, hi=p, C=(BL,), h=48))),
                      ('Write the decimal', f'{{y:{p} digit{"s" * (p > 1)}}} after the point: {{y:{s.dec}}}{y}', svg(150, eq(34, [(*[0, *map(int, s.src.split('/'))], BL), '=', (*fw(s.x), BL)], 24) + pair(108, s.x) if s.src else pair(74, s.x, z=34)))],
                     (f'{s.q} is <b>not</b> {s.src.replace("/", ".")}. Make {N} first.' if s.src else f'{s.q} is <b>not</b> {dec(s.wrong())}. Use the {N} place.' if s.wrong() else f'Write the last digit in the {N} place.'), f'“{nparts(r, p).capitalize()}. {p} digit{"s" * (p > 1)} after the point.”' if not s.w else f'“{s.w} and {nparts(r, p)}.”')
         c3 = ('Simplify', f'Divide top <b>and</b> bottom by {{r:{gcd(n, d)}}}: {{y:{s.a}}}{y}', svg(150, change(74, (0, n, d), (0, *map(int, s.a.split('/'))), BL, LB))) if s.simple else ('Write the fraction', f'{{y:{p} digit{"s" * (p > 1)}}} after the point, {{y:{p} zero{"s" * (p > 1)}}} on the bottom{y}', svg(150, pair(74, s.x, True, 32, ('#111', BL))))
-        return ([('Look at the last place', f'The last digit is in the {{y:{N}}} place. The bottom is {{y:{d}}}.', svg(150, table([s.x], 40, hi=p, C=(BL,), h=48))),
+        return ([('Look at the last place', f'The last digit is in the {{y:{N}}} place. The bottom is {{y:{d:,}}}.', svg(150, table([s.x], 40, hi=p, C=(BL,), h=48))),
                  ('Count the parts', f'{s.dec} is {{b:{nparts(n, p)}}}. Write {{b:{r}}} on top.' if not s.w else f'{s.dec} is {s.w} whole and {{b:{nparts(r, p)}}}. Write {{b:{r}}} on top.', svg(150, (f'<g transform="translate(-6,34) scale(.72)">{show(s.x, 0)}</g>' + tx(166, 80, '=', 24) + fr(194, 74, r, d, 22, BL, LB, YE)) if p == 1 else grid(8, 24, 104, r) + tx(134, 82, '=', 24) + fr(178, 74, r, d, 27, BL, LB, YE) if p == 2 else tx(110, 36, nparts(r, p), 22, BL) + fr(110, 92, r, d, 30, BL, LB, YE))), c3],
                 f'{s.dec} is <b>not</b> {frac(s.wrong())}. The last digit is in the {N} place.' if s.wrong() else f'Look at the <b>last</b> digit. It is in the {N} place.', f'“{s.dec} is ' + (f'{s.w} and ' if s.w else '') + f'{nparts(r, p)}.”')
 
@@ -106,18 +106,19 @@ def conv(c, done=0, pic=False):
 
 def right(c, who, ok, done=0):
     y = 'My answer is the same.' if ok else f'{who} {c.why()}.'
-    return summed(P(f'{who} says {c.q + " = " + c.a if ok else c.said()}. Is {who} right?', [f'Solve: {c.q} = [[{c.a}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
-                    f'Yes. {c.q} = {c.a}.' if ok else f'No. {c.q} = {c.a}. {y}', c.tools(), ('I solve it myself. / Then I compare.', f'{c.q} = [{c.a}]. / {who} is [{"right" if ok else "not right"}].'), c.cv(), q=True, done=done), c.ask(), c.a, c.fin() + f' {who} is {"right" if ok else "not right"}.')
+    return summed(P(f'{who} says {c.q + " = " + c.a if ok else c.said()}. Is {who} right?', [f'Solve it yourself: {c.q} = [[{c.a}]]', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'],
+                    f'Yes. {c.q} = {c.a}.' if ok else f'No. {c.q} = {c.a}. {y}', c.tools(), ('I solve it myself. / Then I compare.', f'{c.q} = [{c.a}]. / {who} is [{"right" if ok else "not right"}].'), c.cv(), q=True, done=done, pic=svg(150, conv_mine(c)) if done else ''), c.ask(), c.a, c.fin() + f' {who} is {"right" if ok else "not right"}.')
 
 
-def chartR(eqs, said, why, fix, mine, his, tools=None):
-    c = [('Solve it yourself', 'Use the steps. Do not look at Omar’s answer first.', svg(150, mine)), ('Compare', 'Look at each digit. The {y:answers} do not match.', svg(150, his)),
+def chartR(eqs, said, why, fix, mine, his, tools=None, first='Solve it yourself'):
+    c = [(first, 'Use the steps. Do not look at Omar’s answer first.', svg(150, mine)), ('Compare', 'Look at each digit. The {y:answers} do not match.', svg(150, his)),
          ('Say why', f'Find the step that went wrong. {{r:Omar {why}.}} {fix}', svg(122, '<rect x="4" y="12" width="212" height="100" rx="8" fill="#FFF8DC" stroke="#999"/>' + tx(28, 48, 'No.', 18, '#0D47A1') + eqs + ''.join(tx(110, 84 + 20 * i, t, 15, '#0D47A1') for i, t in enumerate(two('', f'Omar {why}.')[1:]))))]
     return chart('Is it right?', f'Omar says {said}.', c, 'Do not only write “no”. Show the right answer and say why.', f'“Omar is not right. Omar {why}.”')
 
 
 def vs(a, b): return tx(30, 48, 'Omar', 17) + hl(66, 24, 104, 34, YE) + tx(118, 50, a, 25, RE) + tx(30, 112, 'Me', 17) + hl(66, 88, 104, 34, YE) + tx(118, 114, b, 25, BL) + tx(194, 86, '✗', 34, RE)
-def convR(c): b = c.wrong(); return chartR('<g transform="translate(%d 0)">' % (14 if c.p > 1 else 0) + pair(44, c.x, c.back, {3: 17, 2: 19}.get(c.p, 21), ('#0D47A1', '#0D47A1')) + '</g>', c.said(), c.why(), f'Use {NAME[c.p]}.', table([c.x], 20, hi=c.p, C=(BL,), h=36) + pair(114, c.x, c.back, 28), vs(dec(b), c.dec) if not c.back else tx(30, 48, 'Omar', 17) + mx(110, 42, *fw(b), 24, RE, YE, YE) + tx(30, 112, 'Me', 17) + mx(110, 106, *fw(c.x), 24, BL, YE, YE) + tx(186, 86, '✗', 34, RE))
+def conv_mine(c): return table([c.x], 20, hi=c.p, C=(BL,), h=36) + pair(114, c.x, c.back, 28)
+def convR(c): b = c.wrong(); return chartR('<g transform="translate(%d 0)">' % (14 if c.p > 1 else 0) + pair(44, c.x, c.back, {3: 17, 2: 19}.get(c.p, 21), ('#0D47A1', '#0D47A1')) + '</g>', c.said(), c.why(), f'Use {NAME[c.p]}.', conv_mine(c), vs(dec(b), c.dec) if not c.back else tx(30, 48, 'Omar', 17) + mx(110, 42, *fw(b), 24, RE, YE, YE) + tx(30, 112, 'Me', 17) + mx(110, 106, *fw(c.x), 24, BL, YE, YE) + tx(186, 86, '✗', 34, RE))
 
 
 # ------------------------------------------------------------------ comparing and ordering
@@ -128,9 +129,11 @@ def first(L):
     A = [dec(x).replace('.', '') for x in same(L)]; m = max(map(len, A)); A = [a.rjust(m, '0') for a in A]; p = max(x[1] for x in L); return next(i for i in range(m) if len({a[i] for a in A}) > 1) - (m - 1 - p)
 def dig(x, i, p): s = dec(pad(x, p)).replace('.', ''); return int(s[i + len(s) - p - 1])
 def how2(a, b):
-    p = max(a[1], b[1]); i = first([a, b]); s = sg(a, b); w = f'Write: {dec(a)} [[{s}]] {dec(b)}'; pl = f'First different place: [[{NAME[i]}]]'
-    if a[1] != b[1]: x = a if a[1] < p else b; return [f'Add zeros: {dec(x)} = [[{dec(pad(x, p))}]]', pl, w]
-    return [pl, f'{NAME[i].capitalize()}: {dig(a, i, p)} [[{s}]] {dig(b, i, p)}', w]
+    p = max(a[1], b[1]); i = first([a, b]); x = a if a[1] < p else b
+    return ['Line up the points: ' + (f'{dec(x)} = [[{dec(pad(x, p))}]]' if a[1] != b[1] else f'{dec(b)} under {dec(a)}'), f'Find the different place: [[{NAME[i]}]]', f'Write the sign: {dec(a)} [[{sg(a, b)}]] {dec(b)}']
+def lined(L, done):
+    """the numbers in their places, as step 1 lines them up; not done: the empty chart"""
+    A = same(L); C = (BL, OR, GR) if done else ('none',) * 3; return svg(100 if len(L) < 3 else 124, table(A, 16, zeros=[i for i, x in enumerate(L) if x != A[i]] if done else (), C=C))
 def ctools(L):
     p = max(x[1] for x in L); lo = min(val(x) for x in L); hi = max(val(x) for x in L); a, b = int(lo), int(hi) + 1; pv = dict(k='pvchart', cols=['O', 't', 'h', 'th'][:p + 1], digits=dec(L[0]))
     nl = dict(k='numberline', **{'from': a}, to=b, step=.1, decimals=p, marks=[dec(x) for x in L]) if b - a < 4 else dict(k='numberline', **{'from': a}, to=b, step=1, decimals=p, marks=[dec(x) for x in L])
@@ -142,13 +145,13 @@ def less(a, b): return 'less' if sg(a, b) == '<' else 'greater'
 
 def comp(a, b, done=0, pic=False):
     s = f'{dec(a)} {sg(a, b)} {dec(b)}'
-    return summed(P(f'{dec(a)} ___ {dec(b)}', how2(a, b), s, ctools([a, b]), (SAYC, f'{dec(a)} is [{less(a, b)}] than {dec(b)}.'), ccv([a, b]), done=done, pic=svg(96, table([a, b], 16)) if pic else ''), f'Compare {dec(a)} and {dec(b)}.', s)
+    return summed(P(f'{dec(a)} ___ {dec(b)}', how2(a, b), s, ctools([a, b]), (SAYC, f'{dec(a)} is [{less(a, b)}] than {dec(b)}.'), ccv([a, b]), done=done, pic=lined([a, b], done) if pic else ''), f'Compare {dec(a)} and {dec(b)}.', s)
 
 
-def order(L, up, done=0):
-    A = same(L); R = sorted(L, key=val, reverse=not up); j = lambda X: ', '.join(dec(x) for x in X); a = j(R); w = 'smallest' if up else 'greatest'; W = f'Write: [[{a}]]'
-    h = [f'Add zeros: [[{j(A)}]]', f'{w.capitalize()} number: [[{dec(R[0])}]]', W] if any(x[1] != A[0][1] for x in L) else [f'{w.capitalize()} number: [[{dec(R[0])}]]', f'Next number: [[{dec(R[1])}]]', W]
-    return summed(P(f'Put in order, {w} first: {j(L)}', h, a, ctools(L), ('I line up the points. / I start from the left.', f'In order: [{a}].'), ccv(L), q=True, done=done), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a, f'In order: {a}.')
+def order(L, up, done=0, fin=False):
+    A = same(L); R = sorted(L, key=val, reverse=not up); j = lambda X: ', '.join(dec(x) for x in X); a = j(R); w = 'smallest' if up else 'greatest'; W = f'Write them in order: [[w|{a}]]'
+    h = ['Line up the points: ' + (f'[[w|{j(A)}]]' if any(x[1] != A[0][1] for x in L) else 'one under the other'), f'Number them: the {w} is [[{dec(R[0])}]]', W]
+    return summed(P(f'Put in order, {w} first: {j(L)}', h, a, ctools(L), ('I line up the points. / I start from the left.', f'In order: [{a}].'), ccv(L), q=True, done=done, pic=lined(L, done) if fin else ''), f'Order from {"smallest to greatest" if up else "greatest to smallest"}: {j(L)}.', a, f'In order: {a}.')
 
 
 CW = [('{A} walks <b:{a} km>. {B} walks <o:{b} km>.', 'Who walks farther?', 1), ('{A} buys <b:{a} kg> of rice. {B} buys <o:{b} kg>.', 'Who buys more?', 1), ('{A} has <b:{a} kg> of dates. {B} has <o:{b} kg>.', 'Who has less?', 0), ('{A} paints <b:{a} m> of a wall. {B} paints <o:{b} m>.', 'Who paints more?', 1),
@@ -157,7 +160,7 @@ def story(a, b, t, who, done=0):
     import re
     A, B = who; s, q, big = t; x = (s + ' ').format(A=A, B=B, a=dec(a), b=dec(b)); x = re.sub(r'<([bo]):([^>]*)>', r'{\1:\2}' if done else r'\2', x) + ('{y:' + q + '}' if done else q)
     w = A if (val(a) > val(b)) == bool(big) else B; c = f'{dec(a)} {sg(a, b)} {dec(b)}'
-    return summed(P(x, ['Read and color.', f'Compare: {dec(a)} [[{sg(a, b)}]] {dec(b)}', f'Answer: [[{w}]]'], f'{w}. {c}', ctools([a, b]), (SAYC, f'{dec(a)} is [{less(a, b)}] than {dec(b)}. / The answer is [{w}].'), ccv([a, b]), q=True, done=done), f'Compare {dec(a)} and {dec(b)}.', c, f'The answer is {w}.')
+    return summed(P(x, ['Read and color: line up the points', f'Compare: {dec(a)} [[{sg(a, b)}]] {dec(b)}', f'Answer the question: [[{w}]]'], f'{w}. {c}', ctools([a, b]), (SAYC, f'{dec(a)} is [{less(a, b)}] than {dec(b)}. / The answer is [{w}].'), ccv([a, b]), q=True, done=done, pic=lined([a, b], 1) if done else ''), f'Compare {dec(a)} and {dec(b)}.', c, f'The answer is {w}.')
 
 
 def dsign(a, b, y=74, z=34): return tx(108, y + z * .36, SG[sg(a, b)], z) + tx(92, y + z * .36, dec(a), z, BL, 'end') + tx(126, y + z * .36, dec(b), z, OR, 'start') if len(dec(a) + dec(b)) < 9 else dsign(a, b, y, 25) if z > 25 else tx(110, y + 9, SG[sg(a, b)], z) + tx(96, y + 9, dec(a), z, BL, 'end') + tx(124, y + 9, dec(b), z, OR, 'start')
@@ -171,7 +174,7 @@ def chart2(a, b):
 def chart3(L, up=True):
     R = sorted(L, key=val); rk = [R.index(x) + 1 for x in L]; C = {dec(x): c for x, c in zip(L, (BL, OR, GR))}
     c3 = svg(150, ''.join(tx(110, 40 + 40 * i, dec(x), 28, C[dec(x)]) + tx(40, 40 + 40 * i, f'{i + 1}.', 20, RE) for i, x in enumerate(R)))
-    return chart('Put 3 decimals in order', ', '.join(dec(x) for x in L), [lineup(L), ('Number them', 'Start from the left. Write {r:1} on the smallest, {r:2} on the next and {r:3} on the greatest.', svg(136, table(same(L), 16, rank=rk))), ('Write them in order', 'Smallest first: ' + ', '.join(f'{{y:{dec(x)}}}' for x in R) + '. {g:✓}', c3)], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', '“Smallest first. 1, 2, 3.”')
+    return chart('Put 3 decimals in order', ', '.join(dec(x) for x in L), [lineup(L), ('Number them', 'Start from the left. Write {r:1} on the smallest, {r:2} on the next and {r:3} on the greatest.', svg(136, table(same(L), 16, rank=rk))), ('Write them in order', 'Smallest first: ' + ', '.join(f'{{y:{dec(x)}}}' for x in R) + '. {g:✓}', c3)], 'Read the question. Is it {y:smallest} first or {y:greatest} first?', f'“The smallest is {dec(R[0])}. The greatest is {dec(R[-1])}.”')
 def chartW(a, b, t, who):
     x = story(a, b, t, who, 1); w = x['how'][2].split('[[')[1][:-2]; i = first([a, b])
     return chart('Solve a word problem', x['prompt'], [('Read and color', 'Color the {b:first number} and the {o:second number}. Line up the points.', svg(120, table(same([a, b]), 24, h=36))), ('Compare', f'Look at the {{y:{NAME[i]}}}. That is the first different place.', svg(120, dsign(a, b, 60))),
@@ -180,12 +183,12 @@ def chartW(a, b, t, who):
 
 # ------------------------------------------------------------------ making 1 whole
 def rest(x): return (10 ** x[1] - x[0], x[1])
-def whow(x): n, p = x; d = 10 ** p; return [f'1 whole is [[{d}]] {NAME[p]}', f'Subtract: {d} − {n} = [[{d - n}]]', f'Write: {dec(x)} + [[{dec(rest(x))}]] = 1']
+def whow(x): n, p = x; d = 10 ** p; return [f'Count the whole: [[{d:,}]] {NAME[p]}', f'Subtract: {d:,} − {n} = [[{d - n}]]', f'Write and check: {dec(x)} + [[{dec(rest(x))}]] = 1']
 def wtools(x):
     n, p = x; g = dict(k='decimalgrid', shaded=n, **({'grid': 10} if p == 1 else {})); b = dict(k='barmodel', mode='partwhole', whole=1, parts=[float(dec(x)), '?'], answer=float(dec(rest(x))))
     return ([g] if p < 3 else [dict(k='thousandgrid', shaded=n)]) + [b, dict(k='partwhole', whole=1, parts=[dec(x), '?'])]
 def wcv(x): n, p = x; return ([f'Show {dec(x)} on a strip or a square with {10 ** p} parts.', 'Use a new color for the parts that are left.', f'Count the new color: {10 ** p - n} {NAME[p]}.'], ['Draw a bar for 1 whole.', f'Shade {dec(x)}. Write ? on the part that is left.', f'Subtract from {10 ** p} {NAME[p]}.'])
-def wsay(x): return f'1 whole is {10 ** x[1]} {NAME[x[1]]}. / I subtract {x[0]}.'
+def wsay(x): return f'1 whole is {10 ** x[1]:,} {NAME[x[1]]}. / I subtract {x[0]}.'
 def wq(x): return f'{dec(x)} + ? = 1'
 def make1(x, done=0, pic=False): return summed(P(f'{dec(x)} + ___ = 1', whow(x), dec(rest(x)), wtools(x), (wsay(x), f'{dec(x)} + [{dec(rest(x))}] = 1.'), wcv(x), done=done, pic=svg(100, show(x, 4) if x[1] < 3 else show(x, 0, '#fffffe')) if pic else ''), wq(x), dec(rest(x)))
 def bad1(x):
@@ -193,28 +196,30 @@ def bad1(x):
     n, p = x
     if p == 1: return (10 - n, 2), 'wrote hundredths, not tenths', 'Keep tenths.'
     return (int(''.join(str(10 - int(c)) for c in str(n).rjust(p, '0'))), p) if all(0 < int(c) for c in str(n).rjust(p, '0')) else None, 'made 10 in every place', 'Only the last place makes 10.'
+def one_mine(x): return tx(110, 50, f'{dec(x)} + ? = 1', 25, BL) + hl(60, 82, 100, 40) + tx(110, 112, dec(rest(x)), 28)
 def right1(x, who, ok, done=0):
     b, why, _ = bad1(x); y = 'It makes 1.' if ok else f'{who} {why}.'; a = dec(rest(x)); q = f'{dec(x)} + {a} = 1'
-    return summed(P(f'{who} says {dec(x)} + {a if ok else dec(b)} = 1. Is {who} right?', [f'Solve: {dec(x)} + [[{a}]] = 1', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {q}.' if ok else f'No. {q}. {y}', wtools(x), ('I solve it myself. / Then I compare.', f'{dec(x)} + [{a}] = 1. / {who} is [{"right" if ok else "not right"}].'), wcv(x), q=True, done=done), wq(x), a, f'{who} is {"right" if ok else "not right"}.')
-WS = [('A jug holds <o:1 L>. It has <b:{a} L> of water.', 'How much more fills it?', 'L'), ('A path is <o:1 km> long. Ali walks <b:{a} km>.', 'How far is left?', 'km'), ('A rope is <o:1 m> long. Sara uses <b:{a} m>.', 'How much rope is left?', 'm'),
+    return summed(P(f'{who} says {dec(x)} + {a if ok else dec(b)} = 1. Is {who} right?', [f'Solve it yourself: {dec(x)} + [[{a}]] = 1', 'Compare: [[' + ('match' if ok else 'do not match') + ']]', f'Say why: [[w|{y}]]'], f'Yes. {q}.' if ok else f'No. {q}. {y}', wtools(x), ('I solve it myself. / Then I compare.', f'{dec(x)} + [{a}] = 1. / {who} is [{"right" if ok else "not right"}].'), wcv(x), q=True, done=done, pic=svg(130, one_mine(x)) if done else ''), wq(x), a, f'{who} is {"right" if ok else "not right"}.')
+WS = [('A pitcher holds <o:1 L>. It has <b:{a} L> of water.', 'How much more fills it?', 'L'), ('A path is <o:1 km> long. Ali walks <b:{a} km>.', 'How far is left?', 'km'), ('A rope is <o:1 m> long. Sara uses <b:{a} m>.', 'How much rope is left?', 'm'),
       ('A bag holds <o:1 kg>. It has <b:{a} kg> of rice.', 'How much more fits?', 'kg'), ('A cook needs <o:1 kg> of flour. The cook has <b:{a} kg>.', 'How much more is needed?', 'kg'), ('A bottle has <o:1 L> of juice. Reem drinks <b:{a} L>.', 'How much is left?', 'L'),
       ('A plank is <o:1 m> long. Omar cuts off <b:{a} m>.', 'How long is the other piece?', 'm'), ('A plant must grow to <o:1 m>. It is <b:{a} m> tall.', 'How much more must it grow?', 'm')]
+def wb1(x): return f'<rect x="10" y="40" width="{200 * float(val(x)):.1f}" height="40" fill="{B5}" stroke="#222"/><rect x="{10 + 200 * float(val(x)):.1f}" y="40" width="{200 - 200 * float(val(x)):.1f}" height="40" fill="#fff" stroke="#222"/>' + tx(10 + 100 * float(val(x)), 66, dec(x), 17) + tx(110 + 100 * float(val(x)), 66, '?', 20) + '<path d="M10 34 v-7 h200 v7" fill="none" stroke="#111" stroke-width="1.8"/>' + tx(110, 22, 1, 18, OR)
 def wstory(x, t, done=0):
     import re
     s, q, u = t; z = re.sub(r'<([bo]):([^>]*)>', r'{\1:\2}' if done else r'\2', s.format(a=dec(x))) + ' ' + ('{y:' + q + '}' if done else q); a = dec(rest(x))
-    return summed(P(z, ['Read and color.', f'Subtract: 1 − {dec(x)} = [[{a}]]', f'Unit: [[{a} {u}]]'], f'{a} {u}', wtools(x), ('The whole is 1. / I find the other part.', f'1 − {dec(x)} = [{a}]. / The answer is [{a} {u}].'), wcv(x), q=True, done=done), wq(x), a, f'The answer is {a} {u}.')
+    return summed(P(z, ['Read and color: draw a bar', f'Subtract: 1 − {dec(x)} = [[{a}]]', f'Write the unit: [[{a} {u}]]'], f'{a} {u}', wtools(x), ('The whole is 1. / I find the other part.', f'1 − {dec(x)} = [{a}]. / The answer is [{a} {u}].'), wcv(x), q=True, done=done, pic=svg(100, wb1(x)) if done else ''), wq(x), a, f'The answer is {a} {u}.')
 def two2(x): n, p = x; return show(x, 40, O5)
 def chart1(x):
     n, p = x; d = 10 ** p; r = d - n; N = NAME[p]; e = dec(rest(x))
-    return chart('Make 1 whole', f'{dec(x)} + ___ = 1', [('Count the whole', f'1 whole is {{y:{d} {N}}}. {dec(x)} is {{b:{nparts(n, p)}}}.', svg(150, show(x, 40) if p < 3 else tx(110, 30, f'1 = {d} {N}', 19) + show(x, 40, '#fffffe') + tx(10 + 100 * n / d, 88, n, 18))),
-                 ('Subtract', f'{{y:{d}}} − {{b:{n}}} = {{o:{r}}}. So {{o:{nparts(r, p)}}} are left.', svg(150, tx(110, 28, f'{d} − {n} = {r}', 23) + two2(x) + (tx(10 + 100 * n / d, 88, n, 18) + tx(10 + 100 * (n + d) / d, 88, r, 18) if p > 2 else ''))),
+    return chart('Make 1 whole', f'{dec(x)} + ___ = 1', [('Count the whole', f'1 whole is {{y:{d:,} {N}}}. {dec(x)} is {{b:{nparts(n, p)}}}.', svg(150, show(x, 40) if p < 3 else tx(110, 30, f'1 = {d:,} {N}', 19) + show(x, 40, '#fffffe') + tx(10 + 100 * n / d, 88, n, 18))),
+                 ('Subtract', f'{{y:{d:,}}} − {{b:{n}}} = {{o:{r}}}. So {{o:{nparts(r, p)}}} are left.', svg(150, tx(110, 28, f'{d:,} − {n} = {r}', 23) + two2(x) + (tx(10 + 100 * n / d, 88, n, 18) + tx(10 + 100 * (n + d) / d, 88, r, 18) if p > 2 else ''))),
                  ('Write and check', f'{{o:{nparts(r, p)}}} is {{y:{e}}}. Add to check: it makes 1. {{g:✓}}', svg(150, tx(104, 44, dec(x), 28, BL, 'end') + tx(104, 84, '+ ' + e, 28, OR, 'end') + '<path d="M14 96 h94" stroke="#111" stroke-width="2.4"/>' + tx(104, 128, dec((d, p)), 28, '#111', 'end') + tx(166, 128, '= 1', 28, GR)))],
-                 f'{dec(x)} + {dec(bad1(x)[0])} is <b>not</b> 1. {bad1(x)[2]}', f'“{n} and {r} make {d}. {dec(x)} and {e} make 1.”')
+                 f'{dec(x)} + {dec(bad1(x)[0])} is <b>not</b> 1. {bad1(x)[2]}', f'“{n} and {r} make {d:,}. {dec(x)} and {e} make 1.”')
 def chart1R(x):
-    b, why, fix = bad1(x); e = dec(rest(x)); return chartR(tx(124, 48, f'{dec(x)} + {e} = 1', 19 if x[1] < 3 else 16.5, '#0D47A1'), f'{dec(x)} + {dec(b)} = 1', why, fix, tx(110, 50, f'{dec(x)} + ? = 1', 25, BL) + hl(60, 82, 100, 40) + tx(110, 112, e, 28), vs(dec(b), e))
+    b, why, fix = bad1(x); e = dec(rest(x)); return chartR(tx(124, 48, f'{dec(x)} + {e} = 1', 19 if x[1] < 3 else 16.5, '#0D47A1'), f'{dec(x)} + {dec(b)} = 1', why, fix, one_mine(x), vs(dec(b), e))
 def chart1W(x, t):
     q = wstory(x, t, 1); e = dec(rest(x)); u = t[2]
-    return chart('Solve a word problem', q['prompt'], [('Read and color', 'Color the {b:part} and the {o:whole}. Draw a bar.', svg(120, f'<rect x="10" y="40" width="{200 * float(val(x)):.1f}" height="40" fill="{B5}" stroke="#222"/><rect x="{10 + 200 * float(val(x)):.1f}" y="40" width="{200 - 200 * float(val(x)):.1f}" height="40" fill="#fff" stroke="#222"/>' + tx(10 + 100 * float(val(x)), 66, dec(x), 17) + tx(110 + 100 * float(val(x)), 66, '?', 20) + '<path d="M10 34 v-7 h200 v7" fill="none" stroke="#111" stroke-width="1.8"/>' + tx(110, 22, 1, 18, OR))),
+    return chart('Solve a word problem', q['prompt'], [('Read and color', 'Color the {b:part} and the {o:whole}. Draw a bar.', svg(120, wb1(x))),
                  ('Subtract', 'We know the whole and one part, so we subtract.', svg(120, tx(110, 50, f'1 − {dec(x)}', 27) + hl(56, 70, 108, 38) + tx(110, 99, f'= {e}', 27))), ('Write the unit', f'The question asks for {{y:{dict(km="kilometers (km)", m="meters (m)", kg="kilograms (kg)", L="liters (L)")[u]}}}. {{g:✓}}', svg(120, tx(100, 72, e, 32, '#111', 'end') + hl(108, 42, 26 + 14 * len(u), 40) + tx(121 + 7 * len(u), 72, u, 28)))],
                  f'Do not stop at the number. Write {e} <b>{u}</b>.', f'“The answer is {e} {u}.”')
 
@@ -281,7 +286,7 @@ def lesson(slug, k, L, info):
         long = lambda X: mixed(X) and first(X) in (1, 2) and int(val(X[0])) == int(val(X[1])) and max(X, key=lambda x: x[1]) != max(X, key=val) if L['mix'] else first(X) == 2
         st = CW[:]; r.shuffle(st); wh = WHO[:]; r.shuffle(wh); wh = wh + wh; pr = lambda: (wh.pop(), wh.pop())
         ty = [dict(name='Compare 2 decimals', chart=chart2(*nx(2, long)), finish=[comp(*nx(), 1 - i, True) for i in range(2)], own=[comp(*nx()) for _ in range(4)]),
-              dict(name='Put 3 decimals in order', chart=chart3(sh(nx(3, mixed))), finish=[order(sh(nx(3)), not i, 1 - i) for i in range(2)], own=[order(sh(nx(3)), i % 2 == 0) for i in range(4)]),
+              dict(name='Put 3 decimals in order', chart=chart3(sh(nx(3, mixed))), finish=[order(sh(nx(3)), not i, 1 - i, True) for i in range(2)], own=[order(sh(nx(3)), i % 2 == 0) for i in range(4)]),
               dict(name='Solve a word problem', chart=chartW(*nx(2, long), st.pop(), pr()), finish=[story(*nx(), st.pop(), pr(), 1 - i) for i in range(2)], own=[story(*nx(), st.pop(), pr()) for _ in range(4)])]
         ex = [comp(*nx()), story(*nx(), st.pop(), pr())]
     else:
