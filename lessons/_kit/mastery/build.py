@@ -22,6 +22,8 @@ def prob(p):
                 done=p['done'], ans=T(p['ans']), atext=p['ans'], tools=p['tools'], say=list(p['say']), pic=p['pic'], make=p['make'], see=p['see'])
     if p.get('sum'): d['sum'] = p['sum']      # [the bare sum, its answer, a story's last line]: for a tool that cannot read the words
     if p.get('fig'): d['fig'] = p['fig']      # [before, after]: the Steps' own picture
+    for k in ('art', 'key', 'big', 'short'):   # the question's picture; the answer's picture; a tall picture; the short answer the Steps and tools end on
+        if p.get(k): d[k] = p[k]
     return d
 
 

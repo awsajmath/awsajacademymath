@@ -216,7 +216,8 @@
     const f0 = h24 && L.find(x => x.h24 && x.v % 720 === t % 720);
     if (s0) t = s0.v; else if (z0) t = ((z0.v - D) % DAY + DAY) % DAY; else if (f0) t = f0.v;
     const in24 = !!f0 || (h24 && !ap), out24 = /24.?hour (clock|time)/.test(Q) && !/12.?hour/.test(Q), out12 = /12.?hour/.test(Q), end = t + D, m = t % 60;
-    const S = v => in24 ? f24(v) : ap ? ampm(v) : clockTxt(v, false), out = v => out24 ? f24(v) : out12 || ap ? ampm(v) : in24 ? f24(v) : clockTxt(v, false), short = v => in24 ? f24(v) : clockTxt(v, false);
+    const wd = !in24 && !ap && !out24 && !out12 && /o.?clock|half past|quarter (past|to)/.test(SM.lower(I.answer)), txt = v => wd ? past(v % 720) : clockTxt(v, false);      // an answer in words (6 o'clock): the tool says its times in words too
+    const S = v => in24 ? f24(v) : ap ? ampm(v) : txt(v), out = v => out24 ? f24(v) : out12 || ap ? ampm(v) : in24 ? f24(v) : txt(v), short = v => in24 ? f24(v) : txt(v);
     const dura = /how long|from \S+ to \S+ is minutes|how many (minutes|hours)|duration|find the minutes|how much time/.test(Q), endAsk = s.endQ || !dura && /(end|finish|arriv\w*|what) time|time is it|\blater\b|minutes? after|hours? after|time (is|will|does|it)|lasts? |ends? at _|stops at|comes out at|takes? |reads? for|\+ ?\d+ min/.test(Q);
     const startAsk = !dura && /(find|circle|write|what is|draw) the start(ing)? time|when did .* (start|begin|leave)|what time did .* (start|begin|leave)|(minutes?|hours?) (before|earlier|early)/.test(Q);
     if (startAsk) return backPlan({ ...s, ts: [t, end] }, I, D, S);
