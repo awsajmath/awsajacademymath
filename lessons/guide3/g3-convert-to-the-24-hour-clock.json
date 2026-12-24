@@ -23,5 +23,10 @@
   {"n": 21, "say": "In this problem we find an end time.", "ask": "What do you do first?", "look_for": {"right": "7:30 + 6 hours = 13:30. + 30 minutes = 14:00.", "mistake": "Writes 1:30."}},
   {"n": 22, "say": "In this problem Sara is wrong.", "ask": "What do you do first?", "look_for": {"right": "08:00; p.m.", "mistake": "Writes 20:00."}},
   {"n": 23, "say": "Let's check your answers.", "ask": "Why is 8:00 a.m. not 20:00?", "look_for": {"right": "1: 16:00 · 2: 09:30 · 3: 18:20 · 4: c) 14:35 · 5: 12:15 · 6: False · 7: 14:00 · 8: 08:00; p.m.", "mistake": "Says True for box 6: thinks midnight is 24:00."}},
-  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "What is 5 + 12?", "look_for": {"right": "1: 17:50 · 2: 06:10", "mistake": "Writes 18:10 for 6:10 a.m.: adds 12 to an a.m. time."}}
+  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "What is 5 + 12?", "look_for": {"right": "1: 17:50 · 2: 06:10", "mistake": "Writes 18:10 for 6:10 a.m.: adds 12 to an a.m. time."}},
+  {"n": 25, "say": "Change 7:40 p.m. to the 24-hour clock.", "ask": "Is p.m. before or after noon?", "look_for": {"right": "19:40", "mistake": "Writes 07:40: does not add 12 for p.m."}},
+  {"n": 26, "say": "Read the clock. It is morning.", "ask": "Do we add 12 in the morning?", "look_for": {"right": "10:25", "mistake": "Writes 22:25: adds 12 to a morning time."}},
+  {"n": 27, "say": "Find 9:10 p.m. on the 24-hour clock.", "ask": "What is 9 + 12?", "look_for": {"right": "c) 21:10", "mistake": "Circles a) 09:10: that is the morning."}},
+  {"n": 28, "say": "Noor says 3:45 p.m. is 03:45.", "ask": "What do we do for a p.m. time?", "look_for": {"right": "False. Add 12: 15:45.", "mistake": "Says True: keeps the 3."}},
+  {"n": 29, "say": "The trip lasts 4 hours 15 minutes.", "ask": "What time is 4 hours after 10:30?", "look_for": {"right": "14:45", "mistake": "Writes 2:45: does not use the 24-hour clock."}}
  ]}

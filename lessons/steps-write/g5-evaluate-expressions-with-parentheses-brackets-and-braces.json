@@ -424,7 +424,7 @@
   ],
   "answer": "Both are 4. Circle =.",
   "pic": {
-   "fp": "1i8efl0",
+   "fp": "1r232x1",
    "make": [
     ["Top: take 18 counters. Take 6 away. How many are left?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = ?"]}]],
     ["12 are left.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = 12"]}]],

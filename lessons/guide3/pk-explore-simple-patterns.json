@@ -18,5 +18,10 @@
   {"n": 16, "say": "Let's check our answers.", "ask": "Which T-shirt has spots?", "look_for": {"right": "1: the spotted T-shirt (middle) · 2: the check pattern (middle)", "mistake": "2: circles the spotted square, not the check."}},
   {"n": 17, "say": "Show me a pattern and say its name.", "ask": "What pattern is on this shirt?", "look_for": {"right": "Any shirt named: striped, spotted or flower pattern.", "mistake": "Points but uses no pattern word."}},
   {"n": 18, "say": "Match the same patterns with a line.", "ask": "Which one matches the stripes?", "look_for": {"right": "Striped to striped, spotted to spotted, star to star.", "mistake": "Matches by color, not by pattern."}},
-  {"n": 19, "say": "Make the scarf striped.", "ask": "Which parts do you color?", "look_for": {"right": "The dashed stripes colored in red.", "mistake": "Colors the gaps too, so there are no stripes."}}
+  {"n": 19, "say": "Make the scarf striped.", "ask": "Which parts do you color?", "look_for": {"right": "The dashed stripes colored in red.", "mistake": "Colors the gaps too, so there are no stripes."}},
+  {"n": 20, "say": "Look at the T-shirts.", "ask": "Which one has stripes?", "look_for": {"right": "The striped T-shirt", "mistake": "Circles a T-shirt with a different pattern."}},
+  {"n": 21, "say": "Look for the stars.", "ask": "Which one has stars?", "look_for": {"right": "The star pattern", "mistake": "Circles the pattern with no stars."}},
+  {"n": 22, "say": "Find 2 that look the same.", "ask": "Which one matches this one?", "look_for": {"right": "Check to check, flower to flower, spotted to spotted", "mistake": "Draws a line to a different pattern."}},
+  {"n": 23, "say": "One T-shirt is plain.", "ask": "Which one has no pattern?", "look_for": {"right": "The plain T-shirt", "mistake": "Circles a T-shirt with a pattern."}},
+  {"n": 24, "say": "Finish the stripes.", "ask": "What color comes next?", "look_for": {"right": "The 4 dashed stripes colored in red", "mistake": "Colors the white spaces too."}}
  ]}

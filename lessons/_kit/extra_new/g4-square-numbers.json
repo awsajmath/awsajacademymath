@@ -1,0 +1,336 @@
+{
+ "id": "G4_Square_numbers",
+ "module": "g4_square_numbers",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Find the square numbers.\", work=P2(SQ(3) + \" = {B}\", SQ(8) + \" = {B}\"), a=\"9; 64\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 8, &quot;rows&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we multiply a number by itself.</p><h4>Teaching point</h4><p>3² means 3 × 3 = 9. 8² means 8 × 8 = 64.</p><h4>How to do it</h4><ol><li>3² = 3 × 3 = 9.</li><li>8² = 8 × 8 = 64.</li></ol><h4>ELL access</h4><p>Students say: “The small 2 means / *times itself*. | 3 × 3 = [9]. / 8 × 8 = [64].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3 × 3 and 8 × 8 are written. Student finds the answers.</p><h4>Watch for</h4><p>Writing 6 and 16 (× 2). Response: “The small 2 means times itself: 3 × 3.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give square tiles.</li><li>Make 3 rows of 3. Count: 9.</li><li>Shade 8 rows of 8 on grid paper: 64.</li></ol><h5>Visual</h5><ol><li>Draw a 3 by 3 square and an 8 by 8 square on grid paper.</li></ol><h5>Teacher words</h5><p>“The same number of rows and columns.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 8, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 8}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: 3² and 8².",
+    "steps": [
+     "3² means 3 × 3.",
+     "3 × 3 = 9.",
+     "8² means 8 × 8.",
+     "So 3² = 9 and 8² = 64."
+    ],
+    "why": "The small 2 means the number times itself. The tiles make a square.",
+    "say": [
+     "3 squared is 3 × 3.",
+     "8 squared is 8 × 8.",
+     "9 and 64."
+    ],
+    "answer": "3² = 9 and 8² = 64.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 3 rows of 3 tiles. It is a square. Count the tiles.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 3,
+        "as": "sq",
+        "side": "3",
+        "top": "3"
+       }
+      ],
+      [
+       "Make 8 rows of 8 tiles. It is a square too.",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 8,
+        "as": "sq",
+        "side": "8",
+        "top": "8"
+       }
+      ],
+      [
+       "Count by 8s, one row at a time. How many tiles?",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 8,
+        "as": "sq",
+        "side": "8",
+        "top": "8"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a square with 3 rows of 3. 3² means 3 × 3.",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 3,
+         "as": "sq",
+         "side": "3",
+         "top": "3"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 × 3 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw a square with 8 rows of 8. 8² means 8 × 8.",
+       [
+        {
+         "k": "arr",
+         "r": 8,
+         "c": 8,
+         "as": "sq",
+         "side": "8",
+         "top": "8"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 × 8 = ?"
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the squares in each one. Write the 2 numbers.",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 3,
+         "as": "sq",
+         "side": "3",
+         "top": "3"
+        },
+        {
+         "k": "arr",
+         "r": 8,
+         "c": 8,
+         "as": "sq",
+         "side": "8",
+         "top": "8"
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "3² = 3 × 3"
+       ]
+      },
+      [
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 3,
+        "as": "sq",
+        "side": "3",
+        "top": "3"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "3 × 3 = ?"
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "8² = 8 × 8"
+       ]
+      },
+      [
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 8,
+        "as": "sq",
+        "side": "8",
+        "top": "8"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8 × 8 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find 3 squared and 8 squared.",
+    "ask": "What does the small 2 mean?",
+    "right": "9; 64",
+    "mistake": "Writes 6 and 16: multiplies by 2."
+   },
+   "materials": "64 square tiles, 1 sheet of grid paper"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Circle all the square numbers.\", work=mc([\"24\", \"36\", \"49\", \"56\"]), a=\"b) 36 and c) 49\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we find 2 square numbers.</p><h4>Teaching point</h4><p>6 × 6 = 36 and 7 × 7 = 49. 24 and 56 are not a number times itself.</p><h4>How to do it</h4><ol><li>Say the squares: 5 × 5 = 25, 6 × 6 = 36, 7 × 7 = 49, 8 × 8 = 64.</li><li>Find them in the list.</li><li>Circle b and c.</li></ol><h4>ELL access</h4><p>Students say: “A *square number* is / a number times itself. | [6] × [6] = 36. / [7] × [7] = 49.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 5 × 5, 6 × 6, 7 × 7 and 8 × 8 are written. Student finds the answers in the list.</p><h4>Watch for</h4><p>Circling 56 (7 × 8). Response: “Are the 2 numbers the same?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give square tiles.</li><li>Make a square with 36 tiles: 6 rows of 6.</li><li>Try 24 tiles. They make rectangles, never a square.</li></ol><h5>Visual</h5><ol><li>Draw 6 by 6 and 7 by 7 on grid paper.</li></ol><h5>Teacher words</h5><p>“Can you make a square with this many tiles?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 6, &quot;cols&quot;: 6, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7}]\"></div>",
+   "steps": {
+    "goal": "We find: all the square numbers in the list.",
+    "steps": [
+     "5 × 5 = 25 and 6 × 6 = 36. 24 is not a square number. 36 is.",
+     "7 × 7 = 49. 49 is a square number.",
+     "8 × 8 = 64. 56 is between 49 and 64. It is not a square number.",
+     "So circle b) 36 and c) 49."
+    ],
+    "why": "A square number makes a square with the same number of rows and columns.",
+    "say": [
+     "6 × 6 = 36.",
+     "7 × 7 = 49.",
+     "36 and 49 are square numbers."
+    ],
+    "answer": "b) 36 and c) 49 are square numbers.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 24 tiles. Try to make a square. 5 rows of 5 needs 1 more tile.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 5,
+        "as": "sq",
+        "on": 24
+       }
+      ],
+      [
+       "Take 36 tiles. Make 6 rows. How many tiles are in each row?",
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 6,
+        "as": "sq"
+       }
+      ],
+      [
+       "Try 49 tiles and 56 tiles. Which one makes a square?",
+       [
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 7,
+         "as": "sq",
+         "top": "49"
+        },
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 8,
+         "as": "sq",
+         "top": "56"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Write the numbers times themselves: 5, 6, 7 and 8.",
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 5 = 25",
+         "6 × 6 = 36",
+         "7 × 7 = 49",
+         "8 × 8 = 64"
+        ]
+       }
+      ],
+      [
+       "Look for 24, 36, 49 and 56 in your list. 24 and 56 are not there.",
+       {
+        "k": "eq",
+        "rows": [
+         "5 × 5 = 25",
+         "6 × 6 = 36",
+         "7 × 7 = 49",
+         "8 × 8 = 64"
+        ]
+       }
+      ],
+      [
+       "So circle the numbers that make a square.",
+       [
+        {
+         "k": "arr",
+         "r": 6,
+         "c": 6,
+         "as": "sq",
+         "top": "36"
+        },
+        {
+         "k": "arr",
+         "r": 7,
+         "c": 7,
+         "as": "sq",
+         "top": "49"
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "5 × 5 = 25",
+        "6 × 6 = 36"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 7 = 49"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 × 7 = 49",
+        "8 × 8 = 64"
+       ]
+      },
+      [
+       {
+        "k": "arr",
+        "r": 6,
+        "c": 6,
+        "as": "sq",
+        "top": "36"
+       },
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 7,
+        "as": "sq",
+        "top": "49"
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find every square number in the list.",
+    "ask": "Which number times itself makes 36?",
+    "right": "b) 36 and c) 49",
+    "mistake": "Circles 56: 7 × 8 is not a number times itself."
+   },
+   "materials": "49 square tiles"
+  }
+ ]
+}

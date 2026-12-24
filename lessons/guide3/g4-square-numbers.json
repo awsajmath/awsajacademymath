@@ -192,6 +192,24 @@
   },
   {
    "n": 22,
+   "say": "Find 3 squared and 8 squared.",
+   "ask": "What does the small 2 mean?",
+   "look_for": {
+    "right": "9; 64",
+    "mistake": "Writes 6 and 16: multiplies by 2."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Find every square number in the list.",
+   "ask": "Which number times itself makes 36?",
+   "look_for": {
+    "right": "b) 36 and c) 49",
+    "mistake": "Circles 56: 7 × 8 is not a number times itself."
+   }
+  },
+  {
+   "n": 24,
    "say": "A square number uses the same number twice.",
    "ask": "Why is 16 a square number?",
    "look_for": {

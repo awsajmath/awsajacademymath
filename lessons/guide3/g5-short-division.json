@@ -201,6 +201,24 @@
   },
   {
    "n": 23,
+   "say": "Find 7,398 divided by 6. Start from the left.",
+   "ask": "What do we do with the 1 thousand that is left?",
+   "look_for": {
+    "right": "1,233",
+    "mistake": "Forgets the small exchanged 1s."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Find 3,157 divided by 8. There is a remainder.",
+   "ask": "Why do we start with 31?",
+   "look_for": {
+    "right": "394 r 5",
+    "mistake": "Forgets to write the remainder 5."
+   }
+  },
+  {
+   "n": 25,
    "say": "The remainder must be less than the divisor.",
    "ask": "Can another 3 fit in 5?",
    "look_for": {

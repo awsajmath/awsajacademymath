@@ -20,5 +20,10 @@
   {"n": 18, "say": "In this problem we draw a bar graph.", "ask": "What do you do first?", "look_for": {"right": "Bars to 6, 11 (between 10 and 12), 3 (between 2 and 4) and 9 (between 8 and 10).", "mistake": "Bars for odd numbers on the wrong line."}},
   {"n": 19, "say": "In this problem we find the total from the table.", "ask": "How many children in all?", "look_for": {"right": "6 + 11 + 3 + 9 = 29 children", "mistake": "Adds only 3 numbers."}},
   {"n": 20, "say": "Let's check your answers.", "ask": "How did you find the total in the table?", "look_for": {"right": "1: 8 · 2: 15 · 3: c) 10 cars · 4: 7 · 5: 9 · 6: 2 · 7: Bars to 6, 11, 3 and 9 · 8: 29 children", "mistake": "Writes 1 for dates and pears: counts the extra symbol as 1."}},
-  {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What does 1 circle stand for?", "look_for": {"right": "1: 8 · 2: False, 1 circle = 2 children.", "mistake": "Writes 4: counts the circles, not 2 children for each."}}
+  {"n": 21, "say": "Do the exit ticket on your own.", "ask": "What does 1 circle stand for?", "look_for": {"right": "1: 8 · 2: False, 1 circle = 2 children.", "mistake": "Writes 4: counts the circles, not 2 children for each."}},
+  {"n": 22, "say": "Look at the key first.", "ask": "How many children is 1 symbol?", "look_for": {"right": "10 children", "mistake": "Writes 5: counts symbols, not children."}},
+  {"n": 23, "say": "Find the bar for water.", "ask": "Which 2 numbers is the bar between?", "look_for": {"right": "35 children", "mistake": "Writes 30 or 40: does not read halfway."}},
+  {"n": 24, "say": "Compare 2 bars: water and juice.", "ask": "Do we add or subtract?", "look_for": {"right": "35 − 15 = 20 more", "mistake": "Writes 50: adds the 2 bars."}},
+  {"n": 25, "say": "Look at the key. Then find Tuesday.", "ask": "How many cars is half a symbol?", "look_for": {"right": "6 cars", "mistake": "Counts the symbols, not the cars."}},
+  {"n": 26, "say": "Find how many children in all.", "ask": "How many chose red?", "look_for": {"right": "8 + 6 + 10 = 24 children", "mistake": "Writes 12: counts symbols and forgets the key."}}
  ]}

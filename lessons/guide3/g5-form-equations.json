@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "Look at the cubes and the counters. Write the equation.",
+   "ask": "How do we write 3 cubes of x?",
+   "look_for": {
+    "right": "3x + 2 = 17",
+    "mistake": "Writes 5x = 17: counts the counters as x."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Read the story in order. Write the equation.",
+   "ask": "What does m stand for?",
+   "look_for": {
+    "right": "m − 8 = 15",
+    "mistake": "Writes 8 − m = 15: puts the numbers in the wrong order."
+   }
+  },
+  {
+   "n": 26,
    "say": "Badr writes the 3 first in the equation.",
    "ask": "Is Badr right?",
    "look_for": {

@@ -1,0 +1,346 @@
+{
+ "id": "G5_Square_and_cube_numbers",
+ "module": "g5_square_and_cube_numbers",
+ "more": true,
+ "h": [
+  0.4,
+  0.26,
+  0.34
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Find 9 squared.\", svg=sq_array(9, size=200), work=big(\"9² = {B}\"), a=\"81\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we find 9 times itself.</p><h4>Teaching point</h4><p>9² means 9 × 9. 9 rows of 9 make 81.</p><h4>How to do it</h4><ol><li>9² = 9 × 9.</li><li>9 × 9 = 81.</li></ol><h4>ELL access</h4><p>Students say: “9 *squared* means 9 × 9. | 9 × 9 = [81]. / 81 is a square number.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 9² = 9 × 9 is written. Student finds the answer.</p><h4>Watch for</h4><p>Writing 18 (9 × 2). Response: “The small 2 means 9 × 9.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 9, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give square tiles or grid paper.</li><li>Shade 9 rows of 9.</li><li>Count by 9s: 81.</li></ol><h5>Visual</h5><ol><li>Draw a square with 9 on each side.</li></ol><h5>Teacher words</h5><p>“9 rows of 9 make a square.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 9, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 9}, {&quot;k&quot;: &quot;grid&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 9}]\"></div>",
+   "steps": {
+    "goal": "We find: 9².",
+    "steps": [
+     "9² means 9 × 9.",
+     "Look at the square: 9 rows of 9.",
+     "So 9 × 9 = 81. 9² = 81."
+    ],
+    "why": "The small 2 means the number times itself. The dots make a full square.",
+    "say": [
+     "9 squared is 9 × 9.",
+     "9 rows of 9.",
+     "9 squared is 81."
+    ],
+    "answer": "9² = 81.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 1 row of 9 tiles.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 9,
+        "as": "sq"
+       }
+      ],
+      [
+       "Make 9 rows of 9. It is a full square.",
+       {
+        "k": "arr",
+        "r": 9,
+        "c": 9,
+        "as": "sq",
+        "side": "9",
+        "top": "9"
+       }
+      ],
+      [
+       "Count by 9s, one row at a time. How many tiles?",
+       {
+        "k": "arr",
+        "r": 9,
+        "c": 9,
+        "as": "sq",
+        "side": "9",
+        "top": "9"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. There are 9 rows and 9 columns.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "9² means 9 × 9.",
+       {
+        "k": "eq",
+        "rows": [
+         "9² = 9 × 9"
+        ]
+       }
+      ],
+      [
+       "So count 9 rows of 9. Write the number.",
+       [
+        {
+         "k": "arr",
+         "r": 9,
+         "c": 9,
+         "as": "sq",
+         "side": "9",
+         "top": "9"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 × 9 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "9² = 9 × 9"
+       ]
+      },
+      {
+       "k": "own",
+       "marks": []
+      },
+      [
+       {
+        "k": "arr",
+        "r": 9,
+        "c": 9,
+        "as": "sq",
+        "side": "9",
+        "top": "9"
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 × 9 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find 9 squared.",
+    "ask": "What does the small 2 mean?",
+    "right": "81",
+    "mistake": "Writes 18: multiplies 9 by 2."
+   },
+   "materials": "81 square tiles, 1 sheet of grid paper"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Write &lt;, &gt; or =.\", work=big(\"5² {B} 3³\") + big(\"1² {B} 1³\"), a=\"5² < 3³ (25 < 27); 1² = 1³ (1 = 1)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 25, &quot;b&quot;: 27}]\"></div><h4>Introduce</h4><p>In this problem we compare square and cube numbers.</p><h4>Teaching point</h4><p>5² = 25 and 3³ = 27, so 5² < 3³. 1² = 1 and 1³ = 1, so 1² = 1³.</p><h4>How to do it</h4><ol><li>5² = 5 × 5 = 25. 3³ = 3 × 3 × 3 = 27.</li><li>25 < 27.</li><li>1² = 1 and 1³ = 1. Write =.</li></ol><h4>ELL access</h4><p>Students say: “First I find each *value*. | 5² is [25] and 3³ is [27]. / 1² and 1³ are both [1].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 25 and 27 are written under the first line. Student writes the signs.</p><h4>Watch for</h4><p>Writing > because 5 is greater than 3. Response: “Find the values first. What is 3 × 3 × 3?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 3, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cubes&quot;, &quot;layers&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give linking cubes.</li><li>Make a 5 by 5 square: 25 cubes. Make a 3 by 3 by 3 cube: 27 cubes.</li><li>Which has more cubes?</li></ol><h5>Visual</h5><ol><li>Draw 5 rows of 5. Draw 3 layers of 9.</li></ol><h5>Teacher words</h5><p>“Find the value of each one. Then compare.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 5, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 3, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cubes&quot;, &quot;layers&quot;: true}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 25, &quot;b&quot;: 27}]\"></div>",
+   "steps": {
+    "goal": "We find: the sign for each line.",
+    "steps": [
+     "5² = 5 × 5 = 25.",
+     "3³ = 3 × 3 × 3 = 27. 25 is less than 27.",
+     "1² = 1 × 1 = 1. 1³ = 1 × 1 × 1 = 1. They are equal.",
+     "So 5² < 3³ and 1² = 1³."
+    ],
+    "why": "Find the value of each side first. Then compare the 2 values.",
+    "say": [
+     "5 squared is 25.",
+     "3 cubed is 27.",
+     "25 is less than 27."
+    ],
+    "answer": "5² < 3³ and 1² = 1³.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 5² with cubes: 5 rows of 5. Make 3³: 3 layers of 3 rows of 3.",
+       [
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 5,
+         "as": "cube",
+         "top": "5²"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 3,
+         "h": 3,
+         "cubes": true,
+         "t": "3³"
+        }
+       ]
+      ],
+      [
+       "Count the cubes in each one. Which has fewer?",
+       [
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 5,
+         "as": "cube",
+         "top": "5²"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 3,
+         "h": 3,
+         "cubes": true,
+         "t": "3³"
+        }
+       ]
+      ],
+      [
+       "Make 1² and 1³. How many cubes do you use for each?",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 1,
+         "as": "cube",
+         "top": "1²"
+        },
+        {
+         "k": "box",
+         "l": 1,
+         "w": 1,
+         "h": 1,
+         "cubes": true,
+         "t": "1³"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Write what each side means. The small number tells how many times.",
+       {
+        "k": "eq",
+        "rows": [
+         "5² = 5 × 5",
+         "3³ = 3 × 3 × 3"
+        ]
+       }
+      ],
+      [
+       "Draw a bar for each value. Which bar is shorter?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "5²",
+          "parts": [
+           [
+            25,
+            "25",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "3³",
+          "parts": [
+           [
+            27,
+            "27",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So write the sign for the first line. Then find 1 × 1 and 1 × 1 × 1. Write the sign.",
+       {
+        "k": "eq",
+        "rows": [
+         "25 ? 27",
+         "1 × 1 ? 1 × 1 × 1"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "5² = 5 × 5"
+       ]
+      },
+      [
+       {
+        "k": "eq",
+        "rows": [
+         "3³ = 3 × 3 × 3"
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "5²",
+          "parts": [
+           [
+            25,
+            "25",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "3³",
+          "parts": [
+           [
+            27,
+            "27",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      {
+       "k": "eq",
+       "rows": [
+        "1² = 1 × 1",
+        "1³ = 1 × 1 × 1"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "25 ? 27",
+        "1 ? 1"
+       ]
+      }
+     ]
+    },
+    "ask": "Write <, > or =. // 5² [<] 3³ // 1² [=] 1³",
+    "fill": [
+     "<",
+     "="
+    ]
+   },
+   "g3": {
+    "say": "Find the value on each side. Write the sign.",
+    "ask": "What does 3 cubed mean?",
+    "right": "5² < 3³ (25 < 27); 1² = 1³ (1 = 1)",
+    "mistake": "Writes >: compares 5 and 3, not the values."
+   },
+   "materials": "52 linking cubes",
+   "frame": "5² <span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span> 3³<br>1² <span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span> 1³"
+  }
+ ]
+}

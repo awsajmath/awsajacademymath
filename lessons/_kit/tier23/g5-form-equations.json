@@ -25,6 +25,8 @@
   "127bda2a4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3ca22dd8ff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "01151b61af": "Smaller: 2 pens cost 2p first. Then 5 pens and a QR 3 ruler.",
-  "1033f2face": "Prerequisite first: 4 + 3 = 3 + 4. Then ask, is 2n + 3 the same as 3 + 2n?"
+  "1033f2face": "Prerequisite first: 4 + 3 = 3 + 4. Then ask, is 2n + 3 the same as 3 + 2n?",
+  "63b35b9a3d": "Give the first step: 3x is written. Student adds the counters and the = sign.",
+  "6e2d0d3c95": "Give the first step: m − is written. Student writes the number and the = sign."
  }
 }

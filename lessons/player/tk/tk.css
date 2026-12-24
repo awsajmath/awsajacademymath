@@ -863,7 +863,7 @@ html.dark .tr-card.bad, .wyt.dark .tr-card.bad { background: #3a2a14; } html.dar
 .wyt.wy-low.wy-dmon .wy-mrow .wy-mode button { min-height: 40px; height: 40px; padding: 0 12px; font-size: 16px; }
 .wyt.wy-low.wy-dmon .wy-mrow .wy-mi { width: 42px; height: 42px; min-width: 42px; min-height: 42px; }
 .wyt.dmstack.wy-low:not(.wy-tr).wy-dmon:not(.wy-dmside) .wy-dm:has(.dm-card) { flex: 0 1 auto; min-height: 0; overflow: hidden; row-gap: 5px; padding-bottom: 0; grid-template-rows: minmax(0, 1fr) auto; }
-.wyt.dmstack.wy-low:not(.wy-tr).wy-dmon:not(.wy-dmside) .wy-dm .dm-card { min-height: 0; overflow-y: auto; align-items: flex-start; }
+.wyt.dmstack.wy-low:not(.wy-tr).wy-dmon:not(.wy-dmside) .wy-dm .dm-card { min-height: 0; overflow-y: auto; align-items: safe center; }
 .wyt.dmstack.wy-low.wy-dmon .wy-dm .dm-card, .wyt.dmstack.wy-low.wy-dmon .wy-dm:has(.dm-card.ans) .dm-card { padding: 5px 10px; gap: 8px; line-height: 1.2; }
 .wyt.dmstack.wy-low.wy-dmon .wy-dm .dm-card .dm-t, .wyt.dmstack.wy-low.wy-dmon .wy-dm:has(.dm-card.ans) .dm-t { font-size: calc(17px * var(--z, 1)); line-height: 1.25; }
 .wyt.wy-low.wy-dmon .dm-card .dm-n { width: 32px; height: 32px; font-size: 18px; }

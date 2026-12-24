@@ -456,5 +456,21 @@
     ["Mark one part: 7. What is the other part?", [{"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]], "ring": [[0, 0]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b"], [5, "?", "w"]]}]}]],
     ["Cross out the 7. The other part is what is left.", [{"k": "tab", "head": ["part", "part", "row total"], "rows": [["7", "?", "12"]]}, {"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b", "x"], [5, "?", "w"]]}]}]],
     ["So take the part from the whole. Write what is left.", [{"k": "bar", "rows": [{"parts": [[12, "12", "y"]]}, {"parts": [[7, "7", "b", "x"], [5, "?", "w"]]}]}, {"k": "eq", "rows": ["12 − 7 = ?"]}]]]}
+ },
+ "pre-0": {
+  "goal": "We find: how many children chose apple.",
+  "steps": [
+   "Find the word Apple in the table.",
+   "Read across the row.",
+   "The number is 6.",
+   "So 6 children chose apple."
+  ],
+  "why": "Each row tells the number for one fruit.",
+  "say": [
+   "Find apple.",
+   "Read across.",
+   "6 children chose apple."
+  ],
+  "answer": "6 children chose apple."
  }
 }

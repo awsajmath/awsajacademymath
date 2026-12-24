@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(prompt="Circle the missing month.", svg=CARDS("January", "", "March"), work=choices(["February", "April"]), a="February"),
         dict(wide=True, prompt="Circle the month before July.", svg=CARDS("?", "July", "August"), work=choices(["June", "August"]), a="June"),
-        dict(wide=True, prompt="Look at 14 June. Circle the day.", svg=week_row("June", 14, mark=14),
+        dict(wide=True, prompt="Look at June 14. Circle the day.", svg=week_row("June", 14, mark=14),
              work=choices(["Sunday", "Monday", "Tuesday"]), a="Sunday"),
         dict(prompt="Jassim says: “A year has 10 months.” Circle True or False.", svg=None, work=TF + fr("{B} months"), a="False. 12 months."),
     ],
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="How many days in April?", svg=calendar("April", 3, 30), work=fr("{B} days"), a="30"),
         dict(stars=3, prompt="Circle all the months between April and August.", svg=None, work=choices(["May", "June", "July", "September"]),
              a="May, June, July"),
-        dict(stars=3, wide=True, prompt="Look at 3 March. Circle the day.", svg=week_row("March", 1, mark=3),
+        dict(stars=3, wide=True, prompt="Look at March 3. Circle the day.", svg=week_row("March", 1, mark=3),
              work=choices(["Monday", "Tuesday", "Wednesday"]), a="Tuesday"),
     ],
     exit=[
@@ -130,7 +130,7 @@ attach(L, {
         N("In this problem we find the month before.", "June comes just before July.", ["Say the months to July.", "Circle June."],
           "Frame: “The month before July is June.”", "Use the strip.", "Circling August. Response: “Before means it comes first.”"),
         N("In this problem we read a calendar.", "Find 14, then go up its column: Sunday.", ["Find 14.", "Go up to the top.", "Circle Sunday."],
-          "Frame: “14 June is a Sunday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up.”"),
+          "Frame: “June 14 is a Sunday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up.”"),
         N("In this problem we check Jassim.", "Count the month cards: 12, not 10.", ["Count the cards.", "Circle False.", "Write 12."],
           "Frame: “False. A year has 12 months.”", "Count the cards together.", "Agreeing with Jassim. Response: “Count them.”"),
     ],
@@ -151,7 +151,7 @@ attach(L, {
           "Frame: “May, June and July are between.”", "Cover April and August on the strip.", "Circling September. Response: “Is it before August?”",
           tell="“There can be more than 1 answer.”", reveals="Orders months. Skip if overloaded."),
         N("In this problem we read a calendar.", "Find 3, go up its column: Tuesday.", ["Find 3.", "Go up.", "Circle Tuesday."],
-          "Frame: “3 March is a Tuesday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up from 3.”",
+          "Frame: “March 3 is a Tuesday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up from 3.”",
           tell="“Find the date, then go up.”", reveals="Reads a calendar. Skip if overloaded."),
     ],
     "exit": [

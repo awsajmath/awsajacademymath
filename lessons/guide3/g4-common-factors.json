@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "List the factors of 25. List the factors of 35.",
+   "ask": "Which numbers are in both lists?",
+   "look_for": {
+    "right": "1 and 5",
+    "mistake": "Writes only 5: forgets that 1 is a factor of every number."
+   }
+  },
+  {
+   "n": 25,
+   "say": "List the factors of 20 and of 50. Find the greatest number in both lists.",
+   "ask": "Which numbers are in both lists?",
+   "look_for": {
+    "right": "10 (common factors 1, 2, 5, 10)",
+    "mistake": "Writes 5: stops before the greatest common factor."
+   }
+  },
+  {
+   "n": 26,
    "say": "Check each factor of 15 with 45.",
    "ask": "Is Mo right?",
    "look_for": {
