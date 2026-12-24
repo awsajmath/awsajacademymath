@@ -353,7 +353,7 @@
     // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
     const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
     ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
-    eqFit(ctx);
+    eqFit(ctx); wordsFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -1225,6 +1225,22 @@
       (last ? '' : `<span class="dm-dots" aria-label="Step ${num} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       (last && nextPart(ctx) >= 0 ? nextPartBtn(ctx) : `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button>`) + '</div>' +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+    wordsFit(ctx);
+  }
+  /* the step's words, as big as their card allows (Tim, 24 Dec: "a bit small in the tool at the bottom"): the card is as tall as
+     the buttons beside it, so a short step had tiny words over empty room. The size grows from the one in tk.css up to WORDS px
+     (more with A+), only while the card, the buttons and the picture all keep the room they had; a long step stays as it was. */
+  const WORDS = 30;
+  function wordsFit(ctx) {
+    const { dm, host } = ctx.v, c = dm.querySelector(':scope > .dm-card'), t = c && c.querySelector(':scope > .dm-t'); if (!t) return;
+    t.style.fontSize = ''; if (dm.hidden || !c.offsetHeight) return;
+    const over = e => Math.max(0, e.scrollHeight - e.clientHeight), wide = e => Math.max(0, e.scrollWidth - e.clientWidth);
+    const at = () => [dm.offsetHeight, host.clientHeight], was = at(), base = Math.round(parseFloat(getComputedStyle(t).fontSize)), top = Math.round(WORDS * Math.max(1, ctx.z || 1));
+    if (over(dm) > 1 || over(c) > 1 || wide(c) > 1) return;
+    const fits = px => { t.style.fontSize = px + 'px'; const now = at(); return Math.abs(now[0] - was[0]) < 1 && Math.abs(now[1] - was[1]) < 1 && over(dm) <= 1 && over(c) <= 1 && wide(c) <= 1 && wide(t) <= 1; };
+    let lo = base, hi = top;
+    while (lo < hi) { const m = Math.ceil((lo + hi) / 2); if (fits(m)) lo = m; else hi = m - 1; }
+    t.style.fontSize = lo > base ? lo + 'px' : '';
   }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
@@ -2215,6 +2231,7 @@
     c = norm(c); delete c._noRedirect; const offer = real(c) ? c : null, r = resolve(k, offer);
     return mount(k, host, r ? r.cfg : c, { offer, steps: r ? r.steps : null });
   }
+  if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', () => LIVE.forEach(wordsFit));      // the real font is not as wide as the stand-in
   window.addEventListener('resize', () => LIVE.forEach(ctx => { if (ctx.win) keepOn(ctx.win); fit(ctx); }));
 
   /* ================================================================ registry, switch, settings */
