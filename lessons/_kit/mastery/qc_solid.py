@@ -90,6 +90,8 @@ def net(k):
     if k == 'cuboid': a, b = 1, 1.8; return [sq_(i * a, 1, a, b) for i in range(4)] + [sq_(1, 0), sq_(1, 1 + b)]
     if k == 'triangular prism': b = 1.8; return [sq_(i, H3, 1, b) for i in range(3)] + [tri((1, H3), (2, H3), H3), tri((2, H3 + b), (1, H3 + b), H3)]
     if k == 'square pyramid': h = 1.15; return [sq_(h, h), tri((h, h), (h + 1, h), h), tri((h + 1, h), (h + 1, h + 1), h), tri((h + 1, h + 1), (h, h + 1), h), tri((h, h + 1), (h, h), h)]
+    if k == 'hexagonal prism':
+        b, h = 1.8, 2 * H3; hx = lambda x, y, s: ('hexagon', [(x, y), (x + 1, y), (x + 1.5, y + s * H3), (x + 1, y + s * h), (x, y + s * h), (x - .5, y + s * H3)]); return [sq_(i, h, 1, b) for i in range(6)] + [hx(2, h, -1), hx(2, h + b, 1)]
     if k == 'triangular pyramid': A, B, C = (0, 2 * H3), (2, 2 * H3), (1, 0); a, b, c = (1, 2 * H3), (1.5, H3), (.5, H3); return [('triangle', [c, b, a]), ('triangle', [A, a, c]), ('triangle', [a, B, b]), ('triangle', [c, b, C])]
 def drawnet(N, cx, cy, W, H, cols=None, miss=(), nums=False, w=2.4):
     X = [p[0] for _, q in N for p in q]; Y = [p[1] for _, q in N for p in q]; s = min(W / (max(X) - min(X)), H / (max(Y) - min(Y))); f = lambda p: (cx + (p[0] - (max(X) + min(X)) / 2) * s, cy + (p[1] - (max(Y) + min(Y)) / 2) * s); o = ''

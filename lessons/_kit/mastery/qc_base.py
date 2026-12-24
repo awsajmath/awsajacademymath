@@ -28,8 +28,8 @@ class Base:
         b = s.bag.setdefault(tag, [])
         if not any(ok(x) for x in b): b += s.r.sample(list(items), len(items))
         x = next(x for x in b if ok(x)); b.remove(x); return x
-    def pr(s, q, how, ans, a, key, short, tools, say, cv, done=0, big=True, before=None):
-        p = P(q, how, ans, tools, say, cv, q=True, done=done); p['fig'] = [before or a or key, key]; return art(p, a, key, short, big)
+    def pr(s, q, how, ans, a, key, short, tools, say, cv, done=0, big=True, before=None, st=''):          # st = the question's picture with step 1 done on it
+        p = P(q, how, ans, tools, say, cv, q=True, done=done); p['fig'] = [before or a or key, key]; p['st'] = st; return art(p, a, key, short, big)
 
 def lesson(slug, s, T, info, x=(1, 2)):
     """T = [(name, chart, f)]: f(i, done, draw) makes problem i; 0 and 1 to finish, 2 and 3 plain, 4 and 5 to draw. x = the 2 types of the exit ticket"""
@@ -40,6 +40,9 @@ def lesson(slug, s, T, info, x=(1, 2)):
             if q not in seen: seen.add(q); return p
         raise SystemExit(slug + ': the same problem again: ' + p['prompt'])
     for name, ch, f in T: B.append(dict(name=name, chart=ch, finish=[new(f, 0, 1, False), new(f, 1, 0, False)], own=[new(f, 2, 0, False), new(f, 3, 0, False), new(f, 4, 0, True), new(f, 5, 0, True)]))
+    for t in B:          # step 1 is ticked in the first problem: its picture has that step done
+        for p in t['finish']:
+            if p['done'] and p.get('st'): p['art'] = p['st']
     ex = [new(T[x[0]][2], 6, 0, False), new(T[x[1]][2], 7, 0, True)]; g = slug[1] if slug[0] == 'g' else 'K'
     return dict(grade=g, cls='g' + g.lower(), std=info['ccss'].replace(', ', ' · '), title=info['title'], types=B, exit=ex)
 def lessons(): return {}          # parts only
