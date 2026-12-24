@@ -1,0 +1,45 @@
+{
+ "id": "K_Tell_the_time_to_the_hour",
+ "module": "k_tell_the_time_to_the_hour",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What time is it?\", svg=clk(7, 0), work=fr(\"It is {B} o’clock.\"), a=\"7\")",
+   "num": {
+    "2": "7"
+   },
+   "g3": {
+    "ask": "What time is it?",
+    "right": "7",
+    "mistake": "Says 12 o’clock: reads the long hand."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       7,
+       0,
+       {
+        "r": 100
+       }
+      ],
+      [
+       "t",
+       "7 o’clock",
+       "b",
+       34
+      ]
+     ]
+    }
+   ],
+   "line": "7 o’clock: reads the hour hand."
+  }
+ }
+}

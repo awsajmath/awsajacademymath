@@ -118,7 +118,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NF.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NF.B.5"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Multiplying by a number greater than 1 makes the product greater; by a number less than 1 makes it less; by 1 keeps it the same.",

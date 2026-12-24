@@ -1,0 +1,404 @@
+{
+ "id": "G4_Common_factors",
+ "module": "g4_common_factors",
+ "more": true,
+ "h": [
+  0.33,
+  0.35,
+  0.32
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Find the common factors of 25 and 35.\", work=LIST(\"Factors of 25:\", 24) + LIST(\"Factors of 35:\", 24) + LIST(\"Common factors:\", 22), a=\"1 and 5\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 35}]\"></div><h4>Introduce</h4><p>In this problem we find the numbers in both lists.</p><h4>Teaching point</h4><p>Factors of 25: 1, 5, 25. Factors of 35: 1, 5, 7, 35. 1 and 5 are in both lists.</p><h4>How to do it</h4><ol><li>List the factors of 25: 1, 5, 25.</li><li>List the factors of 35: 1, 5, 7, 35.</li><li>Circle the numbers in both lists: 1 and 5.</li></ol><h4>ELL access</h4><p>Students say: “A *common factor* / is in both lists. | [1] and [5] are common factors / of 25 and 35.”</p><h4>Tier 2-3 access</h4><p>Partly done: the factors of 25 are written. Student lists the factors of 35 and finds the common ones.</p><h4>Watch for</h4><p>Writing 5 only. Response: “1 is a factor of every number. Is it in both lists?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 5}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 35 counters.</li><li>Make rows with 25 counters: 1 row of 25, 5 rows of 5.</li><li>Make rows with 35 counters: 1 row of 35, 5 rows of 7. Which row sizes work for both?</li></ol><h5>Visual</h5><ol><li>Write 2 lists, one under the other. Circle the numbers in both.</li></ol><h5>Teacher words</h5><p>“Which numbers are in both lists?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;factor of 25&quot;, &quot;factor of 35&quot;], &quot;items&quot;: [1, 5, 7, 25, 35]}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 7}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 5}]\"></div>",
+   "steps": {
+    "goal": "We find: the common factors of 25 and 35.",
+    "steps": [
+     "Factors of 25: 1 × 25 and 5 × 5. The list is 1, 5, 25.",
+     "Factors of 35: 1 × 35 and 5 × 7. The list is 1, 5, 7, 35.",
+     "Look for the numbers in both lists.",
+     "So the common factors are 1 and 5."
+    ],
+    "why": "A common factor is a factor of both numbers. It is in both lists.",
+    "say": [
+     "Factors of 25: 1, 5, 25.",
+     "Factors of 35: 1, 5, 7, 35.",
+     "1 and 5 are in both lists."
+    ],
+    "answer": "The common factors of 25 and 35 are 1 and 5.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 25 with counters: 5 rows of 5. So 5 is a factor of 25.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 5
+       }
+      ],
+      [
+       "Make 35 with counters: 5 rows of 7. So 5 and 7 are factors of 35.",
+       {
+        "k": "arr",
+        "r": 5,
+        "c": 7,
+        "c1": "g"
+       }
+      ],
+      [
+       "Both have 5 rows. Can we also make 1 row for both? Which numbers work for 25 and for 35?",
+       [
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 5
+        },
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 7,
+         "c1": "g"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Find pairs that make 25. Write the factors in the left circle.",
+       {
+        "k": "venn",
+        "a": "factors of 25",
+        "b": "factors of 35",
+        "la": [
+         1,
+         5,
+         25
+        ],
+        "both": [],
+        "lb": []
+       }
+      ],
+      [
+       "Find pairs that make 35. Write the factors in the right circle.",
+       {
+        "k": "venn",
+        "a": "factors of 25",
+        "b": "factors of 35",
+        "la": [
+         1,
+         5,
+         25
+        ],
+        "both": [],
+        "lb": [
+         1,
+         5,
+         7,
+         35
+        ]
+       }
+      ],
+      [
+       "So move the numbers that are in both circles to the middle.",
+       {
+        "k": "venn",
+        "a": "factors of 25",
+        "b": "factors of 35",
+        "la": [
+         25
+        ],
+        "both": [
+         "?",
+         "?"
+        ],
+        "lb": [
+         7,
+         35
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "1 × 25 = 25",
+        "5 × 5 = 25"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "1 × 35 = 35",
+        "5 × 7 = 35"
+       ]
+      },
+      {
+       "k": "venn",
+       "a": "factors of 25",
+       "b": "factors of 35",
+       "la": [
+        1,
+        5,
+        25
+       ],
+       "both": [],
+       "lb": [
+        1,
+        5,
+        7,
+        35
+       ]
+      },
+      {
+       "k": "venn",
+       "a": "factors of 25",
+       "b": "factors of 35",
+       "la": [
+        25
+       ],
+       "both": [
+        "?",
+        "?"
+       ],
+       "lb": [
+        7,
+        35
+       ]
+      }
+     ]
+    },
+    "ask": "Find the common factors of 25 and 35. // [1 and 5]",
+    "fill": [
+     "1",
+     "5"
+    ]
+   },
+   "g3": {
+    "say": "List the factors of 25. List the factors of 35.",
+    "ask": "Which numbers are in both lists?",
+    "right": "1 and 5",
+    "mistake": "Writes only 5: forgets that 1 is a factor of every number."
+   },
+   "materials": "35 counters",
+   "frame": "Factors of 25: <span class=\"sbox\" style=\"display:inline-block;width:5.2em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span><br>Factors of 35: <span class=\"sbox\" style=\"display:inline-block;width:5.2em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span><br>Common factors: <span class=\"sbox\" style=\"display:inline-block;width:2.2em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span>"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"What is the greatest common factor of 20 and 50?\", work=LIST(\"Factors of 20:\", 28) + LIST(\"Factors of 50:\", 28) + f'<p class=\"frame\">Greatest common factor: {BOX}</p>', a=\"10 (common factors 1, 2, 5, 10)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 50}]\"></div><h4>Introduce</h4><p>In this problem we find the greatest number in both lists.</p><h4>Teaching point</h4><p>Factors of 20: 1, 2, 4, 5, 10, 20. Factors of 50: 1, 2, 5, 10, 25, 50. In both: 1, 2, 5, 10. The greatest is 10.</p><h4>How to do it</h4><ol><li>List the factors of 20.</li><li>List the factors of 50.</li><li>Circle the numbers in both lists: 1, 2, 5, 10.</li><li>The greatest is 10.</li></ol><h4>ELL access</h4><p>Students say: “I look in both lists. / I find the *greatest* one. | The greatest common factor / of 20 and 50 is [10].”</p><h4>Tier 2-3 access</h4><p>Partly done: the factors of 20 are written. Student lists the factors of 50 and finds the greatest common one.</p><h4>Watch for</h4><p>Writing 5. Response: “5 is common. Is there a greater number in both lists?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 10}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 20 red cubes and 50 blue cubes.</li><li>Make sticks of 5: no cubes left. Make sticks of 10: no cubes left.</li><li>Try sticks of 20: the 50 cubes do not work. 10 is the greatest.</li></ol><h5>Visual</h5><ol><li>Write 2 lists, one under the other. Circle the numbers in both. Put a star on the greatest.</li></ol><h5>Teacher words</h5><p>“Which is the greatest number in both lists?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;venn&quot;, &quot;rules&quot;: [&quot;factor of 20&quot;, &quot;factor of 50&quot;], &quot;items&quot;: [1, 2, 4, 5, 10, 20, 25, 50]}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 10}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 10}]\"></div>",
+   "steps": {
+    "goal": "We find: the greatest common factor of 20 and 50.",
+    "steps": [
+     "Factors of 20: 1, 2, 4, 5, 10, 20.",
+     "Factors of 50: 1, 2, 5, 10, 25, 50.",
+     "In both lists: 1, 2, 5 and 10.",
+     "So the greatest number in both lists is 10."
+    ],
+    "why": "The greatest common factor is the greatest number that is a factor of both.",
+    "say": [
+     "List the factors.",
+     "1, 2, 5 and 10 are in both.",
+     "The greatest is 10."
+    ],
+    "answer": "The greatest common factor of 20 and 50 is 10.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 20 red cubes and 50 blue cubes. Make rows of 5. No cubes are left over.",
+       [
+        {
+         "k": "arr",
+         "r": 4,
+         "c": 5,
+         "as": "cube",
+         "c1": "r",
+         "top": "20"
+        },
+        {
+         "k": "arr",
+         "r": 10,
+         "c": 5,
+         "as": "cube",
+         "top": "50"
+        }
+       ]
+      ],
+      [
+       "Make longer rows: rows of 10. No cubes are left over.",
+       [
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 10,
+         "as": "cube",
+         "c1": "r",
+         "top": "20"
+        },
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 10,
+         "as": "cube",
+         "top": "50"
+        }
+       ]
+      ],
+      [
+       "Try rows of 20. Do they work for the 50 cubes?",
+       [
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 20,
+         "as": "cube",
+         "c1": "r",
+         "top": "20"
+        },
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 20,
+         "on": 50,
+         "as": "cube",
+         "top": "50"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Find pairs that make 20. Write all the factors of 20.",
+       {
+        "k": "eq",
+        "rows": [
+         "20: 1, 2, 4, 5, 10, 20"
+        ]
+       }
+      ],
+      [
+       "Find pairs that make 50. Write all the factors of 50 under it.",
+       {
+        "k": "eq",
+        "rows": [
+         "20: 1, 2, 4, 5, 10, 20",
+         "50: 1, 2, 5, 10, 25, 50"
+        ]
+       }
+      ],
+      [
+       "Put the numbers that are in both lists in the middle.",
+       {
+        "k": "venn",
+        "a": "factors of 20",
+        "b": "factors of 50",
+        "la": [
+         4,
+         20
+        ],
+        "both": [
+         1,
+         2,
+         5,
+         10
+        ],
+        "lb": [
+         25,
+         50
+        ]
+       }
+      ],
+      [
+       "So look at the middle. Write the greatest number.",
+       {
+        "k": "venn",
+        "a": "factors of 20",
+        "b": "factors of 50",
+        "la": [
+         4,
+         20
+        ],
+        "both": [
+         1,
+         2,
+         5,
+         10
+        ],
+        "lb": [
+         25,
+         50
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "eq",
+       "rows": [
+        "20: 1, 2, 4, 5, 10, 20"
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "50: 1, 2, 5, 10, 25, 50"
+       ]
+      },
+      {
+       "k": "venn",
+       "a": "factors of 20",
+       "b": "factors of 50",
+       "la": [
+        4,
+        20
+       ],
+       "both": [
+        1,
+        2,
+        5,
+        10
+       ],
+       "lb": [
+        25,
+        50
+       ]
+      },
+      {
+       "k": "venn",
+       "a": "factors of 20",
+       "b": "factors of 50",
+       "la": [
+        4,
+        20
+       ],
+       "both": [
+        1,
+        2,
+        5,
+        10
+       ],
+       "lb": [
+        25,
+        50
+       ]
+      }
+     ]
+    },
+    "ask": "What is the greatest common factor of 20 and 50? // [10]"
+   },
+   "g3": {
+    "say": "List the factors of 20 and of 50. Find the greatest number in both lists.",
+    "ask": "Which numbers are in both lists?",
+    "right": "10 (common factors 1, 2, 5, 10)",
+    "mistake": "Writes 5: stops before the greatest common factor."
+   },
+   "materials": "70 linking cubes",
+   "frame": "Factors of 20: <span class=\"sbox\" style=\"display:inline-block;width:5.8em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span><br>Factors of 50: <span class=\"sbox\" style=\"display:inline-block;width:5.8em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span><br>Greatest common factor: <span class=\"sbox\" style=\"display:inline-block;width:1.6em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span>"
+  }
+ ]
+}

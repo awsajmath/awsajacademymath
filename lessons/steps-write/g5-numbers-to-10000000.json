@@ -245,6 +245,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "goal": "We find: the value of the 6 in 6,051,327.",
+  "steps": [
+   "Write 6,051,327 in a place value chart.",
+   "The 6 is in the millions place.",
+   "So the 6 is worth 6 millions, 6,000,000. Circle d)."
+  ],
+  "why": "The 6 is in the millions place, and it is worth 6 millions.",
+  "say": [
+   "Find the 6.",
+   "It is in the millions.",
+   "It is worth 6,000,000."
+  ],
+  "answer": "The 6 in 6,051,327 is worth 6,000,000.",
+  "pic": {"fp": "1945z2n", "make": [["Build 6,051,327 with counters.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"O": 7, "T": 2, "H": 3, "Th": 1, "TTh": 5, "M": 6}]}], ["Keep only the 6 counters for the digit 6. Take the others off.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 6}], "hl": ["M"]}], ["Each counter is worth 1 million, 1,000,000. Count them in millions.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1 million"}]], "see": [["Write 6,051,327 in the chart. Find the 6.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,051,327"], "ring": [[0, "M"]]}], ["Read the name over the 6: M, millions.", {"+": 1, "hl": ["M"]}], ["Draw 6 boxes of 1 million. The small green part is all the other digits.", {"k": "bar", "rows": [{"top": "6,051,327", "parts": [[1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [51327, "", "g"]], "under": [[0, 5, "the 6 is worth ?"]]}]}], ["So circle what 6 millions are worth.", {"k": "cards", "items": ["a) 6", "b) 6,000", "c) 600,000", "d) 6,000,000"], "w": 2}]]}
+ },
+ "youdo-3": {
   "goal": "We find: the number shown.",
   "steps": [
    "Millions: 8.",
@@ -260,35 +276,6 @@
   ],
   "answer": "8,046,390",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-3": {
-  "goal": "We find: the value of the 6 in 6,051,327.",
-  "steps": [
-   "Write 6,051,327 in a place value chart.",
-   "The 6 is in the millions place.",
-   "So the 6 is worth 6 millions, 6,000,000. Circle d)."
-  ],
-  "why": "The 6 is in the millions place, and it is worth 6 millions.",
-  "say": [
-   "Find the 6.",
-   "It is in the millions.",
-   "It is worth 6,000,000."
-  ],
-  "answer": "The 6 in 6,051,327 is worth 6,000,000.",
-  "pic": {
-   "fp": "1945z2n",
-   "make": [
-    ["Build 6,051,327 with counters.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"O": 7, "T": 2, "H": 3, "Th": 1, "TTh": 5, "M": 6}]}],
-    ["Keep only the 6 counters for the digit 6. Take the others off.", {"k": "pv", "cols": "M HTh TTh Th H T O", "cnt": [{"M": 6}], "hl": ["M"]}],
-    ["Each counter is worth 1 million, 1,000,000. Count them in millions.", {"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "1 million"}]
-   ],
-   "see": [
-    ["Write 6,051,327 in the chart. Find the 6.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": ["6,051,327"], "ring": [[0, "M"]]}],
-    ["Read the name over the 6: M, millions.", {"+": 1, "hl": ["M"]}],
-    ["Draw 6 boxes of 1 million. The small green part is all the other digits.", {"k": "bar", "rows": [{"top": "6,051,327", "parts": [[1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [1000000, "1 million", "o"], [51327, "", "g"]], "under": [[0, 5, "the 6 is worth ?"]]}]}],
-    ["So circle what 6 millions are worth.", {"k": "cards", "items": ["a) 6", "b) 6,000", "c) 600,000", "d) 6,000,000"], "w": 2}]
-   ]
-  }
  },
  "youdo-4": {
   "goal": "We find: 1360325 written with commas.",

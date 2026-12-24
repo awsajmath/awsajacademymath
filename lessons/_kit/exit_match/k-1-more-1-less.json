@@ -1,0 +1,14 @@
+{
+ "id": "K_1_more_1_less",
+ "module": "k_1_more_1_less",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-10"
+  ]
+ ]
+}

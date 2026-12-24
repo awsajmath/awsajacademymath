@@ -140,7 +140,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 6.RP.A.3c (key lesson in Grade 5)"
+L["guide_src"] = "Our custom guide (Guide D format) · 6.RP.A.3c (key lesson in Grade 5)"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To find a percent of a number, draw a percent bar: 100% is the whole number, 10% is the whole ÷ 10, then count the parts you need.",

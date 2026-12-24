@@ -100,7 +100,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.MD.B.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.MD.B.3"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To draw a scaled graph, read the key or the scale, count in 2s, 5s or 10s to the number, and draw that many pictures or a bar up to the number.",

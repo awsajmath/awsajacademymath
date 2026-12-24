@@ -264,42 +264,42 @@
   "keep": [2, 3, {"k": "gk", "p": [["bar", [["Ride 1", [[137, "137 seconds", "r"]]], ["Ride 2", [[60, "60", "b"], [60, "60", "b"], [10, "10", "b"]]]]], ["eq", "60 + 60 + 10 = {b:130}", 32], ["eq", "{r:137} > {b:130}", 32], ["t", "The 137 second ride is longer.", "b", 26]]}]
  },
  "exit-0": {
-  "goal": "We find: 2 minutes and 17 seconds in seconds.",
+  "goal": "We find: 3 minutes and 25 seconds in seconds.",
   "steps": [
    "1 minute is 60 seconds.",
-   "Draw 2 bars of 60.",
-   "Add: 60 + 60 = 120.",
-   "Add the 17 seconds: 120 + 17.",
-   "So 120 + 17 = 137. 2 minutes and 17 seconds = 137 seconds."
+   "Draw 3 bars of 60.",
+   "Add: 60 + 60 + 60 = 180.",
+   "Add the 25 seconds: 180 + 25.",
+   "So 180 + 25 = 205. 3 minutes and 25 seconds = 205 seconds."
   ],
-  "why": "Each minute is 60 seconds, so 2 minutes is 2 groups of 60. Then 17 more.",
+  "why": "Each minute is 60 seconds, so 3 minutes is 3 groups of 60. Then 25 more.",
   "say": [
    "1 minute is 60 seconds.",
-   "60 + 60 = 120.",
-   "120 + 17 = 137.",
-   "It is 137 seconds."
+   "60 + 60 + 60 = 180.",
+   "180 + 25 = 205.",
+   "It is 205 seconds."
   ],
-  "answer": "2 minutes and 17 seconds = 137 seconds.",
-  "note": "Exit answer key is empty; 137 is from the guide.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}, {"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"]], "lab": "2 minutes"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"]], "lab": "2 minutes", "top": "120"}]}, {"k": "eq", "rows": ["60 + 60 = 120"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [17, "17", "y"]], "under": [[0, 1, "120"]], "top": "?"}]}, {"k": "eq", "rows": ["120 + 17 = ?"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [17, "17", "y"]], "under": [[0, 1, "120"]], "top": "137 seconds"}]}, {"k": "gk", "p": [["eq", "120 + 17 = {b:137}", 34]]}]]
+  "answer": "3 minutes and 25 seconds = 205 seconds.",
+  "note": "Exit answer key is empty; 205 is from the guide.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}, {"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "lab": "3 minutes"}]}, [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "lab": "3 minutes", "top": "180"}]}, {"k": "eq", "rows": ["60 + 60 + 60 = 180"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [25, "25", "y"]], "under": [[0, 2, "180"]], "top": "?"}]}, {"k": "eq", "rows": ["180 + 25 = ?"]}], [{"k": "bar", "rows": [{"parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [25, "25", "y"]], "under": [[0, 2, "180"]], "top": "205 seconds"}]}, {"k": "gk", "p": [["eq", "180 + 25 = {b:205}", 34]]}]]
  },
  "exit-1": {
-  "goal": "We decide: is 327 seconds 3 minutes and 27 seconds?",
+  "goal": "We decide: is 245 seconds 2 minutes and 45 seconds?",
   "steps": [
    "1 minute is 60 seconds.",
-   "Count in 60s: 60, 120, 180, 240, 300. That is 5 minutes.",
-   "327 − 300 = 27 seconds are left.",
-   "So circle No. 327 seconds = 5 minutes and 27 seconds."
+   "Count in 60s: 60, 120, 180, 240. That is 4 minutes.",
+   "245 − 240 = 5 seconds are left.",
+   "So circle No. 245 seconds = 4 minutes and 5 seconds."
   ],
-  "why": "5 minutes is 300 seconds, and 300 + 27 = 327.",
+  "why": "4 minutes is 240 seconds, and 240 + 5 = 245.",
   "say": [
-   "Count in 60s to 300.",
-   "300 is 5 minutes.",
-   "5 minutes and 27 seconds."
+   "Count in 60s to 240.",
+   "240 is 4 minutes.",
+   "4 minutes and 5 seconds."
   ],
-  "answer": "No. 327 seconds = 5 minutes and 27 seconds.",
+  "answer": "No. 245 seconds = 4 minutes and 5 seconds.",
   "note": "Exit answer key is empty; the answer is from the guide.",
-  "keep": [[{"k": "story", "nums": ["327 seconds", "3 minutes and 27 seconds"], "q": "Are they the same?"}, {"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}], {"k": "line", "lo": 0, "hi": 300, "step": 60, "lab": 60, "jumps": [[0, 60, "1 min"], [60, 120, "2 min"], [120, 180, "3 min"], [180, 240, "4 min"], [240, 300, "5 min"]]}, [{"k": "line", "lo": 0, "hi": 360, "step": 60, "lab": [0, 60, 120, 180, 240, 300], "jumps": [[0, 300, "5 minutes"], [300, 327, "27"]], "pts": [[327, "327", "r"]]}, {"k": "eq", "rows": ["327 − 300 = 27"]}], [{"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "gk", "p": [["eq", "327 seconds = {b:5} minutes and {b:27} seconds", 30]]}]]
+  "keep": [[{"k": "story", "nums": ["245 seconds", "2 minutes and 45 seconds"], "q": "Are they the same?"}, {"k": "bar", "rows": [{"parts": [[60, "60 seconds", "b"]], "lab": "1 minute"}]}], {"k": "line", "lo": 0, "hi": 240, "step": 60, "lab": 60, "jumps": [[0, 60, "1 min"], [60, 120, "2 min"], [120, 180, "3 min"], [180, 240, "4 min"]]}, [{"k": "line", "lo": 0, "hi": 300, "step": 60, "lab": [0, 60, 120, 180, 240], "jumps": [[0, 240, "4 minutes"], [240, 245, "5"]], "pts": [[245, "245", "r"]]}, {"k": "eq", "rows": ["245 − 240 = 5"]}], [{"k": "gk", "p": [["opt", ["Yes", ["No", "now"]]]]}, {"k": "gk", "p": [["eq", "245 seconds = {b:4} minutes and {b:5} seconds", 30]]}]]
  },
  "youdo-1": {
   "goal": "We find: the time on the stopwatch.",

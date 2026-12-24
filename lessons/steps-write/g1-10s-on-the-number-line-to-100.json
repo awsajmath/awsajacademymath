@@ -231,19 +231,20 @@
   "answer": "The missing numbers are 10, 30, 50, 60, 70, 80 and 90."
  },
  "youdo-1": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: the number the arrow points to.",
   "steps": [
-   "The marks go up in 10s.",
-   "Count on in 10s from 10: 20, 30, 40, 50.",
-   "Keep going: 60, 70, 80, 90.",
-   "So the missing numbers are 20, 30, 40, 60, 70, 80 and 90."
+   "There are 10 intervals from 0 to 100. Each interval is 10.",
+   "Start at 0. Count on in 10s: 10, 20, 30, ...",
+   "Stop at the arrow: 4 jumps.",
+   "So the arrow is pointing to 40."
   ],
-  "why": "Each mark is 10 more than the mark before it.",
+  "why": "4 jumps of 10 from 0 land on 40.",
   "say": [
    "Each interval is 10.",
-   "Count on from 10."
+   "Start at 0. Count on.",
+   "The arrow is pointing to 40."
   ],
-  "answer": "The missing numbers are 20, 30, 40, 60, 70, 80 and 90."
+  "answer": "The arrow is pointing to 40."
  },
  "exit-0": {
   "goal": "We find: the number the arrow points to.",
@@ -279,20 +280,19 @@
   "answer": "The missing numbers are 10, 20, 40, 50, 70, 80 and 90."
  },
  "youdo-3": {
-  "goal": "We find: the number the arrow points to.",
+  "goal": "We find: the missing numbers.",
   "steps": [
-   "There are 10 intervals from 0 to 100. Each interval is 10.",
-   "Start at 0. Count on in 10s: 10, 20, 30, ...",
-   "Stop at the arrow: 4 jumps.",
-   "So the arrow is pointing to 40."
+   "The marks go up in 10s.",
+   "Count on in 10s from 10: 20, 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90.",
+   "So the missing numbers are 20, 30, 40, 60, 70, 80 and 90."
   ],
-  "why": "4 jumps of 10 from 0 land on 40.",
+  "why": "Each mark is 10 more than the mark before it.",
   "say": [
    "Each interval is 10.",
-   "Start at 0. Count on.",
-   "The arrow is pointing to 40."
+   "Count on from 10."
   ],
-  "answer": "The arrow is pointing to 40."
+  "answer": "The missing numbers are 20, 30, 40, 60, 70, 80 and 90."
  },
  "youdo-4": {
   "goal": "We find: the number the arrow points to.",

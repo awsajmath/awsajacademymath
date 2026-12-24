@@ -46,7 +46,7 @@
    "n": 2,
    "prompt": "Find the missing number.",
    "kind": "number",
-   "answer_line": "___ × 2 = 14",
+   "answer_line": "___ × 2 = 16",
    "read_aloud": "Say: \"Find the missing number.\"",
    "ccss": "2.OA.C.3, 3.OA.C.7",
    "source_lesson": {
@@ -54,12 +54,12 @@
     "url": "lessons/g1-the-2-times-table/",
     "problem": "Exit 2"
    },
-   "answer": "7",
-   "answer_full": "7",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> × 2 = 14</p>",
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × 2 = 16</p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we find how many 2s make 14.",
+    "introduce": "In this problem we find how many 2s make 16.",
     "ell": "Read aloud.",
     "tier2": "Read aloud."
    }

@@ -79,7 +79,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will solve problems with more than 1 step. We plan the steps first."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.MD.A.1, 5.NBT.B.7, 5.NF.B.6"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A multi-step problem is solved by planning the steps and doing 1 at a time: “First I find ___. Then I find ___. My answer is ___.”",

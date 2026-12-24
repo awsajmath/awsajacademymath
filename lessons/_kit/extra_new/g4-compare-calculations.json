@@ -1,0 +1,931 @@
+{
+ "id": "G4_Compare_calculations",
+ "module": "g4_compare_calculations",
+ "more": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Write &lt;, &gt; or =.\", work=cmp(\"524 + 260\", \"534 + 260\"), a=\"<\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 524, &quot;b&quot;: 534}]\"></div><h4>Introduce</h4><p>In this problem we compare 2 sums. We do not work them out.</p><h4>Teaching point</h4><p>260 is the same. 524 is less than 534. So 524 + 260 < 534 + 260.</p><h4>How to do it</h4><ol><li>What is the same? 260.</li><li>What changes? 524 is less than 534.</li><li>Write <.</li></ol><h4>ELL access</h4><p>Students say: “[260] is the *same*. / 524 is less than 534. | So 524 + 260 is *less than* / 534 + 260.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 260 is circled in both. Student compares 524 and 534.</p><h4>Watch for</h4><p>Writing >. Response: “Say it first: which number is less? The point goes to the smaller side.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 784}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 794}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give base 10. Build 524 and 534.</li><li>Put 260 next to each one: this part is the same.</li><li>Which side has 1 more ten?</li></ol><h5>Visual</h5><ol><li>Draw 2 bars, one under the other: 524 + 260 and 534 + 260. Which bar is longer?</li></ol><h5>Teacher words</h5><p>“One part is the same. Look at the part that changes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 524, &quot;b&quot;: 534}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [524, 260], &quot;answer&quot;: 784}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [534, 260], &quot;answer&quot;: 794}]\"></div>",
+   "steps": {
+    "goal": "We find: the sign between 524 + 260 and 534 + 260.",
+    "steps": [
+     "260 is the same on both sides.",
+     "524 is less than 534.",
+     "Add the same number to both: the side with 524 is less.",
+     "So 524 + 260 < 534 + 260."
+    ],
+    "why": "One part is the same. The side with the smaller other part has the smaller total.",
+    "say": [
+     "260 is the same.",
+     "524 is less than 534.",
+     "Write the less than sign."
+    ],
+    "answer": "524 + 260 < 534 + 260.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build 524 and 534 with counters.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 5,
+          "T": 2,
+          "O": 4
+         },
+         {
+          "H": 5,
+          "T": 3,
+          "O": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Put 260 with each one. It is the same for both.",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 7,
+          "T": 8,
+          "O": 4
+         },
+         {
+          "H": 7,
+          "T": 9,
+          "O": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the tens. Which row has fewer counters?",
+       {
+        "k": "pv",
+        "cols": "H T O",
+        "cnt": [
+         {
+          "H": 7,
+          "T": 8,
+          "O": 4
+         },
+         {
+          "H": 7,
+          "T": 9,
+          "O": 4
+         }
+        ],
+        "hl": [
+         "T"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 sums. The green part, 260, is the same.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            524,
+            "524",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            534,
+            "534",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the orange parts. 524 is less than 534.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            524,
+            "524",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            534,
+            "534",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So which bar is shorter? Write the sign.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "A",
+           "parts": [
+            [
+             524,
+             "524",
+             "o"
+            ],
+            [
+             260,
+             "260",
+             "g"
+            ]
+           ]
+          },
+          {
+           "lab": "B",
+           "parts": [
+            [
+             534,
+             "534",
+             "o"
+            ],
+            [
+             260,
+             "260",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "524 + 260 ? 534 + 260"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "A",
+         "parts": [
+          [
+           524,
+           "524",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "B",
+         "parts": [
+          [
+           534,
+           "534",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "A",
+         "parts": [
+          [
+           524,
+           "524",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "B",
+         "parts": [
+          [
+           534,
+           "534",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "A",
+         "parts": [
+          [
+           524,
+           "524",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "B",
+         "parts": [
+          [
+           534,
+           "534",
+           "o"
+          ],
+          [
+           260,
+           "260",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            524,
+            "524",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            534,
+            "534",
+            "o"
+           ],
+           [
+            260,
+            "260",
+            "g"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "524 + 260 ? 534 + 260"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Do not work it out. Write the sign.",
+    "ask": "Which number is the same?",
+    "right": "<",
+    "mistake": "Writes >: mixes up the signs."
+   },
+   "materials": "1 set of base 10"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Circle the calculation with the greatest answer.\", work=mc([f\"7,350 {M} 2,140\", f\"7,350 {M} 2,040\", f\"7,350 {M} 2,240\"]), a=f\"b) 7,350 {M} 2,040\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 2140, &quot;b&quot;: 2040}]\"></div><h4>Introduce</h4><p>In this problem we take different amounts away from the same number.</p><h4>Teaching point</h4><p>All start with 7,350. The smallest number taken away is 2,040, so the most is left: b.</p><h4>How to do it</h4><ol><li>What is the same? 7,350.</li><li>Which is the smallest number we take away? 2,040.</li><li>Take away less: more is left. Circle b.</li></ol><h4>ELL access</h4><p>Students say: “All start with *7,350*. / I take away *less*, / so more is left. | The answer is [b].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 7,350 is circled in all 3. Student finds the smallest number taken away.</p><h4>Watch for</h4><p>Circling c, because 2,240 is the greatest number. Response: “Do we add it or take it away?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7350, &quot;parts&quot;: [2040, &quot;?&quot;], &quot;answer&quot;: 5310}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 3 equal paper strips. Each strip is 7,350.</li><li>Fold back a part of each: 2,140, 2,040 and 2,240.</li><li>Which strip has the longest part left?</li></ol><h5>Visual</h5><ol><li>Draw 3 equal bars. Cross out the part taken away.</li></ol><h5>Teacher words</h5><p>“Take away less, and more is left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 2140, &quot;b&quot;: 2040}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7350, &quot;parts&quot;: [2040, &quot;?&quot;], &quot;answer&quot;: 5310}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7350, &quot;parts&quot;: [2240, &quot;?&quot;], &quot;answer&quot;: 5110}]\"></div>",
+   "steps": {
+    "goal": "We find: the calculation with the greatest answer.",
+    "steps": [
+     "7,350 is the same in all 3.",
+     "We take away 2,140, 2,040 or 2,240.",
+     "The smallest of these is 2,040. Take away less: more is left.",
+     "So circle b) 7,350 − 2,040."
+    ],
+    "why": "All 3 start with the same number. When we take away less, more is left.",
+    "say": [
+     "7,350 is the same.",
+     "2,040 is the smallest.",
+     "Take away less, more is left."
+    ],
+    "answer": "b) 7,350 − 2,040 has the greatest answer.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Cut 3 equal strips. Each strip is 7,350.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Fold back the part we take away from each strip.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            5210,
+            "left",
+            "g"
+           ],
+           [
+            2140,
+            "− 2,140",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            5310,
+            "left",
+            "g"
+           ],
+           [
+            2040,
+            "− 2,040",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            5110,
+            "left",
+            "g"
+           ],
+           [
+            2240,
+            "− 2,240",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at the green parts. Which is the longest?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            5210,
+            "left",
+            "g"
+           ],
+           [
+            2140,
+            "− 2,140",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            5310,
+            "left",
+            "g"
+           ],
+           [
+            2040,
+            "− 2,040",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            5110,
+            "left",
+            "g"
+           ],
+           [
+            2240,
+            "− 2,240",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the first number. It is the same in all 3.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            7350,
+            "7,350",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Cross out the part we take away.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            5210,
+            "left",
+            "g"
+           ],
+           [
+            2140,
+            "− 2,140",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            5310,
+            "left",
+            "g"
+           ],
+           [
+            2040,
+            "− 2,040",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            5110,
+            "left",
+            "g"
+           ],
+           [
+            2240,
+            "− 2,240",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So find the smallest part taken away. Circle a, b or c.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "a",
+           "parts": [
+            [
+             5210,
+             "left",
+             "g"
+            ],
+            [
+             2140,
+             "− 2,140",
+             "w",
+             "x"
+            ]
+           ]
+          },
+          {
+           "lab": "b",
+           "parts": [
+            [
+             5310,
+             "left",
+             "g"
+            ],
+            [
+             2040,
+             "− 2,040",
+             "w",
+             "x"
+            ]
+           ]
+          },
+          {
+           "lab": "c",
+           "parts": [
+            [
+             5110,
+             "left",
+             "g"
+            ],
+            [
+             2240,
+             "− 2,240",
+             "w",
+             "x"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2,040 < 2,140 < 2,240"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "a",
+         "parts": [
+          [
+           7350,
+           "7,350",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "b",
+         "parts": [
+          [
+           7350,
+           "7,350",
+           "g"
+          ]
+         ]
+        },
+        {
+         "lab": "c",
+         "parts": [
+          [
+           7350,
+           "7,350",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "a",
+         "parts": [
+          [
+           5210,
+           "left",
+           "g"
+          ],
+          [
+           2140,
+           "− 2,140",
+           "w",
+           "x"
+          ]
+         ]
+        },
+        {
+         "lab": "b",
+         "parts": [
+          [
+           5310,
+           "left",
+           "g"
+          ],
+          [
+           2040,
+           "− 2,040",
+           "w",
+           "x"
+          ]
+         ]
+        },
+        {
+         "lab": "c",
+         "parts": [
+          [
+           5110,
+           "left",
+           "g"
+          ],
+          [
+           2240,
+           "− 2,240",
+           "w",
+           "x"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            5210,
+            "left",
+            "g"
+           ],
+           [
+            2140,
+            "− 2,140",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            5310,
+            "left",
+            "g"
+           ],
+           [
+            2040,
+            "− 2,040",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            5110,
+            "left",
+            "g"
+           ],
+           [
+            2240,
+            "− 2,240",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2,040 < 2,140 < 2,240"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "a",
+          "parts": [
+           [
+            5210,
+            "left",
+            "g"
+           ],
+           [
+            2140,
+            "− 2,140",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "b",
+          "parts": [
+           [
+            5310,
+            "left",
+            "g"
+           ],
+           [
+            2040,
+            "− 2,040",
+            "w",
+            "x"
+           ]
+          ]
+         },
+         {
+          "lab": "c",
+          "parts": [
+           [
+            5110,
+            "left",
+            "g"
+           ],
+           [
+            2240,
+            "− 2,240",
+            "w",
+            "x"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "2,040 < 2,140 < 2,240"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "All 3 start with 7,350. Find the greatest answer.",
+    "ask": "Do we want to take away more or less?",
+    "right": "b) 7,350 − 2,040",
+    "mistake": "Circles c: thinks a greater number taken away gives a greater answer."
+   },
+   "materials": "3 equal paper strips"
+  }
+ ]
+}

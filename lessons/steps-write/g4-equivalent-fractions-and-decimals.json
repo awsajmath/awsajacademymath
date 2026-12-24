@@ -281,20 +281,20 @@
   }
  },
  "exit-0": {
-  "goal": "We find: 1/4 and 3/5 as decimals.",
+  "goal": "We find: 7/20 and 4/5 as decimals.",
   "steps": [
    "Make each denominator 100.",
-   "1/4: 4 × 25 = 100. Multiply the top by 25 too.",
-   "3/5: 5 × 20 = 100. Multiply the top by 20 too.",
-   "So 1/4 = 25/100 = 0.25 and 3/5 = 60/100 = 0.6."
+   "7/20: 20 × 5 = 100. Multiply the top by 5 too.",
+   "4/5: 5 × 20 = 100. Multiply the top by 20 too.",
+   "So 7/20 = 35/100 = 0.35 and 4/5 = 80/100 = 0.8."
   ],
-  "why": "1 fourth is 25 hundredths and 3 fifths is 60 hundredths.",
+  "why": "7 twentieths is 35 hundredths and 4 fifths is 80 hundredths.",
   "say": [
    "Make hundredths first.",
-   "1/4 is 0.25.",
-   "3/5 is 0.6."
+   "7/20 is 0.35.",
+   "4/5 is 0.8."
   ],
-  "answer": "1/4 = 0.25 and 3/5 = 0.6.",
+  "answer": "7/20 = 0.35 and 4/5 = 0.8.",
   "note": "Empty Exit key; the answer is worked out from the guide.",
   "keep": [-1, -1, -1, -1]
  },

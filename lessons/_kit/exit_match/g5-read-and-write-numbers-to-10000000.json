@@ -1,0 +1,10 @@
+{
+ "id": "G5_Read_and_write_numbers_to_10000000",
+ "module": "g5_read_and_write_numbers_to_10000000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ]
+}

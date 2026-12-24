@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Add: right.",
-   "ask": "What is your answer?",
+   "say": "Count from −6 to 0, then to 8.",
+   "ask": "What is the difference?",
    "look_for": {
-    "right": "−4. 3.",
-    "mistake": "Answers without counting or checking."
+    "right": "14 degrees",
+    "mistake": "Writing 2 by doing 8 − 6."
    }
   },
   {
@@ -186,7 +186,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which floor is the lift on now?",
    "look_for": {
-    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: −4. 3. · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
+    "right": "1: −5, −3, −1, 2 · 2: −2. 2. · 3: b) −2 °C · 4: 14 degrees · 5: floor −2 · 6: False (−5 is less than −3). True. True.",
     "mistake": "Writes floor 2: finds 5 − 3 instead of counting down past 0."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Count from −6 to 0, then to 8.",
-   "ask": "What is the difference?",
+   "say": "Add: right.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "14 degrees",
-    "mistake": "Writing 2 by doing 8 − 6."
+    "right": "−4. 3.",
+    "mistake": "Answers without counting or checking."
    }
   },
   {

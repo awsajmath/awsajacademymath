@@ -466,13 +466,18 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
     const wu = P.slides.find(s => s.dataset.sec === 'Warm-up' && s.querySelector('.w4grid') && !s.querySelector('.aval'));
     const cells = wu ? [...wu.querySelectorAll('.w4grid > .wcell')] : [], ans = answersCells();
     // every box of the set, in order: a made problem, or the lesson's own (its words and picture; its answer from the answers slide)
+    // an answer as plain words: a fraction in it reads 1 3/4, not 1 34
+    const ansText = a => { const c = a.cloneNode(true); c.querySelectorAll('.sfrac').forEach(f => { const n = f.querySelector('.fn'), d = f.querySelector('.fd'); if (n && d) f.textContent = n.textContent + '/' + d.textContent; });
+      return c.textContent.replace(/^=\s*/, ''); };
     const items = cells.map((cell, i) => {
       const m = ws.find(x => x.n === i), c = m && WS.cur[m.q];
       if (c) return { p: c.p, same: isSame(i) };
-      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer').forEach(x => x.remove());
-      const own = cl.innerHTML;
+      const cl = cell.cloneNode(true); cl.querySelectorAll('.badge, .pm, .rgb, .rgw-same, .wtag, .rgw-p, button, .answer, .wansv').forEach(x => x.remove());
+      const fi = cl.querySelector('.fillin'); if (fi) cl.innerHTML = fi.innerHTML;   // the slide's own scaled frame stays on the slide
+      cl.querySelectorAll('.wtxt, .wside, .wvis, .wvis > svg, .wvis > img').forEach(x => x.removeAttribute('style'));
+      const own = cl.innerHTML.replace(/\d+<b class="gdp">\.<\/b>\d+/g, '<span class="mglue">$&</span>');   // a decimal stays on one line
       const a = ans[i] && ans[i].querySelector('.aval');
-      return { same: isSame(i), own: own.replace(/<span class="kd ans">[^<]*<\/span>/g, '<span class="kd"></span>'), ans: a ? a.textContent.replace(/^=\s*/, '') : '' };
+      return { same: isSame(i), own: own.replace(/<span class="kd ans">[^<]*<\/span>/g, '<span class="kd"></span>'), ans: a ? ansText(a) : '' };
     });
     // "Fill the page" (Tim, 6 Dec): the set's problems first, then problems like them (the same type and level, in turn)
     // until the page is full (10: 5 rows of 2)
@@ -492,7 +497,7 @@ fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.read
       (key ? '<span class="rg-keytag">Key</span>' : '') + `<span class="rg-lvl">${esc(WS.level ? 'Level ' + WS.level.n + ' of ' + WS.level.of : WS.k ? (WS.k > 0 ? 'Harder ' : 'Easier ') + Math.abs(WS.k) : 'Lesson level')}</span>` +
       `<h2>Warm-up</h2><div class="rg-sub">${esc(L.title || '')} · ${items.length} problems${items.length > cells.length ? ': the set, then more like it' : ''}</div><div class="rg-sub rg-lvlname">${esc(name)}</div><div class="rg-rule"></div>` +
       `<div class="rg-grid" style="grid-template-rows:repeat(${Math.ceil(items.length / 2)},minmax(0,1fr))">${items.map((it, i) => box(it, i, key)).join('')}</div>` +
-      `<div class="rg-foot"><span>${esc(grade)} · Warm-up${key ? ' · Key' : ''}${WS.made ? ' · set ' + WS.n : ''}</span><span>Awsaj Academy</span></div></div></div>`;
+      `<div class="rg-foot"><span>${esc(grade)} · Warm-up${key ? ' · Key' : ''}${WS.made ? ' · set ' + WS.n : ''}</span></div></div></div>`;
     const css = wu ? [...wu.querySelectorAll('style')].map(s => s.outerHTML).join('') : '';
     const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${esc(DIR)}">
 <title>${esc(title)}</title><link rel="stylesheet" href="regenview.css">${css}<style>
@@ -500,13 +505,17 @@ html,body{margin:0;background:#eef1f5;font-family:Andika,sans-serif}
 .rgpp-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:10px 18px;background:#fff;border-bottom:1px solid #d6dce6;font:700 18px Lexend,Andika,sans-serif;color:#1F4E8C}
 .rgpp-bar span{flex:1}.rgpp-bar small{font:400 14px Andika,sans-serif;color:#555}
 .rgpp-bar button{font:700 18px Lexend,Andika,sans-serif;min-height:48px;padding:0 22px;border-radius:12px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
-.rg-pages{padding:16px}.rg-pages[hidden]{display:none!important}.rgpp-bar .rgpp-ch{background:#fff;color:#1F4E8C}.rgpp-bar .rgpp-ch[aria-pressed=true]{background:#FFF3C4;color:#1F4E8C;border-color:#C48A00}.rgw-own{font-size:20px;text-align:center;padding:8px;zoom:.7;overflow:hidden}.rgw-own svg{max-width:100%;height:auto;max-height:150px}.rgw-own .wtxt{font-size:22px}.rgw-ownans{color:#c62828;font:700 22px Andika,sans-serif;text-align:center}
+.rg-pages{padding:16px}.rg-pages[hidden]{display:none!important}.rgpp-bar .rgpp-ch{background:#fff;color:#1F4E8C}.rgpp-bar .rgpp-ch[aria-pressed=true]{background:#FFF3C4;color:#1F4E8C;border-color:#C48A00}/* the lesson's own problems, copied from the slide: whole on their card (24 Dec: boxes and words ran off the side) */
+.rgw-own{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:20px;text-align:center;padding:4px}
+.rgw-own .wtxt{display:block;flex:none;width:100%;margin:0;font-size:22px;font-weight:400;white-space:normal!important}.rgw-own .jbox{--js:40px!important;border-width:2.5px}.rgw-own .jbox>.jd+.jd{border-left-width:2px}
+.rgw-own .fillarea,.rgw-own .fillin{display:contents!important}.rgw-own .mglue{white-space:nowrap}.rgw-own .wside{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%!important;margin:0!important;padding:0!important}.rgw-own .sbelow{font-size:22px!important;margin:0!important;max-width:100%}
+.rgw-own .wvis{max-width:100%;height:auto}.rgw-own .wvis svg,.rgw-own .wvis img{width:auto;max-width:100%!important;height:auto;max-height:170px}.rgw-ownans{color:#c62828;font:700 22px Andika,sans-serif;text-align:center}
 @media print{.rgpp-bar{display:none}html,body{background:#fff}.rg-pages{display:block;padding:0}.rg-pagewrap{--s:1!important;box-shadow:none;page-break-after:always;break-after:page}@page{size:A4;margin:0}}
 </style></head><body><div class="rgpp-bar"><span>Warm-up <small>${esc(name)} · ${esc(L.title || '')} · ${esc(grade)}. The key comes after the problems.</small></span><button type="button" class="rgpp-ch" data-ch="pages" aria-pressed="true">Only these problems</button><button type="button" class="rgpp-ch" data-ch="pagesFill" aria-pressed="false">Fill the page</button><button type="button" onclick="window.print()">Print</button></div>
 <div class="rg-pages" id="pages" data-set="${esc(name)}">${page(false, items)}${page(true, items)}</div>
 <div class="rg-pages" id="pagesFill" data-set="${esc(name)}" hidden>${page(false, fill)}${page(true, fill)}</div>
 <script src="regenview.js"><\/script><script>
-function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);}
+function fitAll(){var W=document.documentElement.clientWidth,H=innerHeight-110,s=Math.min(0.9,(W-60)/2/794,H/1123);if(W<900)s=Math.min(1,(W-40)/794);['pages','pagesFill'].forEach(function(id){document.getElementById(id).style.setProperty('--s',s.toFixed(3));});AwsajRegenView.fit(document);[].forEach.call(document.querySelectorAll('.rgw-own'),function(o){if(!o.clientWidth)return;o.style.zoom=1;for(var z=1;z>.5&&(o.scrollWidth>o.clientWidth+1||o.scrollHeight>o.clientHeight+1);)o.style.zoom=z-=.05;});}
 [].forEach.call(document.querySelectorAll('.rgpp-ch'),function(b){b.onclick=function(){[].forEach.call(document.querySelectorAll('.rgpp-ch'),function(x){x.setAttribute('aria-pressed',String(x===b));document.getElementById(x.dataset.ch).hidden=x!==b;});fitAll();};});
 fitAll();addEventListener('resize',fitAll);if(document.fonts)document.fonts.ready.then(fitAll);setTimeout(fitAll,300);setTimeout(fitAll,1200);
 <\/script></body></html>`;

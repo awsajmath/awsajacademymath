@@ -83,7 +83,7 @@
     const sl = [...document.querySelectorAll('#stage section')], i = sl.findIndex(x => x.classList.contains('on'));
     return { i, n: sl.length };
   }
-  function title() { const t = $('#aphdr .ttl b'); return (t && t.textContent.trim()) || L.title || document.title.replace(/\s*[·|-]\s*Awsaj.*$/i, ''); }
+  function title() { const t = $('#aphdr .ttl b'); return (t && t.textContent.trim()) || L.title || document.title.replace(/\s*[·|-]\s*(?:Awsaj|Elementary Math).*$/i, ''); }
   function place() {
     if (!card) return;
     const r = (s, k, d) => { const e = $(s); if (!e) return d; const b = e.getBoundingClientRect(); return b.width || b.height ? b[k] : d; };

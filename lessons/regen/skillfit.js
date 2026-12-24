@@ -1,4 +1,4 @@
-/* Awsaj Academy: the skill-fit check of the Extra practice sheet (Tim, 13 Dec: "every problem on the sheet practices the
+/* Elementary Math: the skill-fit check of the Extra practice sheet (Tim, 13 Dec: "every problem on the sheet practices the
  * lesson's skill, at the lesson's level").
  *
  * The lesson's skill is read from its OWN taught problems (I Do, We Do, You Do: their words and answers), its title and its

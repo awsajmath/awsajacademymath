@@ -1,4 +1,4 @@
-"""Render each lesson as ONE self-contained HTML slide deck for the Awsaj site.
+"""Render each lesson as ONE self-contained HTML slide deck for the site.
 Same slides as the pptx, plus built-in writing, highlighting and math tools."""
 import math, os, re, sys, json, base64, html as H
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

@@ -168,7 +168,7 @@ L = dict(
     exit=[dict(P(E1, helper=False, cw=100), wide=False), dict(P(E2, helper=False, cw=100), wide=False)],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 6.RP.A.1, 6.RP.A.3a (key lesson in Grade 5)"
+L["guide_src"] = "Our custom guide (Guide D format) · 6.RP.A.1, 6.RP.A.3a (key lesson in Grade 5)"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="A ratio says how 2 amounts compare: for every 2 juice, there are 3 water. In a ratio table we multiply both rows by the same number.",

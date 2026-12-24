@@ -71,7 +71,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will reason about numbers. We explain our thinking with examples."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.A.3.B, 5.NF.B.5, 5.G.B.3, 4.OA.B.4"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="We reason by trying examples, finding the pattern and explaining with math words: “It is ___ true because ___. For example, ___.”",

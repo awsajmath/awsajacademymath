@@ -161,22 +161,21 @@
   "answer": "3,425 + 3 = 3,428."
  },
  "youdo-2": {
-  "goal": "We decide: which numbers have a new thousands digit when we add 100.",
+  "goal": "We find: 5,378 + 20, + 2,000, − 60 and − 300.",
   "steps": [
-   "Look at each hundreds digit.",
-   "If it is 9, 10 hundreds make 1 thousand.",
-   "2,450: 4 hundreds. No. 4,180: 1 hundred. No.",
-   "3,928, 5,905 and 972 have 9 hundreds: 4,028, 6,005, 1,072.",
-   "So circle 3,928, 5,905 and 972."
+   "+ 20 is 2 tens: 7 + 2 = 9 tens. 5,398.",
+   "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
+   "− 60 is 6 tens: 7 − 6 = 1 ten. 5,318.",
+   "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
+   "So 5,398, 7,378, 5,318 and 5,078."
   ],
-  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
+  "why": "Each time only the place of the number we add or take changes.",
   "say": [
-   "10 hundreds make 1 thousand.",
-   "I look for a 9.",
-   "3,928, 5,905 and 972."
+   "Find the place first.",
+   "Change only that digit.",
+   "5,398, 7,378, 5,318, 5,078."
   ],
-  "answer": "Circle 3,928, 5,905 and 972.",
-  "keep": [{"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "?"], ["3,928", "9", "?"], ["4,180", "1", "?"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1]]}]]}, 0, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "?"], ["4,180", "1", "4,280"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "4,028"], ["4,180", "1", "4,280"], ["5,905", "9", "6,005"], ["972", "9", "1,072"]], {"hl": [[2, 2], [4, 2], [5, 2]]}]]}, {"k": "gk", "p": [["opt", ["2,450", "3,928", "4,180", "5,905", "972"], {"per": 5}], ["eq", "3,928 + 100 = {b:4,028}", 30], ["eq", "5,905 + 100 = {b:6,005}", 30], ["eq", "972 + 100 = {b:1,072}", 30]]}]
+  "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
  },
  "youdo-5": {
   "goal": "We find: 3,812 + 1,400. Add 1,000, then 400.",
@@ -253,21 +252,22 @@
   "note": "Exit answer key is empty; 3,775 is from the guide."
  },
  "youdo-1": {
-  "goal": "We find: 5,378 + 20, + 2,000, − 60 and − 300.",
+  "goal": "We decide: which numbers have a new thousands digit when we add 100.",
   "steps": [
-   "+ 20 is 2 tens: 7 + 2 = 9 tens. 5,398.",
-   "+ 2,000 is 2 thousands: 5 + 2 = 7 thousands. 7,378.",
-   "− 60 is 6 tens: 7 − 6 = 1 ten. 5,318.",
-   "− 300 is 3 hundreds: 3 − 3 = 0 hundreds. 5,078.",
-   "So 5,398, 7,378, 5,318 and 5,078."
+   "Look at each hundreds digit.",
+   "If it is 9, 10 hundreds make 1 thousand.",
+   "2,450: 4 hundreds. No. 4,180: 1 hundred. No.",
+   "3,928, 5,905 and 972 have 9 hundreds: 4,028, 6,005, 1,072.",
+   "So circle 3,928, 5,905 and 972."
   ],
-  "why": "Each time only the place of the number we add or take changes.",
+  "why": "Only a hundreds digit of 9 makes 10 hundreds, which we exchange for 1 thousand.",
   "say": [
-   "Find the place first.",
-   "Change only that digit.",
-   "5,398, 7,378, 5,318, 5,078."
+   "10 hundreds make 1 thousand.",
+   "I look for a 9.",
+   "3,928, 5,905 and 972."
   ],
-  "answer": "5,378 + 20 = 5,398, 5,378 + 2,000 = 7,378, 5,378 − 60 = 5,318, 5,378 − 300 = 5,078."
+  "answer": "Circle 3,928, 5,905 and 972.",
+  "keep": [{"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "?"], ["3,928", "9", "?"], ["4,180", "1", "?"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 1], [2, 1], [3, 1], [4, 1], [5, 1]]}]]}, 0, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "?"], ["4,180", "1", "4,280"], ["5,905", "9", "?"], ["972", "9", "?"]], {"hl": [[1, 2], [3, 2]]}]]}, {"k": "gk", "p": [["tbl", [["Number", "Hundreds", "Add 100"], ["2,450", "4", "2,550"], ["3,928", "9", "4,028"], ["4,180", "1", "4,280"], ["5,905", "9", "6,005"], ["972", "9", "1,072"]], {"hl": [[2, 2], [4, 2], [5, 2]]}]]}, {"k": "gk", "p": [["opt", ["2,450", "3,928", "4,180", "5,905", "972"], {"per": 5}], ["eq", "3,928 + 100 = {b:4,028}", 30], ["eq", "5,905 + 100 = {b:6,005}", 30], ["eq", "972 + 100 = {b:1,072}", 30]]}]
  },
  "youdo-3": {
   "goal": "We find: how much money Ali has now.",

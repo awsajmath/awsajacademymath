@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "7 ÷ 10 = ___\n___ ÷ 10 = 0.8",
+   "answer_line": "9 ÷ 10 = ___\n___ ÷ 10 = 0.4",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "4.NF.C.6, 5.NBT.A.2",
    "source_lesson": {
@@ -31,9 +31,9 @@
     "url": "lessons/g3-divide-a-1-digit-number-by-10/",
     "problem": "Exit 1"
    },
-   "answer": "0.7 and 8",
-   "answer_full": "0.7 and 8",
-   "work": "<p class=\"frame\">7 ÷ 10 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> ÷ 10 = 0.8</p>",
+   "answer": "0.9 and 4",
+   "answer_full": "0.9 and 4",
+   "work": "<p class=\"frame\">9 ÷ 10 = <span class=\"box\"></span></p><p class=\"frame\"><span class=\"box\"></span> ÷ 10 = 0.4</p>",
    "teacher": {
     "introduce": "In this problem we divide by 10 both ways.",
     "ell": "Read the prompt aloud once.",

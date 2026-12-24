@@ -110,7 +110,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.G.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.G.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Look at the ends: 2 endpoints is a line segment, 1 endpoint and 1 arrow is a ray, 2 arrows is a line: “This is a ___. It has ___ endpoints.”</p>

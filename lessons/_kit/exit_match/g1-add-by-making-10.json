@@ -1,0 +1,37 @@
+{
+ "id": "G1_Add_by_making_10",
+ "module": "g1_add_by_making_10",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Make 10 to add 8 + 7.\", work=mk(8), a=\"2; 5; 15\")",
+   "num": {
+    "5": "7",
+    "3": "5",
+    "13": "15"
+   },
+   "fix": [
+    [
+     "[6, 7, 8, 9, 10, 11, 12, 14, 15, 16]",
+     "[6, 7, 8, 9, 10, 11, 12, 13, 14, 16]"
+    ]
+   ],
+   "g3": {
+    "ask": "What goes with 8 to make 10?",
+    "right": "1: 2; 5; 15 · 2: 5",
+    "mistake": "Writes 10 + 7 = 17, forgetting 2 were used."
+   },
+   "line": "8 + 7: 2, 5, 15. Shows: partitions to make 10, then adds the rest.",
+   "materials": "15 counters, 2 ten frames"
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Complete the sentence.\", work=big(\"9 + 6 is the same as 10 + {B}\"), a=\"5\")",
+   "num": {
+    "7": "6",
+    "6": "5",
+    "16": "15"
+   },
+   "line": "5. Shows: knows the same total can be 10 and some more.",
+   "materials": "15 counters, 2 ten frames"
+  }
+ }
+}

@@ -124,8 +124,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), 4.OA.A.2 ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.A.2"
+# ---------- Our custom guide (Guide D format), 4.OA.A.2 ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To find how many times as many, divide the big amount by the small amount; to find how many more, subtract. “___ ÷ ___ = ___, so ___ is ___ times as many as ___.”</p>

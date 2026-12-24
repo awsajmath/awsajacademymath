@@ -149,24 +149,21 @@
   "answer": "turn right"
  },
  "youdo-0": {
-  "goal": "We find: how many squares does the token move forward.",
+  "goal": "We decide: is a quarter turn clockwise the same as a right turn?",
   "steps": [
-   "Put your finger on the token at the start.",
-   "Move to where it stops, 1 square at a time.",
-   "Do not count the square you start on.",
-   "Count each square: 1, 2, 3.",
-   "So it moves 3 squares forward."
+   "Start up. Turn a quarter turn clockwise. It points right.",
+   "Start up again. Turn right.",
+   "It points right again.",
+   "So both turns are the same. Circle True."
   ],
-  "why": "We count only the squares the token moves into.",
+  "why": "A right turn goes the same way as the clock hands.",
   "say": [
-   "Finger on the token.",
-   "Count the new squares.",
-   "It moves 3 squares."
+   "A quarter turn clockwise ends right.",
+   "A right turn ends right.",
+   "They are the same."
   ],
-  "answer": "It moves 3 squares forward.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "marks": [["ring", 9, 9, 64, 64]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["x", 16, 16, 50, 50]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "3", "k", 28]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "3", "k", 28], ["t", 181.0, 129.9, "3 squares forward", "b", 30]], "crop": [0, -34, 362, 177.8]}],
-  "seePics": [{"k": "own", "marks": [["ring", 9, 9, 64, 64]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28], ["t", 181.0, 129.9, "? squares forward", "r", 30]], "crop": [0, -34, 362, 177.8]}]
+  "answer": "True. Both turns end the same way.",
+  "pic": {"fp": "17h11hu", "make": [["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090.0 12.0L1114.8 47.2L1098.8 47.2L1098.8 92.0L1081.2 92.0L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 1 a quarter turn clockwise.", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 2 to the right. Do they point the same way?", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]], "see": [["Look at Before and After. The arrow turned clockwise.", {"k": "own"}], ["Clock hands go clockwise. From 12 to 3 is a quarter turn.", [{"k": "own", "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["path", "M1000.0 -60.0A60 60 0 0 1 1059.3 -9.4", "r"], ["arrow", 1058.0, -15.5, 1060.0, -0.0, "r"], ["line", 1000, 0, 1000.0, -44.0, "r"], ["line", 1000, 0, 1044.0, -0.0, "r"]], "crop": [850, -108, 300, 216], "h": 250}]], ["Now do a right turn. Face up. Then turn to your right side.", {"k": "own", "marks": [["fill", 140, 0, 130, 154, "w"], ["t", -20, 57, "left side", "n", 20], ["t", 142, 57, "right side", "n", 20]], "crop": [-80, 0, 282, 154]}], ["So do both turns end the same way? Circle True or False.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["True", "False"]}]]]}
  },
  "youdo-1": {
   "goal": "We decide: which token shows the turn to the right.",
@@ -545,34 +542,24 @@
   }
  },
  "youdo-5": {
-  "goal": "We decide: is a quarter turn clockwise the same as a right turn?",
+  "goal": "We find: how many squares does the token move forward.",
   "steps": [
-   "Start up. Turn a quarter turn clockwise. It points right.",
-   "Start up again. Turn right.",
-   "It points right again.",
-   "So both turns are the same. Circle True."
+   "Put your finger on the token at the start.",
+   "Move to where it stops, 1 square at a time.",
+   "Do not count the square you start on.",
+   "Count each square: 1, 2, 3.",
+   "So it moves 3 squares forward."
   ],
-  "why": "A right turn goes the same way as the clock hands.",
+  "why": "We count only the squares the token moves into.",
   "say": [
-   "A quarter turn clockwise ends right.",
-   "A right turn ends right.",
-   "They are the same."
+   "Finger on the token.",
+   "Count the new squares.",
+   "It moves 3 squares."
   ],
-  "answer": "True. Both turns end the same way.",
-  "pic": {
-   "fp": "17h11hu",
-   "make": [
-    ["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090.0 12.0L1114.8 47.2L1098.8 47.2L1098.8 92.0L1081.2 92.0L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}],
-    ["Turn card 1 a quarter turn clockwise.", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270.0 12.0L1294.8 47.2L1278.8 47.2L1278.8 92.0L1261.2 92.0L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}],
-    ["Turn card 2 to the right. Do they point the same way?", {"k": "own", "marks": [["path", "M1130.0 52.0L1094.8 76.8L1094.8 60.8L1050.0 60.8L1050.0 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]
-   ],
-   "see": [
-    ["Look at Before and After. The arrow turned clockwise.", {"k": "own"}],
-    ["Clock hands go clockwise. From 12 to 3 is a quarter turn.", [{"k": "own", "h": 130}, {"k": "own", "marks": [["path", "M920 0A80 80 0 1 1 1080 0A80 80 0 1 1 920 0Z", "n"], ["line", 1000.0, -80.0, 1000.0, -72.0, "n"], ["t", 1000.0, -94.0, "12", "n", 18], ["line", 1080.0, -0.0, 1072.0, -0.0, "n"], ["t", 1094.0, -0.0, "3", "n", 18], ["line", 1000.0, 80.0, 1000.0, 72.0, "n"], ["t", 1000.0, 94.0, "6", "n", 18], ["line", 920.0, 0.0, 928.0, 0.0, "n"], ["t", 906.0, 0.0, "9", "n", 18], ["path", "M1000.0 -60.0A60 60 0 0 1 1059.3 -9.4", "r"], ["arrow", 1058.0, -15.5, 1060.0, -0.0, "r"], ["line", 1000, 0, 1000.0, -44.0, "r"], ["line", 1000, 0, 1044.0, -0.0, "r"]], "crop": [850, -108, 300, 216], "h": 250}]],
-    ["Now do a right turn. Face up. Then turn to your right side.", {"k": "own", "marks": [["fill", 140, 0, 130, 154, "w"], ["t", -20, 57, "left side", "n", 20], ["t", 142, 57, "right side", "n", 20]], "crop": [-80, 0, 282, 154]}],
-    ["So do both turns end the same way? Circle True or False.", [{"k": "own", "h": 190}, {"k": "cards", "items": ["True", "False"]}]]
-   ]
-  }
+  "answer": "It moves 3 squares forward.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "marks": [["ring", 9, 9, 64, 64]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["x", 16, 16, 50, 50]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "3", "k", 28]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "3", "k", 28], ["t", 181.0, 129.9, "3 squares forward", "b", 30]], "crop": [0, -34, 362, 177.8]}],
+  "seePics": [{"k": "own", "marks": [["ring", 9, 9, 64, 64]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28]], "crop": [0, -34, 362, 150]}, {"k": "own", "marks": [["path", "M46.0,8.0 Q76.0,-28.0 106.0,8.0 M104.7,-0.9 L106.0,8.0 L97.5,5.1", "o"], ["t", 111, 98, "1", "k", 28], ["path", "M116.0,8.0 Q146.0,-28.0 176.0,8.0 M174.7,-0.9 L176.0,8.0 L167.5,5.1", "o"], ["t", 181, 98, "2", "k", 28], ["path", "M186.0,8.0 Q216.0,-28.0 246.0,8.0 M244.7,-0.9 L246.0,8.0 L237.5,5.1", "o"], ["t", 251, 98, "?", "r", 28], ["t", 181.0, 129.9, "? squares forward", "r", 30]], "crop": [0, -34, 362, 177.8]}]
  },
  "youdo-8": {
   "goal": "We decide: does a quarter turn right, then a quarter turn left, make a half turn?",

@@ -12,7 +12,7 @@ rung and strand assessments, student pages and keys), with every item unchanged:
      other picture at least the size it had before hops_reflow.py shrank it (else the size it has now); if a page
      cannot hold that, the last problem on it moves to the next page (the page plan, not the items, changes);
   5. (Tim, 6 Dec) the header: the form pill (Post-assessment) moves onto the subtitle line, and the page body starts
-     where the header really ends (head_tops / set_top), so "Grade 2 · G2.NBT.2 · Awsaj Academy" no longer runs
+     where the header really ends (head_tops / set_top), so "Grade 2 · G2.NBT.2" no longer runs
      into the score bar;
   6. (Tim, 6 Dec) centre if there is room, else pack (space): the pictures keep their size; the room a box has to
      spare is shared over the page's blocks with pictures and spread evenly above the picture, between it and the
@@ -344,7 +344,7 @@ KEY_TITLE = re.compile(r' · ANSWER KEY((?:<span class="trk"[^>]*>[^<]*</span>)?
 
 
 def fix_head(h):
-    """the form pill (Post-assessment) goes onto the subtitle line ("Grade 2 · G2.NBT.2 · Awsaj Academy"), so the
+    """the form pill (Post-assessment) goes onto the subtitle line ("Grade 2 · G2.NBT.2"), so the
     header is the Name line, the title line and one line under it. A key's " · ANSWER KEY" leaves the title for a red
     "Answer key" pill on the subtitle line (6 Dec): on the title it wrapped a long title onto a second line, so the key's
     body started 26 px lower than its student page's and the key no longer fit its student page's plan (304 keys;

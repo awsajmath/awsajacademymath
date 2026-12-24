@@ -448,5 +448,39 @@
    ]
   },
   "fill": ["r 2", "87", "2"]
+ },
+ "youdo-8": {
+  "goal": "We find: 7,398 ÷ 6.",
+  "steps": [
+   "Thousands: 7 ÷ 6 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Hundreds: 13 ÷ 6 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Tens: 19 ÷ 6 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Ones: 18 ÷ 6 = 3. Write 3 above.",
+   "So 7,398 ÷ 6 = 1,233."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "7,398 ÷ 6 = 1,233."
+  ],
+  "answer": "7,398 ÷ 6 = 1,233."
+ },
+ "youdo-9": {
+  "goal": "We find: 3,157 ÷ 8.",
+  "steps": [
+   "3 is less than 8. Start with 31.",
+   "Hundreds: 31 ÷ 8 = 3 r 7. Write 3 above. Exchange: 7 small before the next digit.",
+   "Tens: 75 ÷ 8 = 9 r 3. Write 9 above. Exchange: 3 small before the next digit.",
+   "Ones: 37 ÷ 8 = 4 r 5. Write 4 above. 5 is left: write r 5.",
+   "So 3,157 ÷ 8 = 394 r 5."
+  ],
+  "why": "We divide each place from the left. What is left at the ones is the remainder. It is less than 8.",
+  "say": [
+   "Start with 31.",
+   "Write what is left small.",
+   "394 remainder 5."
+  ],
+  "answer": "3,157 ÷ 8 = 394 r 5."
  }
 }

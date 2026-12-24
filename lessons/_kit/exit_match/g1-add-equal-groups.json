@@ -1,0 +1,202 @@
+{
+ "id": "G1_Add_equal_groups",
+ "module": "g1_add_equal_groups",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"2 equal groups. 7 in each group. Write the addition.\", work=plus(2, \"{B}\"), a=\"7 + 7 = 14\")",
+   "num": {
+    "3": "2",
+    "6": "7",
+    "18": "14"
+   },
+   "text": [
+    [
+     "6 + 6 + 6",
+     "7 + 7"
+    ]
+   ],
+   "fix": [
+    [
+     "7, 12, ...",
+     "7, ..."
+    ],
+    [
+     "7, 12, 14",
+     "7, 14"
+    ],
+    [
+     "[\"7\", \"12\", \"?\"]",
+     "[\"7\", \"?\"]"
+    ],
+    [
+     "[&quot;7&quot;, &quot;12&quot;, &quot;?&quot;]",
+     "[&quot;7&quot;, &quot;?&quot;]"
+    ],
+    [
+     "[\"7\", \"12\", \"14\"]",
+     "[\"7\", \"14\"]"
+    ],
+    [
+     "[&quot;7&quot;, &quot;12&quot;, &quot;14&quot;]",
+     "[&quot;7&quot;, &quot;14&quot;]"
+    ],
+    [
+     "2 + 2 + 2 + 2 + 2 + 2",
+     "2 + 7"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 7 + 7?",
+    "right": "1: 7 + 7 = 14 · 2: 4 + 4 + 4 + 4 = 16",
+    "mistake": "Writes 2 + 7 = 9, adding the groups and the size."
+   },
+   "np": {
+    "mode": "hold_up",
+    "card": "number",
+    "prompt": "Show the total with your number cards.",
+    "choices": [
+     13,
+     14,
+     15
+    ],
+    "answer": 14,
+    "correct_when": "Shows 14",
+    "tool": {
+     "k": "equalgroups",
+     "groups": 2,
+     "each": 7,
+     "total": 14
+    }
+   },
+   "line": "2 equal groups of 7: 7 + 7 = 14. Shows: groups to repeated addition.",
+   "materials": "14 counters, 2 plates"
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Write the addition.\", svg=grp([4, 4, 4, 4], r=13, color=YEL), work=plus(4, \"{B}\"), a=\"4 + 4 + 4 + 4 = 16\")",
+   "num": {
+    "3": "4",
+    "5": "4",
+    "15": "16"
+   },
+   "text": [
+    [
+     "5 + 5 + 5",
+     "4 + 4 + 4 + 4"
+    ]
+   ],
+   "fix": [
+    [
+     "4, 10, ...",
+     "4, 8, 12, ..."
+    ],
+    [
+     "4, 10, 16",
+     "4, 8, 12, 16"
+    ]
+   ],
+   "np": {
+    "mode": "hold_up",
+    "card": "number",
+    "prompt": "Show the total with your number cards.",
+    "choices": [
+     12,
+     16,
+     20
+    ],
+    "answer": 16,
+    "correct_when": "Shows 16",
+    "tool": {
+     "k": "equalgroups",
+     "groups": 4,
+     "each": 4,
+     "total": 16
+    }
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       4,
+       4,
+       {
+        "k": "ring",
+        "lab": "4"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       4,
+       4,
+       {
+        "k": "ring",
+        "lab": "4"
+       }
+      ],
+      [
+       "eq",
+       "4 + 4 + 4 + 4",
+       38
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       4,
+       4,
+       {
+        "k": "ring",
+        "lab": [
+         "4",
+         "8",
+         "12",
+         "?"
+        ]
+       }
+      ],
+      [
+       "eq",
+       "4 + 4 + 4 + 4 = [?]",
+       38
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "grp",
+       4,
+       4,
+       {
+        "k": "ring",
+        "lab": [
+         "4",
+         "8",
+         "12",
+         "16"
+        ]
+       }
+      ],
+      [
+       "eq",
+       "4 + 4 + 4 + 4 = {b:16}",
+       38
+      ]
+     ]
+    }
+   ],
+   "line": "4 groups of 4: 4 + 4 + 4 + 4 = 16. Shows: picture to addition.",
+   "materials": "16 counters, 4 plates"
+  }
+ }
+}

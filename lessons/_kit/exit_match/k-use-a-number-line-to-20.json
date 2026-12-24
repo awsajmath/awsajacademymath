@@ -1,0 +1,57 @@
+{
+ "id": "K_Use_a_number_line_to_20",
+ "module": "k_use_a_number_line_to_20",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"What number is the arrow pointing to?\", svg=nline(0, 10, 1, w=680, fs=34, arrows=[(7, \"\")], ends_only=True), work=fr(\"The arrow points to {B}.\"), a=\"7\")",
+   "num": {
+    "3": "7"
+   },
+   "text": [
+    [
+     "1, 2, [3]",
+     "1, 2, 3, 4, 5, 6, [7]"
+    ],
+    [
+     "1, 2, 3.",
+     "1, 2, 3, 4, 5, 6, 7."
+    ],
+    [
+     "Writing 4",
+     "Writing 8"
+    ],
+    [
+     "1, 2, ...",
+     "1, 2, 3, ..."
+    ]
+   ],
+   "fix": [
+    [
+     "\"choices\": [2, 7, 4]",
+     "\"choices\": [6, 7, 8]"
+    ],
+    [
+     "&quot;choices&quot;: [2, 7, 4]",
+     "&quot;choices&quot;: [6, 7, 8]"
+    ]
+   ],
+   "like": "youdo-0",
+   "sections": {
+    "Teaching point": "From 0, count the marks: 1, 2, 3, 4, 5, 6, 7.",
+    "Tier 2-3 access": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+    "Watch for": "Writing 8 (counts the start mark). Note it for tomorrow.",
+    "If stuck": [
+     "This shows",
+     "Reads an arrow on a number line by counting the marks from 0."
+    ]
+   },
+   "g3": {
+    "ask": "What number is at the start?",
+    "right": "7",
+    "mistake": "Writes 8: counts the start mark."
+   },
+   "line": "The arrow points to 7: counts the marks from 0.",
+   "materials": "11 number cards (0 to 10), 1 counter"
+  }
+ }
+}

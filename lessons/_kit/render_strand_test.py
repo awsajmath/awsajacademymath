@@ -214,8 +214,8 @@ def booklet(s, grades, form, key):
         hint = 'Stop after the first grade with 0 or 1 right.' if key else '3 questions.'
         secs.append(('sec-grade', RU.GNAME[g], hint, RT.GRADE_COLOR[g], G['forms'][form]))
     title = f'Strand assessment: {H.escape(s["name"])}'
-    sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]} · Awsaj Academy'
-    foot = f'Strand assessment · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
+    sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]}'
+    foot = f'Strand assessment · {H.escape(s["name"])} · {FORM_NAME[form]}'
     score = ''.join(f'<span class="sc"><b>{G["grade"]}</b> <span class="sbox"></span>/ {len(G["forms"][form])}</span>' for G in grades)
     return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, True, score + '<span class="ra">Read any question aloud.</span>')
 

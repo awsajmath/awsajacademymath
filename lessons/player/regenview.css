@@ -104,6 +104,8 @@
 .rg-page .rg-keynote{font-size:10.5px;line-height:1.15;margin-top:1px}
 .rg-page .rg-circ .rg-ci{padding:.15em 0}.rg-page .rg-ans.rg-circrow{padding-top:0}
 .rg-page .rg-foot{position:absolute;left:11mm;right:11mm;bottom:4mm;font-size:10px;color:#888;display:flex;justify-content:space-between}
+/* the tiny copyright line (Tim, 24 Dec): the 24 px foot line ends 4 mm up, this sits under it */
+.rg-page::after{content:"\00a9  2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:1.4mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666;pointer-events:none}
 
 /* several lines of facts with a picture: lines left, picture right (regenview.js problemS) */
 .rg-side{display:flex;align-items:center;justify-content:center;gap:4%;flex:1 0 auto}

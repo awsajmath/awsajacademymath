@@ -671,7 +671,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       const open = !!el.__paceOpen, lab = mode === 'grade' ? (GNAME[G] || G) + ' calendar' : mode === 'path' ? 'The pathway itself' : 'My own dates';
       const head = `<div class="pwp-ck mono"><span>${g ? esc(g.name) + ' · ' : ''}Countdown</span><button type="button" class="pwp-pace" data-pw-pace aria-expanded="${open}" aria-haspopup="true">Pacing with: <b>${esc(lab)}</b>${ic('chevron-down', 16)}</button></div>`;
       let big;
-      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Awsaj Math</a>, or pick My own dates.</small></span></div>`;
+      if (R.na) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>No school calendar here.</i><small>The countdown uses the site's school calendar. <a href="${esc(ctx.root + 'index.html')}">Open Elementary Math</a>, or pick My own dates.</small></span></div>`;
       else if (R.wait) big = `<p class="pwp-wait">Counting the school days…</p>`;
       else if (R.ask) big = `<div class="pwp-big pwp-na"><b class="pwp-n">?</b><span><i>Pick your stop day.</i><small>Open Pacing with and choose the start and stop dates.</small></span></div>`;
       else { const n = R.n, w = Math.floor(n / 5), d = n % 5;
@@ -880,7 +880,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const body = document.body, slug = body.dataset.strand || '', up = body.dataset.up || '', ROOT = up + '../../';
   // the full-screen link (../player/fullscreen-link.js): the new tab keeps the Critical path / Full chain view and the open grade
   if (window.AwsajFullLink) window.AwsajFullLink.keepKeys([/^awsajPathway:(view|step:)/]);
-  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Awsaj Math / All strands buttons): strandbar.js
+  // the site top bar + breadcrumb (R06 A, Tim, 20 Dec: replaces the old big pathway switch and the Elementary Math / All strands buttons): strandbar.js
   const top = '';
   { const sb = document.createElement('script'); sb.src = up + 'strandbar.js'; sb.onload = () => window.AwsajStrandBar && window.AwsajStrandBar.mount({ root: ROOT, up, slug }); document.head.appendChild(sb); }
   // lessons/tests/assess.js: which assessment when, and the test files that exist (lessons/tests/index.json)

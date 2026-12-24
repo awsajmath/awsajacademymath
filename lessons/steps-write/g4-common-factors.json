@@ -618,5 +618,45 @@
     [{"k": "own", "marks": [["path", "M292,2 H357 V68 H292 Z", "g"]], "crop": [-4, -4, 366, 78]}, {"k": "open", "stops": ["0.00", "0.25", "0.50", "0.75", "0.85", "0.90"], "at": [0, 2, 4, 6, 7.2, 8.4], "jumps": [[0, 1, "0.25"], [1, 2, "0.25"], [2, 3, "0.25"], [3, 4, "0.10"], [4, 5, "0.05"]]}, {"k": "gk", "p": [["eq", "{b:QR 0.90}", 36]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the common factors of 25 and 35.",
+  "steps": [
+   "Factors of 25: 1 × 25 and 5 × 5. The list is 1, 5, 25.",
+   "Factors of 35: 1 × 35 and 5 × 7. The list is 1, 5, 7, 35.",
+   "Look for the numbers in both lists.",
+   "So the common factors are 1 and 5."
+  ],
+  "why": "A common factor is a factor of both numbers. It is in both lists.",
+  "say": [
+   "Factors of 25: 1, 5, 25.",
+   "Factors of 35: 1, 5, 7, 35.",
+   "1 and 5 are in both lists."
+  ],
+  "answer": "The common factors of 25 and 35 are 1 and 5.",
+  "pic": {"first": true, "make": [["Make 25 with counters: 5 rows of 5. So 5 is a factor of 25.", {"k": "arr", "r": 5, "c": 5}], ["Make 35 with counters: 5 rows of 7. So 5 and 7 are factors of 35.", {"k": "arr", "r": 5, "c": 7, "c1": "g"}], ["Both have 5 rows. Can we also make 1 row for both? Which numbers work for 25 and for 35?", [{"k": "arr", "r": 5, "c": 5}, {"k": "arr", "r": 5, "c": 7, "c1": "g"}]]], "see": [["Find pairs that make 25. Write the factors in the left circle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": []}], ["Find pairs that make 35. Write the factors in the right circle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": [1, 5, 7, 35]}], ["So move the numbers that are in both circles to the middle.", {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [25], "both": ["?", "?"], "lb": [7, 35]}]], "write": [{"k": "eq", "rows": ["1 × 25 = 25", "5 × 5 = 25"]}, {"k": "eq", "rows": ["1 × 35 = 35", "5 × 7 = 35"]}, {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [1, 5, 25], "both": [], "lb": [1, 5, 7, 35]}, {"k": "venn", "a": "factors of 25", "b": "factors of 35", "la": [25], "both": ["?", "?"], "lb": [7, 35]}]},
+  "ask": "Find the common factors of 25 and 35. // [1 and 5]",
+  "fill": [
+   "1",
+   "5"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: the greatest common factor of 20 and 50.",
+  "steps": [
+   "Factors of 20: 1, 2, 4, 5, 10, 20.",
+   "Factors of 50: 1, 2, 5, 10, 25, 50.",
+   "In both lists: 1, 2, 5 and 10.",
+   "So the greatest number in both lists is 10."
+  ],
+  "why": "The greatest common factor is the greatest number that is a factor of both.",
+  "say": [
+   "List the factors.",
+   "1, 2, 5 and 10 are in both.",
+   "The greatest is 10."
+  ],
+  "answer": "The greatest common factor of 20 and 50 is 10.",
+  "pic": {"first": true, "make": [["Take 20 red cubes and 50 blue cubes. Make rows of 5. No cubes are left over.", [{"k": "arr", "r": 4, "c": 5, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 10, "c": 5, "as": "cube", "top": "50"}]], ["Make longer rows: rows of 10. No cubes are left over.", [{"k": "arr", "r": 2, "c": 10, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 5, "c": 10, "as": "cube", "top": "50"}]], ["Try rows of 20. Do they work for the 50 cubes?", [{"k": "arr", "r": 1, "c": 20, "as": "cube", "c1": "r", "top": "20"}, {"k": "arr", "r": 3, "c": 20, "on": 50, "as": "cube", "top": "50"}]]], "see": [["Find pairs that make 20. Write all the factors of 20.", {"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20"]}], ["Find pairs that make 50. Write all the factors of 50 under it.", {"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20", "50: 1, 2, 5, 10, 25, 50"]}], ["Put the numbers that are in both lists in the middle.", {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}], ["So look at the middle. Write the greatest number.", {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}]], "write": [{"k": "eq", "rows": ["20: 1, 2, 4, 5, 10, 20"]}, {"k": "eq", "rows": ["50: 1, 2, 5, 10, 25, 50"]}, {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}, {"k": "venn", "a": "factors of 20", "b": "factors of 50", "la": [4, 20], "both": [1, 2, 5, 10], "lb": [25, 50]}]},
+  "ask": "What is the greatest common factor of 20 and 50? // [10]"
  }
 }

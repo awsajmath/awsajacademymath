@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Find d. Write the reason.",
    "kind": "text",
-   "answer_line": "d = ___ ° because angles on a straight ___ add to 180°.",
+   "answer_line": "d = ⟦62⟧ ° because angles on a straight ___ add to 180°.",
    "read_aloud": "Say: \"Find d. Write the reason.\" Point to the picture.",
    "ccss": "4.MD.C.7",
    "source_lesson": {
@@ -31,10 +31,10 @@
     "url": "lessons/g5-angles-in-a-triangle-missing-angles/",
     "problem": "Exit 1"
    },
-   "answer": "d = 43°; line",
-   "answer_full": "d = 43°; line",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 193\" width=\"392\" height=\"193\"><line x1=\"366.0\" y1=\"167.0\" x2=\"26.0\" y2=\"167.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"196.0\" y1=\"167.0\" x2=\"81.6\" y2=\"60.4\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(196.0,167.0)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -29.3,-27.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-41.0,-38.2 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"196.0\" cy=\"167.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"240.2\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">137°</text><text x=\"88.8\" y=\"142.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">d</text></svg>",
-   "work": "<p class=\"frame\">d = <span class=\"box\"></span> ° because angles on a straight <span class=\"box\"></span> add to 180°.</p>",
+   "answer": "d = 62°; line",
+   "answer_full": "d = 62°; line",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 190\" width=\"392\" height=\"190\"><line x1=\"366.0\" y1=\"164.1\" x2=\"26.0\" y2=\"164.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"196.0\" y1=\"164.1\" x2=\"122.6\" y2=\"26.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(196.0,164.1)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -18.8,-35.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-26.3,-49.4 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"196.0\" cy=\"164.1\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"258.1\" y=\"78.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">118°</text><text x=\"112.2\" y=\"131.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">d</text></svg>",
+   "work": "<p class=\"frame\">d = <span class=\"box\" data-an=\"62\"></span> ° because angles on a straight <span class=\"box\" data-an=\"line\"></span> add to 180°.</p>",
    "teacher": {
     "introduce": "In this problem we find d with a reason.",
     "ell": "Read the question aloud.",

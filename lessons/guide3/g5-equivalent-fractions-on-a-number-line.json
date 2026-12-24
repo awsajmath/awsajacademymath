@@ -177,7 +177,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 6/10 in its simplest form?",
    "look_for": {
-    "right": "1: 4/6 = 2/3 · 2: 3/5 (÷ 2)",
+    "right": "1: 6/9 = 2/3 · 2: 3/5 (÷ 2)",
     "mistake": "Writes 3/10 for 2: divides the top by 2 but not the bottom."
    }
   },

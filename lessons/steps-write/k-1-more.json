@@ -180,20 +180,20 @@
   "answer": "1 more than 3 is 4."
  },
  "exit-0": {
-  "goal": "We find: 1 more than 6.",
+  "goal": "We find: 1 more than 9.",
   "steps": [
-   "Count the counters: 6.",
+   "Count the counters: 9.",
    "Draw 1 more counter.",
-   "Count on: 6, 7.",
-   "So 1 more than 6 is 7."
+   "Count on: 9, 10.",
+   "So 1 more than 9 is 10."
   ],
-  "why": "6 counters and 1 more make 7.",
+  "why": "9 counters and 1 more make 10.",
   "say": [
    "I draw 1 more.",
-   "1 more than 6 is 7."
+   "1 more than 9 is 10."
   ],
-  "answer": "1 more than 6 is 7.",
-  "note": "Exit answer key is empty; 7 is from the guide."
+  "answer": "1 more than 9 is 10.",
+  "note": "Exit answer key is empty; 10 is from the guide."
  },
  "youdo-1": {
   "goal": "We find: 1 more than 7.",

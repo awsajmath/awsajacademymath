@@ -159,21 +159,20 @@
   "answer": "7 L"
  },
  "youdo-3": {
-  "goal": "We find: what 1 line is worth, then the volume.",
+  "goal": "We decide: which one holds about 1 liter.",
   "steps": [
-   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
-   "5 steps make 10 L. Count in equal jumps until you land on 10.",
-   "Start at 10 L. Count on 2 steps.",
-   "So 1 line is 2 L. 12, 14. The volume is 14 L."
+   "a) A spoon holds much less than 1 liter.",
+   "b) A big bottle of water holds about 1 liter.",
+   "c) A bath holds much more than 1 liter.",
+   "So circle b) a big bottle."
   ],
-  "why": "The 5 equal steps share 10 L. We count on from the last label.",
+  "why": "1 liter is about 1 big bottle of water.",
   "say": [
-   "1 line is 2 L.",
-   "I start at 10.",
-   "I count on 2 steps.",
-   "The volume is 14 L."
+   "A spoon is too small.",
+   "A bath is too big.",
+   "A big bottle: 1 liter."
   ],
-  "answer": "1 line = 2 L. The volume is 14 L."
+  "answer": "b) A big bottle holds about 1 liter."
  },
  "youdo-4": {
   "goal": "We find: the volume of water.",
@@ -254,20 +253,21 @@
   "answer": "False. A can is small. I use milliliters."
  },
  "youdo-2": {
-  "goal": "We decide: which one holds about 1 liter.",
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "a) A spoon holds much less than 1 liter.",
-   "b) A big bottle of water holds about 1 liter.",
-   "c) A bath holds much more than 1 liter.",
-   "So circle b) a big bottle."
+   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
+   "5 steps make 10 L. Count in equal jumps until you land on 10.",
+   "Start at 10 L. Count on 2 steps.",
+   "So 1 line is 2 L. 12, 14. The volume is 14 L."
   ],
-  "why": "1 liter is about 1 big bottle of water.",
+  "why": "The 5 equal steps share 10 L. We count on from the last label.",
   "say": [
-   "A spoon is too small.",
-   "A bath is too big.",
-   "A big bottle: 1 liter."
+   "1 line is 2 L.",
+   "I start at 10.",
+   "I count on 2 steps.",
+   "The volume is 14 L."
   ],
-  "answer": "b) A big bottle holds about 1 liter."
+  "answer": "1 line = 2 L. The volume is 14 L."
  },
  "pre-2": {
   "goal": "We find: the glass that is full.",

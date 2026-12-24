@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "100 less changes the hundreds digit, from 9 to 8.",
-   "ask": "What is 100 less than 83,950?",
+   "say": "Find the difference between 2 numbers next to each other.",
+   "ask": "How much do the numbers go up by?",
    "look_for": {
-    "right": "83,850",
-    "mistake": "Writes 83,940: takes 1 from the tens, not the hundreds."
+    "right": "False. They go up by 10: the tens digit changes.",
+    "mistake": "Circles True because the hundreds digit changes from 4 to 5."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 45,637 · 2: 83,850 · 3: 257,301",
+    "right": "1: 45,637 · 2: False. They go up by 10: the tens digit changes. · 3: 257,301",
     "mistake": "Writes 45,628: adds 1 to the ones, not the tens."
    }
   },
@@ -228,11 +228,11 @@
   },
   {
    "n": 26,
-   "say": "Find the difference between 2 numbers next to each other.",
-   "ask": "How much do the numbers go up by?",
+   "say": "100 less changes the hundreds digit, from 9 to 8.",
+   "ask": "What is 100 less than 83,950?",
    "look_for": {
-    "right": "False. They go up by 10: the tens digit changes.",
-    "mistake": "Circles True because the hundreds digit changes from 4 to 5."
+    "right": "83,850",
+    "mistake": "Writes 83,940: takes 1 from the tens, not the hundreds."
    }
   },
   {

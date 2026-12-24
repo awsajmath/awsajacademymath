@@ -1,0 +1,596 @@
+{
+ "id": "G5_Problem_solving_across_strands",
+ "module": "g5_problem_solving_across_strands",
+ "fresh": true,
+ "h": [
+  0.31,
+  0.375,
+  0.315
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Noor buys 2 notebooks and 1 bag. Each notebook costs QR 6.25. The bag costs QR 34. How much does Noor pay?\", work=fr(\"QR {B}\"), a=\"QR 46.50 (2 × 6.25 = 12.50; 12.50 + 34 = 46.50)\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6.25, 6.25, 34]}]\"></div><h4>Introduce</h4><p>In this problem we find a total cost.</p><h4>Teaching point</h4><p>2 steps: the cost of 2 notebooks (2 × 6.25 = 12.50), then add the bag (12.50 + 34 = 46.50).</p><h4>How to do it</h4><ol><li>Underline the question.</li><li>Step 1: 2 × 6.25 = 12.50.</li><li>Step 2: 12.50 + 34 = 46.50.</li></ol><h4>ELL access</h4><p>Students say: “Step 1 is *2 notebooks*. / Step 2 is add the bag. | 2 × 6.25 = [12.50]. / [12.50] + 34 = [46.50]. / Noor pays QR [46.50].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 2 notebooks cost QR 12.50 is written. Student adds the bag.</p><h4>Watch for</h4><p>Writing 40.25 (1 notebook and the bag). Response: “How many notebooks does Noor buy?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6.25, 6.25, 34], &quot;answer&quot;: 46.5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Use play money. Make QR 6.25 two times: QR 12.50.</li><li>Put QR 34 next to it.</li><li>Count all the money: QR 46.50.</li></ol><h5>Visual</h5><ol><li>Bar model: 2 parts of 6.25 and 1 part of 34.</li></ol><h5>Teacher words</h5><p>“First the notebooks. Then add the bag.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6.25, 6.25, 34], &quot;answer&quot;: 46.5}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;12.50&quot;, &quot;b&quot;: &quot;34.00&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 50, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: how much Noor pays.",
+    "steps": [
+     "Read the story two times.",
+     "2 notebooks: 2 × QR 6.25 = QR 12.50.",
+     "Then add the bag: QR 34.",
+     "So 12.50 + 34 = 46.50. Noor pays QR 46.50."
+    ],
+    "why": "Noor buys 3 things. First we find the cost of the notebooks. Then we add the bag.",
+    "say": [
+     "2 notebooks cost QR 12.50.",
+     "Then add the bag.",
+     "Noor pays QR 46.50."
+    ],
+    "answer": "Noor pays QR 46.50.",
+    "pic": {
+     "make": [
+      [
+       "Make QR 6.25 with play money. This is 1 notebook.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "c25"
+          ],
+          {}
+         ],
+         [
+          "t",
+          "QR 6.25",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Make QR 6.25 again. 2 notebooks cost QR 12.50.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5",
+           "n1",
+           "c25",
+           "n5",
+           "n1",
+           "c25"
+          ],
+          {}
+         ],
+         [
+          "t",
+          "2 × QR 6.25 = QR 12.50",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Put QR 34 for the bag next to it. Count all the money.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n10",
+           "n1",
+           "n1",
+           "c50"
+          ],
+          {}
+         ],
+         [
+          "mon",
+          [
+           "n10",
+           "n10",
+           "n10",
+           "n1",
+           "n1",
+           "n1",
+           "n1"
+          ],
+          {}
+         ],
+         [
+          "t",
+          "QR 12.50 + QR 34 = ?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 2 notebooks, QR 6.25 and QR 34.",
+       {
+        "k": "story",
+        "nums": [
+         "2 notebooks",
+         "QR 6.25",
+         "QR 34"
+        ],
+        "q": "How much does Noor pay?"
+       }
+      ],
+      [
+       "Draw a bar with 3 parts: 2 notebooks and 1 bag. The whole is ?.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            10,
+            "6.25",
+            "o"
+           ],
+           [
+            10,
+            "6.25",
+            "o"
+           ],
+           [
+            34,
+            "34",
+            "g"
+           ]
+          ],
+          "top": "QR ?",
+          "under": [
+           [
+            0,
+            1,
+            "notebooks"
+           ],
+           [
+            2,
+            2,
+            "bag"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "2 notebooks: 2 × 6.25 = 12.50.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             10,
+             "6.25",
+             "o"
+            ],
+            [
+             10,
+             "6.25",
+             "o"
+            ],
+            [
+             34,
+             "34",
+             "g"
+            ]
+           ],
+           "top": "QR ?",
+           "under": [
+            [
+             0,
+             1,
+             "12.50"
+            ],
+            [
+             2,
+             2,
+             "bag"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "2 × 6.25 = 12.50"
+         ]
+        }
+       ]
+      ],
+      [
+       "So add the bag. Line up the decimal points. Write how much Noor pays.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             20,
+             "12.50",
+             "o"
+            ],
+            [
+             34,
+             "34",
+             "g"
+            ]
+           ],
+           "top": "QR ?",
+           "under": [
+            [
+             0,
+             0,
+             "notebooks"
+            ],
+            [
+             1,
+             1,
+             "bag"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "col",
+         "op": "+",
+         "rows": [
+          "12.50",
+          "34.00"
+         ],
+         "ans": "?"
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find how much Noor pays.",
+    "ask": "What do we find first?",
+    "right": "QR 46.50 (2 × 6.25 = 12.50; 12.50 + 34 = 46.50)",
+    "mistake": "Writes QR 40.25: adds only 1 notebook."
+   },
+   "materials": "11 notes and 2 coins"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, wide=True, prompt=\"A garden is 12 m long and 7 m wide. 3/4 of the garden is grass. Find the area of the grass.\", svg=rect_lab(12, 7, \"m\"), work=fr(\"{B} m²\"), a=\"63 m² (12 × 7 = 84; 1/4 of 84 = 21; 3 × 21 = 63)\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 84, &quot;groups&quot;: 4, &quot;each&quot;: 21}]\"></div><h4>Introduce</h4><p>In this problem we use area and a fraction.</p><h4>Teaching point</h4><p>First the area of the garden: 12 × 7 = 84 m². Then <span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> of 84: 84 ÷ 4 = 21, and 3 × 21 = 63 m².</p><h4>How to do it</h4><ol><li>Area: 12 × 7 = 84.</li><li><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of 84: 84 ÷ 4 = 21.</li><li><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span> of 84: 3 × 21 = 63 m².</li></ol><h4>ELL access</h4><p>Students say: “First I find / the *area of the garden*. | 12 × 7 = [84] m². / 84 ÷ 4 = [21]. / 3 × [21] = [63] m².”</p><h4>Tier 2-3 access</h4><p>Give the first step: the garden is 84 m² is written. Student finds 1 fourth, then 3 fourths.</p><h4>Watch for</h4><p>Writing 21 (<span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of the garden). Response: “How many fourths are grass?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 84, &quot;groups&quot;: 4, &quot;each&quot;: 21}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a rectangle of 84 square tiles: 7 rows of 12.</li><li>Share it into 4 equal parts. Each part has 21 tiles.</li><li>Count 3 parts: 63 tiles.</li></ol><h5>Visual</h5><ol><li>Draw the garden. Cut it into 4 equal parts. Shade 3 parts.</li></ol><h5>Teacher words</h5><p>“First the whole garden. Then 3 of the 4 equal parts.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 84, &quot;groups&quot;: 4, &quot;each&quot;: 21}, {&quot;k&quot;: &quot;areamodel&quot;, &quot;a&quot;: 7, &quot;b&quot;: 12, &quot;split&quot;: &quot;place&quot;}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 12, &quot;rows&quot;: 7}]\"></div>",
+   "steps": {
+    "goal": "We find: the area of the grass in m².",
+    "steps": [
+     "Area of the garden: 12 × 7 = 84 m².",
+     "1/4 of 84: 84 ÷ 4 = 21.",
+     "3/4 is 3 of these parts.",
+     "So 3 × 21 = 63. The grass is 63 m²."
+    ],
+    "why": "The grass is 3 of the 4 equal parts of the garden.",
+    "say": [
+     "The garden is 84 square meters.",
+     "1 fourth is 21.",
+     "3 fourths is 63."
+    ],
+    "answer": "The grass is 63 m².",
+    "pic": {
+     "make": [
+      [
+       "Make the garden with square tiles: 7 rows of 12. 1 tile is 1 m².",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 12,
+        "as": "sq"
+       }
+      ],
+      [
+       "Share the garden into 4 equal parts. Each part has 3 columns of 7. That is 21 tiles.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 12,
+        "as": "sq",
+        "cuts": [
+         3,
+         6,
+         9
+        ]
+       }
+      ],
+      [
+       "The grass is 3 of the 4 parts. Count the tiles in 3 parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           21,
+           "21",
+           "g"
+          ],
+          "shade": 3,
+          "under": [
+           [
+            0,
+            2,
+            "grass"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 12 m, 7 m and 3/4.",
+       {
+        "k": "story",
+        "nums": [
+         "12 m long",
+         "7 m wide",
+         "3/4 is grass"
+        ],
+        "q": "Find the area of the grass."
+       }
+      ],
+      [
+       "The area of the garden is 12 × 7 = 84 m².",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "12 × 7 = 84"
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw a bar for 84. Cut it into 4 equal parts. 84 ÷ 4 = 21.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "84 m²",
+          "n": [
+           4,
+           21,
+           "21",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So the grass is 3 parts. Write 3 × 21.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "84 m²",
+           "n": [
+            4,
+            21,
+            "21",
+            "g"
+           ],
+           "shade": 3,
+           "under": [
+            [
+             0,
+             2,
+             "? m²"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "3 × 21 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "3 fourths of this garden is grass. Find the area of the grass.",
+    "ask": "What do we find first?",
+    "right": "63 m² (12 × 7 = 84; 1/4 of 84 = 21; 3 × 21 = 63)",
+    "mistake": "Writes 21: finds 1 fourth and stops."
+   },
+   "materials": "84 square tiles"
+  },
+  {
+   "for": "wedo-0",
+   "k": 2,
+   "item": "dict(stars=3, prompt=\"A bag has 5 kg of rice. A cook uses 450 g each day for 6 days. How many grams of rice are left?\", work=fr(\"{B} g\"), a=\"2,300 g (5 kg = 5,000 g; 6 × 450 = 2,700; 5,000 − 2,700 = 2,300)\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5000, &quot;parts&quot;: [2700, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we plan 3 steps.</p><h4>Teaching point</h4><p>Same unit first: 5 kg = 5,000 g. The cook uses 6 × 450 = 2,700 g. Left: 5,000 − 2,700 = 2,300 g.</p><h4>How to do it</h4><ol><li>5 kg = 5,000 g.</li><li>6 × 450 = 2,700.</li><li>5,000 − 2,700 = 2,300 g.</li></ol><h4>ELL access</h4><p>Students say: “First I *change kg to g*. | 5 kg = [5,000] g. / 6 × 450 = [2,700]. / 5,000 − [2,700] = [2,300] g.”</p><h4>Tier 2-3 access</h4><p>Give the first 2 steps: 5 kg = 5,000 g and 6 × 450 = 2,700 are written. Student takes away.</p><h4>Watch for</h4><p>Writing 2,700 (the rice used). Response: “Read the question again. Used or left?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5000, &quot;parts&quot;: [2700, &quot;?&quot;], &quot;answer&quot;: 2300}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 5,000 with 5 thousand counters.</li><li>Exchange 1 thousand for 10 hundreds.</li><li>Take away 2,700: 2 thousands and 7 hundreds. 2,300 is left.</li></ol><h5>Visual</h5><ol><li>Bar model: 5,000 whole, 2,700 used, ? left.</li></ol><h5>Teacher words</h5><p>“Change the units. Find what is used. Then find what is left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 5000, &quot;parts&quot;: [2700, &quot;?&quot;], &quot;answer&quot;: 2300}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;kg-g&quot;}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;-&quot;, &quot;a&quot;: 5000, &quot;b&quot;: 2700}]\"></div>",
+   "steps": {
+    "goal": "We find: how many grams of rice are left.",
+    "steps": [
+     "Make the units the same: 5 kg = 5,000 g.",
+     "Find the rice used: 6 × 450 = 2,700 g.",
+     "Take the rice used away from 5,000 g.",
+     "So 5,000 − 2,700 = 2,300. 2,300 g of rice are left."
+    ],
+    "why": "The cook uses 450 g on every one of the 6 days. We take all of it away from 5,000 g.",
+    "say": [
+     "5 kilograms is 5,000 grams.",
+     "6 days use 2,700 grams.",
+     "2,300 grams are left."
+    ],
+    "answer": "2,300 g of rice are left.",
+    "pic": {
+     "make": [
+      [
+       "Make 5 kg with counters: 5 thousands. 5 kg = 5,000 g.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange 1 thousand for 10 hundreds. Now you can take hundreds away.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 10
+         }
+        ]
+       }
+      ],
+      [
+       "6 days use 2,700 g. Take away 2 thousands and 7 hundreds. Count what is left.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 2,
+          "H": 3
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 5 kg, 450 g and 6 days.",
+       {
+        "k": "story",
+        "nums": [
+         "5 kg",
+         "450 g each day",
+         "6 days"
+        ],
+        "q": "How many grams of rice are left?"
+       }
+      ],
+      [
+       "The units are different. Change kg to g: 5 kg = 5,000 g.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "5,000 g",
+          "n": [
+           5,
+           1000,
+           "1 kg",
+           "w"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Find the rice used in 6 days: 6 × 450 = 2,700 g.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "2,700 g",
+           "n": [
+            6,
+            450,
+            "450",
+            "o"
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 × 450 = 2,700"
+         ]
+        }
+       ]
+      ],
+      [
+       "So take 2,700 away from 5,000. Write how many grams are left.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "top": "5,000 g",
+           "parts": [
+            [
+             2700,
+             "2,700 used",
+             "o"
+            ],
+            [
+             2300,
+             "?",
+             "g"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5,000 − 2,700 = ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find how many grams of rice are left.",
+    "ask": "Are the units the same?",
+    "right": "2,300 g (5 kg = 5,000 g; 6 × 450 = 2,700; 5,000 − 2,700 = 2,300)",
+    "mistake": "Writes 2,700: finds the rice used, not the rice left."
+   },
+   "materials": "15 place value counters, 1 place value chart"
+  }
+ ]
+}

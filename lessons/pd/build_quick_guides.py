@@ -229,7 +229,7 @@ NAMES = {'b': 'The two pathways and the decision points', 'c': 'Assessments', 'a
 
 def page(letter, emoji, title, sub, body):
     return (f'<h1>{emoji} {title}</h1><p class="sub">{sub}</p>{body}'
-            f'<div class="foot">Awsaj Academy · Quick guide {letter} · Teaching White Rose Maths at every level · {DATE}</div>')
+            f'<div class="foot">Elementary Math · Quick guide {letter} · Teaching White Rose Maths at every level · {DATE}</div>')
 
 def render(html, path):
     weasyprint.HTML(string=f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{html}</body></html>', base_url=HERE).write_pdf(path)
@@ -243,7 +243,7 @@ for letter, fname, emoji, title, sub, body in G:
 # the booklet: a cover with the contents, then the guides in teaching order (f is the No-pencil session's own PDF)
 F = sys.argv[1]
 cover = f"""<h1 style="font-size:26pt;margin-top:30mm">Teaching White Rose Maths at every level</h1>
-<p class="sub" style="font-size:12pt">Quick guides for teachers and instructional assistants · Awsaj Academy · {DATE}</p>
+<p class="sub" style="font-size:12pt">Quick guides for teachers and instructional assistants · Elementary Math · {DATE}</p>
 <div class="tips" style="font-size:10.5pt;margin-top:10mm"><b>How to use this booklet.</b> Each guide is one page. Start with the big picture (the two pathways and the assessments), then the lesson on the board, then the supports and printing. The website has everything: your grade, the Intervention pathway, and the PD page.</div>
 <h2 style="font-size:14pt;margin-top:12mm">Contents</h2><table class="grid" style="font-size:11pt">"""
 pages = {}; p = 2
@@ -251,7 +251,7 @@ for L in ORDER: pages[L] = p; p += 1
 for i, L in enumerate(ORDER, 1):
     cover += f'<tr><td style="width:24px">{i}</td><td>{NAMES[L]}</td><td style="color:#766aa3">quick guide {L}</td><td style="text-align:right">page {pages[L]}</td></tr>'
 cover += '</table>'
-render(cover + f'<div class="foot">Awsaj Academy · PD quick guides · {DATE}</div>', os.path.join(OUT, '_cover.pdf'))
+render(cover + f'<div class="foot">Elementary Math · PD quick guides · {DATE}</div>', os.path.join(OUT, '_cover.pdf'))
 w = pypdf.PdfWriter(); w.append(os.path.join(OUT, '_cover.pdf'))
 byL = {g[0]: os.path.join(OUT, g[1] + '.pdf') for g in G}; byL['f'] = F
 for L in ORDER: w.append(byL[L])

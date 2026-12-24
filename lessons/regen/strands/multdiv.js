@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Multiplication and Division strand
+/* Elementary Math: Regenerate engine, Multiplication and Division strand
  * (strand id multiplication-division-operations in lessons/intervention/pathways.json).
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def)

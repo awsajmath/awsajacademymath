@@ -159,7 +159,7 @@ L = dict(
 )
 L["prereq"][1]["q"] = f'Count the dates.{vis(svg._svg(140, 140, _plate(70, 70, 5, 62)))}{big("{B}")}'
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · pre-teaches 1.G.A.3 (K.G.B.6)"
+L["guide_src"] = "Our custom guide (Guide D format) · pre-teaches 1.G.A.3 (K.G.B.6)"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equal parts are the same size; equal groups have the same number. Look, then say “equal” or “not equal”.</p>

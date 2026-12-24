@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
+/* Elementary Math: Regenerate engine, Measurement strand, the picture kinds (L4): measure with a RULER, read a JUG, a
  * kitchen SCALE (dial) or a THERMOMETER.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.

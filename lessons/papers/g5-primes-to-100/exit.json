@@ -21,21 +21,21 @@
   {
    "id": "G5_Primes_to_100-exit-1",
    "n": 1,
-   "prompt": "Is 2 prime? Circle. Explain.",
+   "prompt": "Is 31 prime? Circle. Explain.",
    "kind": "text",
-   "answer_line": "Yes No\n2 has ___ factors: ___ and ___ .",
-   "read_aloud": "Say: \"Is 2 prime? Circle. Explain.\"",
+   "answer_line": "Yes No\n31 has ___ factors: ___ and ___.",
+   "read_aloud": "Say: \"Is 31 prime? Circle. Explain.\"",
    "ccss": "4.OA.B.4",
    "source_lesson": {
     "title": "Primes to 100",
     "url": "lessons/g5-primes-to-100/",
     "problem": "Exit 1"
    },
-   "answer": "Yes. Its only factors are 1 and 2. It is the only even prime.",
-   "answer_full": "Yes. Its only factors are 1 and 2. It is the only even prime.",
-   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">2 has <span class=\"box\"></span> factors: <span class=\"box\"></span> and <span class=\"box\"></span>.</p>",
+   "answer": "Yes. Its only factors are 1 and 31.",
+   "answer_full": "Yes. Its only factors are 1 and 31.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\" style=\"line-height:10mm\">31 has <span class=\"box sm\"></span> factors: <span class=\"box sm\"></span> and <span class=\"box sm\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem we explain if 2 is prime.",
+    "introduce": "In this problem we explain if 31 is prime.",
     "ell": "Read it aloud. Frame: “2 is prime because ___.”",
     "tier2": "Counters allowed. No other help: this is the check."
    }

@@ -17,7 +17,7 @@
   {"n": 15, "say": "Count on from 72 to 100.", "ask": "What goes with 72 to make 100?", "look_for": {"right": "a) 28 dh", "mistake": "Circles 38 dh for 100 − 72: forgets the ten moved to the ones."}},
   {"n": 16, "say": "Check by adding the change to the cost.", "ask": "What is 36 + 64?", "look_for": {"right": "False. 36 + 64 = 100, so the change is 64 dh.", "mistake": "Says True for Eman, not checking 36 + 74."}},
   {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 100 − 72?", "look_for": {"right": "1: 60 dh · 2: a) 28 dh · 3: False. 36 + 64 = 100, so the change is 64 dh.", "mistake": "Circles 38 dh for 100 − 72: forgets the ten moved to the ones."}},
-  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 100 − 40?", "look_for": {"right": "60 dh", "mistake": "Writes 40 dh, giving the cost."}},
+  {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 100 − 80?", "look_for": {"right": "20 dh", "mistake": "Writes 80 dh, giving the cost."}},
   {"n": 19, "say": "Use your bonds to 10.", "ask": "What goes with 8 to make 10?", "look_for": {"right": "QR 2", "mistake": "Writes QR 18, adding."}},
   {"n": 20, "say": "Jump to the next ten first.", "ask": "What goes with 56 to make 60?", "look_for": {"right": "44 dh", "mistake": "Writes 40 dh: forgets the first jump of 4 to 60."}},
   {"n": 21, "say": "Start with the ones.", "ask": "What is 100 − 64?", "look_for": {"right": "36 dh", "mistake": "Writes 164: takes the smaller digit from the bigger in each column."}},

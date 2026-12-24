@@ -39,7 +39,7 @@
     if (!/^(sections|each)$/.test(type) || P.length > 1 || P[0].k !== 'L') return P;
     return (await picks(P[0].skills.slice(0, 6).join(','))).filter(p => p.facts.length);
   }
-  const opts = (type, P, o) => Object.assign({ small: window.AwsajNFPrint.smallGrade(P[0].g), fresh: true, count: 'fit', timer: 0, key: false, keys: 'none', sets: 1, code: 1000, fonts: FONTS }, o);
+  const opts = (type, P, o) => Object.assign({ small: window.AwsajNFPrint.smallGrade(P[0].g), fresh: true, mix: true, count: 'fit', timer: 0, key: false, keys: 'none', sets: 1, code: 1000, fonts: FONTS }, o);
   const asPicks = P => P.map(p => ({ name: p.name, level: p.level, grade: p.g, facts: p.facts }));
 
   // which practices suit these facts: { f: true or why not }

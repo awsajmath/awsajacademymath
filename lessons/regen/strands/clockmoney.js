@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, round L4: problems that READ A CLOCK or COUNT COINS AND NOTES,
+/* Elementary Math: Regenerate engine, Measurement strand, round L4: problems that READ A CLOCK or COUNT COINS AND NOTES,
  * with the picture drawn here (strand id measurement in lessons/intervention/pathways.json: its time and money lessons).
  *
  * Load after lessons/regen/regen.js and the ONE house clock (lessons/paper/clock.js, a byte copy of lessons/_kit/clock.js:

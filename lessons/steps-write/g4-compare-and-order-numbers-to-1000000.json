@@ -184,22 +184,22 @@
   "keep": [-1, -1, -1, -1]
  },
  "youdo-3": {
-  "goal": "We find: the numbers in order, smallest first.",
+  "goal": "We find: <, > or = for each pair.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The thousands are the same. Compare the hundreds: 9, 9, 0 and 0.",
-   "7,096 and 7,069 have the same hundreds. Compare the tens: 9 and 6.",
-   "7,906 and 7,960 have the same hundreds. Compare the tens: 0 and 6.",
-   "So 7,069 < 7,096 < 7,906 < 7,960."
+   "Line up the places. Find the first place that is different.",
+   "600,000 and 599,999: 6 hundred thousands is more than 5.",
+   "40,000 + 6 = 40,006.",
+   "40,006 and 40,006: every place is the same.",
+   "So 600,000 > 599,999 and 40,000 + 6 = 40,006."
   ],
-  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "why": "The hundred thousands decide the first pair. The second pair is the same number.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Same digits? Go to the next column."
+   "Start at the greatest place.",
+   "Work out 40,000 + 6.",
+   "Then write the signs."
   ],
-  "answer": "7,069 < 7,096 < 7,906 < 7,960.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006.",
+  "pic": {"fp": "y94qml", "make": [["Build 599,999 with counters. Add 1 more to the ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 9, "Th": 9, "H": 9, "T": 9, "O": 10}], "add": {"O": 1}, "hl": ["O"]}], ["Exchange 10 for 1 in every column. Now you have 6 hundred thousands. Which number came after?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6}], "add": {"HTh": 1}, "hl": ["HTh"]}], ["Second pair. Take 4 ten thousands and 6 ones. This is 40,000 + 6.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}]}], ["Build 40,006 under it. Is any column different?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}, {"TTh": 4, "O": 6}]}]], "see": [["First pair. Line up the ones. Compare hundred thousands: 6 and 5.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["600,000", "599,999"], "hl": ["HTh"]}], ["Check on a number line. Which number is further right?", {"k": "line", "lo": 599995, "hi": 600005, "step": 1, "lab": [599995, 600005], "pts": [[599999, "599,999", "b"], [600000, "600,000"]]}], ["Second pair. Write 40,000 and 6 in one chart. The 6 goes in the ones.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["40,000", "6"], "hl": ["TTh", "O"]}], ["Now write the 2 sides of the second pair, one under the other. Compare every column.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["left side", "40,006"], ["right side", "40,006"]]}], ["So write <, > or = in each box.", {"k": "eq", "rows": ["600,000 ? 599,999", "40,000 + 6 ? 40,006"]}]]}
  },
  "youdo-4": {
   "goal": "We find: the greatest number.",
@@ -301,37 +301,22 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: <, > or = for each pair.",
+  "goal": "We find: the numbers in order, smallest first.",
   "steps": [
-   "Line up the places. Find the first place that is different.",
-   "600,000 and 599,999: 6 hundred thousands is more than 5.",
-   "40,000 + 6 = 40,006.",
-   "40,006 and 40,006: every place is the same.",
-   "So 600,000 > 599,999 and 40,000 + 6 = 40,006."
+   "Line up the digits. Start at the left.",
+   "The thousands are the same. Compare the hundreds: 9, 9, 0 and 0.",
+   "7,096 and 7,069 have the same hundreds. Compare the tens: 9 and 6.",
+   "7,906 and 7,960 have the same hundreds. Compare the tens: 0 and 6.",
+   "So 7,069 < 7,096 < 7,906 < 7,960."
   ],
-  "why": "The hundred thousands decide the first pair. The second pair is the same number.",
+  "why": "Start at the left. When the digits are the same, go to the next column.",
   "say": [
-   "Start at the greatest place.",
-   "Work out 40,000 + 6.",
-   "Then write the signs."
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
   ],
-  "answer": "600,000 > 599,999 and 40,000 + 6 = 40,006.",
-  "pic": {
-   "fp": "y94qml",
-   "make": [
-    ["Build 599,999 with counters. Add 1 more to the ones.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 5, "TTh": 9, "Th": 9, "H": 9, "T": 9, "O": 10}], "add": {"O": 1}, "hl": ["O"]}],
-    ["Exchange 10 for 1 in every column. Now you have 6 hundred thousands. Which number came after?", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 6}], "add": {"HTh": 1}, "hl": ["HTh"]}],
-    ["Second pair. Take 4 ten thousands and 6 ones. This is 40,000 + 6.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}]}],
-    ["Build 40,006 under it. Is any column different?", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "O": 6}, {"TTh": 4, "O": 6}]}]
-   ],
-   "see": [
-    ["First pair. Line up the ones. Compare hundred thousands: 6 and 5.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["600,000", "599,999"], "hl": ["HTh"]}],
-    ["Check on a number line. Which number is further right?", {"k": "line", "lo": 599995, "hi": 600005, "step": 1, "lab": [599995, 600005], "pts": [[599999, "599,999", "b"], [600000, "600,000"]]}],
-    ["Second pair. Write 40,000 and 6 in one chart. The 6 goes in the ones.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["40,000", "6"], "hl": ["TTh", "O"]}],
-    ["Now write the 2 sides of the second pair, one under the other. Compare every column.", {"k": "pv", "cols": "TTh Th H T O", "rows": [["left side", "40,006"], ["right side", "40,006"]]}],
-    ["So write <, > or = in each box.", {"k": "eq", "rows": ["600,000 ? 599,999", "40,000 + 6 ? 40,006"]}]
-   ]
-  }
+  "answer": "7,069 < 7,096 < 7,906 < 7,960.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-6": {
   "goal": "We find: a digit for 43?,500 > 438,500 and for 9?5,000 < 915,000.",

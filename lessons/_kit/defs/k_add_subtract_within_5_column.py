@@ -90,7 +90,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will add and take away when the numbers go down, one under the other."
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.OA.A.5"
+L["guide_src"] = "Our custom guide (Guide D format) · K.OA.A.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A sum can go across or down: we read the column from the top, look at the sign, and write the answer under the line: “___ add ___ is ___.”</p>

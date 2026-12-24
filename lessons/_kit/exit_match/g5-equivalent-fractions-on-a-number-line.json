@@ -1,0 +1,115 @@
+{
+ "id": "G5_Equivalent_fractions_on_a_number_line",
+ "module": "g5_equivalent_fractions_on_a_number_line",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Write the point two ways.\", svg=fl2(9, 3, 6, 2), a=\"6/9 = 2/3\")",
+   "num": {
+    "4": "6",
+    "6": "9"
+   },
+   "fix": [
+    [
+     "× 2 top and bottom",
+     "× 3 top and bottom"
+    ],
+    [
+     "the marks (7)",
+     "the marks (10)"
+    ],
+    [
+     "sixths",
+     "ninths"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 6/10 in its simplest form?",
+    "right": "1: 6/9 = 2/3 · 2: 3/5 (÷ 2)",
+    "mistake": "Writes 3/10 for 2: divides the top by 2 but not the bottom."
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         6,
+         9,
+         "6/9"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         6,
+         9,
+         "6/9"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         6,
+         9,
+         "6/9"
+        ],
+        [
+         2,
+         3,
+         "2/3",
+         "g"
+        ]
+       ]
+      ]
+     ]
+    },
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "fr",
+        [
+         [
+          6,
+          9,
+          "6/9"
+         ],
+         [
+          2,
+          3,
+          "2/3",
+          "g"
+         ]
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "6/9 = 2/3"
+      ]
+     }
+    ]
+   ],
+   "line": "<span class=\"sfrac\"><span class=\"fn\">6</span><span class=\"fd\">9</span></span> = <span class=\"sfrac\"><span class=\"fn\">2</span><span class=\"fd\">3</span></span> on two lines. Shows: reads intervals and names an equivalent."
+  }
+ }
+}

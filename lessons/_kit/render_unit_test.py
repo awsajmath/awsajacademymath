@@ -1824,8 +1824,8 @@ def build_html(uid, tr, form, its, key=False, part1=None):
     head = (f'<div class="hdr"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Class: <span style="width:22mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<div class="title" style="border-bottom-color:{RT.GRADE_COLOR[g]}">{chip}{title}{" · ANSWER KEY" if key else ""}{trk}'
-            f'<small><span class="frm">{fname}</span>{G_} · {H.escape(u.get("code", uid))} · Awsaj Academy</small></div>')
-    foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit assessment")} · {VNAME[tr]} · {fname} · Awsaj Academy</span>'
+            f'<small><span class="frm">{fname}</span>{G_} · {H.escape(u.get("code", uid))}</small></div>')
+    foot = f'<span>{G_} · {H.escape(u.get("code", uid))} {H.escape(u["name"])} · {u.get("kind_title", "Unit assessment")} · {VNAME[tr]} · {fname}</span>'
     blocks = []
     def blk(inner, grow=False):
         inner = R2._num_space(inner, G_, 1, 180)

@@ -207,6 +207,33 @@
     "right": "1: 10 cm³ · 2: Any solid of 11 cubes, e.g. a 4 by 2 layer and 3 cubes on top.",
     "mistake": "Counts only the cubes it can see."
    }
+  },
+  {
+   "n": 24,
+   "say": "Count the cubes, layer by layer.",
+   "ask": "How many layers do you see?",
+   "look_for": {
+    "right": "7 cm³",
+    "mistake": "Writes 4: counts only the bottom layer."
+   }
+  },
+  {
+   "n": 25,
+   "say": "2 cubes are hidden. Find the volume.",
+   "ask": "Where are the hidden cubes?",
+   "look_for": {
+    "right": "9 cm³ (6 on the bottom, 3 on top)",
+    "mistake": "Writes 7: counts only the cubes we can see."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Count the cubes in A and in B.",
+   "ask": "How many more cubes does B need?",
+   "look_for": {
+    "right": "A 10 cm³, B 6 cm³. B needs 4 more cubes.",
+    "mistake": "Writes 6: gives the volume of B."
+   }
   }
  ]
 }

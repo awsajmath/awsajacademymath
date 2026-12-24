@@ -1,0 +1,14 @@
+{
+ "id": "PK_Composition",
+ "module": "pk_composition",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "What do 1 and 4 make?",
+  "mistake": "Says 4: one part, not the whole."
+ }
+}

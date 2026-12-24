@@ -170,18 +170,18 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
-   "The short hand points to 2. That is the hour.",
-   "So the time is 2 o’clock."
+   "The short hand points to 7. That is the hour.",
+   "So the time is 7 o’clock."
   ],
   "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
    "The long hand is on 12.",
    "That means o’clock.",
-   "It is 2 o’clock."
+   "It is 7 o’clock."
   ],
-  "answer": "The time is 2 o’clock.",
-  "note": "Exit key is empty on the card; the time 2:00 is read from the card’s clock.",
-  "keep": [{"k": "own", "marks": [["ring", 84, 18, 32, 32]], "crop": [0, 0, 200, 200]}, {"k": "own", "marks": [["ring", 141, 51, 32, 32]], "crop": [0, 0, 200, 200]}, [{"k": "own", "crop": [0, 0, 200, 200], "h": 210}, {"k": "gk", "p": [["t", "2 o’clock", "b", 34]]}]]
+  "answer": "The time is 7 o’clock.",
+  "note": "Exit key is empty on the card; the time 7:00 is read from the card’s clock.",
+  "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["clk", 7, 0, {"r": 100}], ["t", "7 o’clock", "b", 34]]}]
  },
  "youdo-2": {
   "goal": "We decide: which time the clock shows.",

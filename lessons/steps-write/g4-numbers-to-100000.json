@@ -281,6 +281,37 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "goal": "We find: the value of the 3 in 83,145.",
+  "steps": [
+   "Write 83,145 in a place value chart.",
+   "The 3 is in the thousands place.",
+   "So the 3 is worth 3 thousands, 3,000. Circle c)."
+  ],
+  "why": "The 3 is in the thousands place, and it is worth 3 thousands.",
+  "say": [
+   "Find the 3.",
+   "It is in the thousands.",
+   "It is worth 3,000."
+  ],
+  "answer": "The 3 in 83,145 is worth 3,000.",
+  "pic": {"fp": "1xtiiwh", "make": [["Build 83,145 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 5, "T": 4, "H": 1, "Th": 3, "TTh": 8}]}], ["Keep only the 3 counters for the digit 3. Take the others off.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}]}], ["Each counter is worth 1,000. Count them: 1,000, 2,000, ...", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1,000"}]], "see": [["Write 83,145 in the chart. Find the 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["83,145"], "ring": [[0, "Th"]]}], ["Read the name over the 3: Th, thousands.", {"+": 1, "hl": ["Th"]}], ["Write what each digit is worth. The 8 is worth 80,000. The 1 is worth 100.", {"k": "tab", "head": ["8", "3", "1", "4", "5"], "rows": [["80,000", "?", "100", "40", "5"]], "hc": [1]}], ["So circle what 3 thousands are worth.", {"k": "cards", "items": ["a) 3", "b) 300", "c) 3,000", "d) 30,000"], "w": 4}]]}
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part of 52,306.",
+  "steps": [
+   "Write 52,306 in a place value chart. The given parts are gray.",
+   "The 3 has no part given. It is in the hundreds place.",
+   "So the missing part is 300: 52,306 = 50,000 + 2,000 + 300 + 6."
+  ],
+  "why": "Each digit is worth its place: 3 hundreds.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing part is 300."
+ },
+ "youdo-3": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
    "Ten thousands: 3. Thousands: 1.",
@@ -296,7 +327,7 @@
   "answer": "31,205",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
- "youdo-2": {
+ "youdo-4": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
    "Ten thousands: 4. Thousands: 2.",
@@ -311,50 +342,6 @@
   ],
   "answer": "42,163",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-3": {
-  "goal": "We find: the value of the 3 in 83,145.",
-  "steps": [
-   "Write 83,145 in a place value chart.",
-   "The 3 is in the thousands place.",
-   "So the 3 is worth 3 thousands, 3,000. Circle c)."
-  ],
-  "why": "The 3 is in the thousands place, and it is worth 3 thousands.",
-  "say": [
-   "Find the 3.",
-   "It is in the thousands.",
-   "It is worth 3,000."
-  ],
-  "answer": "The 3 in 83,145 is worth 3,000.",
-  "pic": {
-   "fp": "1xtiiwh",
-   "make": [
-    ["Build 83,145 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 5, "T": 4, "H": 1, "Th": 3, "TTh": 8}]}],
-    ["Keep only the 3 counters for the digit 3. Take the others off.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}]}],
-    ["Each counter is worth 1,000. Count them: 1,000, 2,000, ...", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1,000"}]
-   ],
-   "see": [
-    ["Write 83,145 in the chart. Find the 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["83,145"], "ring": [[0, "Th"]]}],
-    ["Read the name over the 3: Th, thousands.", {"+": 1, "hl": ["Th"]}],
-    ["Write what each digit is worth. The 8 is worth 80,000. The 1 is worth 100.", {"k": "tab", "head": ["8", "3", "1", "4", "5"], "rows": [["80,000", "?", "100", "40", "5"]], "hc": [1]}],
-    ["So circle what 3 thousands are worth.", {"k": "cards", "items": ["a) 3", "b) 300", "c) 3,000", "d) 30,000"], "w": 4}]
-   ]
-  }
- },
- "youdo-4": {
-  "goal": "We find: the missing part of 52,306.",
-  "steps": [
-   "Write 52,306 in a place value chart. The given parts are gray.",
-   "The 3 has no part given. It is in the hundreds place.",
-   "So the missing part is 300: 52,306 = 50,000 + 2,000 + 300 + 6."
-  ],
-  "why": "Each digit is worth its place: 3 hundreds.",
-  "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
-  ],
-  "answer": "The missing part is 300."
  },
  "youdo-5": {
   "goal": "We decide: which numbers have a 7 in the ten thousands place?",

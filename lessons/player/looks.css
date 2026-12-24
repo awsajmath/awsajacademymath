@@ -606,6 +606,9 @@ html[data-look=dark] :is(.navpop,#navResBox,#stPanel){background:var(--lk-panel)
 html[data-look=dark] .navpop :is(.pm-dd:not(.on),.pm-ro:not(.on),.pm-build,.twlay button,.pp-pre button,.npo,.pm-chip,.pm-mp,.nti:not(.here)){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-blue)}
 html[data-look=dark] .navpop :is(.pm-row,.pp-row,.npi,.ntp:not(.here)){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-line)}
 html[data-look=dark] .navpop .ntp:not(.here){border-left-color:var(--pc)}
+html[data-look=dark] .navpop .pm-nf{background:#3A2F14;color:var(--lk-text);border-color:#F6C96A}html[data-look=dark] .navpop :is(.pm-nfh,.pm-nfm+.pm-nfg .pm-nfb) small{color:var(--lk-mute)}
+html[data-look=dark] .navpop :is(.pm-nfm+.pm-nfg .pm-nfb,.pm-nfd button:not(.on),.pm-nfk:not(.on)){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-blue)}
+html[data-look=dark] .navpop .pm-nfk.on{background:#1E3A24;color:var(--lk-text);border-color:#8FD694}html[data-look=dark] .navpop .pm-nfm{color:var(--lk-blue)}
 html[data-look=dark] .navpop :is(.pm-row.on,.pp-row,.pm-chip,.pm-mp):is(.on,:has(input:checked)){background:#1E3A24;color:var(--lk-text);border-color:#8FD694}
 html[data-look=dark] .navpop :is(.pm-row,.pp-row,.npi,.twlay button,.pm-build,.pm-mp) small,html[data-look=dark] .navpop :is(.pp-more,.npnote,.nps){color:var(--lk-mute)}
 html[data-look=dark] .navpop .ntp:not(.here) .ntsec{color:var(--lk-text)}

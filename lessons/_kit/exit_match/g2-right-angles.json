@@ -1,0 +1,181 @@
+{
+ "id": "G2_Right_angles",
+ "module": "g2_right_angles",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Complete.\", work=frs(\"A half turn is {B} right angles.\", \"A three-quarter turn is {B} right angles.\"), a=\"2. 3.\")",
+   "num": {
+    "1": "2",
+    "4": "3"
+   },
+   "text": [
+    [
+     "full turn",
+     "three-quarter turn"
+    ],
+    [
+     "quarter turn",
+     "half turn"
+    ]
+   ],
+   "fix": [
+    [
+     "is *3 half turns*",
+     "is *3 quarter turns*"
+    ],
+    [
+     "is [2] right angle.",
+     "is [2] right angles."
+    ],
+    [
+     "Make a half turn.",
+     "Make 1 quarter turn: 1 right angle."
+    ],
+    [
+     "Make more half turns until you face the board again.",
+     "Make 1 more: that is a half turn. Make 1 more: that is a three-quarter turn."
+    ],
+    [
+     "Count all the half turns.",
+     "Count the right angles as you turn."
+    ],
+    [
+     "Draw it again after each half turn.",
+     "Draw it again after each quarter turn."
+    ],
+    [
+     "Stop when it points up again.",
+     "Stop after 3 quarter turns."
+    ],
+    [
+     "Count the half turns.",
+     "Count the quarter turns."
+    ],
+    [
+     "Quarter turn: 2 right angle. Full turn: 3.",
+     "Half turn: 2 right angles. Three-quarter turn: 3."
+    ],
+    [
+     "\"den\": 3, \"shaded\": 3, \"bars\": 2",
+     "\"den\": 4, \"shaded\": 3, \"bars\": 1"
+    ],
+    [
+     "&quot;den&quot;: 3, &quot;shaded&quot;: 3, &quot;bars&quot;: 2",
+     "&quot;den&quot;: 4, &quot;shaded&quot;: 3, &quot;bars&quot;: 1"
+    ],
+    [
+     "\"den\": 3, \"shaded\": 3",
+     "\"den\": 4, \"shaded\": 3"
+    ],
+    [
+     "&quot;den&quot;: 3, &quot;shaded&quot;: 3",
+     "&quot;den&quot;: 4, &quot;shaded&quot;: 3"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "A right angle is a square corner. A quarter turn is 1 right angle.",
+     "A half turn is 2 quarters. Count the square corners: 1, 2.",
+     "A three-quarter turn is 3 quarters. Count: 1, 2, 3.",
+     "So a half turn is 2 right angles. A three-quarter turn is 3 right angles."
+    ],
+    "why": "Each quarter of the circle is 1 square corner.",
+    "say": [
+     "A quarter turn is 1 right angle.",
+     "A half turn is 2.",
+     "A three-quarter turn is 3."
+    ],
+    "answer": "A half turn is 2 right angles. A three-quarter turn is 3 right angles."
+   },
+   "g3": {
+    "ask": "How many right angles are in a half turn?",
+    "right": "2. 3.",
+    "mistake": "Writing 4 for a three-quarter turn: counts a full turn."
+   },
+   "np": {
+    "mode": "hold_up",
+    "card": "fingers",
+    "prompt": "How many right angles in a three-quarter turn? Show your fingers.",
+    "choices": [
+     2,
+     3,
+     4
+    ],
+    "answer": 3,
+    "correct_when": "Shows 3 (and 2 for a half turn)"
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "ang",
+       90,
+       {
+        "r": 1,
+        "lab": "right angle"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "angle",
+     "from": 0,
+     "parts": [
+      [
+       90,
+       "1",
+       "y"
+      ],
+      [
+       90,
+       "2",
+       "y"
+      ]
+     ],
+     "turn": 180
+    },
+    {
+     "k": "angle",
+     "from": 0,
+     "parts": [
+      [
+       90,
+       "1",
+       "y"
+      ],
+      [
+       90,
+       "2",
+       "y"
+      ],
+      [
+       90,
+       "3",
+       "y"
+      ]
+     ],
+     "turn": 270
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "t",
+       "half turn: 2 right angles",
+       "b",
+       26
+      ],
+      [
+       "t",
+       "three-quarter turn: 3 right angles",
+       "b",
+       26
+      ]
+     ]
+    }
+   ],
+   "line": "Half turn 2, three-quarter turn 3: links turns and right angles."
+  }
+ }
+}

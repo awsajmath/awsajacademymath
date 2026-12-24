@@ -26,6 +26,7 @@
   "09e2aea00e": "Fewer: count A and B only. Ask, which is 8?",
   "c29f8479b1": "Give the first step: the 6 by 5 rectangle (30) is drawn. Student halves it to check the estimate.",
   "e963054b70": "Give the first step: the 6 halves are paired and written as 3 full. Student adds the 6 full squares.",
-  "4be27f6fd6": "Give the first step: the 7 by 4 rectangle (28) is drawn. Student halves it."
+  "4be27f6fd6": "Give the first step: the 7 by 4 rectangle (28) is drawn. Student halves it.",
+  "8bb39ecb56": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

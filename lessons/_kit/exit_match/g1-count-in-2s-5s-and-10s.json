@@ -1,0 +1,18 @@
+{
+ "id": "G1_Count_in_2s_5s_and_10s",
+ "module": "g1_count_in_2s_5s_and_10s",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ],
+  [
+   "youdo-2",
+   "youdo-8"
+  ]
+ ],
+ "answers3": {
+  "ask": "What comes after 37 in 10s?",
+  "mistake": "Writes 41 after 40 in 5s: counts on in 1s."
+ }
+}

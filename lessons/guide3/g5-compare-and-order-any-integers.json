@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Count the digits first, then compare.",
+   "ask": "Which number is smallest?",
    "look_for": {
-    "right": "<",
-    "mistake": "Guesses without looking at the picture."
+    "right": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
+    "mistake": "Putting D first because 690,210 starts with 6."
    }
   },
   {
@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "When do you write =?",
+   "ask": "Which number is the smallest in problem 2?",
    "look_for": {
-    "right": "1: > · 2: < · 3: =",
-    "mistake": "Writing = when only the first digits match."
+    "right": "1: > · 2: B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021) · 3: =",
+    "mistake": "Orders by the first digit only and does not count the digits."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Count the digits first, then compare.",
-   "ask": "Which number is smallest?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021)",
-    "mistake": "Putting D first because 690,210 starts with 6."
+    "right": "<",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

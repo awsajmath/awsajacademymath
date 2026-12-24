@@ -16,7 +16,7 @@
   {"n": 14, "say": "Turn to your page and start at 1 star.", "ask": "What is 12 + 8?", "look_for": {"right": "20", "mistake": "Writes 10: adds 2 + 8 and forgets the 1 ten."}},
   {"n": 15, "say": "Use the bond to 10.", "ask": "What is 5 + 15?", "look_for": {"right": "10 and 20", "mistake": "Writes 10 for 5 + 15: misses the 1 ten."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 20 · 2: 10. 20.", "mistake": "Box 3: writes 10 for both, misses the 1 ten in 15."}},
-  {"n": 17, "say": "Show me what you learned today.", "ask": "What goes in the box?", "look_for": {"right": "5", "mistake": "Writes 10: thinks 15 needs 10 more."}},
+  {"n": 17, "say": "Show me what you learned today.", "ask": "What goes in the box?", "look_for": {"right": "9", "mistake": "Writes 10: counts 1 box too many."}},
   {"n": 18, "say": "Let's check Rania's idea.", "ask": "Is Rania right?", "look_for": {"right": "False. 13 + 7 = 20.", "mistake": "Circles True: sees 3 + 7 = 10, misses the tens."}},
   {"n": 19, "say": "Count the empty boxes.", "ask": "What is 17 + ___ = 20?", "look_for": {"right": "3", "mistake": "Counts the full boxes, not the empty ones."}},
   {"n": 20, "say": "Let's complete a bar model.", "ask": "What goes in the box?", "look_for": {"right": "10", "mistake": "Writes 20: copies the whole."}},

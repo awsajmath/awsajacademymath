@@ -46,7 +46,7 @@
    "n": 2,
    "prompt": "Find the answer. Do × before +.",
    "kind": "number",
-   "answer_line": "2/3 + 2/3 × 3 = ___",
+   "answer_line": "3/4 + 3/4 × 4 = ___",
    "read_aloud": "Say: \"Find the answer. Do × before +.\"",
    "ccss": "5.NF.B.6",
    "source_lesson": {
@@ -54,9 +54,9 @@
     "url": "lessons/g5-mixed-questions-with-fractions/",
     "problem": "Exit 2"
    },
-   "answer": "2 2/3",
-   "answer_full": "2 2/3",
-   "work": "<p class=\"frame\">2/3 + 2/3 × 3 = <span class=\"box\"></span></p>",
+   "answer": "3 3/4",
+   "answer_full": "3 3/4",
+   "work": "<p class=\"frame\">3/4 + 3/4 × 4 = <span class=\"box\" data-an=\"3 3/4\"></span></p>",
    "boxes": 1,
    "teacher": {
     "introduce": "In this problem we use the order of operations.",

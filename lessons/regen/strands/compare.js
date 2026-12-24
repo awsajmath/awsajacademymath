@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
+/* Elementary Math: Regenerate engine, Measurement strand, PK and K picture comparisons with NO numbers (L4): which is
  * longer or shorter, taller or shorter, holds more.
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.

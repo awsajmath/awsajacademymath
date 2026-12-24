@@ -27,6 +27,8 @@
   "98c5c32ace": "Choice of 2: show 2, 2, 2, 2 and 2, 2, 2, 3. Ask, which are equal groups?",
   "0be65435fd": "Fewer: 2 boxes first (6 + 6). Then add the third box.",
   "f4d552d1c5": "Fewer: count 2 coins first (10 + 10). Then all 6 coins.",
-  "6015d98158": "Fewer: find 5 + 5 + 5 only. Then ask, is 3 + 3 + 3 + 3 + 3 also 15?"
+  "6015d98158": "Fewer: find 5 + 5 + 5 only. Then ask, is 3 + 3 + 3 + 3 + 3 also 15?",
+  "c531c00a53": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "35ba0f626a": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

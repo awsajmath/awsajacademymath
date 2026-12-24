@@ -1,0 +1,18 @@
+{
+ "id": "G5_Numbers_to_1000000",
+ "module": "g5_numbers_to_1000000",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is the 9 worth in 591,036?",
+  "mistake": "Writes 9 or 9,000 for 2: does not count the places."
+ }
+}

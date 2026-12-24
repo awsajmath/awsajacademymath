@@ -17,7 +17,7 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "What time is it?", "look_for": {"right": "6", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "minute hand to 12, hour hand to 1", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 6 · 3: minute hand to 12, hour hand to 1", "mistake": "Writes 12 for 1: reads the long hand."}},
-  {"n": 18, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "2", "mistake": "Says the minute hand points to 5 at 5 o’clock."}},
+  {"n": 18, "say": "Show me what you learned today.", "ask": "What time is it?", "look_for": {"right": "7", "mistake": "Says 12 o’clock: reads the long hand."}},
   {"n": 19, "say": "Let's choose 11 o’clock or 12 o’clock.", "ask": "What time is it?", "look_for": {"right": "11 o’clock", "mistake": "Circles 12 o’clock: reads the long hand."}},
   {"n": 20, "say": "The clocks go 1, 2, 3 o’clock.", "ask": "What time comes next?", "look_for": {"right": "4", "mistake": "Writes 3: copies the last clock."}},
   {"n": 21, "say": "Talal says it is 12 o’clock.", "ask": "Is Talal right?", "look_for": {"right": "False. It is 4 o’clock.", "mistake": "Circles True: reads the long hand on 12."}},

@@ -25,6 +25,7 @@
   "e6e477c679": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e3c30cecf5": "Choice of 2: is it 2 or 3? Show 2 fingers, add each one and check for 5.",
   "c45473e137": "Prerequisite first: 4 take away 1 with fingers. Then ask, true or false, 4 − 1 = 5?",
-  "e7dbb0999a": "Smaller: 3 take away 1 first, then 5 take away 3."
+  "e7dbb0999a": "Smaller: 3 take away 1 first, then 5 take away 3.",
+  "b7339c7fdd": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

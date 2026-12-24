@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Count each column: thousands, hundreds, tens, then ones.",
-   "ask": "How many hundreds, tens and ones are there?",
+   "say": "Look at the place of the 6.",
+   "ask": "What is the value of the 6 in 6,215?",
    "look_for": {
-    "right": "1,762",
-    "mistake": "Writes 17,62: puts the comma after 2 digits, not after the thousands."
+    "right": "d) 6,000",
+    "mistake": "Circles a) 6: gives the digit."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 2,416 · 2: 3,508 · 3: 1,762",
+    "right": "1: 2,416 · 2: 3,508 · 3: d) 6,000",
     "mistake": "2: writes 358: leaves out the 0 for the empty tens."
    }
   },
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Look at the place of the 6.",
-   "ask": "What is the value of the 6 in 6,215?",
+   "say": "Count each column: thousands, hundreds, tens, then ones.",
+   "ask": "How many hundreds, tens and ones are there?",
    "look_for": {
-    "right": "d) 6,000",
-    "mistake": "Circles a) 6: gives the digit."
+    "right": "1,762",
+    "mistake": "Writes 17,62: puts the comma after 2 digits, not after the thousands."
    }
   },
   {

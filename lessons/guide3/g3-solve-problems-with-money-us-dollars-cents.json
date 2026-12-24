@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we find a difference.", "ask": "What do you do first?", "look_for": {"right": "QR 7 and 30 dh", "mistake": "Writes QR 7 and 70 dh."}},
   {"n": 17, "say": "In this problem Ali buys 3 caps.", "ask": "How much does Ali pay?", "look_for": {"right": "QR 5 and 80 dh", "mistake": "Adds the QR 5."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "What do you do first?", "look_for": {"right": "1: QR 5 and 75 dh · 2: QR 7 and 30 dh · 3: QR 5 and 80 dh", "mistake": "Writes QR 1 and 25 dh (subtracts)."}},
-  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How much are 2 drinks?", "look_for": {"right": "1: QR 4 and 75 dh · 2: QR 7 and 25 dh", "mistake": "Writes QR 5 and 75 dh for 2: counts only 1 drink."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How much are 2 drinks?", "look_for": {"right": "1: QR 3 and 55 dh · 2: QR 8 and 75 dh", "mistake": "Writes QR 6 and 25 dh for 2: counts only 1 drink."}},
   {"n": 20, "say": "In this problem we choose the calculation.", "ask": "Which calculation finds her change?", "look_for": {"right": "c) 1,000 dh − 385 dh; QR 6 and 15 dh", "mistake": "Circles b)."}},
   {"n": 21, "say": "Dana says the ball is QR 3 and 35 dh cheaper.", "ask": "Is Dana right?", "look_for": {"right": "Yes: QR 9 and 85 dh − QR 6 and 50 dh = QR 3 and 35 dh.", "mistake": "Says no: adds the prices instead of subtracting."}},
   {"n": 22, "say": "In this problem Omar spends money.", "ask": "How much is left?", "look_for": {"right": "QR 3 and 60 dh", "mistake": "Writes QR 4 and 60 dh."}},

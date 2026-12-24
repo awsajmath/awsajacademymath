@@ -1,0 +1,1857 @@
+{
+ "id": "G5_Volume_counting_cubes",
+ "module": "g5_volume_counting_cubes",
+ "more": true,
+ "h": [
+  0.36,
+  0.4,
+  0.24
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Each cube is 1 cm³. Find the volume.\", svg=cuboid(4, 2, 3), work=LAY, a=\"8 × 3 = 24 cm³\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 2, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we count 1 layer, then the layers.</p><h4>Teaching point</h4><p>1 layer is 2 rows of 4: 8 cubes. There are 3 layers: 8 × 3 = 24 cm³.</p><h4>How to do it</h4><ol><li>1 layer: 2 rows of 4 = 8.</li><li>3 layers.</li><li>8 × 3 = 24 cm³.</li></ol><h4>ELL access</h4><p>Students say: “1 *layer* has [8] cubes. / There are [3] layers. | [8] × [3] = [24] cm³.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 1 layer = 8 is written. Student counts the layers and multiplies.</p><h4>Watch for</h4><p>Counting only the cubes we see. Response: “Are there cubes inside? Count 1 full layer.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 2, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 24 linking cubes.</li><li>Build 1 layer: 2 rows of 4.</li><li>Build 2 more layers on top. 8, 16, 24.</li></ol><h5>Visual</h5><ol><li>Draw 1 layer from above: 2 rows of 4 squares. Write × 3.</li></ol><h5>Teacher words</h5><p>“Count 1 layer. Count the layers. Multiply.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 2, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 4, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}]\"></div>",
+   "steps": {
+    "goal": "We find: the volume in cm³.",
+    "steps": [
+     "Look at the top layer: 2 rows of 4 cubes. That is 8 cubes.",
+     "Count the layers: 3.",
+     "So 8 × 3 = 24. The volume is 24 cm³."
+    ],
+    "why": "Every layer has the same number of cubes. The volume is all the cubes.",
+    "say": [
+     "1 layer has 8 cubes.",
+     "There are 3 layers.",
+     "The volume is 24 cubic centimeters."
+    ],
+    "answer": "8 × 3 = 24 cm³.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build 1 layer: 2 rows of 4 cubes.",
+       {
+        "k": "box",
+        "l": 4,
+        "w": 2,
+        "h": 1,
+        "cubes": true
+       }
+      ],
+      [
+       "Build 2 more layers on top. Every layer is the same.",
+       {
+        "k": "box",
+        "l": 4,
+        "w": 2,
+        "h": 3,
+        "cubes": true
+       }
+      ],
+      [
+       "Count the cubes layer by layer.",
+       [
+        {
+         "k": "box",
+         "l": 4,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "layer 1"
+        },
+        {
+         "k": "box",
+         "l": 4,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "layer 2"
+        },
+        {
+         "k": "box",
+         "l": 4,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "layer 3"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the top layer. Draw it from above: 2 rows of 4.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "1 layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             4,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                3,
+                0,
+                "y"
+               ],
+               [
+                3,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the layers. Draw one drawing for each layer.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "layer 1",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "layer 2",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "layer 3",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So multiply the cubes in 1 layer by the number of layers. Write the volume.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "layer 1",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             4,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                3,
+                0,
+                "y"
+               ],
+               [
+                3,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "layer 2",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             4,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                3,
+                0,
+                "y"
+               ],
+               [
+                3,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "layer 3",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             4,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                3,
+                0,
+                "y"
+               ],
+               [
+                3,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "8 × 3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "1 layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "t",
+           "layer 1",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           4,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ],
+             [
+              3,
+              0,
+              "y"
+             ],
+             [
+              3,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "t",
+           "layer 2",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           4,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ],
+             [
+              3,
+              0,
+              "y"
+             ],
+             [
+              3,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "t",
+           "layer 3",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           4,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ],
+             [
+              3,
+              0,
+              "y"
+             ],
+             [
+              3,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ]
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "layer 1",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "layer 2",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "layer 3",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            4,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               3,
+               0,
+               "y"
+              ],
+              [
+               3,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "8 × 3 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the cubes in 1 layer. Then count the layers.",
+    "ask": "How many cubes are in 1 layer?",
+    "right": "8 × 3 = 24 cm³",
+    "mistake": "Counts only the cubes on the outside."
+   },
+   "materials": "24 linking cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Find the volume. Some cubes are hidden.\", svg=solid((0, 0, 0, 3, 3, 1), (0, 1, 1, 3, 3, 2), col=\"B\"), work=fr(\"{B} cubic units\"), a=\"9 + 6 = 15 cubic units\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 3, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem some cubes are hidden.</p><h4>Teaching point</h4><p>The bottom layer is 3 rows of 3: 9 cubes. The top layer is 2 rows of 3: 6 cubes. 9 + 6 = 15 cubic units.</p><h4>How to do it</h4><ol><li>Bottom layer: 3 rows of 3 = 9.</li><li>Top layer: 2 rows of 3 = 6.</li><li>9 + 6 = 15.</li></ol><h4>ELL access</h4><p>Students say: “Some cubes are *hidden* / under the top layer. | [9] + [6] = [15] cubic units.”</p><h4>Tier 2-3 access</h4><p>Give the first step: bottom layer = 9 is written. Student counts the top layer and adds.</p><h4>Watch for</h4><p>Writing 9 or 13. Response: “What holds up the top layer? Count those cubes too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 3, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true, &quot;stack&quot;: [[1, 1, 1], [2, 2, 2], [2, 2, 2]]}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 15 linking cubes.</li><li>Build 3 rows of 3. Put 2 rows of 3 on top, at the back.</li><li>Lift the top layer. Count the hidden cubes.</li></ol><h5>Visual</h5><ol><li>Draw each layer from above: 9 squares and 6 squares.</li></ol><h5>Teacher words</h5><p>“Every cube counts, also the cubes we do not see.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 3, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;layers&quot;: true, &quot;stack&quot;: [[1, 1, 1], [2, 2, 2], [2, 2, 2]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [9, 6], &quot;answer&quot;: 15}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the volume of the shape in cubic units.",
+    "steps": [
+     "Bottom layer: 3 rows of 3 = 9 cubes. 6 of them are under the top layer.",
+     "Top layer: 2 rows of 3 = 6 cubes.",
+     "Add the layers: 9 + 6.",
+     "So 9 + 6 = 15. The volume is 15 cubic units."
+    ],
+    "why": "The hidden cubes hold up the top layer. They count too.",
+    "say": [
+     "The bottom layer has 9 cubes.",
+     "The top layer has 6 cubes.",
+     "The volume is 15 cubic units."
+    ],
+    "answer": "9 + 6 = 15 cubic units.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build the bottom layer: 3 rows of 3 cubes.",
+       {
+        "k": "box",
+        "l": 3,
+        "w": 3,
+        "h": 1,
+        "cubes": true
+       }
+      ],
+      [
+       "Put 2 rows of 3 on top, at the back. It looks like the picture.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Lift the top layer. Look under it. Count all the cubes.",
+       [
+        {
+         "k": "box",
+         "l": 3,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "top layer"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 3,
+         "h": 1,
+         "cubes": true,
+         "t": "bottom layer"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Draw the bottom layer from above: 3 rows of 3. The orange cubes are under the top layer.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "bottom layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             3,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "o"
+               ],
+               [
+                0,
+                1,
+                "o"
+               ],
+               [
+                0,
+                2,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "o"
+               ],
+               [
+                1,
+                1,
+                "o"
+               ],
+               [
+                1,
+                2,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "o"
+               ],
+               [
+                2,
+                1,
+                "o"
+               ],
+               [
+                2,
+                2,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw the top layer: 2 rows of 3.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "bottom layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             3,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                0,
+                2,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                1,
+                2,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                2,
+                2,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "top layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the squares in both layers. Write the volume.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "bottom layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             3,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                0,
+                2,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                1,
+                2,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ],
+               [
+                2,
+                2,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "top layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "9 + 6 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "bottom layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            3,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               0,
+               2,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               1,
+               2,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               2,
+               2,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "bottom layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            3,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               0,
+               2,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               1,
+               2,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               2,
+               2,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "top layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "t",
+           "bottom layer",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           3,
+           3,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              0,
+              2,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              1,
+              2,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ],
+             [
+              2,
+              2,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ],
+         [
+          "col",
+          [
+           "t",
+           "top layer",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           3,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ]
+        ]
+       ]
+      },
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "bottom layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            3,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               0,
+               2,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               1,
+               2,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ],
+              [
+               2,
+               2,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "top layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 + 6 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Some cubes are hidden. Find the volume.",
+    "ask": "What is under the top layer?",
+    "right": "9 + 6 = 15 cubic units",
+    "mistake": "Writes 9: does not count the hidden cubes and the top layer together."
+   },
+   "materials": "15 linking cubes"
+  }
+ ]
+}

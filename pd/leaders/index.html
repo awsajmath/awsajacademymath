@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lesson Player Pro · Teacher leader PD · Awsaj Math</title>
+<title>Lesson Player Pro · Teacher leader PD · Elementary Math</title>
 <!-- Teacher leader PD (Tim, 6 Dec): missions on the left, the live site on the right. ?board = the presenter screen for
      the Promethean board (section timer, volunteer spinner, run of show). Progress is kept on this device only. -->
 <style>
@@ -128,7 +128,7 @@ body.board #app.folded~#mini{display:block}
 <div id="app">
   <aside id="panel" aria-label="Missions">
     <div class="top">
-      <div class="brand"><div class="logo">A</div><div><div class="mono k">Teacher leader PD · 45 min</div><h1 class="serif">Lesson Player Pro</h1></div>
+      <div class="brand"><div class="logo">E</div><div><div class="mono k">Teacher leader PD · 45 min</div><h1 class="serif">Lesson Player Pro</h1></div>
         <button class="iconb" id="fold" title="Fold the missions: give the site the whole screen" aria-label="Fold the missions">◀</button></div>
       <div class="prog"><div class="bar" aria-hidden="true"><i id="barFill" style="width:0"></i></div><b id="progTxt">0 / 0</b></div>
       <div class="badges" id="badges" aria-label="Badges"></div>
@@ -141,7 +141,7 @@ body.board #app.folded~#mini{display:block}
       <button class="b pri" id="next" style="margin-left:auto">Next ›</button>
     </div>
   </aside>
-  <main id="siteWrap"><iframe id="site" title="The Awsaj Math site" allow="fullscreen; clipboard-write"></iframe></main>
+  <main id="siteWrap"><iframe id="site" title="The Elementary Math site" allow="fullscreen; clipboard-write"></iframe></main>
 </div>
 <div id="mini" aria-live="off"></div>
 <div id="pop" role="dialog" aria-modal="true" aria-labelledby="popT"><div class="card"><div class="big" id="popI"></div><div class="mono">Badge earned</div><h2 class="serif" id="popT"></h2><p id="popP"></p><button class="b pri" id="popOk">Keep going</button></div></div>
@@ -203,7 +203,7 @@ body.board #app.folded~#mini{display:block}
     const n = all.filter(k => st.done[k]).length, nb = Object.keys(st.badges).length;
     let h = `<div class="m"><div class="mh"><span class="num">1</span><h3>Your one thing</h3></div><p style="margin:8px 0 0">Which feature will you coach first this week? Tap one or two.</p><div class="chips">` +
       picks.map(p => `<button type="button" data-pick="${esc(p)}" aria-pressed="${st.pick.includes(p)}">${esc(p)}</button>`).join('') + '</div></div>';
-    h += `<div class="cert"><div class="mono">Awsaj Math · Teacher leader PD</div><div class="bigb">${nb >= STAGES.length - 1 ? '🏆' : '⭐'}</div><h3 class="serif" style="font-size:26px;margin:4px 0">${nb >= STAGES.length - 1 ? 'Lesson Player Pro' : 'Nearly a Pro'}</h3><p style="margin:0">${n} of ${all.length} missions · ${nb} of ${STAGES.length - 1} badges</p>` +
+    h += `<div class="cert"><div class="mono">Elementary Math · Teacher leader PD</div><div class="bigb">${nb >= STAGES.length - 1 ? '🏆' : '⭐'}</div><h3 class="serif" style="font-size:26px;margin:4px 0">${nb >= STAGES.length - 1 ? 'Lesson Player Pro' : 'Nearly a Pro'}</h3><p style="margin:0">${n} of ${all.length} missions · ${nb} of ${STAGES.length - 1} badges</p>` +
       (st.pick.length ? `<p style="margin:6px 0 0">Coaching first: <b>${st.pick.map(esc).join(', ')}</b></p>` : '') + '</div>';
     h += '<div class="m"><div class="mh"><span class="num">2</span><h3>Your reference guides</h3></div><p style="margin:8px 0">One page each, to print or keep. Share them with your team.</p><div class="glist">' +
       GUIDES.map(g => `<a href="../guides/${g[1]}.html" target="_blank" rel="noopener"><b class="n">${g[0]}</b><span><b>${esc(g[2])}</b><small>${esc(g[3])}</small></span></a>`).join('') + '</div></div>';

@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 12 ÷ 3?",
+   "ask": "What is 30 ÷ 5?",
    "look_for": {
-    "right": "1: For every 2 red, there is 1 yellow. · 2: 4",
+    "right": "1: For every 2 red, there is 1 yellow. · 2: 6",
     "mistake": "Writing 6 and 3 for 1: does not simplify."
    }
   },

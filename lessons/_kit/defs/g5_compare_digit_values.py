@@ -79,7 +79,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="The same digit is worth 10 times as much one place to the left, and 1/10 as much one place to the right.",

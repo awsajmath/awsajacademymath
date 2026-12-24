@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Write 3 digits in each part.",
+   "ask": "What is four million, two hundred thousand, sixty in digits?",
    "look_for": {
-    "right": "seven million, three hundred sixty-two thousand, forty-five",
-    "mistake": "Guesses without looking at the picture."
+    "right": "4,200,060",
+    "mistake": "Writes 4,200,600: puts the 6 in the hundreds place."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 5,408,190 in words?",
    "look_for": {
-    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: seven million, three hundred sixty-two thousand, forty-five",
+    "right": "1: two million, six hundred fifteen thousand, three hundred seven · 2: five million, four hundred eight thousand, one hundred ninety · 3: 4,200,060",
     "mistake": "Item 2: writes four hundred eighty thousand: reads 408 as 480."
    }
   },
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Write 3 digits in each part.",
-   "ask": "What is four million, two hundred thousand, sixty in digits?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "4,200,060",
-    "mistake": "Writes 4,200,600: puts the 6 in the hundreds place."
+    "right": "seven million, three hundred sixty-two thousand, forty-five",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

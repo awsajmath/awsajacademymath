@@ -1,21 +1,21 @@
 {
  "exit-0": {
-  "goal": "We find: half of 16.",
+  "goal": "We find: half of 14.",
   "steps": [
-   "Count out 16 counters.",
+   "Count out 14 counters.",
    "Share them into 2 equal groups, 1 at a time.",
-   "All 16 are shared. The groups are equal. Count 1 group.",
-   "So half of 16 is 8."
+   "All 14 are shared. The groups are equal. Count 1 group.",
+   "So half of 14 is 7."
   ],
-  "why": "16 shared into 2 equal groups gives 8 in each group.",
+  "why": "14 shared into 2 equal groups gives 7 in each group.",
   "say": [
    "I share into 2 equal groups.",
-   "8 and 8.",
-   "Half of 16 is 8."
+   "7 and 7.",
+   "Half of 14 is 7."
   ],
-  "answer": "Half of 16 is 8.",
+  "answer": "Half of 14 is 7.",
   "note": "Answer key is empty; answer taken from the guide.",
-  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 2, 1, {"k": "ring", "lab": ["1", "1"]}], ["cu", [[14, "r"]], {"lab": "14 left to share"}]]}, {"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["?", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["8", "8"]}]]}, {"k": "gk", "p": [["eq", "1/2 of 16 = {b:8}", 44]]}]]
+  "keep": [{"k": "gk", "p": [["cu", [[14, "r"]], {"lab": "14 counters"}]]}, {"k": "gk", "p": [["grp", 2, 1, {"k": "ring", "lab": ["1", "1"]}], ["cu", [[14, "r"]], {"lab": "14 left to share"}]]}, {"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["?", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["7", "7"]}]]}, {"k": "gk", "p": [["eq", "1/2 of 14 = {b:7}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: the number when half of it is 6.",

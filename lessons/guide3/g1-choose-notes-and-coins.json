@@ -20,7 +20,7 @@
   {"n": 18, "say": "Count each set and check if it makes 75 dh.", "ask": "How much is set C?", "look_for": {"right": "A and B (C makes 70 dh)", "mistake": "Circles only one set, but A and B both make 75 dh."}},
   {"n": 19, "say": "Find 2 coins that add up to 60 dh.", "ask": "Which 2 coins make 60 dh?", "look_for": {"right": "50 dh and 10 dh", "mistake": "Writes 25 dh and 25 dh, which make only 50 dh."}},
   {"n": 20, "say": "Mark your own work with a colored pen.", "ask": "Which 2 coins make 60 dh?", "look_for": {"right": "1: 10 + 5 · 2: QR 5 and QR 1 · 3: 25 + 25 · 4: A and B (C makes 70 dh) · 5: 50 dh and 10 dh", "mistake": "Writes 25 dh and 25 dh for 60 dh."}},
-  {"n": 21, "say": "Show me what you learned today on your own.", "ask": "What goes with 25 dh to make 35 dh?", "look_for": {"right": "25 + 10, or 25 + 5 + 5", "mistake": "Picks 25 dh, 10 dh and 1 dh: makes 36 dh."}},
+  {"n": 21, "say": "Show me what you learned today on your own.", "ask": "What goes with 25 dh to make 45 dh?", "look_for": {"right": "25 + 10 + 10", "mistake": "Picks 25 dh, 10 dh and 5 dh: makes 40 dh."}},
   {"n": 22, "say": "Show 2 different ways.", "ask": "What is 10 + 10?", "look_for": {"right": "10 + 10; 10 + 5 + 5; 5 + 5 + 5 + 5 (any 2)", "mistake": "Writes 10 + 5 + 5 + 5: goes past 20 dh to 25 dh."}},
   {"n": 23, "say": "Read the value on each coin.", "ask": "What is 25 + 5 + 1?", "look_for": {"right": "False. 25 + 5 + 1 = 31 dh.", "mistake": "Agrees with Jassim and counts 3 coins."}},
   {"n": 24, "say": "Count what Sara has first.", "ask": "What is QR 10 + QR 5?", "look_for": {"right": "10 + 5 = 15; 20 − 15 = 5: a QR 5 note", "mistake": "Writes QR 20, missing what Sara already has."}},

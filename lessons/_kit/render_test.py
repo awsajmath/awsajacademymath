@@ -912,7 +912,7 @@ def print_pair(student_html, key_html, cap, pdf, key_pdf, fc, design=None):
 
 # ------------------------------------------------------------------ key notes (teacher table + class record)
 NOTES_CSS = """
-@page { size: A4 landscape; margin: 10mm 10mm 10mm 10mm; @bottom-right { content: "Key page " counter(page); font: 7.5pt Andika, sans-serif; color: #777; } }
+@page { size: A4 landscape; margin: 10mm 10mm 10mm 10mm; @bottom-right { content: "Key page " counter(page); font: 7.5pt Andika, sans-serif; color: #777; } @bottom-center { content: "© 2027 Cultivating the Digital"; font: 6pt Arial, "Liberation Sans", sans-serif; color: #666; } }
 body { font-family: Andika, 'DejaVu Sans', sans-serif; font-size: 9pt; color: #111; margin: 0; }
 h1 { font-family: Lexend, sans-serif; font-size: 14pt; margin: 0 0 1mm; } h1 small { font: 400 9.5pt Andika, sans-serif; color: #555; margin-left: 3mm; }
 h2 { font-family: Lexend, sans-serif; font-size: 11pt; margin: 3mm 0 1mm; color: #1f4e8c; }
@@ -1038,8 +1038,8 @@ def build_unit(U, units, out_dir, fc, report):
     for which, label, form in (('pre', 'Before the unit', 'A'), ('post', 'After the unit', 'B')):
         its = U[which]
         title = f'{label}: {um["name"]}'
-        sub = f'{GRADE_NAME[g]} · {"Pre-assessment" if which == "pre" else "Post-assessment"} · Form {form} · Awsaj Academy'
-        foot = f'{GRADE_NAME[g]} · {U["unit"]} {um["name"]} · {"Pre" if which == "pre" else "Post"}-test Form {form} · Awsaj Academy'
+        sub = f'{GRADE_NAME[g]} · {"Pre-assessment" if which == "pre" else "Post-assessment"} · Form {form}'
+        foot = f'{GRADE_NAME[g]} · {U["unit"]} {um["name"]} · {"Pre" if which == "pre" else "Post"}-test Form {form}'
         sh = build_html(U, its, title, sub, foot, units=units)
         kh = build_html(U, its, title, sub, foot, key=True, units=units)
         pdf = os.path.join(d, f'{which}.pdf'); kpdf = os.path.join(d, f'{which}-key-answers.pdf')
@@ -1082,7 +1082,7 @@ def ladder_cover(L, rungs, key=False):
                     for i, r in enumerate(rungs, 1))
     cells = ''.join('<td></td>' for _ in rungs)
     return (f'<h1>{L["title"]}{" · ANSWER KEY" if key else ""}<small>Vertical diagnostic · {len(rungs)} rungs · 3 items a rung · '
-            f'Form C · Awsaj Academy</small></h1>'
+            f'Form C</small></h1>'
             f'<div class="who"><div>Name: <span style="width:70mm">&nbsp;</span></div><div>Grade: <span style="width:18mm">&nbsp;</span></div>'
             f'<div>Date: <span style="width:30mm">&nbsp;</span></div></div>'
             f'<table class="strip"><tr><td class="lbl">Rung</td>{heads}</tr><tr><td class="lbl">Right (of 3)</td>{cells}</tr>'
@@ -1119,7 +1119,7 @@ def build_ladder(ladder_mod, units, out_dir, fc, report):
         um = unit_map()[r['unit']]
         title = f'{L["title"]} · Rung {i}'
         sub = f'{um["grade"]} {H.escape(um["name"])} ({r["unit"]}) · {"Teacher reads aloud" if gkey(r["unit"]) in ("K", "G1") else "Read aloud if asked"}'
-        foot = f'{L["title"]} · Rung {i} of {len(rungs)} · {r["unit"]} · Form C · Awsaj Academy'
+        foot = f'{L["title"]} · Rung {i} of {len(rungs)} · {r["unit"]} · Form C'
         its = r['items']
         lab = f'Rung {i} · {um["grade"]} {H.escape(um["name"])}<span class="hint">2 or 3 right: passed. 0 or 1 right: failed.</span>'
         sh = build_html(V, its, title, sub, foot, units=units, score=False, rung=lab)

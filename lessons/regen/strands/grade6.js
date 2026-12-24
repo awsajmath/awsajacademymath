@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Grade 6 enrichment (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem",
+/* Elementary Math: Regenerate engine, Grade 6 enrichment (Tim, 5 Dec: "Easier / Harder: a full ladder for every problem",
  * "for G5 and other top-of-strand problems, Grade 6 CCSS standards ... tag each with its 6.x code").
  *
  * These types are the top Enrichment levels of the ladders (lessons/regen/ladder.js): no lesson problem is matched to

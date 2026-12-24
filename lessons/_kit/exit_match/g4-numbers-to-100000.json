@@ -1,0 +1,17 @@
+{
+ "id": "G4_Numbers_to_100000",
+ "module": "g4_numbers_to_100000",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "mistake": "Writes 3 for problem 2: gives the digit, not its value."
+ }
+}
