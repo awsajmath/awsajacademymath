@@ -513,7 +513,7 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
       const key = f.t + '|' + f.a + '|' + (f.d || '') + (f.p || '');   // the whole picture: 1 red and 4 yellow is not 2 red and 3 yellow
       const last = out[out.length - 1];
       if (used.has(key) && used.size < pools.reduce((s, x) => s + x.f.length, 0) && i < n * 30) continue;
-      if (last && last.a === f.a && i < n * 30 && P_.f.length > 2) continue;
+      if (last && last.a === f.a && !/^(odd|even|[<>=])$/.test(f.a) && i < n * 30 && P_.f.length > 2) continue;   // odd or even, < > =: in any order, or the answers would take turns
       used.add(key); out.push(Object.assign({ pick: P_.p }, f));
     }
     return out;
@@ -521,8 +521,10 @@ html.nf-over :is(#navResBox,#navPrintBox,#lyMap,#sbMore,#apSet,#stPanel){z-index
 
   /* ---------------------------------------------------------------- one fact as HTML */
   const frT = h => h.replace(/(\d+|□)\/(\d+|□)/g, (m, n, d) => '<span class="frac"><span>' + n + '</span><span>' + d + '</span></span>');   // "3/4", "□/8" drawn stacked
+  // odd and even get the same boxes (the longest one, 4), so the number of boxes does not give the answer away (Tim 24 Dec)
+  const slotsOf = a => /^(odd|even)$/.test(a) ? String(a).padEnd(4) : String(a);
   function boxHTML(a, show) { if (/^\d+\/\d+$/.test(a)) { const [n, d] = String(a).split('/'); return '<span class="frac fab"><span>' + boxHTML(n, show) + '</span><span>' + boxHTML(d, show) + '</span></span>'; }
-    return '<span class="ab">' + String(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
+    return '<span class="ab">' + slotsOf(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
   function dotsHTML(n) {
     if (n <= 6) {
       const pos = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n] || [];
@@ -1017,7 +1019,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     if (t === 'ans' && !SH_ANS[d]) return recDoc({ 15: '15x3', 20: '20x2' }[+SET.count] || '10x4');
     const NP = window.AwsajNFPrint, T = window.AwsajNFTemplates; if (!NP || !NP.ready || !T) return null;
     if (t === 'ans') { const D = T.doc(SH_ANS[d], { grade: GID, fonts }); return D ? D.html : ''; }
-    const n = shDays(), ps = t === 'sections' || t === 'each' ? shPicks() : picks, key = JSON.stringify([t, ps, pcode, GID, n, SET.pkeys, SET.pcount, SET.ptimer]); if (shDocs.has(key)) return shDocs.get(key);
+    const n = shDays(), ps = t === 'sections' || t === 'each' ? shPicks() : picks, key = JSON.stringify([t, ps, pcode, oldMix, GID, n, SET.pkeys, SET.pcount, SET.ptimer]); if (shDocs.has(key)) return shDocs.get(key);
     const o = Object.assign(pOpt(), { sets: n, week: n === 5, days: n > 1, keys: pKeys() === 'none' ? 'none' : n > 1 ? 'end' : 'each' }), P = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length);
     const D = P.length && NP.doc(t, P, Object.assign(o, t === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], o, pcode + i)) } : { codeStr: encCode(t, ps, o, pcode) }));
     if (shDocs.size > 30) shDocs.clear(); shDocs.set(key, D ? D.html : ''); return D ? D.html : '';
@@ -1037,9 +1039,20 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     NPload(() => { const h = shDoc(d, k); if (!h) { if (win) win.close(); return; } openDoc(h, win);
       if (k === 'ans') return;
       // kept in My sheets, Recently printed (this device), like every sheet from the Print page
-      const n = shDays(), o = Object.assign(pOpt(), { sets: n }), ps = (k === 'sections' || k === 'each' ? shPicks() : picks).filter(p => pool(p).length), codes = k === 'each' ? ps.map((p, i) => encCode('across', [p], o, pcode + i)) : null, t = (shList(d).find(x => x[0] === k) || [])[1];
+      const n = shDays(), o = Object.assign(pOpt(), { sets: n }), ps = (k === 'sections' || k === 'each' ? shPicks() : picks).filter(p => pool(p).length), codes = k === 'each' ? ps.map((p, i) => encCode('across', [p], o, pcode + i)) : null, t = (shList(d).find(x => x[0] === k) || [])[1] || ((window.AwsajNFPrint.TYPES.find(x => x.id === k) || {}).name) || '';
       remember(Object.assign({ id: uid(), title: pickList(ps) + ' · ' + t, keys: n > 1 && o.key ? 'end' : o.keys, sub: (n > 1 ? n + ' days · ' : '') + (o.key ? 'with keys' : 'no keys') }, codes ? { kind: 'each', codes, code: codes.join(' ') } : { kind: 'nf', code: encCode(k, ps, o, pcode) })); });
   }
+  /* The lesson's Print menu starts with these while Number Fluency is on the screen (Tim 24 Dec; nav.js): the sheets of this
+     drill, then every other kind of page. null = Number Fluency is not what shows, or its facts are still loading. */
+  function prints() {
+    if (!isOpen() || AWAY || !picks.length || picks.some(p => !(cache[p.g] && cache[p.g].v))) return null;
+    const d = drillOf(), NP = window.AwsajNFPrint;
+    if (!NP || !NP.ready) { NPload(() => { if (window.AwsajNav && window.AwsajNav.render) window.AwsajNav.render(); }); return { title: title(), days: shDays(), key: pKeys() !== 'none', main: [], more: [] }; }
+    const main = shList(d).filter(([k]) => shDoc(d, k)), has = k => main.some(x => x[0] === k), P = printPicks();
+    const more = NP.TYPES.filter(t => !has(t.id) && fitG(t.id) && !(t.id === 'sections' || t.id === 'each') && NP.plan(t.id, P, pOpt()).ok).map(t => [t.id, t.name, (GUIDE[t.id] || [])[1] || t.what]);
+    return { title: title(), days: shDays(), key: pKeys() !== 'none', main, more };
+  }
+  function printSet(k, v) { if (k === 'days') SET.pdays = +v; else SET.pkeys = pKeys() === 'none' ? 'each' : 'none'; save(); if (G) { if (G.paused) redraw(); } else render(); }
   function rdDrill() {
     kidRounds();
     const d = drillOf(), T = (v, b, s, rec) => `<div class="gw">${rdTile(d === v, 'rddrill', v, PIC[v]() + `<b>${b}</b><small>${s}</small>`, rec)}${gBtn('d_' + v)}</div>`;
@@ -1150,7 +1163,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
   // the topic of the week on the sheet's foot (CCSS ladders): when the sheet prints this grade's ladder levels
   const printTopic = () => { const D = cache[GID] && cache[GID].v, P = picks.filter(p => p.g === GID && p.k === 'L'); if (!D || !P.length) return null;
     const t = topicNow(D, P[0].id), sk = t && skillOf(D, t.skills[0]); return t && sk ? { name: t.name + (t.review ? ' (review)' : ''), weeks: t.weeks[0] === t.weeks[1] ? 'Week ' + t.weeks[0] : 'Weeks ' + t.weeks[0] + '-' + t.weeks[1], ex: sk.facts.slice(0, 1).map(f => /□/.test(f.t) ? f.t.replace(/ ?□/, ' ___') : f.t + ' = ___') } : null; };
-  const pOpt = () => ({ small: SMALLG(), fresh: pcode !== oldCode, count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
+  const pOpt = () => ({ small: SMALLG(), fresh: pcode !== oldCode, mix: pcode !== oldMix, count: SET.pcount, timer: SMALLG() ? 0 : +SET.ptimer || 0, key: pKeys() !== 'none', keys: pKeys(), sets: Math.max(1, Math.min(10, +SET.psets || 1)), week: !!SET.pweek, beat: !!SET.pbeat, secret: !!SET.psecret, fold: !!SET.pfold, qrUrl: SET.pqr ? markURL : null, topic: printTopic(), code: pcode, fonts: new URL(DIR + 'fonts/', location.href).href });
   // the sheet code holds the whole sheet; a page each gives every pick its own code
   const codeOpt = type => { const ps = picks.filter(p => pool(p).length); return type === 'each' ? { codeEach: ps.map((p, i) => encCode('across', [p], pOpt(), pcode + i)) } : { codeStr: encCode(type, ps, pOpt(), pcode) }; };
   const PSKETCH = {   // a tiny drawing of each page
@@ -1256,9 +1269,10 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     return diff === 0 ? 'Today ' + hm : diff === 1 ? 'Yesterday ' + hm : d.toLocaleDateString('en-US', { weekday: 'short', day: 'numeric', month: 'short' });
   }
   // set the panel up from a code (typed, or from My sheets)
+  let oldMix = 0;    // the same for a sheet of odd or even, < > = printed before 24 Dec (nfprint.js, mix)
   let oldCode = 0;   // a sheet printed before 23 Dec: print it again exactly as it was (see twinRows in nfprint.js)
   function loadCode(c) {
-    oldCode = c.sets > 1 && !c.fresh ? c.seed : 0;
+    oldCode = c.sets > 1 && !c.fresh ? c.seed : 0; oldMix = c.mix ? 0 : c.seed;
     pcode = c.seed; SET.ptype = c.type; SET.pcount = c.count; SET.ptimer = c.timer; SET.psets = c.sets; SET.pbeat = !!c.beat; SET.psecret = !!c.secret; SET.psec = c.ss ? 'strat' : 'skill'; SET.pnod = false; save();
     return Promise.all(c.ps.map(p => loadV(p.g))).then(() => c.ps.map(p => p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((cache[p.g].v.skills || [])[p.n] || {}).id }).filter(p => p.id));
   }
@@ -1396,9 +1410,9 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
 .foot{margin-top:auto;font-size:11px;color:#777;display:flex;justify-content:space-between}
 @media print{body{background:#fff}.tools{display:none}.paper{margin:0}}`;
     const page = `<div class="paper"><div class="nd">Name: <i style="width:250px"></i> <span style="margin-left:26px">Date:</span> <i style="width:110px"></i></div><div class="pg">1</div>
-      <h1>Number Fluency: recording paper</h1><div class="gl">Awsaj Academy · ${n} answers a round · ${r} ${r > 1 ? 'rounds' : 'round'} on this sheet</div>
+      <h1>Number Fluency: recording paper</h1><div class="gl">${n} answers a round · ${r} ${r > 1 ? 'rounds' : 'round'} on this sheet</div>
       <div class="fican">Write each answer in the box with the same number. At the end, tick or cross the circle.</div>${rounds}
-      <div class="foot"><span>Number Fluency · recording paper · ${n} answers × ${r} ${r > 1 ? 'rounds' : 'round'} · works with any skill</span><span>Awsaj Academy</span></div></div>`;
+      <div class="foot"><span>Number Fluency · recording paper · ${n} answers × ${r} ${r > 1 ? 'rounds' : 'round'} · works with any skill</span></div></div>`;
     return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency recording paper</title><style>${css}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; One A4 page. Print as many copies as you need.</div>${page}</body></html>`;
   }
   const openDoc = (html, win) => { const w = win || window.open('', '_blank'); if (!w) return; w.document.write(html); w.document.close(); };
@@ -1726,14 +1740,16 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // v1 codes had 3 bits for the page type; v2 (18 Dec, more page types) has 4. Append new types at the end only.
   const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics', 'sprint', 'eight', 'ladder20', 'hwhalf', 'fourcards', 'fourwork', 'chains', 'steppr'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
   const ck = (bits, seed) => (bits.reduce((s, b, i) => s + b * (i % 7 + 1), 0) + seed) % 32;
+  const fewAns = l => l.some(f => /^(odd|even|[<>=])$/.test(f.a));
   function encCode(type, ps, opt, seed) {
     const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
     const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); const n = p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)); put(Math.min(n, 31), 5); if (p.k === 'S' && n >= 31) put(n - 31, 5); }   // 20 Dec: skill 31 and up (Extra skills) is 31, then 5 more bits
-    const ext = opt.sets > 1 || opt.beat || opt.secret || opt.small;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
+    const mix = !!opt.mix && ps.some(p => fewAns(pool(p)));   // 24 Dec: answers such as odd or even in any order (nfprint.js, anyOrder)
+    const ext = opt.sets > 1 || opt.beat || opt.secret || opt.small || mix;   // 19 Dec: more sets and the paper options that change the page (20 Dec: PK4/K short sheets)
     if (type === 'sections' && (SET.psec === 'strat' || ext)) put(SET.psec === 'strat' ? 1 : 0, 1);   // 18 Dec: Sections by strategy. Appended after the picks, so older codes read as by skill
-    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small || opt.fresh) put(opt.small ? 1 : 0, 1); if (opt.fresh) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
+    if (ext) { put(1, 1); put(Math.max(1, Math.min(10, opt.sets || 1)) - 1, 4); put(opt.beat ? 1 : 0, 1); put(opt.secret ? 1 : 0, 1); if (opt.small || opt.fresh || mix) put(opt.small ? 1 : 0, 1); if (opt.fresh || mix) put(opt.fresh ? 1 : 0, 1); if (mix) put(1, 1); }   // a 1, the sets, Beat my score, Secret word, PK4/K short sheet (older codes end in zeros)
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
     let s = ''; for (let i = 0; i < bits.length; i += 5) s += B32[bits.slice(i, i + 5).reduce((v, b) => v * 2 + b, 0)];
     return 'NF-' + seed + '-' + s;
@@ -1748,12 +1764,12 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets2 = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L'; let id = get(5); if (k === 'S' && id === 31) id += get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5), ss = type === 'sections' && at < body.length ? get(1) : 0;
-    let sets = sets2, beat = 0, secret = 0, small = 0, fresh = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); if (at < body.length) fresh = get(1); }
+    let sets = sets2, beat = 0, secret = 0, small = 0, fresh = 0, mix = 0; if (at < body.length && body[at] === 1) { at++; sets = get(4) + 1; beat = get(1); secret = get(1); if (at < body.length) small = get(1); if (at < body.length) fresh = get(1); if (at < body.length) mix = get(1); }
     if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
     if (!type || count == null || timer == null || c !== ck(body, seed)) return null;
     const set = +(m[3] || 1);
-    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, small, fresh, code: 'NF-' + seed + '-' + m[2] };
+    return { seed, type, count, timer, sets, set, ps, ss, beat, secret, small, fresh, mix, code: 'NF-' + seed + '-' + m[2] };
   }
   // the code for what is set up now (same seed, same picks, same page): printed on the sheet
   const codeNow = (type, ps) => encCode(type || SET.ptype, (ps || picks).filter(p => pool(p).length), pOpt(), pcode);
@@ -2024,7 +2040,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const ps = c.ps.map(p => { const D = cache[p.g].v; return p.k === 'L' ? { g: p.g, k: 'L', id: p.n + 1 } : { g: p.g, k: 'S', id: ((D.skills || [])[p.n] || {}).id }; });
       if (ps.some(p => p.k === 'S' && !p.id)) { MK.err = 'That code names a skill this site does not have.'; return; }
       const P0 = ps.map(p => ({ name: PNAME(p), level: PLEVEL(p), grade: p.g, facts: pool(p) })).filter(p => p.facts.length), S = c.ss ? stratPicks(P0) : [], P = S.length > 1 ? S : P0;
-      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, small: !!c.small, fresh: !!c.fresh, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
+      const D = window.AwsajNFPrint.doc(c.type, P, { count: c.count, timer: c.timer, sets: c.sets, beat: !!c.beat, secret: !!c.secret, small: !!c.small, fresh: !!c.fresh, mix: !!c.mix, key: true, code: c.seed, codeStr: c.code, fonts: new URL(DIR + 'fonts/', location.href).href });
       const it = D && D.items[c.set - 1]; if (!it) { MK.err = 'That sheet could not be made again.'; return; }
       const tname = (window.AwsajNFPrint.TYPES.find(t => t.id === c.type) || {}).name || 'Sheet';
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
@@ -2385,6 +2401,6 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   }
   window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV,
     code: (type, ps, opt, seed) => { const k = SET.psec; SET.psec = 'skill'; try { return encCode(type, ps, opt, seed); } finally { SET.psec = k; } },   // the sheet code of an assigned sheet (lessons/student/fluency.js), for Mark with the class
-    factHTML, plain, notesSVG, fracSVG, gPic };
+    factHTML, plain, notesSVG, fracSVG, gPic, prints, printSet, print: k => shPrint(drillOf(), k) };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

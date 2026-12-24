@@ -194,5 +194,5 @@
   }
   const save = (blob, name) => { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim() + '.pdf'; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); };
   const link = o => HERE + (o.f ? '?f=' + o.f + '&x=' + o.x + '&n=' + o.n + (o.d > 1 ? '&d=' + o.d : '') : o.t ? '?t=' + o.t : '?l=' + o.l + '&p=' + PARTS.map(p => p[0]).filter(k => o.p.includes(k)).join(','));
-  window.AwsajParts = { PARTS, load, pdf, save, link, nf };
+  window.AwsajParts = { PARTS, load, pdf, save, link, nf, titleOf };
 })();
