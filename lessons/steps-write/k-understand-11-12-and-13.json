@@ -128,7 +128,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "So there are 1 ten and 3 ones."
+   "So there is 1 ten and 3 ones."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -136,7 +136,7 @@
    "Then count the ones.",
    "1 ten and 3 ones."
   ],
-  "answer": "There are 1 ten and 3 ones.",
+  "answer": "There is 1 ten and 3 ones.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
@@ -177,7 +177,7 @@
    "The 10 red beads are 1 ten.",
    "Count the white beads: they are the ones.",
    "Write 1 for the ten, then the ones digit.",
-   "So there are 1 ten and 2 ones. There are 12."
+   "So there is 1 ten and 2 ones. There are 12."
   ],
   "why": "10 and 2 more is 12.",
   "say": [
@@ -243,7 +243,7 @@
    "The 10 red beads are 1 ten.",
    "Count the white beads: they are the ones.",
    "Write 1 for the ten, then the ones digit.",
-   "So there are 1 ten and 3 ones. There are 13."
+   "So there is 1 ten and 3 ones. There are 13."
   ],
   "why": "10 and 3 more is 13.",
   "say": [
