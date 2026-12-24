@@ -395,5 +395,21 @@
   "answer": "False. 3 m is longer than 14 cm.",
   "pic": {"fp": "1v4w073", "first": true, "write": [{"k": "cards", "items": [["3 m", "car"], ["14 cm", "pen"]], "now": [0, 1]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}]}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, [{"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]]]}]], "see": [["Read the 2 lengths. Are the units the same?", {"k": "cards", "items": [["3 m", "car"], ["14 cm", "pen"]], "now": [0, 1]}], ["Draw 1 m and the pen. Is the pen longer than 1 m?", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["Draw 3 m for the car. Which bar is longer?", {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["So is Khalid right? Circle True or False.", [{"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "make": [["Get a meter stick. 1 m is 100 cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}]}], ["Put a pen next to it. The pen is 14 cm.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}], ["Put 3 meter sticks in a line. This is the car.", {"k": "bar", "rows": [{"lab": "car 3 m", "parts": [[100, "100 cm", "g"], [100, "100 cm", "g"], [100, "100 cm", "g"]]}, {"lab": "1 m", "parts": [[100, "100 cm", "g"]]}, {"lab": "pen", "parts": [[14, "14", "r"]]}]}]]},
   "ask": "Khalid says: “The car is 3 m. The pen is 14 cm. The pen is longer because 14 > 3.” // Circle True or False. {True|*False}"
+ },
+ "pre-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "Put one end of the crayon at 0.",
+   "Look at the other end.",
+   "It stops at 5.",
+   "So the crayon is 5 cm long."
+  ],
+  "why": "We start at 0. The number at the end tells how long.",
+  "say": [
+   "Start at 0.",
+   "Read the end.",
+   "The crayon is 5 cm long."
+  ],
+  "answer": "The crayon is 5 cm long."
  }
 }
