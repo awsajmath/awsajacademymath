@@ -21,22 +21,22 @@
   {
    "id": "G1_Find_change-exit-1",
    "n": 1,
-   "prompt": "Tom has QR 1. He spends 40 dh. How much change does he get?",
+   "prompt": "Tariq has QR 1. He spends 80 dh. How much change does he get?",
    "kind": "number",
-   "answer_line": "100 dh − 40 dh = ___ dh",
-   "read_aloud": "Say: \"Tom has QR 1. He spends 40 dh. How much change does he get?\"",
+   "answer_line": "100 dh − 80 dh = ___ dh",
+   "read_aloud": "Say: \"Tariq has QR 1. He spends 80 dh. How much change does he get?\"",
    "ccss": "2.MD.C.8",
    "source_lesson": {
     "title": "Find change (riyals and dirhams)",
     "url": "lessons/g1-find-change-us-dollars-cents/",
     "problem": "Exit 1"
    },
-   "answer": "60 dh",
-   "answer_full": "60 dh",
-   "work": "<p class=\"frame\">100&nbsp;dh − 40&nbsp;dh = <span class=\"box\"></span> dh</p>",
+   "answer": "20 dh",
+   "answer_full": "20 dh",
+   "work": "<p class=\"frame\">100 dh − 80 dh = <span class=\"box\"></span> dh</p>",
    "boxes": 2,
    "teacher": {
-    "introduce": "In this problem Tom spends 40 dh.",
+    "introduce": "In this problem Tariq spends 80 dh.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
    }

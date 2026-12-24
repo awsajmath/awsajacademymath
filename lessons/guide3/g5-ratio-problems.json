@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "2 : 3 has 5 parts, so each part is 6.",
+   "ask": "How many blue counters?",
    "look_for": {
-    "right": "20",
-    "mistake": "Guesses without looking at the picture."
+    "right": "18",
+    "mistake": "Writing 12, the red counters."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How many pencils go with 12 pens?",
    "look_for": {
-    "right": "1: 20 · 2: 8 red, 4 blue · 3: 8 · 15 · 4: 20 · 5: 20",
+    "right": "1: 20 · 2: 8 red, 4 blue · 3: 8 · 15 · 4: 20 · 5: 18",
     "mistake": "Writing 14 by adding 9 to both."
    }
   },
@@ -219,11 +219,11 @@
   },
   {
    "n": 25,
-   "say": "2 : 3 has 5 parts, so each part is 6.",
-   "ask": "How many blue counters?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "18",
-    "mistake": "Writing 12, the red counters."
+    "right": "20",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

@@ -1,0 +1,19 @@
+{
+ "id": "G5_Fractions_to_percentages",
+ "module": "g5_fractions_to_percentages",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Change 9 tenths to a percentage.\", work=fr(f'{sf(9, 10)} = {sf(\"{B}\", 100)} = {{B}}%'), a=\"90 hundredths = 90%.\")",
+   "num": {
+    "7": "9",
+    "70": "90"
+   },
+   "g3": {
+    "ask": "What is 9/10 as a percent?",
+    "right": "90 hundredths = 90%.",
+    "mistake": "Writes 9%: multiplies the bottom by 10 but not the top."
+   },
+   "line": "9 tenths = 90 hundredths = 90% (× 10)."
+  }
+ }
+}

@@ -160,21 +160,20 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-2": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the value of the 6 in 6,215.",
   "steps": [
-   "The counters are gray: the column tells their value. Write each count in its box.",
-   "Thousands: 1. Hundreds: 7. Tens: 6. Ones: 2.",
-   "Read the digits from the left.",
-   "So the number is 1,762."
+   "Write 6,215 in a place value chart. Find the 6.",
+   "The 6 is in the thousands column.",
+   "A digit there is worth that many thousands.",
+   "So the 6 is worth 6,000. Pick d."
   ],
-  "why": "Each count is the digit in its column: 1 thousand, 7 hundreds, 6 tens and 2 ones is 1,762.",
+  "why": "The 6 is in the thousands column: 6 thousands is 6,000.",
   "say": [
-   "Count each column.",
-   "Read the digits from the left.",
-   "The number is 1,762."
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 thousands is 6,000."
   ],
-  "answer": "The number is 1,762.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "d) 6,000. The 6 is worth 6,000."
  },
  "exit-0": {
   "goal": "We find: the value of the 7 in 7,004.",
@@ -195,20 +194,21 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]]}, {"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = ?"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["7,004"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "eq", "rows": ["7 thousands = 7,000"]}]]
  },
  "youdo-4": {
-  "goal": "We find: the value of the 6 in 6,215.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Write 6,215 in a place value chart. Find the 6.",
-   "The 6 is in the thousands column.",
-   "A digit there is worth that many thousands.",
-   "So the 6 is worth 6,000. Pick d."
+   "The counters are gray: the column tells their value. Write each count in its box.",
+   "Thousands: 1. Hundreds: 7. Tens: 6. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 1,762."
   ],
-  "why": "The 6 is in the thousands column: 6 thousands is 6,000.",
+  "why": "Each count is the digit in its column: 1 thousand, 7 hundreds, 6 tens and 2 ones is 1,762.",
   "say": [
-   "Find the digit.",
-   "Its column tells its value.",
-   "6 thousands is 6,000."
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 1,762."
   ],
-  "answer": "d) 6,000. The 6 is worth 6,000."
+  "answer": "The number is 1,762.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
   "goal": "We find: the missing part in 5,094 = ? + 90 + 4.",

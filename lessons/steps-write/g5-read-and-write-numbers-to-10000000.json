@@ -344,6 +344,22 @@
   "answer": "five million, four hundred eight thousand, one hundred ninety"
  },
  "youdo-2": {
+  "goal": "We find: four million, two hundred thousand, sixty in digits.",
+  "steps": [
+   "Four million: write 4.",
+   "Two hundred thousand: write 200.",
+   "Sixty needs 3 digits: 0, 6, 0.",
+   "So the number is 4,200,060."
+  ],
+  "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
+  "say": [
+   "Millions: 4.",
+   "Then 200.",
+   "Then 060."
+  ],
+  "answer": "4,200,060"
+ },
+ "youdo-3": {
   "goal": "We find: 7,362,045 in words.",
   "steps": [
    "Split 7,362,045 at the commas: 7, 362, 045.",
@@ -359,22 +375,6 @@
    "Say million, thousand."
   ],
   "answer": "seven million, three hundred sixty-two thousand, forty-five"
- },
- "youdo-3": {
-  "goal": "We find: four million, two hundred thousand, sixty in digits.",
-  "steps": [
-   "Four million: write 4.",
-   "Two hundred thousand: write 200.",
-   "Sixty needs 3 digits: 0, 6, 0.",
-   "So the number is 4,200,060."
-  ],
-  "why": "Each group after a comma has 3 digits; 0 holds the empty places.",
-  "say": [
-   "Millions: 4.",
-   "Then 200.",
-   "Then 060."
-  ],
-  "answer": "4,200,060"
  },
  "youdo-4": {
   "goal": "We find: 3,704,215 in parts by place.",

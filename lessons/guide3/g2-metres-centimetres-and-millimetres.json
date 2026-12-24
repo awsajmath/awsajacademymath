@@ -15,13 +15,13 @@
   {"n": 13, "say": "Count the small mm marks in 1 cm on a ruler.", "ask": "How many cm is 10 mm?", "look_for": {"right": "1", "mistake": "Writes 10: copies the mm number and does not change the unit."}},
   {"n": 14, "say": "Change 4 cm into mm, then compare.", "ask": "Which animal is longer?", "look_for": {"right": "40 mm, so the worm is longer", "mistake": "Circling the beetle because 6 > 4."}},
   {"n": 15, "say": "A football field is very long.", "ask": "What is the best unit for the field?", "look_for": {"right": "m", "mistake": "Circles cm: does not see the field is far longer than a ruler."}},
-  {"n": 16, "say": "A crayon is small but not tiny, so we use cm.", "ask": "What is the best unit for the crayon?", "look_for": {"right": "cm", "mistake": "Circling mm because it is small."}},
+  {"n": 16, "say": "Change 6 cm into mm, then compare.", "ask": "Which length is longer?", "look_for": {"right": "60 mm, so 6 cm is longer", "mistake": "Circling 50 mm because 50 > 6."}},
   {"n": 17, "say": "1 cm is 10 mm, so it is longer.", "ask": "Which sign goes between 1 cm and 1 mm?", "look_for": {"right": ">", "mistake": "Writing = because the number is the same."}},
   {"n": 18, "say": "1 m is the same as 100 cm.", "ask": "How many cm make 1 m?", "look_for": {"right": "100", "mistake": "Writes 10: mixes up cm and mm."}},
   {"n": 19, "say": "Change 1 m to cm, then compare.", "ask": "Who is taller, Mariam or Omar?", "look_for": {"right": "1 m = 100 cm, so Omar is taller", "mistake": "Circling Mariam: thinking 1 m is more."}},
-  {"n": 20, "say": "Let's check your You Do answers.", "ask": "Who is taller, Mariam or Omar?", "look_for": {"right": "1: m · 2: cm · 3: > · 4: 100 · 5: 1 m = 100 cm, so Omar is taller", "mistake": "Circling Mariam: thinking 1 m is more."}},
+  {"n": 20, "say": "Let's check your You Do answers.", "ask": "Who is taller, Mariam or Omar?", "look_for": {"right": "1: m · 2: 60 mm, so 6 cm is longer · 3: > · 4: 100 · 5: 1 m = 100 cm, so Omar is taller", "mistake": "Circling Mariam: thinking 1 m is more."}},
   {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "Which sign goes between 50 cm and 1 m?", "look_for": {"right": "1: < (1 m = 100 cm) · 2: 80 mm, so 94 mm is longer", "mistake": "Writing > because 50 is more than 1."}},
   {"n": 22, "say": "Change to the same unit, then order.", "ask": "What is the shortest length?", "look_for": {"right": "2 cm, 98 cm, 3 m", "mistake": "Putting 3 m first: the smallest number."}},
-  {"n": 23, "say": "Change 6 cm into mm, then compare.", "ask": "Which length is longer?", "look_for": {"right": "60 mm, so 6 cm is longer", "mistake": "Circling 50 mm because 50 > 6."}},
+  {"n": 23, "say": "A crayon is small but not tiny, so we use cm.", "ask": "What is the best unit for the crayon?", "look_for": {"right": "cm", "mistake": "Circling mm because it is small."}},
   {"n": 24, "say": "Think how big the number is if we use mm.", "ask": "Is Khawla right?", "look_for": {"right": "No. You can, but the number is very big. The best unit is m.", "mistake": "Circles Yes: thinks a small unit cannot measure a big object."}}
  ]}

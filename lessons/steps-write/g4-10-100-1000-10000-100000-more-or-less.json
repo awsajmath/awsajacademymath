@@ -216,18 +216,25 @@
   "answer": "10 more than 45,627 is 45,637."
  },
  "youdo-1": {
-  "goal": "We find: 100 less than 83,950.",
+  "goal": "We decide: do 9,492, 9,502, 9,512 go up by 100?",
   "steps": [
-   "Find the hundreds: 9.",
-   "Take 1: 9 − 1 = 8.",
-   "So 100 less than 83,950 is 83,850."
+   "Find the first jump: 9,502 − 9,492 = 10.",
+   "Find the next jump: 9,512 − 9,502 = 10.",
+   "A jump of 100 is much longer than these jumps.",
+   "So circle False. They go up by 10."
   ],
-  "why": "100 less changes only the hundreds digit.",
+  "why": "Each jump adds 1 ten. From 9,492 the tens pass 9, so the hundreds change too.",
   "say": [
-   "100 less: the hundreds change.",
-   "100 less than 83,950 is 83,850."
+   "I find each jump.",
+   "Each jump is 10.",
+   "It is False."
   ],
-  "answer": "100 less than 83,950 is 83,850."
+  "answer": "False. The numbers go up by 10.",
+  "pic": {"fp": "1i59rd1", "make": [["Build 9,492 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 4, "T": 9, "O": 2}]}], ["Add 1 ten. Now there are 10 tens. Exchange them for 1 hundred.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 4, "T": 10, "O": 2}], "add": {"T": 1}, "hl": ["T"]}], ["Now it is 9,502. Which counter did you add to get here?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 5, "O": 2}], "add": {"H": 1}}], ["Add 1 ten again. It is 9,512. Did you add tens or hundreds?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 5, "T": 1, "O": 2}], "add": {"T": 1}}]], "see": [["Write the numbers in a chart. Look at the tens: 9, then 0, then 1.", {"k": "pv", "cols": "Th H T O", "rows": ["9,492", "9,502", "9,512"], "hl": ["T"]}], ["Mark the 3 numbers on a line. How big is each jump?", {"k": "line", "lo": 9492, "hi": 9592, "step": 10, "lab": [9492, 9502, 9512, 9592], "pts": [[9492, null], [9502, null], [9512, null]], "jumps": [[9492, 9502, "?"], [9502, 9512, "?"]]}], ["Now draw a jump of 100 under the line. Is it the same size as the small jumps?", {"+": 1, "jumps": [[9492, 9502, ""], [9502, 9512, ""], [9492, 9592, "100", "b"]]}], ["So circle True or False. Write how much the numbers go up by.", [{"k": "line", "lo": 9492, "hi": 9592, "step": 10, "lab": [9492, 9502, 9512, 9592], "pts": [[9492, null], [9502, null], [9512, null]], "jumps": [[9492, 9502, "?"], [9502, 9512, "?"]]}, {"k": "cards", "items": ["True", "False"]}]]], "w": [1, 1, 2, 3]},
+  "fill": [
+   "+10",
+   "+10"
+  ]
  },
  "youdo-2": {
   "goal": "We find: 1,000 more than 256,301.",
@@ -360,42 +367,18 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: do 9,492, 9,502, 9,512 go up by 100?",
+  "goal": "We find: 100 less than 83,950.",
   "steps": [
-   "Find the first jump: 9,502 − 9,492 = 10.",
-   "Find the next jump: 9,512 − 9,502 = 10.",
-   "A jump of 100 is much longer than these jumps.",
-   "So circle False. They go up by 10."
+   "Find the hundreds: 9.",
+   "Take 1: 9 − 1 = 8.",
+   "So 100 less than 83,950 is 83,850."
   ],
-  "why": "Each jump adds 1 ten. From 9,492 the tens pass 9, so the hundreds change too.",
+  "why": "100 less changes only the hundreds digit.",
   "say": [
-   "I find each jump.",
-   "Each jump is 10.",
-   "It is False."
+   "100 less: the hundreds change.",
+   "100 less than 83,950 is 83,850."
   ],
-  "answer": "False. The numbers go up by 10.",
-  "pic": {
-   "fp": "1i59rd1",
-   "make": [
-    ["Build 9,492 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 4, "T": 9, "O": 2}]}],
-    ["Add 1 ten. Now there are 10 tens. Exchange them for 1 hundred.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 4, "T": 10, "O": 2}], "add": {"T": 1}, "hl": ["T"]}],
-    ["Now it is 9,502. Which counter did you add to get here?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 5, "O": 2}], "add": {"H": 1}}],
-    ["Add 1 ten again. It is 9,512. Did you add tens or hundreds?", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 9, "H": 5, "T": 1, "O": 2}], "add": {"T": 1}}]
-   ],
-   "see": [
-    ["Write the numbers in a chart. Look at the tens: 9, then 0, then 1.", {"k": "pv", "cols": "Th H T O", "rows": ["9,492", "9,502", "9,512"], "hl": ["T"]}],
-    ["Mark the 3 numbers on a line. How big is each jump?", {"k": "line", "lo": 9492, "hi": 9592, "step": 10, "lab": [9492, 9502, 9512, 9592], "pts": [[9492, null], [9502, null], [9512, null]], "jumps": [[9492, 9502, "?"], [9502, 9512, "?"]]}],
-    ["Now draw a jump of 100 under the line. Is it the same size as the small jumps?", {"+": 1, "jumps": [[9492, 9502, ""], [9502, 9512, ""], [9492, 9592, "100", "b"]]}],
-    ["So circle True or False. Write how much the numbers go up by.", [{"k": "line", "lo": 9492, "hi": 9592, "step": 10, "lab": [9492, 9502, 9512, 9592], "pts": [[9492, null], [9502, null], [9512, null]], "jumps": [[9492, 9502, "?"], [9502, 9512, "?"]]}, {"k": "cards", "items": ["True", "False"]}]]
-   ],
-   "w": [
-    1,
-    1,
-    2,
-    3
-   ]
-  },
-  "fill": ["+10", "+10"]
+  "answer": "100 less than 83,950 is 83,850."
  },
  "youdo-7": {
   "goal": "We decide: is 10 more than 312,368 equal to 3,123,680?",

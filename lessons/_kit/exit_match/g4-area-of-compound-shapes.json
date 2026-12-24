@@ -1,0 +1,172 @@
+{
+ "id": "G4_Area_of_compound_shapes",
+ "module": "g4_area_of_compound_shapes",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the area. Split it into rectangles.\", svg=tri([(0, 0), (3, 0), (3, 4), (8, 4), (8, 8), (0, 8)], s=30, fs=32, labels=[\"3 cm\", \"4 cm\", \"5 cm\", \"4 cm\", \"8 cm\", \"8 cm\"]), work=fr(\"{S} cm²\"), a=\"44 cm²\")",
+   "num": {
+    "2": "3",
+    "3": "4",
+    "6": "5",
+    "5": "4",
+    "16": "24",
+    "30": "20",
+    "46": "44",
+    "40": "32"
+   },
+   "fix": [
+    [
+     "3 rectangles",
+     "2 rectangles"
+    ],
+    [
+     "the 3 areas",
+     "the 2 areas"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the area of the shape in problem 1?",
+    "right": "1: 44 cm² · 2: 36 m²",
+    "mistake": "1: writes 64 cm²: multiplies 8 × 8 and forgets the missing corner."
+   },
+   "keep": [
+    {
+     "k": "shape",
+     "shapes": [
+      {
+       "p": [
+        [
+         0,
+         0
+        ],
+        [
+         8,
+         0
+        ],
+        [
+         8,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         0,
+         8
+        ]
+       ],
+       "sides": [
+        "8 cm",
+        "4 cm",
+        "5 cm",
+        "4 cm",
+        "3 cm",
+        "8 cm"
+       ],
+       "cut": [
+        [
+         3,
+         0,
+         3,
+         4
+        ]
+       ]
+      }
+     ]
+    },
+    [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          8
+         ],
+         [
+          0,
+          8
+         ]
+        ],
+        "sides": [
+         "3 cm",
+         "8 cm",
+         "",
+         ""
+        ],
+        "in": "A"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "3 × 8 = 24"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          5,
+          0
+         ],
+         [
+          5,
+          4
+         ],
+         [
+          0,
+          4
+         ]
+        ],
+        "sides": [
+         "5 cm",
+         "4 cm",
+         "",
+         ""
+        ],
+        "in": "B"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "5 × 4 = 20"
+      ]
+     }
+    ],
+    {
+     "k": "eq",
+     "rows": [
+      "24 + 20 = 44"
+     ]
+    }
+   ],
+   "line": "44 cm²: splits and adds."
+  }
+ }
+}

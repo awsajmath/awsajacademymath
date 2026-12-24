@@ -1,0 +1,14 @@
+{
+ "id": "PK_Find_0_to_5",
+ "module": "pk_find_0_to_5",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "Which plate has 0 dates?",
+  "mistake": "Circles a plate that has dates."
+ }
+}

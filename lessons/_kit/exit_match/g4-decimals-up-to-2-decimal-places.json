@@ -1,0 +1,13 @@
+{
+ "id": "G4_Decimals_up_to_2_decimal_places",
+ "module": "g4_decimals_up_to_2_decimal_places",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "mistake": "Writes 4 tenths for the 4 in 8.04: does not see the 0 in the tenths place."
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "G3_Patterns_on_the_multiplication_table",
+ "module": "g3_patterns_on_the_multiplication_table",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-2"
+  ]
+ ],
+ "answers3": {
+  "ask": "When is a product odd?",
+  "mistake": "Circles odd for 4 × 7: sees the 7, not the even number 4."
+ }
+}

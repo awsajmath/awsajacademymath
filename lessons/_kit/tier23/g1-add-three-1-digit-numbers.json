@@ -26,6 +26,7 @@
   "9d03ede2eb": "Give the first step: 6 + 4 = 10 is written. Student does 10 + 7.",
   "6820da6ce4": "Smaller: 9 + ? = 10 first. Then 9 + ? = 14.",
   "b17a17b2a4": "Give the first step: 6 + 6 = 12 is written. Student does 12 + 5.",
-  "66437f816c": "Choice of 2: show only 9 + 1 + 5 and 9 + 1 + 4. Ask, which makes 15?"
+  "66437f816c": "Choice of 2: show only 9 + 1 + 5 and 9 + 1 + 4. Ask, which makes 15?",
+  "590f916ee9": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

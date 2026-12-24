@@ -1,0 +1,13 @@
+{
+ "id": "G4_Numbers_to_1000000",
+ "module": "g4_numbers_to_1000000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "mistake": "Circles 4 or 400 in problem 3: does not count the places from the right."
+ }
+}

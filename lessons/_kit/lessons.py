@@ -1206,6 +1206,8 @@ def _load_defs():
 _load_defs()
 # a new Extra Practice problem for every We Do problem that Extra Practice used to repeat (extra_new.py, Tim, 23 Dec)
 import extra_new as _XN; _XN.add_items(LESSONS, globals())
+# practice that matches the exit ticket: new numbers for repeated exits, You Do problems on the exit skill (exit_match.py, Tim, 24 Dec)
+import exit_match as _EM; _EM.change(LESSONS, globals())
 
 
 # ---------- arrowheads (check_arrows.py): every head drawn as a small triangle sits with its tip on the end of its line

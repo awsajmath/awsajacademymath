@@ -176,20 +176,21 @@
   "answer": "5 + 2 + 0 = 7 insects."
  },
  "youdo-0": {
-  "goal": "We find: how many children chose yellow.",
+  "goal": "We find: the least popular color.",
   "steps": [
-   "Find the yellow row.",
-   "The key: 1 circle = 1 child.",
-   "Count the circles in the yellow row.",
-   "So there are 6 circles. 6 children chose yellow."
+   "1 circle is 1 child.",
+   "Look at the end of each row.",
+   "The shortest row shows the fewest children.",
+   "So green is the least popular. It has only 1 circle."
   ],
-  "why": "Each circle is 1, so we count the circles.",
+  "why": "Least popular means the fewest children chose it.",
   "say": [
-   "Find the yellow row.",
-   "Count the circles.",
-   "6 children chose yellow."
+   "1 circle is 1 child.",
+   "The shortest row is the least.",
+   "Green is the least popular."
   ],
-  "answer": "6 children chose yellow."
+  "answer": "Green is the least popular color.",
+  "pic": {"fp": "8wd38y", "make": [["Make a row of counters for yellow. 1 counter for each circle.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}]]]}], ["Make a row for green, for blue and for purple.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[1, "g"]], {"lab": "green", "per": 11}], ["cu", [[2, "b"]], {"lab": "blue", "per": 11}], ["cu", [[5, "p"]], {"lab": "purple", "per": 11}]]]}], ["Line them up at the start. Find the shortest row.", {"k": "gk", "p": [["col", ["cu", [[6, "y"]], {"lab": "yellow", "per": 11}], ["cu", [[1, "g"]], {"lab": "green", "per": 11}], ["cu", [[2, "b"]], {"lab": "blue", "per": 11}], ["cu", [[5, "p"]], {"lab": "purple", "per": 11}]]]}]], "see": [["Look at the key. 1 circle is 1 child.", {"k": "own", "marks": [["ring", 191, 5, 250, 51]]}], ["Slide your finger to the end of each row.", {"k": "own", "marks": [["arrow", 142, 183, 432, 183, "r"], ["arrow", 142, 243, 190, 243, "r"], ["arrow", 142, 303, 238, 303, "r"], ["arrow", 142, 363, 385, 363, "r"]]}], ["Least popular means the fewest children. Look for the shortest row.", [{"k": "own", "h": 300}, {"k": "cards", "items": ["yellow", "green", "blue", "purple"]}]], ["So circle the color with the shortest row.", {"k": "own"}]]}
  },
  "youdo-2": {
   "goal": "We find: how many children chose blue.",
@@ -601,256 +602,20 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: the least popular color.",
+  "goal": "We find: how many children chose yellow.",
   "steps": [
-   "1 circle is 1 child.",
-   "Look at the end of each row.",
-   "The shortest row shows the fewest children.",
-   "So green is the least popular. It has only 1 circle."
+   "Find the yellow row.",
+   "The key: 1 circle = 1 child.",
+   "Count the circles in the yellow row.",
+   "So there are 6 circles. 6 children chose yellow."
   ],
-  "why": "Least popular means the fewest children chose it.",
+  "why": "Each circle is 1, so we count the circles.",
   "say": [
-   "1 circle is 1 child.",
-   "The shortest row is the least.",
-   "Green is the least popular."
+   "Find the yellow row.",
+   "Count the circles.",
+   "6 children chose yellow."
   ],
-  "answer": "Green is the least popular color.",
-  "pic": {
-   "fp": "8wd38y",
-   "make": [
-    [
-     "Make a row of counters for yellow. 1 counter for each circle.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           6,
-           "y"
-          ]
-         ],
-         {
-          "lab": "yellow",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Make a row for green, for blue and for purple.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           6,
-           "y"
-          ]
-         ],
-         {
-          "lab": "yellow",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           1,
-           "g"
-          ]
-         ],
-         {
-          "lab": "green",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           2,
-           "b"
-          ]
-         ],
-         {
-          "lab": "blue",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           5,
-           "p"
-          ]
-         ],
-         {
-          "lab": "purple",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ],
-    [
-     "Line them up at the start. Find the shortest row.",
-     {
-      "k": "gk",
-      "p": [
-       [
-        "col",
-        [
-         "cu",
-         [
-          [
-           6,
-           "y"
-          ]
-         ],
-         {
-          "lab": "yellow",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           1,
-           "g"
-          ]
-         ],
-         {
-          "lab": "green",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           2,
-           "b"
-          ]
-         ],
-         {
-          "lab": "blue",
-          "per": 11
-         }
-        ],
-        [
-         "cu",
-         [
-          [
-           5,
-           "p"
-          ]
-         ],
-         {
-          "lab": "purple",
-          "per": 11
-         }
-        ]
-       ]
-      ]
-     }
-    ]
-   ],
-   "see": [
-    [
-     "Look at the key. 1 circle is 1 child.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "ring",
-        191,
-        5,
-        250,
-        51
-       ]
-      ]
-     }
-    ],
-    [
-     "Slide your finger to the end of each row.",
-     {
-      "k": "own",
-      "marks": [
-       [
-        "arrow",
-        142,
-        183,
-        432,
-        183,
-        "r"
-       ],
-       [
-        "arrow",
-        142,
-        243,
-        190,
-        243,
-        "r"
-       ],
-       [
-        "arrow",
-        142,
-        303,
-        238,
-        303,
-        "r"
-       ],
-       [
-        "arrow",
-        142,
-        363,
-        385,
-        363,
-        "r"
-       ]
-      ]
-     }
-    ],
-    [
-     "Least popular means the fewest children. Look for the shortest row.",
-     [
-      {
-       "k": "own",
-       "h": 300
-      },
-      {
-       "k": "cards",
-       "items": [
-        "yellow",
-        "green",
-        "blue",
-        "purple"
-       ]
-      }
-     ]
-    ],
-    [
-     "So circle the color with the shortest row.",
-     {
-      "k": "own"
-     }
-    ]
-   ]
-  }
+  "answer": "6 children chose yellow."
  },
  "youdo-4": {
   "goal": "We find: all the colors chosen by more than 4 children.",

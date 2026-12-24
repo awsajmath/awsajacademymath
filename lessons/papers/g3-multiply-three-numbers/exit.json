@@ -21,25 +21,25 @@
   {
    "id": "G3_Multiply_three_numbers-exit-1",
    "n": 1,
-   "prompt": "Work out 3 × 4 × 5. Circle the pair you multiply first.",
+   "prompt": "Work out 7 × 4 × 5. Circle the pair you multiply first.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Work out 3 × 4 × 5. Circle the pair you multiply first.\" Point to the picture.",
+   "read_aloud": "Say: \"Work out 7 × 4 × 5. Circle the pair you multiply first.\" Point to the picture.",
    "ccss": "3.OA.B.5",
    "source_lesson": {
     "title": "Multiply three numbers",
     "url": "lessons/g3-multiply-three-numbers/",
     "problem": "Exit 1"
    },
-   "answer": "60 (for example 4 × 5 = 20, 20 × 3 = 60)",
-   "answer_full": "60 (for example 4 × 5 = 20, 20 × 3 = 60)",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 74\" width=\"368\" height=\"74\"><text x=\"17.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"59.6\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"102.0\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"144.4\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"186.8\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"229.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect data-cell=\"0\" x=\"258.4\" y=\"4\" width=\"106\" height=\"66\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "answer": "140 (for example 4 × 5 = 20, 20 × 7 = 140)",
+   "answer_full": "140 (for example 4 × 5 = 20, 20 × 7 = 140)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 368 74\" width=\"368\" height=\"74\"><text x=\"17.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"59.6\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"102.0\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"144.4\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">×</text><text x=\"186.8\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><text x=\"229.2\" y=\"52.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><rect data-cell=\"0\" x=\"258.4\" y=\"4\" width=\"106\" height=\"66\" rx=\"6\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2.5\"/></svg>",
+   "inline_answer": true,
    "teacher": {
-    "introduce": "In this problem we work out 3 × 4 × 5.",
+    "introduce": "In this problem we work out 7 × 4 × 5.",
     "ell": "Read it aloud once.",
     "tier2": "Allow the multiplication chart."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G3_Multiply_three_numbers-exit-2",

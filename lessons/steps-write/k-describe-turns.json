@@ -63,20 +63,20 @@
  "exit-0": {
   "goal": "We decide: what turn is it.",
   "steps": [
-   "Look at the start: right. Look at the end: left.",
-   "Turn your pencil from the start to the end. Count: 1, 2.",
-   "2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "Look at the start: left. Look at the end: up.",
+   "Turn your pencil from the start to the end. Count: 1.",
+   "1 quarter of the way around is a quarter turn.",
+   "So circle a) quarter turn."
   ],
-  "why": "Right to left faces the other way, and that is halfway around.",
+  "why": "Left to up is 1 of the 4 quarters of a full turn.",
   "say": [
-   "Right to left.",
-   "That is 2 quarters.",
-   "It is a half turn."
+   "Left to up.",
+   "That is 1 quarter.",
+   "It is a quarter turn."
   ],
-  "answer": "b) half turn.",
+  "answer": "a) quarter turn.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", -6, -6, 128, 164], ["ring", 180, -6, 128, 164]], "crop": [-12, -12, 326, 176]}, [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], {"gap": 40}]]}], {"k": "gk", "p": [["turn", 90, 180, "2 quarter turns"]]}, [{"k": "own", "marks": [], "h": 210}, {"k": "gk", "p": [["opt", ["a) quarter turn", ["b) half turn", "now"], "c) full turn"], {"per": 3}]]}]]
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["turn", 270, 90, "1"]]}, {"k": "gk", "p": [["turn", 270, 90, "1 quarter turn"]]}, {"k": "gk", "p": [["opt", [["a) quarter turn", "now"], "b) half turn", "c) full turn"], {"per": 3}]]}]
  },
  "exit-1": {
   "goal": "We decide: is it a quarter turn or a half turn.",

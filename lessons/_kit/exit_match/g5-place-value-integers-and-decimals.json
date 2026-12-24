@@ -1,0 +1,14 @@
+{
+ "id": "G5_Place_value_integers_and_decimals",
+ "module": "g5_place_value_integers_and_decimals",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-2"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is the 8 worth in 2.381?",
+  "mistake": "Writes 0.8 for the 8 in 2.381: does not count the places after the point."
+ }
+}

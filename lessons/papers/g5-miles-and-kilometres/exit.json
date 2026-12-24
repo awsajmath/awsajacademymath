@@ -44,19 +44,19 @@
   {
    "id": "G5_Miles_and_kilometres-exit-2",
    "n": 2,
-   "prompt": "Convert 40 km to miles.",
+   "prompt": "Convert 72 km to miles.",
    "kind": "number",
-   "answer_line": "40 km ≈ ___ miles",
-   "read_aloud": "Say: \"Convert 40 km to miles.\"",
+   "answer_line": "72 km ≈ ___ miles",
+   "read_aloud": "Say: \"Convert 72 km to miles.\"",
    "ccss": "5.MD.A.1",
    "source_lesson": {
     "title": "Miles and kilometers",
     "url": "lessons/g5-miles-and-kilometres/",
     "problem": "Exit 2"
    },
-   "answer": "25",
-   "answer_full": "25",
-   "work": "<p class=\"frame\">40 km ≈ <span class=\"box\"></span> miles</p>",
+   "answer": "45",
+   "answer_full": "45",
+   "work": "<p class=\"frame\">72 km ≈ <span class=\"box\"></span> miles</p>",
    "boxes": 2,
    "teacher": {
     "introduce": "In this problem we convert km to miles.",

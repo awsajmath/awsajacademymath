@@ -79,20 +79,20 @@
  "exit-0": {
   "goal": "We find: how many combinations.",
   "steps": [
-   "Draw a table: 3 hats down the side, 2 scarves across the top.",
+   "Draw a table: 6 hats down the side, 2 scarves across the top.",
    "Each box is 1 way. Each row has 2 ways.",
-   "Count in 2s, row by row: 2, 4, 6.",
-   "So 3 × 2 = 6. There are 6 combinations."
+   "Count in 2s, row by row: 2, 4, 6, 8, 10, 12.",
+   "So 6 × 2 = 12. There are 12 combinations."
   ],
   "why": "For every hat, there are 2 scarves, so we multiply.",
   "say": [
    "For every hat, 2 scarves.",
    "Multiply is equal groups.",
-   "3 × 2 = 6 combinations."
+   "6 × 2 = 12 combinations."
   ],
-  "answer": "3 × 2 = 6 combinations",
+  "answer": "6 × 2 = 12 combinations",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "", ""], ["hat 2", "", ""], ["hat 3", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "✓", "✓"], ["hat 2", "", ""], ["hat 3", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"]], "first": true}, [{"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"]], "first": true}, {"k": "eq", "rows": ["3 × 2 = 6"]}]]
+  "keep": [{"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "", ""], ["hat 2", "", ""], ["hat 3", "", ""], ["hat 4", "", ""], ["hat 5", "", ""], ["hat 6", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2"], "rows": [["hat 1", "✓", "✓"], ["hat 2", "", ""], ["hat 3", "", ""], ["hat 4", "", ""], ["hat 5", "", ""], ["hat 6", "", ""]], "first": true}, {"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"], ["hat 4", "✓", "✓", "8"], ["hat 5", "✓", "✓", "10"], ["hat 6", "✓", "✓", "12"]], "first": true}, [{"k": "tab", "head": ["", "scarf 1", "scarf 2", "Count"], "rows": [["hat 1", "✓", "✓", "2"], ["hat 2", "✓", "✓", "4"], ["hat 3", "✓", "✓", "6"], ["hat 4", "✓", "✓", "8"], ["hat 5", "✓", "✓", "10"], ["hat 6", "✓", "✓", "12"]], "first": true}, {"k": "eq", "rows": ["6 × 2 = 12"]}]]
  },
  "ido-1": {
   "goal": "We find: how many ways.",

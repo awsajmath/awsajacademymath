@@ -1,0 +1,14 @@
+{
+ "id": "PK_Verbal_counting_beyond_20",
+ "module": "pk_verbal_counting_beyond_20",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "What comes after 26?",
+  "mistake": "Circles 25: that comes before 26."
+ }
+}

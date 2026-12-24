@@ -339,28 +339,20 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how many pom-poms there are.",
+  "goal": "We find: how to draw 12 pom-poms.",
   "steps": [
    "This box is full. It has 10.",
-   "Count on from 10. How many?",
-   "So there are 13 pom-poms. Circle 13."
+   "Count on to 12. How many more?",
+   "So draw 2 pom-poms. 10 and 2 make 12."
   ],
-  "why": "A full box is 10, and then we count on.",
+  "why": "10 are in the box, and 2 more make 12.",
   "say": [
-   "10, 11, 12, 13.",
-   "13 has 10 and 3."
+   "10, 11, 12.",
+   "12 has 10 and 2."
   ],
-  "answer": "There are 13 pom-poms. 13 has 10 and 3.",
-  "pic": {
-   "fp": "2qzafa",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-50, -9, 424, 431], "marks": [["path", "M19 -5h286a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-286a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "y"], ["t", 346, 68, "10", "k", 38]], "h": 500},
-    {"k": "own", "crop": [-50, -9, 424, 431], "marks": [["t", 346, 68, "10", "k", 38], ["t", 50, 190, "11", "k", 24], ["t", 106, 190, "12", "k", 24], ["t", 162, 190, "? ", "o", 30]], "h": 500},
-    {"k": "own", "crop": [-50, -9, 424, 431], "marks": [["t", 346, 68, "10", "k", 38], ["t", 50, 190, "11", "k", 24], ["t", 106, 190, "12", "k", 24], ["t", 162, 190, "13", "b", 30], ["path", "M129 313h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]], "h": 500}
-   ]
-  }
+  "answer": "Draw 2 pom-poms. 12 has 10 and 2.",
+  "pic": {"fp": "wr73hb", "first": true, "see": [], "write": [{"k": "own", "crop": [-62, -9, 498, 365], "marks": [["path", "M9 -5h356a14 14 0 0 1 14 14v146a14 14 0 0 1 -14 14h-356a14 14 0 0 1 -14 -14v-146a14 14 0 0 1 14 -14Z", "y"], ["t", 408, 82, "10", "k", 38]], "h": 420}, {"k": "own", "crop": [-62, -9, 498, 365], "marks": [["t", 408, 82, "10", "k", 38], ["t", 47, 235, "11", "k", 26], ["t", 117, 235, "12", "k", 26], ["t", 408, 270, "?", "k", 30]], "h": 420}, {"k": "own", "crop": [-62, -9, 498, 365], "marks": [["t", 408, 82, "10", "k", 38], ["paint", "M23.2 235a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z", "r", 1], ["paint", "M93.2 235a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z", "r", 1], ["t", 47, 235, "11", "k", 24], ["t", 117, 235, "12", "k", 24], ["t", 408, 270, "2", "b", 46]], "h": 420}]},
+  "note": "The student may use any color and any 2 places."
  },
  "youdo-2": {
   "goal": "We find: how many pom-poms there are.",
@@ -414,29 +406,19 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: how to draw 12 pom-poms.",
+  "goal": "We find: how many pom-poms there are.",
   "steps": [
    "This box is full. It has 10.",
-   "Count on to 12. How many more?",
-   "So draw 2 pom-poms. 10 and 2 make 12."
+   "Count on from 10. How many?",
+   "So there are 13 pom-poms. Circle 13."
   ],
-  "why": "10 are in the box, and 2 more make 12.",
+  "why": "A full box is 10, and then we count on.",
   "say": [
-   "10, 11, 12.",
-   "12 has 10 and 2."
+   "10, 11, 12, 13.",
+   "13 has 10 and 3."
   ],
-  "answer": "Draw 2 pom-poms. 12 has 10 and 2.",
-  "pic": {
-   "fp": "wr73hb",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-62, -9, 498, 365], "marks": [["path", "M9 -5h356a14 14 0 0 1 14 14v146a14 14 0 0 1 -14 14h-356a14 14 0 0 1 -14 -14v-146a14 14 0 0 1 14 -14Z", "y"], ["t", 408, 82, "10", "k", 38]], "h": 420},
-    {"k": "own", "crop": [-62, -9, 498, 365], "marks": [["t", 408, 82, "10", "k", 38], ["t", 47, 235, "11", "k", 26], ["t", 117, 235, "12", "k", 26], ["t", 408, 270, "?", "k", 30]], "h": 420},
-    {"k": "own", "crop": [-62, -9, 498, 365], "marks": [["t", 408, 82, "10", "k", 38], ["paint", "M23.2 235a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z", "r", 1], ["paint", "M93.2 235a23.8 23.8 0 1 0 47.6 0a23.8 23.8 0 1 0 -47.6 0Z", "r", 1], ["t", 47, 235, "11", "k", 24], ["t", 117, 235, "12", "k", 24], ["t", 408, 270, "2", "b", 46]], "h": 420}
-   ]
-  },
-  "note": "The student may use any color and any 2 places."
+  "answer": "There are 13 pom-poms. 13 has 10 and 3.",
+  "pic": {"fp": "2qzafa", "first": true, "see": [], "write": [{"k": "own", "crop": [-50, -9, 424, 431], "marks": [["path", "M19 -5h286a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-286a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "y"], ["t", 346, 68, "10", "k", 38]], "h": 500}, {"k": "own", "crop": [-50, -9, 424, 431], "marks": [["t", 346, 68, "10", "k", 38], ["t", 50, 190, "11", "k", 24], ["t", 106, 190, "12", "k", 24], ["t", 162, 190, "? ", "o", 30]], "h": 500}, {"k": "own", "crop": [-50, -9, 424, 431], "marks": [["t", 346, 68, "10", "k", 38], ["t", 50, 190, "11", "k", 24], ["t", 106, 190, "12", "k", 24], ["t", 162, 190, "13", "b", 30], ["path", "M129 313h66a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]], "h": 500}]}
  },
  "youdo-4": {
   "goal": "We find: the number for each picture.",

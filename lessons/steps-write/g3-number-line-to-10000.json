@@ -180,21 +180,19 @@
   "answer": "The arrows point to 2,000 and 8,000."
  },
  "youdo-3": {
-  "goal": "We find: what each interval is worth, and the numbers the arrows point to.",
+  "goal": "We find: the midpoint of 7,000 and 8,000.",
   "steps": [
-   "There are 10 intervals from 0 to 5,000.",
-   "5,000 ÷ 10 = 500. Each interval is 500.",
-   "First arrow: 3 intervals after 0 is 1,500.",
-   "Second arrow: 4 intervals after 1,500 is 3,500.",
-   "So each interval is 500. The arrows point to 1,500 and 3,500."
+   "The difference is 8,000 − 7,000 = 1,000.",
+   "Half of 1,000 is 1,000 ÷ 2 = 500.",
+   "So the midpoint is 7,000 + 500 = 7,500."
   ],
-  "why": "Each interval is 500, so count on to each arrow.",
+  "why": "The midpoint is half the difference past the start.",
   "say": [
-   "Each interval is 500.",
-   "Count on to each arrow.",
-   "1,500 and 3,500."
+   "The midpoint is halfway.",
+   "Half of 1,000 is 500."
   ],
-  "answer": "Each interval is 500. The arrows point to 1,500 and 3,500."
+  "answer": "The midpoint is 7,000 + 500 = 7,500.",
+  "ask": "What is the midpoint of 7,000 and 8,000? // 1,000 ÷ 2 = [500] , The midpoint is [7,500]"
  },
  "youdo-6": {
   "goal": "We decide: does this line go up in 1,000s?",
@@ -457,18 +455,20 @@
   "answer": "Draw arrows on the 4th and 9th marks after 0."
  },
  "youdo-9": {
-  "goal": "We find: the midpoint of 7,000 and 8,000.",
+  "goal": "We find: what each interval is worth, and the numbers the arrows point to.",
   "steps": [
-   "The difference is 8,000 − 7,000 = 1,000.",
-   "Half of 1,000 is 1,000 ÷ 2 = 500.",
-   "So the midpoint is 7,000 + 500 = 7,500."
+   "There are 10 intervals from 0 to 5,000.",
+   "5,000 ÷ 10 = 500. Each interval is 500.",
+   "First arrow: 3 intervals after 0 is 1,500.",
+   "Second arrow: 4 intervals after 1,500 is 3,500.",
+   "So each interval is 500. The arrows point to 1,500 and 3,500."
   ],
-  "why": "The midpoint is half the difference past the start.",
+  "why": "Each interval is 500, so count on to each arrow.",
   "say": [
-   "The midpoint is halfway.",
-   "Half of 1,000 is 500."
+   "Each interval is 500.",
+   "Count on to each arrow.",
+   "1,500 and 3,500."
   ],
-  "answer": "The midpoint is 7,000 + 500 = 7,500.",
-  "ask": "What is the midpoint of 7,000 and 8,000? // 1,000 ÷ 2 = [500] , The midpoint is [7,500]"
+  "answer": "Each interval is 500. The arrows point to 1,500 and 3,500."
  }
 }
