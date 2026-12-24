@@ -80,7 +80,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "So there are 1 ten and 6 ones."
+   "So there is 1 ten and 6 ones."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -88,7 +88,7 @@
    "Then count the ones.",
    "1 ten and 6 ones."
   ],
-  "answer": "There are 1 ten and 6 ones.",
+  "answer": "There is 1 ten and 6 ones.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
