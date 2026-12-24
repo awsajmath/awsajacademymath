@@ -21,21 +21,21 @@
   {
    "id": "G4_Percentages_as_fractions-exit-1",
    "n": 1,
-   "prompt": "Write 24% as a fraction.",
+   "prompt": "Write 67% as a fraction.",
    "kind": "text",
-   "answer_line": "24% = ___ / ___",
-   "read_aloud": "Say: \"Write 24% as a fraction.\"",
+   "answer_line": "67% = ___ / ___",
+   "read_aloud": "Say: \"Write 67% as a fraction.\"",
    "ccss": "4.NF.C.6, 6.RP.A.3",
    "source_lesson": {
     "title": "Percentages as fractions",
     "url": "lessons/g4-percentages-as-fractions/",
     "problem": "Exit 1"
    },
-   "answer": "24/100",
-   "answer_full": "24/100",
-   "work": "<p class=\"big\">24% = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "answer": "67/100",
+   "answer_full": "67/100",
+   "work": "<p class=\"big\">67% = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
    "teacher": {
-    "introduce": "In this problem we write 24% as a fraction.",
+    "introduce": "In this problem we write 67% as a fraction.",
     "ell": "Read it aloud.",
     "tier2": "Allow a hundred square."
    }

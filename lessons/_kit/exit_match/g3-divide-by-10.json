@@ -1,0 +1,10 @@
+{
+ "id": "G3_Divide_by_10",
+ "module": "g3_divide_by_10",
+ "swap": [
+  [
+   "youdo-0",
+   "youdo-5"
+  ]
+ ]
+}

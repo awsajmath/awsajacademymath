@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Complete.",
    "kind": "text",
-   "answer_line": "A quarter turn is ___ right angle.\nA full turn is ___ right angles.",
+   "answer_line": "A half turn is ___ right angles.\nA three-quarter turn is ___ right angles.",
    "read_aloud": "Say: \"Complete.\"",
    "ccss": "2.G.A.1",
    "source_lesson": {
@@ -31,9 +31,9 @@
     "url": "lessons/g2-right-angles/",
     "problem": "Exit 1"
    },
-   "answer": "1. 4.",
-   "answer_full": "1. 4.",
-   "work": "<p class=\"frame\">A quarter turn is <span class=\"box\"></span> right angle.</p><p class=\"frame\">A full turn is <span class=\"box\"></span> right angles.</p>",
+   "answer": "2. 3.",
+   "answer_full": "2. 3.",
+   "work": "<p class=\"frame\">A half turn is <span class=\"box\"></span> right angles.</p><p class=\"frame\">A three-quarter turn is <span class=\"box\"></span> right angles.</p>",
    "teacher": {
     "introduce": "In this problem we link turns and right angles.",
     "ell": "Read the question aloud.",

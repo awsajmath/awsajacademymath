@@ -194,20 +194,20 @@
   }
  },
  "youdo-0": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: the numbers the arrows point to.",
   "steps": [
    "Each mark is 1 more.",
-   "Count on from 1: 2, 3, 4, 5.",
-   "Keep going: 6, 7, 8, 9.",
-   "So the missing numbers are 2, 5 and 9."
+   "First arrow: count on from 70: 71, 72.",
+   "Second arrow: count on from 72: 73, 74, 75, 76, 77.",
+   "So the arrows point to 72 and 77."
   ],
-  "why": "Each mark is 1 more than the mark before it.",
+  "why": "Each mark is 1 more, so count on to each arrow.",
   "say": [
    "Each mark is 1 more.",
-   "Count on from 1.",
-   "2, 5 and 9."
+   "Count on to each arrow.",
+   "72 and 77."
   ],
-  "answer": "The missing numbers are 2, 5 and 9."
+  "answer": "The arrows point to 72 and 77."
  },
  "exit-0": {
   "goal": "We find: the number the arrow points to.",
@@ -275,20 +275,20 @@
   "answer": "The missing numbers are 67, 70 and 72."
  },
  "youdo-5": {
-  "goal": "We find: the numbers the arrows point to.",
+  "goal": "We find: the missing numbers.",
   "steps": [
    "Each mark is 1 more.",
-   "First arrow: count on from 70: 71, 72.",
-   "Second arrow: count on from 72: 73, 74, 75, 76, 77.",
-   "So the arrows point to 72 and 77."
+   "Count on from 1: 2, 3, 4, 5.",
+   "Keep going: 6, 7, 8, 9.",
+   "So the missing numbers are 2, 5 and 9."
   ],
-  "why": "Each mark is 1 more, so count on to each arrow.",
+  "why": "Each mark is 1 more than the mark before it.",
   "say": [
    "Each mark is 1 more.",
-   "Count on to each arrow.",
-   "72 and 77."
+   "Count on from 1.",
+   "2, 5 and 9."
   ],
-  "answer": "The arrows point to 72 and 77."
+  "answer": "The missing numbers are 2, 5 and 9."
  },
  "youdo-6": {
   "goal": "We decide: which arrow shows each number.",

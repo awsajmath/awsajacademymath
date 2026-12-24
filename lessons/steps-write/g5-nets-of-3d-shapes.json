@@ -607,20 +607,20 @@
   }
  },
  "exit-1": {
-  "goal": "We decide: the 3D shape with 4 rectangles and 2 squares.",
+  "goal": "We decide: the 3D shape with 3 rectangles and 2 triangles.",
   "steps": [
-   "Count the faces: 4 + 2 = 6 faces.",
-   "A cube has 6 squares. A triangular prism has triangles. Neither fits.",
-   "So circle cuboid. 4 rectangles and 2 squares fold into a cuboid."
+   "Count the faces: 3 + 2 = 5 faces.",
+   "A cube and a cuboid have 6 faces. They have no triangles.",
+   "So circle triangular prism. 3 rectangles and 2 triangles fold into a triangular prism."
   ],
-  "why": "A cuboid has 6 faces. They can be 4 rectangles and 2 squares.",
+  "why": "A triangular prism has 5 faces: 3 rectangles and 2 triangles.",
   "say": [
-   "6 faces.",
-   "Not all squares, no triangles.",
-   "A cuboid."
+   "5 faces.",
+   "2 are triangles.",
+   "A triangular prism."
   ],
-  "answer": "b) cuboid",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "eq", "rows": ["4 + 2 = 6 faces"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "dim": [0, 2]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [2, 2], [0, 2]], "t": "2 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "t": "4 rectangles"}]}, {"k": "cards", "items": ["cube", "cuboid", "triangular prism"], "now": [1]}]]
+  "answer": "c) triangular prism",
+  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [2, 0], [1, 1.7]], "t": "2 triangles"}, {"p": [[0, 0], [3, 0], [3, 2], [0, 2]], "t": "3 rectangles"}]}, {"k": "eq", "rows": ["3 + 2 = 5 faces"]}], {"k": "gk", "p": [["row", ["sol", "cube", "cube: 6 faces"], ["sol", "cuboid", "cuboid: 6 faces"]]]}, {"k": "gk", "p": [["sol", "prism", "triangular prism: 5 faces"]]}]
  },
  "youdo-8": {
   "goal": "We find: the 3D shape that the net makes.",

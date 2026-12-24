@@ -398,28 +398,20 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how many counters in all.",
+  "goal": "We find: 2 parts that make 10.",
   "steps": [
-   "Look at the red and blue counters.",
-   "See 5. Count on. How many in all?",
-   "So 5 and 2 make 7. Circle 7."
+   "Look. The box needs 10 dots.",
+   "Draw 5 dots. How many more make 10?",
+   "So here is 1 way: 5 and 5 make 10."
   ],
-  "why": "The red ones are a part. The blue ones are a part.",
+  "why": "Each group is a part. All the dots are the whole.",
   "say": [
-   "I see 5 and 2.",
-   "5 and 2 make 7."
+   "I see 5 and 5.",
+   "5 and 5 make 10."
   ],
-  "answer": "There are 7 counters in all. 5 and 2 make 7.",
-  "pic": {
-   "fp": "1phi65o",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-46, -8, 400, 246]},
-    {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 34, 94, "6", "k", 30], ["t", 94, 94, "?", "k", 20]]},
-    {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 328, 94, "2", "k", 30], ["path", "M130 148h48a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "5 dots and 5 dots make 10 dots.",
+  "pic": {"fp": "1fp1bs", "first": true, "see": [], "write": [{"k": "own"}, {"k": "own", "marks": [["paint", "M57 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M99 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M57 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", 115, 196, "5", "k", 32], ["t", 310, 115, "?", "k", 30]]}, {"k": "own", "marks": [["paint", "M57 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M99 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M57 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M252 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M336 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M294 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M252 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M336 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", 115, 196, "5", "b", 38], ["t", 310, 196, "5", "b", 38]]}]},
+  "note": "Any 2 parts of 10 are right, for example 6 and 4, or 9 and 1."
  },
  "exit-1": {
   "goal": "We find: 2 parts that make 10.",
@@ -473,28 +465,18 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: 2 parts that make 10.",
+  "goal": "We find: how many counters in all.",
   "steps": [
-   "Look. The box needs 10 dots.",
-   "Draw 5 dots. How many more make 10?",
-   "So here is 1 way: 5 and 5 make 10."
+   "Look at the red and blue counters.",
+   "See 5. Count on. How many in all?",
+   "So 5 and 2 make 7. Circle 7."
   ],
-  "why": "Each group is a part. All the dots are the whole.",
+  "why": "The red ones are a part. The blue ones are a part.",
   "say": [
-   "I see 5 and 5.",
-   "5 and 5 make 10."
+   "I see 5 and 2.",
+   "5 and 2 make 7."
   ],
-  "answer": "5 dots and 5 dots make 10 dots.",
-  "pic": {
-   "fp": "1fp1bs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own"},
-    {"k": "own", "marks": [["paint", "M57 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M99 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M57 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["t", 115, 196, "5", "k", 32], ["t", 310, 115, "?", "k", 30]]},
-    {"k": "own", "marks": [["paint", "M57 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M99 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M57 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M141 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "r", 1], ["paint", "M252 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M336 78a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M294 115a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M252 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["paint", "M336 152a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z", "b", 1], ["t", 115, 196, "5", "b", 38], ["t", 310, 196, "5", "b", 38]]}
-   ]
-  },
-  "note": "Any 2 parts of 10 are right, for example 6 and 4, or 9 and 1."
+  "answer": "There are 7 counters in all. 5 and 2 make 7.",
+  "pic": {"fp": "1phi65o", "first": true, "see": [], "write": [{"k": "own", "crop": [-46, -8, 400, 246]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 34, 94, "6", "k", 30], ["t", 94, 94, "?", "k", 20]]}, {"k": "own", "crop": [-46, -8, 400, 246], "marks": [["ring", 6, 6, 296, 56], ["t", 328, 34, "5", "k", 30], ["t", 328, 94, "2", "k", 30], ["path", "M130 148h48a14 14 0 0 1 14 14v58a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-58a14 14 0 0 1 14 -14Z", "b"]]}]}
  }
 }

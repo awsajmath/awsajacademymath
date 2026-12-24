@@ -24,6 +24,8 @@
   "fb0c7f54da": "Area is base / times *perpendicular height*. / Not the slant side. | 10 × 6 = [60] cm². / I circle [b].",
   "bd5dd096f0": "Area is base / times *perpendicular height*. | [8] × 6 = 48. / The base is [8] cm.",
   "b4280adcea": "I use the *perpendicular height*, / not the slant side. | 5 × 4 = 20: [true]. / The slant side: [false]. / Same base and height: [true].",
-  "2af01dbe87": "Area is base / times *perpendicular height*. | 8 × 5 = [40] cm². / 6 × 6 = [36] cm². / [40] − [36] = [4] cm² greater."
+  "2af01dbe87": "Area is base / times *perpendicular height*. | 8 × 5 = [40] cm². / 6 × 6 = [36] cm². / [40] − [36] = [4] cm² greater.",
+  "57f47928b0": "Area is base / times *perpendicular height*. | 9 × 4 = [36] cm².",
+  "0ab661ca67": "Area is base / times *perpendicular height*. | 9 × [5] = 45. / The height is [5] cm."
  }
 }

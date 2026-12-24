@@ -21,19 +21,19 @@
   {
    "id": "G3_Understand_angles_as_turns-exit-1",
    "n": 1,
-   "prompt": "The arrow starts pointing up. It ends pointing right. Write the size and the direction of the turn.",
+   "prompt": "The arrow starts pointing up. It ends pointing left. Write the size and the direction of the turn.",
    "kind": "text",
    "answer_line": "a ___ turn\nDirection: ___",
-   "read_aloud": "Say: \"The arrow starts pointing up. It ends pointing right. Write the size and the direction of the turn.\" Point to the picture.",
+   "read_aloud": "Say: \"The arrow starts pointing up. It ends pointing left. Write the size and the direction of the turn.\" Point to the picture.",
    "ccss": "4.MD.C.5",
    "source_lesson": {
     "title": "Understand angles as turns",
     "url": "lessons/g3-understand-angles-as-turns/",
     "problem": "Exit 1"
    },
-   "answer": "a quarter turn clockwise",
-   "answer_full": "a quarter turn clockwise",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 178\" width=\"178\" height=\"178\"><circle cx=\"89.0\" cy=\"89.0\" r=\"81.6\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><polyline points=\"89.0,14.2 97.4,14.7 105.8,16.1 113.9,18.5 121.7,21.7 129.1,25.8 135.9,30.8 142.2,36.4 147.8,42.8 152.6,49.7 156.7,57.1 159.8,65.0 162.1,73.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><polygon points=\"166.4,88.5 151.6,69.2 169.1,64.4\" fill=\"#2f6fd1\" data-cell=\"0\"/><polygon points=\"82.6,89.0 82.6,55.5 76.9,55.5 89.0,31.2 101.1,55.5 95.4,55.5 95.4,89.0\" fill=\"#d9dde2\" stroke=\"#8a929b\" stroke-width=\"2.4\" data-cell=\"0\"/><polygon points=\"89.0,82.6 122.5,82.6 122.5,76.9 146.8,89.0 122.5,101.1 122.5,95.4 89.0,95.4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
+   "answer": "a quarter turn counterclockwise",
+   "answer_full": "a quarter turn counterclockwise",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 178 178\" width=\"178\" height=\"178\"><circle cx=\"89.0\" cy=\"89.0\" r=\"81.6\" fill=\"white\" stroke=\"#9aa3ad\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><polyline points=\"89.0,14.2 80.6,14.7 72.2,16.1 64.1,18.5 56.3,21.7 48.9,25.8 42.1,30.8 35.8,36.4 30.2,42.8 25.4,49.7 21.3,57.1 18.2,65.0 15.9,73.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"5\"/><polygon points=\"11.6,88.5 8.9,64.4 26.4,69.2\" fill=\"#2f6fd1\" data-cell=\"0\"/><polygon points=\"82.6,89.0 82.6,55.5 76.9,55.5 89.0,31.2 101.1,55.5 95.4,55.5 95.4,89.0\" fill=\"#d9dde2\" stroke=\"#8a929b\" stroke-width=\"2.4\" data-cell=\"0\"/><polygon points=\"89.0,95.4 55.5,95.4 55.5,101.1 31.2,89.0 55.5,76.9 55.5,82.6 89.0,82.6\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
    "work": "<p class=\"frame\">a <span class=\"box\"></span> turn</p><p class=\"frame\">Direction: <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we describe a turn.",

@@ -19,7 +19,7 @@
   {"n": 17, "say": "Share 16 into 2 equal groups.", "ask": "What is half of 16?", "look_for": {"right": "8", "mistake": "Writes 14, taking away 2."}},
   {"n": 18, "say": "Double 5 to find the whole.", "ask": "What is 5 + 5?", "look_for": {"right": "10", "mistake": "Writes 2 or 3: halves 5, not doubles it."}},
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "What is half of 16?", "look_for": {"right": "1: 3 · 2: 5 · 3: 8 · 4: 10", "mistake": "Writes 14 for half of 16, taking away 2."}},
-  {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What is half of 16?", "look_for": {"right": "8", "mistake": "Writes 14, taking away 2."}},
+  {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What is half of 14?", "look_for": {"right": "7", "mistake": "Writes 12, taking away 2."}},
   {"n": 21, "say": "Count the equal parts, then show half.", "ask": "How many parts do we color?", "look_for": {"right": "Color 1 of the 2 equal parts.", "mistake": "Colors both parts."}},
   {"n": 22, "say": "Count the parts and the shaded parts.", "ask": "How many parts are shaded?", "look_for": {"right": "C. one half", "mistake": "Circles one fourth, counting the white part."}},
   {"n": 23, "say": "Count the parts first.", "ask": "How many equal parts are there?", "look_for": {"right": "B. one half", "mistake": "Circles one whole because some is shaded."}},

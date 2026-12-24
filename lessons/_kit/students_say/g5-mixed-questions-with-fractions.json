@@ -25,6 +25,7 @@
   "40f245dbdd": "No brackets, / so *× before +*. | 2 thirds × 3 = [2]. / 2 thirds + 2 / = [2 and 2 thirds].",
   "591c159ddb": "A square has / *4 equal sides*. | 3 fourths × 4 / = [12 fourths] = [3] m. / I circle [a].",
   "8addda98df": "*× before +*, / unless there are brackets. | Line 1 [False]: [2 and 2 thirds]. / Lines 2 and 3 [True].",
-  "47edf365a8": "There are *2 steps*. / of means ×. | 2 thirds of 24 = [16] boys. / 1 fourth of [16] = [4]. / [4] boys wear glasses."
+  "47edf365a8": "There are *2 steps*. / of means ×. | 2 thirds of 24 = [16] boys. / 1 fourth of [16] = [4]. / [4] boys wear glasses.",
+  "8ce17f3ac1": "No brackets, / so *× before +*. | 3 fourths × 4 = [3]. / 3 fourths + 3 / = [3 and 3 fourths]."
  }
 }

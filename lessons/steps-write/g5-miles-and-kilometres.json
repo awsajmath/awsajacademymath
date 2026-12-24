@@ -128,20 +128,20 @@
   "keep": [-1, -1, -1, -1]
  },
  "exit-1": {
-  "goal": "We find: 40 km ≈ ? miles.",
+  "goal": "We find: 72 km ≈ ? miles.",
   "steps": [
    "Use the fact: 8 km ≈ 5 miles.",
-   "40 km is 5 times 8 km.",
+   "72 km is 9 times 8 km.",
    "Do the same to 5 miles.",
-   "So 40 km ≈ 5 × 5 = 25 miles."
+   "So 72 km ≈ 5 × 9 = 45 miles."
   ],
-  "why": "Both sides change by the same factor: × 5.",
+  "why": "Both sides change by the same factor: × 9.",
   "say": [
    "8 km ≈ 5 miles.",
    "Do the same to both.",
-   "40 km ≈ 25 miles."
+   "72 km ≈ 45 miles."
   ],
-  "answer": "40 km ≈ 25 miles.",
+  "answer": "72 km ≈ 45 miles.",
   "note": "The Exit key is empty; the answer is worked out from the guide.",
   "keep": [-1, -1, -1, -1]
  },

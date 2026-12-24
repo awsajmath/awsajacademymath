@@ -81,19 +81,22 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-2": {
-  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
+  "goal": "We find: 45 mL + 32 mL = ? mL",
   "steps": [
-   "There are 10 bottles. Each has 2 L.",
-   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
-   "That is 10 jumps.",
-   "So 10 × 2 = 20. The total is 20 L."
+   "Draw a bar model. The parts are 45 mL and 32 mL.",
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 mL + 32 mL = 77 mL."
   ],
-  "why": "10 jumps of 2 land on 20.",
+  "why": "We add ones with ones and tens with tens.",
   "say": [
-   "Count in 2s, 10 times.",
-   "10 × 2 = 20 L."
+   "Ones, then tens.",
+   "5 + 2 = 7.",
+   "4 + 3 = 7.",
+   "45 + 32 = 77 mL."
   ],
-  "answer": "The total volume is 20 L."
+  "answer": "45 mL + 32 mL = 77 mL."
  },
  "youdo-4": {
   "goal": "We find: where to draw the line for 5 spoons of 5 mL.",
@@ -301,22 +304,19 @@
   "answer": "70 mL − 20 mL = 50 mL."
  },
  "youdo-3": {
-  "goal": "We find: 45 mL + 32 mL = ? mL",
+  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
   "steps": [
-   "Draw a bar model. The parts are 45 mL and 32 mL.",
-   "Write 45 and 32 in columns, ones under ones.",
-   "Ones: 5 + 2 = 7.",
-   "Tens: 4 + 3 = 7. That is 70.",
-   "So 45 mL + 32 mL = 77 mL."
+   "There are 10 bottles. Each has 2 L.",
+   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "That is 10 jumps.",
+   "So 10 × 2 = 20. The total is 20 L."
   ],
-  "why": "We add ones with ones and tens with tens.",
+  "why": "10 jumps of 2 land on 20.",
   "say": [
-   "Ones, then tens.",
-   "5 + 2 = 7.",
-   "4 + 3 = 7.",
-   "45 + 32 = 77 mL."
+   "Count in 2s, 10 times.",
+   "10 × 2 = 20 L."
   ],
-  "answer": "45 mL + 32 mL = 77 mL."
+  "answer": "The total volume is 20 L."
  },
  "youdo-6": {
   "goal": "We find: how much drink Majid has left.",

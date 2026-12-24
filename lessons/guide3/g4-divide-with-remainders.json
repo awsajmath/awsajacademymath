@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "8 does not go into 7, so exchange 7 thousands for 70 hundreds.",
-   "ask": "What is 7,415 ÷ 8?",
+   "say": "Check if each remainder is less than the divisor.",
+   "ask": "Which answer is definitely wrong?",
    "look_for": {
-    "right": "7,415 ÷ 8 = 926 r 7",
-    "mistake": "Writes 926: forgets the remainder of 7."
+    "right": "B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)",
+    "mistake": "Picks A or C: does not compare the remainder with the divisor."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 27 ÷ 4 = 6 r 3 · 2: 3 ÷ 3 = 1, 9 ÷ 3 = 3, 4 ÷ 3 = 1 r 1, 17 ÷ 3 · 3: 7 ÷ 8 = 0 r 7, 74 ÷ 8 = 9 r 2, 21 ÷ 8 = 2 r · 4: 6,485 ÷ 6 = 1,080 r 5: 1,080 full packs, 5 bottles not packed",
+    "right": "1: 27 ÷ 4 = 6 r 3 · 2: 3 ÷ 3 = 1, 9 ÷ 3 = 3, 4 ÷ 3 = 1 r 1, 17 ÷ 3 · 3: B: a remainder of 5 is too big when dividing by 3 (A and C could be correct) · 4: 6,485 ÷ 6 = 1,080 r 5: 1,080 full packs, 5 bottles not packed",
     "mistake": "Writes a remainder bigger than the divisor."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Check if each remainder is less than the divisor.",
-   "ask": "Which answer is definitely wrong?",
+   "say": "8 does not go into 7, so exchange 7 thousands for 70 hundreds.",
+   "ask": "What is 7,415 ÷ 8?",
    "look_for": {
-    "right": "B: a remainder of 5 is too big when dividing by 3 (A and C could be correct)",
-    "mistake": "Picks A or C: does not compare the remainder with the divisor."
+    "right": "7,415 ÷ 8 = 926 r 7",
+    "mistake": "Writes 926: forgets the remainder of 7."
    }
   },
   {

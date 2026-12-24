@@ -213,25 +213,20 @@
   "seePics": [{"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 5.0, 154.0, 46.0], ["arrow", 166.0, 149.0, 214.0, 149.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["fill", 196.0, 110.0, 152.0, 44.0, "w"], ["t", 272.0, 132.0, "?", "r", 26], ["ring", 195.0, 109.0, 154.0, 46.0]]}]
  },
  "youdo-4": {
-  "goal": "We find: how many more chose orange than banana.",
+  "goal": "We find: the least popular fruit.",
   "steps": [
-   "Find orange and banana in the table.",
-   "Orange is 9 and banana is 4.",
-   "Draw 2 bars. Line them up. Find the extra part.",
-   "Subtract: 9 − 4.",
-   "So 9 − 4 = 5. 5 more chose orange than banana."
+   "Read the numbers: 7, 4, 9, 5.",
+   "“Least popular” means the smallest number.",
+   "4 is the smallest number.",
+   "So circle banana."
   ],
-  "why": "We match the 4 with 4. The part left over is the extra part.",
+  "why": "The smallest number means the fewest children chose it.",
   "say": [
-   "I line up the 2 bars.",
-   "I find the extra part.",
-   "9 − 4 = 5.",
-   "5 more chose orange."
+   "4 is the smallest.",
+   "Banana is the least popular."
   ],
-  "answer": "9 − 4 = 5. 5 more chose orange.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
-  "keep": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "5", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = 5"]}]],
-  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}]]
+  "answer": "Banana is the least popular fruit. 4 is the smallest number.",
+  "pic": {"fp": "lhjyu2", "make": [["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}], ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}], ["Now find the shortest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]], "see": [["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}], ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]], ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["“Least popular” means the smallest number of children. Look for the shortest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]], ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]]}
  },
  "youdo-6": {
   "goal": "We find: how many children there are in all.",
@@ -408,34 +403,25 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the least popular fruit.",
+  "goal": "We find: how many more chose orange than banana.",
   "steps": [
-   "Read the numbers: 7, 4, 9, 5.",
-   "“Least popular” means the smallest number.",
-   "4 is the smallest number.",
-   "So circle banana."
+   "Find orange and banana in the table.",
+   "Orange is 9 and banana is 4.",
+   "Draw 2 bars. Line them up. Find the extra part.",
+   "Subtract: 9 − 4.",
+   "So 9 − 4 = 5. 5 more chose orange than banana."
   ],
-  "why": "The smallest number means the fewest children chose it.",
+  "why": "We match the 4 with 4. The part left over is the extra part.",
   "say": [
-   "4 is the smallest.",
-   "Banana is the least popular."
+   "I line up the 2 bars.",
+   "I find the extra part.",
+   "9 − 4 = 5.",
+   "5 more chose orange."
   ],
-  "answer": "Banana is the least popular fruit. 4 is the smallest number.",
-  "pic": {
-   "fp": "lhjyu2",
-   "make": [
-    ["Make a cube train for apple: 7 cubes.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}]}],
-    ["Make a train for each row. Start at the same line.", {"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}],
-    ["Now find the shortest train. Which one is it?", [{"k": "bar", "rows": [{"lab": "apple", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "banana", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"], [1, "", "b"]]}, {"lab": "orange", "parts": [[1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"], [1, "", "g"]]}, {"lab": "grapes", "parts": [[1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"], [1, "", "p"]]}]}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
-   ],
-   "see": [
-    ["Look at the table. Point to each number. Read it.", {"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]]}],
-    ["The number is how many children. 7 children chose apple. Draw the bar.", [{"k": "own", "marks": [["ring", 196, 57, 152, 46]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 0, 0, 0], "max": 10, "step": 2}]],
-    ["Draw a bar for each row.", [{"k": "own", "marks": [["path", "M194 56H350V258H194Z", "o"]], "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
-    ["“Least popular” means the smallest number of children. Look for the shortest bar.", [{"k": "own", "h": 170}, {"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}]],
-    ["So circle the word under that bar.", [{"k": "chart", "as": "bar", "cats": ["apple", "banana", "orange", "grapes"], "vals": [7, 4, 9, 5], "max": 10, "step": 2}, {"k": "cards", "items": ["apple", "banana", "orange", "grapes"], "w": 4}]]
-   ]
-  }
+  "answer": "9 − 4 = 5. 5 more chose orange.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0]]}, {"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "5", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = 5"]}]],
+  "seePics": [{"k": "own", "h": 320, "marks": [["ring", 5.0, 161.0, 184.0, 46.0], ["ring", 5.0, 109.0, 184.0, 46.0], ["ring", 195.0, 161.0, 154.0, 46.0], ["ring", 195.0, 109.0, 154.0, 46.0]]}, {"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}], [{"k": "bar", "rows": [{"lab": "orange", "parts": [[9, "9", "r"]]}, {"lab": "banana", "parts": [[4, "4", "b"], [5, "?", "w", "d"]]}]}, {"k": "eq", "rows": ["9 − 4 = ?"]}]]
  },
  "youdo-1": {
   "goal": "We find: the most popular fruit.",

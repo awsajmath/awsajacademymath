@@ -20,7 +20,7 @@
   {"n": 18, "say": "Count up 40 dh to QR 4, then QR 1 to QR 5.", "ask": "Which change is right from QR 5?", "look_for": {"right": "QR 1 and 40 dh", "mistake": "Circles QR 2 and 60 dh: takes QR 3 from QR 5, copies the 60 dh."}},
   {"n": 19, "say": "Add the change to each price to check for QR 9.", "ask": "Which breakfast does Ms Noor buy?", "look_for": {"right": "Waffles (QR 9 − QR 4 and 25 dh = QR 4 and 75 dh)", "mistake": "Picks the omelet: but QR 5 and 75 dh plus the change makes QR 10."}},
   {"n": 20, "say": "Let's check your You Do answers.", "ask": "Which breakfast does Ms Noor buy?", "look_for": {"right": "1: QR 6 · 2: 30 dh · 3: 65 dh · 4: QR 1 and 25 dh · 5: QR 1 and 40 dh · 6: Waffles (QR 9 − QR 4 and 25 dh = QR 4 and 75 dh)", "mistake": "Looks for a breakfast at QR 4 and 25 dh: uses the change as the cost."}},
-  {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "What is the change for the pencil?", "look_for": {"right": "1: QR 4 · 2: QR 3 and 70 dh", "mistake": "Writes QR 4 and 30 dh: takes QR 1 from QR 5, copies the 30 dh."}},
+  {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "What is the change for the pencil?", "look_for": {"right": "1: QR 7 · 2: QR 3 and 70 dh", "mistake": "Writes QR 4 and 30 dh: takes QR 1 from QR 5, copies the 30 dh."}},
   {"n": 22, "say": "Count up from QR 2 and 50 dh to QR 5.", "ask": "Is the change QR 2 and 50 dh?", "look_for": {"right": "True", "mistake": "Circles False: counts up from QR 2 to QR 5 and forgets the 50 dh."}},
   {"n": 23, "say": "Find the total cost first, then count up to QR 10.", "ask": "How much change does Mr Khan get?", "look_for": {"right": "Total QR 6 and 45 dh. Change QR 3 and 55 dh.", "mistake": "Writes QR 6 and 45 dh: stops at the total cost."}}
  ]}

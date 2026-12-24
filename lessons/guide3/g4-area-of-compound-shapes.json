@@ -168,7 +168,7 @@
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the area of the shape in problem 1?",
    "look_for": {
-    "right": "1: 46 cm² · 2: 36 m²",
+    "right": "1: 44 cm² · 2: 36 m²",
     "mistake": "1: writes 64 cm²: multiplies 8 × 8 and forgets the missing corner."
    }
   },

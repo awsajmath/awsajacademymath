@@ -16,10 +16,10 @@
   {"n": 14, "say": "Do not guess by size; pair to check.", "ask": "Is 7 odd or even?", "look_for": {"right": "7 spots. One is left over: 7 is odd.", "mistake": "Says 7 is even because it is big."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the apple on its own", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the strawberry on its own", "mistake": "Guesses without looking at the picture."}},
-  {"n": 17, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the car on its own", "mistake": "Guesses without looking at the picture."}},
-  {"n": 18, "say": "Let's check our answers.", "ask": "Is 9 odd or even?", "look_for": {"right": "1: the lone apple: 7 is odd · 2: the lone strawberry: 5 is odd · 3: the lone car: 9 is odd", "mistake": "Says 9 is even because it is big."}},
+  {"n": 17, "say": "Draw 5 spots, then join them 2 by 2.", "ask": "Is 5 odd or even?", "look_for": {"right": "5 spots: 2 pairs and one left over, so 5 is odd.", "mistake": "Draws 4 or 6 spots and says even."}},
+  {"n": 18, "say": "Let's check our answers.", "ask": "Is 5 odd or even?", "look_for": {"right": "1: the lone apple: 7 is odd · 2: the lone strawberry: 5 is odd · 3: 5 spots: 2 pairs and one left over, so 5 is odd", "mistake": "Says 5 is even: does not see the one left over."}},
   {"n": 19, "say": "Put the counters in pairs and tell me.", "ask": "Is one left over?", "look_for": {"right": "4 is even; 5 is odd (one left over).", "mistake": "Says both are even: does not see the one left over."}},
   {"n": 20, "say": "Look for one left over.", "ask": "Where does everyone have a partner?", "look_for": {"right": "The group of 6 (at the top): 6 is even.", "mistake": "Circles the group with one left over."}},
   {"n": 21, "say": "Even means everyone has a partner.", "ask": "Which alien has an even number of eyes?", "look_for": {"right": "The green alien (4 eyes).", "mistake": "Circles the alien with 3 eyes."}},
-  {"n": 22, "say": "Draw 5 spots, then join them 2 by 2.", "ask": "Is 5 odd or even?", "look_for": {"right": "5 spots: 2 pairs and one left over, so 5 is odd.", "mistake": "Draws 4 or 6 spots and says even."}}
+  {"n": 22, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the car on its own", "mistake": "Guesses without looking at the picture."}}
  ]}

@@ -21,25 +21,25 @@
   {
    "id": "G2_Draw_polygons-exit-1",
    "n": 1,
-   "prompt": "Draw a rectangle that is not a square.",
+   "prompt": "Draw a rectangle. Make it 5 squares long and 2 squares wide.",
    "kind": "text",
    "answer_line": "",
-   "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture.",
+   "read_aloud": "Say: \"Draw a rectangle. Make it 5 squares long and 2 squares wide.\" Point to the picture.",
    "ccss": "2.G.A.1",
    "source_lesson": {
     "title": "Draw polygons",
     "url": "lessons/g2-draw-polygons/",
     "problem": "Exit 1"
    },
-   "answer": "Any rectangle with 2 long and 2 short sides.",
-   "answer_full": "Any rectangle with 2 long and 2 short sides.",
-   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 174\" width=\"358\" height=\"174\"><circle cx=\"18\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"18\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"64\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"110\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"156\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"202\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"248\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"294\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"18\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"64\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"110\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/><circle cx=\"340\" cy=\"156\" r=\"4.2\" fill=\"#555\" data-cell=\"0\"/></svg>",
+   "answer": "A rectangle with 2 sides of 5 squares and 2 sides of 2 squares.",
+   "answer_full": "A rectangle with 2 sides of 5 squares and 2 sides of 2 squares.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 358 174\" width=\"358\" height=\"174\"><line x1=\"18\" y1=\"18\" x2=\"18\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"64\" y1=\"18\" x2=\"64\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"18\" x2=\"110\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"18\" x2=\"156\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"202\" y1=\"18\" x2=\"202\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"18\" x2=\"248\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"294\" y1=\"18\" x2=\"294\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"18\" x2=\"340\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"18\" y1=\"18\" x2=\"340\" y2=\"18\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"18\" y1=\"64\" x2=\"340\" y2=\"64\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"18\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/><line x1=\"18\" y1=\"156\" x2=\"340\" y2=\"156\" stroke=\"#9fb4c8\" stroke-width=\"1.6\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we draw a rectangle.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G2_Draw_polygons-exit-2",

@@ -246,20 +246,21 @@
   "answer": "seven hundred thirty-five thousand, one hundred forty-eight"
  },
  "youdo-2": {
-  "goal": "We find: 219,563 in words.",
+  "goal": "We decide: which is seven hundred thousand, eleven?",
   "steps": [
-   "Split 219,563 at the comma: 219 and 563.",
-   "219 is two hundred nineteen: say thousand.",
-   "563 is five hundred sixty-three.",
-   "So 219,563 is two hundred nineteen thousand, five hundred sixty-three."
+   "Seven hundred thousand: 700 before the comma.",
+   "Eleven needs 3 digits after the comma: 011.",
+   "So circle b) 700,011."
   ],
-  "why": "Read each group of 3, then say its name.",
+  "why": "After the comma there are always 3 digits.",
   "say": [
-   "Split at the comma.",
-   "Read each group.",
-   "Say thousand."
+   "700 before the comma.",
+   "011 after it.",
+   "Circle b)."
   ],
-  "answer": "two hundred nineteen thousand, five hundred sixty-three"
+  "answer": "b) 700,011",
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "pic": {"fp": "1s1j9ox", "make": [["Build seven hundred thousand: 7 counters in the HTh column.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7}]}], ["Add eleven: 1 ten and 1 one.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}], "add": {"T": 1, "O": 1}}], ["Read the chart. An empty column is a 0. Find your number in the list.", [{"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}]}, {"k": "cards", "items": ["a) 711,000", "b) 700,011", "c) 70,011", "d) 700,110"], "w": 2}]]], "see": [["Split the words at the comma: the thousands part, then the ones part.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"]]}], ["Write the thousands part: 700. The ones part needs 3 digits for eleven.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"], ["700", "?"]]}], ["Write the choices in a chart. Which ones have 7 hundred thousands?", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["a)", "711,000"], ["b)", "700,011"], ["c)", "70,011"], ["d)", "700,110"]], "hl": ["HTh"]}], ["Now look at the ones part. Eleven is 0 hundreds, 1 ten and 1 one.", {"+": 1, "hl": ["H", "T", "O"]}], ["So circle the choice where both parts fit.", {"+": 1, "hl": []}]]}
  },
  "youdo-3": {
   "goal": "We find: the standard form of the parts shown.",
@@ -297,35 +298,20 @@
   "answer": "362,519 = 300,000 + 60,000 + 2,000 + 500 + 10 + 9."
  },
  "youdo-5": {
-  "goal": "We decide: which is seven hundred thousand, eleven?",
+  "goal": "We find: 219,563 in words.",
   "steps": [
-   "Seven hundred thousand: 700 before the comma.",
-   "Eleven needs 3 digits after the comma: 011.",
-   "So circle b) 700,011."
+   "Split 219,563 at the comma: 219 and 563.",
+   "219 is two hundred nineteen: say thousand.",
+   "563 is five hundred sixty-three.",
+   "So 219,563 is two hundred nineteen thousand, five hundred sixty-three."
   ],
-  "why": "After the comma there are always 3 digits.",
+  "why": "Read each group of 3, then say its name.",
   "say": [
-   "700 before the comma.",
-   "011 after it.",
-   "Circle b)."
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
   ],
-  "answer": "b) 700,011",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
-  "pic": {
-   "fp": "1s1j9ox",
-   "make": [
-    ["Build seven hundred thousand: 7 counters in the HTh column.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7}]}],
-    ["Add eleven: 1 ten and 1 one.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}], "add": {"T": 1, "O": 1}}],
-    ["Read the chart. An empty column is a 0. Find your number in the list.", [{"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"HTh": 7, "T": 1, "O": 1}]}, {"k": "cards", "items": ["a) 711,000", "b) 700,011", "c) 70,011", "d) 700,110"], "w": 2}]]
-   ],
-   "see": [
-    ["Split the words at the comma: the thousands part, then the ones part.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"]]}],
-    ["Write the thousands part: 700. The ones part needs 3 digits for eleven.", {"k": "tab", "head": ["thousands", "ones"], "rows": [["seven hundred", "eleven"], ["700", "?"]]}],
-    ["Write the choices in a chart. Which ones have 7 hundred thousands?", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": [["a)", "711,000"], ["b)", "700,011"], ["c)", "70,011"], ["d)", "700,110"]], "hl": ["HTh"]}],
-    ["Now look at the ones part. Eleven is 0 hundreds, 1 ten and 1 one.", {"+": 1, "hl": ["H", "T", "O"]}],
-    ["So circle the choice where both parts fit.", {"+": 1, "hl": []}]
-   ]
-  }
+  "answer": "two hundred nineteen thousand, five hundred sixty-three"
  },
  "youdo-6": {
   "goal": "We decide: which ways show 45,060?",

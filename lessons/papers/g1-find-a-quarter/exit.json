@@ -21,23 +21,23 @@
   {
    "id": "G1_Find_a_quarter-exit-1",
    "n": 1,
-   "prompt": "Share 16 into 4 equal groups. Find a quarter of 16.",
+   "prompt": "Share 24 into 4 equal groups. Find a quarter of 24.",
    "kind": "number",
-   "answer_line": "1/4 of 16 = ___",
-   "read_aloud": "Say: \"Share 16 into 4 equal groups. Find a quarter of 16.\" Point to the picture.",
+   "answer_line": "1/4 of 24 = ___",
+   "read_aloud": "Say: \"Share 24 into 4 equal groups. Find a quarter of 24.\" Point to the picture.",
    "ccss": "1.G.A.3",
    "source_lesson": {
     "title": "Find a quarter",
     "url": "lessons/g1-find-a-quarter/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
+   "answer": "6",
+   "answer_full": "6",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 626 156\" width=\"626\" height=\"156\"><circle cx=\"76.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"234.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"392.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/><circle cx=\"550.0\" cy=\"76.0\" r=\"70.0\" fill=\"#f4f4f4\" stroke=\"#888\" stroke-width=\"2.4\" data-cell=\"0\"/></svg>",
-   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of 16 = <span class=\"box sm\"></span></p>",
+   "work": "<p class=\"big\"><span class=\"sfrac\"><span class=\"fn\">1</span><span class=\"fd\">4</span></span> of 24 = <span class=\"box sm\"></span></p>",
    "boxes": 1,
    "teacher": {
-    "introduce": "In this problem we find a quarter of 16.",
+    "introduce": "In this problem we find a quarter of 24.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud. Allow counters."
    }

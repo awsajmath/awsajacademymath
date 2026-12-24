@@ -143,22 +143,22 @@
   "answer": "QR 5 and 20 dh is about QR 5."
  },
  "exit-0": {
-  "goal": "We find: QR 6 and 55 dh rounded to the nearest riyal.",
+  "goal": "We find: QR 7 and 80 dh rounded to the nearest riyal.",
   "steps": [
-   "QR 6 and 55 dh is between QR 6 and QR 7.",
-   "Mark halfway: QR 6 and 50 dh.",
-   "55 dh is more than 50 dh. It is after halfway.",
-   "QR 6 and 55 dh is nearer QR 7 than QR 6.",
-   "So QR 6 and 55 dh is about QR 7."
+   "QR 7 and 80 dh is between QR 7 and QR 8.",
+   "Mark halfway: QR 7 and 50 dh.",
+   "80 dh is more than 50 dh. It is after halfway.",
+   "QR 7 and 80 dh is nearer QR 8 than QR 7.",
+   "So QR 7 and 80 dh is about QR 8."
   ],
-  "why": "QR 6 and 55 dh is after halfway, QR 6 and 50 dh, so it is nearer QR 7.",
+  "why": "QR 7 and 80 dh is after halfway, QR 7 and 50 dh, so it is nearer QR 8.",
   "say": [
-   "Between QR 6 and QR 7.",
+   "Between QR 7 and QR 8.",
    "It is after halfway.",
-   "It rounds to QR 7."
+   "It rounds to QR 8."
   ],
-  "answer": "QR 6 and 55 dh is about QR 7.",
-  "note": "The Exit key is empty in the lesson data; the answer (QR 7) is worked out and agrees with the card's teaching point."
+  "answer": "QR 7 and 80 dh is about QR 8.",
+  "note": "The Exit key is empty in the lesson data; the answer (QR 8) is worked out and agrees with the card's teaching point."
  },
  "youdo-1": {
   "goal": "We find: QR 7 and 80 dh rounded to the nearest riyal.",

@@ -90,20 +90,22 @@
   "answer": "15 ÷ 5 = 3. 3 squares on each side."
  },
  "youdo-3": {
-  "goal": "We find: the squares for a rectangle 20 m by 8 m. 1 square = 4 m.",
+  "goal": "We decide: which shapes are scale drawings of A?",
   "steps": [
-   "Read the key: 1 square represents 4 m.",
-   "Length: 20 ÷ 4 = 5 squares.",
-   "Width: 8 ÷ 4 = 2 squares.",
-   "So draw 5 squares by 2 squares."
+   "A is 2 by 1. B is 4 by 2: both sides × 2. Yes.",
+   "C is 6 by 3: both sides × 3. Yes.",
+   "D is 4 by 1: × 2 and × 1. No, it is only longer.",
+   "E is 2 by 1, turned: both sides × 1. Yes.",
+   "So circle B, C and E."
   ],
-  "why": "5 × 4 = 20 and 2 × 4 = 8.",
+  "why": "Both sides are multiplied by the same number. Turning a shape does not change its sides.",
   "say": [
-   "20 ÷ 4 = 5.",
-   "8 ÷ 4 = 2.",
-   "5 squares by 2 squares."
+   "Count both sides.",
+   "The same times for both.",
+   "D is only longer."
   ],
-  "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
+  "answer": "B, C and E are scale drawings of A.",
+  "pic": {"fp": "1gulh70", "make": [["Build A with square tiles: 1 row of 2.", {"k": "arr", "r": 1, "c": 2, "as": "sq", "top": "2", "side": "1"}], ["Build B: 2 rows of 4. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2", "cuts": [2], "rcuts": [1]}], ["Build C: 3 rows of 6. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3", "cuts": [2, 4], "rcuts": [1, 2]}], ["Build D: 1 row of 4. Does A fit the same number of times both ways?", {"k": "arr", "r": 1, "c": 4, "as": "sq", "top": "4", "side": "1", "cuts": [2]}], ["Build E: 2 rows of 1. Now turn A. Does it look like E?", {"k": "arr", "r": 2, "c": 1, "as": "sq", "top": "1", "side": "2"}]], "see": [["Look at A. Count the squares along the bottom and down the side.", {"k": "own", "marks": [["t", 56.0, 96, "? ", "r", 19], ["t", 18, 69.0, "? ", "r", 19]]}], ["A is 2 by 1. Now count B, C, D and E.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "? ", "r", 19], ["t", 96, 82.0, "? ", "r", 19], ["t", 316.0, 148, "? ", "r", 19], ["t", 226, 95.0, "? ", "r", 19], ["t", 472.0, 96, "? ", "r", 19], ["t", 408, 69.0, "? ", "r", 19], ["t", 563.0, 122, "? ", "r", 19], ["t", 538, 82.0, "? ", "r", 19]]}], ["B is 4 by 2. C is 6 by 3. D is 4 by 1. E is 1 by 2.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}], ["Compare A with B and with C. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 2", "A to B"], ["2 × ? = 6,  1 × ? = 3", "A to C"]], "size": 26}]], ["Compare A with D. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 1", "A to D"]], "size": 26}]], ["E is turned. Match long with long, short with short. Is it the same × ?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 2,  1 × ? = 1", "A to E"]], "size": 26}]], ["So circle all the shapes with the same × for both sides.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}]]}
  },
  "warm-3": {
   "goal": "We find: 1,205 × 4.",
@@ -506,40 +508,20 @@
   "fill": ["4", "3", "1"]
  },
  "youdo-4": {
-  "goal": "We decide: which shapes are scale drawings of A?",
+  "goal": "We find: the squares for a rectangle 20 m by 8 m. 1 square = 4 m.",
   "steps": [
-   "A is 2 by 1. B is 4 by 2: both sides × 2. Yes.",
-   "C is 6 by 3: both sides × 3. Yes.",
-   "D is 4 by 1: × 2 and × 1. No, it is only longer.",
-   "E is 2 by 1, turned: both sides × 1. Yes.",
-   "So circle B, C and E."
+   "Read the key: 1 square represents 4 m.",
+   "Length: 20 ÷ 4 = 5 squares.",
+   "Width: 8 ÷ 4 = 2 squares.",
+   "So draw 5 squares by 2 squares."
   ],
-  "why": "Both sides are multiplied by the same number. Turning a shape does not change its sides.",
+  "why": "5 × 4 = 20 and 2 × 4 = 8.",
   "say": [
-   "Count both sides.",
-   "The same times for both.",
-   "D is only longer."
+   "20 ÷ 4 = 5.",
+   "8 ÷ 4 = 2.",
+   "5 squares by 2 squares."
   ],
-  "answer": "B, C and E are scale drawings of A.",
-  "pic": {
-   "fp": "1gulh70",
-   "make": [
-    ["Build A with square tiles: 1 row of 2.", {"k": "arr", "r": 1, "c": 2, "as": "sq", "top": "2", "side": "1"}],
-    ["Build B: 2 rows of 4. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 2, "c": 4, "as": "sq", "top": "4", "side": "2", "cuts": [2], "rcuts": [1]}],
-    ["Build C: 3 rows of 6. How many times does A fit along the top? Down the side?", {"k": "arr", "r": 3, "c": 6, "as": "sq", "top": "6", "side": "3", "cuts": [2, 4], "rcuts": [1, 2]}],
-    ["Build D: 1 row of 4. Does A fit the same number of times both ways?", {"k": "arr", "r": 1, "c": 4, "as": "sq", "top": "4", "side": "1", "cuts": [2]}],
-    ["Build E: 2 rows of 1. Now turn A. Does it look like E?", {"k": "arr", "r": 2, "c": 1, "as": "sq", "top": "1", "side": "2"}]
-   ],
-   "see": [
-    ["Look at A. Count the squares along the bottom and down the side.", {"k": "own", "marks": [["t", 56.0, 96, "? ", "r", 19], ["t", 18, 69.0, "? ", "r", 19]]}],
-    ["A is 2 by 1. Now count B, C, D and E.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "? ", "r", 19], ["t", 96, 82.0, "? ", "r", 19], ["t", 316.0, 148, "? ", "r", 19], ["t", 226, 95.0, "? ", "r", 19], ["t", 472.0, 96, "? ", "r", 19], ["t", 408, 69.0, "? ", "r", 19], ["t", 563.0, 122, "? ", "r", 19], ["t", 538, 82.0, "? ", "r", 19]]}],
-    ["B is 4 by 2. C is 6 by 3. D is 4 by 1. E is 1 by 2.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}],
-    ["Compare A with B and with C. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 2", "A to B"], ["2 × ? = 6,  1 × ? = 3", "A to C"]], "size": 26}]],
-    ["Compare A with D. Is it the same × for both sides?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 4,  1 × ? = 1", "A to D"]], "size": 26}]],
-    ["E is turned. Match long with long, short with short. Is it the same × ?", [{"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]], "h": 160}, {"k": "eq", "rows": [["2 × ? = 2,  1 × ? = 1", "A to E"]], "size": 26}]],
-    ["So circle all the shapes with the same × for both sides.", {"k": "own", "marks": [["t", 56.0, 96, "2", "r", 19], ["t", 18, 69.0, "1", "r", 19], ["t", 160.0, 122, "4", "r", 19], ["t", 96, 82.0, "2", "r", 19], ["t", 316.0, 148, "6", "r", 19], ["t", 226, 95.0, "3", "r", 19], ["t", 472.0, 96, "4", "r", 19], ["t", 408, 69.0, "1", "r", 19], ["t", 563.0, 122, "1", "r", 19], ["t", 538, 82.0, "2", "r", 19]]}]
-   ]
-  }
+  "answer": "20 ÷ 4 = 5. 8 ÷ 4 = 2. 5 squares by 2 squares."
  },
  "exit-1": {
   "goal": "We decide: is B a scale drawing of A?",

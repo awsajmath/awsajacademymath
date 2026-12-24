@@ -180,19 +180,20 @@
   "answer": "30 hundreds = 3 thousands. The number is 3,000."
  },
  "youdo-5": {
-  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
+  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
   "steps": [
-   "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
-   "8,000 is 8 thousands. Count 10 hundreds for each one.",
-   "50 hundreds: ring each group of 10 hundreds. Each ring is a thousand.",
-   "So there are 60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+   "Count in thousands: 1,000, 2,000, 3,000.",
+   "Look at the ones digit of each: 0.",
+   "So every multiple of 1,000 ends in 0, and is even."
   ],
-  "why": "Each thousand is 10 hundreds, and every 10 hundreds make 1 thousand.",
+  "why": "A number that ends in 0 is even.",
   "say": [
-   "Each thousand is 10 hundreds.",
-   "10 hundreds make 1 thousand."
+   "Count in thousands.",
+   "Each ends in 0.",
+   "They are even."
   ],
-  "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
+  "pic": {"fp": "avrhjf", "make": [["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}], ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]], ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}], ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}], ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]], "see": [["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}], ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}], ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}], ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]], ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -396,36 +397,19 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
   "steps": [
-   "Count in thousands: 1,000, 2,000, 3,000.",
-   "Look at the ones digit of each: 0.",
-   "So every multiple of 1,000 ends in 0, and is even."
+   "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
+   "8,000 is 8 thousands. Count 10 hundreds for each one.",
+   "50 hundreds: ring each group of 10 hundreds. Each ring is a thousand.",
+   "So there are 60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
   ],
-  "why": "A number that ends in 0 is even.",
+  "why": "Each thousand is 10 hundreds, and every 10 hundreds make 1 thousand.",
   "say": [
-   "Count in thousands.",
-   "Each ends in 0.",
-   "They are even."
+   "Each thousand is 10 hundreds.",
+   "10 hundreds make 1 thousand."
   ],
-  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
-  "pic": {
-   "fp": "avrhjf",
-   "make": [
-    ["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}],
-    ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]],
-    ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}],
-    ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}],
-    ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]
-   ],
-   "see": [
-    ["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}],
-    ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}],
-    ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}],
-    ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]],
-    ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
  },
  "youdo-7": {
   "goal": "We find: the points for Dhiyab’s 9 stickers and for Amir, who has 4 fewer.",

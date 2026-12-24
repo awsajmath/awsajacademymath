@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 10 times the size of 274?",
+   "say": "Each thousand is 10 hundreds.",
+   "ask": "How many hundreds are in 2,000 and in 5,200?",
    "look_for": {
-    "right": "580",
-    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+    "right": "20; 52",
+    "mistake": "Writes 2 and 2: counts only the thousands."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is 10 times the size of 274?",
+   "say": "One-tenth the size moves each digit 1 place right.",
+   "ask": "What is one-tenth the size of 7,200?",
    "look_for": {
-    "right": "13,060",
-    "mistake": "Writes 2,704: puts the 0 in the wrong place."
+    "right": "720",
+    "mistake": "Writes 72: moves 2 places."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 10 times the size of 274?",
    "look_for": {
-    "right": "1: 2,740 · 2: 580 · 3: 13,060",
+    "right": "1: 2,740 · 2: 20; 52 · 3: 720",
     "mistake": "Writes 2,704: puts the 0 in the wrong place."
    }
   },
@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Each thousand is 10 hundreds.",
-   "ask": "How many hundreds are in 2,000 and in 5,200?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 times the size of 274?",
    "look_for": {
-    "right": "20; 52",
-    "mistake": "Writes 2 and 2: counts only the thousands."
+    "right": "580",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
    }
   },
   {
    "n": 21,
-   "say": "One-tenth the size moves each digit 1 place right.",
-   "ask": "What is one-tenth the size of 7,200?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is 10 times the size of 274?",
    "look_for": {
-    "right": "720",
-    "mistake": "Writes 72: moves 2 places."
+    "right": "13,060",
+    "mistake": "Writes 2,704: puts the 0 in the wrong place."
    }
   },
   {

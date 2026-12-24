@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "For the greatest, put the biggest card in the ones.",
-   "ask": "What is the greatest number you can make?",
+   "say": "Find the point first, then count the columns.",
+   "ask": "What is the value of the 4 in 8.04?",
    "look_for": {
-    "right": "5.20. 0.25.",
-    "mistake": "Writes 5.02 as the greatest: puts 0 in the tenths, not 2."
+    "right": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
+    "mistake": "Says 4 tenths: counts the wrong column."
    }
   },
   {
@@ -150,8 +150,8 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 5.20. 0.25.",
-    "mistake": "Writes 0.52 as the greatest in problem 3: does not put the 5 in the ones."
+    "right": "1: 0.23 · 2: A on the 0.4 mark. B just past 0.5 (3 hundredths). C just after 0. D just before 0.9. · 3: 4 ones (4). 4 hundredths (0.04). 4 tens (40).",
+    "mistake": "Writes 4 tenths for the 4 in 8.04: does not see the 0 in the tenths place."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "Find the point first, then count the columns.",
-   "ask": "What is the value of the 4 in 8.04?",
+   "say": "For the greatest, put the biggest card in the ones.",
+   "ask": "What is the greatest number you can make?",
    "look_for": {
-    "right": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
-    "mistake": "Says 4 tenths: counts the wrong column."
+    "right": "5.20. 0.25.",
+    "mistake": "Writes 5.02 as the greatest: puts 0 in the tenths, not 2."
    }
   },
   {

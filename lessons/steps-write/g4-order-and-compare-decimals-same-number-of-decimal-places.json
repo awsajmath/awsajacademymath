@@ -112,21 +112,23 @@
   "answer": "0.932 > 0.798 and 0.423 > 0.413."
  },
  "youdo-3": {
-  "goal": "We find: < or > for each pair.",
+  "goal": "We find: the distances in order, shortest first.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "0.026 and 0.206: the tenths are 0 and 2. 0.026 is less.",
-   "1.208 and 1.198: same ones. Tenths: 2 and 1. 1.208 is greater.",
-   "3.087 and 3.102: same ones. Tenths: 0 and 1. 3.087 is less.",
-   "So 0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+   "Line up the decimal points.",
+   "Ones: 2, 1, 2 and 2.",
+   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
+   "2.212 and 2.214: thousandths 2 and 4.",
+   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
   ],
-  "why": "In each pair, the first different column decides.",
+  "why": "The greatest place decides first. Same digit? The next place decides.",
   "say": [
-   "Line up the digits.",
-   "Start at the left.",
-   "Find the first different column."
+   "Start at the greatest place.",
+   "Same digit? Move to the next place.",
+   "Smallest first."
   ],
-  "answer": "0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
+  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {"fp": "1rq6b1b", "make": [["Make 2.002 with counters. Make 1.985 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}]}], ["Now make 2.214 and 2.212 in the next rows.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}, {"O": 2, "t": 2, "h": 1, "th": 4}, {"O": 2, "t": 2, "h": 1, "th": 2}]}], ["Start on the left. Which row has the fewest ones?", {"+": 1, "hl": ["O"]}], ["Row 2 has 1 one. It is the shortest. Now compare the tenths in the other rows.", {"+": 1, "hl": ["t"]}]], "see": [["Look at the 4 distances.", {"k": "own", "marks": []}], ["Write them in a chart. Compare the ones first. Which is the smallest?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "hl": ["O"]}]], ["1 is less than 2. 1.985 km is the shortest. Compare the tenths of the other 3.", [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}]], ["0 tenths is less than 2 tenths. 2.002 km is next. 2 distances are left.", [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}]], ["2.214 and 2.212 have the same tenths and hundredths. Compare the thousandths.", [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}]], ["So write the 4 distances. Start with the shortest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]]}]]], "write": [{"k": "own", "marks": []}, [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}], [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}], [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}], [{"k": "cards", "items": [["1.985 km", "1st"], ["2.002 km", "2nd"], ["2.212 km", "3rd"], ["2.214 km", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.985 km", "1.985"], ["2.002 km", "2.002"], ["2.212 km", "2.212"], ["2.214 km", "2.214"]]}]]}
  },
  "exit-0": {
   "goal": "We find: <, > or = for each pair.",
@@ -421,46 +423,21 @@
   "fill": ["1.237", "1.238", "1.239", "1.240", "1.240"]
  },
  "youdo-4": {
-  "goal": "We find: the distances in order, shortest first.",
+  "goal": "We find: < or > for each pair.",
   "steps": [
-   "Line up the decimal points.",
-   "Ones: 2, 1, 2 and 2.",
-   "2.212, 2.214 and 2.002: tenths 2, 2 and 0.",
-   "2.212 and 2.214: thousandths 2 and 4.",
-   "So shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km."
+   "Line up the digits. Start at the left.",
+   "0.026 and 0.206: the tenths are 0 and 2. 0.026 is less.",
+   "1.208 and 1.198: same ones. Tenths: 2 and 1. 1.208 is greater.",
+   "3.087 and 3.102: same ones. Tenths: 0 and 1. 3.087 is less.",
+   "So 0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
   ],
-  "why": "The greatest place decides first. Same digit? The next place decides.",
+  "why": "In each pair, the first different column decides.",
   "say": [
-   "Start at the greatest place.",
-   "Same digit? Move to the next place.",
-   "Smallest first."
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
   ],
-  "answer": "Shortest first: 1.985 km, 2.002 km, 2.212 km, 2.214 km.",
-  "note": "The numbers are only in the card's picture; taken from the key and guide.",
-  "pic": {
-   "fp": "1rq6b1b",
-   "make": [
-    ["Make 2.002 with counters. Make 1.985 in the row under it.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}]}],
-    ["Now make 2.214 and 2.212 in the next rows.", {"k": "pv", "cols": "O . t h th", "cnt": [{"O": 2, "th": 2}, {"O": 1, "t": 9, "h": 8, "th": 5}, {"O": 2, "t": 2, "h": 1, "th": 4}, {"O": 2, "t": 2, "h": 1, "th": 2}]}],
-    ["Start on the left. Which row has the fewest ones?", {"+": 1, "hl": ["O"]}],
-    ["Row 2 has 1 one. It is the shortest. Now compare the tenths in the other rows.", {"+": 1, "hl": ["t"]}]
-   ],
-   "see": [
-    ["Look at the 4 distances.", {"k": "own", "marks": []}],
-    ["Write them in a chart. Compare the ones first. Which is the smallest?", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "hl": ["O"]}]],
-    ["1 is less than 2. 1.985 km is the shortest. Compare the tenths of the other 3.", [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}]],
-    ["0 tenths is less than 2 tenths. 2.002 km is next. 2 distances are left.", [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}]],
-    ["2.214 and 2.212 have the same tenths and hundredths. Compare the thousandths.", [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}]],
-    ["So write the 4 distances. Start with the shortest.", [{"k": "own", "marks": [], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]]}]]
-   ],
-   "write": [
-    {"k": "own", "marks": []},
-    [{"k": "own", "marks": [["ring", 195.8, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"], [2, "t"], [3, "t"]]}],
-    [{"k": "own", "marks": [["ring", 3, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[0, "t"]]}],
-    [{"k": "own", "marks": [["ring", 388.6, 2, 178.8, 68], ["ring", 581.4, 2, 178.8, 68]], "h": 75}, {"k": "pv", "cols": "O . t h th", "rows": [["2.002 km", "2.002"], ["1.985 km", "1.985"], ["2.214 km", "2.214"], ["2.212 km", "2.212"]], "ring": [[2, "th"], [3, "th"]]}],
-    [{"k": "cards", "items": [["1.985 km", "1st"], ["2.002 km", "2nd"], ["2.212 km", "3rd"], ["2.214 km", "4th"]], "w": 4}, {"k": "pv", "cols": "O . t h th", "rows": [["1.985 km", "1.985"], ["2.002 km", "2.002"], ["2.212 km", "2.212"], ["2.214 km", "2.214"]]}]
-   ]
-  }
+  "answer": "0.026 < 0.206, 1.208 > 1.198 and 3.087 < 3.102."
  },
  "warm-3": {
   "goal": "We find: 46 × 3.",

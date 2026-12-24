@@ -76,23 +76,23 @@
   "answer": "1/12 is smaller."
  },
  "exit-0": {
-  "goal": "We find: 4/5 ÷ 3.",
+  "goal": "We find: 5/6 ÷ 3.",
   "steps": [
-   "Draw a bar of 5 equal parts. Shade 4 parts: 4/5.",
-   "4 parts will not share into 3 equal groups. Split every part into 3.",
+   "Draw a bar of 6 equal parts. Shade 5 parts: 5/6.",
+   "5 parts will not share into 3 equal groups. Split every part into 3.",
    "1 share is 1 small part of each shaded part.",
-   "Count the small parts in 1 share. Then count all the small parts in the whole: 5 × 3.",
-   "So 5 × 3 = 15 small parts, and 4 fifths ÷ 3 = 4/15."
+   "Count the small parts in 1 share. Then count all the small parts in the whole: 6 × 3.",
+   "So 6 × 3 = 18 small parts, and 5 sixths ÷ 3 = 5/18."
   ],
-  "why": "Splitting every part into 3 makes 15 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
+  "why": "Splitting every part into 3 makes 18 equal parts in the whole. 1 share takes 1 small part of each shaded part.",
   "say": [
    "I split every part into 3.",
-   "5 × 3 = 15 small parts.",
-   "1 share is 4/15."
+   "6 × 3 = 18 small parts.",
+   "1 share is 5/18."
   ],
-  "answer": "4 fifths ÷ 3 = 4/15.",
+  "answer": "5 sixths ÷ 3 = 5/18.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "frac", "items": [[4, 5, "4/5", "b"]]}, {"k": "frac", "items": [[4, 5, "4/5", "b", 3]]}, {"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 fifth"]]}]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "1 fifth"]]}]}, {"k": "gk", "p": [["eq", "5 × 3 = [?]", 38]]}], [{"k": "bar", "rows": [{"lab": "", "parts": [[1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "b"], [1, "", "y"], [1, "", "y"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 14, "15 small parts"]]}]}, {"k": "gk", "p": [["eq", "4/5 ÷ 3 = {b:4/15}", 36]]}]]
+  "keep": [{"k": "frac", "items": [[5, 6, "5/6", "b"]]}, {"k": "frac", "items": [[5, 6, "5/6", "b", 3]]}, {"k": "frac", "items": [[5, 18, "5/18", "b"]]}, [{"k": "frac", "items": [[5, 18, "5/18", "b"]]}, {"k": "eq", "rows": ["5/6 ÷ 3 = 5/18"]}]]
  },
  "exit-1": {
   "goal": "We find: the fraction of the pizza each child gets.",

@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Compare from the left: the thousands are the first digits that differ.",
-   "ask": "Which is greater, 726,189 or 725,189?",
+   "say": "Count the digits, then compare column by column.",
+   "ask": "What is the order from smallest to greatest?",
    "look_for": {
-    "right": ">",
-    "mistake": "Writes =: sees 189 in both and misses 6 thousands and 5 thousands."
+    "right": "6,241, 62,401, 62,410, 64,210",
+    "mistake": "Puts 6,241 in the middle: does not count the digits."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: < · 2: < · 3: >",
+    "right": "1: < · 2: < · 3: 6,241, 62,401, 62,410, 64,210",
     "mistake": "Writes > for problem 1: compares the ones, 2 and 1, first."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Count the digits, then compare column by column.",
-   "ask": "What is the order from smallest to greatest?",
+   "say": "Compare from the left: the thousands are the first digits that differ.",
+   "ask": "Which is greater, 726,189 or 725,189?",
    "look_for": {
-    "right": "6,241, 62,401, 62,410, 64,210",
-    "mistake": "Puts 6,241 in the middle: does not count the digits."
+    "right": ">",
+    "mistake": "Writes =: sees 189 in both and misses 6 thousands and 5 thousands."
    }
   },
   {

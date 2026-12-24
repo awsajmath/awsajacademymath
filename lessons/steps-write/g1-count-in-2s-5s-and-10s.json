@@ -179,36 +179,38 @@
   "answer": "The missing numbers are 6, 8, 10, 12 and 14."
  },
  "youdo-1": {
-  "goal": "We find: the missing numbers. Count the counters in 5s.",
+  "goal": "We find: the missing numbers. Count in 5s: 20, 25, ?, ?, 40, ?",
   "steps": [
-   "Each plate has 5 counters.",
-   "Touch each plate: 5, 10.",
-   "Jump +5: 15, 20.",
-   "So the missing numbers are 15 and 20."
+   "Start at 20, then 25. Each jump is +5.",
+   "25 + 5 = 30. 30 + 5 = 35.",
+   "Check: 35 + 5 = 40.",
+   "40 + 5 = 45.",
+   "So the missing numbers are 30, 35 and 45."
   ],
-  "why": "There are 4 plates of 5. 4 jumps of 5 land on 20.",
+  "why": "The ones go 0, 5, 0, 5. 35 and 5 more is 40.",
   "say": [
-   "Each plate is 5.",
-   "Count in 5s.",
-   "5, 10, 15, 20."
+   "Count in 5s: add 5 each time.",
+   "20, 25, 30, 35, 40, 45."
   ],
-  "answer": "The missing numbers are 15 and 20."
+  "answer": "The missing numbers are 30, 35 and 45."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers. Count the rods in 10s.",
+  "goal": "We find: the numbers. Count in 10s from 37, forwards and backwards.",
   "steps": [
-   "Each rod is 10.",
-   "Touch each rod: 10, 20.",
-   "Jump +10: 30, 40, 50, 60.",
-   "So the missing numbers are 30, 40, 50 and 60."
+   "Forwards: jump +10 each time.",
+   "37 + 10 = 47. Then 57, 67.",
+   "Backwards: jump −10 each time.",
+   "37 − 10 = 27. Then 17, 7.",
+   "So forwards is 47, 57, 67. Backwards is 27, 17, 7."
   ],
-  "why": "There are 6 rods. 6 tens is 60.",
+  "why": "10 more or 10 less changes the tens. The ones stay 7.",
   "say": [
-   "Each rod is 10.",
-   "Count in 10s.",
-   "10, 20, 30, 40, 50, 60."
+   "10 more or 10 less:",
+   "the ones stay 7.",
+   "47, 57, 67.",
+   "27, 17, 7."
   ],
-  "answer": "The missing numbers are 30, 40, 50 and 60."
+  "answer": "Forwards: 47, 57, 67. Backwards: 27, 17, 7."
  },
  "exit-0": {
   "goal": "We find: the missing numbers. Count in 5s: 60, 65, 70, ?, ?, 85",
@@ -261,20 +263,20 @@
   "answer": "The missing numbers are 4, 6 and 10."
  },
  "youdo-4": {
-  "goal": "We find: the missing numbers. Count in 5s: 20, 25, ?, ?, 40, ?",
+  "goal": "We find: the missing numbers. Count the counters in 5s.",
   "steps": [
-   "Start at 20, then 25. Each jump is +5.",
-   "25 + 5 = 30. 30 + 5 = 35.",
-   "Check: 35 + 5 = 40.",
-   "40 + 5 = 45.",
-   "So the missing numbers are 30, 35 and 45."
+   "Each plate has 5 counters.",
+   "Touch each plate: 5, 10.",
+   "Jump +5: 15, 20.",
+   "So the missing numbers are 15 and 20."
   ],
-  "why": "The ones go 0, 5, 0, 5. 35 and 5 more is 40.",
+  "why": "There are 4 plates of 5. 4 jumps of 5 land on 20.",
   "say": [
-   "Count in 5s: add 5 each time.",
-   "20, 25, 30, 35, 40, 45."
+   "Each plate is 5.",
+   "Count in 5s.",
+   "5, 10, 15, 20."
   ],
-  "answer": "The missing numbers are 30, 35 and 45."
+  "answer": "The missing numbers are 15 and 20."
  },
  "youdo-5": {
   "goal": "We find: the missing numbers. Count in 10s: 30, 40, ?, ?, 70, ?, 90",
@@ -352,22 +354,20 @@
   "keep": [0, {"k": "gk", "p": [["nl", 0, 10, 1, {"j": [[2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}, "l": 1}], ["trk", ["2", "4", "6", "9", "10"], {"now": 3}]]}, 2, {"k": "gk", "p": [["nl", 10, 35, 1, {"j": [[15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"], [30, 35, "+5"]], "m": {}, "l": 5}], ["trk", ["15", "20", "26", "30", "35"], {"now": 2}]]}, {"k": "gk", "p": [["row", ["t", "2s"], ["trk", ["2", "4", "6", "9", "10"]], {"gap": 40}], ["row", ["t", "5s"], ["trk", ["15", "20", "26", "30", "35"]], {"gap": 40}]]}]
  },
  "youdo-8": {
-  "goal": "We find: the numbers. Count in 10s from 37, forwards and backwards.",
+  "goal": "We find: the missing numbers. Count the rods in 10s.",
   "steps": [
-   "Forwards: jump +10 each time.",
-   "37 + 10 = 47. Then 57, 67.",
-   "Backwards: jump −10 each time.",
-   "37 − 10 = 27. Then 17, 7.",
-   "So forwards is 47, 57, 67. Backwards is 27, 17, 7."
+   "Each rod is 10.",
+   "Touch each rod: 10, 20.",
+   "Jump +10: 30, 40, 50, 60.",
+   "So the missing numbers are 30, 40, 50 and 60."
   ],
-  "why": "10 more or 10 less changes the tens. The ones stay 7.",
+  "why": "There are 6 rods. 6 tens is 60.",
   "say": [
-   "10 more or 10 less:",
-   "the ones stay 7.",
-   "47, 57, 67.",
-   "27, 17, 7."
+   "Each rod is 10.",
+   "Count in 10s.",
+   "10, 20, 30, 40, 50, 60."
   ],
-  "answer": "Forwards: 47, 57, 67. Backwards: 27, 17, 7."
+  "answer": "The missing numbers are 30, 40, 50 and 60."
  },
  "youdo-9": {
   "goal": "We decide: Mariam counts in 5s from 0. Does Mariam say 32?",

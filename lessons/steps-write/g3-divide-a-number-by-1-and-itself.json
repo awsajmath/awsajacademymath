@@ -303,18 +303,26 @@
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["5 ÷ 5", "9 ÷ 1", "12 ÷ 12", "6 ÷ 2"], {}], ["row", ["col", ["grp", 1, 5, {"lab": "1 group of 5"}], ["eq", "5 ÷ 5 = {b:1}", 30]], ["col", ["grp", 1, 12, {"lab": "1 group of 12"}], ["eq", "12 ÷ 12 = {b:1}", 30]], {"gap": 70}]]}]
  },
  "youdo-2": {
-  "goal": "We find: 13 ÷ 1 = ?",
+  "goal": "We find: Noor's mistake.",
   "steps": [
-   "Share 13 into 1 group.",
-   "All 13 go in the group.",
-   "So 13 ÷ 1 = 13."
+   "The whole is 14 cards. The whole comes first.",
+   "Each child gets 1 card. We divide by 1.",
+   "Noor wrote 1 first. 1 ÷ 14 means 1 card for 14 children.",
+   "So the numbers are in the wrong order. It should be 14 ÷ 1 = 14."
   ],
-  "why": "A number divided by 1 stays the same.",
+  "why": "In a division, the whole comes first. A number ÷ 1 is the same number.",
   "say": [
-   "1 group gets all of them.",
-   "13 ÷ 1 = 13."
+   "The whole comes first.",
+   "14 cards, 1 for each child.",
+   "14 ÷ 1 = 14."
   ],
-  "answer": "13 ÷ 1 = 13."
+  "answer": "The numbers are in the wrong order. The whole comes first: 14 ÷ 1 = 14.",
+  "pic": {"fp": "4tm4by", "make": [["Take 14 counters. They are Noor's 14 cards.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}], ["Give 1 card to each child. Draw a ring around each child's card. Count the rings.", {"k": "grp", "n": 14, "each": 1}], ["Now try 1 ÷ 14. Take 1 paper card. Cut it into 14 equal pieces. Is this Noor's story?", {"k": "frac", "items": [[1, 14]]}]], "see": [["Read the story two times. Look at what Noor writes: 1 ÷ 14.", {"k": "own"}], ["Draw the 14 cards. The 14 cards are the whole. Each child gets 1.", {"k": "bar", "rows": [{"top": "14 cards", "n": [14, 1, "1"]}]}], ["Noor writes 1 ÷ 14. That means 1 card is shared by 14 children.", {"k": "bar", "rows": [{"top": "1 card", "n": [14, 1, ""], "shade": 1, "under": [[0, 0, "1 child"]]}]}], ["So write the whole first. Then write how many each child gets. Explain Noor's mistake.", {"k": "eq", "rows": ["1 ÷ 14 = 14", ["? ÷ ? = ?", "whole ÷ cards for each child"]]}]]},
+  "fill": [
+   "14",
+   "1",
+   "14"
+  ]
  },
  "youdo-4": {
   "goal": "We find: the 2 missing numbers.",
@@ -364,34 +372,17 @@
   "keep": [1, {"k": "gk", "p": [["nl", 0, 30, 1, {"l": [0, 6, 12, 18, 24, 30], "j": [[0, 6, "+6", 1], [6, 12, "+6", 1], [12, 18, "+6", 1], [18, 24, "+6", 1], [24, 30, "+6", 1]]}], ["eq", "30 ÷ 6 = [?]", 38]]}, 2, [{"k": "bar", "rows": [{"lab": "", "parts": [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]], "top": "30"}]}, {"k": "gk", "p": [["eq", "30 ÷ 1 = 30", 32], ["eq", "30 ÷ 6 = 5", 32], ["eq", "30 ÷ 1 ÷ 6 = {b:5}", 38]]}]]
  },
  "youdo-7": {
-  "goal": "We find: Noor's mistake.",
+  "goal": "We find: 13 ÷ 1 = ?",
   "steps": [
-   "The whole is 14 cards. The whole comes first.",
-   "Each child gets 1 card. We divide by 1.",
-   "Noor wrote 1 first. 1 ÷ 14 means 1 card for 14 children.",
-   "So the numbers are in the wrong order. It should be 14 ÷ 1 = 14."
+   "Share 13 into 1 group.",
+   "All 13 go in the group.",
+   "So 13 ÷ 1 = 13."
   ],
-  "why": "In a division, the whole comes first. A number ÷ 1 is the same number.",
+  "why": "A number divided by 1 stays the same.",
   "say": [
-   "The whole comes first.",
-   "14 cards, 1 for each child.",
-   "14 ÷ 1 = 14."
+   "1 group gets all of them.",
+   "13 ÷ 1 = 13."
   ],
-  "answer": "The numbers are in the wrong order. The whole comes first: 14 ÷ 1 = 14.",
-  "pic": {
-   "fp": "4tm4by",
-   "make": [
-    ["Take 14 counters. They are Noor's 14 cards.", {"k": "gk", "p": [["cu", [[14, "r"]], {"per": 7}]]}],
-    ["Give 1 card to each child. Draw a ring around each child's card. Count the rings.", {"k": "grp", "n": 14, "each": 1}],
-    ["Now try 1 ÷ 14. Take 1 paper card. Cut it into 14 equal pieces. Is this Noor's story?", {"k": "frac", "items": [[1, 14]]}]
-   ],
-   "see": [
-    ["Read the story two times. Look at what Noor writes: 1 ÷ 14.", {"k": "own"}],
-    ["Draw the 14 cards. The 14 cards are the whole. Each child gets 1.", {"k": "bar", "rows": [{"top": "14 cards", "n": [14, 1, "1"]}]}],
-    ["Noor writes 1 ÷ 14. That means 1 card is shared by 14 children.", {"k": "bar", "rows": [{"top": "1 card", "n": [14, 1, ""], "shade": 1, "under": [[0, 0, "1 child"]]}]}],
-    ["So write the whole first. Then write how many each child gets. Explain Noor's mistake.", {"k": "eq", "rows": ["1 ÷ 14 = 14", ["? ÷ ? = ?", "whole ÷ cards for each child"]]}]
-   ]
-  },
-  "fill": ["14", "1", "14"]
+  "answer": "13 ÷ 1 = 13."
  }
 }

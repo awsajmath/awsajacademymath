@@ -47,21 +47,21 @@
   "answer": "5 × 10 = 50."
  },
  "exit-0": {
-  "goal": "We find: QR 10 − QR 6 = ?",
+  "goal": "We find: QR 10 − QR 3 = ?",
   "steps": [
-   "Draw a number line from QR 6 to QR 10.",
-   "Jump from QR 6 to QR 10. Count on: 7, 8, 9, 10.",
-   "So the jump is QR 4. 10 − 6 = 4. The change is QR 4."
+   "Draw a number line from QR 3 to QR 10.",
+   "Jump from QR 3 to QR 10. Count on: 4, 5, 6, 7, 8, 9, 10.",
+   "So the jump is QR 7. 10 − 3 = 7. The change is QR 7."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "Start at QR 6.",
+   "Start at QR 3.",
    "Count up to QR 10.",
-   "The change is QR 4."
+   "The change is QR 7."
   ],
-  "answer": "QR 4",
+  "answer": "QR 7",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "pts": []}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 10, "QR 4"]], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "eq", "rows": ["QR 10 − QR 6 = QR 4"]}]]
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [], "pts": [[3, "cap", "r"], [10, "pay", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "pts": []}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[3, 10, "QR 7"]], "pts": [[3, "cap", "r"], [10, "pay", "b"]]}, {"k": "eq", "rows": ["QR 10 − QR 3 = QR 7"]}]]
  },
  "exit-1": {
   "goal": "We find: the change from QR 5 for QR 1 and 30 dh.",

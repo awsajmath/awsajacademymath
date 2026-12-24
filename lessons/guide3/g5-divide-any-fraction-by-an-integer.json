@@ -166,10 +166,10 @@
   {
    "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 4/5 ÷ 3?",
+   "ask": "What is 5/6 ÷ 3?",
    "look_for": {
-    "right": "4/15",
-    "mistake": "Writes 12/15: multiplies the top and the bottom by 3."
+    "right": "5/18",
+    "mistake": "Writes 15/18: multiplies the top and the bottom by 3."
    }
   },
   {

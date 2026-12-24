@@ -21,21 +21,21 @@
   {
    "id": "G4_Square_numbers-exit-1",
    "n": 1,
-   "prompt": "Is 25 a square number? Complete.",
+   "prompt": "Is 81 a square number? Complete.",
    "kind": "text",
-   "answer_line": "25 = ___ × ___ = ___ ²",
-   "read_aloud": "Say: \"Is 25 a square number? Complete.\"",
+   "answer_line": "81 = ___ × ___ = ___ ²",
+   "read_aloud": "Say: \"Is 81 a square number? Complete.\"",
    "ccss": "6.EE.A.1",
    "source_lesson": {
     "title": "Square numbers",
     "url": "lessons/g4-square-numbers/",
     "problem": "Exit 1"
    },
-   "answer": "5 × 5 = 5². Yes.",
-   "answer_full": "5 × 5 = 5². Yes.",
-   "work": "<p class=\"frame\">25 = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span>²</p>",
+   "answer": "9 × 9 = 9². Yes.",
+   "answer_full": "9 × 9 = 9². Yes.",
+   "work": "<p class=\"frame\">81 = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span>²</p>",
    "teacher": {
-    "introduce": "In this problem we test 25.",
+    "introduce": "In this problem we test 81.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
    }

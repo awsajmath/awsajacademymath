@@ -1,0 +1,14 @@
+{
+ "id": "PK_Composition_of_1_2_and_3",
+ "module": "pk_composition_of_1_2_and_3",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "How many sheep in all?",
+  "mistake": "Draws 3 sheep in each field."
+ }
+}

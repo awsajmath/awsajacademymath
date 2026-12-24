@@ -17,7 +17,7 @@ const S = {
     ['g3-properties-of-multiplication-commutative-identity-and-distributive', 'youdo-7', 'turn', '35'], ['g5-find-the-area-of-a-rectangle-with-fractional-side-lengths', 'pre-0', 'area', '12'], ['g5-area-of-a-right-angled-triangle', 'pre-0', 'area', '24'],
     ['g3-factor-pairs', 'youdo-1', 'all', '8'], ['k-make-arrays', 'youdo-5', 'rows', '6'],
     // more kinds (22 Dec)
-    ['g1-four-operations-with-volume-and-capacity', 'wedo-1', 'multi-mul', '20'], ['g1-four-operations-with-volume-and-capacity', 'youdo-2', 'multi-tens', '20'],
+    ['g1-four-operations-with-volume-and-capacity', 'wedo-1', 'multi-mul', '20'], ['g1-four-operations-with-volume-and-capacity', 'youdo-3', 'multi-tens', '20'],
     ['g1-recognise-equal-groups', 'wedo-1', 'multi-missg', '3'], ['g2-multiply-by-8', 'youdo-5', 'multi-check', ''], ['g2-unit-fractions-of-a-set-of-objects', 'pre-1', 'multi-div', ''],
     ['g3-9-times-table-and-division-facts', 'youdo-0', 'multi-each', '45'], ['g3-9-times-table-and-division-facts', 'exit-1', 'multi-less', ''], ['g3-distributive-and-additive-area', 'ido-0', 'multi-split', '28'],
     ['g3-properties-of-multiplication-commutative-identity-and-distributive', 'youdo-3', 'multi-distr', '21'], ['g4-area-of-compound-shapes', 'ido-2', 'multi-cut', '36'],
@@ -33,7 +33,7 @@ const S = {
     ['g1-find-three-quarters', 'youdo-5', 'words', '9'], ['g2-link-multiplication-and-division', 'wedo-0', 'turn', '2'],
     // more kinds (22 Dec)
     ['g1-add-equal-groups', 'wedo-3', 'multi-both', '10'], ['g1-equal-and-unequal-parts', 'ido-0', 'multi-tellg', '3'], ['g1-find-the-whole', 'youdo-6', 'multi-whole', '9'],
-    ['g1-four-operations-with-volume-and-capacity', 'ido-2', 'multi-mul', '6'], ['g1-four-operations-with-volume-and-capacity', 'youdo-2', 'multi-tens', '20'],
+    ['g1-four-operations-with-volume-and-capacity', 'ido-2', 'multi-mul', '6'], ['g1-four-operations-with-volume-and-capacity', 'youdo-3', 'multi-tens', '20'],
     ['g1-four-operations-with-volume-and-capacity', 'youdo-5', 'multi-check', '5'], ['g1-multiplication-sentences', 'youdo-6', 'multi-writemul', '10'], ['g1-recognise-equal-groups', 'wedo-1', 'multi-missg', '3'],
     ['g5-angles-in-a-triangle-missing-angles', 'warm-2', 'multi-volume', ''], ['g5-area-of-a-right-angled-triangle', 'youdo-2', 'multi-half', '5'], ['g5-long-division-with-remainders', 'ido-0', 'multi-longdiv', '7'],
     ['pk-visualise-from-different-positions', 'warm-3', 'multi-oneach', '3']],

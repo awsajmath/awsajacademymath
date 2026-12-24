@@ -1,0 +1,55 @@
+{
+ "id": "G2_Measure_estimate_inches_feet",
+ "module": "g2_measure_estimate_inches_feet",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"About how long is a bed? Circle.\", work=choices([\"6 cm\", \"6 inches\", \"6 feet\", \"6 meters\"]), a=\"6 feet\")",
+   "num": {
+    "3": "6"
+   },
+   "text": [
+    [
+     "guitar",
+     "bed"
+    ]
+   ],
+   "fix": [
+    [
+     "6 cm is shorter than a finger",
+     "6 cm is about as long as a finger"
+    ],
+    [
+     "6 inches is shorter than a hand",
+     "6 inches is about as long as a hand"
+    ],
+    [
+     "6 meters is longer than a bed",
+     "6 meters is longer than a car"
+    ],
+    [
+     "longer than a hand and shorter than a bed",
+     "longer than a hand and shorter than a car"
+    ],
+    [
+     "Lay three 1 cm",
+     "Lay six 1 cm"
+    ],
+    [
+     "Lay three 1 inch",
+     "Lay six 1 inch"
+    ],
+    [
+     "Lay three 1 foot",
+     "Lay six 1 foot"
+    ]
+   ],
+   "g3": {
+    "ask": "About how long is a bed?",
+    "right": "c) 6 feet",
+    "mistake": "Circles 6 inches: that is about as long as a pencil."
+   },
+   "line": "6 feet (from 6 cm, 6 inches, 6 feet, 6 meters). Shows: estimates with the right unit.",
+   "materials": "6 centimeter cubes, 6 inch tiles, 6 foot rulers"
+  }
+ }
+}

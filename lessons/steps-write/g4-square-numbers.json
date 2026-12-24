@@ -288,22 +288,22 @@
   "fill": ["31", "31"]
  },
  "exit-0": {
-  "goal": "We decide: is 25 a square number?",
+  "goal": "We decide: is 81 a square number?",
   "steps": [
    "A square number is a number times itself.",
-   "Look for the same number twice: 5 × 5 = 25.",
-   "5 rows of 5 make a square.",
-   "So yes, 25 = 5 × 5 = 5². 25 is a square number."
+   "Look for the same number twice: 9 × 9 = 81.",
+   "9 rows of 9 make a square.",
+   "So yes, 81 = 9 × 9 = 9². 81 is a square number."
   ],
-  "why": "5 × 5 = 25, so 25 makes a square.",
+  "why": "9 × 9 = 81, so 81 makes a square.",
   "say": [
    "A square number is",
    "a number times itself.",
-   "25 is 5 squared."
+   "81 is 9 squared."
   ],
-  "answer": "Yes. 25 = 5 × 5 = 5², so 25 is a square number.",
+  "answer": "Yes. 81 = 9 × 9 = 9², so 81 is a square number.",
   "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [{"k": "eq", "rows": ["? × ? = 25"]}, [{"k": "arr", "r": 5, "c": 5, "rcuts": [1, 2, 3, 4], "h": 210}, {"k": "eq", "rows": ["5 × 5 = 25"]}], {"k": "arr", "r": 5, "c": 5, "as": "sq", "top": "5", "side": "5"}, [{"k": "arr", "r": 5, "c": 5, "as": "sq", "top": "5", "side": "5", "h": 210}, {"k": "eq", "rows": ["25 = 5 × 5 = 5²"]}]]
+  "keep": [{"k": "eq", "rows": ["? × ? = 81"]}, [{"k": "arr", "r": 9, "c": 9, "rcuts": [1, 2, 3, 4, 5, 6, 7, 8], "h": 210}, {"k": "eq", "rows": ["9 × 9 = 81"]}], {"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9"}, [{"k": "arr", "r": 9, "c": 9, "as": "sq", "top": "9", "side": "9", "h": 210}, {"k": "eq", "rows": ["81 = 9 × 9 = 9²"]}]]
  },
  "exit-1": {
   "goal": "We decide: what is 6², and is Nasser right that it is 12?",

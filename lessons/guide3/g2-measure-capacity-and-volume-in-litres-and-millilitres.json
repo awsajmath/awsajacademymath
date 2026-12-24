@@ -18,7 +18,7 @@
   {"n": 16, "say": "Find what each interval is worth, then count up.", "ask": "What is the volume?", "look_for": {"right": "500 mL", "mistake": "Writes 5: counts the marks, not the mL."}},
   {"n": 17, "say": "The water is halfway between 200 and 400.", "ask": "What number is halfway between 200 and 400?", "look_for": {"right": "300 mL (halfway between 200 and 400)", "mistake": "Writes 200 or 400: reads a mark, not halfway."}},
   {"n": 18, "say": "Let's check your You Do answers.", "ask": "What is the volume in problem 3?", "look_for": {"right": "1: 300 mL · 2: 500 mL · 3: 300 mL (halfway between 200 and 400)", "mistake": "Writing 200 or 400 for halfway."}},
-  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "250 mL; 750 mL", "mistake": "Writes 300 mL: counts each interval as 100 mL."}},
+  {"n": 19, "say": "Work alone, then tick how you feel.", "ask": "What is each interval worth?", "look_for": {"right": "100 mL; 700 mL", "mistake": "Writes 520 mL: counts each interval as 10 mL."}},
   {"n": 20, "say": "Read the marks on the jug and find 800 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 800 mL mark (the 4th mark).", "mistake": "Stopping at the 3rd mark, 600 mL."}},
   {"n": 21, "say": "Find what each interval is worth first.", "ask": "What is the volume?", "look_for": {"right": "600 mL", "mistake": "Writes 6: counts the marks, not the mL."}},
   {"n": 22, "say": "Share 1,000 mL into 4 equal parts.", "ask": "What is each interval worth?", "look_for": {"right": "250 mL", "mistake": "Writes 4: gives the number of intervals, not the mL."}},

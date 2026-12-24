@@ -1,0 +1,71 @@
+{
+ "id": "G3_Multiply_three_numbers",
+ "module": "g3_multiply_three_numbers",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Work out 7 × 4 × 5. Circle the pair you multiply first.\", svg=eq([\"7\", \"×\", \"4\", \"×\", \"5\", \"=\", None], fs=44), work=\"\", a=\"140 (for example 4 × 5 = 20, 20 × 7 = 140)\")",
+   "num": {
+    "3": "7",
+    "60": "140"
+   },
+   "fix": [
+    [
+     "Writing 12 or 20",
+     "Writing 28 or 20"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 7 × 4 × 5?",
+    "right": "140 (for example 4 × 5 = 20, 20 × 7 = 140)",
+    "mistake": "Writes 28 or 20.",
+    "say": "In this problem we work out 7 × 4 × 5."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "4 × 5 = 20",
+       36
+      ]
+     ]
+    },
+    [
+     {
+      "k": "grp",
+      "n": 7,
+      "each": 1,
+      "as": "txt",
+      "t": "20"
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "20 × 7 = 140",
+        36
+       ]
+      ]
+     }
+    ],
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "7 × 4 × 5 = {b:140}",
+       36
+      ]
+     ]
+    }
+   ],
+   "line": "7 × 4 × 5 = 140. Shows: two-step method and choosing a pair.",
+   "materials": "20 linking cubes, 14 base 10 rods"
+  }
+ }
+}

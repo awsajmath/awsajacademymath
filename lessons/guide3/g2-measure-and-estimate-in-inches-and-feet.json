@@ -23,7 +23,7 @@
   {"n": 21, "say": "Think about how big a guitar is next to a ruler.", "ask": "About how long is a guitar?", "look_for": {"right": "3 feet", "mistake": "Circling 3 meters or 3 inches."}},
   {"n": 22, "say": "Check where the pencil starts before you read the end.", "ask": "Is the pencil 6 inches long?", "look_for": {"right": "False. It goes from 1 to 6, so it is 5 inches.", "mistake": "Circles True: reads the end number, 6, but the pencil starts at 1."}},
   {"n": 23, "say": "Let's check your You Do answers.", "ask": "Is the pencil 6 inches long?", "look_for": {"right": "1: 2 inches · 2: 6 inches · 3: inches · 4: 3 inches (from 2 to 5) · 5: 4 feet · 6: 6 inches · 7: 3 feet · 8: False. It goes from 1 to 6, so it is 5 inches.", "mistake": "Circles True for 8: reads the end number, 6, but the pencil starts at 1."}},
-  {"n": 24, "say": "Work alone, then tick how you feel.", "ask": "About how long is a guitar?", "look_for": {"right": "c) 3 feet", "mistake": "Circles 3 inches: thinks a guitar is small, like a crayon."}},
+  {"n": 24, "say": "Work alone, then tick how you feel.", "ask": "About how long is a bed?", "look_for": {"right": "c) 6 feet", "mistake": "Circles 6 inches: that is about as long as a pencil."}},
   {"n": 25, "say": "Each foot is 12 inches.", "ask": "How many inches are 2 feet?", "look_for": {"right": "24 inches", "mistake": "Writing 14: adding 2."}},
   {"n": 26, "say": "Line up the end of the crayon with 0.", "ask": "How long is the crayon?", "look_for": {"right": "4 inches", "mistake": "Writes 5: reads the next number after the end."}}
  ]}

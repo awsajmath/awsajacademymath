@@ -178,21 +178,21 @@
   "keep": [{"k": "gk", "p": [["mon", ["n1", "n1", "n1"], {}], ["eq", "QR 3", 36]]}, {"k": "gk", "p": [["mon", ["c50", "c50", "c50", "c50", "c50"], {}], ["eq", "250 dh = QR 2 and 50 dh", 32]]}, 3, {"k": "gk", "p": [["bar", [["", [[300, "QR 3", "r"], [100, "QR 1", "b"], [100, "QR 1", "b"], [50, "50 dh", "b"]]]], {"top": "QR 5 and 50 dh"}], ["eq", "QR 3 + QR 2 and 50 dh = {b:QR 5 and 50 dh}", 26]]}]
  },
  "exit-0": {
-  "goal": "We find: QR 3 and 65 dh in dirhams.",
+  "goal": "We find: QR 7 and 45 dh in dirhams.",
   "steps": [
-   "QR 1 is 100 dh, so QR 3 is 300 dh.",
-   "Add the dirhams: 300 + 65 = 365.",
-   "So QR 3 and 65 dh = 365 dh."
+   "QR 1 is 100 dh, so QR 7 is 700 dh.",
+   "Add the dirhams: 700 + 45 = 745.",
+   "So QR 7 and 45 dh = 745 dh."
   ],
-  "why": "Each riyal is 100 dirhams: 3 × 100 = 300, and 65 more is 365.",
+  "why": "Each riyal is 100 dirhams: 7 × 100 = 700, and 45 more is 745.",
   "say": [
    "QR 1 is 100 dh.",
-   "QR 3 is 300 dh.",
-   "Add 65: 365 dh."
+   "QR 7 is 700 dh.",
+   "Add 45: 745 dh."
   ],
-  "answer": "QR 3 and 65 dh = 365 dh.",
-  "note": "Exit answer key is empty; 365 dh is worked out (QR 3 = 300 dh, + 65).",
-  "keep": [{"k": "bar", "rows": [{"parts": [[100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [65, "65 dh", "g"]], "under": [[0, 2, "3 × 100 = 300 dh"]]}]}, [{"k": "bar", "rows": [{"parts": [[300, "300 dh", "b"], [65, "65 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["300 + 65 = 365"]}], [{"k": "bar", "rows": [{"parts": [[300, "300 dh", "b"], [65, "65 dh", "g"]], "top": "365 dh"}], "h": 210}, {"k": "eq", "rows": ["QR 3 and 65 dh = 365 dh"], "size": 32}]]
+  "answer": "QR 7 and 45 dh = 745 dh.",
+  "note": "Exit answer key is empty; 745 dh is worked out (QR 7 = 700 dh, + 45).",
+  "keep": [{"k": "bar", "rows": [{"parts": [[100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [100, "QR 1", "b"], [45, "45 dh", "g"]], "under": [[0, 6, "7 × 100 = 700 dh"]]}]}, [{"k": "bar", "rows": [{"parts": [[700, "700 dh", "b"], [45, "45 dh", "g"]], "top": "?"}], "h": 210}, {"k": "eq", "rows": ["700 + 45 = 745"]}], [{"k": "bar", "rows": [{"parts": [[700, "700 dh", "b"], [45, "45 dh", "g"]], "top": "745 dh"}], "h": 210}, {"k": "eq", "rows": ["QR 7 and 45 dh = 745 dh"], "size": 32}]]
  },
  "exit-1": {
   "goal": "We find: 458 dh in riyals and dirhams.",

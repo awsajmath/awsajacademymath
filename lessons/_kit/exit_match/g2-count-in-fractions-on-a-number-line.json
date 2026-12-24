@@ -1,0 +1,149 @@
+{
+ "id": "G2_Count_in_fractions_on_a_number_line",
+ "module": "g2_count_in_fractions_on_a_number_line",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Count on in eighths. Write the missing fractions.\", svg=NL(8, labels={1, 2, 3, 4, 5}, boxes={6, 7}), work=\"\", a=\"6/8, 7/8 (and 8/8 = 1)\")",
+   "num": {
+    "5": "8",
+    "3": "6",
+    "4": "7"
+   },
+   "text": [
+    [
+     "fifths",
+     "eighths"
+    ],
+    [
+     "fifth",
+     "eighth"
+    ],
+    [
+     "Fifths",
+     "Eighths"
+    ]
+   ],
+   "fix": [
+    [
+     "2 eighths, 6 eighths, 7",
+     "2 eighths, 3 eighths, 4 eighths, 5 eighths, 6 eighths, 7"
+    ],
+    [
+     "2 eighths, [6 eighths]",
+     "5 eighths, [6 eighths]"
+    ],
+    [
+     "6 sixths, 7 sevenths",
+     "6 ninths, 7 tenths"
+    ],
+    [
+     "from 2 eighths",
+     "from 5 eighths"
+    ],
+    [
+     "Point to 1 eighth and 2 eighths",
+     "Point to 5 eighths"
+    ],
+    [
+     "\"choices\": [2, 6, 7]",
+     "\"choices\": [5, 6, 7]"
+    ],
+    [
+     "&quot;choices&quot;: [2, 6, 7]",
+     "&quot;choices&quot;: [5, 6, 7]"
+    ],
+    [
+     "Start at 2/8",
+     "Start at 5/8"
+    ],
+    [
+     "Start at 2 eighths",
+     "Start at 5 eighths"
+    ]
+   ],
+   "g3": {
+    "ask": "What comes after 5 eighths?",
+    "right": "6 eighths, 7 eighths (and 8 eighths = 1)",
+    "mistake": "Writes 6 ninths, 7 tenths: changes the bottom number each jump."
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         5,
+         8,
+         "5/8"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         5,
+         8,
+         "5/8"
+        ],
+        [
+         6,
+         8,
+         "?"
+        ],
+        [
+         7,
+         8,
+         "?"
+        ],
+        [
+         8,
+         8,
+         "8/8 = 1"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         5,
+         8,
+         "5/8"
+        ],
+        [
+         6,
+         8,
+         "6/8"
+        ],
+        [
+         7,
+         8,
+         "7/8"
+        ],
+        [
+         8,
+         8,
+         "8/8 = 1"
+        ]
+       ]
+      ]
+     ]
+    }
+   ],
+   "line": "6 eighths, 7 eighths (8 eighths = 1). Shows: counts forward; knows the end is 1."
+  }
+ }
+}

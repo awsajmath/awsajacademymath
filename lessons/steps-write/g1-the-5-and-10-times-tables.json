@@ -183,18 +183,19 @@
   "answer": "3 × 10 = 6 × 5."
  },
  "youdo-0": {
-  "goal": "We find: how much money in 4 coins of 10 dirhams.",
+  "goal": "We find: the missing numbers. ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
   "steps": [
-   "Each coin is 10 dh. There are 4 coins.",
-   "Count in 10s, 4 times: 10, 20, 30, 40.",
-   "So 4 × 10 = 40. There are 40 dirhams."
+   "2 × 5 = 10. 1 ten is 10, so 1 × 10 = 10.",
+   "5 × 10 = 50.",
+   "How many 5s make 50? Each ten is 2 fives, so 10 fives.",
+   "So 1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
   ],
-  "why": "4 groups of 10 make 40.",
+  "why": "2 fives make 1 ten, and 10 fives make 5 tens.",
   "say": [
-   "10, 20, 30, 40.",
-   "4 × 10 = 40 dirhams."
+   "1 × 10 = 2 × 5.",
+   "5 × 10 = 10 × 5."
   ],
-  "answer": "4 × 10 = 40 dirhams."
+  "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
  },
  "youdo-1": {
   "goal": "We find: 5 × 5 and 5 × 10.",
@@ -211,19 +212,18 @@
   "answer": "5 × 5 = 25 and 5 × 10 = 50."
  },
  "youdo-4": {
-  "goal": "We find: the missing numbers. ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
+  "goal": "We find: how much money in 4 coins of 10 dirhams.",
   "steps": [
-   "2 × 5 = 10. 1 ten is 10, so 1 × 10 = 10.",
-   "5 × 10 = 50.",
-   "How many 5s make 50? Each ten is 2 fives, so 10 fives.",
-   "So 1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+   "Each coin is 10 dh. There are 4 coins.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So 4 × 10 = 40. There are 40 dirhams."
   ],
-  "why": "2 fives make 1 ten, and 10 fives make 5 tens.",
+  "why": "4 groups of 10 make 40.",
   "say": [
-   "1 × 10 = 2 × 5.",
-   "5 × 10 = 10 × 5."
+   "10, 20, 30, 40.",
+   "4 × 10 = 40 dirhams."
   ],
-  "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+  "answer": "4 × 10 = 40 dirhams."
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",

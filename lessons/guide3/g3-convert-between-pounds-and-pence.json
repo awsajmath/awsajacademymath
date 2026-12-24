@@ -18,7 +18,7 @@
   {"n": 16, "say": "In this problem we complete a table.", "ask": "What do you do first?", "look_for": {"right": "230 dh; QR 9 and 5 dh", "mistake": "Writes QR 9 and 50 dh."}},
   {"n": 17, "say": "In this problem Ali has a note and coins.", "ask": "How much money does he have in riyals and dirhams?", "look_for": {"right": "QR 5 and 50 dh", "mistake": "Writes QR 253."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "How many riyals is 250 dh?", "look_for": {"right": "1: 600 dh · 2: 230 dh; QR 9 and 5 dh · 3: QR 5 and 50 dh", "mistake": "Writes QR 253 for box 3: adds notes and dirhams."}},
-  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How many hundreds are in 458?", "look_for": {"right": "1: 365 dh · 2: QR 4 and 58 dh", "mistake": "Writes QR 45 and 8 dh for 458 dh: splits at the tens."}},
+  {"n": 19, "say": "Do the exit ticket on your own.", "ask": "How many hundreds are in 458?", "look_for": {"right": "1: 745 dh · 2: QR 4 and 58 dh", "mistake": "Writes QR 45 and 8 dh for 458 dh: splits at the tens."}},
   {"n": 20, "say": "Change QR 5 to dirhams, then add the coins.", "ask": "What is 25 + 10 + 5?", "look_for": {"right": "540 dh", "mistake": "Writes 503 dh: counts 3 coins, not their value."}},
   {"n": 21, "say": "Split 724 dh into hundreds and the rest.", "ask": "How many hundreds are in 724?", "look_for": {"right": "QR 7 and 24 dh", "mistake": "Writes QR 72 and 4 dh: splits at the tens."}},
   {"n": 22, "say": "Check if QR 4 and 5 dh is 450 dh.", "ask": "Is it 5 dirhams or 50 dirhams?", "look_for": {"right": "False. 405 dh.", "mistake": "Circles True: puts the 5 in the tens."}},

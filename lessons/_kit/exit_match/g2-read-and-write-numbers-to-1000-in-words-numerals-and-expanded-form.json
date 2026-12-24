@@ -1,0 +1,18 @@
+{
+ "id": "G2_Read_write_numbers_to_1000",
+ "module": "g2_read_write_numbers_to_1000",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-12"
+  ],
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is the expanded form of 684?",
+  "mistake": "Writes 6 + 8 + 4 for 2: gives the digits, not their values."
+ }
+}
