@@ -125,7 +125,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Use a March calendar. Put a red counter every 3 days from 1 March: 1, 4, 7 ...",
+   "example": "Use a March calendar. Put a red counter every 3 days from March 1: 1, 4, 7 ...",
    "sources": [
     "You Do (slide 17)",
     "3 · ★★★"

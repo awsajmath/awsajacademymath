@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Find the first common multiple of 3 and 10, then count on from 1 March.",
+   "say": "Find the first common multiple of 3 and 10, then count on from March 1.",
    "ask": "On what date do they next swim on the same day?",
    "look_for": {
-    "right": "31 March (30 is the first common multiple of 3 and 10)",
-    "mistake": "Writes 30 March: lands 1 day early when counting on 30 days."
+    "right": "March 31 (30 is the first common multiple of 3 and 10)",
+    "mistake": "Writes March 30: lands 1 day early when counting on 30 days."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: 31 March (30 is the first common multiple of 3 and 10)",
+    "right": "1: 10, 20 and 30 · 2: 14, 28, 42 · 3: March 31 (30 is the first common multiple of 3 and 10)",
     "mistake": "Multiplies the two numbers and misses smaller common multiples."
    }
   },

@@ -216,6 +216,51 @@
     "right": "1: (7, 7) · 2: (5, 1)",
     "mistake": "Writes (3, 3) for problem 2: takes 5 from x and 3 from y."
    }
+  },
+  {
+   "n": 25,
+   "say": "Moving right changes the first number.",
+   "ask": "What is 3 + 5?",
+   "look_for": {
+    "right": "(8, 4)",
+    "mistake": "Writes (3, 9): adds 5 to the y-coordinate."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Moving down changes the second number.",
+   "ask": "Do we add or subtract?",
+   "look_for": {
+    "right": "(7, 6)",
+    "mistake": "Writes (7, 12): adds 3."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Move 1 vertex at a time.",
+   "ask": "Where does the first vertex go?",
+   "look_for": {
+    "right": "(4, 4), (7, 4), (4, 7)",
+    "mistake": "Moves only 1 vertex, so the shape changes."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Move left first. Then move down.",
+   "ask": "What is 8 − 3?",
+   "look_for": {
+    "right": "b) (5, 2)",
+    "mistake": "Circles c) (5, 10): adds 4 for down."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Mona moved 4 up.",
+   "ask": "Which number changes when we move up?",
+   "look_for": {
+    "right": "y; (6, 6)",
+    "mistake": "Agrees with Mona: adds 4 to the x-coordinate."
+   }
   }
  ]
 }

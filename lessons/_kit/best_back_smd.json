@@ -97016,7 +97016,7 @@
   },
   {
    "q": "smd-back-22dec wedo-2",
-   "pre": "er words</h5><p>“Find the date, then go up its column. 14 June is a Sunday.”</p></details>",
+   "pre": "er words</h5><p>“Find the date, then go up its column. June 14 is a Sunday.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -97265,7 +97265,7 @@
   },
   {
    "q": "smd-back-22dec youdo-7",
-   "pre": "r words</h5><p>“Find the date, then go up its column. 3 March is a Tuesday.”</p></details>",
+   "pre": "r words</h5><p>“Find the date, then go up its column. March 3 is a Tuesday.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {

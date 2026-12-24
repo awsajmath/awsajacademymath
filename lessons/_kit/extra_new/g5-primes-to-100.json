@@ -5,7 +5,7 @@
   {
    "for": "wedo-3",
    "k": 0,
-   "item": "dict(prompt=\"Is 69 prime? Use a divisibility rule. Circle Yes or No.\",\n work=S(\"6 + 9 = □\", \"69 = 3 × □\") + yes_no(), a=\"6 + 9 = 15, so 69 ÷ 3. 69 = 3 × 23. Not prime.\",\n notes=\"ASK: '69 is not in our times tables. Is it prime?' Test 3: digit sum 15. '69 = 3 × 23, so it is composite.' 'Always test; don't guess.'\")",
+   "item": "dict(prompt=\"Is 69 prime? Use a divisibility rule. Circle Yes or No.\",\n work=S(\"6 + 9 = □\", \"69 = 3 × □\") + yes_no(), a=\"6 + 9 = 15, so 3 is a factor of 69. 69 = 3 × 23. Not prime.\",\n notes=\"ASK: '69 is not in our times tables. Is it prime?' Test 3: digit sum 15. '69 = 3 × 23, so it is composite.' 'Always test; don't guess.'\")",
    "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we test 69 with a rule.</p><h4>Teaching point</h4><p>Test before calling it prime: 69 = 3 × 23.</p><h4>How to do it</h4><ol><li>6 + 9 = 15.</li><li>15 is in the 3 times table.</li><li>69 = 3 × 23: not prime.</li></ol><h4>Teacher words</h4><p>“69 is not in our tables. Test it.”</p><h4>ELL access</h4><p>Students say: “If the *digit sum* / is in the 3s, / the number divides by 3. | 6 + 9 = 15. / 69 = 3 × [23]. / 69 is [not prime].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 6 + 9 = 15 and 15 is in the 3s is written. Student finds 69 ÷ 3.</p><h4>Watch for</h4><p>Calling 69 prime. “Digit sum 15: divisible by 3.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: &quot;69&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 69 and share into 3 groups: 23 each, nothing left.</li><li>69 = 3 × 23: more than 2 factors.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: &quot;69&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Digit sum 6 + 9 = 15, in the 3 times table.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: &quot;69&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Teacher words</h5><p>“Test with the digit sum.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;start&quot;: 1, &quot;end&quot;: 100, &quot;multiples&quot;: 3}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;\\u00f7&quot;, &quot;a&quot;: &quot;69&quot;, &quot;b&quot;: &quot;3&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 3}]\"></div>",
    "steps": {
     "goal": "We decide: is 69 prime? We use a divisibility rule.",
@@ -271,7 +271,7 @@
    "g3": {
     "say": "Use the divisibility rule for 3.",
     "ask": "Is 69 prime?",
-    "right": "6 + 9 = 15, so 69 ÷ 3. 69 = 3 × 23. Not prime.",
+    "right": "6 + 9 = 15, so 3 is a factor of 69. 69 = 3 × 23. Not prime.",
     "mistake": "Saying yes because 69 is odd."
    },
    "materials": "6 base 10 rods, 9 base 10 unit cubes"
