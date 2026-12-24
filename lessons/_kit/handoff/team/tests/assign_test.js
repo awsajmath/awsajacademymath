@@ -24,7 +24,7 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     ok(row.names.join() === 'Print,HW,Extra,Mastery,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
     await B.click(); await p.waitForSelector('.asg-g label'); await p.waitForTimeout(200);
     const P = await p.evaluate(() => ({ t: document.querySelector('#asgT').textContent, l: [...document.querySelectorAll('.asg-g label')].map(l => l.innerText.replace(/\n/g, ': ') + (l.querySelector('input').checked ? ' ✓' : '')), k: document.querySelector('.asg-k').textContent, g: document.querySelector('[data-go=google]').href, s: document.querySelector('[data-go=page]').href }));
-    ok(P.t === 'Assign · Multiply fractions by integers' && P.l.length === 7 && P.k === '2 parts · 5 problems', 'panel: ' + JSON.stringify(P));
+    ok(P.t === 'Assign · Multiply fractions by integers' && P.l.length === 8 && P.k === '2 parts · 5 problems', 'panel: ' + JSON.stringify(P));
     const g = new URL(P.g); ok(g.host === 'classroom.google.com' && g.pathname === '/share' && g.searchParams.get('url') === P.s && /\?l=g5-[a-z0-9-]+&p=youdo,exit$/.test(P.s), 'Classroom link: ' + P.g); await shot(p, 'panel');
     await p.click('[data-go=copy]'); await p.waitForSelector('.asg-m p'); ok(await p.evaluate(() => navigator.clipboard.readText()) === P.s, 'copy the link');
     const [d] = await Promise.all([p.waitForEvent('download', { timeout: 30000 }), p.click('[data-go=seesaw]')]);
