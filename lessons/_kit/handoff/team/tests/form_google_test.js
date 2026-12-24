@@ -1,0 +1,44 @@
+// The Google Form choice in the Assign panel, with a stand-in for Google (real sign-in only works on the live sites):
+//   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/form_google_test.js PORT [--shots DIR]
+'use strict';
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), R = path.join(__dirname, '../../../../..');
+const PORT = process.argv[2] || '8741', B = `http://127.0.0.1:${PORT}/`, si = process.argv.indexOf('--shots'), DIR = si > 0 ? process.argv[si + 1] : '';
+let pass = 0, fail = 0; const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL ' + m); } };
+const GSI = m => `window.google={accounts:{oauth2:{hasGrantedAllScopes:()=>true,initTokenClient:c=>({requestAccessToken(){window.__c=c;setTimeout(()=>${m === 'closed' ? "c.error_callback({type:'popup_closed'})" : m === 'denied' ? "c.callback({error:'access_denied'})" : "c.callback({access_token:'T',expires_in:3600})"},50)}})}}}`;
+(async () => {
+  const b = await chromium.launch();
+  async function run(mode, vp, test = 'g5-fractions-b/standard-pre') {
+    const ctx = await b.newContext({ viewport: vp || { width: 1280, height: 860 }, deviceScaleFactor: DIR ? 2 : 1 }), calls = []; let first = true;
+    await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, async r => {
+      const q = r.request(), u = q.url(), cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
+      if (/gsi\/client/.test(u)) return r.fulfill({ contentType: 'text/javascript', body: GSI(mode) });
+      if (!/googleapis\.com\/(v1|drive)/.test(u)) return r.fulfill({ status: 204, body: '' });
+      if (q.method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors });
+      calls.push([q.method(), u.replace(/https:\/\/[^/]+/, ''), q.postDataJSON(), q.headers().authorization]);
+      const j = (s, o) => r.fulfill({ status: s, headers: cors, contentType: 'application/json', body: JSON.stringify(o) });
+      if (/v1\/forms$/.test(u)) return mode === 'blocked' ? j(403, { error: { message: 'no' } }) : j(200, { formId: 'F1', responderUri: 'https://docs.google.com/forms/d/e/X/viewform' });
+      if (/batchUpdate/.test(u) && q.postDataJSON().requests[0].createItem) { if (mode === 'half') return j(400, { error: { message: 'bad' } }); if (first) { first = false; return j(503, {}); } }
+      if (/permissions/.test(u) && mode === 'school') return j(403, {});
+      j(200, {});
+    });
+    const p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message)); await p.route('**/__form.html', r => r.fulfill({ contentType: 'text/html; charset=utf-8', body: `<!doctype html><button data-assign-test="${test}">Assign</button><script src="lessons/student/assign.js"></script>` })); await p.goto(B + '__form.html'); await p.waitForFunction(() => window.AwsajAssign);
+    await p.click('[data-assign-test]'); await p.waitForSelector('.asg-all', { timeout: 20000 }); await p.waitForTimeout(400); const f = await p.$('[data-go=form]');
+    if (!f) { await ctx.close(); return { none: true }; }
+    if (DIR && !mode) await p.screenshot({ path: `${DIR}/panel.png` });
+    await f.click(); await p.waitForSelector('.asg-os, .asg-m .bad', { timeout: 20000 }); await p.waitForTimeout(200); const m = await p.innerText('.asg-m'), wide = await p.evaluate(() => { const c = document.querySelector('.asg-c'); return c.scrollWidth <= c.clientWidth + 1; }), free = !(await p.$('.asg-c button:disabled'));
+    if (DIR) await p.screenshot({ path: `${DIR}/${mode || 'done'}${vp ? '-phone' : ''}.png` });
+    await ctx.close(); return { calls, m, wide, free, errs };
+  }
+  const [a, phone, closed, denied, blocked, half, school, other] = await Promise.all([run(''), run('', { width: 390, height: 780 }), run('closed'), run('denied'), run('blocked'), run('half'), run('school'), run('', null, 'g5-fractions-b/standard-post')]);
+  const its = a.calls.filter(c => /batchUpdate/.test(c[1])).flatMap(c => c[2].requests).filter(q => q.createItem).map(q => q.createItem), seen = new Map(its.map(i => [i.location.index, i.item])), F = [...seen.values()];
+  ok(a.calls.every(c => c[3] === 'Bearer T') && a.calls.filter(c => c[1] === '/v1/forms').length === 1, 'one Form, signed in'); ok(/Fractions B/.test(a.calls[0][2].info.title) && /Version A/.test(a.calls[0][2].info.title), 'title: ' + JSON.stringify(a.calls[0][2]));
+  ok(F.length >= 20 && [...seen.keys()].sort((x, y) => x - y).every((k, i) => k === i), 'every place once: ' + F.length); ok(/^1a?\. /.test(seen.get(0).title) && /^17[a-z]?\. /.test(seen.get(F.length - 1).title), 'numbers as on paper: ' + seen.get(F.length - 1).title);
+  ok(F.every(i => i.questionItem.question.grading.correctAnswers.answers.length && i.questionItem.question.grading.pointValue === 1), 'every box has its key and 1 point');
+  ok(F.every(i => { const c = i.questionItem.question.choiceQuestion, v = c && c.options.map(o => o.value); return !c || i.questionItem.question.grading.correctAnswers.answers.every(k => v.includes(k.value)); }), 'the key is one of the choices');
+  const pics = F.filter(i => i.questionItem.image).map(i => i.questionItem.image.sourceUri); ok(pics.length > 15 && pics.every(u => fs.existsSync(R + u.replace(/^https:\/\/raw\.githubusercontent\.com\/awsajmath\/awsajacademymath\/main/, ''))), 'pictures are in the repository: ' + pics.length);
+  ok(a.calls.some(c => /setPublishSettings/.test(c[1]) && c[2].publishSettings.publishState.isAcceptingResponses) && a.calls.some(c => /F1\/permissions/.test(c[1]) && c[2].view === 'published'), 'published and open to students');
+  ok(/Your Form is ready/.test(a.m) && a.free && a.wide && phone.wide, 'ready: ' + a.m); ok(/window was closed/.test(closed.m) && closed.free && !closed.calls.length, 'closed: ' + closed.m); ok(/choose Allow/.test(denied.m) && !denied.calls.length, 'denied: ' + denied.m);
+  ok(/school account/.test(blocked.m) && blocked.calls.length === 1, 'blocked: ' + blocked.m); ok(/could not make/.test(half.m) && half.calls.some(c => c[0] === 'PATCH' && c[2].trashed), 'half a Form goes in the bin'); ok(/Your Form is ready/.test(school.m), 'a school that keeps Forms to itself');
+  ok(other.none, 'only the one assessment has it'); ok(![a, phone, closed, denied, blocked, half, school].flatMap(x => x.errs).length, 'script errors');
+  console.log(`form_google_test: ${pass} passed, ${fail} failed · ${F.length} boxes`); await b.close(); process.exit(fail ? 1 : 0);
+})();

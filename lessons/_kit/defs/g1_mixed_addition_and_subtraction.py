@@ -265,7 +265,7 @@ for p, g in zip(L["ido"], [
         watch="Jumping the wrong way. Response: “Point to the symbol. On or back?”"),
     _gd(intro="In this problem we find the difference between 72 and 46.",
         steps=["Difference: subtract. Build only 72.", "Ones: 2 − 6? No. Exchange 1 ten for 10 ones.", "12 − 6 = 6 ones. 6 tens − 4 tens = 2 tens.", "Say: “72 − 46 = 26.”"],
-        tools=[T_B(72), T_PV(72), T_NL(40, 75, [(72, 32, "−40"), (32, 26, "−6")])],
+        tools=[T_B(72), T_PV(72), T_NL(20, 75, [(72, 32, "−40"), (32, 26, "−6")])],
         point="Exchange 1 ten for 10 ones when the ones cannot take away: the number stays 72, it is just shown another way.",
         say="“Can I take 6 ones from 2 ones? No. Exchange 1 ten for 10 ones.”",
         student="“I exchanged 1 ten for 10 ones.”",
@@ -423,8 +423,8 @@ add_support(L, {
     ],
     "ido": [
         _two(58, 5, 61, 6),
-        S(["Build 46 and 72 with rods and cubes.", "Count on from 46 to 50: 4. Then 50 to 72: 22.", "4 + 22 = 26."], ["Draw a number line from 46 to 72.", "Jump 4 to 50, then 22 to 72."],
-          "“Difference: count on from the smaller number.”", [NL(40, 75, [46, 50, "+4"], [50, 72, "+22"], labels="all"), BARCMP("72", 72, "46", 46)]),
+        S(["Build 72 with rods and cubes.", "Exchange 1 ten for 10 ones: 6 tens and 12 ones.", "Take away 6 ones, then 4 tens. 26 are left."], ["Draw a number line. Put 72 at the end.", "Jump back 40 to 32, then back 6 to 26."],
+          "“Difference: subtract. Take 46 from 72.”", [NL(20, 75, [72, 32, "−40"], [32, 26, "−6"], labels="all"), BARCMP("72", 72, "46", 46)]),
     ],
     "wedo": [
         _two(37, 6, 44, 7),
@@ -486,7 +486,7 @@ _sb(L, {
     ],
     "ido": [
         [{"k": "numberline", "from": 54, "to": 64, "labels": "all", "jumps": [[58, 63, "+5"], [61, 55, "−6"]]}, {"k": "base10", "a": 58, "b": 3, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 5, "ones": 8}],
-        [{"k": "numberline", "from": 40, "to": 75, "labels": "all", "jumps": [[72, 32, "−40"], [32, 26, "−6"]]}, {"k": "base10", "a": 72, "b": 46, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 2}],
+        [{"k": "numberline", "from": 20, "to": 75, "step": 5, "labels": "all", "jumps": [[72, 32, "−40"], [32, 26, "−6"]]}, {"k": "base10", "a": 72, "b": 46, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 7, "ones": 2}],
     ],
     "wedo": [
         [{"k": "numberline", "from": 35, "to": 45, "labels": "all", "jumps": [[37, 43, "+6"], [44, 37, "−7"]]}, {"k": "base10", "a": 37, "b": 0, "op": "-", "cols": ["T", "O"]}, {"k": "bundles", "tens": 3, "ones": 7}],

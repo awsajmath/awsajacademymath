@@ -31,7 +31,7 @@ L = dict(
     ],
     prereq=[
         dict(q=f'<div class="vis">{bm("?", [40, 25], W=220, h=40)}</div><p class="big">? = {SBOX}</p>', a="65", slide="The parts are 40 and 25. What is the whole?"),
-        dict(q=f'“How many are left?”<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="How many are left? Add or subtract?"),
+        dict(q=f'10 birds are in a tree. 4 fly away. How many are left? Circle.<p class="frame">{pick("add", "subtract")}</p>', a="subtract", slide="10 birds are in a tree. 4 fly away. How many are left? Add or subtract?"),
         dict(q=f'<p class="big">70 − 30 = {SBOX}</p>', a="40", slide="70 − 30 = ___"),
     ],
     intro=dict(
@@ -477,7 +477,7 @@ set_best(L, {
     ],
     "prereq": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, {"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, {"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}],
         [{"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "pvchart", "digits": 70}],
     ],
     "ido": [
@@ -513,7 +513,7 @@ set_support_tools(L, {
     ],
     "prereq": [
         ({"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}, [{"k": "barbuilder", "story": "The parts are 40 and 25. What is the whole?", "target": {"mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [40, 25], "unit": ""}]),
-        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
+        ({"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}, [{"k": "barbuilder", "story": "10 birds are in a tree. 4 fly away. How many are left? Add or subtract?", "target": {"mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}}, {"k": "barmodel", "mode": "partwhole", "whole": 10, "parts": [4, "?"], "unit": ""}]),
         ({"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}, {"k": "numberline", "from": 30, "to": 80, "step": 10, "labels": "all", "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]]}),
     ],
     "ido": [

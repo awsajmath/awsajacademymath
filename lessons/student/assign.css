@@ -12,11 +12,11 @@
 .asg-g label:has(:checked){border-color:#1A1614;background:#FFF4DC}.asg-g label:has(:checked)>i{background:#1A1614}.asg-g label:has(:checked)>i:after{content:"";width:8px;height:15px;border:solid #fff;border-width:0 3.5px 3.5px 0;transform:rotate(45deg) translate(-1px,-2px)}
 .asg-g span b,.asg-all b{display:block;font-size:17px;line-height:1.2}.asg small{display:block;font-size:14px;color:#3B322A}.asg-all{padding:10px 14px;border:2px solid #1A1614;border-radius:12px;background:#FFF4DC}
 .asg-go{display:block;border:0;border-radius:12px;color:#fff;padding:12px 14px;min-height:64px;text-align:center;font:inherit;text-decoration:none;cursor:pointer}.asg-go b{display:block;font-size:19px}.asg-go small{color:#fff}
-.asg-go.see{background:#1F4E8C}.asg-go.goo{background:#2E7D32}.asg-go:hover{filter:brightness(1.12)}.asg-go:disabled,.asg-go:not([href]):not(button){opacity:.45;cursor:default;filter:none}
+.asg-go.see{background:#1F4E8C}.asg-go.goo{background:#2E7D32}.asg-go.frm{background:#5B2A86;grid-column:1/-1}.asg-go:hover{filter:brightness(1.12)}.asg-go:disabled,.asg-go:not([href]):not(button){opacity:.45;cursor:default;filter:none}
 .asg-l{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:8px}.asg-l>*{min-height:44px;display:inline-flex;align-items:center;border:0;background:none;padding:0;font:600 16px Archivo,Arial,sans-serif;color:#1A1614;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.asg-l>:disabled,.asg-l>a:not([href]){opacity:.45;cursor:default}
 .asg :focus-visible,.asg label:has(:focus-visible){outline:3px solid #1565C0;outline-offset:2px}
 .asg-m>*{margin:8px 0 0}.asg-m p{font-size:17px}.asg-m ol{margin:8px 0;padding-left:26px;font-size:17px}.asg-m li{margin:5px 0}.asg-m .bad{color:#B3261E;font-weight:700}
-.asg-open{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:#1A1614;color:#FBF7EF;font-weight:700;font-size:17px;text-decoration:none}.asg-u{width:100%;min-height:46px;border:1px solid #D6CDBD;border-radius:10px;padding:0 12px;font:inherit}
+.asg-open{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:#1A1614;color:#FBF7EF;font-weight:700;font-size:17px;text-decoration:none}.asg-os{display:flex;flex-wrap:wrap;gap:8px}.asg-open.lt{background:#fff;color:#1A1614;border:2px solid #1A1614}.asg-u{width:100%;min-height:46px;border:1px solid #D6CDBD;border-radius:10px;padding:0 12px;font:inherit}
 @media (max-width:560px){.asg-g{grid-template-columns:1fr}}
 /* Number Fluency (assign-nf.js): the choices as chips */
 .asg-cs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.asg-nf .asg-s:not(:first-child),.asg-nf+.asg-s{margin-top:16px}.asg-nf .asg-s{margin-bottom:8px}
