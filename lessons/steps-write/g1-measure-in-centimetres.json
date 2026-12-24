@@ -572,5 +572,37 @@
    ]
   },
   "note": "Many answers: 6, 7 or 8 cubes are all right."
+ },
+ "youdo-8": {
+  "goal": "We find: how many cubes long the glue stick is.",
+  "steps": [
+   "The cubes start at one end of the glue stick. There are no gaps.",
+   "Touch each cube under the glue stick once and count.",
+   "So there are 9 cubes. The glue stick is 9 cubes long."
+  ],
+  "why": "The cubes are all the same size with no gaps. The count is the length.",
+  "say": [
+   "Start at one end.",
+   "No gaps.",
+   "It is 9 cubes long."
+  ],
+  "answer": "The glue stick is 9 cubes long."
+ },
+ "youdo-9": {
+  "goal": "We find: where to stop for a line 3 cubes long.",
+  "steps": [
+   "Start at the dot.",
+   "Count 3 cubes along the row.",
+   "Find the end of cube 3.",
+   "So draw a straight line from the dot to the end of cube 3."
+  ],
+  "why": "The line starts with the first cube and stops with the last cube.",
+  "say": [
+   "Start at the dot.",
+   "Count 3 cubes.",
+   "Stop after cube 3."
+  ],
+  "answer": "A straight line from the dot along 3 cubes.",
+  "pic": {"first": true, "make": [["Take 3 cubes. Put them in a row.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 177.5, 64, 364, 56, "w"]]}], ["Put a paper strip on top. Start at the first cube.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 177.5, 64, 364, 56, "w"], ["fill", 26, 22, 260, 18, "y"], ["path", "M26 22H286V40H26Z", "n"]]}], ["Mark the strip at the end of cube 3.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 177.5, 64, 364, 56, "w"], ["fill", 26, 22, 260, 18, "y"], ["path", "M26 22H286V40H26Z", "n"], ["line", 176, 12, 176, 116, "r"]]}], ["Cut on the mark. Now the strip is 3 cubes long.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["fill", 14, 6, 524, 52, "w"], ["fill", 18, 34, 16, 30, "w"], ["fill", 177.5, 64, 364, 56, "w"], ["fill", 26, 22, 150, 18, "y"], ["path", "M26 22H176V40H26Z", "n"]]}]], "see": [["Put your pencil on the blue dot.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["ring", 12, 19, 28, 28]]}], ["We need 3 cubes. Count: 1, 2 ... Where do you stop?", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26]]}], ["Stop at the end of cube 3.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["line", 176, 12, 176, 116, "r"]]}], ["So draw a straight line from the dot to the red mark.", {"k": "own", "crop": [0, 0, 556, 122], "marks": [["line", 176, 12, 176, 116, "r"], ["arrow", 26, 33, 96, 33, "b"]]}]], "write": [{"k": "own", "crop": [0, 0, 556, 122], "marks": [["ring", 12, 19, 28, 28]]}, {"k": "own", "crop": [0, 0, 556, 122], "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26]]}, {"k": "own", "crop": [0, 0, 556, 122], "marks": [["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26], ["line", 176, 12, 176, 116, "r"]]}, {"k": "own", "crop": [0, 0, 556, 122], "marks": [["line", 176, 12, 176, 116, "r"], ["line", 26, 33, 176, 33, "b"], ["dot", 26, 33, "b"], ["t", 51, 91, "1", "n", 26], ["t", 101, 91, "2", "n", 26], ["t", 151, 91, "3", "n", 26]]}]}
  }
 }
