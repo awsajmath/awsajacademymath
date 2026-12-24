@@ -103,7 +103,20 @@
      ]
     }
    ],
-   "line": "Quarter turn counterclockwise."
+   "line": "Quarter turn counterclockwise.",
+   "best": [
+    {
+     "k": "turns",
+     "start": "up",
+     "turn": "quarter",
+     "dir": "counterclockwise",
+     "end": true
+    },
+    {
+     "k": "angle",
+     "deg": 90
+    }
+   ]
   }
  }
 }

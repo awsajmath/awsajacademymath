@@ -9,6 +9,6 @@
  ],
  "answers3": {
   "ask": "Which numbers do the arrows point to?",
-  "mistake": "Counts from 0, not from the number at the start of the line."
+  "mistake": "Counts from 0, not from the start number."
  }
 }

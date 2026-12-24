@@ -161,7 +161,95 @@
      ]
     }
    ],
-   "line": "3 rectangles and 2 triangles: a triangular prism."
+   "line": "3 rectangles and 2 triangles: a triangular prism.",
+   "best": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism",
+     "show": [
+      "net"
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Squares",
+      "Rectangles",
+      "Triangles"
+     ],
+     "rows": [
+      "cube",
+      "cuboid",
+      "triangular prism"
+     ],
+     "data": [
+      [
+       "6",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "4",
+       "0"
+      ],
+      [
+       "0",
+       "3",
+       "2"
+      ]
+     ],
+     "corner": "3D shape",
+     "work": {
+      "do": "table",
+      "head": [
+       "3D shape",
+       "Squares",
+       "Rectangles",
+       "Triangles"
+      ],
+      "rows": [
+       [
+        "cube",
+        "6",
+        "0",
+        "0"
+       ],
+       [
+        "cuboid",
+        "2",
+        "4",
+        "0"
+       ],
+       [
+        "triangular prism",
+        "0",
+        "3",
+        "2"
+       ]
+      ],
+      "hl": [
+       -1,
+       -1,
+       [
+        0,
+        1
+       ],
+       2
+      ],
+      "say": [
+       "The net has {3 rectangles} and {2 triangles}.",
+       "Look at the faces of each shape in the table. Find the same numbers.",
+       "A cube and a cuboid have no triangles. They |do not match|.",
+       "The net makes [a triangular prism]. // A triangular prism has 5 faces: 3 rectangles and 2 triangles. // *3* rectangles, *2* triangles: a triangular prism."
+      ],
+      "eq": [
+       "The net makes:",
+       "a triangular prism"
+      ]
+     }
+    }
+   ]
   }
  }
 }

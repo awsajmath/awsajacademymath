@@ -17,7 +17,7 @@
   {"n": 15, "say": "Let's check Khadija's idea.", "ask": "Is Khadija right?", "look_for": {"right": "False. It points to 9.", "mistake": "Circles True: does not count the marks from 0."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3", "mistake": "Writes 4 (counts the start mark)."}},
-  {"n": 18, "say": "Show me what you learned today.", "ask": "What number is at the start of the line?", "look_for": {"right": "1: 7 · 2: 15 and 13", "mistake": "Writes 8 for 1: counts the start mark."}},
+  {"n": 18, "say": "Show me what you learned today.", "ask": "What number is at the start?", "look_for": {"right": "7", "mistake": "Writes 8: counts the start mark."}},
   {"n": 19, "say": "Let's read an arrow.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "11", "mistake": "Writes 12 (counts the start mark)."}},
   {"n": 20, "say": "Let's read an arrow.", "ask": "What number is the arrow pointing to?", "look_for": {"right": "13", "mistake": "Writes 12: misses a mark when counting."}},
   {"n": 21, "say": "Let's write missing numbers.", "ask": "What are the missing numbers?", "look_for": {"right": "3, 6, 8", "mistake": "Writes 4 for 3: skips a number."}},

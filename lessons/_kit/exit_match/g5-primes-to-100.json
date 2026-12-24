@@ -95,7 +95,7 @@
    "g3": {
     "ask": "Is 31 prime?",
     "right": "Yes. Its only factors are 1 and 31.",
-    "mistake": "Saying no without testing ÷ 2, ÷ 3 and ÷ 5."
+    "mistake": "Saying no without checking ÷ 2, ÷ 3 and ÷ 5."
    },
    "keep": [
     {

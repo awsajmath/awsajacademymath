@@ -14,7 +14,7 @@
   {"n": 12, "say": "Look at the sand in each timer.", "ask": "Which timer is just starting?", "look_for": {"right": "The middle timer (all the sand at the top).", "mistake": "Picks the timer with all the sand at the bottom."}},
   {"n": 13, "say": "A longer time makes a bigger change.", "ask": "Which toast was in for a short time?", "look_for": {"right": "The light toast: it was in for a short time.", "mistake": "Picks the dark toast."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the right timer (all the sand at the bottom)", "mistake": "Guesses without looking at the picture."}},
-  {"n": 15, "say": "Today is Friday. Find yesterday on the week strip.", "ask": "Which day comes just before Friday?", "look_for": {"right": "Thursday", "mistake": "Circles Saturday: goes forward to tomorrow."}},
+  {"n": 15, "say": "Today is Friday, so find yesterday on the week strip.", "ask": "Which day comes just before Friday?", "look_for": {"right": "Thursday", "mistake": "Circles Saturday: goes forward to tomorrow."}},
   {"n": 16, "say": "Let's check our answers.", "ask": "If today is Friday, what was yesterday?", "look_for": {"right": "1: the right timer (sand at the bottom) · 2: Thursday (the day before the yellow day)", "mistake": "Circles Saturday: that is tomorrow."}},
   {"n": 17, "say": "Today is Wednesday; find yesterday.", "ask": "Which day is yesterday?", "look_for": {"right": "Tuesday, the day before Wednesday.", "mistake": "Circles Thursday: mixes up yesterday and tomorrow."}},
   {"n": 18, "say": "Touch each marble once.", "ask": "How many marbles did Huda collect?", "look_for": {"right": "6 marbles.", "mistake": "Touches a marble twice and circles 7."}},

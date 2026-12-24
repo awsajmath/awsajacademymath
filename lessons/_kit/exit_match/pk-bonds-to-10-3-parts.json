@@ -9,6 +9,6 @@
  ],
  "answers3": {
   "ask": "Is it still 10 in all?",
-  "mistake": "Draws 10 more blue counters: does not count the red and yellow first."
+  "mistake": "Draws 10 more blue: does not count red and yellow."
  }
 }

@@ -9,7 +9,7 @@ Data: _kit/exit_match/<slug>.json
    "new": {"exit-0": {"item": the problem's source, (OLD = the old problem) "num": {"32": "48"}, "text": [["old words", "new words"]],
                       "like": another problem whose Guide and Steps it takes, "steps", "g3", "guide": written by hand where the numbers alone do not do it}}}
 `num` changes every number of the old problem's Guide, Steps and Class echo at once ("text" goes first). Then, for what is
-still wrong: "fix" [[words, words]] on the result, "steps_set" new Steps lines, "keep" the pictures of the Steps (null = none, the
+still wrong: "fix" [[words, words]] on the result, "steps_set" new Steps lines, "best" the Best tools, "keep" the pictures of the Steps (null = none, the
 Steps window draws its own), "np" the No pencil line. fixed() tidies what a change of numbers always breaks.
 
     change(LESSONS)                 lessons.py calls it, so every later build has the new problems
@@ -112,7 +112,11 @@ def guide_of(g, it, seen=None):
         n = fixed(j)
         return m[0] if n == j else f'{m[1]}="{H.escape(json.dumps(n, ensure_ascii=False))}"'
     g = re.sub(r'>[^<]+<', lambda m: counts(m[0]), g)
-    return re.sub(r'(data-[\w-]+)="((?:\{|\[)[^"]*)"', attr, g)
+    g = re.sub(r'(data-[\w-]+)="((?:\{|\[)[^"]*)"', attr, g)
+    return best(g, it['best']) if it.get('best') else g            # "best": the Best tools written by hand
+
+
+def best(g, v): return re.sub(r'data-best="[^"]*"', lambda m: f'data-best="{H.escape(json.dumps(v, ensure_ascii=False))}"', g)
 
 
 def steps_of(s, it, seen=None):
@@ -321,7 +325,7 @@ def apply(slug, d, L):
     if whole and exit_lines(whole, d): t = XN.put(t, 'guide', whole)
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
     t = t.rstrip('\n') + f'\n<!--exit-match {mark}-->\n'
-    open(page, 'w', encoding='utf-8').write(t)
+    open(page, 'w', encoding='utf-8').write(t); rows(slug, d, was_gp)
     if json.dumps(st, ensure_ascii=False) != st0: set_steps(steps_f, st)
     if g3new: XN.set_guide3(g3_f, g3new)
     for folder, name, v in (('students_say', 'scripts', says), ('tier23', 'lines', tiers)):
@@ -336,6 +340,40 @@ def apply(slug, d, L):
         XN.edit_json(paper, lambda j: j.update(items=[new[x['id']] if x['id'] in want else x for x in j['items']]))
     out = [os.path.join(LES, slug, f) for f in sheets if sheets[f] != old[f]]
     for f in out: open(f, 'w', encoding='utf-8').write(sheets[os.path.basename(f)])
+    return out
+
+
+GB = re.compile(r'<div class="gbest"[^>]*></div>|<div class="gbest"[^>]*>.*?</div>', re.S)
+
+
+def rows(slug, d, was_gp, write=True):
+    """the Guide of two slides holds each problem once more: the You Do answers (all of it) and the Exit ticket (its Best tools
+    row). Both get the problem as it is now. Safe to run again. [(problem, row before, row after)].
+    was_gp = the Guide of each problem before the change"""
+    import students_say as SS
+    page = os.path.join(LES, slug, 'index.html'); t = open(page, encoding='utf-8').read(); mark = '<!--exit-match-rows-->'
+    if mark in t: return []
+    gp, gs = (SS.field(t, n)[2] for n in ('guideProblems', 'guideSlides')); ss = [m.group(0) for m in XN.SEC.finditer(t)]; out = []
+    where = places(t, gp); ans = next((i for i, s in enumerate(ss) if XN.bar(s) == 'You Do answers'), None)
+    todo = [(a, gp[b]['html'], b) for a, b in d.get('swap', [])]
+    if ans is not None and gs[ans]:
+        for a, was, b in todo:
+            old = next((x for x in (was, rekey(was, b, a)) if x in gs[ans]), None)
+            if old: gs[ans] = gs[ans].replace(old, gp[a]['html'], 1)
+            elif gp[a]['html'] not in gs[ans]: print('  not on the answers Guide:', slug, a)
+        for q in d.get('new', {}):
+            if not q.startswith('youdo') or gp[q]['html'] in gs[ans]: continue
+            if was_gp[q]['html'] in gs[ans]: gs[ans] = gs[ans].replace(was_gp[q]['html'], gp[q]['html'], 1)
+            else: print('  not on the answers Guide:', slug, q)
+    for q, it in d.get('new', {}).items():
+        if not q.startswith('exit') or not gs[where[q]]: continue
+        g = gs[where[q]]; at = g.index(gp[q]['html']); head = g.rfind('<div class="gqh">', 0, at); m = GB.search(g, head, at)
+        if not m: continue
+        src = GB.search(gp[it['like']]['html']) if it.get('like') else m
+        row = best(m[0], it['best']) if it.get('best') else guide_of(src[0], it) if src else m[0]
+        out.append((q, m[0], row)); gs[where[q]] = g[:m.start()] + row + g[m.end():]
+    t = XN.put(t, 'guideSlides', gs).rstrip('\n') + '\n' + mark + '\n'
+    if write: open(page, 'w', encoding='utf-8').write(t)
     return out
 
 

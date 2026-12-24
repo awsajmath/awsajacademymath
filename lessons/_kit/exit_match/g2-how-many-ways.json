@@ -20,6 +20,22 @@
     [
      "&quot;choices&quot;: [5, 12, 7]",
      "&quot;choices&quot;: [8, 12, 10]"
+    ],
+    [
+     "\"card\": \"fingers\"",
+     "\"card\": \"number\""
+    ],
+    [
+     " on your fingers or a card",
+     " with your number cards"
+    ],
+    [
+     "(fingers or the 12 card)",
+     "(the number 12)"
+    ],
+    [
+     "&quot;card&quot;: &quot;fingers&quot;",
+     "&quot;card&quot;: &quot;number&quot;"
     ]
    ],
    "g3": {

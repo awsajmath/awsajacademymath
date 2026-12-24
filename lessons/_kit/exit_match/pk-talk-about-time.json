@@ -103,7 +103,7 @@
     "correct_when": "Says it (or points while the adult says it): Thursday (today is Friday)"
    },
    "g3": {
-    "say": "Today is Friday. Find yesterday on the week strip.",
+    "say": "Today is Friday, so find yesterday on the week strip.",
     "ask": "Which day comes just before Friday?",
     "right": "Thursday",
     "mistake": "Circles Saturday: goes forward to tomorrow."

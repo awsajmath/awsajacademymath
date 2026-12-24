@@ -80,7 +80,7 @@
     "answer": "I drew a rectangle with 2 sides of 5 squares and 2 sides of 2 squares."
    },
    "g3": {
-    "ask": "How many squares long is it? How many squares wide?",
+    "ask": "How many squares long and wide is it?",
     "right": "A rectangle 5 squares long and 2 squares wide.",
     "mistake": "Counts the dots, not the squares: draws it 4 squares long."
    },
