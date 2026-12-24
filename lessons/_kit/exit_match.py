@@ -130,6 +130,12 @@ def steps_of(s, it, seen=None):
     return s
 
 
+def answers(work, *vals):
+    """the work line with each box's own answer written in it (for answers the box reader cannot tell apart)"""
+    it = iter(vals)
+    return re.sub(r'(<span class="box[^"]*")(></span>)', lambda m: f'{m[1]} data-an="{next(it)}"{m[2]}', work)
+
+
 def change(lessons, main=None):
     """the def lists with the swaps and the new exit problems (once)"""
     by = {L.get('id'): L for L in lessons}
@@ -146,7 +152,7 @@ def change(lessons, main=None):
             for x, f in ((i, flags[0]), (j, flags[1])):              # the place is on the sheet or on Extra Practice, not the problem
                 Y[x] = {k: v for k, v in Y[x].items() if k not in ('extra', 'xp_for')}; Y[x].update(f)
         for q, it in d.get('new', {}).items():
-            old = of(was, it.get('like', q)); p = eval('(' + it['item'] + ')', dict(ns, OLD=old)); now = of(L, q)
+            old = of(was, it.get('like', q)); p = eval('(' + it['item'] + ')', dict(ns, OLD=old, AN=answers)); now = of(L, q)
             p.update({k: now[k] for k in ('extra', 'xp_for') if k in now})
             p['guide'] = it.get('guide') or guide_of(old.get('guide', ''), it); L['exit' if q.startswith('exit') else 'youdo'][idx(q)] = p
 
