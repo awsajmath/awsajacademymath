@@ -17,7 +17,7 @@ Prints every gap: do not send a zip while it lists any.
 import csv, html, json, os, re, shutil, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-TOP = 'Awsaj Math Pathways 2026-27'
+TOP = 'Elementary Math Pathways 2026-27'
 GRADES = {'PK': '00 PK4', 'K': '01 Kindergarten', 'G1': '02 Grade 1', 'G2': '03 Grade 2',
           'G3': '04 Grade 3', 'G4': '05 Grade 4', 'G5': '06 Grade 5'}
 SITE = 'https://awsajmath.github.io/awsajacademymath/'
@@ -169,7 +169,7 @@ def rows_for(items, L, units, base, missing, interv=False, steps=None, core=()):
         if ukey in unit_dirs:
             udir = unit_dirs[ukey]
         elif label or not udir:   # a lesson in no unit yet stays in the folder of the unit before it
-            udir = unit_dirs[ukey] = f"{len(unit_dirs) + 1:02d} {short(label or 'Start', 40)}"
+            udir = unit_dirs[ukey] = f"{len(unit_dirs) + 1:02d} {short(label or 'Start', 34)}"
         n += 1
         num, w = f'{n:03d}', it.get('w', '')
         if it['k'] == 'l':
