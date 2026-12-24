@@ -114,7 +114,8 @@
     "right": "6",
     "mistake": "Writes 12, finding half."
    },
-   "line": "A fourth of 24 = 6: shares into 4 and takes 1 group."
+   "line": "A fourth of 24 = 6: shares into 4 and takes 1 group.",
+   "materials": "24 counters, 4 plates"
   }
  }
 }

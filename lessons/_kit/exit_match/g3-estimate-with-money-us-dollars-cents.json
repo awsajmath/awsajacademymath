@@ -44,7 +44,8 @@
     "right": "1: QR 8 · 2: QR 8",
     "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."
    },
-   "line": "QR 8: rounds past halfway up."
+   "line": "QR 8: rounds past halfway up.",
+   "materials": "1 desk number line, 1 counter"
   }
  }
 }

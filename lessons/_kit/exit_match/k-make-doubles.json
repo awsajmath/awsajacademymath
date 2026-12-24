@@ -88,7 +88,8 @@
      ]
     }
    ],
-   "line": "Double 5 is 10. Shows: copies a group and counts all."
+   "line": "Double 5 is 10. Shows: copies a group and counts all.",
+   "materials": "10 linking cubes"
   }
  }
 }

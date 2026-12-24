@@ -332,7 +332,7 @@ def apply(slug, d, L):
         f = os.path.join(B, folder, slug + '.json')
         if v and os.path.exists(f): XN.edit_json(f, lambda j: j[name].update(v))
     for q, it in d.get('new', {}).items():
-        if 'materials' in it: set_materials(slug, where[q] + 1, it['materials'])
+        if 'materials' in it and not q.startswith('exit'): set_materials(slug, where[q] + 1, it['materials'])   # an exit's: exit_materials()
     if mat: swap_materials(slug, mat['swap'])
     paper = os.path.join(LES, 'papers', slug, 'exit.json')
     if d.get('new') and os.path.exists(paper):                     # the Exit ticket as a paper deck
@@ -413,6 +413,26 @@ def set_materials(slug, n, v):
     open(f, 'w', encoding='utf-8').write(json.dumps(j, ensure_ascii=False, separators=(',', ':')) + '\n')
 
 
+def exit_materials():
+    """the Materials line of each new exit problem: lessons/materials/problems/<grade>.json ("Exit 1"), and
+    materials_lines.json (by its hands-on steps), so a later build keeps it"""
+    import hashlib, materials_problems as MP
+    lines = open(MP.LINES, encoding='utf-8').read(); hand = json.loads(lines); pub = {}; n = 0
+    for slug, d in data().items():
+        new = {f'Exit {idx(q) + 1}': it['materials'] for q, it in d.get('new', {}).items() if q.startswith('exit') and 'materials' in it}
+        if not new: continue
+        g = slug.split('-')[0]
+        if g not in pub: pub[g] = json.load(open(os.path.join(MP.OUT, g + '.json'), encoding='utf-8'))
+        e = pub[g]['lessons'][slug]; st = dict(MP.problem_steps(os.path.join(LES, slug, 'index.html')))
+        for q, v in new.items():
+            n += e['problems'].get(q) != v; e['problems'][q] = v
+            for k in ('none', 'guessed'): e[k] = [x for x in e.get(k, []) if x != q]
+            if q in st and sum(x == st[q] for x in st.values()) == 1: hand['lessons'].setdefault(slug, {})[hashlib.sha1(st[q].encode('utf-8')).hexdigest()[:12]] = v
+    for g, d in pub.items(): open(os.path.join(MP.OUT, g + '.json'), 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '\n')
+    open(MP.LINES, 'w', encoding='utf-8').write(json.dumps(hand, ensure_ascii=False, separators=(',', ':')) + ('\n' if lines.endswith('\n') else ''))
+    return n
+
+
 if __name__ == '__main__':
     from lessons import LESSONS
     byid = {L['id']: L for L in LESSONS}; only = [a for a in sys.argv[1:] if not a.startswith('-')]; pages, done, bad = [], 0, 0
@@ -422,6 +442,7 @@ if __name__ == '__main__':
         except Exception as e: bad += 1; print('NOT DONE', slug, type(e).__name__, e, flush=True); continue
         if r is not None: done += 1; pages += r
     for m in MISS: print('NOT FOUND', *m)
+    print(exit_materials(), 'Materials lines changed')
     print(done, 'lessons written,', bad, 'not done,', len(pages), 'sheets changed')
     if pages: open('/tmp/exit_match_pages.txt', 'a').write('\n'.join(pages) + '\n')
     if '--pdf' in sys.argv and pages:

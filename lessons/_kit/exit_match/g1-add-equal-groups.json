@@ -68,7 +68,8 @@
      "total": 14
     }
    },
-   "line": "2 equal groups of 7: 7 + 7 = 14. Shows: groups to repeated addition."
+   "line": "2 equal groups of 7: 7 + 7 = 14. Shows: groups to repeated addition.",
+   "materials": "14 counters, 2 plates"
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Write the addition.\", svg=grp([4, 4, 4, 4], r=13, color=YEL), work=plus(4, \"{B}\"), a=\"4 + 4 + 4 + 4 = 16\")",
@@ -194,7 +195,8 @@
      ]
     }
    ],
-   "line": "4 groups of 4: 4 + 4 + 4 + 4 = 16. Shows: picture to addition."
+   "line": "4 groups of 4: 4 + 4 + 4 + 4 = 16. Shows: picture to addition.",
+   "materials": "16 counters, 4 plates"
   }
  }
 }

@@ -216,6 +216,33 @@
     "right": "1: 30; 32 · 2: 24; 19",
     "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
    }
+  },
+  {
+   "n": 25,
+   "say": "c is 7. Find the value of 5c − 8.",
+   "ask": "What does 5c mean?",
+   "look_for": {
+    "right": "35; 27",
+    "mistake": "Writes 49: puts 5 and 7 side by side as 57."
+   }
+  },
+  {
+   "n": 26,
+   "say": "x is 3 and y is 9. Find 4x + 2y.",
+   "ask": "Which part do we work out first?",
+   "look_for": {
+    "right": "12; 18; 30",
+    "mistake": "Writes 42: swaps the values of x and y."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The cost for k km is 3k + 5. Find the cost for 12 km.",
+   "ask": "What does k stand for?",
+   "look_for": {
+    "right": "QR 41 (36 + 5)",
+    "mistake": "Writes QR 17: adds 12 and 5 and forgets × 3."
+   }
   }
  ]
 }

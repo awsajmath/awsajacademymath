@@ -464,5 +464,38 @@
     [{"k": "own", "h": 165, "marks": [["ring", 24, 202, 46, 46], ["ring", 78, 54, 46, 46]], "crop": [8, 32, 342, 230]}, {"k": "bar", "rows": [{"top": "360", "parts": [[220, "220", "o"], [70, "70°", "g"], [70, "70°", "p"]], "under": [[1, 2, "140"]]}]}, {"k": "gk", "p": [["eq", "c = 140 ÷ 2 = {b:70°}", 34]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: angle d.",
+  "steps": [
+   "All the angles make a full turn, 360°.",
+   "Take away the angle we know: 360 − 125.",
+   "So 360 − 125 = 235. d = 235°."
+  ],
+  "why": "The 2 angles fill the full turn. Take away the part we know.",
+  "say": [
+   "A full turn is 360 degrees.",
+   "Take away 125.",
+   "Angle d is 235 degrees."
+  ],
+  "answer": "d = 235°.",
+  "pic": {"first": true, "make": [["Take a paper circle. It is a full turn: 360°.", {"k": "angle", "parts": [[360, "360°", "w"]], "turn": 360}], ["Mark 125°. Color it.", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}], ["Cut out the white part. It is angle d. How big is it?", {"k": "angle", "parts": [[125, "125°", "o"], [235, "d", "w"]], "turn": 360}]], "see": [["Look at the picture. 125° and d make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for the full turn, 360°. Mark 125°. The rest is d.", {"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}], ["So take 125 away from 360. Write angle d.", [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}]]], "write": [{"k": "own", "marks": []}, [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}], [{"k": "bar", "rows": [{"parts": [[125, "125°", "o"], [235, "d", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 125 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: angle m.",
+  "steps": [
+   "All the angles make a full turn, 360°.",
+   "Add the angles we know: 85 + 110 = 195.",
+   "Take 195 away from 360.",
+   "So 360 − 195 = 165. m = 165°."
+  ],
+  "why": "The 3 angles fill the full turn. The part that is left is m.",
+  "say": [
+   "Add the angles we know.",
+   "85 + 110 = 195.",
+   "Angle m is 165 degrees."
+  ],
+  "answer": "m = 165°.",
+  "pic": {"first": true, "make": [["Take a paper circle. Mark 85°. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [275, "", "w"]], "turn": 360}], ["Mark 110° next to it. Color it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}], ["The white part is angle m. Take away the 2 colored parts to find it.", {"k": "angle", "parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "turn": 360}]], "see": [["Look at the picture. 85°, 110° and m make a full turn.", {"k": "own", "marks": []}], ["Draw a bar for 360°. Mark 85° and 110°.", {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}], ["Join the parts we know. 85 + 110 = 195.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["85 + 110 = 195"]}]], ["So take 195 away from 360. Write angle m.", [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}]]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"parts": [[85, "85°", "o"], [110, "110°", "g"], [165, "m", "w"]], "top": "360°"}]}, [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}], [{"k": "bar", "rows": [{"parts": [[195, "195°", "o"], [165, "m", "w"]], "top": "360°"}]}, {"k": "eq", "rows": ["360 − 195 = ?"]}]]}
  }
 }

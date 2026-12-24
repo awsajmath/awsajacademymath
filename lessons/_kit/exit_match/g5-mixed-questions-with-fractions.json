@@ -56,7 +56,8 @@
      "<span class=\"sbox\" style=\"display:inline-block;width:1.5em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span>",
      "<span class=\"jbox\" data-an=\"3 3/4\" style=\"--js:clamp(70px, 1.5em, 140px)\"><span class=\"jd\" style=\"width:calc(var(--js) * 1.19)\"><span class=\"kd ans\" style=\"font-size:calc(var(--js) * 0.62);white-space:nowrap\"><span class=\"mixw\">3</span><span class=\"sfrac\" style=\"font-size:.72em\"><span class=\"fn\">3</span><span class=\"fd\">4</span></span></span></span></span>"
     ]
-   ]
+   ],
+   "materials": "15 fourth fraction strips"
   }
  }
 }

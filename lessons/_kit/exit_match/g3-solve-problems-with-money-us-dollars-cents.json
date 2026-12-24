@@ -43,7 +43,8 @@
      ],
      "grade": 3
     }
-   ]
+   ],
+   "materials": "1 set of play money"
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Reem buys 2 drinks for QR 2 and 50 dh each and a sandwich for QR 3 and 75 dh. How much does she spend?\", work=QR, a=\"QR 8 and 75 dh\", multistep=False)",

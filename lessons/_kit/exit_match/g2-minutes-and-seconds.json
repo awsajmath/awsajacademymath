@@ -55,7 +55,8 @@
     "right": "1: 205 · 2: No: 4 minutes and 5 seconds",
     "mistake": "1: writes 325: puts the 3 minutes next to 25, not 180 + 25."
    },
-   "line": "205: adds 60 + 60 + 60 + 25."
+   "line": "205: adds 60 + 60 + 60 + 25.",
+   "materials": "3 printed strips of 60, 1 strip of 25"
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Is 245 seconds 2 minutes and 45 seconds? Circle Yes or No.\", svg=None, work=choices([\"Yes\", \"No\"]) + fr(\"245 seconds = {B} minutes and {B} seconds\"), a=\"No: 4 minutes and 5 seconds\")",
@@ -150,7 +151,8 @@
      "{b:5}"
     ]
    ],
-   "line": "No, 4 minutes and 5 seconds: uses 60, not 100."
+   "line": "No, 4 minutes and 5 seconds: uses 60, not 100.",
+   "materials": "5 paper strips"
   }
  }
 }

@@ -169,7 +169,8 @@
      }
     ]
    ],
-   "line": "25 + 10 + 10 makes 45 dh."
+   "line": "25 + 10 + 10 makes 45 dh.",
+   "materials": "1 25 dh coin, 2 10 dh coins, 1 5 dh coin, 1 1 dh coin, 1 tray"
   }
  }
 }

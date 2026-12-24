@@ -507,5 +507,39 @@
     ["So write the grand total from the last corner. Write how many times Mo added the totals.", {"k": "own", "marks": [["path", "M391,198 h106 v60 h-106 Z", "r"]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how many science books Grade 5 reads.",
+  "steps": [
+   "Find the row for Grade 5.",
+   "Find the column for Science books.",
+   "Slide across the row until you meet the column.",
+   "So the number where they meet is 21. Grade 5 reads 21 science books."
+  ],
+  "why": "Each number belongs to 1 row and 1 column. Check: 14 + 21 = 35.",
+  "say": [
+   "Find the Grade 5 row.",
+   "Find the Science books column.",
+   "They meet at 21."
+  ],
+  "answer": "Grade 5 reads 21 science books.",
+  "pic": {"first": true, "make": [["Put a paper strip under the Grade 5 row.", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1]}], ["Put a strip next to the Science books column.", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}], ["Slide your finger along the row to the column. Which number is there?", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}]], "see": [["Shade the row for Grade 5.", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1]}], ["Shade the column for Science books.", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}], ["So circle the box where they meet. Write the number.", {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}]], "write": [{"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1]}, {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}, {"k": "tab", "head": ["", "Story books", "Science books", "Total"], "rows": [["Grade 4", "17", "12", "29"], ["Grade 5", "14", "21", "35"], ["Total", "31", "33", "64"]], "first": true, "hr": [1], "hc": [2]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: a and b.",
+  "steps": [
+   "a is a part of the Boys row. The total is 23.",
+   "Take away the part we know: 23 − 15 = 8.",
+   "b is the total of the Girls row: 19 + 9 = 28.",
+   "So a = 8 and b = 28."
+  ],
+  "why": "In each row the parts add up to the total. Check: 8 + 9 = 17 and 23 + 28 = 51.",
+  "say": [
+   "a is a part: take away.",
+   "b is a total: add.",
+   "a is 8 and b is 28."
+  ],
+  "answer": "a = 8 and b = 28.",
+  "pic": {"first": true, "make": [["Take 23 counters for the boys. 15 drink water. The rest drink juice.", {"k": "grp", "n": 2, "each": [15, 8], "names": ["water", "juice: a"]}], ["Take counters for the girls: 19 for water and 9 for juice.", {"k": "grp", "n": 2, "each": [19, 9], "names": ["water", "juice"], "c": "g"}], ["Count the boys who drink juice. Count all the girls.", {"k": "eq", "rows": ["a = ?", "b = ?"]}]], "see": [["Look at the Boys row. a is a part. 23 is the total.", [{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [0]}, {"k": "bar", "rows": [{"parts": [[15, "15", "o"], [8, "a", "w"]], "top": "23"}]}]], ["Look at the Girls row. 19 and 9 are the parts. b is the total.", [{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [1]}, {"k": "bar", "rows": [{"parts": [[19, "19", "g"], [9, "9", "y"]], "top": "b"}]}]], ["So take away to find a. Add to find b.", {"k": "eq", "rows": ["a = 23 − 15 = ?", "b = 19 + 9 = ?"]}]], "write": [[{"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true, "hr": [0]}], [{"k": "bar", "rows": [{"parts": [[15, "15", "o"], [8, "a", "w"]], "top": "23"}]}, {"k": "eq", "rows": ["23 − 15 = ?"]}], [{"k": "bar", "rows": [{"parts": [[19, "19", "g"], [9, "9", "y"]], "top": "b"}]}, {"k": "eq", "rows": ["19 + 9 = ?"]}], {"k": "tab", "head": ["", "Water", "Juice", "Total"], "rows": [["Boys", "15", "a", "23"], ["Girls", "19", "9", "b"], ["Total", "34", "17", "51"]], "first": true}]}
  }
 }

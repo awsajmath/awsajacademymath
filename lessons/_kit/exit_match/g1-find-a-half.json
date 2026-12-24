@@ -13,7 +13,8 @@
     "right": "7",
     "mistake": "Writes 12, taking away 2."
    },
-   "line": "Half of 14 = 7: halves a 2-digit even number."
+   "line": "Half of 14 = 7: halves a 2-digit even number.",
+   "materials": "14 counters, 2 plates"
   }
  }
 }

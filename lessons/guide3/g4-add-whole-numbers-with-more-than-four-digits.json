@@ -216,6 +216,33 @@
     "right": "1: 36,813 · 2: 78,529",
     "mistake": "Writes 77,529: forgets the exchanged 1 thousand."
    }
+  },
+  {
+   "n": 25,
+   "say": "Start with the ones. Exchange when you have 10 or more.",
+   "ask": "In which columns do we exchange?",
+   "look_for": {
+    "right": "61,915",
+    "mistake": "Writes 51,805: does not add the exchanged 1s."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Write the numbers in columns, ones under ones.",
+   "ask": "Which digit goes under the 0 ones?",
+   "look_for": {
+    "right": "248,230",
+    "mistake": "Writes 824,050: lines up the numbers on the left."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find how many visitors come in total.",
+   "ask": "Do we join the parts or take away?",
+   "look_for": {
+    "right": "86,325 visitors",
+    "mistake": "Writes 75,225: does not add the exchanged 1s."
+   }
   }
  ]
 }

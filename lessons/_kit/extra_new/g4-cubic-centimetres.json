@@ -1,0 +1,934 @@
+{
+ "id": "G4_Cubic_centimetres",
+ "module": "g4_cubic_centimetres",
+ "fresh": true,
+ "h": [
+  0.325,
+  0.285,
+  0.39
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"Each cube is 1 cm³. Find the volume.\", svg=solid((0, 0, 0, 4, 1, 1), (0, 0, 1, 2, 1, 2), (0, 0, 2, 1, 1, 3), col=\"C\"), work=fr(\"{B} cm³\"), a=\"7 cm³\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 1, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}]\"></div><h4>Introduce</h4><p>In this problem we count cubes in 3 layers.</p><h4>Teaching point</h4><p>Bottom layer 4, middle layer 2, top layer 1: 4 + 2 + 1 = 7 cm³.</p><h4>How to do it</h4><ol><li>Count the bottom layer: 4.</li><li>Count the middle: 2. Count the top: 1.</li><li>4 + 2 + 1 = 7.</li></ol><h4>ELL access</h4><p>Students say: “I count *layer by layer*. | [4] + [2] + [1] = [7]. / The volume is [7] cm³.”</p><h4>Tier 2-3 access</h4><p>Give the first step: bottom layer = 4 is written. Student counts the other layers.</p><h4>Watch for</h4><p>Writing 4. Response: “Count the cubes on top too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 1, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 2, &quot;w&quot;: 1, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give centimeter cubes.</li><li>Build 4 in a row, then 2 on top, then 1 on top.</li><li>Take it apart. Count all the cubes: 7.</li></ol><h5>Visual</h5><ol><li>Draw 1 row for each layer: 4 squares, 2 squares, 1 square.</li></ol><h5>Teacher words</h5><p>“4, then 2 more, then 1 more: 7.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 4, &quot;w&quot;: 1, &quot;h&quot;: 3, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;stack&quot;: [[3, 2, 1, 1]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [4, 2, 1], &quot;answer&quot;: 7}, {&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 7}]\"></div>",
+   "steps": {
+    "goal": "We find: the volume of the shape in cm³.",
+    "steps": [
+     "Bottom layer: 4 cubes.",
+     "Middle layer: 2 cubes.",
+     "Top layer: 1 cube.",
+     "So 4 + 2 + 1 = 7. The volume is 7 cm³."
+    ],
+    "why": "Each cube is 1 cm³. Count every cube 1 time, layer by layer.",
+    "say": [
+     "I count layer by layer.",
+     "4 + 2 + 1 = 7.",
+     "The volume is 7 cubic centimeters."
+    ],
+    "answer": "The volume is 7 cm³."
+   },
+   "g3": {
+    "say": "Count the cubes, layer by layer.",
+    "ask": "How many layers do you see?",
+    "right": "7 cm³",
+    "mistake": "Writes 4: counts only the bottom layer."
+   },
+   "materials": "7 centimeter cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"2 cubes are hidden. Find the volume.\", svg=solid((0, 0, 0, 3, 2, 1), (0, 1, 1, 3, 2, 2), col=\"B\"), work=fr(\"{B} cm³\"), a=\"9 cm³ (6 on the bottom, 3 on top)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cube&quot;}]\"></div><h4>Introduce</h4><p>In this problem 2 cubes are hidden.</p><h4>Teaching point</h4><p>The bottom layer is 2 rows of 3: 6 cubes. 2 of them are hidden under the top row. Top 3: 6 + 3 = 9 cm³.</p><h4>How to do it</h4><ol><li>Count the bottom layer: 2 rows of 3 = 6.</li><li>Count the top: 3.</li><li>6 + 3 = 9.</li></ol><h4>ELL access</h4><p>Students say: “2 cubes are *hidden* / under the top. | [6] on the bottom, / [3] on top. / [6] + [3] = [9] cm³.”</p><h4>Tier 2-3 access</h4><p>Give the first step: bottom layer = 6 is written. Student counts the top.</p><h4>Watch for</h4><p>Writing 7. Response: “What holds up the 3 cubes at the back?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 2, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 1, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give centimeter cubes.</li><li>Build 2 rows of 3 on the bottom. Put 3 on top at the back.</li><li>Lift the top: see the hidden cubes.</li></ol><h5>Visual</h5><ol><li>Draw the bottom (6 squares) and the top (3 squares).</li></ol><h5>Teacher words</h5><p>“6 on the bottom, 3 on top: 9.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 2, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;stack&quot;: [[1, 1, 1], [2, 2, 2]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [6, 3], &quot;answer&quot;: 9}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 2, &quot;cols&quot;: 3}]\"></div>",
+   "steps": {
+    "goal": "We find: the volume of the shape in cm³.",
+    "steps": [
+     "Bottom layer: 2 rows of 3 = 6 cubes.",
+     "2 of these cubes are hidden at the back, under the top layer. They still count.",
+     "Top layer: 3 cubes.",
+     "So 6 + 3 = 9. The volume is 9 cm³."
+    ],
+    "why": "Volume is all the cubes, also the cubes we do not see.",
+    "say": [
+     "The bottom layer has 6 cubes.",
+     "The top layer has 3 cubes.",
+     "The volume is 9 cubic centimeters."
+    ],
+    "answer": "The volume is 9 cm³.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build the bottom layer: 2 rows of 3 cubes.",
+       {
+        "k": "box",
+        "l": 3,
+        "w": 2,
+        "h": 1,
+        "cubes": true
+       }
+      ],
+      [
+       "Put 3 cubes on top, in the back row. It looks like the picture.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Lift the top layer. Look under it. The hidden cubes are in the back row. Count all the cubes.",
+       [
+        {
+         "k": "box",
+         "l": 3,
+         "w": 1,
+         "h": 1,
+         "cubes": true,
+         "t": "top layer"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "bottom layer"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bottom layer. Draw it from above: 2 rows of 3 squares. The 2 orange cubes are hidden.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "back",
+           "n",
+           20
+          ],
+          [
+           "grid",
+           3,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "o"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "o"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ],
+          [
+           "t",
+           "front",
+           "n",
+           20
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw the top layer: 1 row of 3 squares.",
+       [
+        {
+         "k": "own",
+         "marks": []
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "bottom layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "o"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "o"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "top layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             1,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So count the squares in both layers. Write the volume.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "col",
+            [
+             "t",
+             "bottom layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             2,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "o"
+               ],
+               [
+                0,
+                1,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "o"
+               ],
+               [
+                1,
+                1,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ],
+               [
+                2,
+                1,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ],
+           [
+            "col",
+            [
+             "t",
+             "top layer",
+             "n",
+             22
+            ],
+            [
+             "grid",
+             3,
+             1,
+             {
+              "f": [
+               [
+                0,
+                0,
+                "y"
+               ],
+               [
+                1,
+                0,
+                "y"
+               ],
+               [
+                2,
+                0,
+                "y"
+               ]
+              ]
+             }
+            ]
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "6 + 3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "t",
+           "bottom layer",
+           "n",
+           22
+          ],
+          [
+           "grid",
+           3,
+           2,
+           {
+            "f": [
+             [
+              0,
+              0,
+              "y"
+             ],
+             [
+              0,
+              1,
+              "y"
+             ],
+             [
+              1,
+              0,
+              "y"
+             ],
+             [
+              1,
+              1,
+              "y"
+             ],
+             [
+              2,
+              0,
+              "y"
+             ],
+             [
+              2,
+              1,
+              "y"
+             ]
+            ]
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "back",
+          "n",
+          20
+         ],
+         [
+          "grid",
+          3,
+          2,
+          {
+           "f": [
+            [
+             0,
+             0,
+             "o"
+            ],
+            [
+             0,
+             1,
+             "y"
+            ],
+            [
+             1,
+             0,
+             "o"
+            ],
+            [
+             1,
+             1,
+             "y"
+            ],
+            [
+             2,
+             0,
+             "y"
+            ],
+            [
+             2,
+             1,
+             "y"
+            ]
+           ]
+          }
+         ],
+         [
+          "t",
+          "front",
+          "n",
+          20
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": []
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "bottom layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "o"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "o"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "top layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            1,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "t",
+            "bottom layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            2,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "o"
+              ],
+              [
+               0,
+               1,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "o"
+              ],
+              [
+               1,
+               1,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ],
+              [
+               2,
+               1,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ],
+          [
+           "col",
+           [
+            "t",
+            "top layer",
+            "n",
+            22
+           ],
+           [
+            "grid",
+            3,
+            1,
+            {
+             "f": [
+              [
+               0,
+               0,
+               "y"
+              ],
+              [
+               1,
+               0,
+               "y"
+              ],
+              [
+               2,
+               0,
+               "y"
+              ]
+             ]
+            }
+           ]
+          ]
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "6 + 3 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "2 cubes are hidden. Find the volume.",
+    "ask": "Where are the hidden cubes?",
+    "right": "9 cm³ (6 on the bottom, 3 on top)",
+    "mistake": "Writes 7: counts only the cubes we can see."
+   },
+   "materials": "9 centimeter cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 2,
+   "item": "dict(stars=3, wide=True, prompt=\"How many more cubes does B need to have the same volume as A?\", svg=lettered([solid((0, 0, 0, 5, 2, 1), s=40), solid((0, 0, 0, 3, 1, 2), s=40)], gap=70), work=frs(\"A {B} cm³&nbsp; B {B} cm³\", \"{B} more cubes\"), a=\"A 10 cm³, B 6 cm³. B needs 4 more cubes.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 5, &quot;w&quot;: 2, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 1, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cm\\u00b3&quot;}]\"></div><h4>Introduce</h4><p>In this problem we make 2 volumes the same.</p><h4>Teaching point</h4><p>A is 2 rows of 5: 10 cm³. B is 2 layers of 3: 6 cm³. 10 − 6 = 4, so B needs 4 more cubes.</p><h4>How to do it</h4><ol><li>Count A: 10.</li><li>Count B: 6.</li><li>10 − 6 = 4.</li></ol><h4>ELL access</h4><p>Students say: “Same number of cubes / means the *same volume*. | A is [10] cm³. / B is [6] cm³. / B needs [4] more cubes.”</p><h4>Tier 2-3 access</h4><p>Give the first step: A = 10 cm³ is written. Student counts B and finds how many more.</p><h4>Watch for</h4><p>Writing 6 (the volume of B). Response: “How many more to get to 10?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 5, &quot;w&quot;: 2, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;}, {&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 3, &quot;w&quot;: 1, &quot;h&quot;: 2, &quot;unit&quot;: &quot;cm\\u00b3&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give centimeter cubes.</li><li>Build A (2 rows of 5) and B (2 layers of 3).</li><li>Add cubes to B until it has 10. Count the cubes you added: 4.</li></ol><h5>Visual</h5><ol><li>Draw a bar of 10 and a bar of 6. Mark the gap.</li></ol><h5>Teacher words</h5><p>“B has 6. A has 10. Count on: 7, 8, 9, 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;volume&quot;, &quot;l&quot;: 5, &quot;w&quot;: 2, &quot;h&quot;: 1, &quot;unit&quot;: &quot;cm\\u00b3&quot;, &quot;vs&quot;: [{&quot;l&quot;: 5, &quot;w&quot;: 2, &quot;h&quot;: 1}, {&quot;l&quot;: 3, &quot;w&quot;: 1, &quot;h&quot;: 2}]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 10, &quot;b&quot;: 6}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 10}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 6}]}]\"></div>",
+   "steps": {
+    "goal": "We find: how many more cubes B needs.",
+    "steps": [
+     "A has 2 rows of 5 cubes: 10 cm³.",
+     "B has 2 layers of 3 cubes: 6 cm³.",
+     "Find how many more: 10 − 6.",
+     "So 10 − 6 = 4. B needs 4 more cubes."
+    ],
+    "why": "Shapes made of the same number of cubes have the same volume.",
+    "say": [
+     "A is 10 cubic centimeters.",
+     "B is 6 cubic centimeters.",
+     "B needs 4 more cubes."
+    ],
+    "answer": "A is 10 cm³ and B is 6 cm³. B needs 4 more cubes.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Build A: 2 rows of 5 cubes.",
+       {
+        "k": "box",
+        "l": 5,
+        "w": 2,
+        "h": 1,
+        "cubes": true,
+        "t": "A"
+       }
+      ],
+      [
+       "Build B: 2 layers of 3 cubes.",
+       {
+        "k": "box",
+        "l": 3,
+        "w": 1,
+        "h": 2,
+        "cubes": true,
+        "t": "B"
+       }
+      ],
+      [
+       "Put more cubes with B until it has the same number as A. Count the cubes you put.",
+       [
+        {
+         "k": "box",
+         "l": 5,
+         "w": 2,
+         "h": 1,
+         "cubes": true,
+         "t": "A"
+        },
+        {
+         "k": "box",
+         "l": 3,
+         "w": 1,
+         "h": 2,
+         "cubes": true,
+         "t": "B"
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Count the cubes in A: 2 rows of 5. Count the cubes in B: 2 layers of 3.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a bar for A: 10. Draw a bar for B under it: 6.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            10,
+            "10",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            6,
+            "6",
+            "g"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So look at the part that is missing. Write how many more cubes B needs.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "A",
+           "parts": [
+            [
+             10,
+             "10",
+             "o"
+            ]
+           ]
+          },
+          {
+           "lab": "B",
+           "parts": [
+            [
+             6,
+             "6",
+             "g"
+            ],
+            [
+             4,
+             "?",
+             "w"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "10 − 6 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "own",
+       "marks": []
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            10,
+            "10",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            6,
+            "6",
+            "g"
+           ],
+           [
+            4,
+            "?",
+            "w"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "10 − 6 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "A",
+          "parts": [
+           [
+            10,
+            "10",
+            "o"
+           ]
+          ]
+         },
+         {
+          "lab": "B",
+          "parts": [
+           [
+            6,
+            "6",
+            "g"
+           ],
+           [
+            4,
+            "?",
+            "w"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "10 − 6 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the cubes in A and in B.",
+    "ask": "How many more cubes does B need?",
+    "right": "A 10 cm³, B 6 cm³. B needs 4 more cubes.",
+    "mistake": "Writes 6: gives the volume of B."
+   },
+   "materials": "20 centimeter cubes"
+  }
+ ]
+}

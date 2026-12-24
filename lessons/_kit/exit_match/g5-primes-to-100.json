@@ -136,7 +136,8 @@
      ]
     }
    ],
-   "line": "Is 31 prime? Yes: only 1 and 31 are factors. Shows: tests a number and justifies."
+   "line": "Is 31 prime? Yes: only 1 and 31 are factors. Shows: tests a number and justifies.",
+   "materials": "31 counters"
   }
  }
 }
