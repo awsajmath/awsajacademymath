@@ -30,6 +30,9 @@ class S:
     # ---- the picture for the Steps: the parts in color, the answer under it
     def after(s, z, t, col=None, num=True):
         n = count(z); return svg(158, pap(z, cy=64, h=108, cols=col or [LB] * n, lab=[str(i + 1) for i in range(n)] if num else None, fz=min(22, 120 / n)) + hl(20, 126, 180, 28, YE) + tx(110, 147, t, min(18, 172 / len(t) / .53)))
+    def numb(s, z, k=None):
+        """the ticked step: the parts are counted"""
+        n = count(z); return box1(z, lab=[str(i + 1) for i in range(k or n)] + [''] * (n - (k or n)), fz=min(24, 130 / n))
     def two(s, z):
         """not equal: the biggest part orange, the smallest green"""
         A = [size(p) for p in polys(z, 0, 0, 100, 100)]; b, m = A.index(max(A)), A.index(min(A)); return [O5 if i == b else '#9BD0A0' if i == m else '#fff' for i in range(len(A))]
@@ -37,11 +40,11 @@ class S:
     def equal(s, z, done=0, q='', cutq=False):
         n, ok = count(z), even(z); eq = 'equal' if ok else 'not equal'; y = ok and (not cutq or n == s.n)
         why = f'There are {n} equal parts.' if ok else f'The {n} parts are not equal.'
-        if cutq: Q = f'Is the {s.nm(z)} cut in half?' if s.n == 2 else f'Is the {s.nm(z)} cut into {many(s.n)}?'; H = [f'Count the parts: [[{n}]]', f'The same size? [[{yn(ok)}]]', ('Cut in half' if s.n == 2 else f'Cut into {many(s.n)}') + f'? [[{yn(y)}]]']; 
-        else: Q = f'Are the parts of the {s.nm(z)} equal?'; H = [f'Count the parts: [[{n}]]', f'The same size? [[{yn(ok)}]]', f'Write: [[w|{eq}]]']
-        sh = yn(y); lb = ('Cut in half?' if s.n == 2 else f'Cut into {many(s.n)}?') if cutq else 'Equal parts?'
+        if cutq: Q = f'Is the {s.nm(z)} cut in half?' if s.n == 2 else f'Is the {s.nm(z)} cut into {many(s.n)}?'; 
+        else: Q = f'Are the parts of the {s.nm(z)} equal?'
+        sh = yn(y); H = [f'Count the parts: [[{n}]]', f'Same size? [[{yn(ok)}]]', f'Write yes or no: [[{sh}]]']; lb = ('Cut in half?' if s.n == 2 else f'Cut into {many(s.n)}?') if cutq else 'Equal parts?'
         t = [fold([z], words=f'*{sh}*. {why}', v=sh, lb='Equal parts?' if not cutq else lb), tab(['Look at', 'Answer'], [['How many parts?', f'{n}@1'], ['The same size?', f'{"yes" if ok else "no"}@2'], [lb, f'{sh}@3']], ['Look at the {whole shape}. Then look at its parts.', f'Count the parts: |{n}|.', f'Are they the same size? ~{yn(ok)}~.', f'{why} The answer is [{sh}]. // Equal parts are all the same size. // {why.replace("not equal", "*not equal*").replace(str(n) + " equal", "*" + str(n) + "* equal")}'], [lb, sh], sh)]
-        return mk(Q + ' Write yes or no.', H, f'{sh}. {why}', sh, t, ('I count the parts. / Then I look at the size.', f'[{sh}]. / {why}'), s.cv(n), box1(z), box1(z, cols=[LB] * n if ok else s.two(z)), (box1(z), s.after(z, eq, None if ok else s.two(z))), done)
+        return mk(Q + ' Write yes or no.', H, f'{sh}. {why}', sh, t, ('I count the parts. / Then I look at the size.', f'[{sh}]. / {why}'), s.cv(n), box1(z), box1(z, cols=[LB] * n if ok else s.two(z)), (box1(z), s.after(z, eq, None if ok else s.two(z))), done) | dict(w=(None, s.numb(z)))
     def cut(s, z, done=0, col=0):
         """draw the lines (and color)"""
         n = count(z); z = {a: b for a, b in z.items() if a != 'sh'}; ln = 1 if n == 2 else 2; sh = f'{n} equal parts' if not col else s.a if s.K else s.F
@@ -58,8 +61,8 @@ class S:
         """z has shaded parts: does it show k of n?"""
         n, m, ok = count(z), len(z['sh']), even(z); y = ok and m * s.n == s.k * n; sh = yn(y); a = s.F if not s.K else s.a
         why = (f'{m} of {n} equal parts {"is" if m == 1 else "are"} shaded.') if ok else f'The {n} parts are not equal.'
-        H = [f'Are the parts equal? [[{yn(ok)}]]'] + ([f'Shaded: [[{m}]] of [[{n}]] parts'] if ok else [f'So it is not [[{a}]]']) + [f'Write: [[{sh}]]']
-        if say: Q = f'{say} says, “{cap(a)} of the {s.nm(z)} is shaded.” Is {say} right?' if s.k == 1 or not s.K else ''
+        H = [f'Equal parts? [[{yn(ok)}]]', f'Shaded parts: [[{m}]] of [[{n}]]', f'Write yes or no: [[{sh}]]']
+        if say: Q = f'{say} says, “{cap(a)} of the {s.nm(z)} is shaded.” Is {say} right?' if s.k == 1 or not s.K else ''; H = [f'Equal parts? [[{yn(ok)}]]', H[1], f'Is {say} right? [[{sh}]]']
         else: Q = f'Is {a} of the {s.nm(z)} shaded? Write yes or no.'
         A = f'{sh}. {why}'
         t = [fold([z], words=f'*{sh}*. {why}', v=sh, lb=f'Is it {s.a}?' if s.K else f'Is it {s.f}?', say1=f'Look at the parts. Are they equal?'),
@@ -75,7 +78,7 @@ class S:
     def name(s, z, done=0):
         n, m = count(z), len(z['sh']); F_ = f'{m}/{n}'
         t = [fold([z], 'name'), tab(['Look at', 'Answer'], [['Shaded parts (top)', f'{m}@2'], ['Equal parts (bottom)', f'{n}@1'], ['Fraction', f'{F_}@3']], ['Look at the {parts}. They are the same size.', f'Count all the equal parts: |{n}|. This is the bottom number.', f'Count the shaded parts: ~{m}~. This is the top number.', f'{m} of {n} equal parts {"is" if m == 1 else "are"} [{F_}]. // The bottom number tells all the equal parts. // *{fw(m, n)}*.'], ['Shaded:', F_], F_, hl=[-1, 1, 0, 2])]
-        return mk(f'How much of the {s.nm(z)} is shaded? Write the fraction.', [f'Count the equal parts: [[{n}]]', f'Count the shaded parts: [[{m}]]', f'Write: [[{F_}]]'], F_, F_, t, (f'There are {n} equal parts. / {m} {"is" if m == 1 else "are"} shaded.', f'[{fw(m, n)}] {"is" if m == 1 else "are"} shaded.'), s.cv(n, m), box1(z), box1(z, c=B5), (box1(z), s.after(z, f'{m} of {n} equal parts', [B5 if i < m else '#fff' for i in range(n)])), done)
+        return mk(f'How much of the {s.nm(z)} is shaded? Write the fraction.', [f'Equal parts: [[{n}]]', f'Shaded parts: [[{m}]]', f'Write the fraction: [[{F_}]]'], F_, F_, t, (f'There are {n} equal parts. / {m} {"is" if m == 1 else "are"} shaded.', f'[{fw(m, n)}] {"is" if m == 1 else "are"} shaded.'), s.cv(n, m), box1(z), box1(z, c=B5), (box1(z), s.after(z, f'{m} of {n} equal parts', [B5 if i < m else '#fff' for i in range(n)])), done) | dict(w=(None, s.numb(z)))
     # ---- 4. which shape?
     def which(s, Z, done=0, eq=False, kd=None):
         """A, B, C: the ones that show k of n, or (eq) the ones with equal parts"""
@@ -83,11 +86,11 @@ class S:
         I = [dict(z, l='ABC'[i]) for i, z in enumerate(Z)]
         why = {i: ('not equal' if not even(z) else 'equal' if eq else f'{len(z["sh"])} of {count(z)} parts') for i, z in enumerate(Z)}
         Q = (f'Which shapes {"have" if eq else "show"} {a}? Write the letters.' if many_ else f'Which shape {"has" if eq else "shows"} {a}? Write the letter.')
-        H = ([f'{"ABC"[i]}: [[{why[i]}]]' for i in range(3)] + [f'Write: [[{A}]]'])
+        no = [i for i in range(3) if not even(Z[i])]; H = [f'Cross out: [[{ands(["ABC"[i] for i in no])}]]', 'Count the parts: ' + ', '.join(f'{"ABC"[i]} [[{why[i].replace(" parts", "") if not eq else count(Z[i])}]]' for i in range(3) if i not in no), f'Write the letter{"s" if many_ else ""}: [[{A}]]']
         v = f'{"have" if many_ else "has"} equal parts' if eq else f'{"show" if many_ else "shows"} {s.a if s.K else s.f}'
         t = [fold(I, 'equal') if eq and len({count(Z[i]) for i in good}) == 1 else fold(I, 'which', want=[s.k, s.n]) if not eq else fold(I, 'equal', lb='Equal parts:', v=A),
              tab(['Shape', 'What I see'] + ([] if eq else []), [['ABC'[i], f'{why[i]}@{i + 1}'] for i in range(3)], [('We look for {equal parts}: all the same size.' if eq else f'We look for {{{s.k} of {s.n} equal parts}}.')] + [f'Look at {"ABC"[i]}: ' + ('|', '~', '|')[i] + why[i] + ('|', '~', '|')[i] + '.' for i in range(2)] + [f'C: {why[2]}. So [{A}] {v}. // The parts must be the same size. // *{A}* {v}.'], [('Equal parts:' if eq else cap(s.a if s.K else s.f) + ':'), A], A)]
-        return mk(Q, H, f'{A}. ' + ('The parts are the same size.' if eq else 'The other shapes do not.' if len(L) == 1 else 'The other shape does not.'), A, t, ('I look at each shape. / Are the parts equal?', f'[{A}] {v}.'), s.cv(s.n, 0 if eq else s.k), three(Z), three(Z, hit=good, c=B5), (three(Z), three(Z, hit=good, c=B5)), done, big=False)
+        return mk(Q, H, f'{A}. ' + ('The parts are the same size.' if eq else 'The other shapes do not.' if len(L) == 1 else 'The other shape does not.'), A, t, ('I look at each shape. / Are the parts equal?', f'[{A}] {v}.'), s.cv(s.n, 0 if eq else s.k), three(Z), three(Z, hit=good, c=B5), (three(Z), three(Z, hit=good, c=B5)), done, big=False) | dict(w=(None, xx(three(Z), no)))
     def trio(s, two=False, eq=False, kind='t'):
         n, k = s.n, s.k; oth = [m for m in ((2, 3, 4) if k == 1 else (3, 4)) if m != n]; sq = lambda L: [z for z in L if z.get('sq') or z['s'] in ('circle', 'x', 'tri4', 'triU')]
         g = lambda: shaded(s.pick(sq(LIKE[n]), kind), 0 if eq else k); b = lambda m=n: shaded(s.pick(sq(BAD[m]), kind + 'b'), 0 if eq else min(k, m - 1)); o = lambda: shaded(s.pick(sq(LIKE[s.r.choice(oth)]), kind + 'o'), 0 if eq else 1 if k == 1 else 2)
@@ -113,32 +116,32 @@ class S:
         n = count(z); C = [LB, LO, HH, TT] ; big = dict(cy=60, w=150, h=100)
         return chart('Equal parts' if not cutq else ('Cut in half' if n == 2 else f'Cut into {many(n)}'), 'Are the parts equal?' if not cutq else ('Is it cut in half?' if n == 2 else f'Is it cut into {many(n)}?'), [
             ('Count the parts', f'Touch each part: {{b:{", ".join(str(i + 1) for i in range(n))}}}.', svg(120, pap(z, **big, lab=[str(i + 1) for i in range(n)], cols=[LB] * n, fz=26))),
-            ('Look at the size', '{g:Same size}: the parts match. {r:Not the same}: one part is bigger.', svg(120, pap(z, 56, 48, 92, 72, cols=['#D6ECD0'] * n) + tx(56, 108, 'equal ✓', 17, GR) + pap(bad, 166, 48, 92, 72, cols=s.two(bad)) + tx(166, 108, 'not equal', 17, RE))),
-            ('Say yes or no', (f'{n} parts, all the same size: {{y:yes}}. {{g:✓}}' if not cutq or n > 2 else '2 equal parts: {y:yes}. It is cut in half. {g:✓}'), svg(120, hl(62, 36, 96, 46) + tx(110, 70, 'Yes', 32)))],
+            ('Same size?', '{g:Same size}: the parts match. {r:Not the same}: one part is bigger.', svg(120, pap(z, 56, 48, 92, 72, cols=['#D6ECD0'] * n) + tx(56, 108, 'equal ✓', 17, GR) + pap(bad, 166, 48, 92, 72, cols=s.two(bad)) + tx(166, 108, 'not equal', 17, RE))),
+            ('Write yes or no', (f'{n} parts, all the same size: {{y:yes}}. {{g:✓}}' if not cutq or n > 2 else '2 equal parts: {y:yes}. It is cut in half. {g:✓}'), svg(120, hl(62, 36, 96, 46) + tx(110, 70, 'Yes', 32)))],
             f'{n} parts are not always equal. Look at the <b>size</b>.', f'“There are {n} parts. They are the same size.”')
     def chIs(s, z, bad, title=None, ex=None):
         n, k = s.n, s.k; a = s.a if s.K else s.f; c = FIX(z, k)
         return chart(title or f'Find {s.a}', ex or f'Is {a} shaded?', [
-            ('Equal parts?', f'All the parts must be {{b:the same size}}. {{b:{n}}} equal parts.', svg(120, pap(z, cy=60, w=150, h=100, cols=[LB] * n, lab=[str(i + 1) for i in range(n)], fz=24))),
-            ('Count the shaded parts', f'{{o:{k}}} of the {{b:{n}}} parts {"is" if k == 1 else "are"} shaded.', svg(120, pap(z, cy=60, w=150, h=100, cols=[O5 if i < k else '#fff' for i in range(n)], lab=[str(i + 1) if i < k else '' for i in range(n)], fz=24))),
-            ('Say it', f'{k} of {n} equal parts is {{y:{a}}}. {{g:✓}}' if k == 1 else f'{k} of {n} equal parts are {{y:{a}}}. {{g:✓}}', svg(120, (tx(110, 40, f'{k} of {n}', 28) + hl(34, 60, 152, 40) + tx(110, 88, a, 28)) if s.K else hl(74, 8, 72, 100) + fr(110, 58, k, n, 38)))],
+            ('Equal parts?' if s.K else 'Equal parts', f'All the parts must be {{b:the same size}}. {{b:{n}}} equal parts.', svg(120, pap(z, cy=60, w=150, h=100, cols=[LB] * n, lab=[str(i + 1) for i in range(n)], fz=24))),
+            ('Shaded parts', f'{{o:{k}}} of the {{b:{n}}} parts {"is" if k == 1 else "are"} shaded.', svg(120, pap(z, cy=60, w=150, h=100, cols=[O5 if i < k else '#fff' for i in range(n)], lab=[str(i + 1) if i < k else '' for i in range(n)], fz=24))),
+            ('Write yes or no' if s.K else 'Write the fraction', f'{k} of {n} equal parts {"is" if k == 1 else "are"} {{y:{a}}}. {{g:✓}}', svg(120, (hl(62, 20, 96, 46) + tx(110, 54, 'Yes', 32) + tx(110, 98, f'It is {a}.', 24, GR)) if s.K else hl(74, 8, 72, 100) + fr(110, 58, k, n, 38)))],
             f'These {count(bad)} parts are <b>not</b> equal, so this is not {a}: ' + mini(bad, k), f'“{k} of {n} equal parts {"is" if k == 1 else "are"} {a}.”')
     def chWhich(s, Z, eq=False):
         good = next(i for i, z in enumerate(Z) if even(z) and (eq or len(z['sh']) * s.n == s.k * count(z))); a = 'equal parts' if eq else s.a if s.K else s.f; bad = [i for i, z in enumerate(Z) if not even(z)]; L = 'ABC'
         oth = [i for i in range(3) if i != good and i not in bad]; o3 = lambda **k: three(Z, 120, **k)
-        x = lambda I: ''.join(f'<path d="M{220 / 3 * (i + .5) - 26:.1f} 20l52 60m0 -60l-52 60" stroke="{RE}" stroke-width="4"/>' for i in I); put = lambda v, e: v.replace('</svg>', e + '</svg>')
         return chart('Which shape?', f'Which shape {"has" if eq else "shows"} {a}?', [
-            ('Look at the size', f'{{r:{ands([L[i] for i in bad])}}}: the parts are not equal. ' + ('Cross {them} out.'.format(them='them') if len(bad) > 1 else 'Cross it out.'), put(o3(c=O5), x(bad))),
-            ('Count the parts', (f'We need {{b:{s.k}}} of {{b:{s.n}}} equal parts. ' + ''.join(f'{{r:{L[i]}}} has {len(Z[i]["sh"])} of {count(Z[i])}.' for i in oth)) if not eq else f'{{b:{L[good]}}} has {{b:{count(Z[good])}}} parts. They match.', put(o3(c=B5), x(bad + oth))),
+            ('Cross out', f'{{r:{ands([L[i] for i in bad])}}}: the parts are not equal. ' + ('Cross {them} out.'.format(them='them') if len(bad) > 1 else 'Cross it out.'), xx(o3(c=O5), bad)),
+            ('Count the parts', (f'We need {{b:{s.k}}} of {{b:{s.n}}} equal parts. ' + ''.join(f'{{r:{L[i]}}} has {len(Z[i]["sh"])} of {count(Z[i])}.' for i in oth)) if not eq else f'{{b:{L[good]}}} has {{b:{count(Z[good])}}} parts. They match.', xx(o3(c=B5), bad + oth)),
             ('Write the letter', f'{{y:{L[good]}}} {"has" if eq else "shows"} {a}. {{g:✓}}', o3(hit=(good,), c=B5))],
             'Look at the <b>size</b> first. Then count the parts.', f'“{L[good]} {"has" if eq else "shows"} {a}.”')
     def chRight(s, bad, y):
         n, k = s.n, s.k; a = s.a if s.K else s.f; m = count(bad); T_ = 'The parts are not equal.' if not even(bad) else f'It is {len(bad["sh"])} of {m} parts.'
         return chart('Is it right?', f'Omar says, “This shows {a}.”', [
-            ('Look at the parts', f'Are they {{b:the same size}}? ' + ('{r:No}. One part is bigger.' if not even(bad) else f'Yes. There are {{r:{m}}} parts.'), svg(120, pap(bad, cy=60, w=150, h=100, cols=s.two(bad) if not even(bad) else None, c=O5))),
-            ('Say why', f'Omar is {{r:not right}}. {T_}', svg(120, pap(bad, 60, 60, 94, 84, c=O5) + tx(164, 58, 'No.', 28, RE) + tx(164, 90, f'not {a}', min(18, 104 / len('not ' + a) / .53)))),
-            ('Draw it right', f'Make {{b:{n} equal parts}}. Color {{b:{k}}}. {{g:✓}}', svg(120, pap(y, cy=60, w=150, h=100, cols=FIX(y, k))))],
+            ('Equal parts?', f'Are they {{b:the same size}}? ' + ('{r:No}. One part is bigger.' if not even(bad) else f'Yes. There are {{r:{m}}} parts.'), svg(120, pap(bad, cy=60, w=150, h=100, cols=s.two(bad) if not even(bad) else None, c=O5))),
+            ('Shaded parts', f'{{o:{len(bad["sh"])}}} of {m} parts {"is" if len(bad["sh"]) == 1 else "are"} shaded. ' + ('But the parts are {r:not equal}.' if not even(bad) else ''), svg(120, pap(bad, 60, 60, 94, 84, c=O5) + tx(164, 58, 'No.', 28, RE) + tx(164, 90, f'not {a}', min(18, 104 / len('not ' + a) / .53)))),
+            ('Is Omar right?', f'{{r:No.}} The right way: {{b:{n} equal parts}}, color {{b:{k}}}. {{g:✓}}', svg(120, pap(y, cy=60, w=150, h=100, cols=FIX(y, k))))],
             f'Do not only count the parts. {cap(many(n)) if n > 2 else "Halves"} must be <b>equal</b>.', f'“{"No" }. {T_ if not even(bad) else "It is " + str(len(bad["sh"])) + " of " + str(m) + " parts, not " + a + "."}”')
+def xx(v, I): return v.replace('</svg>', ''.join(f'<path d="M{220 / 3 * (i + .5) - 26:.1f} 20l52 60m0 -60l-52 60" stroke="{RE}" stroke-width="4"/>' for i in I) + '</svg>')
 def mini(z, k):
     p = pap(shaded(z, k), 34, 22, 60, 38, c=O5, sw=1.8); return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 44" style="height:8mm;vertical-align:middle" aria-hidden="true">{p}</svg>'
 
