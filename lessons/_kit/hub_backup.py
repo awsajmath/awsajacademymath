@@ -2,13 +2,17 @@
 """Plan (and stage) the curriculum hub backup of the NEW pathways, in teaching order.
 
     python3 lessons/_kit/hub_backup.py --plan out.csv          # one row per file: source, Drive path
-    python3 lessons/_kit/hub_backup.py --stage DIR             # copy the PDFs into the folder tree (outside the repo)
+    python3 lessons/_kit/hub_backup.py --stage DIR --made MADE # copy the PDFs into the folder tree (outside the repo)
+
+A lesson is four PDFs (slides, teacher guide, student papers, answer keys), so it can be taught with the site down.
+hub_render.js and hub_merge.py make them in MADE/<lesson folder>/; the plan calls them made:<lesson folder>/<file>.
 
 Reads home/sequence.json (grade-level Standard / Priority / Essential) and
 home/sequence-intervention.json (8 strands). Numbers every step 001, 002 ... so
 Drive's name sort keeps the lesson order. Unit folders are numbered too. Unit tests, strand tests,
 domain tests (lessons/tests/domain-exams.json) and quizzes (weekly-quizzes.json) sit where they are taught.
-Prints every gap: do not send a zip while it lists any. Lesson answer keys are a page on the site, not a PDF.
+Lessons on no pathway, Number Fluency, materials, trackers and guides are the parts after the pathways.
+Prints every gap: do not send a zip while it lists any.
 """
 import csv, html, json, os, re, shutil, sys
 
@@ -18,7 +22,8 @@ GRADES = {'PK': '00 PK4', 'K': '01 Kindergarten', 'G1': '02 Grade 1', 'G2': '03 
           'G3': '04 Grade 3', 'G4': '05 Grade 4', 'G5': '06 Grade 5'}
 SITE = 'https://awsajmath.github.io/awsajacademymath/'
 PACES = ['Standard', 'Priority', 'Essential']
-LESSON_FILES = [('sheet.pdf', 'Practice sheet'), ('extra.pdf', 'Extra practice'), ('cards.pdf', 'No writing cards')]
+LESSON_FILES = [('slides.pdf', '1 Slides'), ('guide.pdf', '2 Teacher guide'), ('papers.pdf', '3 Student papers'), ('keys.pdf', '4 Answer keys')]
+MADE_KB = {'slides.pdf': 1300, 'guide.pdf': 310, 'papers.pdf': 480, 'keys.pdf': 500, 'fluency': 250}   # averages of sample lessons, for the size before they are made
 KIND = {'pre': 'Pre-assessment', 'post': 'Post-assessment', 's': 'Strand placement test'}
 
 
@@ -169,7 +174,8 @@ def rows_for(items, L, units, base, missing, interv=False, steps=None, core=()):
         num, w = f'{n:03d}', it.get('w', '')
         if it['k'] == 'l':
             path, title, code = (L[it['l']] + [''])[:3]
-            files = [(path + f, f'{short(title, 45)} - {lab}') for f, lab in LESSON_FILES if path and exists(path + f)]
+            slug = path.strip('/').split('/')[-1]
+            files = [(f'made:{slug}/{f}', f'{short(title, 40)} - {lab}') for f, lab in LESSON_FILES] if path else []
             if path and not exists(path + 'sheet.pdf'):
                 missing.append(f'no practice sheet: {path}')
             row = ('Lesson', title, code, SITE + path if path else '')
@@ -206,7 +212,47 @@ def plan():
         base = [TOP, '2 PDF copies', '2 Intervention', f'{si:02d} {safe(s["name"])}']
         st = lists.setdefault(('2 Intervention', 'Intervention pathways.xlsx'), {}).setdefault(safe(s['name'])[:31], [])
         rows += rows_for(items, ints['L'], {}, base, missing, interv=True, steps=st, core=short_steps(k))
+    rows += off_pathway(seq, ints, lists) + extras()
     return rows, lists, sorted(set(missing))
+
+
+def off_pathway(seq, ints, lists):
+    """Every lesson on no pathway (Enrichment and extras), by grade, in the order of lessons/index.json."""
+    on = {x[0].strip('/').split('/')[-1] for q in (seq, ints) for x in q['L']}
+    rows = []
+    for g, gdir in GRADES.items():
+        ls = [x for x in load('lessons/index.json')['lessons'] if x['grade'] == g and x['path'].strip('/').split('/')[-1] not in on]
+        st = []
+        for n, x in enumerate(ls, 1):
+            for f, lab in LESSON_FILES:
+                rows.append((f"made:{x['path'].strip('/').split('/')[-1]}/{f}", f"{TOP}/3 Lessons not on a pathway/{gdir}/{n:03d} {short(x['title'], 40)} - {lab}.pdf"))
+            st.append((f'{n:03d}', '', '', 'Lesson', x['title'], x.get('ccss', ''), SITE + x['path'], ''))
+        if st:
+            lists.setdefault(('3 Not on a pathway', 'Lessons not on a pathway.xlsx'), {})[gdir] = st
+    return rows
+
+
+def extras():
+    """What a teacher needs beside the lessons."""
+    rows = []
+    for g, gdir in GRADES.items():
+        for n, s in enumerate(load(f'lessons/player/fluency/{g}.json')['skills'], 1):
+            rows.append((f"made:fluency/{s['id']}.pdf", f"{TOP}/4 Number Fluency/{gdir}/{n:03d} {short(s['name'], 60)}.pdf"))
+    for src, sub in [('lessons/materials/print', '1 Materials to print and cut'), ('lessons/cards', '2 No writing cards'),
+                     ('lessons/tests/skills-tracker', '3 Skills trackers'), ('pd/onboarding', '4 Teacher guides/Getting started'),
+                     ('pd/guides', '4 Teacher guides/How the site works'), ('lessons/pd/guides', '4 Teacher guides/Quick guides')]:
+        for f in sorted(os.listdir(os.path.join(ROOT, src))):
+            if f.endswith(('.pdf', '.xlsx')):
+                b, e = os.path.splitext(f)
+                rows.append((f'{src}/{f}', f"{TOP}/5 Materials, trackers and guides/{sub}/{safe(b.replace('_', ' ').replace('-', ' ')).capitalize()}{e}"))
+    return rows
+
+
+def size_of(src, made=None):
+    if not src.startswith('made:'):
+        return os.path.getsize(os.path.join(ROOT, src))
+    f = os.path.join(made or '', src[5:])
+    return os.path.getsize(f) if made and os.path.exists(f) else 1000 * MADE_KB['fluency' if 'fluency/' in src else src.rsplit('/', 1)[1]]
 
 
 def short_steps(strand):
@@ -239,19 +285,30 @@ def write_lists(lists, out):
 
 if __name__ == '__main__':
     rows, lists, missing = plan()
+    made = os.path.abspath(sys.argv[sys.argv.index('--made') + 1]) if '--made' in sys.argv else None
     if '--plan' in sys.argv:
         with open(sys.argv[sys.argv.index('--plan') + 1], 'w', newline='', encoding='utf-8') as f:
             w = csv.writer(f); w.writerow(['source', 'drive_path']); w.writerows(rows)
     if '--stage' in sys.argv:
         out = os.path.abspath(sys.argv[sys.argv.index('--stage') + 1])
         assert not out.startswith(ROOT), 'stage outside the repo'
+        todo = sorted({s for s, _ in rows if s.startswith('made:') and not (made and os.path.exists(os.path.join(made, s[5:])))})
+        if todo:
+            raise SystemExit(f'{len(todo)} files are not made yet, such as {todo[0]}: run hub_render.js and hub_merge.py first')
         for src, dst in rows:
             d = os.path.join(out, dst); os.makedirs(os.path.dirname(d), exist_ok=True)
-            shutil.copyfile(os.path.join(ROOT, src), d)
+            shutil.copyfile(os.path.join(made, src[5:]) if src.startswith('made:') else os.path.join(ROOT, src), d)
         write_lists(lists, out)
-    size = sum(os.path.getsize(os.path.join(ROOT, s)) for s, _ in rows)
+    size = sum(size_of(s, made) for s, _ in rows)
     dup = len(rows) - len({d.lower() for _, d in rows})
     print(f'{len(rows)} files, {size / 1e6:.1f} MB, {len({os.path.dirname(d) for _, d in rows})} folders, duplicate names {dup}')
     print('longest path', max(len(d) for _, d in rows), 'letters;', len(missing), 'gaps')
+    parts = {}
+    for s, d in rows:
+        k = '/'.join(d.split('/')[1:3 if '/2 PDF' in d else 2]); n, z = parts.get(k, (0, 0)); parts[k] = (n + 1, z + size_of(s, made))
+    for k, (n, z) in parts.items():
+        print(f'  {k}: {n} files, {z / 1e6:.0f} MB')
+    todo = {s for s, _ in rows if s.startswith('made:')}
+    print(f'  to make: {len(todo)} different PDFs, about {sum(size_of(s, made) for s in todo) / 1e6:.0f} MB')
     for m in missing:
         print('  ' + m)
