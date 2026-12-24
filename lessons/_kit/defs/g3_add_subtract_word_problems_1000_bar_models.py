@@ -90,7 +90,7 @@ L["warm_domains"] = [w["strand"] for w in L["warm4"]]
 L["youdo"][6]["calc"] = False   # multi-step: grid paper beside it
 
 # ---------- custom guide (Guide D format), 3.NBT.A.2 + 3.OA.D.8 / EE.3.NBT.2, EE.3.OA.7, keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 3.NBT.A.2, 3.OA.D.8"
+L["guide_src"] = "Our custom guide (Guide D format) · 3.NBT.A.2, 3.OA.D.8"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A bar model shows the parts and the whole, so we know to add or subtract: “The whole is ___. The parts are ___ and ___.”</p>

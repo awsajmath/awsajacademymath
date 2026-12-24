@@ -85,7 +85,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will read and write numbers to 1,000 in numerals, words and expanded form."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.NBT.A.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.NBT.A.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>One number, three ways: numeral (345), number word (three hundred forty-five) and expanded form (300 + 40 + 5): “___ hundreds, ___ tens and ___ ones is ___.”</p>

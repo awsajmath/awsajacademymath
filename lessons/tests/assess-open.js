@@ -1,4 +1,4 @@
-/* Assessments open inside Awsaj Math, in the same tab (Tim, 20 Dec, mockup 21b Option A "Stays on this page").
+/* Assessments open inside Elementary Math, in the same tab (Tim, 20 Dec, mockup 21b Option A "Stays on this page").
    Loaded by assess.js on every page that shows assessments (Home, the grade pages, Assessments, My Teaching, the strand pages).
    One click handler for the whole site: a plain click on any assessment link (a paper or key PDF under lessons/tests/, or its
    "On the board" / "Key on the board" slides, lessons/paper/?pdf=...) or an assessment Print button opens the viewer

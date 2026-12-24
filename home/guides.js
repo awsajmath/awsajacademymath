@@ -162,13 +162,13 @@
   // ---------- the PDFs: a landscape poster and a portrait checklist for each guide
   function poster(k) {
     const G = GUIDES[k];
-    return `<section class="awg-sheet awg-land"><header class="awg-sh"><span class="awg-logo">A</span><div><span class="awg-mono">Awsaj Math \u00b7 Guide ${G.n} of 3</span><b>${esc(G.title)}</b></div></header>` +
+    return `<section class="awg-sheet awg-land"><header class="awg-sh"><span class="awg-logo">E</span><div><span class="awg-mono">Elementary Math \u00b7 Guide ${G.n} of 3</span><b>${esc(G.title)}</b></div></header>` +
       `<div class="awg-grid">${G.steps.map((s, i) => `<div class="awg-cell"><div class="awg-ch"><span class="awg-cn">${i + 1}</span><b>${esc(s[0])}</b>${tag(k, i)}</div><div class="awg-cm"><div class="awg-mini">${MINI[s[2]]}</div></div><p>${esc(s[1])}</p></div>`).join('')}</div>` +
       `<p class="awg-pf"><span class="awg-rl">Note</span>${esc(G.note)}</p></section>`;
   }
   function checklist(k) {
     const G = GUIDES[k];
-    return `<section class="awg-sheet awg-port"><header class="awg-sh"><span class="awg-logo">A</span><div><span class="awg-mono">Awsaj Math \u00b7 Guide ${G.n} of 3 \u00b7 Checklist</span><b>${esc(G.title)}</b></div></header>` +
+    return `<section class="awg-sheet awg-port"><header class="awg-sh"><span class="awg-logo">E</span><div><span class="awg-mono">Elementary Math \u00b7 Guide ${G.n} of 3 \u00b7 Checklist</span><b>${esc(G.title)}</b></div></header>` +
       G.steps.map((s, i) => `<div class="awg-wr"><span class="awg-cn">${i + 1}</span><div class="awg-wt"><b>${esc(s[0])}${tag(k, i)}</b><span>${esc(s[1])}</span><span class="awg-wh">Where: ${esc(s[4])}</span></div><span class="awg-tick"><i></i>Done</span></div>`).join('') +
       `<p class="awg-pf"><span class="awg-rl">Note</span>${esc(G.note)}</p><div class="awg-notes"><b>My notes</b><i></i><i></i><i></i></div></section>`;
   }

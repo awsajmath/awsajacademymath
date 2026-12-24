@@ -111,8 +111,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NBT.A.2"
+# ---------- Our custom guide (Guide D format), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NBT.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A power of 10 can be written with an exponent (10¹ = 10, 10² = 100, 10³ = 1,000); the exponent tells how many zeros the power has and how many places the digits move: left for ×, right for ÷. “× 10³ means × 1,000, so the digits move 3 places to the left.”</p>

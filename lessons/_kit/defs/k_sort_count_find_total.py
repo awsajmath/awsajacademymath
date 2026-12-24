@@ -116,7 +116,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will sort things into groups, count each group and find the total."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.MD.B.3, K.CC.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · K.MD.B.3, K.CC.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We sort things into groups that are the same, count each group, and add the groups to find the total: “There are ___ apples. There are ___ cars. The total is ___.”</p>

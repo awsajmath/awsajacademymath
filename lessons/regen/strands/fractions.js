@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Fractions, Decimals and Percentages strand.
+/* Elementary Math: Regenerate engine, Fractions, Decimals and Percentages strand.
  *
  * Plug-in for lessons/regen/regen.js (contract: handoff/regen-strands/README.md).
  * Registers the strand's number, picture and model types (no word problems).

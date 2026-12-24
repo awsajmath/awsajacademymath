@@ -134,7 +134,7 @@ def sec_css(s):
 def header(L):
     return f'''<div class="runhead"><div class="hdr"><div>Name: <span style="width:78mm">&nbsp;</span></div>
 <div>Date: <span style="width:34mm">&nbsp;</span></div></div>
-<div class="title">{L['title']}<small>{L['grade']} · Awsaj Academy</small></div></div>'''
+<div class="title">{L['title']}<small>{L['grade']}</small></div></div>'''
 
 def visual(p):
     if REDRAW and p.get("img") and p["img"][:-4] in FRESH:
@@ -207,7 +207,7 @@ def gridify(html):
 
 def build(L, s):
     o = [f'<html><head><meta charset="utf-8"><style>{css(s)}</style></head><body>',
-         f'<div class="foot">{L["grade"]} · {L["wrm"]} · {L["ccss"]} · Awsaj Academy</div>', header(L)]
+         f'<div class="foot">{L["grade"]} · {L["wrm"]} · {L["ccss"]}</div>', header(L)]
     # Page 1: I can + warm-up + check, filling the page
     o.append('<div class="p1">')
     o.append(f'<div class="ican">I can: {L["ican"][6:] if L["ican"].startswith("I can ") else L["ican"]}</div>')

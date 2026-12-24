@@ -115,7 +115,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format) ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.B.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.OA.B.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Two rules make two patterns; compare the terms in the same column (corresponding terms) and say the relationship: “Each term in pattern B is ___ times the term in pattern A.”</p>

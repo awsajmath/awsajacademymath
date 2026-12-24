@@ -99,7 +99,7 @@ for _k in ("ido", "wedo", "youdo", "exit"):
         _p["multistep"] = False
 L["student_intro"] = "In this lesson we will draw a bar model to solve a word problem within 20."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 1.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A bar model is a picture of the story: we put the numbers we know and a ? on the missing number, then add (whole missing) or subtract (part missing): “The whole is ___. The parts are ___ and ___.”</p>

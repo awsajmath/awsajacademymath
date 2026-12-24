@@ -71,7 +71,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.MD.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To convert length, use the unit facts: a big unit to a small unit, multiply; a small unit to a big unit, divide.",

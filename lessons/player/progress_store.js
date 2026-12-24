@@ -231,7 +231,7 @@
   // ---------- the lesson player: Taught beside Resources; at the last slide it asks once (Not now closes)
   var lesson = (location.pathname.match(/\/lessons\/([a-z0-9][a-z0-9-]*)\/(?:index\.html)?$/) || [])[1] || '';
   if (/^(player|intervention|paper|papers|tests|pd|regen|_kit)$/.test(lesson)) lesson = '';
-  function lessonTitle() { var h = document.querySelector('#stage section h1, #stage section h2'); return (document.title || (h && h.textContent) || '').replace(/\s*[·|-]\s*Awsaj.*$/i, '').trim(); }
+  function lessonTitle() { var h = document.querySelector('#stage section h1, #stage section h2'); return (document.title || (h && h.textContent) || '').replace(/\s*[·|-]\s*(?:Awsaj|Elementary Math).*$/i, '').trim(); }
   function player() {
     var done = true;
     [['navRes', 'nb', 'navT'], ['apRes', 'ap-btn', 'apT']].forEach(function (x) {

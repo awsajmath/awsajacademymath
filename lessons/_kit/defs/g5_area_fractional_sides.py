@@ -81,7 +81,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NF.B.4.B"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NF.B.4.B"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="The area of a rectangle with fraction sides is length × width: multiply the numerators and the denominators, and check by counting parts of a unit square.",

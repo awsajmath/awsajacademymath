@@ -88,7 +88,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.D.9"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.D.9"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Measure each object to the nearest unit and write each length in its row of a table: “The ___ is about ___ inches. I write ___ in the table.”</p>

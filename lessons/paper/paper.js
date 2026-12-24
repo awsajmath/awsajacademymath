@@ -1165,6 +1165,8 @@ html,body{margin:0;padding:0;background:#e9ecef;-webkit-print-color-adjust:exact
 .ptools button{font:700 16px Lexend,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #0F7C7A;background:#0F7C7A;color:#fff;cursor:pointer}
 .page{width:210mm;height:279mm;margin:0 auto 6mm;padding:9mm 9mm 8mm;background:#fff;position:relative;overflow:hidden;display:flex;flex-direction:column;font-family:Andika,sans-serif;color:#111;box-shadow:0 1px 6px rgba(0,0,0,.3)}
 @media print{html,body{background:#fff}.ptools{display:none}.page{margin:0;box-shadow:none;break-after:page}.page:last-child{break-after:auto}}
+/* the tiny copyright line under the foot of every sheet (Tim, 24 Dec) */
+.page::after{content:"© 2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:3mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666;pointer-events:none}
 .hdr{display:flex;flex-wrap:nowrap;white-space:nowrap;align-items:flex-end;gap:4mm;font:400 11pt Lexend,sans-serif;margin-bottom:2mm}.hsc{margin-left:auto;display:flex;align-items:center;gap:1.5mm}.hsc .sbox{margin:0}.hdr span{display:inline-block;border-bottom:0.4mm solid #111;margin-left:1.5mm}
 .ttl{display:flex;align-items:center;gap:2.5mm;flex-wrap:wrap;font:700 15pt Lexend,sans-serif;border-bottom:1mm solid var(--pc);padding-bottom:1.2mm;margin-bottom:2mm}
 .chip{font:700 9pt Lexend,sans-serif;color:#fff;border-radius:3mm;padding:.4mm 2.5mm}.ttl small{flex-basis:100%;font:400 9pt Lexend,sans-serif;color:#555}
@@ -1307,11 +1309,11 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     // pages (Name and Date, the lesson's title in the middle, the grade under it); the read-aloud note goes on the first bar
     const hw = A.kind === 'homework', LS = lessonOf(A), aloud = G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.';
     const headOf = (n, title, sub) => hw ? `<div class="hdr"><div>Name:<span style="width:68mm">&nbsp;</span></div><div>Date:<span style="width:30mm">&nbsp;</span></div><div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
-      `<div class="ttl">${esc(LS.title + ': Homework' + (title === A.title ? '' : ', ' + title))}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}<small>${esc([gname(g), LS.level, 'Awsaj Academy'].filter(Boolean).join(' · '))}</small></div>` : `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
+      `<div class="ttl">${esc(LS.title + ': Homework' + (title === A.title ? '' : ', ' + title))}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}<small>${esc([gname(g), LS.level].filter(Boolean).join(' · '))}</small></div>` : `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
       `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
       `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
       `<small>${esc(sub)} · ${aloud}</small></div>`;
-    const head = headOf(mainI.length, A.title, [A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '));
+    const head = headOf(mainI.length, A.title, [A.sub, G.unit].filter(Boolean).join(' · '));
     const HINT = { 'This week': 'Show what you learned.', Review: 'Do you remember?' };
     const hintOf = (S, i) => hw ? (i ? '' : aloud) : HINT[S.t] || '';
     const bodyOf = list => secsOf(list).map((S, i) => (S.t ? `<div class="sbar" style="--sc:${esc(S.col || pc)}">${esc(S.t)}${hintOf(S, i) ? `<span>${hintOf(S, i)}</span>` : ''}</div>` : '') +
@@ -1325,8 +1327,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
     const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const strip = stripOf(mainI);
-    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pnslot" aria-hidden="true"></span>`;
-    const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
+    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))}</span><span class="pnslot" aria-hidden="true"></span>`;
+    const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
       `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
     document.querySelectorAll('link[rel="stylesheet"]').forEach(x => x.remove());      // the slide styles (paper.css) are not for paper

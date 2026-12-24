@@ -100,7 +100,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.MD.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.MD.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Show each measurement as an X on a fraction scale, then add or subtract from the plot: “The longest is ___. The shortest is ___. The difference is ___.”</p>

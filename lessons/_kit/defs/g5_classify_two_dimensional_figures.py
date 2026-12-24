@@ -1,4 +1,4 @@
-"""G5 · Classify two-dimensional figures in a hierarchy. Custom CCSS lesson (Awsaj supplement, W29): 5.G.B.3, 5.G.B.4.
+"""G5 · Classify two-dimensional figures in a hierarchy. Custom CCSS lesson (Our supplement, W29): 5.G.B.3, 5.G.B.4.
 No White Rose step. Sources: the CCSS standards 5.G.B.3 ("Understand that attributes belonging to a category of
 two-dimensional figures also belong to all subcategories of that category. For example, all rectangles have four right
 angles and squares are rectangles, so all squares have four right angles") and 5.G.B.4 ("Classify two-dimensional
@@ -103,7 +103,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.G.B.3, 5.G.B.4"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.G.B.3, 5.G.B.4"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Quadrilaterals sit in a family tree: “A shape has all the properties of the shapes above it”, so one shape can have many names.</p>

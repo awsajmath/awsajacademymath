@@ -390,7 +390,7 @@
           '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + ' problems, easy to hard' + esc(of) + '</div>' +
           '<div class="rg-rule"></div><div class="rg-grid" style="grid-template-columns:1fr;grid-template-rows:repeat(' + WP_PER + ',minmax(0,1fr))">' +   // a short last page keeps the same cell size
           ps.map(function (p) { return '<div class="rg-wpc"><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + wpHTML(p, { key: key, paper: true, scale: 0.85, number: p.number }) + '</div>'; }).join('') +
-          '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+          '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span></div></div></div>';
       }).join('');
     }
     return sheetsHTML(pg, meta, key, planFor(pg, meta));
@@ -407,7 +407,7 @@
         (meta.levelLabel ? '<div class="rg-sub rg-lvlname">' + esc(meta.levelLabel) + '</div>' : '') + '<div class="rg-rule"></div>' +
         '<div class="rg-grid" style="grid-template-rows:repeat(' + plan.rows + ',minmax(0,1fr))">' +
         ps.map(function (p) { return '<div class="rg-pc2"><span class="rg-n">' + p.number + '</span><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: wide ? 0.85 : 0.7, avail: wide ? 680 : 300, paper: true, roomy: wide && plan.rows < WIDE_PER }) + '</div>'; }).join('') +
-        '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+        '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span></div></div></div>';
     }).join('');
   }
 

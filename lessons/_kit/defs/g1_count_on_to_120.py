@@ -82,7 +82,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.NBT.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 1.NBT.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>The count does not stop at 100: we count on to 120 from any number, and read and write the numbers: “I start at ___. I count on: ___, ___, ___.”</p>

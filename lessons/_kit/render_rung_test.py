@@ -541,8 +541,8 @@ def rung_html(P, form, key, keep=True):
         secs.append(('sec-skill', lab, '' if key else '2 questions.', None, si))
     fname = dict((f, n) for f, n, _ in FORMS)[form]
     title = f'Step check: {H.escape(R["name"])}'
-    sub = f'<span class="frm">{fname}</span>{RU.GNAME[g]} step · Awsaj Academy'
-    foot = f'{RU.GNAME[g]} step · {H.escape(R["name"])} · Step check · {fname} · Awsaj Academy'
+    sub = f'<span class="frm">{fname}</span>{RU.GNAME[g]} step'
+    foot = f'{RU.GNAME[g]} step · {H.escape(R["name"])} · Step check · {fname}'
     ra = 'The teacher reads every question aloud.' if g in RU.READ_ALOUD else 'You may ask for any question to be read aloud.'
     score = f'<span class="sc"><b>Score</b> <span class="sbox"></span>/ {len(its)}</span><span class="ra">{ra}</span>'
     return page_html(P['uid'], g, title, sub, foot, secs, key, True, score, chip=g, keep=keep)

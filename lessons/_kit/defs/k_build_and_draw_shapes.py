@@ -85,7 +85,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will build shapes with sticks and clay, and draw shapes on dot paper."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · K.G.B.5"
+L["guide_src"] = "Our custom guide (Guide D format) · K.G.B.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We build shapes from sticks (sides) and clay balls (corners), then draw them: “I used ___ sticks and ___ balls. I made a ___.”</p>

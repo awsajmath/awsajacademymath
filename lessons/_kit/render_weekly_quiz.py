@@ -679,8 +679,8 @@ def chips(Q):
 
 def foot_text(Q, n, sub):
     g = Q['grade']
-    if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · {gname(g)} step · Week {n} quiz · Awsaj Academy'
-    return f'{gname(g)} · {sub} · {qname(Q, n)} (calendar week {n}) · {PNAME[Q["tr"]]} · Awsaj Academy'
+    if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · {gname(g)} step · Week {n} quiz'
+    return f'{gname(g)} · {sub} · {qname(Q, n)} (calendar week {n}) · {PNAME[Q["tr"]]}'
 
 
 def qrange(a, b):

@@ -1599,9 +1599,10 @@
   function Foot(props) {
     var P = [["howto", "How we teach"], ["ccss", "Common Core coverage"], ["fluency", "Fluency Up!"], ["boost", "Power Up!"], ["assess", "Assessments"], ["track", "My Teaching"]];
     return h("footer", { className: "hm2-foot", "data-hm2-foot": 1 },
-      h("span", { className: "hm2-fa" }, h("i", null, "A"), h("span", { className: "mono" }, "Awsaj Academy \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
+      h("span", { className: "hm2-fa" }, h("i", null, "E"), h("span", { className: "mono" }, "Elementary Math \u00b7 Doha \u00b7 SPED / ELL \u00b7 2026-2027")),
       h("nav", { "aria-label": "Across the whole curriculum" }, P.map(function (x) { return h("button", { key: x[0], type: "button", "data-hm2-page": x[0], onClick: function () { props.onGo({ p: x[0] }); window.scrollTo(0, 0); } }, x[1]); }),
-        h("a", { href: "about.html", className: "hm2-about", "data-hm2-about": 1 }, "About this site \u203a")));
+        h("a", { href: "about.html", className: "hm2-about", "data-hm2-about": 1 }, "About this site \u203a")),
+      h("small", { className: "hm2-copy" }, "\u00a9 2027 Cultivating the Digital"));
   }
 
   // ---------- the set-up writes: My Teaching's store, and the old awsaj_class kept in sync for older code

@@ -67,7 +67,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will practice all 4 operations. We use the right order and check with an estimate."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="We calculate in the right order and with an efficient method, then check with an estimate: “First I do ___ because ___. My estimate is ___.”",

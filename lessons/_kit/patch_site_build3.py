@@ -109,9 +109,9 @@ def patch_curriculum(C, log):
     ch = False
     if add_step(unit(C, 'G3', 'OA', 'Multiplication and Division B'), WP, ['3.OA.A.3'], before='Factor pairs'):
         ch = True; log.append(f'Units: G3 OA + {WP}')
-    if add_step(unit(C, 'G3', 'MD', 'Awsaj supplement lessons'), GR, ['3.MD.B.3']):
+    if add_step(unit(C, 'G3', 'MD', 'Our supplement lessons'), GR, ['3.MD.B.3']):
         ch = True; log.append(f'Units: G3 MD + {GR}')
-    if add_step(unit(C, 'G5', 'MD', 'Awsaj supplement lessons'), CU, ['5.MD.A.1']):
+    if add_step(unit(C, 'G5', 'MD', 'Our supplement lessons'), CU, ['5.MD.A.1']):
         ch = True; log.append(f'Units: G5 MD + {CU}')
     return ch
 

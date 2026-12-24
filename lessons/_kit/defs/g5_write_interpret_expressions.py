@@ -89,8 +89,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide in Guide D format (5.OA.A.2), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.2"
+# ---------- Our custom guide in Guide D format (5.OA.A.2), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.OA.A.2"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We turn words into expressions (“add 8 and 7, then multiply by 2” is 2 × (8 + 7)) and read what an expression means without working it out (3 × (18,932 + 921) is 3 times as large as 18,932 + 921).</p>

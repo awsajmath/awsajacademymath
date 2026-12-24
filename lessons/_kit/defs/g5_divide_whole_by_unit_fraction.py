@@ -73,7 +73,7 @@ L = dict(
     ],
 )
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.NF.B.7.B, 5.NF.B.7.C"
+L["guide_src"] = "Our custom guide (Guide D format) · 5.NF.B.7.B, 5.NF.B.7.C"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="Dividing a whole number by a unit fraction asks how many of that fraction fit: 3 ÷ 1/4 = 12 because 1 whole has 4 quarters.",

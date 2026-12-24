@@ -330,6 +330,7 @@ html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .tpage,.fold,.imgpage,.flupg,.pk-blank,.hnote{width:210mm;height:297mm;box-sizing:border-box;background:#fff;break-after:page;page-break-after:always;overflow:hidden;position:relative}
 .flupg{padding:10mm 10mm}.pk-blank{height:279mm}
 .tpage{padding:10mm 12mm;font:13px Lexend,sans-serif;color:#1a1614}
+.tpage::after{content:"\\00a9  2027 Cultivating the Digital";position:absolute;left:0;right:0;bottom:4mm;text-align:center;font:6pt Arial,"Liberation Sans",sans-serif;color:#666}
 .tpage .th{font-size:14px;margin-bottom:6mm}.ts{margin-bottom:8mm}.tl{font:700 17px Lexend,sans-serif;margin:0 0 3mm;display:flex;align-items:center;gap:8px}.tl small{font-weight:400;color:#555}
 .bn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#1F4E8C;color:#fff;font:700 18px Lexend,sans-serif;flex:none}
 .imgpage img{width:100%;height:100%;object-fit:contain;display:block}

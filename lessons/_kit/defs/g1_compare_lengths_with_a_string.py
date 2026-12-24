@@ -151,7 +151,7 @@ L = dict(
 L["student_intro"] = "In this lesson we will compare 2 things that cannot move. We use a string to help."
 finish_warm(L, WARM4, "Give a ten frame for boxes 1 and 4, a ribbon and a pencil for box 2 and a number line for box 3.")
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.MD.A.1"
+L["guide_src"] = "Our custom guide (Guide D format) · 1.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
     one="To compare 2 things that cannot go side by side, cut a string as long as 1 thing, move the string to the other thing, and compare: “The rug is longer than the string, so the rug is longer than the table.”",

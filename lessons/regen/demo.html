@@ -313,7 +313,7 @@ function pageHTML(pg, o, key) {
     '<h2>Practice page</h2><div class="sub">' + esc(title) + ' · ' + esc(o.label.replace(/^(PK|K|G\d), /, '')) + ' · ' + pg.count + ' problems, easy to hard</div><div class="rule"></div>' +
     '<div class="grid" style="grid-template-rows:repeat(' + Math.ceil(pg.count / 2) + ',minmax(0,1fr))">' +
     pg.problems.map((p) => '<div class="pc2"><span class="n">' + p.number + '</span><span class="stars">' + '★'.repeat(p.stars) + '</span>' + problemHTML(p, { key: key, scale: 0.7, avail: 300, paper: true }) + '</div>').join('') +
-    '</div><div class="foot"><span>' + esc(grade) + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+    '</div><div class="foot"><span>' + esc(grade) + ' · Practice page' + (key ? ' · Key' : '') + ' · version ' + esc(pg.code) + '</span><span>Elementary Math</span></div></div></div>';
 }
 function renderPractice() {
   const o = current(), pg = Regen.practicePage([{ type: st.type, params: o.params }], { count: 8, level: 'mixed' }, st.code);

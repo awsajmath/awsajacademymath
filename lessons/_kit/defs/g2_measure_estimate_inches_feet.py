@@ -95,7 +95,7 @@ L = dict(
 )
 L["student_intro"] = "In this lesson we will measure in inches and estimate lengths in inches and feet."
 
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 2.MD.A.3"
+L["guide_src"] = "Our custom guide (Guide D format) · 2.MD.A.3"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We measure small things in inches with a ruler (start at 0) and estimate: small things in inches, big things in feet (1 foot = 12 inches): “The ___ is about ___ inches long.”</p>

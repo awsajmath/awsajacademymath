@@ -1,5 +1,5 @@
 /* The site top bar on the static Intervention pages (lessons/intervention/ and lessons/intervention/<strand>/), R06 A (Tim, 20 Dec).
-   The same bar as the home app's top bar (index.html MaTopBar): A Awsaj Math, My Teaching, Assessments, Number Fluency, the
+   The same bar as the home app's top bar (index.html MaTopBar): A Elementary Math, My Teaching, Assessments, Number Fluency, the
    Grade level | Intervention switch (Intervention on), the 8 strand pills (this strand marked as the current page), More, A- A+,
    and the breadcrumb line "Home > Intervention > <strand>" under it. Plain JS (these pages have no React); the look is copied from
    MaTopBar's inline styles, so keep the two in step. Current page = black / ink ring with a gold underline (R09 A).
@@ -71,7 +71,7 @@
       return `<a href="${up}${id}/" data-top-strand="${id}" class="ma-tb sb-st${on ? ' ma-cur' : ''}"${on ? ' aria-current="page"' : ''} aria-label="${esc(NAME[id])}" title="${esc(NAME[id])}" style="background:${c[0]};color:${c[1]}">${svg(icon, 20)}<span>${esc(word)}</span></a>`; }).join('');
     const bar = document.createElement('nav'); bar.id = 'maTop'; bar.setAttribute('aria-label', 'Main'); bar.dataset.strandBar = '1';
     bar.innerHTML =
-      rt('null', '<i>A</i><span class="sb-brand">Awsaj Math</span>', 'class="sb-home" data-nav="home" title="Home: all grades and pathways"') +
+      rt('null', '<i>E</i><span class="sb-brand">Elementary Math</span>', 'class="sb-home" data-nav="home" title="Home: all grades and pathways"') +
       rt('{"p":"track"}', svg('user') + 'My Teaching', 'class="ma-tb sb-b" data-nav="track" title="My Teaching: your groups, this week\'s lessons and what you taught"') +
       rt('{"p":"assess"}', svg('check') + 'Assessments', 'class="ma-tb sb-b" data-nav="assess" title="Assessments: every assessment, one page per grade and one per Intervention strand"') +
       `<a href="${root}number-fluency.html" data-nav="fluency" class="ma-tb sb-b" title="Number Fluency: 2 minutes a day of quick facts"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="#B8860B" style="flex:none">${IC.nf}</svg>Number Fluency</a>` +

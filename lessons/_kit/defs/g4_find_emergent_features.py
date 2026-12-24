@@ -98,7 +98,7 @@ L = dict(
 )
 
 # ---------- Custom guide (Guide D format), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 4.OA.C.5"
+L["guide_src"] = "Our custom guide (Guide D format) · 4.OA.C.5"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>When we extend a pattern, we can spot features the rule does not say, such as odd and even taking turns or a units digit cycle: “I notice the numbers ___. The rule does not say this.”</p>

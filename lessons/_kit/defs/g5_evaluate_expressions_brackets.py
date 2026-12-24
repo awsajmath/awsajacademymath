@@ -104,8 +104,8 @@ L = dict(
     ],
 )
 
-# ---------- Awsaj custom guide in Guide D format (5.OA.A.1), keyed to problem types ----------
-L["guide_src"] = "Awsaj custom guide (Guide D format) · 5.OA.A.1"
+# ---------- Our custom guide in Guide D format (5.OA.A.1), keyed to problem types ----------
+L["guide_src"] = "Our custom guide (Guide D format) · 5.OA.A.1"
 L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Grouping symbols tell us what to do first: work from the inside out, ( ) then [ ] then { }, using × ÷ before + − inside each layer, and write one step in each box.</p>

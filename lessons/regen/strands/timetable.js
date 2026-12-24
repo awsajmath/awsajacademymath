@@ -1,4 +1,4 @@
-/* Awsaj Academy: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
+/* Elementary Math: Regenerate engine, Measurement strand, TIMETABLES AND TIME LINES (L4 round 3, G3 and G4; all times are
  * 24-hour as in the lessons, except the G3 "1:40 p.m." time line, which keeps its p.m.).
  *
  * Load after lessons/regen/regen.js. Registers its types with Regen.register(type, def) and uses Regen.kit.
