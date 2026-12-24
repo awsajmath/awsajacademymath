@@ -2,7 +2,9 @@
    items.json and says how it is asked on a Form. One answer in each box, and the picture is on every box.
      AwsajForms.boxes(item, own, pics) -> [{ q, type: 'text' | 'choice' | 'many', options, keys, image }], or null = stays on paper
    own = lessons/tests/form-own.json, written by hand for the questions a computer cannot mark as they stand (Circle, Match ...).
-   pics = lessons/tests/quiz-pictures/pictures.json: the weekly quizzes keep their pictures there, not in items.json.
+   pics = lessons/tests/form-pictures/pictures.json { question id: picture }: cut from the paper (lessons/_kit/form_question_pictures.py).
+   Fractions are always stacked (Tim, 24 Dec), and Google's text cannot do that. So a question with a fraction keeps its math in the picture,
+   the line above has words only, and box.alt says it all for a screen reader. look(item, own) tells form_question_pictures.js what to put in the picture.
    Works in the browser and in node (lessons/_kit/handoff/team/tests/form_questions_test.js). */
 (function (root) {
   'use strict';
@@ -45,9 +47,31 @@
     });
   }
 
-  const picOf = (it, pics) => it.image || (pics && pics[it.id] ? `/lessons/tests/quiz-pictures/img/${pics[it.id]}.png` : '');
-  function boxes(it, own, pics) {
-    const hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]), withPic = a => a.map(b => Object.assign({ image: picOf(it, pics) }, pick(Object.assign({}, b), it.form_prompt))).map(b => (b.type === 'text' ? Object.assign(b, { keys: [...new Set(/\bcommas\b/.test(it.prompt) ? b.keys.slice(0, 1) : b.keys.flatMap(ways))] }) : b));
+  const picOf = (it, pics, part) => { const h = pics && (pics[it.id + '/' + part] || pics[it.id]); return h ? `/lessons/tests/form-pictures/img/${h}.png` : ''; };
+  const FRAC = /\d ?\/ ?\d|_ ?\/|\/ ?_|\) ?\/|\/ ?\(|\? ?\/|\/ ?\?/, AB = 'abcdefghi';
+  // what the picture of a question must show: { words: the question is in it, opts: the choices are, with letters, parts: [{ q, options }] a picture for each box, letters: how many boxes get a letter }
+  function look(it, own) {
+    const b = raw(it, own), hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]); if (!b) return null;
+    const opts = b.some(x => (x.options || []).some(o => FRAC.test(o))); if (!opts && !b.some(x => FRAC.test(x.q) || FRAC.test(x.keys[0]))) return { frac: false };
+    const said = b.some(x => FRAC.test(x.q)) || opts;
+    return { frac: true, words: FRAC.test(it.prompt), opts, letters: b.length > 1 && !hand ? b.length : 0, parts: hand && said ? b.map(x => ({ q: x.q, options: opts ? x.options : null })) : null, all: b.map(x => ({ q: x.q, options: opts ? x.options : null })) };
+  }
+  // the words on the Form when the picture holds the fractions
+  const plain = (it, own, pics, b) => {
+    const L = look(it, own); if (!L || !L.frac) return b;
+    return b.map((x, i) => {
+      const own1 = !!(pics && pics[it.id + '/' + i]), inPic = own1 || L.words, y = Object.assign({}, x, { alt: x.q + (L.opts && x.options ? ' ' + x.options.map((o, k) => AB[k] + ') ' + o.replace(/^[a-z]\) ?/, '')).join(', ') : '') }), key = x.keys[0];
+      const word = x.type === 'text' ? 'Type' : 'Choose', blue = own1 && /(^|[ (/])\?(?=[ ).,/]|$)/.test(x.q), head = ask(choose(it.prompt)).replace('Circle Yes', 'Choose Yes');
+      if (own1) y.q = `Read the question in the picture. ${word} the answer${blue ? ' for the blue box' : ''}.`;
+      else if (FRAC.test(x.q)) y.q = (inPic ? 'Read the question in the picture.' : head) + (L.letters ? ` ${word} the answer for box ${AB[i]}.` : x.type === 'text' || /Choose/.test(inPic ? '' : head) ? '' : ' Choose the answer.');
+      if (L.opts && x.options) { const at = o => AB[x.options.indexOf(o)]; y.options = x.options.map(at); y.keys = x.keys.map(at); }
+      if (x.type === 'text' && /\d\/\d/.test(key)) y.q = y.q.replace(/ ?Type (the|a) (fraction|mixed number)s? (like this:|with a \/)[^.]*\./g, '').replace(/ Type the answer\.$/, '') + (/,/.test(key) ? ' For each fraction, type the top number, then /, then the bottom number.' : /\d \d+\/\d/.test(key) ? ' Type the whole number, a space, the top number, then /, then the bottom number.' : ' Type the top number, then /, then the bottom number.');
+      return y;
+    });
+  };
+  const boxes = (it, own, pics) => { const b = raw(it, own); return b && plain(it, own, pics, b).map((x, i) => Object.assign(x, { image: picOf(it, pics, i) })); };
+  function raw(it, own) {
+    const hand = own && (own['#' + it.id] || own[it.prompt + ' | ' + (it.answer_full || it.paper_answer)]), withPic = a => a.map(b => pick(Object.assign({}, b), it.form_prompt)).map(b => (b.type === 'text' ? Object.assign(b, { keys: [...new Set(/\bcommas\b/.test(it.prompt) ? b.keys.slice(0, 1) : b.keys.flatMap(ways))] }) : b));
     if (hand) return withPic(hand);
     const a = tidy(it.answer), many = a.split(/\s*;\s*/).filter(Boolean), opts = (it.choices || []).map(tidy);
     if (!a || /\(Teacher: check/.test(it.form_prompt) || /^any\b/i.test(a)) return null;
@@ -64,7 +88,7 @@
   // one assessment paper: every question with its number, and the ones that stay on paper
   function form(items, own, pics) {
     const on = [], paper = [];
-    items.forEach(it => { const b = it.picture && !picOf(it, pics) ? null : boxes(it, own, pics); if (!b) { paper.push(it.n); return; } b.forEach((x, i) => on.push(Object.assign({ n: it.n + (b.length > 1 ? String.fromCharCode(97 + i) : '') }, x))); });
+    items.forEach(it => { const b = it.picture && !(it.choices || []).length && !picOf(it, pics, 0) ? null : boxes(it, own, pics); if (!b) { paper.push(it.n); return; } b.forEach((x, i) => on.push(Object.assign({ n: it.n + (b.length > 1 ? String.fromCharCode(97 + i) : '') }, x))); });
     return { on, paper };
   }
   // the papers of one items.json by the name of their file: { 'standard-pre': items } (a domain's are just pre and post), in the order and with the numbers they have on paper (Part 1 comes first)
@@ -73,5 +97,5 @@
     if (d.versions) Object.entries(d.versions).forEach(([v, V]) => Object.entries(V.forms || {}).forEach(([f, P]) => add(d.kind === 'quiz' || v === 'domain' ? f : v + '-' + f, P))); else Object.entries(d.forms || {}).forEach(([f, P]) => add(f, P));
     return out;
   }
-  const api = { boxes, form, papers, picOf, ways }; if (typeof module === 'object' && module.exports) module.exports = api; else root.AwsajForms = api;
+  const api = { boxes, look, FRAC, form, papers, picOf, ways }; if (typeof module === 'object' && module.exports) module.exports = api; else root.AwsajForms = api;
 })(typeof window === 'undefined' ? globalThis : window);
