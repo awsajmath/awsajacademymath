@@ -188,14 +188,44 @@ def places(t, gp):
     return out
 
 
-def cell(x, q, p, kind, W, R2):
-    """a printed page with the cell of problem q written again"""
+def full(c): return ' full' in re.search(r'class="([^"]*)"', c)[1]
+
+
+def built(q, p, num, kind, wide, R2, G):
+    """the printed cell of a new problem, through the same steps as a page of render_sheet2"""
+    c = R2.flatten_svgs(R2._tag(R2._plain(p, num) if p.get('big') else R2._cell(p, num, kind), q))
+    if wide != full(c): c = re.sub(r' full\b', '', c, count=1) if full(c) else re.sub(r'class="((?:hasgrid |chbot |sidel )?)cell\b', r'class="\1cell full', c, count=1)
+    side = R2.side_lines(c) if wide else None
+    c = R2._num_space(side or R2._answers(c, G, 164 if wide else 84)[0], G, avail=100 if side else 172 if wide else 84, hmax=64 if wide else 60)
+    c = R2.RH.stack_fracs(R2.flatten_svgs(R2.flexcells(R2._num_space(c, G, 1, 180))))
+    return R2._AB.given_points(R2.left_boxes(R2.lettered_choices(c), G))
+
+
+def pictures(c, x):
+    """each picture of a cell under its own number on the page x (fit_cells.js finds it by that)"""
+    n = [max([int(k) for k in re.findall(r'data-wp="(\d+)"', x)] or [0])]; d = [0]
+    def tag(m):
+        if m[0] == '</svg>': d[0] -= 1; return m[0]
+        d[0] += 1
+        if d[0] > 1: return m[0]
+        n[0] += 1; return re.sub(r'<svg(?: data-wp="\d+")?', f'<svg data-wp="{n[0]}"', re.sub(r' data-wp="\d+"', '', m[0]), count=1)
+    return re.sub(r'<svg\b[^>]*>|</svg>', tag, c)
+
+
+def cell(x, q, p, kind, W, R2, G, moved=None):
+    """a printed page with the cell of problem q written again; moved = the printed cell the problem had before (a problem
+    that changed places keeps it when its new place is as wide as the old one)"""
     at = XN.cell_at(x, q)
     if not at: return x
     c = x[at[0]:at[1]]; num = int(re.search(r'<span class="num">(\d+)', c).group(1))
-    y = R2._tag(R2._plain(p, num) if p.get('big') else R2._cell(p, num, kind), q)
-    y = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(y))))
-    return x[:at[0]] + XN.size_as(y, c) + x[at[1]:]
+    if moved and full(moved) == full(c):
+        y = re.sub(r'data-q="[^"]*"', f'data-q="{q}"', re.sub(r'(<span class="num">)\d+', rf'\g<1>{num}', moved, count=1), count=1)
+        star = re.search(r'<span class="stars">[^<]*</span>', c)
+        if star and 'class="stars"' not in y: y = re.sub(r'(<span class="num">\d+</span>)', lambda m: m[1] + star[0], y, count=1)
+    else:
+        y = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(built(q, p, num, kind, full(c), R2, G)))))
+        y = XN.size_as(y, c)
+    return x[:at[0]] + pictures(y, x) + x[at[1]:]
 
 
 def exit_slide(L, on):
@@ -237,8 +267,9 @@ def apply(slug, d, L):
             else: st[q] = v
         if i + 1 in g3 and j + 1 in g3: g3new[i + 1], g3new[j + 1] = line(g3[j + 1]), line(g3[i + 1])
         mat.setdefault('swap', []).append((i + 1, j + 1))
-        for q in (a, b):
-            for f in sheets: sheets[f] = cell(sheets[f], q, L['youdo'][idx(q)], 'youdo', W, R2)
+        at = {q: next((x[k[0]:k[1]] for x in old.values() for k in [XN.cell_at(x, q)] if k), None) for q in (a, b)}
+        for q, r in ((a, b), (b, a)):
+            for f in sheets: sheets[f] = cell(sheets[f], q, L['youdo'][idx(q)], 'youdo', W, R2, L['grade'], at[r])
     ans = next((i for i, s in enumerate(ss) if XN.bar(s) == 'You Do answers'), None)
     new_y = [q for q in d.get('new', {}) if q.startswith('youdo')]
     if (d.get('swap') or new_y) and ans is not None:                          # the answers of the You Do set, on one slide
@@ -284,7 +315,7 @@ def apply(slug, d, L):
         key = SS.key(g); sec = SS.sections(g); m = re.search(r'Students say: “(.*?)”', sec.get('ELL access', ''))
         if m: says[key] = m.group(1)
         if sec.get('Tier 2-3 access'): tiers[key] = sec['Tier 2-3 access']
-        for f in sheets: sheets[f] = cell(sheets[f], q, p, q.split('-')[0], W, R2)
+        for f in sheets: sheets[f] = cell(sheets[f], q, p, q.split('-')[0], W, R2, L['grade'])
     it = iter(ss); t = XN.SEC.sub(lambda m: next(it), t)
     whole = SS.field(t, 'guide')[2] if any('line' in x for x in d.get('new', {}).values()) else None
     if whole and exit_lines(whole, d): t = XN.put(t, 'guide', whole)

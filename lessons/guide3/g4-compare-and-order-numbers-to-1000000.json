@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Compare from the left, and work out 40,000 + 6 first.",
-   "ask": "Which is greater, 600,000 or 599,999?",
+   "say": "Smallest first, and compare the tens.",
+   "ask": "What is the order from smallest to greatest?",
    "look_for": {
-    "right": ">; =",
-    "mistake": "Writes 600,000 < 599,999: thinks more 9s make a bigger number."
+    "right": "7,069, 7,096, 7,906, 7,960",
+    "mistake": "Puts 7,096 before 7,069: compares the ones, 6 and 9, first."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: > · 2: >; < · 3: >; =",
+    "right": "1: > · 2: >; < · 3: 7,069, 7,096, 7,906, 7,960",
     "mistake": "1: Writes <: compares the thousands, 5 and 6, not the ten thousands."
    }
   },
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Smallest first, and compare the tens.",
-   "ask": "What is the order from smallest to greatest?",
+   "say": "Compare from the left, and work out 40,000 + 6 first.",
+   "ask": "Which is greater, 600,000 or 599,999?",
    "look_for": {
-    "right": "7,069, 7,096, 7,906, 7,960",
-    "mistake": "Puts 7,096 before 7,069: compares the ones, 6 and 9, first."
+    "right": ">; =",
+    "mistake": "Writes 600,000 < 599,999: thinks more 9s make a bigger number."
    }
   },
   {

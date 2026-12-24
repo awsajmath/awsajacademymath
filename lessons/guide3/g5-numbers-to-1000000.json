@@ -138,29 +138,29 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the number?",
+   "say": "Find the place of the 9 first.",
+   "ask": "What is the value of the 9 in 591,036?",
    "look_for": {
-    "right": "274,031",
-    "mistake": "Guesses without looking at the picture."
+    "right": "90,000",
+    "mistake": "Says 9,000: counts the 9 as thousands, not ten thousands."
    }
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "What is the number?",
+   "say": "Write one part for each digit that is not 0.",
+   "ask": "How do you partition 352,140?",
    "look_for": {
-    "right": "605,280",
-    "mistake": "Guesses without looking at the picture."
+    "right": "300,000 + 50,000 + 2,000 + 100 + 40",
+    "mistake": "Writing 3 + 5 + 2 + 1 + 4."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "What is the third number?",
+   "ask": "What is the 9 worth in 591,036?",
    "look_for": {
-    "right": "1: 430,562 · 2: 274,031 · 3: 605,280",
-    "mistake": "Writing 65,280 and missing the 0."
+    "right": "1: 430,562 · 2: 90,000 · 3: 300,000 + 50,000 + 2,000 + 100 + 40",
+    "mistake": "Writes 9 or 9,000 for 2: does not count the places."
    }
   },
   {
@@ -174,20 +174,20 @@
   },
   {
    "n": 20,
-   "say": "Find the place of the 9 first.",
-   "ask": "What is the value of the 9 in 591,036?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the number?",
    "look_for": {
-    "right": "90,000",
-    "mistake": "Says 9,000: counts the 9 as thousands, not ten thousands."
+    "right": "274,031",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 21,
-   "say": "Write one part for each digit that is not 0.",
-   "ask": "How do you partition 352,140?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the number?",
    "look_for": {
-    "right": "300,000 + 50,000 + 2,000 + 100 + 40",
-    "mistake": "Writing 3 + 5 + 2 + 1 + 4."
+    "right": "605,280",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

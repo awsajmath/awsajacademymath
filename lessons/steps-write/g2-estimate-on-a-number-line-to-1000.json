@@ -199,19 +199,23 @@
   "answer": "Halfway is 200 + 100 = 300."
  },
  "youdo-2": {
-  "goal": "We find: the number halfway between 100 and 200.",
+  "goal": "We decide: is the arrow closer to 300 or 400?",
   "steps": [
-   "From 100 to 200 is 100.",
-   "Half of 100 is 50.",
-   "So halfway is 100 + 50 = 150."
+   "The arrow is between 300 and 400.",
+   "Halfway is 350.",
+   "The arrow is before 350.",
+   "So the arrow is closer to 300."
   ],
-  "why": "150 is 50 more than 100 and 50 less than 200.",
+  "why": "Before halfway is closer to the start, 300.",
   "say": [
-   "The gap is 100.",
-   "Half of 100 is 50.",
-   "Halfway is 150."
+   "Halfway is 350.",
+   "The arrow is before it.",
+   "Circle 300."
   ],
-  "answer": "Halfway is 100 + 50 = 150."
+  "answer": "The arrow is closer to 300.",
+  "fill": [
+   "8"
+  ]
  },
  "exit-0": {
   "goal": "We decide: is 934 closer to 900 or 1,000?",
@@ -231,35 +235,19 @@
   "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
  },
  "youdo-3": {
-  "goal": "We decide: is the arrow closer to 300 or 400?",
+  "goal": "We find: the number halfway between 100 and 200.",
   "steps": [
-   "The arrow is between 300 and 400.",
-   "Halfway is 350.",
-   "The arrow is before 350.",
-   "So the arrow is closer to 300."
+   "From 100 to 200 is 100.",
+   "Half of 100 is 50.",
+   "So halfway is 100 + 50 = 150."
   ],
-  "why": "Before halfway is closer to the start, 300.",
+  "why": "150 is 50 more than 100 and 50 less than 200.",
   "say": [
-   "Halfway is 350.",
-   "The arrow is before it.",
-   "Circle 300."
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "Halfway is 150."
   ],
-  "answer": "The arrow is closer to 300.",
-  "pic": {
-   "fp": "12n0v3z",
-   "make": [
-    ["Put tape on the floor, from 300 to 400. Make a mark every 10.", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400]}],
-    ["Count 2 marks from 300. Put an arrow card there.", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "pts": [[320, "arrow", "o"]]}],
-    ["Walk from the arrow to 300. It is 2 marks. Now walk to 400. Which walk is shorter?", {"k": "line", "lo": 300, "hi": 400, "step": 10, "lab": [300, 400], "jumps": [[320, 300, "2 marks"]], "pts": [[320, "arrow", "o"]]}]
-   ],
-   "see": [
-    ["Look at the line and the arrow. The line goes from 300 to 400.", {"k": "own"}],
-    ["Find halfway. It is 350. The arrow is before 350.", {"k": "own", "marks": [["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "350", "r", 22]]}],
-    ["Count the marks from 300 to the arrow. It is 2 marks.", {"k": "own", "marks": [["path", "M34,88 H100.4", "g"], ["dot", 67.2, 88, "g"], ["dot", 100.4, 88, "g"], ["t", 67.2, 56, "2 marks", "g", 18], ["line", 200, 64, 200, 112, "r"], ["t", 200, 130, "350", "r", 22]]}],
-    ["So count the marks from the arrow to 400. Circle the number that is closer.", [{"k": "own", "marks": [["path", "M34,88 H100.4", "g"], ["dot", 67.2, 88, "g"], ["dot", 100.4, 88, "g"], ["t", 67.2, 56, "2 marks", "g", 18], ["t", 233, 56, "? marks", "r", 18]]}, {"k": "cards", "items": ["300", "400"]}]]
-   ]
-  },
-  "fill": ["8"]
+  "answer": "Halfway is 100 + 50 = 150."
  },
  "youdo-4": {
   "goal": "We decide: is each number left or right of halfway?",

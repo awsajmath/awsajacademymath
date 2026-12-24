@@ -9,7 +9,7 @@
  ],
  "new": {
   "exit-0": {
-   "item": "dict(wide=True, prompt=\"\", **cq(\"6 + 8 + 4 =\", \"18 (6 + 4 = 10, 10 + 8 = 18)\"))",
+   "item": "dict(wide=True, prompt=\"Find the total.\", work=fr(\"6 + 8 + 4 = {B}\"), a=\"18 (6 + 4 = 10, 10 + 8 = 18)\")",
    "num": {
     "8": "6",
     "5": "8",

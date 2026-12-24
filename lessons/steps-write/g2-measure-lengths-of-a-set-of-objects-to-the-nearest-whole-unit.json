@@ -69,20 +69,20 @@
   "goal": "We find: the length of the crayon to the nearest centimeter.",
   "steps": [
    "One end of the crayon is lined up with 0.",
-   "The other end is between 8 and 9.",
-   "Find the halfway mark: 8 and a half.",
+   "The other end is between 9 and 10.",
+   "Find the halfway mark: 9 and a half.",
    "Is the end before the halfway mark, or past it?",
-   "So the end is past halfway. It is nearer to 9. The crayon is about 9 cm long."
+   "So the end is past halfway. It is nearer to 10. The crayon is about 10 cm long."
   ],
   "why": "We pick the whole number that the end is nearer to.",
   "say": [
-   "The end is between 8 and 9.",
+   "The end is between 9 and 10.",
    "Look at the halfway mark.",
-   "It is about 9 cm."
+   "It is about 10 cm."
   ],
-  "answer": "The crayon is about 9 cm long.",
+  "answer": "The crayon is about 10 cm long.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 5, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28]], "crop": [-4, -32, 400, 140]}, {"k": "own", "marks": [["ring", 261, 74, 26, 28], ["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, [{"k": "own", "marks": [["ring", 293, 74, 26, 28], ["line", 290.0, -12, 290.0, 72, "r"], ["t", 290.0, -20, "8 and a half", "r", 28], ["dot", 299.6, 43, "b"]], "crop": [-4, -32, 400, 140]}, {"k": "gk", "p": [["t", "about 9 cm", "b", 32]]}]]
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["nl", 9, 10, 0.1, {"m": {"9.8": "r"}, "l": [9, 9.5, 10], "n": {"9": "9 cm", "9.5": "halfway", "10": "10 cm"}}]]}, {"k": "gk", "p": [["nl", 9, 10, 0.1, {"m": {"9.8": "r", "9.5": "b"}, "l": [9, 9.5, 10], "n": {"9": "9 cm", "9.5": "halfway", "10": "10 cm"}}]]}, {"k": "gk", "p": [["nl", 9, 10, 0.1, {"m": {"9.8": "r", "9.5": "b"}, "l": [9, 9.5, 10], "n": {"9": "9 cm", "9.5": "halfway", "10": "10 cm"}}]]}, {"k": "gk", "p": [["nl", 9, 10, 0.1, {"m": {"9.8": "r", "9.5": "b"}, "l": [9, 9.5, 10], "n": {"9": "9 cm", "9.5": "halfway", "10": "10 cm"}}], ["eq", "about {b:10} cm", 38]]}]
  },
  "ido-0": {
   "goal": "We find: the length of the pencil to the nearest inch.",

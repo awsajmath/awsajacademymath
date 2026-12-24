@@ -571,17 +571,17 @@
  "exit-0": {
   "goal": "We find: the fraction for each bar.",
   "steps": [
-   "Count the shaded parts of each bar: 1, 2, 3, 4. This is the top number.",
-   "Count all the parts of a bar: 4. This is the bottom number.",
-   "So the fractions are 1/4, 2/4, 3/4 and 4/4."
+   "Count the shaded parts of each bar: 1, 2, 3, 4, 5. This is the top number.",
+   "Count all the parts of a bar: 5. This is the bottom number.",
+   "So the fractions are 1/5, 2/5, 3/5, 4/5 and 5/5."
   ],
   "why": "Top number: shaded parts. Bottom number: all the equal parts.",
   "say": [
    "Top: the shaded parts.",
    "Bottom: all the parts."
   ],
-  "answer": "1/4, 2/4, 3/4, 4/4",
-  "keep": [{"k": "own", "crop": [-6, -6, 342, 190], "marks": [["t", 31, 142, "1", "k", 34], ["t", 117, 142, "2", "k", 34], ["t", 203, 142, "3", "k", 34], ["t", 294, 142, "4", "k", 34]]}, {"k": "own", "crop": [-6, -6, 342, 190], "marks": [["ring", 0, 0, 62, 118], ["t", 31, 18.0, "1", "k", 28], ["t", 31, 45.5, "2", "k", 28], ["t", 31, 73.0, "3", "k", 28], ["t", 31, 100.5, "4", "k", 28], ["line", 18, 153, 44, 153, "k"], ["t", 31, 168, "4", "k", 32], ["line", 104, 153, 130, 153, "k"], ["t", 117, 168, "4", "k", 32], ["line", 190, 153, 216, 153, "k"], ["t", 203, 168, "4", "k", 32], ["line", 281, 153, 307, 153, "k"], ["t", 294, 168, "4", "k", 32]]}, {"k": "own", "crop": [-6, -6, 342, 190], "marks": [["t", 31, 154, "1/4", "b", 34], ["t", 117, 154, "2/4", "b", 34], ["t", 203, 154, "3/4", "b", 34], ["t", 294, 154, "4/4", "b", 34]]}]
+  "answer": "1/5, 2/5, 3/5, 4/5, 5/5",
+  "keep": [{"k": "gk", "p": [["fr", [[1, 5, "1"], [2, 5, "2"], [3, 5, "3"], [4, 5, "4"], [5, 5, "5"]]]]}, {"k": "gk", "p": [["fr", [[1, 5, "?/5"], [2, 5, "?/5"], [3, 5, "?/5"], [4, 5, "?/5"], [5, 5, "?/5"]]]]}, {"k": "gk", "p": [["fr", [[1, 5, "1/5"], [2, 5, "2/5"], [3, 5, "3/5"], [4, 5, "4/5"], [5, 5, "5/5"]]]]}]
  },
  "youdo-8": {
   "goal": "We decide: is 5/5 the same as 1 whole?",

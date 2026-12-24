@@ -114,39 +114,46 @@
   "answer": "10 times the size of 274 is 2,740."
  },
  "youdo-1": {
-  "goal": "We find: 10 times the size of 58.",
+  "goal": "We find: how many hundreds are in 2,000 and in 5,200.",
   "steps": [
-   "10 times the size means × 10.",
-   "Write 58 in a place value chart: 5 tens and 8 ones.",
-   "× 10: every digit moves 1 place to the left.",
-   "5 tens become 5 hundreds. 8 ones become 8 tens.",
-   "Write 0 in the empty ones place.",
-   "So 10 times the size of 58 is 580."
+   "1 thousand is 10 hundreds.",
+   "2,000 is 2 thousands: 2 groups of 10 hundreds.",
+   "5,200 is 5 thousands and 2 hundreds: 50 hundreds and 2 more.",
+   "So 2 × 10 = 20 hundreds in 2,000, and 50 + 2 = 52 hundreds in 5,200."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 580 ÷ 10 = 58.",
+  "why": "Every thousand holds 10 hundreds.",
   "say": [
-   "× 10: 1 place left.",
-   "Write 0 in the ones.",
-   "58 × 10 = 580."
+   "A thousand is 10 hundreds.",
+   "Count the thousands.",
+   "Add the extra hundreds."
   ],
-  "answer": "10 times the size of 58 is 580."
+  "answer": "There are 20 hundreds in 2,000 and 52 hundreds in 5,200.",
+  "pic": {"fp": "1sypq9z", "make": [["Build 2,000 with 2 thousand counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}]}], ["Exchange each thousand for 10 hundreds. Count the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 20}], "add": {"H": 20}}], ["Build 5,200 with 5 thousands and 2 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 2}]}], ["Exchange each thousand for 10 hundreds. Count all the hundreds with the 2 extra.", {"k": "grp", "n": 6, "as": "txt", "t": ["10 H", "10 H", "10 H", "10 H", "10 H", "2 H"], "names": ["1,000", "1,000", "1,000", "1,000", "1,000", "200"]}]], "see": [["1 thousand is 10 hundreds.", {"k": "bar", "rows": [{"top": "1,000", "n": [10, 100, "100", "g"]}]}], ["2,000 is 2 thousands. Each one is 10 hundreds.", {"k": "bar", "rows": [{"top": "2,000", "n": [2, 1000, "1,000", "o"]}, {"n": [20, 100, "100", "g"]}]}], ["5,200 is 5 thousands and 2 hundreds more.", {"k": "bar", "rows": [{"top": "5,200", "parts": [[1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [200, "200", "g"]], "under": [[0, 4, "5 × 10 hundreds"], [5, 5, "2"]]}]}], ["So cover T and O. Read the yellow part as one number of hundreds.", [{"k": "pv", "cols": "Th H T O", "rows": ["2,000", "5,200"], "hl": ["Th", "H"]}, {"k": "eq", "rows": ["2,000 = ? hundreds", "5,200 = ? hundreds"]}]]]},
+  "fill": [
+   "20",
+   "52"
+  ]
  },
  "youdo-2": {
-  "goal": "We find: 10 times the size of 1,306.",
+  "goal": "We find: one-tenth the size of 7,200.",
   "steps": [
-   "10 times the size means × 10.",
-   "Write 1,306 in a place value chart: 1 thousand and 3 hundreds and 6 ones.",
-   "× 10: every digit moves 1 place to the left.",
+   "One-tenth the size means ÷ 10.",
+   "Write 7,200 in a place value chart: 7 thousands and 2 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 thousands become 7 hundreds. 2 hundreds become 2 tens.",
    "Write 0 in the empty ones place.",
-   "So 10 times the size of 1,306 is 13,060."
+   "So one-tenth the size of 7,200 is 720."
   ],
-  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 13,060 ÷ 10 = 1,306.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 720 × 10 = 7,200.",
   "say": [
-   "× 10: 1 place left.",
+   "÷ 10: 1 place right.",
    "Write 0 in the ones.",
-   "1,306 × 10 = 13,060."
+   "7,200 ÷ 10 = 720."
   ],
-  "answer": "10 times the size of 1,306 is 13,060."
+  "answer": "One-tenth the size of 7,200 is 720.",
+  "keep": [{"k": "eq", "rows": [["7,200 ÷ 10 = ?", "one-tenth the size"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72_"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "720"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]], "hl": ["O"]}],
+  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 1, "T": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 7, "T": 2}], "gone": {"Th": 7, "H": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7, "T": 2}], "rows": ["???"]}]
  },
  "exit-1": {
   "goal": "We find: one-tenth the size of 830.",
@@ -167,25 +174,21 @@
   "keep": [{"k": "tab", "head": ["whole", "one-tenth"], "rows": [["830", "?"]], "top": [[0, 1, "÷ 10"]]}, {"k": "pv", "cols": "H T O", "rows": ["830", ""], "same": true}, {"k": "pv", "cols": "H T O", "rows": ["830", "??"], "move": [0, 1], "same": true}, {"k": "pv", "cols": "H T O", "rows": ["830", "8?"], "move": [0, 1], "same": true}, [{"k": "pv", "cols": "H T O", "rows": ["830", "83"], "move": [0, 1], "same": true}, {"k": "eq", "rows": ["830 ÷ 10 = 83"]}]]
  },
  "youdo-4": {
-  "goal": "We find: one-tenth the size of 7,200.",
+  "goal": "We find: 10 times the size of 1,306.",
   "steps": [
-   "One-tenth the size means ÷ 10.",
-   "Write 7,200 in a place value chart: 7 thousands and 2 hundreds.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "7 thousands become 7 hundreds. 2 hundreds become 2 tens.",
+   "10 times the size means × 10.",
+   "Write 1,306 in a place value chart: 1 thousand and 3 hundreds and 6 ones.",
+   "× 10: every digit moves 1 place to the left.",
    "Write 0 in the empty ones place.",
-   "So one-tenth the size of 7,200 is 720."
+   "So 10 times the size of 1,306 is 13,060."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 720 × 10 = 7,200.",
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 13,060 ÷ 10 = 1,306.",
   "say": [
-   "÷ 10: 1 place right.",
+   "× 10: 1 place left.",
    "Write 0 in the ones.",
-   "7,200 ÷ 10 = 720."
+   "1,306 × 10 = 13,060."
   ],
-  "answer": "One-tenth the size of 7,200 is 720.",
-  "keep": [{"k": "eq", "rows": [["7,200 ÷ 10 = ?", "one-tenth the size"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72_"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "720"]], "ring": [[1, "H"], [1, "T"], [1, "O"]]}],
-  "seePics": [{"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", ""]]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "???"]], "move": [0, 1]}, {"k": "pv", "cols": "Th H T O", "rows": [["", "7200"], ["÷ 10", "72?"]], "hl": ["O"]}],
-  "makePics": [{"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {}]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 1, "T": 1}], "gone": {"Th": 1, "H": 1}}, {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 2}, {"H": 7, "T": 2}], "gone": {"Th": 7, "H": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 7, "T": 2}], "rows": ["???"]}]
+  "answer": "10 times the size of 1,306 is 13,060."
  },
  "youdo-5": {
   "goal": "We find: 100 times the size of 35.",
@@ -368,36 +371,22 @@
   "keep": [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "same": true}, {"k": "tab", "head": ["hundreds", "tens"], "rows": [["1", "10"], ["20", "?"]], "top": [[0, 1, "× 10"]]}, [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "hl": ["Th", "H", "T"]}, {"k": "eq", "rows": ["20 × 10 = ?"]}], [{"k": "pv", "cols": "Th H T O", "rows": ["2,000"], "hl": ["Th", "H", "T"]}, {"k": "eq", "rows": ["20 × 10 = 200", "2,000 = 200 tens"]}]]
  },
  "youdo-3": {
-  "goal": "We find: how many hundreds are in 2,000 and in 5,200.",
+  "goal": "We find: 10 times the size of 58.",
   "steps": [
-   "1 thousand is 10 hundreds.",
-   "2,000 is 2 thousands: 2 groups of 10 hundreds.",
-   "5,200 is 5 thousands and 2 hundreds: 50 hundreds and 2 more.",
-   "So 2 × 10 = 20 hundreds in 2,000, and 50 + 2 = 52 hundreds in 5,200."
+   "10 times the size means × 10.",
+   "Write 58 in a place value chart: 5 tens and 8 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "5 tens become 5 hundreds. 8 ones become 8 tens.",
+   "Write 0 in the empty ones place.",
+   "So 10 times the size of 58 is 580."
   ],
-  "why": "Every thousand holds 10 hundreds.",
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 580 ÷ 10 = 58.",
   "say": [
-   "A thousand is 10 hundreds.",
-   "Count the thousands.",
-   "Add the extra hundreds."
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "58 × 10 = 580."
   ],
-  "answer": "There are 20 hundreds in 2,000 and 52 hundreds in 5,200.",
-  "pic": {
-   "fp": "1sypq9z",
-   "make": [
-    ["Build 2,000 with 2 thousand counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2}]}],
-    ["Exchange each thousand for 10 hundreds. Count the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 20}], "add": {"H": 20}}],
-    ["Build 5,200 with 5 thousands and 2 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5, "H": 2}]}],
-    ["Exchange each thousand for 10 hundreds. Count all the hundreds with the 2 extra.", {"k": "grp", "n": 6, "as": "txt", "t": ["10 H", "10 H", "10 H", "10 H", "10 H", "2 H"], "names": ["1,000", "1,000", "1,000", "1,000", "1,000", "200"]}]
-   ],
-   "see": [
-    ["1 thousand is 10 hundreds.", {"k": "bar", "rows": [{"top": "1,000", "n": [10, 100, "100", "g"]}]}],
-    ["2,000 is 2 thousands. Each one is 10 hundreds.", {"k": "bar", "rows": [{"top": "2,000", "n": [2, 1000, "1,000", "o"]}, {"n": [20, 100, "100", "g"]}]}],
-    ["5,200 is 5 thousands and 2 hundreds more.", {"k": "bar", "rows": [{"top": "5,200", "parts": [[1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [1000, "1,000", "o"], [200, "200", "g"]], "under": [[0, 4, "5 × 10 hundreds"], [5, 5, "2"]]}]}],
-    ["So cover T and O. Read the yellow part as one number of hundreds.", [{"k": "pv", "cols": "Th H T O", "rows": ["2,000", "5,200"], "hl": ["Th", "H"]}, {"k": "eq", "rows": ["2,000 = ? hundreds", "5,200 = ? hundreds"]}]]
-   ]
-  },
-  "fill": ["20", "52"]
+  "answer": "10 times the size of 58 is 580."
  },
  "youdo-6": {
   "goal": "We find: the number with a 5 worth 10 times as much.",

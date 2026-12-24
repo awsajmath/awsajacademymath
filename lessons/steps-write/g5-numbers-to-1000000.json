@@ -270,38 +270,6 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
-  "goal": "We find: the number shown.",
-  "steps": [
-   "Thousands group: 2, 7, 4. Write 274.",
-   "Ones group: 0, 3, 1. Write 031.",
-   "So the number is 274,031."
-  ],
-  "why": "Read in 2 groups of 3; 0 holds the empty hundreds.",
-  "say": [
-   "Thousands group first.",
-   "Then the ones group.",
-   "274,031."
-  ],
-  "answer": "274,031",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-2": {
-  "goal": "We find: the number shown.",
-  "steps": [
-   "Thousands group: 6, 0, 5. Write 605.",
-   "Ones group: 2, 8, 0. Write 280.",
-   "So the number is 605,280."
-  ],
-  "why": "Read in 2 groups of 3; 0 holds the empty places.",
-  "say": [
-   "Thousands group first.",
-   "Then the ones group.",
-   "605,280."
-  ],
-  "answer": "605,280",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-3": {
   "goal": "We find: the value of the 9 in 591,036.",
   "steps": [
    "Write 591,036 in a place value chart.",
@@ -316,7 +284,7 @@
   ],
   "answer": "The 9 in 591,036 is worth 90,000."
  },
- "youdo-4": {
+ "youdo-2": {
   "goal": "We find: 352,140 in parts by place.",
   "steps": [
    "Write 352,140 in a place value chart.",
@@ -333,6 +301,38 @@
    "Add the parts to check."
   ],
   "answer": "352,140 = 300,000 + 50,000 + 2,000 + 100 + 40."
+ },
+ "youdo-3": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Thousands group: 2, 7, 4. Write 274.",
+   "Ones group: 0, 3, 1. Write 031.",
+   "So the number is 274,031."
+  ],
+  "why": "Read in 2 groups of 3; 0 holds the empty hundreds.",
+  "say": [
+   "Thousands group first.",
+   "Then the ones group.",
+   "274,031."
+  ],
+  "answer": "274,031",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Thousands group: 6, 0, 5. Write 605.",
+   "Ones group: 2, 8, 0. Write 280.",
+   "So the number is 605,280."
+  ],
+  "why": "Read in 2 groups of 3; 0 holds the empty places.",
+  "say": [
+   "Thousands group first.",
+   "Then the ones group.",
+   "605,280."
+  ],
+  "answer": "605,280",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-5": {
   "goal": "We decide: which numbers have a 4 worth 40,000?",

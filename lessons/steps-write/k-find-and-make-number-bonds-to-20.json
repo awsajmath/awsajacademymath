@@ -382,19 +382,19 @@
   "answer": "The missing numbers are 1 and 17."
  },
  "exit-0": {
-  "goal": "We find: 15 and ? make 20",
+  "goal": "We find: 11 and ? make 20",
   "steps": [
-   "15 boxes are red.",
+   "11 boxes are red.",
    "Count the empty boxes.",
-   "So 15 and 5 make 20."
+   "So 11 and 9 make 20."
   ],
-  "why": "5 more fills both frames.",
+  "why": "9 more fills both frames.",
   "say": [
    "I count the empty boxes.",
-   "15 and 5 make 20."
+   "11 and 9 make 20."
   ],
-  "answer": "The missing number is 5.",
-  "keep": [{"k": "own", "marks": [["ring", 1, 1, 236, 98], ["ring", 1, 107, 236, 51]], "h": 310}, [{"k": "own", "marks": [["t", 27, 179, "1", "b", 34], ["t", 73, 179, "2", "b", 34], ["t", 119, 179, "3", "b", 34], ["t", 165, 179, "4", "b", 34], ["t", 211, 179, "?", "b", 34]], "h": 290}, {"k": "gk", "p": [["eq", "15 + [?] = 20", 38]]}], [{"k": "own", "marks": [["t", 27, 179, "1", "b", 34], ["t", 73, 179, "2", "b", 34], ["t", 119, 179, "3", "b", 34], ["t", 165, 179, "4", "b", 34], ["t", 211, 179, "5", "b", 34]], "h": 290}, {"k": "gk", "p": [["eq", "15 + {b:5} = 20", 38]]}]]
+  "answer": "The missing number is 9.",
+  "keep": [{"k": "gk", "p": [["tf", 11, 0]]}, {"k": "gk", "p": [["tf", 11, 0, {"e": 1}], ["eq", "11 + [?] = 20", 38]]}, {"k": "gk", "p": [["tf", 11, 9], ["eq", "11 + {b:9} = 20", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 8 and ? make 20",

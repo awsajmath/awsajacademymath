@@ -157,10 +157,10 @@
   {
    "n": 18,
    "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 7/10 as a percent?",
+   "ask": "What is 9/10 as a percent?",
    "look_for": {
-    "right": "70 hundredths = 70%.",
-    "mistake": "Writes 7%: multiplies the bottom by 10 but not the top."
+    "right": "90 hundredths = 90%.",
+    "mistake": "Writes 9%: multiplies the bottom by 10 but not the top."
    }
   },
   {

@@ -115,23 +115,22 @@
   "answer": "6 × 5 = 30."
  },
  "exit-0": {
-  "goal": "We find: how many right angles are in a quarter turn and a full turn.",
+  "goal": "We find: how many right angles are in a half turn and a three-quarter turn.",
   "steps": [
-   "A right angle is a square corner.",
-   "Look at 1 quarter of the circle. Count its square corners.",
-   "A full turn goes all the way around: 4 quarters.",
-   "Count the square corners in all 4 quarters.",
-   "So a quarter turn is 1 right angle. A full turn is 4 right angles."
+   "A right angle is a square corner. A quarter turn is 1 right angle.",
+   "A half turn is 2 quarters. Count the square corners: 1, 2.",
+   "A three-quarter turn is 3 quarters. Count: 1, 2, 3.",
+   "So a half turn is 2 right angles. A three-quarter turn is 3 right angles."
   ],
-  "why": "Each quarter of the circle is 1 square corner, and a full turn is 4 quarters.",
+  "why": "Each quarter of the circle is 1 square corner.",
   "say": [
    "A quarter turn is 1 right angle.",
-   "A full turn is 4 quarters.",
-   "A full turn is 4 right angles."
+   "A half turn is 2.",
+   "A three-quarter turn is 3."
   ],
-  "answer": "A quarter turn is 1 right angle. A full turn is 4 right angles.",
+  "answer": "A half turn is 2 right angles. A three-quarter turn is 3 right angles.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "gk", "p": [["ang", 90, {"r": 1, "lab": "right angle"}]]}, {"k": "angle", "from": 0, "parts": [[90, "?", "y"]], "turn": 360}, {"k": "angle", "from": 0, "parts": [[90, "", "y"], [90, "", "y"], [90, "", "y"], [90, "", "y"]], "turn": 360}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"], [90, "?", "y"]], "turn": 360}, [{"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"], [90, "4", "y"]], "turn": 360}, {"k": "gk", "p": [["t", "quarter turn: 1 right angle", "b", 26], ["t", "full turn: 4 right angles", "b", 26]]}]]
+  "keep": [{"k": "gk", "p": [["ang", 90, {"r": 1, "lab": "right angle"}]]}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"]], "turn": 180}, {"k": "angle", "from": 0, "parts": [[90, "1", "y"], [90, "2", "y"], [90, "3", "y"]], "turn": 270}, {"k": "gk", "p": [["t", "half turn: 2 right angles", "b", 26], ["t", "three-quarter turn: 3 right angles", "b", 26]]}]
  },
  "ido-1": {
   "goal": "We find: how many right angles are in a quarter turn and a full turn.",

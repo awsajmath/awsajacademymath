@@ -25,6 +25,7 @@
   "57d888016b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "a33f3cb96f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "744810205e": "Give the first step: 2 × 7 = 14 is written. Student adds q = 3.",
-  "00dc080153": "Prerequisite first: point to a = 4. Ask, what is a? Then 3 × 4 + 1."
+  "00dc080153": "Prerequisite first: point to a = 4. Ask, what is a? Then 3 × 4 + 1.",
+  "458cd63a0e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

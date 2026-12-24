@@ -46,21 +46,21 @@
   "answer": "6 × 8 = 48."
  },
  "exit-0": {
-  "goal": "We find: the value of 3a + 1 when a = 4.",
+  "goal": "We find: the value of 5a + 2 when a = 6.",
   "steps": [
-   "3a means 3 × a. Put in a = 4: 3 × 4.",
-   "Multiply first: 3 × 4 = 12.",
-   "Then add 1 to 12.",
-   "So 3 × 4 = 12 and 3a + 1 = 13."
+   "5a means 5 × a. Put in a = 6: 5 × 6.",
+   "Multiply first: 5 × 6 = 30.",
+   "Then add 2 to 30.",
+   "So 5 × 6 = 30 and 5a + 2 = 32."
   ],
-  "why": "Multiply first, then add: 12 + 1 = 13.",
+  "why": "Multiply first, then add: 30 + 2 = 32.",
   "say": [
-   "3 × 4 = 12.",
-   "12 + 1 = 13."
+   "5 × 6 = 30.",
+   "30 + 2 = 32."
   ],
-  "answer": "3 × 4 = 12. 3a + 1 = 13.",
+  "answer": "5 × 6 = 30. 5a + 2 = 32.",
   "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [[{"k": "bar", "rows": [{"parts": [[4, "a", "o"], [4, "a", "o"], [4, "a", "o"], [2, "1", "b"]], "top": "3a + 1"}]}, {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [2, "1", "b"]]}]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [2, "1", "b"]]}]}, {"k": "eq", "rows": ["3 × 4 = 12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [2, "1", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["12 + 1 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [2, "1", "b"]], "top": "13"}]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36], ["eq", "3a + 1 = {b:13}", 36]]}]]
+  "keep": [[{"k": "bar", "rows": [{"parts": [[6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [2, "2", "b"]], "top": "5a + 2"}]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}, {"k": "eq", "rows": ["5 × 6 = 30"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["30 + 2 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "32"}]}, {"k": "gk", "p": [["eq", "5 × 6 = {b:30}", 36], ["eq", "5a + 2 = {b:32}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the value of 2a + 1 when a = 5.",

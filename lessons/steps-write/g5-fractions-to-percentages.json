@@ -190,20 +190,20 @@
   "fill": ["36", "36"]
  },
  "exit-0": {
-  "goal": "We find: 7 tenths as a percentage.",
+  "goal": "We find: 9 tenths as a percentage.",
   "steps": [
-   "7/10: make the denominator 100. 10 × 10 = 100.",
+   "9/10: make the denominator 100. 10 × 10 = 100.",
    "Multiply the top by 10 too.",
    "Percent means out of 100.",
-   "So 7/10 = 70/100 = 70%."
+   "So 9/10 = 90/100 = 90%."
   ],
-  "why": "10 × 10 = 100, so 7 tenths is 70 hundredths.",
+  "why": "10 × 10 = 100, so 9 tenths is 90 hundredths.",
   "say": [
    "Make the denominator 100.",
-   "7 tenths is 70 hundredths.",
-   "That is 70%."
+   "9 tenths is 90 hundredths.",
+   "That is 90%."
   ],
-  "answer": "7/10 = 70/100 = 70%.",
+  "answer": "9/10 = 90/100 = 90%.",
   "note": "Empty Exit key; the answer is worked out from the guide.",
   "keep": [-1, -1, -1, -1]
  },

@@ -213,7 +213,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 2 × 12?",
    "look_for": {
-    "right": "1: 12; 13 · 2: 24; 19",
+    "right": "1: 30; 32 · 2: 24; 19",
     "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
    }
   }

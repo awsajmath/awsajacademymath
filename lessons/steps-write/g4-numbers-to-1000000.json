@@ -336,6 +336,22 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-2": {
+  "goal": "We find: the value of the 4 in 124,306.",
+  "steps": [
+   "Write 124,306 in a place value chart.",
+   "The 4 is in the thousands place.",
+   "So the 4 is worth 4 thousands, 4,000. Circle c)."
+  ],
+  "why": "The 4 is in the thousands place, and it is worth 4 thousands.",
+  "say": [
+   "Find the 4.",
+   "It is in the thousands.",
+   "It is worth 4,000."
+  ],
+  "answer": "The 4 in 124,306 is worth 4,000.",
+  "pic": {"fp": "6c4b42", "make": [["Build 124,306 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 6, "H": 3, "Th": 4, "TTh": 2, "HTh": 1}]}], ["Point to the 4 counters for the digit 4. Take the others off.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 4}], "hl": ["Th"]}], ["Each counter is worth 1,000. Count them in thousands.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1,000"}]], "see": [["Write 124,306 in the chart. Find the 4.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]]}], ["Count from the right: ones, tens, hundreds, thousands. The 4 is in the thousands.", {"+": 1, "hl": ["Th"]}], ["The worth of 4 changes with its place. Look at the row for thousands.", {"k": "tab", "head": ["4 in the...", "is worth"], "rows": [["ones", "4"], ["hundreds", "400"], ["thousands", "?"], ["ten thousands", "40,000"]], "hr": [2]}], ["So circle what 4 thousands are worth.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "cards", "items": ["a) 4", "b) 400", "c) 4,000", "d) 40,000"], "w": 4}]]]}
+ },
+ "youdo-3": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
    "Thousands part: 2, 4, 1. Write 241.",
@@ -350,35 +366,6 @@
   ],
   "answer": "241,320",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-3": {
-  "goal": "We find: the value of the 4 in 124,306.",
-  "steps": [
-   "Write 124,306 in a place value chart.",
-   "The 4 is in the thousands place.",
-   "So the 4 is worth 4 thousands, 4,000. Circle c)."
-  ],
-  "why": "The 4 is in the thousands place, and it is worth 4 thousands.",
-  "say": [
-   "Find the 4.",
-   "It is in the thousands.",
-   "It is worth 4,000."
-  ],
-  "answer": "The 4 in 124,306 is worth 4,000.",
-  "pic": {
-   "fp": "6c4b42",
-   "make": [
-    ["Build 124,306 with counters.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"O": 6, "H": 3, "Th": 4, "TTh": 2, "HTh": 1}]}],
-    ["Point to the 4 counters for the digit 4. Take the others off.", {"k": "pv", "cols": "HTh TTh Th H T O", "cnt": [{"Th": 4}], "hl": ["Th"]}],
-    ["Each counter is worth 1,000. Count them in thousands.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1,000"}]
-   ],
-   "see": [
-    ["Write 124,306 in the chart. Find the 4.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]]}],
-    ["Count from the right: ones, tens, hundreds, thousands. The 4 is in the thousands.", {"+": 1, "hl": ["Th"]}],
-    ["The worth of 4 changes with its place. Look at the row for thousands.", {"k": "tab", "head": ["4 in the...", "is worth"], "rows": [["ones", "4"], ["hundreds", "400"], ["thousands", "?"], ["ten thousands", "40,000"]], "hr": [2]}],
-    ["So circle what 4 thousands are worth.", [{"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["124,306"], "ring": [[0, "Th"]], "hl": ["Th"]}, {"k": "cards", "items": ["a) 4", "b) 400", "c) 4,000", "d) 40,000"], "w": 4}]]
-   ]
-  }
  },
  "youdo-4": {
   "goal": "We find: the digit for each place of 690,018 in the chart.",

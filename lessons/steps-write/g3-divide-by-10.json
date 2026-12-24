@@ -146,20 +146,23 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 3}], "gone": {"H": 1, "T": 3}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 3}], "rows": ["??"]}]
  },
  "youdo-0": {
-  "goal": "We find: 30 ÷ 10.",
+  "goal": "We find: the missing numbers.",
   "steps": [
-   "Write 30 in a place value chart: 3 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 tens become 3 ones.",
-   "So 30 ÷ 10 = 3."
+   "Use the inverse: × 10.",
+   "52 × 10: digits move 1 place left. 520.",
+   "9 × 10: the 9 moves 1 place left. 90.",
+   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
+  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "30 ÷ 10 = 3."
+   "Use the inverse.",
+   "52 × 10 = 520.",
+   "9 × 10 = 90."
   ],
-  "answer": "30 ÷ 10 = 3."
+  "answer": "520 and 90.",
+  "keep": [{"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "eq", "rows": ["[520] ÷ 10 = 52", "[90] ÷ 10 = 9"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52?"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52?"], ["÷ 10", "52"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "?_"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}], "gone": {"T": 5, "O": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 9}], "gone": {"O": 9}}]
  },
  "youdo-3": {
   "goal": "We find: 410 ÷ 10.",
@@ -313,23 +316,20 @@
   "keep": [[{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36], ["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "36?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:360} ÷ 10 = 36", 36]]}]]
  },
  "youdo-5": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: 30 ÷ 10.",
   "steps": [
-   "Use the inverse: × 10.",
-   "52 × 10: digits move 1 place left. 520.",
-   "9 × 10: the 9 moves 1 place left. 90.",
-   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
+   "Write 30 in a place value chart: 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 tens become 3 ones.",
+   "So 30 ÷ 10 = 3."
   ],
-  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
   "say": [
-   "Use the inverse.",
-   "52 × 10 = 520.",
-   "9 × 10 = 90."
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "30 ÷ 10 = 3."
   ],
-  "answer": "520 and 90.",
-  "keep": [{"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "eq", "rows": ["[520] ÷ 10 = 52", "[90] ÷ 10 = 9"]}],
-  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52?"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52?"], ["÷ 10", "52"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "?_"]], "move": [0, 1]}],
-  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}], "gone": {"T": 5, "O": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 9}], "gone": {"O": 9}}]
+  "answer": "30 ÷ 10 = 3."
  },
  "warm-3": {
   "goal": "We find: 1 m = ? cm.",

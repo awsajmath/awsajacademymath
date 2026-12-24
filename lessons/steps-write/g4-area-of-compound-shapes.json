@@ -165,9 +165,9 @@
   "goal": "We find: the area of the shape.",
   "steps": [
    "Draw a line to split the shape into 2 rectangles, A and B.",
-   "A is 8 rows of 2: 2 × 8 = 16 cm².",
-   "B is 5 rows of 6: 6 × 5 = 30 cm².",
-   "So 16 + 30 = 46. The area is 46 cm²."
+   "A is 8 rows of 3: 3 × 8 = 24 cm².",
+   "B is 4 rows of 5: 5 × 4 = 20 cm².",
+   "So 24 + 20 = 44. The area is 44 cm²."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
   "say": [
@@ -175,9 +175,9 @@
    "Find each area.",
    "Add the 2 areas."
   ],
-  "answer": "The area is 46 cm².",
-  "note": "The answer key is empty. The answer (46 cm²) is worked out from the card's numbers.",
-  "keep": [{"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["A: 2 × 8 = 16 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["B: 6 × 5 = 30 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["16 + 30 = 46 cm²"]}]]
+  "answer": "The area is 44 cm².",
+  "note": "The answer key is empty. The answer (44 cm²) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 4], [3, 4], [3, 8], [0, 8]], "sides": ["8 cm", "4 cm", "5 cm", "4 cm", "3 cm", "8 cm"], "cut": [[3, 0, 3, 4]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 8], [0, 8]], "sides": ["3 cm", "8 cm", "", ""], "in": "A"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "sides": ["5 cm", "4 cm", "", ""], "in": "B"}]}, {"k": "eq", "rows": ["5 × 4 = 20"]}], {"k": "eq", "rows": ["24 + 20 = 44"]}]
  },
  "exit-1": {
   "goal": "We find: the area of the shape.",

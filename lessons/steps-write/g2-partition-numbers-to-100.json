@@ -345,37 +345,20 @@
   "fill": ["2", "70", "2"]
  },
  "youdo-2": {
-  "goal": "We find: the parts of 39.",
+  "goal": "We find: 52 = 40 + ?",
   "steps": [
-   "Count the rods. There are 3 tens.",
-   "Count the cubes. They are the ones.",
-   "Write the value of the tens. Then write the ones.",
-   "So 39 = 30 + 9. The parts are 30 and 9."
+   "52 is 5 tens and 2 ones.",
+   "Break 1 ten into 10 ones.",
+   "Now there are 4 tens and 12 ones.",
+   "So 52 = 40 + 12."
   ],
-  "why": "3 tens is 30 and 9 ones is 9. 30 + 9 = 39.",
+  "why": "We exchanged 1 ten for 10 ones. 40 + 12 is still 52.",
   "say": [
-   "The parts are tens and ones.",
-   "3 tens is 30.",
-   "39 = 30 + 9."
+   "I exchange 1 ten for 10 ones.",
+   "4 tens and 12 ones.",
+   "52 = 40 + 12."
   ],
-  "answer": "The parts are 30 and 9.",
-  "pic": {
-   "fp": "rmpc3",
-   "make": [
-    ["Build 39 with rods and cubes, like the card.", {"k": "gk", "p": [["b10", 0, 3, 9, {"lab": "39"}]]}],
-    ["Put the rods in one part. Put the cubes in the other part.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "tens"}], ["b10", 0, 0, 9, {"lab": "ones"}], {"gap": 90}]]}],
-    ["Count the rods in 10s: 10, 20, ... Then count the cubes in 1s.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 0, 9, {"lab": "?"}], {"gap": 90}]]}]
-   ],
-   "see": [
-    ["Look at the card. The whole is 39. The rods and cubes show 39.", {"k": "own", "crop": [-12, -8, 426, 254]}],
-    ["Look at the rods. Each rod is 1 ten. How many tens?", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 34, 177, "? tens", "r", 17]], "crop": [-12, -8, 426, 254]}],
-    ["There are 3 rods. That is 3 tens.", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 34, 177, "3 tens", "b", 17]], "crop": [-12, -8, 426, 254]}],
-    ["Count the 3 tens in 10s: 10, 20, ... Keep counting to the last rod.", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 11.5, 177, "10", "b", 16], ["t", 33.5, 177, "20", "b", 16], ["t", 64, 177, "?", "r", 16]], "crop": [-12, -8, 426, 254]}],
-    ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M76,51 h44 v107 h-44 Z", "r"], ["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17]], "crop": [-12, -8, 426, 254]}],
-    ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17], ["t", 216, 184, "?", "r", 34], ["t", 356, 184, "?", "r", 34]], "crop": [-12, -8, 426, 254]}]
-   ]
-  },
-  "fill": ["9", "30", "9"]
+  "answer": "The missing part is 12."
  },
  "youdo-3": {
   "goal": "We find: 91 = 90 + ?",
@@ -576,19 +559,25 @@
   "pic": {"fp": "wkwopv", "make": [["Build 64. Take 6 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 6, 4, {"lab": "64"}]]}], ["Now do what Sara says. Take 6 counters and 4 counters. 6 + 4 = ?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = ?", "per": 11}], {"gap": 60}]]}], ["6 + 4 = 10. Look at 64 and 10. Do they show the same number?", {"k": "gk", "p": [["row", ["b10", 0, 6, 4, {"lab": "64"}], ["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = 10", "per": 11}], {"gap": 60}]]}]], "see": [["Look at the card. This is 64. Sara says it is 6 + 4.", {"k": "own", "crop": [-50, -6, 292, 196]}], ["The 6 in 64 is the 6 rods. What are 6 tens worth?", {"k": "own", "marks": [["path", "M0,0 h133 v158 h-133 Z", "r"], ["t", 66, 175, "6 tens = ?", "r", 20]], "crop": [-50, -6, 292, 196]}], ["6 tens are worth 60. The 4 in 64 is the 4 cubes.", {"k": "own", "marks": [["path", "M0,0 h133 v158 h-133 Z", "r"], ["path", "M142,114 h44 v44 h-44 Z", "r"], ["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196]}], ["Sara adds only 6 and 4. 6 + 4 = ?", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = ?", "per": 11}]]}]], ["6 + 4 = 10.", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "6 + 4 = 10", "per": 11}]]}]], ["So compare 64 on the card with 10. Circle Yes or No.", [{"k": "own", "marks": [["t", 66, 175, "60", "b", 24], ["t", 164, 175, "4", "b", 24]], "crop": [-50, -6, 292, 196], "h": 170}, {"k": "gk", "p": [["cu", [[6, "r"], [4, "b"]], {"lab": "10", "per": 11}], ["opt", ["Yes", "No"], {"per": 2}]]}]]]}
  },
  "youdo-11": {
-  "goal": "We find: 52 = 40 + ?",
+  "goal": "We find: the parts of 39.",
   "steps": [
-   "52 is 5 tens and 2 ones.",
-   "Break 1 ten into 10 ones.",
-   "Now there are 4 tens and 12 ones.",
-   "So 52 = 40 + 12."
+   "Count the rods. There are 3 tens.",
+   "Count the cubes. They are the ones.",
+   "Write the value of the tens. Then write the ones.",
+   "So 39 = 30 + 9. The parts are 30 and 9."
   ],
-  "why": "We exchanged 1 ten for 10 ones. 40 + 12 is still 52.",
+  "why": "3 tens is 30 and 9 ones is 9. 30 + 9 = 39.",
   "say": [
-   "I exchange 1 ten for 10 ones.",
-   "4 tens and 12 ones.",
-   "52 = 40 + 12."
+   "The parts are tens and ones.",
+   "3 tens is 30.",
+   "39 = 30 + 9."
   ],
-  "answer": "The missing part is 12."
+  "answer": "The parts are 30 and 9.",
+  "pic": {"fp": "rmpc3", "make": [["Build 39 with rods and cubes, like the card.", {"k": "gk", "p": [["b10", 0, 3, 9, {"lab": "39"}]]}], ["Put the rods in one part. Put the cubes in the other part.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "tens"}], ["b10", 0, 0, 9, {"lab": "ones"}], {"gap": 90}]]}], ["Count the rods in 10s: 10, 20, ... Then count the cubes in 1s.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "?"}], ["b10", 0, 0, 9, {"lab": "?"}], {"gap": 90}]]}]], "see": [["Look at the card. The whole is 39. The rods and cubes show 39.", {"k": "own", "crop": [-12, -8, 426, 254]}], ["Look at the rods. Each rod is 1 ten. How many tens?", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 34, 177, "? tens", "r", 17]], "crop": [-12, -8, 426, 254]}], ["There are 3 rods. That is 3 tens.", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 34, 177, "3 tens", "b", 17]], "crop": [-12, -8, 426, 254]}], ["Count the 3 tens in 10s: 10, 20, ... Keep counting to the last rod.", {"k": "own", "marks": [["path", "M0,0 h67 v158 h-67 Z", "r"], ["t", 11.5, 177, "10", "b", 16], ["t", 33.5, 177, "20", "b", 16], ["t", 64, 177, "?", "r", 16]], "crop": [-12, -8, 426, 254]}], ["Now look at the cubes. Each cube is 1 one. How many ones?", {"k": "own", "marks": [["path", "M76,51 h44 v107 h-44 Z", "r"], ["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17]], "crop": [-12, -8, 426, 254]}], ["So write what the tens are worth in one circle. Write the ones in the other circle.", {"k": "own", "marks": [["t", 34, 177, "3 tens", "b", 17], ["t", 101, 177, "? ones", "r", 17], ["t", 216, 184, "?", "r", 34], ["t", 356, 184, "?", "r", 34]], "crop": [-12, -8, 426, 254]}]]},
+  "fill": [
+   "9",
+   "30",
+   "9"
+  ]
  }
 }

@@ -28,6 +28,7 @@
   "ece0ca5d61": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 900.",
   "91444400b7": "Give the first step: 2 kg is written. Student counts the 1 interval past it.",
   "c1a0427439": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "646f1d06b9": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 750."
+  "646f1d06b9": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 750.",
+  "cbea904b5f": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

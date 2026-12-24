@@ -437,20 +437,20 @@
   }
  },
  "exit-0": {
-  "goal": "We find: about how long a guitar is.",
+  "goal": "We find: about how long a bed is.",
   "steps": [
-   "a) 3 cm is shorter than a finger. Too short.",
-   "b) 3 inches is shorter than a hand. Too short.",
-   "d) 3 meters is longer than a bed. Too long.",
-   "So a guitar is about 3 feet long. Circle c)."
+   "a) 6 cm is about as long as a finger. Too short.",
+   "b) 6 inches is about as long as a hand. Too short.",
+   "d) 6 meters is longer than a car. Too long.",
+   "So a bed is about 6 feet long. Circle c)."
   ],
-  "why": "A guitar is much longer than a hand and shorter than a bed. 3 feet fits.",
+  "why": "A bed is much longer than a hand and shorter than a car. 6 feet fits.",
   "say": [
-   "3 inches is too short.",
-   "3 meters is too long.",
-   "A guitar is about 3 feet long."
+   "6 inches is too short.",
+   "6 meters is too long.",
+   "A bed is about 6 feet long."
   ],
-  "answer": "c) 3 feet",
-  "keep": [{"k": "gk", "p": [["opt", ["a) 3 cm", "b) 3 inches", "c) 3 feet", "d) 3 meters"], {"per": 2}]]}, [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], "c) 3 feet", "d) 3 meters"], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}, {"parts": [[91, "", "b"]], "lab": "3 feet"}, {"parts": [[300, "", "y"]], "lab": "3 meters"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], "c) 3 feet", ["d) 3 meters", "dim"]], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[3, "", "r"]], "lab": "3 cm"}, {"parts": [[7.6, "", "g"]], "lab": "3 inches"}, {"parts": [[91, "", "b"]], "lab": "3 feet"}, {"parts": [[300, "", "y"]], "lab": "3 meters"}]}, {"k": "gk", "p": [["opt", [["a) 3 cm", "dim"], ["b) 3 inches", "dim"], ["c) 3 feet", "now"], ["d) 3 meters", "dim"]], {"per": 2}]]}]]
+  "answer": "c) 6 feet",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 6 cm", "b) 6 inches", "c) 6 feet", "d) 6 meters"], {"per": 2}]]}, [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", "d) 6 meters"], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], "c) 6 feet", ["d) 6 meters", "dim"]], {"per": 2}]]}], [{"k": "bar", "rows": [{"parts": [[6, "", "r"]], "lab": "6 cm"}, {"parts": [[7.6, "", "g"]], "lab": "6 inches"}, {"parts": [[91, "", "b"]], "lab": "6 feet"}, {"parts": [[300, "", "y"]], "lab": "6 meters"}]}, {"k": "gk", "p": [["opt", [["a) 6 cm", "dim"], ["b) 6 inches", "dim"], ["c) 6 feet", "now"], ["d) 6 meters", "dim"]], {"per": 2}]]}]]
  }
 }

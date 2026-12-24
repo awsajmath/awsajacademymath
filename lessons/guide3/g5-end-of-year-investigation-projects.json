@@ -147,20 +147,20 @@
   },
   {
    "n": 17,
-   "say": "Now try this one on your own.",
-   "ask": "How tall in week 5?",
+   "say": "In this problem we find a fraction of a total.",
+   "ask": "How many groups of 4 are in 24?",
    "look_for": {
-    "right": "20 cm",
-    "mistake": "Guesses without looking at the picture."
+    "right": "1/6",
+    "mistake": "Writes 1/4: uses the 4 children as the denominator."
    }
   },
   {
    "n": 18,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "How tall is the plant in week 5?",
+   "ask": "What fraction is 4 out of 24?",
    "look_for": {
-    "right": "1: 24 m² · 2: 8 · 3: 20 cm",
-    "mistake": "Adding 3 every week."
+    "right": "1: 24 m² · 2: 8 · 3: 1/6",
+    "mistake": "Writes 1/4: uses the 4 students as the denominator."
    }
   },
   {

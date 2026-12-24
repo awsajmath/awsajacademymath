@@ -273,21 +273,26 @@
   "answer": "The missing numbers are 117, 118, 119 and 120."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers on the track.",
+  "goal": "We find: how many tens and ones, and the number.",
   "steps": [
-   "Read 108, 109.",
-   "After 109 comes a new ten: 110.",
-   "Jump +1: 111. Jump +1: 112.",
-   "Check: 1 more than 112 is 113.",
-   "So the missing numbers are 110, 111 and 112."
+   "Each bundle is 1 ten. There are 10 bundles.",
+   "Count the tens: 10, 20 ... 90, 100.",
+   "6 straws are loose. Count on 6 from 100.",
+   "So we say 101, 102, 103, 104, 105, 106. 10 tens and 6 ones is 106."
   ],
-  "why": "109 and 1 more make a new ten: 110.",
+  "why": "10 tens make 100. 6 more ones make 106.",
   "say": [
-   "After 109 comes a new ten.",
-   "108, 109, 110,",
-   "111, 112, 113."
+   "A bundle is 1 ten.",
+   "10 tens is 100.",
+   "10 tens and 6 ones is 106."
   ],
-  "answer": "The missing numbers are 110, 111 and 112."
+  "answer": "10 tens and 6 ones. The number is 106.",
+  "pic": {"fp": "kew8t4", "make": [["Count 10 straws. Put a band on them.", {"k": "own", "crop": [-3, 0, 51, 84], "h": 230}], ["Make all the bundles of 10.", {"k": "own", "crop": [0, 0, 240, 172.8]}], ["Put the loose straws next to the bundles.", {"k": "own"}], ["Touch the bundles. Count in tens. Then count the loose straws.", "="]], "see": [["Look at the straws. Point to a bundle. Point to a loose straw.", {"k": "own", "marks": [["path", "M1.5 1.5H43.5V83.5H1.5Z", "b"], ["path", "M247 89H257V171H247Z", "b"]]}], ["Each bundle is 1 ten. Count in tens to 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15]], "crop": [0, -22, 316.4, 218]}], ["Now count on the loose straws from 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15], ["path", "M246 89H310V171H246Z", "b"], ["t", 278, 70, "?", "o", 18]], "crop": [0, -22, 316.4, 218]}], ["So write the tens, the ones and the number.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]]},
+  "fill": [
+   "10",
+   "6",
+   "106"
+  ]
  },
  "exit-0": {
   "goal": "We find: the missing numbers when we count on from 96.",
@@ -381,36 +386,21 @@
   "fill": ["118", "117", "116"]
  },
  "youdo-5": {
-  "goal": "We find: how many tens and ones, and the number.",
+  "goal": "We find: the missing numbers on the track.",
   "steps": [
-   "Each bundle is 1 ten. There are 10 bundles.",
-   "Count the tens: 10, 20 ... 90, 100.",
-   "6 straws are loose. Count on 6 from 100.",
-   "So we say 101, 102, 103, 104, 105, 106. 10 tens and 6 ones is 106."
+   "Read 108, 109.",
+   "After 109 comes a new ten: 110.",
+   "Jump +1: 111. Jump +1: 112.",
+   "Check: 1 more than 112 is 113.",
+   "So the missing numbers are 110, 111 and 112."
   ],
-  "why": "10 tens make 100. 6 more ones make 106.",
+  "why": "109 and 1 more make a new ten: 110.",
   "say": [
-   "A bundle is 1 ten.",
-   "10 tens is 100.",
-   "10 tens and 6 ones is 106."
+   "After 109 comes a new ten.",
+   "108, 109, 110,",
+   "111, 112, 113."
   ],
-  "answer": "10 tens and 6 ones. The number is 106.",
-  "pic": {
-   "fp": "kew8t4",
-   "make": [
-    ["Count 10 straws. Put a band on them.", {"k": "own", "crop": [-3, 0, 51, 84], "h": 230}],
-    ["Make all the bundles of 10.", {"k": "own", "crop": [0, 0, 240, 172.8]}],
-    ["Put the loose straws next to the bundles.", {"k": "own"}],
-    ["Touch the bundles. Count in tens. Then count the loose straws.", "="]
-   ],
-   "see": [
-    ["Look at the straws. Point to a bundle. Point to a loose straw.", {"k": "own", "marks": [["path", "M1.5 1.5H43.5V83.5H1.5Z", "b"], ["path", "M247 89H257V171H247Z", "b"]]}],
-    ["Each bundle is 1 ten. Count in tens to 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15]], "crop": [0, -22, 316.4, 218]}],
-    ["Now count on the loose straws from 100.", {"k": "own", "marks": [["t", 22.4, -9, "10", "r", 15], ["t", 70.4, -9, "20", "r", 15], ["t", 118.4, -9, "30", "r", 15], ["t", 166.4, -9, "40", "r", 15], ["t", 214.4, -9, "50", "r", 15], ["t", 22.4, 182, "60", "r", 15], ["t", 70.4, 182, "70", "r", 15], ["t", 118.4, 182, "80", "r", 15], ["t", 166.4, 182, "90", "r", 15], ["t", 214.4, 182, "100", "r", 15], ["path", "M246 89H310V171H246Z", "b"], ["t", 278, 70, "?", "o", 18]], "crop": [0, -22, 316.4, 218]}],
-    ["So write the tens, the ones and the number.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? tens and ? ones", "The number is ?"]}]]
-   ]
-  },
-  "fill": ["10", "6", "106"]
+  "answer": "The missing numbers are 110, 111 and 112."
  },
  "youdo-6": {
   "goal": "We find: the missing numbers in the 120 chart.",

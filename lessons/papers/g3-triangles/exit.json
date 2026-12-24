@@ -21,18 +21,18 @@
   {
    "id": "G3_Triangles-exit-1",
    "n": 1,
-   "prompt": "A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?",
+   "prompt": "A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?",
    "kind": "text",
    "answer_line": "a) equilateral b) isosceles c) scalene",
-   "read_aloud": "Say: \"A triangle has sides of 7 cm, 4 cm and 5 cm. What type is it?\"",
+   "read_aloud": "Say: \"A triangle has sides of 6 cm, 6 cm and 4 cm. What type is it?\"",
    "ccss": "3.G.A.1",
    "source_lesson": {
     "title": "Triangles",
     "url": "lessons/g3-triangles/",
     "problem": "Exit 1"
    },
-   "answer": "c) scalene",
-   "answer_full": "c) scalene",
+   "answer": "b) isosceles",
+   "answer_full": "b) isosceles",
    "work": "<p class=\"choices\"><span class=\"ch\">a) equilateral</span><span class=\"ch\">b) isosceles</span><span class=\"ch\">c) scalene</span></p>",
    "teacher": {
     "introduce": "In this problem we name a triangle.",

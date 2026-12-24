@@ -375,28 +375,21 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: the car with no partner.",
+  "goal": "We decide: if 5 spots are odd or even.",
   "steps": [
-   "Look at the cars. Find the partners.",
-   "Circle each 2. Which has no partner?",
-   "So this car has no partner. Circle it."
+   "Look at the alien. It has no spots.",
+   "Draw 5 spots.",
+   "Circle 2 and 2. Is 1 left over?",
+   "So 1 has no partner. 5 is odd."
   ],
-  "why": "9 is odd, so 1 is left over.",
+  "why": "Odd means 1 is left over.",
   "say": [
-   "Make pairs. 1 is left over.",
-   "9 is odd."
+   "2 and 2. 1 is left over.",
+   "5 is odd."
   ],
-  "answer": "The car at the top right has no partner. 9 is odd.",
-  "pic": {
-   "fp": "13i1e5g",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, -4, 398, 194]},
-    {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146]]},
-    {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146], ["oval", 309, 18, 68, 60, "b"]]}
-   ]
-  }
+  "answer": "5 is odd. 1 spot has no partner.",
+  "pic": {"fp": "1kdyucs", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, 8, 228, 184]}, {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["t", 83, 142, "1", "k", 24], ["t", 83, 168, "2", "k", 24], ["t", 123, 142, "3", "k", 24], ["t", 123, 168, "4", "k", 24], ["t", 163, 155, "5", "k", 24]]}, {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["ring", 52, 128, 28, 54], ["ring", 92, 128, 28, 54]]}, {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["ring", 52, 128, 28, 54], ["ring", 92, 128, 28, 54], ["oval", 131, 140, 30, 30, "b"]]}]},
+  "note": "The spots can be anywhere on the alien."
  },
  "exit-0": {
   "goal": "We find: which group is odd and which is even.",
@@ -475,30 +468,18 @@
   }
  },
  "youdo-5": {
-  "goal": "We decide: if 5 spots are odd or even.",
+  "goal": "We find: the car with no partner.",
   "steps": [
-   "Look at the alien. It has no spots.",
-   "Draw 5 spots.",
-   "Circle 2 and 2. Is 1 left over?",
-   "So 1 has no partner. 5 is odd."
+   "Look at the cars. Find the partners.",
+   "Circle each 2. Which has no partner?",
+   "So this car has no partner. Circle it."
   ],
-  "why": "Odd means 1 is left over.",
+  "why": "9 is odd, so 1 is left over.",
   "say": [
-   "2 and 2. 1 is left over.",
-   "5 is odd."
+   "Make pairs. 1 is left over.",
+   "9 is odd."
   ],
-  "answer": "5 is odd. 1 spot has no partner.",
-  "pic": {
-   "fp": "1kdyucs",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-4, 8, 228, 184]},
-    {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["t", 83, 142, "1", "k", 24], ["t", 83, 168, "2", "k", 24], ["t", 123, 142, "3", "k", 24], ["t", 123, 168, "4", "k", 24], ["t", 163, 155, "5", "k", 24]]},
-    {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["ring", 52, 128, 28, 54], ["ring", 92, 128, 28, 54]]},
-    {"k": "own", "crop": [-4, 8, 228, 184], "marks": [["paint", "M57 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M57 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 142a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M97 168a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["paint", "M137 155a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "g", 1], ["ring", 52, 128, 28, 54], ["ring", 92, 128, 28, 54], ["oval", 131, 140, 30, 30, "b"]]}
-   ]
-  },
-  "note": "The spots can be anywhere on the alien."
+  "answer": "The car at the top right has no partner. 9 is odd.",
+  "pic": {"fp": "13i1e5g", "first": true, "see": [], "write": [{"k": "own", "crop": [-4, -4, 398, 194]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146]]}, {"k": "own", "crop": [-4, -4, 398, 194], "marks": [["ring", 15.0, 20, 64, 146], ["ring", 89.0, 20, 64, 146], ["ring", 163.0, 20, 64, 146], ["ring", 237.0, 20, 64, 146], ["oval", 309, 18, 68, 60, "b"]]}]}
  }
 }

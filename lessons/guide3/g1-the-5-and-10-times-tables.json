@@ -13,14 +13,14 @@
   {"n": 11, "say": "4 fives make 2 tens.", "ask": "What is 4 × 5?", "look_for": {"right": "20 · 20: 4 fives make 2 tens.", "mistake": "Writes 9 for 4 × 5, adding."}},
   {"n": 12, "say": "Fives are smaller than tens.", "ask": "Is 6 fives less than 6 tens?", "look_for": {"right": "< (6 fives is less than 6 tens)", "mistake": "Circles =, because both have 6."}},
   {"n": 13, "say": "Find how many fives make 30.", "ask": "How many 5s make 30?", "look_for": {"right": "6", "mistake": "Writes 3, copying the 3."}},
-  {"n": 14, "say": "Count the notes in 10s.", "ask": "What is 4 × 10?", "look_for": {"right": "40 · 40 dirhams", "mistake": "Writes 4: counts the notes, not their value."}},
+  {"n": 14, "say": "Find the answer you know, then match it.", "ask": "What is 2 × 5?", "look_for": {"right": "1 · 10", "mistake": "Writes 5 in the box: copies the 5, not double 5."}},
   {"n": 15, "say": "Multiples of 5 end in 5 or 0.", "ask": "Which numbers end in 5 or 0?", "look_for": {"right": "25, 30, 45, 50", "mistake": "Circles 12 or 41: does not look at the ones digit."}},
   {"n": 16, "say": "Find the cost of the pens, then the books.", "ask": "What is 3 × 5?", "look_for": {"right": "35 dh. 3 × 5 = 15, 2 × 10 = 20, 15 + 20 = 35.", "mistake": "Writes 25, adding 5 and 20."}},
-  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 3 × 5?", "look_for": {"right": "1: 40 · 40 dirhams · 2: 25, 30, 45, 50 · 3: 35 dh. 3 × 5 = 15, 2 × 10 = 20, 15 + 20 = 35.", "mistake": "Leaves out 50 as a multiple of 5."}},
+  {"n": 17, "say": "Mark your own work with a colored pen.", "ask": "What is 3 × 5?", "look_for": {"right": "1: 1 · 10 · 2: 25, 30, 45, 50 · 3: 35 dh. 3 × 5 = 15, 2 × 10 = 20, 15 + 20 = 35.", "mistake": "Leaves out 50 as a multiple of 5."}},
   {"n": 18, "say": "Show me what you learned today on your own.", "ask": "What is 7 × 5?", "look_for": {"right": "1: 35 · 70 · 2: 8", "mistake": "Writes 4 for the missing number, copying the 4."}},
   {"n": 19, "say": "Count in 5s, then count in 10s.", "ask": "What is 5 × 10?", "look_for": {"right": "25 · 50", "mistake": "Writes 10 for 5 × 5, adding 5 and 5."}},
   {"n": 20, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "20, 40, 60", "mistake": "Circles 15 or 35: picks multiples of 5, not numbers ending in 0."}},
-  {"n": 21, "say": "Find the answer you know, then match it.", "ask": "What is 2 × 5?", "look_for": {"right": "1 · 10", "mistake": "Writes 5 in the box: copies the 5, not double 5."}},
+  {"n": 21, "say": "Count the notes in 10s.", "ask": "What is 4 × 10?", "look_for": {"right": "40 · 40 dirhams", "mistake": "Writes 4: counts the notes, not their value."}},
   {"n": 22, "say": "Look at the last digit.", "ask": "Does 40 end in 0?", "look_for": {"right": "b) 40", "mistake": "Circles 25 or 45: checks the 5s only, not the 10s."}},
   {"n": 23, "say": "Find each side first.", "ask": "Does 35 end in 0?", "look_for": {"right": "True · True · False", "mistake": "Says True for 35 in the 10s."}}
  ]}

@@ -210,40 +210,36 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the parts of 684.",
   "steps": [
-   "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 4. Tens: 0. Ones: 6.",
-   "The tens digit is 0. The 0 holds the place.",
-   "Read the digits from the left.",
-   "So the number is 406."
+   "Write 684 in a place value chart.",
+   "Hundreds: 6. Tens: 8. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 684 = 600 + 80 + 4."
   ],
-  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "why": "Each part is a digit's value: 6 hundreds, 8 tens and 4 ones.",
   "say": [
-   "Read each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 406."
+   "Each digit has a column.",
+   "The column gives its value.",
+   "684 = 600 + 80 + 4."
   ],
-  "answer": "The number is 406.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "684 = 600 + 80 + 4."
  },
  "youdo-2": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: 560 in words.",
   "steps": [
-   "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 2. Tens: 7. Ones: 1.",
-   "Read the digits from the left.",
-   "So the number is 271."
+   "Write 560 in a place value chart.",
+   "Say the hundreds digit, then the word hundred.",
+   "Then say the last 2 digits as one number.",
+   "So 560 is five hundred sixty."
   ],
-  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
+  "why": "560 is 5 hundreds and 60. We say five hundred, then sixty.",
   "say": [
-   "Read each column.",
-   "Read the digits from the left.",
-   "The number is 271."
+   "Say the hundreds first.",
+   "Then the last 2 digits.",
+   "Five hundred sixty."
   ],
-  "answer": "The number is 271.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "Five hundred sixty."
  },
  "exit-0": {
   "goal": "We find: how many hundreds, tens and ones 325 has, and their values.",
@@ -314,20 +310,21 @@
   "answer": "The numeral is 239."
  },
  "youdo-5": {
-  "goal": "We find: 560 in words.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Write 560 in a place value chart.",
-   "Say the hundreds digit, then the word hundred.",
-   "Then say the last 2 digits as one number.",
-   "So 560 is five hundred sixty."
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 2. Tens: 7. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 271."
   ],
-  "why": "560 is 5 hundreds and 60. We say five hundred, then sixty.",
+  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
   "say": [
-   "Say the hundreds first.",
-   "Then the last 2 digits.",
-   "Five hundred sixty."
+   "Read each column.",
+   "Read the digits from the left.",
+   "The number is 271."
   ],
-  "answer": "Five hundred sixty."
+  "answer": "The number is 271.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
   "goal": "We find: 40 + 7 + 900 = ?",
@@ -486,20 +483,23 @@
   "answer": "The numeral is 536."
  },
  "youdo-12": {
-  "goal": "We find: the parts of 684.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Write 684 in a place value chart.",
-   "Hundreds: 6. Tens: 8. Ones: 4.",
-   "Write each value: the digit, then a 0 for each place after it.",
-   "So 684 = 600 + 80 + 4."
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "The tens digit is 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 406."
   ],
-  "why": "Each part is a digit's value: 6 hundreds, 8 tens and 4 ones.",
+  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
   "say": [
-   "Each digit has a column.",
-   "The column gives its value.",
-   "684 = 600 + 80 + 4."
+   "Read each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 406."
   ],
-  "answer": "684 = 600 + 80 + 4."
+  "answer": "The number is 406.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-13": {
   "goal": "We find: the numeral for eight hundred forty.",

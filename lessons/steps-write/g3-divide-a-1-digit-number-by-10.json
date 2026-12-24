@@ -156,20 +156,20 @@
  "exit-0": {
   "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "7 ÷ 10: write 7 in a place value chart. It is 7 ones.",
-   "÷ 10: the 7 moves 1 place to the right. Write 0 in the ones.",
-   "? ÷ 10 = 0.8. Use the inverse: 0.8 × 10.",
-   "× 10: the 8 moves 1 place to the left. 8 tenths become 8 ones.",
-   "So 7 ÷ 10 = 0.7 and 8 ÷ 10 = 0.8."
+   "9 ÷ 10: write 9 in a place value chart. It is 9 ones.",
+   "÷ 10: the 9 moves 1 place to the right. Write 0 in the ones.",
+   "? ÷ 10 = 0.4. Use the inverse: 0.4 × 10.",
+   "× 10: the 4 moves 1 place to the left. 4 tenths become 4 ones.",
+   "So 9 ÷ 10 = 0.9 and 4 ÷ 10 = 0.4."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.9 × 10 = 9.",
   "say": [
    "÷ 10: 1 place to the right.",
-   "7 ÷ 10 = 0.7.",
-   "8 ÷ 10 = 0.8."
+   "9 ÷ 10 = 0.9.",
+   "4 ÷ 10 = 0.4."
   ],
-  "answer": "7 ÷ 10 = 0.7 and 8 ÷ 10 = 0.8.",
-  "keep": [{"k": "pv", "cols": "O . t", "rows": [["start", "7"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "O . t", "rows": [["start", "7"], ["÷ 10", "0.7"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "7 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.8"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 0.8", 36], ["eq", "0.8 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.8"], ["× 10", "8"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.8 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "7 ÷ 10 = {b:0.7}", 48], ["eq", "{b:8} ÷ 10 = 0.8", 48]]}]
+  "answer": "9 ÷ 10 = 0.9 and 4 ÷ 10 = 0.4.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": [["start", "9"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "O . t", "rows": [["start", "9"], ["÷ 10", "0.9"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "9 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.4"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 0.4", 36], ["eq", "0.4 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.4"], ["× 10", "4"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.4 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "9 ÷ 10 = {b:0.9}", 48], ["eq", "{b:4} ÷ 10 = 0.4", 48]]}]
  },
  "exit-1": {
   "goal": "We find: 6 ÷ 10.",

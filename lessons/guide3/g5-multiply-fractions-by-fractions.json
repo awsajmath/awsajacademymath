@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Work it out first.",
-   "ask": "What is your answer?",
+   "say": "Shade 2/3 one way and 1/2 the other way.",
+   "ask": "What is 2/3 × 1/2?",
    "look_for": {
-    "right": "a) 8/15",
-    "mistake": "Circling 6 eighths (added)."
+    "right": "2/6",
+    "mistake": "Writes 3/5: adds the numerators and the denominators instead of multiplying."
    }
   },
   {
@@ -150,7 +150,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4/5 × 2/3?",
    "look_for": {
-    "right": "1: 1/8 · 2: a) 8/15 · 3: 4/5 × 2/3 = 8/15 m²",
+    "right": "1: 1/8 · 2: 2/6 · 3: 4/5 × 2/3 = 8/15 m²",
     "mistake": "Writing 6/8 by adding."
    }
   },
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Shade 2/3 one way and 1/2 the other way.",
-   "ask": "What is 2/3 × 1/2?",
+   "say": "Work it out first.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "2/6",
-    "mistake": "Writes 3/5: adds the numerators and the denominators instead of multiplying."
+    "right": "a) 8/15",
+    "mistake": "Circling 6 eighths (added)."
    }
   },
   {

@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "There are 2 steps.",
-   "ask": "How many boys wear glasses?",
+   "say": "Check each one.",
+   "ask": "Is 2/3 + 2/3 × 3 equal to 4?",
    "look_for": {
-    "right": "2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses.",
-    "mistake": "Finding 1 fourth of 24 (6)."
+    "right": "False (2 2/3 ). True. True.",
+    "mistake": "Saying true by adding first."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 9/4 × 1/2?",
    "look_for": {
-    "right": "1: 6/5 = 1 1/5 · 2: 1/4 · 3: 1 3/4 m. 3 1/2 m · 4: 1 1/8 cups ( 9/4 × 1/2 = 9/8 ) · 5: 15/24 = 5/8 of an hour · 6: 2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses.",
+    "right": "1: 6/5 = 1 1/5 · 2: 1/4 · 3: 1 3/4 m. 3 1/2 m · 4: 1 1/8 cups ( 9/4 × 1/2 = 9/8 ) · 5: 15/24 = 5/8 of an hour · 6: False (2 2/3). True. True.",
     "mistake": "Halving only the whole: 1 1/4."
    }
   },
@@ -186,7 +186,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is the perimeter?",
    "look_for": {
-    "right": "1: 4 1/2 m (1 1/2 + 3/4 = 2 1/4 ; 2 1/4 × 2) · 2: 2 2/3",
+    "right": "1: 4 1/2 m (1 1/2 + 3/4 = 2 1/4 ; 2 1/4 × 2) · 2: 3 3/4",
     "mistake": "Item 1: writes 2 1/4 m: adds only 2 sides."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Check each one.",
-   "ask": "Is 2/3 + 2/3 × 3 equal to 4?",
+   "say": "There are 2 steps.",
+   "ask": "How many boys wear glasses?",
    "look_for": {
-    "right": "False (2 2/3 ). True. True.",
-    "mistake": "Saying true by adding first."
+    "right": "2/3 × 24 = 16 boys. 1/4 × 16 = 4 boys wear glasses.",
+    "mistake": "Finding 1 fourth of 24 (6)."
    }
   }
  ]

@@ -181,21 +181,20 @@
   "answer": "The arrows point to 600 and 900."
  },
  "youdo-2": {
-  "goal": "We find: the numbers the arrows point to.",
+  "goal": "We find: the midpoint of the number line.",
   "steps": [
-   "There are 10 intervals from 0 to 1,000.",
-   "1,000 ÷ 10 = 100. Each interval is 100.",
-   "First arrow: 4 intervals after 0 is 400.",
-   "Second arrow: 5 intervals after 400 is 900.",
-   "So the arrows point to 400 and 900."
+   "From 700 to 800 is 100.",
+   "Half of 100 is 50.",
+   "So the midpoint is 700 + 50 = 750."
   ],
-  "why": "Each interval is 100, so count on to each arrow.",
+  "why": "750 is 50 more than 700 and 50 less than 800.",
   "say": [
-   "Each interval is 100.",
-   "Count on to each arrow.",
-   "400 and 900."
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "The midpoint is 750."
   ],
-  "answer": "The arrows point to 400 and 900."
+  "answer": "The midpoint is 700 + 50 = 750.",
+  "ask": "Find the midpoint. // 100 ÷ 2 = [50] , The midpoint is [750]"
  },
  "exit-0": {
   "goal": "We find: the number at the arrow.",
@@ -482,20 +481,21 @@
   }
  },
  "youdo-9": {
-  "goal": "We find: the midpoint of the number line.",
+  "goal": "We find: the numbers the arrows point to.",
   "steps": [
-   "From 700 to 800 is 100.",
-   "Half of 100 is 50.",
-   "So the midpoint is 700 + 50 = 750."
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: 4 intervals after 0 is 400.",
+   "Second arrow: 5 intervals after 400 is 900.",
+   "So the arrows point to 400 and 900."
   ],
-  "why": "750 is 50 more than 700 and 50 less than 800.",
+  "why": "Each interval is 100, so count on to each arrow.",
   "say": [
-   "The gap is 100.",
-   "Half of 100 is 50.",
-   "The midpoint is 750."
+   "Each interval is 100.",
+   "Count on to each arrow.",
+   "400 and 900."
   ],
-  "answer": "The midpoint is 700 + 50 = 750.",
-  "ask": "Find the midpoint. // 100 ÷ 2 = [50] , The midpoint is [750]"
+  "answer": "The arrows point to 400 and 900."
  },
  "youdo-10": {
   "goal": "We decide: where 150 and 950 go on the number line.",

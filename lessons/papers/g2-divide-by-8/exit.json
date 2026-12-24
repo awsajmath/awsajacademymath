@@ -21,21 +21,21 @@
   {
    "id": "G2_Divide_by_8-exit-1",
    "n": 1,
-   "prompt": "32 coins are shared between 8 people. How many each?",
+   "prompt": "48 coins are shared between 8 people. How many each?",
    "kind": "text",
-   "answer_line": "___ coins each\n32 ÷ 8 = ___",
-   "read_aloud": "Say: \"32 coins are shared between 8 people. How many each?\"",
+   "answer_line": "___ coins each\n48 ÷ 8 = ___",
+   "read_aloud": "Say: \"48 coins are shared between 8 people. How many each?\"",
    "ccss": "3.OA.A.2, 3.OA.C.7",
    "source_lesson": {
     "title": "Divide by 8",
     "url": "lessons/g2-divide-by-8/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
-   "work": "<p class=\"frame\"><span class=\"box\"></span> coins each</p><p class=\"big\">32 ÷ 8 = <span class=\"box sm\"></span></p>",
+   "answer": "6",
+   "answer_full": "6",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> coins each</p><p class=\"big\">48 ÷ 8 = <span class=\"box sm\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we share 32 between 8.",
+    "introduce": "In this problem we share 48 between 8.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
    }

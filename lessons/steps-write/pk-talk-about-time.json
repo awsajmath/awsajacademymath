@@ -328,29 +328,19 @@
   }
  },
  "youdo-2": {
-  "goal": "We find: the toast that was in the longest.",
+  "goal": "We find: which day was yesterday.",
   "steps": [
-   "Look at the 3 pieces of toast.",
-   "Look at the color of each one.",
-   "So circle the dark toast. It was in the longest."
+   "Today is Friday. Find Friday.",
+   "Go back 1 day. Which day is it?",
+   "So circle Thursday. Thursday was yesterday."
   ],
-  "why": "The longer the toast is in, the darker it gets.",
+  "why": "Yesterday is the day before today.",
   "say": [
-   "Look at the colors.",
-   "The middle toast is darkest.",
-   "It was in the longest."
+   "Today is Friday.",
+   "Go back 1 day.",
+   "Yesterday was Thursday."
   ],
-  "answer": "The dark toast in the middle was in the toaster the longest. Circle it.",
-  "pic": {
-   "fp": "1g99ts0",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [0.0, -4.4, 496.0, 156.8]},
-    {"k": "own", "marks": [["ring", 38, 20, 78, 112], ["ring", 212, 20, 78, 112], ["ring", 386, 20, 78, 112]], "crop": [0.0, -4.4, 496.0, 156.8]},
-    {"k": "own", "marks": [["path", "M189 1h118a14 14 0 0 1 14 14v118a14 14 0 0 1 -14 14h-118a14 14 0 0 1 -14 -14v-118a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -4.4, 496.0, 156.8]}
-   ]
-  }
+  "answer": "Yesterday was Thursday. Circle Thursday."
  },
  "exit-0": {
   "goal": "We find: which day was yesterday.",

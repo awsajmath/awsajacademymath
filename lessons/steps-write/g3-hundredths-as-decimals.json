@@ -190,18 +190,22 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-1": {
-  "goal": "We find: 9 hundredths as a decimal.",
+  "goal": "We find: 0.58 as tenths and hundredths.",
   "steps": [
-   "9 hundredths has no tenths.",
-   "Write 0 in the ones place and 0 in the tenths place.",
-   "So 9 hundredths = 0.09."
+   "Write 0.58 in a place value chart.",
+   "One part is 0.08: the 8 in the hundredths.",
+   "The 5 is in the tenths: write 0, the point, then the digit.",
+   "So 0.58 = 0.5 + 0.08."
   ],
-  "why": "Hundredths are the second place after the decimal point.",
+  "why": "Each digit is worth that many of its column: 0.58 = 0.5 + 0.08.",
   "say": [
-   "Tenths first, then hundredths.",
-   "9 hundredths is 0.09."
+   "Find the part you know.",
+   "Find the digit left.",
+   "0.58 = 0.5 + 0.08."
   ],
-  "answer": "9 hundredths = 0.09."
+  "answer": "0.58 = 0.5 + 0.08.",
+  "note": "Empty Exit key; the answer is worked out from the card.",
+  "keep": [{"k": "pv", "cols": "O . t h", "rows": ["0.58"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.08"], "hl": ["h"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.08", "0.?"], "hl": ["t"]}, {"k": "pv", "cols": "O . t h", "rows": ["0.58", "0.08", "0.5"]}]
  },
  "youdo-3": {
   "goal": "We find: 0.35 on the hundred square.",

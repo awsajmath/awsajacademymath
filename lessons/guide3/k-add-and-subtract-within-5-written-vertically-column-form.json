@@ -21,7 +21,7 @@
   {"n": 19, "say": "Let's take away 1 from 5.", "ask": "What is 5 − 1?", "look_for": {"right": "4", "mistake": "Writes 6: adds when the sign is −."}},
   {"n": 20, "say": "Let's add 0 and 4.", "ask": "What is 0 + 4?", "look_for": {"right": "4", "mistake": "Writes 0: thinks adding 0 makes 0."}},
   {"n": 21, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 2 · 2: 4 · 3: 2 · 4: 5 · 5: 4 · 6: 4", "mistake": "1: writes 11: copies the digits."}},
-  {"n": 22, "say": "Show me what you learned today.", "ask": "What is 3 + 1?", "look_for": {"right": "4", "mistake": "Writes 31: copies the digits."}},
+  {"n": 22, "say": "Show me what you learned today.", "ask": "What is 4 + 1?", "look_for": {"right": "5", "mistake": "Writes 41: copies the digits."}},
   {"n": 23, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "3 (2 + 3 = 5)", "mistake": "Writes 7 (adds 2 and 5)."}},
   {"n": 24, "say": "Dalal writes 4 − 1 = 5.", "ask": "Is Dalal right?", "look_for": {"right": "False. 4 take away 1 is 3.", "mistake": "Circles True: adds 4 and 1 to make 5."}},
   {"n": 25, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2", "mistake": "Guesses without looking at the picture."}}

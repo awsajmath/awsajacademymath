@@ -143,21 +143,29 @@
   "answer": "0.35 and 0.86."
  },
  "youdo-4": {
-  "goal": "We find: the value of the 4 in each number.",
+  "goal": "We find: the greatest and the smallest number with 0, 2 and 5.",
   "steps": [
-   "Write each number in a place value chart. Find the 4.",
-   "14.8: the 4 is in the ones. Write just the digit.",
-   "8.04: the 4 is in the hundredths. Write 0, the point, a 0, then the digit.",
-   "42.03: the 4 is in the tens. Write the digit, then a 0.",
-   "So the 4 is worth 4 in 14.8, 0.04 in 8.04 and 40 in 42.03."
+   "Greatest: put the biggest digit, 5, in the ones.",
+   "Then put 2 in the tenths and 0 in the hundredths.",
+   "Smallest: put the smallest digit, 0, in the ones.",
+   "Then put 2 in the tenths and 5 in the hundredths.",
+   "So the greatest number is 5.20. The smallest number is 0.25."
   ],
-  "why": "The value of a digit depends on its column.",
+  "why": "The ones place is worth the most, then tenths, then hundredths.",
   "say": [
-   "Find the 4.",
-   "Read its column.",
-   "Write its value."
+   "Greatest: biggest digit first.",
+   "Smallest: smallest digit first."
   ],
-  "answer": "14.8: 4 (4 ones); 8.04: 0.04 (4 hundredths); 42.03: 40 (4 tens)."
+  "answer": "The greatest number is 5.20. The smallest number is 0.25.",
+  "pic": {"fp": "1zfe4d", "make": [["Put cards 0, 2 and 5 on the table. Draw a chart: 1 place before the point, 2 places after it.", [{"k": "cards", "items": ["0", "2", "5"]}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}]], ["Try each card in the ones place. Which one makes the biggest number? Which one makes the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.??", "2.??", "5.??"], "hl": ["O"]}], ["Try the other 2 cards both ways. Here is 2 in the ones. Which number is more?", {"k": "pv", "cols": "O . t h", "rows": ["2.05", "2.50"], "hl": ["t"]}]], "see": [["Look at the 3 cards. Use each card one time in each number.", {"k": "own", "marks": []}], ["The ones place is worth the most. For the greatest number, find the biggest digit for the ones.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["O"]}]], ["Next is the tenths place. Put the bigger digit that is left there.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["t"]}]], ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]], ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]]},
+  "fill": [
+   "5",
+   "2",
+   "0",
+   "0",
+   "2",
+   "5"
+  ]
  },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
@@ -486,36 +494,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: the greatest and the smallest number with 0, 2 and 5.",
+  "goal": "We find: the value of the 4 in each number.",
   "steps": [
-   "Greatest: put the biggest digit, 5, in the ones.",
-   "Then put 2 in the tenths and 0 in the hundredths.",
-   "Smallest: put the smallest digit, 0, in the ones.",
-   "Then put 2 in the tenths and 5 in the hundredths.",
-   "So the greatest number is 5.20. The smallest number is 0.25."
+   "Write each number in a place value chart. Find the 4.",
+   "14.8: the 4 is in the ones. Write just the digit.",
+   "8.04: the 4 is in the hundredths. Write 0, the point, a 0, then the digit.",
+   "42.03: the 4 is in the tens. Write the digit, then a 0.",
+   "So the 4 is worth 4 in 14.8, 0.04 in 8.04 and 40 in 42.03."
   ],
-  "why": "The ones place is worth the most, then tenths, then hundredths.",
+  "why": "The value of a digit depends on its column.",
   "say": [
-   "Greatest: biggest digit first.",
-   "Smallest: smallest digit first."
+   "Find the 4.",
+   "Read its column.",
+   "Write its value."
   ],
-  "answer": "The greatest number is 5.20. The smallest number is 0.25.",
-  "pic": {
-   "fp": "1zfe4d",
-   "make": [
-    ["Put cards 0, 2 and 5 on the table. Draw a chart: 1 place before the point, 2 places after it.", [{"k": "cards", "items": ["0", "2", "5"]}, {"k": "pv", "cols": "O . t h", "rows": ["?.??"]}]],
-    ["Try each card in the ones place. Which one makes the biggest number? Which one makes the smallest?", {"k": "pv", "cols": "O . t h", "rows": ["0.??", "2.??", "5.??"], "hl": ["O"]}],
-    ["Try the other 2 cards both ways. Here is 2 in the ones. Which number is more?", {"k": "pv", "cols": "O . t h", "rows": ["2.05", "2.50"], "hl": ["t"]}]
-   ],
-   "see": [
-    ["Look at the 3 cards. Use each card one time in each number.", {"k": "own", "marks": []}],
-    ["The ones place is worth the most. For the greatest number, find the biggest digit for the ones.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["O"]}]],
-    ["Next is the tenths place. Put the bigger digit that is left there.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"]], "hl": ["t"]}]],
-    ["For the smallest number, start with the smallest digit in the ones. Then use the next smallest.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]], "hl": ["O"]}]],
-    ["So write both numbers. Check that you used 0, 2 and 5 in each one.", [{"k": "own", "marks": [], "h": 130}, {"k": "pv", "cols": "O . t h", "rows": [["Greatest", "?.??"], ["Smallest", "?.??"]]}]]
-   ]
-  },
-  "fill": ["5", "2", "0", "0", "2", "5"]
+  "answer": "14.8: 4 (4 ones); 8.04: 0.04 (4 hundredths); 42.03: 40 (4 tens)."
  },
  "youdo-1": {
   "goal": "We find: the shaded part as a decimal.",
