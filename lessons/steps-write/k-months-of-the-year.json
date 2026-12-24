@@ -2000,12 +2000,12 @@
   ]
  },
  "wedo-2": {
-  "goal": "We find: the day of 14 June.",
+  "goal": "We find: the day of June 14.",
   "steps": [
    "Find 14 on the calendar.",
    "Go up to the day names.",
    "The top of the column says Sun.",
-   "So 14 June is a Sunday. Circle Sunday."
+   "So June 14 is a Sunday. Circle Sunday."
   ],
   "why": "The name at the top tells the day for each date under it.",
   "say": [
@@ -2013,9 +2013,9 @@
    "I go up.",
    "It is a Sunday."
   ],
-  "answer": "14 June is a Sunday.",
+  "answer": "June 14 is a Sunday.",
   "pic": {
-   "fp": "epp431",
+   "fp": "w8xtmk",
    "make": [
     [
      "Take a calendar page for June. Point to 14.",
@@ -2131,7 +2131,7 @@
    ],
    "see": [
     [
-     "Look at the calendar. Find 14 June. It has a ring.",
+     "Look at the calendar. Find June 14. It has a ring.",
      {
       "k": "own"
      }
@@ -2995,12 +2995,12 @@
   ]
  },
  "youdo-7": {
-  "goal": "We find: the day of 3 March.",
+  "goal": "We find: the day of March 3.",
   "steps": [
    "Find 3 on the calendar.",
    "Go up to the day names.",
    "The top of the column says Tue.",
-   "So 3 March is a Tuesday. Circle Tuesday."
+   "So March 3 is a Tuesday. Circle Tuesday."
   ],
   "why": "The name at the top tells the day for each date under it.",
   "say": [
@@ -3008,9 +3008,9 @@
    "I go up.",
    "It is a Tuesday."
   ],
-  "answer": "3 March is a Tuesday.",
+  "answer": "March 3 is a Tuesday.",
   "pic": {
-   "fp": "1uv7zao",
+   "fp": "w2vqv4",
    "make": [
     [
      "Take a calendar page for March. Point to 3.",
@@ -3126,7 +3126,7 @@
    ],
    "see": [
     [
-     "Look at the calendar. Find 3 March. It has a ring.",
+     "Look at the calendar. Find March 3. It has a ring.",
      {
       "k": "own"
      }
@@ -4736,12 +4736,12 @@
   "ask": "Hamad says: “A year has 11 months.” Circle True or False. // {True|*False} // [12] months"
  },
  "youdo-9": {
-  "goal": "We find: the day of 19 November.",
+  "goal": "We find: the day of November 19.",
   "steps": [
    "Find 19 on the calendar.",
    "Go up to the day names.",
    "The top of the column says Thu.",
-   "So 19 November is a Thursday. Circle Thursday."
+   "So November 19 is a Thursday. Circle Thursday."
   ],
   "why": "The name at the top tells the day for each date under it.",
   "say": [
@@ -4749,9 +4749,9 @@
    "I go up.",
    "It is a Thursday."
   ],
-  "answer": "19 November is a Thursday.",
+  "answer": "November 19 is a Thursday.",
   "pic": {
-   "fp": "fjfoxa",
+   "fp": "kez5lq",
    "make": [
     [
      "Take a calendar page for November. Point to 19.",
@@ -4867,7 +4867,7 @@
    ],
    "see": [
     [
-     "Look at the calendar. Find 19 November. It has a ring.",
+     "Look at the calendar. Find November 19. It has a ring.",
      {
       "k": "own"
      }

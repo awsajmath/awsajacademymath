@@ -222,7 +222,7 @@
    "say": "Let's check Dana's groups.",
    "ask": "Is Dana right?",
    "look_for": {
-    "right": "False. 25 in all.",
+    "right": "False. The first group has only 9. 25 in all.",
     "mistake": "Says True: does not count the ones."
    }
   },

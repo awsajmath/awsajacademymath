@@ -23,5 +23,10 @@
   {"n": 21, "say": "In this problem there are 3 sets.", "ask": "How many meals?", "look_for": {"right": "12", "mistake": "Writes 7 (adds)."}},
   {"n": 22, "say": "In this problem the order changes.", "ask": "Are cheese + white bread and white bread + cheese the same combination?", "look_for": {"right": "same", "mistake": "Circles different."}},
   {"n": 23, "say": "Let's check your answers.", "ask": "How many meals do 2 breads, 3 fillings and 2 drinks make?", "look_for": {"right": "1: 4 · 2: 10 · 3: 12 · 4: 6 × 2 = 12 · 5: 3 · 6: 3 × 6 = 18 · 7: 12 · 8: same", "mistake": "Writes 7 for box 7: adds 2 + 3 + 2."}},
-  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "What are 3 × 5 and 2 × 6?", "look_for": {"right": "1: 4 × 5 = 20 · 2: Aisha", "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."}}
+  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "What are 3 × 5 and 2 × 6?", "look_for": {"right": "1: 4 × 5 = 20 · 2: Aisha", "mistake": "Says they are the same: adds 3 + 5 and 2 + 6."}},
+  {"n": 25, "say": "Match each cup with each juice.", "ask": "How many juices can go in 1 cup?", "look_for": {"right": "2 × 3 = 6", "mistake": "Writes 5: adds 2 and 3."}},
+  {"n": 26, "say": "Count the pairs in the table.", "ask": "How many pairs are in each row?", "look_for": {"right": "3 × 4 = 12", "mistake": "Writes 7: adds 3 and 4."}},
+  {"n": 27, "say": "Each shirt can go with each cap.", "ask": "How many combinations with 1 shirt?", "look_for": {"right": "5 × 3 = 15", "mistake": "Writes 8: adds 5 and 3."}},
+  {"n": 28, "say": "This time we know the total: 10.", "ask": "5 times what makes 10?", "look_for": {"right": "2", "mistake": "Writes 50: multiplies 5 by 10."}},
+  {"n": 29, "say": "A meal has 1 bread, 1 filling and 1 drink.", "ask": "How many ways to pick bread and filling?", "look_for": {"right": "3 × 2 × 3 = 18", "mistake": "Writes 8: adds 3, 2 and 3."}}
  ]}

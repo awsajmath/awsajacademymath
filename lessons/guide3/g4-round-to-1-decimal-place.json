@@ -216,6 +216,51 @@
     "right": "1: 6.5 · 2: 8.5",
     "mistake": "Writes 7: rounds to a whole number."
    }
+  },
+  {
+   "n": 25,
+   "say": "5.43 is between 5.4 and 5.5.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "5.4",
+    "mistake": "Writes 5.5: always rounds up."
+   }
+  },
+  {
+   "n": 26,
+   "say": "7.86 is between 7.8 and 7.9.",
+   "ask": "Is 7.86 before or after halfway?",
+   "look_for": {
+    "right": "7.9",
+    "mistake": "Writes 7.8: drops the 6."
+   }
+  },
+  {
+   "n": 27,
+   "say": "2.35 is exactly halfway.",
+   "ask": "Which way does halfway round?",
+   "look_for": {
+    "right": "2.4 kg",
+    "mistake": "Writes 2.3: rounds halfway down."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Look at the hundredths digit each time.",
+   "ask": "Does 6.25 round to 6.2 or 6.3?",
+   "look_for": {
+    "right": "a) 6.15, b) 6.24 and d) 6.19",
+    "mistake": "Circles 6.25: halfway goes up to 6.3."
+   }
+  },
+  {
+   "n": 29,
+   "say": "The number rounds to 8.0.",
+   "ask": "What number is halfway between 7.9 and 8.0?",
+   "look_for": {
+    "right": "7.95 and 8.04",
+    "mistake": "Writes 8.05: that rounds to 8.1."
+   }
   }
  ]
 }

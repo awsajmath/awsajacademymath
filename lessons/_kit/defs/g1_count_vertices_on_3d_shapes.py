@@ -239,7 +239,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="How many vertices?", svg=mh(vsolid("tetra", 170, "orange"), 26), work=verts("triangle-based pyramid"), a="A triangle-based pyramid has 4 vertices."),
         dict(stars=1, prompt="Count the vertices. Write the number in the box.", svg=mh(vsolids(["tall", "cylinder"], 150, ["purple", "orange"], box=True, names=True), 26),
-             a="cuboid 8 · cylinder 0"),
+             a="rectangular prism 8 · cylinder 0"),
         dict(stars=1, prompt="A cylinder has 0 vertices. Circle another shape with 0 vertices.", svg=mh(vsolids(["cone", "sphere", "cube"], 110, ["yellow", "green", "blue"]), 26),
              work=choices(["A", "B", "C"]), a="B, the sphere"),
         dict(stars=2, wide=True, prompt="Order the shapes by vertices. Write the letters. Start with the fewest.",
@@ -615,7 +615,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many vertices on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A triangle-based pyramid has 4 vertices.', tool={'k': 'shapes3d', 'shape': 'triangular pyramid', 'show': ['vertices']}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cuboid ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'cylinder ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 8 and 0 (or holds up the cards): cuboid 8 · cylinder 0', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cuboid ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'cylinder ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 8 and 0 (or holds up the cards): rectangular prism 8 · cylinder 0', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
         dict(mode='point', prompt='Point to the another shape with 0 vertices.', at=2, correct_when='Points to B, the sphere', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere', 'cube']}),
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'D', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the fourth one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'B', 'card': 'word'}], correct_when='Says 4, 6, 8 and 10 (or holds up the cards): D (4), C (6), A (8), B (10)', tool={'k': 'shapes3d', 'shapes': ['cube', 'triangular prism', 'triangular pyramid']}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['more', 'fewer'], answer='more', correct_when='Shows more: A cube has more vertices than a sphere (8 and 0).', tool={'k': 'shapes3d', 'shapes': ['cube', 'sphere']}),
