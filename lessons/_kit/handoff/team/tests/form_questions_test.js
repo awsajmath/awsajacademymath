@@ -22,6 +22,7 @@ for (const [d, it] of all) {
   }
   if (b.length > 1) ok(new Set(b.map(x => x.q)).size === b.length, at + ' two boxes ask the same: ' + b[0].q);
 }
+fs.readdirSync(T).filter(d => fs.existsSync(path.join(T, d, 'items.json'))).forEach(d => Object.entries(F.papers(JSON.parse(fs.readFileSync(path.join(T, d, 'items.json'))))).forEach(([k, v]) => ok(v.length && fs.existsSync(path.join(T, d, k + '.pdf')), `${d}/${k}: no such paper, or no questions`)));
 const ids = new Set(all.map(x => x[1].id)), files = new Set(Object.values(qp)); ok(Object.keys(qp).every(i => ids.has(i)), 'pictures.json has a question no quiz has now: run quiz_form_pictures.py again');
 fs.readdirSync(path.join(T, 'quiz-pictures/img')).forEach(f => ok(files.has(f.slice(0, -4)), 'a quiz picture no question uses: ' + f));
 Object.keys(own).filter(k => k !== 'about').forEach(k => ok(used.has(k), 'form-own.json has a question no assessment has now: ' + k));

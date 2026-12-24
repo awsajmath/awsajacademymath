@@ -41,11 +41,10 @@
     }
   }
 
-  // the questions of one paper in the order and with the numbers they have on paper: Part 1 comes first
   async function questions(key) {
-    const [dir, form] = key.split('/'), [v, ...w] = form.split('-'), get = u => fetch(ROOT + 'lessons/tests/' + u).then(r => { if (!r.ok) throw oops('load'); return r.json(); });
-    const [d, own] = await Promise.all([get(dir + '/items.json'), get('form-own.json')]), P = d.versions[v].forms[w.join('-')];
-    return { own, items: (P.part1_items && d.part1 ? d.part1.items : []).concat(P.items).map((it, i) => Object.assign({}, it, { n: i + 1 })) };
+    const [dir, form] = key.split('/'), get = u => fetch(ROOT + 'lessons/tests/' + u).then(r => { if (!r.ok) throw oops('load'); return r.json(); });
+    const [d, own] = await Promise.all([get(dir + '/items.json'), get('form-own.json')]);
+    return { own, items: window.AwsajForms.papers(d)[form] };
   }
   const cases = a => [...new Set(a.flatMap(k => (/[a-z]/i.test(k) ? [k, k.toLowerCase(), k[0].toUpperCase() + k.slice(1)] : [k])))];
   function item(b, index) {
@@ -76,7 +75,7 @@
   }
   const WHY = {
     popup: 'The browser stopped the Google window. Allow pop-ups for this site, then press Google Form again.', closed: 'The Google window was closed. Press Google Form to try again.', denied: 'Google needs your yes to make the Form. Press Google Form, then choose Allow.',
-    blocked: 'Google did not allow this. Use your school account. If it still does not work, the school’s Google administrator may need to allow Awsaj Math.', load: 'This could not open. Check the internet, then try again.', google: 'Google could not make the Form. Please try again.'
+    blocked: 'Google did not allow this. Use your school account. If it still does not work, the school’s Google administrator may need to allow Elementary Math.', load: 'This could not open. Check the internet, then try again.', google: 'Google could not make the Form. Please try again.'
   };
   window.AwsajFormGoogle = { on, ready, make, why: e => WHY[e.code] || WHY.google };
 })();

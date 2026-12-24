@@ -67,5 +67,11 @@
     items.forEach(it => { const b = it.picture && !picOf(it, pics) ? null : boxes(it, own, pics); if (!b) { paper.push(it.n); return; } b.forEach((x, i) => on.push(Object.assign({ n: it.n + (b.length > 1 ? String.fromCharCode(97 + i) : '') }, x))); });
     return { on, paper };
   }
-  const api = { boxes, form, picOf, ways }; if (typeof module === 'object' && module.exports) module.exports = api; else root.AwsajForms = api;
+  // the papers of one items.json by the name of their file: { 'standard-pre': items } (a domain's are just pre and post), in the order and with the numbers they have on paper (Part 1 comes first)
+  function papers(d) {
+    const out = {}, add = (k, P) => { out[k] = (P.part1_items && d.part1 ? d.part1.items : []).concat(P.items || [], ...(P.sections || []).map(s => s.items || [])).map((it, i) => Object.assign({}, it, { n: i + 1 })); };
+    if (d.versions) Object.entries(d.versions).forEach(([v, V]) => Object.entries(V.forms || {}).forEach(([f, P]) => add(d.kind === 'quiz' || v === 'domain' ? f : v + '-' + f, P))); else Object.entries(d.forms || {}).forEach(([f, P]) => add(f, P));
+    return out;
+  }
+  const api = { boxes, form, papers, picOf, ways }; if (typeof module === 'object' && module.exports) module.exports = api; else root.AwsajForms = api;
 })(typeof window === 'undefined' ? globalThis : window);
