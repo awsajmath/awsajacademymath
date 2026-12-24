@@ -4,7 +4,8 @@ but it stayed on its We Do slide too. Each of them now has a problem of its own 
 
 Data: _kit/extra_new/<slug>.json  {"module": the def file, "items": [{"for": "wedo-3", "k": which Extra Practice problem
 (0 is the first), "item": the problem's source, "guide": its Guide, "steps": its Steps (steps-write), "g3": say, ask and
-look for}]}. Item n becomes the You Do problem number (last You Do + 1 + n), always on Extra Practice (extra=True).
+look for}]}. "fresh": true = the lesson had no Extra Practice slides (its sheet repeated You Do problems, 24 Dec): the
+slides are added after the exit ticket and the sheet gets only the new problems ("h": the part of the page each takes). Item n becomes the You Do problem number (last You Do + 1 + n), always on Extra Practice (extra=True).
 
     add_items(LESSONS)      lessons.py calls it, so every later build has the new problems
     python3 extra_new.py            writes them into the built pages in place: the slide and its notes, the Guide, the
@@ -117,6 +118,30 @@ def edit_json(path, f):
     if n != t: open(path, 'w', encoding='utf-8').write(n)
 
 
+SLIDE_END = re.compile(r'</section>(?!.*</section>)', re.S)
+
+
+def fresh_page(x, ps, hs):
+    """an Extra Practice page of new problems only: [(problem, its name)] one under the other, in the frame of the old page.
+    hs: the part of the page each one takes (they add up to 1)."""
+    import render_sheet2 as R2, render_sheet_weasy as W
+    a = x.index('<div class="pbody fill"'); a = x.index('>', a) + 1; z = x.index('<div class="pfoot">')
+    top = float(re.search(r'<div class="pbody fill" style="height:([\d.]+)px', x).group(1))
+    title = re.search(r'<div class="bar sec-youdo">.*?</div>', x[a:z], re.S).group(0); out = ''
+    for n, (p, q) in enumerate(ps):
+        c = R2._tag(R2._plain(p, n + 1) if p.get('big') else R2._cell(p, n + 1, 'youdo', p.get('stars')), q)
+        c = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(c))))
+        c = ''.join(s if s.startswith('<') else re.sub(r'(?<![\d/.,])(\d{1,2})/(\d{1,3})(?![\d/])', r'<span class="sfrac"><span class="fn">\1</span><span class="fd">\2</span></span>', s)
+                    for s in re.split(r'(<svg.*?</svg>|<[^>]*>)', c, flags=re.S))      # fractions stacked, as on the other sheets
+        h = top * hs[n]; m = re.search(r'<svg\b[^>]*viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', c)
+        if m:                                                      # the picture fills the room under the words and over the answer line
+            w0, h0 = float(m.group(1)), float(m.group(2)); side = 'mstep' in c[:200]; lines = len(re.findall(r'<p class="[^"]*frame', c))
+            room = h - 70 - (95 if side else 0) - 66 * lines - (35 if not n else 0); s = min(room / h0, (290 if side else 640) / w0)
+            c = size_as(c, f'<svg style="width:{w0 * s:.3f}px;height:{h0 * s:.3f}px">')
+        out += f'<div style="height:{h:.3f}px" data-bi="{n}" class="blk  grow">' + (title if not n else '') + f'<div class="row ">{c}</div></div>'
+    return x[:a] + out + '</div>' + x[z:]
+
+
 def add_steps(path, steps):
     """new problems at the end of a steps-write file; the rest of the file stays as it is, letter for letter"""
     t = open(path, encoding='utf-8').read(); i = t.rstrip().rindex('}'); head = t[:i].rstrip()
@@ -129,6 +154,10 @@ def add_steps(path, steps):
 def set_guide3(path, new):
     """say, ask and look for of the slides {slide number: line}; the other slides' lines stay as they are"""
     t = open(path, encoding='utf-8').read(); d = json.loads(t)
+    more = [n for n in sorted(new) if n > max(e['n'] for e in d['slides'])]          # slides that were added at the end
+    if more:
+        d['slides'] += [{'n': n, 'say': new[n]['say'], 'ask': new[n]['ask'], 'look_for': {'right': new[n]['right'], 'mistake': new[n]['mistake']}} for n in more]
+        t = json.dumps(d, ensure_ascii=False, indent=1) + ('\n' if t.endswith('\n') else ''); new = {n: v for n, v in new.items() if n not in more}
     for e in d['slides']:
         v = new.get(e['n'])
         if not v: continue
@@ -160,6 +189,13 @@ def apply(slug, d, L):
     R.GRADE = R2.GRADE = L['grade']
     extra = os.path.join(LES, slug, 'extra.html'); x = open(extra, encoding='utf-8').read() if os.path.exists(extra) else ''; x0 = x
     steps, g3, says, tiers = {}, {}, {}, {}
+    if d.get('fresh'):                                              # a lesson with no Extra Practice slides: they come after the exit ticket
+        blank = f'<section data-sec="You Do"><div class="bar"><span>Extra Practice</span><small>{H.escape(L["title"], quote=False)}</small></div></section>'
+        z = SLIDE_END.search(t).end(); t = t[:z] + ''.join('\n' + blank for _ in d['items']) + t[z:]
+        for v in (gs, gi, notes): v += [''] * len(d['items'])
+        ps = [(L['youdo'][first + n], f'youdo-{first + n}') for n in range(len(d['items']))]
+        x = fresh_page(x, ps, d.get('h') or [1 / len(ps)] * len(ps))
+        for name, v in (('extra', 'extra.pdf'), ('extraHtml', 'extra.html')): t = put(t, name, v)
     ss = list(SEC.finditer(t)); xs = [i for i, m in enumerate(ss) if bar(m.group(0)).startswith('Extra Practice')]
     new = {}
     for n, it in enumerate(d['items']):

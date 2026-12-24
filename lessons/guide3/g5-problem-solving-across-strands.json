@@ -216,6 +216,33 @@
     "right": "1: QR 22.50 · 2: 165 cm (200 − 35)",
     "mistake": "Writes QR 21.50 for 1: does not exchange the 1 from 3 × 0.50 = 1.50."
    }
+  },
+  {
+   "n": 25,
+   "say": "Find how much Noor pays.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "QR 46.50 (2 × 6.25 = 12.50; 12.50 + 34 = 46.50)",
+    "mistake": "Writes QR 40.25: adds only 1 notebook."
+   }
+  },
+  {
+   "n": 26,
+   "say": "3 fourths of this garden is grass. Find the area of the grass.",
+   "ask": "What do we find first?",
+   "look_for": {
+    "right": "63 m² (12 × 7 = 84; 1/4 of 84 = 21; 3 × 21 = 63)",
+    "mistake": "Writes 21: finds 1 fourth and stops."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find how many grams of rice are left.",
+   "ask": "Are the units the same?",
+   "look_for": {
+    "right": "2,300 g (5 kg = 5,000 g; 6 × 450 = 2,700; 5,000 − 2,700 = 2,300)",
+    "mistake": "Writes 2,700: finds the rice used, not the rice left."
+   }
   }
  ]
 }

@@ -1628,7 +1628,29 @@
   const shapesIn = sec => [sec, ...[...sec.querySelectorAll('aw-more')].map(m => m.shadowRoot).filter(Boolean)].flatMap(r => [...r.querySelectorAll('rect, circle, ellipse')]).filter(e => !e.closest('.answer, [data-mg]'));
   const SELF = (document.currentScript || {}).src || '';
   if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
+  // a sum in columns drawn as a picture (24 Dec): its row of empty boxes takes the total, one digit in each box. The picture's own two
+  // numbers are worked out and the total has to be a number of the answer line; any doubt = the boxes stay empty
+  function columnSum(sec) {
+    const out = [], answer = nums(clean(textOf(sec.querySelector('.answer'))));
+    sec.querySelectorAll('svg').forEach(s => {
+      if (s.parentElement.closest('svg') || s.closest('.answer, [data-mg]')) return;
+      const at = e => { const r = e.getBoundingClientRect(); return { e, x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height }; };
+      const T = [...s.querySelectorAll('text')].filter(e => !e.dataset.mg).map(e => ({ ...at(e), t: e.textContent.trim(), fs: parseFloat(e.getAttribute('font-size')) || 0 }));
+      const row = [...s.querySelectorAll('rect[rx]')].filter(e => /^(#fff|#ffffff|white)$/i.test(e.getAttribute('fill') || '')).map(at).filter(r => r.w && !T.some(k => Math.abs(k.x - r.x) < r.w / 2 && Math.abs(k.y - r.y) < r.h / 2)).sort((a, b) => a.x - b.x);
+      if (row.length < 2 || row.some(r => Math.abs(r.y - row[0].y) > 2 || Math.abs(r.w - row[0].w) > 2)) return;
+      const D = T.filter(k => /^\d$/.test(k.t)), big = Math.max(0, ...D.map(k => k.fs)), rows = [], op = T.filter(k => /^[+\u2212\u00d7]$/.test(k.t));
+      if (op.length !== 1 || T.some(k => k.y > row[0].y + row[0].h && /\d/.test(k.t))) return;
+      D.filter(k => k.fs > big * .7).forEach(k => { const r = rows.find(q => Math.abs(q[0].y - k.y) < row[0].h / 3); if (r) r.push(k); else rows.push([k]); });
+      if (rows.length !== 2 || rows.some(r => r[0].y > row[0].y)) return;
+      const val = rows.sort((a, b) => a[0].y - b[0].y).map(r => r.reduce((v, k) => { const p = (row[row.length - 1].x - k.x) / (row[1].x - row[0].x), c = Math.round(p); return c < 0 || Math.abs(p - c) > .3 ? NaN : v + +k.t * 10 ** c; }, 0));
+      const n = op[0].t === '+' ? val[0] + val[1] : op[0].t === '\u00d7' ? val[0] * val[1] : val[0] - val[1];
+      const v = answer.map(x => x.replace(/\D/g, '')).find(x => +x === n && x.length <= row.length); if (!(n >= 0) || !v) return;
+      [...v].forEach((c, i) => out.push([row[row.length - v.length + i].e, c]));
+    });
+    return out;
+  }
   function fillLine(S) {
+    const sum = columnSum(S.root); if (sum.length) { sum.forEach(([e, c]) => { if (!e.hasAttribute('data-mg-on')) showSlot(e, c, true); e.setAttribute('data-mg-rev', '1'); }); S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
     const d = SHOWN[slideKey(S.root)]; if (!d) return;
     const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
     const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
@@ -1682,6 +1704,6 @@
     setTimeout(rv, 400);
   }
   window.AwsajMagic = { set: setMagic, off, mode: () => mode, color: () => col, setColor: pickCol, trans: () => trans, setTrans, transMax: () => T_MAX, eraseAt,
-    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
+    ans: { has: ansHas, shown: ansShown, toggle: ansToggle, reset: ansReset, cellShow, cellHide: hideIn }, stepsAnswer, audit, auditSlide, slideKey, slotsIn, shapesIn, columnSum, solve, sheetAns, slideAns, clear: clearHere, clearRoot: clearMarks };
   sync();
 })();
