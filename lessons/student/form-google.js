@@ -41,28 +41,27 @@
     }
   }
 
-  // the questions of one paper in the order and with the numbers they have on paper: Part 1 comes first
   async function questions(key) {
-    const [dir, form] = key.split('/'), [v, ...w] = form.split('-'), get = u => fetch(ROOT + 'lessons/tests/' + u).then(r => { if (!r.ok) throw oops('load'); return r.json(); });
-    const [d, own] = await Promise.all([get(dir + '/items.json'), get('form-own.json')]), P = d.versions[v].forms[w.join('-')];
-    return { own, items: (P.part1_items && d.part1 ? d.part1.items : []).concat(P.items).map((it, i) => Object.assign({}, it, { n: i + 1 })) };
+    const [dir, form] = key.split('/'), get = u => fetch(ROOT + 'lessons/tests/' + u).then(r => { if (!r.ok) throw oops('load'); return r.json(); });
+    const [d, own, pics] = await Promise.all([get(dir + '/items.json'), get('form-own.json'), get('form-pictures/pictures.json')]);
+    return { own, pics, items: window.AwsajForms.papers(d)[form] };
   }
   const cases = a => [...new Set(a.flatMap(k => (/[a-z]/i.test(k) ? [k, k.toLowerCase(), k[0].toUpperCase() + k.slice(1)] : [k])))];
   function item(b, index) {
     const question = { required: false, grading: { pointValue: 1, correctAnswers: { answers: (b.type === 'text' ? cases(b.keys) : b.keys).map(value => ({ value })) } } };
     if (b.type === 'text') question.textQuestion = { paragraph: false }; else question.choiceQuestion = { type: b.type === 'many' ? 'CHECKBOX' : 'RADIO', options: b.options.map(value => ({ value })), shuffle: false };
-    const q = { question }; if (b.image) q.image = { sourceUri: PICS + b.image, altText: 'Picture for question ' + b.n, properties: { alignment: 'LEFT' } };
+    const q = { question }; if (b.image) q.image = { sourceUri: PICS + b.image, altText: (b.alt || 'Picture for question ' + b.n).slice(0, 400), properties: { alignment: 'LEFT' } };
     return { createItem: { item: { title: `${b.n}. ${b.q}`, questionItem: q }, location: { index } } };
   }
 
   async function make(key, title, say) {
     const signed = signIn(); say('Choose your school account in the Google window.'); await signed; say('Making the Form…');
-    const { own, items } = await questions(key), f = window.AwsajForms.form(items, own); let id;
+    const { own, pics, items } = await questions(key), f = window.AwsajForms.form(items, own, pics); let id;
     try {
       const F = await call('POST', FORMS, { info: { title, documentTitle: title } }); id = F.formId;
       await call('POST', `${FORMS}/${id}:batchUpdate`, { requests: [
         { updateSettings: { settings: { quizSettings: { isQuiz: true }, emailCollectionType: 'VERIFIED' }, updateMask: 'quizSettings.isQuiz,emailCollectionType' } },
-        { updateFormInfo: { info: { description: 'Type fractions like this: 3/4. Type mixed numbers like this: 1 3/4.' }, updateMask: 'description' } }] });
+        { updateFormInfo: { info: { description: 'Look at each picture. To type a fraction: the top number, then /, then the bottom number.' }, updateMask: 'description' } }] });
       for (let i = 0; i < f.on.length; i += 10) { say(`Adding the questions… ${i} of ${f.on.length}`); await call('POST', `${FORMS}/${id}:batchUpdate`, { requests: f.on.slice(i, i + 10).map((b, k) => item(b, i + k)) }); }
       say('Opening it for students…');
       await call('POST', `${FORMS}/${id}:setPublishSettings`, { publishSettings: { publishState: { isPublished: true, isAcceptingResponses: true } } });
@@ -76,7 +75,7 @@
   }
   const WHY = {
     popup: 'The browser stopped the Google window. Allow pop-ups for this site, then press Google Form again.', closed: 'The Google window was closed. Press Google Form to try again.', denied: 'Google needs your yes to make the Form. Press Google Form, then choose Allow.',
-    blocked: 'Google did not allow this. Use your school account. If it still does not work, the school’s Google administrator may need to allow Awsaj Math.', load: 'This could not open. Check the internet, then try again.', google: 'Google could not make the Form. Please try again.'
+    blocked: 'Google did not allow this. Use your school account. If it still does not work, the school’s Google administrator may need to allow Elementary Math.', load: 'This could not open. Check the internet, then try again.', google: 'Google could not make the Form. Please try again.'
   };
   window.AwsajFormGoogle = { on, ready, make, why: e => WHY[e.code] || WHY.google };
 })();
