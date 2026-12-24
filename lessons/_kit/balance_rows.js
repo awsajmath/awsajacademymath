@@ -5,6 +5,7 @@
 //   3. still too short: the picture of that problem gets smaller
 //   4. a new picture that is small in its box grows until it fills it
 //   node lessons/_kit/balance_rows.js <paper.html>@<problem id>,<problem id> ...      then reprint_text.py
+// --room=8: leave that many px free under each problem (for a page that reprint_text.py says runs over)
 // Words, numbers and answers do not change. Pages where every problem fits keep their rows.
 const fs = require('fs'), path = require('path'), http = require('http');
 const { chromium } = require('playwright');
@@ -14,10 +15,10 @@ const TYPE = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript
 // the test of fit_cells.js (null when a problem fits its box), read from there so that both agree
 const F = fs.readFileSync(path.join(__dirname, 'fit_cells.js'), 'utf8'), INSIDE = F.slice(F.indexOf('  const textRects = el'), F.indexOf('  const px = e =>'));
 
-const PICK = 'padding:.6mm 4mm;font-size:13pt;line-height:1.2;display:inline-flex;align-items:center;justify-content:center', LINE = 'margin:0;font-size:16pt;line-height:1.35';   // True / False boxes on a page with little room
+const PICK = 'padding:.6mm 4mm;font-size:13pt;line-height:1.2', LINE = 'margin:0;font-size:16pt;line-height:1.35';   // True / False boxes on a page with little room
 
-const balance = `(ids => {
-  const mm = 96 / 25.4, out = { rows: [], svg: {}, vis: {}, lch: {}, pick: [], left: [] };
+const balance = `((ids, ROOM) => {
+  const mm = 96 / 25.4, out = { rows: [], svg: {}, vis: {}, lch: {}, grid: [], pick: [], left: [] };
 ${INSIDE}
   const PICK = '${PICK}', LINE = '${LINE}', R = e => e.getBoundingClientRect(), pics = c => [...c.querySelectorAll('svg[data-wp]')].filter(s => !s.parentElement.closest('svg'));
   // stricter than fit_cells.js: boxes to circle, squared paper and pictures outside .vis count too, a picture may not touch the question,
@@ -26,7 +27,7 @@ ${INSIDE}
     if (inside(c)) return true;
     const C = R(c), B = c.closest('.blk'), q = c.querySelector('.qh .prompt'), Q = q && R(q);
     if (B && C.bottom > R(B).bottom + 1.5) return true;
-    if ([...c.querySelectorAll('.pick, .mgrid, .cgrid, .wline, p')].some(e => e.offsetHeight && R(e).bottom > C.bottom + 1)) return true;
+    if ([...c.querySelectorAll('.pick, .mgrid, .cgrid, .gridpad, .wline, .lch, p')].some(e => e.offsetHeight && R(e).bottom > C.bottom + 1 - (/grid/.test(e.className) ? 0 : ROOM))) return true;
     return pics(c).some(s => { const S = R(s); return S.bottom > C.bottom + 1 || S.right > C.right + 1 || S.left < C.left - 1 || (Q && Q.height && S.top < Q.bottom - 5 && S.left < Q.right && S.right > Q.left); });
   };
   const cells = b => [...b.querySelectorAll('.cell[data-q]')], full = b => cells(b).some(bad), STEP = 6;
@@ -35,8 +36,10 @@ ${INSIDE}
     const B = [...pb.children].filter(b => b.matches('.blk') && /^height:[\\d.]+px/.test(b.getAttribute('style') || ''));
     const H = B.map(b => parseFloat(b.style.height)), h = H.slice(), set = (i, v) => { h[i] = v; B[i].style.height = v + 'px'; };
     const was = B.map(b => cells(b).filter(bad).length);
+    // the PDF printer draws boxes to circle wider than the browser: a row that has some gives no room
+    const keeps = B.map(b => !!b.querySelector('.pick'));
     const share = () => {
-      const dry = new Set();
+      const dry = new Set(B.map((b, j) => j).filter(j => keeps[j]));
       for (let k = 0; k < 300; k++) {
         const i = B.findIndex(full); if (i < 0) return true;
         // the row with the most room gives a little, as long as its own problems still fit
@@ -47,6 +50,8 @@ ${INSIDE}
       return false;
     };
     if (mine.some(bad) || mine.some(c => c.closest('.blk') && full(c.closest('.blk')))) {
+      // lines to write on and squared paper under them: the lines are enough
+      for (const c of mine) if (bad(c) && c.querySelector('.wline') && c.querySelector('.gridpad')) { c.querySelector('.gridpad').remove(); out.grid.push(c.dataset.q); }
       let ok = share();
       const small = k0 => { for (const c of B.flatMap(cells)) for (let k = 0; k < k0 && bad(c) && pics(c).length; k++) pics(c).forEach(s => size(s, .95)); };
       if (!ok) { small(4); ok = share(); }
@@ -70,6 +75,8 @@ ${INSIDE}
       while (W * 1.04 <= Math.min(n * 1.05, R(c).width * .92)) { const st = s.style.cssText; size(s, 1.04); if (bad(c)) { s.style.cssText = st; delete out.svg[s.dataset.wp]; if (W > W0) out.svg[s.dataset.wp] = [R(s).width, R(s).height]; break; } W = R(s).width; }
       if (W < W0 * 1.12 && W > W0) delete out.svg[s.dataset.wp];
     }
+    // the PDF printer does not make a wide picture narrower to fit: every picture says its real size
+    for (const c of mine) for (const s of pics(c)) { const w = R(s); if (!out.svg[s.dataset.wp] && Math.abs((/px$/.test(s.style.width) ? parseFloat(s.style.width) : 0) - w.width) > 2) out.svg[s.dataset.wp] = [w.width, w.height]; }
   });
   function size(s, k) { const r = R(s), w = r.width * k, t = r.height * k; ['width', 'height', 'min-height', 'max-width', 'max-height'].forEach((p, i) => s.style.setProperty(p, [w + 'px', t + 'px', '0', 'none', 'none'][i], 'important')); if (k < 1 && s.closest('.vis')) { s.closest('.vis').style.minHeight = '0'; out.vis[s.dataset.wp] = 1; } out.svg[s.dataset.wp] = [w, t]; }
   return out;
@@ -88,10 +95,11 @@ function inCell(t, q, fn) {
   await new Promise(r => srv.listen(0, '127.0.0.1', r));
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 900, height: 1200 } }); let n = 0;
   await p.emulateMedia({ media: 'print' });
-  for (const a of process.argv.slice(2)) {
+  const room = +((process.argv.find(a => a.startsWith('--room=')) || '=0').split('=')[1]);
+  for (const a of process.argv.slice(2).filter(a => !a.startsWith('--'))) {
     const [f, ids] = a.split('@');
     await p.goto(`http://127.0.0.1:${srv.address().port}/${path.relative(ROOT, path.resolve(f))}`); await p.evaluate(() => document.fonts.ready);
-    const E = await p.evaluate(`${balance}(${JSON.stringify(ids.split(','))})`), t0 = fs.readFileSync(f, 'utf8'); let t = t0;
+    const E = await p.evaluate(`${balance}(${JSON.stringify(ids.split(','))}, ${room})`), t0 = fs.readFileSync(f, 'utf8'); let t = t0;
     for (const e of E.rows) e.bi.forEach((bi, i) => { t = once(t, `<div style="height:${e.H[i].toFixed(3)}px" data-bi="${bi}"`, `<div style="height:${e.R[i].toFixed(3)}px" data-bi="${bi}"`, f); });
     for (const [wp, [w, h]] of Object.entries(E.svg)) t = t.replace(new RegExp(`<svg\\b[^>]*data-wp="${wp}"[^>]*>`), m => {
       const s = `max-height:none !important;max-width:none !important;width:${w.toFixed(1)}px !important;height:${h.toFixed(1)}px !important;min-height:0 !important;margin-left:auto !important;margin-right:auto !important`;
@@ -99,6 +107,7 @@ function inCell(t, q, fn) {
     });
     for (const wp of Object.keys(E.vis)) t = t.replace(new RegExp(`<div class="vis"( style="[^"]*)?("?)>(?=<svg\\b[^>]*data-wp="${wp}")`), (m, s) => `<div class="vis"${s ? s + ';' : ' style="'}min-height:0 !important">`);
     for (const [q, s] of Object.entries(E.lch)) t = inCell(t, q, c => c.replace(/<div class="(lch [^"]*)cols1([^"]*)" style="grid-template-rows:repeat\(\d+, auto\)/, (m, x, y) => `<div class="${x}cols2${y}" style="${s}`));
+    for (const q of E.grid) t = inCell(t, q, c => c.replace(/<div class="gridpad"[^>]*><\/div>/, ''));
     for (const q of E.pick) t = inCell(t, q, c => c.replace(/class="pick"/g, 'class="pick" style="' + PICK + '"').replace(/<p class="frame">/g, '<p class="frame" style="' + LINE + '">'));
     if (t !== t0) { n++; fs.writeFileSync(f, t); }
     if (E.left.length || E.pick.length || Object.keys(E.lch).length) console.log(f, 'two columns:', Object.keys(E.lch).join(' ') || '-', 'smaller boxes:', E.pick.join(' ') || '-', 'STILL OVER:', E.left.join(' ') || '-');
