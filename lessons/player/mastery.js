@@ -27,7 +27,7 @@
 
   // the sum of a problem, for a tool that cannot read its words (player/tk/tk.js partsOf): { t: '2/5 × 3 =', a: '1 1/5', fin: a story's last line }
   // the short answer the Steps write (Show answer has the whole line): only the sign for "1/3 ___ 8/9", only Yes or No for "Is Ali right?"
-  A.sign = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return m ? m[1] : ''; };
+  A.sign = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id), m = p && (/^Write <, > or =\. | says /.test(p.text)) && (/ ___ /.test(p.text) ? / ([<>=]) /.exec(p.atext) : /^(Yes|No)\. /.exec(p.atext)); return p && p.short || (m ? m[1] : ''); };
   // a problem's own picture for the Steps, [before, after] (percents)
   A.fig = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.fig || null; };
   A.sum = id => { const p = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).find(x => x.id === id); return p && p.sum ? { t: p.sum[0], a: p.sum[1], fin: p.sum[2] } : null; };
@@ -35,10 +35,12 @@
   /* ---------------------------------------------------------------- the paper */
   const bar = (t, s, x) => `<div class="ms-bar${x ? ' x' : ''}">${t}<span>${s}</span></div>`;
   const NAME = '<div class="ms-nd"><div>Name: <span style="width:74mm">&nbsp;</span></div><div>Date: <span style="width:34mm">&nbsp;</span></div></div>';
-  const cell = (p, key, h) => `<div class="ms-c${h ? ' h' : ''}" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${words(p.prompt)}</div>` +
+  // art = the question's own picture (a clock, a shape, an empty grid to draw on); key = the picture of the answer. Class wk: tools do not read their words.
+  const art = (p, k) => p.art || k && p.key ? `<div class="wk ms-art${p.big ? ' big' : ''}">${k && p.key || p.art}</div>` : '';
+  const cell = (p, key, h) => `<div class="ms-c${h ? ' h' : ''}" data-q="${p.id}"><span class="ms-n">${p.n}</span><div class="bd"><div class="pr${cls(p)}">${words(p.prompt)}</div>${h ? '' : art(p, key)}` +
     (h ? steps(p, key) : key ? `<div class="ms-key"><b>${p.ans}</b><ol>${p.ck.map(c => `<li>${c.replace(/\[\[(?:w\|)?(.*?)\]\]/g, '$1')}</li>`).join('')}</ol></div>` : '') +
     '</div></div>';
-  const work = (p, key) => `<div class="ms-c wk"><small>${key ? 'Answer' : 'Work here'}</small>${key ? `<div class="ms-key"><b>${p.ans}</b></div>` : p.pic || ''}</div>`;
+  const work = (p, key) => `<div class="ms-c wk"><small>${key ? 'Answer' : 'Work here'}</small>${key ? `${p.key || ''}<div class="ms-key"><b>${p.ans}</b></div>` : p.pic || p.art || ''}</div>`;
   function pages(key) {
     const N = total * 2 + 1, out = [];
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
@@ -75,14 +77,15 @@
   const GP = L.guideProblems = L.guideProblems || {};
   const html = [], add = (h, nt, guide, it) => { html.push(h); (L.notes = L.notes || []).push(nt); (L.guideSlides = L.guideSlides || []).push(guide); (L.guideIntros = L.guideIntros || []).push(it); };
   const head = (t, s, c) => `<div class="bar" style="background:${c}"><span>${t}</span><small>${esc(s)}</small></div>`;
-  const NAVY = '#14325C', ans = p => `<div class="answer" hidden>Answer: ${p.ans}</div>`;
+  const NAVY = '#14325C', ans = p => `<div class="answer" hidden>Answer: ${p.ans}</div>`,
+    pict = p => p.art || p.key ? `<div class="wk ms-art">${p.art || ''}${p.key ? `<span class="ms-kp">${p.key}</span>` : ''}</div>` : '';      // Show answer changes the picture to the answer's (mastery.css)
   function problem(p, sub, t, exit) {
     const own = t ? !t.finish.includes(p) : true; if (!own) p.first = true;
     const h = head(exit ? 'Mastery exit ticket' : 'Mastery Practice', sub, exit ? '#444444' : NAVY);
     const g = note(p, t);
     GP[p.id] = { label: exit ? `Mastery exit ${p.n}` : `Mastery Practice ${p.n}`, sec: 'You Do', html: g, intro: intro(p) };
-    add(own ? `<section data-sec="You Do" data-ms="${exit ? 'exit' : 'own'}" data-msq="${p.id}">${h}<b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${ans(p)}</section>`
-      : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk"><small>Work here</small>${p.pic || ''}</div></div>${ans(p)}</section>`,
+    add(own ? `<section data-sec="You Do" data-ms="${exit ? 'exit' : 'own'}" data-msq="${p.id}">${h}<b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${pict(p)}${ans(p)}</section>`
+      : `<section data-sec="You Do" data-ms="finish" data-msq="${p.id}">${h}<div class="ms ms-two"><div class="ms-l"><b class="badge pb">${p.n}</b><div class="prompt${cls(p)}">${words(p.prompt)}</div>${steps(p)}</div><div class="wk"><small>Work here</small>${p.pic || p.art || ''}</div></div>${ans(p)}</section>`,
       say(p), g, intro(p));
   }
   M.types.forEach((t, i) => {
