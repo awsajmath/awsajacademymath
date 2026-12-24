@@ -1275,6 +1275,8 @@
         if (v === m[2] && y > r.bottom && y - r.bottom < r.height * 1.5) vals.set(c, m[1]);
         else if (v === m[1] && y < r.top && r.top - y < r.height * 1.5) vals.set(c, m[2]); });
     });
+    // "2/5 = [ ] tenths" takes the number of tenths: 4, not 4/10
+    S.boxes.forEach(b => { const m = /^(\d+)\/(\d+)$/.exec(vals.get(b) || ''), w = m && !(b instanceof SVGElement) && PARTS[m[2]]; if (w && new RegExp('^' + w + '\\b', 'i').test(flat(around(b).after))) vals.set(b, m[1]); });
     const ch = choicesOf(prob, sheet, ans);
     const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
     // a number below 0 keeps its sign ("5 − 8 = [ ]", answer −3): only when the answer's numbers are the spaces' numbers, one by one
@@ -1615,9 +1617,9 @@
       if (v.some(x => !x) || /[<>]/.test(main)) return false;
       const w0 = flat(v[0]);
       const rest = all.length === 1 && main.startsWith(w0) ? main.slice(w0.length).trim() : null;
-      if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
+      if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L|°C?|%)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
-      if (!(rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+      if (!(unit || rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
