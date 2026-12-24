@@ -278,19 +278,20 @@
  "pre-1": {
   "goal": "We decide: add or subtract to find how many are left?",
   "steps": [
-   "We know the whole. Some went away.",
+   "The whole is 10 birds. 4 fly away.",
    "The ? is the part that is left.",
-   "Take the gone part from the whole.",
+   "Take the 4 that flew away from the 10.",
    "So circle subtract. We subtract to find how many are left."
   ],
   "why": "The ? is a part, and we take away to find it.",
   "say": [
-   "Some went away.",
+   "Some flew away.",
    "The ? is a part.",
    "We subtract."
   ],
+  "pic": {"fp": "1ebfc6v", "first": true, "see": [["Draw a bar for the 10 birds.", {"k": "gk", "p": [["bar", [["", [[10, "10 birds", "e"]]]], {}]]}], ["4 birds fly away. Mark 4 on the bar.", {"k": "gk", "p": [["bar", [["", [[6, "", "e"], [4, "4", "k"]]]], {"top": "10"}]]}], ["The ? is the birds that are left.", {"k": "gk", "p": [["bar", [["", [[6, "?", "e"], [4, "4", "k"]]]], {"top": "10"}]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[6, "", "e"], [4, "4", "k"]]]], {"top": "10"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "? left", "e"], [4, "4", "k"]]]], {"top": "10"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "? left", "e"], [4, "4", "k"]]]], {"top": "10"}], ["eq", "10 {b:−} 4", 30]]}, {"k": "gk", "p": [["bar", [["", [[6, "left", "e"], [4, "4", "k"]]]], {"top": "10"}], ["eq", "10 {b:−} 4 = left", 34], ["opt", ["add", "subtract"], {}]]}]},
   "answer": "We subtract to find how many are left.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "", "e"], [3, "gone", "k"]]]], {"top": "all"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "? left", "e"], [3, "gone", "k"]]]], {"top": "all"}]]}, {"k": "gk", "p": [["bar", [["", [[5, "? left", "e"], [3, "gone", "k"]]]], {"top": "all"}], ["eq", "Take the gone part from all.", 30]]}, {"k": "gk", "p": [["bar", [["", [[5, "left", "e"], [3, "gone", "k"]]]], {"top": "all"}], ["eq", "all {b:−} gone = left", 34], ["opt", ["add", "subtract"], {}]]}]
+  "keep": [{"k": "gk", "p": [["bar", [["", [[6, "", "e"], [4, "gone", "k"]]]], {"top": "10"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "? left", "e"], [4, "gone", "k"]]]], {"top": "10"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "? left", "e"], [4, "gone", "k"]]]], {"top": "10"}], ["eq", "10 {b:−} 4", 30]]}, {"k": "gk", "p": [["bar", [["", [[6, "left", "e"], [4, "gone", "k"]]]], {"top": "10"}], ["eq", "10 {b:−} 4 = left", 34], ["opt", ["add", "subtract"], {}]]}]
  },
  "youdo-1": {
   "goal": "We decide: which operation is step 1 and which is step 2?",

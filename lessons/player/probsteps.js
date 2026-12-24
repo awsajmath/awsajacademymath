@@ -3179,7 +3179,11 @@
     c.querySelectorAll('.sbox, .jbox, .kd, .prompt .ms-ln').forEach(b => b.replaceWith(' □ '));
     c.querySelectorAll('.sch, .spick').forEach(x => x.after(' '));   // choice chips side by side: "heavier lighter", not "heavierlighter"
     c.querySelectorAll(SKIP).forEach(x => x.remove());
-    if (!raw) { c.querySelectorAll('.wansv').forEach(x => x.remove()); fracNodes(c); }   // not the answer view a cell may show ("(74 < 94)")
+    if (!raw) {
+      c.querySelectorAll('.wansv').forEach(x => x.remove());   // not the answer view a cell may show ("(74 < 94)")
+      fracNodes(c);
+      c.querySelectorAll('.mglue').forEach(x => x.replaceWith(...x.childNodes));   // the player's no-break wrap can start inside a decimal: 0.<348 = 0>.3
+    }
     return (raw ? cleanRaw : clean)(c.innerHTML.replace(/<\/(div|p|li)>/g, ' ')).replace(/★/g, '').replace(/(^|[.?!:]\s)\d{1,2}\.(?=\s)/g, '$1 ').replace(/\s+/g, ' ').trim();   // no list numbers ("1." at the start or after a sentence; keep "than 45.")
   }
   // the problem's answer boxes, in the order of its □ (the joined digit box, its key in data-an)
