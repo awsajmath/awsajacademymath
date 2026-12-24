@@ -213,7 +213,7 @@
       let list = take(K, ctx, pools, pl.n);
       if (!ctx.opt.order && pools.length > 1) list = K.shuffle(list, ctx.r);
       const t = title1(ctx), rows = Math.ceil(pl.n / pl.cols);
-      const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. Write one digit in each space.', foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
+      const o = { title: 'Homework mix', instr: 'Try all ' + pl.n + '. No timer. ' + K.writeWhat(list).replace('Solve. ', ''), foot: 'Homework mix', time: '', tags: shortTags(ctx, 2), npages: 1 };
       if (t) o.title = 'Homework: ' + t;
       const half = key => `<div class="half">${K.head(o, key)}${K.grid(pl.cols, list.map((f, i) => K.cell(i + 1, inn(f, key, K))), Array(rows).fill('1fr'), 'hw', true)}${ctx.opt.fold && !key ? `<div class="fold"><span class="fl">Fold this strip under, then check your answers</span><div class="fa">${list.map((f, i) => `<span><b>${i + 1}</b> ${K.esc(f.a)}</span>`).join('')}</div></div>` : ''}<div class="adult"><div>${key ? '' : 'An adult at home saw this: <i class="ln"></i>'}</div><span>Number Fluency · code ${K.esc(o.code)}${key ? ' · answer key' : ''}</span></div></div>`;
       return {
