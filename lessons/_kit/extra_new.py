@@ -4,7 +4,9 @@ but it stayed on its We Do slide too. Each of them now has a problem of its own 
 
 Data: _kit/extra_new/<slug>.json  {"module": the def file, "items": [{"for": "wedo-3", "k": which Extra Practice problem
 (0 is the first), "item": the problem's source, "guide": its Guide, "steps": its Steps (steps-write), "g3": say, ask and
-look for}]}. Item n becomes the You Do problem number (last You Do + 1 + n), always on Extra Practice (extra=True).
+look for, "frame": the slide's answer lines, where the boxes are for words or signs}]}. "fresh": true = the lesson had no Extra Practice slides (its sheet repeated You Do problems, 24 Dec): the
+slides are added after the exit ticket and the sheet gets only the new problems ("h": the part of the page each takes). "more": true = the lesson had only 1 Extra Practice problem, a 3-star one (24 Dec): the new
+easier slides are put before it, it gets the last number, and the sheet has them all ("h" as above, the old problem last). Item n becomes the You Do problem number (last You Do + 1 + n), always on Extra Practice (extra=True).
 
     add_items(LESSONS)      lessons.py calls it, so every later build has the new problems
     python3 extra_new.py            writes them into the built pages in place: the slide and its notes, the Guide, the
@@ -117,6 +119,37 @@ def edit_json(path, f):
     if n != t: open(path, 'w', encoding='utf-8').write(n)
 
 
+SLIDE_END = re.compile(r'</section>(?!.*</section>)', re.S)
+
+
+def fresh_page(x, ps, hs, keep=()):
+    """an Extra Practice page of the new problems: [(problem, its name)] one under the other, in the frame of the old page.
+    hs: the part of the page each one takes (they add up to 1). keep: printed cells of the old page that stay, after the new ones."""
+    import render_sheet2 as R2, render_sheet_weasy as W
+    a = x.index('<div class="pbody fill"'); a = x.index('>', a) + 1; z = x.index('<div class="pfoot">')
+    top = float(re.search(r'<div class="pbody fill" style="height:([\d.]+)px', x).group(1))
+    title = re.search(r'<div class="bar sec-youdo">.*?</div>', x[a:z], re.S).group(0); out = ''
+    for n, (p, q) in enumerate(list(ps) + [(None, c) for c in keep]):
+        if p is None:
+            c = re.sub(r'<span class="num">\d+', f'<span class="num">{n + 1}', q, count=1)
+            c = re.sub(r'max-height:none !important;[^"]*?margin-right:auto !important;', '', c)      # its picture gets a new size below
+            if '<svg' in c: c = re.sub(r'<div class="gridpad".*?</div>', '', c)                         # no room for a work grid under a picture
+        else:
+            c = R2._tag(R2._plain(p, n + 1) if p.get('big') else R2._cell(p, n + 1, 'youdo', p.get('stars')), q)
+            c = W._paint_order(W._chrome_borders(R2._cap_minh_cells(R2._paper_minh(c))))
+        c = ''.join(s if s.startswith('<') else re.sub(r'(?<![\d/.,])(\d{1,2})/(\d{1,3})(?![\d/])', r'<span class="sfrac"><span class="fn">\1</span><span class="fd">\2</span></span>', s)
+                    for s in re.split(r'(<svg.*?</svg>|<[^>]*>)', c, flags=re.S))      # fractions stacked, as on the other sheets
+        c = re.sub(r'(?<=\d[a-z]) ([+\u2212]) (?=\d)', '\u00a0\\1\u00a0', c)                # "3k + 5" stays on one line
+        h = top * hs[n]; m = re.search(r'<svg\b[^>]*viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"', c)
+        if m:                                                      # the picture fills the room under the words and over the answer line
+            w0, h0 = float(m.group(1)), float(m.group(2)); side = 'mstep' in c[:200]; lines = len(re.findall(r'<p class="[^"]*frame', c)) + .85 * len(re.findall(r'<p class="big', c))
+            c = c.replace('<div class="vis">', '<div class="vis" style="min-height:0 !important">', 1)
+            room = h - 70 - (95 if side else 0) - 66 * lines - (35 if not n else 0) - (15 if 'sfrac' in c[:400] else 0); s = min(room / h0, (290 if side else 640) / w0)
+            c = size_as(c, f'<svg style="width:{w0 * s:.3f}px;height:{h0 * s:.3f}px">')
+        out += f'<div style="height:{h:.3f}px" data-bi="{n}" class="blk  grow">' + (title if not n else '') + f'<div class="row ">{c}</div></div>'
+    return x[:a] + out + '</div>' + x[z:]
+
+
 def add_steps(path, steps):
     """new problems at the end of a steps-write file; the rest of the file stays as it is, letter for letter"""
     t = open(path, encoding='utf-8').read(); i = t.rstrip().rindex('}'); head = t[:i].rstrip()
@@ -129,6 +162,10 @@ def add_steps(path, steps):
 def set_guide3(path, new):
     """say, ask and look for of the slides {slide number: line}; the other slides' lines stay as they are"""
     t = open(path, encoding='utf-8').read(); d = json.loads(t)
+    more = [n for n in sorted(new) if n > max(e['n'] for e in d['slides'])]          # slides that were added at the end
+    if more:
+        d['slides'] += [{'n': n, 'say': new[n]['say'], 'ask': new[n]['ask'], 'look_for': {'right': new[n]['right'], 'mistake': new[n]['mistake']}} for n in more]
+        t = json.dumps(d, ensure_ascii=False, indent=1) + ('\n' if t.endswith('\n') else ''); new = {n: v for n, v in new.items() if n not in more}
     for e in d['slides']:
         v = new.get(e['n'])
         if not v: continue
@@ -141,6 +178,23 @@ def set_guide3(path, new):
             if v: e.update(say=v['say'], ask=v['ask']); e.setdefault('look_for', {}).update(right=v['right'], mistake=v['mistake'])
         t = json.dumps(d, ensure_ascii=False, indent=1) + '\n'
     assert json.loads(t) == d; open(path, 'w', encoding='utf-8').write(t)
+
+
+def make_room(slug, at, m):
+    """m new slides come before slide number `at`: that slide and the ones after it move down in guide3 and in the Materials lines"""
+    p = os.path.join(LES, 'guide3', slug + '.json')
+    def g3(d):
+        for e in d['slides']: e['n'] += m if e['n'] >= at else 0
+        d['slides'] = sorted(d['slides'] + [{'n': at + i, 'say': '', 'ask': '', 'look_for': {'right': '', 'mistake': ''}} for i in range(m)], key=lambda e: e['n'])
+    edit_json(p, g3)
+    import materials_problems as MP
+    f = os.path.join(MP.OUT, slug.split('-')[0] + '.json'); d = json.load(open(f, encoding='utf-8')); e = d['lessons'].get(slug)
+    if not e: return
+    def new(q): return re.sub(r'\(slide (\d+)\)', lambda x: f'(slide {int(x[1]) + (m if int(x[1]) >= at else 0)})', q)
+    e['problems'] = {new(q): v for q, v in e['problems'].items()}
+    for k in ('none', 'guessed'):
+        if k in e: e[k] = [new(q) for q in e[k]]
+    open(f, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')) + '\n')
 
 
 def flat(n):
@@ -160,6 +214,26 @@ def apply(slug, d, L):
     R.GRADE = R2.GRADE = L['grade']
     extra = os.path.join(LES, slug, 'extra.html'); x = open(extra, encoding='utf-8').read() if os.path.exists(extra) else ''; x0 = x
     steps, g3, says, tiers = {}, {}, {}, {}
+    if d.get('fresh'):                                              # a lesson with no Extra Practice slides: they come after the exit ticket
+        blank = f'<section data-sec="You Do"><div class="bar"><span>Extra Practice</span><small>{H.escape(L["title"], quote=False)}</small></div></section>'
+        z = SLIDE_END.search(t).end(); t = t[:z] + ''.join('\n' + blank for _ in d['items']) + t[z:]
+        for v in (gs, gi, notes): v += [''] * len(d['items'])
+        ps = [(L['youdo'][first + n], f'youdo-{first + n}') for n in range(len(d['items']))]
+        x = fresh_page(x, ps, d.get('h') or [1 / len(ps)] * len(ps))
+        for name, v in (('extra', 'extra.pdf'), ('extraHtml', 'extra.html')): t = put(t, name, v)
+    if d.get('more'):                                               # 1 Extra Practice problem: the new ones come before it
+        old = [m for m in SEC.finditer(t) if bar(m.group(0)).startswith('Extra Practice')]; m = len(d['items'])
+        if len(old) != 1: raise ValueError(f'{len(old)} Extra Practice slides, not 1')
+        i = [s.start() for s in SEC.finditer(t)].index(old[0].start()); s = old[0].group(0)
+        blank = f'<section data-sec="You Do">{re.search(r"<div class=.bar.*?</div>", s, re.S).group(0)}</section>\n'
+        t = t[:old[0].start()] + blank * m + re.sub(r'(<b class="badge[^>]*>)1</b>', rf'\g<1>{m + 1}</b>', s, count=1) + t[old[0].end():]
+        for v in (gs, gi, notes): v[i:i] = [''] * m
+        for o in gp.values():
+            if xp_label(o, 0): o['label'] = o['label'].replace('Extra Practice 1', f'Extra Practice {m + 1}', 1)
+        cells = [x[a:b] for a, b in (cell_at(x, q) for q in re.findall(r'data-q="([^"]+)"', x))]
+        ps = [(L['youdo'][first + n], f'youdo-{first + n}') for n in range(m)]
+        x = fresh_page(x, ps, d.get('h') or [1 / (m + len(cells))] * (m + len(cells)), cells)
+        make_room(slug, i + 1, m)
     ss = list(SEC.finditer(t)); xs = [i for i, m in enumerate(ss) if bar(m.group(0)).startswith('Extra Practice')]
     new = {}
     for n, it in enumerate(d['items']):
@@ -169,12 +243,13 @@ def apply(slug, d, L):
         body = s['html'] if isinstance(s, dict) else s
         js = re.search(r'--js:(clamp\([^)]*\))', was)              # the digit boxes keep the size of this lesson's slides
         if js: body = re.sub(r'--js:clamp\([^)]*\)', '--js:' + js.group(1), body)
+        if it.get('frame'): body = re.sub(r'(<div class="frame[^"]*">).*?(</div>)', lambda m: m[1] + it['frame'] + m[2], body, count=1, flags=re.S)
         new[i] = body
         g = it['guide'].replace(f'&quot;key&quot;: &quot;{old}&quot;', f'&quot;key&quot;: &quot;{q}&quot;')
         gs[i], gi[i], notes[i] = g, R.student_line(p), flat(R.teacher_notes(p))
         o = gp.get(old)
         if o and xp_label(o, k): o['label'] = f"We Do {int(old[5:]) + 1}"
-        gp[q] = {'label': f'Extra Practice {k + 1}', 'sec': 'You Do', 'html': g, 'intro': gi[i]}
+        gp[q] = {'label': f'Extra Practice {k + 1}' + (' ' + '★' * p['stars'] if d.get('more') and p.get('stars') else ''), 'sec': 'You Do', 'html': g, 'intro': gi[i]}
         steps[q], g3[i + 1] = it['steps'], it['g3']
         key = SS.key(g); sec = SS.sections(g); m = re.search(r'Students say: “(.*?)”', sec.get('ELL access', ''))
         if m: says[key] = m.group(1)

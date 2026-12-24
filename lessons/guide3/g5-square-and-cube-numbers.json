@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "Find 9 squared.",
+   "ask": "What does the small 2 mean?",
+   "look_for": {
+    "right": "81",
+    "mistake": "Writes 18: multiplies 9 by 2."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find the value on each side. Write the sign.",
+   "ask": "What does 3 cubed mean?",
+   "look_for": {
+    "right": "5² < 3³ (25 < 27); 1² = 1³ (1 = 1)",
+    "mistake": "Writes >: compares 5 and 3, not the values."
+   }
+  },
+  {
+   "n": 26,
    "say": "Now try this one on your own.",
    "ask": "What is the answer?",
    "look_for": {

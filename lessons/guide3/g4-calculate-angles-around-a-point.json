@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "Find angle d.",
+   "ask": "How many degrees are in a full turn?",
+   "look_for": {
+    "right": "235",
+    "mistake": "Writes 55: uses 180°, a straight line."
+   }
+  },
+  {
+   "n": 25,
+   "say": "2 angles are known. Find angle m.",
+   "ask": "What do we do with 85 and 110 first?",
+   "look_for": {
+    "right": "165 (85 + 110 = 195; 360 − 195 = 165)",
+    "mistake": "Writes 250: takes away only 1 known angle."
+   }
+  },
+  {
+   "n": 26,
    "say": "The same letter means the same size, so halve what is left.",
    "ask": "What is angle c?",
    "look_for": {

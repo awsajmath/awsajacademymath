@@ -1,0 +1,384 @@
+{
+ "id": "G4_Add_whole_numbers_more_than_four_digits",
+ "module": "g4_add_whole_numbers_more_than_four_digits",
+ "fresh": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=2, prompt=\"Add. Use the columns.\", svg=colpic(36748, 25167), a=\"61,915\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 36748, &quot;b&quot;: 25167, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we add with 3 exchanges.</p><h4>Teaching point</h4><p>8 + 7 = 15 ones: write 5, exchange 1 ten. 4 + 6 + 1 = 11 tens: write 1, exchange 1 hundred. 7 + 1 + 1 = 9 hundreds. 6 + 5 = 11 thousands: exchange 1 ten thousand. 61,915.</p><h4>How to do it</h4><ol><li>Ones and tens: exchange.</li><li>Hundreds: add the 1. No exchange.</li><li>Thousands: exchange. Finish: 61,915.</li></ol><h4>Tell students</h4><p>“10 or more? Exchange.”</p><h4>ELL access</h4><p>Students say: “10 or more: / I *exchange* 10 for 1. | 36,748 + 25,167 = [61,915].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the ones, 8 + 7 = 15, are done with the 1 ten written. Student adds the rest.</p><h4>Watch for</h4><p>Writing 51,805 (no exchanged 1s added). Response: “You exchanged 1. Add it in.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 36748, &quot;b&quot;: 25167, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;36,748&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;25,167&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 36,748 and 25,167 with place value counters, one row under the other.</li><li>Push each column together, starting with the ones.</li><li>Exchange in the ones, tens and thousands: 10 counters become 1 counter in the next column.</li><li>Read the total: 61,915.</li></ol><h5>Visual</h5><ol><li>Draw headed columns (TTh Th H T O). Write 36,748 over 25,167, ones under ones.</li><li>Add each column from the right. Write an exchanged 1 small under the next column.</li></ol><h5>Teacher words</h5><p>“We add ones to ones and tens to tens. 10 of one place make 1 of the next place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 36748, &quot;b&quot;: 25167, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;36,748&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [36748, 25167], &quot;answer&quot;: 61915}]\"></div>",
+   "steps": {
+    "goal": "We find: 36,748 + 25,167.",
+    "steps": [
+     "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+     "Tens: 4 + 6 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+     "Hundreds: 7 + 1 + the exchanged 1 = 9. Write 9.",
+     "Thousands: 6 + 5 = 11. Write 1. Exchange 10 thousands for 1 ten thousand.",
+     "Ten thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
+     "So 36,748 + 25,167 = 61,915."
+    ],
+    "why": "10 in one column makes 1 in the next column. We exchange.",
+    "say": [
+     "Line up the ones.",
+     "Start with the ones.",
+     "10 or more: exchange 10 for 1.",
+     "36,748 + 25,167 = 61,915."
+    ],
+    "answer": "36,748 + 25,167 = 61,915."
+   },
+   "g3": {
+    "say": "Start with the ones. Exchange when you have 10 or more.",
+    "ask": "In which columns do we exchange?",
+    "right": "61,915",
+    "mistake": "Writes 51,805: does not add the exchanged 1s."
+   },
+   "materials": "49 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "cq(\"Add. Use the column method.\", \"184,250 + 63,980 =\", \"248,230\", stars=2)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 184250, &quot;b&quot;: 63980, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we add a 6-digit number and a 5-digit number.</p><h4>Teaching point</h4><p>Line up the ones. 5 + 8 = 13 tens, 2 + 9 + 1 = 12 hundreds, 4 + 3 + 1 = 8 thousands, 8 + 6 = 14 ten thousands, 1 + 1 = 2 hundred thousands: 248,230.</p><h4>How to do it</h4><ol><li>Write 63,980 under 184,250, ones under ones.</li><li>Add from the ones. Exchange in the tens, hundreds and ten thousands.</li><li>248,230.</li></ol><h4>Tell students</h4><p>“Line up the ones first.”</p><h4>ELL access</h4><p>Students say: “*Ones under ones*. / I start with the ones. | 184,250 + 63,980 = [248,230].”</p><h4>Tier 2-3 access</h4><p>Partly done: 63,980 is written under 184,250, ones under ones. Student adds with exchanges.</p><h4>Watch for</h4><p>Lining up the 6 of 63,980 under the 1. Response: “Is the 6 worth 6 hundred thousands? Ones under ones.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 184250, &quot;b&quot;: 63980, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;184,250&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;63,980&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 184,250 and 63,980 with place value counters, one row under the other.</li><li>Push each column together, starting with the ones.</li><li>Exchange in the tens, hundreds and ten thousands: 10 counters become 1 counter in the next column.</li><li>Read the total: 248,230.</li></ol><h5>Visual</h5><ol><li>Draw headed columns (HTh TTh Th H T O). Write 184,250 over 63,980, ones under ones.</li><li>Add each column from the right. Write an exchanged 1 small under the next column.</li></ol><h5>Teacher words</h5><p>“We add ones to ones and tens to tens. 10 of one place make 1 of the next place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 184250, &quot;b&quot;: 63980, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;184,250&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [184250, 63980], &quot;answer&quot;: 248230}]\"></div>",
+   "steps": {
+    "goal": "We find: 184,250 + 63,980.",
+    "steps": [
+     "Ones: 0 + 0 = 0. Write 0.",
+     "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+     "Hundreds: 2 + 9 + the exchanged 1 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+     "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
+     "Ten thousands: 8 + 6 = 14. Write 4. Exchange 10 ten thousands for 1 hundred thousand.",
+     "Hundred thousands: 1 + the exchanged 1 = 2. Write 2.",
+     "So 184,250 + 63,980 = 248,230."
+    ],
+    "why": "10 in one column makes 1 in the next column. We exchange.",
+    "say": [
+     "Line up the ones.",
+     "Start with the ones.",
+     "10 or more: exchange 10 for 1.",
+     "184,250 + 63,980 = 248,230."
+    ],
+    "answer": "184,250 + 63,980 = 248,230."
+   },
+   "g3": {
+    "say": "Write the numbers in columns, ones under ones.",
+    "ask": "Which digit goes under the 0 ones?",
+    "right": "248,230",
+    "mistake": "Writes 824,050: lines up the numbers on the left."
+   },
+   "materials": "46 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-0",
+   "k": 2,
+   "item": "dict(stars=3, prompt=\"A museum has 47,385 visitors in May. It has 38,940 visitors in June. Find how many visitors come in total.\", work=fr(\"{B} visitors\"), a=\"86,325 visitors\", multistep=True)",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 47385, &quot;b&quot;: 38940, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find a total.</p><h4>Teaching point</h4><p>We join 2 parts, so we add: 47,385 + 38,940 = 86,325 visitors.</p><h4>How to do it</h4><ol><li>Line up the ones.</li><li>Add. Exchange in the tens, hundreds and thousands.</li><li>86,325 visitors.</li></ol><h4>Tell students</h4><p>“We join 2 parts to find the total, so we add.”</p><h4>ELL access</h4><p>Students say: “*Total* means add. / Ones under ones. | 47,385 + 38,940 = [86,325]. / [86,325] visitors come in total.”</p><h4>Tier 2-3 access</h4><p>Partly done: 38,940 is written under 47,385, ones under ones. Student adds with exchanges.</p><h4>Watch for</h4><p>Writing 75,225 (no exchanged 1s added). Response: “You exchanged 1. Add it in.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 47385, &quot;b&quot;: 38940, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;47,385&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;38,940&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 47,385 and 38,940 with place value counters, one row under the other.</li><li>Push each column together, starting with the ones.</li><li>Exchange in the tens, hundreds and thousands: 10 counters become 1 counter in the next column.</li><li>Read the total: 86,325.</li></ol><h5>Visual</h5><ol><li>Draw headed columns (TTh Th H T O). Write 47,385 over 38,940, ones under ones.</li><li>Add each column from the right. Write an exchanged 1 small under the next column.</li><li>Bar model: 47,385 and 38,940 make the total.</li></ol><h5>Teacher words</h5><p>“We add ones to ones and tens to tens. 10 of one place make 1 of the next place.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: 47385, &quot;b&quot;: 38940, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: &quot;47,385&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [47385, 38940], &quot;answer&quot;: 86325}]\"></div>",
+   "steps": {
+    "goal": "We find: how many visitors come in total.",
+    "steps": [
+     "Read the story two times.",
+     "The parts are 47,385 and 38,940. The total is the whole.",
+     "Add the parts: write 47,385 + 38,940 in columns, ones under ones.",
+     "So 47,385 + 38,940 = 86,325. 86,325 visitors come in total."
+    ],
+    "why": "We join 2 parts to find the whole, so we add.",
+    "say": [
+     "Total means add the parts.",
+     "Line up the ones.",
+     "86,325 visitors come in total."
+    ],
+    "answer": "86,325 visitors come in total.",
+    "pic": {
+     "make": [
+      [
+       "Build 47,385 with counters. Build 38,940 under it. Line up the ones.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 4,
+          "Th": 7,
+          "H": 3,
+          "T": 8,
+          "O": 5
+         },
+         {
+          "TTh": 3,
+          "Th": 8,
+          "H": 9,
+          "T": 4,
+          "O": 0
+         }
+        ]
+       }
+      ],
+      [
+       "Push each column together. Look for 10 or more: tens, hundreds and thousands.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 7,
+          "Th": 15,
+          "H": 12,
+          "T": 12,
+          "O": 5
+         }
+        ]
+       }
+      ],
+      [
+       "Exchange 10 tens for 1 hundred.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 7,
+          "Th": 15,
+          "H": 13,
+          "T": 2,
+          "O": 5
+         }
+        ],
+        "add": {
+         "H": 1
+        }
+       }
+      ],
+      [
+       "Exchange 10 hundreds. Then exchange 10 thousands. Read the total.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 7,
+          "Th": 15,
+          "H": 13,
+          "T": 2,
+          "O": 5
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 47,385 and 38,940.",
+       {
+        "k": "story",
+        "nums": [
+         "47,385 in May",
+         "38,940 in June"
+        ],
+        "q": "How many visitors come in total?"
+       }
+      ],
+      [
+       "Draw one bar with 2 parts: May and June. The whole is ?.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            47385,
+            "47,385",
+            "o"
+           ],
+           [
+            38940,
+            "38,940",
+            "g"
+           ]
+          ],
+          "top": "?",
+          "under": [
+           [
+            0,
+            0,
+            "May"
+           ],
+           [
+            1,
+            1,
+            "June"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Line up the ones. 5 + 0 = 5. 8 + 4 = 12: write 2 and exchange 10 tens for 1 hundred.",
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "47,385",
+         "38,940"
+        ],
+        "ans": "25",
+        "carry": {
+         "2": "1"
+        },
+        "heads": true
+       }
+      ],
+      [
+       "So add the hundreds, the thousands and the ten thousands. Write the total.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             47385,
+             "47,385",
+             "o"
+            ],
+            [
+             38940,
+             "38,940",
+             "g"
+            ]
+           ],
+           "top": "?",
+           "under": [
+            [
+             0,
+             0,
+             "May"
+            ],
+            [
+             1,
+             1,
+             "June"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "col",
+         "op": "+",
+         "rows": [
+          "47,385",
+          "38,940"
+         ],
+         "ans": "?"
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "story",
+       "nums": [
+        "47,385 in May",
+        "38,940 in June"
+       ],
+       "q": "How many visitors come in total?"
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           47385,
+           "47,385",
+           "o"
+          ],
+          [
+           38940,
+           "38,940",
+           "g"
+          ]
+         ],
+         "top": "?",
+         "under": [
+          [
+           0,
+           0,
+           "May"
+          ],
+          [
+           1,
+           1,
+           "June"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "+",
+       "rows": [
+        "47,385",
+        "38,940"
+       ],
+       "ans": "?",
+       "heads": true
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            47385,
+            "47,385",
+            "o"
+           ],
+           [
+            38940,
+            "38,940",
+            "g"
+           ]
+          ],
+          "top": "?",
+          "under": [
+           [
+            0,
+            0,
+            "May"
+           ],
+           [
+            1,
+            1,
+            "June"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "col",
+        "op": "+",
+        "rows": [
+         "47,385",
+         "38,940"
+        ],
+        "ans": "?"
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find how many visitors come in total.",
+    "ask": "Do we join the parts or take away?",
+    "right": "86,325 visitors",
+    "mistake": "Writes 75,225: does not add the exchanged 1s."
+   },
+   "materials": "51 place value counters, 1 place value chart"
+  }
+ ]
+}

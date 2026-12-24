@@ -219,6 +219,24 @@
   },
   {
    "n": 25,
+   "say": "Write the missing numbers. Are the fractions equivalent?",
+   "ask": "2 times what makes 6?",
+   "look_for": {
+    "right": "× 3 and × 3. Yes.",
+    "mistake": "Writes + 4 and + 10: adds, does not multiply."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Divide to check. Write the missing numbers.",
+   "ask": "Did you check the top and the bottom?",
+   "look_for": {
+    "right": "÷ 3 and ÷ 4. No.",
+    "mistake": "Circles Yes: checks only the top."
+   }
+  },
+  {
+   "n": 27,
    "say": "Check both arrows for each fraction.",
    "ask": "Which fractions are equivalent to 5/7?",
    "look_for": {

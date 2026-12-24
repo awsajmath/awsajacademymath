@@ -25,6 +25,8 @@
   "6aa23c08b2": "Give the first step: 16/20 = 4/5 (÷ 4 top and bottom) is written. Student does 20/25, ÷ 5 top and bottom.",
   "bb559c851b": "Give the first step: 9/12 = 3/4 is written. Student checks 18/24 and 12/15 only.",
   "289acdba90": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "242576c770": "Choice of 2: show only 10/14 and 6/8. Ask, which is both × 2?"
+  "242576c770": "Choice of 2: show only 10/14 and 6/8. Ask, which is both × 2?",
+  "fab95062e9": "Give the first step: × 3 is written on the top arrow. Student checks the bottom.",
+  "25c633a741": "Give the first step: ÷ 3 is written on the top arrow. Student checks the bottom."
  }
 }

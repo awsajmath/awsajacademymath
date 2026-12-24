@@ -25,6 +25,8 @@
   "b60db218fc": "Partly done: 190 + 65 = 255 is written. Student adds 48, then subtracts from 360.",
   "eca2b45477": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "cafa29ffa3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "cae3df48e1": "Give the first step: 360 − 220 = 140 is written. Student halves 140."
+  "cae3df48e1": "Give the first step: 360 − 220 = 140 is written. Student halves 140.",
+  "8e1ab9017c": "Give the first step: 360 − 125 is written. Student takes away.",
+  "3b1a98ce6e": "Give the first step: 85 + 110 = 195 is written. Student takes it away from 360."
  }
 }

@@ -1,0 +1,495 @@
+{
+ "id": "G5_Form_equations",
+ "module": "g5_form_equations",
+ "more": true,
+ "h": [
+  0.36,
+  0.3,
+  0.34
+ ],
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"1 cube is x. 1 counter is 1. Write the equation.\", svg=xcubes(3, 2, total=\"= 17\"), work=fr(\"{B} = 17\"), a=\"3x + 2 = 17\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;balance&quot;}]\"></div><h4>Introduce</h4><p>In this problem we write what we see.</p><h4>Teaching point</h4><p>3 cubes are 3x. 2 counters are 2. Together they are 17: 3x + 2 = 17.</p><h4>How to do it</h4><ol><li>3 cubes: 3x.</li><li>2 counters: + 2.</li><li>Write = 17: 3x + 2 = 17.</li></ol><h4>ELL access</h4><p>Students say: “I see [3] cubes / and [2] counters. | The *equation* is / 3x + 2 = 17.”</p><h4>Tier 2-3 access</h4><p>Give the first step: 3x is written. Student adds the counters and the = sign.</p><h4>Watch for</h4><p>Writing 5x = 17. Response: “Is a counter x or 1?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 17, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;, 2]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give 3 cubes, 2 counters and a card with 17.</li><li>Write x on each cube.</li><li>Say it: 3 cubes add 2 is the same as 17. Write it.</li></ol><h5>Visual</h5><ol><li>Draw a bar: x, x, x and 2. Write 17 on top.</li></ol><h5>Teacher words</h5><p>“Count the cubes. Count the counters. They make 17.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;balance&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 17, &quot;parts&quot;: [&quot;x&quot;, &quot;x&quot;, &quot;x&quot;, 2]}, {&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 3 + 2&quot;, &quot;inputs&quot;: [5]}]\"></div>",
+   "steps": {
+    "goal": "We find: the equation for the picture.",
+    "steps": [
+     "3 cubes of x: 3 × x. We write 3x.",
+     "2 counters of 1: add 2.",
+     "All of it is 17. Write = 17.",
+     "So the equation is 3x + 2 = 17."
+    ],
+    "why": "The = sign says the cubes and the counters are the same as 17.",
+    "say": [
+     "3 cubes are 3x.",
+     "2 counters are 2.",
+     "Together they are 17."
+    ],
+    "answer": "3x + 2 = 17.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 3 cards with x and 2 cards with 1.",
+       {
+        "k": "cards",
+        "items": [
+         "x",
+         "x",
+         "x",
+         "1",
+         "1"
+        ],
+        "w": 5
+       }
+      ],
+      [
+       "Put them on a balance. Put 17 on the other side. It is level.",
+       {
+        "k": "bal",
+        "l": [
+         "x",
+         "x",
+         "x",
+         "1",
+         "1"
+        ],
+        "r": [
+         "17"
+        ]
+       }
+      ],
+      [
+       "Say what is on each side. Use “is equal to” for the balance.",
+       {
+        "k": "bal",
+        "l": [
+         "x",
+         "x",
+         "x",
+         "1",
+         "1"
+        ],
+        "r": [
+         "17"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Count the cubes and the counters in the picture.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a bar with a part for each cube and a part for the 2 counters. The whole is 17.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            2,
+            "2",
+            "g"
+           ]
+          ],
+          "top": "17"
+         }
+        ]
+       }
+      ],
+      [
+       "So write 3 of x in a short way. Add 2. Write = 17.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             5,
+             "x",
+             "o"
+            ],
+            [
+             5,
+             "x",
+             "o"
+            ],
+            [
+             5,
+             "x",
+             "o"
+            ],
+            [
+             2,
+             "2",
+             "g"
+            ]
+           ],
+           "top": "17"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? + 2 = 17"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           5,
+           "x",
+           "o"
+          ],
+          [
+           5,
+           "x",
+           "o"
+          ],
+          [
+           5,
+           "x",
+           "o"
+          ],
+          [
+           2,
+           "2",
+           "g"
+          ]
+         ],
+         "top": "17"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            5,
+            "x",
+            "o"
+           ],
+           [
+            2,
+            "2",
+            "g"
+           ]
+          ],
+          "top": "17"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "? + 2 = 17"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "1 cube is x. 1 counter is 1. Write the equation. // [3x + 2] = 17",
+    "fill": [
+     "3x"
+    ]
+   },
+   "g3": {
+    "say": "Look at the cubes and the counters. Write the equation.",
+    "ask": "How do we write 3 cubes of x?",
+    "right": "3x + 2 = 17",
+    "mistake": "Writes 5x = 17: counts the counters as x."
+   },
+   "materials": "3 linking cubes, 2 counters"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"Mona has m stickers. She gives away 8 stickers. 15 stickers are left. Write the equation.\", work=fr(\"{B} = 15\"), a=\"m − 8 = 15\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;m&quot;, &quot;parts&quot;: [8, 15]}]\"></div><h4>Introduce</h4><p>In this problem we write a story as an equation.</p><h4>Teaching point</h4><p>Start with m. Give away 8: m − 8. 15 are left: m − 8 = 15.</p><h4>How to do it</h4><ol><li>Start: m.</li><li>Gives away 8: − 8.</li><li>Left: = 15. m − 8 = 15.</li></ol><h4>ELL access</h4><p>Students say: “I read the story / *in order*. | Start with m. Take away [8]. / It is equal to [15].”</p><h4>Tier 2-3 access</h4><p>Give the first step: m − is written. Student writes the number and the = sign.</p><h4>Watch for</h4><p>Writing 8 − m = 15. Response: “What does Mona have first? Start with it.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;m&quot;, &quot;parts&quot;: [8, 15]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Give a paper bag and counters.</li><li>The bag has m stickers. Take 8 out.</li><li>Say what is left: 15. Write it in order.</li></ol><h5>Visual</h5><ol><li>Draw a bar for m. Mark 8 given away and 15 left.</li></ol><h5>Teacher words</h5><p>“Tell the story in order: start, give away, left.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;m&quot;, &quot;parts&quot;: [8, 15]}, {&quot;k&quot;: &quot;balance&quot;}, {&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u2212 8&quot;, &quot;inputs&quot;: [23]}]\"></div>",
+   "steps": {
+    "goal": "We find: the equation for the story.",
+    "steps": [
+     "Mona has m stickers at the start.",
+     "Mona gives away 8. Take away 8: m − 8.",
+     "15 are left. Write = 15.",
+     "So the equation is m − 8 = 15."
+    ],
+    "why": "We write the story in order: start, take away, what is left.",
+    "say": [
+     "Start with m.",
+     "Take away 8.",
+     "It is equal to 15."
+    ],
+    "answer": "m − 8 = 15.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take a bag. Write m on it. This is all the stickers.",
+       {
+        "k": "cards",
+        "items": [
+         "m"
+        ],
+        "w": 1
+       }
+      ],
+      [
+       "Take out 8 counters. Mona gives them away.",
+       {
+        "k": "grp",
+        "n": 2,
+        "each": [
+         8,
+         15
+        ],
+        "names": [
+         "gives away 8",
+         "15 left"
+        ]
+       }
+      ],
+      [
+       "Say the story in order. What is first? What happens? What is left?",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "m",
+          "start"
+         ],
+         [
+          "8",
+          "gives away"
+         ],
+         [
+          "15",
+          "left"
+         ]
+        ],
+        "w": 3
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle m, 8 and 15.",
+       {
+        "k": "story",
+        "nums": [
+         "m stickers",
+         "gives away 8",
+         "15 are left"
+        ],
+        "q": "Write the equation."
+       }
+      ],
+      [
+       "Draw a bar for m. Cross out 8. 15 are left.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            15,
+            "15 left",
+            "g"
+           ],
+           [
+            8,
+            "8",
+            "w",
+            "x"
+           ]
+          ],
+          "top": "m"
+         }
+        ]
+       }
+      ],
+      [
+       "So write it in order. Start with m.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             15,
+             "15 left",
+             "g"
+            ],
+            [
+             8,
+             "8",
+             "w",
+             "x"
+            ]
+           ],
+           "top": "m"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? − ? = 15"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "story",
+       "nums": [
+        "m stickers",
+        "gives away 8",
+        "15 are left"
+       ],
+       "q": "Write the equation."
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           15,
+           "?",
+           "g"
+          ],
+          [
+           8,
+           "8",
+           "w",
+           "x"
+          ]
+         ],
+         "top": "m"
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           15,
+           "15 left",
+           "g"
+          ],
+          [
+           8,
+           "8",
+           "w",
+           "x"
+          ]
+         ],
+         "top": "m"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            15,
+            "15 left",
+            "g"
+           ],
+           [
+            8,
+            "8",
+            "w",
+            "x"
+           ]
+          ],
+          "top": "m"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "? − ? = 15"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Mona has m stickers. She gives away 8 stickers. 15 stickers are left. Write the equation. // [m − 8] = 15",
+    "fill": [
+     "m",
+     "8"
+    ]
+   },
+   "g3": {
+    "say": "Read the story in order. Write the equation.",
+    "ask": "What does m stand for?",
+    "right": "m − 8 = 15",
+    "mistake": "Writes 8 − m = 15: puts the numbers in the wrong order."
+   },
+   "materials": "23 counters, 1 paper bag",
+   "frame": "<span class=\"sbox\" style=\"display:inline-block;width:4em;height:1em;border:3px solid #111;border-radius:4px;vertical-align:middle;margin:0 .12em;background:#fff\"></span> = 15"
+  }
+ ]
+}

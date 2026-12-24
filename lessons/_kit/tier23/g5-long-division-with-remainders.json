@@ -25,6 +25,8 @@
   "d2c78ab639": "Give the first step: 650 ÷ 15 = 43 r 5 is written. Student rounds up, then multiplies by 12.",
   "c63534f5c8": "Give the first step: 1,571 − 3 = 1,568 is written. Student tries 30 × 49, then 32 × 49.",
   "104511142f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "0d4277f312": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "0d4277f312": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4d5cf43f4b": "Give the first step: 5 is written over the 8 and 65 under 68. Student finishes.",
+  "368e0ebf82": "Give the first step: 430 ÷ 16 = 26 r 14 is written. Student decides: round up or round down."
  }
 }

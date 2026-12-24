@@ -517,5 +517,56 @@
    ]
   },
   "fill": ["40", "26"]
+ },
+ "youdo-8": {
+  "goal": "We find: how much Noor pays.",
+  "steps": [
+   "Read the story two times.",
+   "2 notebooks: 2 × QR 6.25 = QR 12.50.",
+   "Then add the bag: QR 34.",
+   "So 12.50 + 34 = 46.50. Noor pays QR 46.50."
+  ],
+  "why": "Noor buys 3 things. First we find the cost of the notebooks. Then we add the bag.",
+  "say": [
+   "2 notebooks cost QR 12.50.",
+   "Then add the bag.",
+   "Noor pays QR 46.50."
+  ],
+  "answer": "Noor pays QR 46.50.",
+  "pic": {"make": [["Make QR 6.25 with play money. This is 1 notebook.", {"k": "gk", "p": [["mon", ["n5", "n1", "c25"], {}], ["t", "QR 6.25", "b", 30]]}], ["Make QR 6.25 again. 2 notebooks cost QR 12.50.", {"k": "gk", "p": [["mon", ["n5", "n1", "c25", "n5", "n1", "c25"], {}], ["t", "2 × QR 6.25 = QR 12.50", "b", 30]]}], ["Put QR 34 for the bag next to it. Count all the money.", {"k": "gk", "p": [["mon", ["n10", "n1", "n1", "c50"], {}], ["mon", ["n10", "n10", "n10", "n1", "n1", "n1", "n1"], {}], ["t", "QR 12.50 + QR 34 = ?", "r", 30]]}]], "see": [["Read the story two times. Circle 2 notebooks, QR 6.25 and QR 34.", {"k": "story", "nums": ["2 notebooks", "QR 6.25", "QR 34"], "q": "How much does Noor pay?"}], ["Draw a bar with 3 parts: 2 notebooks and 1 bag. The whole is ?.", {"k": "bar", "rows": [{"parts": [[10, "6.25", "o"], [10, "6.25", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 1, "notebooks"], [2, 2, "bag"]]}]}], ["2 notebooks: 2 × 6.25 = 12.50.", [{"k": "bar", "rows": [{"parts": [[10, "6.25", "o"], [10, "6.25", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 1, "12.50"], [2, 2, "bag"]]}]}, {"k": "eq", "rows": ["2 × 6.25 = 12.50"]}]], ["So add the bag. Line up the decimal points. Write how much Noor pays.", [{"k": "bar", "rows": [{"parts": [[20, "12.50", "o"], [34, "34", "g"]], "top": "QR ?", "under": [[0, 0, "notebooks"], [1, 1, "bag"]]}]}, {"k": "col", "op": "+", "rows": ["12.50", "34.00"], "ans": "?"}]]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the area of the grass in m².",
+  "steps": [
+   "Area of the garden: 12 × 7 = 84 m².",
+   "1/4 of 84: 84 ÷ 4 = 21.",
+   "3/4 is 3 of these parts.",
+   "So 3 × 21 = 63. The grass is 63 m²."
+  ],
+  "why": "The grass is 3 of the 4 equal parts of the garden.",
+  "say": [
+   "The garden is 84 square meters.",
+   "1 fourth is 21.",
+   "3 fourths is 63."
+  ],
+  "answer": "The grass is 63 m².",
+  "pic": {"make": [["Make the garden with square tiles: 7 rows of 12. 1 tile is 1 m².", {"k": "arr", "r": 7, "c": 12, "as": "sq"}], ["Share the garden into 4 equal parts. Each part has 3 columns of 7. That is 21 tiles.", {"k": "arr", "r": 7, "c": 12, "as": "sq", "cuts": [3, 6, 9]}], ["The grass is 3 of the 4 parts. Count the tiles in 3 parts.", {"k": "bar", "rows": [{"n": [4, 21, "21", "g"], "shade": 3, "under": [[0, 2, "grass"]]}]}]], "see": [["Read the story two times. Circle 12 m, 7 m and 3/4.", {"k": "story", "nums": ["12 m long", "7 m wide", "3/4 is grass"], "q": "Find the area of the grass."}], ["The area of the garden is 12 × 7 = 84 m².", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["12 × 7 = 84"]}]], ["Draw a bar for 84. Cut it into 4 equal parts. 84 ÷ 4 = 21.", {"k": "bar", "rows": [{"top": "84 m²", "n": [4, 21, "21", "w"]}]}], ["So the grass is 3 parts. Write 3 × 21.", [{"k": "bar", "rows": [{"top": "84 m²", "n": [4, 21, "21", "g"], "shade": 3, "under": [[0, 2, "? m²"]]}]}, {"k": "eq", "rows": ["3 × 21 = ?"]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We find: how many grams of rice are left.",
+  "steps": [
+   "Make the units the same: 5 kg = 5,000 g.",
+   "Find the rice used: 6 × 450 = 2,700 g.",
+   "Take the rice used away from 5,000 g.",
+   "So 5,000 − 2,700 = 2,300. 2,300 g of rice are left."
+  ],
+  "why": "The cook uses 450 g on every one of the 6 days. We take all of it away from 5,000 g.",
+  "say": [
+   "5 kilograms is 5,000 grams.",
+   "6 days use 2,700 grams.",
+   "2,300 grams are left."
+  ],
+  "answer": "2,300 g of rice are left.",
+  "pic": {"make": [["Make 5 kg with counters: 5 thousands. 5 kg = 5,000 g.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 5}]}], ["Exchange 1 thousand for 10 hundreds. Now you can take hundreds away.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 10}]}], ["6 days use 2,700 g. Take away 2 thousands and 7 hundreds. Count what is left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 2, "H": 3}]}]], "see": [["Read the story two times. Circle 5 kg, 450 g and 6 days.", {"k": "story", "nums": ["5 kg", "450 g each day", "6 days"], "q": "How many grams of rice are left?"}], ["The units are different. Change kg to g: 5 kg = 5,000 g.", {"k": "bar", "rows": [{"top": "5,000 g", "n": [5, 1000, "1 kg", "w"]}]}], ["Find the rice used in 6 days: 6 × 450 = 2,700 g.", [{"k": "bar", "rows": [{"top": "2,700 g", "n": [6, 450, "450", "o"]}]}, {"k": "eq", "rows": ["6 × 450 = 2,700"]}]], ["So take 2,700 away from 5,000. Write how many grams are left.", [{"k": "bar", "rows": [{"top": "5,000 g", "parts": [[2700, "2,700 used", "o"], [2300, "?", "g"]]}]}, {"k": "eq", "rows": ["5,000 − 2,700 = ?"]}]]]}
  }
 }
