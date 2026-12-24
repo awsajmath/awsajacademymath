@@ -1,24 +1,22 @@
 {
  "exit-0": {
-  "goal": "We find: a rectangle that is not a square.",
+  "goal": "We find: a rectangle 5 squares long and 2 squares wide.",
   "steps": [
-   "Use a ruler. Join the dots with straight lines.",
-   "Draw a long side, 4 squares across.",
+   "Use a ruler. Follow the lines of the grid.",
+   "Draw a long side, 5 squares across.",
    "Draw 2 short sides, 2 squares down, one from each end.",
-   "Join their ends with a long side, 4 squares across.",
-   "Check: 4 sides, 4 right angles, long and short sides.",
-   "So it is a rectangle that is not a square."
+   "Join their ends with a long side, 5 squares across.",
+   "So check: 4 sides, 4 right angles, 5 long and 2 wide."
   ],
-  "why": "It has 4 right angles, and its 2 long sides are longer than its 2 short sides.",
+  "why": "A rectangle has 4 right angles, and its opposite sides are the same length.",
   "say": [
-   "A rectangle has",
-   "2 pairs of equal sides.",
-   "2 long sides",
-   "and 2 short sides."
+   "5 squares long.",
+   "2 squares wide.",
+   "4 right angles."
   ],
-  "answer": "I drew a rectangle with 2 long sides and 2 short sides, for example 4 by 2.",
+  "answer": "I drew a rectangle with 2 sides of 5 squares and 2 sides of 2 squares.",
   "note": "Answer key is empty; entry follows the guide and You Do 4 (any rectangle with 2 long and 2 short sides).",
-  "keep": [{"k": "own"}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["t", 156, 46, "4 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["t", 290, 110, "2 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"], ["t", 156, 134, "4 squares"]]}, {"k": "own", "marks": [["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"], ["path", "M64,78 h14 v-14", "g"], ["path", "M248,78 h-14 v-14", "g"], ["path", "M64,142 h14 v14", "g"], ["path", "M248,142 h-14 v14", "g"]]}, {"k": "own", "marks": [["fill", 64, 64, 184, 92, "b"], ["line", 64, 64, 248, 64, "r"], ["line", 64, 64, 64, 156, "b"], ["line", 248, 64, 248, 156, "b"], ["line", 64, 156, 248, 156, "r"]]}]
+  "keep": [{"k": "gk", "p": [["grid", 8, 4, {}]]}, {"k": "gk", "p": [["grid", 8, 4, {"a": [[1, 1, 6, 1]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"a": [[1, 1, 6, 1], [1, 1, 1, 3], [6, 1, 6, 3]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"p": [[[[1, 1], [6, 1], [6, 3], [1, 3]], "r"]]}]]}, {"k": "gk", "p": [["grid", 8, 4, {"p": [[[[1, 1], [6, 1], [6, 3], [1, 3]], "b"]]}]]}]
  },
  "exit-1": {
   "goal": "We find: the name of the shape.",

@@ -129,20 +129,20 @@
   },
   {
    "n": 15,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Count the places after the decimal point.",
+   "ask": "What is the 8 worth?",
    "look_for": {
-    "right": "5",
-    "mistake": "Guesses without looking at the picture."
+    "right": "0.08",
+    "mistake": "Says 0.8: puts the 8 in the tenths, but it is the second place after the point."
    }
   },
   {
    "n": 16,
    "say": "Check your answers and fix any mistakes.",
-   "ask": "Why is Rashid wrong?",
+   "ask": "What is the 8 worth in 2.381?",
    "look_for": {
-    "right": "1: 1, 4, 0, 6, 2. 14.062. · 2: 0.2; 0.4 + 0.07 · 3: 5; 5 and 0. Both have 5 tenths. The 0 hundredths adds nothing: 4.5 = 4.50.",
-    "mistake": "Agrees with Rashid: thinks more digits means a greater number."
+    "right": "1: 1, 4, 0, 6, 2. 14.062. · 2: 0.2; 0.4 + 0.07 · 3: 0.08",
+    "mistake": "Writes 0.8 for the 8 in 2.381: does not count the places after the point."
    }
   },
   {
@@ -165,11 +165,11 @@
   },
   {
    "n": 19,
-   "say": "Count the places after the decimal point.",
-   "ask": "What is the 8 worth?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "0.08",
-    "mistake": "Says 0.8: puts the 8 in the tenths, but it is the second place after the point."
+    "right": "5",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

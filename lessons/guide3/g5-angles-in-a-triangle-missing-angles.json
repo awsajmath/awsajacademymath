@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "Look at the two lines that make angle a.",
+   "ask": "Which reason goes with a?",
    "look_for": {
-    "right": "a = 75°",
-    "mistake": "Guesses without looking at the picture."
+    "right": "b) vertically opposite angles are equal",
+    "mistake": "Choosing the straight line fact."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What reason goes with a = 75°?",
    "look_for": {
-    "right": "1: b = 60° · 2: a = 75° (vertically opposite) · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
+    "right": "1: b = 60° · 2: b) vertically opposite angles are equal · 3: b = 70°; c = 60° · 4: b = 65°; c = 25°",
     "mistake": "Writing \"triangle\" as the reason for every step."
    }
   },
@@ -177,8 +177,8 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is d?",
    "look_for": {
-    "right": "d = 43°; line",
-    "mistake": "Writing 137°, or 223° from 360."
+    "right": "d = 62°; line",
+    "mistake": "Writing 118°, or 242° from 360."
    }
   },
   {
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "Look at the two lines that make angle a.",
-   "ask": "Which reason goes with a?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "b) vertically opposite angles are equal",
-    "mistake": "Choosing the straight line fact."
+    "right": "a = 75°",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

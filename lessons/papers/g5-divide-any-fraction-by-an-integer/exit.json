@@ -23,7 +23,7 @@
    "n": 1,
    "prompt": "Find the answer.",
    "kind": "text",
-   "answer_line": "4/5 ÷ 3 = ___ / ___",
+   "answer_line": "5/6 ÷ 3 = ___ / ___",
    "read_aloud": "Say: \"Find the answer.\"",
    "ccss": "5.NF.B.7",
    "source_lesson": {
@@ -31,11 +31,11 @@
     "url": "lessons/g5-divide-any-fraction-by-an-integer/",
     "problem": "Exit 1"
    },
-   "answer": "4/15",
-   "answer_full": "4/15",
-   "work": "<p class=\"frame\">4/5 ÷ 3 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
+   "answer": "5/18",
+   "answer_full": "5/18",
+   "work": "<p class=\"frame\">5/6 ÷ 3 = <span class=\"sfrac fbox\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\"><span class=\"box\"></span></span></span></p>",
    "teacher": {
-    "introduce": "In this problem we divide 4 fifths by 3.",
+    "introduce": "In this problem we divide 5 sixths by 3.",
     "ell": "Read it aloud.",
     "tier2": "Allow fraction strips."
    }

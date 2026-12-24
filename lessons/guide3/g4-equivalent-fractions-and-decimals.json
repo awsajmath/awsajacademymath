@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 1/4 as a decimal?",
+   "ask": "What is 7/20 as a decimal?",
    "look_for": {
-    "right": "0.25 and 0.6",
-    "mistake": "Writes 0.4: copies the denominator."
+    "right": "0.35 and 0.8",
+    "mistake": "Writes 0.7: copies the numerator."
    }
   },
   {

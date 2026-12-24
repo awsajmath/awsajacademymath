@@ -271,22 +271,6 @@
   "answer": "4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
  },
  "youdo-2": {
-  "goal": "We find: how many boxes for 36 eggs?",
-  "steps": [
-   "We know: 36 eggs. 12 eggs in each box.",
-   "Make groups of 12: 36 ÷ 12.",
-   "Count in 12s: 12, 24, 36. That is 3 groups.",
-   "So we need 3 boxes."
-  ],
-  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
-  "say": [
-   "36 eggs. 12 in each box.",
-   "Count in 12s: 12, 24, 36.",
-   "We need 3 boxes."
-  ],
-  "answer": "We need 3 boxes."
- },
- "youdo-3": {
   "goal": "We find: all the facts that equal 96.",
   "steps": [
    "8 × 12 = 80 + 16 = 96. Circle it.",
@@ -302,6 +286,22 @@
    "Circle a and b."
   ],
   "answer": "We circle a) 8 × 12 and b) 12 × 8."
+ },
+ "youdo-3": {
+  "goal": "We find: how many boxes for 36 eggs?",
+  "steps": [
+   "We know: 36 eggs. 12 eggs in each box.",
+   "Make groups of 12: 36 ÷ 12.",
+   "Count in 12s: 12, 24, 36. That is 3 groups.",
+   "So we need 3 boxes."
+  ],
+  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
+  "say": [
+   "36 eggs. 12 in each box.",
+   "Count in 12s: 12, 24, 36.",
+   "We need 3 boxes."
+  ],
+  "answer": "We need 3 boxes."
  },
  "youdo-4": {
   "goal": "We find: 9 × 12 = 9 × 10 + 9 × 2 = ?",

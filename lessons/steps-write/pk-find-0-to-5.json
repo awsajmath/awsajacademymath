@@ -319,28 +319,19 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how many ducks there are.",
+  "goal": "We find: the plate with 0 dates.",
   "steps": [
-   "Look at the ducks. Then count.",
-   "Touch and count. How many ducks?",
-   "So there are 4 ducks. Circle 4."
+   "Look at each plate. Find the dates.",
+   "Count the dates here. Is that 0?",
+   "So this plate has 0 dates. Circle it."
   ],
-  "why": "The last number we say tells how many.",
+  "why": "0 means none. This plate is empty.",
   "say": [
-   "1, 2, 3, 4.",
-   "There are 4 ducks."
+   "No dates here.",
+   "Zero means none."
   ],
-  "answer": "There are 4 ducks.",
-  "pic": {
-   "fp": "f0mr7z",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-2, 6, 368, 190]},
-    {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "?", "k", 26]]},
-    {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "4", "b", 38], ["path", "M164 104h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}
-   ]
-  }
+  "answer": "The empty plate in the middle has 0 dates.",
+  "pic": {"fp": "j93her", "first": true, "see": [], "write": [{"k": "own", "crop": [-10, -2, 240, 396]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 0, 220, 120], ["t", 66, 93, "1", "k", 24], ["t", 110, 97, "2", "k", 24], ["t", 154, 93, "3", "k", 24]]}, {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 136, 220, 120, "b"]]}]}
  },
  "exit-0": {
   "goal": "We find: the card that shows zero.",
@@ -391,28 +382,19 @@
   }
  },
  "youdo-3": {
-  "goal": "We find: the plate with 0 dates.",
+  "goal": "We find: how many ducks there are.",
   "steps": [
-   "Look at each plate. Find the dates.",
-   "Count the dates here. Is that 0?",
-   "So this plate has 0 dates. Circle it."
+   "Look at the ducks. Then count.",
+   "Touch and count. How many ducks?",
+   "So there are 4 ducks. Circle 4."
   ],
-  "why": "0 means none. This plate is empty.",
+  "why": "The last number we say tells how many.",
   "say": [
-   "No dates here.",
-   "Zero means none."
+   "1, 2, 3, 4.",
+   "There are 4 ducks."
   ],
-  "answer": "The empty plate in the middle has 0 dates.",
-  "pic": {
-   "fp": "j93her",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-10, -2, 240, 396]},
-    {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 0, 220, 120], ["t", 66, 93, "1", "k", 24], ["t", 110, 97, "2", "k", 24], ["t", 154, 93, "3", "k", 24]]},
-    {"k": "own", "crop": [-10, -2, 240, 396], "marks": [["oval", 0, 136, 220, 120, "b"]]}
-   ]
-  }
+  "answer": "There are 4 ducks.",
+  "pic": {"fp": "f0mr7z", "first": true, "see": [], "write": [{"k": "own", "crop": [-2, 6, 368, 190]}, {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "?", "k", 26]]}, {"k": "own", "crop": [-2, 6, 368, 190], "marks": [["t", 34, 84, "1", "k", 30], ["t", 128, 84, "2", "k", 30], ["t", 222, 84, "3", "k", 30], ["t", 316, 84, "4", "b", 38], ["path", "M164 104h36a20 20 0 0 1 20 20v48a20 20 0 0 1 -20 20h-36a20 20 0 0 1 -20 -20v-48a20 20 0 0 1 20 -20Z", "b"]]}]}
  },
  "youdo-4": {
   "goal": "We find: the cards with the same amount.",

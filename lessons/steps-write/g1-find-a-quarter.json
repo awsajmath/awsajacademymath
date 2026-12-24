@@ -1,21 +1,21 @@
 {
  "exit-0": {
-  "goal": "We find: a fourth of 16 when we share 16 into 4 equal groups.",
+  "goal": "We find: a fourth of 24 when we share 24 into 4 equal groups.",
   "steps": [
-   "Count out 16 counters.",
+   "Count out 24 counters.",
    "Share them onto 4 plates, 1 at a time.",
-   "All 16 are shared. The groups are equal. Count 1 plate.",
-   "So a fourth (quarter) of 16 is 4."
+   "All 24 are shared. The groups are equal. Count 1 plate.",
+   "So a fourth (quarter) of 24 is 6."
   ],
-  "why": "16 shared into 4 equal groups gives 4 in each, and 1 group is a fourth.",
+  "why": "24 shared into 4 equal groups gives 6 in each, and 1 group is a fourth.",
   "say": [
    "I share into 4 equal groups.",
-   "4 in each group.",
-   "A fourth of 16 is 4."
+   "6 in each group.",
+   "A fourth of 24 is 6."
   ],
-  "answer": "A fourth of 16 is 4.",
+  "answer": "A fourth of 24 is 6.",
   "note": "Answer key is empty; answer taken from the guide.",
-  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "lab": ["1", "1", "1", "1"]}], ["cu", [[12, "r"]], {"lab": "12 left to share"}]]}, {"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["?", "?", "?", "?"]}]]}, [{"k": "gk", "p": [["grp", 4, 4, {"k": "ring", "lab": ["4", "4", "4", "4"]}]]}, {"k": "gk", "p": [["eq", "1/4 of 16 = {b:4}", 44]]}]]
+  "keep": [{"k": "gk", "p": [["cu", [[24, "r"]], {"lab": "24 counters"}]]}, {"k": "gk", "p": [["grp", 4, 1, {"k": "ring", "lab": ["1", "1", "1", "1"]}], ["cu", [[20, "r"]], {"lab": "20 left to share"}]]}, {"k": "gk", "p": [["grp", 4, 6, {"k": "ring", "lab": ["?", "?", "?", "?"]}]]}, [{"k": "gk", "p": [["grp", 4, 6, {"k": "ring", "lab": ["6", "6", "6", "6"]}]]}, {"k": "gk", "p": [["eq", "1/4 of 24 = {b:6}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: the number when a fourth of it is 3.",

@@ -1,0 +1,14 @@
+{
+ "id": "G2_Hundreds",
+ "module": "g2_hundreds",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "How many hundreds are in 15 tens?",
+  "mistake": "Writes 15 groups of 100 for 2: reads tens as hundreds."
+ }
+}

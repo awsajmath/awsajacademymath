@@ -27,6 +27,7 @@
   "ffc7e1e3b3": "Fewer: check 20 ÷ 5 = 4 and 15 ÷ 5 = 5 only. Count in 5s for each.",
   "3d617e1162": "Smaller: share 5 onto 5 plates first (1 each). Then 10.",
   "9c046c94e6": "Smaller: share 10 dirhams between 5 first (2 each). Then 50.",
-  "56aa6e119e": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "56aa6e119e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7bf52392cf": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

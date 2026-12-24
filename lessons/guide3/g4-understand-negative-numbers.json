@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What is the temperature in problem 1?",
+   "say": "Find −5, −1 and 3 on the number line.",
+   "ask": "Which is the coldest?",
    "look_for": {
-    "right": "−3",
-    "mistake": "Writes 4 °C: leaves out the minus sign."
+    "right": "−5 °C, −1 °C, 3 °C",
+    "mistake": "Puts −1 first: thinks −1 is colder than −5."
    }
   },
   {
@@ -177,7 +177,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is the temperature in problem 1?",
    "look_for": {
-    "right": "1: −4 °C · 2: −3 · 3: −1, −2 · 4: a) −6 and d) −12 · 5: 7 degrees (3 up to 0, then 4 more)",
+    "right": "1: −4 °C · 2: −5 °C, −1 °C, 3 °C · 3: −1, −2 · 4: a) −6 and d) −12 · 5: 7 degrees (3 up to 0, then 4 more)",
     "mistake": "Writes 4 °C: leaves out the minus sign."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Find −5, −1 and 3 on the number line.",
-   "ask": "Which is the coldest?",
+   "say": "Mark your own work with a colored pen.",
+   "ask": "What is the temperature in problem 1?",
    "look_for": {
-    "right": "−5 °C, −1 °C, 3 °C",
-    "mistake": "Puts −1 first: thinks −1 is colder than −5."
+    "right": "−3",
+    "mistake": "Writes 4 °C: leaves out the minus sign."
    }
   },
   {

@@ -1,0 +1,14 @@
+{
+ "id": "G2_Compare_numbers_to_1000",
+ "module": "g2_compare_numbers_to_1000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "Which numbers are less than 718?",
+  "mistake": "Circles 720 for 3: looks at the 7 hundreds only."
+ }
+}

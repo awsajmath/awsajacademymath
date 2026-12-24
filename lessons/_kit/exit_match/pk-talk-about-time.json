@@ -1,0 +1,113 @@
+{
+ "id": "PK_Talk_about_time",
+ "module": "pk_talk_about_time",
+ "answers3": {
+  "ask": "If today is Friday, what was yesterday?",
+  "mistake": "Circles Saturday: that is tomorrow."
+ },
+ "new": {
+  "youdo-2": {
+   "item": "dict(stars=2, wide=True, prompt=\"Today is Friday. Circle yesterday.\", svg=week({}, s=96, hl=5), work=\"\", a=\"Thursday (the day before the yellow day)\")",
+   "num": {},
+   "text": [
+    [
+     "Wednesday",
+     "Friday"
+    ],
+    [
+     "Tuesday",
+     "Thursday"
+    ],
+    [
+     "November",
+     "November"
+    ]
+   ],
+   "fix": [
+    [
+     "\"highlight\": [4, 3]",
+     "\"highlight\": [6, 5]"
+    ],
+    [
+     "&quot;highlight&quot;: [4, 3]",
+     "&quot;highlight&quot;: [6, 5]"
+    ],
+    [
+     "\"marker\": 4",
+     "\"marker\": 6"
+    ],
+    [
+     "&quot;marker&quot;: 4",
+     "&quot;marker&quot;: 6"
+    ],
+    [
+     "day 4 is",
+     "day 6 is"
+    ],
+    [
+     "\"b\": 5",
+     "\"b\": 7"
+    ],
+    [
+     "&quot;b&quot;: 5",
+     "&quot;b&quot;: 7"
+    ],
+    [
+     "[[3, \"Wed\", \"today\", \"y\"], [2, \"Tue\", \"yesterday\", \"a\"]]",
+     "[[5, \"Fri\", \"today\", \"y\"], [4, \"Thu\", \"yesterday\", \"a\"]]"
+    ],
+    [
+     "[[3, &quot;Wed&quot;, &quot;today&quot;, &quot;y&quot;], [2, &quot;Tue&quot;, &quot;yesterday&quot;, &quot;a&quot;]]",
+     "[[5, &quot;Fri&quot;, &quot;today&quot;, &quot;y&quot;], [4, &quot;Thu&quot;, &quot;yesterday&quot;, &quot;a&quot;]]"
+    ],
+    [
+     "[2, 3, \"1 day\", \"o\"]",
+     "[4, 5, \"1 day\", \"o\"]"
+    ],
+    [
+     "[2, 3, &quot;1 day&quot;, &quot;o&quot;]",
+     "[4, 5, &quot;1 day&quot;, &quot;o&quot;]"
+    ],
+    [
+     "<li>Then clap until the sand runs out and say what you did yesterday.</li>",
+     "<li>Say: “Yesterday was Thursday.”</li>"
+    ],
+    [
+     "<li>Turn the sand timer. Clap and drop a cube in a pot for each clap.</li>",
+     "<li>Put the 7 day cards in order. Put a teddy on Friday.</li>"
+    ],
+    [
+     "Count the cubes.",
+     "Point to today: Friday."
+    ],
+    [
+     "“In 30 seconds I can do ___ claps. Yesterday I ___.”",
+     "“Yesterday is the day before today.”"
+    ]
+   ],
+   "like": "exit-0",
+   "materials": "7 day cards, 1 teddy",
+   "sections": {
+    "Teaching point": "Yesterday is the day before today.",
+    "Tier 2-3 access": "Smaller: cover the days after Friday. Then go 1 day back.",
+    "Watch for": "Circling Saturday (tomorrow). Response: “Go back 1 day, not forward.”",
+    "This shows": [
+     "If stuck",
+     "Say the days in order from Sunday. Stop at Friday. Which day did you say just before?"
+    ]
+   },
+   "np": {
+    "mode": "say",
+    "prompt": "Tell me which day was yesterday.",
+    "frame": "Yesterday was ___.",
+    "correct_when": "Says it (or points while the adult says it): Thursday (today is Friday)"
+   },
+   "g3": {
+    "say": "Today is Friday, so find yesterday on the week strip.",
+    "ask": "Which day comes just before Friday?",
+    "right": "Thursday",
+    "mistake": "Circles Saturday: goes forward to tomorrow."
+   }
+  }
+ }
+}

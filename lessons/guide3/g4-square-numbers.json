@@ -184,9 +184,9 @@
   {
    "n": 21,
    "say": "Work alone and show me what you learned today.",
-   "ask": "Is 25 a square number?",
+   "ask": "Is 81 a square number?",
    "look_for": {
-    "right": "1: 5 × 5 = 5². Yes. · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
+    "right": "1: 9 × 9 = 9². Yes. · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
     "mistake": "Agrees with Nasser: reads 6² as 6 × 2 = 12."
    }
   },

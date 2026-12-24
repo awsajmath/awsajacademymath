@@ -181,23 +181,21 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-3": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the value of the 7 in 2,471.",
   "steps": [
-   "Count each kind of block. Write each count in its box.",
-   "Thousands: 5. Hundreds: 0. Tens: 1. Ones: 6.",
-   "No hundreds: write 0. The 0 holds the place.",
-   "Read the digits from the left.",
-   "So the number is 5,016."
+   "Write 2,471 in a place value chart. Find the 7.",
+   "The 7 is in the tens column.",
+   "A digit there is worth that many tens.",
+   "So the 7 is worth 70."
   ],
-  "why": "Each count is the digit in its column: 5 thousands, 0 hundreds, 1 ten and 6 ones is 5,016.",
+  "why": "The 7 is in the tens column: 7 tens is 70.",
   "say": [
-   "Count each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 5,016."
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
   ],
-  "answer": "The number is 5,016.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "The 7 is worth 70.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
  },
  "exit-0": {
   "goal": "We find: the number for 3 thousands, 0 hundreds, 4 tens and 2 ones.",

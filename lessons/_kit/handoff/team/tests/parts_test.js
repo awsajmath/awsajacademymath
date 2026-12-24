@@ -20,7 +20,7 @@ const C = [
   ['g2-apply-number-bonds-within-10', 'youdo-6', 'base10', 3, 'One more way.'],
   ['g1-recognise-tens-and-ones', 'youdo-8', 'bundles', 1, '28 more candles.'],
   ['g5-equivalent-fractions-on-a-number-line', 'wedo-0', 'numberline', 2, 'It is the same point. So 3/4 = 6/8.'],
-  ['g5-equivalent-fractions-on-a-number-line', 'exit-0', 'numberline', 2, 'So 4/6 = 2/3.'],
+  ['g5-equivalent-fractions-on-a-number-line', 'exit-0', 'numberline', 2, 'So 6/9 = 2/3.'],
   ['g4-multiply-a-unit-fraction-by-an-integer', 'youdo-3', 'numberline', 2, 'So 6/4 = 1 2/4.'],
   ['g4-count-through-zero-in-multiples', 'wedo-2', 'numberline', 4, 'Every jump is +3. True.'],
   ['g2-subtract-1s-across-a-10', 'wedo-2', 'tenframe', 4, 'It crosses a 10.'],

@@ -360,29 +360,21 @@
   }
  },
  "youdo-1": {
-  "goal": "We find: how many pears there are.",
+  "goal": "We find: how 1 red and 4 yellow look.",
   "steps": [
-   "Look at the 2 parts.",
-   "Count all the pears. How many?",
-   "So the whole is 4. Circle 4."
+   "Here are 5 circles.",
+   "Color 1 circle red.",
+   "Color 4 circles yellow. Count: 1, 2, 3, 4.",
+   "So 1 red and 4 yellow make 5."
   ],
-  "why": "The whole is both parts together.",
+  "why": "The 2 parts together make the whole.",
   "say": [
-   "2 and 2.",
-   "Count them all.",
-   "The whole is 4."
+   "1 is red.",
+   "4 are yellow.",
+   "The whole is 5."
   ],
-  "answer": "There are 4 pears. 2 and 2 make 4.",
-  "pic": {
-   "fp": "1xsnbwe",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -8, 380, 210]},
-    {"k": "own", "crop": [-8, -8, 380, 210], "marks": [["t", 48, 106, "1", "k", 26], ["t", 114, 106, "2", "k", 26], ["t", 250, 106, "3", "k", 26], ["t", 316, 106, "?", "k", 20]]},
-    {"k": "own", "crop": [-8, -8, 380, 210], "marks": [["t", 48, 106, "1", "k", 26], ["t", 114, 106, "2", "k", 26], ["t", 250, 106, "3", "k", 26], ["t", 316, 106, "4", "b", 34], ["path", "M161 113h42a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}
-   ]
-  }
+  "answer": "1 is red and 4 are yellow. The whole is 5.",
+  "pic": {"fp": "bnxyoh", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -4, 390, 78]}, {"k": "own", "crop": [-8, -4, 390, 98], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["t", 35, 80, "1", "k", 30]]}, {"k": "own", "crop": [-8, -4, 390, 98], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["paint", "M83.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M159.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M235.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M311.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["t", 35, 80, "1", "k", 30], ["t", 111, 80, "1", "k", 26], ["t", 187, 80, "2", "k", 26], ["t", 263, 80, "3", "k", 26], ["t", 339, 80, "4", "k", 26]]}, {"k": "own", "crop": [-8, -4, 390, 152], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["paint", "M83.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M159.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M235.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M311.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["line", 35, 93.125, 118.6, 116.25, "k"], ["line", 225, 93.125, 141.4, 116.25, "k"], ["t", 35, 80, "1", "b", 38], ["t", 225, 80, "4", "b", 38], ["t", 130.0, 130.0, "5", "k", 38]]}]}
  },
  "youdo-2": {
   "goal": "We find: how many plums there are.",
@@ -463,31 +455,20 @@
   }
  },
  "youdo-4": {
-  "goal": "We find: how 1 red and 4 yellow look.",
+  "goal": "We find: how many pears there are.",
   "steps": [
-   "Here are 5 circles.",
-   "Color 1 circle red.",
-   "Color 4 circles yellow. Count: 1, 2, 3, 4.",
-   "So 1 red and 4 yellow make 5."
+   "Look at the 2 parts.",
+   "Count all the pears. How many?",
+   "So the whole is 4. Circle 4."
   ],
-  "why": "The 2 parts together make the whole.",
+  "why": "The whole is both parts together.",
   "say": [
-   "1 is red.",
-   "4 are yellow.",
-   "The whole is 5."
+   "2 and 2.",
+   "Count them all.",
+   "The whole is 4."
   ],
-  "answer": "1 is red and 4 are yellow. The whole is 5.",
-  "pic": {
-   "fp": "bnxyoh",
-   "first": true,
-   "see": [],
-   "write": [
-    {"k": "own", "crop": [-8, -4, 390, 78]},
-    {"k": "own", "crop": [-8, -4, 390, 98], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["t", 35, 80, "1", "k", 30]]},
-    {"k": "own", "crop": [-8, -4, 390, 98], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["paint", "M83.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M159.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M235.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M311.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["t", 35, 80, "1", "k", 30], ["t", 111, 80, "1", "k", 26], ["t", 187, 80, "2", "k", 26], ["t", 263, 80, "3", "k", 26], ["t", 339, 80, "4", "k", 26]]},
-    {"k": "own", "crop": [-8, -4, 390, 152], "marks": [["paint", "M7.699999999999999 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "r", 1], ["paint", "M83.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M159.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M235.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["paint", "M311.7 35a27.3 27.3 0 1 0 54.6 0a27.3 27.3 0 1 0 -54.6 0Z", "y", 1], ["line", 35, 93.125, 118.6, 116.25, "k"], ["line", 225, 93.125, 141.4, 116.25, "k"], ["t", 35, 80, "1", "b", 38], ["t", 225, 80, "4", "b", 38], ["t", 130.0, 130.0, "5", "k", 38]]}
-   ]
-  }
+  "answer": "There are 4 pears. 2 and 2 make 4.",
+  "pic": {"fp": "1xsnbwe", "first": true, "see": [], "write": [{"k": "own", "crop": [-8, -8, 380, 210]}, {"k": "own", "crop": [-8, -8, 380, 210], "marks": [["t", 48, 106, "1", "k", 26], ["t", 114, 106, "2", "k", 26], ["t", 250, 106, "3", "k", 26], ["t", 316, 106, "?", "k", 20]]}, {"k": "own", "crop": [-8, -8, 380, 210], "marks": [["t", 48, 106, "1", "k", 26], ["t", 114, 106, "2", "k", 26], ["t", 250, 106, "3", "k", 26], ["t", 316, 106, "4", "b", 34], ["path", "M161 113h42a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]]}]}
  },
  "youdo-5": {
   "goal": "We find: the other part of 5.",

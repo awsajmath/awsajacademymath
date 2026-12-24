@@ -1,0 +1,14 @@
+{
+ "id": "K_Sort_3D_shapes",
+ "module": "k_sort_3d_shapes",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "Which letters are spheres?",
+  "mistake": "Puts a ball with the cylinders because both can roll."
+ }
+}

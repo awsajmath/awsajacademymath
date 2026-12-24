@@ -1,0 +1,14 @@
+{
+ "id": "G4_Powers_of_10",
+ "module": "g4_powers_of_10",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ]
+}

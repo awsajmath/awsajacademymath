@@ -206,21 +206,21 @@
   "answer": "The missing numbers are 6, 9 and 12."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers. Count the counters in 3s.",
+  "goal": "We find: the missing numbers. Count back in 3s: 60, 57, ?, ?, ?, 45",
   "steps": [
-   "Each plate has 3 counters.",
-   "Touch each plate: 3, 6.",
-   "Jump +3: 9, 12.",
-   "Jump +3: 15, 18.",
-   "So the missing numbers are 9, 12, 15 and 18."
+   "Start at 57. Each jump is −3.",
+   "57 − 3 = 54.",
+   "54 − 3 = 51. 51 − 3 = 48.",
+   "Check: 48 − 3 = 45.",
+   "So the missing numbers are 54, 51 and 48."
   ],
-  "why": "There are 6 plates of 3. 6 jumps of 3 land on 18.",
+  "why": "Each number is 3 less. 48 − 3 = 45, the last number.",
   "say": [
-   "Each plate has 3.",
-   "Count in 3s.",
-   "3, 6, 9, 12, 15, 18."
+   "Count back in 3s.",
+   "Take away 3 each time.",
+   "60, 57, 54, 51, 48, 45."
   ],
-  "answer": "The missing numbers are 9, 12, 15 and 18."
+  "answer": "The missing numbers are 54, 51 and 48."
  },
  "exit-0": {
   "goal": "We find: the missing numbers. Count in 3s: 63, 66, 69, ?, ?, 78",
@@ -291,21 +291,21 @@
   "answer": "We circle 3, 6, 9, 12 and 15. (0 is right too.)"
  },
  "youdo-5": {
-  "goal": "We find: the missing numbers. Count back in 3s: 60, 57, ?, ?, ?, 45",
+  "goal": "We find: the missing numbers. Count the counters in 3s.",
   "steps": [
-   "Start at 57. Each jump is −3.",
-   "57 − 3 = 54.",
-   "54 − 3 = 51. 51 − 3 = 48.",
-   "Check: 48 − 3 = 45.",
-   "So the missing numbers are 54, 51 and 48."
+   "Each plate has 3 counters.",
+   "Touch each plate: 3, 6.",
+   "Jump +3: 9, 12.",
+   "Jump +3: 15, 18.",
+   "So the missing numbers are 9, 12, 15 and 18."
   ],
-  "why": "Each number is 3 less. 48 − 3 = 45, the last number.",
+  "why": "There are 6 plates of 3. 6 jumps of 3 land on 18.",
   "say": [
-   "Count back in 3s.",
-   "Take away 3 each time.",
-   "60, 57, 54, 51, 48, 45."
+   "Each plate has 3.",
+   "Count in 3s.",
+   "3, 6, 9, 12, 15, 18."
   ],
-  "answer": "The missing numbers are 54, 51 and 48."
+  "answer": "The missing numbers are 9, 12, 15 and 18."
  },
  "youdo-6": {
   "goal": "We find: the missing numbers. Count in 3s: 18, 21, ?, ?, ?, ?",

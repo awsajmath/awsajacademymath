@@ -544,35 +544,35 @@
  "exit-0": {
   "goal": "We find: the area of the parallelogram.",
   "steps": [
-   "Find the base. It is 6 cm.",
-   "Find the perpendicular height. It is 5 cm. Do not use 7 cm: that side is slanted.",
-   "Area = base × perpendicular height: 6 × 5.",
-   "So the area is 6 × 5 = 30 cm²."
+   "Find the base. It is 9 cm.",
+   "Find the perpendicular height. It is 4 cm. Do not use 5 cm: that side is slanted.",
+   "Area = base × perpendicular height: 9 × 4.",
+   "So the area is 9 × 4 = 36 cm²."
   ],
   "why": "The height goes straight up from the base. The slanted side is not the height.",
   "say": [
-   "The base is 6 cm.",
-   "The height is 5 cm.",
-   "6 × 5 = 30 cm²."
+   "The base is 9 cm.",
+   "The height is 4 cm.",
+   "9 × 4 = 36 cm²."
   ],
-  "answer": "6 × 5 = 30 cm²",
-  "keep": [{"k": "own", "marks": [["line", 140, 176, 470, 176, "o"], ["ring", 270, 184, 72, 40]]}, {"k": "own", "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"], ["ring", 298, 81, 68, 40], ["x", 108, 82, 64, 34]]}, [{"k": "own", "h": 230, "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = ?"]}], [{"k": "own", "h": 230, "marks": [["line", 140, 176, 470, 176, "o"], ["line", 290, 176, 290, 26, "r"]]}, {"k": "eq", "rows": ["6 × 5 = 30 cm²"]}]]
+  "answer": "9 × 4 = 36 cm²",
+  "keep": [{"k": "own"}, {"k": "own"}, {"k": "eq", "rows": ["9 × 4 = ?"]}, {"k": "eq", "rows": ["9 × 4 = 36"]}]
  },
  "exit-1": {
   "goal": "We find: the perpendicular height of the parallelogram.",
   "steps": [
-   "The area is 12 cm². The base is 3 cm. The dashed line is the height.",
-   "Base × height = area. Write 3 × ? = 12.",
-   "Go back with ÷: find 12 ÷ 3.",
-   "So the height is 4 cm, because 3 × 4 = 12."
+   "The area is 45 cm². The base is 9 cm. The dashed line is the height.",
+   "Base × height = area. Write 9 × ? = 45.",
+   "Go back with ÷: find 45 ÷ 9.",
+   "So the height is 5 cm, because 9 × 5 = 45."
   ],
   "why": "Area = base × height, so height = area ÷ base.",
   "say": [
-   "The base is 3 cm.",
-   "3 times what is 12?",
-   "The height is 4 cm."
+   "The base is 9 cm.",
+   "9 times what is 45?",
+   "The height is 5 cm."
   ],
-  "answer": "height = 4 cm",
-  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["3 × ? = 12"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["12 ÷ 3 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [4.5, 4], [1.5, 4]], "sides": ["3 cm", "", "", ""], "in": "12 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 4]], "t": "height = 4 cm"}], "h": 210}, {"k": "eq", "rows": ["3 × 4 = 12"]}]]
+  "answer": "height = 5 cm",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [10.5, 5], [1.5, 5]], "sides": ["9 cm", "", "", ""], "in": "45 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 5]], "t": "height = ?"}], "h": 210}, [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [10.5, 5], [1.5, 5]], "sides": ["9 cm", "", "", ""], "in": "45 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 5]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["9 × ? = 45"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [10.5, 5], [1.5, 5]], "sides": ["9 cm", "", "", ""], "in": "45 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 5]], "t": "height = ?"}], "h": 210}, {"k": "eq", "rows": ["45 ÷ 9 = ?"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [9, 0], [10.5, 5], [1.5, 5]], "sides": ["9 cm", "", "", ""], "in": "45 cm²", "c": "b", "cut": [[1.5, 0, 1.5, 5]], "t": "height = 5 cm"}], "h": 210}, {"k": "eq", "rows": ["9 × 5 = 45"]}]]
  }
 }

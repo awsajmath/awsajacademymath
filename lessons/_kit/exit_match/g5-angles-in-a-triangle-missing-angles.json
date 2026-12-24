@@ -1,0 +1,100 @@
+{
+ "id": "G5_Angles_in_a_triangle_missing_angles",
+ "module": "g5_angles_in_a_triangle_missing_angles",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-5"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find d. Write the reason.\", svg=on_line([118], [\"118°\", \"d\"], R=170), work=AN(fr(\"d = \" + DEG + \" because angles on a straight {B} add to 180°.\"), \"62\", \"line\"), a=\"d = 62°; line\")",
+   "num": {
+    "137": "118",
+    "43": "62"
+   },
+   "g3": {
+    "ask": "What is d?",
+    "right": "d = 62°; line",
+    "mistake": "Writing 118°, or 242° from 360."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         180,
+         "180°",
+         "y"
+        ]
+       ]
+      }
+     ]
+    },
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          118,
+          "118°",
+          "b"
+         ],
+         [
+          62,
+          "d",
+          "y"
+         ]
+        ],
+        "top": "180°"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "180° − 118° = ?"
+      ]
+     }
+    ],
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          118,
+          "118°",
+          "b"
+         ],
+         [
+          62,
+          "62°",
+          "y"
+         ]
+        ],
+        "top": "180°"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "180° − 118° = 62°"
+      ]
+     }
+    ]
+   ],
+   "line": "d = 62°, line."
+  }
+ }
+}

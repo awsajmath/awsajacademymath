@@ -138,11 +138,11 @@
   },
   {
    "n": 16,
-   "say": "Now try this one on your own.",
-   "ask": "What is the answer?",
+   "say": "A scale drawing changes every side the same way.",
+   "ask": "Which shape is stretched?",
    "look_for": {
-    "right": "5 squares by 2 squares",
-    "mistake": "Guesses without looking at the picture."
+    "right": "B, C and E (D is stretched)",
+    "mistake": "Circling D: thinks bigger is always a scale drawing."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 8 squares in real centimeters?",
    "look_for": {
-    "right": "1: 5 squares · 2: 5 squares by 2 squares · 3: 130 cm",
+    "right": "1: 5 squares · 2: B, C and E (D is stretched) · 3: 130 cm",
     "mistake": "Writing 20 squares for 1: multiplies 10 × 2."
    }
   },
@@ -201,11 +201,11 @@
   },
   {
    "n": 23,
-   "say": "A scale drawing changes every side the same way.",
-   "ask": "Which shape is stretched?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "B, C and E (D is stretched)",
-    "mistake": "Circling D: thinks bigger is always a scale drawing."
+    "right": "5 squares by 2 squares",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {

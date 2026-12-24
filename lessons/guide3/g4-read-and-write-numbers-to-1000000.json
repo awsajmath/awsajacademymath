@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
-   "ask": "How do we write 219,563 in words?",
+   "say": "Read each choice in words, then circle.",
+   "ask": "Which number is seven hundred thousand, eleven?",
    "look_for": {
-    "right": "two hundred nineteen thousand, five hundred sixty-three",
-    "mistake": "Leaves out the word thousand."
+    "right": "b) 700,011",
+    "mistake": "Circles a) 711,000: puts eleven in the thousands."
    }
   },
   {
@@ -159,7 +159,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "How do we write 426,281 in words?",
    "look_for": {
-    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: two hundred nineteen thousand, five hundred sixty-three",
+    "right": "1: four hundred twenty-six thousand, two hundred eighty-one · 2: seven hundred thirty-five thousand, one hundred forty-eight · 3: b) 700,011",
     "mistake": "Writes four hundred twenty-six, two hundred eighty-one: leaves out thousand."
    }
   },
@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Read each choice in words, then circle.",
-   "ask": "Which number is seven hundred thousand, eleven?",
+   "say": "Read the 3 digits before the comma, say thousand, then read the rest.",
+   "ask": "How do we write 219,563 in words?",
    "look_for": {
-    "right": "b) 700,011",
-    "mistake": "Circles a) 711,000: puts eleven in the thousands."
+    "right": "two hundred nineteen thousand, five hundred sixty-three",
+    "mistake": "Leaves out the word thousand."
    }
   },
   {

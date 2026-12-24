@@ -21,21 +21,21 @@
   {
    "id": "G2_Measure_estimate_inches_feet-exit-1",
    "n": 1,
-   "prompt": "About how long is a guitar? Circle 1.",
+   "prompt": "About how long is a bed? Circle.",
    "kind": "text",
-   "answer_line": "a) 3 cm b) 3 inches c) 3 feet d) 3 meters",
-   "read_aloud": "Say: \"About how long is a guitar? Circle 1.\"",
+   "answer_line": "6 cm 6 inches 6 feet 6 meters",
+   "read_aloud": "Say: \"About how long is a bed? Circle.\"",
    "ccss": "2.MD.A.3",
    "source_lesson": {
     "title": "Measure and estimate in inches and feet",
     "url": "lessons/g2-measure-and-estimate-in-inches-and-feet/",
     "problem": "Exit 1"
    },
-   "answer": "c) 3 feet",
-   "answer_full": "c) 3 feet",
-   "work": "<p class=\"choices\"><span class=\"ch\">a) 3 cm</span><span class=\"ch\">b) 3 inches</span><span class=\"ch\">c) 3 feet</span><span class=\"ch\">d) 3 meters</span></p>",
+   "answer": "6 feet",
+   "answer_full": "6 feet",
+   "work": "<p class=\"choices\"><span class=\"ch\">6 cm</span><span class=\"ch\">6 inches</span><span class=\"ch\">6 feet</span><span class=\"ch\">6 meters</span></p>",
    "teacher": {
-    "introduce": "In this problem we choose the best estimate for a guitar from 4 choices.",
+    "introduce": "In this problem we choose the best estimate for a bed from 4 choices.",
     "ell": "Read the choices aloud.",
     "tier2": "Read the choices aloud; show a ruler."
    }

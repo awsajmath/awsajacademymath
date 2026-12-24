@@ -105,22 +105,20 @@
   "answer": "The missing numbers are 130 and 180."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers on the line from 0 to 1,000.",
+  "goal": "We find: what each interval is worth.",
   "steps": [
-   "The line starts at 0. It ends at 1,000.",
+   "The line starts at 400. It ends at 500.",
+   "From 400 to 500 is 100.",
    "Count the intervals: 10.",
-   "10 intervals share 1,000. Each interval is 100.",
-   "Count in 100s: 100, 200, 300.",
-   "Keep going: 400, 500, 600, 700.",
-   "So the missing numbers are 300 and 700."
+   "So each interval is 100 ÷ 10 = 10."
   ],
-  "why": "Each interval is 100, so the marks go up in 100s.",
+  "why": "10 intervals share 100, so each one is 10.",
   "say": [
-   "10 intervals share 1,000.",
-   "Each interval is 100.",
-   "300 and 700."
+   "400 to 500 is 100.",
+   "10 intervals.",
+   "Each is 10."
   ],
-  "answer": "The missing numbers are 300 and 700."
+  "answer": "Each interval is 100 ÷ 10 = 10."
  },
  "pre-0": {
   "goal": "We find: the number the arrow points to.",
@@ -284,20 +282,22 @@
   "answer": "Halfway is 300 + 50 = 350."
  },
  "youdo-4": {
-  "goal": "We find: what each interval is worth.",
+  "goal": "We find: the missing numbers on the line from 0 to 1,000.",
   "steps": [
-   "The line starts at 400. It ends at 500.",
-   "From 400 to 500 is 100.",
+   "The line starts at 0. It ends at 1,000.",
    "Count the intervals: 10.",
-   "So each interval is 100 ÷ 10 = 10."
+   "10 intervals share 1,000. Each interval is 100.",
+   "Count in 100s: 100, 200, 300.",
+   "Keep going: 400, 500, 600, 700.",
+   "So the missing numbers are 300 and 700."
   ],
-  "why": "10 intervals share 100, so each one is 10.",
+  "why": "Each interval is 100, so the marks go up in 100s.",
   "say": [
-   "400 to 500 is 100.",
-   "10 intervals.",
-   "Each is 10."
+   "10 intervals share 1,000.",
+   "Each interval is 100.",
+   "300 and 700."
   ],
-  "answer": "Each interval is 100 ÷ 10 = 10."
+  "answer": "The missing numbers are 300 and 700."
  },
  "youdo-5": {
   "goal": "We decide: where 480 goes on the number line.",

@@ -219,19 +219,20 @@
   "answer": "The missing numbers are 53, 54, 56, 57, 58 and 59."
  },
  "youdo-2": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: the number the arrow points to.",
   "steps": [
-   "Each mark is 1 more.",
-   "Count on in 1s from 72: 73, 74, 75, 76, 77, 78, 79.",
-   "So the missing numbers are 73, 74, 76, 77, 78 and 79."
+   "There are 10 intervals from 80 to 90. Each interval is 1.",
+   "Start at 80. Count on in 1s: 81, 82, ...",
+   "Stop at the arrow: 3 jumps.",
+   "So it is between 80 and 90. It is 83."
   ],
-  "why": "Each mark is 1 more than the mark before it.",
+  "why": "3 jumps of 1 from 80 land on 83.",
   "say": [
-   "Each mark is 1 more.",
-   "Count on from 72.",
-   "73, 74, 76, 77, 78 and 79."
+   "Each interval is 1.",
+   "Start at 80. Count on.",
+   "The arrow points to 83."
   ],
-  "answer": "The missing numbers are 73, 74, 76, 77, 78 and 79."
+  "answer": "It is between 80 and 90. It is 83."
  },
  "exit-0": {
   "goal": "We find: the number the arrow points to.",
@@ -252,20 +253,19 @@
   "keep": [{"k": "own"}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "pts": [[50, "start", "r"], [53, "?"]], "jumps": [[50, 51, "+1"], [51, 52, "+1"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "ask": [53], "jumps": [[50, 51, "1"], [51, 52, "2"], [52, 53, "3"]]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 51, 52, 53, 60], "ring": [53], "jumps": [[50, 51, "+1"], [51, 52, "+1"], [52, 53, "+1"]]}]
  },
  "youdo-3": {
-  "goal": "We find: the number the arrow points to.",
+  "goal": "We find: the missing numbers.",
   "steps": [
-   "There are 10 intervals from 80 to 90. Each interval is 1.",
-   "Start at 80. Count on in 1s: 81, 82, ...",
-   "Stop at the arrow: 3 jumps.",
-   "So it is between 80 and 90. It is 83."
+   "Each mark is 1 more.",
+   "Count on in 1s from 72: 73, 74, 75, 76, 77, 78, 79.",
+   "So the missing numbers are 73, 74, 76, 77, 78 and 79."
   ],
-  "why": "3 jumps of 1 from 80 land on 83.",
+  "why": "Each mark is 1 more than the mark before it.",
   "say": [
-   "Each interval is 1.",
-   "Start at 80. Count on.",
-   "The arrow points to 83."
+   "Each mark is 1 more.",
+   "Count on from 72.",
+   "73, 74, 76, 77, 78 and 79."
   ],
-  "answer": "It is between 80 and 90. It is 83."
+  "answer": "The missing numbers are 73, 74, 76, 77, 78 and 79."
  },
  "youdo-4": {
   "goal": "We find: the number the arrow points to.",

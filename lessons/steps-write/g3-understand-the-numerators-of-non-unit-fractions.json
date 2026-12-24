@@ -271,20 +271,21 @@
   "answer": "2/5 of the circle is shaded."
  },
  "youdo-2": {
-  "goal": "We find: the fraction of the grid that is shaded.",
+  "goal": "We find: how many groups of 1/7 make 4/7.",
   "steps": [
-   "Count all the squares: 3 rows of 3 is 9.",
-   "Count the shaded squares: 4.",
-   "Write 9 on the bottom and 4 on top.",
-   "So 4/9 of the grid is shaded."
+   "Each part of the whole is 1/7.",
+   "4/7 means 4 of those parts.",
+   "Count the parts of 1/7: 1, 2, 3, 4.",
+   "So 4/7 is 4 groups of 1/7."
   ],
-  "why": "4 of the 9 equal squares are shaded, so the fraction is 4/9.",
+  "why": "The numerator 4 counts 4 parts, and each part is 1/7, so 4/7 is 4 groups of 1/7.",
   "say": [
-   "I count all the squares,",
-   "then the shaded squares.",
-   "It is 4 ninths."
+   "Each part is 1 seventh.",
+   "4 sevenths is 4 groups",
+   "of 1 seventh."
   ],
-  "answer": "4/9 of the grid is shaded."
+  "answer": "4/7 is 4 groups of 1/7.",
+  "keep": [{"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 0}]}, {"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 4}]}, [{"k": "bar", "rows": [{"n": [7, 1, ["1", "2", "3", "4", "", "", ""], "b"], "shade": 4}]}, {"k": "eq", "rows": ["4/7 = ? groups of 1/7"]}], [{"k": "bar", "rows": [{"n": [7, 1, "1/7", "b"], "shade": 4, "under": [[0, 3, "4 groups of 1/7"]]}]}, {"k": "eq", "rows": ["4/7 is 4 groups of 1/7"]}]]
  },
  "youdo-3": {
   "goal": "We find: how to shade 2/5 of each shape.",

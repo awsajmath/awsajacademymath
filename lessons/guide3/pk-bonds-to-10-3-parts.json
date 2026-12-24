@@ -15,11 +15,11 @@
   {"n": 13, "say": "Count the red and the yellow.", "ask": "How many blue make 10?", "look_for": {"right": "2 blue. 5 red, 3 yellow and 2 blue.", "mistake": "Counts all the boxes again and says 10."}},
   {"n": 14, "say": "Find the dots for the last carriage.", "ask": "How many dots make 10?", "look_for": {"right": "3 dots. 4, 3 and 3 make 10.", "mistake": "Starts again from 1 and loses count."}},
   {"n": 15, "say": "Count the ducks in each place.", "ask": "How many ducks in all?", "look_for": {"right": "10.", "mistake": "Circles 4: one part only."}},
-  {"n": 16, "say": "Now try this one on your own.", "ask": "How many ducks in all?", "look_for": {"right": "10", "mistake": "Guesses without looking at the picture."}},
-  {"n": 17, "say": "Let's check our answers.", "ask": "Is it still 10 in all?", "look_for": {"right": "1: 10 · 2: 10", "mistake": "Circles 6: one part, not all."}},
+  {"n": 16, "say": "Count the red and the yellow.", "ask": "How many blue counters make 10?", "look_for": {"right": "4 blue counters drawn.", "mistake": "Draws 10 blue counters."}},
+  {"n": 17, "say": "Let's check our answers.", "ask": "Is it still 10 in all?", "look_for": {"right": "1: 10 · 2: 4 blue counters drawn", "mistake": "Draws 10 more blue: does not count red and yellow."}},
   {"n": 18, "say": "Say the 3 parts and how many in all.", "ask": "How many counters in all?", "look_for": {"right": "6 here, 3 there and 1 there: 10 in all.", "mistake": "Misses the part of 1."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "How many ducks in all?", "look_for": {"right": "10", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Color 6 red, 2 yellow and 2 blue.", "ask": "How many in all?", "look_for": {"right": "6 red, 2 yellow and 2 blue: 10 in all.", "mistake": "Colors 7 red: keeps going past 6."}},
-  {"n": 21, "say": "Count the red and the yellow.", "ask": "How many blue counters make 10?", "look_for": {"right": "4 blue counters drawn.", "mistake": "Draws 10 blue counters."}},
+  {"n": 21, "say": "Now try this one on your own.", "ask": "How many ducks in all?", "look_for": {"right": "10", "mistake": "Guesses without looking at the picture."}},
   {"n": 22, "say": "Draw 10 ducks in 3 places.", "ask": "How many ducks in each place?", "look_for": {"right": "Any 3 parts that make 10, like 3, 5 and 2.", "mistake": "Draws more than 10 ducks."}}
  ]}

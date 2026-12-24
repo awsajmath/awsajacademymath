@@ -401,22 +401,22 @@
   "fill": ["29", "29", "29", "29"]
  },
  "exit-0": {
-  "goal": "We decide: is 2 prime?",
+  "goal": "We decide: is 31 prime?",
   "steps": [
    "A prime has exactly 2 factors.",
-   "The factors of 2: 1 × 2 = 2.",
-   "2 has 2 factors: 1 and 2.",
-   "So circle Yes. 2 is prime."
+   "Test 31: ÷ 2 no, ÷ 3 no, ÷ 5 no. || 7 × 7 = 49 is past 31, so we stop.",
+   "31 has 2 factors: 1 and 31.",
+   "So circle Yes. 31 is prime."
   ],
-  "why": "2 has exactly 2 factors: 1 and 2.",
+  "why": "31 has exactly 2 factors: 1 and 31.",
   "say": [
    "A prime has exactly 2 factors.",
-   "2 has 1 and 2.",
-   "2 is prime."
+   "31 has 1 and 31.",
+   "31 is prime."
   ],
-  "answer": "Yes. 2 has factors 1 and 2, so 2 is prime.",
+  "answer": "Yes. 31 has factors 1 and 31, so 31 is prime.",
   "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["1 × 2 = 2"]}], [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["factors of 2: 1 and 2"]}], [{"k": "cards", "items": ["Yes", "No"], "now": [0]}, {"k": "gk", "p": [["eq", "2 has 2 factors: 2 is {b:prime}", 36]]}]]
+  "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, {"k": "tab", "head": ["÷ 2", "÷ 3", "÷ 5"], "rows": [["15 left 1", "10 left 1", "6 left 1"]]}, {"k": "eq", "rows": ["1 × 31 = 31"]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
  },
  "youdo-2": {
   "goal": "We find: the factors of 13. We decide: is 13 prime?",

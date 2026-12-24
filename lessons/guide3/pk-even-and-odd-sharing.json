@@ -15,7 +15,7 @@
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2 counters on each plate", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Look for 1 left over.", "ask": "Is it even or odd?", "look_for": {"right": "odd (2 and 2, 1 left over)", "mistake": "Circles odd because 3 is odd."}},
   {"n": 15, "say": "Let's check our answers.", "ask": "Is 1 counter left over?", "look_for": {"right": "1: 2 counters on each plate (4 is even) · 2: odd", "mistake": "Circles even: does not see the 1 left over."}},
-  {"n": 16, "say": "Share 8 counters between the 2 plates.", "ask": "Is 8 odd or even?", "look_for": {"right": "4 and 4: even.", "mistake": "Says odd: counts one plate as 5."}},
+  {"n": 16, "say": "Share 10 counters between the 2 plates.", "ask": "Is 10 odd or even?", "look_for": {"right": "5 and 5: even.", "mistake": "Says odd: counts one plate as 6."}},
   {"n": 17, "say": "Now try this one on your own.", "ask": "Is it even or odd?", "look_for": {"right": "even (3 and 3, none left over)", "mistake": "Guesses without looking at the picture."}},
   {"n": 18, "say": "Share 9 counters between 2.", "ask": "How many are left over?", "look_for": {"right": "4 and 4, 1 left over: odd", "mistake": "Says even: puts the last counter on a plate."}}
  ]}

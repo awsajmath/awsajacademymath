@@ -290,22 +290,26 @@
   "answer": "2/5 (2 fifths) is shaded."
  },
  "youdo-2": {
-  "goal": "We find: the fraction of the grid that is shaded.",
+  "goal": "We find: how many groups of the unit fraction make each fraction.",
   "steps": [
-   "Count all the squares, row by row: 3, 6, 9.",
-   "Write 9 as the denominator (bottom number).",
-   "Count the shaded squares: 4.",
-   "Write 4 as the numerator (top number).",
-   "So 4/9 is shaded."
+   "The numerator (top number) says how many groups.",
+   "4/5: the numerator is 4. That is 4 groups of 1/5.",
+   "3/8: the numerator is 3. That is 3 groups of 1/8.",
+   "So 4/5: 4 groups of 1/5. 3/8: 3 groups of 1/8."
   ],
-  "why": "4 of the 9 equal squares are shaded, so it is 4/9.",
+  "why": "The numerator counts the unit fractions: 4 fifths and 3 eighths.",
   "say": [
-   "The numerator counts the shaded parts.",
-   "9 equal parts.",
-   "4 are shaded.",
-   "It is 4/9."
+   "The numerator says how many groups.",
+   "4/5 is 4 groups of 1/5.",
+   "3/8 is 3 groups of 1/8."
   ],
-  "answer": "4/9 (4 ninths) is shaded."
+  "answer": "4/5 is 4 groups of 1/5, and 3/8 is 3 groups of 1/8.",
+  "note": "The card text shows only \"Complete.\"; the fractions 4/5 and 3/8 come from the guide, and the key gives 4 and 3.",
+  "pic": {"fp": "hx9jy2", "make": [["Read 4/5. Take 1 piece of 1/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [4, "", "w"]]}]}], ["Put down more pieces of 1/5. Stop when you have 4/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "4/5: ? pieces"]]}]}], ["Now make 3/8 with pieces of 1/8.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [5, "", "w"]], "under": [[0, 2, "3/8: ? pieces"]]}]}], ["Touch and count the pieces in each strip.", {"k": "bar", "rows": [{"parts": [[8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "", "w"]], "under": [[0, 3, "?"]]}, {"parts": [[5, "1/8", "g"], [5, "1/8", "g"], [5, "1/8", "g"], [25, "", "w"]], "under": [[0, 2, "?"]]}]}]], "see": [["Look at the 2 sentences. Each box needs a number of groups.", {"k": "own"}], ["First 4/5. Draw a bar with 5 equal parts. Shade 4/5.", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[4, 5]]}]], ["1 shaded part is 1/5. How many groups of 1/5 are shaded?", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "? groups of 1/5"]]}]}]], ["Now 3/8. Draw a bar with 8 equal parts. Shade 3/8.", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[3, 8, "", "g"]]}]], ["1 shaded part is 1/8. How many groups of 1/8 are shaded?", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "? groups of 1/8"]]}]}]], ["So write how many groups in each box.", {"k": "own"}]]},
+  "box": [
+   "4",
+   "3"
+  ]
  },
  "youdo-3": {
   "goal": "We find: how to shade 2/5 of each shape.",
@@ -361,39 +365,22 @@
   }
  },
  "youdo-5": {
-  "goal": "We find: how many groups of the unit fraction make each fraction.",
+  "goal": "We find: the fraction of the grid that is shaded.",
   "steps": [
-   "The numerator (top number) says how many groups.",
-   "4/5: the numerator is 4. That is 4 groups of 1/5.",
-   "3/8: the numerator is 3. That is 3 groups of 1/8.",
-   "So 4/5: 4 groups of 1/5. 3/8: 3 groups of 1/8."
+   "Count all the squares, row by row: 3, 6, 9.",
+   "Write 9 as the denominator (bottom number).",
+   "Count the shaded squares: 4.",
+   "Write 4 as the numerator (top number).",
+   "So 4/9 is shaded."
   ],
-  "why": "The numerator counts the unit fractions: 4 fifths and 3 eighths.",
+  "why": "4 of the 9 equal squares are shaded, so it is 4/9.",
   "say": [
-   "The numerator says how many groups.",
-   "4/5 is 4 groups of 1/5.",
-   "3/8 is 3 groups of 1/8."
+   "The numerator counts the shaded parts.",
+   "9 equal parts.",
+   "4 are shaded.",
+   "It is 4/9."
   ],
-  "answer": "4/5 is 4 groups of 1/5, and 3/8 is 3 groups of 1/8.",
-  "note": "The card text shows only \"Complete.\"; the fractions 4/5 and 3/8 come from the guide, and the key gives 4 and 3.",
-  "pic": {
-   "fp": "hx9jy2",
-   "make": [
-    ["Read 4/5. Take 1 piece of 1/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [4, "", "w"]]}]}],
-    ["Put down more pieces of 1/5. Stop when you have 4/5.", {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "4/5: ? pieces"]]}]}],
-    ["Now make 3/8 with pieces of 1/8.", {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [5, "", "w"]], "under": [[0, 2, "3/8: ? pieces"]]}]}],
-    ["Touch and count the pieces in each strip.", {"k": "bar", "rows": [{"parts": [[8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "1/5", "o"], [8, "", "w"]], "under": [[0, 3, "?"]]}, {"parts": [[5, "1/8", "g"], [5, "1/8", "g"], [5, "1/8", "g"], [25, "", "w"]], "under": [[0, 2, "?"]]}]}]
-   ],
-   "see": [
-    ["Look at the 2 sentences. Each box needs a number of groups.", {"k": "own"}],
-    ["First 4/5. Draw a bar with 5 equal parts. Shade 4/5.", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[4, 5]]}]],
-    ["1 shaded part is 1/5. How many groups of 1/5 are shaded?", [{"k": "own", "marks": [["path", "M4,4 H425 V100 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "1/5", "o"], [1, "", "w"]], "under": [[0, 3, "? groups of 1/5"]]}]}]],
-    ["Now 3/8. Draw a bar with 8 equal parts. Shade 3/8.", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "frac", "items": [[3, 8, "", "g"]]}]],
-    ["1 shaded part is 1/8. How many groups of 1/8 are shaded?", [{"k": "own", "marks": [["path", "M4,104 H425 V202 H4 Z", "y"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[1, "1/8", "g"], [1, "1/8", "g"], [1, "1/8", "g"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "under": [[0, 2, "? groups of 1/8"]]}]}]],
-    ["So write how many groups in each box.", {"k": "own"}]
-   ]
-  },
-  "box": ["4", "3"]
+  "answer": "4/9 (4 ninths) is shaded."
  },
  "youdo-6": {
   "goal": "We find: the fraction that is shaded.",

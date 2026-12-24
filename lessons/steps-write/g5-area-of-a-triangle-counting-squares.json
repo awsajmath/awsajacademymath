@@ -687,19 +687,19 @@
  "exit-0": {
   "goal": "We find: the area of the triangle by counting squares.",
   "steps": [
-   "Count the full squares: 6.",
-   "Count the half squares: 4.",
-   "2 halves make 1 full square. 4 halves make 2 full squares.",
-   "So 6 full squares and 4 half squares make 6 + 2 = 8. The area is 8 square cm."
+   "Count the full squares: 20.",
+   "Count the half squares: 10.",
+   "2 halves make 1 full square. 10 halves make 5 full squares.",
+   "So 20 full squares and 10 half squares make 20 + 5 = 25. The area is 25 square cm."
   ],
   "why": "2 half squares make 1 full square.",
   "say": [
-   "6 full squares.",
-   "4 half squares make 2.",
-   "6 + 2 = 8 square cm."
+   "20 full squares.",
+   "10 half squares make 5.",
+   "20 + 5 = 25 square cm."
   ],
-  "answer": "6 full squares, 4 half squares. Area = 8 square cm",
-  "keep": [{"k": "own", "marks": [["t", 96, 162, "1", "b", 22], ["t", 132, 162, "2", "b", 22], ["t", 168, 162, "3", "b", 22], ["t", 132, 126, "4", "b", 22], ["t", 168, 126, "5", "b", 22], ["t", 168, 90, "6", "b", 22]]}, {"k": "own", "marks": [["t", 67, 169, "1", "r", 18], ["t", 103, 133, "2", "r", 18], ["t", 139, 97, "3", "r", 18], ["t", 175, 61, "4", "r", 18]]}, [{"k": "own", "h": 230, "marks": [["t", 67, 169, "1", "r", 18], ["t", 103, 133, "2", "r", 18], ["t", 139, 97, "3", "r", 18], ["t", 175, 61, "4", "r", 18]]}, {"k": "eq", "rows": ["4 halves = 2 full squares"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["6 + 2 = 8 square cm"]}]]
+  "answer": "20 full squares, 10 half squares. Area = 25 square cm",
+  "keep": [{"k": "own"}, {"k": "own"}, {"k": "eq", "rows": ["10 ÷ 2 = 5"]}, {"k": "eq", "rows": ["20 + 5 = 25"]}]
  },
  "youdo-8": {
   "goal": "We decide: is Noor right?",

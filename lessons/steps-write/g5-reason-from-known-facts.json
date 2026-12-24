@@ -561,29 +561,20 @@
     ["So write how much 1 part is each time.", [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "720"}]}, {"k": "eq", "rows": ["720 ÷ 9 = ?", "720 ÷ 8 = ?"], "size": 30}]]]}
  },
  "exit-1": {
-  "goal": "We find: 85 × 6.",
+  "goal": "We find: 65 × 6.",
   "steps": [
-   "The bar shows 5 groups of 85. That is 425.",
-   "85 × 6 is 6 groups of 85: 1 more group.",
-   "Add 1 more 85 to 425.",
-   "So 85 × 6 = 425 + 85 = 510."
+   "The bar shows 5 groups of 65. That is 325.",
+   "65 × 6 is 6 groups of 65: 1 more group.",
+   "Add 1 more 65 to 325.",
+   "So 65 × 6 = 325 + 65 = 390."
   ],
-  "why": "6 groups of 85 is 5 groups of 85 and 1 more group.",
+  "why": "6 groups of 65 is 5 groups of 65 and 1 more group.",
   "say": [
-   "85 × 5 = 425.",
-   "1 more 85.",
-   "85 × 6 = 510."
+   "65 × 5 = 325.",
+   "1 more 65.",
+   "65 × 6 = 390."
   ],
-  "answer": "85 × 6 = 510.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 56, 434, 68]]}, {"k": "own", "marks": [["ring", 434, 56, 90, 68]]}, [{"k": "own", "marks": [["ring", 434, 56, 90, 68]], "h": 230}, {"k": "eq", "rows": ["425 + 85 = ?"], "size": 36}], [{"k": "own", "marks": [["fill", 240, 144, 48, 36, "w"], ["t", 264, 163, "510", "b", 30]], "h": 230}, {"k": "gk", "p": [["eq", "85 × 6 = 425 + 85 = {b:510}", 36]]}]],
-  "pic": {"fp": "nhucw", "make": [
-    ["Make 1 group of 85. 5 groups like this make 425.", [{"k": "gk", "p": [["b10", 0, 8, 5, {"lab": "85"}]]}, {"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "85"}]],
-    ["The question is 85 × 6. How many more groups do you need?", [{"k": "grp", "n": 5, "each": 1, "as": "txt", "t": "85"}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
-    ["You need 1 more group. Show 425. Add 85. How many in all?", [{"k": "gk", "p": [["b10", 4, 2, 5, {"a": [0, 8, 5]}]]}, {"k": "eq", "rows": ["425 + 85 = ?"]}]]], "see": [
-    ["Look at the bar. 5 boxes of 85 make 425.", {"k": "own", "marks": [["path", "M6,58 H436 V122 H6 Z", "r"]]}],
-    ["85 × 6 is 6 boxes. How many more boxes is that?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 230}, {"k": "eq", "rows": ["6 − 5 = ?"]}]],
-    ["It is 1 more box of 85. Add 80 first. 425 + 80 = ?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 170}, {"k": "open", "stops": ["425", "?", " "], "at": [0, 80, 100], "jumps": [[0, 1, "+ 80"]]}]],
-    ["425 + 80 = 505. Now add 5 more. Where do you land?", [{"k": "own", "marks": [["path", "M436,58 H522 V122 H436 Z", "r"]], "h": 170}, {"k": "open", "stops": ["425", "505", "?"], "at": [0, 80, 100], "jumps": [[0, 1, "+ 80"], [1, 2, "+ 5"]]}]],
-    ["So write the answer to 85 × 6.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["85 × 6 = 425 + 85 = ?"]}]]]}
+  "answer": "65 × 6 = 390.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"]], "top": "325"}]}, {"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["325 + 65 = ?"]}, {"k": "eq", "rows": ["65 × 6 = 325 + 65 = 390"]}]
  }
 }

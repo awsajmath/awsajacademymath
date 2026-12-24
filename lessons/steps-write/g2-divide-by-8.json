@@ -377,22 +377,22 @@
   "keep": [1, {"k": "gk", "p": [["bar", [["", [[48, "48", "y"], [2, "", "r"]]]], {"top": "50"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "g"], [8, "8", "g"], [32, "how many 8s?", "e"]]]], {"top": "48"}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "+8", 1], [8, 16, "+8", 1], [16, 24, "+8", 1], [24, 32, "+8", 1], [32, 40, "+8", 1], [40, 48, "+8", 1]]}]]}, {"k": "gk", "p": [["nl", 0, 48, 8, {"m": {"48": "b"}, "l": 1, "j": [[0, 8, "1", 1], [8, 16, "2", 1], [16, 24, "3", 1], [24, 32, "4", 1], [32, 40, "5", 1], [40, 48, "6", 1]]}], ["eq", "48 ÷ 8 = [6]", 34]]}]
  },
  "exit-0": {
-  "goal": "We find: 32 coins shared between 8 people. How many each?",
+  "goal": "We find: 48 coins shared between 8 people. How many each?",
   "steps": [
-   "32 coins. 8 people.",
+   "48 coins. 8 people.",
    "Deal 1 coin to each person, around and around.",
-   "Stop when all 32 are dealt.",
-   "Count 1 person's coins: 4.",
-   "So each person gets 4 coins. 32 ÷ 8 = 4."
+   "Stop when all 48 are dealt.",
+   "Count 1 person's coins: 6.",
+   "So each person gets 6 coins. 48 ÷ 8 = 6."
   ],
-  "why": "8 people with 4 each make 32. 4 × 8 = 32.",
+  "why": "8 people with 6 each make 48. 6 × 8 = 48.",
   "say": [
    "Share 1 to each person.",
-   "4 coins each.",
-   "32 ÷ 8 = 4."
+   "6 coins each.",
+   "48 ÷ 8 = 6."
   ],
-  "answer": "Each person gets 4 coins.",
-  "keep": [[{"k": "gk", "p": [["cu", [[32, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 0}], [{"k": "gk", "p": [["cu", [[24, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 1}], {"k": "grp", "n": 8, "each": 4}, {"k": "grp", "n": 8, "each": 4, "ring": [0]}, [{"k": "grp", "n": 8, "each": 4, "ring": [0]}, {"k": "eq", "rows": ["32 ÷ 8 = 4"]}]]
+  "answer": "Each person gets 6 coins.",
+  "keep": [[{"k": "gk", "p": [["cu", [[48, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 0}], [{"k": "gk", "p": [["cu", [[40, "r"]], {"per": 10}]]}, {"k": "grp", "n": 8, "each": 1}], {"k": "grp", "n": 8, "each": 6}, {"k": "grp", "n": 8, "each": 6, "ring": [0]}, [{"k": "grp", "n": 8, "each": 6, "ring": [0]}, {"k": "eq", "rows": ["48 ÷ 8 = 6"]}]]
  },
  "exit-1": {
   "goal": "We find: 5 × 8 = 40. Use it to find 40 ÷ 8 and explain.",

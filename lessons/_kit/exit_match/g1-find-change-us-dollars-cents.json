@@ -1,0 +1,37 @@
+{
+ "id": "G1_Find_change",
+ "module": "g1_find_change",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Tariq has QR 1. He spends 80 dh. How much change does he get?\", work=fr(\"100 dh − 80 dh = {B} dh\"), a=\"20 dh\")",
+   "num": {
+    "40": "80",
+    "60": "20"
+   },
+   "fix": [
+    [
+     "Give 4 coins",
+     "Give 8 coins"
+    ],
+    [
+     "6 jumps",
+     "2 jumps"
+    ],
+    [
+     "\"choices\": [\"59 dh\", \"20 dh\", \"61 dh\"]",
+     "\"choices\": [\"10 dh\", \"20 dh\", \"80 dh\"]"
+    ],
+    [
+     "&quot;choices&quot;: [&quot;59 dh&quot;, &quot;20 dh&quot;, &quot;61 dh&quot;]",
+     "&quot;choices&quot;: [&quot;10 dh&quot;, &quot;20 dh&quot;, &quot;80 dh&quot;]"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 100 − 80?",
+    "right": "20 dh",
+    "mistake": "Writes 80 dh, giving the cost."
+   },
+   "line": "20 dh: change from QR 1 with a bond to 100."
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "PK_Bonds_to_10_3_parts",
+ "module": "pk_bonds_to_10_3_parts",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "Is it still 10 in all?",
+  "mistake": "Draws 10 more blue: does not count red and yellow."
+ }
+}

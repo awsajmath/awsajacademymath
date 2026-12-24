@@ -293,21 +293,21 @@
   }
  },
  "exit-0": {
-  "goal": "We find: 24% as a fraction.",
+  "goal": "We find: 67% as a fraction.",
   "steps": [
    "Percent means out of 100. The big square has 100 equal parts.",
-   "24% is 24 out of 100. Shade 24 squares.",
+   "67% is 67 out of 100. Shade 67 squares.",
    "Write a fraction. The denominator is 100. What is the numerator?",
-   "So 24% = 24/100."
+   "So 67% = 67/100."
   ],
-  "why": "24% is 24 hundredths.",
+  "why": "67% is 67 hundredths.",
   "say": [
    "Percent means out of 100.",
-   "24% is 24/100."
+   "67% is 67/100."
   ],
-  "answer": "24% = 24/100.",
+  "answer": "67% = 67/100.",
   "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 24, "names": ["24%"]}, [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = ?/100"]}], [{"k": "sq100", "n": 24, "names": ["24%"]}, {"k": "eq", "rows": ["24% = 24/100"]}]]
+  "keep": [{"k": "sq100", "n": 0, "names": ["100 squares"]}, {"k": "sq100", "n": 67, "names": ["67%"]}, [{"k": "sq100", "n": 67, "names": ["67%"]}, {"k": "eq", "rows": ["67% = ?/100"]}], [{"k": "sq100", "n": 67, "names": ["67%"]}, {"k": "eq", "rows": ["67% = 67/100"]}]]
  },
  "exit-1": {
   "goal": "We decide: is 3 tenths equal to 30%?",

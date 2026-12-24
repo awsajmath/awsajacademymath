@@ -1,0 +1,14 @@
+{
+ "id": "G5_Numbers_to_10000000",
+ "module": "g5_numbers_to_10000000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is the 6 worth in 6,051,327?",
+  "mistake": "Circles 600,000 for 3: does not see that the 6 is in the millions place."
+ }
+}

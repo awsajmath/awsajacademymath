@@ -27,6 +27,8 @@
   "81ce2fd17f": "First find / *all the children*. / Then make teams of 3. | 15 + 12 = [27]. / [27] ÷ 3 = [9]. / There are [9] teams.",
   "dd92e3c6ed": "Each jump is 3. / I count the *jumps*. | [9] jumps to 27. / 27 ÷ 3 = [9] boxes.",
   "790a9be014": "33 shared into / 3 *equal parts*. | 3 × [11] = 33. / Each part is [11].",
-  "7a095c573d": "*Divide undoes multiply*. / I check with 3 times facts. | [False], [true], [true]. / 21 ÷ 3 = [7], not 6."
+  "7a095c573d": "*Divide undoes multiply*. / I check with 3 times facts. | [False], [true], [true]. / 21 ÷ 3 = [7], not 6.",
+  "dd3519576b": "*Share* into 3 bags. | [4] × 3 = 12. / 12 ÷ 3 = [4].",
+  "f275ffd7a5": "How many *groups of 3* / make 33? | [11] × 3 = 33. / 33 ÷ 3 = [11]."
  }
 }

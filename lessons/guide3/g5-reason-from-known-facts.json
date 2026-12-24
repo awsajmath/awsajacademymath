@@ -168,7 +168,7 @@
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 720 ÷ 9?",
    "look_for": {
-    "right": "1: 80; 90 · 2: 510",
+    "right": "1: 80; 90 · 2: 390",
     "mistake": "Writes 8: uses 72 ÷ 9 = 8 and forgets 720 is 10 times 72."
    }
   },

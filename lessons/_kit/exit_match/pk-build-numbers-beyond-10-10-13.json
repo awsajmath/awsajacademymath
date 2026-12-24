@@ -1,0 +1,14 @@
+{
+ "id": "PK_Build_numbers_beyond_10_10_13",
+ "module": "pk_build_numbers_beyond_10_10_13",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ],
+ "answers3": {
+  "ask": "How many are in the full box?",
+  "mistake": "Draws 12 pom-poms: does not use the full box of 10."
+ }
+}
